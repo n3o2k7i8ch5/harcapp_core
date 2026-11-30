@@ -39,6 +39,7 @@ class KonspektSavePdfContentState extends State<KonspektSavePdfContent>{
   late bool withMetadata;
   late bool withAims;
   late bool withMaterials;
+  late bool groupsOnSeparatePages;
   TimeOfDay? startTime;
   List<TimeOfDay>? stepsTimeTable;
 
@@ -48,6 +49,7 @@ class KonspektSavePdfContentState extends State<KonspektSavePdfContent>{
     withMetadata = true;
     withAims = true;
     withMaterials = true;
+    groupsOnSeparatePages = false;
     startTime = widget.startTime;
     stepsTimeTable = widget.stepsTimeTable;
     super.initState();
@@ -63,6 +65,7 @@ class KonspektSavePdfContentState extends State<KonspektSavePdfContent>{
         withMetadata: withMetadata,
         withAims: withAims,
         withMaterials: withMaterials,
+        groupsOnSeparatePages: groupsOnSeparatePages,
         stepsTimeTable: stepsTimeTable,
       );
       return (bytes: bytes, filename: 'Konspekt - ${widget.konspekt.title}.pdf');
@@ -97,6 +100,16 @@ class KonspektSavePdfContentState extends State<KonspektSavePdfContent>{
           value: withMaterials,
           onChanged: (value) => setState(() => withMaterials = value),
         ),
+
+        if(widget.konspekt.stepGroups != null)
+          SizedBox(height: Dimen.sideMarg),
+
+        if(widget.konspekt.stepGroups != null)
+          _SwitchCard(
+            title: 'Każda sekcja na nowej stronie',
+            value: groupsOnSeparatePages,
+            onChanged: (value) => setState(() => groupsOnSeparatePages = value),
+          ),
 
         if(widget.konspekt.anySteps)
           SizedBox(height: Dimen.sideMarg),

@@ -14,7 +14,8 @@ Future<List<Widget>> StepsWidget(
     Font fontBold,
     Font fontItalic,
     Font fontHalfBoldItalic,
-    Font fontBoldItalic
+    Font fontBoldItalic,
+    { bool groupsOnSeparatePages = false }
     ) async {
 
   List<KonspektStep> steps = konspekt.allSteps;
@@ -57,6 +58,10 @@ Future<List<Widget>> StepsWidget(
     for (int groupIdx=0; groupIdx<konspekt.stepGroups!.length; groupIdx++) {
       KonspektStepGroup group = konspekt.stepGroups![groupIdx];
 
+      final bool pageBreakBefore = groupsOnSeparatePages && groupIdx > 0;
+      if(pageBreakBefore)
+        stepWidgets.add(NewPage());
+
       // Build time table for this group, similar to UI widget
       TimeOfDay? groupStartTime = stepsTimeTable == null ? null : stepsTimeTable[globalStepIdx];
       List<TimeOfDay>? groupStepsTimeTable = groupStartTime == null ? null : konspekt_common.buildTimeTable(group.steps, groupStartTime);
@@ -77,7 +82,9 @@ Future<List<Widget>> StepsWidget(
                 fontBoldItalic
             )
         );
-        if(globalStepIdx < steps.length - 1)
+        final bool isLastInGroup = stepIdx == group.steps.length - 1;
+        final bool nextGroupOnNewPage = isLastInGroup && groupsOnSeparatePages;
+        if(globalStepIdx < steps.length - 1 && !nextGroupOnNewPage)
           stepWidgets.add(SizedBox(height: 1.5 * elementBigSeparator));
         globalStepIdx++;
       }

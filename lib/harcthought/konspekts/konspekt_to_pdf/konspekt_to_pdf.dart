@@ -379,6 +379,7 @@ Future<Uint8List> konspektToPdf(
       bool withMetadata = true,
       bool withAims = true,
       bool withMaterials = true,
+      bool groupsOnSeparatePages = false,
       List<TimeOfDay>? stepsTimeTable
     }
 ) async {
@@ -432,7 +433,7 @@ Future<Uint8List> konspektToPdf(
 
   multiPage.addAll(await DescriptionWidget(konspekt, font, fontHalfBold, fontBold, fontItalic, fontHalfBoldItalic, fontBoldItalic));
 
-  multiPage.addAll(await StepsWidget(konspekt, stepsTimeTable, font, fontBold, fontHalfBold, fontItalic, fontHalfBoldItalic, fontBoldItalic));
+  multiPage.addAll(await StepsWidget(konspekt, stepsTimeTable, font, fontBold, fontHalfBold, fontItalic, fontHalfBoldItalic, fontBoldItalic, groupsOnSeparatePages: groupsOnSeparatePages));
 
   if(withMetadata)
     multiPage.addAll(await HowToFailWidget(konspekt, font, fontBold, fontHalfBold, fontItalic, fontHalfBoldItalic, fontBoldItalic));
