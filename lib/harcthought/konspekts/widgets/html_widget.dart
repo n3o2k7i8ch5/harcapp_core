@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_widget_from_html/flutter_widget_from_html.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
+import 'package:harcapp_core/comm_widgets/open_zoomable_image_dialog.dart';
+import 'package:harcapp_core/comm_widgets/src_image.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:harcapp_core/harcthought/gawedy/open_base_gaweda_dialog.dart';
 import 'package:harcapp_core/harcthought/harc_forms/open_base_harc_form_dialog.dart';
@@ -127,19 +128,15 @@ class KonspektHtmlWidget extends StatelessWidget{
           );
         }else if(element.localName == 'img'){
           String src = element.attributes['src']!;
-          if (src.startsWith('asset:') && src.endsWith('.svg'))
-            return LayoutBuilder(
-              builder: (BuildContext context, BoxConstraints constraints) => SvgPicture.asset(
-                src.substring('asset:'.length),
-                width: constraints.maxWidth,
+          return MouseRegion(
+            cursor: SystemMouseCursors.zoomIn,
+            child: GestureDetector(
+              onTap: () => openZoomableImageDialog(context, src, maxWidth: maxDialogWidth),
+              child: LayoutBuilder(
+                builder: (context, constraints) => SrcImage(src, svgAssetWidth: constraints.maxWidth),
               ),
-            );
-          else if(src.startsWith('asset:'))
-            return Image.asset(src);
-          else if(src.endsWith('.svg'))
-            return SvgPicture.network(src);
-          else
-            return Image.network(src);
+            ),
+          );
         }else if(element.localName == "h1")
           return Text(
             element.innerHtml,

@@ -10,8 +10,8 @@ import 'package:harcapp_core/comm_classes/storage.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/comm_widgets/app_dropdown.dart';
 import 'package:harcapp_core/comm_widgets/app_toast.dart';
-import 'package:harcapp_core/comm_widgets/open_image_dialog.dart';
-import 'package:harcapp_core/comm_widgets/open_svg_image_dialog.dart';
+import 'package:harcapp_core/comm_widgets/open_zoomable_image_dialog.dart';
+import 'package:harcapp_core/comm_widgets/src_image.dart';
 import 'package:harcapp_core/harcthought/common/file_format.dart';
 import 'package:harcapp_core/harcthought/harcapp_host.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
@@ -727,10 +727,8 @@ class KonspektAttachment extends BaseKonspektAttachment{
           return true;
         case FileFormat.urlPng:
         case FileFormat.urlWebp:
-          openImageDialog(context, title, assetPath, web: true, maxWidth: maxDialogWidth);
-          return true;
         case FileFormat.urlSvg:
-          openSvgImageDialog(context, title, assetPath, web: true, maxWidth: maxDialogWidth);
+          openZoomableImageDialog(context, assetPath, title: title, maxWidth: maxDialogWidth);
           return true;
         case FileFormat.pdf:
         case FileFormat.docx:
@@ -738,10 +736,13 @@ class KonspektAttachment extends BaseKonspektAttachment{
           return result?.type == ResultType.done;
         case FileFormat.png:
         case FileFormat.webp:
-          await openImageDialog(context, title, assetPath, web: false, maxWidth: maxDialogWidth);
-          return true;
         case FileFormat.svg:
-          await openSvgImageDialog(context, title, assetPath, web: false, maxWidth: maxDialogWidth);
+          await openZoomableImageDialog(
+            context,
+            '${SrcImage.assetPrefix}$assetPath',
+            title: title,
+            maxWidth: maxDialogWidth
+          );
           return true;
       }
     }
