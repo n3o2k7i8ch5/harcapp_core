@@ -983,7 +983,7 @@ Future<List<Konspekt>> _loadAllHarcerskieKonspekts() async => [
         KonspektMaterial(name: 'Długopisy'),
       ],
       summary: 'Uczestnicy zawiązują partie polityczne, wymyślają swoje postulaty, po czym negocjują koalicję - jeśli im się nie uda, państwo pogrąży się w chaosie.',
-      description:'<p style="text-align:justify;">Forma opiera się ona na założeniu, że uczestnicy wyznają podobne aksjomaty i mają podobne punkty wyjścia, np.: “każdy człowiek powinien móc godnie żyć”, “dobre są jedynie relacje oparte o sprawiedliwość” itd..'
+      description:'<p style="text-align:justify;">Forma opiera się na założeniu, że uczestnicy wyznają podobne aksjomaty i mają podobne punkty wyjścia, np.: “każdy człowiek powinien móc godnie żyć”, “dobre są jedynie relacje oparte o sprawiedliwość” itd..'
           '<br>'
           '<br>Aby móc skutecznie przeprowadzić formę, konieczne jest by uczestnicy byli skłonni do poważnej dyskusji - samo posiadanie poglądów politycznych nie wystarczy (zwłaszcza, jeśli towarzyszy tą temu ciągłe “heheszki”, zaś polityka jest dla harcerzy jedynie memem).'
           '<br>'
