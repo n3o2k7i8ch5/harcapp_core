@@ -11,6 +11,7 @@ import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_widgets/app_text.dart';
 import 'package:harcapp_core/comm_widgets/app_toast.dart';
 import 'package:harcapp_core/comm_widgets/person_card.dart';
+import 'package:harcapp_core/comm_widgets/show_more_column.dart';
 import 'package:harcapp_core/comm_widgets/title_show_row_widget.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:harcapp_core/harcthought/konspekts/konspekt_tile_widget.dart';
@@ -20,6 +21,7 @@ import 'package:flutter_material_design_icons/flutter_material_design_icons.dart
 
 import '../../../comm_widgets/app_card.dart';
 import '../common.dart';
+import '../consts.dart';
 import '../konspekt.dart';
 import 'attachment_widget.dart';
 import 'cover_widget.dart';
@@ -452,16 +454,14 @@ class BaseKonspektWidgetState extends State<BaseKonspektWidget>{
                     right: Dimen.sideMarg,
                     bottom: Dimen.sideMarg,
                   ),
-                  child: ListView.separated(
-                    physics: const NeverScrollableScrollPhysics(),
-                    shrinkWrap: true,
+                  child: ShowMoreColumn(
+                    itemCount: konspekt.attachments!.length,
+                    collapsedCount: KonspektConsts.attachmentsCollapsedCount,
                     itemBuilder: (context, index) => KonspektAttachmentWidget(
                       konspekt,
                       konspekt.attachments![index],
                       maxDialogWidth: maxDialogWidth,
                     ),
-                    separatorBuilder: (context, index) => const SizedBox(height: Dimen.defMarg),
-                    itemCount: konspekt.attachments!.length,
                   ),
                 ),
                 crossFadeState: attachmentsExpanded
@@ -506,21 +506,21 @@ class BaseKonspektWidgetState extends State<BaseKonspektWidget>{
             SliverToBoxAdapter(
               child: AnimatedCrossFade(
                 firstChild: const SizedBox(height: Dimen.sideMarg),
-                secondChild: ListView.separated(
-                  physics: const NeverScrollableScrollPhysics(),
+                secondChild: Padding(
                   padding: const EdgeInsets.only(
                     left: Dimen.sideMarg,
                     right: Dimen.sideMarg,
                     bottom: Dimen.sideMarg,
                   ),
-                  shrinkWrap: true,
-                  itemBuilder: (context, index) => KonspektMaterialTile(
-                    konspekt,
-                    konspekt.materials![index],
-                    maxDialogWidth: maxDialogWidth,
+                  child: ShowMoreColumn(
+                    itemCount: konspekt.materials!.length,
+                    collapsedCount: KonspektConsts.materialsCollapsedCount,
+                    itemBuilder: (context, index) => KonspektMaterialTile(
+                      konspekt,
+                      konspekt.materials![index],
+                      maxDialogWidth: maxDialogWidth,
+                    ),
                   ),
-                  separatorBuilder: (context, index) => const SizedBox(height: Dimen.defMarg),
-                  itemCount: konspekt.materials!.length,
                 ),
                 crossFadeState: materialsExpanded
                     ? CrossFadeState.showSecond
