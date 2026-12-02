@@ -44,6 +44,10 @@ class GChord extends Chord{
   static const GChord c_2 = const GChord("c", 8, [0, 10, 10, 0, 0, 0]);
   static const List<GChord> c = const [c_1, c_2];
 
+  static const GChord c0_1 = const GChord("c0", 0, [0, 3, 1, 0, 0, 0]);
+  static const GChord c0_2 = const GChord("c0", 3, [0, 0, 5, 4, 4, 0]);
+  static const List<GChord> c0 = const [c0_1, c0_2];
+
   static const GChord c6_1 = const GChord("c6", 8, [0, 10, 10, 0, 10, 0]);
   static const List<GChord> c6 = const [c6_1];
 
@@ -71,11 +75,14 @@ class GChord extends Chord{
   static const GChord C9_1 = const GChord("C9", 0, [0, 4, 3, 4, 4, 4]);
   static const List<GChord> C9 = const [C9_1];
 
-  static const List<List<GChord>> C_set = const [C, C0, C6, C7, C9, c, c6, c7, c9];
+  static const List<List<GChord>> C_set = const [C, C0, C6, C7, C9, c, c0, c6, c7, c9];
 
 
   static const GChord cis_1 = GChord("cis", 4, [0, 0, 6, 6, 5, 0]);
   static const List<GChord> cis = [cis_1];
+
+  static const GChord cis0_1 = GChord("cis0", 4, [0, 0, 6, 5, 5, 0]);
+  static const List<GChord> cis0 = [cis0_1];
 
   static const GChord cis6_1 = GChord("cis6", 9, [0, 0, 11, 11, 0, 11]);
   static const List<GChord> cis6 = [cis6_1];
@@ -103,13 +110,16 @@ class GChord extends Chord{
   static const GChord Cis9_1 = GChord("Cis9", 0, [0, 0, 6, 0, 6, 0]);
   static const List<GChord> Cis9 = [Cis9_1];
 
-  static const List<List<GChord>> Cis_set = [Cis, Cis0, Cis6, Cis7, Cis9, cis, cis6, cis7, cis9];
+  static const List<List<GChord>> Cis_set = [Cis, Cis0, Cis6, Cis7, Cis9, cis, cis0, cis6, cis7, cis9];
 
 
   static const GChord d_1 = GChord("d", 0, [0, 0, 0, 2, 3, 1]);
   static const GChord d_2 = GChord("d", 5, [0, 0, 7, 7, 6, 0]);
   static const GChord d_3 = GChord("d", 10, [0, 12, 12, 0, 0, 0]);
   static const List<GChord> d = [d_1, d_2, d_3];
+
+  static const GChord d0_1 = GChord("d0", 5, [0, 0, 7, 6, 6, 0]);
+  static const List<GChord> d0 = [d0_1];
 
   static const GChord d6_1 = GChord("d6", 0, [0, 0, 0, 2, 0, 1]);
   static const List<GChord> d6 = [d6_1];
@@ -139,12 +149,15 @@ class GChord extends Chord{
   static const GChord D9_1 = GChord("D9", 0, [0, 0, 0, 2, 1, 0]);
   static const List<GChord> D9 = [D9_1];
 
-  static const List<List<GChord>> D_set = [D, D0, D6, D7, D9, d, d6, d7, d9];
+  static const List<List<GChord>> D_set = [D, D0, D6, D7, D9, d, d0, d6, d7, d9];
 
 
   static const GChord dis_1 = GChord("dis", 6, [0, 0, 8, 8, 7, 0]);
   static const GChord dis_2 = GChord("dis", 11, [0, 13, 13, 0, 0, 0]);
   static const List<GChord> dis = [dis_1, dis_2];
+
+  static const GChord dis0_1 = GChord("dis0", 6, [0, 0, 8, 7, 7, 0]);
+  static const List<GChord> dis0 = [dis0_1];
 
   static const GChord dis6_1 = GChord("dis6", 1, [0, 0, 0, 3, 0, 2]);
   static const List<GChord> dis6 = [dis6_1];
@@ -171,11 +184,14 @@ class GChord extends Chord{
   static const GChord Dis9_1 = GChord("Dis9", 0, [0, 0, 1, 0, 2, 1]);
   static const List<GChord> Dis9 = [Dis9_1];
 
-  static const List<List<GChord>> Dis_set = [Dis, Dis0, Dis6, Dis7, Dis9, dis, dis6, dis7, dis9];
+  static const List<List<GChord>> Dis_set = [Dis, Dis0, Dis6, Dis7, Dis9, dis, dis0, dis6, dis7, dis9];
 
   static const GChord e_1 = GChord("e", 0, [0, 2, 2, 0, 0, 0]);
   static const GChord e_2 = GChord("e", 7, [0, 0, 9, 9, 8, 0]);
   static const List<GChord> e = [e_1, e_2];
+
+  static const GChord e0_1 = GChord("e0", 0, [0, 2, 1, 0, 0, 0]);
+  static const List<GChord> e0 = [e0_1];
 
   static const GChord e6_1 = GChord("e6", 0, [0, 2, 2, 0, 2, 0]);
   static const List<GChord> e6 = [e6_1];
@@ -202,12 +218,15 @@ class GChord extends Chord{
   static const GChord E9_1 = GChord("E9", 0, [0, 2, 0, 1, 0, 2]);
   static const List<GChord> E9 = [E9_1];
 
-  static const List<List<GChord>> E_set = [E, E0, E6, E7, E9, e, e6, e7, e9];
+  static const List<List<GChord>> E_set = [E, E0, E6, E7, E9, e, e0, e6, e7, e9];
 
 
   static const GChord f_1 = GChord("f", 1, [0, 3, 3, 0, 0, 0]);
   static const GChord f_2 = GChord("f", 8, [0, 0, 10, 10, 9, 0]);
   static const List<GChord> f = [f_1, f_2];
+
+  static const GChord f0_1 = GChord("f0", 1, [0, 3, 2, 0, 0, 0]);
+  static const List<GChord> f0 = [f0_1];
 
   static const GChord f6_1 = GChord("f6", 1, [0, 3, 3, 0, 3, 0]);
   static const List<GChord> f6 = [f6_1];
@@ -235,12 +254,15 @@ class GChord extends Chord{
   static const GChord F9_1 = GChord("F9", 1, [0, 3, 0, 2, 0, 3]);
   static const List<GChord> F9 = [F9_1];
 
-  static const List<List<GChord>> F_set = [F, F0, F6, F7, F9, f, f6, f7, f9];
+  static const List<List<GChord>> F_set = [F, F0, F6, F7, F9, f, f0, f6, f7, f9];
 
 
   static const GChord fis_1 = GChord("fis", 2, [0, 4, 4, 0, 0, 0]);
   static const GChord fis_2 = GChord("fis", 9, [0, 0, 11, 11, 10, 0]);
   static const List<GChord> fis = [fis_1, fis_2];
+
+  static const GChord fis0_1 = GChord("fis0", 2, [0, 4, 3, 0, 0, 0]);
+  static const List<GChord> fis0 = [fis0_1];
 
   static const GChord fis6_1 = GChord("fis6", 2, [0, 4, 4, 0, 4, 0]);
   static const List<GChord> fis6 = [fis6_1];
@@ -267,12 +289,15 @@ class GChord extends Chord{
   static const GChord Fis9_1 = GChord("Fis9", 0, [0, 0, 4, 3, 5, 4]);
   static const List<GChord> Fis9 = [Fis9_1];
 
-  static const List<List<GChord>> Fis_set = [Fis, Fis0, Fis6, Fis7, Fis9, fis, fis6, fis7, fis9];
+  static const List<List<GChord>> Fis_set = [Fis, Fis0, Fis6, Fis7, Fis9, fis, fis0, fis6, fis7, fis9];
 
 
   static const GChord g_1 = GChord("g", 3, [0, 5, 5, 0, 0, 0]);
   static const GChord g_2 = GChord("g", 10, [0, 0, 12, 12, 11, 0]);
   static const List<GChord> g = [g_1, g_2];
+
+  static const GChord g0_1 = GChord("g0", 3, [0, 5, 4, 0, 0, 0]);
+  static const List<GChord> g0 = [g0_1];
 
   static const GChord g6_1 = GChord("g6", 3, [0, 5, 5, 0, 5, 0]);
   static const List<GChord> g6 = [g6_1];
@@ -301,11 +326,14 @@ class GChord extends Chord{
   static const GChord G9_1 = GChord("G9", 0, [3, 0, 0, 2, 0, 1]);
   static const List<GChord> G9 = [G9_1];
 
-  static const List<List<GChord>> G_set = [G, G0, G6, G7, G9, g, g6, g7, g9];
+  static const List<List<GChord>> G_set = [G, G0, G6, G7, G9, g, g0, g6, g7, g9];
 
 
   static const GChord gis_1 = GChord("gis", 4, [0, 6, 6, 0, 0, 0]);
   static const List<GChord> gis = [gis_1];
+
+  static const GChord gis0_1 = GChord("gis0", 4, [0, 6, 5, 0, 0, 0]);
+  static const List<GChord> gis0 = [gis0_1];
 
   static const GChord gis6_1 = GChord("gis6", 4, [0, 6, 6, 0, 6, 0]);
   static const List<GChord> gis6 = [gis6_1];
@@ -331,12 +359,16 @@ class GChord extends Chord{
   static const GChord Gis9_1 = GChord("Gis9", 0, [4, 0, 4, 3, 1, 0]);
   static const List<GChord> Gis9 = [Gis9_1];
 
-  static const List<List<GChord>> Gis_set = [Gis, Gis0, Gis6, Gis7, Gis9, gis, gis6, gis7, gis9];
+  static const List<List<GChord>> Gis_set = [Gis, Gis0, Gis6, Gis7, Gis9, gis, gis0, gis6, gis7, gis9];
 
 
   static const GChord a_1 = GChord("a", 0, [0, 0, 2, 2, 1, 0]);
   static const GChord a_2 = GChord("a", 5, [0, 7, 7, 0, 0, 0]);
   static const List<GChord> a = [a_1, a_2];
+
+  static const GChord a0_1 = GChord("a0", 0, [0, 0, 2, 1, 1, 0]);
+  static const GChord a0_2 = GChord("a0", 5, [0, 7, 6, 0, 0, 0]);
+  static const List<GChord> a0 = [a0_1, a0_2];
 
   static const GChord a6_1 = GChord("a6", 0, [0, 0, 2, 2, 1, 2]);
   static const List<GChord> a6 = [a6_1];
@@ -365,12 +397,16 @@ class GChord extends Chord{
   static const GChord A9_1 = GChord("A9", 0, [0, 0, 2, 4, 2, 3]);
   static const List<GChord> A9 = [A9_1];
 
-  static const List<List<GChord>> A_set = [A, A0, A6, A7, A9, a, a6, a7, a9];
+  static const List<List<GChord>> A_set = [A, A0, A6, A7, A9, a, a0, a6, a7, a9];
 
 
   static const GChord b_1 = GChord("b", 1, [0, 0, 3, 3, 2, 0]);
   static const GChord b_2 = GChord("b", 6, [0, 8, 8, 0, 0, 0]);
   static const List<GChord> b = [b_1, b_2];
+
+  static const GChord b0_1 = GChord("b0", 1, [0, 0, 3, 2, 2, 0]);
+  static const GChord b0_2 = GChord("b0", 6, [0, 8, 7, 0, 0, 0]);
+  static const List<GChord> b0 = [b0_1, b0_2];
 
   static const GChord b6_1 = GChord("b6", 1, [0, 3, 3, 0, 3, 0]);
   static const List<GChord> b6 = [b6_1];
@@ -398,12 +434,16 @@ class GChord extends Chord{
   static const GChord B9_1 = GChord("B9", 0, [0, 1, 0, 1, 1, 1]);
   static const List<GChord> B9 = [B9_1];
 
-  static const List<List<GChord>> B_set = [B, B0, B6, B7, B9, b, b6, b7, b9];
+  static const List<List<GChord>> B_set = [B, B0, B6, B7, B9, b, b0, b6, b7, b9];
 
 
   static const GChord h_1 = GChord("h", 2, [0, 0, 4, 4, 3, 0]);
   static const GChord h_2 = GChord("h", 7, [0, 9, 9, 0, 0, 0]);
   static const List<GChord> h = [h_1, h_2];
+
+  static const GChord h0_1 = GChord("h0", 2, [0, 0, 4, 3, 3, 0]);
+  static const GChord h0_2 = GChord("h0", 7, [0, 9, 8, 0, 0, 0]);
+  static const List<GChord> h0 = [h0_1, h0_2];
 
   static const GChord h6_1 = GChord("h6", 7, [0, 9, 9, 0, 9, 0]);
   static const List<GChord> h6 = [h6_1];
@@ -433,10 +473,11 @@ class GChord extends Chord{
   static const GChord H9_1 = const GChord("H9", 0, [0, 2, 1, 2, 2, 2]);
   static const List<GChord> H9 = const [H9_1];
 
-  static const List<List<GChord>> H_set = const [H, H0, H6, H7, H9, h, h6, h7, h9];
+  static const List<List<GChord>> H_set = const [H, H0, H6, H7, H9, h, h0, h6, h7, h9];
 
   static const Map<String, List<GChord>> chordDrawableMap = {
     "c" :c,
+    "c0" :c0,
     "c6" :c6,
     "c7" :c7,
     "c9" :c9,
@@ -446,6 +487,7 @@ class GChord extends Chord{
     "C7" :C7,
     "C9" :C9,
     "cis" :cis,
+    "cis0" :cis0,
     "cis6" :cis6,
     "cis7" :cis7,
     "cis9" :cis9,
@@ -455,6 +497,7 @@ class GChord extends Chord{
     "Cis7" :Cis7,
     "Cis9" :Cis9,
     "d" :d,
+    "d0" :d0,
     "d6" :d6,
     "d7" :d7,
     "d9" :d9,
@@ -464,6 +507,7 @@ class GChord extends Chord{
     "D7" :D7,
     "D9" :D9,
     "dis" :dis,
+    "dis0" :dis0,
     "dis6" :dis6,
     "dis7" :dis7,
     "dis9" :dis9,
@@ -473,6 +517,7 @@ class GChord extends Chord{
     "Dis7" :Dis7,
     "Dis9" :Dis9,
     "e" :e,
+    "e0" :e0,
     "e6" :e6,
     "e7" :e7,
     "e9" :e9,
@@ -482,6 +527,7 @@ class GChord extends Chord{
     "E7" :E7,
     "E9" :E9,
     "f" :f,
+    "f0" :f0,
     "f6" :f6,
     "f7" :f7,
     "f9" :f9,
@@ -491,6 +537,7 @@ class GChord extends Chord{
     "F7" :F7,
     "F9" :F9,
     "fis" :fis,
+    "fis0" :fis0,
     "fis6" :fis6,
     "fis7" :fis7,
     "fis9" :fis9,
@@ -500,6 +547,7 @@ class GChord extends Chord{
     "Fis7" :Fis7,
     "Fis9" :Fis9,
     "g" :g,
+    "g0" :g0,
     "g6" :g6,
     "g7" :g7,
     "g9" :g9,
@@ -509,6 +557,7 @@ class GChord extends Chord{
     "G7" :G7,
     "G9" :G9,
     "gis" :gis,
+    "gis0" :gis0,
     "gis6" :gis6,
     "gis7" :gis7,
     "gis9" :gis9,
@@ -518,6 +567,7 @@ class GChord extends Chord{
     "Gis7" :Gis7,
     "Gis9" :Gis9,
     "a" :a,
+    "a0" :a0,
     "a6" :a6,
     "a7" :a7,
     "a9" :a9,
@@ -527,6 +577,7 @@ class GChord extends Chord{
     "A7" :A7,
     "A9" :A9,
     "b" :b,
+    "b0" :b0,
     "b6" :b6,
     "b7" :b7,
     "b9" :b9,
@@ -536,6 +587,7 @@ class GChord extends Chord{
     "B7" :B7,
     "B9" :B9,
     "h" :h,
+    "h0" :h0,
     "h6" :h6,
     "h7" :h7,
     "h9" :h9,
