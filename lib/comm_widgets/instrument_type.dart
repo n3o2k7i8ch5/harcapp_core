@@ -1,52 +1,38 @@
-enum InstrumentType{
-  GUITAR,
-  UKULELE,
-  MANDOLIN;
+/// The fretted instruments the chord diagrams are drawn and played for.
+enum InstrumentType {
+  GUITAR([40, 45, 50, 55, 59, 64]), // E2 A2 D3 G3 H3 E4
+  UKULELE([67, 60, 64, 69]), // G4 C4 E4 A4: re-entrant, the G is high
+  MANDOLIN([55, 62, 69, 76]); // G3 D4 A4 E5
 
-  int get stringCount{
-    switch(this){
-      case InstrumentType.GUITAR: return 6;
-      case InstrumentType.UKULELE: return 4;
-      case InstrumentType.MANDOLIN: return 4;
-    }
-  }
+  /// The pitch (MIDI) of each open string, in the order of `Chord.strings`:
+  /// the string a down-strum hits first comes first.
+  final List<int> openStringsMidi;
 
-  String get name{
-    switch(this){
-      case InstrumentType.GUITAR: return 'Gitara';
-      case InstrumentType.UKULELE: return 'Ukulele';
-      case InstrumentType.MANDOLIN: return 'Mandolina';
-    }
-  }
+  const InstrumentType(this.openStringsMidi);
 
-  String get nameDopelniacz{
-    switch(this){
-      case InstrumentType.GUITAR: return 'Gitary';
-      case InstrumentType.UKULELE: return 'Ukulele';
-      case InstrumentType.MANDOLIN: return 'Mandoliny';
-    }
-  }
+  int get stringCount => openStringsMidi.length;
 
-  InstrumentType get next{
-    switch(this){
-      case InstrumentType.GUITAR: return InstrumentType.UKULELE;
-      case InstrumentType.UKULELE: return InstrumentType.MANDOLIN;
-      case InstrumentType.MANDOLIN: return InstrumentType.GUITAR;
-    }
-  }
+  String get name => switch (this) {
+    InstrumentType.GUITAR => 'Gitara',
+    InstrumentType.UKULELE => 'Ukulele',
+    InstrumentType.MANDOLIN => 'Mandolina',
+  };
 
+  String get nameDopelniacz => switch (this) {
+    InstrumentType.GUITAR => 'Gitary',
+    InstrumentType.UKULELE => 'Ukulele',
+    InstrumentType.MANDOLIN => 'Mandoliny',
+  };
+
+  /// The next one, round to the first after the last.
+  InstrumentType get next => values[(index + 1) % values.length];
 }
 
-int instrumentTypeToInt(InstrumentType type){
-  if(type == InstrumentType.GUITAR) return 0;
-  else if(type == InstrumentType.UKULELE) return 1;
-  else if(type == InstrumentType.MANDOLIN) return 2;
-  return -1;
-}
+int instrumentTypeToInt(InstrumentType type) => type.index;
 
-InstrumentType intToTstrumentType(int value){
-  if(value == 0) return InstrumentType.GUITAR;
-  else if(value == 1) return InstrumentType.UKULELE;
-  else if(value == 2) return InstrumentType.MANDOLIN;
-  return InstrumentType.GUITAR;
-}
+/// The instrument stored as [value] (see [instrumentTypeToInt]); the guitar for
+/// a value that is none.
+InstrumentType intToTstrumentType(int value) =>
+    value >= 0 && value < InstrumentType.values.length
+        ? InstrumentType.values[value]
+        : InstrumentType.GUITAR;

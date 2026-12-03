@@ -104,51 +104,6 @@ class ChordWidget extends StatelessWidget{
     this.onLongPress,
   });
 
-  static ChordWidget fromGChord(
-      GChord chord,
-      { Color? color,
-        double size = ChordWidget.defSize,
-        void Function()? onTap,
-        void Function()? onLongPress,
-      }) => ChordWidget(
-    chord: chord,
-    strings: 6,
-    color: color,
-    size: size,
-    onTap: onTap,
-    onLongPress: onLongPress,
-  );
-
-  static ChordWidget fromUChord(
-      UChord chord,
-      { Color? color,
-        double size = ChordWidget.defSize,
-        void Function()? onTap,
-        void Function()? onLongPress,
-      }) => ChordWidget(
-    chord: chord,
-    strings: 4,
-    color: color,
-    size: size,
-    onTap: onTap,
-    onLongPress: onLongPress,
-  );
-
-  static ChordWidget fromMChord(
-    MChord chord,
-    { Color? color,
-      double size = ChordWidget.defSize,
-      void Function()? onTap,
-      void Function()? onLongPress,
-    }) => ChordWidget(
-    chord: chord,
-    strings: 4,
-    color: color,
-    size: size,
-    onTap: onTap,
-    onLongPress: onLongPress,
-  );
-
   @override
   Widget build(BuildContext context) {
 
@@ -307,70 +262,14 @@ class ChordDrawBar extends StatelessWidget{
   @override
   Widget build(BuildContext context) {
 
-    List<String> guitChordStrs = [];
-    List<String> ukulChordStrs = [];
-    List<String> mandChordStrs = [];
-
-    List<String> lines = chords.split('\n');
-
-    for(String line in lines) {
-      List<String> chordStrs = line.split(' ');
-      for(String chordStr in chordStrs) {
-
-        if(chordStr.isEmpty) continue;
-
-        if(!guitChordStrs.contains(chordStr))guitChordStrs.add(chordStr);
-
-        String ukulChordStr = chordNameOn(chordStr, InstrumentType.UKULELE);
-        if(!ukulChordStrs.contains(ukulChordStr)) ukulChordStrs.add(ukulChordStr);
-
-        String mandChordStr = chordNameOn(chordStr, InstrumentType.MANDOLIN);
-        if(!mandChordStrs.contains(mandChordStr)) mandChordStrs.add(mandChordStr);
-
-      }
-    }
-
-    List<Widget> guitChords = [];
-    for(String chordStr in guitChordStrs) {
-      List<GChord>? chordSet = GChord.chordDrawableMap[chordStr];
-      if(chordSet == null) continue;
-      guitChords.add(
-          ChordWidget.fromGChord(
-              chordSet[0],
-              color: chordColor,
-              onTap: () => onTap?.call(chordSet[0]),
-              onLongPress: () => onLongPress?.call(chordSet[0]),
-          )
-      );
-    }
-
-    List<Widget> ukulChords = [];
-    for(String chordStr in ukulChordStrs){
-      UChord? chord = UChord.chordDrawableMap[chordStr];
-      if(chord == null) continue;
-      ukulChords.add(
-          ChordWidget.fromUChord(
-              chord,
-              color: chordColor,
-              onTap:() => onTap?.call(chord),
-              onLongPress: () => onLongPress?.call(chord),
-          )
-      );
-    }
-
-    List<Widget> mandChords = [];
-    for(String chordStr in mandChordStrs){
-      MChord? chord = MChord.chordDrawableMap[chordStr];
-      if(chord == null) continue;
-      mandChords.add(
-          ChordWidget.fromMChord(
-              chord,
-              color: chordColor,
-              onTap:() => onTap?.call(chord),
-              onLongPress: () => onLongPress?.call(chord),
-          )
-      );
-    }
+    // Each chord once, as the instrument has it (a ukulele has no `C7`, so
+    // `C` and `C7` are one diagram on it).
+    final seen = <String>{};
+    final diagrams = [
+      for (final name in chordNamesInText(chords))
+        if (seen.add(chordNameOn(name, instrumentType)))
+          ...chordVariants(name, instrumentType).take(1),
+    ];
 
     return Material(
       color: background,
@@ -386,14 +285,16 @@ class ChordDrawBar extends StatelessWidget{
                 scrollDirection: Axis.horizontal,
                 child: Row(
                     crossAxisAlignment: CrossAxisAlignment.center,
-                    children:
-                    instrumentType == InstrumentType.GUITAR?
-                    guitChords:
-                    (instrumentType == InstrumentType.UKULELE?
-                    ukulChords:
-                    // type == InstrumentType.MANDOLIN?
-                    mandChords
-                    )
+                    children: [
+                      for (final chord in diagrams)
+                        ChordWidget(
+                          chord: chord,
+                          strings: instrumentType.stringCount,
+                          color: chordColor,
+                          onTap: () => onTap?.call(chord),
+                          onLongPress: () => onLongPress?.call(chord),
+                        ),
+                    ],
                 ),
               ),
             ),

@@ -19,4 +19,13 @@ void main() {
     expect(chordVariants('C', InstrumentType.GUITAR).length, greaterThan(1));
     expect(chordVariants('nope', InstrumentType.GUITAR), isEmpty);
   });
+
+  test('chord names in text', () {
+    expect(chordNamesInText('C  G\na7\n\n'), ['C', 'G', 'a7']);
+    expect(chordNamesInText(' \n'), isEmpty);
+    expect(chordsInText('C nope G', InstrumentType.GUITAR).map((c) => c.name), [
+      'C',
+      'G',
+    ]);
+  });
 }

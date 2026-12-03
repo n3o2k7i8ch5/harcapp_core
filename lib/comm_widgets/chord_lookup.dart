@@ -25,3 +25,16 @@ List<Chord> chordVariants(String name, InstrumentType instrument) {
     InstrumentType.MANDOLIN => [if (MChord.chordDrawableMap[key] case final chord?) chord],
   };
 }
+
+/// The chord names written in [text] (separated by spaces and lines), in order.
+List<String> chordNamesInText(String text) => [
+  for (final name in text.split(RegExp(r'\s+')))
+    if (name.isNotEmpty) name,
+];
+
+/// The diagrams of the chords written in [text], in order, for [instrument];
+/// a name with no diagram is skipped.
+List<Chord> chordsInText(String text, InstrumentType instrument) => [
+  for (final name in chordNamesInText(text))
+    ...chordVariants(name, instrument).take(1),
+];

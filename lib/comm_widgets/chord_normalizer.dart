@@ -1,14 +1,13 @@
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
+import 'chord_name.dart';
+
 // Zamienia nieobsługiwane akordy (np. "Dadd11", "Gsus4") na podstawowy stopień
 // ("D", "G"). ChordDraw rozumie tylko: <stopień><opcjonalna cyfra><opcjonalny '+'>.
 
-// Sprawdzane przed jednoznakowymi (dłuższe dopasowanie wygrywa).
-const List<String> _multiCharRoots = ['cis', 'dis', 'fis', 'gis'];
-
-const List<String> _singleCharRoots = ['c', 'd', 'e', 'f', 'g', 'a', 'b', 'h'];
-
-const List<String> chordRoots = [..._multiCharRoots, ..._singleCharRoots];
+// Stopnie małą literą, dłuższe najpierw (dłuższe dopasowanie wygrywa: "cis" przed "c").
+final List<String> _roots = [for (final r in chordRoots) r.toLowerCase()]
+  ..sort((a, b) => b.length.compareTo(a.length));
 
 String _capitalize(String s) =>
     s.isEmpty ? s : '${s[0].toUpperCase()}${s.substring(1)}';
@@ -16,7 +15,7 @@ String _capitalize(String s) =>
 // Dokładny stopień, małą literą lub z wielkiej pierwszej (jak akceptuje ChordDraw).
 bool _isExactRoot(String chord) {
   String lower = chord.toLowerCase();
-  if (!chordRoots.contains(lower)) return false;
+  if (!_roots.contains(lower)) return false;
   return chord == lower || chord == _capitalize(lower);
 }
 
@@ -42,17 +41,7 @@ String baseChord(String token) {
 
   String lower = token.toLowerCase();
 
-  String? root;
-  for (String r in _multiCharRoots) {
-    if (lower.startsWith(r)) {
-      root = r;
-      break;
-    }
-  }
-  root ??= _singleCharRoots.contains(lower.substring(0, 1))
-      ? lower.substring(0, 1)
-      : null;
-
+  final root = _roots.where(lower.startsWith).firstOrNull;
   if (root == null) return token;
 
   bool isDur = token.substring(0, 1) == token.substring(0, 1).toUpperCase();
