@@ -20,9 +20,11 @@ ToastFuture showAppToast(
     bool handleTouch = true,
     void Function()? onButtonPressed,
     double? bottomPadding,
+    double? topPadding,
 }) => showToastWidget(
     Padding(
       padding: Dimen.toastPadding.copyWith(
+        top: topPadding,
         bottom: bottomPadding
       ),
       child: IntrinsicWidth(

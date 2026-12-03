@@ -6,6 +6,7 @@ import '../comm_classes/color_pack.dart';
 import '../values/dimen.dart';
 import 'chord.dart';
 import 'instrument_type.dart';
+import 'scroll_edge_fade.dart';
 
 
 class _Fretboard extends StatelessWidget{
@@ -271,6 +272,11 @@ class ChordDrawBar extends StatelessWidget{
 
   final String chords;
   final Color background;
+
+  /// The colour the chords fade into at the edges where the bar scrolls: the
+  /// one it lies on. By default the [background], or the page's if that is
+  /// transparent.
+  final Color? fadeColor;
   final Color? chordColor;
   final double elevation;
   final InstrumentType instrumentType;
@@ -284,6 +290,7 @@ class ChordDrawBar extends StatelessWidget{
   const ChordDrawBar(
       this.chords, {
         this.background=Colors.transparent,
+        this.fadeColor,
         this.chordColor,
         this.elevation=0,
         this.instrumentType = InstrumentType.GUITAR,
@@ -370,7 +377,9 @@ class ChordDrawBar extends StatelessWidget{
       child: Row(
         children: [
           Expanded(
-            child: SingleChildScrollView(
+            child: ScrollEdgeFade(
+              color: fadeColor ?? (background.a >= 1 ? background : background_(context)),
+              child: SingleChildScrollView(
                 physics: BouncingScrollPhysics(),
                 padding: padding,
                 scrollDirection: Axis.horizontal,
@@ -385,6 +394,7 @@ class ChordDrawBar extends StatelessWidget{
                     mandChords
                     )
                 ),
+              ),
             ),
           ),
 

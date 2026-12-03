@@ -1,1 +1,164 @@
-TODO: Add your license here.
+HarcApp Core (the shared library of HarcApp)
+
+Copyright (c) 2022 Daniel Iwanicki
+
+This software is licensed under the PolyForm Strict License 1.0.0, reproduced unchanged below (the standard text published at https://polyformproject.org/licenses/strict/1.0.0), together with the Additional Terms that follow it. If they conflict, the Additional Terms prevail.
+
+---
+
+# PolyForm Strict License 1.0.0
+
+<https://polyformproject.org/licenses/strict/1.0.0>
+
+## Acceptance
+
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all
+your licenses.
+
+## Copyright License
+
+The licensor grants you a copyright license for the software
+to do everything you might do with the software that would
+otherwise infringe the licensor's copyright in it for any
+permitted purpose, other than distributing the software or
+making changes or new works based on the software.
+
+## Patent License
+
+The licensor grants you a patent license for the software that
+covers patent claims the licensor can license, or becomes able
+to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for
+the benefit of public knowledge, personal study, private
+entertainment, hobby projects, amateur pursuits, or religious
+observance, without any anticipated commercial application,
+is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution,
+public research organization, public safety or health
+organization, environmental protection organization,
+or government institution is use for a permitted purpose
+regardless of the source of funding or obligations resulting
+from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the
+law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of
+your licenses to anyone else, or prevent the licensor from
+granting licenses to anyone else.  These terms do not imply
+any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or
+contributes to infringement of any patent, your patent license
+for the software granted under these terms ends immediately. If
+your company makes such a claim, your patent license ends
+immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have
+violated any of these terms, or done anything with the software
+not covered by your licenses, your licenses can nonetheless
+continue if you come into full compliance with these terms,
+and take practical steps to correct past violations, within
+32 days of receiving notice.  Otherwise, all your licenses
+end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without
+any warranty or condition, and the licensor will not be liable
+to you for any damages arising out of these terms or the use
+or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these
+terms, and the **software** is the software the licensor makes
+available under these terms.
+
+**You** refers to the individual or entity agreeing to these
+terms.
+
+**Your company** is any legal entity, sole proprietorship,
+or other kind of organization that you work for, plus all
+organizations that have control over, are under the control of,
+or are under common control with that organization.  **Control**
+means ownership of substantially all the assets of an entity,
+or the power to direct its management and policies by vote,
+contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the
+software under these terms.
+
+**Use** means anything you do with the software requiring one
+of your licenses.
+
+---
+
+# Additional Terms
+
+These terms narrow, clarify and add to the licence above.
+
+## 1. Not a permitted purpose
+
+None of the following is a permitted purpose, and no licence is granted for it, whoever does it and however it is done, directly or indirectly, with any technology now known or later developed:
+
+(a) giving the software, any part of it, or material derived from it (source code, assets, texts, data, screenshots, recordings, descriptions of how it works) to an AI system - as a prompt, context, retrieved document, embedding, example, fine-tuning or training data, for evaluation, distillation or the generation of synthetic data;
+
+(b) using an AI system, or the software or its outputs, to produce, train, specify or improve an application or other work that recreates, imitates or competes with the software;
+
+(c) scraping, crawling or mining the software or its data, including by text and data mining;
+
+(d) creating a clone, port, reimplementation or imitation of the software, or a work substantially similar to it in structure, expression, or look and feel, which is a new work based on the software.
+
+"AI system" means any machine learning model or system - in particular any large language model, generative model, or coding assistant or agent - whoever provides it and however it is operated.
+
+## 2. Notices
+
+You must not remove or alter any copyright or licence notice.
+
+## 3. Reservation of rights for text and data mining
+
+The licensor expressly reserves, in an appropriate manner, the right to reproduce and extract the software for text and data mining and for the training of AI systems, and opts out of any exception or limitation that would otherwise allow it, including Article 4 of Directive (EU) 2019/790 and the corresponding provisions of national law.
+
+## 4. End users
+
+Whoever installs the application as published by the licensor (for example from an app store) may run it, as published, for its intended purpose and for any lawful purpose, whether or not it is noncommercial. This does not extend to anything in clause 1.
+
+## 5. Rights that cannot be excluded
+
+Nothing in this licence limits any right that by law cannot be excluded or limited by contract, including the rights of a lawful user of a computer program under Article 75 of the Polish Act of 4 February 1994 on Copyright and Related Rights.
+
+## 6. Law
+
+This licence is governed by Polish law. If a provision is invalid, the rest stays in force. Failing to enforce a provision is not a waiver of it. All rights not expressly granted are reserved.
+
+## 7. Third-party material
+
+Part of the chord fingerings comes from chords-db (https://github.com/tombatossals/chords-db), used under the MIT licence:
+
+Copyright (c) 2016 David Rubert
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
