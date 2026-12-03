@@ -5,6 +5,7 @@ import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import '../comm_classes/color_pack.dart';
 import '../values/dimen.dart';
 import 'chord.dart';
+import 'chord_lookup.dart';
 import 'instrument_type.dart';
 import 'scroll_edge_fade.dart';
 
@@ -320,10 +321,10 @@ class ChordDrawBar extends StatelessWidget{
 
         if(!guitChordStrs.contains(chordStr))guitChordStrs.add(chordStr);
 
-        String ukulChordStr = chordStr.replaceAll(RegExp(r'[0-9+]'), '');
+        String ukulChordStr = chordNameOn(chordStr, InstrumentType.UKULELE);
         if(!ukulChordStrs.contains(ukulChordStr)) ukulChordStrs.add(ukulChordStr);
 
-        String mandChordStr = chordStr.replaceAll(RegExp(r'[1234589+]'), '');
+        String mandChordStr = chordNameOn(chordStr, InstrumentType.MANDOLIN);
         if(!mandChordStrs.contains(mandChordStr)) mandChordStrs.add(mandChordStr);
 
       }
