@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/comm_widgets/chord.dart';
 import 'package:harcapp_core/comm_widgets/chord_draw_bar.dart';
@@ -42,7 +41,6 @@ class ChordTile extends StatelessWidget {
         ChordWidget(
           chord: chord,
           strings: stringCount,
-          color: iconEnab_(context),
           elevation: 0,
           onTap: () {
             onPlay(StrumStyle.down);

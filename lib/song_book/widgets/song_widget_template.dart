@@ -371,7 +371,6 @@ class SongWidgetTemplateState<TSong extends SongCore> extends State<SongWidgetTe
                         onTap: onChordsTypeTap,
                         onLongPress: onChordsTypeLongPress,
                         elevation: 0,
-                        chordColor: iconEnab_(context),
                         instrumentType: prov3.chordsDrawType,
                       ),
                     ),
