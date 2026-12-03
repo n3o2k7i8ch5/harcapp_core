@@ -1,6 +1,5 @@
-Guitar note recordings in guitar_steel/ and guitar_nylon/ (named by MIDI note number)
-clap.wav (the hand clap of the GM drum kit) and ../trumpet/ (the trumpet, named by MIDI note number minus 39) are renderings of the FluidR3_GM SoundFont, taken from
-https://github.com/gleitz/midi-js-soundfonts (the guitars) and from the FluidR3_GM.sf2 file (the clap and the trumpet)
+Guitar note recordings in guitar_steel/ and guitar_nylon/ (named by MIDI note number) are renderings of the FluidR3_GM SoundFont, taken from
+https://github.com/gleitz/midi-js-soundfonts
 
 FluidR3_GM.sf2 - Copyright (c) 2000-2002, 2008, 2012 Frank Wen <getfrank@gmail.com>
 midi-js-soundfonts - Copyright (C) 2012 Benjamin Gleitzman (gleitz@mit.edu)

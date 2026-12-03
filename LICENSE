@@ -153,9 +153,17 @@ This licence is governed by Polish law. If a provision is invalid, the rest stay
 
 ## 7. Third-party material
 
-Part of the chord fingerings comes from chords-db (https://github.com/tombatossals/chords-db), used under the MIT licence:
+Parts of the software are third-party material. It is not covered by this licence and stays under its own, the MIT licence:
 
-Copyright (c) 2016 David Rubert
+(a) part of the chord fingerings comes from chords-db (https://github.com/tombatossals/chords-db);
+
+(b) the guitar recordings in assets/sounds/ are renderings of the FluidR3_GM SoundFont, taken from midi-js-soundfonts (https://github.com/gleitz/midi-js-soundfonts).
+
+Copyright (c) 2016 David Rubert (chords-db)
+
+Copyright (c) 2000-2002, 2008, 2012 Frank Wen (FluidR3_GM)
+
+Copyright (c) 2012 Benjamin Gleitzman (midi-js-soundfonts)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
