@@ -5,6 +5,7 @@ import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_widgets/asset_gallery_viewer.dart';
 import 'package:harcapp_core/harcthought/konspekts/data/harcerskie/bibliodrama.dart';
 import 'package:harcapp_core/harcthought/konspekts/data/harcerskie/biwak_bez_nadzoru.dart';
+import 'package:harcapp_core/harcthought/konspekts/data/harcerskie/cichy_przyjaciel.dart';
 import 'package:harcapp_core/harcthought/konspekts/data/harcerskie/rozwazanie_ewangeliczne.dart';
 import 'package:harcapp_core/harcthought/konspekts/data/harcerskie/sznury_funkcje_stopnie.dart';
 import 'package:harcapp_core/harcthought/konspekts/data/harcerskie/uzaleznienia_behawioralne.dart';
@@ -2248,6 +2249,7 @@ Future<List<Konspekt>> _loadAllHarcerskieKonspekts() async => [
 
 
   // Done
+  cichy_przyjaciel,
   sznury_funkcje_stopnie,
   await uzaleznienia_behawioralne,
   warta_nocna,
