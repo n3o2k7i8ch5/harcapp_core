@@ -42,7 +42,7 @@ class ChordTile extends StatelessWidget {
         ChordWidget(
           chord: chord,
           strings: stringCount,
-          color: textEnab_(context),
+          color: iconEnab_(context),
           elevation: 0,
           onTap: () {
             onPlay(StrumStyle.down);
