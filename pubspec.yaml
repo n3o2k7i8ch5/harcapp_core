@@ -17,6 +17,7 @@ dependencies:
 
   animated_reorderable_list: ^1.3.0
   archive: ^4.0.9
+  audio_session: ^0.2.4
   auto_size_text: ^3.0.0
   cached_network_image: ^4.0.0
   connectivity_plus: ^7.0.0
@@ -26,6 +27,7 @@ dependencies:
   dropdown_button2: ^3.0.0
   fluttertoast: ^10.0.0
   flutter_layout_grid: ^2.0.7
+  flutter_soloud: ^5.4.3
   flutter_spinkit: ^5.2.1
   flutter_svg: ^2.0.17
   flutter_widget_from_html: ^0.17.0
@@ -173,6 +175,11 @@ flutter:
 
     - assets/songs/
     - assets/songs/song_words/
+
+    # Guitar recordings of the chords, and their licence.
+    - assets/sounds/
+    - assets/sounds/guitar_nylon/
+    - assets/sounds/guitar_steel/
 
     - assets/wiersze/
 
