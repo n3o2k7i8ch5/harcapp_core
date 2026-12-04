@@ -67,7 +67,7 @@ class _PlayerDialog extends StatefulWidget {
 
 class _PlayerDialogState extends State<_PlayerDialog>
     with SingleTickerProviderStateMixin {
-  late final ChordPlayerController _player = ChordPlayerController(
+  late final ChordPlayerController _controller = ChordPlayerController(
     widget.names,
     instrument: widget.instrument,
     selected: widget.selected,
@@ -91,7 +91,7 @@ class _PlayerDialogState extends State<_PlayerDialog>
 
   @override
   void dispose() {
-    _player.dispose();
+    _controller.dispose();
     _fade.dispose();
     super.dispose();
   }
@@ -112,7 +112,7 @@ class _PlayerDialogState extends State<_PlayerDialog>
             alignment: Alignment.center,
             children: [
               // Only hidden under the explanation: its chord and playback stay.
-              Offstage(offstage: _showingInfo, child: _playerAndFooter()),
+              Offstage(offstage: _showingInfo, child: _controllerAndFooter()),
               if (_showingInfo) FingersInfoCard(onBack: () => _setInfo(false)),
             ],
           ),
@@ -121,14 +121,18 @@ class _PlayerDialogState extends State<_PlayerDialog>
     ),
   );
 
-  Widget _playerAndFooter() => Column(
+  Widget _controllerAndFooter() => Column(
     mainAxisSize: MainAxisSize.min,
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
       ChordPlayer(
-        controller: _player,
+        controller: _controller,
         onInfo: () => _setInfo(true),
-        onInstrumentChanged: widget.onInstrumentChanged,
+        // The dialog owns the instrument while open, and tells it on.
+        onInstrumentChanged: (instrument) {
+          _controller.instrument = instrument;
+          widget.onInstrumentChanged?.call(instrument);
+        },
       ),
       if (widget.footer case final footer?)
         // Takes the room left under the player.

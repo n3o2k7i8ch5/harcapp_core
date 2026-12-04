@@ -7,7 +7,7 @@ import 'package:harcapp_core/comm_widgets/dialog/route.dart';
 import 'package:harcapp_core/values/dimen.dart';
 
 import '../finger_dot.dart';
-import 'dialog_card.dart';
+import 'chord_card.dart';
 
 /// An "i" in a circle that tells what the numbers on the fretboard mean: by
 /// default in a dialog of its own, or by [onTap] when the caller shows the
@@ -45,7 +45,7 @@ class FingersInfoCard extends StatelessWidget {
   const FingersInfoCard({required this.onBack, super.key});
 
   @override
-  Widget build(BuildContext context) => DialogCard(
+  Widget build(BuildContext context) => ChordCard(
     title: 'Którym palcem?',
     leading: AppButton(icon: Icon(MdiIcons.arrowLeft), onTap: onBack),
     crossAxisAlignment: CrossAxisAlignment.start,

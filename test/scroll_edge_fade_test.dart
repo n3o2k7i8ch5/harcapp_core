@@ -126,4 +126,48 @@ void main() {
     // The outer one fits; only the inner one has more.
     expect(fades(tester), [0, 0]);
   });
+
+  testWidgets('without a colour the content itself fades, nothing over it', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Center(
+          child: SizedBox(
+            width: 100,
+            height: 40,
+            child: ScrollEdgeFade.content(
+              child: SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: SizedBox(width: 300, height: 40),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.byType(ShaderMask), findsOneWidget);
+    expect(find.byType(DecoratedBox), findsNothing);
+
+    // Everything fits: no mask.
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Center(
+          child: SizedBox(
+            width: 100,
+            height: 40,
+            child: ScrollEdgeFade.content(
+              child: SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: SizedBox(width: 60, height: 40),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.byType(ShaderMask), findsNothing);
+  });
 }

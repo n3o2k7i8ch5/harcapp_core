@@ -21,7 +21,9 @@ enum InstrumentType {
     strumSpacingMs: 15,
     mutesForeignStrings: true,
     woundStrings: 3,
-    chordExtensions: ['', '0', '6', '7', '9', '7+', '+', '9+', '4', '2', '5'],
+    // The plain chord, the added notes (the major seventh in both of the song
+    // book's spellings), the suspended, the bare fifth, the augmented.
+    chordExtensions: ['', '6', '7', '0', '7+', '9', '2', '4', '5', '+', '9+'],
     missingExtensions: null,
     diagrams: _guitarDiagrams,
   ),
@@ -103,8 +105,8 @@ enum InstrumentType {
   /// How many of the bass strings are wound.
   final int woundStrings;
 
-  /// The endings of the chord names it has diagrams for: the plain chord
-  /// first, then its extensions.
+  /// The endings of the chord names it has diagrams for, in the order they
+  /// are listed: the plain chord first, then its extensions, kin by kin.
   final List<String> chordExtensions;
 
   /// A pattern of the endings it has no diagrams for, dropped from a chord's

@@ -19,39 +19,45 @@ import '../chord_tile.dart';
 import '../instrument_button.dart';
 import '../playable_fretboard.dart';
 import 'chord_player_controller.dart';
-import 'dialog_card.dart';
+import 'chord_card.dart';
 import 'fingers_info.dart';
 
-/// The fretboard of the chord shown, the progression under it with its play
-/// button, and a bar with the tempo, the instrument and the explanation of
-/// the fingers. What it shows and plays is the [controller]'s.
+/// The fretboard of the chord shown, the progression under it (the strip)
+/// with its play button, and a bar with the tempo, the instrument and the
+/// explanation of the fingers. What it shows and plays is the
+/// [controller]'s.
+///
+/// Its arrows: up and down strum the chord shown (across the strings in the
+/// arrow's direction), left and right move to the chord next to it.
 class ChordPlayer extends StatefulWidget {
   final ChordPlayerController controller;
 
   /// Opens the explanation of the fingers; null — no button for it.
   final VoidCallback? onInfo;
 
-  /// Told when the instrument is switched here.
+  /// The instrument switched here. Without it the player switches its
+  /// [controller] itself; with it, it only tells, and whoever owns the
+  /// instrument sets it on the [controller].
   final ValueChanged<InstrumentType>? onInstrumentChanged;
 
-  /// Whether its bar has the way back: in a dialog of its own, not when it
-  /// sits inside another view (which has its own).
-  final bool withBack;
+  /// Whether it is part of another view rather than a dialog of its own (see
+  /// [ChordCard.embedded]); its fretboard and chords are then in line with
+  /// the view's content, a margin from its edges.
+  final bool embedded;
 
-  /// Room around what is under the bar (the bar itself spans the whole
-  /// width, so its buttons stay at the edge).
-  final EdgeInsetsGeometry contentPadding;
+  /// A button of whoever uses it, in the strip, before the play button.
+  final Widget? stripAction;
 
-  /// The rounding of its corners: none when it sits inside another view.
-  final double radius;
+  /// What whoever uses it shows under the strip.
+  final Widget? belowStrip;
 
   const ChordPlayer({
     required this.controller,
     this.onInfo,
     this.onInstrumentChanged,
-    this.withBack = true,
-    this.contentPadding = EdgeInsets.zero,
-    this.radius = AppCard.bigRadius,
+    this.embedded = false,
+    this.stripAction,
+    this.belowStrip,
     super.key,
   });
 
@@ -63,10 +69,16 @@ class _ChordPlayerState extends State<ChordPlayer> {
   /// How long the tempo menu stays open when the tempo is left alone.
   static const _tempoMenuTime = Duration(seconds: 4);
 
-  ChordPlayerController get _player => widget.controller;
+  ChordPlayerController get _controller => widget.controller;
 
   /// The chord the strip was last brought to.
-  int _scrolledTo = 0;
+  int? _scrolledTo;
+
+  /// The chord whose time runs while playing, and the one before it, whose
+  /// full bar fades out; [_seenChordsStarted] tells a new chord.
+  int? _sounding;
+  int? _previous;
+  int _seenChordsStarted = 0;
 
   bool _showingTempo = false;
   Timer? _tempoMenuTimer;
@@ -79,9 +91,9 @@ class _ChordPlayerState extends State<ChordPlayer> {
   @override
   void initState() {
     super.initState();
-    _player.addListener(_changed);
-    _scrolledTo = _player.index;
-    if (_scrolledTo > 0) _scrollToCurrent();
+    _controller.addListener(_changed);
+    _scrolledTo = _controller.index;
+    if ((_scrolledTo ?? 0) > 0) _scrollToCurrent();
   }
 
   @override
@@ -96,20 +108,33 @@ class _ChordPlayerState extends State<ChordPlayer> {
   void dispose() {
     _tempoMenuTimer?.cancel();
     _focus.dispose();
-    _player.removeListener(_changed);
+    _controller.removeListener(_changed);
     super.dispose();
   }
 
   void _changed() {
-    setState(() {});
-    if (_player.index == _scrolledTo) return;
-    _scrolledTo = _player.index;
+    setState(_followPlaying);
+    // Another chord leaves the strip where it is.
+    final index = _controller.index;
+    if (index == null || index == _scrolledTo) return;
+    _scrolledTo = index;
     _scrollToCurrent();
+  }
+
+  void _followPlaying() {
+    if (!_controller.playing) {
+      _sounding = _previous = null;
+      return;
+    }
+    if (_controller.chordsStarted == _seenChordsStarted) return;
+    _seenChordsStarted = _controller.chordsStarted;
+    _previous = _sounding;
+    _sounding = _controller.index;
   }
 
   /// Brings the chord shown to the middle of the strip.
   void _scrollToCurrent() => WidgetsBinding.instance.addPostFrameCallback((_) {
-    final ctx = _itemKeys[_player.index]?.currentContext;
+    final ctx = _itemKeys[_controller.index]?.currentContext;
     if (ctx != null && ctx.mounted)
       Scrollable.ensureVisible(
         ctx,
@@ -131,20 +156,20 @@ class _ChordPlayerState extends State<ChordPlayer> {
   }
 
   void _setTempo(double bpm) {
-    _player.bpm = bpm;
+    _controller.bpm = bpm;
     // Dragging keeps the menu open.
     _setTempoMenu(true);
   }
 
   void _setInstrument(InstrumentType instrument) {
-    _player.instrument = instrument;
-    widget.onInstrumentChanged?.call(instrument);
+    if (widget.onInstrumentChanged case final tell?)
+      tell(instrument);
+    else
+      _controller.instrument = instrument;
   }
 
-  /// Takes the arrows: up and down strum the chord shown (across the
-  /// strings in the arrow's direction), left and right
-  /// move to the chord next to it. Clicking in the player gives it the
-  /// keyboard (from the text a field had), as does opening it.
+  /// Takes the arrows (see [ChordPlayer]). Clicking in the player gives it
+  /// the keyboard (from the text a field had), as does opening it.
   final FocusNode _focus = FocusNode(debugLabel: 'ChordPlayer');
 
   KeyEventResult _key(FocusNode _, KeyEvent event) {
@@ -154,13 +179,13 @@ class _ChordPlayerState extends State<ChordPlayer> {
       // The arrow goes across the strings as they are drawn, the bass at the
       // bottom: down is from the treble, up from the bass.
       case LogicalKeyboardKey.arrowDown:
-        if (!repeat) _player.strum(StrumStyle.up);
+        if (!repeat) _controller.strum(StrumStyle.up);
       case LogicalKeyboardKey.arrowUp:
-        if (!repeat) _player.strum(StrumStyle.down);
+        if (!repeat) _controller.strum(StrumStyle.down);
       case LogicalKeyboardKey.arrowLeft:
-        _player.move(-1);
+        _controller.move(-1);
       case LogicalKeyboardKey.arrowRight:
-        _player.move(1);
+        _controller.move(1);
       default:
         return KeyEventResult.ignored;
     }
@@ -178,30 +203,39 @@ class _ChordPlayerState extends State<ChordPlayer> {
     ),
   );
 
-  Widget _card(BuildContext context) => DialogCard(
-    withBack: widget.withBack,
-    radius: widget.radius,
+  Widget _card(BuildContext context) => ChordCard(
+    embedded: widget.embedded,
     actions: [
-      if(widget.onInfo case final onInfo?) FingersInfoButton(onTap: onInfo),
+      if (widget.onInfo case final onInfo?) FingersInfoButton(onTap: onInfo),
       AppButton(
         tooltip: 'Tempo',
         icon: Icon(MdiIcons.speedometer),
         color: _showingTempo ? accent_(context) : null,
         onTap: () => _setTempoMenu(!_showingTempo),
       ),
-      InstrumentButton(value: _player.instrument, onChanged: _setInstrument, padding: EdgeInsets.zero),
+      InstrumentButton(
+        value: _controller.instrument,
+        onChanged: _setInstrument,
+        padding: EdgeInsets.zero,
+      ),
     ],
+    // The bar spans the whole width, so its buttons stay at the edge.
     child: Padding(
-      padding: widget.contentPadding,
-      child: _player.playlist.isEmpty ? _noDiagrams(context) : _content(),
+      padding: EdgeInsets.symmetric(
+        horizontal: widget.embedded ? Dimen.defMarg : 0,
+      ),
+      child: _content(),
     ),
   );
 
-  Widget _noDiagrams(BuildContext context) => Padding(
+  /// In place of the fretboard, when there is no chord to show.
+  Widget _noChord(BuildContext context) => Padding(
     padding: const EdgeInsets.all(Dimen.sideMarg),
     child: Text(
-      'Nie mam obrazków tych chwytów dla instrumentu: '
-      '${_player.instrument.displayNameGenitive.toLowerCase()}.',
+      _controller.names.isEmpty
+          ? 'Brak chwytów.'
+          : 'Nie mam obrazków tych chwytów dla instrumentu: '
+              '${_controller.instrument.displayNameGenitive.toLowerCase()}.',
       textAlign: TextAlign.center,
       style: AppTextStyle(
         fontSize: Dimen.textSizeBig,
@@ -216,7 +250,11 @@ class _ChordPlayerState extends State<ChordPlayer> {
         padding: const EdgeInsets.only(bottom: Dimen.defMarg),
         child: Column(
           mainAxisSize: MainAxisSize.min,
-          children: [_fretboard(), _strip()],
+          children: [
+            if (_controller.name == null) _noChord(context) else _fretboard(),
+            _strip(),
+            if (widget.belowStrip case final below?) below,
+          ],
         ),
       ),
       // Over the top of the fretboard, so opening it moves nothing.
@@ -230,41 +268,44 @@ class _ChordPlayerState extends State<ChordPlayer> {
   );
 
   Widget _fretboard() => PlayableFretboard(
-    instrument: _player.instrument,
-    variants: _player.variants,
-    variant: _player.variant,
-    sound: _player.sound,
+    instrument: _controller.instrument,
+    variants: _controller.variants,
+    variant: _controller.variant,
+    sound: _controller.sound,
     flush: true,
-    onVariantChanged: (v) => _player.variant = v,
+    onVariantChanged: (v) => _controller.variant = v,
   );
 
   Widget _strip() => _ProgressionStrip(
     chords: [
-      for (int i = 0; i < _player.playlist.length; i++) _player.chordAt(i),
+      for (int i = 0; i < _controller.playlist.length; i++)
+        _controller.chordAt(i),
     ],
-    instrument: _player.instrument,
-    sound: _player.sound,
-    current: _player.index,
-    progressIndex: _player.playing ? _player.progressIndex : null,
-    previousProgressIndex:
-        _player.playing ? _player.previousProgressIndex : null,
-    run: _player.run,
-    step: _player.runStep,
-    playing: _player.playing,
+    instrument: _controller.instrument,
+    sound: _controller.sound,
+    current: _controller.index,
+    sounding: _sounding,
+    previous: _previous,
+    chordsStarted: _seenChordsStarted,
+    step: _controller.runStep,
+    playing: _controller.playing,
     itemKey: _itemKey,
     // The tile plays it; the player shows it, stopping the progression.
-    onPlayChord: _player.select,
-    onTogglePlaying: _player.togglePlaying,
+    onPlayChord: _controller.showAt,
+    // Nothing to play on this instrument: the button is off.
+    onTogglePlaying:
+        _controller.playlist.isEmpty ? null : _controller.togglePlaying,
+    action: widget.stripAction,
   );
 
   Widget _tempoMenu() => _TempoMenu(
     visible: _showingTempo,
-    bpm: _player.bpm,
+    bpm: _controller.bpm,
     min: ChordPlayerController.minBpm,
     max: ChordPlayerController.maxBpm,
     onChanged: _setTempo,
     // A new tempo applies from the chord that is sounding.
-    onChangeEnd: _player.applyTempo,
+    onChangeEnd: _controller.applyTempo,
   );
 }
 
@@ -276,16 +317,16 @@ class _ProgressionStrip extends StatelessWidget {
   final InstrumentType instrument;
   final ChordSound sound;
 
-  /// The chord shown.
-  final int current;
+  /// The chord shown; null when another chord is shown.
+  final int? current;
 
   /// The chord whose time is running, and the one before it; null when not
   /// playing.
-  final int? progressIndex;
-  final int? previousProgressIndex;
+  final int? sounding;
+  final int? previous;
 
-  /// Restarts the progress bar of each chord.
-  final int run;
+  /// Restarts the progress bar with each chord.
+  final int chordsStarted;
 
   /// How long a chord lasts.
   final Duration step;
@@ -296,21 +337,25 @@ class _ProgressionStrip extends StatelessWidget {
 
   /// The chord [index] was played on its tile.
   final void Function(int index) onPlayChord;
-  final VoidCallback onTogglePlaying;
+  final VoidCallback? onTogglePlaying;
+
+  /// See [ChordPlayer.stripAction].
+  final Widget? action;
 
   const _ProgressionStrip({
     required this.chords,
     required this.instrument,
     required this.sound,
     required this.current,
-    required this.progressIndex,
-    required this.previousProgressIndex,
-    required this.run,
+    required this.sounding,
+    required this.previous,
+    required this.chordsStarted,
     required this.step,
     required this.playing,
     required this.itemKey,
     required this.onPlayChord,
     required this.onTogglePlaying,
+    this.action,
   });
 
   @override
@@ -319,6 +364,7 @@ class _ProgressionStrip extends StatelessWidget {
     child: Row(
       children: [
         Expanded(child: _chords(context)),
+        if (action case final button?) button,
         Padding(
           padding: const EdgeInsets.only(right: Dimen.defMarg),
           child: AppButton(
@@ -331,8 +377,9 @@ class _ProgressionStrip extends StatelessWidget {
     ),
   );
 
-  Widget _chords(BuildContext context) => ScrollEdgeFade(
-    color: cardEnab_(context),
+  // The chords themselves fade: nothing is painted over the buttons next to
+  // them (their splash).
+  Widget _chords(BuildContext context) => ScrollEdgeFade.content(
     child: Align(
       alignment: Alignment.bottomLeft,
       child: SingleChildScrollView(
@@ -377,9 +424,9 @@ class _ProgressionStrip extends StatelessWidget {
       fit: StackFit.expand,
       children: [
         ColoredBox(color: color.withValues(alpha: .25)),
-        if (progressIndex == i)
+        if (sounding == i)
           TweenAnimationBuilder<double>(
-            key: ValueKey(run),
+            key: ValueKey(chordsStarted),
             tween: Tween(begin: 0, end: 1),
             duration: step,
             builder:
@@ -392,7 +439,7 @@ class _ProgressionStrip extends StatelessWidget {
                   ),
                 ),
           )
-        else if (previousProgressIndex == i)
+        else if (previous == i)
           // The chord that just ended: its full bar fades out with its hint.
           ColoredBox(color: color.withValues(alpha: .3)),
       ],

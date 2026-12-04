@@ -1,16 +1,21 @@
 import 'package:flutter/widgets.dart';
 
-/// Fades out the edges of a scroll view into [color] (the colour of what lies
-/// behind it), on the sides where there is more to scroll to, so it is plain
-/// that the content moves. Nothing is shown when everything fits.
+/// Fades out the edges of a scroll view, on the sides where there is more to
+/// scroll to, so it is plain that the content moves. Nothing is shown when
+/// everything fits.
+///
+/// It fades either into the colour of what lies behind it, painted over the
+/// edges ([ScrollEdgeFade.new]), or by fading the content itself
+/// ([ScrollEdgeFade.content]) — which needs no colour and paints nothing over
+/// what is around it (e.g. the splash of a button next to it).
 ///
 /// The scroll view is found by its notifications, so any scrollable inside
 /// [child] works and no controller is needed. Only the outermost scrollable of
 /// [child] counts, and only one that scrolls along [axis]; a reversed one
 /// (also a horizontal one in a right-to-left language) is handled.
 class ScrollEdgeFade extends StatefulWidget {
-  /// The colour to fade into: the one the scroll view sits on.
-  final Color color;
+  /// The colour to fade into; null when the content itself fades.
+  final Color? _color;
 
   /// The direction of the scroll view: a horizontal one fades at its left and
   /// right, a vertical one at its top and bottom.
@@ -19,24 +24,36 @@ class ScrollEdgeFade extends StatefulWidget {
   /// How far the fade reaches into the content.
   final double extent;
 
+  /// How the fades painted over the edges are clipped.
   final Clip clipBehavior;
   final Widget child;
 
+  /// Fades into [color], the colour the scroll view sits on, painted over
+  /// the edges.
   const ScrollEdgeFade({
-    required this.color,
+    required Color color,
     required this.child,
     this.axis = Axis.horizontal,
     this.extent = 28,
     this.clipBehavior = Clip.hardEdge,
     super.key,
-  });
+  }) : _color = color;
+
+  /// Fades the content itself out at the edges, whatever it sits on.
+  const ScrollEdgeFade.content({
+    required this.child,
+    this.axis = Axis.horizontal,
+    this.extent = 28,
+    super.key,
+  }) : _color = null,
+       clipBehavior = Clip.none;
 
   @override
   State<ScrollEdgeFade> createState() => _ScrollEdgeFadeState();
 }
 
 class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
-  bool _more = false;
+  static const Duration _fade = Duration(milliseconds: 150);
 
   /// Whether there is more to scroll to beyond the left/top edge, and beyond
   /// the right/bottom one.
@@ -45,7 +62,6 @@ class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
 
   bool _update(ScrollMetrics m, int depth) {
     if (depth != 0 || m.axis != widget.axis) return false;
-    final more = m.maxScrollExtent > m.minScrollExtent;
     // The content before the viewport lies beyond the start of a normal
     // scroll view, beyond its end when reversed.
     final before = m.extentBefore > 1;
@@ -53,13 +69,11 @@ class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
     final reversed = axisDirectionIsReversed(m.axisDirection);
     final beyondStart = reversed ? after : before;
     final beyondEnd = reversed ? before : after;
-    if (more == _more && beyondStart == _beyondStart && beyondEnd == _beyondEnd)
-      return false;
+    if (beyondStart == _beyondStart && beyondEnd == _beyondEnd) return false;
     // Notifications may arrive while the tree is being built.
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       setState(() {
-        _more = more;
         _beyondStart = beyondStart;
         _beyondEnd = beyondEnd;
       });
@@ -67,8 +81,22 @@ class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
     return false;
   }
 
-  Widget _edge({required bool start, required bool shown}) {
-    final horizontal = widget.axis == Axis.horizontal;
+  bool get _horizontal => widget.axis == Axis.horizontal;
+
+  // ---------------------------------------------------------------------
+  // Painted over the edges
+
+  Widget _paintedOver(Color color) => Stack(
+    clipBehavior: widget.clipBehavior,
+    children: [
+      widget.child,
+      _edge(color, start: true, shown: _beyondStart),
+      _edge(color, start: false, shown: _beyondEnd),
+    ],
+  );
+
+  Widget _edge(Color color, {required bool start, required bool shown}) {
+    final horizontal = _horizontal;
     final from =
         horizontal
             ? (start ? Alignment.centerLeft : Alignment.centerRight)
@@ -86,14 +114,14 @@ class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
       height: horizontal ? null : widget.extent,
       child: IgnorePointer(
         child: AnimatedOpacity(
-          opacity: _more && shown ? 1 : 0,
-          duration: const Duration(milliseconds: 150),
+          opacity: shown ? 1 : 0,
+          duration: _fade,
           child: DecoratedBox(
             decoration: BoxDecoration(
               gradient: LinearGradient(
                 begin: from,
                 end: to,
-                colors: [widget.color, widget.color.withValues(alpha: 0)],
+                colors: [color, color.withValues(alpha: 0)],
               ),
             ),
           ),
@@ -102,20 +130,59 @@ class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
     );
   }
 
+  // ---------------------------------------------------------------------
+  // The content fading
+
+  Widget _contentFading() => TweenAnimationBuilder<double>(
+    tween: Tween(end: _beyondStart ? 1 : 0),
+    duration: _fade,
+    builder:
+        (context, start, child) => TweenAnimationBuilder<double>(
+          tween: Tween(end: _beyondEnd ? 1 : 0),
+          duration: _fade,
+          builder:
+              (context, end, child) =>
+                  start == 0 && end == 0
+                      ? child!
+                      : ShaderMask(
+                        blendMode: BlendMode.dstIn,
+                        shaderCallback: (bounds) => _mask(bounds, start, end),
+                        child: child,
+                      ),
+          child: child,
+        ),
+    child: widget.child,
+  );
+
+  /// Opaque in the middle, fading out over [ScrollEdgeFade.extent] at the
+  /// start and the end, as much as [start] and [end] (0..1) say.
+  Shader _mask(Rect bounds, double start, double end) {
+    final length = _horizontal ? bounds.width : bounds.height;
+    final reach = length == 0 ? 0.0 : (widget.extent / length).clamp(0.0, .5);
+    const opaque = Color(0xFF000000);
+    return LinearGradient(
+      begin: _horizontal ? Alignment.centerLeft : Alignment.topCenter,
+      end: _horizontal ? Alignment.centerRight : Alignment.bottomCenter,
+      colors: [
+        opaque.withValues(alpha: 1 - start),
+        opaque,
+        opaque,
+        opaque.withValues(alpha: 1 - end),
+      ],
+      stops: [0, reach, 1 - reach, 1],
+    ).createShader(bounds);
+  }
+
   @override
   Widget build(BuildContext context) =>
       NotificationListener<ScrollMetricsNotification>(
         onNotification: (n) => _update(n.metrics, n.depth),
         child: NotificationListener<ScrollNotification>(
           onNotification: (n) => _update(n.metrics, n.depth),
-          child: Stack(
-            clipBehavior: widget.clipBehavior,
-            children: [
-              widget.child,
-              _edge(start: true, shown: _beyondStart),
-              _edge(start: false, shown: _beyondEnd),
-            ],
-          ),
+          child: switch (widget._color) {
+            final color? => _paintedOver(color),
+            null => _contentFading(),
+          },
         ),
       );
 }
