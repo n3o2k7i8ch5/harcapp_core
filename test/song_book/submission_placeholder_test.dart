@@ -14,7 +14,8 @@ String _wrap(String line, int width) {
   return [...out, rest].join('\r\n');
 }
 
-String _body(String top) => '$top\n\n$kSubmissionConsentBar\n\nZnam i akceptuję zasady.';
+String _body(String top) =>
+    '$top\n\n$kSubmissionConsentBar\n\nZnam i akceptuję zasady.';
 
 void main() {
   test('placeholder ma 76 znaków — klient z limitem 72 go łamie', () {
@@ -31,15 +32,16 @@ void main() {
   }
 
   test('złamany placeholder w cytacie (odpowiedź w wątku) też znika', () {
-    final quoted = _wrap(kSubmissionUserMessagePlaceholder, 72)
-        .split('\r\n')
-        .map((l) => '> $l')
-        .join('\n');
+    final quoted = _wrap(
+      kSubmissionUserMessagePlaceholder,
+      72,
+    ).split('\r\n').map((l) => '> $l').join('\n');
     expect(extractSubmissionUserMessage(_body(quoted)), isNull);
   });
 
   test('prawdziwy dopisek zostaje, placeholder obok znika', () {
-    final top = 'Śpiewamy to na obozie.\n${_wrap(kSubmissionUserMessagePlaceholder, 72)}';
+    final top =
+        'Śpiewamy to na obozie.\n${_wrap(kSubmissionUserMessagePlaceholder, 72)}';
     expect(extractSubmissionUserMessage(_body(top)), 'Śpiewamy to na obozie.');
   });
 }

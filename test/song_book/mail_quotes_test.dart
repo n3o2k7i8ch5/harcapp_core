@@ -26,34 +26,43 @@ void main() {
   group('ownReplyText', () {
     test('Gmail po polsku: nagłówek i cytat znikają', () {
       expect(
-        ownReplyText('Chwyty: a d e\n\n'
-            'W dniu pt., 12 wrz 2026 o 10:15 HarcApp <harcapp@gmail.com> napisał(a):\n'
-            '> Dorzuć chwyty.'),
+        ownReplyText(
+          'Chwyty: a d e\n\n'
+          'W dniu pt., 12 wrz 2026 o 10:15 HarcApp <harcapp@gmail.com> napisał(a):\n'
+          '> Dorzuć chwyty.',
+        ),
         'Chwyty: a d e\n',
       );
     });
 
     test('nagłówek złamany przez klienta na dwie linie', () {
       expect(
-        ownReplyText('Chwyty: a d e\n'
-            'W dniu pt., 12 wrz 2026 o 10:15 HarcApp <\n'
-            'harcapp@gmail.com> napisał(a):\n'
-            '> Dorzuć chwyty.'),
+        ownReplyText(
+          'Chwyty: a d e\n'
+          'W dniu pt., 12 wrz 2026 o 10:15 HarcApp <\n'
+          'harcapp@gmail.com> napisał(a):\n'
+          '> Dorzuć chwyty.',
+        ),
         'Chwyty: a d e',
       );
     });
 
     test('zdanie przed nagłówkiem zostaje, choćby sklejone z nim pasowało', () {
       expect(
-        ownReplyText('Pozdrawiam, Jan\n'
-            'Jan Kowalski <jan@example.com> napisał(a):\n'
-            '> cytat'),
+        ownReplyText(
+          'Pozdrawiam, Jan\n'
+          'Jan Kowalski <jan@example.com> napisał(a):\n'
+          '> cytat',
+        ),
         'Pozdrawiam, Jan',
       );
     });
 
     test('bez cytatu nic nie ginie', () {
-      expect(ownReplyText('Linia 1\n  wcięta linia 2'), 'Linia 1\n  wcięta linia 2');
+      expect(
+        ownReplyText('Linia 1\n  wcięta linia 2'),
+        'Linia 1\n  wcięta linia 2',
+      );
     });
   });
 }

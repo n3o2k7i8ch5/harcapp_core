@@ -15,15 +15,26 @@ const _workFields = {
 };
 
 void main() {
-  test('all_songs nie ma zdublowanych id — każdy czytnik zgubiłby jedną z piosenek', () {
-    final content = File('assets/songs/all_songs.hrcpsng').readAsStringSync();
-    expect(hrcpsngDuplicateIds(content), isEmpty,
-        reason: 'napraw all_songs: pod każdym id jedna piosenka');
-    expect(() => importHrcpsng(content, allowDuplicateIds: false), returnsNormally);
-  });
+  test(
+    'all_songs nie ma zdublowanych id — każdy czytnik zgubiłby jedną z piosenek',
+    () {
+      final content = File('assets/songs/all_songs.hrcpsng').readAsStringSync();
+      expect(
+        hrcpsngDuplicateIds(content),
+        isEmpty,
+        reason: 'napraw all_songs: pod każdym id jedna piosenka',
+      );
+      expect(
+        () => importHrcpsng(content, allowDuplicateIds: false),
+        returnsNormally,
+      );
+    },
+  );
 
   test('all_songs nie niesie pól roboczych piosenkomatu', () {
-    final db = jsonDecode(File('assets/songs/all_songs.hrcpsng').readAsStringSync());
+    final db = jsonDecode(
+      File('assets/songs/all_songs.hrcpsng').readAsStringSync(),
+    );
 
     final found = <String>[];
     void walk(Object? node, String path) {
@@ -37,32 +48,46 @@ void main() {
         for (var i = 0; i < node.length; i++) walk(node[i], '$path[$i]');
       }
     }
+
     walk(db, '');
 
-    expect(found, isEmpty, reason: 'Wklejone do all_songs z reviewed-* zamiast z final-*?');
+    expect(
+      found,
+      isEmpty,
+      reason: 'Wklejone do all_songs z reviewed-* zamiast z final-*?',
+    );
   });
 
-  test('pochodzenie: każdy wpis da się pokazać, a rodzaj z tagiem ma swój tag', () {
-    final db = jsonDecode(File('assets/songs/all_songs.hrcpsng').readAsStringSync()) as Map;
+  test(
+    'pochodzenie: każdy wpis da się pokazać, a rodzaj z tagiem ma swój tag',
+    () {
+      final db =
+          jsonDecode(File('assets/songs/all_songs.hrcpsng').readAsStringSync())
+              as Map;
 
-    final problems = <String>[];
-    for (final section in db.values) {
-      for (final MapEntry(key: id, value: entry) in (section as Map).entries) {
-        final song = entry['song'] as Map;
-        final raw = song[SongCore.PARAM_ORIGINS];
-        if (raw == null) continue;
-        final origins = SongOrigin.listFromJson(raw);
-        if (raw is! List || raw.isEmpty || origins.length != raw.length) {
-          problems.add('$id: pochodzenie nie do odczytania albo pusta lista: $raw');
-        }
-        // Filtr w apce działa po tagach — piosenka z bajki bez #ZBajek by z niego wypadła.
-        final tags = song[SongCore.PARAM_TAGS] as List? ?? const [];
-        for (final origin in origins) {
-          if (origin.type.tag case final tag? when !tags.contains(tag)) problems.add('$id: „${origin.text}” bez $tag');
+      final problems = <String>[];
+      for (final section in db.values) {
+        for (final MapEntry(key: id, value: entry)
+            in (section as Map).entries) {
+          final song = entry['song'] as Map;
+          final raw = song[SongCore.PARAM_ORIGINS];
+          if (raw == null) continue;
+          final origins = SongOrigin.listFromJson(raw);
+          if (raw is! List || raw.isEmpty || origins.length != raw.length) {
+            problems.add(
+              '$id: pochodzenie nie do odczytania albo pusta lista: $raw',
+            );
+          }
+          // Filtr w apce działa po tagach — piosenka z bajki bez #ZBajek by z niego wypadła.
+          final tags = song[SongCore.PARAM_TAGS] as List? ?? const [];
+          for (final origin in origins) {
+            if (origin.type.tag case final tag? when !tags.contains(tag))
+              problems.add('$id: „${origin.text}” bez $tag');
+          }
         }
       }
-    }
 
-    expect(problems, isEmpty);
-  });
+      expect(problems, isEmpty);
+    },
+  );
 }

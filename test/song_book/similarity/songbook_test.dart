@@ -14,12 +14,21 @@ import 'perturbations.dart';
 const _sameSong = [
   ('o!_zielona_kraina@trzecia_milosc', 'o!_zielona_milosc@trzecia_milosc'),
   ('o!_watra_ii', 'o!_watra_iii'),
-  ('o!_konie_wojny_trzydziestoletniej@jacek_kaczmarski', 'o!_koniec_wojny_trzydziestoletniej@jacek_kaczmarski'),
+  (
+    'o!_konie_wojny_trzydziestoletniej@jacek_kaczmarski',
+    'o!_koniec_wojny_trzydziestoletniej@jacek_kaczmarski',
+  ),
   ('o!_kierunki@dominika_konarska', 'o!_polnoc_i_poludnie'),
   ('o!_kierunki@dominika_konarska', 'o!_kierunki_harcerskie@dominika_konarska'),
-  ('o!_bieszczady@jacek_kaczmarski', 'o!_piec_glosow_z_kraju___bieszczady@jacek_kaczmarski'),
+  (
+    'o!_bieszczady@jacek_kaczmarski',
+    'o!_piec_glosow_z_kraju___bieszczady@jacek_kaczmarski',
+  ),
   ('o!_oliwska_szanta', 'o!_szanta_oliwska@cztery_refy'),
-  ('o!_stracanie_aniolow@jacek_kaczmarski&przemyslaw_gintrowski&zbigniew_lapinski', 'o!_stracenie_aniolow@jacek_kaczmarski'),
+  (
+    'o!_stracanie_aniolow@jacek_kaczmarski&przemyslaw_gintrowski&zbigniew_lapinski',
+    'o!_stracenie_aniolow@jacek_kaczmarski',
+  ),
   ('o!_cichutkim_krokiem_wspolne_prawa', 'o!_te_wspolne_prawa'),
   ('o!_busola', 'o!_przeczucie@gdanska_formacja_szantowa'),
   ('o!_madonna', 'o!_polsko_ruska_madonna@bez_jacka'),
@@ -29,7 +38,10 @@ const _sameSong = [
   ('o!_1944', 'oc!_1944_w_okopie'),
   ('o!_prosze_ksiedz_bernardyna', 'oc!_prosze_ksiedza_bernardyna'),
   ('o!_rapsod_o_warnenczyku_wersja_podstawowa', 'o!_warna'),
-  ('o!_jest_taki_samotny_dom@budka_suflera', 'o!_wagnerowski_ton@budka_suflera'),
+  (
+    'o!_jest_taki_samotny_dom@budka_suflera',
+    'o!_wagnerowski_ton@budka_suflera',
+  ),
   ('o!_czar_ogniska', 'o!_czardasz'),
 ];
 
@@ -37,8 +49,14 @@ const _sameSong = [
 /// tekstu — łapią je chwyty, metrum albo ten sam film.
 const _related = [
   ('o!_ostatnia_nocka', 'o!_ostatnia_warta@yugopolis__maciej_malenczuk'),
-  ('o!_piesn_plecakownikow@7_dh_dragon_im_1_dywizji_pancernej', 'o!_piesn_wielorybnikow'),
-  ('o!_na_jednej_z_dzikich_plaz', 'o!_w_jednym_z_dzikich_mcdonaldow@antoni_sledz'),
+  (
+    'o!_piesn_plecakownikow@7_dh_dragon_im_1_dywizji_pancernej',
+    'o!_piesn_wielorybnikow',
+  ),
+  (
+    'o!_na_jednej_z_dzikich_plaz',
+    'o!_w_jednym_z_dzikich_mcdonaldow@antoni_sledz',
+  ),
   ('o!_bialy_dunajec', 'o!_zlot_grunwaldzki@wojownicy'),
   ('o!_brudna_calibra@', 'o!_szara_lilijka'),
   ('o!_onim', 'o!_szara_lilijka'),
@@ -48,7 +66,10 @@ const _related = [
   ('o!_mary_i_john', 'o!_mrowka_i_pajak'),
   ('o!_900_mil', 'o!_900_pioniorek@8_dsh_feniksy_z_przysieka'),
   ('o!_harcerskie_szycie@21_wdh_mglawica', 'o!_hiszpanskie_dziewczyny'),
-  ('o!_grosza_daj_wiedzminowi@jaskier', 'o!_szyszke_daj_harcerzowi@12_dh_silva'),
+  (
+    'o!_grosza_daj_wiedzminowi@jaskier',
+    'o!_szyszke_daj_harcerzowi@12_dh_silva',
+  ),
   ('o!_jak_to_dobrze_byc_harcerzem', 'o!_sosenka_39_dh'),
   ('o!_wedrowiec', 'o!_wedrowne_ostrezyny'),
   ('o!_duch_gor@michal_zielen', 'o!_wladca_morz@michal_zielen'),
@@ -67,7 +88,10 @@ const _unrelated = [
   ('o!_sluchaj_izraelu@2tm23', 'o!_jestem_kims@norbert_sliwka'),
   ('o!_oto_pan_bog_przyjdzie', 'o!_alleluja_pl'),
   ('o!_evry_night@mandaryna', 'o!_hit_the_road_jack@ray_charles'),
-  ('o!_korespondencja_klasowa@jacek_kaczmarski', 'o!_wolanie_do_kogos_na_swiecie@mikroklimat'),
+  (
+    'o!_korespondencja_klasowa@jacek_kaczmarski',
+    'o!_wolanie_do_kogos_na_swiecie@mikroklimat',
+  ),
   ('o!_dzis_pozno_pojde_spac', 'o!_wodymidaj'),
   ('o!_paradise_by_the_dashboard_light', 'o!_treat_you_better@shawn_mendes'),
 ];
@@ -77,30 +101,44 @@ void main() {
   late final SongIndex<SongRaw> index;
 
   setUpAll(() {
-    final (official, conf) = importHrcpsng(File('assets/songs/all_songs.hrcpsng').readAsStringSync());
+    final (official, conf) = importHrcpsng(
+      File('assets/songs/all_songs.hrcpsng').readAsStringSync(),
+    );
     book = [...official, ...conf];
     index = SongIndex(book);
   });
 
-  MatchLevel? between(String a, String b) => levelOf(compare(SongProfile(index.byId(a)!), SongProfile(index.byId(b)!)));
+  MatchLevel? between(String a, String b) => levelOf(
+    compare(SongProfile(index.byId(a)!), SongProfile(index.byId(b)!)),
+  );
 
-  test('ponowny import: każda piosenka znajduje w śpiewniku siebie, bez różnic', () {
-    // Ten sam plik wczytany drugi raz — jak przy imporcie `all_songs` do
-    // warsztatu na stronie: inne obiekty, ta sama treść.
-    final (official, conf) = importHrcpsng(File('assets/songs/all_songs.hrcpsng').readAsStringSync());
-    final notFound = [
-      for (final song in [...official, ...conf])
-        if (index.matches(SongProfile(song)).firstOrNull case final best
-            when best?.song.id != song.id || best?.level != MatchLevel.identical)
-          '${song.id}: ${best?.detail}',
-    ];
-    expect(notFound, isEmpty);
-  });
+  test(
+    'ponowny import: każda piosenka znajduje w śpiewniku siebie, bez różnic',
+    () {
+      // Ten sam plik wczytany drugi raz — jak przy imporcie `all_songs` do
+      // warsztatu na stronie: inne obiekty, ta sama treść.
+      final (official, conf) = importHrcpsng(
+        File('assets/songs/all_songs.hrcpsng').readAsStringSync(),
+      );
+      final notFound = [
+        for (final song in [...official, ...conf])
+          if (index.matches(SongProfile(song)).firstOrNull case final best
+              when best?.song.id != song.id ||
+                  best?.level != MatchLevel.identical)
+            '${song.id}: ${best?.detail}',
+      ];
+      expect(notFound, isEmpty);
+    },
+  );
 
   group('pary ze śpiewnika:', () {
     test('ta sama piosenka pod innym tytułem albo w innej wersji', () {
       for (final (a, b) in _sameSong) {
-        expect(between(a, b)?.isSameSong, isTrue, reason: '$a ~ $b: ${between(a, b)}');
+        expect(
+          between(a, b)?.isSameSong,
+          isTrue,
+          reason: '$a ~ $b: ${between(a, b)}',
+        );
       }
     });
 
@@ -108,13 +146,21 @@ void main() {
       for (final (a, b) in _related) {
         final l = between(a, b);
         expect(l?.byContent, isTrue, reason: '$a ~ $b: $l');
-        expect(l?.isSameSong, isFalse, reason: '$a ~ $b: przeróbka to nie ta sama piosenka');
+        expect(
+          l?.isSameSong,
+          isFalse,
+          reason: '$a ~ $b: przeróbka to nie ta sama piosenka',
+        );
       }
     });
 
     test('niepowiązane, choć coś je łączy', () {
       for (final (a, b) in _unrelated) {
-        expect(between(a, b)?.byContent ?? false, isFalse, reason: '$a ~ $b: ${between(a, b)}');
+        expect(
+          between(a, b)?.byContent ?? false,
+          isFalse,
+          reason: '$a ~ $b: ${between(a, b)}',
+        );
       }
     });
   });
@@ -127,15 +173,28 @@ void main() {
     final sw = Stopwatch()..start();
     for (var i = 0; i < book.length; i++) {
       final song = book[i];
-      for (final m in index.matches(index.profiles[i], exclude: (s) => identical(s, song))) {
-        pairs.putIfAbsent(m.level!, () => {}).add(([song.id, m.song.id]..sort()).join(' ~ '));
+      for (final m in index.matches(
+        index.profiles[i],
+        exclude: (s) => identical(s, song),
+      )) {
+        pairs
+            .putIfAbsent(m.level!, () => {})
+            .add(([song.id, m.song.id]..sort()).join(' ~ '));
       }
     }
-    final counts = {for (final l in MatchLevel.values) l: pairs[l]?.length ?? 0};
+    final counts = {
+      for (final l in MatchLevel.values) l: pairs[l]?.length ?? 0,
+    };
     // ignore: avoid_print
-    print('pary w śpiewniku: $counts (${sw.elapsedMilliseconds} ms na ${book.length} zapytań)');
-    final sameSong = MatchLevel.values.where((l) => l.isSameSong).fold(0, (a, l) => a + counts[l]!);
-    final byContent = MatchLevel.values.where((l) => l.byContent).fold(0, (a, l) => a + counts[l]!);
+    print(
+      'pary w śpiewniku: $counts (${sw.elapsedMilliseconds} ms na ${book.length} zapytań)',
+    );
+    final sameSong = MatchLevel.values
+        .where((l) => l.isSameSong)
+        .fold(0, (a, l) => a + counts[l]!);
+    final byContent = MatchLevel.values
+        .where((l) => l.byContent)
+        .fold(0, (a, l) => a + counts[l]!);
     // Stan z września 2026: 36 par tej samej piosenki, 82 połączone treścią.
     expect(sameSong, inInclusiveRange(30, 42));
     expect(byContent, inInclusiveRange(70, 95));
@@ -156,22 +215,33 @@ void main() {
       'inna kolejność zwrotek': (reorderVerses, same, 0.97),
       '+1 zwrotka': (addVerses(1), same, 0.97),
       '+4 zwrotki': (addVerses(4), (l) => l == MatchLevel.longer, 0.95),
-      'tylko 1. zwrotka': (firstVerseOnly, (l) => l == MatchLevel.shorter, 0.95),
+      'tylko 1. zwrotka': (
+        firstVerseOnly,
+        (l) => l == MatchLevel.shorter,
+        0.95,
+      ),
       'literówki w 5% słów': (typos(0.05), same, 0.97),
       'literówki w 20% słów': (typos(0.20), same, 0.9),
       'sklejone wersy': (joinLines, same, 0.97),
       'transpozycja': (transposeUp2, same, 0.97),
       'wszystko naraz': (everything, same, 0.95),
-      'przeróbka: 40% słów': (parody(0.4), (l) => (l?.byContent ?? false) && !l!.isSameSong, 0.9),
+      'przeróbka: 40% słów': (
+        parody(0.4),
+        (l) => (l?.byContent ?? false) && !l!.isSameSong,
+        0.9,
+      ),
       'przeróbka: 60% słów': (parody(0.6), (l) => l?.byContent ?? false, 0.85),
     };
 
-    for (final MapEntry(key: name, value: (change, ok, minRate)) in cases.entries) {
+    for (final MapEntry(key: name, value: (change, ok, minRate))
+        in cases.entries) {
       test(name, () {
         final r = Random(7);
         final eligible = [
           for (var i = 0; i < book.length; i++)
-            if (index.profiles[i].words.length >= 40 && book[i].songParts.length >= 2) i
+            if (index.profiles[i].words.length >= 40 &&
+                book[i].songParts.length >= 2)
+              i,
         ]..shuffle(r);
         var n = 0, hits = 0, first = 0;
         for (final i in eligible) {
@@ -183,14 +253,19 @@ void main() {
           final probe = SongProfile(fromJson('probe_$n', json));
           n++;
           if (ok(levelOf(compare(probe, index.profiles[i])))) hits++;
-          if (identical(index.matches(probe).firstOrNull?.song, book[i])) first++;
+          if (identical(index.matches(probe).firstOrNull?.song, book[i]))
+            first++;
         }
         // ignore: avoid_print
-        print('$name: ${(100 * hits / n).round()}% wniosków, ${(100 * first / n).round()}% na pierwszym miejscu (n=$n)');
+        print(
+          '$name: ${(100 * hits / n).round()}% wniosków, ${(100 * first / n).round()}% na pierwszym miejscu (n=$n)',
+        );
         expect(hits / n, greaterThanOrEqualTo(minRate));
         // Ta sama piosenka pod nowym tytułem ma wygrać z każdą inną —
         // piosenkomat bierze właśnie najsilniejsze trafienie.
-        if (ok(MatchLevel.sameSong) || ok(MatchLevel.longer) || ok(MatchLevel.shorter)) {
+        if (ok(MatchLevel.sameSong) ||
+            ok(MatchLevel.longer) ||
+            ok(MatchLevel.shorter)) {
           expect(first / n, greaterThanOrEqualTo(0.95));
         }
       });

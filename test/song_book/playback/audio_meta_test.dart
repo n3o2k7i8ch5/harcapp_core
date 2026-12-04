@@ -27,7 +27,6 @@ SongRaw song(String id, {String? yt}) {
 }
 
 void main() {
-
   tearDown(AudioMeta.reset);
 
   group('AudioMeta.parse:', () {
@@ -35,14 +34,22 @@ void main() {
       final got = AudioMeta.parse(_json);
       expect(got.keys, ['o!_bagno', 'o!_ballada_o_morzu@hania_czajkowska']);
       expect(got['o!_bagno']!.single.performer, isNull);
-      expect(got['o!_bagno']!.single.source, 'https://www.youtube.com/watch?v=7BJZaNN_Sl0');
+      expect(
+        got['o!_bagno']!.single.source,
+        'https://www.youtube.com/watch?v=7BJZaNN_Sl0',
+      );
       // Nagranie bez pliku i wpis, który nie jest mapą — odpadają.
-      expect(got['o!_ballada_o_morzu@hania_czajkowska']!.map((a) => a.fileName),
-          ['ballada_o_morzu.hania_czajkowska.mp3']);
+      expect(
+        got['o!_ballada_o_morzu@hania_czajkowska']!.map((a) => a.fileName),
+        ['ballada_o_morzu.hania_czajkowska.mp3'],
+      );
     });
 
     test('url składa się z bazy i nazwy pliku', () {
-      expect(const SongAudio('bagno.0.mp3').url, '${SongAudio.baseUrl}bagno.0.mp3');
+      expect(
+        const SongAudio('bagno.0.mp3').url,
+        '${SongAudio.baseUrl}bagno.0.mp3',
+      );
     });
 
     test('nie-JSON i nie-mapa → pusto, bez wyjątku', () {
@@ -54,8 +61,9 @@ void main() {
   group('playbackSourcesOf:', () {
     test('nagrania przed filmem; bez rejestru — tylko film', () {
       final s = song('o!_bagno', yt: 'abc');
-      expect(playbackSourcesOf(s).map((p) => p.isYoutube), [true],
-          reason: 'rejestr niezaładowany');
+      expect(playbackSourcesOf(s).map((p) => p.isYoutube), [
+        true,
+      ], reason: 'rejestr niezaładowany');
 
       AudioMeta.set(AudioMeta.parse(_json));
       final sources = playbackSourcesOf(s);
@@ -67,7 +75,11 @@ void main() {
     test('bez filmu i bez nagrań → pusto, preferowane null', () {
       expect(playbackSourcesOf(song('o!_nic')), isEmpty);
       expect(preferredPlaybackSourceOf(song('o!_nic')), isNull);
-      expect(playbackSourcesOf(song('o!_nic', yt: '')), isEmpty, reason: 'puste id filmu to brak filmu');
+      expect(
+        playbackSourcesOf(song('o!_nic', yt: '')),
+        isEmpty,
+        reason: 'puste id filmu to brak filmu',
+      );
     });
 
     test('externalUrl: film ze schematem, mp3 pod swoim adresem', () {
@@ -89,9 +101,11 @@ void main() {
   });
 
   test('SongCore.youtubeUrl: pełny link albo null', () {
-    expect(song('x', yt: 'abc').youtubeUrl, 'https://www.youtube.com/watch?v=abc');
+    expect(
+      song('x', yt: 'abc').youtubeUrl,
+      'https://www.youtube.com/watch?v=abc',
+    );
     expect(song('x').youtubeUrl, isNull);
     expect(song('x', yt: '').youtubeUrl, isNull);
   });
-
 }

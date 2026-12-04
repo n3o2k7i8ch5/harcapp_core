@@ -13,7 +13,15 @@ SongRaw _song({String title = 'Piosenka testowa XYZ'}) {
   final s = SongRaw.empty(id: 'tmp');
   s.title = title;
   s.hasRefren = false;
-  s.songParts = [SongPart.from(SongElement('Ala ma kota a kot ma ale\nW lesie gra muzyka', 'a d e\na d e', false))];
+  s.songParts = [
+    SongPart.from(
+      SongElement(
+        'Ala ma kota a kot ma ale\nW lesie gra muzyka',
+        'a d e\na d e',
+        false,
+      ),
+    ),
+  ];
   return s;
 }
 
@@ -57,72 +65,116 @@ void main() {
   });
 
   test('suma liczy się z postaci kanonicznej, nie z formatowania', () {
-    final file = SongSubmissionFile(submissions: [
-      SongSubmission(kind: SubmissionKind.newSong, song: _song()),
-    ]);
+    final file = SongSubmissionFile(
+      submissions: [
+        SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+      ],
+    );
     final map = file.toJsonMap();
     // Klucze w innej kolejności i inne wcięcia to ten sam plik.
-    final shuffled = {
-      for (final k in map.keys.toList().reversed) k: map[k],
-    };
+    final shuffled = {for (final k in map.keys.toList().reversed) k: map[k]};
     expect(submissionDigest(shuffled), map[SongSubmissionFile.PARAM_DIGEST]);
-    expect(SongSubmissionFile.decode(jsonEncode(shuffled)).submissions, hasLength(1));
+    expect(
+      SongSubmissionFile.decode(jsonEncode(shuffled)).submissions,
+      hasLength(1),
+    );
   });
 
   test('ręczna edycja pliku psuje sumę', () {
-    final raw = SongSubmissionFile(submissions: [
-      SongSubmission(kind: SubmissionKind.newSong, song: _song(title: 'Barka')),
-    ]).encode();
+    final raw =
+        SongSubmissionFile(
+          submissions: [
+            SongSubmission(
+              kind: SubmissionKind.newSong,
+              song: _song(title: 'Barka'),
+            ),
+          ],
+        ).encode();
     final edited = raw.replaceFirst('Barka', 'Barka poprawiona');
     expect(
       () => SongSubmissionFile.decode(edited),
-      throwsA(isA<SubmissionFileError>()
-          .having((e) => e.kind, 'kind', SubmissionFileErrorKind.badDigest)),
+      throwsA(
+        isA<SubmissionFileError>().having(
+          (e) => e.kind,
+          'kind',
+          SubmissionFileErrorKind.badDigest,
+        ),
+      ),
     );
   });
 
   test('obcięty plik to plik uszkodzony, nie pusty', () {
-    final raw = SongSubmissionFile(submissions: [
-      SongSubmission(kind: SubmissionKind.newSong, song: _song()),
-    ]).encode();
+    final raw =
+        SongSubmissionFile(
+          submissions: [
+            SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+          ],
+        ).encode();
     expect(
       () => SongSubmissionFile.decode(raw.substring(0, raw.length ~/ 2)),
-      throwsA(isA<SubmissionFileError>()
-          .having((e) => e.kind, 'kind', SubmissionFileErrorKind.corrupted)),
+      throwsA(
+        isA<SubmissionFileError>().having(
+          (e) => e.kind,
+          'kind',
+          SubmissionFileErrorKind.corrupted,
+        ),
+      ),
     );
   });
 
   test('nowsza wersja formatu nie jest zgadywana', () {
-    final map = SongSubmissionFile(submissions: [
-      SongSubmission(kind: SubmissionKind.newSong, song: _song()),
-    ]).toJsonMap()
-      ..[SongSubmissionFile.PARAM_FORMAT] = kSubmissionFormat + 1;
+    final map =
+        SongSubmissionFile(
+            submissions: [
+              SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+            ],
+          ).toJsonMap()
+          ..[SongSubmissionFile.PARAM_FORMAT] = kSubmissionFormat + 1;
     map[SongSubmissionFile.PARAM_DIGEST] = submissionDigest(map);
     expect(
       () => SongSubmissionFile.decode(jsonEncode(map)),
-      throwsA(isA<SubmissionFileError>()
-          .having((e) => e.kind, 'kind', SubmissionFileErrorKind.unknownFormat)),
+      throwsA(
+        isA<SubmissionFileError>().having(
+          (e) => e.kind,
+          'kind',
+          SubmissionFileErrorKind.unknownFormat,
+        ),
+      ),
     );
   });
 
   test('pole złego typu z poprawną sumą to plik uszkodzony, nie wywrotka', () {
-    Map<String, dynamic> fileWith(void Function(Map<String, dynamic> map) edit) {
-      final map = SongSubmissionFile(submissions: [
-        SongSubmission(kind: SubmissionKind.newSong, song: _song()),
-      ]).toJsonMap();
+    Map<String, dynamic> fileWith(
+      void Function(Map<String, dynamic> map) edit,
+    ) {
+      final map =
+          SongSubmissionFile(
+            submissions: [
+              SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+            ],
+          ).toJsonMap();
       edit(map);
       return map..[SongSubmissionFile.PARAM_DIGEST] = submissionDigest(map);
     }
 
     for (final map in [
       fileWith((m) => m[SongSubmissionFile.PARAM_ORIGIN] = 5),
-      fileWith((m) => (m[SongSubmissionFile.PARAM_SUBMISSIONS] as List).first
-          [SongSubmission.PARAM_SENDER_IS_CONTRIBUTOR] = 'tak'),
+      fileWith(
+        (m) =>
+            (m[SongSubmissionFile.PARAM_SUBMISSIONS] as List)
+                    .first[SongSubmission.PARAM_SENDER_IS_CONTRIBUTOR] =
+                'tak',
+      ),
     ]) {
       expect(
         () => SongSubmissionFile.decode(jsonEncode(map)),
-        throwsA(isA<SubmissionFileError>()
-            .having((e) => e.kind, 'kind', SubmissionFileErrorKind.corrupted)),
+        throwsA(
+          isA<SubmissionFileError>().having(
+            (e) => e.kind,
+            'kind',
+            SubmissionFileErrorKind.corrupted,
+          ),
+        ),
       );
     }
   });
@@ -131,22 +183,31 @@ void main() {
     final map = SongSubmissionFile(submissions: const []).toJsonMap();
     expect(
       () => SongSubmissionFile.decode(jsonEncode(map)),
-      throwsA(isA<SubmissionFileError>()
-          .having((e) => e.kind, 'kind', SubmissionFileErrorKind.noSubmissions)),
+      throwsA(
+        isA<SubmissionFileError>().having(
+          (e) => e.kind,
+          'kind',
+          SubmissionFileErrorKind.noSubmissions,
+        ),
+      ),
     );
   });
 
   test('nazwa załącznika: krótka i czysto ASCII', () {
     // Długą albo niełacińską klient pocztowy zakoduje po RFC 2231, a takiej
     // czytnik `.eml` nie odczyta.
-    expect(kSubmissionFileName,
-        matches(RegExp('^[a-z]+\\.$kSubmissionFileExtension\$')));
+    expect(
+      kSubmissionFileName,
+      matches(RegExp('^[a-z]+\\.$kSubmissionFileExtension\$')),
+    );
     expect(kSubmissionFileName.length, lessThan(30));
   });
 
   test('treść ma dwie belki i nic maszynowego', () {
     final mail = composeSongSubmissionEmail(
-      submissions: [SongSubmission(kind: SubmissionKind.newSong, song: _song())],
+      submissions: [
+        SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+      ],
       origin: SubmissionOrigin.appAndroid,
       acceptedRulesVersion: 'v05.10.2025',
     );
@@ -164,24 +225,41 @@ void main() {
       'Miejsce na własną wiadomość',
       'Nie edytuj poniższego',
     ]) {
-      expect(mail.body, isNot(contains(gone)), reason: '„$gone” miało zniknąć z treści');
+      expect(
+        mail.body,
+        isNot(contains(gone)),
+        reason: '„$gone” miało zniknąć z treści',
+      );
     }
   });
 
   test('dopisek autora to wszystko nad zamrożoną belką', () {
     final mail = composeSongSubmissionEmail(
-      submissions: [SongSubmission(kind: SubmissionKind.newSong, song: _song())],
+      submissions: [
+        SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+      ],
       origin: SubmissionOrigin.appAndroid,
       acceptedRulesVersion: 'v05.10.2025',
     );
-    expect(extractSubmissionUserMessage(mail.body), isNull,
-        reason: 'sama podpowiedź to nie dopisek');
+    expect(
+      extractSubmissionUserMessage(mail.body),
+      isNull,
+      reason: 'sama podpowiedź to nie dopisek',
+    );
     final withNote = mail.body.replaceFirst(
-        kSubmissionUserMessagePlaceholder, 'Hej, tę piosenkę śpiewamy na obozie.');
-    expect(extractSubmissionUserMessage(withNote), 'Hej, tę piosenkę śpiewamy na obozie.');
+      kSubmissionUserMessagePlaceholder,
+      'Hej, tę piosenkę śpiewamy na obozie.',
+    );
+    expect(
+      extractSubmissionUserMessage(withNote),
+      'Hej, tę piosenkę śpiewamy na obozie.',
+    );
     // Cytowanie w odpowiedzi nie może zgubić dopisku.
     final quoted = withNote.split('\n').map((l) => '> $l').join('\n');
-    expect(extractSubmissionUserMessage(quoted), 'Hej, tę piosenkę śpiewamy na obozie.');
+    expect(
+      extractSubmissionUserMessage(quoted),
+      'Hej, tę piosenkę śpiewamy na obozie.',
+    );
     expect(extractSubmissionUserMessage('mejl w starym kształcie'), isNull);
   });
 }

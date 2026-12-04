@@ -16,10 +16,19 @@ import 'test_settings.dart';
 
 class FakeSession extends PlaybackSession {
   FakeSession(super.source);
-  @override Future<void> start() async { setPhase(PlaybackPhase.ready); setPlaying(true); setDuration(const Duration(minutes: 2)); }
-  @override Future<void> playImpl() async => setPlaying(true);
-  @override Future<void> pauseImpl() async => setPlaying(false);
-  @override Future<void> seekImpl(Duration position) async {}
+  @override
+  Future<void> start() async {
+    setPhase(PlaybackPhase.ready);
+    setPlaying(true);
+    setDuration(const Duration(minutes: 2));
+  }
+
+  @override
+  Future<void> playImpl() async => setPlaying(true);
+  @override
+  Future<void> pauseImpl() async => setPlaying(false);
+  @override
+  Future<void> seekImpl(Duration position) async {}
 }
 
 SongRaw song(String id, {String? yt}) {
@@ -30,19 +39,21 @@ SongRaw song(String id, {String? yt}) {
 }
 
 Widget wrap(Widget sliver) => Builder(
-  builder: (context) => MaterialApp(
-    theme: const ColorPackSimple().themeData(context),
-    home: Scaffold(body: CustomScrollView(slivers: [sliver])),
-  ),
+  builder:
+      (context) => MaterialApp(
+        theme: const ColorPackSimple().themeData(context),
+        home: Scaffold(body: CustomScrollView(slivers: [sliver])),
+      ),
 );
 
 void main() {
-
   final ctrl = SongbookPlaybackController.instance;
 
   setUp(() {
     ctrl.settings = TestSettings();
-    AudioMeta.set({'o!_x': const [SongAudio('x.mp3', performer: 'Ktoś')]});
+    AudioMeta.set({
+      'o!_x': const [SongAudio('x.mp3', performer: 'Ktoś')],
+    });
     ctrl.sessionFactory = (source) => FakeSession(source);
   });
 
@@ -52,36 +63,61 @@ void main() {
     AudioMeta.reset();
   });
 
-  testWidgets('podgląd: ikona rodzaju, nazwa, „otwórz” — bez ▶ i bez sterowania', (tester) async {
-    await tester.pumpWidget(wrap(SongPlaybackBar(
-      song('o!_x', yt: 'abc'),
-      settings: TestSettings(),
-      mode: PlaybackBarMode.preview,
-    )));
-    await tester.pumpAndSettle();
+  testWidgets(
+    'podgląd: ikona rodzaju, nazwa, „otwórz” — bez ▶ i bez sterowania',
+    (tester) async {
+      await tester.pumpWidget(
+        wrap(
+          SongPlaybackBar(
+            song('o!_x', yt: 'abc'),
+            settings: TestSettings(),
+            mode: PlaybackBarMode.preview,
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
 
-    // Pierwszy kafelek to nagranie mp3 (mp3 przed filmem).
-    expect(find.text('Ktoś'), findsOneWidget);
-    expect(find.byIcon(MdiIcons.musicNote), findsOneWidget);
-    expect(find.byIcon(MdiIcons.openInNew), findsOneWidget);
-    expect(find.byIcon(MdiIcons.play), findsNothing);
-    expect(find.byIcon(MdiIcons.repeatOff), findsNothing);
-    expect(find.byIcon(MdiIcons.shuffleDisabled), findsNothing);
-  });
+      // Pierwszy kafelek to nagranie mp3 (mp3 przed filmem).
+      expect(find.text('Ktoś'), findsOneWidget);
+      expect(find.byIcon(MdiIcons.musicNote), findsOneWidget);
+      expect(find.byIcon(MdiIcons.openInNew), findsOneWidget);
+      expect(find.byIcon(MdiIcons.play), findsNothing);
+      expect(find.byIcon(MdiIcons.repeatOff), findsNothing);
+      expect(find.byIcon(MdiIcons.shuffleDisabled), findsNothing);
+    },
+  );
 
-  testWidgets('podgląd nie przykleja się, choćby coś z tej piosenki grało', (tester) async {
+  testWidgets('podgląd nie przykleja się, choćby coś z tej piosenki grało', (
+    tester,
+  ) async {
     final s = song('o!_x', yt: 'abc');
     await ctrl.play(PlaybackSource.youtube(s));
-    expect(SongPlaybackBar.isSticky(s, TestSettings()), isTrue, reason: 'w trybie interaktywnym by się przykleił');
+    expect(
+      SongPlaybackBar.isSticky(s, TestSettings()),
+      isTrue,
+      reason: 'w trybie interaktywnym by się przykleił',
+    );
 
-    await tester.pumpWidget(wrap(SongPlaybackBar(s, settings: TestSettings(), mode: PlaybackBarMode.preview)));
+    await tester.pumpWidget(
+      wrap(
+        SongPlaybackBar(
+          s,
+          settings: TestSettings(),
+          mode: PlaybackBarMode.preview,
+        ),
+      ),
+    );
     await tester.pumpAndSettle();
 
-    final header = tester.widget<SliverPersistentHeader>(find.byType(SliverPersistentHeader));
+    final header = tester.widget<SliverPersistentHeader>(
+      find.byType(SliverPersistentHeader),
+    );
     expect(header.pinned, isFalse);
   });
 
-  testWidgets('interaktywny: ▶, a po starcie pauza i strzałki przewijania', (tester) async {
+  testWidgets('interaktywny: ▶, a po starcie pauza i strzałki przewijania', (
+    tester,
+  ) async {
     final s = song('o!_x', yt: 'abc');
     await tester.pumpWidget(wrap(SongPlaybackBar(s, settings: TestSettings())));
     await tester.pumpAndSettle();
@@ -92,7 +128,12 @@ void main() {
     // Strzałki są w drzewie, ale zwinięte do zera i wygaszone — dopóki nic
     // nie gra, nie ma czego przewijać.
     final rewindBefore = tester.widget<AnimatedOpacity>(
-      find.ancestor(of: find.byIcon(MdiIcons.rewind), matching: find.byType(AnimatedOpacity)).first,
+      find
+          .ancestor(
+            of: find.byIcon(MdiIcons.rewind),
+            matching: find.byType(AnimatedOpacity),
+          )
+          .first,
     );
     expect(rewindBefore.opacity, 0);
 
@@ -102,12 +143,19 @@ void main() {
 
     expect(find.byIcon(MdiIcons.pause), findsOneWidget);
     final rewindAfter = tester.widget<AnimatedOpacity>(
-      find.ancestor(of: find.byIcon(MdiIcons.rewind), matching: find.byType(AnimatedOpacity)).first,
+      find
+          .ancestor(
+            of: find.byIcon(MdiIcons.rewind),
+            matching: find.byType(AnimatedOpacity),
+          )
+          .first,
     );
     expect(rewindAfter.opacity, 1);
 
     // Przyklejony, bo ustawienie na tak i piosenka jest zaangażowana.
-    final header = tester.widget<SliverPersistentHeader>(find.byType(SliverPersistentHeader));
+    final header = tester.widget<SliverPersistentHeader>(
+      find.byType(SliverPersistentHeader),
+    );
     expect(header.pinned, isTrue);
   });
 
@@ -120,37 +168,66 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(SongPlaybackBar.stickyExtent(s, 400, settings), 0);
-    final header = tester.widget<SliverPersistentHeader>(find.byType(SliverPersistentHeader));
+    final header = tester.widget<SliverPersistentHeader>(
+      find.byType(SliverPersistentHeader),
+    );
     expect(header.pinned, isFalse);
   });
 
   group('co po nagraniu:', () {
-
     test('każdy tryb ma własne zdanie; losowanie zmienia tylko „następną”', () {
-      expect(autoplayModeText(AutoplayMode.one, random: false), 'Po nagraniu: koniec');
-      expect(autoplayModeText(AutoplayMode.one, random: true), 'Po nagraniu: koniec');
+      expect(
+        autoplayModeText(AutoplayMode.one, random: false),
+        'Po nagraniu: koniec',
+      );
+      expect(
+        autoplayModeText(AutoplayMode.one, random: true),
+        'Po nagraniu: koniec',
+      );
 
-      expect(autoplayModeText(AutoplayMode.next, random: false), 'Po nagraniu: następna piosenka');
-      expect(autoplayModeText(AutoplayMode.next, random: true), 'Po nagraniu: losowa piosenka');
+      expect(
+        autoplayModeText(AutoplayMode.next, random: false),
+        'Po nagraniu: następna piosenka',
+      );
+      expect(
+        autoplayModeText(AutoplayMode.next, random: true),
+        'Po nagraniu: losowa piosenka',
+      );
 
-      expect(autoplayModeText(AutoplayMode.repeat, random: false), 'Po nagraniu: to samo od nowa');
-      expect(autoplayModeText(AutoplayMode.repeat, random: true), 'Po nagraniu: to samo od nowa');
+      expect(
+        autoplayModeText(AutoplayMode.repeat, random: false),
+        'Po nagraniu: to samo od nowa',
+      );
+      expect(
+        autoplayModeText(AutoplayMode.repeat, random: true),
+        'Po nagraniu: to samo od nowa',
+      );
     });
 
     testWidgets('losowanie klikalne tylko przy „następnej”', (tester) async {
       final s = song('o!_x', yt: 'abc');
 
       Future<AppButton> shuffleButton() async {
-        await tester.pumpWidget(wrap(SongPlaybackBar(s, settings: TestSettings())));
+        await tester.pumpWidget(
+          wrap(SongPlaybackBar(s, settings: TestSettings())),
+        );
         await tester.pumpAndSettle();
-        return tester.widget<AppButton>(find.ancestor(
-          of: find.byIcon(MdiIcons.shuffleDisabled),
-          matching: find.byType(AppButton),
-        ).first);
+        return tester.widget<AppButton>(
+          find
+              .ancestor(
+                of: find.byIcon(MdiIcons.shuffleDisabled),
+                matching: find.byType(AppButton),
+              )
+              .first,
+        );
       }
 
       SongbookPlaybackController.instance.autoplayMode = AutoplayMode.one;
-      expect((await shuffleButton()).onTap, isNull, reason: 'wyszarzony ma być też martwy');
+      expect(
+        (await shuffleButton()).onTap,
+        isNull,
+        reason: 'wyszarzony ma być też martwy',
+      );
 
       SongbookPlaybackController.instance.autoplayMode = AutoplayMode.repeat;
       expect((await shuffleButton()).onTap, isNull);
@@ -158,7 +235,6 @@ void main() {
       SongbookPlaybackController.instance.autoplayMode = AutoplayMode.next;
       expect((await shuffleButton()).onTap, isNotNull);
     });
-
   });
 
   test('heightFor: dwa rzędy, gdy przyciski nie mieszczą się obok nazwy', () {
@@ -167,5 +243,4 @@ void main() {
     expect(SongPlaybackBar.heightFor(s, 600), SongPlaybackBar.rowHeight);
     expect(SongPlaybackBar.heightFor(s, 120), 2 * SongPlaybackBar.rowHeight);
   });
-
 }

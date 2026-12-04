@@ -6,17 +6,21 @@ import 'package:harcapp_core/values/dimen.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  const text = 'To jest bardzo dluga linia tekstu piosenki bez zadnego zlamania';
+  const text =
+      'To jest bardzo dluga linia tekstu piosenki bez zadnego zlamania';
   const chords = 'a d e a d e a d e';
   const nums = '1';
 
-  test('songTextStyle zeruje letterSpacing, zeby motyw M3 nie rozjechal chwytow', () {
-    final style = TextSizeProvider.songTextStyle(18);
-    expect(style.letterSpacing, 0);
-    expect(style.wordSpacing, 0);
-    expect(style.fontFamily, TextSizeProvider.songFontFamily);
-    expect(style.height, TextSizeProvider.songLineHeight);
-  });
+  test(
+    'songTextStyle zeruje letterSpacing, zeby motyw M3 nie rozjechal chwytow',
+    () {
+      final style = TextSizeProvider.songTextStyle(18);
+      expect(style.letterSpacing, 0);
+      expect(style.wordSpacing, 0);
+      expect(style.fontFamily, TextSizeProvider.songFontFamily);
+      expect(style.height, TextSizeProvider.songLineHeight);
+    },
+  );
 
   test('fits nie zmniejsza czcionki, gdy linia sie miesci', () {
     final scale = TextSizeProvider.fits(

@@ -39,7 +39,7 @@ Konspekt cichy_przyjaciel = Konspekt(
       )
     },
     metos: [Meto.harc, Meto.hs, Meto.wedro],
-    coverAuthor: '',
+    coverAuthor: 'Freepik (freepik)',
     authors: [KonspektAuthor(DANIEL_IWANICKI.toContributorRef())],
     customDuration: Duration(days: 7),
     aims: [

@@ -8,7 +8,6 @@ import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 /// Sesja bez playera: zapisuje, co by mu powiedziała, i pozwala testowi
 /// udawać jego odpowiedzi.
 class FakeSession extends PlaybackSession {
-
   FakeSession(super.source);
 
   final List<String> log = [];
@@ -45,7 +44,6 @@ class FakeSession extends PlaybackSession {
   void playerDuration(Duration d) => setDuration(d);
   void playerEnded() => reportEnded();
   void playerPhase(PlaybackPhase p) => setPhase(p);
-
 }
 
 FakeSession session() {
@@ -56,29 +54,33 @@ FakeSession session() {
 }
 
 void main() {
-
   group('seekRelative:', () {
-    test('kroki w trakcie powolnego seeka zlewają się do jednego celu', () async {
-      final s = session();
-      s.playerDuration(const Duration(minutes: 3));
-      s.playerAt(const Duration(seconds: 10));
-      s.seekGate = Completer();
+    test(
+      'kroki w trakcie powolnego seeka zlewają się do jednego celu',
+      () async {
+        final s = session();
+        s.playerDuration(const Duration(minutes: 3));
+        s.playerAt(const Duration(seconds: 10));
+        s.seekGate = Completer();
 
-      s.seekRelative(const Duration(seconds: 2)); // 12 — idzie do playera od razu
-      s.seekRelative(const Duration(seconds: 2)); // 14 — czeka
-      s.seekRelative(const Duration(seconds: 2)); // 16 — nadpisuje 14
+        s.seekRelative(
+          const Duration(seconds: 2),
+        ); // 12 — idzie do playera od razu
+        s.seekRelative(const Duration(seconds: 2)); // 14 — czeka
+        s.seekRelative(const Duration(seconds: 2)); // 16 — nadpisuje 14
 
-      // Pasek pokazuje cel od razu, zanim player cokolwiek potwierdzi.
-      expect(s.position.value, const Duration(seconds: 16));
-      expect(s.log, ['seek 12']);
+        // Pasek pokazuje cel od razu, zanim player cokolwiek potwierdzi.
+        expect(s.position.value, const Duration(seconds: 16));
+        expect(s.log, ['seek 12']);
 
-      s.seekGate!.complete();
-      s.seekGate = null;
-      await Future<void>.delayed(Duration.zero);
+        s.seekGate!.complete();
+        s.seekGate = null;
+        await Future<void>.delayed(Duration.zero);
 
-      // Po zwolnieniu leci **tylko** najświeższy cel, nie kolejka 14, 16.
-      expect(s.log, ['seek 12', 'seek 16']);
-    });
+        // Po zwolnieniu leci **tylko** najświeższy cel, nie kolejka 14, 16.
+        expect(s.log, ['seek 12', 'seek 16']);
+      },
+    );
 
     test('cel przycięty do [0, duration]', () {
       final s = session();
@@ -133,15 +135,18 @@ void main() {
   });
 
   group('stopAtStart / restart:', () {
-    test('stopAtStart: najpierw pauza, potem na zero — inaczej nagranie ruszyłoby od nowa', () async {
-      final s = session();
-      await s.playImpl();
-      s.log.clear();
-      await s.stopAtStart();
-      expect(s.log, ['pause', 'seek 0']);
-      expect(s.position.value, Duration.zero);
-      expect(s.playing, isFalse);
-    });
+    test(
+      'stopAtStart: najpierw pauza, potem na zero — inaczej nagranie ruszyłoby od nowa',
+      () async {
+        final s = session();
+        await s.playImpl();
+        s.log.clear();
+        await s.stopAtStart();
+        expect(s.log, ['pause', 'seek 0']);
+        expect(s.position.value, Duration.zero);
+        expect(s.playing, isFalse);
+      },
+    );
 
     test('restart: na zero i graj', () async {
       final s = session();
@@ -160,18 +165,21 @@ void main() {
   });
 
   group('dispose:', () {
-    test('spóźnione zgłoszenia trafiają w próżnię, nie w zdisposowany notifier', () {
-      final s = session();
-      var notified = 0;
-      s.addListener(() => notified++);
-      s.dispose();
-      // Żadne z tych nie może rzucić ani powiadomić.
-      s.playerPhase(PlaybackPhase.ready);
-      s.playerAt(const Duration(seconds: 5));
-      s.playerDuration(const Duration(seconds: 50));
-      s.playerEnded();
-      expect(notified, 0);
-    });
+    test(
+      'spóźnione zgłoszenia trafiają w próżnię, nie w zdisposowany notifier',
+      () {
+        final s = session();
+        var notified = 0;
+        s.addListener(() => notified++);
+        s.dispose();
+        // Żadne z tych nie może rzucić ani powiadomić.
+        s.playerPhase(PlaybackPhase.ready);
+        s.playerAt(const Duration(seconds: 5));
+        s.playerDuration(const Duration(seconds: 50));
+        s.playerEnded();
+        expect(notified, 0);
+      },
+    );
 
     test('ended: strumień zgłasza koniec tylko za życia sesji', () async {
       final s = session();
@@ -184,5 +192,4 @@ void main() {
       s.dispose();
     });
   });
-
 }

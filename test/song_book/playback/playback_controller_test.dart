@@ -8,7 +8,6 @@ import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'test_settings.dart';
 
 class FakeSession extends PlaybackSession {
-
   FakeSession(super.source);
 
   final List<String> log = [];
@@ -34,7 +33,8 @@ class FakeSession extends PlaybackSession {
   }
 
   @override
-  Future<void> seekImpl(Duration position) async => log.add('seek ${position.inSeconds}');
+  Future<void> seekImpl(Duration position) async =>
+      log.add('seek ${position.inSeconds}');
 
   void finish() => reportEnded();
   void fail() => setPhase(PlaybackPhase.error);
@@ -44,7 +44,6 @@ class FakeSession extends PlaybackSession {
     disposedFlag = true;
     super.dispose();
   }
-
 }
 
 SongRaw song(String id, {String? yt}) {
@@ -55,7 +54,6 @@ SongRaw song(String id, {String? yt}) {
 }
 
 void main() {
-
   final SongbookPlaybackController ctrl = SongbookPlaybackController.instance;
   final List<FakeSession> created = [];
   late TestSettings settings;
@@ -136,7 +134,10 @@ void main() {
       final a2 = PlaybackSource.youtube(song('a', yt: 'v'));
       await ctrl.play(a1);
       expect(ctrl.sessionFor(a2), same(ctrl.session));
-      expect(ctrl.sessionFor(PlaybackSource.youtube(song('b', yt: 'v'))), isNull);
+      expect(
+        ctrl.sessionFor(PlaybackSource.youtube(song('b', yt: 'v'))),
+        isNull,
+      );
     });
 
     test('isEngaged: przez pauzę tak, po stop nie', () async {
@@ -178,7 +179,11 @@ void main() {
       ctrl.autoplayMode = AutoplayMode.one;
       final s = await playAndFinish();
       expect(s.log, ['pause', 'seek 0']);
-      expect(ctrl.session, same(s), reason: 'sesja zostaje — pasek pokazuje ▶ na zerze');
+      expect(
+        ctrl.session,
+        same(s),
+        reason: 'sesja zostaje — pasek pokazuje ▶ na zerze',
+      );
     });
 
     test('powtórka: na początek i graj', () async {
@@ -213,8 +218,11 @@ void main() {
   group('sesje z fabryki domyślnej:', () {
     test('mp3 dostaje metkę od gospodarza', () {
       ctrl.sessionFactory = null;
-      AudioMeta.set({'a': const [SongAudio('a.mp3', performer: 'Ktoś')]});
-      ctrl.mediaTagBuilder = (source) => 'tag:${source.song.id}/${source.audio!.fileName}';
+      AudioMeta.set({
+        'a': const [SongAudio('a.mp3', performer: 'Ktoś')],
+      });
+      ctrl.mediaTagBuilder =
+          (source) => 'tag:${source.song.id}/${source.audio!.fileName}';
       final src = preferredPlaybackSourceOf(song('a'))!;
       // Sama fabryka — bez `start()`, bo to odpaliłoby prawdziwy player.
       expect(src.isYoutube, isFalse);
@@ -222,5 +230,4 @@ void main() {
       ctrl.mediaTagBuilder = null;
     });
   });
-
 }
