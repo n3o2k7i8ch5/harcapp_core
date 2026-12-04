@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 import 'package:youtube_player_iframe/youtube_player_iframe.dart';
@@ -7,6 +8,7 @@ import 'package:youtube_player_iframe/youtube_player_iframe.dart';
 import '../song_core.dart';
 import '../song_element.dart';
 import '../song_origin.dart';
+import '../song_share_code/song_share_code.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'providers.dart';
@@ -140,10 +142,10 @@ class SongRaw extends SongCore{
   static SongRaw parse(String id, String code) =>
       fromApiRespMap(id, jsonDecode(code)[id]);
 
-  static SongRaw fromBase64({String? id, required String code}) => SongRaw.parse(
-      newId,
-      Utf8Decoder().convert(Base64Codec().decode(code).toList())
-  );
+  /// Piosenka z kodu QR ([SongShareCode]); dekodowanie poza wątkiem UI. Rzuca
+  /// [FormatException], gdy to nie jest kod piosenki.
+  static Future<SongRaw> fromShareCode(String code) async =>
+      fromApiRespMap(newId, await compute(SongShareCode.decode, code));
 
   static String? ytLinkToVideoId(String? ytLink){
     if(ytLink == null)
@@ -347,9 +349,11 @@ class SongRaw extends SongCore{
     if(basedOnSongId != null)
       map[SongCore.PARAM_BASED_ON_SONG_ID] = basedOnSongId;
 
-    hasRefren = hasRefren && !refrenPart.isEmpty;
+    // Lokalnie — serializacja nie może zmieniać piosenki (pusty refren nie
+    // wyłącza `this.hasRefren`, tylko znika z wyniku).
+    final bool hasRefren = this.hasRefren && !refrenPart.isEmpty;
 
-    if(hasRefren && !refrenPart.isEmpty)
+    if(hasRefren)
       map[SongCore.PARAM_REFREN] = {
         'text': correctPartText(refrenPart.getText()),
         'chords': correctPartChords(refrenPart.chords),
