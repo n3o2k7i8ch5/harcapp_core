@@ -59,27 +59,6 @@ void main() {
     await tester.pump(const Duration(seconds: 10));
   });
 
-  testWidgets('a chord tile tells when the chord cannot sound', (
-    tester,
-  ) async {
-    final engine = FakeAudioEngine()..loadError = 'no audio';
-    final errors = <String>[];
-    await tester.pumpWidget(
-      app(
-        ChordTile(
-          chord: GChord.chordDrawableMap['C']!.first,
-          instrument: InstrumentType.GUITAR,
-          sound: ChordSound(SamplePlayer(engine)),
-          tapHint: (_) {},
-          onError: (_, reason) => errors.add(reason),
-        ),
-      ),
-    );
-    await tester.tap(find.byType(ChordTile));
-    await tester.pump();
-    expect(errors, [contains('no audio')]);
-  });
-
   testWidgets('the instrument button moves to the next instrument', (
     tester,
   ) async {

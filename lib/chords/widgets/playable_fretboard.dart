@@ -2,7 +2,6 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:harcapp_core/audio/playback.dart';
 import 'package:harcapp_core/audio/sample_player.dart';
 
 import '../audio/chord_score.dart';
@@ -12,7 +11,7 @@ import '../model/chord_voicing.dart';
 import '../model/instrument.dart';
 import '../model/strum_plan.dart';
 import 'fretboard.dart';
-import 'sound_feedback.dart';
+import 'hold_hint.dart';
 
 /// A [Fretboard] that sounds: a finger slid across the strings plays each
 /// string it crosses, a tap plays the whole chord, a hold picks it string by
@@ -41,9 +40,6 @@ class PlayableFretboard extends StatefulWidget {
   /// Shown after a tap; by default that a hold picks the strings.
   final void Function(BuildContext context) tapHint;
 
-  /// Tells that the chord could not sound, and why.
-  final void Function(BuildContext context, String reason) onError;
-
   const PlayableFretboard({
     required this.instrument,
     required this.variants,
@@ -53,7 +49,6 @@ class PlayableFretboard extends StatefulWidget {
     this.flush = false,
     this.sound,
     this.tapHint = showHoldHint,
-    this.onError = showSoundError,
     super.key,
   });
 
@@ -81,9 +76,6 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
   StreamSubscription<StringHit>? _hits;
 
   late final PageController _pages;
-
-  /// A failed slide is reported once, not for every string it crosses.
-  bool _slideFailureShown = false;
 
   static int _clamped(List<Chord> variants, int variant) =>
       variants.isEmpty ? 0 : variant.clamp(0, variants.length - 1);
@@ -182,25 +174,12 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
 
   void _pluck(int string, double velocity) {
     final v = _voicing;
-    if (v == null) return;
-    _sound.playString(v, string, velocity: velocity).done.then((end) {
-      if (end is! PlaybackFailed) {
-        _slideFailureShown = false;
-        return;
-      }
-      if (_slideFailureShown || !mounted) return;
-      _slideFailureShown = true;
-      widget.onError(context, end.reason);
-    });
+    if (v != null) _sound.playString(v, string, velocity: velocity);
   }
 
   void _strumShown(StrumStyle style) {
     final v = _voicing;
-    if (v == null) return;
-    _sound.strum(v, style).done.then((end) {
-      if (end case PlaybackFailed(:final reason) when mounted)
-        widget.onError(context, reason);
-    });
+    if (v != null) _sound.strum(v, style);
   }
 
   void _tapped() {

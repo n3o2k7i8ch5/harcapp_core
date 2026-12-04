@@ -12,4 +12,4 @@ export 'widgets/chord_player/dialog_card.dart';
 export 'widgets/chord_player/fingers_info.dart';
 export 'widgets/chord_tile.dart';
 export 'widgets/playable_fretboard.dart';
-export 'widgets/sound_feedback.dart';
+export 'widgets/hold_hint.dart';

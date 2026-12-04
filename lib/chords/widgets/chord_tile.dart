@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:harcapp_core/audio/playback.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
 
 import '../audio/chord_sound.dart';
@@ -8,7 +7,7 @@ import '../model/chord_voicing.dart';
 import '../model/instrument.dart';
 import '../model/strum_plan.dart';
 import 'chord_diagram.dart';
-import 'sound_feedback.dart';
+import 'hold_hint.dart';
 
 /// A chord's small diagram that plays: a tap strums the chord, a hold picks it
 /// string by string, and [onPlay] is told which. [color] is its background,
@@ -26,9 +25,6 @@ class ChordTile extends StatelessWidget {
   /// Shown after a tap; by default that a hold picks the strings.
   final void Function(BuildContext context) tapHint;
 
-  /// Tells that the chord could not sound, and why.
-  final void Function(BuildContext context, String reason) onError;
-
   const ChordTile({
     required this.chord,
     required this.instrument,
@@ -37,19 +33,13 @@ class ChordTile extends StatelessWidget {
     this.underlay,
     this.sound,
     this.tapHint = showHoldHint,
-    this.onError = showSoundError,
     super.key,
   });
 
-  void _play(BuildContext context, StrumStyle style) {
+  void _play(StrumStyle style) {
     final sound = this.sound ?? ChordSound.instance;
     sound.player.warmUp();
-    sound.strum(ChordVoicing.fromChord(chord, instrument), style).done.then((
-      end,
-    ) {
-      if (end case PlaybackFailed(:final reason) when context.mounted)
-        onError(context, reason);
-    });
+    sound.strum(ChordVoicing.fromChord(chord, instrument), style);
     onPlay?.call(style);
   }
 
@@ -68,10 +58,10 @@ class ChordTile extends StatelessWidget {
           instrument: instrument,
           elevation: 0,
           onTap: () {
-            _play(context, StrumStyle.down);
+            _play(StrumStyle.down);
             tapHint(context);
           },
-          onLongPress: () => _play(context, StrumStyle.arpeggio),
+          onLongPress: () => _play(StrumStyle.arpeggio),
         ),
       ],
     ),

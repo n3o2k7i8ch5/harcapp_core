@@ -22,7 +22,6 @@ class ChordPlayerController extends ChangeNotifier {
     required InstrumentType instrument,
     String? selected,
     ChordSound? sound,
-    this.onError,
   }) : sound = sound ?? ChordSound.instance,
        _instrument = instrument {
     _playlist = _playlistFor(instrument);
@@ -33,9 +32,6 @@ class ChordPlayerController extends ChangeNotifier {
   final List<String> names;
 
   final ChordSound sound;
-
-  /// Told why the progression could not sound.
-  void Function(String reason)? onError;
 
   InstrumentType _instrument;
   late List<String> _playlist;
@@ -164,6 +160,7 @@ class ChordPlayerController extends ChangeNotifier {
           ChordVoicing.fromChord(chordAt(i), _instrument),
       ],
       step: _runStep,
+      failureMessage: 'Nie udało się zagrać akordów',
       onChord: (i) {
         _previousProgressIndex = _progressIndex;
         _progressIndex = _index = start + i;
@@ -178,16 +175,10 @@ class ChordPlayerController extends ChangeNotifier {
       if (!identical(_playback, playback)) return;
       _playback = null;
       _progressIndex = null;
-      switch (end) {
-        case PlaybackFinished():
-          _index = 0; // back to the start
-        case PlaybackFailed(:final reason):
-          onError?.call(reason);
-        case PlaybackStopped() || PlaybackCutOff():
-          // Another sound took its place, as a chord tapped on the board:
-          // it stays on the chord it was at.
-          break;
-      }
+      // Played out, it goes back to the start. Cut off by another sound (a
+      // chord tapped on the board), or failing, it stays on the chord it was
+      // at; a failure is shown by the app, see SamplePlayer.failures.
+      if (end is PlaybackFinished) _index = 0;
       if (!_disposed) notifyListeners();
     });
   }

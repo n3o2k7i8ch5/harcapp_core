@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:harcapp_core/comm_widgets/app_toast.dart';
 import 'package:harcapp_core/comm_widgets/dialog/route.dart';
 import 'package:harcapp_core/values/dimen.dart';
 
@@ -73,10 +72,6 @@ class _PlayerDialogState extends State<_PlayerDialog>
     instrument: widget.instrument,
     selected: widget.selected,
     sound: widget.sound,
-    onError: (reason) {
-      if (mounted)
-        showAppToast(context, text: 'Nie udało się zagrać akordów: $reason');
-    },
   );
 
   /// Whether the explanation of the fingers is shown instead of the player.

@@ -12,8 +12,7 @@ import 'chord_score.dart';
 /// progression cuts off everything. Each string hit is told on [hits], so
 /// what shows the chord can light it.
 class ChordSound {
-  ChordSound([SamplePlayer? player])
-    : player = player ?? SamplePlayer.instance;
+  ChordSound([SamplePlayer? player]) : player = player ?? SamplePlayer.instance;
 
   static final ChordSound instance = ChordSound();
 
@@ -25,7 +24,7 @@ class ChordSound {
   final Map<int, Playback> _strings = {};
 
   /// The strum or progression sounding.
-  Playback? _piece;
+  Playback? _nowPlaying;
 
   /// Every string as it is hit, whatever plays it.
   Stream<StringHit> get hits => _hits.stream;
@@ -37,9 +36,7 @@ class ChordSound {
   Playback playString(ChordVoicing v, int string, {double velocity = 0.8}) {
     if (v.isMuted(string)) return _play(const ChordScore([], hits: []));
     _strings.remove(string)?.cutOff();
-    final playback = _strings[string] = _play(
-      stringScore(v, string, velocity),
-    );
+    final playback = _strings[string] = _play(stringScore(v, string, velocity));
     playback.done.then((_) {
       if (identical(_strings[string], playback)) _strings.remove(string);
     });
@@ -49,47 +46,57 @@ class ChordSound {
   /// The whole chord, strummed or picked string by string.
   Playback strum(ChordVoicing v, StrumStyle style) {
     _cutOffAll();
-    return _piece = _play(strumScore(v, style));
+    return _nowPlaying = _play(strumScore(v, style));
   }
 
   /// Plays [chords] one after another, [step] apart, one down-strum each,
   /// every string on the engine's clock; each chord rings until the next is
   /// strummed. [onChord] gets the index of the chord as it begins to sound.
+  /// [failureMessage] tells the user it cannot play, see [Playback].
   Playback playProgression(
     List<ChordVoicing> chords, {
     required Duration step,
     void Function(int index)? onChord,
+    String? failureMessage,
   }) {
     _cutOffAll();
-    return _piece = _play(progressionScore(chords, step), onChord: onChord);
+    return _nowPlaying = _play(
+      progressionScore(chords, step),
+      onChord: onChord,
+      failureMessage: failureMessage,
+    );
   }
 
   /// Damps every string still ringing and stops a strum or progression.
   void stop() {
-    _piece?.stop();
-    _piece = null;
+    _nowPlaying?.stop();
+    _nowPlaying = null;
     for (final string in [..._strings.values]) string.stop();
   }
 
   void _cutOffAll() {
-    _piece?.cutOff();
-    _piece = null;
+    _nowPlaying?.cutOff();
+    _nowPlaying = null;
     for (final string in [..._strings.values]) string.cutOff();
   }
 
-  Playback _play(ChordScore score, {void Function(int index)? onChord}) =>
-      Playback(
-        Score(
-          score.notes,
-          cues: [
-            // A chord begins before its strings light up.
-            if (onChord != null)
-              for (int i = 0; i < score.chordStarts.length; i++)
-                (score.chordStarts[i], () => onChord(i)),
-            for (final (at, hit) in score.hits) (at, () => _hits.add(hit)),
-          ],
-          end: score.end,
-        ),
-        player: player,
-      );
+  Playback _play(
+    ChordScore score, {
+    void Function(int index)? onChord,
+    String? failureMessage,
+  }) => Playback(
+    Score(
+      score.notes,
+      cues: [
+        // A chord begins before its strings light up.
+        if (onChord != null)
+          for (int i = 0; i < score.chordStarts.length; i++)
+            (score.chordStarts[i], () => onChord(i)),
+        for (final (at, hit) in score.hits) (at, () => _hits.add(hit)),
+      ],
+      end: score.end,
+    ),
+    player: player,
+    failureMessage: failureMessage,
+  );
 }

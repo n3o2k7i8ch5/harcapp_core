@@ -20,7 +20,3 @@ void showHoldHint(BuildContext context, {bool top = false}) {
 
 /// The hold hint at the top of the screen.
 void showHoldHintOnTop(BuildContext context) => showHoldHint(context, top: true);
-
-/// Tells that a sound could not play, and why.
-void showSoundError(BuildContext context, String reason) =>
-    showAppToast(context, text: 'Nie udało się zagrać dźwięku: $reason');

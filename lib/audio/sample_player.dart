@@ -12,6 +12,9 @@ import 'soloud_engine.dart';
 ///
 /// A recording stays loaded while someone holds it (see [hold]): a widget
 /// that may play it, a piece that is playing. Once nobody does, it is freed.
+///
+/// A sound that cannot play is told on [failures]: the app shows it in one
+/// place (see `SoundFailureToasts`), so whatever plays need not.
 class SamplePlayer {
   SamplePlayer([AudioEngine? engine]) : engine = engine ?? SoLoudEngine();
 
@@ -37,6 +40,17 @@ class SamplePlayer {
   /// The end of the last load asked for, null before the first.
   Future<void>? _loadQueue;
   final Map<String, _Held> _held = {};
+  final StreamController<SoundFailure> _failures =
+      StreamController.broadcast();
+
+  /// Every sound that could not play, as it fails.
+  Stream<SoundFailure> get failures => _failures.stream;
+
+  /// Tells [failures] that a sound could not play; for what plays on it.
+  void reportFailure(SoundFailure failure) {
+    debugPrint('SamplePlayer: cannot play: ${failure.reason}');
+    _failures.add(failure);
+  }
 
   /// Starts the engine once; throws if there is no audio.
   Future<void> _init() =>
@@ -130,6 +144,15 @@ class SamplePlayer {
     _held.remove(asset);
     await engine.free(sample);
   }
+}
+
+/// A sound that could not play: [reason] says why, [message] how to tell the
+/// user, when whoever played it chose its own words.
+class SoundFailure {
+  final String reason;
+  final String? message;
+
+  const SoundFailure(this.reason, {this.message});
 }
 
 /// A recording and how many hold it.

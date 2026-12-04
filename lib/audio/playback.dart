@@ -66,14 +66,21 @@ final class PlaybackFailed extends PlaybackEnd {
 /// A [Score] playing: every sound on the engine's clock, the cues on time.
 /// It ends once, in one of the ways of [PlaybackEnd]: ending, it silences what
 /// still sounds (also what has not started yet) and calls no more cues.
+/// Failing, it is also told on [SamplePlayer.failures], with the
+/// [failureMessage] for the user if given.
 class Playback {
-  Playback(this.score, {SamplePlayer? player})
+  Playback(this.score, {SamplePlayer? player, this.failureMessage})
     : _player = player ?? SamplePlayer.instance {
     _lease = _player.hold(score.notes.map((n) => n.asset));
     _start();
   }
 
   final Score score;
+
+  /// What to tell the user if it cannot play, before the reason; a general
+  /// message when null.
+  final String? failureMessage;
+
   final SamplePlayer _player;
   late final SampleLease _lease;
   final Completer<PlaybackEnd> _done = Completer();
@@ -149,5 +156,7 @@ class Playback {
       for (final v in _voices) _engine.damp(v, SamplePlayer.defaultFade);
     _lease.release();
     _done.complete(end);
+    if (end case PlaybackFailed(:final reason))
+      _player.reportFailure(SoundFailure(reason, message: failureMessage));
   }
 }
