@@ -94,6 +94,7 @@ class TextTooLongError extends SongEditError{
       if(textLines[i].length>MAX_TEXT_LINE_LENGTH)
         errProv.add(TextTooLongError(line: i));
 
+    errProv.notify();
     return errProv.length;
 
   }

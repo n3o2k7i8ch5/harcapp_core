@@ -47,6 +47,7 @@ class TextFieldFitChordsState extends State<TextFieldFitChords>{
 
     TextFieldChords textField = TextFieldChords(
       textStyle: widget.style,
+      strutStyle: widget.strutStyle,
       decoration: widget.decoration,
       controller: widget.controller??_controller,
       minLines: widget.minLines,

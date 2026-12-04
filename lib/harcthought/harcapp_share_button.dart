@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:harcapp_core/comm_widgets/app_tooltip.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_widgets/app_button.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
@@ -187,7 +188,7 @@ class HarcappShareButton extends StatelessWidget {
 
   Widget _buildCompactSimpleButton(BuildContext context) {
     final radius = _radius ?? AppCard.defRadius;
-    final pill = Tooltip(
+    final pill = AppTooltip(
       message: 'Udostępnij',
       child: SimpleButton.from(
         context: context,

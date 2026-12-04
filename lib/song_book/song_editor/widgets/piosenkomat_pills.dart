@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:harcapp_core/comm_widgets/app_tooltip.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_classes/date_to_str.dart';
@@ -57,7 +58,7 @@ class _IssuePill extends StatelessWidget{
       SongIssueSeverity.blocking => (Colors.red, MdiIcons.alertOctagonOutline),
       SongIssueSeverity.decision => (Colors.orange, MdiIcons.helpCircleOutline),
     };
-    return Tooltip(
+    return AppTooltip(
       // Przy „user-message” szczegółem jest sama wiadomość — a tę widać
       // wyżej w dymku. Powtarzanie jej w podpowiedzi to szum.
       message: [
@@ -93,7 +94,7 @@ class _CorrectionBadge extends StatelessWidget{
             if(sentAt != null) '· ${piosenkomatDay(sentAt)}',
           ].join(' ');
 
-    return Tooltip(
+    return AppTooltip(
       message: target == null
           ? 'Poprawka — nie wiadomo, której piosenki w apce (${SongIssue.noTargetInApp.id})'
           : 'Poprawka piosenki $target',

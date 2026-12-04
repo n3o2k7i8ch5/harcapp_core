@@ -49,6 +49,7 @@ class TextFieldFitState extends State<TextFieldFit>{
 
     TextField textField = TextField(
       style: widget.style,
+      strutStyle: widget.strutStyle,
       decoration: widget.decoration,
       controller: widget.controller?? _controller,
       minLines: widget.minLines,

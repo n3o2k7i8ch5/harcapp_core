@@ -1,5 +1,6 @@
 import 'dart:math';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -81,12 +82,13 @@ final _validText = RegExp('^(?:\n[ \n]*)?(?:$_typedChord[ \n]*)*\$');
 /// [ChordsTextInputFormatter]).
 class TextFieldChords extends StatelessWidget {
   final TextStyle? textStyle;
+  final StrutStyle? strutStyle;
   final TextEditingController? controller;
   final InputDecoration? decoration;
   final int? minLines;
   final int? maxLines;
   final FocusNode? focusNode;
-  final TextInputType keyboardType;
+  final TextInputType? keyboardType;
   final bool expands;
   final ValueChanged<String>? onChanged;
   final bool autofocus;
@@ -95,12 +97,13 @@ class TextFieldChords extends StatelessWidget {
 
   const TextFieldChords({
     this.textStyle,
+    this.strutStyle,
     this.controller,
     this.decoration,
     this.minLines,
     this.maxLines,
     this.focusNode,
-    this.keyboardType = TextInputType.visiblePassword,
+    this.keyboardType,
     this.expands = false,
     this.onChanged,
     this.autofocus = false,
@@ -112,12 +115,20 @@ class TextFieldChords extends StatelessWidget {
   @override
   Widget build(BuildContext context) => TextField(
     style: textStyle,
+    strutStyle: strutStyle,
     decoration: decoration,
     minLines: minLines,
     maxLines: maxLines,
     focusNode: focusNode,
     controller: controller,
-    keyboardType: keyboardType,
+    // A visible-password keyboard keeps suggestions away on phones, but on
+    // the web it makes a single-line <input>, which drops the line breaks
+    // as soon as the field is focused.
+    keyboardType:
+        keyboardType ??
+        (kIsWeb && maxLines != 1
+            ? TextInputType.multiline
+            : TextInputType.visiblePassword),
     // Suggestions and corrections would fight the formatter.
     autocorrect: false,
     enableSuggestions: false,

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
+import 'package:harcapp_core/comm_widgets/app_tooltip.dart';
 
 import 'package:harcapp_core/values/colors.dart';
 import '../values/dimen.dart';
@@ -209,6 +210,7 @@ abstract class ColorPack{
 
       textSelectionTheme: textSelectionTheme,
       listTileTheme: listTileTheme,
+      tooltipTheme: AppTooltipStyle.theme(brightness),
 
       primaryTextTheme: textTheme,
       colorScheme: ColorScheme.of(context).copyWith(

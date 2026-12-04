@@ -7,6 +7,8 @@ import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
+import 'app_tooltip.dart';
+
 const double _kMinButtonSize = kMinInteractiveDimension;
 
 class AppButton extends StatelessWidget {
@@ -88,7 +90,7 @@ class AppButton extends StatelessWidget {
     );
 
     if (tooltip != null) {
-      result = Tooltip(
+      result = AppTooltip(
         message: tooltip!,
         child: result,
       );

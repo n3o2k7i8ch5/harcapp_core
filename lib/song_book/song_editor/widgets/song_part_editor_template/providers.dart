@@ -67,6 +67,8 @@ class ErrorProvider<T extends SongEditError> extends ChangeNotifier{
 
   int get length => _errorList.length;
 
+  List<T> get errors => List.unmodifiable(_errorList);
+
   void clear(){
     _errorList.clear();
     _errorMap.clear();
