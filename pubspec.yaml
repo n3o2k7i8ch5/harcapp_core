@@ -50,6 +50,7 @@ dependencies:
   pdf: ^3.13.1
   printing: ^5.15.1
   provider: ^6.1.2
+  qr: ^3.0.2  # kod QR piosenki (tryb alfanumeryczny)
   qr_code_dart_scan: ^0.14.0
   qr_flutter: ^4.1.0  # generator
   rss_dart: ^1.0.13
