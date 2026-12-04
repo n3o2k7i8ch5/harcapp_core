@@ -2,13 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
+import 'package:harcapp_core/comm_widgets/app_button.dart';
 import 'package:harcapp_core/comm_widgets/app_toast.dart';
 
 import '../model/instrument.dart';
-
-/// Height reserved for the caption, and mirrored above the icon so the icon
-/// itself sits at the centre, level with the buttons next to it.
-const double _captionHeight = 12;
 
 /// Switches the instrument the chords are shown and played for: an icon
 /// captioned with the [value]'s name; a tap moves to the next one.
@@ -16,9 +13,13 @@ class InstrumentButton extends StatelessWidget {
   final InstrumentType value;
   final ValueChanged<InstrumentType> onChanged;
 
+  /// Room around the button: by default as at the end of an app bar.
+  final EdgeInsetsGeometry padding;
+
   const InstrumentButton({
     required this.value,
     required this.onChanged,
+    this.padding = const EdgeInsets.only(left: 8, right: 16),
     super.key,
   });
 
@@ -33,41 +34,44 @@ class InstrumentButton extends StatelessWidget {
     );
   }
 
-  // The space around the button is outside the ink well, so the splash is
-  // centred on the icon and not on the padding.
+  // Like the buttons next to it (the same size and splash), the icon at the
+  // centre; the caption is a badge over the tip of the icon, so it takes no
+  // room of its own. The space around is outside the ink well.
   @override
   Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.only(left: 8, right: 16),
-    child: InkResponse(
+    padding: padding,
+    child: AppButton(
       onTap: () => _next(context),
-      radius: 28,
-      child: SizedBox(
-        width: 52,
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            const SizedBox(height: _captionHeight),
-            Icon(
-              MdiIcons.guitarPickOutline,
-              size: 24,
-              color: iconEnab_(context),
-            ),
-            SizedBox(
-              height: _captionHeight,
-              child: Center(
+      icon: Stack(
+        clipBehavior: Clip.none,
+        alignment: Alignment.center,
+        children: [
+          Icon(MdiIcons.guitarPickOutline, color: iconEnab_(context)),
+          Positioned(
+            left: -12,
+            right: -12,
+            bottom: -3,
+            child: Center(
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 3, vertical: 1.5),
+                decoration: BoxDecoration(
+                  color: iconEnab_(context),
+                  borderRadius: BorderRadius.circular(3),
+                ),
                 child: Text(
                   value.shortLabel,
                   maxLines: 1,
                   style: AppTextStyle(
-                    fontSize: 9,
+                    fontSize: 7.5,
                     fontWeight: weightBold,
-                    color: iconEnab_(context),
+                    color: cardEnab_(context),
+                    height: 1,
                   ),
                 ),
               ),
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     ),
   );

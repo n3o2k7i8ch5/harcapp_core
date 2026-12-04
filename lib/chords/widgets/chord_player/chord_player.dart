@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
@@ -12,6 +13,7 @@ import 'package:harcapp_core/values/dimen.dart';
 import '../../audio/chord_sound.dart';
 import '../../model/chord.dart';
 import '../../model/instrument.dart';
+import '../../model/strum_plan.dart';
 import '../chord_draw_bar.dart';
 import '../chord_tile.dart';
 import '../instrument_button.dart';
@@ -26,16 +28,30 @@ import 'fingers_info.dart';
 class ChordPlayer extends StatefulWidget {
   final ChordPlayerController controller;
 
-  /// Opens the explanation of the fingers.
-  final VoidCallback onInfo;
+  /// Opens the explanation of the fingers; null — no button for it.
+  final VoidCallback? onInfo;
 
   /// Told when the instrument is switched here.
   final ValueChanged<InstrumentType>? onInstrumentChanged;
 
+  /// Whether its bar has the way back: in a dialog of its own, not when it
+  /// sits inside another view (which has its own).
+  final bool withBack;
+
+  /// Room around what is under the bar (the bar itself spans the whole
+  /// width, so its buttons stay at the edge).
+  final EdgeInsetsGeometry contentPadding;
+
+  /// The rounding of its corners: none when it sits inside another view.
+  final double radius;
+
   const ChordPlayer({
     required this.controller,
-    required this.onInfo,
+    this.onInfo,
     this.onInstrumentChanged,
+    this.withBack = true,
+    this.contentPadding = EdgeInsets.zero,
+    this.radius = AppCard.bigRadius,
     super.key,
   });
 
@@ -79,6 +95,7 @@ class _ChordPlayerState extends State<ChordPlayer> {
   @override
   void dispose() {
     _tempoMenuTimer?.cancel();
+    _focus.dispose();
     _player.removeListener(_changed);
     super.dispose();
   }
@@ -124,19 +141,60 @@ class _ChordPlayerState extends State<ChordPlayer> {
     widget.onInstrumentChanged?.call(instrument);
   }
 
+  /// Takes the arrows: up and down strum the chord shown (across the
+  /// strings in the arrow's direction), left and right
+  /// move to the chord next to it. Clicking in the player gives it the
+  /// keyboard (from the text a field had), as does opening it.
+  final FocusNode _focus = FocusNode(debugLabel: 'ChordPlayer');
+
+  KeyEventResult _key(FocusNode _, KeyEvent event) {
+    if (event is KeyUpEvent) return KeyEventResult.ignored;
+    final bool repeat = event is KeyRepeatEvent;
+    switch (event.logicalKey) {
+      // The arrow goes across the strings as they are drawn, the bass at the
+      // bottom: down is from the treble, up from the bass.
+      case LogicalKeyboardKey.arrowDown:
+        if (!repeat) _player.strum(StrumStyle.up);
+      case LogicalKeyboardKey.arrowUp:
+        if (!repeat) _player.strum(StrumStyle.down);
+      case LogicalKeyboardKey.arrowLeft:
+        _player.move(-1);
+      case LogicalKeyboardKey.arrowRight:
+        _player.move(1);
+      default:
+        return KeyEventResult.ignored;
+    }
+    return KeyEventResult.handled;
+  }
+
   @override
-  Widget build(BuildContext context) => DialogCard(
+  Widget build(BuildContext context) => Focus(
+    focusNode: _focus,
+    autofocus: true,
+    onKeyEvent: _key,
+    child: Listener(
+      onPointerDown: (_) => _focus.requestFocus(),
+      child: _card(context),
+    ),
+  );
+
+  Widget _card(BuildContext context) => DialogCard(
+    withBack: widget.withBack,
+    radius: widget.radius,
     actions: [
-      FingersInfoButton(onTap: widget.onInfo),
+      if(widget.onInfo case final onInfo?) FingersInfoButton(onTap: onInfo),
       AppButton(
         tooltip: 'Tempo',
         icon: Icon(MdiIcons.speedometer),
         color: _showingTempo ? accent_(context) : null,
         onTap: () => _setTempoMenu(!_showingTempo),
       ),
-      InstrumentButton(value: _player.instrument, onChanged: _setInstrument),
+      InstrumentButton(value: _player.instrument, onChanged: _setInstrument, padding: EdgeInsets.zero),
     ],
-    child: _player.playlist.isEmpty ? _noDiagrams(context) : _content(),
+    child: Padding(
+      padding: widget.contentPadding,
+      child: _player.playlist.isEmpty ? _noDiagrams(context) : _content(),
+    ),
   );
 
   Widget _noDiagrams(BuildContext context) => Padding(

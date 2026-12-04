@@ -51,6 +51,12 @@ void main() {
     final picked = strumPlan(d, StrumStyle.arpeggio);
     expect(picked.first.at, Duration.zero);
     expect(picked.last.at, greaterThan(const Duration(milliseconds: 500)));
+
+    // Back up: treble first, the muted bass strings last, so no wait.
+    final up = strumPlan(d, StrumStyle.up);
+    expect(up.map((n) => n.string), [5, 4, 3, 2]);
+    expect(up.first.at, Duration.zero);
+    expect(up.last.at, lessThan(down.last.at));
   });
 
   test('strum plan is repeatable and in range', () {

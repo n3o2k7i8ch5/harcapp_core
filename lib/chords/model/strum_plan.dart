@@ -6,6 +6,9 @@ enum StrumStyle {
   /// All strings in one stroke of the pick, bass first.
   down,
 
+  /// All strings in one stroke of the pick back, treble first.
+  up,
+
   /// One string after another, bass first.
   arpeggio,
 }
@@ -26,34 +29,35 @@ const double _arpeggioSpacingMs = 230;
 const double _velocityJitter = 0.08;
 const double _gapJitter = 0.3;
 
-/// How much quieter each next string of a down-strum is hit, and how loud the
+/// How much quieter each next string of a strum is hit, and how loud the
 /// plucked strings of an arpeggio are.
 const double _strumFirstVelocity = 0.95;
 const double _strumVelocityDrop = 0.04;
 const double _arpeggioVelocity = 0.85;
 
 /// When and how hard each sounding string of [v] is hit, slightly irregular
-/// like a real hand. In a down-strum the pick still takes time to cross a
+/// like a real hand. In a strum the pick still takes time to cross a
 /// muted string; picking string by string just skips it.
 List<StrumNote> strumPlan(ChordVoicing v, StrumStyle style, {int seed = 0}) {
   final rnd = Random(seed);
   final double spacingMs = switch (style) {
     StrumStyle.arpeggio => _arpeggioSpacingMs,
-    StrumStyle.down => v.instrument.strumSpacingMs,
+    StrumStyle.down || StrumStyle.up => v.instrument.strumSpacingMs,
   };
+  final bool stroke = style != StrumStyle.arpeggio;
 
   final plan = <StrumNote>[];
   double ms = 0;
-  for (int s = 0; s < v.stringCount; s++) {
+  for (int i = 0; i < v.stringCount; i++) {
+    final s = style == StrumStyle.up ? v.stringCount - 1 - i : i;
     if (v.isMuted(s)) {
-      if (style == StrumStyle.down) ms += spacingMs;
+      if (stroke) ms += spacingMs;
       continue;
     }
-    final velocity = switch (style) {
-      // The pick slows down a little as it goes across.
-      StrumStyle.down => _strumFirstVelocity - _strumVelocityDrop * s,
-      StrumStyle.arpeggio => _arpeggioVelocity,
-    };
+    final velocity = stroke
+        // The pick slows down a little as it goes across.
+        ? _strumFirstVelocity - _strumVelocityDrop * i
+        : _arpeggioVelocity;
     plan.add(
       StrumNote(
         s,

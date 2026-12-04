@@ -372,7 +372,11 @@ class _EditorFieldCard<T extends SongEditError> extends StatelessWidget{
         // The side padding is inside the line layers, so that the stripes and
         // the highlights reach the edges of the card.
         padding: EdgeInsets.symmetric(vertical: Dimen.defMarg/2),
-        margin: AppCard.normMargin,
+        // Straight under the top bar and over the bottom one; between the
+        // two cards the same gap as at the sides, each giving half of it.
+        margin: atStart
+            ? EdgeInsets.only(left: AppCard.normMargVal, right: AppCard.normMargVal/2)
+            : EdgeInsets.only(left: AppCard.normMargVal/2, right: AppCard.normMargVal),
         elevation: 0,
         color: background_(context),
         child: SingleChildScrollView(

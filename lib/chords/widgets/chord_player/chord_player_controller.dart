@@ -8,6 +8,7 @@ import '../../model/chord.dart';
 import '../../model/chord_lookup.dart';
 import '../../model/chord_voicing.dart';
 import '../../model/instrument.dart';
+import '../../model/strum_plan.dart';
 
 /// What a chord player shows and plays: the chords the instrument has
 /// diagrams for, the one shown, the fingering chosen for each, and the
@@ -140,6 +141,21 @@ class ChordPlayerController extends ChangeNotifier {
     _stopPlayback();
     _index = i;
     notifyListeners();
+  }
+
+  /// Shows the chord next to the one shown, [by] chords on (back when
+  /// negative), when there is one; stops the progression.
+  void move(int by) {
+    final i = _index + by;
+    if (i < 0 || i >= _playlist.length) return;
+    select(i);
+  }
+
+  /// Strums the chord shown, stopping the progression.
+  void strum(StrumStyle style) {
+    if (_playlist.isEmpty) return;
+    pause();
+    sound.strum(ChordVoicing.fromChord(chordAt(_index), _instrument), style);
   }
 
   /// Plays the progression from the chord [from], by default the one shown.

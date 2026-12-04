@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/audio/fake_audio_engine.dart';
 import 'package:harcapp_core/audio/sample_player.dart';
@@ -297,6 +298,45 @@ void main() {
     await tester.tap(find.text('F').last);
     await tester.pump();
     expect(board().variants.first.name, 'F');
+
+    listening.cancel();
+    sound.stop();
+    await tester.pump(const Duration(seconds: 10));
+  });
+
+  testWidgets('the arrows strum the chord shown and move between chords', (
+    tester,
+  ) async {
+    final sound = ChordSound(SamplePlayer(FakeAudioEngine()));
+    await open(tester, _song(), const Size(800, 1800), sound: sound);
+    final hit = <int>[];
+    final listening = sound.hits.listen((h) => hit.add(h.string));
+    String shown() =>
+        tester.widget<PlayableFretboard>(find.byType(PlayableFretboard)).variants.first.name;
+
+    expect(shown(), 'C');
+    await tester.sendKeyEvent(LogicalKeyboardKey.arrowRight);
+    await tester.pump();
+    expect(shown(), 'G');
+    await tester.sendKeyEvent(LogicalKeyboardKey.arrowLeft);
+    await tester.pump();
+    expect(shown(), 'C');
+    // Not before the first one.
+    await tester.sendKeyEvent(LogicalKeyboardKey.arrowLeft);
+    await tester.pump();
+    expect(shown(), 'C');
+
+    // Across the strings as drawn, the bass at the bottom: down from the
+    // treble, up from the bass.
+    await tester.sendKeyEvent(LogicalKeyboardKey.arrowDown);
+    await tester.pump(const Duration(seconds: 1));
+    expect(hit, isNotEmpty);
+    expect(hit, [...hit]..sort((a, b) => b - a));
+    hit.clear();
+    await tester.sendKeyEvent(LogicalKeyboardKey.arrowUp);
+    await tester.pump(const Duration(seconds: 1));
+    expect(hit, isNotEmpty);
+    expect(hit, [...hit]..sort());
 
     listening.cancel();
     sound.stop();
