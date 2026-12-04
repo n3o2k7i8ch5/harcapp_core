@@ -1,6 +1,6 @@
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
-import 'chord_name.dart';
+import '../chords/model/chord_name.dart';
 
 // Zamienia nieobsługiwane akordy (np. "Dadd11", "Gsus4") na podstawowy stopień
 // ("D", "G"). ChordDraw rozumie tylko: <stopień><opcjonalna cyfra><opcjonalny '+'>.

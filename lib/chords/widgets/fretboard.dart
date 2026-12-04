@@ -6,7 +6,11 @@ import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/values/dimen.dart';
 
-import 'chord.dart';
+import '../model/chord.dart';
+import '../model/chord_voicing.dart';
+import '../model/instrument.dart';
+import 'finger_dot.dart';
+import 'string_strum_detector.dart';
 
 /// How many frets a diagram shows.
 const int _fretsShown = 4;
@@ -14,14 +18,22 @@ const int _fretsShown = 4;
 /// The chord's name and the fret numbers, engraved on the wood.
 const Color _onWood = Color(0xFFD2BFAE);
 
-/// A chord's diagram as a guitar neck: strings across, frets down, the fingers
-/// in dots. Draw it with [Fretboard.new], which shifts the chord to the frets
-/// it is played at.
+/// A chord's diagram as a neck of the instrument: strings across, frets down,
+/// the fingers in dots, the strings the chord does not play faded. Draw it
+/// with [Fretboard.new], which shifts the chord to the frets it is played at.
 class Fretboard extends StatelessWidget {
-  static const fingerColor = Color.fromARGB(255, 40, 184, 166);
+  /// The whole height of a neck whose strings take [height]: with the fret
+  /// numbers under them, and the margin unless [flush].
+  static double totalHeight(double height, {bool flush = false}) =>
+      height + belowStrings(flush: flush);
+
+  /// How much of a neck lies under its strings: the fret numbers, and the
+  /// margin unless [flush].
+  static double belowStrings({bool flush = false}) =>
+      fretRulerHeight + (flush ? 0 : _boardMargin.bottom);
 
   final double height;
-  final int stringCount;
+  final InstrumentType instrument;
 
   /// The chord as drawn: its first pressed fret in the first column.
   final Chord chord;
@@ -30,7 +42,7 @@ class Fretboard extends StatelessWidget {
   final int firstFret;
 
   /// Per string, in the order of [Chord.strings]: true when it is not played.
-  final List<bool>? mutedStrings;
+  final List<bool> mutedStrings;
 
   /// Strings drawn as sounding right now.
   final Set<int> litStrings;
@@ -44,7 +56,7 @@ class Fretboard extends StatelessWidget {
 
   const Fretboard._({
     required this.height,
-    required this.stringCount,
+    required this.instrument,
     required this.chord,
     required this.firstFret,
     required this.mutedStrings,
@@ -54,24 +66,27 @@ class Fretboard extends StatelessWidget {
     super.key,
   });
 
-  /// A neck with [chord] on it (an empty one without).
+  /// A neck of [instrument] with [chord] on it (an empty one without).
   factory Fretboard({
     required double height,
-    required int stringCount,
+    required InstrumentType instrument,
     Chord? chord,
-    List<bool>? mutedStrings,
     Set<int> litStrings = const {},
     void Function(int string, double velocity)? onStringStrummed,
     bool flush = false,
     Key? key,
   }) {
-    final shifted = chord?.shiftToFirstDot();
+    final voicing =
+        chord == null ? null : ChordVoicing.fromChord(chord, instrument);
     return Fretboard._(
       height: height,
-      stringCount: stringCount,
-      chord: shifted ?? const EmptyChord(),
+      instrument: instrument,
+      chord: chord?.shiftToFirstDot() ?? const EmptyChord(),
       firstFret: chord?.nearestDotPosition ?? 0,
-      mutedStrings: mutedStrings,
+      mutedStrings: [
+        for (int s = 0; s < instrument.stringCount; s++)
+          voicing?.isMuted(s) ?? false,
+      ],
       litStrings: litStrings,
       onStringStrummed: onStringStrummed,
       flush: flush,
@@ -79,18 +94,20 @@ class Fretboard extends StatelessWidget {
     );
   }
 
+  int get _stringCount => instrument.stringCount;
+
   /// The strings, from the top of the neck down: the last of the chord first.
   Widget _stringRow(int row, double rowHeight) {
-    final s = stringCount - 1 - row;
+    final s = _stringCount - 1 - row;
     return Stack(
       children: [
         _FretString(
           rowHeight: rowHeight,
           thickness: (row + 1).toDouble(),
-          // The bass strings of a guitar are wound gold, the rest steel.
-          wound: stringCount >= 6 && s < 3,
+          // The wound bass strings are gold, the rest steel.
+          wound: s < instrument.woundStrings,
           lit: litStrings.contains(s),
-          muted: mutedStrings?[s] == true,
+          muted: mutedStrings[s],
         ),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: _neckMargin),
@@ -102,7 +119,7 @@ class Fretboard extends StatelessWidget {
                       chord.strings[s] == fret
                           ? FingerDot(
                             rowHeight,
-                            color: fingerColor,
+                            color: FingerDot.fingerColor,
                             text: '${chord.fingers[s]}',
                           )
                           : const SizedBox.shrink(),
@@ -128,8 +145,8 @@ class Fretboard extends StatelessWidget {
                   chord.bar == fret
                       ? FingerDot(
                         height,
-                        width: height / stringCount,
-                        color: fingerColor,
+                        width: height / _stringCount,
+                        color: FingerDot.fingerColor,
                         text: '1',
                       )
                       : const SizedBox.shrink(),
@@ -176,7 +193,7 @@ class Fretboard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final rowHeight = height / stringCount;
+    final rowHeight = height / _stringCount;
 
     return AppCard(
       radius: flush ? 0 : AppCard.defRadius,
@@ -200,7 +217,7 @@ class Fretboard extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               StringStrumDetector(
-                stringCount: stringCount,
+                stringCount: _stringCount,
                 height: height,
                 onStringStrummed: onStringStrummed,
                 child: Stack(
@@ -254,7 +271,7 @@ class Fretboard extends StatelessWidget {
                     Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        for (int row = 0; row < stringCount; row++)
+                        for (int row = 0; row < _stringCount; row++)
                           _stringRow(row, rowHeight),
                       ],
                     ),
@@ -592,162 +609,4 @@ class _InlayPainter extends CustomPainter {
   @override
   bool shouldRepaint(_InlayPainter old) =>
       old.firstFret != firstFret || old.size != size;
-}
-
-/// Detects a finger sliding across the strings of a [Fretboard] and reports
-/// each string as it is crossed, so a slow slide picks them one by one and a
-/// fast one strums. Taps pass through untouched. Without [onStringStrummed] it
-/// does nothing (but keeps its place in the tree, so what is under it keeps
-/// its state).
-class StringStrumDetector extends StatefulWidget {
-  final int stringCount;
-  final double height;
-  final void Function(int string, double velocity)? onStringStrummed;
-  final Widget child;
-
-  const StringStrumDetector({
-    required this.stringCount,
-    required this.height,
-    required this.onStringStrummed,
-    required this.child,
-    super.key,
-  });
-
-  @override
-  State<StringStrumDetector> createState() => _StringStrumDetectorState();
-}
-
-class _StringStrumDetectorState extends State<StringStrumDetector> {
-  int? _pointer;
-  double _lastY = 0;
-  Offset _start = Offset.zero;
-
-  /// Which way the finger goes, once it has moved enough to tell: only up and
-  /// down strums.
-  bool? _vertical;
-  Duration _lastTime = Duration.zero;
-
-  @override
-  void didUpdateWidget(StringStrumDetector old) {
-    super.didUpdateWidget(old);
-    // A finger already down would never be seen leaving.
-    if (widget.onStringStrummed == null) _pointer = null;
-  }
-
-  void _down(PointerDownEvent e) {
-    if (widget.onStringStrummed == null || _pointer != null) return;
-    _pointer = e.pointer;
-    _start = e.localPosition;
-    _vertical = null;
-    _lastY = e.localPosition.dy;
-    _lastTime = e.timeStamp;
-  }
-
-  void _move(PointerMoveEvent e) {
-    final onStrummed = widget.onStringStrummed;
-    if (onStrummed == null || e.pointer != _pointer) return;
-    if (_vertical == null) {
-      final moved = e.localPosition - _start;
-      if (moved.distance < 8) return;
-      _vertical = moved.dy.abs() >= moved.dx.abs();
-    }
-    if (_vertical == false) return;
-    final y = e.localPosition.dy;
-    final dt = (e.timeStamp - _lastTime).inMicroseconds / 1000.0;
-    // A fast strum is louder: ~0.2 px/ms is a gentle pick, ~2 px/ms a hard strum.
-    final speed = dt > 0 ? (y - _lastY).abs() / dt : 2.0;
-    final velocity = (0.35 + 0.35 * speed).clamp(0.35, 1.0);
-
-    final rowHeight = widget.height / widget.stringCount;
-    final rows = List.generate(widget.stringCount, (i) => i);
-    for (final row in y > _lastY ? rows : rows.reversed) {
-      final c = (row + 0.5) * rowHeight;
-      if ((_lastY < c && y >= c) || (_lastY > c && y <= c))
-        // Row 0 is drawn at the top and is the last string of the chord.
-        onStrummed(widget.stringCount - 1 - row, velocity);
-    }
-    _lastY = y;
-    _lastTime = e.timeStamp;
-  }
-
-  void _up(PointerEvent e) {
-    if (e.pointer == _pointer) _pointer = null;
-  }
-
-  @override
-  Widget build(BuildContext context) => Listener(
-    behavior: HitTestBehavior.opaque,
-    onPointerDown: _down,
-    onPointerMove: _move,
-    onPointerUp: _up,
-    onPointerCancel: _up,
-    child: widget.child,
-  );
-}
-
-/// [color] lighter (positive [by]) or darker (negative) by that much.
-Color _shade(Color color, double by) {
-  final hsl = HSLColor.fromColor(color);
-  return hsl.withLightness((hsl.lightness + by).clamp(0.0, 1.0)).toColor();
-}
-
-/// A finger on the neck: a shaded dot, or, taller than wide, a bar (a barre)
-/// with the number of the finger in it.
-class FingerDot extends StatelessWidget {
-  final double height;
-
-  /// Square (the height) unless given.
-  final double? width;
-  final Color color;
-  final String? text;
-
-  const FingerDot(
-    this.height, {
-    this.width,
-    this.color = Colors.black,
-    this.text,
-    super.key,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final width = this.width ?? height;
-    final tall = height > width * 1.3;
-    return Center(
-      child: Container(
-        width: width,
-        height: height,
-        decoration: BoxDecoration(
-          // Smooth light-to-dark shading, no spot: across a tall bar like a
-          // cylinder, diagonally on a round finger.
-          gradient: LinearGradient(
-            begin: tall ? Alignment.centerLeft : Alignment.topLeft,
-            end: tall ? Alignment.centerRight : Alignment.bottomRight,
-            colors: [_shade(color, .12), color, _shade(color, -.1)],
-          ),
-          border: Border.all(color: _shade(color, .22), width: 1),
-          boxShadow: const [
-            BoxShadow(
-              color: Colors.black54,
-              blurRadius: 4,
-              offset: Offset(0, 2),
-            ),
-          ],
-          borderRadius: BorderRadius.circular(height / 2),
-        ),
-        child:
-            text == null
-                ? null
-                : Center(
-                  child: Text(
-                    text!,
-                    style: const AppTextStyle(
-                      color: Colors.white,
-                      fontWeight: weightHalfBold,
-                    ),
-                  ),
-                ),
-      ),
-    );
-  }
 }

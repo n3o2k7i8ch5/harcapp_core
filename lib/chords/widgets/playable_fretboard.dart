@@ -2,59 +2,23 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:harcapp_core/comm_widgets/app_card.dart';
-import 'package:harcapp_core/comm_widgets/app_toast.dart';
+import 'package:harcapp_core/audio/playback.dart';
+import 'package:harcapp_core/audio/sample_player.dart';
 
-import 'chord.dart';
-import 'chord_sound.dart';
-import 'chord_voicing.dart';
+import '../audio/chord_score.dart';
+import '../audio/chord_sound.dart';
+import '../model/chord.dart';
+import '../model/chord_voicing.dart';
+import '../model/instrument.dart';
+import '../model/strum_plan.dart';
 import 'fretboard.dart';
-import 'instrument_type.dart';
-import 'strum_plan.dart';
-
-bool _holdHintShown = false;
-
-/// Tells that a tap plays the whole chord and only a hold picks its strings;
-/// once per run of the app.
-void showHoldHint(BuildContext context, {bool top = false}) {
-  if (_holdHintShown) return;
-  _holdHintShown = true;
-  showAppToast(
-    context,
-    text: 'Przytrzymaj, żeby zagrać po strunie',
-    bottom: !top,
-    topPadding: top ? MediaQuery.paddingOf(context).top + 12 : null,
-    bottomPadding: top ? 0 : null,
-  );
-}
-
-/// Drives a [PlayableFretboard] from outside: strums the chord it shows, or
-/// lights strings that something else (a progression) is sounding.
-class PlayableFretboardController {
-  _PlayableFretboardState? _board;
-
-  /// Plays the chord shown: a tap strums it, a hold picks it string by string.
-  void strum([StrumStyle style = StrumStyle.down]) =>
-      _board?._strumShown(style);
-
-  /// Plays the chord the board shows after the next frame: for a caller that
-  /// has just changed which chord that is.
-  void strumNextFrame(StrumStyle style) =>
-      WidgetsBinding.instance.addPostFrameCallback((_) => strum(style));
-
-  /// Lights the strings of [plan] at their times, without a sound; for a chord
-  /// that is sounding on its own.
-  void highlight(List<StrumNote> plan) => _board?._highlight(plan);
-
-  /// Puts the lights out.
-  void clearHighlight() => _board?._clearHighlight();
-}
+import 'sound_feedback.dart';
 
 /// A [Fretboard] that sounds: a finger slid across the strings plays each
 /// string it crosses, a tap plays the whole chord, a hold picks it string by
 /// string. A chord with several fingerings shows them side by side, with dots
-/// over the board to move between them. The chord itself can also be played
-/// from outside, see [PlayableFretboardController].
+/// over the board to move between them. Its strings light up whenever they
+/// sound, whatever plays them (a chord tile, a progression).
 class PlayableFretboard extends StatefulWidget {
   /// A comfortable height of the neck.
   static const double defaultHeight = 144;
@@ -67,16 +31,18 @@ class PlayableFretboard extends StatefulWidget {
   final int variant;
   final void Function(int variant)? onVariantChanged;
 
-  /// Lets the parent strum the chord and light its strings.
-  final PlayableFretboardController? controller;
-
   /// Square and edge to edge, without margins: for a fretboard that fills the
   /// width of a dialog.
   final bool flush;
 
-  /// Whether the hint about holding appears at the top of the screen instead
-  /// of the bottom.
-  final bool hintOnTop;
+  /// What plays it; the app's chord sound by default.
+  final ChordSound? sound;
+
+  /// Shown after a tap; by default that a hold picks the strings.
+  final void Function(BuildContext context) tapHint;
+
+  /// Tells that the chord could not sound, and why.
+  final void Function(BuildContext context, String reason) onError;
 
   const PlayableFretboard({
     required this.instrument,
@@ -84,9 +50,10 @@ class PlayableFretboard extends StatefulWidget {
     this.height = defaultHeight,
     this.variant = 0,
     this.onVariantChanged,
-    this.controller,
     this.flush = false,
-    this.hintOnTop = false,
+    this.sound,
+    this.tapHint = showHoldHint,
+    this.onError = showSoundError,
     super.key,
   });
 
@@ -95,15 +62,25 @@ class PlayableFretboard extends StatefulWidget {
 }
 
 class _PlayableFretboardState extends State<PlayableFretboard> {
+  /// How long a string glows once hit.
+  static const Duration _glow = Duration(milliseconds: 180);
+
+  ChordSound get _sound => widget.sound ?? ChordSound.instance;
+
   /// What each fingering sounds like.
   List<ChordVoicing> _voicings = const [];
 
-  /// The strings drawn as sounding.
-  final Set<int> _lit = {};
+  /// The recordings of the chord shown, kept loaded.
+  SampleLease? _lease;
+
+  /// The strings glowing, with the chord each was hit in: a string glows only
+  /// while the board shows that chord. A string is hit as the chord's sound
+  /// plays, which may be just before the board has turned to it.
+  final Map<int, ChordVoicing> _lit = {};
+  final Map<int, Timer> _glowTimers = {};
+  StreamSubscription<StringHit>? _hits;
 
   late final PageController _pages;
-
-  final List<Timer> _timers = [];
 
   /// A failed slide is reported once, not for every string it crosses.
   bool _slideFailureShown = false;
@@ -121,8 +98,18 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
       for (final c in widget.variants)
         ChordVoicing.fromChord(c, widget.instrument),
     ];
-    final shown = _voicing;
-    if (shown != null) ChordSound.instance.prepare(shown);
+    _holdShown();
+  }
+
+  /// Keeps the recordings of the chord shown loaded: a touch plays at once.
+  void _holdShown() {
+    final old = _lease;
+    _lease = switch (_voicing) {
+      null => null,
+      final shown => _sound.hold(shown),
+    };
+    // Let go after taking the new ones: what both share stays loaded.
+    old?.release();
   }
 
   @override
@@ -130,7 +117,7 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
     super.initState();
     _pages = PageController(initialPage: _index);
     _updateVoicings();
-    widget.controller?._board = this;
+    _hits = _sound.hits.listen(_hit);
   }
 
   Future<void> _goTo(int index) async {
@@ -146,19 +133,18 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
   @override
   void didUpdateWidget(PlayableFretboard oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (oldWidget.controller != widget.controller) {
-      if (oldWidget.controller?._board == this)
-        oldWidget.controller?._board = null;
-      widget.controller?._board = this;
+    if (oldWidget.sound != widget.sound) {
+      _hits?.cancel();
+      _hits = _sound.hits.listen(_hit);
     }
 
     final sameChords = listEquals(oldWidget.variants, widget.variants);
-    if (!sameChords || oldWidget.instrument != widget.instrument)
+    if (!sameChords ||
+        oldWidget.instrument != widget.instrument ||
+        oldWidget.sound != widget.sound)
       _updateVoicings();
-    else if (oldWidget.variant != widget.variant) {
-      final shown = _voicing;
-      if (shown != null) ChordSound.instance.prepare(shown);
-    }
+    else if (oldWidget.variant != widget.variant)
+      _holdShown();
 
     if (!sameChords) {
       // Another chord: show its fingering at once, no sliding.
@@ -172,76 +158,55 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
 
   @override
   void dispose() {
-    if (widget.controller?._board == this) widget.controller?._board = null;
-    for (final t in _timers) t.cancel();
+    _hits?.cancel();
+    for (final t in _glowTimers.values) t.cancel();
+    _lease?.release();
     _pages.dispose();
     super.dispose();
   }
 
-  void _light(int string, {Duration delay = Duration.zero}) {
-    _timers.add(
-      Timer(delay, () {
-        if (!mounted) return;
-        setState(() => _lit.add(string));
-        _timers.add(
-          Timer(const Duration(milliseconds: 180), () {
-            if (mounted) setState(() => _lit.remove(string));
-          }),
-        );
-      }),
-    );
-    _timers.removeWhere((t) => !t.isActive);
-  }
-
-  /// Lights the strings of [plan] when they are hit; the sound is not ours.
-  void _highlight(List<StrumNote> plan) {
-    for (final n in plan) _light(n.string, delay: n.at);
-  }
-
-  void _clearHighlight() {
-    for (final t in _timers) t.cancel();
-    _timers.clear();
-    if (mounted && _lit.isNotEmpty) setState(_lit.clear);
-  }
-
-  void _reportFailure() {
+  void _hit(StringHit hit) {
     if (!mounted) return;
-    showAppToast(
-      context,
-      text: 'Nie udało się zagrać dźwięku: ${ChordSound.instance.lastError}',
-    );
+    setState(() => _lit[hit.string] = hit.voicing);
+    _glowTimers[hit.string]?.cancel();
+    _glowTimers[hit.string] = Timer(_glow, () {
+      if (mounted) setState(() => _lit.remove(hit.string));
+    });
   }
+
+  /// The strings of [voicing] glowing now.
+  Set<int> _litOf(ChordVoicing voicing) => {
+    for (final MapEntry(key: string, value: hitIn) in _lit.entries)
+      if (hitIn == voicing) string,
+  };
 
   void _pluck(int string, double velocity) {
     final v = _voicing;
-    if (v == null || v.isMuted(string)) return;
-    _light(string);
-    ChordSound.instance.playString(v, string, velocity: velocity).then((
-      played,
-    ) {
-      if (played) {
+    if (v == null) return;
+    _sound.playString(v, string, velocity: velocity).done.then((end) {
+      if (end is! PlaybackFailed) {
         _slideFailureShown = false;
         return;
       }
-      if (_slideFailureShown) return;
+      if (_slideFailureShown || !mounted) return;
       _slideFailureShown = true;
-      _reportFailure();
+      widget.onError(context, end.reason);
     });
   }
 
   void _strumShown(StrumStyle style) {
     final v = _voicing;
     if (v == null) return;
-    // The strings light up when the chord begins to sound.
-    ChordSound.instance.strum(v, style, onStart: _highlight).then((played) {
-      if (!played) _reportFailure();
+    _sound.strum(v, style).done.then((end) {
+      if (end case PlaybackFailed(:final reason) when mounted)
+        widget.onError(context, reason);
     });
   }
 
   void _tapped() {
     if (_voicing == null) return;
     _strumShown(StrumStyle.down);
-    showHoldHint(context, top: widget.hintOnTop);
+    widget.tapHint(context);
   }
 
   void _moveVariant(int by) {
@@ -250,45 +215,39 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
     widget.onVariantChanged?.call((widget.variant + by) % count);
   }
 
+  Widget _page(int i) {
+    final count = widget.variants.length;
+    final voicing = count == 0 ? null : _voicings[i];
+    final current = i == _index;
+    final board = Fretboard(
+      height: widget.height,
+      instrument: widget.instrument,
+      chord: count == 0 ? null : widget.variants[i],
+      flush: widget.flush,
+      litStrings: current && voicing != null ? _litOf(voicing) : const {},
+      onStringStrummed: current && voicing != null ? _pluck : null,
+    );
+    if (!current) return board;
+    // A tap plays the whole chord, a hold picks it string by string.
+    return GestureDetector(
+      behavior: HitTestBehavior.translucent,
+      onTapDown: (_) => _sound.player.warmUp(),
+      onTap: _tapped,
+      onLongPress: () => _strumShown(StrumStyle.arpeggio),
+      child: board,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final count = widget.variants.length;
-    final boardMargin = widget.flush ? 0.0 : AppCard.normMargVal;
-
-    Widget page(int i) {
-      final voicing = count == 0 ? null : _voicings[i];
-      final current = i == _index;
-      final board = Fretboard(
-        height: widget.height,
-        stringCount: widget.instrument.stringCount,
-        chord: count == 0 ? null : widget.variants[i],
-        flush: widget.flush,
-        mutedStrings:
-            voicing == null
-                ? null
-                : [
-                  for (int s = 0; s < voicing.stringCount; s++)
-                    voicing.isMuted(s),
-                ],
-        litStrings: current ? _lit : const {},
-        onStringStrummed: current && voicing != null ? _pluck : null,
-      );
-      if (!current) return board;
-      // A tap plays the whole chord, a hold picks it string by string.
-      return GestureDetector(
-        behavior: HitTestBehavior.translucent,
-        onTap: _tapped,
-        onLongPress: () => _strumShown(StrumStyle.arpeggio),
-        child: board,
-      );
-    }
 
     // The fingerings sit side by side; the dots on the board show which one is
     // shown and move between them.
     return Stack(
       children: [
         SizedBox(
-          height: widget.height + fretRulerHeight + boardMargin,
+          height: Fretboard.totalHeight(widget.height, flush: widget.flush),
           child: PageView.builder(
             controller: _pages,
             clipBehavior: Clip.none,
@@ -297,14 +256,14 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
             physics: const NeverScrollableScrollPhysics(),
             itemCount: count == 0 ? 1 : count,
             itemBuilder:
-                (_, i) => Align(alignment: Alignment.topCenter, child: page(i)),
+                (_, i) => Align(alignment: Alignment.topCenter, child: _page(i)),
           ),
         ),
         if (count > 1)
           Positioned(
             left: 0,
             right: 0,
-            bottom: boardMargin + fretRulerHeight + 6,
+            bottom: Fretboard.belowStrings(flush: widget.flush) + 6,
             child: Center(
               child: _VariantDots(
                 count: count,

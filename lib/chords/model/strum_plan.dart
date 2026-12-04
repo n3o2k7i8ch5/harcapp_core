@@ -1,7 +1,6 @@
 import 'dart:math';
 
 import 'chord_voicing.dart';
-import 'instrument_type.dart';
 
 enum StrumStyle {
   /// All strings in one stroke of the pick, bass first.
@@ -19,11 +18,9 @@ class StrumNote {
   const StrumNote(this.string, this.at, this.velocity);
 }
 
-/// Time between the strings of a strum, in milliseconds: the pick takes
-/// longer to cross the thinner strings of a ukulele or mandolin.
+/// Time between the strings picked one by one, in milliseconds; a strum's
+/// is the instrument's, see [InstrumentType.strumSpacingMs].
 const double _arpeggioSpacingMs = 230;
-const double _guitarSpacingMs = 15;
-const double _smallInstrumentSpacingMs = 18;
 
 /// How the hand varies: each hit's loudness and gap are scaled by up to this.
 const double _velocityJitter = 0.08;
@@ -42,10 +39,7 @@ List<StrumNote> strumPlan(ChordVoicing v, StrumStyle style, {int seed = 0}) {
   final rnd = Random(seed);
   final double spacingMs = switch (style) {
     StrumStyle.arpeggio => _arpeggioSpacingMs,
-    StrumStyle.down =>
-      v.instrument == InstrumentType.GUITAR
-          ? _guitarSpacingMs
-          : _smallInstrumentSpacingMs,
+    StrumStyle.down => v.instrument.strumSpacingMs,
   };
 
   final plan = <StrumNote>[];

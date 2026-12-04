@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/comm_widgets/chord.dart';
-import 'package:harcapp_core/comm_widgets/chord_name.dart';
+import 'package:harcapp_core/chords/model/chord.dart';
+import 'package:harcapp_core/chords/model/chord_name.dart';
 
 void main() {
   test('roots', () {

@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:harcapp_core/comm_widgets/instrument_type.dart';
+import 'package:harcapp_core/chords/model/instrument.dart';
 import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:harcapp_core/song_book/settings.dart';
@@ -80,12 +80,6 @@ class ChordsDrawTypeProvider extends ChangeNotifier{
   set chordsDrawType(InstrumentType value){
     settings.chordsDrawType = value;
     notifyListeners();
-  }
-
-  InstrumentType next(){
-    chordsDrawType = chordsDrawType.next;
-    notifyListeners();
-    return chordsDrawType;
   }
 
   void notify() => notifyListeners();
@@ -242,6 +236,7 @@ class TextSizeProvider extends ChangeNotifier{
     required String? chords,
     required String nums,
     required double fontSize,
+    double? horizontalPadding,
   }) {
     final style = songTextStyle(fontSize);
     final chordsWidth = chords == null ? 0.0 : _unconstrainedWidth(chords, style, textScaler);
@@ -252,15 +247,16 @@ class TextSizeProvider extends ChangeNotifier{
     );
     // 1 px: zaokrąglenie TextPainter vs Text.
     final lyricsMax = maxWidth
-        - _buttonHPad(true)
-        - _buttonHPad(chords != null)
+        - (horizontalPadding ?? _buttonHPad(true) + _buttonHPad(chords != null))
         - chordsWidth
         - numsWidth
         - 1;
     return _wraps(text, style, textScaler, lyricsMax);
   }
 
-  static double fits(double maxWidth, TextScaler textScaler, String text, String? chords, String nums, double fontSize){
+  /// [horizontalPadding] is all the room around and between the words and the
+  /// chords; by default that of the song book's page.
+  static double fits(double maxWidth, TextScaler textScaler, String text, String? chords, String nums, double fontSize, {double? horizontalPadding}){
     bool wrapsAt(double size) => _lyricsWrap(
       maxWidth: maxWidth,
       textScaler: textScaler,
@@ -268,6 +264,7 @@ class TextSizeProvider extends ChangeNotifier{
       chords: chords,
       nums: nums,
       fontSize: size,
+      horizontalPadding: horizontalPadding,
     );
     if (!wrapsAt(fontSize)) return 1;
 

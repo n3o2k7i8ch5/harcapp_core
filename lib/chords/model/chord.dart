@@ -49,16 +49,6 @@ abstract class Chord{
   /// This chord with other [bar] and [strings] (same name and fingers).
   @protected
   Chord withFrets(int bar, List<int> strings);
-
-  int min(int i1, int i2){
-
-    if(i1<1)
-      return i2;
-    else if(i2<1)
-      return i1;
-    else
-      return i1<i2?i1:i2;
-  }
 }
 
 class GChord extends Chord{

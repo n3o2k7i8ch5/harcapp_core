@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/comm_widgets/chord.dart';
+import 'package:harcapp_core/chords/model/chord.dart';
 
 Iterable<Chord> allChords() sync* {
   for (final list in GChord.chordDrawableMap.values) yield* list;

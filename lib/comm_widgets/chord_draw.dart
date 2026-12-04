@@ -1,6 +1,6 @@
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
-import 'chord_name.dart';
+import '../chords/model/chord_name.dart';
 
 class ChordDraw{
 

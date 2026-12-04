@@ -1,16 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
+import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_widgets/simple_button.dart';
+import 'package:harcapp_core/values/dimen.dart';
 
-import '../comm_classes/color_pack.dart';
-import '../values/dimen.dart';
-import 'chord.dart';
-import 'chord_lookup.dart';
-import 'instrument_type.dart';
-import 'scroll_edge_fade.dart';
+import '../model/chord.dart';
+import '../model/instrument.dart';
 
-
-class _Fretboard extends StatelessWidget{
+/// The grid of a [ChordDiagram]: the strings across, the frets down.
+class _Grid extends StatelessWidget{
 
   final double size;
   final Color? color;
@@ -18,8 +16,8 @@ class _Fretboard extends StatelessWidget{
   final int? frets;
   final int? strings;
 
-  const _Fretboard({
-    this.size = ChordWidget.defSize,
+  const _Grid({
+    this.size = ChordDiagram.defSize,
     this.color,
     this.frets,
     this.strings
@@ -60,7 +58,9 @@ class _Fretboard extends StatelessWidget{
 
 }
 
-class ChordWidget extends StatelessWidget{
+/// A chord's small diagram: the fingers on the grid of strings and frets,
+/// the fret it starts at above, the chord's name under it.
+class ChordDiagram extends StatelessWidget{
 
   static const double defSize = 32.0;
   static const double defPositionTextSize = 7.0;
@@ -76,39 +76,42 @@ class ChordWidget extends StatelessWidget{
   static double padding(double size) => defPadding * size/defSize;
   
   
-  static double height(int strCnt, {double size = defSize, int frets = defFretCnt}){
-    return strCnt*frets + chordNameSize(size) + positionTextSize(size) + 2*marg(size) + 2*padding(size);
+  /// The height of a diagram of [instrument]'s chords.
+  static double height(InstrumentType instrument, {double size = defSize, int frets = defFretCnt}){
+    return instrument.stringCount*frets + chordNameSize(size) + positionTextSize(size) + 2*marg(size) + 2*padding(size);
   }
 
-  final Chord? chord;
+  final Chord chord;
+  final InstrumentType instrument;
   final double size;
   final Color? color;
   final double elevation;
 
   final int frets;
-  final int? strings;
 
   final void Function()? onTap;
   final void Function()? onLongPress;
 
-  const ChordWidget({
-    this.chord,
+  const ChordDiagram({
+    required this.chord,
+    required this.instrument,
     this.size = defSize,
     this.color,
     this.elevation = 4.0,
 
     this.frets = defFretCnt,
-    this.strings,
 
     this.onTap,
     this.onLongPress,
+    super.key,
   });
 
   @override
   Widget build(BuildContext context) {
 
-    Chord _chord = chord!.shiftToFirstDot();
-    int nearestDotPosition = chord!.nearestDotPosition;
+    final strings = instrument.stringCount;
+    Chord _chord = chord.shiftToFirstDot();
+    int nearestDotPosition = chord.nearestDotPosition;
 
     double sizePart = size/frets;
     double heightFactor = .8;
@@ -165,11 +168,11 @@ class ChordWidget extends StatelessWidget{
 
             SizedBox(
               width: size,
-              height: strings!*heightFactor*sizePart,
+              height: strings*heightFactor*sizePart,
               child: Stack(
                 children: [
 
-                  _Fretboard(
+                  _Grid(
                       size: size,
                       color: color??iconEnab_(context),
                       frets: frets,
@@ -182,7 +185,7 @@ class ChordWidget extends StatelessWidget{
                       left: (1-heightFactor)*sizePart + (nearestDotPosition == 1?0:sizePart),
                       child: Container(
                         width: barFactor*sizePart,
-                        height: strings!*heightFactor*sizePart,
+                        height: strings*heightFactor*sizePart,
                         child: Material(
                           borderRadius: BorderRadius.all(Radius.circular(100)),
                           elevation: elevation,
@@ -201,7 +204,7 @@ class ChordWidget extends StatelessWidget{
             ),
 
             Text(
-                chord!.name,
+                chord.name,
                 style: AppTextStyle(
                     fontSize: chordNameSize(size),
                     fontWeight: weightHalfBold,
@@ -215,102 +218,4 @@ class ChordWidget extends StatelessWidget{
   }
 
 
-}
-
-class ChordDrawBar extends StatelessWidget{
-
-  /// Wysokość paska przyklejonego nad tekstem piosenki dla danego instrumentu
-  /// — tyle, ile potrzebują jego obrazki chwytów (gitara: 6 strun, ukulele
-  /// i mandolina: 4). Wszystko, co liczy, ile pasek zasłania, ma brać tę
-  /// liczbę stąd, żeby sliver i statystyki przewijania widziały to samo.
-  static double barHeight(InstrumentType instrumentType) =>
-      ChordWidget.height(instrumentType.stringCount) + 2.0;
-
-  final String chords;
-  final Color background;
-
-  /// The colour the chords fade into at the edges where the bar scrolls: the
-  /// one it lies on. By default the [background], or the page's if that is
-  /// transparent.
-  final Color? fadeColor;
-  final Color? chordColor;
-  final double elevation;
-  final InstrumentType instrumentType;
-  final bool showLabel;
-  final EdgeInsets padding;
-
-  final void Function(Chord)? onTap;
-  final void Function(Chord)? onLongPress;
-
-
-  const ChordDrawBar(
-      this.chords, {
-        this.background=Colors.transparent,
-        this.fadeColor,
-        this.chordColor,
-        this.elevation=0,
-        this.instrumentType = InstrumentType.GUITAR,
-        this.showLabel=true,
-        this.padding=EdgeInsets.zero,
-
-        this.onTap,
-        this.onLongPress,
-
-        Key? key
-      }):super(key: key);
-
-  @override
-  Widget build(BuildContext context) {
-
-    // Each chord once, as the instrument has it (a ukulele has no `C7`, so
-    // `C` and `C7` are one diagram on it).
-    final seen = <String>{};
-    final diagrams = [
-      for (final name in chordNamesInText(chords))
-        if (seen.add(chordNameOn(name, instrumentType)))
-          ...chordVariants(name, instrumentType).take(1),
-    ];
-
-    return Material(
-      color: background,
-      elevation: elevation,
-      child: Row(
-        children: [
-          Expanded(
-            child: ScrollEdgeFade(
-              color: fadeColor ?? (background.a >= 1 ? background : background_(context)),
-              child: SingleChildScrollView(
-                physics: BouncingScrollPhysics(),
-                padding: padding,
-                scrollDirection: Axis.horizontal,
-                child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    children: [
-                      for (final chord in diagrams)
-                        ChordWidget(
-                          chord: chord,
-                          strings: instrumentType.stringCount,
-                          color: chordColor,
-                          onTap: () => onTap?.call(chord),
-                          onLongPress: () => onLongPress?.call(chord),
-                        ),
-                    ],
-                ),
-              ),
-            ),
-          ),
-
-          if(showLabel)
-            Padding(
-              padding: EdgeInsets.all(Dimen.defMarg),
-              child: RotatedBox(
-                child: Text(instrumentType.name, style: AppTextStyle(fontSize: Dimen.textSizeTiny, color: hintEnab_(context))),
-                quarterTurns: 3,
-              ),
-            )
-        ],
-      ),
-    );
-  }
-  
 }

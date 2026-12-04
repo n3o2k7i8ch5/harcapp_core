@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/comm_widgets/chord.dart';
-import 'package:harcapp_core/comm_widgets/chord_lookup.dart';
-import 'package:harcapp_core/comm_widgets/instrument_type.dart';
+import 'package:harcapp_core/chords/model/chord.dart';
+import 'package:harcapp_core/chords/model/chord_lookup.dart';
+import 'package:harcapp_core/chords/model/instrument.dart';
 
 void main() {
   test('the small instruments drop the endings they lack', () {
@@ -21,9 +21,9 @@ void main() {
   });
 
   test('chord names in text', () {
-    expect(chordNamesInText('C  G\na7\n\n'), ['C', 'G', 'a7']);
-    expect(chordNamesInText(' \n'), isEmpty);
-    expect(chordsInText('C nope G', InstrumentType.GUITAR).map((c) => c.name), [
+    expect(splitChordNames('C  G\na7\n\n'), ['C', 'G', 'a7']);
+    expect(splitChordNames(' \n'), isEmpty);
+    expect(chordDiagramsFor('C nope G', InstrumentType.GUITAR).map((c) => c.name), [
       'C',
       'G',
     ]);

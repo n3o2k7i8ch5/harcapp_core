@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/comm_widgets/chord.dart';
-import 'package:harcapp_core/comm_widgets/fretboard.dart';
-import 'package:harcapp_core/comm_widgets/instrument_type.dart';
-import 'package:harcapp_core/comm_widgets/playable_fretboard.dart';
+import 'package:harcapp_core/chords/model/chord.dart';
+import 'package:harcapp_core/chords/widgets/fretboard.dart';
+import 'package:harcapp_core/chords/model/instrument.dart';
+import 'package:harcapp_core/chords/widgets/playable_fretboard.dart';
 import 'package:oktoast/oktoast.dart';
 
 Widget app(Widget child) => OKToast(
@@ -23,20 +23,22 @@ void main() {
   ) async {
     final all = [
       for (final l in GChord.chordDrawableMap.values)
-        for (final c in l) (c, 6),
-      for (final c in UChord.chordDrawableMap.values) (c, 4),
-      for (final c in MChord.chordDrawableMap.values) (c, 4),
+        for (final c in l) (c, InstrumentType.GUITAR),
+      for (final c in UChord.chordDrawableMap.values)
+        (c, InstrumentType.UKULELE),
+      for (final c in MChord.chordDrawableMap.values)
+        (c, InstrumentType.MANDOLIN),
     ];
-    for (final (chord, strings) in all) {
+    for (final (chord, instrument) in all) {
       await tester.pumpWidget(
-        app(Fretboard(height: 144, stringCount: strings, chord: chord)),
+        app(Fretboard(height: 144, instrument: instrument, chord: chord)),
       );
       expect(tester.takeException(), isNull, reason: chord.name);
     }
   });
 
   testWidgets('an empty fretboard draws', (tester) async {
-    await tester.pumpWidget(app(Fretboard(height: 144, stringCount: 6)));
+    await tester.pumpWidget(app(Fretboard(height: 144, instrument: InstrumentType.GUITAR)));
     expect(tester.takeException(), isNull);
   });
 

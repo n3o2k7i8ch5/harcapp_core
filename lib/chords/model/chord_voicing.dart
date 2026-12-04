@@ -1,6 +1,8 @@
+import 'package:flutter/foundation.dart';
+
 import 'chord.dart';
 import 'chord_name.dart';
-import 'instrument_type.dart';
+import 'instrument.dart';
 
 /// What each string actually sounds when a chord diagram is played.
 class ChordVoicing {
@@ -12,9 +14,10 @@ class ChordVoicing {
   const ChordVoicing(this.instrument, this.frets);
 
   /// The diagrams store, per string, the fret pressed (0 = nothing pressed)
-  /// and the barré fret. They do not say which strings are muted, so on the
-  /// guitar open strings foreign to the chord and the bass strings below its
-  /// root are muted, as players do (x32010 for C, xx0232 for D).
+  /// and the barré fret. They do not say which strings are muted, so where
+  /// the [InstrumentType.mutesForeignStrings] open strings foreign to the
+  /// chord and the bass strings below its root are muted (x32010 for C,
+  /// xx0232 for D).
   factory ChordVoicing.fromChord(Chord chord, InstrumentType instrument) {
     final open = instrument.openStringsMidi;
     final frets = <int?>[
@@ -22,7 +25,7 @@ class ChordVoicing {
         chord.strings[i] != 0 ? chord.strings[i] : chord.bar,
     ];
 
-    if (instrument == InstrumentType.GUITAR) {
+    if (instrument.mutesForeignStrings) {
       final tones = chordPitchClasses(chord.name);
       if (tones != null)
         for (int i = 0; i < frets.length; i++)
@@ -52,4 +55,13 @@ class ChordVoicing {
     null => null,
     final fret => instrument.openStringsMidi[string] + fret,
   };
+
+  @override
+  bool operator ==(Object other) =>
+      other is ChordVoicing &&
+      other.instrument == instrument &&
+      listEquals(other.frets, frets);
+
+  @override
+  int get hashCode => Object.hash(instrument, Object.hashAll(frets));
 }
