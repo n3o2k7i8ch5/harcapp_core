@@ -200,8 +200,9 @@ class KonspektAttachmentWidget extends StatelessWidget{
   }
 
   /// Opens [att]: web → new browser tab via `launchURL`; mobile/desktop →
-  /// in-app `Navigator.push` via the surrounding [KonspektNavigationScope]
-  /// (falls back to `launchURL` if the scope is missing).
+  /// in-app `Navigator.push` via the surrounding [KonspektNavigationScope].
+  /// Falls back to `launchURL` when the scope is missing or the app can't
+  /// resolve the link (e.g. a page type it doesn't have yet).
   static Future<void> _openInternalLink(
       BuildContext context,
       KonspektInternalLinkAttachment att,
@@ -216,8 +217,7 @@ class KonspektAttachmentWidget extends StatelessWidget{
       return;
     }
     final ok = await scope.openInternalLink(context, att.linkPath);
-    if(!ok && context.mounted)
-      showAppToast(context, text: 'Nie udało się otworzyć');
+    if(!ok) launchURL(att.url);
   }
 
   final Konspekt konspekt;
