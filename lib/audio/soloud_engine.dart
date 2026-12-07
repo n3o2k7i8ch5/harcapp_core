@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_soloud/flutter_soloud.dart';
 
+import 'android_mmap.dart';
 import 'audio_engine.dart';
 
 /// The [AudioEngine] of the app: flutter_soloud, which plays on the audio
@@ -11,22 +12,74 @@ class SoLoudEngine implements AudioEngine {
   /// scheduled in one go, so this is generous.
   static const int _maxVoices = 256;
 
+  /// The rate phones mix at: a stream at another rate is denied the fast,
+  /// low-latency path on Android. The recordings are resampled as they play.
+  static const int _sampleRate = 48000;
+
+  /// Frames mixed at a time.
+  static const int _lowLatencyBuffer = 512, _safeBuffer = 1024;
+  int _buffer = _lowLatencyBuffer;
+
+  /// How long the output device runs on after the last sound when it is not
+  /// kept running: the tail of a sound fades out in it.
+  static const Duration _idleTimeout = Duration(seconds: 1);
+
   SoLoud get _soLoud => SoLoud.instance;
 
   @override
   Future<void> init() async {
     if (!_soLoud.isInitialized) {
+      disableAndroidMmap();
       try {
-        await _soLoud.init(bufferSize: 512);
+        _buffer = _lowLatencyBuffer;
+        await _soLoud.init(sampleRate: _sampleRate, bufferSize: _buffer);
+        debugPrint('SoLoudEngine: low-latency audio');
       } catch (e) {
-        // Some phones (seen on a Samsung) take the low-latency stream back as
-        // it starts ("stream was probably stolen"): use a normal one.
+        // No low-latency stream at all: a normal one is late, but sounds.
         debugPrint('SoLoudEngine: low-latency audio failed, falling back: $e');
-        await _soLoud.init(bufferSize: 1024, lowLatency: false);
+        _buffer = _safeBuffer;
+        await _soLoud.init(
+          sampleRate: _sampleRate,
+          bufferSize: _buffer,
+          lowLatency: false,
+        );
       }
     }
     _soLoud.setMaxActiveVoiceCount(_maxVoices);
   }
+
+  @override
+  void keepRunning(bool running) {
+    // No timeout keeps the device running, and starts it if it has stopped.
+    _soLoud.setAudioDeviceIdleTimeout(running ? null : _idleTimeout);
+    if (running) _logLatency();
+  }
+
+  bool _latencyLogged = false;
+
+  /// Says once how late a sound reaches the ear, as the device runs.
+  void _logLatency() {
+    if (_latencyLogged) return;
+    _latencyLogged = true;
+    Future<void>.delayed(const Duration(milliseconds: 500), () {
+      try {
+        debugPrint(
+          'SoLoudEngine: output latency ${_soLoud.getOutputLatency().inMilliseconds} ms, '
+          'hardware ${_soLoud.getHardwareOutputLatency().inMilliseconds} ms',
+        );
+      } catch (e) {
+        debugPrint('SoLoudEngine: latency unknown: $e');
+      }
+    });
+  }
+
+  /// One mix buffer and a little: the engine's clock is the start of the
+  /// buffer last mixed, so a sound starting sooner would land in the next
+  /// buffer, late.
+  @override
+  Duration get scheduleLead => Duration(
+    microseconds: (_buffer * Duration.microsecondsPerSecond) ~/ _sampleRate + 2000,
+  );
 
   @override
   Future<Sample> load(String asset) async =>

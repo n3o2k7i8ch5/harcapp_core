@@ -110,7 +110,7 @@ class Playback {
     }
     if (isOver) return;
 
-    final start = _engine.now + SamplePlayer.scheduleLead;
+    final start = _engine.now + _engine.scheduleLead;
     var last = Duration.zero;
     try {
       for (final n in score.notes) {

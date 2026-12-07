@@ -102,4 +102,31 @@ void main() {
     await tester.pump();
     expect(engine.loaded, isEmpty);
   });
+
+  testWidgets('the output device runs while anything is held', (tester) async {
+    final shown = player.hold(['a']);
+    await tester.pump();
+    expect(engine.running, isTrue);
+
+    // A piece playing holds too: its end does not stop the device.
+    final playback = play(const Score([ScoreNote('a', Duration.zero)]));
+    await tester.pump();
+    playback.stop();
+    await tester.pump();
+    expect(engine.running, isTrue);
+
+    shown.release();
+    await tester.pump();
+    expect(engine.running, isFalse);
+
+    // Held again: running again; an empty lease is enough.
+    final screen = player.hold(const []);
+    await tester.pump();
+    expect(engine.running, isTrue);
+    screen.release();
+    // Released twice counts once.
+    screen.release();
+    await tester.pump();
+    expect(engine.running, isFalse);
+  });
 }

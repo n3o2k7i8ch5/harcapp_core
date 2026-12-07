@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
 
+import '../../audio/sample_player.dart';
 import '../audio/chord_sound.dart';
 import '../model/chord.dart';
 import '../model/chord_voicing.dart';
@@ -11,8 +12,9 @@ import 'hold_hint.dart';
 
 /// A chord's small diagram that plays: a tap strums the chord, a hold picks it
 /// string by string, and [onPlay] is told which. [color] is its background,
-/// [underlay] fills the tile behind the diagram.
-class ChordTile extends StatelessWidget {
+/// [underlay] fills the tile behind the diagram. While it is shown its
+/// recordings stay loaded, so a touch sounds at once.
+class ChordTile extends StatefulWidget {
   final Chord chord;
   final InstrumentType instrument;
   final void Function(StrumStyle style)? onPlay;
@@ -36,11 +38,49 @@ class ChordTile extends StatelessWidget {
     super.key,
   });
 
+  @override
+  State<ChordTile> createState() => _ChordTileState();
+}
+
+class _ChordTileState extends State<ChordTile> {
+  late ChordVoicing _voicing;
+  SampleLease? _lease;
+
+  ChordSound get _sound => widget.sound ?? ChordSound.instance;
+
+  void _hold() {
+    final old = _lease;
+    _voicing = ChordVoicing.fromChord(widget.chord, widget.instrument);
+    _lease = _sound.hold(_voicing);
+    // Let go after taking the new ones: what both share stays loaded.
+    old?.release();
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    _hold();
+  }
+
+  @override
+  void didUpdateWidget(ChordTile oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.chord != widget.chord ||
+        oldWidget.instrument != widget.instrument ||
+        oldWidget.sound != widget.sound)
+      _hold();
+  }
+
+  @override
+  void dispose() {
+    _lease?.release();
+    super.dispose();
+  }
+
   void _play(StrumStyle style) {
-    final sound = this.sound ?? ChordSound.instance;
-    sound.player.warmUp();
-    sound.strum(ChordVoicing.fromChord(chord, instrument), style);
-    onPlay?.call(style);
+    _sound.player.warmUp();
+    _sound.strum(_voicing, style);
+    widget.onPlay?.call(style);
   }
 
   @override
@@ -49,17 +89,18 @@ class ChordTile extends StatelessWidget {
     radius: AppCard.defRadius,
     padding: EdgeInsets.zero,
     margin: EdgeInsets.zero,
-    color: color,
+    color: widget.color,
     child: Stack(
       children: [
-        if (underlay != null) Positioned.fill(child: underlay!),
+        if (widget.underlay case final underlay?)
+          Positioned.fill(child: underlay),
         ChordDiagram(
-          chord: chord,
-          instrument: instrument,
+          chord: widget.chord,
+          instrument: widget.instrument,
           elevation: 0,
           onTap: () {
             _play(StrumStyle.down);
-            tapHint(context);
+            widget.tapHint(context);
           },
           onLongPress: () => _play(StrumStyle.arpeggio),
         ),

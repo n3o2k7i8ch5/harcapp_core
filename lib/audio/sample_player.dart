@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart';
 
 import 'audio_engine.dart';
 import 'soloud_engine.dart';
@@ -12,13 +13,21 @@ import 'soloud_engine.dart';
 ///
 /// A recording stays loaded while someone holds it (see [hold]): a widget
 /// that may play it, a piece that is playing. Once nobody does, it is freed.
+/// While anything is held and the app is in front, the output device is kept
+/// running, so a touch sounds at once (see [AudioEngine.keepRunning]).
 ///
 /// A sound that cannot play is told on [failures]: the app shows it in one
 /// place (see `SoundFailureToasts`), so whatever plays need not.
 class SamplePlayer {
-  SamplePlayer([AudioEngine? engine]) : engine = engine ?? SoLoudEngine();
+  /// [followsApp]: whether the app going to the background lets the output
+  /// device stop; tests leave it out, as they have no app around them.
+  SamplePlayer(this.engine, {bool followsApp = false})
+    : _followsApp = followsApp;
 
-  static final SamplePlayer instance = SamplePlayer();
+  static final SamplePlayer instance = SamplePlayer(
+    SoLoudEngine(),
+    followsApp: true,
+  );
 
   /// Called once before the engine first starts, to set up the platform's
   /// audio: on iOS the app decides how its sound mixes with other apps'.
@@ -27,19 +36,26 @@ class SamplePlayer {
   static const Duration _loadTimeout = Duration(seconds: 5);
   static const Duration defaultFade = Duration(milliseconds: 30);
 
-  /// Sounds are scheduled this far ahead, so the first one is not late.
-  static const Duration scheduleLead = Duration(milliseconds: 20);
-
   /// How often a recording let go of is checked for whether it still sounds.
   static const Duration _freeCheck = Duration(milliseconds: 250);
 
   final AudioEngine engine;
+  final bool _followsApp;
 
   Future<void>? _ready;
   bool _audioPrepared = false;
   /// The end of the last load asked for, null before the first.
   Future<void>? _loadQueue;
   final Map<String, _Held> _held = {};
+
+  /// How many leases are not released.
+  int _leases = 0;
+  bool _inFront = true;
+  AppLifecycleListener? _lifecycle;
+
+  /// Whether the engine was last told to keep the device running; null
+  /// before it was told anything that took.
+  bool? _keptRunning;
   final StreamController<SoundFailure> _failures =
       StreamController.broadcast();
 
@@ -72,12 +88,54 @@ class SamplePlayer {
   /// lets a page sound only after the user has touched it.
   void warmUp() => _init().ignore();
 
-  /// Loads [assets] and keeps them loaded until the lease is released.
+  /// Loads [assets] and keeps them loaded until the lease is released. Who
+  /// holds sounds may play them soon: while anyone does, the output device
+  /// is kept running. With no [assets] the lease only keeps it running.
   SampleLease hold(Iterable<String> assets) {
     final held = <String, _Held>{};
     for (final asset in assets)
       if (!held.containsKey(asset)) held[asset] = _entry(asset)..holders += 1;
+    _leases++;
+    _followApp();
+    _updateRunning();
     return SampleLease._(this, held);
+  }
+
+  void _leaseReleased() {
+    _leases--;
+    _updateRunning();
+  }
+
+  /// In the background the app does not keep the device (nor, on iOS, its
+  /// audio session) busy.
+  void _followApp() {
+    if (!_followsApp || _lifecycle != null) return;
+    _lifecycle = AppLifecycleListener(
+      onStateChange: (state) {
+        // Inactive is the app still on screen, under a system dialog.
+        _inFront =
+            state == AppLifecycleState.resumed ||
+            state == AppLifecycleState.inactive;
+        _updateRunning();
+      },
+    );
+  }
+
+  /// Tells the engine, once it is up, whether to keep the device running.
+  void _updateRunning() {
+    final running = _leases > 0 && _inFront;
+    if (running == _keptRunning) return;
+    _keptRunning = running;
+    _init().then(
+      (_) {
+        // Told again since: that call has the say.
+        if (_keptRunning == running) engine.keepRunning(running);
+      },
+      onError: (_) {
+        // No audio: the next change tries again.
+        if (_keptRunning == running) _keptRunning = null;
+      },
+    );
   }
 
   /// The recording of [asset], loaded or loading; a new load when it is not.
@@ -182,5 +240,6 @@ class SampleLease {
     _released = true;
     for (final MapEntry(key: asset, value: held) in _held.entries)
       _player._letGo(asset, held);
+    _player._leaseReleased();
   }
 }

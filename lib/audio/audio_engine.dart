@@ -14,6 +14,12 @@ abstract interface class AudioEngine {
   /// Decodes [asset], named as the root bundle names it; throws if it cannot.
   Future<Sample> load(String asset);
 
+  /// Whether the output device keeps running while nothing sounds. Starting
+  /// it takes long enough to be heard (on Android especially), so while a
+  /// sound may be played soon it is kept [running]: the sound starts at
+  /// once. Otherwise it stops shortly after the last sound.
+  void keepRunning(bool running);
+
   /// Frees [sample].
   Future<void> free(Sample sample);
 
@@ -25,6 +31,11 @@ abstract interface class AudioEngine {
 
   /// The engine's clock.
   Duration get now;
+
+  /// How far ahead of [now] a sound must be started to start on time: the
+  /// first sound of a piece is started this late, and the rest keep their
+  /// times after it.
+  Duration get scheduleLead;
 
   /// Starts [sample] at engine time [at]; a time already past starts it at
   /// once. [speed] retunes it (2 = an octave up). With [length] it fades out

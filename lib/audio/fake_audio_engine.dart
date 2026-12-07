@@ -24,6 +24,9 @@ class FakeAudioEngine implements AudioEngine {
   /// How many voices were damped.
   int damped = 0;
 
+  /// Whether the output device is kept running, see [keepRunning].
+  bool running = false;
+
   @override
   Future<void> init() async {}
 
@@ -33,6 +36,9 @@ class FakeAudioEngine implements AudioEngine {
     loaded.add(asset);
     return _FakeSample(asset);
   }
+
+  @override
+  void keepRunning(bool running) => this.running = running;
 
   @override
   Future<void> free(Sample sample) async =>
@@ -46,6 +52,9 @@ class FakeAudioEngine implements AudioEngine {
 
   @override
   Duration get now => Duration.zero;
+
+  @override
+  Duration get scheduleLead => const Duration(milliseconds: 20);
 
   @override
   Voice start(
