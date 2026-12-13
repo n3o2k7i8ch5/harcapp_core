@@ -1,0 +1,23 @@
+[project]
+name = "akordomat"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "torch>=2.5",
+  "numpy<2",
+  "scipy",
+  "librosa==0.10.1",
+  "soundfile",
+  "PyYAML",
+  "tqdm",
+  "mir_eval",
+  "matplotlib",
+  "seaborn",
+  "scikit-learn",
+  "setuptools<81",
+  "stable-ts",
+  "yt-dlp",
+  "demucs",
+  "mlx-whisper",
+  "beat-this",
+]

@@ -1,0 +1,5 @@
+.venv/
+.venv-sep/
+cache/
+vendor/
+__pycache__/
