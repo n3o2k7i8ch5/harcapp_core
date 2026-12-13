@@ -25,11 +25,16 @@ enum SongMatch{
 /// Liczone leniwie, raz — kto szuka wiele razy w tych samych piosenkach
 /// (strona), trzyma wpisy; kto raz (apka, po każdej zmianie frazy), tworzy
 /// je na bieżąco i płaci tylko za to, czego szukanie faktycznie dotknęło.
+///
+/// Słowa piosenki bierze z [SongCore.text], a gdy [song] to same metadane
+/// ([SongMeta]) — pyta [textMatches], czy słowa zawierają frazę (np. wynik
+/// [SongRepository.idsWithText]).
 class SongSearchEntry{
 
-  final SongCore song;
+  final SongMeta song;
+  final bool Function(String searchablePhrase)? textMatches;
 
-  SongSearchEntry(this.song);
+  SongSearchEntry(this.song, {this.textMatches});
 
   late final List<String> _titles = [
     searchableString(song.title),
@@ -43,7 +48,13 @@ class SongSearchEntry{
     for(final origin in song.origins) searchableString(origin.value),
   ];
 
-  late final String _text = searchableString(song.text);
+  late final String? _text = switch(song){
+    SongCore song => searchableString(song.text),
+    _ => null,
+  };
+
+  bool _textContains(String phrase) =>
+      textMatches?.call(phrase) ?? _text?.contains(phrase) ?? false;
 
   late final List<String> _contributors = [
     for(final ContributorRef ref in song.contribRefs) ...[
@@ -57,7 +68,7 @@ class SongSearchEntry{
     if(_titles.any((title) => title.startsWith(phrase))) return SongMatch.titleStart;
     if(_titles.any((title) => title.contains(phrase))) return SongMatch.title;
     if(_meta.any((meta) => meta.contains(phrase))) return SongMatch.meta;
-    if(_text.contains(phrase)) return SongMatch.text;
+    if(_textContains(phrase)) return SongMatch.text;
     if(_contributors.any((name) => name.contains(phrase))) return SongMatch.contributor;
     return null;
   }
@@ -65,7 +76,7 @@ class SongSearchEntry{
 }
 
 /// Czy piosenka ma wszystkie zaznaczone tagi.
-bool songHasTags(SongCore song, List<String> checkedTags) =>
+bool songHasTags(SongMeta song, List<String> checkedTags) =>
     checkedTags.every(song.tags.contains);
 
 /// Pozycje pasujących elementów [items], ułożone wg [SongMatch], a w obrębie
