@@ -3,12 +3,13 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
-import 'package:youtube_player_iframe/youtube_player_iframe.dart';
 
 import '../song_core.dart';
 import '../song_element.dart';
 import '../song_origin.dart';
+import '../repository/song_summary.dart';
 import '../song_share_code/song_share_code.dart';
+import '../youtube_video_id.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'providers.dart';
@@ -147,49 +148,14 @@ class SongRaw extends SongCore{
   static Future<SongRaw> fromShareCode(String code) async =>
       fromApiRespMap(newId, await compute(SongShareCode.decode, code));
 
-  static String? ytLinkToVideoId(String? ytLink){
-    if(ytLink == null)
-      return null;
-
-    ytLink = ytLink.trim();
-
-    if (!ytLink.contains("http") && (ytLink.length == 11))
-      // Already is video id.
-      return ytLink;
-
-    if(!ytLink.startsWith("https://"))
-      ytLink = "https://$ytLink";
-
-    return YoutubePlayerController.convertUrlToId(ytLink);
-  }
-
-  /// Lista napisów odporna na śmieci w danych: `null` i wpisy innego typu
-  /// wypadają. `cast<String>()` przepuściłby je tutaj, a wywalił się dopiero
-  /// przy zapisie — a takie JSON-y naprawdę przychodzą (`performers: [null]`
-  /// z najstarszej wersji apki).
-  static List<String> _stringList(dynamic raw) => [
-    if(raw is List)
-      for(final item in raw)
-        if(item is String) item
-  ];
+  static String? ytLinkToVideoId(String? ytLink) => youtubeVideoIdFromLink(ytLink);
 
   static SongRaw fromApiRespMap(String id, Map respMap){
     bool hasRefren = false;
 
-    String title = respMap[SongCore.PARAM_TITLE];
-    List<String> hidTitles = _stringList(respMap[SongCore.PARAM_HID_TITLES]);
-    List<SongOrigin> origins = SongOrigin.listFromJson(respMap[SongCore.PARAM_ORIGINS]);
-    List<String> authors = _stringList(respMap[SongCore.PARAM_TEXT_AUTHORS]);
-    List<String> composers = _stringList(respMap[SongCore.PARAM_COMPOSERS]);
-    List<String> performers = _stringList(respMap[SongCore.PARAM_PERFORMERS]);
-    DateTime? releaseDate = DateTime.tryParse(respMap[SongCore.PARAM_REL_DATE]??'');
-    bool showRelDateMonth = respMap[SongCore.PARAM_SHOW_REL_DATE_MONTH]??true;
-    bool showRelDateDay = respMap[SongCore.PARAM_SHOW_REL_DATE_DAY]??true;
-    String? youtubeVideoId = respMap[SongCore.PARAM_YT_VIDEO_ID]??ytLinkToVideoId(respMap[SongCore.PARAM_YT_LINK]);
-    List<ContributorRef> contribRefs = ((respMap[SongCore.PARAM_CONTRIB_REFS]??[]) as List).map((map) => ContributorRef.fromApiRespMap(map)).toList();
-    ContributorData? contributorData = respMap[SongCore.PARAM_CONTRIBUTOR_DATA]==null?null:
-    ContributorData.fromJsonMap(respMap[SongCore.PARAM_CONTRIBUTOR_DATA] as Map<String, dynamic>);
-    List<String> tags = _stringList(respMap[SongCore.PARAM_TAGS]);
+    // Metadane czytane tak samo jak w spisie piosenek — jedna reguła, co
+    // jest piosenką, a co nie.
+    final SongSummary meta = SongSummary.fromSongMap(id, SongPool.ofId(id), respMap);
     PiosenkomatData? piosenkomatData = respMap[SongCore.PARAM_PIOSENKOMAT]==null?null:
     PiosenkomatData.fromJsonMap(respMap[SongCore.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
     String? basedOnSongId = respMap[SongCore.PARAM_BASED_ON_SONG_ID] as String?;
@@ -203,11 +169,8 @@ class SongRaw extends SongCore{
     }
 
     List<SongPart> songParts = [];
-    List<dynamic> partsList = respMap[SongCore.PARAM_PARTS];
+    List<dynamic> partsList = respMap[SongCore.PARAM_PARTS]??[];
     for (Map partMap in partsList) {
-
-      partsList = partsList.cast<Map<dynamic, dynamic>>();
-
       if (partMap.containsKey('refren'))
         for (int i = 0; i < partMap['refren']; i++)
           songParts.add(SongPart.from(refrenPart.element));
@@ -218,21 +181,21 @@ class SongRaw extends SongCore{
 
     return SongRaw(
       id: id,
-      title: title,
-      hidTitles: hidTitles,
-      origins: origins,
-      authors: authors,
-      composers: composers,
-      performers: performers,
-      releaseDate: releaseDate,
-      showRelDateMonth: showRelDateMonth,
-      showRelDateDay: showRelDateDay,
+      title: meta.title,
+      hidTitles: meta.hidTitles,
+      origins: meta.origins,
+      authors: meta.authors,
+      composers: meta.composers,
+      performers: meta.performers,
+      releaseDate: meta.releaseDate,
+      showRelDateMonth: meta.showRelDateMonth,
+      showRelDateDay: meta.showRelDateDay,
 
-      contribRefs: contribRefs,
-      contributorData: contributorData,
-      youtubeVideoId: youtubeVideoId,
+      contribRefs: meta.contribRefs,
+      contributorData: meta.contributorData,
+      youtubeVideoId: meta.youtubeVideoId,
 
-      tags: tags,
+      tags: meta.tags,
       piosenkomatData: piosenkomatData,
       basedOnSongId: basedOnSongId,
 

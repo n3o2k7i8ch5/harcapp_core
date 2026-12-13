@@ -1,6 +1,6 @@
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 
-import 'song_core.dart' show ContributorData;
+import 'contributor_data.dart';
 import 'song_origin.dart';
 
 /// Metadane piosenki — wszystko poza treścią (tekstem i chwytami). Tyle
@@ -41,43 +41,8 @@ abstract class SongMeta{
   List<String> get tags;
   bool get hasChords;
 
-  late final String authorsStr = _authorsStr;
-  String get _authorsStr{
-    String value = '';
-    for(int i=0; i<authors.length; i++) {
-      String author = authors[i];
-      value += author;
-      if(i < authors.length - 1)
-        value += ', ';
-    }
-
-    return value;
-  }
-
-  late final String performersStr = _performersStr;
-  String get _performersStr{
-    String value = '';
-    for(int i=0; i<performers.length; i++) {
-      String performer = performers[i];
-      value += performer;
-      if(i < performers.length - 1)
-        value += ', ';
-    }
-
-    return value;
-  }
-
-  late final String composersStr = _composersStr;
-  String get _composersStr{
-    String value = '';
-    for(int i=0; i<composers.length; i++) {
-      String composer = composers[i];
-      value += composer;
-      if(i < composers.length - 1)
-        value += ', ';
-    }
-
-    return value;
-  }
+  String get authorsStr => authors.join(', ');
+  String get performersStr => performers.join(', ');
+  String get composersStr => composers.join(', ');
 
 }

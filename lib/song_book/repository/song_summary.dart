@@ -3,6 +3,7 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 import '../song_core.dart';
 import '../song_origin.dart';
 import '../song_text.dart';
+import '../youtube_video_id.dart';
 
 /// Pula, do której należy piosenka.
 enum SongPool{
@@ -11,15 +12,20 @@ enum SongPool{
   /// Niejawne (`oc!_…`) — widoczne dopiero po odblokowaniu.
   conf,
   /// Własne piosenki użytkownika, zapisane na jego urządzeniu.
-  own,
+  own;
+
+  /// Pula po przedrostku id: `o!_` — oficjalna, `oc!_` — niejawna, reszta
+  /// to piosenki własne.
+  static SongPool ofId(String id) =>
+      id.startsWith('oc!_')? conf:
+      id.startsWith('o!_')? official:
+      own;
 }
 
 /// Lekki opis piosenki: metadane bez tekstu i chwytów. Spis tych opisów
 /// [SongRepository] trzyma w pamięci — wystarcza do listy, sortowania,
 /// filtrów i szukania po tytule czy autorach. Treść czyta się osobno.
 class SongSummary extends SongMeta{
-
-  static const String defTitle = '_#NO_TITLE';
 
   @override final String id;
   final SongPool pool;
@@ -60,12 +66,18 @@ class SongSummary extends SongMeta{
   @override
   bool get isOwn => pool == SongPool.own;
 
-  /// Opis z mapy piosenki w formacie `.hrcpsng`. Pobłażliwy jak apka:
-  /// brakujące pola dostają wartości domyślne zamiast błędu.
-  static SongSummary fromSongMap(String id, SongPool pool, Map map) => SongSummary(
+  /// Opis z mapy piosenki w formacie `.hrcpsng`. Jedyne miejsce, które
+  /// czyta metadane piosenki — korzysta z niego też edytor
+  /// (`SongRaw.fromApiRespMap`), więc spis i edytor zgadzają się, co jest
+  /// piosenką. Bez tytułu — błąd; reszta pól ma wartości domyślne, a śmieci
+  /// w listach napisów (np. `null`) wypadają.
+  ///
+  /// [hasChords] — gdy wołający już zna treść ([songContentOf]); inaczej
+  /// liczone tutaj.
+  static SongSummary fromSongMap(String id, SongPool pool, Map map, {bool? hasChords}) => SongSummary(
     id: id,
     pool: pool,
-    title: map[SongCore.PARAM_TITLE]??defTitle,
+    title: map[SongCore.PARAM_TITLE] as String,
     hidTitles: _strings(map[SongCore.PARAM_HID_TITLES]),
     origins: SongOrigin.listFromJson(map[SongCore.PARAM_ORIGINS]),
     authors: _strings(map[SongCore.PARAM_TEXT_AUTHORS]),
@@ -79,12 +91,17 @@ class SongSummary extends SongMeta{
     contributorData: map[SongCore.PARAM_CONTRIBUTOR_DATA]==null?
       null:
       ContributorData.fromJsonMap(map[SongCore.PARAM_CONTRIBUTOR_DATA]),
-    youtubeVideoId: map[SongCore.PARAM_YT_VIDEO_ID],
+    youtubeVideoId: map[SongCore.PARAM_YT_VIDEO_ID]??youtubeVideoIdFromLink(map[SongCore.PARAM_YT_LINK]),
     tags: _strings(map[SongCore.PARAM_TAGS])..removeWhere((tag) => tag.isEmpty),
-    hasChords: songTextOf(map).hasChords,
+    hasChords: hasChords??songContentOf(map).hasChords,
   );
 
-  static List<String> _strings(Object? list) =>
-      ((list??[]) as List).whereType<String>().toList();
+  /// Lista napisów odporna na śmieci w danych: `null` i wpisy innego typu
+  /// wypadają (`performers: [null]` przychodzi z najstarszej wersji apki).
+  static List<String> _strings(Object? list) => [
+    if(list is List)
+      for(final item in list)
+        if(item is String) item
+  ];
 
 }

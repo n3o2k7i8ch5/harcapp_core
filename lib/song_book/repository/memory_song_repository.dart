@@ -3,123 +3,16 @@ import 'dart:convert';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
 import '../song_text.dart';
+import 'own_song_store.dart';
+import 'song_book_data.dart';
 import 'song_repository.dart';
 
+export 'own_song_store.dart';
+export 'song_book_data.dart';
 export 'song_repository.dart';
 
-/// Gdzie leżą własne piosenki użytkownika. Dostarcza je apka — rdzeń nie
-/// wie, czy to plik, czy coś innego.
-abstract class OwnSongStore{
-  /// Kody własnych piosenek: id → kod (jak [SongRepository.code]).
-  Future<Map<String, String>> readAll();
-  /// Zapisuje wszystkie kody naraz.
-  Future<void> writeAll(Map<String, String> codes);
-}
-
-/// Brak własnych piosenek (np. strona WWW).
-class NoOwnSongStore implements OwnSongStore{
-  const NoOwnSongStore();
-  @override
-  Future<Map<String, String>> readAll() async => {};
-  @override
-  Future<void> writeAll(Map<String, String> codes) async {}
-}
-
-/// Piosenki śpiewnika odczytane z pliku `.hrcpsng`: opisy w kolejności
-/// śpiewnika i kody. Same dane — można je zbudować w osobnym wątku
-/// ([parse]) i przekazać do [MemorySongRepository].
-class SongBookData{
-
-  final List<SongSummary> official;
-  final List<SongSummary> conf;
-  final Map<String, String> codes;
-
-  /// Słowa piosenek po [searchableString] — liczone razem z resztą
-  /// (zwykle w osobnym wątku), żeby pierwsze szukanie nie czekało.
-  final Map<String, String> searchableTexts;
-
-  /// Id piosenek, których nie dało się odczytać.
-  final List<String> errors;
-
-  const SongBookData(this.official, this.conf, this.codes, {this.searchableTexts = const {}, this.errors = const []});
-
-  static const SongBookData empty = SongBookData([], [], {});
-
-  /// Odczytuje plik `.hrcpsng` (`{"official": {id: {"song": …, "index": n}},
-  /// "conf": {…}}`).
-  static SongBookData parse(String hrcpsng){
-    final _SongBookDataBuilder builder = _SongBookDataBuilder(hrcpsng);
-    for(final entry in builder.entries) builder.add(entry);
-    return builder.build();
-  }
-
-  /// [parse], który co [slice] oddaje wątek — na webie nie ma osobnego
-  /// wątku, a odczyt całego śpiewnika w jednym kawałku zamraża stronę.
-  static Future<SongBookData> parseInSlices(String hrcpsng, {Duration slice = const Duration(milliseconds: 12)}) async {
-    await Future<void>.delayed(Duration.zero);
-    final _SongBookDataBuilder builder = _SongBookDataBuilder(hrcpsng);
-    final Stopwatch sw = Stopwatch()..start();
-    // Płaska pętla z klamrami: DDC (web w trybie debug) przerywa `for-in`
-    // bez klamer z `await` w środku po pierwszym obrocie.
-    for(final entry in builder.entries){
-      builder.add(entry);
-      if(sw.elapsed >= slice){
-        await Future<void>.delayed(Duration.zero);
-        sw.reset();
-      }
-    }
-    return builder.build();
-  }
-
-}
-
-class _SongBookDataBuilder{
-
-  final List<(SongPool, String, dynamic)> entries;
-
-  _SongBookDataBuilder(String hrcpsng): entries = _entriesOf(jsonDecode(hrcpsng));
-
-  static List<(SongPool, String, dynamic)> _entriesOf(Map json) => [
-    for(final (key, pool) in const [('official', SongPool.official), ('conf', SongPool.conf)])
-      for(final MapEntry entry in ((json[key]??{}) as Map).entries)
-        (pool, entry.key as String, entry.value),
-  ];
-
-  final Map<SongPool, List<(int, SongSummary)>> _indexed = {SongPool.official: [], SongPool.conf: []};
-  final Map<String, String> _codes = {};
-  final Map<String, String> _searchableTexts = {};
-  final List<String> _errors = [];
-
-  void add((SongPool, String, dynamic) entry){
-    final (pool, id, value) = entry;
-    try {
-      final Map songMap = value['song'];
-      _indexed[pool]!.add((value['index'] as int? ?? 0, SongSummary.fromSongMap(id, pool, songMap)));
-      _codes[id] = jsonEncode(songMap);
-      _searchableTexts[id] = searchableString(songTextOf(songMap).text);
-    } on Object {
-      _errors.add(id);
-    }
-  }
-
-  List<SongSummary> _sorted(SongPool pool){
-    final List<(int, SongSummary)> indexed = _indexed[pool]!;
-    indexed.sort((a, b) => a.$1.compareTo(b.$1));
-    return [for(final (_, summary) in indexed) summary];
-  }
-
-  SongBookData build() => SongBookData(
-    _sorted(SongPool.official),
-    _sorted(SongPool.conf),
-    _codes,
-    searchableTexts: _searchableTexts,
-    errors: _errors,
-  );
-
-}
-
-/// [SongRepository] trzymający cały śpiewnik w pamięci — kody piosenek
-/// z pliku `.hrcpsng` i własne piosenki z [OwnSongStore].
+/// [SongRepository] trzymający cały śpiewnik w pamięci: piosenki śpiewnika
+/// z [SongBookData] i własne z [OwnSongStore].
 class MemorySongRepository implements SongRepository{
 
   final Future<SongBookData> Function() _loadBook;
@@ -141,16 +34,18 @@ class MemorySongRepository implements SongRepository{
   final Map<String, String> _bookCodes = {};
   final Map<String, String> _ownCodes = {};
 
-  /// Słowa piosenek po `searchableString` — śpiewnika z [SongBookData],
-  /// własnych liczone przy pierwszym szukaniu.
+  /// Własne piosenki, których nie dało się odczytać. Nie ma ich w spisie,
+  /// ale wracają do [OwnSongStore] przy każdym zapisie — inaczej pierwszy
+  /// zapis innej piosenki skasowałby je na zawsze.
+  final Map<String, String> _brokenOwnCodes = {};
+
+  /// Słowa piosenek po `searchableString`: śpiewnika z [SongBookData] (gdy
+  /// policzone), reszta przy pierwszym szukaniu.
   final Map<String, String> _searchableText = {};
 
-  /// Id piosenek, których nie dało się odczytać.
-  List<String> errors = [];
-
-  bool _isOpen = false;
+  List<String> _errors = [];
   @override
-  bool get isOpen => _isOpen;
+  List<String> get errors => List.unmodifiable(_errors);
 
   @override
   Future<void> open() async {
@@ -159,9 +54,10 @@ class MemorySongRepository implements SongRepository{
     _conf = book.conf;
     _bookCodes..clear()..addAll(book.codes);
     _searchableText..clear()..addAll(book.searchableTexts);
-    errors = [...book.errors];
+    _errors = [...book.errors];
 
-    _ownCodes..clear();
+    _ownCodes.clear();
+    _brokenOwnCodes.clear();
     _own = [];
     final Map<String, String> ownCodes = await _ownStore.readAll();
     for(final MapEntry(key: id, value: code) in ownCodes.entries){
@@ -169,7 +65,8 @@ class MemorySongRepository implements SongRepository{
         _own.add(SongSummary.fromSongMap(id, SongPool.own, jsonDecode(code)));
         _ownCodes[id] = code;
       } on Object {
-        errors.add(id);
+        _brokenOwnCodes[id] = code;
+        _errors.add(id);
       }
     }
     _sortOwn();
@@ -177,7 +74,6 @@ class MemorySongRepository implements SongRepository{
     _byId.clear();
     for(final summary in [..._official, ..._conf, ..._own])
       _byId[summary.id] = summary;
-    _isOpen = true;
   }
 
   void _sortOwn() => _own.sort((a, b) => compareText(a.title, b.title));
@@ -192,38 +88,73 @@ class MemorySongRepository implements SongRepository{
   @override
   SongSummary? summary(String id) => _byId[id];
 
+  String? _codeNow(String id) => _bookCodes[id]??_ownCodes[id];
+
   @override
-  Future<String?> code(String id) async => _bookCodes[id]??_ownCodes[id];
+  Future<String?> code(String id) async => _codeNow(id);
+
+  @override
+  Future<SongContent?> content(String id) async {
+    final String? songCode = _codeNow(id);
+    if(songCode == null) return null;
+    return songContentOf(jsonDecode(songCode));
+  }
 
   String? _searchableTextOf(String id){
     final String? cached = _searchableText[id];
     if(cached != null) return cached;
-    final String? songCode = _bookCodes[id]??_ownCodes[id];
+    final String? songCode = _codeNow(id);
     if(songCode == null) return null;
-    return _searchableText[id] = searchableString(songTextOf(jsonDecode(songCode)).text);
+    return _searchableText[id] = searchableString(songContentOf(jsonDecode(songCode)).text);
   }
+
+  /// Ile szukanie po słowach może zająć wątek, zanim go odda. Całość to
+  /// `contains` po ok. 2,6 tys. tekstów — ok. 5 ms na komputerze, na
+  /// telefonie więcej niż klatka; w kawałkach nie zacina przewijania.
+  static const Duration searchSlice = Duration(milliseconds: 4);
 
   @override
   Future<Set<String>> idsWithText(String searchablePhrase, {Set<SongPool>? pools}) async {
+    final List<SongSummary> songs = [
+      for(final pool in pools??SongPool.values) ...summaries(pool),
+    ];
     final Set<String> result = {};
-    for(final pool in pools??SongPool.values)
-      for(final summary in summaries(pool))
-        if(_searchableTextOf(summary.id)?.contains(searchablePhrase)??false)
-          result.add(summary.id);
+    final Stopwatch sw = Stopwatch()..start();
+    // Płaska pętla z klamrami — patrz [SongBookData.parseInSlices].
+    for(final SongSummary summary in songs){
+      if(_searchableTextOf(summary.id)?.contains(searchablePhrase)??false)
+        result.add(summary.id);
+      if(sw.elapsed >= searchSlice){
+        await Future<void>.delayed(Duration.zero);
+        sw.reset();
+      }
+    }
     return result;
   }
 
   @override
-  Future<SongSummary> saveOwn(String id, String code) async {
-    final SongSummary summary = SongSummary.fromSongMap(id, SongPool.own, jsonDecode(code));
-    _ownCodes[id] = code;
-    _own.removeWhere((s) => s.id == id);
-    _own.add(summary);
+  Future<SongSummary> saveOwn(String id, String code) async =>
+      (await saveOwnAll({id: code})).single;
+
+  @override
+  Future<List<SongSummary>> saveOwnAll(Map<String, String> codes) async {
+    // Najpierw wszystkie opisy — zły kod przerywa, zanim cokolwiek się zmieni.
+    final List<SongSummary> saved = [
+      for(final MapEntry(key: id, value: code) in codes.entries)
+        SongSummary.fromSongMap(id, SongPool.own, jsonDecode(code)),
+    ];
+
+    for(final summary in saved){
+      _ownCodes[summary.id] = codes[summary.id]!;
+      _brokenOwnCodes.remove(summary.id);
+      _own.removeWhere((s) => s.id == summary.id);
+      _own.add(summary);
+      _byId[summary.id] = summary;
+      _searchableText.remove(summary.id);
+    }
     _sortOwn();
-    _byId[id] = summary;
-    _searchableText.remove(id);
-    await _ownStore.writeAll(Map.of(_ownCodes));
-    return summary;
+    await _writeOwn();
+    return saved;
   }
 
   @override
@@ -232,8 +163,10 @@ class MemorySongRepository implements SongRepository{
     _own.removeWhere((s) => s.id == id);
     _byId.remove(id);
     _searchableText.remove(id);
-    await _ownStore.writeAll(Map.of(_ownCodes));
+    await _writeOwn();
     return true;
   }
+
+  Future<void> _writeOwn() => _ownStore.writeAll({..._brokenOwnCodes, ..._ownCodes});
 
 }

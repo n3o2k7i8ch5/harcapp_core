@@ -6,6 +6,7 @@ import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'song_meta.dart';
 import 'song_origin.dart';
 
+export 'contributor_data.dart';
 export 'song_meta.dart';
 
 SongRate? songRateFromInt(int value){
@@ -32,34 +33,6 @@ int songRateToInt(SongRate? value){
 
 enum SongRate{
   rate1, rate2, rate3, rate4, rate5
-}
-
-class ContributorData{
-  final String email;
-  final DateTime contributionDate;
-  final String acceptedRulesVersion;
-
-  ContributorData({
-    required this.email,
-    required this.contributionDate,
-    required this.acceptedRulesVersion,
-  });
-
-  Map toJsonMap() {
-    return {
-      'email': email,
-      'contribution_date': contributionDate.toIso8601String(),
-      'accepted_contribution_rules_version': acceptedRulesVersion,
-    };
-  }
-
-  static ContributorData fromJsonMap(Map jsonMap) =>
-    ContributorData(
-      email: jsonMap['email'] as String,
-      contributionDate: DateTime.parse(jsonMap['contribution_date'] as String),
-      acceptedRulesVersion: jsonMap['accepted_contribution_rules_version'] as String,
-    );
-
 }
 
 /// Pełna piosenka: metadane ([SongMeta]) i treść — tekst, chwyty, kod.
