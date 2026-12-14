@@ -7,16 +7,16 @@ import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
 
 void main(){
 
-  final PublishedSongsYaml book = PublishedSongsYaml.read('.');
+  final PublishedSongsYaml yaml = PublishedSongsYaml.read('.');
 
   test('plik bazy zgadza się z YAML-ami (inaczej: dart run tool/published_songs.dart build)', (){
-    final String version = PublishedSongsDbFile.versionOf(book);
+    final String version = PublishedSongsDbFile.versionOf(yaml);
     expect(PublishedSongsDbFile.versionIn(PublishedSongsYaml.dbFile), version);
     expect(File(PublishedSongsYaml.versionFile).readAsStringSync().trim(), version);
   });
 
   test('każda piosenka przeżywa zapis do YAML i odczyt', (){
-    for(final (id, song) in [...book.official, ...book.hidden]){
+    for(final (id, song) in [...yaml.official, ...yaml.hidden]){
       final (readId, readSong) = songFromYaml(songToYaml(id, song));
       expect(readId, id);
       expect(jsonEncode(readSong), jsonEncode(song), reason: id);
@@ -47,9 +47,9 @@ void main(){
   });
 
   test('kolejność z tytułu, przy tym samym tytule po id', (){
-    final titles = book.official.map((e) => e.$2['title'] as String).toList();
+    final titles = yaml.official.map((e) => e.$2['title'] as String).toList();
     expect(titles.first, 'a C G F');
-    final burza = [for(final (id, s) in book.official) if(s['title'] == 'Burza') id];
+    final burza = [for(final (id, s) in yaml.official) if(s['title'] == 'Burza') id];
     expect(burza, [...burza]..sort());
   });
 
