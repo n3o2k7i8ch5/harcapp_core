@@ -1,0 +1,92 @@
+import 'song_core.dart';
+import 'song_element.dart';
+
+/// Części piosenki z mapy JSON (jak w `.hrcpsng`), w kolejności śpiewania:
+/// `(tekst, chwyty, czy refren)`. Refren wstawiony tyle razy, ile razy go
+/// śpiewa się w danym miejscu; tekst i chwyty części mają tyle samo linii.
+List<(String, String, bool)> songPartsOf(Map songMap) {
+
+  SongElement? refren;
+  if (songMap.containsKey(SongCore.PARAM_REFREN)) {
+    Map refrenMap = songMap[SongCore.PARAM_REFREN];
+    refren = SongElement(refrenMap['text'], refrenMap['chords'], true);
+  }
+
+  List<dynamic> partsMapList = songMap[SongCore.PARAM_PARTS]??[];
+
+  List<(String, String, bool)> result = [];
+
+  for (Map partMap in partsMapList) {
+    if (partMap.containsKey('refren'))
+      for (int i = 0; i < partMap['refren']; i++) {
+        String text = refren!.getText(withTabs: true);
+        String chords = refren.chords;
+
+        int textLines = text.split('\n').length;
+        int chordsLines = chords.split('\n').length;
+        for(int j=0; j<chordsLines-textLines; j++)
+          text += '\n';
+        for(int j=0; j<textLines-chordsLines; j++)
+          chords += '\n';
+
+        result.add((text, chords, true));
+      }
+    else {
+
+      String text = partMap['text'];
+      if(partMap['shift'] == true)
+        text = SongCore.TAB_CHAR + text.replaceAll('\n', '\n${SongCore.TAB_CHAR}');
+
+      String chords = partMap['chords'];
+
+      int textLines = text.split('\n').length;
+      int chordsLines = chords.split('\n').length;
+      for(int j=0; j < chordsLines - textLines; j++)
+        text += '\n';
+      for(int j=0; j < textLines - chordsLines; j++)
+        chords += '\n';
+
+      result.add((text, chords, false));
+    }
+  }
+
+  return result;
+}
+
+/// Treść piosenki: części i całość tak, jak pokazuje ją apka — części
+/// rozdzielone pustą linią, chwyty linia w linię z tekstem (bez transpozycji).
+class SongContent{
+
+  /// Części w kolejności śpiewania — jak [songPartsOf].
+  final List<(String, String, bool)> parts;
+  final String text;
+  final String chords;
+  final bool hasChords;
+
+  const SongContent({required this.parts, required this.text, required this.chords, required this.hasChords});
+
+  static const SongContent empty = SongContent(parts: [], text: '', chords: '', hasChords: false);
+
+  /// Treść z mapy piosenki (jak w `.hrcpsng`).
+  factory SongContent.fromSongMap(Map songMap){
+    final List<(String, String, bool)> parts = songPartsOf(songMap);
+    String text = '';
+    String chords = '';
+    bool hasChords = false;
+
+    for(final (partText, partChords, _) in parts){
+      text += '$partText\n\n';
+      chords += '$partChords\n\n';
+      if(!hasChords && partChords.replaceAll('\n', '').isNotEmpty)
+        hasChords = true;
+    }
+
+    if(text.isNotEmpty)
+      text = text.substring(0, text.length - 2).replaceAll('\t', SongCore.TAB_CHAR);
+    if(chords.isNotEmpty)
+      chords = chords.substring(0, chords.length - 2);
+
+    return SongContent(parts: parts, text: text, chords: chords, hasChords: hasChords);
+  }
+
+}

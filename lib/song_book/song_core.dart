@@ -2,9 +2,12 @@ import 'dart:async';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
-import 'package:harcapp_core/values/people/contributor_ref.dart';
 
+import 'song_meta.dart';
 import 'song_origin.dart';
+
+export 'contributor_data.dart';
+export 'song_meta.dart';
 
 SongRate? songRateFromInt(int value){
   switch(value){
@@ -32,35 +35,8 @@ enum SongRate{
   rate1, rate2, rate3, rate4, rate5
 }
 
-class ContributorData{
-  final String email;
-  final DateTime contributionDate;
-  final String acceptedRulesVersion;
-
-  ContributorData({
-    required this.email,
-    required this.contributionDate,
-    required this.acceptedRulesVersion,
-  });
-
-  Map toJsonMap() {
-    return {
-      'email': email,
-      'contribution_date': contributionDate.toIso8601String(),
-      'accepted_contribution_rules_version': acceptedRulesVersion,
-    };
-  }
-
-  static ContributorData fromJsonMap(Map jsonMap) =>
-    ContributorData(
-      email: jsonMap['email'] as String,
-      contributionDate: DateTime.parse(jsonMap['contribution_date'] as String),
-      acceptedRulesVersion: jsonMap['accepted_contribution_rules_version'] as String,
-    );
-
-}
-
-abstract class SongCore{
+/// Pełna piosenka: metadane ([SongMeta]) i treść — tekst, chwyty, kod.
+abstract class SongCore extends SongMeta{
 
   static const String TAB_CHAR = '   ';
 
@@ -92,85 +68,23 @@ abstract class SongCore{
   static const String PARAM_REFREN = 'refren';
   static const String PARAM_PARTS = 'parts';
 
-  String get id;
-  String get title;
-  List<String> get hidTitles;
-  List<SongOrigin> get origins;
-  List<String> get authors;
-  List<String> get composers;
-  List<String> get performers;
-  DateTime? get releaseDate;
-  bool get showRelDateMonth;
-  bool get showRelDateDay;
-
-  List<ContributorRef> get contribRefs;
-  ContributorData? get contributorData;
-  String? get youtubeVideoId;
-
-  /// Pełny link do filmu, ze schematem. `null`, gdy filmu nie ma. Jedno
-  /// miejsce na ten napis — apka miała wersję bez `https://`, edytor z, i
-  /// obie znaczyły to samo.
-  String? get youtubeUrl {
-    final id = youtubeVideoId;
-    if (id == null || id.isEmpty) return null;
-    return 'https://www.youtube.com/watch?v=$id';
-  }
-  bool get isOwn;
-
-  /// Oficjalna piosenka śpiewnika — po przedrostku id.
-  bool get isOfficial => id.length >= 3 && id.substring(0, 3) == 'o!_';
-  /// Piosenka niejawna — po przedrostku id.
-  bool get isConfid => id.length >= 4 && id.substring(0, 4) == 'oc!_';
-
-  List<String> get tags;
-  bool get hasChords;
-
   String get text;
   String get chords;
   SongRate? get rate;
 
   FutureOr<String> get code;
 
-  late final String authorsStr = _authorsStr;
-  String get _authorsStr{
-    String value = '';
-    for(int i=0; i<authors.length; i++) {
-      String author = authors[i];
-      value += author;
-      if(i < authors.length - 1)
-        value += ', ';
+  // Liczone raz na dany tekst — tekst piosenki wczytywanej na żądanie
+  // może się pojawić (albo zmienić) po utworzeniu obiektu.
+  String? _lineNumListText;
+  List<int>? _lineNumListCache;
+  List<int> get lineNumList{
+    if(_lineNumListCache == null || !identical(_lineNumListText, text)){
+      _lineNumListText = text;
+      _lineNumListCache = _lineNumList;
     }
-
-    return value;
+    return _lineNumListCache!;
   }
-
-  late final String performersStr = _performersStr;
-  String get _performersStr{
-    String value = '';
-    for(int i=0; i<performers.length; i++) {
-      String performer = performers[i];
-      value += performer;
-      if(i < performers.length - 1)
-        value += ', ';
-    }
-
-    return value;
-  }
-
-  late final String composersStr = _composersStr;
-  String get _composersStr{
-    String value = '';
-    for(int i=0; i<composers.length; i++) {
-      String composer = composers[i];
-      value += composer;
-      if(i < composers.length - 1)
-        value += ', ';
-    }
-
-    return value;
-  }
-
-  late final List<int> lineNumList = _lineNumList;
   List<int> get _lineNumList{
     List<int> result = [];
 
@@ -188,7 +102,15 @@ abstract class SongCore{
     return result;
   }
 
-  late final String lineNumStr = _lineNumStr;
+  String? _lineNumStrText;
+  String? _lineNumStrCache;
+  String get lineNumStr{
+    if(_lineNumStrCache == null || !identical(_lineNumStrText, text)){
+      _lineNumStrText = text;
+      _lineNumStrCache = _lineNumStr;
+    }
+    return _lineNumStrCache!;
+  }
   String get _lineNumStr{
     String result = '';
 
