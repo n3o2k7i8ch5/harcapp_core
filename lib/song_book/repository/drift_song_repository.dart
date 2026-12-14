@@ -49,7 +49,7 @@ class DriftSongRepository implements SongRepository{
 
   List<SongHeader> _official = const [];
   List<SongHeader> _conf = const [];
-  final Map<String, SongHeader> _bookById = {};
+  Map<String, SongHeader> _bookById = const {};
   List<String> _bookErrors = const [];
 
   @override
@@ -83,17 +83,21 @@ class DriftSongRepository implements SongRepository{
       ..addColumns([t.id, t.pool, t.meta, t.hasChords])
       ..orderBy([OrderingTerm.asc(t.position)]);
     final List<SongHeader> official = [], conf = [];
-    _bookById.clear();
+    final Map<String, SongHeader> byId = {};
     for(final row in await query.get()){
       final String id = row.read(t.id)!;
       final SongPool pool = t.pool.converter.fromSql(row.read(t.pool)!);
       final SongHeader header = SongHeader.fromSongMap(id, pool, jsonDecode(row.read(t.meta)!), hasChords: row.read(t.hasChords));
       (pool == SongPool.conf? conf: official).add(header);
-      _bookById[id] = header;
+      byId[id] = header;
     }
+    final List<String> errors = List<String>.from(jsonDecode(await db.info(_infoErrors)??'[]'));
+    // Podmiana na końcu, bez `await` po drodze — przy odświeżaniu nikt nie
+    // zobaczy pustego spisu.
     _official = official;
     _conf = conf;
-    _bookErrors = List<String>.from(jsonDecode(await db.info(_infoErrors)??'[]'));
+    _bookById = byId;
+    _bookErrors = errors;
   }
 
   @override

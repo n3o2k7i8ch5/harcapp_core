@@ -32,26 +32,30 @@ class TmpOwnSongs{
   /// Id piosenek, których nie dało się odczytać przy [load].
   List<String> errors = const [];
 
+  /// Czyta piosenki od nowa. Do końca odczytu poprzedni spis zostaje —
+  /// przy odświeżaniu nikt nie zobaczy pustego.
   Future<void> load() async {
-    _codes.clear();
-    _brokenCodes.clear();
-    _searchableText.clear();
-    _headers = [];
+    final Map<String, String> stored = await _store.readAll();
+    final List<SongHeader> headers = [];
+    final Map<String, String> codes = {}, broken = {};
     final List<String> errors = [];
-    final Map<String, String> codes = await _store.readAll();
-    for(final MapEntry(key: id, value: code) in codes.entries){
+    for(final MapEntry(key: id, value: code) in stored.entries){
       try {
         checkId(id);
-        _headers.add(SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)));
-        _codes[id] = code;
+        headers.add(SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)));
+        codes[id] = code;
       } on Object {
-        _brokenCodes[id] = code;
+        broken[id] = code;
         errors.add(id);
       }
     }
-    this.errors = errors;
+    _headers = headers;
     _sort();
-    _byId..clear()..addEntries(_headers.map((h) => MapEntry(h.id, h)));
+    _byId..clear()..addEntries(headers.map((h) => MapEntry(h.id, h)));
+    _codes..clear()..addAll(codes);
+    _brokenCodes..clear()..addAll(broken);
+    _searchableText.clear();
+    this.errors = errors;
   }
 
   /// Id własnej piosenki nie może mieć przedrostka śpiewnika — inaczej

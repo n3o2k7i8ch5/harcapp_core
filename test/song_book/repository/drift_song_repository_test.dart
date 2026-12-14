@@ -149,6 +149,18 @@ void main(){
       expect(again.headers(SongPool.official).length, first.length);
     });
 
+    test('ponowne open odświeża to samo repozytorium', () async {
+      final String id = repo.headers(SongPool.official).first.id;
+      store.codes['own-2'] = _ownCode('Druga', 'tekst');
+      final Future<void> refresh = repo.open();
+      // W trakcie odświeżania spis zostaje.
+      expect(repo.header(id), isNotNull);
+      expect(repo.header('own-1'), isNotNull);
+      await refresh;
+      expect(repo.header('own-2')!.title, 'Druga');
+      expect(repo.header(id), isNotNull);
+    });
+
     test('nagłówki z bazy jak z pliku', (){
       final Map songs = json['official'];
       for(final header in repo.headers(SongPool.official).take(200)){
