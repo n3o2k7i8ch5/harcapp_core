@@ -33,7 +33,7 @@ class RunDir {
   String candidates(SubmissionKind kind) => p.join(path, candidatesFileName(kind));
   /// Miejsce na eksport ze strony po przeglądzie.
   String reviewed(SubmissionKind kind) => p.join(path, reviewedFileName(kind));
-  /// Po `review`: bez pola `piosenkomat`, gotowe do importu do śpiewnika (`tool/song_book.dart import`).
+  /// Po `review`: bez pola `piosenkomat`, gotowe do importu do śpiewnika (`tool/published_songs.dart import`).
   String finalSongs(SubmissionKind kind) => p.join(path, finalFileName(kind));
   String get plan => p.join(path, 'plan.json');
   String get report => p.join(path, 'report.txt');

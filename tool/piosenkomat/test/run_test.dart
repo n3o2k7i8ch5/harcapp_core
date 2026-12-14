@@ -764,7 +764,7 @@ void main() {
       return out.text;
     }
 
-    expect(await status(), contains('Dalej: dodaj final-*.hrcpsng do śpiewnika (w harcapp_core: dart run tool/song_book.dart import <plik>), potem ./piosenkomat finalize --push'));
+    expect(await status(), contains('Dalej: dodaj final-*.hrcpsng do śpiewnika (w harcapp_core: dart run tool/published_songs.dart import <plik>), potem ./piosenkomat finalize --push'));
 
     w.export(_new, _verdict(note: 'Popraw literówkę w drugiej zwrotce.'));
     expect(await status(), contains('Dalej: ./piosenkomat review --push — eksport zmienił się po przeglądzie '
@@ -775,7 +775,7 @@ void main() {
     expect(await status(), contains('(nie zgadzają się: etykiety w Gmailu, final-new.hrcpsng, szkice odpowiedzi)'));
 
     expect(await w.cli(['review', '--push', '--force']), 0);
-    expect(await status(), contains('Dalej: dodaj final-*.hrcpsng do śpiewnika (w harcapp_core: dart run tool/song_book.dart import <plik>), potem ./piosenkomat finalize --push'));
+    expect(await status(), contains('Dalej: dodaj final-*.hrcpsng do śpiewnika (w harcapp_core: dart run tool/published_songs.dart import <plik>), potem ./piosenkomat finalize --push'));
   });
 
   test('bez out/run/, z przebiegiem otwartym gdzie indziej: review i finalize odsyłają tam, nie do scan', () async {

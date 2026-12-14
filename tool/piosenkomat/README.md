@@ -132,7 +132,7 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    ####
    `out/run/people.dart` doklejasz na koniec `lib/values/people/data.dart` →
    [Osoby dodające](#osoby-dodające), potem w korzeniu `harcapp_core`
-   `dart run tool/song_book.dart import out/run/final-*.hrcpsng` — piosenki
+   `dart run tool/published_songs.dart import out/run/final-*.hrcpsng` — piosenki
    trafiają jako pliki YAML do `songs/official` (`oc!_…` do `songs/conf`),
    a `assets/songs/all_songs.hrcpsng` generuje się od nowa. Poprawki
    podmieniają plik o tym samym id — listę „podmień” wypisuje `review`.

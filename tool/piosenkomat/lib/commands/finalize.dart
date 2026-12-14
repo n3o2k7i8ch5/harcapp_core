@@ -69,7 +69,7 @@ class FinalizeCommand extends PiosenkomatCommand {
       stderr.writeln('  NIE MA W ALL_SONGS  $m');
     }
     if (missing.isNotEmpty && !force) {
-      throw const Stop('Dodaj final-*.hrcpsng do śpiewnika (dart run tool/song_book.dart import <plik>) i odpal ponownie (--force, jeśli świadomie inaczej).');
+      throw const Stop('Dodaj final-*.hrcpsng do śpiewnika (dart run tool/published_songs.dart import <plik>) i odpal ponownie (--force, jeśli świadomie inaczej).');
     }
 
     stdout

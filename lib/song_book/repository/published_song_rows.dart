@@ -5,22 +5,22 @@ import 'package:drift/drift.dart';
 import '../../comm_classes/text_utils.dart';
 import '../song_core.dart';
 import '../song_text.dart';
-import 'song_book_db.dart';
+import 'song_db.dart';
 import 'song_header.dart';
 
 /// Wiersze bazy z pliku `.hrcpsng` śpiewnika (`{"official": {id: {"song": …,
 /// "index": n}}, "conf": {…}}`). Same dane — można je policzyć w osobnym
 /// wątku ([parse]) i wgrać do bazy w jednej transakcji.
-class SongBookRows{
+class PublishedSongRows{
 
-  final List<BookSongsCompanion> songs;
+  final List<SongsCompanion> songs;
 
   /// Id piosenek, których nie dało się odczytać.
   final List<String> errors;
 
-  const SongBookRows(this.songs, this.errors);
+  const PublishedSongRows(this.songs, this.errors);
 
-  static SongBookRows parse(String hrcpsng){
+  static PublishedSongRows parse(String hrcpsng){
     final _Builder builder = _Builder(hrcpsng);
     for(final entry in builder.entries) builder.add(entry);
     return builder.build();
@@ -28,7 +28,7 @@ class SongBookRows{
 
   /// [parse], który co [slice] oddaje wątek — na webie nie ma osobnego
   /// wątku, a odczyt całego śpiewnika w jednym kawałku zamraża stronę.
-  static Future<SongBookRows> parseInSlices(String hrcpsng, {
+  static Future<PublishedSongRows> parseInSlices(String hrcpsng, {
     Duration slice = const Duration(milliseconds: 12),
   }) async {
     await Future<void>.delayed(Duration.zero);
@@ -68,7 +68,7 @@ class _Builder{
         (pool, entry.key as String, entry.value),
   ];
 
-  final Map<SongPool, List<(int, BookSongsCompanion)>> _indexed = {SongPool.official: [], SongPool.conf: []};
+  final Map<SongPool, List<(int, SongsCompanion)>> _indexed = {SongPool.official: [], SongPool.conf: []};
   final List<String> _errors = [];
 
   void add(_Entry entry){
@@ -78,11 +78,11 @@ class _Builder{
       final SongContent content = SongContent.fromSongMap(songMap);
       // Sprawdza, że to piosenka (np. ma tytuł) — tak samo jak spis po wgraniu.
       SongHeader.fromSongMap(id, pool, songMap, hasChords: content.hasChords);
-      _indexed[pool]!.add((value['index'] as int? ?? 0, BookSongsCompanion.insert(
+      _indexed[pool]!.add((value['index'] as int? ?? 0, SongsCompanion.insert(
         id: id,
         pool: pool,
         position: 0,
-        headerMap: jsonEncode(SongBookRows.headerMapOf(songMap)),
+        headerMap: jsonEncode(PublishedSongRows.headerMapOf(songMap)),
         hasChords: content.hasChords,
         code: jsonEncode(songMap),
         searchText: searchableString(content.text),
@@ -92,15 +92,15 @@ class _Builder{
     }
   }
 
-  SongBookRows build(){
-    final List<BookSongsCompanion> rows = [];
+  PublishedSongRows build(){
+    final List<SongsCompanion> rows = [];
     for(final pool in [SongPool.official, SongPool.conf]){
-      final List<(int, BookSongsCompanion)> indexed = _indexed[pool]!;
+      final List<(int, SongsCompanion)> indexed = _indexed[pool]!;
       indexed.sort((a, b) => a.$1.compareTo(b.$1));
       for(int i=0; i<indexed.length; i++)
         rows.add(indexed[i].$2.copyWith(position: Value(i)));
     }
-    return SongBookRows(rows, _errors);
+    return PublishedSongRows(rows, _errors);
   }
 
 }

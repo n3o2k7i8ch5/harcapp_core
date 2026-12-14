@@ -15,7 +15,7 @@ String candidatesFileName(SubmissionKind kind) =>
 String reviewedFileName(SubmissionKind kind) =>
     'reviewed-${kind.id}.$kSongFileExtension';
 
-/// Po `review --push`: bez śladu piosenkomatu, gotowe do importu do śpiewnika (`tool/song_book.dart import`).
+/// Po `review --push`: bez śladu piosenkomatu, gotowe do importu do śpiewnika (`tool/published_songs.dart import`).
 String finalFileName(SubmissionKind kind) =>
     'final-${kind.id}.$kSongFileExtension';
 

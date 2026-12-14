@@ -17,8 +17,8 @@ typedef YamlSong = (String id, Map<String, Object?> song);
 /// wgrywają do swojej bazy — i [versionFile], po którym poznają, że trzeba
 /// wgrać od nowa. Oba generowane, nie do ręcznej edycji.
 ///
-/// Bez Fluttera: korzysta z tego też narzędzie (`tool/song_book.dart`).
-class YamlSongBook{
+/// Bez Fluttera: korzysta z tego też narzędzie (`tool/published_songs.dart`).
+class PublishedSongsYaml{
 
   static const String officialDir = 'songs/official';
   static const String confDir = 'songs/conf';
@@ -47,11 +47,11 @@ class YamlSongBook{
   final List<YamlSong> official;
   final List<YamlSong> conf;
 
-  const YamlSongBook(this.official, this.conf);
+  const PublishedSongsYaml(this.official, this.conf);
 
   /// Czyta foldery [officialDir] i [confDir] w [root]. Rzuca [SongFileError]
   /// przy pierwszym złym pliku: śpiewnik z dziurą nie powinien wyjść do apki.
-  static YamlSongBook read(String root) => YamlSongBook(
+  static PublishedSongsYaml read(String root) => PublishedSongsYaml(
     _readDir(Directory('$root/$officialDir')),
     _readDir(Directory('$root/$confDir')),
   );
@@ -60,7 +60,7 @@ class YamlSongBook{
     if(!dir.existsSync()) return [];
     final List<File> files = dir.listSync()
         .whereType<File>()
-        .where((f) => f.path.endsWith(YamlSongBook.yamlExtension))
+        .where((f) => f.path.endsWith(PublishedSongsYaml.yamlExtension))
         .toList();
     final Map<String, String> pathById = {};
     final List<YamlSong> songs = [];
@@ -73,8 +73,8 @@ class YamlSongBook{
         throw SongFileError(file.path, '$e');
       }
       final (id, song) = entry;
-      if(YamlSongBook.fileNameOf(id) != name)
-        throw SongFileError(file.path, 'nazwa pliku powinna być ${YamlSongBook.fileNameOf(id)} (z id „$id”)');
+      if(PublishedSongsYaml.fileNameOf(id) != name)
+        throw SongFileError(file.path, 'nazwa pliku powinna być ${PublishedSongsYaml.fileNameOf(id)} (z id „$id”)');
       if(song['title'] is! String)
         throw SongFileError(file.path, 'brak tytułu');
       final String? other = pathById[id];
@@ -83,7 +83,7 @@ class YamlSongBook{
       pathById[id] = file.path;
       songs.add(entry);
     }
-    songs.sort(YamlSongBook.compareSongTitles);
+    songs.sort(PublishedSongsYaml.compareSongTitles);
     return songs;
   }
 
@@ -124,11 +124,11 @@ class SongFileError implements Exception{
 }
 
 /// Piosenka z treści pliku YAML. Rzuca, gdy to nie mapa z napisem pod
-/// [YamlSongBook.idKey].
+/// [PublishedSongsYaml.idKey].
 YamlSong songFromYaml(String yaml){
   final Object? doc = _plain(loadYaml(yaml));
   if(doc is! Map<String, Object?>) throw const FormatException('to nie mapa');
-  final Object? id = doc.remove(YamlSongBook.idKey);
+  final Object? id = doc.remove(PublishedSongsYaml.idKey);
   if(id is! String || id.isEmpty) throw const FormatException('brak id');
   return (id, doc);
 }
@@ -145,7 +145,7 @@ Object? _plain(Object? node) => switch(node){
 /// wielolinijkowe jako bloki `|` — czyta się je jak w śpiewniku.
 String songToYaml(String id, Map song){
   final StringBuffer out = StringBuffer();
-  _writeMapBody(out, {YamlSongBook.idKey: id, ...song}, 0);
+  _writeMapBody(out, {PublishedSongsYaml.idKey: id, ...song}, 0);
   return out.toString();
 }
 

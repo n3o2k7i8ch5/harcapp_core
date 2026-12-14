@@ -84,7 +84,7 @@ class ReviewCommand extends PiosenkomatCommand {
     await syncDrafts(mailbox, threads, push: push, written: written);
     if (push) run.writeDrafts(written);
     if (dryRun('przestawi etykiety, zapisze final-* i people.dart i założy szkice')) return 0;
-    stdout.writeln('\nDalej: dodaj final-*.hrcpsng do śpiewnika (w harcapp_core: dart run tool/song_book.dart import <plik>), potem ./piosenkomat finalize --push. '
+    stdout.writeln('\nDalej: dodaj final-*.hrcpsng do śpiewnika (w harcapp_core: dart run tool/published_songs.dart import <plik>), potem ./piosenkomat finalize --push. '
         'Odpowiedzi do autorów: ./piosenkomat reply --push, kiedy przejrzysz szkice.');
     return 0;
   }

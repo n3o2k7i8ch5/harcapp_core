@@ -2,16 +2,16 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/song_book/source/yaml_song_book.dart';
+import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
 
 void main(){
 
-  final YamlSongBook book = YamlSongBook.read('.');
+  final PublishedSongsYaml book = PublishedSongsYaml.read('.');
 
-  test('plik dla apki zgadza się z YAML-ami (inaczej: dart run tool/song_book.dart build)', (){
+  test('plik dla apki zgadza się z YAML-ami (inaczej: dart run tool/published_songs.dart build)', (){
     final String hrcpsng = book.toHrcpsng();
-    expect(File(YamlSongBook.assetFile).readAsStringSync() == hrcpsng, isTrue);
-    expect(File(YamlSongBook.versionFile).readAsStringSync().trim(), YamlSongBook.versionOf(hrcpsng));
+    expect(File(PublishedSongsYaml.assetFile).readAsStringSync() == hrcpsng, isTrue);
+    expect(File(PublishedSongsYaml.versionFile).readAsStringSync().trim(), PublishedSongsYaml.versionOf(hrcpsng));
   });
 
   test('każda piosenka przeżywa zapis do YAML i odczyt', (){
@@ -41,8 +41,8 @@ void main(){
   });
 
   test('nazwa pliku z id', (){
-    expect(YamlSongBook.fileNameOf('o!_winda_do_nieba_/_capo_5@2_plus_1'), 'o!_winda_do_nieba___capo_5@2_plus_1.yaml');
-    expect(YamlSongBook.fileNameOf('o!_czy_tam?@michal_langowski'), 'o!_czy_tam_@michal_langowski.yaml');
+    expect(PublishedSongsYaml.fileNameOf('o!_winda_do_nieba_/_capo_5@2_plus_1'), 'o!_winda_do_nieba___capo_5@2_plus_1.yaml');
+    expect(PublishedSongsYaml.fileNameOf('o!_czy_tam?@michal_langowski'), 'o!_czy_tam_@michal_langowski.yaml');
   });
 
   test('kolejność z tytułu, przy tym samym tytule po id', (){

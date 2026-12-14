@@ -6,7 +6,7 @@ import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:harcapp_core/song_book/repository/drift_song_repository.dart';
-import 'package:harcapp_core/song_book/repository/song_book_rows.dart';
+import 'package:harcapp_core/song_book/repository/published_song_rows.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 
@@ -21,16 +21,16 @@ class _FakeOwnStore implements TmpOwnSongStore{
 }
 
 /// Śpiewnik odczytany raz na cały plik testów; liczy wgrania do bazy.
-class _CountingAsset implements SongBookAsset{
+class _CountingAsset implements PublishedSongsAsset{
   final String hrcpsng;
   String currentVersion;
   int loads = 0;
-  late final SongBookRows _import = SongBookRows.parse(hrcpsng);
+  late final PublishedSongRows _import = PublishedSongRows.parse(hrcpsng);
   _CountingAsset(this.hrcpsng, this.currentVersion);
   @override
   Future<String?> version() async => currentVersion;
   @override
-  Future<SongBookRows> loadRows() async { loads++; return _import; }
+  Future<PublishedSongRows> loadRows() async { loads++; return _import; }
 }
 
 String _ownCode(String title, String text) => jsonEncode({
@@ -46,8 +46,8 @@ void main(){
 
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
 
-  group('SongBookRows.parse na prawdziwym śpiewniku', (){
-    final SongBookRows data = SongBookRows.parse(file);
+  group('PublishedSongRows.parse na prawdziwym śpiewniku', (){
+    final PublishedSongRows data = PublishedSongRows.parse(file);
     List<String> idsOf(SongPool pool) =>
         [for(final r in data.songs) if(r.pool.value == pool) r.id.value];
 
@@ -64,7 +64,7 @@ void main(){
     });
 
     test('parseInSlices daje to samo co parse', () async {
-      final SongBookRows sliced = await SongBookRows.parseInSlices(file, slice: Duration.zero);
+      final PublishedSongRows sliced = await PublishedSongRows.parseInSlices(file, slice: Duration.zero);
       expect(sliced.songs.map((r) => r.toString()), data.songs.map((r) => r.toString()));
     });
 
@@ -72,13 +72,13 @@ void main(){
       final row = data.songs.first;
       final Map song = json['official'][row.id.value]['song'];
       expect(jsonDecode(row.code.value), song);
-      expect(jsonDecode(row.headerMap.value), SongBookRows.headerMapOf(song));
+      expect(jsonDecode(row.headerMap.value), PublishedSongRows.headerMapOf(song));
       expect(jsonDecode(row.headerMap.value).containsKey('parts'), isFalse);
       expect(row.searchText.value, searchableString(SongContent.fromSongMap(song).text));
     });
 
     test('zepsuta piosenka trafia do błędów', (){
-      final SongBookRows broken = SongBookRows.parse(jsonEncode({
+      final PublishedSongRows broken = PublishedSongRows.parse(jsonEncode({
         'official': {'o!_bez': {'song': {'parts': []}, 'index': 0}},
         'conf': {},
       }));
@@ -121,13 +121,13 @@ void main(){
 
     final _CountingAsset asset = _CountingAsset(file, 'v1');
     late _FakeOwnStore store;
-    late SongBookDb db;
+    late SongDb db;
     late DriftSongRepository repo;
 
     setUp(() async {
       asset.currentVersion = 'v1';
       store = _FakeOwnStore({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
-      db = SongBookDb(NativeDatabase.memory());
+      db = SongDb(NativeDatabase.memory());
       repo = DriftSongRepository(db: db, book: asset, ownStore: store);
       await repo.open();
     });

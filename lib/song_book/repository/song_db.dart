@@ -2,12 +2,12 @@ import 'package:drift/drift.dart';
 
 import '../song_pool.dart';
 
-part 'song_book_db.g.dart';
+part 'song_db.g.dart';
 
 /// Piosenki śpiewnika (oficjalne i niejawne), wgrane z pliku generowanego
 /// z YAML-i. Treść nie siedzi w pamięci — w pamięci są tylko nagłówki.
-@DataClassName('BookSongRow')
-class BookSongs extends Table{
+@DataClassName('SongRow')
+class Songs extends Table{
   TextColumn get id => text()();
   TextColumn get pool => textEnum<SongPool>()();
   /// Miejsce w puli — kolejność śpiewnika.
@@ -35,10 +35,10 @@ class ImportState extends Table{
   Set<Column> get primaryKey => {key};
 }
 
-@DriftDatabase(tables: [BookSongs, ImportState])
-class SongBookDb extends _$SongBookDb{
+@DriftDatabase(tables: [Songs, ImportState])
+class SongDb extends _$SongDb{
 
-  SongBookDb(super.executor);
+  SongDb(super.executor);
 
   @override
   int get schemaVersion => 1;

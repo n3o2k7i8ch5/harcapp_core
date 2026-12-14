@@ -2,21 +2,21 @@ import 'dart:convert';
 
 import 'package:drift/drift.dart';
 
-import 'song_book_asset.dart';
-import 'song_book_db.dart';
-import 'song_book_rows.dart';
-import 'song_book_db_native.dart' if (dart.library.js_interop) 'song_book_db_web.dart';
+import 'published_songs_asset.dart';
+import 'song_db.dart';
+import 'published_song_rows.dart';
+import 'song_db_native.dart' if (dart.library.js_interop) 'song_db_web.dart';
 import 'song_repository.dart';
 import 'tmp_own_songs.dart';
 
-export 'song_book_asset.dart';
-export 'song_book_db.dart' show SongBookDb;
+export 'published_songs_asset.dart';
+export 'song_db.dart' show SongDb;
 export 'song_repository.dart';
 export 'tmp_own_songs.dart' show TmpOwnSongStore, TmpNoOwnSongStore;
 
 /// [SongRepository] na bazie drift (SQLite; na webie SQLite w WebAssembly,
 /// w pamięci).
-/// Śpiewnik siedzi w bazie — przy [open] wgrywany z [SongBookAsset], gdy
+/// Śpiewnik siedzi w bazie — przy [open] wgrywany z [PublishedSongsAsset], gdy
 /// zmieniła się jego wersja. W pamięci zostają tylko nagłówki.
 ///
 /// Własne piosenki na razie w [TmpOwnSongs] (plik, w pamięci) — do bazy
@@ -26,22 +26,22 @@ class DriftSongRepository implements SongRepository{
   static const String _infoVersion = 'book_version';
   static const String _infoErrors = 'book_errors';
 
-  final SongBookDb? _db;
-  final SongBookAsset? _book;
+  final SongDb? _db;
+  final PublishedSongsAsset? _book;
   final TmpOwnSongs _own;
 
   /// [db] i [book] razem — śpiewnik; bez nich same własne piosenki (wątek
   /// synchronizacji).
   DriftSongRepository({
-    SongBookDb? db,
-    SongBookAsset? book,
+    SongDb? db,
+    PublishedSongsAsset? book,
     TmpOwnSongStore ownStore = const TmpNoOwnSongStore(),
   }): assert((db == null) == (book == null)),
       _db = db, _book = book, _own = TmpOwnSongs(ownStore);
 
   /// Baza śpiewnika apki i strony: na urządzeniu w pliku, w przeglądarce
   /// w pamięci (potrzebuje `sqlite3.wasm` w katalogu `web/`).
-  static SongBookDb openDb() => SongBookDb(openSongBookConnection());
+  static SongDb openDb() => SongDb(openSongDbConnection());
 
   List<SongHeader> _official = const [];
   List<SongHeader> _conf = const [];
@@ -53,7 +53,7 @@ class DriftSongRepository implements SongRepository{
 
   @override
   Future<void> open() async {
-    final SongBookDb? db = _db;
+    final SongDb? db = _db;
     if(db != null){
       await _importIfChanged(db, _book!);
       await _loadHeaders(db);
@@ -61,20 +61,20 @@ class DriftSongRepository implements SongRepository{
     await _own.load();
   }
 
-  Future<void> _importIfChanged(SongBookDb db, SongBookAsset book) async {
+  Future<void> _importIfChanged(SongDb db, PublishedSongsAsset book) async {
     final String? version = await book.version();
     if(version == null || version == await db.readImportState(_infoVersion)) return;
-    final SongBookRows rows = await book.loadRows();
+    final PublishedSongRows rows = await book.loadRows();
     await db.transaction(() async {
-      await db.delete(db.bookSongs).go();
-      await db.batch((b) => b.insertAll(db.bookSongs, rows.songs));
+      await db.delete(db.songs).go();
+      await db.batch((b) => b.insertAll(db.songs, rows.songs));
       await db.writeImportState(_infoErrors, jsonEncode(rows.errors));
       await db.writeImportState(_infoVersion, version);
     });
   }
 
-  Future<void> _loadHeaders(SongBookDb db) async {
-    final t = db.bookSongs;
+  Future<void> _loadHeaders(SongDb db) async {
+    final t = db.songs;
     final query = db.selectOnly(t)
       ..addColumns([t.id, t.pool, t.headerMap, t.hasChords])
       ..orderBy([OrderingTerm.asc(t.position)]);
@@ -113,9 +113,9 @@ class DriftSongRepository implements SongRepository{
   Future<String?> code(String id) async {
     final String? own = _own.code(id);
     if(own != null) return own;
-    final SongBookDb? db = _db;
+    final SongDb? db = _db;
     if(db == null) return null;
-    final t = db.bookSongs;
+    final t = db.songs;
     final query = db.selectOnly(t)..addColumns([t.code])..where(t.id.equals(id));
     return (await query.getSingleOrNull())?.read(t.code);
   }
@@ -130,9 +130,9 @@ class DriftSongRepository implements SongRepository{
   @override
   Future<Map<String, String>> allCodes(SongPool pool) async {
     if(pool == SongPool.own) return _own.codes;
-    final SongBookDb? db = _db;
+    final SongDb? db = _db;
     if(db == null) return {};
-    final t = db.bookSongs;
+    final t = db.songs;
     final query = db.selectOnly(t)
       ..addColumns([t.id, t.code])
       ..where(t.pool.equalsValue(pool))
@@ -145,10 +145,10 @@ class DriftSongRepository implements SongRepository{
     final Set<SongPool> searched = pools??SongPool.values.toSet();
     final Set<String> result = {};
 
-    final SongBookDb? db = _db;
+    final SongDb? db = _db;
     final List<SongPool> bookPools = searched.where((p) => p != SongPool.own).toList();
     if(db != null && bookPools.isNotEmpty){
-      final t = db.bookSongs;
+      final t = db.songs;
       // `instr`, nie LIKE: `%` i `_` we frazie to zwykłe znaki.
       final Expression<int> found = FunctionCallExpression<int>('instr', [t.searchText, Variable.withString(searchablePhrase)]);
       final query = db.selectOnly(t)
