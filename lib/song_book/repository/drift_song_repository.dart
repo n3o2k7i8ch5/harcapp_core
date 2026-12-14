@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:drift/drift.dart';
 
 import '../source/published_songs_asset.dart';
-import 'published_song_db_native.dart' if (dart.library.js_interop) 'published_song_db_web.dart';
+import 'published_songs_db_native.dart' if (dart.library.js_interop) 'published_songs_db_web.dart';
 import 'song_db.dart';
 import 'song_repository.dart';
 import 'tmp_own_songs.dart';
@@ -36,7 +36,7 @@ class DriftSongRepository implements SongRepository{
   /// podmieniana, gdy w assetach jest nowsza wersja; na stronie w pamięci
   /// ([path] niepotrzebne; potrzebny `sqlite3.wasm` w katalogu `web/`).
   static Future<SongDb> openBundledBook({String? path}) =>
-      openPublishedSongDb(PublishedSongsAsset.bundled(), path: path);
+      openPublishedSongsDb(PublishedSongsAsset.bundled(), path: path);
 
   List<SongHeader> _official = const [];
   List<SongHeader> _conf = const [];

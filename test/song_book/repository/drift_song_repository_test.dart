@@ -6,7 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:harcapp_core/song_book/repository/drift_song_repository.dart';
-import 'package:harcapp_core/song_book/repository/published_song_db_native.dart';
+import 'package:harcapp_core/song_book/repository/published_songs_db_native.dart';
 import 'package:harcapp_core/song_book/repository/published_song_rows.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
@@ -104,7 +104,7 @@ void main(){
       final String path = newDbPath();
 
       Future<int> count() async {
-        final SongDb db = await openPublishedSongDb(asset, path: path);
+        final SongDb db = await openPublishedSongsDb(asset, path: path);
         try {
           return (await db.select(db.songs).get()).length;
         } finally {
@@ -161,7 +161,7 @@ void main(){
       store = _FakeOwnStore({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
       final String path = newDbPath();
       repo = DriftSongRepository(
-        openBook: () => openPublishedSongDb(_CountingAsset(dbBytes, 'v1'), path: path),
+        openBook: () => openPublishedSongsDb(_CountingAsset(dbBytes, 'v1'), path: path),
         ownStore: store,
       );
       await repo.open();

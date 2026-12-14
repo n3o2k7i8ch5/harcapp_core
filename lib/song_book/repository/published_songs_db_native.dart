@@ -9,7 +9,7 @@ import 'song_db.dart';
 /// nowa, gdy wersja w assetach jest inna niż przy ostatnim kopiowaniu
 /// (zapisana obok, w `[path].version`) — po aktualizacji apki w bazie nie
 /// zostaje stary śpiewnik.
-Future<SongDb> openPublishedSongDb(PublishedSongsAsset asset, {String? path}) async {
+Future<SongDb> openPublishedSongsDb(PublishedSongsAsset asset, {String? path}) async {
   if(path == null) throw ArgumentError.notNull('path');
   final File file = File(path);
   final File versionFile = File('$path.version');
