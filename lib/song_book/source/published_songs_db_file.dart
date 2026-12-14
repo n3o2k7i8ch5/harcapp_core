@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:crypto/crypto.dart';
 import 'package:drift/native.dart';
@@ -87,8 +88,8 @@ class PublishedSongsDbFile{
     try {
       return [
         for(final pool in const [SongPool.official, SongPool.conf])
-          for(final row in db.select('SELECT id, code FROM songs WHERE pool = ? ORDER BY position', [pool.name]))
-            (pool: pool, id: row['id'] as String, song: jsonDecode(row['code'] as String) as Map),
+          for(final row in db.select('SELECT id, header_map, body FROM songs WHERE pool = ? ORDER BY position', [pool.name]))
+            (pool: pool, id: row['id'] as String, song: songMapOf(row['header_map'] as String, row['body'] as Uint8List)),
       ];
     } finally {
       db.dispose();

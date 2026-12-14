@@ -61,7 +61,7 @@ void main(){
     test('wszystkie piosenki z YAML-i, w kolejności śpiewnika', (){
       expect([for(final e in entries) e.id], [for(final (id, _) in [...yaml.official, ...yaml.conf]) id]);
       for(final e in entries)
-        expect(jsonEncode(e.song), jsonEncode(yamlSongs[e.id]), reason: e.id);
+        expect(e.song, equals(yamlSongs[e.id]), reason: e.id);
     });
 
     // Generator nie zna Fluttera — tu sprawdzamy, że apka i strona przeczytają
@@ -79,10 +79,12 @@ void main(){
       expect(broken, isEmpty);
     });
 
-    test('wiersz: kod to mapa piosenki, nagłówek bez części, słowa do szukania', (){
+    test('wiersz: nagłówek i części bez powtórzeń, razem cała piosenka', (){
       final (id, song) = yaml.official.first;
       final row = publishedSongRow(pool: SongPool.official, id: id, position: 0, song: song);
-      expect(jsonDecode(row.code.value), song);
+      expect(songMapOf(row.headerMap.value, row.body.value), equals(song));
+      expect(decodeSongBody(row.body.value).keys, everyElement(isIn(['parts', 'refren'])));
+      expect(jsonDecode(songCodeOf(row.headerMap.value, row.body.value)), equals(song));
       expect(jsonDecode(row.headerMap.value), headerMapOf(song));
       expect(jsonDecode(row.headerMap.value).containsKey('parts'), isFalse);
       expect(row.searchText.value, searchableString(SongContent.fromSongMap(song).text));
