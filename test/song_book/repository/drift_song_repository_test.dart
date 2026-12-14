@@ -1,14 +1,17 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
-import 'package:drift/native.dart';
 import 'package:harcapp_core/song_book/repository/drift_song_repository.dart';
+import 'package:harcapp_core/song_book/repository/published_song_db_native.dart';
 import 'package:harcapp_core/song_book/repository/published_song_rows.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
+import 'package:harcapp_core/song_book/source/published_songs_db_file.dart';
+import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
 
 class _FakeOwnStore implements TmpOwnSongStore{
   Map<String, String> codes;
@@ -20,16 +23,16 @@ class _FakeOwnStore implements TmpOwnSongStore{
   Future<void> writeAll(Map<String, String> codes) async { this.codes = codes; writes++; }
 }
 
-/// Śpiewnik z treści pliku; liczy wgrania do bazy.
+/// Plik bazy z assetów; liczy kopiowania.
 class _CountingAsset implements PublishedSongsAsset{
-  final String hrcpsng;
+  final Uint8List bytes;
   String currentVersion;
   int loads = 0;
-  _CountingAsset(this.hrcpsng, this.currentVersion);
+  _CountingAsset(this.bytes, this.currentVersion);
   @override
   Future<String?> version() async => currentVersion;
   @override
-  Future<String> load() async { loads++; return hrcpsng; }
+  Future<Uint8List> load() async { loads++; return bytes; }
 }
 
 String _ownCode(String title, String text) => jsonEncode({
@@ -40,69 +43,82 @@ String _ownCode(String title, String text) => jsonEncode({
 
 void main(){
 
-  final String file = File('assets/songs/published_songs.hrcpsng').readAsStringSync();
-  final Map json = jsonDecode(file);
+  final PublishedSongsYaml yaml = PublishedSongsYaml.read('.');
+  final Map<String, Map> yamlSongs = {for(final (id, song) in [...yaml.official, ...yaml.hidden]) id: song};
+  final Uint8List dbBytes = File(PublishedSongsYaml.dbFile).readAsBytesSync();
 
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
 
-  group('PublishedSongRows.parse na prawdziwym śpiewniku', (){
-    final PublishedSongRows data = PublishedSongRows.parse(file);
-    List<String> idsOf(SongPool pool) =>
-        [for(final r in data.songs) if(r.pool.value == pool) r.id.value];
+  late Directory tmp;
+  setUpAll(() => tmp = Directory.systemTemp.createTempSync('song_db_'));
+  tearDownAll(() => tmp.deleteSync(recursive: true));
+  int files = 0;
+  String newDbPath() => '${tmp.path}/songs_${files++}.db';
 
-    test('wszystkie piosenki, bez błędów, w kolejności śpiewnika', (){
-      expect(data.errors, isEmpty);
-      expect(idsOf(SongPool.official).length, (json['official'] as Map).length);
-      expect(idsOf(SongPool.hidden).length, (json['conf'] as Map).length);
-      final List<String> byIndex = ((json['official'] as Map).entries.toList()
-          ..sort((a, b) => (a.value['index'] as int).compareTo(b.value['index'] as int)))
-          .map((e) => e.key as String).toList();
-      expect(idsOf(SongPool.official), byIndex);
-      expect([for(final r in data.songs) if(r.pool.value == SongPool.official) r.position.value],
-          List.generate(byIndex.length, (i) => i));
+  group('plik bazy śpiewnika', (){
+    final List<PublishedSongEntry> entries = PublishedSongsDbFile.read(PublishedSongsYaml.dbFile);
+
+    test('wszystkie piosenki z YAML-i, w kolejności śpiewnika', (){
+      expect([for(final e in entries) e.id], [for(final (id, _) in [...yaml.official, ...yaml.hidden]) id]);
+      for(final e in entries)
+        expect(jsonEncode(e.song), jsonEncode(yamlSongs[e.id]), reason: e.id);
     });
 
+    // Generator nie zna Fluttera — tu sprawdzamy, że apka i strona przeczytają
+    // każdą piosenkę.
+    test('każda piosenka czyta się jako nagłówek i SongRaw', (){
+      final List<String> broken = [];
+      for(final (:pool, :id, :song) in entries){
+        try {
+          SongHeader.fromSongMap(id, pool, song);
+          SongRaw.fromApiRespMap(id, song);
+        } on Object catch(e){
+          broken.add('$id: $e');
+        }
+      }
+      expect(broken, isEmpty);
+    });
 
-    test('kod to mapa piosenki z pliku, metadane bez części', (){
-      final row = data.songs.first;
-      final Map song = json['official'][row.id.value]['song'];
+    test('wiersz: kod to mapa piosenki, nagłówek bez części, słowa do szukania', (){
+      final (id, song) = yaml.official.first;
+      final row = publishedSongRow(pool: SongPool.official, id: id, position: 0, song: song);
       expect(jsonDecode(row.code.value), song);
-      expect(jsonDecode(row.headerMap.value), PublishedSongRows.headerMapOf(song));
+      expect(jsonDecode(row.headerMap.value), headerMapOf(song));
       expect(jsonDecode(row.headerMap.value).containsKey('parts'), isFalse);
       expect(row.searchText.value, searchableString(SongContent.fromSongMap(song).text));
     });
 
-    test('zepsuta piosenka trafia do błędów', (){
-      final PublishedSongRows broken = PublishedSongRows.parse(jsonEncode({
-        'official': {'o!_bez': {'song': {'parts': []}, 'index': 0}},
-        'conf': {},
-      }));
-      expect(broken.errors, ['o!_bez']);
-      expect(broken.songs, isEmpty);
+    test('generator nie zbuduje bazy z piosenką, której nie da się odczytać', () async {
+      final book = PublishedSongsYaml([('o!_zla', {'title': 'Zła', 'parts': 5})], []);
+      await expectLater(PublishedSongsDbFile.build(book, newDbPath()), throwsFormatException);
+    });
+
+    test('wersja w pliku bazy zgadza się z YAML-ami', (){
+      expect(PublishedSongsDbFile.versionIn(PublishedSongsYaml.dbFile), PublishedSongsDbFile.versionOf(yaml));
     });
   });
 
-  group('publishedSongEntriesOf', (){
-    test('najpierw oficjalne, potem ukryte, w każdej puli po index', (){
-      final entries = publishedSongEntriesOf(jsonEncode({
-        'conf': {'oc!_b': {'song': {'title': 'B'}, 'index': 0}},
-        'official': {
-          'o!_z': {'song': {'title': 'Z'}, 'index': 1},
-          'o!_a': {'song': {'title': 'A'}, 'index': 0},
-        },
-      }));
-      expect([for(final e in entries) (e.pool, e.id)],
-          [(SongPool.official, 'o!_a'), (SongPool.official, 'o!_z'), (SongPool.hidden, 'oc!_b')]);
-      expect(entries.first.song, {'title': 'A'});
-    });
+  group('kopia bazy w apce', (){
+    test('kopiowana przy pierwszym otwarciu i po zmianie wersji, poza tym nie', () async {
+      final asset = _CountingAsset(dbBytes, 'v1');
+      final String path = newDbPath();
 
-    test('wpis bez mapy — piosenka null, reszta zostaje', (){
-      final entries = publishedSongEntriesOf('{"official": {"o!_zly": 5, "o!_dobry": {"song": {}, "index": 0}}}');
-      expect({for(final e in entries) e.id: e.song}, {'o!_zly': null, 'o!_dobry': {}});
-    });
+      Future<int> count() async {
+        final SongDb db = await openPublishedSongDb(asset, path: path);
+        try {
+          return (await db.select(db.songs).get()).length;
+        } finally {
+          await db.close();
+        }
+      }
 
-    test('nie obiekt JSON — FormatException', (){
-      expect(() => publishedSongEntriesOf('[]'), throwsFormatException);
+      expect(await count(), yamlSongs.length);
+      expect(asset.loads, 1);
+      expect(await count(), yamlSongs.length);
+      expect(asset.loads, 1);
+      asset.currentVersion = 'v2';
+      expect(await count(), yamlSongs.length);
+      expect(asset.loads, 2);
     });
   });
 
@@ -138,35 +154,20 @@ void main(){
 
   group('DriftSongRepository', (){
 
-    final _CountingAsset asset = _CountingAsset(file, 'v1');
     late _FakeOwnStore store;
-    late SongDb db;
     late DriftSongRepository repo;
 
     setUp(() async {
-      asset.currentVersion = 'v1';
       store = _FakeOwnStore({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
-      db = SongDb(NativeDatabase.memory());
-      repo = DriftSongRepository(db: db, book: asset, ownStore: store);
+      final String path = newDbPath();
+      repo = DriftSongRepository(
+        openBook: () => openPublishedSongDb(_CountingAsset(dbBytes, 'v1'), path: path),
+        ownStore: store,
+      );
       await repo.open();
     });
 
     tearDown(() => repo.close());
-
-    test('śpiewnik wgrywa się tylko przy nowej wersji', () async {
-      final int loads = asset.loads;
-      final first = repo.headers(SongPool.official);
-
-      final again = DriftSongRepository(db: db, book: asset, ownStore: store);
-      await again.open();
-      expect(asset.loads, loads);
-      expect(again.headers(SongPool.official).map((h) => h.id), first.map((h) => h.id));
-
-      asset.currentVersion = 'v2';
-      await again.open();
-      expect(asset.loads, loads + 1);
-      expect(again.headers(SongPool.official).length, first.length);
-    });
 
     test('ponowne open odświeża to samo repozytorium', () async {
       final String id = repo.headers(SongPool.official).first.id;
@@ -180,10 +181,9 @@ void main(){
       expect(repo.header(id), isNotNull);
     });
 
-    test('nagłówki z bazy jak z pliku', (){
-      final Map songs = json['official'];
+    test('nagłówki z bazy jak z YAML-i', (){
       for(final header in repo.headers(SongPool.official).take(200)){
-        final expected = SongHeader.fromSongMap(header.id, SongPool.official, songs[header.id]['song']);
+        final expected = SongHeader.fromSongMap(header.id, SongPool.official, yamlSongs[header.id]!);
         expect(header.title, expected.title);
         expect(header.authors, expected.authors);
         expect(header.tags, expected.tags);
@@ -197,7 +197,7 @@ void main(){
     test('kody całej puli w kolejności śpiewnika', () async {
       final codes = await repo.allCodes(SongPool.hidden);
       expect(codes.keys, repo.headers(SongPool.hidden).map((h) => h.id));
-      expect(jsonDecode(codes.values.first), json['conf'][codes.keys.first]['song']);
+      expect(jsonDecode(codes.values.first), yamlSongs[codes.keys.first]);
       expect((await repo.allCodes(SongPool.own)).keys, ['own-1']);
     });
 

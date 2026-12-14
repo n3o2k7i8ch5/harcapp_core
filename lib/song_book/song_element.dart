@@ -1,4 +1,4 @@
-import 'song_core.dart';
+import 'song_map_keys.dart';
 
 class SongElement{
   String _text;
@@ -14,7 +14,7 @@ class SongElement{
 
   String getText({bool withTabs=false}){
     if(withTabs)
-      return SongCore.TAB_CHAR + _text.replaceAll('\n', '\n${SongCore.TAB_CHAR}');
+      return kSongTabChar + _text.replaceAll('\n', '\n${kSongTabChar}');
    return _text;
   }
 

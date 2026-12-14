@@ -3,29 +3,35 @@ import 'dart:io';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/import_hrcpsng.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/source/published_songs_db_file.dart';
+import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
 import 'package:path/path.dart' as p;
 
 import 'similarity.dart';
 
-/// Piosenki już w apce, do porównań. Ten sam parser, co strona — refren
-/// z osobnego pola wchodzi do tekstu tak samo, jak w zgłoszeniu. Śpiewnik
-/// ze zdublowanym id się nie wczytuje: porównania i `finalize` idą po id.
+/// Piosenki już w apce, do porównań — z pliku bazy śpiewnika, tym samym
+/// parserem, co strona: refren z osobnego pola wchodzi do tekstu tak samo,
+/// jak w zgłoszeniu.
 SongBook loadBook(String path) {
-  final file = File(path);
-  if (!file.existsSync()) {
+  if (!File(path).existsSync()) {
     throw FileSystemException('Nie znaleziono śpiewnika', path);
   }
+  final List<PublishedSongEntry> entries;
   try {
-    final (official, hidden) = importHrcpsng(file.readAsStringSync(), allowDuplicateIds: false);
-    return SongBook([...official, ...hidden]);
-  } on HrcpsngDuplicateIdError catch (e) {
+    entries = PublishedSongsDbFile.read(path);
+  } on Object catch (e) {
     throw FileSystemException(
-        'W published_songs są zdublowane id (${e.ids.join(', ')}) — napraw plik: pod każdym id ma być '
-        'jedna piosenka. Do tego czasu śpiewnik się nie wczyta',
-        path);
-  } on HrcpsngImportError catch (e) {
-    throw FileSystemException('Śpiewnik: ${e.message}', path);
+        'To nie plik bazy śpiewnika (pobrany z LFS? `git lfs pull`): $e', path);
   }
+  final songs = <SongRaw>[];
+  for (final (pool: _, :id, :song) in entries) {
+    try {
+      songs.add(SongRaw.fromApiRespMap(id, song));
+    } on Object catch (e) {
+      throw FileSystemException('Śpiewnik: nie da się odczytać piosenki $id ($e)', path);
+    }
+  }
+  return SongBook(songs);
 }
 
 /// Nadaje zdublowanym id sufiks `~2`, `~3`… **w piosenkach**, zanim cokolwiek
@@ -95,15 +101,16 @@ List<SongRaw> readHrcpsng(String path) {
   }
 }
 
-/// `assets/songs/published_songs.hrcpsng` szukane w górę. Inna ścieżka — `--songs-db`.
+/// Plik bazy śpiewnika (`PublishedSongsYaml.dbFile`) szukany w górę. Inna
+/// ścieżka — `--songs-db`.
 String defaultSongsDbPath() {
   var dir = Directory.current;
   for (var i = 0; i < 8; i++) {
-    final here = File(p.join(dir.path, 'assets', 'songs', 'published_songs.hrcpsng'));
+    final here = File(p.join(dir.path, PublishedSongsYaml.dbFile));
     if (here.existsSync()) return here.path;
     dir = dir.parent;
   }
-  return p.join('assets', 'songs', 'published_songs.hrcpsng');
+  return PublishedSongsYaml.dbFile;
 }
 
 /// Poprawka do podmiany w `published_songs`: id w apce, tytuł po poprawce i czy cel

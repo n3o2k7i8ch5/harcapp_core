@@ -1,31 +1,32 @@
-// Śpiewnik: pliki YAML (songs/official, songs/hidden) → plik dla apki i strony.
+// Śpiewnik: pliki YAML (songs/official, songs/hidden) → plik bazy dla apki i strony.
 //
-//   dart run tool/published_songs.dart build            YAML → assets/songs/published_songs.hrcpsng (+ .version)
+//   dart run tool/published_songs.dart build            YAML → assets/songs/published_songs.db (+ .version), gdy coś się zmieniło
 //   dart run tool/published_songs.dart import X.hrcpsng YAML z piosenek pliku (nowe i podmiany po id), potem build
-//   dart run tool/published_songs.dart check            czy plik dla apki zgadza się z YAML-ami
+//   dart run tool/published_songs.dart check            czy plik bazy zgadza się z YAML-ami
 //
-// Odpalane z korzenia harcapp_core.
+// Odpalane z korzenia harcapp_core. Plik bazy jest w git LFS (`git lfs install`).
 
 import 'dart:convert';
 import 'dart:io';
 
 import 'package:harcapp_core/song_book/hrcpsng_sections.dart';
 import 'package:harcapp_core/song_book/song_pool.dart';
+import 'package:harcapp_core/song_book/source/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
 
-void main(List<String> args){
+Future<void> main(List<String> args) async {
   if(args.isEmpty){
     stderr.writeln('Użycie: dart run tool/published_songs.dart build | check | import <plik.hrcpsng>...');
     exit(64);
   }
   try {
     switch(args.first){
-      case 'build': _build();
+      case 'build': await _build();
       case 'check': _check();
       case 'import':
         if(args.length < 2) throw const _Stop('Podaj plik(i) .hrcpsng.');
         for(final path in args.skip(1)) _import(path);
-        _build();
+        await _build();
       default: throw _Stop('Nieznane polecenie: ${args.first}');
     }
   } on _Stop catch(e){
@@ -33,6 +34,9 @@ void main(List<String> args){
     exit(1);
   } on SongFileError catch(e){
     stderr.writeln('Zły plik piosenki — $e');
+    exit(1);
+  } on FormatException catch(e){
+    stderr.writeln('Zła piosenka — ${e.message}');
     exit(1);
   }
 }
@@ -42,26 +46,37 @@ class _Stop implements Exception{
   const _Stop(this.message);
 }
 
-String _generated(){
+PublishedSongsYaml _read(){
   final PublishedSongsYaml book = PublishedSongsYaml.read('.');
   stdout.writeln('Piosenki: ${book.official.length} oficjalnych, ${book.hidden.length} ukrytych.');
-  return book.toHrcpsng();
+  return book;
 }
 
-void _build(){
-  final String hrcpsng = _generated();
-  File(PublishedSongsYaml.assetFile).writeAsStringSync(hrcpsng);
-  File(PublishedSongsYaml.versionFile).writeAsStringSync('${PublishedSongsYaml.versionOf(hrcpsng)}\n');
-  stdout.writeln('Zapisano ${PublishedSongsYaml.assetFile}.');
+/// Czy plik bazy i plik wersji mają wersję [version].
+bool _upToDate(String version){
+  final File versionFile = File(PublishedSongsYaml.versionFile);
+  return PublishedSongsDbFile.versionIn(PublishedSongsYaml.dbFile) == version &&
+      versionFile.existsSync() && versionFile.readAsStringSync().trim() == version;
+}
+
+/// Bez zmian w piosenkach plik bazy zostaje nietknięty — każdy zapis to nowy
+/// obiekt w LFS.
+Future<void> _build() async {
+  final PublishedSongsYaml book = _read();
+  final String version = PublishedSongsDbFile.versionOf(book);
+  if(_upToDate(version)){
+    stdout.writeln('Bez zmian.');
+    return;
+  }
+  await PublishedSongsDbFile.build(book, PublishedSongsYaml.dbFile);
+  File(PublishedSongsYaml.versionFile).writeAsStringSync('$version\n');
+  stdout.writeln('Zapisano ${PublishedSongsYaml.dbFile}.');
 }
 
 void _check(){
-  final String hrcpsng = _generated();
-  final File asset = File(PublishedSongsYaml.assetFile);
-  final File version = File(PublishedSongsYaml.versionFile);
-  if(!asset.existsSync() || asset.readAsStringSync() != hrcpsng ||
-     !version.existsSync() || version.readAsStringSync().trim() != PublishedSongsYaml.versionOf(hrcpsng))
-    throw const _Stop('Plik dla apki nie zgadza się z YAML-ami — odpal: dart run tool/published_songs.dart build');
+  final PublishedSongsYaml book = _read();
+  if(!_upToDate(PublishedSongsDbFile.versionOf(book)))
+    throw const _Stop('Plik bazy nie zgadza się z YAML-ami — odpal: dart run tool/published_songs.dart build');
   stdout.writeln('Zgadza się.');
 }
 

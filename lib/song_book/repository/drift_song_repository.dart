@@ -1,11 +1,9 @@
 import 'dart:convert';
 
 import 'package:drift/drift.dart';
-import 'package:drift_flutter/drift_flutter.dart';
-import 'package:flutter/foundation.dart';
 
 import '../source/published_songs_asset.dart';
-import 'published_song_rows.dart';
+import 'published_song_db_native.dart' if (dart.library.js_interop) 'published_song_db_web.dart';
 import 'song_db.dart';
 import 'song_repository.dart';
 import 'tmp_own_songs.dart';
@@ -15,35 +13,30 @@ export 'song_db.dart' show SongDb;
 export 'song_repository.dart';
 export 'tmp_own_songs.dart' show TmpOwnSongStore, TmpNoOwnSongStore;
 
-/// [SongRepository] na bazie drift (SQLite) — w apce.
-/// Śpiewnik siedzi w bazie — przy [open] wgrywany z [PublishedSongsAsset], gdy
-/// zmieniła się jego wersja. W pamięci zostają tylko nagłówki.
+/// [SongRepository] na bazie drift (SQLite; na webie SQLite w WebAssembly).
+/// Śpiewnik to gotowy plik bazy z assetów, budowany z YAML-i — repozytorium
+/// tylko z niego czyta. W pamięci zostają tylko nagłówki.
 ///
-/// Własne piosenki na razie w [TmpOwnSongs] (plik, w pamięci) — do bazy
-/// przejdą w MR3.
+/// Własne piosenki na razie w [TmpOwnSongs] (plik, w pamięci) — do osobnej
+/// bazy przejdą w MR3.
 class DriftSongRepository implements SongRepository{
 
-  static const String _infoVersion = 'book_version';
-  static const String _infoErrors = 'book_errors';
-
-  final SongDb? _db;
-  final PublishedSongsAsset? _book;
+  final Future<SongDb> Function()? _openBook;
   final TmpOwnSongs _own;
+  SongDb? _db;
 
-  /// [db] i [book] razem — śpiewnik; bez nich same własne piosenki (wątek
-  /// synchronizacji).
+  /// [openBook] otwiera bazę śpiewnika (zwykle [openBundledBook]); bez niego
+  /// same własne piosenki (wątek synchronizacji).
   DriftSongRepository({
-    SongDb? db,
-    PublishedSongsAsset? book,
+    Future<SongDb> Function()? openBook,
     TmpOwnSongStore ownStore = const TmpNoOwnSongStore(),
-  }): assert((db == null) == (book == null)),
-      _db = db, _book = book, _own = TmpOwnSongs(ownStore);
+  }): _openBook = openBook, _own = TmpOwnSongs(ownStore);
 
-  /// Baza śpiewnika apki w pliku na urządzeniu — zostaje między
-  /// uruchomieniami, a śpiewnik wgrywa się do niej od nowa tylko po zmianie
-  /// wersji. Strona bazy nie ma: trzyma cały śpiewnik w pamięci, więc czyta
-  /// plik wprost ([publishedSongEntriesOf]).
-  static SongDb openDb() => SongDb(driftDatabase(name: 'songs'));
+  /// Baza śpiewnika z assetów `harcapp_core`. W apce kopia w pliku [path],
+  /// podmieniana, gdy w assetach jest nowsza wersja; na stronie w pamięci
+  /// ([path] niepotrzebne; potrzebny `sqlite3.wasm` w katalogu `web/`).
+  static Future<SongDb> openBundledBook({String? path}) =>
+      openPublishedSongDb(PublishedSongsAsset.bundled(), path: path);
 
   List<SongHeader> _official = const [];
   List<SongHeader> _hidden = const [];
@@ -53,27 +46,16 @@ class DriftSongRepository implements SongRepository{
   @override
   List<String> get errors => List.unmodifiable([..._bookErrors, ..._own.errors]);
 
+  /// Śpiewnik otwiera się raz (zmienia się tylko z aktualizacją apki);
+  /// kolejne wywołania odświeżają spis i własne piosenki.
   @override
   Future<void> open() async {
-    final SongDb? db = _db;
-    if(db != null){
-      await _importIfChanged(db, _book!);
+    final Future<SongDb> Function()? openBook = _openBook;
+    if(openBook != null){
+      final SongDb db = _db ??= await openBook();
       await _loadHeaders(db);
     }
     await _own.load();
-  }
-
-  Future<void> _importIfChanged(SongDb db, PublishedSongsAsset book) async {
-    final String? version = await book.version();
-    if(version == null || version == await db.readImportState(_infoVersion)) return;
-    // W osobnym wątku: odczyt 5 MB śpiewnika zamroziłby apkę.
-    final PublishedSongRows rows = await compute(PublishedSongRows.parse, await book.load());
-    await db.transaction(() async {
-      await db.delete(db.songs).go();
-      await db.batch((b) => b.insertAll(db.songs, rows.songs));
-      await db.writeImportState(_infoErrors, jsonEncode(rows.errors));
-      await db.writeImportState(_infoVersion, version);
-    });
   }
 
   Future<void> _loadHeaders(SongDb db) async {
@@ -83,14 +65,18 @@ class DriftSongRepository implements SongRepository{
       ..orderBy([OrderingTerm.asc(t.position)]);
     final List<SongHeader> official = [], hidden = [];
     final Map<String, SongHeader> byId = {};
+    final List<String> errors = [];
     for(final row in await query.get()){
       final String id = row.read(t.id)!;
-      final SongPool pool = t.pool.converter.fromSql(row.read(t.pool)!);
-      final SongHeader header = SongHeader.fromSongMap(id, pool, jsonDecode(row.read(t.headerMap)!), hasChords: row.read(t.hasChords));
-      (pool == SongPool.hidden? hidden: official).add(header);
-      byId[id] = header;
+      try {
+        final SongPool pool = t.pool.converter.fromSql(row.read(t.pool)!);
+        final SongHeader header = SongHeader.fromSongMap(id, pool, jsonDecode(row.read(t.headerMap)!), hasChords: row.read(t.hasChords));
+        (pool == SongPool.hidden? hidden: official).add(header);
+        byId[id] = header;
+      } on Object {
+        errors.add(id);
+      }
     }
-    final List<String> errors = List<String>.from(jsonDecode(await db.readImportState(_infoErrors)??'[]'));
     // Podmiana na końcu, bez `await` po drodze — przy odświeżaniu nikt nie
     // zobaczy pustego spisu.
     _official = official;
@@ -100,7 +86,11 @@ class DriftSongRepository implements SongRepository{
   }
 
   @override
-  Future<void> close() async => _db?.close();
+  Future<void> close() async {
+    final SongDb? db = _db;
+    _db = null;
+    await db?.close();
+  }
 
   @override
   List<SongHeader> headers(SongPool pool) => switch(pool){

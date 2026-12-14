@@ -34,17 +34,6 @@ void main() {
         throwsA(isA<HrcpsngDuplicateIdError>().having((e) => e.ids, 'ids', [a.id])));
   });
 
-  test('published_songs ze zdublowanym id: błąd z listą id i śpiewnik się nie wczytuje', () {
-    final path = p.join(tempDir().path, 'published_songs.hrcpsng');
-    final song = jsonEncode({'song': sampleSong(title: 'Barka').toApiJsonMap(withId: false), 'index': 0});
-    File(path).writeAsStringSync('{"official":{"o!_barka":$song,"o!_barka":$song},"conf":{}}');
-    expect(
-      () => loadBook(path),
-      throwsA(isA<FileSystemException>().having((e) => e.message, 'message',
-          allOf(contains('W published_songs są zdublowane id (o!_barka)'), contains('napraw plik')))),
-    );
-  });
-
   test('assignUniqueIds: sufiks w piosence, nie tylko w pliku', () async {
     final a = classify(msgFrom(await completeEmail()), book: SongBook.empty).song!;
     final b = classify(msgFrom(await completeEmail()), book: SongBook.empty).song!;

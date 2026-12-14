@@ -6,6 +6,7 @@ import 'package:harcapp_core/song_book/import_hrcpsng.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 
+import '../published_songs_fixture.dart';
 import 'perturbations.dart';
 
 /// Pary ze śpiewnika, które są tą samą piosenką pod innym tytułem albo
@@ -101,10 +102,7 @@ void main() {
   late final SimilarityIndex<SongRaw> index;
 
   setUpAll(() {
-    final (official, hidden) = importHrcpsng(
-      File('assets/songs/published_songs.hrcpsng').readAsStringSync(),
-    );
-    book = [...official, ...hidden];
+    book = publishedSongRaws();
     index = SimilarityIndex(book);
   });
 
@@ -115,13 +113,10 @@ void main() {
   test(
     'ponowny import: każda piosenka znajduje w śpiewniku siebie, bez różnic',
     () {
-      // Ten sam plik wczytany drugi raz — jak przy imporcie `published_songs` do
+      // Śpiewnik wczytany drugi raz — jak przy imporcie śpiewnika do
       // warsztatu na stronie: inne obiekty, ta sama treść.
-      final (official, hidden) = importHrcpsng(
-        File('assets/songs/published_songs.hrcpsng').readAsStringSync(),
-      );
       final notFound = [
-        for (final song in [...official, ...hidden])
+        for (final song in publishedSongRaws())
           if (index.matches(SongProfile(song)).firstOrNull case final best
               when best?.song.id != song.id ||
                   best?.level != MatchLevel.identical)

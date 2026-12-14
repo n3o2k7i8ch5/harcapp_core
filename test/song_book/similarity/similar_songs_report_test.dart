@@ -1,9 +1,10 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+
+import '../published_songs_fixture.dart';
 
 const _report = 'tool/similar_songs.md';
 
@@ -20,10 +21,7 @@ void main() {
             ? 'ustaw WRITE_SIMILAR_SONGS=1, żeby przepisać raport'
             : false,
     () {
-      final (official, hidden) = importHrcpsng(
-        File('assets/songs/published_songs.hrcpsng').readAsStringSync(),
-      );
-      final book = [...official, ...hidden];
+      final book = publishedSongRaws();
       final index = SimilarityIndex<SongRaw>(book);
       final at = {for (var i = 0; i < book.length; i++) book[i]: i};
 
@@ -80,7 +78,7 @@ void main() {
             ..writeln('# Podobne piosenki w śpiewniku')
             ..writeln()
             ..writeln(
-              'Zestawy piosenek z `assets/songs/published_songs.hrcpsng`, które łączy treść: ta sama piosenka',
+              'Zestawy piosenek ze śpiewnika (`songs/`), które łączy treść: ta sama piosenka',
             )
             ..writeln(
               'pod kilkoma tytułami albo w kilku wersjach (do scalenia?), warianty i przeróbki.',
