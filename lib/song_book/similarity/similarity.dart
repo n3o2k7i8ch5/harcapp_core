@@ -15,7 +15,7 @@
 ///    dowodami. Tekst rozstrzyga, tytuł tylko opisuje: ta sama treść pod
 ///    innym tytułem to ta sama piosenka, a ten sam tytuł nad inną treścią —
 ///    nie.
-/// 4. [SongIndex] — tanio wybiera kandydatów, dokładnie porównuje tylko ich.
+/// 4. [SimilarityIndex] — tanio wybiera kandydatów, dokładnie porównuje tylko ich.
 library;
 
 export 'src/evidence.dart'
@@ -35,7 +35,7 @@ export 'src/evidence.dart'
         SimilarityList,
         compare,
         similaritiesText;
-export 'src/index.dart' show SongIndex, SongIdIndex, SongIdLookup, SongMatch, MatchSource, compareSongMatches, correctionTargetOf, correctionTargetLookupOf, IdLookup, IdHit;
+export 'src/similarity_index.dart' show SimilarityIndex, SongIdIndex, SongIdLookup, SongMatch, MatchSource, compareSongMatches, correctionTargetOf, correctionTargetLookupOf, IdLookup, IdHit;
 export 'src/level.dart' show MatchLevel, levelOf, similarityScore, similaritiesToShow, sameChordsUpToOrder;
 export 'src/normalize.dart' show textWords, pct;
 export 'src/profile.dart' show SongProfile;

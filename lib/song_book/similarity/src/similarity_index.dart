@@ -63,7 +63,7 @@ int compareSongMatches(SongMatch a, SongMatch b) {
   return b.score.compareTo(a.score);
 }
 
-/// Jak [SongIndex.lookupId] trafiło. Id ma postać `o!_tytuł@wykonawca`,
+/// Jak [SimilarityIndex.lookupId] trafiło. Id ma postać `o!_tytuł@wykonawca`,
 /// a zmiana wykonawcy w apce zmienia id — zgłoszenie bywa sprzed niej.
 enum IdLookup {
   /// Dokładnie to id — fakt.
@@ -75,7 +75,7 @@ enum IdLookup {
   ambiguous,
 }
 
-/// Wynik [SongIndex.lookupId]: piosenki i to, **jak** je znaleziono.
+/// Wynik [SimilarityIndex.lookupId]: piosenki i to, **jak** je znaleziono.
 class IdHit<T extends SongCore> {
   final IdLookup how;
   /// [IdLookup.exact] i [IdLookup.withoutPerformer]: wszystkie pod znalezionym
@@ -88,7 +88,7 @@ class IdHit<T extends SongCore> {
   bool get isGuessed => how != IdLookup.exact;
 }
 
-/// Wyszukiwanie po id — wspólne dla pełnego indeksu ([SongIndex]) i samego
+/// Wyszukiwanie po id — wspólne dla pełnego indeksu ([SimilarityIndex]) i samego
 /// indeksu id ([SongIdIndex]), żeby [correctionTargetLookupOf] działało
 /// z każdym z nich tak samo.
 abstract interface class SongIdLookup<T extends SongCore> {
@@ -99,7 +99,7 @@ abstract interface class SongIdLookup<T extends SongCore> {
 /// o id (kolizje przy imporcie): zbudowanie go to kilka wpisów do map na
 /// piosenkę, a nie odcisk całego tekstu.
 ///
-/// [SongIndex] trzyma taki indeks w środku — reguły wyszukiwania po id są
+/// [SimilarityIndex] trzyma taki indeks w środku — reguły wyszukiwania po id są
 /// jedne, niezależnie od tego, którego indeksu używasz.
 class SongIdIndex<T extends SongCore> implements SongIdLookup<T> {
   final List<T> songs;
@@ -184,7 +184,7 @@ class SongIdIndex<T extends SongCore> implements SongIdLookup<T> {
 /// każdego porównujemy dokładnie ([compare]). Przy 2,5 tys. piosenek
 /// i przeliczaniu z każdym znakiem w edytorze to jest różnica między
 /// „nie widać” a „zacina się”.
-class SongIndex<T extends SongCore> implements SongIdLookup<T> {
+class SimilarityIndex<T extends SongCore> implements SongIdLookup<T> {
   /// Tylu najbliższych po słowach porównujemy dokładnie, choćby byli daleko.
   static const int _nearest = 10;
   /// …a ponad nich każdego, kto jest przynajmniej tak blisko (Jaccard słów
@@ -209,7 +209,7 @@ class SongIndex<T extends SongCore> implements SongIdLookup<T> {
   /// jest prawie całym kosztem budowy (mapy to ułamek), więc kto trzyma
   /// odciski z poprzedniego razu, podaje je tu i odbudowa po zmianie jednej
   /// piosenki kosztuje tyle, co odcisk tej jednej.
-  SongIndex(this.songs, {SongProfile Function(T song)? profileOf})
+  SimilarityIndex(this.songs, {SongProfile Function(T song)? profileOf})
       : profiles = [],
         ids = SongIdIndex._empty(songs) {
     final of = profileOf ?? SongProfile.new;
@@ -218,7 +218,7 @@ class SongIndex<T extends SongCore> implements SongIdLookup<T> {
     }
   }
 
-  SongIndex._empty(this.songs)
+  SimilarityIndex._empty(this.songs)
       : profiles = [],
         ids = SongIdIndex._empty(songs);
 
@@ -226,9 +226,9 @@ class SongIndex<T extends SongCore> implements SongIdLookup<T> {
   /// osobnego wątku, a odciski 2,5 tys. piosenek, odwrócony indeks słów
   /// i ich wagi liczone jednym ciągiem zamroziłyby stronę na start; tak strona
   /// żyje, a indeks dochodzi w tle.
-  static Future<SongIndex<T>> inSlices<T extends SongCore>(List<T> songs,
+  static Future<SimilarityIndex<T>> inSlices<T extends SongCore>(List<T> songs,
       {Duration slice = const Duration(milliseconds: 12)}) async {
-    final index = SongIndex<T>._empty(songs);
+    final index = SimilarityIndex<T>._empty(songs);
     final sw = Stopwatch()..start();
     Future<void> yieldIfDue() async {
       if (sw.elapsed < slice) return;
@@ -392,7 +392,7 @@ class SongIndex<T extends SongCore> implements SongIdLookup<T> {
 /// śladu piosenkomatu i `basedOnSongId` z JSON-a piosenki (piosenka własna
 /// pamięta, z czego powstała). Sama kolizja id deklaracją **nie jest** — nowa
 /// piosenka o zajętym id to konflikt, nie poprawka; o nim mówi dowód
-/// [SameId] w [SongIndex.matches].
+/// [SameId] w [SimilarityIndex.matches].
 T? correctionTargetOf<T extends SongCore>(SongCore song, SongIdLookup<T> index) =>
     correctionTargetLookupOf(song, index)?.song;
 

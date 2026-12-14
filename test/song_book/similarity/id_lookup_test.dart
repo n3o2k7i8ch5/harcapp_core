@@ -22,17 +22,17 @@ SongRaw _correctionOf(String targetId) => _song('o!_barka_poprawiona')
 
 void main() {
   group(
-    'SongIndex.lookupId: jedno wyszukiwanie po id, z informacją jak trafiło',
+    'SimilarityIndex.lookupId: jedno wyszukiwanie po id, z informacją jak trafiło',
     () {
       test('dokładnie to id → fakt', () {
-        final index = SongIndex<SongRaw>([_song('o!_barka@sdm')]);
+        final index = SimilarityIndex<SongRaw>([_song('o!_barka@sdm')]);
         final hit = index.lookupId('o!_barka@sdm')!;
         expect(hit.how, IdLookup.exact);
         expect(hit.isGuessed, isFalse);
       });
 
       test('id sprzed zmiany wykonawcy → trafienie bez @wykonawca, domysł', () {
-        final index = SongIndex<SongRaw>([_song('o!_barka@sdm')]);
+        final index = SimilarityIndex<SongRaw>([_song('o!_barka@sdm')]);
         final hit = index.lookupId('o!_barka@dom')!;
         expect(hit.how, IdLookup.withoutPerformer);
         expect(hit.isGuessed, isTrue);
@@ -42,7 +42,7 @@ void main() {
       test(
         'bez wykonawcy pasuje kilka różnych → niejednoznaczne, nic nie wybieramy',
         () {
-          final index = SongIndex<SongRaw>([
+          final index = SimilarityIndex<SongRaw>([
             _song('o!_barka@sdm'),
             _song('o!_barka@zespol'),
           ]);
@@ -61,7 +61,7 @@ void main() {
       );
 
       test('nic nie pasuje, puste id → brak', () {
-        final index = SongIndex<SongRaw>([_song('o!_barka@sdm')]);
+        final index = SimilarityIndex<SongRaw>([_song('o!_barka@sdm')]);
         expect(index.lookupId('o!_inna'), isNull);
         expect(index.lookupId(''), isNull);
       });
@@ -72,7 +72,7 @@ void main() {
     'correctionTargetLookupOf: cel poprawki razem ze znacznikiem domysłu',
     () {
       test('dokładne id → nie domysł', () {
-        final index = SongIndex<SongRaw>([_song('o!_barka@sdm')]);
+        final index = SimilarityIndex<SongRaw>([_song('o!_barka@sdm')]);
         final found =
             correctionTargetLookupOf(_correctionOf('o!_barka@sdm'), index)!;
         expect(found.song.id, 'o!_barka@sdm');
@@ -80,7 +80,7 @@ void main() {
       });
 
       test('id sprzed zmiany wykonawcy → domysł', () {
-        final index = SongIndex<SongRaw>([_song('o!_barka@sdm')]);
+        final index = SimilarityIndex<SongRaw>([_song('o!_barka@sdm')]);
         final found =
             correctionTargetLookupOf(_correctionOf('o!_barka@dom'), index)!;
         expect(found.song.id, 'o!_barka@sdm');
@@ -94,7 +94,7 @@ void main() {
       test(
         'cel zgadnięty przez piosenkomat → domysł, choć id pasuje dokładnie',
         () {
-          final index = SongIndex<SongRaw>([_song('o!_barka@sdm')]);
+          final index = SimilarityIndex<SongRaw>([_song('o!_barka@sdm')]);
           final song = _song('o!_barka_poprawiona')
             ..piosenkomatData = PiosenkomatData(
               kind: SubmissionKind.correction,
@@ -113,7 +113,7 @@ void main() {
       );
 
       test('niejednoznaczne → brak celu', () {
-        final index = SongIndex<SongRaw>([
+        final index = SimilarityIndex<SongRaw>([
           _song('o!_barka@sdm'),
           _song('o!_barka@zespol'),
         ]);
@@ -125,7 +125,7 @@ void main() {
     },
   );
 
-  group('SongIdIndex: same id, te same reguły co w SongIndex', () {
+  group('SongIdIndex: same id, te same reguły co w SimilarityIndex', () {
     test('lookupId daje to samo, co pełny indeks', () {
       final songs = [
         _song('o!_barka@sdm'),
@@ -133,7 +133,7 @@ void main() {
         _song('o!_inna@x'),
       ];
       final ids = SongIdIndex<SongRaw>(songs);
-      final full = SongIndex<SongRaw>(songs);
+      final full = SimilarityIndex<SongRaw>(songs);
       for (final id in [
         'o!_barka@sdm',
         'o!_barka@nikt',
@@ -170,11 +170,11 @@ void main() {
     });
   });
 
-  group('SongIndex(profileOf:): gotowe odciski zamiast liczenia od nowa', () {
+  group('SimilarityIndex(profileOf:): gotowe odciski zamiast liczenia od nowa', () {
     test('podany odcisk trafia do indeksu bez przeliczania', () {
       final song = _song('o!_barka@sdm');
       final profile = SongProfile(song);
-      final index = SongIndex<SongRaw>([song], profileOf: (_) => profile);
+      final index = SimilarityIndex<SongRaw>([song], profileOf: (_) => profile);
       expect(index.profiles.single, same(profile));
     });
 
@@ -184,8 +184,8 @@ void main() {
         _song('o!_b', title: 'Barka'),
       ];
       final cached = {for (final s in songs) s: SongProfile(s)};
-      final fresh = SongIndex<SongRaw>(songs);
-      final reused = SongIndex<SongRaw>(songs, profileOf: (s) => cached[s]!);
+      final fresh = SimilarityIndex<SongRaw>(songs);
+      final reused = SimilarityIndex<SongRaw>(songs, profileOf: (s) => cached[s]!);
       final probe = SongProfile(_song('o!_c', title: 'Barka'));
       expect(
         reused.matches(probe).map((m) => m.song),

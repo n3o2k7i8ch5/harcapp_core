@@ -50,7 +50,7 @@ class BatchMatch extends SongMatch<SongRaw> {
 }
 
 /// Piosenki już w apce.
-class SongBook extends SongIndex<SongRaw> {
+class SongBook extends SimilarityIndex<SongRaw> {
   SongBook(super.songs);
 
   static final SongBook empty = SongBook(const []);

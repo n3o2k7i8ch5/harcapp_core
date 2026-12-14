@@ -98,14 +98,14 @@ const _unrelated = [
 
 void main() {
   late final List<SongRaw> book;
-  late final SongIndex<SongRaw> index;
+  late final SimilarityIndex<SongRaw> index;
 
   setUpAll(() {
     final (official, conf) = importHrcpsng(
       File('assets/songs/all_songs.hrcpsng').readAsStringSync(),
     );
     book = [...official, ...conf];
-    index = SongIndex(book);
+    index = SimilarityIndex(book);
   });
 
   MatchLevel? between(String a, String b) => levelOf(

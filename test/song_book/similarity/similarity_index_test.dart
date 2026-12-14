@@ -28,7 +28,7 @@ SongRaw song(
 }
 
 void main() {
-  final app = SongIndex<SongRaw>([
+  final app = SimilarityIndex<SongRaw>([
     song('o!_ognisko@zespol', 'Płonie ognisko', _ognisko),
     song('o!_morze', 'Morze', _morze, hidTitles: ['Żagle']),
     song('o!_gory', 'Góry', _gory),
@@ -41,7 +41,7 @@ void main() {
       song('o!_gory', 'Góry', _gory),
     ];
     // Porcja zero: oddaje wątek po każdej piosence i każdym słowie.
-    final sliced = await SongIndex.inSlices(songs, slice: Duration.zero);
+    final sliced = await SimilarityIndex.inSlices(songs, slice: Duration.zero);
     for (final probe in [
       song('x', 'Inaczej', _ognisko),
       song('x', 'Morze', 'nic'),
@@ -55,11 +55,11 @@ void main() {
     }
   });
 
-  group('SongIndex.byId / allById:', () {
+  group('SimilarityIndex.byId / allById:', () {
     test(
       'allById daje wszystkie pod jednym id — w warsztacie id się powtarza',
       () {
-        final index = SongIndex<SongRaw>([
+        final index = SimilarityIndex<SongRaw>([
           song('x', 'Pierwsza', _ognisko),
           song('y', 'Inna', _morze),
           song('x', 'Druga', _gory),
@@ -83,7 +83,7 @@ void main() {
     });
   });
 
-  group('SongIndex.matches:', () {
+  group('SimilarityIndex.matches:', () {
     test('wszystkie trafienia, od najsilniejszego — tekst przed tytułem', () {
       // Ten sam tytuł co „Morze”, tekst z „Ogniska” i jeden wers więcej.
       final probe = SongProfile(
@@ -111,7 +111,7 @@ void main() {
     });
 
     test('w obrębie poziomu i między poziomami — bliższy tekst wyżej', () {
-      final index = SongIndex<SongRaw>([
+      final index = SimilarityIndex<SongRaw>([
         song(
           'b',
           'Ognisko B',
@@ -131,7 +131,7 @@ void main() {
 
     test('exclude wyłącza wskazane piosenki, np. samą siebie', () {
       final self = song('o!_gory', 'Góry', _gory);
-      final index = SongIndex<SongRaw>([self, song('o!_gory2', 'Góry', _gory)]);
+      final index = SimilarityIndex<SongRaw>([self, song('o!_gory2', 'Góry', _gory)]);
       final got = index.matches(
         SongProfile(self),
         exclude: (s) => identical(s, self),
@@ -185,7 +185,7 @@ void main() {
         final a = song('a', '', '♪ ♪ ♪');
         final b = song('b', '', '♪ ♪ ♪');
         expect(SongProfile(a).words, isEmpty);
-        final got = SongIndex<SongRaw>([a]).matches(SongProfile(b));
+        final got = SimilarityIndex<SongRaw>([a]).matches(SongProfile(b));
         expect(got.single.level, MatchLevel.identical);
       },
     );
@@ -193,7 +193,7 @@ void main() {
     test('ten sam film YouTube łączy, choćby tekst spisano inaczej', () {
       final a = song('a', 'Pierwsza', _ognisko)..youtubeVideoId = 'abcdefghijk';
       final b = song('b', 'Druga', _gory)..youtubeVideoId = 'abcdefghijk';
-      final got = SongIndex<SongRaw>([a]).matches(SongProfile(b));
+      final got = SimilarityIndex<SongRaw>([a]).matches(SongProfile(b));
       expect(got.single.level, MatchLevel.related);
       expect(got.single.similarities.whereType<SameRecording>(), hasLength(1));
     });
@@ -219,7 +219,7 @@ void main() {
     });
   });
 
-  group('SongIndex.matches / matchTo:', () {
+  group('SimilarityIndex.matches / matchTo:', () {
     test('matches: najsilniejsze po treści, tytuł dopiero bez treści', () {
       String? first(String title, String text) =>
           app.matches(SongProfile(song('x', title, text))).firstOrNull?.song.id;
@@ -276,7 +276,7 @@ void main() {
 
     test('sama siebie nie jest własnym pierwowzorem', () {
       final self = song('o!_x', 'X', _gory)..basedOnSongId = 'o!_x';
-      expect(correctionTargetOf(self, SongIndex<SongRaw>([self])), isNull);
+      expect(correctionTargetOf(self, SimilarityIndex<SongRaw>([self])), isNull);
     });
 
     test(
@@ -287,16 +287,16 @@ void main() {
         // w niego, niezależnie od tego, kto jest pierwszy na liście.
         final a = song('o!_x', 'X', _gory);
         final b = song('o!_x', 'X poprawione', _gory)..basedOnSongId = 'o!_x';
-        expect(correctionTargetOf(b, SongIndex<SongRaw>([a, b])), same(a));
-        expect(correctionTargetOf(b, SongIndex<SongRaw>([b, a])), same(a));
-        expect(correctionTargetOf(b, SongIndex<SongRaw>([b])), isNull);
+        expect(correctionTargetOf(b, SimilarityIndex<SongRaw>([a, b])), same(a));
+        expect(correctionTargetOf(b, SimilarityIndex<SongRaw>([b, a])), same(a));
+        expect(correctionTargetOf(b, SimilarityIndex<SongRaw>([b])), isNull);
       },
     );
 
     test('puste basedOnSongId nie wskazuje piosenek bez id', () {
       final blank = song('', 'Bez id', _gory);
       final s = song('o!_y', 'Y', _morze)..basedOnSongId = '';
-      expect(correctionTargetOf(s, SongIndex<SongRaw>([blank])), isNull);
+      expect(correctionTargetOf(s, SimilarityIndex<SongRaw>([blank])), isNull);
     });
 
     test('nic nie pasuje → null', () {

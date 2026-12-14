@@ -24,7 +24,7 @@ void main() {
         File('assets/songs/all_songs.hrcpsng').readAsStringSync(),
       );
       final book = [...official, ...conf];
-      final index = SongIndex<SongRaw>(book);
+      final index = SimilarityIndex<SongRaw>(book);
       final at = {for (var i = 0; i < book.length; i++) book[i]: i};
 
       // Pary połączone treścią (tytuł i id same nie wystarczą).
