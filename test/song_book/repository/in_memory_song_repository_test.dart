@@ -3,7 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/repository/memory_song_repository.dart';
+import 'package:harcapp_core/song_book/repository/in_memory_song_repository.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
@@ -95,14 +95,14 @@ void main(){
     });
   });
 
-  group('MemorySongRepository', (){
+  group('InMemorySongRepository', (){
 
     late _FakeOwnStore store;
-    late MemorySongRepository repo;
+    late InMemorySongRepository repo;
 
     setUp(() async {
       store = _FakeOwnStore({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
-      repo = MemorySongRepository(loadBook: () async => SongBookData.parse(file), ownStore: store);
+      repo = InMemorySongRepository(loadBook: () async => SongBookData.parse(file), ownStore: store);
       await repo.open();
     });
 

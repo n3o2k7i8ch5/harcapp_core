@@ -13,19 +13,19 @@ export 'song_repository.dart';
 
 /// [SongRepository] trzymający cały śpiewnik w pamięci: piosenki śpiewnika
 /// z [SongBookData] i własne z [OwnSongStore].
-class MemorySongRepository implements SongRepository{
+class InMemorySongRepository implements SongRepository{
 
   final Future<SongBookData> Function() _loadBook;
   final OwnSongStore _ownStore;
 
-  MemorySongRepository({
+  InMemorySongRepository({
     required Future<SongBookData> Function() loadBook,
     OwnSongStore ownStore = const NoOwnSongStore(),
   }): _loadBook = loadBook, _ownStore = ownStore;
 
   /// Repozytorium z gotowych danych — wygodne w testach.
-  factory MemorySongRepository.fromData(SongBookData data, {OwnSongStore ownStore = const NoOwnSongStore()}) =>
-      MemorySongRepository(loadBook: () async => data, ownStore: ownStore);
+  factory InMemorySongRepository.fromData(SongBookData data, {OwnSongStore ownStore = const NoOwnSongStore()}) =>
+      InMemorySongRepository(loadBook: () async => data, ownStore: ownStore);
 
   List<SongSummary> _official = [];
   List<SongSummary> _conf = [];
