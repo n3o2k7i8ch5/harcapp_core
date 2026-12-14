@@ -1,11 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:crypto/crypto.dart';
 import 'package:yaml/yaml.dart';
 
 import '../../comm_classes/text_utils.dart';
-import '../hrcpsng_sections.dart';
 import '../song_pool.dart';
 
 /// Piosenka z pliku YAML: id i mapa piosenki (jak w `.hrcpsng`, bez id).
@@ -15,16 +13,17 @@ typedef YamlSong = (String id, Map<String, Object?> song);
 /// [officialDir] i [hiddenDir] (niejawne). Kolejność śpiewnika nie jest nigdzie
 /// zapisana: liczy się z tytułu ([compareSongTitles]).
 ///
-/// Z YAML-i powstaje [assetFile] — plik `.hrcpsng`, który apka i strona
-/// wgrywają do swojej bazy — i [versionFile], po którym poznają, że trzeba
-/// wgrać od nowa. Oba generowane, nie do ręcznej edycji.
+/// Z YAML-i powstaje [dbFile] — plik bazy, który apka i strona czytają —
+/// i [versionFile], po którym apka poznaje, że ma podmienić swoją kopię bazy
+/// (`PublishedSongsDbFile`). Oba generowane, nie do ręcznej edycji. Plik bazy
+/// jest w git LFS.
 ///
 /// Bez Fluttera: korzysta z tego też narzędzie (`tool/published_songs.dart`).
 class PublishedSongsYaml{
 
   static const String officialDir = 'songs/official';
   static const String hiddenDir = 'songs/hidden';
-  static const String assetFile = 'assets/songs/all_songs.hrcpsng';
+  static const String dbFile = 'assets/songs/all_songs.db';
   static const String versionFile = 'assets/songs/all_songs.version';
 
   static const String yamlExtension = '.yaml';
@@ -100,32 +99,6 @@ class PublishedSongsYaml{
     SongPool.conf => 'w $hiddenDir id zaczyna się od „oc!_”',
     SongPool.own => throw ArgumentError.value(pool),
   };
-
-  /// Plik `.hrcpsng` dla apki i strony: `{"official": {id: {"song": …,
-  /// "index": n}}, "conf": {…}}`, po jednej piosence na linię — czytelne
-  /// różnice w gicie.
-  String toHrcpsng(){
-    final StringBuffer out = StringBuffer('{');
-    void pool(String key, List<YamlSong> songs){
-      out.write('${jsonEncode(key)}:{');
-      for(int i=0; i<songs.length; i++){
-        final (id, song) = songs[i];
-        out.write('\n${jsonEncode(id)}:${jsonEncode({'song': song, 'index': i})}');
-        if(i < songs.length - 1) out.write(',');
-      }
-      out.write('\n}');
-    }
-    pool(kHrcpsngOfficialSection, official);
-    out.write(',\n');
-    pool(kHrcpsngHiddenSection, conf);
-    out.write('}\n');
-    return out.toString();
-  }
-
-  /// Wersja pliku `.hrcpsng` — po niej apka poznaje, że ma wgrać śpiewnik
-  /// do bazy od nowa.
-  static String versionOf(String hrcpsng) =>
-      sha256.convert(utf8.encode(hrcpsng)).toString().substring(0, 16);
 
 }
 

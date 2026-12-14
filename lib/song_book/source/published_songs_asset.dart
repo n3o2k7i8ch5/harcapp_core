@@ -1,27 +1,21 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
-import 'published_songs_yaml.dart';
-
-export 'published_songs_file.dart';
-
-/// Skąd wziąć śpiewnik: plik `.hrcpsng` generowany z YAML-i i jego wersja.
-/// Tylko treść pliku — co z nią zrobić, wie ten, kto czyta (baza apki,
-/// strona).
+/// Plik bazy śpiewnika z assetów (budowany z YAML-i) i jego wersja.
 abstract class PublishedSongsAsset{
 
-  /// Wersja śpiewnika. Inna niż wgrana — baza wgrywa śpiewnik od nowa.
-  /// `null` — brak pliku: baza zostaje, jaka jest.
+  /// Wersja śpiewnika. Inna niż w kopii apki — apka podmienia kopię.
+  /// `null` — brak pliku wersji: kopia zostaje, jaka jest.
   Future<String?> version();
 
-  /// Treść pliku (do odczytu: [publishedSongEntriesOf]).
-  Future<String> load();
+  /// Bajty pliku bazy.
+  Future<Uint8List> load();
 
   /// Plik z assetów `harcapp_core` — ten sam w apce i na stronie.
   factory PublishedSongsAsset.bundled() = _BundledPublishedSongsAsset;
 
-  /// Śpiewnik z treści pliku — testy.
-  factory PublishedSongsAsset.fromString(String hrcpsng) = _StringPublishedSongsAsset;
+  /// Śpiewnik z bajtów pliku bazy — testy.
+  factory PublishedSongsAsset.fromBytes(Uint8List bytes, {required String version}) = _BytesPublishedSongsAsset;
 
 }
 
@@ -38,18 +32,20 @@ class _BundledPublishedSongsAsset implements PublishedSongsAsset{
     }
   }
 
-  // Bez pamięci podręcznej rootBundle — 5 MB śpiewnika nie ma po co trzymać
-  // po odczycie.
   @override
-  Future<String> load() => rootBundle.loadString('$_dir/all_songs.hrcpsng', cache: false);
+  Future<Uint8List> load() async {
+    final ByteData data = await rootBundle.load('$_dir/all_songs.db');
+    return data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
+  }
 
 }
 
-class _StringPublishedSongsAsset implements PublishedSongsAsset{
-  final String hrcpsng;
-  _StringPublishedSongsAsset(this.hrcpsng);
+class _BytesPublishedSongsAsset implements PublishedSongsAsset{
+  final Uint8List bytes;
+  final String _version;
+  _BytesPublishedSongsAsset(this.bytes, {required String version}): _version = version;
   @override
-  Future<String?> version() async => PublishedSongsYaml.versionOf(hrcpsng);
+  Future<String?> version() async => _version;
   @override
-  Future<String> load() async => hrcpsng;
+  Future<Uint8List> load() async => bytes;
 }

@@ -68,7 +68,7 @@ abstract class PiosenkomatCommand extends Command<int> {
   void addForceFlag(String help) => argParser.addFlag('force', negatable: false, help: help);
 
   /// Tylko komendy, które porównują ze śpiewnikiem.
-  void addSongsDbOption() => argParser.addOption('songs-db', help: 'Ścieżka do all_songs.hrcpsng');
+  void addSongsDbOption() => argParser.addOption('songs-db', help: 'Ścieżka do pliku bazy śpiewnika (assets/songs/all_songs.db)');
 
   /// Bez `--push` komenda kończy na liście: mówi, co zrobiłoby `--push`.
   /// `true` = to był dry-run, dalej nie idziemy.

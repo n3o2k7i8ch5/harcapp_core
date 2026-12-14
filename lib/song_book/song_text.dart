@@ -1,5 +1,7 @@
-import 'song_core.dart';
+// Bez Fluttera: z tego liczy treść piosenki także generator śpiewnika.
+
 import 'song_element.dart';
+import 'song_map_keys.dart';
 
 /// Części piosenki z mapy JSON (jak w `.hrcpsng`), w kolejności śpiewania:
 /// `(tekst, chwyty, czy refren)`. Refren wstawiony tyle razy, ile razy go
@@ -7,12 +9,12 @@ import 'song_element.dart';
 List<(String, String, bool)> songPartsOf(Map songMap) {
 
   SongElement? refren;
-  if (songMap.containsKey(SongCore.PARAM_REFREN)) {
-    Map refrenMap = songMap[SongCore.PARAM_REFREN];
+  if (songMap.containsKey(kSongRefrenKey)) {
+    Map refrenMap = songMap[kSongRefrenKey];
     refren = SongElement(refrenMap['text'], refrenMap['chords'], true);
   }
 
-  List<dynamic> partsMapList = songMap[SongCore.PARAM_PARTS]??[];
+  List<dynamic> partsMapList = songMap[kSongPartsKey]??[];
 
   List<(String, String, bool)> result = [];
 
@@ -35,7 +37,7 @@ List<(String, String, bool)> songPartsOf(Map songMap) {
 
       String text = partMap['text'];
       if(partMap['shift'] == true)
-        text = SongCore.TAB_CHAR + text.replaceAll('\n', '\n${SongCore.TAB_CHAR}');
+        text = kSongTabChar + text.replaceAll('\n', '\n${kSongTabChar}');
 
       String chords = partMap['chords'];
 
@@ -82,7 +84,7 @@ class SongContent{
     }
 
     if(text.isNotEmpty)
-      text = text.substring(0, text.length - 2).replaceAll('\t', SongCore.TAB_CHAR);
+      text = text.substring(0, text.length - 2).replaceAll('\t', kSongTabChar);
     if(chords.isNotEmpty)
       chords = chords.substring(0, chords.length - 2);
 

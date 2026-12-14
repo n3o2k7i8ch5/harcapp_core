@@ -12,6 +12,8 @@ import 'package:harcapp_core/song_book/song_core.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/import_hrcpsng.dart';
+import 'package:harcapp_core/song_book/source/published_songs_db_file.dart';
+import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:piosenkomat/hrcpsng.dart';
 import 'package:harcapp_core/song_book/submission/submission_email.dart';
@@ -183,6 +185,16 @@ extension ClassifiedTest on Classified {
   bool get oldApp => submission.isOldApp;
   String? get sender => submission.sender;
 }
+
+/// Plik bazy śpiewnika z [songs] — tym samym generatorem, co prawdziwy
+/// śpiewnik.
+Future<void> writeBookDb(String path, List<SongRaw> songs) => PublishedSongsDbFile.build(
+      PublishedSongsYaml(
+        [for (final s in songs) if (!s.isConfid) (s.id, s.toApiJsonMap(withId: false).cast<String, Object?>())],
+        [for (final s in songs) if (s.isConfid) (s.id, s.toApiJsonMap(withId: false).cast<String, Object?>())],
+      ),
+      path,
+    );
 
 /// Katalog tymczasowy sprzątany po teście — także po nieudanym `expect`.
 Directory tempDir() {

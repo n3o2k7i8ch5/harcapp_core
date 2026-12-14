@@ -134,7 +134,7 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    [Osoby dodające](#osoby-dodające), potem w korzeniu `harcapp_core`
    `dart run tool/published_songs.dart import out/run/final-*.hrcpsng` — piosenki
    trafiają jako pliki YAML do `songs/official` (`oc!_…` do `songs/hidden`),
-   a `assets/songs/all_songs.hrcpsng` generuje się od nowa. Poprawki
+   a plik bazy `assets/songs/all_songs.db` generuje się od nowa. Poprawki
    podmieniają plik o tym samym id — listę „podmień” wypisuje `review`.
    Commitujesz YAML-e razem z wygenerowanym plikiem.
    ####
@@ -179,7 +179,7 @@ Flagi:
   czekających na autora (`reopen`).
 
 Ścieżki: `--songs-db PLIK` (`scan`, `finalize`, `explain`; domyślnie
-`assets/songs/all_songs.hrcpsng` szukany w górę katalogów), `--credentials PLIK`
+`assets/songs/all_songs.db` szukany w górę katalogów), `--credentials PLIK`
 i `--token PLIK` (komendy łączące się z Gmailem; domyślnie
 `secrets/credentials.json` i `secrets/gmail_token.json`). Ścieżka względna —
 tu i w `explain` — liczy się od katalogu, w którym odpalasz `./piosenkomat`,
@@ -467,7 +467,7 @@ Deklaracja liczy się tylko w poprawce (piosenka przerobiona z cudzej i wysłana
 jako nowa też pamięta pierwowzór — to nie deklaracja) i tylko wtedy, gdy wskazane
 id **jest** w śpiewniku; inaczej to brak celu (`no-target-in-app`), nie cel.
 
-Oba pola nigdy nie jadą do `all_songs.hrcpsng`: `toApiJsonMap` wypuszcza je tylko
+Oba pola nigdy nie jadą do śpiewnika: `toApiJsonMap` wypuszcza je tylko
 na życzenie narzędzia, a `review --push` zdejmuje je w `final-*` — razem z pamięcią
 o pierwowzorze w samej piosence (`based_on_song_id`).
 

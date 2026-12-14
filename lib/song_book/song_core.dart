@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
 
+import 'song_map_keys.dart';
 import 'song_meta.dart';
 import 'song_origin.dart';
 
@@ -38,7 +39,7 @@ enum SongRate{
 /// Pełna piosenka: metadane ([SongMeta]) i treść — tekst, chwyty, kod.
 abstract class SongCore extends SongMeta{
 
-  static const String TAB_CHAR = '   ';
+  static const String TAB_CHAR = kSongTabChar;
 
   static const String PARAM_TITLE = 'title';
   static const String PARAM_HID_TITLES = 'hid_titles';
@@ -65,8 +66,8 @@ abstract class SongCore extends SongMeta{
   /// link do źródła ginie w pierwszym kroku. Do bazy piosenek nie trafia —
   /// zdejmuje je `review --push` piosenkomatu, składając `final-*`.
   static const String PARAM_BASED_ON_SONG_ID = 'based_on_song_id';
-  static const String PARAM_REFREN = 'refren';
-  static const String PARAM_PARTS = 'parts';
+  static const String PARAM_REFREN = kSongRefrenKey;
+  static const String PARAM_PARTS = kSongPartsKey;
 
   String get text;
   String get chords;

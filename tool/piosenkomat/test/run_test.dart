@@ -30,19 +30,27 @@ const _kasia = 'Kasia <kasia@example.com>';
 class _World {
   final String root = tempDir().path;
   final FakeMailbox mailbox;
-  late final String db = p.join(root, 'all_songs.hrcpsng');
+  late final String db = p.join(root, 'all_songs.db');
 
-  _World({List<SongRaw> app = const [], FakeMailbox? mailbox}) : mailbox = mailbox ?? FakeMailbox() {
-    writeHrcpsng(db, app);
-  }
+  /// Śpiewnik apki; do pliku bazy [db] trafia przed każdym poleceniem.
+  final List<SongRaw> book;
+
+  _World({List<SongRaw> app = const [], FakeMailbox? mailbox})
+      : mailbox = mailbox ?? FakeMailbox(),
+        book = [...app];
+
+  Future<void> writeBook() => writeBookDb(db, book);
 
   RunDir get run => RunDir.current(root: root);
 
-  Future<int> cli(List<String> args) => runPiosenkomat(
-        [...args, if (const {'scan', 'finalize'}.contains(args.first)) ...['--songs-db', db]],
-        root: root,
-        connect: (_) async => mailbox,
-      );
+  Future<int> cli(List<String> args) async {
+    await writeBook();
+    return runPiosenkomat(
+      [...args, if (const {'scan', 'finalize'}.contains(args.first)) ...['--songs-db', db]],
+      root: root,
+      connect: (_) async => mailbox,
+    );
+  }
 
   /// Zgłoszenie z apki: mejl z plikiem zgłoszenia. Film zależy od tekstu.
   void submit(String id,
@@ -77,15 +85,17 @@ class _World {
     writeHrcpsng(run.reviewed(kind), songs, withPiosenkomatData: true);
   }
 
-  /// Wklejenie `final-*` do `all_songs` — tak, jak robisz to ręcznie.
+  /// Import `final-*` do śpiewnika — jak `tool/published_songs.dart import`.
   void paste() {
-    final byId = {for (final s in readHrcpsng(db)) s.id: s};
+    final byId = {for (final s in book) s.id: s};
     for (final kind in run.kinds) {
       for (final s in readHrcpsng(run.finalSongs(kind))) {
         byId[s.id] = s;
       }
     }
-    writeHrcpsng(db, byId.values.toList());
+    book
+      ..clear()
+      ..addAll(byId.values);
   }
 }
 
@@ -735,6 +745,7 @@ void main() {
     final w = _World();
     final eml = p.join(w.root, 'web.eml');
     File(eml).writeAsStringSync(submissionEmail(origin: SubmissionOrigin.web).eml);
+    await w.writeBook();
     final out = _Capture();
     final code = await IOOverrides.runZoned(
       () => runPiosenkomat(['explain', eml, '--songs-db', w.db]),

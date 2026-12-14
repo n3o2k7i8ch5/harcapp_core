@@ -4,7 +4,10 @@ import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/song_share_code/qr_alphanumeric.dart';
+import 'package:harcapp_core/song_book/song_pool.dart';
 import 'package:harcapp_core/song_book/song_share_code/song_share_code.dart';
+
+import 'song_book/published_songs_fixture.dart';
 
 const Map<String, dynamic> _song = {
   'title': 'Piosenka testowa',
@@ -36,8 +39,7 @@ void main(){
   });
 
   test('piosenki ze śpiewnika wracają bez zmian', (){
-    final all = jsonDecode(File('assets/songs/all_songs.hrcpsng').readAsStringSync());
-    final songs = [for(final v in (all['official'] as Map).values) v['song'] as Map];
+    final songs = [for(final e in publishedSongEntries()) if(e.pool == SongPool.official) e.song];
     for(int i = 0; i < songs.length; i += songs.length ~/ 25){
       final song = jsonDecode(jsonEncode(songs[i])) as Map;
       final code = SongShareCode.encode(song);

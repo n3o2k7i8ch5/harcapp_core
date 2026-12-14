@@ -2,16 +2,17 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:harcapp_core/song_book/source/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
 
 void main(){
 
   final PublishedSongsYaml book = PublishedSongsYaml.read('.');
 
-  test('plik dla apki zgadza się z YAML-ami (inaczej: dart run tool/published_songs.dart build)', (){
-    final String hrcpsng = book.toHrcpsng();
-    expect(File(PublishedSongsYaml.assetFile).readAsStringSync() == hrcpsng, isTrue);
-    expect(File(PublishedSongsYaml.versionFile).readAsStringSync().trim(), PublishedSongsYaml.versionOf(hrcpsng));
+  test('plik bazy zgadza się z YAML-ami (inaczej: dart run tool/published_songs.dart build)', (){
+    final String version = PublishedSongsDbFile.versionOf(book);
+    expect(PublishedSongsDbFile.versionIn(PublishedSongsYaml.dbFile), version);
+    expect(File(PublishedSongsYaml.versionFile).readAsStringSync().trim(), version);
   });
 
   test('każda piosenka przeżywa zapis do YAML i odczyt', (){
