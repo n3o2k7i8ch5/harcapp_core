@@ -5,22 +5,7 @@ import '../song_origin.dart';
 import '../song_text.dart';
 import '../youtube_video_id.dart';
 
-/// Pula, do której należy piosenka.
-enum SongPool{
-  /// Oficjalne piosenki śpiewnika (`o!_…`).
-  official,
-  /// Niejawne (`oc!_…`) — widoczne dopiero po odblokowaniu.
-  conf,
-  /// Własne piosenki użytkownika, zapisane na jego urządzeniu.
-  own;
-
-  /// Pula po przedrostku id: `o!_` — oficjalna, `oc!_` — niejawna, reszta
-  /// to piosenki własne.
-  static SongPool ofId(String id) =>
-      id.startsWith('oc!_')? conf:
-      id.startsWith('o!_')? official:
-      own;
-}
+export '../song_pool.dart';
 
 /// Nagłówek piosenki: metadane bez tekstu i chwytów. Nagłówki całego śpiewnika
 /// [SongRepository] trzyma w pamięci — wystarcza do listy, sortowania,
@@ -30,7 +15,7 @@ class SongHeader extends SongMeta{
   // tmp: zbędne, gdy szukanie i filtry przejdą do bazy, a otwarta piosenka
   // weźmie resztę z treści. Zostaje to, co pokazuje lista.
   @override final String id;
-  final SongPool pool;
+  @override final SongPool pool;
   @override final String title;
   @override final List<String> hidTitles; // tmp
   @override final List<SongOrigin> origins; // tmp
@@ -66,15 +51,14 @@ class SongHeader extends SongMeta{
   });
 
   @override
-  bool get isOwn => pool == SongPool.own;
 
-  /// Opis z mapy piosenki w formacie `.hrcpsng`. Jedyne miejsce, które
+  /// Nagłówek z mapy piosenki w formacie `.hrcpsng`. Jedyne miejsce, które
   /// czyta metadane piosenki — korzysta z niego też edytor
   /// (`SongRaw.fromApiRespMap`), więc spis i edytor zgadzają się, co jest
   /// piosenką. Bez tytułu — błąd; reszta pól ma wartości domyślne, a śmieci
   /// w listach napisów (np. `null`) wypadają.
   ///
-  /// [hasChords] — gdy wołający już zna treść ([songContentOf]); inaczej
+  /// [hasChords] — gdy wołający już zna treść ([SongContent.fromSongMap]); inaczej
   /// liczone tutaj.
   static SongHeader fromSongMap(String id, SongPool pool, Map map, {bool? hasChords}) => SongHeader(
     id: id,
@@ -95,7 +79,7 @@ class SongHeader extends SongMeta{
       ContributorData.fromJsonMap(map[SongCore.PARAM_CONTRIBUTOR_DATA]),
     youtubeVideoId: map[SongCore.PARAM_YT_VIDEO_ID]??youtubeVideoIdFromLink(map[SongCore.PARAM_YT_LINK]),
     tags: _strings(map[SongCore.PARAM_TAGS])..removeWhere((tag) => tag.isEmpty),
-    hasChords: hasChords??songContentOf(map).hasChords,
+    hasChords: hasChords??SongContent.fromSongMap(map).hasChords,
   );
 
   /// Lista napisów odporna na śmieci w danych: `null` i wpisy innego typu

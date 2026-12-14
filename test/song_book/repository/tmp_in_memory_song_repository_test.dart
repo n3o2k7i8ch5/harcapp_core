@@ -118,7 +118,7 @@ void main(){
       final String id = repo.headers(SongPool.official).first.id;
       final String? code = await repo.code(id);
       final SongContent? content = await repo.content(id);
-      expect(content!.text, songContentOf(jsonDecode(code!)).text);
+      expect(content!.text, SongContent.fromSongMap(jsonDecode(code!)).text);
       expect(content.text, isNotEmpty);
       expect(content.parts, isNotEmpty);
       expect(await repo.code('nie-ma'), isNull);

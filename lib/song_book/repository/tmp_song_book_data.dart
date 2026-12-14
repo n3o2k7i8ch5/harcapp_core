@@ -5,7 +5,7 @@ import 'package:harcapp_core/comm_classes/text_utils.dart';
 import '../song_text.dart';
 import 'song_header.dart';
 
-/// Piosenki śpiewnika odczytane z pliku `.hrcpsng`: opisy w kolejności
+/// Piosenki śpiewnika odczytane z pliku `.hrcpsng`: nagłówki w kolejności
 /// śpiewnika, kody i (opcjonalnie) słowa do szukania. Same dane — można je
 /// zbudować w osobnym wątku ([parse]) i przekazać do repozytorium.
 ///
@@ -82,7 +82,7 @@ class _Builder{
     final (pool, id, value) = entry;
     try {
       final Map songMap = value['song'];
-      final SongContent content = songContentOf(songMap);
+      final SongContent content = SongContent.fromSongMap(songMap);
       _indexed[pool]!.add((value['index'] as int? ?? 0, SongHeader.fromSongMap(id, pool, songMap, hasChords: content.hasChords)));
       _codes[id] = jsonEncode(songMap);
       if(withSearchableTexts) _searchableTexts[id] = searchableString(content.text);

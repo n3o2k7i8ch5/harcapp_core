@@ -35,7 +35,6 @@ class SongRaw extends SongCore{
   // `youtubeUrl` dziedziczone z `SongCore` — jedno miejsce na ten napis.
   String? youtubeVideoId;
 
-  bool get isOwn => !isOfficial && !isConfid;
 
 
   /// Id z tytułu (i wykonawcy), z przedrostkiem jak dotąd: `oc!_` albo `o!_`.

@@ -67,26 +67,26 @@ class SongContent{
 
   static const SongContent empty = SongContent(parts: [], text: '', chords: '', hasChords: false);
 
-}
+  /// Treść z mapy piosenki (jak w `.hrcpsng`).
+  factory SongContent.fromSongMap(Map songMap){
+    final List<(String, String, bool)> parts = songPartsOf(songMap);
+    String text = '';
+    String chords = '';
+    bool hasChords = false;
 
-/// [SongContent] z mapy piosenki (jak w `.hrcpsng`).
-SongContent songContentOf(Map songMap){
-  final List<(String, String, bool)> parts = songPartsOf(songMap);
-  String text = '';
-  String chords = '';
-  bool hasChords = false;
+    for(final (partText, partChords, _) in parts){
+      text += '$partText\n\n';
+      chords += '$partChords\n\n';
+      if(!hasChords && partChords.replaceAll('\n', '').isNotEmpty)
+        hasChords = true;
+    }
 
-  for(final (partText, partChords, _) in parts){
-    text += '$partText\n\n';
-    chords += '$partChords\n\n';
-    if(!hasChords && partChords.replaceAll('\n', '').isNotEmpty)
-      hasChords = true;
+    if(text.isNotEmpty)
+      text = text.substring(0, text.length - 2).replaceAll('\t', SongCore.TAB_CHAR);
+    if(chords.isNotEmpty)
+      chords = chords.substring(0, chords.length - 2);
+
+    return SongContent(parts: parts, text: text, chords: chords, hasChords: hasChords);
   }
 
-  if(text.isNotEmpty)
-    text = text.substring(0, text.length - 2).replaceAll('\t', SongCore.TAB_CHAR);
-  if(chords.isNotEmpty)
-    chords = chords.substring(0, chords.length - 2);
-
-  return SongContent(parts: parts, text: text, chords: chords, hasChords: hasChords);
 }

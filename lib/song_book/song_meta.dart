@@ -2,6 +2,9 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import 'contributor_data.dart';
 import 'song_origin.dart';
+import 'song_pool.dart';
+
+export 'song_pool.dart';
 
 /// Metadane piosenki — wszystko poza treścią (tekstem i chwytami). Tyle
 /// wystarcza do spisu piosenek, sortowania, filtrów i wyszukiwania po
@@ -31,12 +34,13 @@ abstract class SongMeta{
     if (id == null || id.isEmpty) return null;
     return 'https://www.youtube.com/watch?v=$id';
   }
-  bool get isOwn;
-
-  /// Oficjalna piosenka śpiewnika — po przedrostku id.
-  bool get isOfficial => id.length >= 3 && id.substring(0, 3) == 'o!_';
-  /// Piosenka niejawna — po przedrostku id.
-  bool get isConfid => id.length >= 4 && id.substring(0, 4) == 'oc!_';
+  /// Pula piosenki — jedno źródło dla [isOwn], [isOfficial] i [isConfid].
+  /// Domyślnie z przedrostka id; repozytorium podaje ją wprost, bo wie,
+  /// skąd piosenkę wzięło.
+  SongPool get pool => SongPool.ofId(id);
+  bool get isOwn => pool == SongPool.own;
+  bool get isOfficial => pool == SongPool.official;
+  bool get isConfid => pool == SongPool.conf;
 
   List<String> get tags;
   bool get hasChords;

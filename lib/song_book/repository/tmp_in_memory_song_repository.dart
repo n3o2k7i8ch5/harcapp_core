@@ -99,7 +99,7 @@ class TmpInMemorySongRepository implements SongRepository{
   Future<SongContent?> content(String id) async {
     final String? songCode = _codeNow(id);
     if(songCode == null) return null;
-    return songContentOf(jsonDecode(songCode));
+    return SongContent.fromSongMap(jsonDecode(songCode));
   }
 
   String? _searchableTextOf(String id){
@@ -107,7 +107,7 @@ class TmpInMemorySongRepository implements SongRepository{
     if(cached != null) return cached;
     final String? songCode = _codeNow(id);
     if(songCode == null) return null;
-    return _searchableText[id] = searchableString(songContentOf(jsonDecode(songCode)).text);
+    return _searchableText[id] = searchableString(SongContent.fromSongMap(jsonDecode(songCode)).text);
   }
 
   /// Ile szukanie po słowach może zająć wątek, zanim go odda. Całość to
@@ -140,7 +140,7 @@ class TmpInMemorySongRepository implements SongRepository{
 
   @override
   Future<List<SongHeader>> saveOwnAll(Map<String, String> codes) async {
-    // Najpierw wszystkie opisy — zły kod przerywa, zanim cokolwiek się zmieni.
+    // Najpierw wszystkie nagłówki — zły kod przerywa, zanim cokolwiek się zmieni.
     final List<SongHeader> saved = [
       for(final MapEntry(key: id, value: code) in codes.entries)
         SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)),

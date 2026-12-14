@@ -8,7 +8,7 @@ export 'song_header.dart';
 /// Nie zakłada technologii: za interfejsem może stać plik w pamięci, baza
 /// na telefonie albo baza przeglądarki.
 ///
-/// W pamięci siedzi tylko spis lekkich opisów ([SongHeader]); treść
+/// W pamięci siedzą tylko nagłówki piosenek ([SongHeader]); treść
 /// piosenki ([content], [code]) i szukanie po słowach ([idsWithText]) idą
 /// do źródła i są asynchroniczne.
 abstract class SongRepository{
