@@ -8,7 +8,9 @@ import 'song_summary.dart';
 /// Piosenki śpiewnika odczytane z pliku `.hrcpsng`: opisy w kolejności
 /// śpiewnika, kody i (opcjonalnie) słowa do szukania. Same dane — można je
 /// zbudować w osobnym wątku ([parse]) i przekazać do repozytorium.
-class SongBookData{
+///
+/// Tymczasowe — zniknie po przejściu śpiewnika na bazę.
+class TmpSongBookData{
 
   final List<SongSummary> official;
   final List<SongSummary> conf;
@@ -21,13 +23,13 @@ class SongBookData{
   /// Id piosenek, których nie dało się odczytać.
   final List<String> errors;
 
-  const SongBookData(this.official, this.conf, this.codes, {this.searchableTexts = const {}, this.errors = const []});
+  const TmpSongBookData(this.official, this.conf, this.codes, {this.searchableTexts = const {}, this.errors = const []});
 
-  static const SongBookData empty = SongBookData([], [], {});
+  static const TmpSongBookData empty = TmpSongBookData([], [], {});
 
   /// Odczytuje plik `.hrcpsng` (`{"official": {id: {"song": …, "index": n}},
   /// "conf": {…}}`). [withSearchableTexts] — czy liczyć [searchableTexts].
-  static SongBookData parse(String hrcpsng, {bool withSearchableTexts = true}){
+  static TmpSongBookData parse(String hrcpsng, {bool withSearchableTexts = true}){
     final _Builder builder = _Builder(hrcpsng, withSearchableTexts);
     for(final entry in builder.entries) builder.add(entry);
     return builder.build();
@@ -35,7 +37,7 @@ class SongBookData{
 
   /// [parse], który co [slice] oddaje wątek — na webie nie ma osobnego
   /// wątku, a odczyt całego śpiewnika w jednym kawałku zamraża stronę.
-  static Future<SongBookData> parseInSlices(String hrcpsng, {
+  static Future<TmpSongBookData> parseInSlices(String hrcpsng, {
     bool withSearchableTexts = true,
     Duration slice = const Duration(milliseconds: 12),
   }) async {
@@ -95,7 +97,7 @@ class _Builder{
     return [for(final (_, summary) in indexed) summary];
   }
 
-  SongBookData build() => SongBookData(
+  TmpSongBookData build() => TmpSongBookData(
     _sorted(SongPool.official),
     _sorted(SongPool.conf),
     _codes,

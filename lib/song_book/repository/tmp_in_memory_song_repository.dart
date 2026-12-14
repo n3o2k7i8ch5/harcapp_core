@@ -3,29 +3,31 @@ import 'dart:convert';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
 import '../song_text.dart';
-import 'own_song_store.dart';
-import 'song_book_data.dart';
+import 'tmp_own_song_store.dart';
+import 'tmp_song_book_data.dart';
 import 'song_repository.dart';
 
-export 'own_song_store.dart';
-export 'song_book_data.dart';
+export 'tmp_own_song_store.dart';
+export 'tmp_song_book_data.dart';
 export 'song_repository.dart';
 
 /// [SongRepository] trzymający cały śpiewnik w pamięci: piosenki śpiewnika
-/// z [SongBookData] i własne z [OwnSongStore].
-class InMemorySongRepository implements SongRepository{
+/// z [TmpSongBookData] i własne z [TmpOwnSongStore].
+///
+/// Tymczasowe — zniknie po przejściu śpiewnika na bazę.
+class TmpInMemorySongRepository implements SongRepository{
 
-  final Future<SongBookData> Function() _loadBook;
-  final OwnSongStore _ownStore;
+  final Future<TmpSongBookData> Function() _loadBook;
+  final TmpOwnSongStore _ownStore;
 
-  InMemorySongRepository({
-    required Future<SongBookData> Function() loadBook,
-    OwnSongStore ownStore = const NoOwnSongStore(),
+  TmpInMemorySongRepository({
+    required Future<TmpSongBookData> Function() loadBook,
+    TmpOwnSongStore ownStore = const TmpNoOwnSongStore(),
   }): _loadBook = loadBook, _ownStore = ownStore;
 
   /// Repozytorium z gotowych danych — wygodne w testach.
-  factory InMemorySongRepository.fromData(SongBookData data, {OwnSongStore ownStore = const NoOwnSongStore()}) =>
-      InMemorySongRepository(loadBook: () async => data, ownStore: ownStore);
+  factory TmpInMemorySongRepository.fromData(TmpSongBookData data, {TmpOwnSongStore ownStore = const TmpNoOwnSongStore()}) =>
+      TmpInMemorySongRepository(loadBook: () async => data, ownStore: ownStore);
 
   List<SongSummary> _official = [];
   List<SongSummary> _conf = [];
@@ -35,11 +37,11 @@ class InMemorySongRepository implements SongRepository{
   final Map<String, String> _ownCodes = {};
 
   /// Własne piosenki, których nie dało się odczytać. Nie ma ich w spisie,
-  /// ale wracają do [OwnSongStore] przy każdym zapisie — inaczej pierwszy
+  /// ale wracają do [TmpOwnSongStore] przy każdym zapisie — inaczej pierwszy
   /// zapis innej piosenki skasowałby je na zawsze.
   final Map<String, String> _brokenOwnCodes = {};
 
-  /// Słowa piosenek po `searchableString`: śpiewnika z [SongBookData] (gdy
+  /// Słowa piosenek po `searchableString`: śpiewnika z [TmpSongBookData] (gdy
   /// policzone), reszta przy pierwszym szukaniu.
   final Map<String, String> _searchableText = {};
 
@@ -49,7 +51,7 @@ class InMemorySongRepository implements SongRepository{
 
   @override
   Future<void> open() async {
-    final SongBookData book = await _loadBook();
+    final TmpSongBookData book = await _loadBook();
     _official = book.official;
     _conf = book.conf;
     _bookCodes..clear()..addAll(book.codes);
@@ -120,7 +122,7 @@ class InMemorySongRepository implements SongRepository{
     ];
     final Set<String> result = {};
     final Stopwatch sw = Stopwatch()..start();
-    // Płaska pętla z klamrami — patrz [SongBookData.parseInSlices].
+    // Płaska pętla z klamrami — patrz [TmpSongBookData.parseInSlices].
     for(final SongSummary summary in songs){
       if(_searchableTextOf(summary.id)?.contains(searchablePhrase)??false)
         result.add(summary.id);

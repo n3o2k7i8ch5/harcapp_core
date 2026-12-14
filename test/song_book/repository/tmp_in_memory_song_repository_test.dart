@@ -3,12 +3,12 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/repository/in_memory_song_repository.dart';
+import 'package:harcapp_core/song_book/repository/tmp_in_memory_song_repository.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 
-class _FakeOwnStore implements OwnSongStore{
+class _FakeOwnStore implements TmpOwnSongStore{
   Map<String, String> codes;
   int writes = 0;
   _FakeOwnStore(this.codes);
@@ -29,8 +29,8 @@ void main(){
   final String file = File('assets/songs/all_songs.hrcpsng').readAsStringSync();
   final Map json = jsonDecode(file);
 
-  group('SongBookData.parse na prawdziwym śpiewniku', (){
-    final SongBookData data = SongBookData.parse(file);
+  group('TmpSongBookData.parse na prawdziwym śpiewniku', (){
+    final TmpSongBookData data = TmpSongBookData.parse(file);
 
     test('wszystkie piosenki, bez błędów, w kolejności śpiewnika', (){
       expect(data.errors, isEmpty);
@@ -43,7 +43,7 @@ void main(){
     });
 
     test('parseInSlices daje to samo co parse', () async {
-      final SongBookData sliced = await SongBookData.parseInSlices(file, slice: Duration.zero);
+      final TmpSongBookData sliced = await TmpSongBookData.parseInSlices(file, slice: Duration.zero);
       expect(sliced.official.map((s) => s.id), data.official.map((s) => s.id));
       expect(sliced.conf.map((s) => s.id), data.conf.map((s) => s.id));
       expect(sliced.codes, data.codes);
@@ -95,14 +95,14 @@ void main(){
     });
   });
 
-  group('InMemorySongRepository', (){
+  group('TmpInMemorySongRepository', (){
 
     late _FakeOwnStore store;
-    late InMemorySongRepository repo;
+    late TmpInMemorySongRepository repo;
 
     setUp(() async {
       store = _FakeOwnStore({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
-      repo = InMemorySongRepository(loadBook: () async => SongBookData.parse(file), ownStore: store);
+      repo = TmpInMemorySongRepository(loadBook: () async => TmpSongBookData.parse(file), ownStore: store);
       await repo.open();
     });
 
