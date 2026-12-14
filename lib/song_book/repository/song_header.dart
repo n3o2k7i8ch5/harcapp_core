@@ -27,22 +27,24 @@ enum SongPool{
 /// filtrów i szukania po tytule czy autorach. Treść czyta się osobno.
 class SongHeader extends SongMeta{
 
+  // tmp: zbędne, gdy szukanie i filtry przejdą do bazy, a otwarta piosenka
+  // weźmie resztę z treści. Zostaje to, co pokazuje lista.
   @override final String id;
   final SongPool pool;
   @override final String title;
-  @override final List<String> hidTitles;
-  @override final List<SongOrigin> origins;
-  @override final List<String> authors;
-  @override final List<String> composers;
+  @override final List<String> hidTitles; // tmp
+  @override final List<SongOrigin> origins; // tmp
+  @override final List<String> authors; // tmp
+  @override final List<String> composers; // tmp
   @override final List<String> performers;
-  @override final DateTime? releaseDate;
-  @override final bool showRelDateMonth;
-  @override final bool showRelDateDay;
-  @override final List<ContributorRef> contribRefs;
-  @override final ContributorData? contributorData;
-  @override final String? youtubeVideoId;
+  @override final DateTime? releaseDate; // tmp
+  @override final bool showRelDateMonth; // tmp
+  @override final bool showRelDateDay; // tmp
+  @override final List<ContributorRef> contribRefs; // tmp
+  @override final ContributorData? contributorData; // tmp
+  @override final String? youtubeVideoId; // tmp
   @override final List<String> tags;
-  @override final bool hasChords;
+  @override final bool hasChords; // tmp
 
   SongHeader({
     required this.id,
