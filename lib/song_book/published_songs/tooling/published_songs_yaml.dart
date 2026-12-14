@@ -3,8 +3,8 @@ import 'dart:io';
 
 import 'package:yaml/yaml.dart';
 
-import '../../comm_classes/text_utils.dart';
-import '../song_pool.dart';
+import '../../../comm_classes/text_utils.dart';
+import '../../song_pool.dart';
 
 /// Piosenka z pliku YAML: id i mapa piosenki (jak w `.hrcpsng`, bez id).
 typedef YamlSong = (String id, Map<String, Object?> song);

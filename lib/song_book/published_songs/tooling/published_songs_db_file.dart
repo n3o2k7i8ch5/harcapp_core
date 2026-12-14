@@ -6,9 +6,9 @@ import 'package:crypto/crypto.dart';
 import 'package:drift/native.dart';
 import 'package:sqlite3/sqlite3.dart';
 
-import '../repository/published_song_row.dart';
-import '../repository/published_songs_db.dart';
-import '../song_pool.dart';
+import '../../song_pool.dart';
+import '../db/published_songs_db.dart';
+import '../published_songs_codec.dart';
 import 'published_songs_yaml.dart';
 
 /// Piosenka z pliku bazy śpiewnika: pula, id i mapa piosenki (jak w YAML-u,
@@ -17,7 +17,7 @@ typedef PublishedSongEntry = ({SongPool pool, String id, Map song});
 
 /// Plik bazy śpiewnika na dysku: budowanie z YAML-i (generator) i odczyt
 /// (narzędzia, testy). Apka i strona otwierają ten sam plik z assetów przez
-/// `DriftSongRepository`.
+/// `DriftPublishedSongsStore`.
 ///
 /// Bez Fluttera, ale z `dart:io` — nie na webie.
 class PublishedSongsDbFile{

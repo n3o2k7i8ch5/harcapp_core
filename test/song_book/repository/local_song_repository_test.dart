@@ -5,15 +5,22 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
-import 'package:harcapp_core/song_book/repository/drift_song_repository.dart';
-import 'package:harcapp_core/song_book/repository/published_songs_db_native.dart';
-import 'package:harcapp_core/song_book/repository/published_song_row.dart';
+import 'package:harcapp_core/song_book/own_songs/file_own_songs_store.dart';
+import 'package:harcapp_core/song_book/published_songs/db/open_native.dart';
+import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
+import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
+import 'package:harcapp_core/song_book/published_songs/published_songs_codec.dart';
+import 'package:harcapp_core/song_book/published_songs/published_songs_store.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
+import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_header.dart';
+import 'package:harcapp_core/song_book/song_pool.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
-import 'package:harcapp_core/song_book/source/published_songs_db_file.dart';
-import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
+import 'package:harcapp_core/song_book/song_text.dart';
 
-class _FakeOwnStore implements TmpOwnSongStore{
+class _FakeOwnStore implements OwnSongsFileStorage{
   Map<String, String> codes;
   int writes = 0;
   _FakeOwnStore(this.codes);
@@ -154,17 +161,17 @@ void main(){
     });
   });
 
-  group('DriftSongRepository', (){
+  group('LocalSongRepository', (){
 
     late _FakeOwnStore store;
-    late DriftSongRepository repo;
+    late LocalSongRepository repo;
 
     setUp(() async {
       store = _FakeOwnStore({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
       final String path = newDbPath();
-      repo = DriftSongRepository(
-        openPublishedSongsDb: () => openPublishedSongsDb(_CountingAsset(dbBytes, 'v1'), path: path),
-        ownStore: store,
+      repo = LocalSongRepository(
+        published: DriftPublishedSongsStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: path),
+        own: FileOwnSongsStore(store),
       );
       await repo.open();
     });
@@ -209,7 +216,7 @@ void main(){
     });
 
     test('bez bazy — same własne piosenki', () async {
-      final own = DriftSongRepository(ownStore: store);
+      final own = LocalSongRepository(own: FileOwnSongsStore(store));
       await own.open();
       expect(own.headers(SongPool.official), isEmpty);
       expect(own.header('own-1')!.title, 'Zielona piosenka');

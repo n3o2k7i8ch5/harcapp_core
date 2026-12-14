@@ -2,7 +2,7 @@ import 'package:drift/wasm.dart';
 import 'package:sqlite3/wasm.dart';
 import 'package:typed_data/typed_buffers.dart';
 
-import '../source/published_songs_asset.dart';
+import '../published_songs_asset.dart';
 import 'published_songs_db.dart';
 
 /// Baza śpiewnika w przeglądarce: plik z assetów otwarty w pamięci przez

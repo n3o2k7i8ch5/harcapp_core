@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:drift/native.dart';
 
-import '../source/published_songs_asset.dart';
+import '../published_songs_asset.dart';
 import 'published_songs_db.dart';
 
 /// Baza śpiewnika w apce: kopia pliku z assetów pod [path]. Kopiowana od

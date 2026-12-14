@@ -1,6 +1,6 @@
 import 'package:drift/drift.dart';
 
-import '../song_pool.dart';
+import '../../song_pool.dart';
 
 part 'published_songs_db.g.dart';
 

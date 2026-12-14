@@ -11,8 +11,8 @@ import 'dart:io';
 
 import 'package:harcapp_core/song_book/hrcpsng_sections.dart';
 import 'package:harcapp_core/song_book/song_pool.dart';
-import 'package:harcapp_core/song_book/source/published_songs_db_file.dart';
-import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 
 Future<void> main(List<String> args) async {
   if(args.isEmpty){

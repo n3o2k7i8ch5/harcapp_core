@@ -1,8 +1,6 @@
+import '../song_header.dart';
+import '../song_pool.dart';
 import '../song_text.dart';
-import 'song_header.dart';
-
-export '../song_text.dart' show SongContent;
-export 'song_header.dart';
 
 /// Dostęp do piosenek śpiewnika — jedyna droga, którą apka czyta piosenki.
 /// Nie zakłada technologii: za interfejsem może stać plik w pamięci, baza

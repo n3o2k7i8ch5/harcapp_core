@@ -2,8 +2,8 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/song_book/source/published_songs_db_file.dart';
-import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 
 void main(){
 

@@ -1,11 +1,10 @@
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 
-import '../song_core.dart';
-import '../song_origin.dart';
-import '../song_text.dart';
-import '../youtube_video_id.dart';
-
-export '../song_pool.dart';
+import 'song_core.dart';
+import 'song_origin.dart';
+import 'song_pool.dart';
+import 'song_text.dart';
+import 'youtube_video_id.dart';
 
 /// Nagłówek piosenki: metadane bez tekstu i chwytów. Nagłówki całego śpiewnika
 /// [SongRepository] trzyma w pamięci — wystarcza do listy, sortowania,
@@ -49,8 +48,6 @@ class SongHeader extends SongMeta{
     this.tags = const [],
     this.hasChords = false,
   });
-
-  @override
 
   /// Nagłówek z mapy piosenki w formacie `.hrcpsng`. Jedyne miejsce, które
   /// czyta metadane piosenki — korzysta z niego też edytor

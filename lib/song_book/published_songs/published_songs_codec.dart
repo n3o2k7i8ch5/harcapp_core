@@ -10,7 +10,7 @@ import '../../comm_classes/text_utils.dart';
 import '../song_map_keys.dart';
 import '../song_pool.dart';
 import '../song_text.dart';
-import 'published_songs_db.dart';
+import 'db/published_songs_db.dart';
 
 /// Wiersz bazy z mapy piosenki (jak w YAML-u i `.hrcpsng`, bez id).
 /// Piosenka w dwóch kawałkach, bez powtórzeń: nagłówek (wszystko poza
