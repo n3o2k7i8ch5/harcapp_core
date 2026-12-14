@@ -1,0 +1,199 @@
+id: o!_nie_dokazuj@marek_grechuta
+title: Nie dokazuj
+hid_titles: []
+text_authors:
+  - Marek Grechuta
+composers:
+  - Jan Kanty Pawluśkiewicz
+performers:
+  - Marek Grechuta
+release_date: "1970-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: fOULwRpDAeA
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Nie dokazuj, miła, nie dokazuj
+    Przecież nie jest z ciebie
+    Znowu taki cud
+    Nie od razu, miła, nie od razu
+    Nie od razu stopisz serca mego lód!
+    Nie dokazuj, miła, nie dokazuj
+    Przecież nie jest z ciebie
+    Znowu taki cud
+    Nie od razu, miła, nie od razu
+    Nie od razu stopisz serca mego lód!
+  chords: |-
+    G C G D
+    G
+    C G E
+    a E a H7
+    e A7 D
+    G C G D
+    G
+    C G E
+    a E a H7
+    e A7 D
+  shift: true
+parts:
+  - text: |-
+      Było kiedyś w pewnym mieście
+      Wielkie poruszenie
+      Wystawiano niesłychanie
+      Piękne przedstawienie
+      Wszyscy dobrze się bawili
+      Chociaż był wyjątek
+    chords: |-
+      C D e h
+      C D e h
+      C D e h
+      C D e h
+      a E
+      a h G
+    shift: false
+  - text: |-
+      Młoda pani w pierwszym rzędzie
+      Wszystko miała za nic
+      Nawet to, że śpiewak śpiewał
+      Tylko dla tej pani
+      I gdy rozum tracił dla niej
+      Śmiała się, klaskała
+    chords: |-
+      C D e h
+      C D e h
+      C D e h
+      C D e h
+      a E
+      a h G
+    shift: false
+  - text: |-
+      W drugim akcie śpiewak śpiewał
+      Znacznie już rozważniej
+      Młoda pani była jednak
+      Ciągle niepoważna
+      Aż do chwili, kiedy nagle
+      Nagle wśród pokazu
+      Padły słowa
+    chords: |-
+      C D e h
+      C D e h
+      C D e h
+      C D e h
+      a E
+      a h G
+      G D e h
+    shift: false
+  - refren: 1
+  - text: |-
+      Innym razem zaproszony
+      Byłem na wernisaż
+      Na wystawę późną nocą
+      W głębokich piwnicach
+      Czy to były płótna mistrza
+      Jana czy Kantego
+      Nie pamiętam tego
+    chords: |-
+      C D e h
+      C D e h
+      C D e h
+      C D e h
+      a E
+      a h G
+      G D e h
+    shift: false
+  - text: |-
+      Były tam obrazy wielkie
+      Płótna kolorowe
+      Z nieskromnymi kobietami
+      Szkice nastrojowe
+      Całe szczęście, że naturą
+      Martwą jednak były
+    chords: |-
+      C D e h
+      C D e h
+      C D e h
+      C D e h
+      a E
+      a h G
+    shift: false
+  - refren: 1
+  - text: |-
+      Była także pewna chwila
+      Której nie zapomnę
+      Był raz wieczór rozmarzony
+      I nadzieje płonne
+      Przez dziewczynę z końca sali
+      Podobną do róży
+      Której taniec w sercu moim
+      Święty spokój zburzył
+      Wtedy zdarzył się niezwykły
+      Przedziwny wypadek
+      Sam już nie wiem, jak to było
+      Trudno opowiadać
+      Jedno tylko dziś pamiętam
+      Jak jej zaśpiewałem
+      Usta milczą
+      Dusza śpiewa
+      Usta milczą
+      Świat rozbrzmiewa!
+      Lecz dziewczyna nie słyszała
+      Tańcem już zajęta
+      W tańcu komuś zaśpiewała
+      To, co tak pamiętam
+    chords: |-
+      C D e h
+      C D e h
+      C D e h
+      C D e h
+      a E
+      a h G
+      G D e h
+      G D e h
+      C D e
+      C D e
+      C D e
+      C D e
+      a E
+      a h G
+      G D G D
+      a E a7
+      a E a E
+      G D7 G
+      G D
+      e h
+      G D
+      e h
+    shift: false
+  - text: |-
+      Nie dokazuj, miły, nie dokazuj
+      Przecież nie jest z ciebie
+      Znowu taki cud
+      Nie od razu, miły, nie od razu
+      Nie od razu stopisz serca mego lód!
+      Nie dokazuj, miła, nie dokazuj
+      Przecież nie jest z ciebie
+      Znowu taki cud
+      Nie od razu, miła, nie od razu
+      Nie od razu stopisz serca mego lód!
+      La la laj, laj, laj
+    chords: |-
+      G C G D
+      G
+      C G E
+      a E a H7
+      e A7 D
+      G C G D
+      G
+      C G E
+      a E a H7
+      e A7 D
+      G C G D
+    shift: false

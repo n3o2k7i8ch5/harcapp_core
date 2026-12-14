@@ -1,0 +1,96 @@
+id: o!_dozywocie_gor
+title: Dożywocie gór
+hid_titles: []
+text_authors:
+  - Tomasz Borkowski
+composers: []
+performers:
+  - Na Bani
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "63t5wnu7Suc"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Gór mi mało i trzeba mi więcej
+    Żeby przetrwać od zimy do zimy
+    Z wyrokiem wędrówki bez końca
+    Po śladach, które sam zostawiłem
+
+    Góry, góry i ciągle mi nie dość
+    Skazanemu na gór dożywocie
+    Świat na dobre mi zbieszczadział
+    Szczyty wolnym mijają mnie krokiem
+  chords: |-
+    a d C G
+    a d C G
+    a d C G
+    a d C G
+
+    h e D A
+    h e D A
+    h e D A
+    h e D A
+  shift: true
+parts:
+  - text: |-
+      Drogi Mistrzu - Mistrzu mej drogi
+      Mistrzu Jerzy i Mistrzu Wojciechu
+      Przez Was w górach schodziłem nogi
+      Nie mogąc złapać oddechu
+    chords: |-
+      d a G
+      C G F
+      d a G
+      C G F
+    shift: false
+  - text: |-
+      Gór co stoją nigdy nie dogonię
+      Znikających punktów na mapie
+      Jakie miejsce nazwę swym domem
+      Jakim dotrę do niego szlakiem?
+    chords: |-
+      d a G
+      C G F
+      d a G
+      C G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Pańscy święci - i święci bezpańscy
+      Święty Jerzy, Mikołaju, Michale
+      Opuszczeni gór świętych mieszkańcy
+      Wasze imię pieśniami wychwalam
+    chords: |-
+      d a G
+      C G F
+      d a G
+      C G F
+    shift: false
+  - text: |-
+      Gór co stoją nigdy nie dogonię
+      Znikających punktów na mapie
+      Ani chaty, którą nazwałbym domem
+      Gdzie żaden szlak by nie trafił
+    chords: |-
+      d a G
+      C G F
+      d a G
+      C G F
+    shift: false
+  - refren: 1

@@ -1,0 +1,90 @@
+id: o!_pozne_godziny@natalia_szroeder
+title: Późne godziny
+hid_titles: []
+text_authors:
+  - Natalia Szroeder
+composers: []
+performers:
+  - Natalia Szroeder
+  - Vito Bambino
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7C1wa24ffec"
+add_pers:
+  - person:
+      name: pwd Weronika Wicher HO (ZHP)  Hufiec Ziemi Gliwickiej  1 KDH im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I pewnie musisz iść znów nie w porę robię cyrk
+    Czasu ci nie chcę brać do wieczora przejdzie mi
+    A jednak łudzę się że tych późnych godzin też
+    Żałujesz tak jak ja i że ci brak mnie
+  chords: |-
+    G fis h D G
+    G fis h D G
+    G fis h D G
+    G A fis
+  shift: true
+parts:
+  - text: |-
+      Cicha pora dnia
+      Nie wiem czy się tylko bać
+      Przyzwyczajam się do tych chwil jest inaczej
+      Cicha pora dnia
+      Ile mam nałożyć warstw
+      Ile filtrów już ma ten film ile manier
+    chords: |-
+      h
+      D7+
+      A e
+      h
+      D7+
+      A e
+    shift: false
+  - text: |-
+      Więc jeśli zechcesz śmiało strzel
+      Wiem że mnie lubisz co raz mniej
+    chords: |-
+      G
+      E
+      h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Cicha pora dnia
+      Miało wyjść na dobre nam
+      Widzę ile wkładasz w to sił a ja wciąż się uczę
+      Cicha pora dnia
+      Może to chwilowy stan
+      Może jutro będzie nam wstyd za tę burze
+    chords: |-
+      h
+      D7+
+      A e
+      h
+      D7+
+      A e
+    shift: false
+  - text: |-
+      Dziś jeśli zechcesz śmiało strzel
+      Wiem że mnie lubisz co raz mniej co raz mniej
+    chords: |-
+      G
+      E
+      h A
+    shift: false
+  - refren: 1

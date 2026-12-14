@@ -1,0 +1,77 @@
+id: o!_hojka
+title: Hojka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Ludowe"
+  - "#Żywe"
+parts:
+  - text: |-
+      Hojka, hojka, zieleni się trowka
+      Zieleni się trowka
+      Siedzom sobie pastuszkowie
+      Jedzom kaszym z gorka
+      Siedzom sobie pastuszkowie
+      Jedzom kaszym z gorka
+    chords: |-
+      D G D
+      G D
+      e D
+      A D
+      e D
+      A D
+    shift: false
+  - text: |-
+      Przyszeł ku nim janioł
+      I tak im powiedzioł
+      Że się Jezusek narodził
+      Co by każdy wiedzioł
+      Że się Jezusek narodził
+      Co by każdy wiedzioł
+    chords: |-
+      D
+      D
+      e D
+      A D
+      e D
+      A D
+    shift: false
+  - text: |-
+      Łoni się go zlynkli
+      Na kolana klynkli
+      Wsiecki łyżki i ważyszki
+      Wypadły im z rynki
+      Wsiecki łyżki i ważyszki
+      Wypadły im z rynki
+    chords: |-
+      D
+      D
+      e D
+      A D
+      e D
+      A D
+    shift: false
+  - text: |-
+      Wypadły im z rynki
+      Jak się dowiedzieli
+      I z darami do Betlejym
+      Wsiecy pobieżeli
+      I z darami do Betlejym
+      Wsiecy pobieżeli
+    chords: |-
+      D
+      D
+      e D
+      A D
+      e D
+      A D
+    shift: false

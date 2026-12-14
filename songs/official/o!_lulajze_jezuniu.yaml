@@ -1,0 +1,89 @@
+id: o!_lulajze_jezuniu
+title: Lulajże, Jezuniu
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jBtboEkeWgw
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+refren:
+  text: |-
+    Lulajże, Jezuniu, lulajże, lulaj
+    A Ty Go, Matulu, w płaczu utulaj
+  chords: |-
+    C F G C
+    a d G C
+  shift: true
+parts:
+  - text: |-
+      Lulajże, Jezuniu, moja perełko
+      Lulaj, ulubione me pieścidełko
+    chords: |-
+      C F G C
+      C7 F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zamknijże znużone płaczem powieczki
+      Utulże zemdlone łkaniem usteczki
+    chords: |-
+      C F G C
+      C7 F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Lulajże, piękniuchny mój aniołeczku
+      Lulajże, maluchny świata kwiateczku
+    chords: |-
+      C F G C
+      C7 F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Lulajże różyczko najozdobniejsza
+      Lulajże, lilijko najprzyjemniejsza
+    chords: |-
+      C F G C
+      C7 F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Lulajże, przyjemna oczom gwiazdeczko
+      Lulaj, najśliczniejsze świata słoneczko
+    chords: |-
+      C F G C
+      C7 F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Matuniu kochana, już odchodzimy
+      Małemu Dzieciątku przyśpiewujemy
+    chords: |-
+      C F G C
+      C7 F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      My z Tobą tam w niebie, spocząć pragniemy
+      Ciebie, tu na ziemi, kochać będziemy
+    chords: |-
+      C F G C
+      C7 F G C
+    shift: false
+  - refren: 1

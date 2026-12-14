@@ -1,0 +1,114 @@
+id: o!_nic_wiecej@kwiat_jabloni
+title: Nic więcej
+hid_titles: []
+text_authors:
+  - Jacek Sienkiewicz
+composers:
+  - Jacek Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: "2019-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: uBXxFbz3eDM
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Tak wiele do zdobycia
+    Świat daje dziś
+    Tak mało potrzebujesz
+    Żeby co dzień cieszyć się nim
+    Tak wiele do zdobycia
+    Świat daje i
+    Chcę tylko spojrzeć w twoje oczy
+    I już więcej nic nie potrzeba mi
+  chords: |-
+    h E
+    fis E
+    h E
+    fis E
+    h E
+    fis E
+    h E fis
+    E
+  shift: true
+parts:
+  - text: |-
+      Patrzę w niebo
+      Lecz miasto się odbija w nim
+      Czas szybko płynie
+      Wyścigi wyznaczają rytm
+      A wszyscy dookoła spadają
+      W górę na sam szczyt
+      W złotych maskach zapominamy
+      Kto jest kim, kto jest kim
+    chords: |-
+      A
+      fis
+      A
+      fis
+      A
+      fis
+      A
+      fis E
+    shift: false
+  - refren: 1
+  - text: |-
+      Patrzę w księżyc
+      Tak blisko zdaje się być mnie
+      Mgła pod nogami
+      A góry rozmazują się
+      A teraz zamknę oczy, pomyślę
+      Że tak mogę wiecznie trwać
+      I że do tej pory tylko tlenu było
+      Brak, tlenu brak
+    chords: |-
+      A
+      fis
+      A
+      fis
+      A
+      fis
+      A
+      fis E
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak wiele do zdobycia
+      Świat daje dziś
+      Tak mało potrzebujesz
+      Żeby co dzień cieszyć się nim
+      Tak wiele do zdobycia
+      Świat daje i
+      Chcę tylko spojrzeć w twoje oczy
+      I już więcej nic nie potrzeba
+      Tak wiele do zdobycia
+      Świat daje i
+      Chcę tylko spojrzeć w twoje oczy
+      I już więcej nic nie potrzeba mi
+    chords: |-
+      h E
+      fis E
+      h E
+      fis E
+      h E
+      fis E
+      h E fis
+      E
+      h E
+      fis E
+      h E fis
+      E
+    shift: false

@@ -1,0 +1,127 @@
+id: o!_w_czarnej_urnie@kult
+title: W czarnej urnie
+hid_titles: []
+text_authors:
+  - Staszek Staszewski
+composers:
+  - Staszek Staszewski
+performers:
+  - Kult
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HIn5wG_L7pU
+add_pers:
+  - person:
+      name: sam. Celina Stanisławska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: celina.stanislawska@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Ni nam samym, ni we dwoje zostać nam
+    Ni nam samym, ni bez siebie żyć
+    Ni nam samym, ni we dwoje zostać nam
+    Ni nam samym, ni bez siebie żyć
+  chords: |-
+    d g A d
+    d g A d
+    d g A d
+    d g A d
+  shift: true
+parts:
+  - text: |-
+      W czarnej urnie moich wszystkich czarnych lat
+      Czarna błyskawica spala czarny kwiat
+      Czarne słońca gasną, wchodzi czarny nów
+      Spieszmy się nim czarny dzień powróci znów
+
+      Twoje ciało złote zwija się jak dym
+      Drga i złotym potem płynie A ja w nim
+      W czerni tonąć piję złoto z twoich ust
+      Tak jak tamtej wiosny sok z rozdartych brzóz
+
+      Ale wciąż dokoła pełznie tamten świat
+      Mych torów krwawych, twoich barwnych szmat
+      Wciąż ciaśniejszy wokół poplątany krąg
+      Coraz częściej straszy zimno naszych rąk
+    chords: |-
+      d g
+      A d
+      d g
+      A d
+
+      d g
+      A d
+      d g
+      A d
+
+      C F
+      C A
+      d g
+      A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie odmieni żaden spazm
+      Mgły, co była stalą w stal znów
+      Nie próbujmy jeszcze raz skuwać się łańcuchem słów
+    chords: |-
+      C F
+      C A
+      d g A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ilu istnień czas jak jedna chwila zbiegł
+      Jak to dawno? Może tydzień, może wiek
+      Na mój barłóg czas jak deszcz jesienny mży
+      Zmywa ślady moich łez i Twojej krwi
+
+      I okrywa z wolna zapomnienia płaszcz
+      Noc, gdy pierwszy raz pluliśmy sobie w twarz
+      Śpiewaliśmy wtedy, szczęście ja, ty fart
+      Jak sztylety wbici w siebie, aż do gard
+
+      Serce pękło z żalu, dłoni zimna kiść
+      Ogrzej nad popiołem, już możemy iść
+      Ty w swe zamki z błota, ja w śmierdzący szynk
+      A dom pusty jak pałacyk Mayerling
+    chords: |-
+      d g
+      A d
+      d g
+      A d
+
+      d g
+      A d
+      d g
+      A d
+
+      C F
+      C A
+      d g
+      A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Słyszę twój stłumiony głos
+      Mówisz słowa gorzkie przez łzy
+      Lecz już we mnie tylko złość
+      Zimna wściekłość, już nie ty
+    chords: |-
+      C F
+      C A
+      d g
+      A d
+    shift: false

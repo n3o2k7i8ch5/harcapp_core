@@ -1,0 +1,112 @@
+id: o!_rzez_niewiniatek@przemyslaw_gintrowski
+title: Rzeź niewiniątek
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Przemysław Gintrowski
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7cDPbmrdInY"
+add_pers:
+  - person:
+      name: Kordian Latocha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: latochakordian@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    To nie krew na ostrzu miecza
+    To zaschnięty sok granatu
+    To nie włosy na arkanie
+    To zabłąkane babie lato
+    To nie skóry strzęp na włóczni
+    To proporzec wiatr odtrąca
+    To nie ognia ślad na pałce
+    Osmaliła się na słońcu
+    To nie skóry strzęp na włóczni
+    To proporzec wiatr odtrąca
+    To nie ognia ślad na pałce
+    Osmaliła się na słońcu
+  chords: |-
+    H C
+    D e
+    H C
+    D e
+    H C
+    D e
+    H C
+    D e
+    H C
+    D e
+    H C
+    D e
+  shift: true
+parts:
+  - text: |-
+      Dzieci dzieci chodźcie się pobawić z żołnierzami
+      Bo w ostrzach mieczy słońce świeci
+      Konie chwieją łbami
+      W uszach oczach i nozdrzach wre stypa much
+    chords: |-
+      G
+      e
+      D
+      e
+    shift: false
+  - text: |-
+      Matki matki puśćcie swe pociechy do wojaków
+      Bo włócznie pałki i arkany gratka dla dzieciaków
+      Wciąż się śmieją i rozumieją bez słów
+    chords: |-
+      D
+      h
+      A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Ptaki ptaki chodźcie się pożywić po żołnierzach
+      Nie byle jakie to ochłapy na ich drodze leżą
+      W uszach oczach i nozdrzach wre stypa much
+    chords: |-
+      h G
+      e
+      D e
+    shift: false
+  - text: |-
+      Piaski piaski dawno po was przeszły wojska w sławie
+      I nie chcą zasnąć rozrzucone czaszki po zabawie
+      Wciąż się śmieją i rozumieją bez słów
+    chords: |-
+      D
+      h
+      A h
+    shift: false
+  - text: |-
+      Piaski piaski dawno po was przeszły wojska w sławie
+      I nie chcą zasnąć rozrzucone czaszki po zabawie
+      Wciąż się śmieją i rozumieją bez słów
+      Wciąż się śmieją i rozumieją bez słów
+      Wciąż się śmieją i rozumieją bez słów
+    chords: |-
+      G
+      e
+      D e
+      D e
+      D e
+    shift: false

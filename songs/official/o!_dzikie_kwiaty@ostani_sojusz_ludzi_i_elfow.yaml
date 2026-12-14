@@ -1,0 +1,93 @@
+id: o!_dzikie_kwiaty@ostani_sojusz_ludzi_i_elfow
+title: Dzikie Kwiaty
+hid_titles: []
+text_authors:
+  - Ostatni Sojusz Ludzi i Elfów
+composers:
+  - Tradycyjna piosenka szkocka "Wild Mountain Thyme/Will Ye Go Lassie Go"
+performers:
+  - Ostani Sojusz Ludzi i Elfów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Fzhb7E63ZFY
+add_pers:
+  - person:
+      name: Echo Tyl
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: echomotyl@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Pojedziemy wszyscy razem
+    Tam gdzie górskie wiodą szlaki
+    Tam gdzie pachną dzikie kwiaty
+    Czy ty będziesz z nami tam?
+  chords: |-
+    F G C
+    F G a
+    d F
+    C F G C
+  shift: true
+parts:
+  - text: |-
+      Pojedziemy wszyscy razem
+      Tam gdzie górskie wiodą szlaki
+      Ogrzejemy się przy ogniu
+      Odczytując gwiezdne znaki
+      Czy ty będziesz z nami tam?
+    chords: |-
+      C G a
+      F G C
+      F G a
+      d F
+      C F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Pojawiła się w dolinach
+      Wiosna zdobiąc świat zielenią
+      I beskidzkie stare buki
+      Przeglądają się w strumieniu
+      Czy ty będziesz z nami tam?
+    chords: |-
+      C G a
+      F G C
+      F G a
+      d F
+      C F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy kiedyś będziesz sam
+      Trwać niezmiennie będą gwiazdy
+      Droga biegnie wciąż przed siebie
+      Wrócić na nią może każdy
+      My będziemy zawsze tam
+    chords: |-
+      C G a
+      F G C
+      F G a
+      d F
+      C F G C
+    shift: false
+  - text: |-
+      Pojedziemy wszyscy razem
+      Tam gdzie górskie wiodą szlaki
+      Tam gdzie pachną dzikie kwiaty
+      My będziemy zawsze tam
+    chords: |-
+      F G C
+      F G a
+      d F
+      C F G C
+    shift: true

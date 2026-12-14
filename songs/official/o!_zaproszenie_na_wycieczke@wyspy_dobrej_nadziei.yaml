@@ -1,0 +1,122 @@
+id: o!_zaproszenie_na_wycieczke@wyspy_dobrej_nadziei
+title: Zaproszenie na wycieczkę
+hid_titles: []
+text_authors:
+  - Konstanty Ildefons Gałczyński
+composers: []
+performers:
+  - Wyspy Dobrej Nadziei
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: P_ZHjwRgc-k
+add_pers:
+  - person:
+      name: phm. Tomasz Zagórski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomasz.zagorski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Na majową wycieczkę!
+    Śpiewaj ze mną i mrucz
+    Zostaw suszkę i teczkę
+    Zamknij biurko na klucz
+
+    Popatrz tylko na drzewa
+    Na te brzozy i bzy
+    Bez kwitnie, wilga śpiewa
+    Kwitnij, śpiewaj i ty
+  chords: |-
+    G D
+    C D
+    G D
+    C D
+
+    G D
+    C D
+    G D
+    C D e
+  shift: true
+parts:
+  - text: |-
+
+
+
+      Sobota. Godzina trzecia
+      Ach, jaki piękny świat!
+      Motyl z szuflady wyleciał
+      I wietrzyk przez okno wpadł
+
+      Piosenka w szalonej głowie
+      Szumi jak młody las
+      Za miasto, za miasto, panowie
+      Wędrujmy w majowy czas!
+    chords: |-
+      e D C G
+      e D C G
+
+      e D
+      C D
+      e D
+      C D
+
+      C
+      D
+      e
+      e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Na szosie, szerokiej szosie
+      Ileż młodzieńczych snów
+      Boso pójdziemy po rosie
+      Kapelusz rzucimy w rów
+
+      Z odkrytą głową a wietrze
+      Miło tak razem iść
+      Pachnie majowe powietrze
+      Tańczy brzozowy liść
+    chords: |-
+      e D
+      C D
+      e D
+      C D
+
+      C
+      D
+      e
+      e D
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy wietrzyk odświeży
+      Łąkom rozgrzane źdźbła
+      Do romantycznej oberży
+      Zawiedzie nas ścieżka pstra
+
+      Świerszczyk zaćwierka w kominie
+      Nietoperz wzleci nad mur
+      I pełny księżyc popłynie
+      Jak okręt przez porty chmur
+    chords: |-
+      e D
+      C D
+      e D
+      C D
+
+      C
+      D
+      e
+      e D
+    shift: false
+  - refren: 1

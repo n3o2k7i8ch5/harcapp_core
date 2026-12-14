@@ -1,0 +1,119 @@
+id: o!_piesn_wielorybnikow
+title: Pieśń wielorybników
+hid_titles: []
+text_authors:
+  - Marek Szurawski
+composers: []
+performers:
+  - Cztery Refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: td5vk1cLwqI
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    A więc krzycz oh! oh!
+    Odwagę w sercu miej
+    Wielorybów cielska groźne są
+    Lecz dostaniemy je
+  chords: |-
+    a e a
+    a e a
+    a e C G
+    a e a
+  shift: true
+parts:
+  - text: |-
+      Nasz "Diament" prawie gotów już
+      W cieśninach nie ma kry
+      Na kei piękne panny stoją
+      W oczach błyszczą łzy
+    chords: |-
+      a e
+      a e
+      a e
+      F G a
+    shift: false
+  - text: |-
+      Kapitan w niebo wlepia wzrok
+      Ruszamy lada dzień
+      Płyniemy tam, gdzie słońca blask
+      Nie mąci nocy cień
+    chords: |-
+      a e
+      a e
+      a e
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ej panno, po co łzy
+      Nic nie zatrzyma mnie
+      Bo prędzej w lodach kwiat zakwitnie
+      Niż wycofam się
+    chords: |-
+      a e
+      a e
+      a e
+      F G a
+    shift: false
+  - text: |-
+      No nie płacz, wrócę tu
+      Nasz los nie taki zły
+      Bo da dukatów wór za tran
+      I wielorybie kły
+    chords: |-
+      a e
+      a e
+      a e
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Na deku stary wąchał wiatr
+      Lunetę w ręku miał
+      Na łodziach, co zwisały już
+      Z harpunem każdy stał
+    chords: |-
+      a e
+      a e
+      a e
+      F G a
+    shift: false
+  - text: |-
+      I dmucha tu i dmucha tam
+      Ogromne stado w krąg
+      Harpuny, wiosła, liny brać
+      I ciągaj brachu, ciąg!
+    chords: |-
+      a e
+      a e
+      a e
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      I dla wieloryba już
+      Ostatni to dzień
+      Bo śmiały harpunnik
+      Uderza weń
+    chords: |-
+      a G a
+      G a
+      d
+      a G a
+    shift: false
+  - refren: 1

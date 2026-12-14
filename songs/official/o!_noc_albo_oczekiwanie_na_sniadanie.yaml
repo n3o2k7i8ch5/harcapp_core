@@ -1,0 +1,81 @@
+id: o!_noc_albo_oczekiwanie_na_sniadanie
+title: Noc albo oczekiwanie na śniadanie
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OTaC_7UcWWo
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+parts:
+  - text: |-
+      Ty się pochyl róża - bóg
+      Ty się do mnie pochyl
+      I na ucho jak kolczyk róża - bóg
+      A, a, a
+    chords: |-
+      a e
+      a
+      e G a
+      G a G a
+    shift: false
+  - text: |-
+      Moje ucho ma dzban
+      Z niego pić tylko tobie nikomu
+      A twój kolczyk jak ucho na dzban
+      A, a, a
+    chords: |-
+      a e
+      a
+      e G a
+      G a G a
+    shift: false
+  - text: |-
+      O modlitwę mnie wabisz
+      O, wabisz, że błysk noża
+      W najpiękniejsze serce kozy
+      A, a, a
+    chords: |-
+      a e
+      a
+      e G a
+      G a G a
+    shift: false
+  - text: |-
+      Z Tobą czystość zachować to gorzej
+      Każdy lew by się spalił już dawno
+      Las popiołu z jego grzywy nic więcej
+      A, a, a
+    chords: |-
+      a e
+      a
+      e G a
+      G a G a
+    shift: false
+  - text: |-
+      Ty się pochyl róża - bóg
+      Ty się do mnie pochyl we mnie
+      Wytryśniemy jak słońce wytryśnie
+      A, a, a
+    chords: |-
+      a e
+      a
+      e G a
+      G a G a
+    shift: false

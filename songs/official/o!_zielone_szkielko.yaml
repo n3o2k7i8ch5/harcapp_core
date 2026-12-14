@@ -1,0 +1,94 @@
+id: o!_zielone_szkielko
+title: Zielone szkiełko
+hid_titles: []
+text_authors:
+  - Robert Kasprzycki
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9TTRMgCXgu4"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+parts:
+  - text: |-
+      Stoję na słońcu łapię w palce czas
+      Nitki babiego lata
+      Patrzę na świat przez szkło bez krat
+      Przez dno butelki
+      Włosy rozwiane głaszczą mi twarz
+      Świat jest bez końca zielony
+      Człowiek na słońcu to właśnie ja
+      A może, a może nie człowiek
+    chords: |-
+      D G h A
+      D G h A
+      D G h A
+      D G h A
+      G h
+      G A
+      G D
+      G A D
+    shift: false
+  - text: |-
+      Leżę na ziemi wdycham zapach traw
+      Obłoki skłębione
+      Zielone szkiełko całą prawdę zna
+      Wie dokąd idę schylony
+      Palce mi ziębną gdy przyjdzie świt
+      Nie wiem, od rosy czy wstydu
+      Człowiek na ziemi to właśnie ja
+      A może człowieka widmo
+    chords: |-
+      D G h A
+      D G h A
+      D G h A
+      D G h A
+      G h
+      G A
+      G D
+      G A D
+    shift: false
+  - text: |-
+      Lecę gdzieś w przepaść widzę czarne dno
+      Słyszę jak krew stygnie w żyłach
+      Spływa po twarzy powietrza prąd
+      To cel mnie znalazł i wybrał
+      Znalazłem drogę którą chcę
+      Przejść aż na drugą snu stronę
+      Zielone szkiełko przecina dłoń
+    chords: |-
+      D G h A
+      D G h A
+      D G h A
+      D G h A
+      G h
+      G A
+      G D
+      G A D
+    shift: false
+  - text: |-
+      Spadam na ziemię, spadam na ziemię
+      Jak promień
+      Jak promień, Jak promień, Jak promień /x3
+      Jak promień, Jak promień
+      Zielone szkiełko
+    chords: |-
+      G A
+      G A D
+      D G h A
+      D G h
+      A D
+    shift: false

@@ -1,0 +1,97 @@
+id: o!_wertepy@szczep_im_r_traugutta_lodz
+title: Wertepy
+hid_titles: []
+text_authors:
+  - Janusz Boissé
+  - Ryszard Kowski
+composers: []
+performers:
+  - Szczep im. R. Traugutta Łódź
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-tfeRiOPARg"
+add_pers:
+  - email_ref: mkustosik@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    W dal wertepam!
+    Idziemy w świat!
+    Słońce przed nami
+    I drzewa przed nami, i wiatr
+  chords: |-
+    C a
+    F G C G
+    C a
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Przed nami górskie bezdroże
+      I świerków na grani szum
+      Za nami ludzkie, skłębione morze
+      I miasta skłócony tłum
+    chords: |-
+      C F C F
+      C F G
+      C F C F
+      C F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam w lesie ognisko płonie
+      W płomieniach już trzaska chrust
+      Gdy nad ogniskiem ogrzejesz dłonie
+      Nic więcej nie trzeba już
+    chords: |-
+      C F C F
+      C F G
+      C F C F
+      C F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Blask pieści włosy dziewczyny
+      Czarniejsze niż nocy mrok
+      Nad ogniem iskry leniwie płyną
+      Z gwiazdami myli je wzrok
+    chords: |-
+      C F C F
+      C F G
+      C F C F
+      C F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam w dole światła migocą
+      Jak roje opadłych gwiazd
+      Jak dobrze w górach wędrować nocą
+      I wdychać znad grani wiatr
+    chords: |-
+      C F C F
+      C F G
+      C F C F
+      C F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Na wschodzie już gwiazdy bledną
+      Zew dali znów wzywa nas
+      Więc dalej, przebyć tę drogę jedną
+      Tę drogę do granic dnia
+    chords: |-
+      C F C F
+      C F G
+      C F C F
+      C F C G
+    shift: false
+  - refren: 1

@@ -1,0 +1,155 @@
+id: o!_zanim_spadnie_deszcz@kuban
+title: Zanim spadnie deszcz
+hid_titles: []
+text_authors:
+  - Kuban
+  - Mrozu
+composers:
+  - Filip Pachólczuk
+  - Kuban
+performers:
+  - Kuban
+  - Mrozu
+release_date: "2025-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "-OKKAraXV80"
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Zanim spadnie deszcz
+    Nade mną czarne chmury
+    I w oczach mam tylko czerń
+    Wejdź raz w moje buty
+    I spróbuj przez bagno przejść
+    Spalam wspomnienia jak skuna
+    Bo widzę, co przede mną jest
+    Co przede mną jest
+    Zanim spadnie deszcz
+  chords: |-
+    h D
+    A
+    E h D
+    A
+    E h D
+    A
+    E h D
+    A
+    E
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Żyłem jak bankrut z byle napiwków
+      Zwiedzając miasto
+      Nie ma mnie tam już, ani na winklu
+      Ani pod klatką
+      Lata na karku zleciały szybko
+      I nie za darmo
+      Nie ma mnie tam już, a za to wszystko
+      Zapłacę kartą
+    chords: |-
+      h D A
+      E
+      h D A
+      E
+      h D A
+      E
+      h D A
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Piorę brudy od dawna
+      I przez to mi nie dadzą pewnie kluczy do miasta
+      Nie trzymałem pionu, za to kciuki jak wariat
+      Plecy mam gdzieś, bo nie ruszy mnie trauma
+
+      Skasowałaś numer mój
+      Moje życie to nie Moulin Rouge
+      Słaby ze mnie jest w ogóle wzór
+      Po tej nocy pewnie runę w dół
+    chords: |-
+      h D
+      A E
+      h D
+      A E
+
+      h D
+      A E
+      h D
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Myślę o tym, kogo nie ma, no i kto nie dzwoni
+      Idę po swoje mimo tego, tak jak po negroni
+      Długo się nie bałem Boga, tylko nowej doby
+      Nikt nie trzyma mnie za rękę ani mojej strony
+
+      Zmienię to z nowym rokiem
+      Wyglądam inaczej, ale wciąż się nie znoszę
+      Ubieram życie w żarty, ale ją wolę sauté
+      Może wytłumaczy mi, że dom to nie hotel
+    chords: |-
+      h D
+      A E
+      h D
+      A E
+
+      h D
+      A E
+      h D
+      A E
+    shift: false
+  - text: |-
+      Zanim spadnie deszcz
+      Nade mną czarne chmury
+      I w oczach mam tylko czerń
+      Wejdź raz w moje buty
+      I spróbuj przez bagno przejść
+      Spalam wspomnienia jak skuna
+      Bo widzę, co przede mną jest
+      Co przede mną jest
+
+      Zanim spadnie deszcz
+      Nade mną czarne chmury
+      I w oczach mam tylko czerń
+      Wejdź raz w moje buty
+      I spróbuj przez bagno przejść
+      Spalam wspomnienia jak skuna
+      Bo widzę, co przede mną jest
+      Co przede mną jest
+      Zanim spadnie deszcz
+    chords: |-
+      h D
+      A
+      E h D
+      A
+      E h D
+      A
+      E h D
+      A E
+
+      h D
+      A
+      E h D
+      A
+      E h D
+      A
+      E h D
+      A
+      E h
+    shift: true

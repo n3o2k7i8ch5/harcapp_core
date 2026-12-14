@@ -1,0 +1,124 @@
+id: o!_ghost_riders_in_the_sky@geoff_castellucci
+title: Ghost Riders in the Sky
+hid_titles: []
+text_authors:
+  - Stan Jones
+composers:
+  - John Denver
+performers:
+  - Geoff Castellucci
+release_date: "1979-04-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: y5qZrrovpuw
+add_pers:
+  - person:
+      name: Marek Bojarun
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marekbojarun220@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Yippie-yi-o
+    Yippie-yi-yay
+    Ghost riders in the sky
+  chords: |-
+    a C
+    C a
+    F a
+  shift: true
+parts:
+  - text: |-
+      An old cowboy went riding out
+      One dark and windy day
+      Upon a ridge he rested As
+      He went along his way
+      When all at once a mighty herd
+      Of red eyed cows he saw
+      Plowin' through the ragged skies
+      And up the cloudy draw
+    chords: |-
+      a
+      C
+      a
+      a
+      a
+      a
+      F
+      d a
+    shift: false
+  - text: |-
+      Their brands were still on fire and
+      Their hooves were made of steel
+      Their horns were black and shiny
+      And their hot breath he could feel
+      A bolt of fear went through him
+      As they thundered through the sky
+      For he saw the riders coming hard
+      And he heard their mournful cry
+    chords: |-
+      a
+      C
+      a
+      a
+      a
+      a
+      F
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Their faces gaunt their eyes were blurred
+      Their shirts all soaked with sweat
+      He's riding hard to catch that herd
+      But he ain't caught 'em yet
+      'Cause they've got to ride forever
+      On that range up in the sky
+      On horses snorting fire
+      As they ride on, hear their cry
+    chords: |-
+      a
+      C
+      a
+      a
+      a
+      a
+      F
+      d a
+    shift: false
+  - text: |-
+      As the riders loped on by him
+      He heard one call his name
+      'If you wanna save your soul
+      From hell a-riding on our range
+      Then, cowboy, change your ways today
+      Or with us you will ride
+      Trying to catch the devil's herd
+      Across these endless skies
+    chords: |-
+      a
+      C
+      a
+      a
+      a
+      a
+      F
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ghost riders in the sky
+      Ghost riders in the sky
+    chords: |-
+      F a
+      F a
+    shift: false

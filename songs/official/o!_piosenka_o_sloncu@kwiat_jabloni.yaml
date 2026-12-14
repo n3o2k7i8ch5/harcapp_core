@@ -1,0 +1,126 @@
+id: o!_piosenka_o_sloncu@kwiat_jabloni
+title: Piosenka o słońcu
+hid_titles: []
+text_authors:
+  - Kasia Sienkiewicz
+composers:
+  - Kasia Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: "2023-10-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Cngf_UOkEI0
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Więc zostań ze mną
+    Bądź moim słońcem
+    Które zawsze powraca
+    Dni początkiem i ich końcem
+    Ciemność światłem przeplataj
+  chords: |-
+    a
+    C
+    G a
+    a C
+    G a
+  shift: true
+parts:
+  - text: |-
+      Czy można poczuć nadzieję
+      Nie myśląc, że jest w niej przyszłość
+
+      I poczuć słońce
+      I nigdy
+      Nie czekać, by jeszcze wróciło
+
+      Dziś już nie umiem patrzeć w horyzont
+      Nie czując, że mi zależy
+      Bo on jednocześnie mi mówi, że wszystko
+      Kiedyś na zawsze się zmieni
+    chords: |-
+      a C
+      G a
+
+      a
+      C
+      G a
+
+      a C
+      G a
+      a C
+      G a
+    shift: false
+  - refren: 2
+  - text: |-
+      Takich serc jak moje jest wiele
+      Aż strach pomyśleć, że czują
+      Być może więcej
+      Być może inaczej niż w moim ciele
+      Ale każdemu o słońcu coś mówią
+
+      I ja tak jak każdy
+      Mam niepokoje
+      Że w biegu życie przegapię
+      A razem z tobą widzę na nowo
+      Niczego nie tracę
+    chords: |-
+      a C
+      G a
+      a
+      C
+      G a
+
+      a
+      C
+      G a
+      a C
+      G a
+    shift: false
+  - refren: 2
+  - text: |-
+      To jasne jak słońce, bez cienia wątpliwości
+      Bez Cienia wątpliwości
+      Że z tobą mi lepiej, nie umiem już bez ciebie
+      Nie umiem nic bez ciebie
+    chords: |-
+      a C
+      G a
+      a C
+      G a
+    shift: true
+  - text: |-
+      To jasne jak słońce, bez cienia wątpliwości
+      Bez Cienia wątpliwości
+      Że z tobą mi lepiej, nie umiem już bez ciebie
+      Nie umiem nic bez ciebie
+    chords: |-
+      a C
+      G a
+      a C
+      G a
+    shift: true
+  - text: |-
+      To jasne jak słońce, bez cienia wątpliwości
+      Bez Cienia wątpliwości
+      Że z tobą mi lepiej, nie umiem już bez ciebie
+      Nie umiem nic bez ciebie
+    chords: |-
+      a C
+      G a
+      a C
+      G a
+    shift: true

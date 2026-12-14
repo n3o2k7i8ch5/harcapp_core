@@ -1,0 +1,99 @@
+id: o!_last_christmas@wham
+title: Last Christmas
+hid_titles: []
+text_authors:
+  - George Michael
+composers:
+  - George Michael
+performers:
+  - Wham!
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: E8gmARGvPlI
+add_pers:
+  - person:
+      name: Martyna Ceglarek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ceglarekmartyna003@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Kolędy"
+  - "#Popularne"
+refren:
+  text: |-
+    Last Christmas I gave you my heart
+    But the very next day you gave ot away
+    This year to save me from tears
+    I'll give it to someone special
+  chords: |-
+    C
+    a
+    d
+    G
+  shift: true
+parts:
+  - refren: 2
+  - text: |-
+      Once bitten, and twice shy
+      I keep my distance, but you still catch my eye
+      Tell me baby, do you recognize me?
+      Well, it's been a year. it doesn't surprise me
+    chords: |-
+      C
+      a
+      d
+      G
+    shift: false
+  - text: |-
+      I wrapped it up and sent it
+      With a note saying I love you I meant it
+      Now I know, what a fool I've been
+      But if you kissed me now I know you'd fool me again
+    chords: |-
+      C
+      a
+      d
+      G
+    shift: false
+  - refren: 2
+  - text: |-
+      A crowded room, friends with tired eyes
+      I'm hiding from You, and Your soul of ice
+      My God I thought You were, someone to rely on
+      Me? i guess I was a shoulder to cry on
+    chords: |-
+      C
+      a
+      d
+      G
+    shift: false
+  - text: |-
+      A face on a lover, with a fire in his heart
+      A man undercover, but You tore me apart
+      Now I've found, a real love
+      You'll never, fool me again
+    chords: |-
+      C
+      a
+      d
+      G
+    shift: false
+  - refren: 2
+  - text: |-
+      A face on a lover with a fire in his heart
+      A man under cover, but you tore him apart
+      Maybe next year I'll give it to someone
+      I'll give it to someone SPECIAL
+    chords: |-
+      C
+      a
+      d
+      G
+    shift: false

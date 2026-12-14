@@ -1,0 +1,86 @@
+id: o!_lody_bambino@zabili_mi_zolwia
+title: Lody bambino
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Zabili mi żółwia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HRhVl5ahuVE
+add_pers:
+  - person:
+      name: Ala Majcher
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alicja.majcher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    A ja jestem sam oooo!
+    A ja jestem sam oooo!
+    A ja jestem sam oooo!
+    A ja jestem sam oooo!
+  chords: |-
+    a d G
+    a d G
+    a d G
+    a d G
+  shift: true
+parts:
+  - text: |-
+      Oni chodzą razem na spacer, po kinie
+      W blasku słońca jedzą słodkie lody bambino
+      Wczoraj na przeglądzie grali reagge i rocka
+      On ją odprowadził, ona pewnie go kocha
+    chords: |-
+      a d G
+      a d G
+      a d G
+      a d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciałbym kiedyś poznać taką fajną dziewczyn
+      Z którą mógłbym chodzić na spacer po kinie
+      W blasku słońca jedlibyśmy lody bambino
+      Wszystko mógłbym robić z taką fajną dziewczyną
+    chords: |-
+      a d G
+      a d G
+      a d G
+      a d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc postanowiłem całkiem zmienić siebie
+      Zapuściłem włosy i zaplotłem je w dredy
+      Teraz słucham słodkich rytmów reagge
+      A trójbarwna flaga powiewa na niebie
+    chords: |-
+      a d G
+      a d G
+      a d G
+      a d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wczoraj ją ujrzałem stała sama na skwerze
+      Obszedłem ją od tyłu, zanuciłem jej reagge
+      Spytałem czy to lubi powiedziała że nie wie
+      Wtedy ją objąłem i już było jak w niebie
+    chords: |-
+      a d G
+      a d G
+      a d G
+      a d G
+    shift: false
+  - refren: 1

@@ -1,0 +1,101 @@
+id: o!_more_than_words@extreme
+title: More than words
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Extreme
+release_date: "1991-03-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UrIiLvg58SY
+add_pers:
+  - person:
+      name: Marek Bojarun
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marekbojarun220@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+refren:
+  text: |-
+    What would you do
+    If my heart was torn in two?
+    More than words to show you feel
+    That your love for me is real
+    What would you say
+    If I took those words away?
+    Then you couldn't make things new
+    Just by saying I love you
+  chords: |-
+    G D
+    e h C
+    C G
+    a7 D7 G
+    G D
+    e h C
+    C G a7
+    D7 G
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      G C2 a7
+      C D G
+    shift: false
+  - text: |-
+      Saying I love you
+      Is not the words I want to hear from you
+      It's not that I want you
+      Not to say but if you only knew
+    chords: |-
+      G C2
+      a7 C D G
+      G C2
+      a7 C D G
+    shift: false
+  - text: |-
+      How easy, it would be to show me how you feel
+      More than words is all you have to
+      Do to make it real
+      Then you wouldn't have to say that you love me
+      'Cause I'd already know
+    chords: |-
+      G a7 D G D e
+      a7 D7
+      G7 C
+      C c G e7
+      a7 D7 G
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: G C2 a7 D
+    shift: false
+  - text: |-
+      Now that I've tried to
+      Talk to you and make you understand
+      All you have to do is close your eyes
+      And just reach out your hands and touch me
+    chords: |-
+      G C2
+      a7 C D G
+      G C2 a7
+      C D e a7
+    shift: false
+  - text: |-
+      Hold me close, don't ever let me go
+      More than words is all I ever needed you to show
+      Then you wouldn't have to say that you love me
+      'Cause I'd already know
+    chords: |-
+      D G D e
+      a7 D7 G7 C
+      C c G e7
+      a7 D7 G
+    shift: false
+  - refren: 1

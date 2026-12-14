@@ -1,0 +1,123 @@
+id: o!_bawitko@andrzej_poniedzielski
+title: Bawitko
+hid_titles: []
+text_authors:
+  - Andrzej Poniedzielski
+composers: []
+performers:
+  - Andrzej Poniedzielski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: R6O1hok10eY
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Oj, nieładnie, człowieku, nieładnie
+    Oj, nieładnie, człowieku brzydko
+    Ty się całe życie tylko bawisz
+    Czasem sobie zmieniasz bawitko
+    Czasem sobie zmieniasz bawitko
+  chords: |-
+    d C d
+    C d
+    C d
+    C d
+    F C d
+  shift: true
+parts:
+  - text: |-
+      Wagą zabraną Temidzie
+      Bawimy się w sprawiedliwość
+      Na jednej szali zło kładziemy
+      Na drugiej dobro i litość
+      Na drugiej dobro i litość
+    chords: |-
+      d C d
+      C d
+      C E G
+      d C d
+      d C d
+    shift: false
+  - text: |-
+      Wszyscy się cieszą z równowagi
+      Gardła zdzierają w wiwatach
+      Wszyscy się cieszą z równowagi
+      Wskazówkę puszczamy po latach
+      Wskazówkę puszczamy po latach
+    chords: |-
+      d C d
+      C d
+      C E G
+      d C d
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Księgami bawimy się w mądrość
+      Zabawa to dla upartych
+      Z ksiąg budujemy zamki i domy
+      A przecież księgi to karty
+      A przecież księgi to karty
+    chords: |-
+      d C d
+      C d
+      C E G
+      d C d
+      d C d
+    shift: false
+  - text: |-
+      Raz huczą brawa, raz działa
+      Znów się gubimy w erratach
+      Na ile to mądre, na ile starczy
+      Ktoś nas osądzi po latach
+      Ktoś nas osądzi po latach
+    chords: |-
+      d C d
+      C d
+      C E G
+      d C d
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Jest jeszcze jedna zabawa
+      Też popularna, choć nie nowa
+      Do niej potrzebnych jest dwoje ludzi
+      I słowa, i słowa, i słowa
+      I słowa, i słowa, i słowa
+    chords: |-
+      d C d
+      C d
+      C E G
+      d C d
+      d C d
+    shift: false
+  - text: |-
+      Słowami bawimy się w miłość
+      Słowa składamy w kwiatach
+      Potem przypruszą je liście jesieni
+      Odgrzebujemy po latach
+      Odgrzebujemy po latach
+    chords: |-
+      d C d
+      C d
+      C E G
+      d C d
+      d C d
+    shift: false
+  - refren: 1

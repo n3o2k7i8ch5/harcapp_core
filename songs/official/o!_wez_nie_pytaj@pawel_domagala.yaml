@@ -1,0 +1,167 @@
+id: o!_wez_nie_pytaj@pawel_domagala
+title: Weź nie pytaj
+hid_titles: []
+text_authors:
+  - Paweł Domagała
+composers:
+  - Paweł Domagała
+  - Łukasz Borowiecki
+performers:
+  - Paweł Domagała
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iAc6Qr_sAXw
+add_pers:
+  - person:
+      name: Wojciech Kucharski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kucharskiwojtek4@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Weź nie pytaj, weź się przytul
+    Weź tu ze mną, weź tu bądź
+    Weź nie młodniej, weź się starzej
+    Razem ze mną idź krok w krok
+    Weź nie pytaj, weź się przytul
+    Weź tu ze mną, weź tu bądź
+    Weź nie młodniej, weź się starzej
+    Razem ze mną idź krok w krok
+  chords: |-
+    G a
+    C D
+    G a
+    C D
+    G a
+    C D
+    G a
+    C D
+  shift: true
+parts:
+  - text: |-
+      Ciągle chodzę w te same miejsca
+      Bo gdzie indziej miałbym być
+    chords: |-
+      G a
+      C D G
+      G4 G
+    shift: false
+  - text: |-
+      Ja nie szukam, ja wszystko mam
+      Teraz trzymam to w rękach bo nie chcę wypuścićjużnic
+    chords: |-
+      G a
+      C D G
+      G4 G
+    shift: false
+  - text: |-
+      Nie chcę przygód, ja ciebie mam, ciebie mam!
+      Największą przygodę jaką zesłał mi Pan
+      (Alleluja, Amen, Heja)
+    chords: |-
+      G a
+      C D G
+      G4 G
+    shift: false
+  - text: |-
+      Ja się nie nudzę, ja się tobą nie nudzę
+      Codziennie od nowa cię kocham, no kocham więc chodź
+      Weź no chodź
+    chords: |-
+      G a
+      C D G
+      G4 G
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      G4 G
+      G4 G
+    shift: false
+  - text: |-
+      Nie chcę wolności, chcę miłości, miłości
+      Wolności ja nie chcę, miłości tak dużo mi daj
+      Weź no daj
+    chords: |-
+      G a
+      C D G
+      G4 G
+    shift: false
+  - text: |-
+      Nie chcę w spokoju, chcę we dwoje
+      Chcę się wściekać o bzdury, ja
+      Wszystko to, wszystko chcę mieć
+    chords: |-
+      C a
+      C
+      D G
+      G4 G
+    shift: false
+  - text: |-
+      Nie chcę żyć polityką
+      Kiedy tłumy na mieście ja córkom zrobię jeść
+    chords: |-
+      G a
+      C D G
+      G4 G
+    shift: false
+  - text: |-
+      Nic nie muszę ja wszystko mam, wszystko mam
+      I ciebie, i małe, i więcej nie muszę już nic
+    chords: |-
+      G a
+      C D G
+      G4 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy stuknie mi 50 lat
+      Wkoło fury i bzdury
+      Dziewczyny młode do mnie eh i ach
+      Ty wołaj mnie, zawołaj mnie, zawołaj mnie
+    chords: |-
+      h C
+      h
+      C
+      D
+    shift: false
+  - text: |-
+      Weź nie świruj, weź się przytul
+      Weź tu przytul mnie, weź tu trwaj
+      Weź nie młodniej, weź się starzej
+      Razem ze mną zawsze bądź
+      Weź nie pytaj, weź się przytul
+      Weź tu ze mną, weź tu bądź
+      Weź nie młodniej, weź się starzej
+      Razem ze mną, razem ze mną
+    chords: |-
+      G a
+      C D
+      G A
+      C D
+      G a
+      C D
+      G a
+      C D
+    shift: true
+  - text: |-
+      No weź!
+      No weź!
+      No weź!
+      No weź!
+    chords: |-
+      G a C D
+      G a C D
+      G a C D
+      G a C D
+      G G4 G
+    shift: true

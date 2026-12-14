@@ -1,0 +1,92 @@
+id: o!_zagubieni_zeglarze
+title: Zagubieni Żeglarze
+hid_titles: []
+text_authors:
+  - Stara Kuźnia
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6pjjUnFKjg4"
+add_pers:
+  - person:
+      name: Olaf Pokaluk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olafpok@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Turystyczne"
+parts:
+  - text: |-
+      Czas wypłynąć na morze, już czas
+      Pożeglować w przestworza do gwiazd
+      Czas nareszcie wyruszyć gdzieś stąd
+      By po trudach odszukać swój ląd
+    chords: |-
+      h A
+      e G A
+      h A
+      G h A
+    shift: false
+  - text: |-
+      Płyniemy, żeglujemy po wzburzonej wodzie
+      Zziębnięci, przemoczeni, wdeszczu, wietrze, chłodzie
+      Oczy w dal zapatrzone, słońce drogę pokaże
+      Jaki ląd odkryjemy? - Zagubieni żeglarze
+    chords: |-
+      D A G A
+      D A G A
+      D A h fis
+      h fis A h
+    shift: false
+  - text: |-
+      Czas zawinąć do portu, lecz gdzie?
+      Wszystkie porty ukryte we mgle
+      Czas się znaleźć nareszcie u bram
+      W swej przystani, i zostać już tam
+    chords: |-
+      h A
+      e G A
+      h A
+      G h A
+    shift: false
+  - text: |-
+      Płyniemy, żeglujemy po spienionej fali
+      Szukamy własnej ziemi w bezimiennej dali
+      Już jest nas tak niewielu, czas zaciera nam twarze
+      Czy dotrzemy do celu? Zagubieni żeglarze
+    chords: |-
+      D A G A
+      D A G A
+      D A h fis
+      h fis A h
+    shift: false
+  - text: |-
+      Wciąż błądzimy po morzach od lat
+      Nie liczymy ni zysków ni strat
+      Jeszcze tylko czasami się śni
+      Raj szukany wśród nocy i dni
+    chords: |-
+      h A
+      e G A
+      h A
+      G h A
+    shift: false
+  - text: |-
+      Płyniemy, żeglujemy, unoszą nas fale
+      Zgubioną kiedyś ziemię niełatwo odnaleźć
+      Lądu nie odkryjemy, los nas srogo ukarze
+      Błądzić wiecznie będziemy, zagubieni żeglarze
+    chords: |-
+      D A G A
+      D A G A
+      D A h fis
+      h fis A h
+    shift: false

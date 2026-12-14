@@ -1,0 +1,71 @@
+id: o!_tam_gdzie_bylem
+title: Tam gdzie byłem
+hid_titles: []
+text_authors:
+  - H. Bylka
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZeTSXzI0Lwc
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Po drogach, bezdrożach, polami i szosą
+    Wędrować przed siebie, gdzie oczy poniosą
+  chords: |-
+    F f C C7
+    F f G
+  shift: true
+parts:
+  - text: |-
+      Tam, gdzie byłem zielone łany
+      Niosły zapach skoszonej trawy
+      Ponad łąką mgliste tumany
+      Świt przyniosły łzawy
+    chords: |-
+      C a F G
+      C a F G
+      C e F G
+      C G C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam, gdzie byłem wiatraki stare
+      Pustą dłonią wstrzymały Ziemię
+      I, jak dawniej, cienie ich szare
+      W trawach cicho drzemią
+    chords: |-
+      C a F G
+      C a F G
+      C e F G
+      C G C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam, gdzie byłem powrócę znowu
+      Polną drogą wśród smukłych wieżyc
+      A przed słońcem znów mnie ukryje
+      Cień przydrożnej wierzby
+    chords: |-
+      C a F G
+      C a F G
+      C e F G
+      C G C C7
+    shift: false
+  - refren: 1

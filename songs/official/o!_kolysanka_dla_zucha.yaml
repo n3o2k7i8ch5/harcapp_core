@@ -1,0 +1,71 @@
+id: o!_kolysanka_dla_zucha
+title: Kołysanka dla zucha
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Ciszej, ciszej na paluszkach
+    Nie zbudź najmniejszego zuszka
+    Co ułożył swoje sny
+    Ciszej, ciszej - śpij i ty
+  chords: |-
+    D e
+    A D
+    D e
+    A D
+  shift: true
+parts:
+  - text: |-
+      Kiedy słonko chowa twarz
+      Wtedy świat do snu się kładzie
+      Zuch nie myśli żeby spać
+      Ale później zauważy
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: false
+  - text: |-
+      Ref. Ciszej, ciszej na paluszkach
+      Nie zbudź najmniejszego zuszka
+      Co ułożył swoje sny
+      Ciszej, ciszej - śpij i ty
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: true
+  - text: |-
+      Kiedy cienie po pokou
+      Przemykają jak potwory
+      Zuch z uśmiechem im pomacha
+      I zamieniają się w anioły
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: false
+  - text: |-
+      Dla odważnych i strachliwych
+      Kołysanke zaśpiewajmy
+      Kolorowe sny przyleca
+      I zabiorą nas w nieznane
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: false

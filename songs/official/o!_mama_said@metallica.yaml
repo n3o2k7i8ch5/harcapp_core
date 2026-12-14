@@ -1,0 +1,143 @@
+id: o!_mama_said@metallica
+title: Mama said
+hid_titles: []
+text_authors:
+  - Metallica
+composers:
+  - Metallica
+performers:
+  - Metallica
+release_date: "1996-06-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4FKYsUEuvIo"
+add_pers:
+  - person:
+      name: Szymon Harazim
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.harazim@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Let my heart go
+    Let your son grow
+    Mama let my heart go
+    Mama let this heart be still
+  chords: |-
+    d C a G
+    d C a G
+    d C a G
+    d C G B a
+  shift: true
+parts:
+  - text: |-
+      Mama, she has taught me well
+      Told me when I was young
+      Son, your life's an open book
+      Don't close it 'fore it's done
+      The brightest flame burns quickest
+      That's what I heard her say
+      A son's heart's owed to mother
+      But I must find my way
+    chords: |-
+      d
+      C a
+      d
+      C a
+      d
+      C a
+      d
+      C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Rebel, my new last name
+      Wild blood in my veins
+      Draping strings around my neck
+      The mark that still remains
+      I left home at an early age
+      Of what I heard was wrong
+      I never asked forgiveness
+      But what is said is done
+    chords: |-
+      d
+      C a
+      d
+      C a
+      d
+      C a
+      d
+      C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Never I ask of you
+      But never I gave
+      But you gave me your emptiness
+      I now take to my grave
+      Never I ask of you
+      But never I gave
+      But you gave me your emptiness
+      I now take to my grave
+      So let this heart be still
+    chords: |-
+      d G
+      C F
+      d G
+      C F
+      d G
+      C F
+      d G
+      C F
+      d C G B a
+    shift: false
+  - text: |-
+      Mama, now I'm coming home
+      I'm not all you wished of me
+      A mother's love for her son
+      Unspoken, help me be
+      I took your love for granted
+      And all the things you said to me
+      I need your arms to welcome me
+      But a cold stone's all I see
+    chords: |-
+      d
+      C a
+      d
+      C a
+      d
+      C a
+      d
+      C a
+    shift: false
+  - refren: 2
+  - text: |-
+      Never I ask of you
+      But never I gave
+      But you gave me your emptiness
+      I now take to my grave
+      Never I ask of you
+      But never I gave
+      But you gave me your emptiness
+      I now take to my grave
+      So let this heart be still
+    chords: |-
+      d G
+      C F
+      d G
+      C F
+      d G
+      C F
+      d G
+      C F
+      d C G B a
+    shift: false

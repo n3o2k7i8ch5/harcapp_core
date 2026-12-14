@@ -1,0 +1,92 @@
+id: o!_iskierka
+title: Iskierka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: J5K5efgwlA4
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Chodź, chodź ze mną przy ogniu siądź
+    (przy ogniu siądź)
+    Ja wyciągam do Ciebie dłoń
+    (dłoń, dłoń, dłoń, dłoń, dłoń)
+    I tak jak ja wpatrzony w niego bądź
+    (w niego bądź)
+    I opowieści iskier ze mną chłoń
+    (chłoń, chłoń, chłoń, chłoń, chłoń)
+  chords: |-
+    D A e
+    e
+    D A e
+    e
+    D A e
+    e
+    D A e
+    e
+  shift: true
+parts:
+  - text: |-
+      Na drodze życia twego jest iskierka
+      Podążasz za nią raz wybraną drogą
+      Przyświeca Ci choć blask jej chcą ugasić
+      Ci, którzy na tę drogę wejść nie mogą
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - text: |-
+      Twój nocny ognik szepce Ci do ucha
+      Tych co odeszli kłamstw nigdy nie słuchaj
+      Ojczyzna, nauka, cnota twe wartości
+      Bądź sługą prawdy i sprawiedliwości
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie każdy może drogą tą podążać
+      Bo zamiast dawać umie tylko żądać
+      Więc skieruj nań ogniska swego blask
+      Gdy go doświadczysz siądziesz pośród nas
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - text: |-
+      I oddaj pokłon tak jak my
+      Dla niego iskra też się będzie tlić
+      I wyrusz na tę drogę razem z tym
+      Który już przyjacielem będzie Twym
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - refren: 1

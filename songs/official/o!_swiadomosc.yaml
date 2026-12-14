@@ -1,0 +1,84 @@
+id: o!_swiadomosc
+title: Świadomość
+hid_titles: []
+text_authors:
+  - Paweł "Aldaron" Czekalski
+composers: []
+performers:
+  - Paweł "Aldaron" Czekalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: SzXJTXepGMc
+add_pers:
+  - person:
+      name: odk. Robert Rybotycki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Świadomość, świadomość. Za słowem szło słowo
+    I dzień w dzień na nowo. Myślą, czynem, mową
+    Świadomość, świadomość, ogarnij to zdrowo
+    I dzień w dzień na nowo. Myślą, czynem, mową
+  chords: |-
+    e D h A
+    e D h A
+    e D h A
+    e D h A
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jak zapalić lampę, która nie zgaśnie
+      Jak ta na horyzoncie, która celem, ty blaskiem
+      Ja ci tu nie wyjaśnię, to twa flaga na maszcie
+      Z tego światła weź płomień, rozpal ognisko własne
+
+      Tego poranka widzę słońce nad nami
+      We łbie kolejne zmiany, ich tor dawno wybrany
+      Wiary chcesz więcej, zobacz ile za tobą
+      Lecz idź tylko przed siebie, miej swej drogi świadomość
+    chords: |-
+      h A
+      e h
+      h A
+      e h
+
+      h A
+      e h
+      h A
+      e h
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak rozpalić serce, żeby nie zgasło? Wciąż mieć
+      Ogień do walki, prosto, czysto i jasno. Wiara
+      To nie jest coś, co jest nam dane na własność
+      Buduj ją każdym czynem, bez nich to puste hasło
+
+      Tego poranka widzę gwiazdy nade mną
+      Jak być samemu z sobą, gdy nie z tobą jest ciemno?
+      Zamykam oczy, wtedy nie ufam słowom
+      Patrzę do środka i czuję Świadomość
+    chords: |-
+      h A
+      e h
+      h A
+      e h
+
+      h A
+      e h
+      h A
+      e h
+    shift: false
+  - refren: 1

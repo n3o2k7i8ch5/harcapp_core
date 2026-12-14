@@ -1,0 +1,65 @@
+id: o!_harcerka_ta
+title: Harcerka ta
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qx1jKekSbqc
+add_pers:
+  - person:
+      name: Zuzanna Kowalczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+refren:
+  text: |-
+    Harcerka ta
+    (na na na na na)
+    Śliczne oczy ma
+    (na na na na na)
+    Nie przejmuj się
+    Lecz zanuć piosnkę tę
+  chords: |-
+    D
+    D
+    A
+    D
+    G
+    D A
+  shift: true
+parts:
+  - text: |-
+      Siedzimy razem Ktoś gra na gitarze
+      Ognisko płonie i szumi las
+      Odłóż na chwilę swoją gitarę
+      Nie przejmuj się lecz zanuć piosnkę tę
+    chords: |-
+      D A
+      G D A
+      D A
+      G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy zatęsknisz za ogniskiem w lesie
+      Przypomnij sobie melodie tą
+      Odłóż na chwilę swoją gitarę
+      Nie przejmuj się lecz zanuć piosnkę tę
+    chords: |-
+      D A
+      G D A
+      D A
+      G D A
+    shift: false
+  - refren: 1

@@ -1,0 +1,91 @@
+id: o!_winda_do_nieba_/_capo_5@2_plus_1
+title: Windą do nieba / Capo 5
+hid_titles: []
+text_authors:
+  - "2 plus 1"
+composers:
+  - "2 plus 1"
+performers:
+  - "2 plus 1"
+release_date: "1978-07-28T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: PWTLbvZRdJw
+add_pers:
+  - person:
+      name: Yukio Ann
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nyaa0809@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Już mi niosą suknię z welonem
+    Już Cyganie czekają z muzyką
+    Koń do taktu zamiata ogonem
+    Mendelssohnem stukają kopyta
+
+    Jeszcze ryżem sypną na szczęście
+    Gości tłum coś fałszywie odśpiewa
+    Złoty krążek mi wcisną na rękę
+    I powiozą mnie windą do nieba
+    I powiozą mnie windą do nieba
+    I powiozą mnie windą do nieba
+  chords: |-
+    C D G e
+    C D G e
+    C D G e
+    C h e D
+
+    C D G e
+    C D G e
+    C D G e
+    C h e D
+    C h e D
+    C h e
+  shift: true
+parts:
+  - text: |-
+      Mój piękny Panie raz zobaczony w technikolorze
+      Piszę do Pana ostatni list
+      Już mi lusterko z tym Pana zdjęciem też nie pomoże
+      Pora mi dzisiaj do ślubu iść
+    chords: |-
+      G e D
+      C D G
+      D e C
+      G D C D
+    shift: false
+  - text: |-
+      Mój piękny Panie, ja go nie kocham, taka jest prawda
+      Pan główną rolę gra w każdym śnie
+      Ale dziewczyna przez świat nie może iść całkiem sama
+      Życie jest życiem, Pan przecież wie
+    chords: |-
+      G e D
+      C D G
+      D e C
+      G D C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój piękny Panie
+      Z tego wszystkiego nie mogłam zasnąć
+      Więc nie mógł mi się pan przyśnić dziś
+      I tak odchodzę bez pożegnania, jakby znienacka
+      Ktoś między nami zatrzasnął drzwi
+    chords: |-
+      G
+      e D
+      C D G
+      D e C
+      G D C D
+    shift: false
+  - refren: 1

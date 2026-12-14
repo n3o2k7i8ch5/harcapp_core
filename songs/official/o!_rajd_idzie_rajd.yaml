@@ -1,0 +1,74 @@
+id: o!_rajd_idzie_rajd
+title: Rajd idzie, rajd
+hid_titles: []
+text_authors:
+  - A. Starzec
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZMHYRdsUf9c
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    A to rajd idzie, rajd! Rajd idzie, rajd
+    Już się wciska w opłotki, po stodołach gra
+    Niewidzialna jakaś siła naprzód ludzi gna
+    Rajd idzie, idzie rajd
+  chords: |-
+    A
+    A E
+    A A7 D C
+    A E A
+  shift: true
+parts:
+  - text: |-
+      "Olaboga! Co się dzieje?!" woła Maciejowa
+      Kury jaja pogubiły, mleko traci krowa
+      Koty gdzieś się pochowały i szczekają psy
+      Pewnie słońca zaciemnienie będzie w całej wsi
+    chords: |-
+      A
+      A
+      D
+      A E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Krowy gęby rozdziawiły niby dziury w cieście
+      Po co łazi to po drogach zamiast siedzieć w mieście?
+      Ni do cepa się nie nada, nie do wideł tyż
+      A garbate to tak cuchnie, jakby sadził ryż
+    chords: |-
+      A
+      A
+      D
+      A E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wody w studni już zabrakło, gęba żarem płonie
+      Wiadro migiem to wypije, ino chyci w dłonie
+      Zsiadłe mleko z kartoflami cięgiem to by jadł
+      I wydziwia, że to niby piękny jest ten świat
+    chords: |-
+      A
+      A
+      D
+      A E A
+    shift: false
+  - refren: 1

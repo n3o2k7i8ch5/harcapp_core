@@ -1,0 +1,71 @@
+id: o!_pod_wieczor@stare_dobre_malzenstwo
+title: Pod wieczór
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MsE_I-ZVII4
+add_pers:
+  - person:
+      name: Szymon Padok
+      rankHarc: ZhpCwik
+      rankInstr: null
+      druzyna: "9. WDH „Wataha” im. Józefa Gołębiowskiego"
+      srodowisko:
+        hufiecSlug: gorzow_wielkopolski
+        custom: Harcerski Szczep ,,Wataha"
+      comment: null
+    email_ref: szymon.padok@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: szymon.padok@zhp.pl
+  contribution_date: "2026-10-13T11:06:00.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Z góry nam z góry i całkiem pod wieczór
+    Z góry nam z góry i całkiem pod wieczór
+    Z góry nam z góry i całkiem pod wieczór
+    Z góry nam
+  chords: |-
+    F C
+    g d
+    C B
+    F C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Mrówko rudawa ufnie
+      Przechodząca na drugą stronę ścieżki
+      Sprężynko miedziana, która urwałaś się
+      Na chwilę z boskiego zegarka
+      Szafarko hojna rosy poranne cicho rozwieszasz
+      Na ścieżkach pająków i piórkach majowej trawy
+      Turkaweczko moja drobnym ściegiem
+      Zszywająca dzień z nocą strumyku stromy
+      Który rany liżesz głogiem otwarte czerwonym
+      Z góry nam
+    chords: |-
+      d
+      C
+      B F
+      C
+      g d
+      C B
+      F C
+      g d
+      C B
+      F C
+    shift: false
+  - refren: 1

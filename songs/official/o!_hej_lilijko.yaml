@@ -1,0 +1,70 @@
+id: o!_hej_lilijko
+title: Hej Lilijko
+hid_titles: []
+text_authors:
+  - Ewa Seweryn
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO (ZHP) Hufiec ZHP Ziemi Gliwickiej 1KDH im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Hej Lilijko, bądź mym drogowskazem
+    Każdy harcerz czystości ma być obrazem
+    Hej Lilijko, wskazuj dobrą drogę
+    Ja będę się starać póki żyję, póki mogę
+
+    Na na na na
+    To harcerstwo w duszy gra
+    Na na na na
+    Ta Lilijka moc Ci da
+  chords: |-
+    F a
+    F a
+    F a
+    F E
+
+    a G a G
+    F E a
+    a G a G
+    F E a
+  shift: true
+parts:
+  - text: |-
+      Na drodze jesteś swojej pośrodku ideałów
+      Coś wskazuje Ci trasę, Ty idziesz nią pomału
+      Czasami ciemność spływa, nie widzisz dokąd zmierzasz
+      Lecz wtedy blask znajdujesz w postawie swej harcerza
+    chords: |-
+      a e
+      a e
+      a e
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wędrujesz coraz dalej, odkrywasz nowe szlaki
+      Bo z każdym swoim krokiem nowego coś potrafisz
+      Bierzesz głęboki oddech, w horyzont się wpatrujesz
+      Kiedy słońce zachodzi, ciepło w swym sercu czujesz
+    chords: |-
+      a e
+      a e
+      a e
+      a e
+    shift: false
+  - refren: 1

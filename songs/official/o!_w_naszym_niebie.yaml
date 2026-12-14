@@ -1,0 +1,123 @@
+id: o!_w_naszym_niebie
+title: W naszym niebie
+hid_titles: []
+text_authors:
+  - Michał Łangowski
+composers: []
+performers:
+  - Cisza jak ta
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eoaOSlGtBZk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Jeszcze śpisz
+      Za rzęsami schowana
+      Błękit nieba
+      Uwięziony w Twoich oczach
+      Ciepły głos
+      Jeszcze w ustach uśpiony
+      W Twoich włosach
+      Jeszcze śpi wiosenny wiatr
+    chords: |-
+      h
+      D
+      G
+      e
+      h
+      D
+      G
+      e
+    shift: false
+  - text: |-
+      	Jeśli chcesz
+      	Wypuść spod powiek wiosnę
+      	Wypuść błękit radosny
+      	Moje niebo
+      	Jeśli chcesz
+      	Niech motyle Twych słów
+      	Z ciepłych wyfruną ust
+      	W moje niebo
+    chords: |-
+      G
+      D
+      h
+      A
+      G
+      D
+      h
+      A
+    shift: false
+  - text: |-
+      Jeszcze śpię
+      W Twoje myśli wsłuchana
+      W ciepły oddech
+      I tak znaną melodię
+      Moje serce
+      Bije przecież tak samo
+      Jest tak Twoje
+      Że go sama nie poznaję
+    chords: |-
+      h
+      D
+      G
+      e
+      h
+      D
+      G
+      e
+    shift: false
+  - text: |-
+      	Jeśli chcesz
+      	Żeby snu nadszedł kres
+      	Jeśli dzień zbudzić chcesz
+      	W naszym niebie
+      	Przytul mnie
+      	Za oknami znów deszcz
+      	Lecz wiosennie nam jest
+      	W naszym niebie
+    chords: |-
+      G
+      D
+      h
+      A
+      G
+      D
+      h
+      A
+    shift: false
+  - text: |-
+      Chcę przytulać Ciebie już od rana
+      Tulić Twoje włosy jedwabne, kochane
+      Patrzeć w piersi Twojej lekkie falowanie
+      Zwabić promień słońca w twych oczach nad ranem
+      Będę tulić Ciebie, skarb najcenniejszy
+      W deszczu kroplach za oknem wypatrywać tęczy
+      Wszystkie wiosny kwiaty zakwitną dla Ciebie
+      W naszym niebie
+    chords: |-
+      G
+      D
+      h
+      A
+      G
+      D
+      h
+      A
+    shift: false

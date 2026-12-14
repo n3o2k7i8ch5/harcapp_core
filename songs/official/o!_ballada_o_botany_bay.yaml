@@ -1,0 +1,92 @@
+id: o!_ballada_o_botany_bay
+title: Ballada o Botany Bay
+hid_titles: []
+text_authors:
+  - Cztery Refy
+composers: []
+performers:
+  - Cztery Refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: O1pkZZWLTBI
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+parts:
+  - text: |-
+      Podeprzyj bracie ciężki łeb, na ławie ze mną siądź
+      Posłuchaj, a opowiem Ci dziwną historię mą
+      Jak za żeglarski trud i znój odpłacił mi się los
+      Że Anglii mej wysoki brzeg już tylko wspomnień mgłą
+    chords: |-
+      a C F a
+      a C F E
+      a C F a G
+      G a F a
+    shift: false
+  - text: |-
+      Powiedział gruby sędzia mi: "Tyś winny, Jimmy Jones
+      Nie będziesz się już więcej śmiał, odpłacisz drwinę krwią
+      Gdy do zdradliwej Botany Bay twój statek znajdzie kurs
+      To ugnij kark, bo jeśli nie - wisielczy poznasz sznur
+    chords: |-
+      a C F a
+      a C F E
+      a C F a G
+      G a F a
+    shift: false
+  - text: |-
+      I wielkie fale poniosły nas do przeznaczenia bram
+      Wtem czarny okręt zjawił się, świtała wolność nam
+      I choć w kajdanach każdy z nas, to jednak chwycił broń
+      I popatrz Stary - ręką tą skreśliłem szansę swą
+    chords: |-
+      a C F a
+      a C F E
+      a C F a G
+      G a F a
+    shift: false
+  - text: |-
+      Nic nie wskórała piracka brać, nie pomógł także sztorm
+      W żelazne łapy Botany Bay złożyłem głowę swą
+      Wypełniał się skazańca los w słonecznym piekle tym
+      W kajdanach dzień, w kajdanach noc i bicz nad karkiem mym
+    chords: |-
+      a C F a
+      a C F E
+      a C F a G
+      G a F a
+    shift: false
+  - text: |-
+      Myślałem: "Przyjdzie zdechnąć tu. To mej wędrówki kres
+      Lecz jednak przyszedł tamten dzień, żelazo pęka też
+      Uciekłem w busz, tam Jack Donahue przygarnął mnie jak brat
+      I dzięki niemu wiem już dziś, jak słodki zemsty smak
+    chords: |-
+      a C F a
+      a C F E
+      a C F a G
+      G a F a
+    shift: false
+  - text: |-
+      Z chłopcami z buszu pójdę w noc rachunki równać krzywd
+      W dalekiej Anglii zadrży ktoś, pomścimy druhów swych
+      I wstanie nad zatoką tą wolności pierwszy dzień
+      Tak zmienię treść legendy o przeklętej Botany Bay
+    chords: |-
+      a C F a
+      a C F E
+      a C F a G
+      G a F a
+    shift: false

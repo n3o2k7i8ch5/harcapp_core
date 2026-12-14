@@ -1,0 +1,91 @@
+id: o!_najjasniejsza_z_gwiazd_barbie
+title: Najjaśniejsza z gwiazd
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: K3U3u7Ja0G4
+add_pers:
+  - person:
+      name: Ewelina Hupka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ewelina.hupka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Spokojne"
+  - "#ZBajek"
+refren:
+  text: Oooo
+  chords: D A h G
+  shift: true
+parts:
+  - text: |-
+      Kiedy nie wiesz dokąd pójść
+      Szary dzień Cię ciągnie w dół
+      Wiesz mi świat to cud
+      Wystarczy się rozejrzeć
+      Kiedy znowu dokąd gnasz
+      Czujesz, że jest coś nie tak
+      Siłę w sercu znajdź
+      Po prostu uwierz w siebie
+    chords: |-
+      D A
+      A h
+      h
+      G A
+      D A
+      A h
+      h
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy uwierzysz nagle świat
+      Nabierze całkiem innych barw
+      Bo twój wewnętrzny blask
+      Potrafi wstrzymać czas
+      Razem pokonamy strach
+      Bo każdy z nas jest jak
+      Oooo
+      Najjaśniejsza z gwiazd
+    chords: |-
+      D
+      A
+      h
+      G A
+      D
+      A
+      h
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wszystko znów możliwe jest
+      Wiem, że trzeba tylko chcieć
+      Na uśmiech zdobyć się
+      To taka prosta rzecz
+      Mogę przenieść każdą z gór
+      Skruszyć skałę, zburzyć mur
+      Najczarniejszą noc
+      Rozjaśnić swoim światłem
+    chords: |-
+      D A
+      A h
+      h
+      G A
+      D A
+      A h
+      h
+      G A
+    shift: false
+  - refren: 1

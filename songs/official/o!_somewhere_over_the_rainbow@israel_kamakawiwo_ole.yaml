@@ -1,0 +1,117 @@
+id: o!_somewhere_over_the_rainbow@israel_kamakawiwoʻole
+title: Somewhere over the rainbow
+hid_titles: []
+text_authors:
+  - E.Y. Harburg
+composers:
+  - Harold Arlen
+performers:
+  - Israel Kamakawiwoʻole
+release_date: "1990-11-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: V1bFr2SWP1I
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+parts:
+  - text: |-
+      Ooh-ooh-ooh
+      Ooh-ooh-ooh-ooh
+      Ooh-ooh-ooh
+      Ooh-ooh-ooh-ooh
+    chords: |-
+      C e
+      F C
+      F E7
+      a F
+    shift: false
+  - text: |-
+      Somewhere over the rainbow
+      Way up high
+      And the dreams that you dream of
+      Once in a lullaby, oh
+    chords: |-
+      C e
+      F C
+      F C
+      G a F
+    shift: false
+  - text: |-
+      Somewhere over the rainbow
+      Bluebirds fly
+      And the dreams that you dream of
+      Dreams really do come true-ooh-ooh
+      Someday I'll wish upon a star
+      Wake up where the clouds are far behind me
+      Where trouble melts like lemon drops
+      High above the chimney tops that's where
+      You'll find me, oh
+    chords: |-
+      C e
+      F C
+      F C
+      G a F
+      C G
+      a F
+      C
+      G
+      a F
+    shift: false
+  - text: |-
+      Somewhere over the rainbow
+      Bluebirds fly
+      And the dream that you dare to
+      Oh why, oh why can't I? I
+    chords: |-
+      C e
+      F C
+      F C
+      G a F
+    shift: false
+  - text: |-
+      Someday I'll wish upon a star
+      Wake up where the clouds are far behind me
+      Where trouble melts like lemon drops
+      High above the chimney top
+      That's where you'll find me
+      Oh, somewhere over the rainbow way up high
+      And the dream that you dare to
+      Why, oh why can't I? I
+    chords: |-
+      C
+      G a F
+      C
+      G
+      a F
+      C e F C
+      F C
+      G a F
+    shift: false
+  - text: |-
+      Ooh-ooh-ooh
+      Ooh-ooh-ooh-ooh
+      Ooh-ooh
+      Ah-ah-ah-ah-ah-ah-ah
+    chords: |-
+      C e
+      F C
+      F E7
+      a F C
+    shift: false

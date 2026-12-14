@@ -1,0 +1,121 @@
+id: o!_piosenka_jest_dobra_na_wszystko@kabaret_starszych_panow
+title: Piosenka jest dobra na wszystko
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+release_date: "1960-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: dZ9L8pGXnlg
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Piosenka jest dobra na wszystko
+    Piosenka na drogę za śliską
+    Piosenka na stopę za niską
+    Piosenka podniesie ci ją
+  chords: |-
+    d7 G7 C a7
+    d7 G7 e7 a7
+    d7 G7 e7 a7
+    d7 G7 C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Piosenka to sposób z refrenkiem
+      Na inną nieładną piosenkę
+      Na ładną, niewinną panienkę
+      Piosenka, the song, la chanson
+    chords: |-
+      d7 G7 C a7
+      d7 G7 e7 a7
+      d7 G7 e7 a7
+      d7 G7 C
+    shift: false
+  - text: |-
+      Piosenka to jest klinek na splinek
+      Na brzydki bliźniego uczynek
+      Na braczek rzucony na rynek
+      Na taki jakiś nie taki ten byt
+    chords: |-
+      g7 C7
+      F7+ d7 F7+ d7
+      f6 B9 f7+ d7
+      C7+ a7 d7 G7
+    shift: false
+  - text: |-
+      Piosenka pomoże na wiele
+      Na co dzień, jak i na niedzielę
+      Na to, żebyś ty patrzał weselej
+      Piosenka, canzona, das Lied
+    chords: |-
+      d7 G7 C a7
+      d7 G7 e7 a7
+      d7 G7 e7 a7
+      d7 G7 C
+    shift: false
+  - text: |-
+      Po to wiążą słowo z dźwiękiem
+      Kompozytor i ten drugi
+      Żebyś nie był bez piosenki
+      Żebyś nigdy jej nie zgubił
+      Żebyś w sytuacji trudnej
+      Mógł lub mogła westchnąć z wdziękiem
+      Życie czasem nie jest cudne
+      Ale przecież mam piosenkę
+    chords: |-
+      C7+ a7
+      d7 G7
+      C7+ a7
+      d7 E7
+      F7+ Fis7
+      a a7 a6
+      H7
+      e7 A9
+    shift: false
+  - refren: 1
+  - text: |-
+      Piosenka to sposób z refrenkiem
+      Na inną nieładną piosenkę
+      Na ładną, niewinną panienkę
+      Piosenka, the song, la chanson
+    chords: |-
+      d7 G7 C a7
+      d7 G7 e7 a7
+      d7 G7 e7 a7
+      d7 G7 C
+    shift: false
+  - text: |-
+      Piosenka to jest klinek na splinek
+      Na brzydki bliźniego uczynek
+      Na braczek rzucony na rynek
+      Na taki jakiś nie taki ten byt
+    chords: |-
+      g7 C7
+      F7+ d7 F7+ d7
+      f6 B9 f7+ d7
+      C7+ a7 d7 G7
+    shift: false
+  - text: |-
+      Piosenka pomoże na wiele
+      Na co dzień, jak i na niedzielę
+      Na to, żebyś ty patrzał weselej
+      Jej słowa, melodia i rytm!
+    chords: |-
+      d7 G7 C a7
+      d7 G7 e7 a7
+      d7 G7 e7 a7
+      d7 G7 C
+    shift: false

@@ -1,0 +1,107 @@
+id: o!_ta_sama_krew@perfect
+title: Ta Sama Krew
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Perfect
+release_date: "2016-02-19T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: JTgyuZqpFqQ
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Kochaj mnie
+    Gdy w żyłach ci się burzy krew!
+    Kochaj mnie
+    Za ciebie oddam życie swe!
+    Kochaj mnie
+    I nie zaczynaj małej wojny!
+    Małej wojny
+    Nie zaczynaj nie!
+  chords: |-
+    Fis
+    Cis
+    dis
+    H
+    Fis
+    Cis
+    dis
+    H
+  shift: true
+parts:
+  - text: |-
+      W oczach masz wciąż ten sam blask
+      Który tak zniewala mnie
+      Co ci mogę jeszcze dać?
+      Miłość sama nie ma szans
+      Wokół materialny świat
+      W końcu zniszczy wszystkich nas
+
+      Lecz nie poddawaj się (kochanie)
+      Nie poddawaj się!
+
+      Tyle jeszcze czeka nas
+      Pięknych chwil i dobrych lat
+      Wszystko może w życiu zdarzyć się!
+    chords: |-
+      Fis Cis
+      dis
+      H
+      Fis Cis
+      dis
+      H
+
+      b dis
+      b dis
+
+      H
+      H
+      Cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Płynie w nas ta sama krew
+      Ten sam oglądamy świat
+      Jedna wiara, jeden gniew!
+      Manipulować nie daj się
+      Sercem patrz lecz rozum miej
+      Tylko razem szansa jest!
+
+      I nie poddawaj się (już nigdy)
+      Nie poddawaj się!
+
+      Tyle jeszcze czeka nas
+      Pięknych chwil i dobrych lat
+      Wszystko może w życiu zdarzyć się!
+    chords: |-
+      Fis Cis
+      dis
+      H
+      Fis Cis
+      dis
+      H
+
+      b dis
+      b dis
+
+      H
+      H
+      Cis
+    shift: false
+  - refren: 2

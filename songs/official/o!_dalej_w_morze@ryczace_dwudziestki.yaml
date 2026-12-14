@@ -1,0 +1,75 @@
+id: o!_dalej_w_morze@ryczace_dwudziestki
+title: Dalej w morze
+hid_titles: []
+text_authors:
+  - Bogdan Kuśka
+composers:
+  - Bogdan Kuśka
+performers:
+  - ryczące Dwudziestki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: N7UyOzzwy1U
+add_pers:
+  - person:
+      name: Lila Kułagowska
+      rankHarc: ZhpOchotniczka
+      rankInstr: null
+      druzyna: "10 Harcerska drużyna żeglarska"
+      srodowisko:
+        hufiecSlug: katowice
+      comment: null
+    email_ref: liliana080513@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: liliana080513@gmail.com
+  contribution_date: "2026-06-28T15:18:14.459"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Dalej w morze wyruszamy
+    Nie szczędź sił dzisiaj jest nasz dzień
+  chords: |-
+    d C F g
+    d a d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Morze chyba wściekło się, fala prosto wali w nas
+      W oczy spogląda rychła śmierć
+      Stary trzyma w ręku ster, wiatr na burtę kładzie nas
+      Boże w opiece ty nas miej
+    chords: |-
+      d C F g
+      d a d
+      d C F g
+      d a d
+    shift: false
+  - refren: 1
+  - text: |-
+      Dalej wszyscy wiosła w ruch jeszcze tylko kabel dwa
+      Stary waleń nie umknie nam
+      Już harputnik zajął dziób ostry front powietrze tnie
+      Celny cios i pewny łup
+    chords: |-
+      d C F g
+      d a d
+      d C F g
+      d a d
+    shift: false
+  - refren: 1
+  - text: |-
+      Będzie tran to forsa też będzie miło brzęczeć nam
+      Tak blisko nagroda jest
+      Morze chyba wściekło się fala prosto wali w nas
+      W oczy spogląda rychła śmierć
+    chords: |-
+      d C F g
+      d a d
+      d C F g
+      d a d
+    shift: false

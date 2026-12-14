@@ -1,0 +1,93 @@
+id: o!_ostatni
+title: Ostatni
+hid_titles: []
+text_authors:
+  - Edyta Bartosiewicz
+composers: []
+performers:
+  - Edyta Bartosiewicz
+release_date: "1995-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: HWfeU6sGM-0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Gdy ciebie zabraknie
+    I ziemia rozstąpi się, w nicości trwam
+    Ty kiedyś odejdziesz
+    Nas już nie będzie i siebie nie znajdziesz też
+  chords: |-
+    B d
+    B d
+    B d
+    B d
+  shift: true
+parts:
+  - text: |-
+      Zatańcz ze mną jeszcze raz
+      Otul twarzą moją twarz
+      Co z nami będzie, za oknem świt
+      Tak nam dobrze mogło być
+    chords: |-
+      d B F a
+      d B F a
+      d B F a
+      d B F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zatańcz ze mną jeszcze raz
+      Chcę chłonąć każdy oddech twój
+      Co z nami będzie, uwierz mi
+      Tak jak ja nie kochał nikt
+    chords: |-
+      d B F a
+      d B F a
+      d B F a
+      d B F a
+    shift: false
+  - refren: 2
+  - text: |-
+      W salonie wśród ciepłych świec
+      Już nigdy nie zbudzisz mnie
+      Już nigdy nie powiesz mi
+      Jak bardzo kochałeś mnie
+      Kochałeś mnie, kochałeś mnie
+    chords: |-
+      D G
+      H G
+      D G
+      H G
+      B G
+    shift: false
+  - text: |-
+      Czy słyszysz jak tam daleko muzyka gra
+      Zatańcz ze mną jeszcze raz
+    chords: |-
+      d B F a
+      D B F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zatańcz ze mną ostatni raz
+      Nas już nie będzie i siebie nie znajdziesz też
+    chords: |-
+      d B F a
+      d B F a
+    shift: false

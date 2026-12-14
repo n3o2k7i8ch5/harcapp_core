@@ -1,0 +1,85 @@
+id: o!_kraina@mariusz_zadura
+title: Kraina
+hid_titles: []
+text_authors:
+  - Tomasz Olesiński
+composers:
+  - Mariusz Zadura
+performers:
+  - Mariusz Zadura
+release_date: null
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Na krańcach świata jest kraina
+      Na pewno gdzieś tak jest
+      Gdzie człowiek wolny się poczyna
+      I wolny żyje aż po kres
+      Wieje wolnością wiatr pijany
+      Wolnością pachnie każdy kwiat
+      Tam nie ma panów i poddanych
+      A w oknach nie ma krat
+    chords: |-
+      G C
+      D C G
+      G C
+      D C G
+      D e
+      C G
+      h C
+      D C G
+    shift: false
+  - text: |-
+      Zegary godzin tam nie mierzą
+      Któż w szczęściu liczy czas
+      Barykad zęby się nie szczerzą
+      Na placach pięknych miast
+      Tam nigdy czołgi w noc zimową
+      Nie zbudzą cię ze snu
+      I możesz wierzyć ludzkim słowom
+      Bo nie ma słowa „wróg”
+    chords: |-
+      G C
+      D C G
+      G C
+      D C G
+      D e
+      C G
+      h C
+      D C G
+    shift: false
+  - text: |-
+      Tam nigdy z nieba nie opada
+      Bomb śmiercionośny deszcz
+      A w parkach dzieci pstra gromada
+      Dzień cały bawi się
+      Wędrowca w domu przyjmie każdy
+      Bo „człowiek” – znaczy „brat”
+      Wieczorem ludzie liczą gwiazdy
+      Już od tysięcy lat
+    chords: |-
+      G C
+      D C G
+      G C
+      D C G
+      D e
+      C G
+      h C
+      D C G
+    shift: false
+  - text: |-
+      Na krańcach świata jest kraina
+      Na pewno gdzieś tak jest
+    chords: |-
+      G C
+      D C G
+    shift: false

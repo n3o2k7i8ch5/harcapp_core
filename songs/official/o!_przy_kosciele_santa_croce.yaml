@@ -1,0 +1,151 @@
+id: o!_przy_kosciele_santa_croce
+title: Przy kościele santa croce
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers:
+  - Artur Andrus
+performers:
+  - Artur Andrus
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: awieczorek24@st.swps.edu.pl
+  contribution_date: "2026-04-22T21:13:14.690"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Nie da się żyć samą nadzieją
+    Trzeba i chleba czasami zjeść
+    A we Florencji leją i leją
+    Leją i leją i cześć
+  chords: |-
+    d G7
+    C a
+    d
+    E a E7 a
+  shift: true
+parts:
+  - text: |-
+      AEa
+
+      Los się plecie jak warkocze
+      Każdej chwili życia szkoda
+      Przy kościele Santa Croce
+      Woda
+      On w termosie miał Prosecco
+      Chwycił i wychylił do dna
+      Za to ona była lekko głodna
+    chords: |-
+
+
+      a
+      d
+      E
+      a E7
+      a
+      d
+      E a A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Turkusową miał koszulę
+      Poczęstował ją croissantem
+      Z góry patrzył na nich czule
+      Dante
+      Świata pół przejechał za nią
+      Wieczorami do niej wzdychał
+      W miejscu, w którym spoczął Anioł Michał
+    chords: |-
+      a
+      d
+      E
+      a E7
+      a
+      d
+      E a A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ona skromna i pobożna
+      A on dusza ateusza
+      Mówił jej
+      ''Zdies niewozmożno kuszat''
+      Jej spódnicę w cyrylice
+      Podziwiają trendsetterzy
+      Machiavelli w Bazylice leży
+    chords: |-
+      a
+      d
+      E
+      a E7
+      a
+      d
+      E a A7
+    shift: false
+  - refren: 1
+  - text: |-
+      W pocałunku czułym trwali
+      Ta pobożna i ateusz
+      W miejscu, w który leży
+      Galileusz
+      To poeta i śpiewaczka
+      Ona śpiewa za garść monet
+      O Florenckich polewaczkach sonet
+    chords: |-
+      a
+      d
+      E
+      a E7
+      a
+      d
+      E a A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie da się żyć samą nadzieją
+      Trzeba i chleba czasami zjeść
+      A we Florencji leją i leją
+      Leją i leją i razem!
+
+      Nie da się żyć samą nadzieją
+      Trzeba i chleba czasami zjeść
+      A we Florencji leją i leją
+      Leją i leją i wszyscy!
+
+      Nie da się żyć samą nadzieją
+      Trzeba i chleba czasami zjeść
+      A we Florencji leją i leją
+      Leją i leją i kocham was!
+    chords: |-
+      d G7
+      C a
+      d
+      E a E7 a
+
+      d G7
+      C a
+      d
+      E a E7 a
+
+      d G7
+      C a
+      d
+      E a E7 a
+    shift: true

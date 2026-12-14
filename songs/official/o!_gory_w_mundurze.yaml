@@ -1,0 +1,76 @@
+id: o!_gory_w_mundurze
+title: Góry w mundurze
+hid_titles: []
+text_authors:
+  - Piotr Mazur
+  - Jacek Kubiak
+composers:
+  - Piotr Mazur
+  - Jacek Kubiak
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: phm. Maciej Dobrowolski HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciej.dobrowolski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+refren:
+  text: |-
+    Góry, góry moje malutkie góry
+    Nie wiem co się ze mną dzieje, lecz wiem
+    Że na pewno, kocham Ciebie
+    Jak mazury, kocham Ciebie góry!
+  chords: |-
+    h G D A
+    h G D A
+    h G D A
+    h G D A
+  shift: true
+parts:
+  - text: |-
+      Na połonienie blask świtu już się rozbłysł
+      Widzę Cię w mundurze, nie omieszkam od wartości
+      Lubię z Tobą mówić na każdym apelu
+      Na baczność zawsze stoję, gdy przechodzisz obok mnie
+    chords: |-
+      h G D A
+      h G D A
+      h G D A
+      h G D A
+    shift: false
+  - text: |-
+      Twoje oczy rozpalone jak ogniska blask
+      Czas iskierkę zacząć oboźny wydał znak
+      W świetle blask lilijki, w czarnym krzyża znak
+      Jesteśmy harcerzami i śpiewamy tak! Góry!
+    chords: |-
+      h G D A
+      h G D A
+      h G D A
+      h G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Pośród czarnej nocy, księżyc już jasny
+      Na niebie tyle gwiazd tworzą gwiazdozbiory
+      Niedźwiedzica już kładzie nas do snu
+      Orion przepowiada myśli naszych snów
+    chords: |-
+      h G D A
+      h G D A
+      h G D A
+      h G D A
+    shift: false
+  - refren: 1

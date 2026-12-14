@@ -1,0 +1,78 @@
+id: o!_nutshell@alice_in_chains
+title: Nutshell
+hid_titles: []
+text_authors:
+  - Layne Staley
+composers:
+  - Jerry Cantrell
+  - Mike Inez
+  - Sean Kinney
+performers:
+  - Alice In Chains
+release_date: "1994-01-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: G23iLGhh9lo
+add_pers:
+  - person:
+      name: Patryś (szaarpidrut)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: patrykbilczewski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Ooh
+    Ooh-ooh
+    Ooh
+    Ooh-ooh
+  chords: |-
+    C9 e7 G D
+    C9 e7 G D
+    C9 e7 G D
+    C9 e7 G D
+  shift: true
+parts:
+  - text: |-
+      We chase misprinted lies
+      We face the path of Time
+      And yet i fight, and yet i fight
+      This battle all Alone
+      No one to cry to
+      No place to call home
+    chords: |-
+      C9 e7 G D
+      C9 e7 G D
+      C9 e7 G D
+      C9 e7 G D
+      C9 e7 G D
+      C9 e7 G D
+    shift: false
+  - refren: 1
+  - text: |-
+      My gift of self is raped
+      My privacy is raked
+      And yet i find, and yet i find
+      Repeating in my head
+      If i can't be my own
+      I'd feel better dead
+    chords: |-
+      C9 e7 G D
+      C9 e7 G D
+      C9 e7 G D
+      C9 e7 G D
+      C9 e7 G D
+      C9 e7 G D
+    shift: false
+  - refren: 1

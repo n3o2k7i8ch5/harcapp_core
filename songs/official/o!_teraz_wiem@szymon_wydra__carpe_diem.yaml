@@ -1,0 +1,101 @@
+id: o!_teraz_wiem@szymon_wydra__carpe_diem
+title: Teraz wiem
+hid_titles: []
+text_authors:
+  - Szymon Wydra
+composers: []
+performers:
+  - Szymon Wydra & Carpe Diem
+release_date: "2002-12-13T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: o2qosA_tpSc
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: emilia.witkowska@zhp.net.pl
+  contribution_date: "2026-01-15T10:45:41.579"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Do nieba nie chodzę
+    Bo jest mi nie po drodze
+    Teraz jestem tu
+    Co ma być to będzie
+    Niebo znajdę wszędzie
+    Gdy zabraknie tchu
+  chords: |-
+    G A
+    h D
+    G A e
+    G A
+    h D
+    G A e
+  shift: true
+parts:
+  - text: |-
+      Teraz to wiem
+      Komu ufać, a komu już nie
+      Gdy chodzi o śmiech i fałsz
+      Jedną z tych dróg
+      Kiedyś nawet przechadzał się Bóg
+      Wierzyłem, że jest to znak
+    chords: |-
+      h G
+      h G e
+      Fis A e
+      h G
+      h G e
+      Fis h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pierwszy raz
+      Życie piachem sypnęło mi w twarz
+      By zabrać mi broń, by zabrać mi cel
+      Nie poddam się
+      Póki wiara napędza mi krew
+      Bo ufam, że jest w tym sens
+    chords: |-
+      h G
+      h G e
+      Fis A e
+      h G
+      h G e
+      Fis h A
+    shift: false
+  - refren: 1
+  - text: Gdy zabraknie tchu
+    chords: |-
+      G A
+      h D
+      G A e
+      G A
+      h D
+      G A e
+    shift: true
+  - text: |-
+      Do nieba nie chodzę
+      Bo jest mi nie po drodze
+      Teraz jestem tu
+      Co ma być to będzie
+      Niebo znajdę wszędzie
+      Gdy zabraknie
+    chords: |-
+      G A
+      h D
+      G A e
+      G A
+      h D
+      G A e
+    shift: true

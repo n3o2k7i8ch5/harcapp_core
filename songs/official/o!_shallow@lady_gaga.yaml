@@ -1,0 +1,126 @@
+id: o!_shallow@lady_gaga
+title: Shallow
+hid_titles: []
+text_authors:
+  - Lady Gaga
+  - Andrew Wyatt
+  - Anthony Rossomando
+  - Mark Ronson
+composers:
+  - Lady Gaga
+  - Andrew Wyatt
+  - Anthony Rossomando
+  - Mark Ronson
+performers:
+  - Lady Gaga
+  - Bradley Cooper
+release_date: "2018-09-27T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bo_efYhYU2A
+add_pers:
+  - person:
+      name: Mateusz Jagiełło
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.jagiello1@icloud.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+refren:
+  text: |-
+    I'm fallin'
+    In all the good times
+    I find myself longin' for change
+    And in the bad times
+    I fear myself
+  chords: |-
+    e D G
+    C
+    G D e D G
+    C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Tell me somethin' girl
+      Are you happy in this modern world?
+      Or do you need more?
+      Is there somethin' else you're searchin' for?
+    chords: |-
+      e D G
+      C G D
+      e d G
+      C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tell me somethin' boy
+      Aren't you tired tryin' to fill that void?
+      Or do you need more?
+      Ain't it hard keepin' it so hardcore
+    chords: |-
+      e D G
+      C G D
+      e D G
+      C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      I'm off the deep end, watch as I dive in
+      Ill never meet the ground
+      Crash rhrough the surface, where they can't hurt us
+      We're far from the shallow now
+    chords: |-
+      a D
+      G D e
+      a D
+      G D e
+    shift: false
+  - text: |-
+      In the shallow, shallow
+      In the shallow, shallow
+      In the shallow, shallow
+      We're far from the shallow now
+    chords: |-
+      a D
+      G e
+      a D
+      G D e
+    shift: false
+  - text: |-
+      Wooaaaah
+      Woaaaaaaaaaaah
+    chords: |-
+      B D A e
+      B D A
+    shift: false
+  - text: |-
+      I'm off the deep end, watch as I dive in
+      Ill never meet the ground
+      Crash rhrough the surface, where they can't hurt us
+      We're far from the shallow now
+    chords: |-
+      a D
+      G D e
+      a D
+      G D e
+    shift: false
+  - text: |-
+      In the shallow, shallow
+      In the shallow, shallow
+      In the shallow, shallow
+      We're far from the shallow now
+    chords: |-
+      a D
+      G e
+      a D
+      G D e
+    shift: false

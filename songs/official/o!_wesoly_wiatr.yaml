@@ -1,0 +1,75 @@
+id: o!_wesoly_wiatr
+title: Wesoły wiatr
+hid_titles: []
+text_authors:
+  - Krystyna. Banaszewska- Rogacka
+composers: []
+performers:
+  - Cztery Refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: o764nlFv9cI
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Pociągnijmy z flaszy łyk
+    Wesoły wiatr powieje nam w mig
+    Pociągnijmy jeszcze raz
+    Wesoły wiatr prowadzi nas
+  chords: |-
+    e G D
+    e D e D
+    e G D
+    e D e
+  shift: true
+parts:
+  - text: |-
+      Gdy na morzu skwar i sztil
+      Gdy nawet mewa w powietrzu śpi
+      Na martwej fali rzyga Jaś
+      Jeden na to sposób masz
+    chords: |-
+      e G D
+      e D e D
+      e G D
+      e D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy na wachtę nie chce ci się wstać
+      W sztormiaku dziury i mokre łachy masz
+      Gdy bosman ciągle kwaśną ma twarz
+      Jeden na to sposób masz
+    chords: |-
+      e G D
+      e D e D
+      e G D
+      e D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Odpłynąć chciałbyś w inny świat
+      Kalosze już są, potrzebny jeszcze jacht
+      Choć nie ma go, choć zima zła
+      Każdy na to sposób ma
+    chords: |-
+      e G D
+      e D e D
+      e G D
+      e D e
+    shift: false
+  - refren: 1

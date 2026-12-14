@@ -1,0 +1,76 @@
+id: o!_namiot_z_dziurami@marcel_wozniak
+title: Namiot z dziurami
+hid_titles: []
+text_authors:
+  - Marcel Woźniak
+composers:
+  - Marcel Woźniak
+performers:
+  - Marcel Woźniak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Marcel Woźniak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marcel.wozniak.144@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+refren:
+  text: |-
+    Namiot z dziurami
+    Stoi pod drzewami
+    Namioty z dziurami
+    Stoją pod drzewam
+  chords: |-
+    h G
+    D Fis
+    h G
+    D Fis
+  shift: true
+parts:
+  - text: |-
+      Wstaje słońce rano drzewa są w około
+      Przez dziurę w twoim namiocie pali ci się czoło
+      Więc wstawaj szybko bracie chodź zatańczyć z nami
+      Bo Wszędzie dookoła są namioty z dziurami
+    chords: |-
+      h G D Fis
+      h G D Fis
+      h G D Fis
+      h G D Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziura w namiocie idealnie wentyluje
+      Wszystkie zapachy które zasiedliły się za mundurem
+      A do namiotu czasem wskakują duże świerszcze
+      Które potrafią zaśpiewać piosenkę o tym tekście
+    chords: |-
+      h G D Fis
+      h G D Fis
+      h G D Fis
+      h G D Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć przez dziury desz wpada i wiatr mocno wieje
+      Nasz namiot ciągle stoi z dziura w swoim niebie
+      Gdy nagle zaczyna przemakać pojawia się panika
+      Bo żaden druh ani druhna nie wzięła ze sobą nocnika
+    chords: |-
+      h G D Fis
+      h G D Fis
+      h G D Fis
+      h G D Fis
+    shift: false
+  - refren: 1

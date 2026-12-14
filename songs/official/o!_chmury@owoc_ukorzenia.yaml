@@ -1,0 +1,81 @@
+id: o!_chmury@owoc_ukorzenia
+title: Chmury
+hid_titles: []
+text_authors:
+  - Alicja Skora
+composers:
+  - Alicja Skora
+  - Marcin Konieczny
+performers:
+  - owoc uKORZENIA
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: H0StQ_DOkt8
+add_pers:
+  - person:
+      name: Jolanta Ryś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hrismas772@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Ty wtedy bierzesz mnie za rękę
+    Prowadzisz drogą, którą znam
+    Na zawsze zbawiasz moje serce
+    Unosisz moją duszę z dna
+  chords: |-
+    a G
+    d G
+    a G
+    d G
+  shift: true
+parts:
+  - text: |-
+      Otwieram oczy. Chmury się zbierają
+      Kojąca cisza, a zaraz za nią burzy ślad
+      Nie wiem czy to już początek końca
+      Czuję, że kogoś mi brak
+    chords: |-
+      a G
+      d G
+      a G
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Znajome uczucie, widok przysłania mgła
+      Nie mam już siły by Ciebie szukać
+      Dobrze wiem, że jeśli już na
+      Zawsze tak pozostać ma
+      Niedługo nie będę to ja
+    chords: |-
+      a G
+      d G
+      a
+      G
+      d G
+    shift: false
+  - text: |-
+      Chmury pękają, ich ciemność zalewa świat
+      Nic już nie widzę, mimo, że oczy mam otwarte
+      Wreszcie rozumiem, me światło
+      Na zawsze już zgasnąć ma
+      Ocal mnie proszę i spraw
+    chords: |-
+      a G
+      d G
+      a
+      G
+      d G
+    shift: false
+  - refren: 1

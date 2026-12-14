@@ -1,0 +1,119 @@
+id: o!_pam_pam_pam@dawid_tyszkowski
+title: Pam pam pam
+hid_titles: []
+text_authors:
+  - Paulina Sumera
+  - Julia Skiba
+composers: []
+performers:
+  - Dawid Tyszkowski
+  - Lor
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Magdalena Bajer
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: magdbajer@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    To, jak mógłby wyglądać dzień
+    Gdyby był trochę bliżej Ciebie
+    Jak zniknęłyby wszystkie łzy
+    Gdyby kochała tak jak Ty
+    Tylko ona mnie dobrze rozumie
+    Tylko on czuje tak jak ja
+    Czuję pam pam pam pararapam pam
+    Pam pam pam pararapam pam
+  chords: |-
+    C d
+    a F
+    C d
+    a F
+    C d
+    a F
+    C d
+    a F
+  shift: true
+parts:
+  - text: |-
+      Chyba nie wspominałeś mi jeszcze
+      Jak blisko znasz ten stan
+      Gdy nawet słońce wygląda na bledsze
+      Niż byś tego chciał
+    chords: |-
+      a G F d
+      a G d
+      a G F d
+      a G d
+    shift: false
+  - text: |-
+      I nagle pęka serce
+      Nagle zbiera się na noc
+      I nagle ręka, którą znasz
+      Pamięta tylko to
+    chords: |-
+      a G d
+      a G F
+      a G d
+      a G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Wciąż nie umiem tego zrozumieć
+      Że zostajesz tu
+      W domu, w którym nie ma już miejsca
+      Na ani jeden ruch
+    chords: |-
+      a G F d
+      a G d
+      a G F d
+      a G d
+    shift: false
+  - text: |-
+      I nagle pęka szczęście
+      Nagle zbiera się na noc
+      I naglę ręka, którą znasz
+      Pamięta tylko to
+    chords: |-
+      a G d
+      a G F
+      a G d
+      a G F
+    shift: false
+  - refren: 2
+  - text: |-
+      Chociaż połknęła mnie rzeczywistość
+      I trawi mnie od lat
+      To mogę szczerze przyznać
+      Że tylko przy tobie nie mam tak
+    chords: |-
+      a G F d
+      a G d
+      a G F d
+      a G d
+    shift: false
+  - text: |-
+      I nagle pęka szczęście
+      Nagle się ucina noc
+      I nagle Twoja silna ręka
+      Ciągnie mnie na dno
+    chords: |-
+      a G d
+      a G F
+      a G d
+      a G F
+    shift: false

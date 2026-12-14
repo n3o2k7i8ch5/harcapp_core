@@ -1,0 +1,71 @@
+id: o!_stara_latarnia@roman_roczen
+title: Stara latarnia
+hid_titles: []
+text_authors:
+  - Roman Roczeń
+composers:
+  - Roman Roczeń
+performers:
+  - Roman Roczeń
+release_date: "2014-10-07T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: W_DZbm7m9JA
+add_pers:
+  - person:
+      name: Antonina Romańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: romanskaantonina2011@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+parts:
+  - text: |-
+      Daleko za rufą pozostał mój dom
+      Na skalistym wybrzeżu, o wiele mil stąd
+      Zostały marzenia z dziecięcych mych dni
+      I stara latarnia, co wciąż mi się śni
+    chords: |-
+      C a G C
+      G C F G
+      G C F G
+      C a G C
+    shift: false
+  - text: |-
+      Gdy pierwszy raz w morze trza było mi wyjść
+      Pamiętam głos matki, jej oczy do dziś
+      Gdy już z pełną kabzą wróciłem jak pan
+      Zastałem dom pusty i zostałem sam
+    chords: |-
+      C a G C
+      G C F G
+      G C F G
+      C a G C
+    shift: false
+  - text: |-
+      Na wielu pokładach znalazłem swój dom
+      Choć pieskie to życie, nie zszedłem na ląd
+      Tam przez całe lata tyrałem jak wół
+      Dziś pierwszym po Bogu mianował mnie Król
+    chords: |-
+      C a G C
+      G C F G
+      G C F G
+      C a G C
+    shift: false
+  - text: |-
+      A kiedy mi przyjdzie do Hilo wziąć kurs
+      Zostawię swą duszę wśród zielonych wzgórz
+      Zmęczone me ciało niech spocznie na dnie
+      Ukoi się w falach i w ostatnim śnie
+    chords: |-
+      C a G C
+      G C F G
+      G C F G
+      C a G C
+    shift: false

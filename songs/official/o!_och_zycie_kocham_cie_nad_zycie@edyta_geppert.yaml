@@ -1,0 +1,152 @@
+id: o!_och_zycie_kocham_cie_nad_zycie@edyta_geppert
+title: Och, życie, kocham cię nad życie
+hid_titles:
+  - Kocham cię, życie
+text_authors:
+  - Wojciech Młynarski
+composers:
+  - Włodzimierz Korcz
+performers:
+  - Edyta Geppert
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5MoTG6x2RLg"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Uparcie i skrycie
+      Och, życie, kocham cię, kocham cię
+      Kocham cię nad życie
+      W każdą pogodę
+      Potrafią dostrzec
+      Oczy moje młode
+      Niebezpieczną twą urodę
+      Kocham cię, życie
+      Poznawać pragnę cię, pragnę cię
+      Pragnę cię w zachwycie
+      Choć barwy ściemniasz
+      Wierzę w światełko
+      Które rozprasza mrok
+    chords: |-
+      h
+      h
+      Fis7
+      e6
+      Fis7 e6
+      e6
+      e6
+      h
+      h
+      Fis7
+      e6 Fis7
+      e6
+      Fis
+    shift: false
+  - text: |-
+      Wierzę w niezmienność
+      Nadziei, nadziei
+      W światełko na mierzei
+      Co drogę wskaże we mgle
+      Nie zdradzi mnie
+      Nie opuści mnie
+    chords: |-
+      G9
+      h
+      h
+      Gis9 Cis7+
+      E Gis
+      E7 Cis7 Fis
+    shift: false
+  - text: |-
+      A ja szepnę skrycie
+      Och, życie, kocham cię, kocham cię
+      Kocham cię nad życie
+      Choć barwy ściemniasz
+      Choć tej wędrówki
+      Mi nie uprzyjemniasz
+      Choć się marnie odwzajemniasz
+      Kocham cię, życie
+      Kiedy sen kończy się, kończy się
+      Kończy się o świcie
+      A ja się rzucam
+      Z nadzieją nową
+      Na budzący się dzień
+    chords: |-
+      h
+      h
+      Fis7
+      e6 Fis7
+      e6
+      e6
+      e6
+      h
+      h
+      Fis7
+      e6 Fis7
+      e6
+      Fis
+    shift: false
+  - text: |-
+      Chcę spotkać w tym dniu
+      Człowieka, co czuje jak ja
+      Chcę powierzyć mu
+      Powierzyć mu swój niepokój
+      Chcę w jego wzroku
+      Dojrzeć to światełko
+      Które sprawi, że on powie
+      Jak ja, jak ja
+    chords: |-
+      h e h
+      e h A D Fis7
+      h e h
+      e h h7
+      G e7
+      h
+      Fis7
+      Fis7
+    shift: false
+  - text: |-
+      Uparcie i skrycie
+      Och, życie, kocham cię, kocham cię
+      Kocham cię nad życie
+      Jem jabłko winne
+      I myślę: ech ty życie
+      Łez mych winne
+      Nie zamienię cię na inne
+      Kocham cię, życie
+      Poznawać pragnę cię, pragnę cię
+      Pragnę cię w zachwycie
+      I spotkać człowieka
+      Który tak życie kocha
+      I tak jak ja
+      Nadzieję ma!
+    chords: |-
+      h
+      h
+      Fis7
+      e6
+      Fis7 e6
+      e6
+      e6
+      h
+      h
+      Fis7
+      e6 Fis7
+      e6
+      Fis
+      h
+    shift: false

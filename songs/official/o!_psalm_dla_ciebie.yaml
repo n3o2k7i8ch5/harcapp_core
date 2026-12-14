@@ -1,0 +1,103 @@
+id: o!_psalm_dla_ciebie
+title: Psalm dla Ciebie
+hid_titles: []
+text_authors:
+  - Zbigniew Książek
+composers: []
+performers:
+  - Piotr Rubik
+  - Janusz Radek
+  - Małgorzata Markiewicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3WWwuA6twKI"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Pytam się gwiazdy co drogę wskazać
+    Błądzącym miała
+    Czemu ze wszytkich pragnień na świecie
+    To ty mnie wybrałaś
+    Gwiazda co w rzece wciąż się przegląda
+    Też tego nie wie
+    Czemu ze wszytkich pragnień na świecie
+    Wybrałem ciebie
+
+    Połóż mnie na swym ramieniu
+    Połóż jak pieczęć na sercu
+    Poczuj smak mego pragnienia
+    Jak pieczęć proszę połóż mnie
+  chords: |-
+    h G
+    D Fis7 h
+    h G
+    D Fis7 h
+    e A
+    D G A
+    h e
+    D Fis7
+
+    h G
+    D Fis7
+    h G
+    D Fis7
+  shift: true
+parts:
+  - text: |-
+      Choć nie masz oczu
+      Bardziej błękitnych niż tamta miała
+      Tamta co kiedyś dla żartu niebo
+      W strzępy porwała
+
+      Choć nie masz oczu chmurnych jak burza
+      Pod koniec lata
+      Ty każdym latem i każdą burzą
+      Mojego świata
+    chords: |-
+      D D7
+      h G
+      D D7
+      h G
+
+      D D7
+      h G
+      h G
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć nie masz dłoni
+      Która policzek jak ogien pali
+      Dłoni chłopaka
+      Po który został w komodzie szalik
+
+      Choć nie masz dłoni
+      Jak ta co w sercu klawiszem stuka
+      To twojej dłoni przecież dłon moja
+      Od zawsze szuka
+    chords: |-
+      D D7
+      h G
+      D D7
+      h G
+
+      D D7
+      h G
+      h G
+      A
+    shift: false
+  - refren: 1

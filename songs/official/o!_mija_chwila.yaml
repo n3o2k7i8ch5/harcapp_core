@@ -1,0 +1,86 @@
+id: o!_mija_chwila
+title: Mija chwila
+hid_titles: []
+text_authors:
+  - Nadia Stolar
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Nadia Stolar
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stolar.nadia14@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Żywe"
+refren:
+  text: |-
+    Bo to czasem nie odmienna rzecz
+    Gdy się los, nie odwróci w net
+    I na pamięć zostanie, miejsce i ziemia
+    I ludzie wokół nas
+    Ale wciąż, biegnie ten szalony, znikający czas
+    I na pamięć zostanie, miejsce i ziemia
+    I ludzie wokół nas
+    Ale wciąż biegnie ten szalony, znikający czas
+  chords: |-
+    F G C
+    F G A
+    F G C
+    F G C
+    A G C
+    F G C
+    F G C
+    A G C
+  shift: true
+parts:
+  - text: |-
+      Wiatr powiewa niczym ster
+      Lecz to nie statek ani drogi szer
+      Czas wybór ścieżek, nie liczy z niczym się
+      Gdy banknoty na stole ani grosza miej
+    chords: |-
+      C G A
+      F G C
+      C G A
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapamiętaj te momenty
+      By wspominać kiedyś je
+      Gdy w lustro spoglądniesz zobaczysz, że
+      Starzejesz w końcu się
+    chords: |-
+      F G A
+      F G C
+      C G A
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Lepiej coś zrób, poczuj swobodę
+      Szczęście, wybór swój
+      I niech nie zgaśnie nadzieja, że masz szansę
+      Pozmieniać twój los, zmarnowanych lat
+    chords: |-
+      F G C
+      F G A
+      F G C
+      A G C
+    shift: false

@@ -1,0 +1,116 @@
+id: o!_milosc_milosc@krzysztof_zalewski
+title: Miłość miłość
+hid_titles: []
+text_authors:
+  - Krzysztof Zalewski
+  - Andrzej Smolik
+  - Michał Wiraszko
+composers:
+  - Krzysztof Zalewski
+  - Andrzej Smolik
+  - Michał Wiraszko
+performers:
+  - Krzysztof Zalewski
+release_date: "2016-10-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: IEiRPInizgQ
+add_pers:
+  - person:
+      name: Jakub Klepacz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.klepacz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Przy Tobie znika całe zło
+    Przez otwarte okna
+    Przy Tobie oddycham
+    Zapominam się na chwilę
+
+    Ciebie więcej chcę
+    Musi mi to przejść
+    I minąć mi miłość
+    I inne słowa
+    Nie potrzebuję słów
+    Mówiłem Ci to już
+    Dopłyną donikąd
+    To tylko słowa
+    Ciebie więcej chcę
+    Musi mi to przejść
+    I minąć miłość
+    Mijamy sobie
+  chords: |-
+    H
+    D
+    H
+    D
+
+    C
+    e
+    D
+    D
+    C
+    e
+    D
+    D
+    C
+    e
+    D
+    E
+  shift: true
+parts:
+  - text: |-
+      Bez Ciebie wszystko mi jedno
+      I czuję jakby mnie było pół
+      Uparta chmura nade mną
+      A chmura nade mną
+      Pozbawia mnie tchu
+    chords: |-
+      E D
+      E D
+      E D
+      E
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Czemu zatrzymać się nie da
+      Tego momentu gdy jesteś tuż
+      Przy Tobie znów chcę wszystkiego
+      I jeszcze to wszystko
+      Mógłbym móc
+    chords: |-
+      D E D
+      E D
+      E D
+      E D
+      E D
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Oooo, O ooooo, Ooooo
+      Ciebie więcej chcę
+      Musi mi to przejść
+      I minąć, miłość
+      Mijamy sobie
+    chords: |-
+      e D
+      C
+      e
+      D
+      e
+    shift: false

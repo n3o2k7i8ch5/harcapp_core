@@ -1,0 +1,159 @@
+id: o!_otherside@red_hot_chili_peppers
+title: Otherside
+hid_titles: []
+text_authors:
+  - Anthony Kiedis
+  - Flea (Michael Balzary)
+  - John Frusciante
+  - Chad Smith
+composers:
+  - Red Hot Chili Peppers
+performers:
+  - Red Hot Chili Peppers
+release_date: "1999-09-24T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rn_YodiJO6k
+add_pers:
+  - person:
+      name: Wojciech Poniewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: "5. Wodna Drużyna Harcerska"
+      srodowisko:
+        hufiecSlug: szamotuly
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: wojtek.poniewski@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: wojtek.poniewski@gmail.com
+  contribution_date: "2026-06-28T14:19:22.019"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    How long how long will I slide
+    Seperate my side I don't
+    I don't believe it's bad
+    Slit my throat it's all I ever
+  chords: |-
+    a F C
+    G a F C
+    G a F
+    C G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      I heard your voice
+      Through a photogragh
+      It thought it up it
+      Brought up the past
+      Once you know you
+      Can never go back
+      I've got to take
+      It on the otherside
+    chords: |-
+      a
+      e
+      a
+      e
+      a
+      e
+      G
+      a
+    shift: false
+  - text: |-
+      Centuries are what it meant to me
+      A cemetery where I marry the sea
+      Stranger things could
+      Never change my mind
+      I've got to take
+      It on the otherside
+      Take it on the otherside
+      Take it on take it on
+    chords: |-
+      a e
+      a e
+      a
+      e
+      G
+      a
+      G a
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Poor my life into a paper cup
+      The ashtray's full and
+      I'm spilling my guts
+      She wants to know
+      Am I still a slut
+      I've got to take
+      It on the otherside
+    chords: |-
+      a e
+      a
+      e
+      a
+      e
+      G
+      a
+    shift: false
+  - text: |-
+      Scarlet starlet
+      And she is in my bed
+      A candidate for my soul mate bled
+      Push the trigger
+      And pull the thread
+      I've got to take
+      It on the otherside
+      Take it on the otherside
+      Take it on take it on
+    chords: |-
+      a
+      e
+      a e
+      a
+      e
+      G
+      a
+      G a
+      G a e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Turn me on take me for a hard ride
+      Burn me out leave
+      Me on the otherside
+      I fell and tell it
+      That it's not my friend
+      I tear it down I tear it down
+      And it's born again
+    chords: |-
+      e
+      C
+      C
+      e
+      e
+      C
+      a F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      How long I don't I
+      Don't believe it's bad
+      Slit my throat it's all I ever
+    chords: |-
+      a F C
+      G a F
+      C G a
+    shift: true

@@ -1,0 +1,63 @@
+id: o!_defekt_mozgu@defekt_muzgo&farben_lehre
+title: Defekt mózgu
+hid_titles: []
+text_authors:
+  - Defekt Muzgó
+composers:
+  - Defekt Muzgó
+performers:
+  - Defekt Muzgó
+  - Farben Lehre
+release_date: "1991-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: KoMQIcKIR7U
+add_pers:
+  - email_ref: maksymilian.jedrusiak@zhr.pl
+    user_key_ref: null
+contributor_data:
+  email: maksymilian.jedrusiak@zhr.pl
+  contribution_date: "2026-08-04T01:12:03.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Wszyscy jedziemy na tym samym wózku
+    Od strachu uratuje nas tylko defekt mózgu
+    Wszyscy jedziemy na tym samym wózku
+    Od strachu uratuje nas tylko defekt mózgu
+  chords: |-
+    a G
+    C E
+    a G
+    C E a
+  shift: true
+parts:
+  - text: |-
+      Polityka kroi swoje wielkie plany
+      Gazety próbują mamić Cię kłamstwami
+      Dwie głowy, dwa państwa, dwa różne kontynenty
+      Będą bawić się w wojnę, a nas wyślą do świętych
+    chords: |-
+      a E C
+      a E C
+      a E C
+      a E C
+    shift: false
+  - refren: 1
+  - text: |-
+      Podzielą Europę w granice żelazne
+      Dom swój odnajdziesz w niedalekiej Azji
+      Więc pracuj uczciwie dla dobra swego kraju
+      Dostaniesz rentę i bilet do raju
+    chords: |-
+      a E C
+      a E C
+      a E C
+      a E C
+    shift: false
+  - refren: 2

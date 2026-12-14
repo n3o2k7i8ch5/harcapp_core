@@ -1,0 +1,98 @@
+id: o!_zanim_pojde
+title: Zanim pójdę
+hid_titles: []
+text_authors:
+  - Jakub Kawalec
+composers: []
+performers:
+  - happysad
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: W1jIuwYGIrU
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Miłość to nie pluszowy miś ani kwiaty
+    To też nie diabeł rogaty
+    Ani miłość kiedy jedno płacze
+    A drugie po nim skacze
+    Miłość to żaden film w żadnym kinie
+    Ani róże ani całusy małe, duże
+    Ale miłość - kiedy jedno spada w dół
+    Drugie ciągnie je ku górze
+  chords: |-
+    a d e
+    a d e
+    a d G
+    C F
+    a d e
+    a d e
+    a d G
+    C F
+  shift: true
+parts:
+  - text: |-
+      Ile jestem ci winien?
+      Ile policzyłaś mi za swą przyjaźń?
+      Ale kiedy wszystko już oddam, czy
+      Będziesz szczęśliwa i wolna czy
+      Będziesz szczęśliwa i wolna czy
+      Ale zanim pójdę
+      Ale zanim pójdę
+      Ale zanim pójdę chciałbym powiedzieć ci, że
+    chords: |-
+      a d e
+      a d e
+      a d e
+      a d e
+      a d e
+      a d e
+      a d e
+      a d e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ile jestem ci winien?
+      Ile policzyłaś mi za swą przyjaźń?
+      Ile były warte nasze słowa
+      Kiedy próbowaliśmy wszystko od nowa?
+      Kiedy próbowaliśmy wszystko od nowa?
+      Ale zanim pójdę
+      Ale zanim pójdę
+      Ale zanim pójdę chciałbym powiedzieć ci, że
+    chords: |-
+      a d e
+      a d e
+      a d e
+      a d e
+      a d e
+      a d e
+      a d e
+      a d e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ale zanim pójdę
+      Ale zanim pójdę
+      Ale zanim pójdę chciałbym powiedzieć ci, że
+    chords: |-
+      a d e
+      a d e
+      a d e
+    shift: false
+  - refren: 1

@@ -1,0 +1,94 @@
+id: o!_szum_kaska_sochacka@kaska_sochacka
+title: Szum (Kaśka Sochacka)
+hid_titles: []
+text_authors:
+  - Kaśka Sochacka
+composers:
+  - Kaśka Sochacka
+performers:
+  - Kaśka Sochacka
+release_date: "2024-04-26T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4EAv2s8jZgo"
+add_pers:
+  - person:
+      name: Alan Filas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alan.filas@zhp. net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    A ty jak?
+    Jak ci się teraz podoba twój świat
+    Znów jest soczysty i cię bierze do tańca
+    Mój ma kontuzję i się bólem zrasta
+
+    A ty jak?
+    Naprawdę życzę, żebyś dobrze się miał
+    Zdobywaj szczyty i już bądź tym najlepszym
+    I tylko czasem proszę, chociaż zatęsknij za mną
+  chords: |-
+    a
+    C
+    G
+    D
+
+    a
+    C
+    G
+    D
+  shift: true
+parts:
+  - text: |-
+      Kapodaster - 6-ty próg
+      (lub transponowanie do chwytów dis Fis Cis Gis)
+    chords: |-
+      a
+      dis
+    shift: false
+  - text: |-
+      Bez zbędnego szumu znikam ładnie
+      Trochę się pomęczę, przezimuję na dnie
+      Zaraz się urządzę, ktoś tu do mnie może wpadnie
+      Pewnie jeszcze trochę schudnę, nim na nogi stanę
+    chords: |-
+      a
+      C
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Trudniej się pozbierać, niż rozsypać
+      Staram się codziennie trochę zapominać
+      Boję się, że zmięknę, jeśli
+      Spojrzysz tak jak wcześniej
+      Ćwiczę już na taki wariant od miesięcy mięsień
+    chords: |-
+      a
+      C
+      G
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      A ty jak?
+      Kiedy coś poszło aż tak bardzo nie tak
+      Że teraz mijam ciebie ulicę dalej
+      Żeby nie łudzić się, że da się ocalić jeszcze nas
+    chords: |-
+      a
+      C
+      G
+      D
+    shift: false

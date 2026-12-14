@@ -25,7 +25,7 @@ class FinalizeCommand extends PiosenkomatCommand {
   @override
   final name = 'finalize';
   @override
-  final description = 'Koniec przebiegu, po wklejeniu final-*.hrcpsng do all_songs: mejle '
+  final description = 'Koniec przebiegu, po dodaniu final-*.hrcpsng do śpiewnika: mejle '
       'z „${SongLabel.readyToAdd.label}” → „${SongLabel.added.label}” + przeczytane, a out/run/ → '
       'archive/<przebieg>/ z summary.md. Staje, gdy coś czeka na przegląd, przegląd jest '
       'nieaktualny (etykiety, final-* albo szkice nie zgadzają się z eksportem) albo piosenek '
@@ -69,7 +69,7 @@ class FinalizeCommand extends PiosenkomatCommand {
       stderr.writeln('  NIE MA W ALL_SONGS  $m');
     }
     if (missing.isNotEmpty && !force) {
-      throw const Stop('Wklej final-*.hrcpsng do all_songs i odpal ponownie (--force, jeśli świadomie inaczej).');
+      throw const Stop('Dodaj final-*.hrcpsng do śpiewnika (dart run tool/song_book.dart import <plik>) i odpal ponownie (--force, jeśli świadomie inaczej).');
     }
 
     stdout

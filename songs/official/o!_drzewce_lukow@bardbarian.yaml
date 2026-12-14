@@ -1,0 +1,94 @@
+id: o!_drzewce_lukow@bardbarian
+title: Drzewce Łuków
+hid_titles: []
+text_authors:
+  - Bardbarian
+composers:
+  - Bardbarian
+performers:
+  - Bardbarian
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Weronika Iwaniszyn
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wera.iw03@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Metalowe groty
+    Ślemy niczym list
+    Niechaj słyszą tylko
+    Strzałów naszych świst
+
+    Wszystkie łuki w górę
+    Niech poczują lęk
+    Kiedy już poznają
+    Swojej zguby dźwięk
+  chords: |-
+    a
+    d
+    e
+    a
+
+    a
+    d
+    e
+    a
+  shift: true
+parts:
+  - text: |-
+      Gną się drzewce łuków
+      Strzały lecą w dal
+      Zanim świt nadejdzie
+      Legną setki ciał
+    chords: |-
+      a
+      d
+      e
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Rozrywają niebo
+      Po to aby znów
+      Kąsać naszych wrogów
+      Jak miriady kłów
+    chords: |-
+      a
+      d
+      e
+      a
+    shift: false
+  - refren: 2
+  - text: |-
+      Milkną drzewce łuków
+      To już walki kres
+      Świt na horyzoncie
+      Bój wygrany jest
+    chords: |-
+      a
+      d
+      e
+      a
+    shift: false
+  - text: |-
+      Rozjaśnia się niebo
+      Ku wolności snom
+      Pochować poległych
+      Odzyskać nasz dom
+    chords: |-
+      a
+      d
+      e
+      a
+    shift: false

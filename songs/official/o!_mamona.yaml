@@ -1,0 +1,148 @@
+id: o!_mamona
+title: Mamona
+hid_titles: []
+text_authors:
+  - Grzegorz Ciechowski
+composers: []
+performers:
+  - Republika
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wPD5QkHbd7w
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Ta piosenka jest
+    Pisana dla pieniędzy
+    Ta piosenka jest
+    Śpiewana dla pieniędzy
+    Ta piosenka jest
+    Nagrana dla pieniędzy
+    Ta piosenka jest
+    Wydana dla pieniędzy
+  chords: |-
+    e G
+    A H
+    e G
+    A H
+    e G
+    A H
+    e G
+    A H
+  shift: true
+parts:
+  - text: |-
+      Napisałem dziś piosenkę
+      Już jest nieźle, już jest pięknie
+      Ale chcę, by było to
+      Wyłącznie dla mamony
+      Ani słowa o miłości
+      O podłości, polityce
+      I o niczym innym, nic
+      Bez znaczeń dodatkowych
+
+      Najpierw ty, długo, długo nic
+      Tylko ty, dla ciebie piszę
+      Tylko ty, po tobie nie ma nic
+      Dziś piszę dla mamony
+    chords: |-
+      e G
+      A H
+      e G
+      A H
+      e G
+      A H
+      e G
+      A H
+
+      e D
+      C D
+      e D
+      H
+    shift: false
+  - text: |-
+      Ile razy to słyszałem
+      Że ktoś kocha, nie wierzyłem
+      Bo jak wierzyć w to, gdy ktoś
+      Wyznaje dla mamony
+      Ta piosenka jest prawdziwa
+      Ja tu śpiewam, w przekonaniu
+      Że nic nie przeżywam, tylko
+      Muszę coś zarobić
+
+      Najpierw ty, długo, długo nic
+      Tylko ty, dla ciebie piszę
+      Tylko ty, po tobie nie ma nic
+      Dziś piszę dla mamony
+    chords: |-
+      e G
+      A H
+      e G
+      A H
+      e G
+      A H
+      e G
+      A H
+
+      e D
+      C D
+      e D
+      H
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie traktuję cię jak głupca
+      Ja zakładam, że ty słuchasz
+      I że widzisz to, jak dzisiaj
+      Piszę dla mamony
+      Tak, jak żadna prostytutka
+      Nie całuje nigdy w usta
+      Tak ja odpuszczam sobie
+      Wszystkie moje strofy
+
+      Najpierw ty, długo, długo nic
+      Tylko ty, dla ciebie piszę
+      Tylko ty, po tobie nie ma nic
+      Dziś piszę dla mamony
+    chords: |-
+      e G
+      A H
+      e G
+      A H
+      e G
+      A H
+      e G
+      A H
+
+      e D
+      C D
+      e D
+      H
+    shift: false
+  - refren: 1
+  - text: |-
+      Najpierw ty, długo, długo nic
+      Tylko ty, dla ciebie piszę
+      Tylko ty, po tobie nie ma nic
+      Dziś piszę dla mamony
+    chords: |-
+      e D
+      C D
+      e D
+      H
+    shift: false
+  - refren: 1

@@ -1,0 +1,119 @@
+id: o!_wyznanie
+title: Wyznanie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Sekcja muzyczna kołątajowskiej kuźni prawdziwych mężczyzn z Olą
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-JZEi1xzGyU"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+parts:
+  - text: |-
+      Chciałbym w prostych słowach opowiedzieć Ci co czuję
+      Lecz kiedy na mnie patrzysz to za bardzo mnie stresujesz
+      Może zabrzmi to głupio, ale tak to wymyśliłem
+      Będzie prościej mi to wyznać, jeśli staniesz do mnie tyłem
+    chords: |-
+      C9
+      G6
+      C9
+      G6
+    shift: false
+  - text: "\tNo bo jak tak patrzysz to nie mogę"
+    chords: ""
+    shift: false
+  - text: |-
+      A ja zaraz wszystko Ci wytłumaczę
+      A ty stój spokojnie bo to dla mnie wiele znaczy
+      A ja zaraz powiem coś czego pewnie nie spodziewasz się
+    chords: |-
+      C9
+      G6
+      C9
+      G6
+    shift: false
+  - text: |-
+      	Nie no, jak podglądasz to nie mogę
+      	Odwróć się
+    chords: ""
+    shift: false
+  - text: |-
+      To zdarzyło się tak nagle, nie wiedziałem co mam robić
+      I nie mogę przez to spać, ciągle siedzi mi to w głowie
+      Muszę wszystko Ci to wyznać, muszę powiedzieć ci że
+    chords: |-
+      C9
+      G6
+      C9
+      G6
+    shift: false
+  - text: |-
+      	No jak tak patrzysz to nie mogę, mówiłem
+      	Odwróć się
+    chords: ""
+    shift: false
+  - text: |-
+      I nie, nie chodzi o to, że jesteś aż tak brzydka
+      Wręcz przeciwnie jesteś tak piękna, że aż mnie zatyka
+      Szeroko rozdziabiam gębę, lecz słowa w gardle stają
+      I wyglądam tak jak bokser, który właśnie dostał w jaja, oj
+    chords: |-
+      C9
+      G
+      C9
+      D
+    shift: false
+  - text: |-
+      A ja zaraz wszystko Ci wytłumaczę
+      A ty stój spokojnie, bo to dla mnie trudne raczej
+      Dobrze teraz Ci to powiem no bo kiedyś będę musiał
+      Że wciągnąłem odkurzaczem twego chomika Tuptusia
+    chords: |-
+      C9
+      G6
+      C9
+      G6
+    shift: false
+  - text: |-
+      	No i właśnie stój spokojnie
+      	Przepraszam, ja to zaraz jakoś załatwię
+    chords: ""
+    shift: false
+  - text: |-
+      A ja lecę już do zoologicznego
+      A ty dostaniesz zaraz chomika nowego
+      A jak chcesz to możemy zrobić staremu pogrzeb
+      Lub go skleję taśmą i udawajmy, że jest dobrze
+    chords: |-
+      C9
+      G6
+      C9
+      G6
+    shift: false
+  - text: |-
+      	No widzisz już jest dobrze
+      	Nie, odkurzacz się nie zatkał, on wyleciał cały z drugiej strony
+      	I jeszcze tylko chciałem powiedzieć że
+      	Kocham Cię
+    chords: |-
+      C9
+      G6
+      C9
+      G6
+    shift: false

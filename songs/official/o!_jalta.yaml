@@ -1,0 +1,222 @@
+id: o!_jalta
+title: Jałta
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GqJjiAXnWdQ
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballada"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+
+
+
+    Więc delegacje odleciały, ucichł na Krymie carski gród
+    Gdy na zachodzie działa grzmiały, transporty ludzi szły na wschód
+    Świat wolny święcił potem tryumf, opustoszały nagle fronty
+    W kwiatach już prezydenta grób, a tam transporty i transporty
+    Czerwony świt się z nocy budzi
+    Z woli wyborców odszedł Churchill
+    A tam transporty żywych ludzi
+    A tam obozy długiej śmierci
+  chords: |-
+    D G D A7 D
+    D G D A7 D
+    D G D A7 D
+    D G D A7 D
+    A Fis h
+    G D A7 D
+    A Fis h
+    G D A7 D
+
+    d C d C d
+    d C d C d
+    d C d C d
+    d C d C
+    D A7 D
+
+    D G D A7 D
+    D G D A7 D
+    D G D A7 D
+    D G D A7 D
+    A Fis h
+    G D A7 D
+    A Fis h
+    G D A7 D
+
+    d C d C d
+    d C d C d
+    d C d C d
+    d C d C
+    D A7 D
+
+    D G D A7 D
+    D G D A7 D
+    D G D A7 D
+    D G D A7 D
+    A Fis h
+    G D A7 D
+    A Fis h
+    G D A7 D
+
+    d C d C d
+    d C d C d
+    d C d C d
+    d C d C
+    d C d C
+    d C d C
+    D A7 D
+  shift: true
+parts:
+  - text: |-
+      Jak nowa – rezydencja carów, służba swe obowiązki zna
+      Precz wysiedlono stąd Tatarów, gdzie na świat wyrok zapaść ma
+      Okna już widzą, słyszą ściany, jak kaszle nad cygarem Lew
+      Jak skrzypi wózek popychany z kalekim Demokratą w tle
+      Lecz nikt nie widzi i nie słyszy
+      Co robi Góral w krymską noc
+      Gdy gestem w wiernych towarzyszy
+      Wpaja swą legendarną moc
+    chords: |-
+      D G D A7 D
+      D G D A7 D
+      D G D A7 D
+      D G D A7 D
+      A Fis h
+      G D A7 D
+      A Fis h
+      G D A7 D
+    shift: false
+  - text: |-
+      Nie miejcie żalu do Stalina, nie on się za tym wszystkim krył
+      Przecież to nie jest jego wina, że Roosevelt w Jałcie nie miał sił
+      Gdy się triumwirat wspólnie brał za świata historyczne kształty
+      Wiadomo, kto Cezara grał
+      I tak rozumieć trzeba Jałtę
+    chords: |-
+      d C d C d
+      d C d C d
+      d C d C d
+      d C d C
+      D A7 D
+    shift: false
+  - text: |-
+      W resztce cygara mdłym ogniku pływała Lwa Albionu twarz
+      Nie rozmawiajmy o Bałtyku – po co w Europie tyle państw?
+      Polacy? Chodzi tylko o to, żeby gdzieś w końcu mogli żyć
+      Z tą Polską zawsze są kłopoty, kaleka troszczy się i drży
+      Lecz uspokaja ich gospodarz
+      Pożółkły dłonią głaszcze wąs
+      Mój kraj pomocną dłoń im poda
+      Potem niech rządzą się jak chcą
+    chords: |-
+      D G D A7 D
+      D G D A7 D
+      D G D A7 D
+      D G D A7 D
+      A Fis h
+      G D A7 D
+      A Fis h
+      G D A7 D
+    shift: false
+  - text: |-
+      Nie miejcie żalu do Churchilla, nie on wszak za tym wszystkim stał
+      Wszak po to tylko był triumwirat, by Stalin dostał to, co chciał
+      Komu zależy na pokoju ten zawsze cofnie się przed gwałtem
+      Wygra, kto się nie boi wojen
+      I tak rozumieć trzeba Jałtę
+    chords: |-
+      d C d C d
+      d C d C d
+      d C d C d
+      d C d C
+      D A7 D
+    shift: false
+  - text: |-
+      Ściana pałacu słuch napina, gdy do Kaleki mówi Lew
+      Ja wierzę w szczerość słów Stalina – dba chyba o radziecką krew
+      I potakuje mu kaleka, niezłomny demokracji stróż
+      Stalin to ktoś na miarę wieku, oto mąż stanu oto wódz
+      Bo sojusz wielkich to nie zmowa
+      To przyszłość świata, wolność, ład
+      Przy nim i słaby się uchowa
+      I swoją część otrzyma – strat
+    chords: |-
+      D G D A7 D
+      D G D A7 D
+      D G D A7 D
+      D G D A7 D
+      A Fis h
+      G D A7 D
+      A Fis h
+      G D A7 D
+    shift: false
+  - text: |-
+      Nie miejcie, więc żalu do Roosevelta, pomyślcie ile musiał znieść
+      Fajka, dym cygar i butelka, Churchill, co miał sojusze gdzieś
+      Wszakże radziły trzy imperia nad granicami, co zatarte
+      W szczegółach zaś już siedział Beria
+      I tak rozumieć trzeba Jałtę
+    chords: |-
+      d C d C d
+      d C d C d
+      d C d C d
+      d C d C
+      D A7 D
+    shift: false
+  - text: |-
+      Więc delegacje odleciały, ucichł na Krymie carski gród
+      Gdy na zachodzie działa grzmiały, transporty ludzi szły na wschód
+      Świat wolny święcił potem tryumf, opustoszały nagle fronty
+      W kwiatach już prezydenta grób, a tam transporty i transporty
+      Czerwony świt się z nocy budzi
+      Z woli wyborców odszedł Churchill
+      A tam transporty żywych ludzi
+      A tam obozy długiej śmierci
+    chords: |-
+      D G D A7 D
+      D G D A7 D
+      D G D A7 D
+      D G D A7 D
+      A Fis h
+      G D A7 D
+      A Fis h
+      G D A7 D
+    shift: false
+  - text: |-
+      Nie miejcie, więc do Trójcy żalu, wyrok historii za nią stał
+      Opracowany w każdym calu – każdy z nich chronił, co już miał
+      Mógł mylić się zwiedziony chwilą – nie był Polakiem ani Bałtem
+      Tylko ofiary się nie mylą
+      I tak rozumieć trzeba Jałtę
+      Tylko ofiary się nie mylą
+      I tak rozumieć trzeba Jałtę
+    chords: |-
+      d C d C d
+      d C d C d
+      d C d C d
+      d C d C
+      d C d C
+      d C d C
+      D A7 D
+    shift: false

@@ -1,0 +1,112 @@
+id: o!_ballada_o_stopach_brazil@64_ndsh_abderyci
+title: Ballada o stopach Brazil
+hid_titles: []
+text_authors:
+  - Piotrek Juskowiak
+composers:
+  - "64 NDSH Abderyci"
+performers:
+  - "64 NDSH Abderyci"
+release_date: "2026-08-05T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: j4pWWf-_1xU
+add_pers:
+  - person:
+      name: Ignacy Leszczyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: "64 NDSH Abderyci"
+      srodowisko:
+        hufiecSlug: brzeg
+      comment: null
+    email_ref: iggnacy12@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: iggnacy12@gmail.com
+  contribution_date: "2026-08-06T20:32:12.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#DlaDzieci"
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+  - "#Żywe"
+refren:
+  text: |-
+    To ballada o stopach Brazil
+    O stopach Brazil ballada
+    Gdzie wychwalamy jej dwie piękne
+    Smukłe części ciała
+    To ballada o stopach Brazil
+    O stopach Brazil ballada
+    Niech trwa ta ballada wiecznie
+    Aż do końca świata
+  chords: |-
+    e G C D
+    e G C D
+    e G C D
+    e G C D
+    e G C D
+    e G C D
+    e G C D
+    e G C D
+  shift: true
+parts:
+  - text: |-
+      To ballada o stopach Brazil
+      O stopach Brazil ballada
+      Gdzie wychwalamy jej dwie piękne
+      Smukłe części ciała
+      To ballada o stopach Brazil
+      O stopach Brazil ballada
+      Niech trwa ta ballada wiecznie
+      Aż do końca świata
+    chords: |-
+      e G C D
+      e G C D
+      e G C D
+      e G C D
+      e G C D
+      e G C D
+      e G C D
+      e G C D
+    shift: false
+  - text: |-
+      Brazil stopy piękne wielką maja w sobie moc
+      Nie ważne czy mamy dzień czy mamy noc
+      One ocalą Cię od złego ponieważ są magiczne
+      Stopy Brazil są zaiste wielce fantastyczne
+    chords: |-
+      e G C D
+      e G C D
+      e G C D
+      e G C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś mój jeden znajomy chorował na raka
+      Lekarze byli bezradni to był koniec świata
+      No i wtedy przyszła Brazil stopy pokazała
+      Każda osoba w szpitalu zaraz wyzdrowiała
+    chords: |-
+      e G C D
+      e G C D
+      e G C D
+      e G C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Brazil stopy celebrytki każdy cyka focie
+      Niektórzy nawet czasami chowają się przy płocie
+      Nie wstydź się mój przyjacielu każdy cię rozumie
+      Ja również do stópek Brazil też to samo czuję
+    chords: |-
+      e G C D
+      e G C D
+      e G C D
+      e G C D
+    shift: false
+  - refren: 1

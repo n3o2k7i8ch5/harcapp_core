@@ -1,0 +1,93 @@
+id: o!_piosenka_radiotelegrafistki_-_wolam_ciebie@hanna_skarzanka
+title: Piosenka radiotelegrafistki - Wołam Ciebie
+hid_titles: []
+text_authors:
+  - Wiktor Woroszylski
+composers:
+  - Wojciech Kilar
+performers:
+  - Hanna Skarżanka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jGj8cVNRB7I
+add_pers:
+  - person:
+      name: Zuzanna Niewęgłowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzanna.nieweglowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#OMiłości"
+  - "#Patriotyczne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      To ja, to ja, to ja
+      Słyszysz - wołam ciebie ja, brzoza
+      Moje listki potargał wiatr
+      Za białymi plecami pożar
+      Poprzez noce i dnie
+      Czekam, przyjdź, przytul mnie
+      Czekam, przyjdź, czekam, żyj
+      Poprzez noce i dnie, czekam, przyjdź, przytul mnie
+      Czekam, przyjdź, czekam, przyjdź, przytul mnie
+    chords: |-
+      B a E
+      e A e
+      E B E
+      e A B
+      B
+      B
+      E B
+      e B E B
+      B e B e
+    shift: false
+  - text: |-
+      To ja, to ja, to ja
+      Słyszysz - wołam ciebie ja, płomień
+      Z iskry burzy, z okruchów gwiazd
+      Miły, nie bój się, weź mnie w dłonie
+      Płomień wije się, gnie
+      Czekam, przyjdź, przytul mnie
+      Czekam, przyjdź, czekam, żyj
+      Płomień wije się, gnie, Czekam, przyjdź, przytul mnie
+      Czekam, przyjdź, czekam, przyjdź, przytul mnie
+    chords: |-
+      B a E
+      e A e
+      E B E
+      e A B
+      B
+      B
+      E B
+      e B E B
+      B e B e
+    shift: false
+  - text: |-
+      To ja, to ja, to ja
+      Słyszysz - wołam ciebie ja, łąka
+      Świeżą trawą pachnący świat
+      Nad nim obłok i lot skowronka
+      Trawa drży w cichym śnie czekam
+      Przyjdź, przytul mnie
+      Czekam, przyjdź, czekam, żyj
+      Trawa drży w cichym śnie czekam, przyjdź, przytul mnie
+      Czekam, przyjdź, czekam, przyjdź, przytul mnie
+    chords: |-
+      B a E
+      e A e
+      E B E
+      e A B
+      B
+      B
+      E B
+      e B E B
+      B e B e
+    shift: false

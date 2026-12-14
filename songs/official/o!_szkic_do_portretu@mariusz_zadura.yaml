@@ -1,0 +1,80 @@
+id: o!_szkic_do_portretu@mariusz_zadura
+title: Szkic do portretu
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Mariusz Zadura
+performers:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Tyjbhq3iGyE
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Graj, graj, jeszcze graj
+    Wołaliśmy, gdy zbliżał się już świt
+    Graj, graj, jeszcze graj
+    Tych nocy nie zapomni nikt
+  chords: |-
+    G D A
+    e fis h A
+    G D A
+    E G D
+  shift: true
+parts:
+  - text: |-
+      Nikt nie grał na gitarze tak jak on
+      Często przy ogniu pośród nas
+      Patrząc w gwiaździsty nieba skłon
+      Siadał, śpiewając aż po brzask
+    chords: |-
+      G D A
+      e G D
+      G D A
+      e G D
+    shift: false
+  - text: |-
+      Piosenek swoich szukał w szumie traw
+      Wsłuchiwał się w potoków śpiew
+      W dźwięki zasypiających miast
+      I wiatru szept w koronach drzew
+    chords: |-
+      e A D G D
+      G D A
+      fis h e A
+      D G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie dbał o wygląd ni o szmal
+      Daleki był mu wszelki szpan
+      Wciąż zapatrzony w siną dal
+      Włóczył się z pudłem tu i tam
+    chords: |-
+      G D A
+      e G D
+      G D A
+      e G D
+    shift: false
+  - text: |-
+      Minęło ładnych parę lat
+      Odkąd już nie widziałem go
+      Podobno zginął po nim ślad
+      Gdy odszedł nagle z ranną mgłą
+    chords: |-
+      e A D G D
+      G D A
+      fis h e A
+      D G D
+    shift: false
+  - refren: 1

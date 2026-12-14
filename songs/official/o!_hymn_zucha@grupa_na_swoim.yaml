@@ -1,0 +1,93 @@
+id: o!_hymn_zucha@grupa_na_swoim
+title: Hymn Zucha
+hid_titles: []
+text_authors:
+  - Arek Piechowski
+composers:
+  - Arek Piechowski
+performers:
+  - Grupa na swoim
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6Orrfazpqs4"
+add_pers:
+  - email_ref: lenau65881@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+refren:
+  text: |-
+
+    Zuch! Jest zawsze bardzo dzielny
+    Zuch! Ci powie tylko prawdę
+    Zuch! Zna swoje obowiązki
+    Zuch! Pocieszy kiedy płaczesz
+
+    Zuch! Swą Polskę bardzo kocha
+    Zuch! Jest zawsze bardzo grzeczny
+    Zuch! Codziennie wielbi Boga
+    Zuch! Codziennie chce być lepszy
+  chords: |-
+
+    D A
+    D A
+    e h
+    G A
+
+    D A
+    D A
+    e h
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Chodź tu mamo, chodź tu tato
+      Babciu z dziadkiem przyjdźcie też
+      Siądźcie wszyscy na kanapie
+      Coś wam dziś powiedzieć chcę
+    chords: |-
+      D A
+      D A
+      G D
+      G A
+    shift: false
+  - text: |-
+      Wiem co w życiu będę robić
+      Ja marzenie takie mam
+      Chcę mundurek dziś założyć
+      I na lepsze zmieniać świat
+    chords: |-
+      D A
+      D A
+      G D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Życie wiele jest łatwiejsze
+      Kiedy obok idzie Zuch
+      On zakupy wam poniesie
+      On pomoże wytrzeć kurz
+    chords: |-
+
+      D A
+      D A
+      G D
+      G A
+    shift: false
+  - text: |-
+      Zuch naprawia świat dookoła
+      Zuch zasady swoje ma
+      I jak tylko was zobaczy
+      Na dzień dobry uśmiech da!
+    chords: |-
+      D A
+      D A
+      G D
+      G A
+    shift: false
+  - refren: 1

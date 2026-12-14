@@ -1,0 +1,129 @@
+id: o!_milosc
+title: Miłość
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Stefa Reczek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stefania.reczek@zhp.net.pl
+    user_key_ref: null
+  - person:
+      name: Stefa Reczek
+      rankHarc: null
+      rankInstr: null
+      druzyna: "413 WDW Legion XII \"Fulminata\""
+      srodowisko: null
+      comment: null
+    email_ref: stefrecz@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: stefrecz@gmail.com
+  contribution_date: "2026-07-10T11:09:51.000Z"
+  accepted_contribution_rules_version: brak
+tags: []
+parts:
+  - text: |-
+      Gdzież jest, co tuli do siebie
+      Sunących po starym moście
+      Zakochanych żyjących
+      O wodzie i chlebie
+      Czyż można powiedzieć prościej
+      Gdzież jest miłość
+      Zaczajona, ukryta za mgłą
+      Porwać ją!
+    chords: |-
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+    shift: false
+  - text: |-
+      -Podoba Ci się świat?
+      -Ach jak tu przyjemnie!
+      -Czy lubisz moja droga?
+      -Wzajemnie, wzajemnie
+      -Czy lubisz moja droga?
+      -Spotkania, spotkania
+      -Spójrz jaka pogoda
+      -W sam raz do kochania
+      Porwałeś mnie podstępnie!
+      -Ze snu Cię zbudziłem
+      -Jak to zrobiłeś?
+      -Naraz sieć zarzuciłem
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+      C a
+      d G
+      C a
+      d G
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - text: |-
+      Rzucałem sieci z małej tratwy, na której płynąłem tam w niebie
+      Wracałem do domu, a powrót był łatwy, wracałem do domu bez Ciebie
+      Dziś cały statek mam, lecz pływam już nie tak wysoko
+      Wpływam do portu zawsze sam, wypływam sam, przywykło oko
+    chords: |-
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+    shift: false
+  - text: |-
+      Gdzież jest miłość?
+      Zaczajona, ukryta za mgłą?
+      Porwać ją!
+    chords: |-
+      C a d G
+      C a d G
+      C a d G
+    shift: false
+  - text: |-
+      Zaczekam na przypływ, a gdy już
+      Odpłynę chyba bez pożegnania
+      Stanę za sterem na wypadek burz
+      Odpłynę szybko nie słysząc wołania
+      A gdy już przepłynę morze
+      I zobaczę portu puste dłonie
+      Zwinę swe żagle i do snu się ułożę
+      Zatrzymam statek, niech statek tonie
+    chords: |-
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+    shift: false
+  - text: |-
+      Gdzież jest miłość?
+      Zaczajona, ukryta za mgłą?
+      Porwać ją!
+    chords: |-
+      C a d G
+      C a d G
+      C a d G
+    shift: false

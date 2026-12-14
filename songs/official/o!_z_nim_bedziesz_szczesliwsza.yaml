@@ -1,0 +1,90 @@
+id: o!_z_nim_bedziesz_szczesliwsza
+title: Z nim będziesz szczęśliwsza
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: c1_nhsZEBgs
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Z nim będziesz szczęśliwsza
+    Dużo szczęśliwsza będziesz z nim
+    Ja cóż, włóczęga, niespokojny duch
+    Ze mną można tylko pójść na wrzosowisko
+    I zapomnieć wszystko
+    Jaka epoka, jaki wiek
+    Jaki rok, jaki miesiąc, jaki dzień
+    I jaka godzina
+    Kończy się, a jaka zaczyna
+  chords: |-
+    C G
+    a H7
+    C G
+    a D7
+    e
+    C G a
+    G a C G
+    a
+    C e
+  shift: true
+parts:
+  - text: |-
+      Zrozum to co powiem
+      Spróbuj to zrozumieć dobrze
+      Jak życzenia najlepsze, te urodzinowe
+      Albo noworoczne, jeszcze lepiej może
+      O północy gdy składane
+      Drżącym głosem, niekłamane
+    chords: |-
+      e H7
+      G D
+      C G
+      a H7
+      C G
+      H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie myśl że nie kocham
+      Lub że tylko trochę
+      Ja Cię kocham nie powiem no bo nie wypowiem
+      Tak ogromnie bardzo, jeszcze więcej może
+      I dlatego właśnie żegnaj
+      Zrozum dobrze, żegnaj
+    chords: |-
+      e H7
+      G D
+      C G
+      a H7
+      C G
+      H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ze mną można tylko
+      W dali znikać cicho
+    chords: |-
+      a
+      C e
+    shift: false

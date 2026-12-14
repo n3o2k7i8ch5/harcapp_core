@@ -1,0 +1,112 @@
+id: o!_lato_z_komarami
+title: Lato z komarami
+hid_titles: []
+text_authors:
+  - Piotr Bakal
+composers:
+  - Piotr Bakal
+performers:
+  - Piotr Bakal
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6txyDa1LJ6g"
+add_pers:
+  - person:
+      name: Zuzanna Mierzejewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Popularne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Lato z komarami
+    Lato swędzące bez przerwy
+    Lato z znaczone bąblami
+    Lato, komary i nerwy
+
+    Lato z komarami
+    Lato swędzące bez przerwy
+    Lato
+    Komary i nerwy
+  chords: |-
+    F G
+    C a
+    F G
+    C
+
+    F G
+    C a
+    F G
+    C
+  shift: true
+parts:
+  - text: |-
+      Tak niedługo miało przyjść
+      Potem długo miało być
+      Wymarzone, wyczekane, wyśpiewane
+      Kiedy nadszedł wreszcie ten
+      Wytęskniony pierwszy dzień
+      Nie wiedziałem jeszcze jakie będzie dalej
+
+      Siedem minut spóźnił się
+      Pociąg który przywiózł mnie
+      A gdy namiot wreszcie stanął nad jeziorem
+      Zrozumiałem nagle, że
+      Coś mnie gryzie, coś mnie je
+      Nie zważając na pogodę i na porę
+    chords: |-
+      C
+      a
+      F G C
+      C
+      a
+      F G C
+
+      F G
+      C a
+      F G C
+      F G
+      C a
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Miał być spokój, miał być las
+      I my razem pierwszy raz
+      Na wakacjach pod namiotem całkiem sami
+      Pasmem szczęścia miały być
+      Nasze noce, nasze dni
+      Zagubione gdzieś pomiędzy jeziorami
+
+      Na nic witamina B
+      Owadosol itd
+      I sielanka wkrótce stała się koszmarem
+      Gdy zwijałem namiot swój
+      Obok mnie komarów rój
+      Pobzykiwał turystyczne pieśni stare
+    chords: |-
+      C
+      a
+      F G C
+      C
+      a
+      F G C
+
+      F G
+      C a
+      F G C
+      F G
+      C a
+      F G C
+    shift: false
+  - refren: 1

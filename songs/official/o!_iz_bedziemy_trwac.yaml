@@ -1,0 +1,53 @@
+id: o!_iz_bedziemy_trwac
+title: Iż Będziemy Trwać
+hid_titles:
+  - Hymn Kręgu Harcerskiego
+text_authors:
+  - Maria Winowska
+composers:
+  - autor nieznany
+performers: []
+release_date: "1928-12-16T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Hugo Hanusa (ZHR) im. K.K. Baczyńskiego
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanusahugo@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Iż nas nie złamie życia trud
+    Mirażem snów pogonią złud
+    Iż będziem Przyrzeczeniu wierni
+    My w archanielską moc pancerni
+    Ślubujem dziś
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Iż będziem trwać po życia skłon
+      U świętej sprawy złotych broń
+      Iż pojmiem ducha prawd więcierze
+      Miłością silni, ufni w wierze
+      Ślubujem dziś
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Poniesiem sztandar w złoty świt
+      Z wichrowym chrzęstem orlich kit
+      I rzeźbić będziem polską dolę
+      Na twardym młodych dusz cokole
+      Ślubujem dziś
+    chords: ""
+    shift: false
+  - refren: 1

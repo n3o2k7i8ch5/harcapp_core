@@ -1,0 +1,74 @@
+id: o!_dlonie_plecione
+title: Dłonie Plecione
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-33hi1R9Qao"
+add_pers:
+  - person:
+      name: Helena Świątkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: helena.swiatkowska@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Dłonie plecione
+    Maków szkarłatem
+    Ja byłam zakochana
+    A Ty pachniałeś latem
+    Płomień gwiazd
+    Blaskiem usypiał nas!
+  chords: |-
+    e D
+    C G
+    e D
+    C G
+    e D
+    C G
+  shift: true
+parts:
+  - text: |-
+      Idę sama, cały świat przede mną
+      Kocham Cię to ja, nikt inny wiesz
+      To ja i tylko ja
+    chords: |-
+      e D
+      C G
+      e D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Twoje imię w uszach brzmi
+      Jeśli myślisz, że zapomnę, mylisz się
+      Choć czas upływa nigdy nic
+      Nie zmieni się
+    chords: |-
+      e D
+      C G
+      e D
+      C g
+    shift: false
+  - refren: 1
+  - text: |-
+      Tylko Ty znikasz kiedy widzę Cię
+      Gdy idę do Ciebie
+      Udajesz, że nie znasz mnie
+    chords: |-
+      e D
+      C G
+      e D
+      C g
+    shift: false

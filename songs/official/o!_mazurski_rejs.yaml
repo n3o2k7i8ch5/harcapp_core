@@ -1,0 +1,104 @@
+id: o!_mazurski_rejs
+title: Mazurski rejs
+hid_titles: []
+text_authors:
+  - Sławomir Świerzyński
+composers: []
+performers:
+  - Bayer full
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OFP6oSmCc_U
+add_pers:
+  - person:
+      name: "26 ŚWDH \"ZAKRĘT\""
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Nie zabieraj z sobą nic, nawet słów
+    Na cóż bagaż ten
+    Ruszaj z nami skoro świt, ruszaj tam
+    Na mazurski rejs
+    Jak powracających fal, cieniem Ty
+    Będziesz wracał wciąż
+    Wracał, aby jeszcze raz
+    Ujrzeć ją
+  chords: |-
+    C D G
+    e
+    C D G
+    e
+    C D G
+    e
+    C D
+    e
+  shift: true
+parts:
+  - text: |-
+      Gdzieś w szuwarach zbłądził wiatr
+      Ciszę niesie noc
+      Nad plażami goni nas
+      Czyjś zbłąkany głos
+      Nad brzegami ognia blask
+      W wodzie nocą lśni
+      Tak zaczyna się ten czas
+      Wakacyjne dni
+    chords: |-
+      e h
+      e h
+      e h
+      a H7
+      e h
+      e h
+      e h
+      a H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Babie lato niesie wiatr
+      W zamyślony las
+      Pajęczyną ciepłych dni
+      Oplótł sierpień nas
+      Miną dni, miesiące dwa
+      Zlecą jak we śnie
+      Popiół z ognisk rozwiał wiatr
+      Opustoszał brzeg
+    chords: |-
+      e h
+      e h
+      e h
+      a H7
+      e h
+      e h
+      e h
+      a H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Pozostanie wspomnień garść
+      I smak twoich łez
+      Znów za rok popłynąć chcę
+      Na mazurski rejs
+      Szlakiem pustym dzikich plaż
+      Płynie moja łódź
+      Tutaj każda letnia noc
+      Ma smak twoich ust
+    chords: |-
+      e h
+      e h
+      e h
+      a H7
+      e h
+      e h
+      e h
+      a H7
+    shift: false

@@ -1,0 +1,131 @@
+id: o!_kolorowy_wiatr
+title: Kolorowy wiatr
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Edyta Górniak
+release_date: "1995-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "4udfZegF4RM"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#ZBajek"
+parts:
+  - text: |-
+      Masz mnie za głupią dzikuskę
+      Lecz choć cały świat zwiedziłeś
+      Zjeździłeś wzdłuż i wszerz
+      I mądry jesteś tak
+      Że aż słów podziwu brak
+      Dlaczego, powiedz mi, tak mało wiesz
+      Mało wiesz?
+    chords: |-
+      c B
+      c
+      g
+      c g
+      c B
+      c B G
+      g C
+    shift: false
+  - text: |-
+      Na lądzie, gdy rozglądasz się lądując
+      Chcesz wszystko mieć na własność, nawet głaz
+      A ja wiem, że ten głaz ma także duszę
+      Imię ma i zaklęty w sobie czas
+    chords: |-
+      C a
+      C e
+      a F
+      d G a
+    shift: false
+  - text: |-
+      Ty myślisz, że są ludźmi tylko ludzie
+      Których ludźmi nazywać chce twój świat
+      Lecz jeśli pójdziesz tropem moich braci
+      Dowiesz się największych prawd, najświętszych prawd
+    chords: |-
+      C a
+      C e
+      a F
+      d G a
+    shift: false
+  - text: |-
+      	Czy wiesz czemu wilk tak wyje
+      	W księżycową noc
+      	I czemu ryś tak zęby szczerzy rad?
+      	Czy powtórzysz tę melodię co z gór płynie
+      	Barwy, które kolorowy niesie wiatr
+      	Barwy, które kolorowy niesie wiatr?
+    chords: |-
+      a
+      e F
+      a e
+      F G a
+      d F G
+      d F C
+    shift: false
+  - text: |-
+      Pobiegnij za mną leśnych duktów szlakiem
+      Spróbujmy jagód w pełne słońca dni
+      Zanurzmy się w tych skarbach niezmierzonych
+      I choć raz o ich cenach nie mów nic
+    chords: |-
+      C a
+      C e
+      a F
+      d G a
+    shift: false
+  - text: |-
+      Ulewa jest mą siostrą, strumień bratem
+      A każde z żywych stworzeń to mój druh
+      Jesteśmy połączonym z sobą światem
+      A natura ten krąg życia wprawia w ruch
+    chords: |-
+      C a
+      C e
+      a F
+      d G a
+    shift: false
+  - text: |-
+      Do chmur każde drzewo się pnie
+      Skąd to wiedzieć masz, skoro ścinasz je?
+    chords: |-
+      C F e a
+      d G
+    shift: false
+  - text: |-
+      To nie tobie ptak się zwierza
+      W księżycową noc
+      Lecz ludziom wszelkich ras i wszelkich wiar
+      Więc zanućmy tę melodię, co z gór płynie
+      Barwy, które kolorowy niesie wiatr
+      Możesz zdobyć świat
+      Lecz to będzie tylko świat
+      Tylko świat
+      Nie barwy, które niesie wiatr
+    chords: |-
+      a
+      e F
+      a e
+      F G a
+      d F G
+      d G
+      e F
+      a
+      G d C
+    shift: false

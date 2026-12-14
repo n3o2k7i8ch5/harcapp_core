@@ -1,0 +1,94 @@
+id: o!_wiem@wlasny_port
+title: Wiem
+hid_titles: []
+text_authors:
+  - Rafał Ordak
+composers: []
+performers:
+  - Własny Port
+release_date: "2021-12-15T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: b-CqjJMzmig
+add_pers:
+  - person:
+      name: Wiktor Kowalczuk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: vect0428m66@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Kołysze mnie pokład
+    Jak serce w butelce
+    I dusza zamokła
+    Wciąż czeka na więcej
+    Twe oczy to magia
+    Wypowiedz zaklęcie
+    Już wszystko mi skradłaś
+    Chce więcej
+  chords: |-
+    C D
+    G C
+    e D
+    G C
+    e D
+    G C
+    e D
+    C
+  shift: true
+parts:
+  - text: |-
+      Czy widzisz te wzgórza w oddali
+      Może tak być
+      Zbuduję wielki dom z bali
+      Będziemy tam żyć
+    chords: |-
+      e D
+      G C
+      e D
+      C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam gdzie te łąki i kwiaty
+      Może tak być
+      Będziemy plony zbierali
+      Będziemy tam żyć
+    chords: |-
+      e D
+      G C
+      e D
+      C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Oddam wszystko resztę zdobędę
+      Może tak być
+      Z miłości do ciebie tu będę
+      Będziemy tam żyć
+    chords: |-
+      e D
+      G C
+      e D
+      C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Te skały co tulą ocean
+      Może tak być
+      Pozwól mi czasem odwiedzać
+      Będziemy tam żyć
+    chords: |-
+      e D
+      G C
+      e D
+      C e
+    shift: false

@@ -1,0 +1,117 @@
+id: o!_miasto
+title: Miasto
+hid_titles: []
+text_authors:
+  - Andrzej Grzela, Henryk "Szkot" Czekała
+composers: []
+performers:
+  - Ryczące Dwudziestki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1D18dJIHaLE"
+add_pers:
+  - person:
+      name: ćwik Michał Fitowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    I przez deszcz, gdzie mój dom
+    Biegnąc nocą drogą swą
+    Wzdłuż więziennych ścian do fontanny
+    Te szczęśliwe dni
+    I tak wiele ciepłych chwil
+    Zostawiło to miasto w sercu mym
+  chords: |-
+    G D
+    e h
+    C D
+    G D
+    e h
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Wciąż w pamięci mam
+      Wciąż je widzę w mych snach
+      Miasto, które tak bardzo
+      Zapadło w serce me
+      Tam za młodych lat
+      Grałem w piłkę nieraz
+      Tam był śmiech
+      Niósł go wiatr przez dym
+    chords: |-
+      G D
+      e h
+      C
+      G D
+      G D
+      e h
+      C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Co dzień wcześnie rano
+      Ryk syren budził mnie
+      To kobiety z rynku
+      Zaczynały swój dzień
+      Ojca twarda dłoń
+      Miała koić dzieci szloch
+      Gdy we mgle
+      Został gdzieś matki głos
+    chords: |-
+      G D
+      e h
+      C
+      G D
+      G D
+      e h
+      C
+      D G
+    shift: false
+  - text: |-
+      Tam muzyki głos
+      Słyszeliśmy co noc
+      I pieśni o morzu
+      Wypełniały życie nam
+      Sławy słodki czar
+      Czerpaliśmy do dna
+      I nieznane
+      Wstawało co dnia
+    chords: |-
+      G D
+      e h
+      C
+      G D
+      G D
+      e h
+      C
+      D G
+    shift: false
+  - text: |-
+      Miałem wtedy, ech
+      Szesnaście lat
+      I dziś, tak jak wtedy
+      Wciąż pytam któryś raz
+      Jaki będzie świat?
+      Jaki zostawimy ślad?
+    chords: |-
+      G D
+      e h
+      C
+      G D
+      G D
+      e h
+      C D G
+    shift: false

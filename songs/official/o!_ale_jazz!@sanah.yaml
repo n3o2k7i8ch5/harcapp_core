@@ -1,0 +1,144 @@
+id: o!_ale_jazz!@sanah
+title: Ale jazz!
+hid_titles: []
+text_authors:
+  - Sanah
+  - Jakub Galiński
+  - Magdalena Wójcik
+  - Mateusz Dopieralski
+  - Zuzanna Jurczak
+composers:
+  - Sanah
+  - Jakub Galiński
+  - Magdalena Wójcik
+  - Mateusz Dopieralski
+  - Zuzanna Jurczak
+performers:
+  - Sanah
+  - Vito Bambino
+release_date: "2021-01-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hHb3owr6PQg
+add_pers:
+  - person:
+      name: Jakub Klepacz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.klepacz@zhp.net.pl
+    user_key_ref: null
+  - person:
+      name: Antonina Szejak vel Żeak
+      rankHarc: ZhpMlodzik
+      rankInstr: Pwd
+      druzyna: Wędrownicy
+      srodowisko:
+        hufiecSlug: lodz_widzew
+      comment: null
+    email_ref: julkaxmimi@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: julkaxmimi@gmail.com
+  contribution_date: "2026-07-16T19:04:38.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Ooh ale jazz
+    Hardkorowo pada deszcz
+    Tak na maksa wieje też
+    Ja łagodnie uśmiechnięta
+    Błyska gdzieś
+    Na mej dłoni czuję dreszcz
+    Moje oczy błyszczą też
+    Ja łagodnie uśmiechnięta
+    Oooooo
+    Oooooo
+    Hardkorowo pada deszcz
+    Ja łagodnie uśmiechnięta
+  chords: |-
+    G
+    h
+    D
+    A
+    G
+    h
+    D
+    A
+    G
+    h
+    D
+    A
+  shift: true
+parts:
+  - text: |-
+      Kawka na wynos dzisiaj towarzyszy mi
+      To cappuccino niesłodzone będę fit
+      Szekspirowski sznyt całe noce mi się śnił
+      Gdzie Romeo był
+    chords: |-
+      h D
+      h D
+      G h
+      A
+    shift: false
+  - text: |-
+      Codziennie narzekałam gdzie ten happy end
+      Me vibrato chciało dalej się wznieść
+      Ja nie pytam już i wiem o co chodzi mu
+      A w mej głowie luz
+    chords: |-
+      h D
+      h D
+      G h
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze nie przyszła, a o 8 miała być
+      Widzę na Insta kawkę woli sama pić
+      Ale ze mnie dzban teraz szansę na inny kolo
+      Inny kolo
+    chords: |-
+      h D
+      h D
+      G h
+      A
+    shift: false
+  - text: |-
+      Oh ale blues
+      Nie mam siły się tak czuć
+      Dziś poznałem co to chłód
+      A ty chodzisz uśmiechnięta
+      Błyska gdzieś
+      Na mej dłoni czuje dreszcz
+      Moje oczy błyszczą też
+      Ja łagodnie uśmiechnięta
+
+
+      Czy ty ty ty ty
+      Nie lubisz mnie już
+      Hardkorowo pada deszcz
+      Ja łagodnie uśmiechnięta
+    chords: |-
+      G
+      h
+      D
+      A
+      G
+      h
+      D
+      A
+
+
+      G
+      h
+      D
+      A
+    shift: false

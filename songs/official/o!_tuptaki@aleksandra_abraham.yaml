@@ -1,0 +1,74 @@
+id: o!_tuptaki@aleksandra_abraham
+title: Tuptaki
+hid_titles: []
+text_authors:
+  - Aleksandra Abraham
+composers:
+  - Aleksandra Abraham
+performers:
+  - Aleksandra Abraham
+release_date: "2023-05-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Błażej K.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: blazej3klebba.onet.pl@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+  - "#Żywe"
+refren:
+  text: |-
+    Tam gdzie wysoko, chmur dotykamy
+    Tam gdzie nisko, w morzu się taplamy
+    Tam gdzie w lesie, słuchać śpiew ptaków
+    Tam gdzie jest, drużyna Tuptaków
+  chords: |-
+    e A D G
+    A D G
+    e A D G
+    e A D G
+  shift: true
+parts:
+  - text: |-
+      Kiedy byłem małym chłopcem tata powiedział mi
+      Weź swe butki, zawiąż sznurówki
+      Na wyprawę idziemy dziś
+      Ja ochoczo zapytałem, dokąd tato ruszamy?
+      On nie odpowiedział tylko zaśpiewał piosenkę swej
+      Starej gitary
+    chords: |-
+      e C D e
+      e C
+      D d
+      e C D e
+      e C D
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy po latach zrozumiałem, o co mu wtedy chodziło
+      Już po lesie w mundurze biegałem
+      A po nocach harcerstwo się sniło
+      W 45 drużynie Krokowskiej, poznawałem nowe szlaki
+      Wiarę w siebię empatię dla innych
+      To mi pokazały tuptaki
+    chords: |-
+      e C D e
+      e C
+      D e
+      e C D e
+      e C
+      D e
+    shift: false
+  - refren: 1

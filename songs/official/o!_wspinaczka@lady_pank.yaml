@@ -1,0 +1,152 @@
+id: o!_wspinaczka@lady_pank
+title: Wspinaczka
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers:
+  - Jan Borysewicz
+performers:
+  - Lady Pank
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: BoZC-qPSJZs
+add_pers:
+  - person:
+      name: Małgorzata Kloc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: malgorzata.kloc@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Przepięknie jest
+    I tylko tlenu mniej
+  chords: |-
+    F G
+    G a
+  shift: true
+parts:
+  - text: |-
+      Porwaliśmy się na
+      Zdobycie wielkich gór
+      Herosi z dawnych lat
+      Służyli nam za wzór
+      Przez niebotyczną grań
+      Pięliśmy długo się
+      Niejeden odpadł tam
+      Znajdując w dole śmierć
+      Po drodze hulał wiatr
+      I sypał w oczy śnieg
+      Paraliżował strach
+      Odbierał zmysły lęk
+      Lecz nie ustawał nikt
+      Nawet w godzinie złej
+      Zaciskał pięści i
+      Ze śmiechem wołał Hej!
+    chords: |-
+      a F
+      F G
+      G e
+      e a
+      a F
+      F G
+      G e
+      e a
+      a F
+      F G
+      G e
+      e a
+      a F
+      F G
+      G e
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      A prowadziły nas
+      Nadzieja, Wiara, Złość
+      Bo tam na dole Zła
+      Naprawdę było dość
+      I warto było iść
+      Do góry wciąż się piąć
+      By sobą wreszcie być
+      By przestać karki giąć
+      I w czas wędrówki tej
+      Był każdy z nas jak brat
+      Choć nie obyło się
+      Bez wiarołomnych zdrad
+      Lecz nie ustawał nikt
+      Nawet w godzinie złej
+      Zaciskał pieści
+      I ze śmiechem wołał Hej!
+    chords: |-
+      a F
+      F G
+      G e
+      e a
+      a F
+      F G
+      G e
+      e a
+      a F
+      F G
+      G e
+      e a
+      a F
+      F G
+      G e
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Aż po tysiącach prób
+      Przez przeraźliwą biel
+      Opłacił się nasz trud
+      - osiągnęliśmy cel
+      Czuliśmy bicie serc
+      I pod stopami szczyt
+      Gdzie pewne było, że
+      Przed nami nie był nikt
+      Lecz nie odezwał się
+      Tym razem żaden śmiech
+      Bo wszyscy padli tu
+      Zajadle łapiąc dech
+      I dziwny jakiś był
+      Zwycięstwa słodki smak
+      Minęło parę chwil
+      Aż ktoś wychrypiał tak
+    chords: |-
+      a F
+      F G
+      G e
+      e a
+      a F
+      F G
+      G e
+      e a
+      a F
+      F G
+      G e
+      e a
+      a F
+      F G
+      G e
+      e a
+    shift: false
+  - text: |-
+      Przepięknie jest
+      I tylko tlenu brak
+      Przepięknie jest
+      I tylko tlenu brak
+    chords: |-
+      F G
+      G a
+      F G
+      G a
+    shift: false

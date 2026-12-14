@@ -1,0 +1,106 @@
+id: o!_bylam_roza
+title: Byłam różą
+hid_titles: []
+text_authors:
+  - Goran Bregović
+composers: []
+performers:
+  - Bijelo Dugme
+  - Kayah
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NtHb82zTJdA
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Od czasu do czasu
+    Jakbym słyszała nadal
+    Jak przechodzisz przez mój próg
+    Miły
+    Od czasu do czasu
+    Choć wiem że nie mam prawa
+    Bo nie jestem twoja już
+  chords: |-
+    a d
+    F G
+    a d F
+    G
+    a d
+    F G
+    a d a
+  shift: true
+parts:
+  - text: |-
+      Kiedyś byłam różą
+      Dla twojego serca
+      Kiedyś byłam różą twoją
+      Cierniem jestem dziś
+      Gdy się przyglądasz mi
+      Nie kobietą
+
+      Bóg mi daje
+      Bóg mi odbiera
+      Kiedyś różą byłam
+      Lecz nie jestem teraz
+    chords: |-
+      a F
+      G E a
+      F G C
+      E a
+      G F
+      E a A
+
+      d C G
+      C E a F
+      d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      A na moim dachu
+      Gniazdo znów ożyło
+      Do domu bociany wróciły
+      A ja śniłam znów
+      Że jak one tu
+      Wrócisz miły
+
+      Bóg mi daje
+      Bóg mi odbiera
+      Kiedyś różą byłam
+      Lecz nie jestem teraz
+    chords: |-
+      a F
+      G E a
+      F G C
+      E a
+      G F
+      E a A
+
+      d C G
+      C E a F
+      d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś różą byłam
+      Lecz nie jestem teraz
+    chords: |-
+      a F
+      G E a
+    shift: false

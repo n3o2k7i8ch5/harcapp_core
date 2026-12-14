@@ -1,0 +1,78 @@
+id: o!_pogodzic_sie_ze_swiatem@tomasz_masza_witek
+title: Pogodzić się ze światem
+hid_titles: []
+text_authors:
+  - Tomasz "Masza" Witek
+composers:
+  - Tomasz "Masza" Witek
+performers:
+  - Tomasz "Masza" Witek
+release_date: "2024-10-22T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZLqL23B3IWM
+add_pers:
+  - person:
+      name: Marceli Warda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marceliwarda@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Gdzie jak nie tu, pogodzić się ze światem
+    Gdzie jak nie tu, człowiek człowiekowi bratem
+    Gdzie jak nie tu , kilometr od bram raju
+    Gdzie jak nie tu, jak w tym Bieszczadzkim kraju
+  chords: |-
+    A E H
+    A E H
+    A E H
+    A E H
+  shift: true
+parts:
+  - text: |-
+      Z podniesionym czołem i zapartym tchem
+      Stajesz znów na szczycie z Połoniny tłem
+      Świętych buków włosy pokrywają świat
+      Znowu jesteś młody , znów masz naście lat
+      Plecak pełen życia i straconych szans
+      Zdarte buty w kolorze bieszczadzkich traw
+      Rozstrojona gitara, na Bukowym śpiew
+      Tak łatwo tu wierzyć że życie ma sens
+    chords: |-
+      A E
+      H
+      A E
+      H
+      A E
+      H
+      A E
+      H
+    shift: false
+  - refren: 1
+  - text: |-
+      W Cisnej znowu pusto a w Siekierze tłok
+      Idąc wąskim torem liczysz chwiejny krok
+      W Trampie wiata huczy , wokół ciemna noc
+      Czujesz świętych Biesów i Aniołów moc
+      I przy pustych kieszeniach można życie brać
+      Na trzech strunach w gitarze Stachurę grać
+      I zmęczone serce zamalować tłem
+      I pogodzić się ze światem i znów cieszyć dniem
+    chords: |-
+      A E
+      H
+      A E
+      H
+      A E
+      H
+      A E
+      H
+    shift: false
+  - refren: 1

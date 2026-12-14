@@ -1,0 +1,115 @@
+id: o!_caledonia@dougie_maclean
+title: Caledonia
+hid_titles: []
+text_authors:
+  - Dougie MacLean
+composers:
+  - Dougie MacLean
+performers:
+  - Dougie MacLean
+release_date: "1978-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: wP8A9rtg0iI
+add_pers:
+  - person:
+      name: Agata Mońko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: czainak@o2.pl
+    user_key_ref: null
+contributor_data:
+  email: czainak@o2.pl
+  contribution_date: "2026-07-27T22:25:44.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Oh but let me tell you that I love you
+    And I think about you all the time
+    Caledonia you're calling me
+    And now I'm going home
+    But if I should become a stranger
+    You know that it would make me more than sad
+    Caledonia's been everything I've ever had
+  chords: |-
+    C G
+    a F
+    a C
+    G C
+    C G
+    a F
+    G C
+  shift: true
+parts:
+  - text: |-
+      I don't know if you can see
+      The changes that have come over me
+      In these last few days I've been afraid
+      That I might drift away
+      So I've been telling old stories, singing songs
+      That make me think about where I came from
+      And that's the reason why I seem
+      So far away today
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - refren: 1
+  - text: |-
+      I have moved and kept on moving
+      Proved the points that I needed proving
+      Lost the friends that I needed losing
+      Found others on the way
+      I've tried and I've kept on trying
+      Stolen dreams, yes there's no denying
+      I have travelled hard
+      Sometimes with conscience flying
+      Somewhere in the wind
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Now I'm sitting here before the fire
+      The empty room, the forest choir
+      The flames that couldn't get any higher
+      They've withered, now they've gone
+      But I'm steady thinking, my way is clear
+      And I know what I will do tomorrow
+      When the hands have shaken and the kisses flow
+      Oh I will disappear
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - refren: 1

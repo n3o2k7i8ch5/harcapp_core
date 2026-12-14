@@ -1,0 +1,104 @@
+id: o!_a_to_ohyda!@lady_pank
+title: A to ohyda!
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Lady pank
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: BP-ifygsBtI
+add_pers:
+  - person:
+      name: "⚜️Maja⚜️(1DH \"Róże Pustyni\" im. Obrońców Tobruku)"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mizerja.i.kotlet@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Ohyda! A jak się wyda
+    Ohyda! A jak się wyda
+    A jak się wyda A jak się wyda
+    To co?
+    Będziemy pisać do MO!
+    Będziemy pisać do MO!
+    Będziemy pisać do MO!
+    Będziemy pisać do MO!
+  chords: |-
+    B g F d
+    B g F D
+    d Dis c
+    Cis
+    Dis F c Cis
+    Dis F c Cis
+    Dis F c Cis
+    Dis F c Cis
+  shift: true
+parts:
+  - text: |-
+      Na świecie tyle jest tajemnic
+      Które powinny dawno dojrzeć
+      Wieczorem tyle okien ciemnych
+      I dziurek w które warto spojrzeć spojrzeć!
+    chords: |-
+      B g F d
+      B g F d
+      B g F d
+      B g F d
+    shift: false
+  - refren: 1
+  - text: |-
+      Paczkami ktoś dostaje odzież
+      Do żony sąsiad wrócił rankiem
+      Ulicą ciągle biega młodzież
+      W powietrzu dziwnie pachnie punkiem
+
+      Punkiem? Punkiem!
+    chords: |-
+      B g F d
+      B g F d
+      B g F d
+      B g F d
+    shift: false
+  - refren: 1
+  - text: |-
+      Ohyda!
+      Ohyda!
+      Ohyda!
+      Będziemy pisać do MO
+      Ohyda!
+      Będziemy pisać do MO
+      Ohyda!
+      Będziemy pisać do MO
+      Ohyda!
+      Będziemy pisać do MO
+      Ohyda!
+      Będziemy pisać do MO
+      Ohyda!
+      Ohyda!
+      Ohyda! O!
+    chords: |-
+      c Cis Dis F
+      c Cis Dis F
+      c Cis
+      Dis F
+      c Cis
+      Dis F
+      c Cis
+      Dis F
+      c Cis
+      Dis F
+      c Cis
+      Dis F
+      c Cis
+      Dis F
+      c C Dis
+    shift: false

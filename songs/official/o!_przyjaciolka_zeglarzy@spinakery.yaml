@@ -1,0 +1,106 @@
+id: o!_przyjaciolka_zeglarzy@spinakery
+title: Przyjaciółka żeglarzy
+hid_titles: []
+text_authors:
+  - Lucjusz Michał Kowalczyk
+composers:
+  - Lucjusz Michał Kowalczyk
+performers:
+  - Spinakery
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WWj-US6uTrY
+add_pers:
+  - person:
+      name: Robert Liszewski
+      rankHarc: ZhpHOc
+      rankInstr: null
+      druzyna: "25. Środowiskowa Drużyna Harcerska „Echo” im. Tony'ego Halika"
+      srodowisko:
+        hufiecSlug: sochaczew
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: robert.liszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: robert.liszewski@zhp.net.pl
+  contribution_date: "2026-09-20T17:28:51.966"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Przyjaciółko żeglarzy, o Tobie każdy marzy
+    Kiedy wina trochę więcej wypije
+    Przyjaciółko żeglarzy, słodki uśmiech na twarzy
+    Ta tawerna, to bez Ciebie nie żyje
+    Przyjaciółko żeglarzy, o Tobie każdy marzy
+    Kiedy wina trochę więcej wypije
+    Przyjaciółko żeglarzy, słodki uśmiech na twarzy
+    Ta tawerna, to bez Ciebie nie żyje
+  chords: |-
+    a E a
+    F G C E
+    a E a
+    F E a
+    C G C
+    F G C E
+    a E a
+    F E a
+  shift: true
+parts:
+  - text: |-
+      W tawernie, tej za rogiem, gdzie czerwone płynie wino
+      Wśród zgiełku zapoconych łbów wyróżnia się dziewczyna
+      Wesoła śpiewa, bawi się, a wszyscy w krąg pijani
+      Co chwila inny facet w jej wsysa się ust aksamit
+    chords: |-
+      a H7 d a
+      a H7 d a
+      F C d E
+      a H7 d E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Przed chcilą piła wino tu, a już przy drugim stole
+      Z innymi swoich wdzięków czar wymienia na napoje
+      A każdy stawia jej, by z nim spędziła choćby chwilę
+      Zabawa trwa i szum, i gwar, i szanty pod sufitem
+    chords: |-
+      a H7 d a
+      a H7 d a
+      F C d E
+      a H7 d E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy czasem dłużej któryś z nich zawiśnie na jej wargach
+      Wyciąga go na specer po portowych zakamarkach
+      Wracając woła taki goś w tawerny stojąć progach
+      Chłopaki, ech, złapałem dziś za nogi Pana Boga!
+    chords: |-
+      a H7 d a
+      a H7 d a
+      F C d E
+      a H7 d E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Za jednym dzbanem, drugi dzban z tym winem karminowym
+      Co ścina z nóg, przygina kark i pustkę czyni w głowie
+      A ona, jak spełnienia znak, wśród pożądliwej braci
+      Kasuje głupców raz po raz, wypłata po wypłacie
+    chords: |-
+      a H7 d a
+      a H7 d a
+      F C d E
+      a H7 d E7 a
+    shift: false
+  - refren: 1

@@ -1,0 +1,130 @@
+id: o!_bob_dylan
+title: Bob Dylan
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "213yT3uE2Qo"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Ocean w nas śpi
+      I horyzont z nas drwi
+      Płytka fala fałszywie się mieni
+      A prawdziwy jest rejs
+      Do nieznanych ci miejsc
+      Kiedy płyniesz na przekór przestrzeni
+    chords: |-
+      D
+      Fis h
+      G A D
+      D
+      Fis h
+      D G A D
+    shift: false
+  - text: |-
+      I na tej z wielu dróg
+      Po co ci para nóg
+      I tak dotrzesz na pewno do końca
+      Nie potrzebny ci wzrok
+      Żeby wyczuć swój krok
+      I nie musisz wciąż radzić się słońca
+    chords: |-
+      D G
+      A D
+      D G A
+      G D
+      Fis h
+      D G A D
+    shift: false
+  - text: |-
+      Wielbicieli i sług
+      Tłum ci zawisł u nóg
+      To wolności twej chciwi strażnicy
+      Zaprowadzisz ich tam
+      Gdzie powinieneś być sam
+      Z nimi żadnej nie przejdziesz granicy
+    chords: |-
+      D
+      G D
+      D G A
+      G D
+      Fis h
+      D G A D
+    shift: false
+  - text: |-
+      Zlekceważą twój głos
+      Którym wróżysz im los
+      Od jakiego ich nic nie wyzwoli
+      Bo zabije ich las
+      Rąk co klaszczą na czas
+      W marsza rytm co śmierć niosąc nie boli
+    chords: |-
+      D
+      G D
+      D G A
+      G D
+      Fis h
+      D G A D
+    shift: false
+  - text: |-
+      Patrz jak piją i żrą
+      Twoją żywią się krwią
+      I żonglują słowami twych pieśni
+      Lecz nic nie śni im się
+      A najlepiej wiesz że
+      Nie istnieje wszak to co się nie śni
+    chords: |-
+      D
+      Fis h
+      G A D
+      D
+      Fis h
+      D G A D
+    shift: false
+  - text: |-
+      By przy śmierci twej być
+      Płakać śmiać się i drwić
+      To jedyny cel twojej eskorty
+      Oddaj komuś rząd dusz
+      I na własny szlak rusz
+      Tam gdzie żadne nie zdarzą się porty
+    chords: |-
+      D G
+      A D
+      D G A
+      G D
+      Fis h
+      D G A D
+    shift: false
+  - text: |-
+      Mówić będą żeś zbiegł
+      Ale wyjdą na brzeg
+      I zdradzieckie ci lampy zapalą
+      Ale ty patrząc w dal
+      Płynąć będziesz wśród fal
+      Aż sam wreszcie staniesz się falą
+    chords: |-
+      D
+      G D
+      D G A
+      G D
+      Fis h
+      D G A D
+    shift: false

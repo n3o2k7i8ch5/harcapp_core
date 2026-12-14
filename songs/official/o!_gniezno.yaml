@@ -1,0 +1,73 @@
+id: o!_gniezno
+title: Gniezno
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ryCvEo95tIg
+add_pers:
+  - person:
+      name: phm. Jadwiga Bilińska sam.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Czuwaj, czuwaj, czuwaj, czuwaj, czuj!
+    Bitwa już, bitwa już
+    Wojowie idą w bój
+  chords: |-
+    a d G C G
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Nad Gnieznem zapada już zmrok
+      Cień warty w oddali się snuje
+      Znużeni rycerze zapadli już w sen
+      Snu Polan sam książę pilnuje
+    chords: |-
+      a E
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wódz Polan jest dzielny i śmiały
+      Nie darmo Chrobrym go zwą
+      Zjednoczył Polskę pod jednym berłem
+      Z drużyną pilnuje jej swą
+    chords: |-
+      a E
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Odwieczni Polaków wrogowie
+      Pokornie schylili swe głowy
+      Bo Chrobry i jego drużyna
+      Do boju są zawsze gotowi
+    chords: |-
+      a E
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1

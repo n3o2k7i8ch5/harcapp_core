@@ -1,0 +1,80 @@
+id: o!_jabol_punk@ksu
+title: Jabol Punk
+hid_titles: []
+text_authors:
+  - Maciej Augustyn
+composers:
+  - Eugeniusz "Siczka" Olejarczyk
+performers:
+  - KSU
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GM7U6HJWpDQ
+add_pers:
+  - person:
+      name: Kacper Kroschel 109 SDH Iskra
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kroschelkacper@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kroschelkacper@gmail.com
+  contribution_date: "2026-03-10T00:38:20.138"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Gdy nie wiesz dokąd iść krzyk zmęczył Cię
+    Za szyjkę mocno chwyć i napij się
+    Jabol Punk!
+    Jabol Punk!
+    Jabol Punk!
+    Jabol Punk!
+  chords: |-
+    e D C G
+    e D C G
+    e C D H
+    e C D H
+    e C D H
+    e C D H
+  shift: true
+parts:
+  - text: |-
+      Jabol Punk!
+      Jabol Punk!
+      Jabol Punk!
+      Jabol Punk!
+    chords: |-
+      e C D H
+      e C D H
+      e C D H
+      e C D H
+    shift: false
+  - text: |-
+      Metoda na życie i sposób na tłum
+      Na kryzys, na gnicie, na chaos, na ból
+    chords: |-
+      e C D H e C D H
+      e C D H e C D H
+    shift: false
+  - refren: 1
+  - text: |-
+      Przepali ci nery, przetrawi Ci mózg
+      Już nie masz problemów i jesteś jak Bóg
+    chords: |-
+      e C D H e C D H
+      e C D H e C D H
+    shift: false
+  - refren: 1
+  - text: |-
+      Już razem pijemy ten szampan dla mas
+      I wszystko w nim znajdziesz smród, siarę i kwas
+    chords: |-
+      e D H e D H
+      e D H e D H
+    shift: false
+  - refren: 1

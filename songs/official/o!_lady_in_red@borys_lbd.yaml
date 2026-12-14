@@ -1,0 +1,113 @@
+id: o!_lady_in_red@borys_lbd
+title: Lady in Red
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Borys LBD
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: s-H7F3v4jaA
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Pani ratowniczko ja tonę i liczę
+    Na szybkie oddechy ratownicze
+    Pani ratowniczko ja schodzę już na dno
+    Proszę szybko robić RKO
+    Proszę ratuj mnie. zrób oddechy dwa
+    30 uciśnięć mogę zrobić ja
+    Lady In Red - gdy ratujesz mnie
+    Czuję, że krążenie już poprawia się
+  chords: |-
+    fis D
+    E fis
+    fis D
+    E fis
+    fis D
+    E fis
+    fis D
+    E fis
+  shift: true
+parts:
+  - text: Hej!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      H2O - między nami chemia
+      Gdzieś na Helu się rozpływam
+      Przy niej w ciekły stan skupienia
+      Złocisty piach, na nim stoi wieża
+      A na górze ratowniczka na straży wybrzeża
+      Bum bum bum - słychać groźny szum
+      Ale z nią nawet w sztorm mogę dziś wyruszyć w rejs
+      Uła uła u, I love the shape of you
+      She said don't waste time and grab on my waist
+    chords: |-
+      fis D
+      D E
+      E fis
+      fis D
+      D E fis
+      fis D
+      D E fis
+      fis D
+      D E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      H2O - niebezpieczna rzecz
+      Lecz dzięki ratowniczce się nie boję
+      Dziś wypływać za czerwoną boję
+      Oł je - chyba wkrótce
+      W żywioł morskich wód się rzucę
+      Pytasz czemu?
+      Bo ja tu chcę płynąć z nią na motorówce
+      Ijoijoijo - płyniemy na sygnale przez lazurowe fale
+      Yyy yyy yyy - chyba puls mi ustał
+      Jedynym ratunkiem będzie usta usta
+    chords: |-
+      fis D
+      D E
+      E fis
+      fis
+      D
+      E
+      E fis
+      fis D E fis
+      fis D
+      D E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej! o Pani ratowniczko!
+      Lady In Red, trzymaj się mnie
+      Bo wiatr ósemka chyba dmie
+      Ohoho
+      Lady In Red, trzymaj się mnie
+      Bo wiatr ósemka chyba dmie
+    chords: |-
+      fis D E fis
+      fis D
+      E fis
+      fis D E fis
+      fis D
+      E fis
+    shift: false
+  - refren: 1

@@ -1,0 +1,107 @@
+id: o!_kometa
+title: Kometa
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ltGTl6Z4GbA
+add_pers:
+  - person:
+      name: Piotr Marud
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Trudno zrozumieć to, lecz
+    Takie życie już jest
+    Dziś jesteś a jutro nie
+    To trochę dobrze i źle
+    Trochę dobrze i źle
+    Jak kometa na
+    Niebie miga nam świat
+    Żyjemy tak mało lat
+    I trochę Ciebie mi brak
+    Trochę Ciebie mi brak
+  chords: |-
+    a G C
+    d a
+    d a
+    d a
+    E a
+    G C
+    d a
+    d a
+    d a
+    E a G
+  shift: true
+parts:
+  - text: |-
+      Obudził się, daleko gdzieś
+      Zaczyna biec przed siebie
+      A słońce z nim rozpędza się
+      Dużo siły ma, leci niczym ptak
+      Czarnych myśli brak, bo przecież
+      Jeszcze długo nim się skończy dzień
+    chords: |-
+      a d
+      F
+      G a G
+      a d
+      F
+      G a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zwiedził cały świat, dźwięków, kształtów, barw
+      I tyle wspomnień ma dla siebie
+      Gubi myśli, słońce kończy bieg
+      Już nie starcza tchu i potrzebuję snu
+      Chyba położę się tu, obok ciebie
+      Gwiazdy widać, księżyc podniósł się
+    chords: |-
+      a d
+      F
+      G a G
+      a d
+      F
+      G a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Na na na na na
+      Nana na na na na na
+      Na na na, na na na na
+      Nana na na na na
+      Nana na na na na
+      Jak kometa na
+      Niebie miga nam świat
+      Żyjemy tak mało lat
+      I trochę Ciebie mi brak
+      Trochę Ciebie mi
+    chords: |-
+      G C
+      d a
+      d a
+      d a
+      E a
+      G C
+      d a
+      d a
+      d a
+      E
+    shift: false

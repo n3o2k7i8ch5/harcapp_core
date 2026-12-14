@@ -1,0 +1,83 @@
+id: o!_hymn_szarych_szeregow
+title: Hymn Szarych Szeregów
+hid_titles: []
+text_authors:
+  - Tomasz Jaźwiński "Julek"
+composers: []
+performers:
+  - Tomasz Jaźwiński "Julek"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eGdhWmf3GZo
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+parts:
+  - text: |-
+      Będziemy szli przez Polskę Szarymi Szeregami
+      I będzie prawo z nami i będzie Bóg nad nami
+      I będziem szli jak hymny wskroś miast, wskroś wsi, polami
+      I będziem równać w prawo Szarymi Szeregami
+    chords: |-
+      a E a
+      a E a
+      C G E a
+      a E a
+    shift: false
+  - text: |-
+      Gdy rzucą nam wyzwanie ze wschodu czy z zachodu
+      Zawisza miecz nam poda i ruszym do pochodu
+      Zadudni ziemia czarna gąsienic tysiącami
+      I będziem szli do boju Szarymi Szeregami
+    chords: |-
+      a E a
+      a E a
+      C G E a
+      a E a
+    shift: false
+  - text: |-
+      Rozniosą się fanfary echami rozgłośnymi
+      Hen, po piastowskiej ziemi szarżami husarskimi
+      Za nami pójdzie naród z orłami, sztandarami
+      Powiedziem go szpalerem Szarymi Szeregami
+    chords: |-
+      a E a
+      a E a
+      C G E a
+      a E a
+    shift: false
+  - text: |-
+      I będziem gmach bydować w harcerskim twardym znoju
+      Otworzym w nim podwoje dla prawdy i pokoju
+      I będzie Polska mowa, my będziemy Polakami
+      I stanie straż przed gmachem Szarymi Szeregami
+    chords: |-
+      a E a
+      a E a
+      C G E a
+      a E a
+    shift: false
+  - text: |-
+      Na straży polskich granic będziemy wiecznie stać
+      Szarymi Szeregami, szara harcerska brać
+      I będziem trwać kamieniem wzdłuż dróg drogowskazami
+      I wieść będziemy młodych Szarymi Szeregami
+    chords: |-
+      a E a
+      a E a
+      C G E a
+      a E a
+    shift: false

@@ -1,0 +1,100 @@
+id: o!_na_stacji_jerzego_z_podiebrad@jaromir_nohavica
+title: Na stacji Jerzego z Podiebrad
+hid_titles: []
+text_authors:
+  - Jaromir Nohavica
+  - tłum. Antoni Muracki
+composers:
+  - Jaromir Nohavica
+performers:
+  - Jaromir Nohavica
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mF06_zYKrxc
+add_pers:
+  - email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: emilia.witkowska@zhp.net.pl
+  contribution_date: "2026-05-19T15:29:38.489"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    A schody jadą, choć mogłyby stać
+    Na stacji Jerzego z Podiebrad
+  chords: |-
+    F G C a7
+    F G C
+
+    C F7 C e7 a7 G C
+  shift: true
+parts:
+  - text: Cap V
+    chords: |-
+
+      C F7 C e7 a7 G C
+    shift: true
+  - text: |-
+      Widzimy się co dzień na schodach w metrze
+      Gdy ona jedzie na dół a ja na powierzchnię
+      Ja wracam z nocnej zmiany, ty pracujesz rano
+      Ja jestem niewyspany, ty z twarzą zatroskaną
+    chords: |-
+      C F G
+      C F G
+      a e
+      F G C a7
+    shift: false
+  - refren: 1
+  - text: |-
+      Praga o szóstej sennie jeszcze ziewa
+      I tylko my naiwni - robimy co trzeba
+      Ja spieszę się z kliniki, gna do kiosku ona
+      Zmęczone dwa trybiki, dwie wyspy wśród miliona
+    chords: |-
+      C F G
+      C F G
+      a e
+      F G C a7
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć o tej samej porze - randki są ruchome
+      Bo w tym tandemie każdy jedzie w swoją stronę
+      Ja w lewo, ona w prawo nie ma odwrotu
+      Ją czeka Rude Pravo a na mnie pusty pokój
+    chords: |-
+      C F G
+      C F G
+      a e
+      F G C a7
+    shift: false
+  - refren: 1
+  - text: |-
+      Na czarodziejskich schodach czuję w sercu drżenie
+      Gdy kioskareczka Ewa śle mi swe spojrzenie
+      W pośpiechu ledwie zdążę szepnąć - witam z rana
+      Bo całowania w biegu surowo się zabrania
+    chords: |-
+      C F G
+      C F G
+      a e
+      F G C a7
+    shift: false
+  - refren: 1
+  - text: |-
+      A Praga drzemie i nic jeszcze nie wie
+      O dwojgu zakochanych, zapatrzonych w siebie
+      Już tęsknią nasze włosy w pędzie poplątane
+      Do tego co nas czeka, do tego co nieznane
+    chords: |-
+      C F G
+      C F G
+      a e
+      F G C a7
+    shift: false
+  - refren: 1

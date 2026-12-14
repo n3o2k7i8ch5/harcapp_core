@@ -1,0 +1,109 @@
+id: o!_impresja@wbrew_pozorom
+title: Impresja
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wbrew pozorom
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Kd_iBwr2ugo
+add_pers:
+  - email_ref: juliamariabieniek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Spójrz, morze płonie
+    Już kolejny raz
+    O zachodzie w porcie
+    Znowu stanął czas
+    Żar pochłonął nasz maszt
+    W iskrach żagle zgubił wiatr
+    Płonie port, morze, niebo i ja
+  chords: |-
+    a G
+    F E
+    a G
+    F E
+    a G
+    F E
+    a e a
+    G
+  shift: true
+parts:
+  - text: |-
+      Czy widziałeś kiedyś
+      Pożar nieba
+      Czy tańczyłeś razem
+      Z ogniem pośród chmur
+      Jeśli tak dobrze wiesz
+      Morze płonie też
+      Staje w ogniu co wieczór i wiatr
+    chords: |-
+      a e
+      a e
+      a e
+      F E
+      a e
+      F E
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Żar po niebie chmurą
+      Toczy wstęgi
+      Rozsypując się na
+      Grzbiety morskich fal
+      Iskry sypią się w dół
+      Czerwień wrze w kłębach chmur
+      Ogień strawił horyzont do cna
+    chords: |-
+      a e
+      a e
+      a e
+      F E
+      a e
+      F E
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy widziałeś kiedyś
+      Pożar morza
+      Czy tańczyłeś razem
+      Z ogniem pośród fal
+      Jeśli tak dobrze wiesz
+      Jak nie sparzyć się
+      Jak poskromić ten płomień ten żar
+    chords: |-
+      a e
+      a e
+      a e
+      F E
+      a e
+      F E
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      W pojedynku ogień
+      Staje z wodą
+      Moc żywiołów burza barw
+      Walka wręcz
+      Morze w płomieniach wrze
+      Ogniem pianę tnie
+      Żarem wzburza kipiącą toń
+    chords: |-
+      a e
+      a e
+      a e
+      F E
+      a e
+      F E
+      a e a
+    shift: false
+  - refren: 1

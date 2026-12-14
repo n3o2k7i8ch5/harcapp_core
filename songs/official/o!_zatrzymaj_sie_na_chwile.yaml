@@ -1,0 +1,68 @@
+id: o!_zatrzymaj_sie_na_chwile
+title: Zatrzymaj się na chwilę
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rN0UodbFMsc
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Zatrzymaj się na chwilę
+    I odetchnij świata pięknem
+    Zatrzymaj się na chwilę
+    Co mówi, posłuchaj serce
+    Zatrzymaj się na chwilę
+    Nad tym co się w duszy kryje
+    Zatrzymaj się na chwilę
+    I poczuj, że życiem żyjesz
+  chords: |-
+    G h
+    e C
+    G h
+    e C D
+    G h
+    e C
+    G h
+    e C D
+  shift: true
+parts:
+  - text: |-
+      Szumią zboża łany
+      Wiatr na jeziorze gra
+      Ku dalekim chmurą
+      Radośnie śpiewa ptak
+    chords: |-
+      G D
+      e h
+      C G
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Pośród zgiełku czasu
+      Godzin i minut dnia
+      Szczęścia zawsze chwilę
+      Odnaleźć możesz tam
+    chords: |-
+      G D
+      e h
+      C G
+      C D
+    shift: false
+  - refren: 1

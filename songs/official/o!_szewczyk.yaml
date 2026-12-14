@@ -1,0 +1,110 @@
+id: o!_szewczyk
+title: Szewczyk
+hid_titles: []
+text_authors:
+  - Bolesław Leśmian
+composers:
+  - Jerzy Wysocki
+performers:
+  - Aleksandra Maurer
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cbLcEh9FgaM
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Błogosławiony trud
+    Z którego twórczej mocy
+    Powstanie taki but
+    Wśród takiej srebrnej nocy
+  chords: |-
+    a C
+    G a
+    F e a
+    e a
+  shift: true
+parts:
+  - text: |-
+      W mgłach daleczeje sierp księżyca
+      Zatkwiony ostrzem w czub komina
+      Latarnia się na palcach wspina
+      W mgłach gdzie kończy się ulica
+    chords: |-
+      a
+      a e F7 e
+      a
+      a e G e a
+    shift: false
+  - text: |-
+      Obłędny szewczyk kuternoga
+      Szyje wpatrzony w zmór obłędny
+      Buty na miarę stopy Boga
+      Co Mu na imię Nieobjęty
+    chords: |-
+      a
+      a e F7 e
+      a
+      a e G e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Panie obłoków, Panie rosy
+      Naści z mej dłoni dar obfity
+      Abyś nie chadzał w niebie bosy
+      I stóp nie ranił o błękity
+    chords: |-
+      a
+      a e F7 e
+      a
+      a e G e a
+    shift: false
+  - text: |-
+      Niech duchy paląc gwiazd pochodnie
+      Powiedzą kiedyś w chmur powodzi
+      Że tam gdzie na świat szewc przychodzi
+      Bóg przyobuty bywa godnie
+    chords: |-
+      a
+      a e F7 e
+      a
+      a e G e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Dałeś mi Panie kęs istnienia
+      Co mi na całą starczy drogę
+      Przebacz, że pośród mroku cienia
+      Nic Ci prócz butów dać nie mogę
+    chords: |-
+      a
+      a e F7 e
+      a
+      a e G e a
+    shift: false
+  - text: |-
+      W szyciu nic nie ma, oprócz szycia
+      Więc szyjmy póki starczy siły
+      W życiu nic nie ma oprócz życia
+      Więc żyjmy aż po kres mogiły
+    chords: |-
+      a
+      a e F7 e
+      a
+      a e G e a
+    shift: false
+  - refren: 1

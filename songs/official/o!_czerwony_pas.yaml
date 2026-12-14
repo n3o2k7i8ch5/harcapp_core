@@ -1,0 +1,119 @@
+id: o!_czerwony_pas
+title: Czerwony pas
+hid_titles: []
+text_authors:
+  - Józef Korzeniowski
+composers:
+  - Karol Kurpiński
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9DNgq2vXisQ"
+add_pers:
+  - person:
+      name: Jacek Pelczar
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jacek.pelczar@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ludowe"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Tam szum Prutu, Czeremószu
+    Hucułom przygrywa
+    I wesoła kołomyjka
+    Do tańca porywa
+    Dla Hucuła nie ma życia
+    Jak na połoninie
+    Gdy go losy w doły rzucą
+    Wnet z tęsknoty ginie
+  chords: |-
+    d
+    d
+    d
+    A7 d
+    g
+    g A
+    d
+    A7 d
+  shift: true
+parts:
+  - text: |-
+      Czerwony pas, za pasem broń
+      I topór co błyszczy z dala
+      Wesoła myśl, swobodna dłoń
+      To strój, to życie górala
+    chords: |-
+      d A7
+      A7 d
+      d A7
+      A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy świeży liść okryje buk
+      I Czama Góra sczernieje
+      Niech dzwoni flet, niech ryczy róg
+      Odżyły nasze nadzieje
+    chords: |-
+      d A7
+      A7 d
+      d A7
+      A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Pękł rzeki grzbiet, popłynął lód
+      Czeremosz szumi po skale
+      Nuż w dobry czas kędziory trzód
+      Weseli kąpcie górale!
+    chords: |-
+      d A7
+      A7 d
+      d A7
+      A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Połonin step na szczytach gór
+      Tam trawa w pas się podnosi
+      Tam ciasnych miedz nie ciągnie sznur
+      Tam żaden pan ich nie kosi
+    chords: |-
+      d A7
+      A7 d
+      d A7
+      A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Dla waszych trzód tam paszy dość
+      Tam niech się mnożą bogato
+      Tam runom ich pozwólcie róść
+      Tam idźcie na całe lato
+    chords: |-
+      d A7
+      A7 d
+      d A7
+      A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy już mróz posrebrzy las
+      Ładujcie ostrożnie konie
+      Wy z plonem swym witajcie nas
+      My z czarką podamy dłonie
+    chords: |-
+      d A7
+      A7 d
+      d A7
+      A7 d
+    shift: false
+  - refren: 1

@@ -1,0 +1,63 @@
+id: o!_ty_co_mieszkasz_sam@fioretti
+title: Ty co mieszkasz sam
+hid_titles: []
+text_authors:
+  - Fioretti
+composers:
+  - Fioretti
+performers:
+  - Fioretti
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_TDACRuFrx4"
+add_pers:
+  - person:
+      name: Szymon Landorf
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.landorf@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+parts:
+  - text: Ty co mieszkasz sam
+    chords: |-
+      C D
+      e D
+    shift: true
+  - text: |-
+      Ty co mieszkasz sam
+      Moim sercu na dnie
+    chords: |-
+      C D
+      e D
+    shift: false
+  - text: Niech Twój usłyszę głos
+    chords: |-
+      C D
+      e D
+    shift: true
+  - text: |-
+      Niech Twój usłyszę głos
+      W moim sercu na dnie
+    chords: |-
+      C D
+      e D
+    shift: false
+  - text: |-
+      Daj Twą radością żyć
+      W moim sercu na dnie
+      Daj bym się w Tobie skrył
+      W moim sercu na dnie
+    chords: |-
+      C D
+      e D
+      C D
+      e D
+    shift: false

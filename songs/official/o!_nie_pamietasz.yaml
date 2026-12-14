@@ -1,0 +1,87 @@
+id: o!_nie_pamietasz
+title: Nie pamiętasz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Florian Pelec
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: florian.pelec@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Nie pamiętasz bo nie możesz
+      Byłeś wtedy małym chłopcem
+      Gdy twój ojciec z karabinem szedł na bój
+      (Szedł na bój)
+      Wśród wystrzałów, huków bomb
+      Bronił on ojczyznę swą
+      Byś mógł teraz wybudować
+      Nowy dom, ojczysty dom
+    chords: |-
+      a
+      d
+      G a
+      G a
+      d
+      a
+      G
+      a G a
+    shift: false
+  - text: |-
+      Patrzysz w niebo widzisz błękit
+      I lecący sznur łabędzi
+      I do szkoły znów spokojnie możesz iść
+      (możesz iść)
+      Ala wtedy, ale wtedy
+      Zamiast białych łabędzi
+      Czarne skrzydła samolotów
+      I huk bomb wystrzały bomb
+    chords: |-
+      a
+      d
+      G a
+      G a
+      d
+      a
+      G
+      a G a
+    shift: false
+  - text: |-
+      My nie chcemy więcej wojny
+      Chcemy żyć życiem spokojnym
+      Jaki długi i szeroki jest nasz świat
+      (jest nasz świat)
+      Chcemy miłość stworzyć wszędzie
+      Wojna niech legendą będzie
+      Wojna niech legendą będzie
+      W naszych snach, o w naszych snach
+    chords: |-
+      a
+      d
+      G a
+      G a
+      d
+      a
+      G
+      a G a
+    shift: false

@@ -1,0 +1,91 @@
+id: o!_chcemy_byc_soba
+title: Chcemy być sobą
+hid_titles: []
+text_authors:
+  - Zbigniew Hołdys
+composers: []
+performers:
+  - Perfect
+release_date: "1981-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "1qeMxFRD100"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Chciałbym być sobą
+    Chciałbym być sobą wreszcie
+    Chciałbym być sobą
+    Chciałbym być sobą jeszcze
+  chords: |-
+    e
+    h a h
+    e
+    h a h
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jak co dzień rano, bułkę maślaną
+      Popijam kawą, nad gazety plamą
+      Nikt mi nie powie, wiem co mam robić
+      Szklanką o ścianę rzucam, chcę wychodzić
+      Na klatce stoi cieć, co się boi
+      Nawet odkłonić, miotłę ściska w dłoni
+      Ortalion szary chwytam za bary
+      I przerażonej twarzy krzyczę prosto w nos
+    chords: |-
+      G D
+      C D
+      G D
+      C D
+      G D
+      C D
+      G D
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Trzymam się ściany, niczym pijany
+      Tłum wkoło tańczy tangiem opętany
+      Stopy zmęczone depczą koronę
+      Król balu zwleka, oczy ma szalone
+      Magda w podzięce, chwyta me ręce
+      I nie ma sprawy, ślicznie jej w sukience
+      Po co się spieszysz, po co się spieszysz
+      Przecież do końca życia mamy na to czas
+    chords: |-
+      G D
+      C D
+      G D
+      C D
+      G D
+      C D
+      G D
+      C
+    shift: false
+  - text: |-
+      	Aby być sobą
+      	Aby być sobą jeszcze
+      	Aby być sobą
+      	Aby być sobą wreszcie
+    chords: |-
+      e
+      h a h
+      e
+      h a h
+    shift: false
+  - refren: 1

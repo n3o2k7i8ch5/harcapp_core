@@ -1,0 +1,111 @@
+id: o!_caly_cyrk@luxtorpeda
+title: Cały Cyrk
+hid_titles: []
+text_authors: []
+composers:
+  - Luxtorpeda
+performers:
+  - Luxtorpeda
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: u8eCLwzWffQ
+add_pers:
+  - person:
+      name: Szymon Barczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szbarsz5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+refren:
+  text: |-
+    Nikt nie ucieka!
+    Nikt się nie ratuje!
+    Nikt poważnie
+    Klauna nie traktuje!
+  chords: |-
+    D C B C
+    D C B A
+    D C B C
+    D C B A
+  shift: true
+parts:
+  - text: |-
+      Płonie ogniem cały cyrk
+      W salwach śmiechu tłumy gapiów
+      Klaszcze w dłonie każdy widz
+      Nikt nie czuje strachu
+      Arlękin stoi z pochodnią
+      Pluje ogniem i się śmieje
+      Nikt z nich nie widzi ognia
+      Odurzeni przedstawieniem
+      Ogień już zajął dach
+      Spadnie zaraz z hukiem
+      Czarny dym, płoną już
+      Trybuny i ludzie
+      Płonie ogniem cały cyrk
+      Piotruś roni czarne łzy
+      Smutny klaun krzyczy gore!
+      Nikt nie słucha, każdy spłonie
+    chords: |-
+      A
+      A
+      B
+      B
+      G
+      G
+      A
+      A
+      A
+      A
+      B
+      B
+      G
+      G
+      A
+      A
+    shift: false
+  - refren: 2
+  - text: |-
+      Płonie ogniem cały cyrk
+      Łapią błazna, on się szarpie
+      Na widowni dziki ryk
+      Wytykają głupca palcem
+      Służby bezpieczeństwa cyrku
+      Uciszają ciosem w krtań
+      Nie ma miejsca dla szaleńca
+      Przedstawienie musi trwać
+      Mocny chwyt, ręce w tył
+      Zgięty kark i knebel
+      W oczach mgła, blady strach
+      Ciągną go za scenę
+      Płonie ogniem cały cyrk
+      Piotruś roni czarne łzy
+      Już nie krzyczy patrząc na to
+      Płonie cyrk, a ludzie tańczą!
+    chords: |-
+      A
+      A
+      B
+      B
+      G
+      G
+      A
+      A
+      A
+      A
+      B
+      B
+      G
+      G
+      A
+      A
+    shift: false
+  - refren: 2

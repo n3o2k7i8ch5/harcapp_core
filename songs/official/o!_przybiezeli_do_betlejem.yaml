@@ -1,0 +1,101 @@
+id: o!_przybiezeli_do_betlejem
+title: Przybieżeli do Betlejem
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7Mx2fWHOSAY"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+refren:
+  text: |-
+    Chwała na wysokości
+    Chwała na wysokości
+    A pokój
+    Na ziemi
+  chords: |-
+    D G
+    A
+    D G
+    A D
+  shift: true
+parts:
+  - text: |-
+      Przybieżeli do Betlejem pasterze
+      Grają skocznie Dzieciąteczku na lirze
+    chords: |-
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Oddawali swe ukłony w pokorze
+      Tobie z serca ochotnego, o Boże
+    chords: |-
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Anioł Pański sam ogłosił te dziwy
+      Których oni nie słyszeli, jak żywi
+    chords: |-
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziwili się napowietrznej muzyce
+      I myśleli, co to będzie za Dziecię
+    chords: |-
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Oto mu się wół i osioł kłaniają
+      Trzej królowie podarunki oddają
+    chords: |-
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      I anieli gromadą pilnują
+      Panna czysta wraz z Józefem pilnują
+    chords: |-
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Poznali Go Mesjaszem być prawym
+      Narodzonym dzisiaj Panem łaskawym
+    chords: |-
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      My go także Bogiem, Zbawcą już znamy
+      I z całego serca wszystko kochamy
+    chords: |-
+      D G A
+      D G A
+    shift: false
+  - refren: 1

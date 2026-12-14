@@ -1,0 +1,87 @@
+id: o!_w_zasadzie@ponad_chmurami
+title: W zasadzie
+hid_titles: []
+text_authors:
+  - Krzysztof Cezary Buszman
+composers:
+  - Katarzyna i Nikodem Jacukowie
+performers:
+  - Ponad Chmurami
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UozsrKqpMj0
+add_pers:
+  - email_ref: winkelmichal930@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    By naprawdę poczuć życie
+    Musisz wejść w nie całkowicie!
+    By naprawdę poczuć życie
+    Musisz wejść w nie całkowicie!
+
+    By naprawdę poczuć życie
+    Musisz wejść w nie całkowicie!
+    By naprawdę poczuć życie
+    Musisz wejść w nie całkowicie!
+  chords: |-
+    C G
+    d a
+    C G
+    d a
+
+    C G
+    d a
+    C G
+    d a
+  shift: true
+parts:
+  - text: |-
+      Nie wypada iść po śladach
+      Za kimś chować się nie warto
+      Tylko raźno z wyobraźnią
+      Stąpać ścieżką nieutartą
+
+      Iść przed siebie to rzecz prosta
+      W dal od święta i na co dzień
+      Pozostanie, co ma zostać
+      A odejdzie, co ma odejść
+    chords: |-
+      C G
+      d a
+      C G
+      d a
+
+      C G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Masz w zasadzie żyć z dnia na dzień
+      Bo dwóch naraz nie przeskoczysz
+      Dniom pozwolić, by powoli
+      Mogły po coś - stać się o czymś
+
+      I to łatwe jest w zasadzie
+      Gdy tak życia objąć całość -
+      Że nadejdzie, co ma nadejść
+      I nie przejdzie co nie miało
+    chords: |-
+      C G
+      d a
+      C G
+      d a
+
+      C G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1

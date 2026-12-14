@@ -1,0 +1,83 @@
+id: o!_kocham_wolnosc
+title: Kocham wolność
+hid_titles: []
+text_authors:
+  - Bogdan Łyszkiewicz
+composers: []
+performers:
+  - Chłopcy z Placu Broni
+release_date: "1990-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: iHL_xG_0ZDU
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Wolność, kocham i rozumiem
+    Wolności oddać nie umiem
+  chords: |-
+    h fis
+    A G
+  shift: true
+parts:
+  - text: |-
+      Tak niewiele żądam
+      Tak niewiele pragnę
+      Tak niewiele widziałem
+      Tak niewiele zobaczę
+    chords: |-
+      h A h
+      h A h
+      h A h
+      h A G
+    shift: false
+  - text: |-
+      Tak niewiele myślę
+      Tak niewiele znaczę
+      Tak niewiele słyszałem
+      Tak niewiele potrafię
+    chords: |-
+      h A h
+      h A h
+      h A h
+      h A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak niewiele miałem
+      Tak niewiele mam
+      Mogę stracić wszystko
+      Mogę zostać sam
+    chords: |-
+      h A h
+      h A h
+      h A h
+      h A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak niewiele miałem
+      Tak niewiele mam
+      Mogę stracić wszystko
+      Mogę zostać sam
+    chords: |-
+      h A h
+      h A h
+      h A h
+      h A G
+    shift: false
+  - refren: 1

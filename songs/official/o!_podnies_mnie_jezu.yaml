@@ -1,0 +1,47 @@
+id: o!_podnies_mnie_jezu
+title: Podnieś mnie Jezu
+hid_titles: []
+text_authors:
+  - Elżbieta Drożniewicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JbhIHF3SHm0
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Podnieś mnie Jezu
+      I prowadź do Ojca
+      Podnieś mnie Jezu
+      I prowadź do Ojca
+    chords: |-
+      e
+      D e
+      e
+      D e
+    shift: false
+  - text: |-
+      Zanurz mnie w wodzie
+      Jego miłosierdzia
+    chords: |-
+      G
+      D h
+    shift: false
+  - text: "\tAmen"
+    chords: e D h e
+    shift: false

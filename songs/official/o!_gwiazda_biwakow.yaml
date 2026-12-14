@@ -1,0 +1,73 @@
+id: o!_gwiazda_biwakow
+title: Gwiazda Biwaków
+hid_titles: []
+text_authors:
+  - M. Święcicki
+composers:
+  - H. Gaworski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: BdOE4WjROX8
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Zapachnie ci woń sosnowych bierwion
+    Wyciśnie łzy ogniska cierpki dym
+    Otuli cię w gasnącej zorzy czerwień
+    W namiotu cień powrócisz sercem swym
+  chords: |-
+    A7 d
+    C7 F
+    D7 g
+    A7 d
+  shift: true
+parts:
+  - text: |-
+      Tej gwiazdy, co błyszczy wysoko wśród liści
+      Nad ognisk harcerskich dymami
+      Nie zgubisz już nigdzie, przypłynie i przyjdzie
+      Przez wiatry i deszcze i zamieć
+    chords: |-
+      d g
+      C F
+      B a d
+      E A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Ta gwiazda, co spłynie ze źrenic dziewczyny
+      Tej jednej, jedynej na świcie
+      I nagłym płomieniem w przyjaciół spojrzeniu
+      Serdecznie, gorąco zaświeci
+    chords: |-
+      d g
+      C F
+      B a d
+      E A7 d
+    shift: false
+  - text: |-
+      Ta gwiazda, co błyszczy wysoko wśród liści
+      To gwiazda studentów i ptaków
+      Ukochasz ją mocno jak życie i wiosnę
+      Jak radość harcerskich biwaków
+    chords: |-
+      d g
+      C F
+      B a d
+      E A7 d
+    shift: false

@@ -1,0 +1,85 @@
+id: o!_kocham_cie_kochanie_moje@maanam
+title: Kocham cię, Kochanie moje
+hid_titles: []
+text_authors:
+  - Olga Jackowska
+composers:
+  - Marek Jackowski
+performers:
+  - Maanam
+release_date: "1983-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "9qRbjK4KPFc"
+add_pers:
+  - email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-07-13T08:46:53.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Kocham cię a kochanie moje
+    To rozstania i powroty
+    I nagle dzwony dzwonią i ciało mi płonie
+    Tak
+  chords: |-
+    D A
+    G D h fis
+    D A G
+    D E Fis G A
+  shift: true
+parts:
+  - text: |-
+      Kocham Cię, Kochanie moje
+      Kocham Cię, a kochanie moje
+      To polana w leśnym gąszczu schowana
+      Kocham Cię, Kochanie moje
+      Kocham Cię, a kochanie moje
+      To sad wiosenny rozgrzany i senny
+    chords: |-
+      h fis
+      h fis
+      h D A G
+      h fis
+      h fis
+      h D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kocham Cię, Kochanie moje
+      Kocham Cię, a kochanie moje
+      To oczy twoje w mnie wpatrzone
+      Kocham Cię, Kochanie moje
+      Kocham Cię, a kochanie moje
+      To tęsknota nieskończona
+    chords: |-
+      h fis
+      h fis
+      h D A G
+      h fis
+      h fis
+      h D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kocham Cię, Kochanie moje
+      Kocham Cię, a kochanie moje
+      To przypominania pierwszej pieszczoty
+      Kocham Cię, Kochanie moje
+      Kocham Cię, a kochanie moje
+      To noce z miłości bezsenne
+    chords: |-
+      h fis
+      h fis
+      h D A G
+      h fis
+      h fis
+      h D A G
+    shift: false
+  - refren: 1

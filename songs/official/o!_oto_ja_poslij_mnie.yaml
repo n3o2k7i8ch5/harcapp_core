@@ -1,0 +1,64 @@
+id: o!_oto_ja_poslij_mnie
+title: Oto ja poślij mnie
+hid_titles: []
+text_authors:
+  - Marcin Gajda
+composers: []
+performers:
+  - Wspólnota Miłości Ukrzyżowanej
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PjYRX9KdE_w
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Oto ja poślij mnie
+    Dotknij ogniem moich warg
+    Powiedz Panie czego chcesz
+    A moją rozkoszą będzie być posłusznym
+  chords: |-
+    D G A
+    D G A
+    D G A
+    G h G a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Daj mi Twego Ducha
+      Abym mógł stać się chlebem
+      Abym stał się winem
+      Abym gasił Twe pragnienie
+    chords: |-
+      fis h
+      G A
+      fis h
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie chcę Ci już mówić
+      O moich potrzebach
+      Panie Ty wiesz wszystko
+      Objaw mi Twe pragnienia
+    chords: |-
+      fis h
+      G A
+      fis h
+      G A
+    shift: false
+  - refren: 1

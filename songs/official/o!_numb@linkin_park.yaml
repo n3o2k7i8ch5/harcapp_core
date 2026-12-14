@@ -1,0 +1,115 @@
+id: o!_numb@linkin_park
+title: Numb
+hid_titles: []
+text_authors:
+  - Linkin Park
+composers:
+  - Linkin Park
+performers:
+  - Linkin Park
+release_date: "2003-09-08T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kXYiU_JCYtU
+add_pers:
+  - email_ref: damian.tatry@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: damian.tatry@gmail.com
+  contribution_date: "2026-05-19T12:23:54.889"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    I've become so numb, I can't feel you there
+    Become so tired, so much more aware
+    I'm becoming this, all I want to do
+    Is be more like me and be less like you
+  chords: |-
+    e C G
+    D e
+    C G
+    D e
+  shift: true
+parts:
+  - text: |-
+
+
+
+      I'm tired of being what you want me to be
+      Feeling so faithless, lost under the surface
+      Don't know what you're expecting of me
+      Put under the pressure of walking in your shoes
+      (Caught in the undertow
+      Just caught in the undertow)
+      Every step that I take is another mistake to you
+      (Caught in the undertow
+      Just caught in the undertow)
+    chords: |-
+      e C G D
+      e C G D
+
+      e C
+      G D
+      e C
+      G D C
+      C
+      D
+      e G C
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Can't you see that you're smothering me?
+      Holding too tightly, afraid to lose control
+      'Cause everything that you thought I would be
+      Has fallen apart right in front of you
+      (Caught in the undertow
+      Just caught in the undertow)
+      Every step that I take is another mistake to you
+      (Caught in the undertow
+      Just caught in the undertow)
+      And every second I waste is more than I can take
+    chords: |-
+      C
+      G D e
+      C
+      G D C
+      C
+      D
+      e G C
+      C
+      D
+      e G D
+    shift: false
+  - refren: 1
+  - text: |-
+      And I know
+      I may end up failing too
+      But I know
+      You were just like me
+      With someone disappointed in you
+    chords: |-
+      D
+      e D G b7 C
+      D
+      B
+      B4
+    shift: false
+  - refren: 1
+  - text: |-
+      I've become so numb, I can't feel you there
+      I'm tired of being what you want me to be
+      I've become so numb, I can't feel you there
+      I'm tired of being what you want me to be
+    chords: |-
+      e C G
+      D
+      e C G
+      D
+      e C G D
+    shift: true

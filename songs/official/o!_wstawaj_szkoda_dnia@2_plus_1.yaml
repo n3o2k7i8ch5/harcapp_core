@@ -1,0 +1,98 @@
+id: o!_wstawaj_szkoda_dnia@2_plus_1
+title: Wstawaj szkoda dnia
+hid_titles: []
+text_authors:
+  - "2 plus 1"
+composers: []
+performers:
+  - "2 plus 1"
+release_date: "1972-12-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CvjHqkAdIwE
+add_pers:
+  - person:
+      name: Szymon Harazim
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.harazim@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Wstawaj szkoda dnia
+    Wstawaj szkoda dnia
+    Wstawaj szkoda dnia
+    Wstawaj szkoda dnia
+  chords: |-
+    C E
+    F G C
+    C E
+    F G C
+  shift: true
+parts:
+  - text: |-
+
+
+
+      Nareszcie świt zastąpił noc
+      Powietrze świeże jak po burzy
+      Więc po co chowasz twarz pod koc
+      Dzisiejszy dzień się nie powtórzy
+
+      Czekają gry nierozegrane
+      Czekają sny niewypełnione
+      Czekają wiatry nie schwytane
+      A każdy woła w Twoją stronę
+    chords: |-
+      a a9 a a9
+      a a9 a a9
+
+      a G
+      F G a a9
+      a G
+      F G a a9
+
+      C G
+      F a
+      C G
+      F a
+    shift: false
+  - refren: 1
+  - text: |-
+
+
+
+
+      Dlaczego kryjesz się we mgle
+      I zarośniętą biegniesz ścieżką
+      Dlaczego ciągniesz wspomnień tren
+      I przywołujesz co odeszło
+
+      Czekają gry nierozegrane
+      Czekają sny niewypełnione
+      Czekają wiatry nie schwytane
+      A każdy woła w Twoją stronę
+    chords: |-
+      a a9 a a9
+      a a9 a a9
+
+
+      a G
+      F G a a9
+      a G
+      F G a a9
+
+      C G
+      F a
+      C G
+      F a
+    shift: false
+  - refren: 2

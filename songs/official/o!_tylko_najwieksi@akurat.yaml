@@ -1,0 +1,111 @@
+id: o!_tylko_najwieksi@akurat
+title: Tylko najwięksi
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Akurat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ukG3GcxH2S8
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Tylko najwięksi potrafią wyrzec się zemsty
+    Tylko najwięksi potrafią wyrzec się
+    Potrafią wyrzec się
+    Tylko najwięksi (x2)
+  chords: |-
+    d
+    a
+    F
+    G
+  shift: true
+parts:
+  - text: |-
+      Dwoje ludzi, kiedyś bliskich
+      To co dawniej było rajem
+      Teraz nazywają piekłem
+      Obwiniając się nawzajem
+    chords: |-
+      d
+      a
+      F
+      G
+    shift: false
+  - text: |-
+      Dwie rodziny obok siebie
+      Kiedyś nasączone zgodą
+      Czyją kto uraził dumę
+      Dzisiaj zgodzić się nie mogą
+    chords: |-
+      d
+      a
+      F
+      G
+    shift: false
+  - text: |-
+      Dwa tłumy, kiedyś jeden
+      Z jednej strony barykady
+      Dziś osobno po dwóch ludzi
+      Chciało dobrać się do władzy
+    chords: |-
+      d
+      a
+      F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      To możesz być właśnie ty
+      Może ty będziesz musiał wybrać
+      Czy sięgnąć po czar zły
+      Czy głęboki spokój wygrać
+    chords: |-
+      d
+      a
+      F
+      G
+    shift: false
+  - text: |-
+      To możesz być właśnie ty
+      I pierwszy zatrzymać to
+      Co krew burzy i podpowiada
+      Nigdy dobro lecz zło
+    chords: |-
+      d
+      a
+      F
+      G
+    shift: false
+  - text: |-
+      To mogę być właśnie ja
+      A gdy to już dotrze do mnie
+      Niech moja czujność trwa
+      Bym postępował przytomnie
+      To mogę być właśnie ja
+      Gdy przyjdzie czas surowej lekcji
+      Czy będzie we mnie dość siły
+      Bym nie mówił głosem bestii
+    chords: |-
+      d
+      a
+      F
+      G
+      d
+      a
+      F
+      G
+    shift: false

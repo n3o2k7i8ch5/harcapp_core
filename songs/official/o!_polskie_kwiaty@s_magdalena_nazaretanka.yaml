@@ -1,0 +1,105 @@
+id: o!_polskie_kwiaty@s_magdalena_nazaretanka
+title: Polskie kwiaty
+hid_titles: []
+text_authors:
+  - s. Magdalena Nazaretanka (Barbara Ponichter)
+composers:
+  - s. Magdalena Nazaretanka (Barbara Ponichter)
+performers:
+  - s. Magdalena Nazaretanka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gRbt-cI67xc
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Religijne"
+parts:
+  - text: |-
+      Śpiewa ci obcy wiatr
+      Zachwyca wielki świat
+      A serce tęskni
+      Bo gdzieś daleko stąd
+      Został ojczysty dom
+      Tam jest najpiękniej
+    chords: |-
+      d g
+      A7 d
+      g d
+      d g
+      A7 d
+      A7 d D7
+    shift: false
+  - text: |-
+      Tam właśnie teraz rozkwitły kwiaty
+      Stokrotki, fiołki, kaczeńce i maki
+      Pod polskim niebem
+      W szczerym polu wyrosły ojczyste kwiaty
+      W ich zapachu, urodzie jest Polska
+    chords: |-
+      g C d
+      A7 d D7
+      g
+      C d A
+      A7 d
+    shift: true
+  - text: |-
+      Żeby tak jeszcze raz
+      Ujrzeć ojczysty las
+      Pola i łąki
+      I do matczynych rąk
+      Przynieść z zielonych łąk
+      Rozkwitłe pąki
+    chords: |-
+      d g
+      A7 d
+      g d
+      d g
+      A7 d
+      A7 d D7
+    shift: false
+  - text: |-
+      Bo najpiękniejsze są polskie kwiaty
+      Stokrotki, fiołki, kaczeńce i maki
+      Pod polskim niebem
+      W szczerym polu wyrosły ojczyste kwiaty
+      W ich zapachu, urodzie jest Polska
+    chords: |-
+      g C d
+      A7 d D7
+      g
+      C d A
+      A7 d
+    shift: true
+  - text: |-
+      Śpiewa ci obcy wiatr
+      Tułaczy głos cię gna
+      Hen gdzieś po świecie
+      Zabierz ze sobą w świat
+      Zabierz z rodzinnych stron
+      Mały bukiecik
+    chords: |-
+      d g
+      A7 d
+      g d
+      d g
+      A7 d
+      A7 d D7
+    shift: false
+  - text: |-
+      Weź z tą piosenką bukiecik kwiatów
+      Stokrotek, fiołków, kaczeńców i maków
+      Pod polskim niebem
+      W szczerym polu wyrosły ojczyste kwiaty
+      W ich zapachu, urodzie jest Polska
+    chords: |-
+      g C d
+      A7 d D7
+      g
+      C d A
+      A7 d
+    shift: true

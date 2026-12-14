@@ -1,0 +1,156 @@
+id: o!_bal_wszystkich_swietych
+title: Bal wszystkich świętych
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers: []
+performers:
+  - Budka Suflera
+release_date: "2000-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: kE87oI5rdew
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Wszyscy święci balują w niebie
+    Złoty sypie się kurz
+    A ja włóczę się znów bez Ciebie
+    I do piekła mam tuż
+  chords: |-
+    a d a
+    a d
+    a d a
+    a G
+  shift: true
+parts:
+  - text: |-
+      Ta niedziela jest jak film
+      Tani klasy "B"
+      Facet się pałęta w nim
+      W nieciekawym tle
+
+      Scenarzysta forsę wziął
+      Potem zaczął pić
+      I z dialogów wyszło dno
+      Zero, czyli nic
+    chords: |-
+      a d a
+      a E a
+      a d a
+      a G C
+
+      C G C
+      C G C
+      C G C
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak bym chciał Cię spotkać raz
+      W ten jedyny dzień
+      Lub o tydzień cofnąć czas
+      Ale nie da się
+
+      Chociaż samotności smak
+      Aż do bólu znam
+      Kiedy innych niedziel brak
+      Trudno, co mi tam
+    chords: |-
+      a d a
+      a E a
+      a d a
+      a G C
+
+      C G C
+      C G C
+      C G C
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      	Świat się tylko już ze mną kręci
+      	Gwiazdy płoną jak stal
+      	Skasowałaś mnie w swej pamięci
+      	Aż mi siebie jest żal
+    chords: |-
+      a d a
+      a d
+      a d a
+      a G
+    shift: false
+  - text: |-
+      W niebie dzisiaj wszyscy
+      Wszyscy świeci
+      Mają bal
+
+      W niebie dzisiaj wszyscy
+      Wszyscy świeci
+      Mają bal
+    chords: |-
+      a d
+      a d
+      a E a
+
+      a d
+      a d
+      a E a
+    shift: false
+  - refren: 1
+  - text: |-
+      	Świat się tylko już ze mną kręci
+      	Gwiazdy płoną jak stal
+      	Skasowałaś mnie w swej pamięci
+      	Aż mi siebie jest żal
+    chords: |-
+      a d a
+      a d
+      a d a
+      a G
+    shift: false
+  - text: |-
+      W niebie dzisiaj wszyscy
+      Wszyscy świeci
+      Mają bal
+
+      W niebie dzisiaj wszyscy
+      Wszyscy świeci
+      Mają bal
+    chords: |-
+      a d
+      a d
+      a E a
+
+      a d
+      a d
+      a E a
+    shift: false
+  - text: |-
+      W niebie dzisiaj wszyscy
+      Wszyscy świeci
+      Mają bal
+
+      W niebie dzisiaj wszyscy
+      Wszyscy świeci
+      Mają bal
+    chords: |-
+      a d
+      a d
+      a E a
+
+      a d
+      a d
+      a E a
+    shift: false

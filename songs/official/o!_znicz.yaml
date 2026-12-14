@@ -1,0 +1,81 @@
+id: o!_znicz
+title: Znicz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wiktoria Wencel
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: smokisomkox@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: sigmaboy.oe@gmail.com
+  contribution_date: "2026-03-10T00:02:01.782"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Żywe"
+refren:
+  text: |-
+    Niech płonie znicz, niech prowadzi nas
+    Przez ciszę nocy, przez każdy czas
+    Gdy zabraknie słów, gdy opadnie dym
+    Znicz przypomni, kim jesteśmy
+  chords: |-
+    a e
+    d E
+    a e
+    d E
+  shift: true
+parts:
+  - text: |-
+      Noc otuliła las, cicho szumi wiatr
+      Ślady naszych dróg prowadzą w tamten świat
+      Każdy płomień trwa, choćby zgasnął dzień
+      W sercach noszę was, jak harcerski sen
+    chords: |-
+      F G
+      a e
+      F G
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      W kręgu przy ogniu każdy znajdzie dom
+      Bracia i siostry razem idąc w przód
+      A gdy los nas rzuci w nieznaną dal
+      Płomień w dłoni mej poprowadzi tam
+    chords: |-
+      F G
+      a e
+      F G
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      Choćby zawiał wiatr, choćby zgasł nasz śmiech
+      W cieniu drzew pamięć dawnych ścieżek
+      Gdy wstanie świt i wyruszymy znów
+      Znicz rozjaśni mrok w sercach naszych dróg
+    chords: |-
+      F G
+      a e
+      F G
+      a e
+    shift: false
+  - refren: 1

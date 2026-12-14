@@ -1,0 +1,57 @@
+id: o!_ogniska_plomienny_blask
+title: Ogniska płomienny blask
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YqWkoXgafJU
+add_pers:
+  - person:
+      name: Piotr Turowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.turowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+parts:
+  - text: |-
+      Ogniska płomienny blask
+      Ciszą zasiany zielony las
+      Ciesz się z wszystkiego z tego co masz
+      Daj ludziom wesołą twarz
+    chords: |-
+      a C E a
+      G C C a
+      a C C G
+      a C E a
+    shift: false
+  - text: |-
+      Łap isky szczęśliwych lat
+      W szarym mundurze lepszy jest świat
+      Czerwony ogień wypali ci
+      Pamiętnik harcerskich dni
+    chords: |-
+      a C E a
+      G C C a
+      a C C G
+      a C E a
+    shift: false
+  - text: |-
+      Gdy kiedyś spotkasz przyjaciół swych
+      Dotkniesz munduru, poczujesz łzy
+      Zawołasz wnuki, opowiesz im
+      Jak dobrze było wśród nich
+    chords: |-
+      a C E a
+      G C C a
+      a C C G
+      a C E a
+    shift: false

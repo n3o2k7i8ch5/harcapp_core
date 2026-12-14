@@ -1,0 +1,77 @@
+id: o!_bananowy_song@vox
+title: Bananowy song
+hid_titles: []
+text_authors:
+  - Marek Skolarski
+composers:
+  - Ryszard Rynkowski
+performers:
+  - Vox
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Y5lM39tJPUw
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+parts:
+  - text: |-
+      Kiedy budzę się po prostu dziarski chwat
+      A za oknem znów po prostu smutny świat
+      Zazwyczaj wtedy w myślach się wybieram
+      Na piękną wyspę, istną dzicz
+      Dech zapiera, taka piękna jest
+      Po prostu rzekł byś kicz
+    chords: |-
+      a D F G a
+      a D F G a
+      C d7 G7
+      C D7 E7
+      a D F
+      G a
+    shift: false
+  - text: O no, no, no, no, no po prostu rzekłbyś kicz
+    chords: a D F G a
+    shift: true
+  - text: |-
+      Hamak zwalnia mi leniwy myśli tok
+      Gdzieś na niebie grzmi, leniwie wznoszę wzrok
+      Ptakowi z blachy gdzieś tam w brzuchu burczy
+      Po prostu połknął ludzi tłum
+      A ty słyszysz ten beztroski śpiew i morza cichy szum
+    chords: |-
+      a D F G a
+      a D F G a
+      C d7 G7
+      C D7 E7
+      a D F G a
+    shift: false
+  - text: O no, no, no, no, no i morza cichy szum
+    chords: a D F G a
+    shift: true
+  - text: |-
+      Bananowy jest po prostu żywot mój
+      Krąży wokół mnie piękności śniadych rój
+      Rzęsami w rytm muzyki mnie wachlują
+      I zataczają w transie krąg
+      Tak je ujął ten banalny wręcz, nasz bananowy song
+    chords: |-
+      a D F G a
+      a D F G a
+      C d7 G7
+      C D7 E7
+      a D F G a
+    shift: false
+  - text: O no, no, no, no, no nasz bananowy song
+    chords: a D F G a
+    shift: true

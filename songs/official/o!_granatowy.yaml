@@ -1,0 +1,81 @@
+id: o!_granatowy
+title: Granatowy
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EBW6PMrU2WQ
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    Usiądź przy ogniu
+    Zapatrz się chwilę w płomień
+    I zastanów się
+    Czemu ten czas tak gna
+    Co już zrobiłeś
+    Co jeszcze trzeba zrobić
+    Co oddałeś już
+    A co jeszcze możesz dać
+  chords: |-
+    C a
+    F G
+    C a
+    F G
+    C a
+    F G
+    C a
+    F G
+  shift: true
+parts:
+  - text: |-
+      Dostałeś dziś sznur granatowy
+      Tak bardzo chciałeś sznur ten mieć
+      Stałeś się druhem drużynowym
+      Masz w swoich dłoniach miecz
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz nam druhu drużynowy
+      Dlaczego dzisiaj pada deszcz
+      Dlaczego każdy dzień jest nowy
+      Przecież Ty wszystko wiesz
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Patrzymy ufnie w twoje oczy
+      Nie martw się, wszystko dobrze leci
+      Nawet gdy czasem coś wyskoczy
+      Z Tobą nie będzie źle
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+    shift: false
+  - refren: 1

@@ -1,0 +1,99 @@
+id: o!_przepiekna_noc@jan_surowka
+title: Przepiękna noc
+hid_titles: []
+text_authors:
+  - Jan Surówka
+composers:
+  - Jan Surówka
+performers:
+  - Jan Surówka
+release_date: "2026-06-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Surówka
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: ""
+      srodowisko:
+        orgSlug: zhp
+      comment: null
+    email_ref: jsrwka@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: jsrwka@gmail.com
+  contribution_date: "2026-07-11T06:56:27.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Może ty i nie wiesz, jak ciężka jest ta noc
+    Jak bardzo za tobą tęsknię, płacząc wciąż co noc
+    Jak bardzo straciłem cię, w tę przepiękną noc
+    Jak bardzo chciałabym zapomnieć
+    Nie myśleć o tobie wciąż
+  chords: |-
+    C G a F
+    C G a F
+    C G a F
+    C G
+    a F
+  shift: true
+parts:
+  - text: |-
+      Mija pierwsza w nocy, a ja rozmyślam wciąż
+      Włóczę się po lesie, nie wiedzą gdzie jest dom
+      Myślę co bym zrobił, by nie zepsuć różnych spraw
+      Wtedy już rozumiem, jak bardzo jestem sam
+    chords: |-
+      a F G E7
+      a F d E7
+      a F G E7
+      a F d E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Mija druga w nocy, i nie wiem gdzie jest dom
+      Nie wiem czy w ogóle, znajdę kiedyś go
+      Ile dał bym teraz, byś była tu obok
+      Ile dał bym za to, by porozmawiać z nią
+    chords: |-
+      a F G E7
+      a F d E7
+      a F G E7
+      a F d E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Pamiętam tamtą wartę, gdy niebo było pełne gwiazd
+      Pamiętam też gdy wtedy, ja nie mogłem spać
+      Nie wiem jak to u ciebie było, nie wiem choć bym chciał
+      Ale wiem już jedno, nie chcę spotkać cię za dnia
+    chords: |-
+      a F G E7
+      a F G E7
+      a F G E7
+      a F G E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Może ty i nie wiesz, jak ciężka jest ta noc
+      Jak bardzo za tobą tęsknię, płacząc wciąż co noc
+      Jak bardzo straciłem cię, w tę przepiękną noc
+      Jak bardzo chciałabym zapomnieć
+      Nie myśleć o tobie wciąż
+      Teraz gdy już wiem, że czasu nie cofnę
+      Mogę wreszcie ja, pójść w swoją stronę
+    chords: |-
+      C G a F
+      C G a F
+      C G a F
+      C G
+      a F F
+      C G a F
+      C G a F
+    shift: false

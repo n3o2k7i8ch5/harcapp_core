@@ -1,0 +1,78 @@
+id: o!_lato_z_ptakami_odchodzi
+title: Lato z ptakami odchodzi
+hid_titles: []
+text_authors:
+  - J. Rutkowski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OJWikcZf_Pc
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Idę w góry cieszyć się życie
+    Oddać dłoniom halnego włosy
+    W szelest liści wsłuchać się pragnę
+    W odlatujących ptaków głosy
+  chords: |-
+    d G
+    C a
+    D E
+    a E a
+  shift: true
+parts:
+  - text: |-
+      Lato z ptakami odchodzi
+      Wiatr skręca liście w warkoczach
+      Dywanem pokrywa szlaki
+      Szkarłaty wiesza na zboczach
+      Przyobleka myśli w kolory
+      W liści złoto, buków purpurę
+      Palę w ogniu letnie wspomnienia
+      Idę wymachując kosturem
+    chords: |-
+      a C G C
+      G C E a
+      a C G C
+      G C E a
+      d G
+      C a
+      d G
+      C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Słony pot czuję w ustach
+      Dzień spracowany ucieka
+      Anioł zapala gwiazdy
+      Oświetla drogę człowieka
+      Już niedługo rozpalę ogień
+      Na rozległej górskiej polanie
+      Już niedługo szałas zielony
+      Wśród dostojnych buków powstanie
+    chords: |-
+      a C G C
+      G C E a
+      a C G C
+      G C E a
+      d G
+      C a
+      d G
+      C E
+    shift: false
+  - refren: 1

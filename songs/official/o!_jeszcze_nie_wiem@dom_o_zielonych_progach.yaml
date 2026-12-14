@@ -1,0 +1,96 @@
+id: o!_jeszcze_nie_wiem@dom_o_zielonych_progach
+title: Jeszcze nie wiem
+hid_titles: []
+text_authors:
+  - Marek Biskup
+composers:
+  - Wojtek Szymański
+performers:
+  - Dom o Zielonych Progach
+release_date: "2006-04-12T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: joFmZcPSOE0
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Jeszcze nie wiem
+      Jak cały dzień z Tobą smakuje
+      Jak pachnie noc
+      Jak pachnie dzień
+
+      Jeszcze się uczę
+      Smutku Twych oczu
+      Dotyków delikatnych
+
+      W albumie doznań
+      Brakuje tylu zdjęć
+      Jeszcze nie wiem czy mój lęk
+      Jest lękiem o Ciebie
+    chords: |-
+      C
+      F7 C
+      G
+      F7 C
+
+      C
+      F7 C
+      G F7 C
+
+      C
+      F7 C
+      G F7
+      F7 C
+    shift: false
+  - text: |-
+      Jeszcze nie wiem
+      Jeszcze nie wiem
+      Jeszcze nie wiem
+      Jeszcze nie wiem
+      Jeszcze nie wiem
+      Jeszcze nie wiem
+
+      Jeszcze nie wiem
+      Jeszcze nie wiem
+      Jeszcze nie wiem
+      Jeszcze nie wiem
+      Jeszcze nie wiem
+    chords: |-
+      G
+      G
+      a
+      a
+      F7
+      F7
+
+      G
+      G
+      a
+      a
+      F7
+    shift: true
+  - text: |-
+      Czy mój lęk
+      Jest lękiem o Ciebie
+      Czy mój lęk
+      Jest lękiem o Ciebie
+    chords: |-
+      C
+      G a F7
+      C
+      G a F7
+    shift: false

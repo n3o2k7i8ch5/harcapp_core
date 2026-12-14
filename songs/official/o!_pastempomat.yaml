@@ -1,0 +1,81 @@
+id: o!_pastempomat
+title: Pastempomat
+hid_titles: []
+text_authors:
+  - Dawid Podsiadło
+composers: []
+performers:
+  - Dawid Podsiadło
+release_date: "2015-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: c9B4Z_HRAcI
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Proszę, dowiedz się
+    Czemu jest mi tutaj aż tak źle
+    Krzywdzisz mnie już mniej
+    Nocą łatwiej mi to przyznać jest
+  chords: |-
+    B
+    F a d
+    B
+    F a d
+  shift: true
+parts:
+  - text: |-
+      Wpatrzony w białe snopy światła
+      Późną nocą pod prąd
+      Bo jeśli to ostatni rejs
+    chords: |-
+      B F
+      a
+      d B
+      F a d
+    shift: false
+  - text: |-
+      Mijam ostatni promień słońca
+      Wiesz, że tak bardzo lubię dzień
+      Gdy ciebie nie ma, tracę sens
+    chords: |-
+      B F
+      a
+      d B
+      F a d
+    shift: false
+  - refren: 1
+  - text: |-
+      Wpatrzony w mijające auta
+      Tempomaty, pasy, bieg historii
+      Zasępionych głów
+    chords: |-
+      B F
+      a
+      d B
+      F a d
+    shift: false
+  - text: |-
+      Czy ktoś zapamięta mnie
+      Jeśli dzisiaj zniknę
+      Odnajdę swój pas, tempomat, bieg
+    chords: |-
+      B F
+      a
+      d B
+      F a d
+    shift: false
+  - refren: 2

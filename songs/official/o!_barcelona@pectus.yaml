@@ -1,0 +1,109 @@
+id: o!_barcelona@pectus
+title: Barcelona
+hid_titles: []
+text_authors:
+  - Tomasz Szczepanik
+composers:
+  - Tomasz Szczepanik
+performers:
+  - Pectus
+release_date: "2012-09-04T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: krokHmFa9NM
+add_pers:
+  - person:
+      name: Karolina Wiśniewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: carowis07@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Szczęście jest tak bardzo blisko
+    Jeśli tego chcesz
+    Marzeniami zbuduj przyszłość
+    Swój własny los
+  chords: |-
+    a
+    G
+    F
+    E
+  shift: true
+parts:
+  - text: |-
+      To był sen, piękny sen
+      W Barcelonie, w San Andre
+      Coś mi mówi Życie zmień!
+      Tylko słońce, wino, śpiew
+    chords: |-
+      a
+      G
+      F
+      E
+    shift: false
+  - text: |-
+      W sercu pusto, nie ma nic
+      To, co było, miało być
+      Tylko przyjaźń, która trwa
+      W Barcelonie, bliżej gwiazd
+    chords: |-
+      a
+      G
+      F
+      E
+    shift: false
+  - refren: 2
+  - text: |-
+      To był sen, piękny sen
+      W Barcelonie, w San Andre
+      Czy panie mają wspólny cel?
+      Komu kłamstwom, komu w śmiech?
+    chords: |-
+      a
+      G
+      F
+      E
+    shift: false
+  - text: |-
+      Trzeba mocno wierzyć, że
+      Miłość najważniejsza jest
+      Bliżej słońca, bliżej gwiazd
+      Tutaj wszystko może się stać
+    chords: |-
+      a
+      G
+      F
+      E
+    shift: false
+  - refren: 2
+  - text: |-
+      To był sen, wspomnień sen
+      O Barcelonie, w San Andre
+      Nowa miłość liczy się
+      Może była, może nie
+    chords: |-
+      a
+      G
+      F
+      E
+    shift: false
+  - text: |-
+      W kieszeniach tylko grosze trzy
+      Których nie zabierze nikt
+      Przyjaźni, co w gałęziach gra
+      W Barcelonie, bliżej gwiazd
+    chords: |-
+      a
+      G
+      F
+      E
+    shift: false
+  - refren: 4

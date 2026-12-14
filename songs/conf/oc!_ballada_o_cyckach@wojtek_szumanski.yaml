@@ -1,0 +1,118 @@
+id: oc!_ballada_o_cyckach@wojtek_szumanski
+title: Ballada o cyckach
+hid_titles: []
+text_authors:
+  - Wojtek Szumański
+composers:
+  - Wojtek Szumański
+performers:
+  - Wojtek Szumański
+release_date: "2013-07-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: m8I-dvwIrLc
+add_pers:
+  - person:
+      name: ćw. Olek Chrzęst
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olgierd.chrzes@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#Popularne"
+parts:
+  - text: |-
+      Jeden chciałby być żołnierzem
+      Drugi chciałby być papieżem
+      Jeden ładny, drugi brzydki
+      A ja kocham twoje cycki
+    chords: |-
+      G C
+      G D
+      G C
+      D G
+    shift: false
+  - text: |-
+      Gdybym nosił moro-gacie
+      Albo żyłbym w celibacie
+      To bym uciekł, byłbym szybki
+      Aby zmacać twoje cycki
+    chords: |-
+      e C
+      G D
+      e C
+      D G
+    shift: false
+  - text: |-
+      Jeśli mógłbym wybrać pracę
+      Za dowolnie jaką płacę
+      Chciałbym zostać masażystą
+      Robić masaż Twoim cyckom
+    chords: |-
+      G C
+      G D
+      G C
+      D G
+    shift: false
+  - text: |-
+      Wymacałem już jednego
+      Zaraz pora na drugiego
+      Bo nie jestem tak okrutny
+      By ten drugi miał być smutny
+    chords: |-
+      e C
+      G D
+      e C
+      D G
+    shift: false
+  - text: |-
+      I choć wiem, że Ty nie umiesz
+      Tak do końca mnie zrozumieć
+      To ja nie mam cycków wcale
+      Więc mi użycz swoją parę
+    chords: |-
+      G C
+      G D
+      G C
+      D G
+    shift: false
+  - text: |-
+      Gdyby cycki mogły latać
+      To bym chciał się za nie złapać
+      I odlecieć gdzieś w obłoki
+      Z nimi zwiedzać świat szeroki
+    chords: |-
+      e C
+      G D
+      e C
+      D G
+    shift: false
+  - text: |-
+      One lepsze są od wódki
+      Bo czy wódka ma gdzieś sutki?
+      I fajniejsze są od tego
+      Co jest lepsze od wszystkiego
+    chords: |-
+      G C
+      G D
+      G C
+      D G
+    shift: false
+  - text: |-
+      Gdybym stracił obie ręce
+      Albo straciłbym...(no nie wiem)...coś więcej
+      Mógłbym przy pomocy stóp
+      Macać cycki aż po grób
+    chords: |-
+      e C
+      G D
+      e C
+      D G
+    shift: false

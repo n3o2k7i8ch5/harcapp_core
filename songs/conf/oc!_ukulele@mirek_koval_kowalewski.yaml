@@ -1,0 +1,156 @@
+id: oc!_ukulele@mirek_koval_kowalewski
+title: Ukulele
+hid_titles: []
+text_authors:
+  - Mirek Koval Kowalewski
+composers:
+  - Mirek Koval Kowalewski
+performers:
+  - Mirek Koval Kowalewski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: If1lS5WP8dI
+add_pers:
+  - person:
+      name: pwd Krzysztof Malikiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.malikiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Na jachcie w kabinie
+      Pokażę dziewczynie
+      Może ją zanęci
+      Mój mały, instrumencik
+
+      Chodź ma miła do mnie
+      Zrobimy symfonię
+      Bo takie cuda czyni
+      Ten mój, instrument mini
+    chords: |-
+      G
+      D
+      F
+      C G
+
+      G
+      D
+      F
+      C G D G
+    shift: false
+  - text: |-
+      Błękitna laguna
+      Śpiewa w moich strunach
+      Gdy za oknem blisko Sztynort i Giżycko
+      Daleko Hawaje a ja tu radość daję
+      I rozkoszy wiele mym małym, ukulele
+      Mym małym, ukulele
+    chords: |-
+      C
+      G
+      D G
+      C G
+      D C G
+      C G
+    shift: true
+  - text: |-
+      Piękna jest i długa
+      Pana Bacha fuga
+      Z nią pod niebo wzlata
+      Dostojna, toccata
+
+      A me plecy dziarga
+      Malutka gitarka
+      Gdy dziewczynę wzrusza
+      Jak palcem, poruszam
+    chords: |-
+      G
+      D
+      F
+      C G
+
+      G
+      D
+      F
+      C G D G
+    shift: false
+  - text: |-
+      Błękitna laguna
+      Śpiewa w moich strunach
+      Gdy za oknem blisko Sztynort i Giżycko
+      Daleko Hawaje, a ja tu radość daję
+      I rozkoszy wiele mym małym, ukulele
+    chords: |-
+      C
+      G
+      D G
+      C G
+      D C G
+    shift: true
+  - text: |-
+      Mają swe zalety
+      Kwartety, sekstety
+      Lecz najlepiej daje
+      Jeden, dobry grajek
+
+      Wiem, że wolą damy
+      Ogromne organy
+      Lecz są takie co wolą
+      Instrument, piccolo
+    chords: |-
+      G
+      D
+      F
+      C G
+
+      G
+      D
+      F
+      C G D G
+    shift: false
+  - text: |-
+      Błękitna laguna
+      Śpiewa w moich strunach
+      Gdy za oknem blisko Sztynort i Giżycko
+      Daleko Hawaje a ja tu radość daję
+      I rozkoszy wiele mym małym, ukulele
+    chords: |-
+      C
+      G
+      D G
+      C G
+      D C G
+    shift: false
+  - text: |-
+      Ludzie powiadają
+      Że zawsze zagrają
+      Gdy dobrzy są muzycy
+      To nawet, na dżdżownicy
+    chords: |-
+      G
+      D
+      F
+      C G D G
+    shift: false
+  - text: |-
+      Błękitna laguna
+      Śpiewa w moich strunach
+      Gdy za oknem blisko Sztynort i Giżycko
+      Daleko Hawaje a ja tu radość daję
+      I rozkoszy wiele mym małym, ukulele
+      Mym małym, ukulele
+    chords: |-
+      C
+      G
+      D G
+      C G
+      D C G
+      C G
+    shift: false

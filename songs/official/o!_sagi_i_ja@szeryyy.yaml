@@ -1,0 +1,111 @@
+id: o!_sagi_i_ja@szeryyy
+title: Sagi i Ja
+hid_titles: []
+text_authors:
+  - nieznany
+composers:
+  - nieznany
+performers:
+  - szeryyy
+release_date: "2024-07-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WFC0FgUqnHw
+add_pers:
+  - person:
+      name: Martyna Kwaśniak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: cieplycroissant@gmail.com
+    user_key_ref: null
+  - person:
+      name: Martyna Kwaśniak
+      rankHarc: ZhpOchotniczka
+      rankInstr: null
+      druzyna: "89 SDWI Bieszczadzkie Anioły"
+      srodowisko:
+        custom: Sosnowiec
+      comment: null
+    email_ref: mkwasniak45@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: mkwasniak45@gmail.com
+  contribution_date: "2026-09-26T21:09:00.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Sagi i jaaaaa
+    To jest definicja miłości
+    Sagi i jaaaaaaa
+    Brak Sagiego przyprawia mnie o mdłości
+    Twoje PvP i moje trapiki
+    Ty i ja to słodkie kwadratowe ludziki
+  chords: |-
+    C
+    F
+    C
+    F
+    C
+    F
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Gdy mam ciebie u boku korona anarchii to huj
+      Gdy jesteś tak blisko
+      Czuję że cały świat jest już mój
+      Razem gramy w micerafta budujemy trapole
+      Dla ciebie pod kątem stevków pułapki wpitole
+      Ty i ja nic nie trzeba więcej
+      Ty i ja anarchiczną wędką bierz mnie
+      Ty i ja zbudujemy trapa
+      Ty i ja to jest miłosna sztama
+    chords: |-
+      C
+      F
+      C
+      C
+      F
+      C
+      F
+      C
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Sagusiu mój kochany
+      Bez ciebie świat jest martwy
+      Dlatego piszę o tobie ten gość to szery
+      Nie chcę być ofensywny jestem po prostu szczery
+    chords: |-
+      C
+      F
+      C
+      F
+    shift: false
+  - text: |-
+      Brak Sagiego przy mnie, mnie przytłacza
+      Będę z wami fair ... ooo
+      Nie jestem typem najlepszego gracza
+      Mój mózg jest jak z dziurami ser
+      A ty jesteś marmoladką moje wszystkie wady
+      Wypełniasz (jak słonko)
+      W tym love song'u wchodzę gładko
+      Mam nadzieję że docenisz mnie ee e
+    chords: |-
+      C
+      F
+      C
+      F
+      C
+      F
+      C
+      F
+    shift: false
+  - refren: 1

@@ -1,0 +1,164 @@
+id: o!_wloczedzy@jacek_kaczmarski
+title: Włóczędzy
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hdcvHSMACgo
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Wchodzimy z twarzami zdrowymi od mrozu
+      Siadamy przy ogniu tańczącym z radości
+      Ścieramy z nadgarstków odciski powrozów
+      Wołamy o wino i chleb, i tłustości
+      Spod ścian patrzą na nas w milczeniu miejscowi
+      Napięci, na wszystko gotowi
+    chords: |-
+      a
+      F a
+      F a
+      E9 E E9 E
+      F E
+      F E
+    shift: false
+  - text: |-
+      Wchłaniamy łapczywie wielkimi kęsami
+      Łykamy alkohol aż warczy nam w grdykach
+      Bekniemy czasami, pierdniemy czasami
+      Aż z ław w ciepło wzbija się woń wędrownika
+      Płynie pod ściany miejscowych jak ręka
+      Co mówi - przestańcie się lękać
+      Co mówi - przestańcie się lękać
+      Co mówi - przestańcie się lękać
+    chords: |-
+      a
+      F a
+      F a
+      E9 E E9 E
+      F E
+      F E
+      a
+      a
+    shift: true
+  - text: |-
+      Śpiewamy piosenki o drodze i pracy
+      O braku pieniędzy i braku miłości
+      Podnoszą się ze snu miejscowi pijacy
+      Słuchają oczami rozumnej przeszłości
+      Ktoś wstanie, podejdzie, zapyta - kto my?
+      - My dzieci wolności, bezdomne my psy
+    chords: |-
+      a
+      F a
+      F a
+      E9 E E9 E
+      F E
+      F E
+    shift: false
+  - text: |-
+      Przysiądą się stawiać i pytać nieśmiało
+      Gdzie dobrze, gdzie lepiej, a gdzie pieniądz rośnie?
+      I plączą się cienie pod niską powałą
+      I coraz jest ciaśniej i duszniej, i głośniej
+      Bo oto włóczędzy z przeszłością swą mroczną
+      Dla ludu się stają wyrocznią
+      Dla ludu się stają wyrocznią
+      Dla ludu się stają wyrocznią
+    chords: |-
+      a
+      F a
+      F a
+      E9 E E9 E
+      F E
+      F E
+      a
+      a
+    shift: true
+  - text: |-
+      Mówimy o wojnach w dalekich krainach
+      Zmyślamy bogactwa zdobyte, stracone
+      Słuchają jak mszy, dolewają nam wina
+      I dziewki przysiądą się też, ośmielone
+      Do ognia dorzuci przebiegły gospodarz
+      Noc długa korzyści mu doda
+    chords: |-
+      a
+      F a
+      F a
+      E9 E E9 E
+      F E
+      F E
+    shift: false
+  - text: |-
+      Rozgrzani, snujemy niezwykłą opowieść
+      Zazdroszcząc im tego, że tacy ciekawi
+      Choć mają, co każdy tak chciałby mieć człowiek
+      A za - byle co - już gotowi zastawić
+      By włóczyć się, szukać i błądzić jak my
+      I żyć bez pór roku, bez nocy i dni
+      I żyć bez pór roku, bez nocy i dni
+      I żyć bez pór roku, bez nocy i dni
+    chords: |-
+      a
+      F a
+      F a
+      E9 E E9 E
+      F E
+      F E
+      a
+      a
+    shift: true
+  - text: |-
+      Pijemy i każdy już ma coś na oku -
+      Ten nocleg w piekarni, ten pannę piersiastą
+      Świt znajdzie nas znowu za miastem na stoku
+      Gdzie nikt tak naprawdę nic nie ma na własność
+      A wam pozostanie piosenka i sny
+      My dzieci wolności, bezdomne my psy
+    chords: |-
+      a
+      F a
+      F a
+      E9 E E9 E
+      F E
+      F E
+    shift: false
+  - text: |-
+      My dzieci wolności
+
+      My dzieci wolności
+      Psy
+      My dzieci wolności
+      Psy
+      My dzieci wolności
+      Psy
+    chords: |-
+      F E
+      E
+      F E
+      E
+      F E
+      E
+      F E
+      E
+    shift: false

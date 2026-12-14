@@ -1,0 +1,110 @@
+id: o!_szare_szeregi
+title: Szare szeregi
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Cyndx520Rtw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Szare szeregi szeregi
+    Szare szeregi
+    W szarych mundurach
+    Harcerska brać
+  chords: |-
+    a d
+    G C
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Gdzie losów wojny niesie wiatr
+      Tam zza rogów stu
+      Stoi na straży szara brać
+      I flaga biało czerwona
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie straszny nam wojen cios
+      Ni strzały za rogów stu
+      Choć krzyżem sany czarny las
+      Opaska biało czerwona
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć miał zaledwie 10 lat
+      Nie straszna mu jest śmierć
+      Na barykadzie stoi chwat
+      Z opaską biało czerwoną
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Chwycił butelkę pełną benzyny
+      I wybiegł na drogę z nią
+      Krzyknął do swoich CZUWAJ CHŁOPAKI
+      I zginął za biało czerwoną
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Złożyli go do ziemi tej
+      Za którą swe życie dał
+      Grób porosły kępy mchu
+      A flaga biało czerwona
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Harcerzu wspomnij wojny czas
+      I przyjdź na groby ich
+      Choć wojny dawno minął czas
+      Ty wspomnij Szare Szeregi
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1

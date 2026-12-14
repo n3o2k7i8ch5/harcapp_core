@@ -1,0 +1,92 @@
+id: o!_germain
+title: Germain
+hid_titles:
+  - Żermę
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Szymon Sitek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymonsitek09@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+refren:
+  text: |-
+    U Germain był prawdziwy ziemski raj Bizancjum
+    Panowały jak gdyby, nieustanne wakacje
+    U Germain był prawdziwy ziemski raj Bizancjum
+    Panowały jak gdyby, nieustanne wakacje
+  chords: |-
+    a F C G
+    a F C G
+    a F C G
+    a F C G
+  shift: true
+parts:
+  - text: |-
+      W centrum piątej dzielnicy, niedaleko Sorbony
+      Przy wąziutkiej ulicy, w pokoiku dla Bony
+      Miała swoje mieszkanie, za pieniądze nie duże
+      Klozet był na półpiętrze, okno w stronę podwórza
+      Kolor tapet na ścianach raczej nie określony
+      Ale wisiał Qawerda i Pink Floyd oraz Johny
+      Za pomocą przyrządów, kóre znały już swój wiek
+      Wciąż słuchała Tone Stone'sów i Martina La Foster
+    chords: |-
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zawsze znać było w domu, kadzidełko i trawkę
+      A nad ranem z kartonu, kwaśny zapach odpadków
+      Popijało się mleko i z jasminu herbatkę
+      Siedząc w krąg pod ścianami na indyjskim dywanie
+      Jej sąsiedzi spod spodu, byli tacy wspaniali
+      Gdy dawaliśmy czadu, to gliniarzy wzywali
+    chords: |-
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy miała odlecieć do swojego Katmandu
+      Kto by zgadł, że to będzie tak cholerny cios dla mnie
+      A na placu Saint Mall, gdzie siadała czasami
+      Jeszcze dzisiaj jak słyszę, wspominają ją ze łzami
+      Ja przejąłem jej pokój, choć to nie to co dawniej
+      Nasłuchuję jej kroków, choć to mało zabawne
+      Lecz pozostał mi po niej, jej adapter stary rzęch
+      Kilka płyt Rolling Stone'sów i Martina La Foster
+    chords: |-
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+    shift: false

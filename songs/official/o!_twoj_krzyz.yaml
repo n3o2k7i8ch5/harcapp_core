@@ -1,0 +1,78 @@
+id: o!_twoj_krzyz
+title: Twój krzyż
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-psa5hhdgH0"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Twój krzyż, Jego ramiona mnie oplatają
+      Twój krzyż, prosty drewniany, a jakże wielki
+      W Jego wnętrzu mała monstrancja
+      Twoje Ciało
+      I pięć stróżek krwi błogosławi ziemię
+      Naucz mnie umierać
+    chords: |-
+      e C D H7 e
+      e C D H7 e
+      G D
+      C D G
+      G D
+      C H7 e
+    shift: false
+  - text: |-
+      Duchu przyjdź, Duchu przyjdź
+      O Duchu Święty przyjdź!
+      Duchu przyjdź, Duchu przyjdź
+      O Duchu Święty przyjdź!
+    chords: |-
+      H7 e D
+      G H7 e
+      H7 e D
+      G H7 e
+    shift: true
+  - text: |-
+      Pewnego dnia objęły mnie ramiona krzyża
+      Przytuliły mnie mocno do Twojego serca
+      I ujrzałem w każdym upadku moim
+      Płomień miłosierdzia
+      A w każdym powstaniu zwycięstwo nadziei
+      Że jedna kropla Krwi Twojej
+    chords: |-
+      e C D H7 e
+      e C D H7 e
+      G D
+      C D G
+      G D
+      C H7 e
+    shift: false
+  - text: |-
+      Spadając na mą pustynię
+      Zrodzi szaleństwo zielonej miłości
+      Spadając na mą pustynię
+      Zrodzi szaleństwo zielonej miłości
+    chords: |-
+      H7 e D
+      G H7 e
+      H7 e D
+      G H7 e
+    shift: true

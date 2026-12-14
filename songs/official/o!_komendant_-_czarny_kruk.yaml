@@ -1,0 +1,82 @@
+id: o!_komendant_-_czarny_kruk
+title: Komendant - Czarny Kruk
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: ćw. Krzysztof Malikiewicz - Hufiec Trzebinia
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.malikiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Wśród zygzaków ognistych płomieni
+    Co tak jasno dziś złocą Twą twarz
+    Jawią Ci się Twe dawne marzenia
+    Czarny Kruku Wodzu nasz!
+  chords: |-
+    G C
+    G C E
+    a d
+    a E a
+  shift: true
+parts:
+  - text: |-
+      Na polanie dogasa ognisko
+      Cicho w locie srebrzystym mkną skry
+      Gwiazdy zbladły, poranek już blisko
+      A ty śnisz tęczowe sny
+    chords: |-
+      a E
+      E a
+      a d
+      a E a
+    shift: false
+  - text: |-
+      Wśród zygzaków ognistych płomieni
+      Co tak jasno dziś złocą Twą twarz
+      Jawią Ci się Twe dawne marzenia
+      Czarny Kruku Wodzu nasz!
+    chords: |-
+      G C
+      G C E
+      a d
+      a E a
+    shift: false
+  - text: |-
+      Nikt Ci nie dał srebrzystych szyszaków
+      Taki szary i skromny masz strój
+      Lecz bez odznak, bez szlif i bez znaków
+      Tyś nasz Wódz na szczęście i znój
+    chords: |-
+      a E
+      E a
+      a d
+      a E a
+    shift: false
+  - text: |-
+      Będą kiedyś zygzaki zaklęte
+      Co tak jasno dziś złocą Twą twarz
+      Mówić będą o Tobie legendę
+      Czarny Kruku Wodzu nasz!
+    chords: |-
+      G C
+      G C E
+      a d
+      a E a
+    shift: false

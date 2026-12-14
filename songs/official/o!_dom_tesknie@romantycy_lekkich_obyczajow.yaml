@@ -1,0 +1,78 @@
+id: o!_dom_tesknie@romantycy_lekkich_obyczajow
+title: Dom (Tęsknię)
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Romantycy Lekkich Obyczajów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2ZzmjDo-dkA"
+add_pers:
+  - person:
+      name: Alan Filas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alan.filas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Tęsknię za wami
+    Gdzie jest mój dom
+    Pociąg którym jechałem
+    Jest już daleko stąd
+  chords: |-
+    C e h C
+    C e h C
+    C e h C
+    C e h C
+  shift: true
+parts:
+  - text: |-
+      Jak tu cicho i ciemno
+      Już nikogo tu nie ma
+      Zgasło światło nade mną
+      Zatrzymała się Ziemia
+      Gdzie są moi koledzy
+      Co gołymi rękami
+      Wyciągali mnie z domu
+      Kiedyś zależało mi
+    chords: |-
+      e h
+      C
+      e h
+      C
+      e h
+      C
+      e h
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Duszę się w swoim ciele
+      Oddałbym je każdemu
+      Nie pamiętam jak wszedłem
+      W mojej krwi nie ma tlenu
+      Gdzie są nasze marzenia
+      O tym że nic nad nami
+      Sami sobie królami
+      Kiedyś zależało mi
+    chords: |-
+      e h
+      C
+      e h
+      C
+      e h
+      C
+      e h
+      C
+    shift: false
+  - refren: 1

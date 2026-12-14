@@ -1,0 +1,88 @@
+id: o!_babydoll@dominic_fike
+title: Babydoll
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Dominic Fike
+release_date: "2018-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: pTmwTQrY3Ts
+add_pers:
+  - email_ref: kawiczkalina@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kawiczkalina@gmail.com
+  contribution_date: "2026-05-19T10:40:47.454"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#DlaDzieci"
+  - "#OMiłości"
+parts:
+  - text: |-
+      I can't move on, babydoll
+      Waitin' on calls, flippin' through stations
+      I'm outclassed and it's outrageous
+      And I'll take it all, babydoll
+      Whatever's been weighin' you down
+    chords: |-
+      D A
+      D A
+      G
+      D A
+      D A G
+    shift: true
+  - text: |-
+      Find me on Miami concrete
+      Lookin' for somebody different
+      'Cause my daddy was a pimp
+      My mama had her issues but I miss her anyway
+      Oh, babydoll
+    chords: |-
+      D A
+      D
+      A
+      G
+      D A
+    shift: true
+  - text: |-
+      Please don't call me for the wrong reasons
+      We both know exactly what I'm thinkin'
+      Weeks pass and I never grow tired
+      'Cause I never said never and I barely ever lie
+    chords: |-
+      D A
+      D A
+      G
+      D A
+    shift: true
+  - text: |-
+      I'm on the road to an original place in outer space
+      I didn't make it up
+      But you can't find it on a phone or a globe
+      And I can take you with me if you really
+      Wanna go
+      Oh, baby doll, I can't move on
+    chords: |-
+      D A
+      G
+      D
+      A
+      A
+      D A
+    shift: true
+  - text: |-
+      And I can't move on, babydoll
+      Waitin' on calls, flippin' through stations
+      I'm outclassed and it's outrageous
+      And I'll take it all, baby doll
+      Whatever's been weighin' you down
+    chords: |-
+      D A
+      D A
+      G
+      D A
+      D A G
+    shift: true

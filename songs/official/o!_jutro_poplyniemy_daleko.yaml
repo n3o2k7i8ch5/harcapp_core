@@ -1,0 +1,65 @@
+id: o!_jutro_poplyniemy_daleko
+title: Jutro popłyniemy daleko
+hid_titles: []
+text_authors:
+  - Konstanty Ildefons Gałczyński
+composers:
+  - E. Wang
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kATSr7Tj8Fw
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Jutro popłyniemy daleko
+    Jeszcze dalej niż te obłoki
+    Pokłonimy się nowym brzegom
+    Odkryjemy nowe zatoki
+  chords: |-
+    D A
+    G D
+    D A
+    G D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Starym borom nowe damy imię
+      Nowe ptaki znajdziemy i wody
+      Posłuchamy jak biję olbrzymie
+      Zielone serce przyrody
+    chords: |-
+      D A7 D
+      A7 D D7
+      G D h
+      E G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nowe ryby złowimy w jeziorach
+      Nowe gwiazdy znajdziemy na niebie
+      Popłyniemy daleko, daleko
+      Jak najdalej przed siebie
+    chords: |-
+      D A7 D
+      A7 D D7
+      G D h
+      E G D
+    shift: false
+  - refren: 1

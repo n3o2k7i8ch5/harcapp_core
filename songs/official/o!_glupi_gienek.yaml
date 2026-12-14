@@ -1,0 +1,72 @@
+id: o!_glupi_gienek
+title: Głupi Gienek
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: E9xFX1WzIdg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    Gitara Gienka jest taka cienka
+    Po prostu mało ma strun
+    Lecz Gienek jej wierzy, wie że struna pęka
+    Zwłaszcza, gdy cienka i już
+
+    Gitara Gienka jest taka cienka
+    Po prostu mało ma strun
+    Lecz Gienek jej wierzy, wie że struna pęka
+    Zwłaszcza, gdy cienka i już
+  chords: |-
+    D A
+    D A
+    G D e h
+    G A
+
+    D A
+    D A
+    G D e h
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Gienek gra na gitarze
+      Miał być szewcem lecz mu nie wyszło
+      Za oknem jesień przybija podkówki
+      Chyba na przyszłość
+    chords: |-
+      D A
+      G D
+      e h e h
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Gienek nie będzie już szewcem
+      Bo wbił sobie w głowę gwóźdź
+      Woli gitarę mieć za żonę
+      Z gitarą bierze ślub
+    chords: |-
+      D A
+      G D
+      e h e h
+      G A
+    shift: false
+  - refren: 1

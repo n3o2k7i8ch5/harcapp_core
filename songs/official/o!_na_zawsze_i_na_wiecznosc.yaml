@@ -1,0 +1,101 @@
+id: o!_na_zawsze_i_na_wiecznosc
+title: Na zawsze i na wieczność
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wilki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KluzKnEapkA
+add_pers:
+  - person:
+      name: Alan Filas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alan.filas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Tyle samotnych dróg
+    Musiałem przejść bez Ciebie
+    Tyle samotnych dróg
+    Musiałem przejść by móc
+    Odnaleźć Ciebie tu
+    I wtedy padał deszcz
+  chords: |-
+    F a
+    F a
+    F a
+    F a
+    a G F
+    a
+  shift: true
+parts:
+  - text: |-
+      Był chyba maj
+      Park na Grochowie
+      W słoneczny dzień
+      Zobaczyłem Cię
+      Tańczyłaś boso
+      Byłaś jak natchniona
+      A po chwili zaczął padać deszcz
+    chords: |-
+      a
+      G
+      F
+      a
+      a
+      G
+      F a
+    shift: false
+  - text: |-
+      Nie wiedziałem
+      Co się ze mną dzieje
+      Wszystko znikło, byłaś tyko Ty
+      Stałaś w tęczy, jak zaczarowana
+      Świeciło słonce, a z nieba padał deszcz
+    chords: |-
+      a
+      G
+      F a
+      a G
+      F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nasze oczy wreszcie się spotkały
+      Jak odbicia zagubionych gwiazd
+      Byłaś blisko, wszystko zrozumiałem
+      Kto odejdzie zawsze będzie sam
+    chords: |-
+      a G
+      F a
+      a G
+      F a
+    shift: false
+  - text: |-
+      Na zawsze i na wieczność
+      Uczyńmy z życia święto
+      By będąc tu przez chwilę
+      Wszystko zapamiętać
+      Nasza droga nigdy się nie skończy
+      A kto odejdzie zawsze będzie sam
+    chords: |-
+      a
+      G
+      F
+      a
+      a G
+      F a
+    shift: false
+  - refren: 1

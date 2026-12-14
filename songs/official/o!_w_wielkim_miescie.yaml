@@ -1,0 +1,121 @@
+id: o!_w_wielkim_miescie
+title: W wielkim mieście
+hid_titles: []
+text_authors:
+  - Adam Nowak
+composers: []
+performers:
+  - Raz dwa trzy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LFzIP3LpdQw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    I ja
+    Doczekam kiedyś takiej chwili
+    I nie mogę się nadziwić
+    Że ja
+    Doczekam tego dnia
+  chords: |-
+    D E
+    A
+    A
+    D E
+    E A
+  shift: true
+parts:
+  - text: |-
+      W wielkim mieście niebo jasne
+      I wiadomo żyć nie łatwo w wielkim mieście
+      Oto widać idą ludzie
+      Przy wystawach i o cudzie myślą i nareszcie
+      Nad głowami anioł leci
+      Od tej pory komuś w życiu będzie znacznie lepiej
+      Kto nie poznał tych radości
+      Niech spróbuje znów pokochać kogoś jeszcze prościej
+    chords: |-
+      A
+      D E A
+      A
+      D E A
+      D
+      E A
+      A
+      D E A
+    shift: false
+  - refren: 1
+  - text: |-
+      By osłodzić sobie życie
+      Mały złodziej tuż przed kasą kradnie kokosowy baton
+      Zanim zdążą go przyłapać
+      Zje go i przestanie płakać bo już za plecami
+      To policjant jak sam anioł
+      W samą porę będzie mógł się teraz wstawić za nim
+      I przebaczy to co może
+      I zapomni przecież inni robią jeszcze gorzej
+    chords: |-
+      A
+      D E A
+      A
+      D E A
+      D
+      E A
+      A
+      D E A
+    shift: false
+  - refren: 1
+  - text: |-
+      W wielkim mieście rośnie balon
+      Wielkich marzeń które pracę znów gwiazdorom dają
+      A gwiazdorzy te marzenia
+      Noszą w workach po kieszeniach czasem coś sprzedają
+      I tramwajem jadą w święta
+      Aż do nieba tylko po co tak daleko jechać
+      Gdyby któryś ruszył głową
+      Można by choinkę nocą znowu ukraść z lasu
+    chords: |-
+      A
+      D E A
+      A
+      D E A
+      D
+      E A
+      A
+      D E A
+    shift: false
+  - refren: 1
+  - text: |-
+      W wielkim mieście gasną światła
+      I wiadomo żyć nie łatwo w wielkim mieście
+      Oto widać nikną ludzie
+      Jeszcze ktoś przez popołudnie przejdzie i nareszcie
+      Nad głowami leci anioł
+      Co szczęśliwsze dzieci z gwiazdorami rozmawiają
+      Kto nie poznał tych radości
+      Niech spróbuje znów pokochać kogoś jeszcze prościej
+    chords: |-
+      A
+      D E A
+      A
+      D E A
+      D
+      E A
+      A
+      D E A
+    shift: false
+  - refren: 1

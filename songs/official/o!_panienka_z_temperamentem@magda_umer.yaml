@@ -1,0 +1,72 @@
+id: o!_panienka_z_temperamentem@magda_umer
+title: Panienka z temperamentem
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Magda Umer
+release_date: "1966-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: e6fUEUTi54U
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    Nie pozwól krwi tak płonąć, by
+    Spaliła mnie ze szczętem
+    Niech darzy mnie, nie karze mnie
+    Mój los temperamentem
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      O ptaszki, o kwiatki, o roso
+      O chmurki targane wietrzykiem
+      O nocy, co uszłaś stąd boso
+      Z księżyca we włosach grzebykiem
+      O cała naturo odwieczna
+      Me tętno budząca swym tętnem
+      Pozdrawia cię córa twa wdzięczna
+      Panienka z temperamentem
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      O ciało, niesforne i młode
+      Bogate w aluzje przejrzyste
+      O ramion wymowo i bioder
+      I wy, et cetera, me wszystkie
+      O ciało, ty mój upominku
+      Na Gwiazdkę od Bozi przyjęte
+      O ciało z cudami, choinko
+      Panienki z temperamentem
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Panowie, loterio fantowa
+      Z wiecznymi szansami na przyszłość
+      O wy, co mi przeszło już do was
+      I wy, co mi jeszcze nie przyszło
+      Ach, życie mieć wami zasnute
+      Jak pełen baranków firmament
+      A potem odbywać pokutę
+      Staruszki za jej temperament
+    chords: ""
+    shift: false
+  - text: |-
+      Wspominać czas wesołych gwiazd
+      Księżyce uśmiechnięte
+      Bledziutki świt, leciutki wstyd
+      Za noc z temperamentem
+    chords: ""
+    shift: false

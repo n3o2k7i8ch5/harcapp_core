@@ -1,0 +1,98 @@
+id: o!_jej_czarne_oczy@ivan_&_delfin
+title: Jej czarne oczy
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Ivan & Delfin
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: v5da1dgos7I
+add_pers:
+  - person:
+      name: ćw. Robert Liszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: liszewskir25@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Jej piękne czarne oczy
+    Śnią się czarne oczy
+    Ich nie przeoczysz
+    Wiem, że nie
+
+    Jej piękne czarne oczy
+    Widzę czarne oczy
+    To za mną kroczy
+    Za mną jest
+  chords: |-
+    cis
+    E
+    H
+    A
+
+    cis
+    E
+    H
+    A
+  shift: true
+parts:
+  - text: |-
+      Złe kilometry dzielą nas
+      Lato umiera jesieni czas
+      W blaszany daszek tłucze deszcz
+      A w mojej głowie wciąż ktoś jest
+
+      Więc gdy wspomnienia męczą cię
+      Wracają myśli, krótkie dnie
+      Zobaczyć jeszcze raz
+    chords: |-
+      cis E H H7
+      cis E H H7
+      cis E H H7
+      cis E H H7
+
+      fis gis cis
+      fis gis cis
+      fis gis
+    shift: false
+  - refren: 2
+  - text: |-
+      Takie to życie dziwne jest
+      Miłość tęsknota ścigają się
+      Możesz uciekać możesz nie
+      Jedno i drugie dopadnie cię
+
+      Więc gdy wspomnienia męczą cię
+      Wracają myśli krótkie dnie
+      Zobaczyć jeszcze raz
+    chords: |-
+      cis E H H7
+      cis E H H7
+      cis E H H7
+      cis E H H7
+
+      fis gis cis
+      fis gis cis
+      fis gis
+    shift: false
+  - refren: 2
+  - text: |-
+      Więc gdy wspomnienia męczą cię
+      Wracają myśli, krótkie dnie
+      Zobaczyć jeszcze raz
+    chords: |-
+      fis gis cis
+      fis gis cis
+      fis gis
+    shift: false
+  - refren: 2

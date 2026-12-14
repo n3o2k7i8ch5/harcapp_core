@@ -1,0 +1,197 @@
+id: o!_deszcz_jesienny_i_kolysanka
+title: Deszcz jesienny i kołysanka
+hid_titles: []
+text_authors:
+  - Marian Matuszkiewicz „Rysiek”
+composers:
+  - Marian Matuszkiewicz „Rysiek”
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jakub Hurysz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.hurysz@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#OMiłości"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+parts:
+  - text: |-
+      Deszcz jesienny deszcz
+      Smutne pieśni gra
+      Mokną na nim karabiny
+      Hełmy kryje rdza
+
+      Deszcz jesienny deszcz
+      Smutne pieśni gra
+      Mokną na nim karabiny
+      Hełmy kryje rdza
+    chords: |-
+      C
+      F C
+      d C
+      G C
+
+      C
+      F C
+      d C
+      G C
+    shift: false
+  - text: |-
+      Nieś po błocie w dal
+      W zapłakany świat
+      Przemoczone pod plecakiem
+      Osiemnaście lat
+
+      Nieś po błocie w dal
+      W zapłakany świat
+      Przemoczone pod plecakiem
+      Osiemnaście lat
+    chords: |-
+      F C
+      F C
+      d C
+      G C
+
+      F C
+      F C
+      d C
+      G C
+    shift: false
+  - text: |-
+      Gdzieś daleko stąd
+      Noc zapada znów
+      Ciemna główka twej dziewczyny
+      Chyli się do snu
+
+      Gdzieś daleko stąd
+      Noc zapada znów
+      Ciemna główka twej dziewczyny
+      Chyli się do snu
+    chords: |-
+      C
+      F C
+      d C
+      G C
+
+      C
+      F C
+      d C
+      G C
+    shift: false
+  - text: |-
+      Może właśnie dziś
+      Patrzy w mroczną mgłę
+      I modlitwą prosi Boga
+      By zachował Cię
+
+      Może właśnie dziś
+      Patrzy w mroczną mgłę
+      I modlitwą prosi Boga
+      By zachował Cię
+    chords: |-
+      F C
+      F C
+      d C
+      G C
+
+      F C
+      F C
+      d C
+      G C
+    shift: false
+  - text: |-
+      Deszcz kroplisty deszcz
+      Smutkiem osnuł świat
+      Czekał żołnierz na tę chwilę
+      Tyle długich lat
+
+      Deszcz kroplisty deszcz
+      Nad Warszawą łka
+      Zamókł na nim już karabin
+      Hełm pokryła rdza
+    chords: |-
+      C
+      F C
+      d C
+      G C
+
+      C
+      F C
+      d C
+      G C
+    shift: false
+  - text: |-
+      Deszczu cichy szmer
+      Ginie w świście kul
+      Walczy żołnierz chociaż
+      Sercem jego targa ból
+
+      Braknie broni już
+      Chlebak pusty ma
+      Nad żołnierzem wyczerpanym
+      Deszcz cichutko łka
+    chords: |-
+      F C
+      F C
+      d C
+      G C
+
+      F C
+      F C
+      d C
+      G C
+    shift: false
+  - text: |-
+      Nie zna żołnierz nie
+      Co to lęku dreszcz
+      Nad Warszawą ciągle pada
+      Deszcz kroplisty deszcz
+
+      Deszcz kroplisty deszcz
+      Chłodzi jego skroń
+      Gdy ładuje swoim sercem
+      Zamiast kuli broń
+    chords: |-
+      C
+      F C
+      d C
+      G C
+
+      C
+      F C
+      d C
+      G C
+    shift: false
+  - text: |-
+      Choć nie pada deszcz
+      Płyną czyjeś łzy
+      Zginął żołnierz nie doczekał
+      Jasnych lepszych dni
+
+      Choć nie pada deszcz
+      Płyną czyjeś łzy
+      Zginął żołnierz nie doczekał
+      Jasnych lepszych dni
+    chords: |-
+      F C
+      F C
+      d C
+      G C
+
+      F C
+      F C
+      d C
+      G C
+    shift: false

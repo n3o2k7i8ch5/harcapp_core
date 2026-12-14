@@ -1,0 +1,115 @@
+id: o!_baltyccy_piraci
+title: Bałtyccy Piraci
+hid_titles: []
+text_authors:
+  - Paweł Szymiczek
+composers: []
+performers:
+  - Mordewind
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Piotr Sosnowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Gdy okręt nasz Bałtyku wody pruł
+    Hej, płyńmy dalej
+    Cholerny kapitan batem nas szczuł
+    Hej, płyńmy dalej
+  chords: |-
+    h e fis
+    h G D
+    D e h
+    fis h
+  shift: true
+parts:
+  - refren: 2
+  - text: |-
+      Nasz korab to "Słońce" i słońca łzy niósł
+      Hej, płyńmy dalej
+      By kupiec bogaty fortunę zbić mógł
+      Hej, płyńmy dalej
+    chords: |-
+      h e fis
+      h G D
+      D e h
+      fis h
+    shift: false
+  - refren: 1
+  - text: |-
+      Od rana w porcie wściekły wicher wył
+      Hej, płyńmy dalej
+      A pod pokładem jantar był
+      Hej, płyńmy dalej
+    chords: |-
+      h e fis
+      h G D
+      D e h
+      fis h
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie damy żadnej Hanzie gnębić się
+      Hej, płyńmy dalej
+      Czas odmienić to życie psie
+      Hej, płyńmy dalej
+    chords: |-
+      h e fis
+      h G D
+      D e h
+      fis h
+    shift: false
+  - refren: 1
+  - text: |-
+      Starego za burtę i w gardła rum
+      Hej, płyńmy dalej
+      Z całym Bractwem wrócimy tu
+      Hej, płyńmy dalej
+    chords: |-
+      h e fis
+      h G D
+      D e h
+      fis h
+    shift: false
+  - refren: 1
+  - text: |-
+      Między niebem a nami czarna flaga lśni
+      Hej, płyńmy dalej
+      Postrachem Bałtyku będziemy teraz my
+      Hej, płyńmy dalej
+    chords: |-
+      h e fis
+      h G D
+      D e h
+      fis h
+    shift: false
+  - text: |-
+      Gdy okręt nasz Bałtyku wody pruł
+      Gdy okręt nasz Bałtyku wody pruł
+      Gdy okręt nasz Bałtyku wody pruł
+      Hej
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Razem hej płyńmy dalej
+      Razem hej płyńmy dalej
+      Razem hej płyńmy dalej
+    chords: |-
+      fis h
+      fis h
+      fis h
+    shift: false

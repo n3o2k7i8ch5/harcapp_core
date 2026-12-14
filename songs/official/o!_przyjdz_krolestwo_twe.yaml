@@ -1,0 +1,50 @@
+id: o!_przyjdz_krolestwo_twe
+title: Przyjdź królestwo Twe
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Przyjdź Królestwo Twe
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ySjpIkMQfOY
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Uwielbiam Ciebie, Tato
+    Uwielbiam Ciebie
+    Niech się święci imię Twoje
+    Uwielbiam Ciebie
+  chords: |-
+    C a
+    F G
+    C a
+    F G
+  shift: true
+parts:
+  - text: |-
+      Przyjdź królestwo Twe
+      Niech się stanie na Ziemi jak w niebie
+      Przyjdź królestwo Twe
+      Abba
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+    shift: false
+  - refren: 1

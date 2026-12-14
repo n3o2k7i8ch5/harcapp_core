@@ -1,0 +1,69 @@
+id: o!_taka_mala
+title: Taka mała
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: phm. Jadwiga Bilińska sam.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+parts:
+  - text: |-
+      Bo taka mała bardzo mi się spodobała
+      Dla takiej małej oddałbym kawałek duszy, ciała
+      Ciała i duszy, aby tylko móc usłyszeć jej głos
+      Hmmm, usłyszeć jej głos
+    chords: |-
+      D G h A
+      D G h A
+      D G h A D G
+      h A D
+    shift: false
+  - text: |-
+      O taką małą i powalczyć by się chciało
+      Bo taka mała i tak bardzo się wszystkiego bała
+      Bała się złego i dobrego i w tym był jej wdzięk
+      Hmmm, i w tym był jej wdzięk
+    chords: |-
+      D G h A
+      D G h A
+      D G h A D G
+      h A D
+    shift: false
+  - text: |-
+      Z taką mała spędzić życie by się chciało
+      Dla takiej małej suknie broszki kwiaty szale
+      Szale i kwiaty, dom na raty, a w nim dzieciaków tłum
+      Hmmm, dzieciaków tłum
+    chords: |-
+      D G h A
+      D G h A
+      D G h A D G
+      h A D
+    shift: false
+  - text: |-
+      Hej Ty mała bardzo mi się spodobałaś
+      Dla Ciebie mała oddałbym kawałek duszy, ciała
+      Ciała i duszy, lecz na razie wybacz muszę już iść
+      Hmmm, muszę już iść
+    chords: |-
+      D G h A
+      D G h A
+      D G h A D G
+      h A D
+    shift: false

@@ -1,0 +1,122 @@
+id: o!_pozegnalny_wieczor@cisza_jak_ta
+title: Pożegnalny wieczór
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Cisza jak ta
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HuSPlnGDuus
+add_pers:
+  - person:
+      name: Julia Grodzka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: grodzka.julia@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Tak trudno nam powiedzieć dosć
+    I inna miłość przeczuć
+    Jest cisza jako trzeci gość
+    W nasz pożegnalny wieczór
+    Tak trudno nam powiedzieć dosć
+    I inna miłość przeczuć
+    Jest cisza jako trzeci gość
+    W nasz pożegnalny wieczór
+  chords: |-
+    e h
+    D e
+    e h
+    D e
+    C G
+    h e
+    e a
+    D e
+    e a D e
+    e a D
+  shift: true
+parts:
+  - text: |-
+      Dziękuję Ci za wszystko to
+      Tragiczne i zabawne
+      Co nam kazało ściszać głos
+      I mówić sobie prawdę
+      Albo nie mówić nic
+      W południa najleniwsze
+      Dziękuję Ci za wszystkie dni
+      Od innych dni szczęśliwsze
+      Dziękuję Ci za wszystkie dni
+      Od innych dni szczęśliwsze
+    chords: |-
+      e a
+      D e
+      e a
+      D G
+      C G
+      h e
+      e a
+      D e
+      e a
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziękuję Ci, napijmy się
+      Za wszystko, co nas spotka
+      Aby zły los ominął Cię
+      I melancholii otchłań
+      Już nie zazdroszczę wcale tej
+      Która na ciebie czeka
+      Napijmy się będzie nam lżej
+      Spójrz wino się uśmiecha
+      Napijmy się będzie nam lżej
+      Spójrz wino się uśmiecha
+    chords: |-
+      e a
+      D e
+      e a
+      D G
+      C G
+      h e
+      e a
+      D e
+      e a
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Rozumiem ja nie jestem tą
+      Potrzebną nade wszystko
+      Wiem ona czeka, niech poczeka
+      Koniec wieczoru blisko
+      Rozumiem zdajesz się na wiatr
+      Do nowych portów płyniesz
+      Napijmy się do dna do dna
+      Niczemu nikt nie winien
+      Napijmy się do dna do dna
+      Niczemu nikt nie winien
+    chords: |-
+      e a
+      D e
+      e a
+      D G
+      C G
+      h e
+      e a
+      D e
+      e a
+      D e
+    shift: false
+  - refren: 1

@@ -1,0 +1,92 @@
+id: o!_wloczykije_stare_busole@imakefunnylevel
+title: Włóczykije (Stare Busole)
+hid_titles: []
+text_authors:
+  - ImakeFunnyLevel
+composers:
+  - ImakeFunnyLevel
+performers:
+  - ImakeFunnyLevel
+release_date: "2025-11-21T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: FeiOqIr7OYE
+add_pers:
+  - person:
+      name: Miłosz Szymański
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: miloszszymanski38@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: miloszszymanski38@gmail.com
+  contribution_date: "2025-12-22T13:29:15.439"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    A w plecaku sny
+    I sekrety dni
+
+
+    Włóczykije
+    Gdzie nas wiatr poniesie
+    Pod gwiazdami
+    W deszczu
+    W lesie
+    Każda chwila jak płomień w d łoniach
+    Niechaj echo niesie po stronach
+  chords: |-
+    G a
+    F G
+    G a
+    F G
+    F G C a
+    F G C A
+    F G C a
+    F G C A
+    F G C a
+    F G C A
+    F G C a
+  shift: true
+parts:
+  - text: |-
+      Na ścieżkach cichych
+      Gdzie czas wolniej płynie
+      Ślady stóp naszych
+      Wśród traw i kamieni
+      Księżyc nas wita
+      Gdy noc już się zbliża
+      Milczenie krzyczy
+      Lecz nikt go nie słyszał
+    chords: |-
+      C G
+      C G
+      a F G
+      a F G
+      C G
+      C G
+      a F
+      a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Poranna rosa na butach osiada
+      Zamglony światło
+      Świt prawdę układa
+      W listach wiatru odpowiedzi szukamy
+      Czy znajdzie nas ktoś
+      Czy my odnajdziemy
+    chords: |-
+      a F
+      C G a
+      C G a
+      F G
+      C G
+      C G
+    shift: false
+  - refren: 2

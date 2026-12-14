@@ -1,0 +1,115 @@
+id: o!_dlonie@majka_jezowska
+title: Dłonie
+hid_titles: []
+text_authors:
+  - Jacek Cygan
+composers: []
+performers:
+  - Majka Jeżowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tcI6L8YuSAA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Na raz, na dwa
+    Świat za uszy dziś złap
+    Ty w przód jak żółw
+    On rakietą ucieka
+
+    Na raz, na dwa
+    Dość już tego człap, człap
+    Więc weź się w garść
+    Ramion bramą wybiegnij w świat
+  chords: |-
+    D A
+    D G
+    A D
+    D A
+
+    D A
+    D G
+    A D
+    D A
+  shift: true
+parts:
+  - text: |-
+      Morze szumi w muszelkach dłoni Twych
+      Podnieś dłonie do ucha i słuchaj
+      Morze snuje opowieść o ludziach złych
+      Oczy ich są fałszywe a pięści chciwe
+      A przecież dłonie mogą prawdę nieść
+      I pomóc zawsze kiedy bywa źle
+    chords: |-
+      D A
+      G A
+      D A
+      G A h7
+      e G A
+      e G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Los nam opisze na dłoniach drogi swe
+      Otwórz tę mapę życia i czytaj
+      Są tam rzeki przyjaźni i mosty serc
+      Są doliny cierpienia i wzgórza cienia
+      Te same dłonie pielęgnują broń
+      Te same biegną na spotkanie łzom
+    chords: |-
+      D A
+      G A
+      D A
+      G A h7
+      e G A
+      e G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Mamo, weź mnie za rękę i prowadź mnie
+      Ja prowadzę za ręce me lalki
+      Mamo, czemu z piosenką się żyje lżej
+      Może nuty nas niosą jak radość wiosną
+      Gdy nasze głosy w jeden splotą się
+      To nawet lalkom wtedy żyć się chce
+    chords: |-
+      D A
+      G A
+      D A
+      G A h7
+      e G A
+      e G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Stań z nami (stań z nami)
+      Niech wspólny głos
+      Chmury rozproszy w krąg
+      Stań z nami (stań z nami)
+      Nie przejdzie zło
+      Przez pięciolinię rąk
+      Stań z nami (stań z nami)
+      Odmierzaj takt
+    chords: |-
+      G
+      A
+      D
+      G
+      D
+      D G
+      A
+      D
+    shift: false

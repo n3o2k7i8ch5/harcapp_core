@@ -1,0 +1,164 @@
+id: o!_poranek@jacek_kaczmarski&zbigniew_lapinski&przemyslaw_gintrowski
+title: Poranek
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Zbigniew Łapiński
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+  - Przemysław Gintrowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: AhziNeu_c0w
+add_pers:
+  - person:
+      name: Wojciech Soból
+      rankHarc: null
+      rankInstr: null
+      druzyna: "7MDH \"Wypustki\" im. Kazimierza Sobolewskiego"
+      srodowisko:
+        hufiecSlug: myslenice
+      comment: null
+    email_ref: wojtech08@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: wojtech08@gmail.com
+  contribution_date: "2026-07-12T22:33:30.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+parts:
+  - text: |-
+      Słońce wstaje złocą się gnojówki
+      W rosy mgle ogródki i dachówki
+      Pies przeciąga się w nastroju pieskim
+      Pijak w rowie budzi się bez kieski
+      Galant oknem zgrabnie się wymyka
+      Dmucha w żar uczeń czarnoksiężnika
+      Szewc wystawia warsztat na podwórze
+      Kroi nożem stopę w twardej skórze
+    chords: |-
+      D
+      D
+      D
+      D
+      D
+      D
+      G Fis h
+      e e7 A
+    shift: false
+  - text: |-
+      Stuk puk stuk puk
+      Byleby biedy nie wpuścić za próg
+      Zrobię wszystko co będę mógł
+      Stuk puk
+      Stuk puk
+    chords: |-
+      D A D A
+      D A D A
+      G A Fis h
+      e7 e
+      G A
+      G A7 D
+    shift: true
+  - text: |-
+      Na zapleczu szynku huczą beczki
+      U rzeźnika pierwszy krzyk owieczki
+      Nad stolarnią dym z wczorajszych wiórów
+      W refektarzu ranna próba chóru
+      Chleba zapach bucha z drzwi piekarza
+      Po judaszach zorza się rozjarza
+      Widać z wieży jak w podmiejskie pola
+      Idą żeńcy z sierpami u kolan
+    chords: |-
+      D G D
+      D G D
+      g6
+      g6 A G A
+      D G D
+      D G D
+      G A Fis h
+      e e7 A
+    shift: false
+  - text: |-
+      Siuch ciach siuch ciach
+      Byleby głodu nie groził strach
+      Trud całodzienny to spokój w snach
+      Siuch ciach
+      Siuch ciach
+    chords: |-
+      d A d A
+      d A d A
+      g A d
+      g g6
+      g A
+      g A7 D
+    shift: true
+  - text: |-
+      Wybiegają dzieci z bram podwórek
+      Żeby pierwszą z kolan zedrzeć skórę
+      Stróż opędza od nich się zawzięcie
+      Sprząta rynek po wczorajszym święcie
+      Rynsztokami płynie złota piana
+      Złocą się owoce na straganach
+      Sznura skrzyp i jęk na wszystkie strony
+      To Dzień Boży obwieszczają dzwony
+    chords: |-
+      D G D
+      D G D
+      g6
+      g6 A
+      D G D
+      D G D
+      G A Fis h
+      e A
+    shift: false
+  - text: |-
+      Ding dong ding dong
+      Byle by żywych nie wypuścić z rąk
+      Strasząc ich wizją piekielnych mąk
+      Ding dong
+      Ding dong
+    chords: |-
+      D A D A
+      D A D A
+      G A Fis h
+      e7 e
+      G A
+      G A7 D
+    shift: true
+  - text: |-
+      Sąd się jawny zaczął na Ratuszu
+      Pokrzywdzonym i wykorzystanym
+      Sprawiedliwość doda animuszu
+      Zadowoli wszystkie wolne stany
+      Po to przecież była rewolucja
+      Będzie wyrok może egzekucja
+      Pysznie uczestniczyć w epopejach
+      Jest nadzieja dla nas jest nadzieja
+    chords: |-
+      D G D
+      D G D
+      g6
+      g6 A
+      G D
+      e D
+      G A Fis h
+      e A
+    shift: false
+  - text: |-
+      Chrup chrup chrup chrup
+      Byle mieć komu wykopać grób
+      By się wśród żywych nie pętał trup
+      Chrup chrup
+      Chrup chrup
+    chords: |-
+      D A D A
+      D A D A
+      G A Fis h
+      e7 e
+      G A
+      G A7 D
+    shift: true

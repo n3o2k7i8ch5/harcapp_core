@@ -1,0 +1,150 @@
+id: o!_przy_kominku@leonard_luther
+title: Przy kominku
+hid_titles: []
+text_authors:
+  - A. Bacińska
+composers:
+  - Leonard Luther
+performers:
+  - Leonard Luther
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ybI9HmBZnwA
+add_pers:
+  - person:
+      name: Łucja Ślazyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: podstawczak0@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Z wiary kruchej, Panie
+      Jak słomiany ogień
+      Twemu tułaczowi
+      Zbuduj dom przydrożny
+      Nogi obolałe
+      Nie chcą dłużej nosić
+      Po gościńcach obcych
+      Po skrzekliwych dworcach
+    chords: |-
+      F G C e
+      a F E
+      a G C e
+      a F E
+      F E F E
+      F G a G
+      C G a e
+      F G C e a
+    shift: false
+  - text: |-
+      W moim domu jasnym
+      Jak gronowe wino
+      Będę mieszkał, Panie
+      Z Tobą i z dziewczyną
+    chords: |-
+      C G G a
+      F G a
+      F G C e
+      a F G a
+    shift: false
+  - text: |-
+      A gdy dom nasz stanie
+      U korzeni sosny
+      Będziemy czekali
+      Na nadejście wiosny
+    chords: |-
+      a G C e
+      a F E
+      F E F E
+      F G a G
+    shift: false
+  - text: |-
+      I na dni wiosenne
+      Jak majowe wino
+      Będę czekał, Panie
+      Z Tobą i z dziewczyną
+    chords: |-
+      C G G a
+      F G a
+      F G C e
+      a F G a
+    shift: false
+  - text: |-
+      Przodków obyczajem
+      Przy kominku ciepłym
+      Powiesimy szable
+      Ogrzejemy ręce
+    chords: |-
+      a G C e
+      a F E
+      F E F E
+      F G a G
+    shift: false
+  - text: |-
+      Przy kominku ciepłym
+      Jak podgrzane wino
+      Będę siedział, Panie
+      Z Tobą i z dziewczyną
+    chords: |-
+      C G G a
+      F G a
+      F G C e
+      a F G a
+    shift: false
+  - text: |-
+      Płomień nas ogranie
+      Wedrze się do wnętrza
+      Otworzymy okna
+      Otworzymy serca
+    chords: |-
+      a G C e
+      a F E
+      F E F E
+      F G a G
+    shift: false
+  - text: |-
+      Z grzechów gorzkich
+      Cierpkich jak głogowe wino
+      Będę się spowiadał
+      Z Tobą i z dziewczyną
+    chords: |-
+      C G G a
+      F G a
+      F G C e
+      a F G a
+    shift: false
+  - text: |-
+      A gdy nas wytropi
+      Czas jak pies zazdrosny
+      Spakujemy rzeczy
+      Do ostatniej drogi
+    chords: |-
+      a G C e
+      a F E
+      F E F E
+      F G a G
+    shift: false
+  - text: |-
+      Tam do domu wiecznego
+      Jak najstarsze wino
+      Będę szedł znów, Panie
+      Z Tobą i z dziewczyną
+    chords: |-
+      C G G a
+      F G a
+      F G C e
+      a F G a
+    shift: false

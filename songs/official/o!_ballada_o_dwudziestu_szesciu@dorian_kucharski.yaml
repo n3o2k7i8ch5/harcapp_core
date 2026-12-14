@@ -1,0 +1,375 @@
+id: o!_ballada_o_dwudziestu_szesciu@dorian_kucharski
+title: Ballada o dwudziestu sześciu
+hid_titles: []
+text_authors:
+  - Sergiusz Jesienin
+composers:
+  - Dorian Kucharski
+performers:
+  - Dorian Kucharski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5ExwEAUfJPo"
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-03-09T20:16:25.424"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Noc, jak dynię
+    Księżyc toczy
+    Morze, zda się
+    Na brzeg skoczy
+    Oto w taką noc
+    Mgłą zasnutą
+    Rozstrzelał ich
+    Angielski pluton
+
+    Komunizm -
+    Wolności sztandar
+    Lud jak wicher, co złe
+    Zgarnia
+    Przeciw carstwu w jednym
+    Rzędzie
+    Chłop, robotnik
+    Powstał wszędzie
+    A tam w Rosji
+    Biczem był
+    Na pańskie głowy
+    Iljicz
+    Ojciec nasz surowy
+    A na wschodzie
+    Krąży gdzieś
+    O 26-ciu
+    Wieść
+    O 26-ciu
+    Wieść
+  chords: |-
+    a
+    F
+    G
+    C e
+    a
+    F
+    G
+    C e
+
+    a
+    F
+    G C
+    e
+    a F
+
+    G
+    C e
+    a
+    F
+    G C
+    e
+    a F
+    G
+    C e
+    a F
+
+    G C
+    e
+  shift: true
+parts:
+  - text: |-
+      Śpiewaj pieśń, poeto
+      Śpiewaj
+      Perkal nieba swój błękit
+      Rozlewa
+      Morze także grzmi
+      Pieśnią
+      Było ich
+      26-ciu
+      26-ciu ich było
+      26-ciu
+      Piachu, wichry, w grób
+      Nie noście
+      Nie zapomni nikt
+      Ich śmierci
+      Na dwóchsetnej
+      Wiorście
+      Mgła tam hula w morzu
+      Trzasku
+      Patrz, Szaumian powstaje
+      Z piasku
+      Nad pustynią brzęk kościsty
+      Dzwoni
+      Lecz 50 jeszcze
+      Dłoni
+      Wznosi się spod siwej
+      Pleśni
+      26-ciu ich było, 26-ciu
+      Temu postrzał pierś
+      Temu bok rozorał
+      Powiadają
+      Nam do Baku pora -
+      Zobaczymy
+      Póki mgła, o świcie
+      Jakie wiedzie Azerbejdżan życie
+    chords: |-
+      a C
+
+      e a
+
+      a C
+
+      e a
+
+      a C
+      e a
+      a C
+
+      e a
+
+      a C
+
+      e a
+
+      a C
+
+      e a
+
+      a C
+
+      e a
+
+      a C e a
+      a C
+
+      e a
+
+      a C
+
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      18-go roku
+      Wciąż jeszcze
+      Pamiętamy
+      Dni złowieszcze
+      Wtedy burżuje
+      Wszystkich krain
+      Azerbejdżan
+      Ostrzeliwali
+
+      Wtedy było źle
+      Z komuną
+      Nie wytrzymał kraj
+      I runął
+      Najsmutniejsze wieści
+      Wschód
+      O 26-ciu
+      Niósł
+
+      W piach, co jak wosk płonący
+      Cichł
+      Za Krasnowodzk
+      Zwieźli ich
+      Kto miał szablą bok
+      Otwarty -
+      Wszystkich kładli na piach
+      Martwy
+
+      26-ciu ich było
+      26-ciu
+      Piachu, wichry, w grób
+      Nie noście
+      Nie zapomni nikt
+      Ich śmierci
+      Na dwóchsetnej siódmej
+      Wiorście
+
+      Mgła tam hula w morza
+      Trzasku
+      Patrz, Szaumian powstaje
+      Z piasku
+      Nad pustynią brzęk kościsty
+      Dzwoni
+      Lecz 50 jeszcze
+      Dłoni
+      Wznosi się spod siwej
+      Pleśni
+      26-ciu ich było
+      26-ciu
+
+
+      Noc się dzisiaj w biel
+      Przemieni
+      Nad Baku
+      26 cieni
+      Cieni tych
+      26
+      O nich jest nasz ból
+      I pieśń
+
+      To nie mgła, nie wiatr
+      Opada
+      Słyszysz, jak Szaumian
+      Powiada
+      Dżaparidze
+      Czyżbym oślepł
+      Popatrz tylko
+      Robotnicy idą po chleb
+      Nafta - jak krew
+      Z ziemi boku
+      Parowozy, statki
+      Wokół
+      A we wszystkie okręty
+      W pojazdy
+      Wbita czerwień naszej
+      Gwiazdy
+
+      Dżaparidze w odpowiedzi
+      O, tak jest
+      To przyjemna bardzo
+      Wieść
+      Widać mocno lud
+      Od razu
+      Dzierży
+      Pierścień Kaukazu
+    chords: |-
+      a C
+
+      e
+      a
+      a
+      C
+      e
+      a
+
+      a C
+
+      e a
+
+      a C
+
+      e a
+
+
+      a C
+
+      e
+      a
+      a
+      C
+      e a
+
+
+      a C
+      e a
+      a C
+
+      e a
+
+      a C
+
+
+      e a
+
+      a C
+
+      e a
+
+      a
+      C
+      e a
+
+      a C
+      e a
+
+
+      a C
+
+      e
+      a
+      a
+      C
+      e a
+
+
+      a C
+
+      e a
+
+      a
+      C
+      e
+      a
+      a
+      C
+      e a
+
+      a C
+
+      e a
+
+
+      a C
+      e
+      a
+
+      a C
+
+      e
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Światło niebios granatowe
+      Granatowe
+      I cienie najdroższe
+      Już kończą rozmowę
+      Ten z postrzałem piersi
+      Ten skroni
+      Ku Achcz-Kujmie
+      Ich powrotny szlak dzwoni
+
+      Śpiewaj pieśń, poeto
+      Śpiewaj
+      Perkal nieba swój błękit
+      Rozlewa
+      Morze także grzmi
+      Pieśnią -
+      Było ich
+      26-ciu
+    chords: |-
+      a C
+
+      e
+      a
+      a C
+
+      e
+      a
+
+      a C
+
+      e a
+
+      a C
+
+      e
+      a
+    shift: false

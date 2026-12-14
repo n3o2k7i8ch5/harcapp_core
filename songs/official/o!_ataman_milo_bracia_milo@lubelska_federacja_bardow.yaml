@@ -1,0 +1,103 @@
+id: o!_ataman_milo_bracia_milo@lubelska_federacja_bardow
+title: Ataman (Miło bracia, miło)
+hid_titles: []
+text_authors:
+  - Tradycyjna pieśń kozacka
+  - "tłumaczenie: Jan Kondrak"
+composers:
+  - Tradycyjna pieśń kozacka
+performers:
+  - Lubelska Federacja Bardów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: X6iz0VTa55A
+add_pers:
+  - person:
+      name: wyw. Adam Kołada
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: adamkolada8@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: adamkolada8@gmail.com
+  contribution_date: "2025-12-10T21:26:53.256"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Ludowe"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+refren:
+  text: |-
+    Miło bracia, miło
+    Miło bracia żyć
+    Z naszym atamanem
+    Nie ma co się martwić nic
+  chords: |-
+    a d
+    G C
+    G G7
+    C E7
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      a d
+      G C
+      G G
+      C E
+    shift: false
+  - text: |-
+      Jak do groźnej rzeki precz Kozacy pchnęli
+      Precz Kozacy pchnęli sto tysięcy koni w cwał
+      I pokryły pola, i pokryły brzegi
+      Setki porąbanych i poprzestrzelanych ciał
+    chords: |-
+      a d E7 a
+      G G7 C E7
+      a d G C
+      G G7 C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ataman wie dobrze i wybiera mądrze
+      Szwadronami w konie, zapomnieli o mnie wnet
+      Mają przydział doli, tej kozackiej woli
+      Mnie pylista ziemia, rozpalony gorzki step
+    chords: |-
+      a d E7 a
+      G G7 C E7
+      a d G C
+      G G7 C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ech ta pierwsza kula, ech ta pierwsza kula
+      Ech ta pierwsza kula, koń się o nią potknął sam
+      Ech ta druga kula, ech ta druga kula
+      Ech ta druga kula, co ją w sercu nosić mam
+    chords: |-
+      a d E7 a
+      G G7 C E7
+      a d G C
+      G G7 C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Żonka się posmuci, za koleżką rzuci
+      Za innego pójdzie, pamięć o mnie przyćmi dal
+      Tej wolności szkoda gdy już się po niej rzeka szkli
+      Szkoda ostrej szabli, bułanego konia żal
+    chords: |-
+      a d E7 a
+      G G7 C E7
+      a d G C
+      G G7 C E7
+    shift: false
+  - refren: 1

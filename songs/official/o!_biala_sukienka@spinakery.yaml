@@ -1,0 +1,82 @@
+id: o!_biala_sukienka@spinakery
+title: Biała sukienka
+hid_titles: []
+text_authors:
+  - Michał Kowalczyk
+composers: []
+performers:
+  - Spinakery
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hRQJZiyGSrk
+add_pers:
+  - person:
+      name: Kamil Gurnik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kamilgurnik@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    I ona taka w tej białej sukience
+    Jak piękny ptak, który zapiera w piersi dech
+    Chwyciłem mocno jej obie ręce
+    Oczarowany zasłuchany w słodki śmiech
+    I cała w żaglach jak w białej sukience
+    Jak piękny ptak, który zapiera w piersi dech
+    Chwyciłem mocno ster w obie ręce
+    I żeglowałem zasłuchany w fali śpiew
+  chords: |-
+    C G
+    C F C
+    C G C F
+    C a D7 a G
+    C G
+    C F C
+    C G C F
+    C G C e7
+  shift: true
+parts:
+  - text: |-
+      Czasami, gdy mam chandrę i jestem sam
+      Kieruje wzrok za okno wysoko tam
+      Gdzie nad dachami domów i noc, i dniem
+      Nadpływa kołysząca marzeniem snem
+    chords: |-
+      a e F C
+      a e F G C
+      E a D D7 G
+      a e F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Wspomnienia przemijają a w sercu żal
+      Wciąż w łajbę się przemienia dziewczęcy czar
+      Jeżeli mi nie wierzysz to gnaj co tchu
+      Tam z kei możesz ujrzeć coś z mego snu
+    chords: |-
+      a e F C
+      a e F C
+      E a D D7 G
+      a e F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wiem czy jeszcze kiedyś zobaczę ją
+      Czy tylko w moich myślach jej oczy lśnią
+      Gdy pochylona ostro do wiatru szła
+      Znowu się przeplatają obrazy dwa
+    chords: |-
+      a e F C
+      a e F C
+      E a D D7 G
+      a e F G C
+    shift: false
+  - refren: 1

@@ -1,0 +1,75 @@
+id: o!_jak_wiatr
+title: Jak wiatr
+hid_titles: []
+text_authors:
+  - Tomek Jarmużewski
+composers: []
+performers:
+  - Pelton
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DFE2PmAXphY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Ponad górami słońce i wszystko proste tak
+    Cały światem jestem, mną cały świat
+    Wiary tyle i nadziei mam
+    Mogę być, jak wiatr, mogę być jak wiatr
+  chords: |-
+    h A G D
+    h A fis G A h
+    A G D
+    e G A
+  shift: true
+parts:
+  - text: |-
+      Rozhulanych liści pora, sinych traw skulony łan
+      Niebem burych chmur kołtuny, po horyzont strat i skarg
+      Wiatr próbuje smagać twarz, łzy wyciskać, siły kraść
+      Ty, promieniu, któryś ponad, drogę wskaż
+    chords: |-
+      G D
+      G D
+      e D
+      A G
+    shift: false
+  - text: |-
+      	Aż nad górami słońce i wszystko proste tak
+      	Nagle światem jestem, mną cały świat
+      	Wiary tyle i nadziei mam
+      	Mogę być, jak wiatr, mogę być jak wiatr
+    chords: |-
+      h A G D
+      h A fis G A h
+      A G D
+      e G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Dobrym mrozem skuty w skałę bezcielesny błota łan
+      A skrzypiące pod nogami melancholie – małe tak
+      Po jeziorze śniegu iść, nie sięgnąć nigdy dna
+      I pogodę nieść tam, gdzie mrok i mgła
+    chords: |-
+      G D
+      G D
+      e D
+      A G
+    shift: false
+  - refren: 1

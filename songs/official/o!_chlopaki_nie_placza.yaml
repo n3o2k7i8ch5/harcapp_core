@@ -1,0 +1,128 @@
+id: o!_chlopaki_nie_placza
+title: Chłopaki nie płaczą
+hid_titles: []
+text_authors:
+  - Zygmunt (Muniek) Staszczyk
+composers: []
+performers:
+  - T.Love
+release_date: "1997-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: huyvQxubocQ
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Ale nie bój nic - minie jakiś czas
+    Poczuj chłodny świt, wszystko przejdzie ci
+
+    Uuu, chłopaki
+    Uuu, nie płaczą
+
+    Uuu, chłopaki
+    Uuu, nie płaczą
+
+    Nie nie nie
+    Nie nie nie
+  chords: |-
+    g A a H
+    e A e A
+
+    D G
+    D G
+
+    e A
+    e A
+
+    h B
+    D E
+    G A h
+  shift: true
+parts:
+  - text: |-
+      U u u
+      U u u
+      U u u
+      U u u
+    chords: |-
+      D G
+      D G
+      e A
+      e A
+    shift: false
+  - text: |-
+      Mówisz życie jak cukierek
+      Gorzkie jest czasami
+      Mówisz panna zostawiła
+      Kumple dawno cię olali
+    chords: |-
+      D h
+      D h A
+      D h
+      D h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie masz kaski - odpuść sobie
+      Jutro przecież też jest dzień
+      Może kiedyś ci pomogę
+      Może ty nie wystawisz mnie
+    chords: |-
+      D h
+      D h A
+      D h
+      D h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Mówisz życie jak cukierek
+      Gorzkie jest czasami
+      Mówisz panna zostawiła
+      Kumple dawno cię olali
+      Ale nie bój nic - minie jakiś czas
+      Poczuj chłodny świt, wszystko przejdzie ci
+    chords: |-
+      D h
+      D h A
+      D h
+      D h A
+      g A a H
+      e A e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie masz kaski - odpuść sobie
+      Jutro przecież też jest dzień
+      Może kiedyś ci pomogę
+      Może ty nie wystawisz mnie
+    chords: |-
+      D G
+      D G
+      e A
+      e A
+    shift: false
+  - refren: 1
+  - text: |-
+      La la la la la la la
+      La la la la la la la
+      La la la la la la la
+      La la la la la la la
+    chords: |-
+      D G
+      D G
+      e A
+      e A
+    shift: false

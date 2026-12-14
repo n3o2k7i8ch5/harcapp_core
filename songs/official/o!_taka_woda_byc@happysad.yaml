@@ -1,0 +1,113 @@
+id: o!_taka_woda_byc@happysad
+title: Taką wodą być
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Happysad
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Weronika Iwaniszyn
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wera.iw03@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I taką wodą być
+    A nie tą co żałośnie całą noc tłucze
+    Się po oknie
+    Wczoraj, wczoraj
+  chords: |-
+    e
+    C D
+    G
+    a H7 e
+  shift: true
+parts:
+  - text: |-
+      Taką wodą być
+      Co otuli ciebie całą
+      Ogrzeje ciało, zmyje resztki parszywego dnia
+      I uspokoi każdy nerw
+      Zabawnie pomarszczy dłonie
+      A kiedy zaśniesz, wiernie będzie przy
+      Twym łóżku stać
+    chords: |-
+      G
+      e
+      C D G
+      G
+      e
+      C D
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      I taką wodą być
+      Co nawilży twoje wargi
+      Uwolni kąciki ust gdy przyłożysz je do
+      Szklanki
+      I czarną kawę zmieni w płyn
+      Kiedy dni skute lodem
+      A kiedy z nieba poleje się żar
+      Poczęstuje chłodem
+    chords: |-
+      G
+      e
+      C D
+      G
+      G
+      e
+      C D
+      G
+    shift: false
+  - text: |-
+      I taką wodą być
+      A nie ta co żałośnie całą noc w gardle
+      Pali ogniem
+      Wczoraj, wczoraj
+      Nie liczy się
+      Bo wczoraj
+      Bo wczoraj
+    chords: |-
+      e
+      C D
+      G
+      a H7
+      e
+      a
+      a7
+    shift: false
+  - text: |-
+      I taką wodą być
+      A nie ta co żałośnie całą noc w gardle
+      Pali ogniem
+      Wczoraj, wczoraj
+      Nie liczy się
+      Bo wczoraj
+      Bo wczoraj nie było nie
+    chords: |-
+      e
+      C D
+      G
+      a H7
+      e
+      a
+      a7 e
+      G
+      e
+      C D G
+    shift: false

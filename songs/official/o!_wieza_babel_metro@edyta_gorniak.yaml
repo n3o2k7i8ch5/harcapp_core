@@ -1,0 +1,143 @@
+id: o!_wieza_babel_metro@edyta_gorniak
+title: Wieża Babel
+hid_titles: []
+text_authors:
+  - Agnieszka Osiecka
+composers:
+  - Janusz Stokłosa
+performers:
+  - Edyta Górniak
+release_date: "1991-01-30T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rP_0mZo4RBI
+add_pers:
+  - person:
+      name: Hugs Z
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hugozas10@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Wybudujemy wieżę
+    Wierzę, wierzę, wierzę
+    Choć różne słowa, różny kolor skór
+    Byle się tylko znaleźć w pozaziemskiej sferze
+    Gdzie szczyty gór, gdzie pośród chmur
+    Można się z Bogiem samym oko w oko zmierzyć
+    Schody do raju
+    Kain chciał tam być i Abel
+    Ludzie bez krajów
+    Bezimienni konstruktorzy wieży Babel
+  chords: |-
+    C D
+    h e7
+    a D4 H7 E7
+    C D h e
+    G C G
+    a7 D G G7
+    C H7
+    G H7
+    C G
+    a D G C e
+  shift: true
+parts:
+  - text: |-
+      Ten punkt na ziemi wyznaczyli razem
+      Było ich tylu, że nie zliczył chyba nikt
+      Niech stanie wieża - piramida marzeń
+      Pomyślał ktoś, a potem ciszę przeciął krzyk
+    chords: |-
+      e G7 C
+      a C F
+      d F B
+      G e7 A
+    shift: false
+  - refren: 1
+  - text: |-
+      Żyjemy teraz w różnych stronach ziemi
+      Swój środek świata już gdzie indziej każdy ma
+      Lecz wieża Babel zawsze jest marzeniem
+      Wysoka tak, że w naszych snach dotyka gwiazd
+    chords: |-
+      e G7 C
+      a C F
+      d F B
+      G e7 A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak nomadowie bez krajów i korzeni
+      Szukamy Ciebie w katakumbach wielkich miast
+      Tam wieży Babel odnajdziemy cienie
+      W podziemiach metra potrafimy dotknąć gwiazd
+    chords: |-
+      e G7 C
+      a C F
+      d F B
+      G e7 A
+    shift: false
+  - text: |-
+      Wybudujemy wieżę
+      Wierzę, wierzę, wierzę
+      Spełnionych marzeń napiszemy wzór
+      Bo odliczanie zawsze kończy się na zerze
+      Nad szczyty gór, powyżej chmur
+      Unieść się w kosmos nie jest trudno w naszej erze
+      Wybudujemy wieżę
+      Wierzę, wierzę, wierzę
+      Spełnionych marzeń napiszemy wzór
+      Bo odliczanie zawsze kończy się na zerze
+      Nad szczyty gór, powyżej chmur
+      Unieść się w kosmos nie jest trudno w naszej erze
+    chords: |-
+      C D
+      h e7
+      a D4 H7 E7
+      C D h e
+      G C G
+      a7 D G G7
+      C D
+      h e7
+      a D4 H7 E7
+      C D h e
+      G C G
+      a7 D G G7
+    shift: false
+  - text: |-
+      Schody do raju
+      Kain chciał tam być i Abel
+      Ludzie bez krajów
+      Bezimienni konstruktorzy wieży
+    chords: |-
+      C H7
+      G H7
+      C G
+      a D G C e
+    shift: false
+  - text: |-
+      Wybudujemy wieżę
+      Wierzę, wierzę, wierzę
+      Choć różne słowa, różny kolor skór
+      Na horyzoncie nieba w pozaziemskiej sferze
+      Nad pasmem gór, gdzieś pośród chmur
+      On nas usłyszy gdy powiemy słowo
+      WIERZĘ
+    chords: |-
+      C D
+      h e7
+      a D4 H7 E7
+      C D h e
+      G C G
+      A D
+      E
+    shift: false

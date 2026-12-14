@@ -1,0 +1,103 @@
+id: o!_a_ona_cicha@stare_dobre_malzenstwo
+title: A ona cicha
+hid_titles: []
+text_authors:
+  - Jan Rybowicz
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JBiJoC0so6A
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      A ona cicha jak zmierzchanie
+      Snuje się wiotko przez pokoje
+      Wargi różowe ma, wilgotne
+      Jej twarz pochłania całe światło
+
+      Hiszpańskie włosy, oczy szklane
+      A ciało to bułeczka ciepła
+      Czasami uśmiech mi przesyła
+      A wtedy staje w biegu serce
+    chords: |-
+      A E fis D
+      A E A
+      A E fis D
+      A E D
+
+      A E fis D
+      A D E
+      A E fis D
+      A E D
+    shift: false
+  - text: |-
+      Jest niepozorna, jakby wcale
+      Wypełnia pustkę jednocześnie
+      Przyzwać ją można jak wspomnienie
+      Dobre wspomnienie, dobrych dni
+    chords: |-
+      E D A
+      E D A E
+      A D A E
+      D E A
+    shift: true
+  - text: |-
+      Potem zapomnieć, potem schować
+      By móc wydobyć w każdej chwili
+      Jak dobry wiersz, który jest w książce
+      W mojej biblioteczce
+
+      A nocą znów zasłania się snem
+      Jest niewidoczna, aż do dnia
+      Ale dzień wstaje, ona z nim
+      I jest w nim, aż do nocy znów
+    chords: |-
+      A E fis D
+      A E A
+      A E fis D
+      A E D
+
+      A E fis D
+      A D E
+      A E fis D
+      A E D
+    shift: false
+  - text: |-
+      W mych snach jej nie ma
+      Czemu, nie wiem
+      Może dlatego nie chce być
+      By nie przeszkadzać. Cicha tak
+
+      Jest niepozorna, jakby wcale
+      Wypełnia pustkę jednocześnie
+      Przyzwać ją można jak wspomnienie
+      Dobre wspomnienie, dobrych dni
+    chords: |-
+      E D A
+      E D A E
+      A D A E
+      D E A
+
+      E D A
+      E D A E
+      A D A E
+      D E A
+    shift: true

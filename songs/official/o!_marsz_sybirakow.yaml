@@ -1,0 +1,116 @@
+id: o!_marsz_sybirakow
+title: Marsz Sybiraków
+hid_titles:
+  - Hymn Sybiraków
+text_authors:
+  - Marian Jonkajtys
+composers:
+  - Czesław Majewski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pNS63CVU-QQ
+add_pers:
+  - person:
+      name: Szymon Padok
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: abeber444@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+parts:
+  - text: |-
+      Z miast kresowych, wschodnich osad i wsi
+      Z rezydencji, białych dworków i chat
+      Myśmy wciąż do Niepodległej szli
+      Szli z uporem, ponad dwieście lat!
+    chords: |-
+      e a e
+      e D G
+      a D G
+      a H7 e
+    shift: false
+  - text: |-
+      Wydłużyli drogę carscy kaci
+      Przez Syberię wiódł najkrótszy szlak
+      I w kajdanach szli Konfederaci
+      Mogiłami znacząc polski trakt
+    chords: |-
+      e a e
+      e D G
+      a D G
+      a H7 e
+    shift: false
+  - text: |-
+      Z Insurekcji Kościuszkowskiej, z powstań dwóch
+      Szkół, barykad Warszawy i Łodzi
+      Konradowski unosił się duch
+      I nam w marszu do Polski przewodził
+    chords: |-
+      e D e
+      e D G
+      e7 E7 a
+      C D H7
+    shift: false
+  - text: |-
+      A myśmy szli i szli dziesiątkowani!
+      Przez tajgę, stepy plątaniną dróg!
+      A myśmy szli i szli niepokonani!
+      Aż Cud nad Wisłą darował nam Bóg!
+    chords: |-
+      a e
+      a e
+      a D G
+      H7 a H7
+    shift: false
+  - text: |-
+      Z miast kresowych, wschodnich osad i wsi
+      Szkół, urzędów i kamienic i chat
+      Myśmy znów do Niepodległej szli
+      Jak z zaboru, sprzed dwudziestu lat
+    chords: |-
+      e a e
+      e D G
+      a D G
+      a H7 e
+    shift: false
+  - text: |-
+      Bo od września, od siedemnastego
+      Dłuższą drogą znów szedł każdy z nas
+      Przez lód spod bieguna północnego
+      Przez łubiankę, przez Katyński Las!
+    chords: |-
+      e a e
+      e D G
+      a D G
+      a H7 e
+    shift: false
+  - text: |-
+      Na nieludzkiej ziemi znów polski trakt
+      Wyznaczyły bezimienne krzyże
+      Nie zatrzymał nas czerwony kat
+      Bo przed nami Polska coraz bliżej!
+    chords: |-
+      e D e
+      e D G
+      e7 E7 a
+      C D H7
+    shift: false
+  - text: |-
+      I myśmy szli i szli dziesiątkowani!
+      Choć zdradą pragnął nas podzielić wróg
+      I przez Ludową przeszliśmy niepokonani
+      Aż Wolną Polskę raczył wrócić Bóg!
+    chords: |-
+      a e
+      a e
+      a D G
+      H7 a H7
+    shift: false

@@ -1,0 +1,86 @@
+id: o!_wtedy@aldaron
+title: Wtedy
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Aldaron
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WfUdFVD85rc
+add_pers:
+  - person:
+      name: Łukasz Staniszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lukasz.staniszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Właśnie wtedy tak naprawdę zacznie żyć ten świat
+    Właśnie wtedy tak naprawdę zacznie żyć ten świat
+    Właśnie wtedy tak naprawdę zacznie żyć ten świat
+    Właśnie wtedy tak naprawdę zacznie żyć ten świat
+  chords: |-
+    G D e
+    G D e
+    G D e
+    G D e
+  shift: true
+parts:
+  - text: |-
+      Ja będę tym dla ciebie
+      Czym dla siebie teraz jestem ja
+      Ja będę tym dla siebie
+      Czym dla ciebie teraz jestem ja
+    chords: |-
+      e
+      C e e
+      e
+      C e e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ty będziesz tym dla mnie
+      Czym dla siebie jesteś teraz
+      Ty będziesz tym dla siebie
+      Czym dla mnie jesteś teraz
+    chords: |-
+      e
+      C e e
+      e
+      C e e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie będę chciał wiedzieć
+      Więcej niż wiedzieć teraz właśnie mam
+      Nie będę chciał mieć więcej
+      Ponad to, co właśnie teraz mam
+    chords: |-
+      e
+      C e e
+      e
+      C e e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy siostra siostrą będzie
+      Bratem będzie brat
+      To właśnie wtedy tak
+      Naprawdę zacznie żyć ten świat
+    chords: |-
+      e
+      C e e
+      e
+      C e e
+    shift: false
+  - refren: 1

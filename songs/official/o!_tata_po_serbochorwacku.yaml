@@ -1,0 +1,131 @@
+id: o!_tata_po_serbochorwacku
+title: Tata (po Serbochorwacku)
+hid_titles: []
+text_authors:
+  - Bali Mali Knindža
+composers:
+  - Bali Mali Kindža
+performers:
+  - Bali Mali Knindža
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Tadeusz K. Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: tadekbracha@gmail.com
+  contribution_date: "2026-03-10T00:26:13.223"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Moj je tata
+      Zloczinac iz rata
+    chords: |-
+      a d
+      G a
+    shift: false
+  - text: |-
+      Moj je tata
+      Zloczinac iz rata
+    chords: |-
+      a d
+      G a
+    shift: false
+  - text: |-
+      Vi se potrudite
+      Pa ga osudite
+      Vi se potrudite
+      Pa ga osudite
+      Nema niko muda da
+      Vodi ga do suda
+      Nema niko muda da
+      Vodi ga do suda
+    chords: |-
+      C a
+      G a
+      C a
+      G a
+      d
+      d7
+      d
+      d7 F e d
+    shift: false
+  - text: |-
+      Moj je tajo
+      Pol' Bosne osvaj'o
+    chords: |-
+      a d
+      G a
+    shift: false
+  - text: |-
+      Moj je tajo
+      Pol' Bosne osvaj'o
+    chords: |-
+      a d
+      G a
+    shift: false
+  - text: |-
+      Vi se potrudite
+      Pa ga osudite
+      Vi se potrudite
+      Pa ga osudite
+      Nema niko muda da
+      Vodi ga do suda
+      Nema niko muda da
+      Vodi ga do suda
+    chords: |-
+      C a
+      G a
+      C a
+      G a
+      d
+      d7
+      d
+      d7 F e d
+    shift: false
+  - text: |-
+      Moj je stari
+      Opasan ustvari
+    chords: |-
+      a d
+      G a
+    shift: false
+  - text: |-
+      Moj je stari
+      Opasan ustvari
+    chords: |-
+      a d
+      G a
+    shift: false
+  - text: |-
+      Vi se potrudite
+      Pa ga osudite
+      Vi se potrudite
+      Pa ga osudite
+      Nema niko muda da
+      Vodi ga do suda
+      Nema niko muda da
+      Vodi ga do suda
+    chords: |-
+      C a
+      G a
+      C a
+      G a
+      d
+      d7
+      d
+      d7 F e d
+    shift: false

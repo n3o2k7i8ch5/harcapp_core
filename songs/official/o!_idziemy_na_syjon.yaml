@@ -1,0 +1,60 @@
+id: o!_idziemy_na_syjon
+title: Idziemy na Syjon
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+refren:
+  text: |-
+    Idziemy na Syjon, na Syjon, na Syjon
+    Idziemy na Syjon, do raju, na Syjon
+  chords: |-
+    e D
+    C h
+  shift: true
+parts:
+  - text: |-
+      Pan jest moim Pasterzem
+      Niczego mi nie braknie (nie, nie)
+      Pozwala mi leżeć
+      Na zielonych pastwiskach
+    chords: |-
+      e D
+      C h
+      e D
+      C h
+    shift: false
+  - refren: 1
+  - text: |-
+      Choćbym chodził w ciemnościach
+      Zła się nie ulęknę (nie, nie)
+      Przez ciemną dolinę
+      Ja do nieba pobiegnę
+    chords: |-
+      e D
+      C h
+      e D
+      C h
+    shift: false
+  - refren: 1
+  - text: |-
+      Wojownicy Pana, wojownicy Pana
+      Nie zabijają, nie zabijają
+      Ale walczą, ale walczą
+      Duchową amunicją, duchową amunicją
+    chords: |-
+      e D
+      C h
+      e D
+      C h
+    shift: false

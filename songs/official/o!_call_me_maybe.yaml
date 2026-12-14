@@ -1,0 +1,210 @@
+id: o!_call_me_maybe
+title: Call me maybe
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Carly Rae Jepsen
+release_date: "2011-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: fWNaR-rxAic
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+refren:
+  text: |-
+    Hey, I just met you
+    And this is crazy
+    But here's my number
+    So call me, maybe?
+
+    It's hard to look right
+    At you baaaabeh
+    But here's my number
+    So call me, maybe?
+
+    Hey, I just met you
+    And this is crazy
+    But here's my number
+    So call me, maybe?
+
+    And all the other boys
+    Try to chaaase me
+    But here's my number
+    So call me, maybe?
+  chords: |-
+    G
+    e
+    C
+    D
+
+    G
+    e
+    C
+    D
+
+    G
+    e
+    C
+    D
+
+    G
+    e
+    C
+    D
+  shift: true
+parts:
+  - text: |-
+      I threw a wish in the well
+      Don't ask me, I'll never tell
+      I looked to you as it fell
+      And now you're in my way
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - text: |-
+      I trade my soul for a wish
+      Pennies and dimes for a kiss
+      I wasn't looking for this
+      But now you're in my way
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - text: |-
+      Your stare was holdin'
+      Ripped jeans, skin was showin'
+      Hot not, wind was blowin'
+      Where you think you're going, baby?
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      You took your time with the call
+      I took no time with the fall
+      You gave me nothing at all
+      But still, you're in my way
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - text: |-
+      I beg, and borrow and steal
+      Have foresight and it's real
+      I didn't know I would feel it
+      But it's in my way
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - text: |-
+      Your stare was holdin'
+      Ripped jeans, skin was showin'
+      Hot not, wind was blowin'
+      Where you think you're going, baby?
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Before you came into my life
+      I missed you so bad
+      I missed you so bad
+      I missed you so, so bad
+
+      Before you came into my life
+      I missed you so bad
+      And you should know that
+      I missed you so, so bad
+    chords: |-
+      G
+      e
+      C
+      D
+
+      G
+      e
+      C
+      D
+    shift: false
+  - text: |-
+      	It's hard to look right
+      	At you baaaaby
+      	But here's my number
+      	So call me, maybe?
+
+      	Hey, I just met you
+      	And this is crazy
+      	But here's my number
+      	So call me, maybe?
+
+      	And all the other boys
+      	Try to chaaase me
+      	But here's my number
+      	So call me, maybe?
+    chords: |-
+      G
+      e
+      C
+      D
+
+      G
+      e
+      C
+      D
+
+      G
+      e
+      C
+      D
+    shift: false
+  - text: |-
+      Before you came into my life
+      I missed you so bad
+      I missed you so bad
+      I missed you so so bad
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - text: |-
+      Before you came into my life
+      I missed you so bad
+      And you should know that
+      So call me, maybe?
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false

@@ -1,0 +1,108 @@
+id: o!_mila
+title: Miła
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - EKT Gdynia
+release_date: "1995-07-29T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iF_kQgEqbRQ
+add_pers:
+  - person:
+      name: Kacper Wietrzykowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.wietrzykowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Szanty"
+refren:
+  text: |-
+    Miła nie przychodź na wołanie
+    Miła wojenka moja pani
+    Z nią się kochać chcę
+    Gdy w nocy się budzę
+    Miła twą postać widzę we śnie
+    Miła dojrzałe dwie czereśnie
+    Weźmiesz z dłoni mej
+    Gdy kiedyś powrócę
+  chords: |-
+    a d
+    a d
+    C G a
+    G E7
+    a d
+    a d
+    C G a
+    G a
+  shift: true
+parts:
+  - text: |-
+      Szczur kończy gulasz mdły
+      Już pora wyjść z kantyny
+      Karcianej zapis gry
+      Na liście od dziewczyny
+      Przed nami długa noc
+      Ruszamy jutro z rana
+      Pod szary wpełzasz koc
+      Co skrywa grzech Onana
+    chords: |-
+      a
+      a
+      E7
+      E7
+      d
+      d
+      C
+      E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Dwadzieścia prawie lat
+      I znaczek w czapkę wpięty
+      Papieros w kącie warg
+      Niedbale uśmiechniętych
+      Obija się o bok
+      Nabite parabellum
+      Śpiewamy idąc w krok
+      Dwa metry od burdelu
+    chords: |-
+      a
+      a
+      E7
+      E7
+      d
+      d
+      C
+      E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Już dojadł resztki szczur
+      Do koszar powracamy
+      Na ścianach latryn wzór
+      Z napisów nie dla damy
+      Na sen nam czasu brak
+      Kostucha kości liczy
+      Pijani w drobny mak
+      Walimy się na pryczę
+    chords: |-
+      a
+      a
+      E7
+      E7
+      d
+      d
+      C
+      E7
+    shift: false
+  - refren: 1

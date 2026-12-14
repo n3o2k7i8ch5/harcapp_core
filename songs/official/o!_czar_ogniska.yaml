@@ -1,0 +1,71 @@
+id: o!_czar_ogniska
+title: Czar ogniska
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Asia Pająk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pasiajak1@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    I zatoczmy kręgiem w koło
+    Rzućmy czar w ognisko
+    Niech się spełnią nam marzenia
+    Niech się spełni wszystko
+
+    Żeby jutro było słońce
+    Ptak mógł w gniazdo wrócić
+    Żeby wierzba nie płakała
+    Przestała się smucić
+  chords: |-
+    C d
+    G C E
+    a d
+    E a G
+
+    C d
+    G C E
+    a d
+    E a G
+  shift: true
+parts:
+  - text: |-
+      Wygasa ognisko, otula je mgła
+      Świerszcz na swych skrzypeczkach nocny koncert gra
+      A więc wszyscy razem zawtórujmy mu
+      Dobranoc, dobranoc, spokojnego snu
+    chords: |-
+      a d G C E
+      a d E a
+      d G C E a
+      d E a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wygasło ognisko, jeszcze w oczach żar
+      Senne drzewa szumią, więc my jeszcze raz
+      Zanućmy cichutko, zawtórujmy im
+      Dobranoc, dobranoc, niech się dobrze śni
+    chords: |-
+      a d G C E
+      a d E a
+      d G C E a
+      d E a G
+    shift: false
+  - refren: 1

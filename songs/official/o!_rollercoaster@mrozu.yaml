@@ -1,0 +1,141 @@
+id: o!_rollercoaster@mrozu
+title: Rollercoaster
+hid_titles: []
+text_authors:
+  - Mrozu
+  - Robert Krawczyk
+composers:
+  - Mrozu
+performers:
+  - Mrozu
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0vizJbc4oXA"
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    A kiedy znikniemy stąd, Ty nie pytaj o sens
+    Do góry szkło, wypij za to co chcesz
+    To jest ta noc, nasze miejsce i czas
+    Nie złapią nas, gdy pędzimy
+    A my pędzimy jak
+    Rollercoaster, rollercoaster, rollercoaster
+    Pędzimy jak
+    Rollercoaster, rollercoaster, rollercoaster
+    W górę i w dół
+  chords: |-
+    Gis b
+    Fis Cis
+    Gis b
+    Fis
+    Cis
+    Gis b Fis
+    Cis
+    Gis b Fis
+    Cis
+  shift: true
+parts:
+  - text: |-
+      Kiedy znikniemy stąd, Ty nie pytaj o sens
+      Do góry szkło, wypij za to co chcesz
+      To jest ta noc, nasze miejsce i czas
+      Nie złapią nas, gdy pędzimy jak
+    chords: |-
+      Gis b
+      Fis Cis
+      Gis b
+      Fis Cis
+    shift: true
+  - text: |-
+      Ciągle czekamy na dzień
+      Czekamy na to kiedy weekend wciągnie nas
+      Choć potrzebny nam sen
+      To tej nocy pewnie nikt nie pójdzie spać
+
+      A kiedy wredny los daje w kość
+      Ciągły pech, mamy dość
+      Pora by powiedzieć już stop
+      Mamy luz, parę stów
+      Zainwestujemy w klub
+      O jutrze nie gadajmy już
+    chords: |-
+      Gis b
+      f Cis
+      Gis b
+      f Cis
+
+      Gis
+      b
+      f Cis
+      Gis
+      b
+      f Cis
+    shift: false
+  - refren: 1
+  - text: |-
+      To chyba iluzja
+      Sam nie wiem co wstąpiło w nas
+      Ten cały entuzjazm
+      Wyzwala w naszych oczach blask
+
+      A kiedy wredny los daje w kość
+      Ciągły pech, mamy dość
+      Pora by powiedzieć już stop
+      Mamy luz, parę stów
+      Zainwestujemy w klub
+      O jutrze nie gadajmy już
+    chords: |-
+      Gis b
+      f Cis
+      Gis b
+      f Cis
+
+      Gis
+      b
+      f Cis
+      Gis
+      b
+      f Cis
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy znikniemy stąd, Ty nie pytaj o sens
+      Do góry szkło, wypij za to co chcesz
+      To jest ta noc, nasze miejsce i czas
+      Nie złapią nas, gdy pędzimy
+      A my pędzimy jak
+
+      Pędzimy jak
+
+      (My pędzimy jak!)
+    chords: |-
+      Gis b
+      Fis Cis
+      Gis b
+      Fis
+      Cis
+      Gis b Fis
+      Cis
+      Gis b Fis
+      Cis
+    shift: true
+  - text: |-
+      To jest ta noc, nasze miejsce i czas
+      Nie złapią nas, gdy pędzimy jak
+    chords: |-
+      Gis b
+      Fis Cis
+    shift: false

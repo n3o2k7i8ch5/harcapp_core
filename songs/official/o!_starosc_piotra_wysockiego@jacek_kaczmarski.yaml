@@ -1,0 +1,124 @@
+id: o!_starosc_piotra_wysockiego@jacek_kaczmarski
+title: Starość Piotra Wysockiego
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1989-07-06T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: DDT9oA0MwX0
+add_pers:
+  - person:
+      name: Antoni Koszniec
+      rankHarc: ZhpCwik
+      rankInstr: null
+      druzyna: "174. WDH „Wilki”"
+      srodowisko:
+        hufiecSlug: warszawa_ochota
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: koszniecantoni@gmail.com
+    user_key_ref: null
+  - person:
+      name: Antoni Koszniec
+      rankHarc: ZhpCwik
+      rankInstr: null
+      druzyna: "174. WDH-y \"Wilki\""
+      srodowisko:
+        hufiecSlug: warszawa_ochota
+      comment: null
+    email_ref: narwale662@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: narwale662@gmail.com
+  contribution_date: "2026-09-08T20:13:27.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Czasem mówi jak człowiek
+      Rękę poda uśmiechnie się uprzejmie
+      A czasem błyśnie szaleństwem spod powiek
+      I wtedy ma w oczach Syberię
+      Nocą pali światła w oknach
+      I krzyczy, matki straszą nim dzieci
+      Generale Sowiński reduta od krwi mokra
+      Niech pan nas Bogu poleci!
+    chords: |-
+      G A G
+      G A G
+      G D e D
+      G D e
+      G D e
+      G D e
+      G D e h
+      G A H
+    shift: false
+  - text: |-
+      Nie wychodźcie z obozów
+      Wybiją was jak kaczki
+    chords: |-
+      e h
+      e h
+      G A G
+    shift: false
+  - text: |-
+      Cały się kurczy i marszczy
+      Kiedy się musi meldować co miesiąc
+      Po 26 latach carscy
+      W obłęd powstańca nie wierzą
+      Trzema ciosami zrąbał drzewo
+      I śmiał się - to masło nie pień!
+      Rąbaliśmy z tymi co zostali w śniegach
+      Pnie zmarźnięte na kamień
+    chords: |-
+      G A G
+      G A G
+      G D e D
+      G D e
+      G D e
+      G D e
+      G D e h
+      G A H
+    shift: false
+  - text: |-
+      Generale Sowiński
+      Dlaczego cię nie widzę?
+    chords: |-
+      e h
+      e h
+      G A G
+    shift: false
+  - text: |-
+      Chodzi chyłkiem po Warce
+      I zagląda nagle ludziom w oczy
+      Jakby w każdym widział wroga albo zdrajcę
+      Widmo bezsennych nocy!
+      Ich głosy generale są o krok
+      Ich głosy generale są o krok
+      Śmieje się moskal nademną pochylony
+      Śmieje się moskal nademną pochylony
+      Już po walce, generale już po walce
+      Ten okop jest stracony
+    chords: |-
+      G A G
+      G A G
+      G D e D
+      G D e
+      G D e
+      G D e
+      G D e
+      G D e
+      G D e h
+      G A e
+    shift: false

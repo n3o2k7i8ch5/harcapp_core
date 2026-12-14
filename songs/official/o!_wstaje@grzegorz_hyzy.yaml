@@ -1,0 +1,92 @@
+id: o!_wstaje@grzegorz_hyzy
+title: Wstaje
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Grzegorz Hyży
+  - Tabb
+release_date: "2014-07-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: Gne_f7jkn4w
+add_pers:
+  - person:
+      name: Zuzanna Dudek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zizigames2011@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Wstaje, mimo tylu ran i znów do góry głowę
+    Idę dalej
+    Idę dalej tam, gdzie zaprowadzi wzrok
+    Wstaje, mimo tylu ran i lżejszy o połowę
+    Idę dalej
+    Idę dalej sam, nie trzyma mnie tu nic
+  chords: |-
+    e D B C
+    e
+    D B C
+    e D B C
+    e
+    D B C
+  shift: true
+parts:
+  - text: |-
+      Noc w dzień cicho schowała twarz
+      Zupełnie tak bez powodu
+      Twój cień nagle zniknął ze ścian
+      Już wiem, ze to mój błąd
+      Już mi siły brak i słyszę swój głos
+      Musi być tak, nie szkodzi, czasem idzie źle
+      Musisz wybrać dziś sam
+      Chyba już wiesz, nie zawsze w plecy wiatr
+    chords: |-
+      e D
+      B C
+      e D
+      B C
+      e D
+      B C
+      e D B
+      C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Skąd wiesz czy to sens jakiś ma
+      By drogą iść bez powrotu
+      Ogień, który płonął, już zgasł
+      A śmiech zamienia się w strach
+      Już mi siły brak, gdy słyszę Twój głos
+      Musi być tak jeżeli tylko tego chcesz
+      Musisz wybrać dziś sam
+      Chyba już wiesz, to tylko gra na czas
+    chords: |-
+      e D
+      B C
+      e D
+      B C
+      e D
+      B C
+      e D
+      B C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Znowu od początku, bez sił, już łapie pion
+      Może gdzieś na końcu, na krzyk mój czeka ktoś!
+    chords: |-
+      a C e D
+      a C e D e
+    shift: false
+  - refren: 1

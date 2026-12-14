@@ -1,0 +1,125 @@
+id: o!_od_jokohamy_do_fujisawy
+title: od Jokohamy do Fujisawy
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers:
+  - Artur Andrus
+performers:
+  - Artur Andrus
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: awieczorek24@st.swps.edu.pl
+  contribution_date: "2026-04-22T21:11:29.322"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Od Jokohamy najkrótszą drogą
+    Do Fujisawy stacje są trzy
+    Może tam nawet nie być nikogo
+    Bylebyś była tam Ty
+
+    D A
+    D A d A
+    D A d A
+    D A d A
+  chords: |-
+    d g
+    F d
+    E7
+    g A7 d A
+  shift: true
+parts:
+  - text: |-
+      Po co mam latać po całym świecie
+      Ludzi pytając o drogę
+      Jak ja Cię nawet w naszym powiecie
+      Porządnie znaleźć nie mogę
+      A jeśli podróż już nam się przyśni
+      To niech też ziści się nam
+      Lećmy do kraju Kwitnącej Wiśni
+      Żeby się znaleźć gdzieś tam
+    chords: |-
+      d A d A
+      d A d A
+      d A d A
+      d A d A
+      C F
+      C F A
+      d c F g
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Po co my mamy gonić to szczęście
+      Ludzi mijając tak wielu
+      Bagaż doświadczeń ginie najczęściej
+      W pociągu albo w hotelu
+      Pewnie ktoś wcześniej był na tym szlaku
+      Może zostawił tu coś
+      Jeżeli znajdziesz serce w plecaku
+      Idź na policję i zgłoś
+    chords: |-
+      d A d A
+      d A d A
+      d A d A
+      d A d A
+      C F
+      C F A
+      d c F g
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Do Fujisawy najkrótszą drogą
+      Jadę po jakąś nadzieję
+      Wiem, że pewności dać mi nie mogą
+      Nawet japońskie koleje
+      A może trzeba jechać wciąż dalej
+      Czy kwitnie wiśnia czy głóg
+      Niektórzy mówią, że miłość wcale
+      Nie lubi najkrótszych dróg
+    chords: |-
+      d A d A
+      d A d A
+      d A d A
+      d A d A
+      C F
+      C F A
+      d c F g
+      E A
+    shift: false
+  - text: |-
+      Od Jokohamy najkrótszą drogą
+      Do Fujisawy stacje są trzy
+      Może tam nawet nie być nikogo
+      Bylebyś była tam Ty
+
+      Może tam nawet nie być nikogo
+      Bylebyś była tam Ty
+    chords: |-
+      d g
+      F d
+      E7
+      g A7 d A
+
+      E7
+      g A7 d A
+    shift: true

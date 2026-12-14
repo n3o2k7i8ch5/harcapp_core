@@ -1,0 +1,86 @@
+id: o!_green_horn@mechanicy_shanty
+title: Green Horn
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Mechanicy Shanty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TCfDlxKaAGI
+add_pers:
+  - person:
+      name: Maciej K.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciekkusmierek2009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    A więc śpiewam Żegnaj Carling Ford
+    I żegnaj nam Green Horn
+    Będę myślał o tobie w dzień i noc
+    Aby kiedyś wrócić tu
+    Aby kiedyś wrócić znów
+  chords: |-
+    C F C
+    C G7
+    C C7 F C
+    F G
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Miałem wtedy ech szesnaście te lat
+      Swoją drogą szedłem przez świat
+      W sercu zawsze tkwiła uparta myśl
+      By za głosem morza iść
+    chords: |-
+      C F C
+      F C
+      C F C a
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      W każde z wielkich siedmiu sztormowych mórz
+      Wychodziłem bo zmuszał mnie los
+      Każdy w porcie ode mnie usłyszeć mógł
+      Nigdy więcej morza już
+    chords: |-
+      C F C
+      F G
+      C F C a
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam dziewczynę słodką Mary Doyle
+      Dom swój również ma na Green Horn
+      Sercem duszą pragnie zatrzymać mnie
+      Żebym w morze nie zwiał jej
+    chords: |-
+      C F C
+      F G
+      C F C a
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Życiem szczur lądowy kieruje sam
+      Chce zostanie lub pójdzie w dal
+      Ale kiedy morze wejdzie w krew
+      Gdy zawoła pójdziesz wnet
+    chords: |-
+      C F C
+      F G
+      C F C a
+      C G
+    shift: false
+  - refren: 2

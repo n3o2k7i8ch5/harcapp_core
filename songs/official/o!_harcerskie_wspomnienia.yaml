@@ -1,0 +1,106 @@
+id: o!_harcerskie_wspomnienia
+title: Harcerskie wspomnienia
+hid_titles: []
+text_authors:
+  - Magda Eźlakowska
+composers:
+  - Mela Trubowicz
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kzsbfliiIBw
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Druhny, Druhowie powiedzcie nam
+    Jaki kiedyś był świat
+    Jak wiele harcerstwo daje Wam
+    Od wielu, wielu już lat
+    Dajcie nam uśmiech radosny
+    Zostawcie nam Wasze wspomnienia
+    Tych wspomnień nie zatrze już czas
+    Na zawsze pozostaną w nas x2
+  chords: |-
+    F C
+    G a
+    F C
+    G a
+    F C
+    G a
+    F C
+    G a
+  shift: true
+parts:
+  - text: |-
+      Pamiętam kiedy byłam malutkim zuchem
+      W harcerstwie odrazu zakochałam się
+      Słuchałam opowieści starszych druhen
+      Marzyłam by taką jak one być
+    chords: |-
+      d a
+      E a
+      d a
+      E a
+    shift: false
+  - text: |-
+      Tyle pięknych, harcerskich wspomnień słyszałam
+      O ogniskach, obozach, przyjaźniach wielu
+      Tysiące takich wspomnień też mieć chciałam
+      I taką jak me druhny być x2
+    chords: |-
+      d a
+      E a
+      d a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy urosłam trochę, harcerką się stałam
+      W sercu wciąż me druhny mam
+      Całym sercem harcerstwu się oddałam
+      By taką jak me druhny być
+    chords: |-
+      d a
+      E a
+      d a
+      E a
+    shift: false
+  - text: |-
+      Tak jak one przyjaciół w harcerstwie poznałam
+      Niezapomnianych przygód przeżyłam sto
+      By piąć się w górę szansę dostałam
+      By móc taką jak me druhny być x2
+    chords: |-
+      d a
+      E a
+      d a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Pamiętajmy o tych, co wszystko zaczęły
+      Pytajmy ich skąd swą siłę wzięły
+      Kolejne lata działajmy jak one
+      Bo bez nich nie byłoby nas x2
+    chords: |-
+      d a
+      E a
+      d a
+      E a
+    shift: false
+  - refren: 1

@@ -1,0 +1,80 @@
+id: o!_buki
+title: Buki
+hid_titles: []
+text_authors:
+  - Marta Bieniek
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vZm8BJ9vMcA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Buki, buki, buki ukryte pod górami
+    Buki, buki, buki sypiące złotymi iskrami
+    Wzywam was na polanę w ciemnych lesie
+    Wzywam was na śpiewanie
+    Idzie jesień, idzie jesień, idzie jesień
+  chords: |-
+    e h C a
+    e h C a
+    e h C a
+    e h C a
+    e h C a
+  shift: true
+parts:
+  - text: |-
+      Wiatr zaczął już swoją robotę
+      Czas lata odchodzi powoli
+      A ja wielką mam dzisiaj ochotę
+      By zobaczyć jak jesień przychodzi
+      Chcę przejść wspomnieniami po szczytach
+      Zabłądzić tam wyobraźnią
+      Sprawdzić, czy buki już pożółkły
+      Poczekać, aż połoniny zasną
+    chords: |-
+      e D G a
+      C D e
+      e D G a
+      C D e
+      e D G a
+      C D e
+      e D G a
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Przysiądę na starym kamieniu
+      Otulę się ciepłym płaszczem
+      Posłucham, jak wiatr tęsknie szumi
+      Jak liść o liść cicho klaszcze
+      Popatrzę na sierp księżyca
+      Co błądzi między szczytami
+      Rozpowiem wszystkim ludziom
+      Jak straż pełni tam nad górami
+    chords: |-
+      e D G a
+      C D e
+      e D G a
+      C D e
+      e D G a
+      C D e
+      e D G a
+      C D e
+    shift: false
+  - refren: 1

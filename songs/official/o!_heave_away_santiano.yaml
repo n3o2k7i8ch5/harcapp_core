@@ -1,0 +1,121 @@
+id: o!_heave_away_santiano
+title: Heave away, Santiano
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Mechanicy Shanty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: H5LDl3UegS8
+add_pers:
+  - person:
+      name: Tomek Pycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Więc! Heave away i w górę, w dół
+    Heave away, Santiano
+    Nie minie rok, powrócimy znów
+    Tam, gdzie strome zbocza Mexico
+  chords: |-
+    d F C
+    d C
+    C
+    d C d
+  shift: true
+parts:
+  - text: |-
+      Hej, płyńmy z prądem rzeki tam, gdzie Liverpool
+      Heave away, Santiano
+      Dokoła Hornu, przez Frisco Bay
+      Tam, gdzie strome zbocza Mexico
+    chords: |-
+      d F C
+      d C
+      C
+      a C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Ten kliper dla załogi zawsze piekłem był
+      Heave away, Santiano
+      Źelazny Jankes dowodził nim
+      Tam, gdzie strome zbocza Mexico
+    chords: |-
+      d F C
+      d C
+      C
+      a C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Po złoto Kalifornii ciągle gnał nas wiatr
+      Heave away, Santiano
+      Bo puste ładownie wypełniać trza nam
+      Tam, gdzie strome zbocza Mexico
+    chords: |-
+      d F C
+      d C
+      C
+      a C d
+    shift: false
+  - refren: 1
+  - text: |-
+      A był to dla nas wszystkich stary, dobry czas
+      Heave away, Santiano
+      W czterdziestym dziewiątym, za młodych lat
+      Tam, gdzie strome zbocza Mexico
+    chords: |-
+      d F C
+      d C
+      C
+      a C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo Zachariasz Taylor tam górą był
+      Heave away, Santiano
+      Gdy wygrał bój pod Monterrey
+      Tam, gdzie strome zbocza Mexico
+    chords: |-
+      d F C
+      d C
+      C
+      a C d
+    shift: false
+  - refren: 1
+  - text: |-
+      I szybko zwiewał Santy, kiedy pomógł Scott
+      Heave away, Santiano
+      Jak Bonaparte pod Waterloo
+      Tam, gdzie strome zbocza Mexico
+    chords: |-
+      d F C
+      d C
+      C
+      a C d
+    shift: false
+  - refren: 1
+  - text: |-
+      I dla mnie kiedyś w końcu nastał dobry dzień
+      Heave away, Santiano
+      Gdy Sally Brown pokochała mnie
+      Tam, gdzie strome zbocza Mexico
+    chords: |-
+      d F C
+      d C
+      C
+      a C d
+    shift: false
+  - refren: 1

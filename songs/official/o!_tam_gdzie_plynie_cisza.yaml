@@ -1,0 +1,131 @@
+id: o!_tam_gdzie_plynie_cisza
+title: Tam, gdzie płynie cisza
+hid_titles: []
+text_authors:
+  - HZA „Muzyczne Alfy”
+  - Krzysztof Sucharski
+composers:
+  - HZA „Muzyczne Alfy”
+  - Krzysztof Sucharski
+performers:
+  - HZA „Muzyczne Alfy”
+release_date: "2026-04-11T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dh2NDiPb12Q
+add_pers:
+  - person:
+      name: Krzysztof Sucharski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztofsucharski75@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: ks.mofficial@icloud.com
+  contribution_date: "2026-04-23T01:16:59.412"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Tam, gdzie płynie cisza odnajduję Cię
+    W każdej kropli światła, w każdym utraconym śnie
+    Choć droga rani, a czas odbiera sens
+    Idę dalej bo tam jesteś gdzieś
+  chords: |-
+    a F G
+    a F C G
+    a F G
+    a G C
+  shift: true
+parts:
+  - text: |-
+      Pamiętam dzień jak pęknięty szkło
+      Między nami cicho gasło tło
+      W Twoich oczach odbijał się strach
+      Ale jeszcze chciałem zostać tam
+
+      Znaleźliśmy sens pośród pustych słów
+      Jakby świat oddychał tylko znów
+      Szliśmy razem, choć brakło nam map
+      Zostawiając za sobą dawny świat
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      I choć wiatr próbował zgasić nas
+      W sercu ciągle płonął żar
+    chords: |-
+      a F C G
+      a F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie patrzę w dół tam wszystko już było
+      Cienie i ślady, co zabrał nam czas
+      Idę powoli, choć serce przyspiesza
+      Jakby w tej ciszy ktoś wołał mnie wciąż
+
+      Fioletowy zmierzch opada na dłonie
+      Niosę w nich chwile, co gasną jak dym
+      Każdy krok bliżej, choć nie wiem do końca
+      Czy to jest droga czy tylko mój rytm
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      I nie pytam już, dokąd to prowadzi
+      Bo odpowiedzi rozpływają się w mgle
+      Wystarczy wiedzieć, że gdzieś pośród ciszy
+      Jeszcze odnajdę zgubiony sens
+    chords: |-
+      a F C G
+      a F C G
+      a F C G
+      a F C
+    shift: false
+  - refren: 1
+  - text: |-
+      A jeśli kiedyś zgubimy rytm
+      I świat przestanie znaczyć nic
+      To w ciszy znajdę jeszcze sens
+      Bo Ty w niej jesteś gdzieś
+    chords: |-
+      a F C G
+      a F C G
+      a F C G
+      a F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam, gdzie płynie cisza czekam wciąż
+      Choć wszystko znika, trwa ten głos
+    chords: |-
+      a F C G
+      a F C
+    shift: false

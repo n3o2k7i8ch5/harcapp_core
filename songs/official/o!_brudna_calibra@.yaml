@@ -1,0 +1,62 @@
+id: o!_brudna_calibra@
+title: Brudna Calibra
+hid_titles: []
+text_authors:
+  - "33 KHDŻ Pasat"
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Zuzanna Niebudek
+      rankHarc: ZhpHOd
+      rankInstr: Pwd
+      druzyna: "33 Kielcka Harcerska Drużyna Żeglarska \"Pasat\""
+      srodowisko:
+        hufiecSlug: kielce_miasto
+      comment: null
+    email_ref: zuzanna.niebudek@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: zuzanna.niebudek@zhp.pl
+  contribution_date: "2026-09-20T16:40:42.952"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Szanty"
+parts:
+  - text: |-
+      Gdy zakochasz się w brudnej Calibrze
+      I w świetlnej omedze sportowej
+      Kiedy olśni cię blask Pasata
+      Radę jedną Ci dam
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - text: |-
+      Razem z nami będziesz żeglował
+      Po Cedzynie i Niegocinie
+      Poznasz urok jezior mazurskich
+      Które powiedzą Ci tak
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - text: |-
+      Gdy po latach będziesz wspominał
+      Stare dzieje z żeglarskiej załogi
+      Swemu dziecku, co dorastać zaczyna
+      Radę jedną mu dasz
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false

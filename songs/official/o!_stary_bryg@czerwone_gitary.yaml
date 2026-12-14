@@ -1,0 +1,94 @@
+id: o!_stary_bryg@czerwone_gitary
+title: Stary bryg
+hid_titles: []
+text_authors:
+  - W. Skalski
+composers:
+  - Krzysztof Klenczon
+performers:
+  - czerwone gitary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1sRp92WSHnQ"
+add_pers:
+  - person:
+      name: Piotr Kwapień
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.kwapien@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Hej ho, na umrzyka skrzyni
+    I butelka rumu
+    Hej ho, resztę czart uczyni
+    I butelka rumu
+  chords: |-
+    d F C A7
+    G A7 d C
+    d F C A7
+    G A7 d C
+  shift: true
+parts:
+  - text: |-
+      Gdy wypływał z portu
+      Stary bryg, (hej stary bryg)
+      Jego losów nie znał
+      W tedy nikt (w tedy nikt)
+      Nikt nie wiedział o tym, że
+      Statkiem widmo stanie się
+      Stary bryg
+    chords: |-
+      d C F C
+      d C d C
+      d C F C
+      F A7
+      d C
+      G A7
+      d C d C d C d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Co z załogą zrobił
+      Stary bryg (stary bryg)
+      Tego też nie zgadnie
+      Chyba nikt (chyba nikt)
+      Czy zostawił w porcie ją
+      Czy na morza dnie
+      Nikt nie wie gdzie
+    chords: |-
+      d C F C
+      d C d C
+      d C F C
+      F A7
+      d C
+      G A7
+      d C d C d C d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Przepowiednia zła jest
+      Że ho ho (, że Ho Ho)
+      Kogo spotka marny
+      Jego los, (jego los)
+      Ale my nie martwmy się
+      Hej nie martwmy się
+      Rum jeszcze jest
+    chords: |-
+      d C F C
+      d C d C
+      d C F C
+      F A7
+      d C
+      G A7
+      d C d C d C d C
+    shift: false
+  - refren: 1

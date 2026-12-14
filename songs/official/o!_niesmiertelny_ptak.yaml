@@ -1,0 +1,93 @@
+id: o!_niesmiertelny_ptak
+title: Nieśmiertelny ptak
+hid_titles: []
+text_authors:
+  - Michał Jabczyński
+composers:
+  - Michał Jabczyński
+performers:
+  - "9 DH Feniks"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Michał Jabczyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.jabczynski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Jak nasz Feniks płonie ogniem
+    Tak my chcemy lśnić łagodnie
+    Blaskiem dobra i szacunku
+    Idąc w znanym nam kierunku
+    A harcerska droga niesie
+    Nas daleko, pośród wzniesień
+    Wzniesień, które siłą woli
+    Pokonamy
+  chords: |-
+    C D
+    h C
+    C D
+    h C
+    C D
+    h C
+    C D
+    E
+  shift: true
+parts:
+  - text: |-
+      Feniks, nieśmiertelny ptak
+      Od chwili, kiedy zrodził się
+      Poznaje wokół siebie świat
+      Po niebie niczym strzała mknie
+
+      A jeśli ptaka skrzywdzi ktoś
+      Postrzeli z łuku, mieczem tnie
+      Lub kiedy sam popełni błąd
+      Silniejszy znów odrodzi się
+    chords: |-
+      e
+      C
+      e
+      C
+
+      e
+      C
+      e
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Feniksie, ty naucz nas
+      Z popiołów podnosić się
+      Gdy gnębi okrutny czas
+      Nigdy nie poddawać się
+
+      Udziel nam siły swej
+      Przez pióra swe odwagi daj
+      By nigdy nam nie brakło jej
+      Gdy polecimy na cały kraj
+    chords: |-
+      e
+      C
+      e
+      C
+
+      e
+      C
+      e
+      C
+    shift: false
+  - refren: 1

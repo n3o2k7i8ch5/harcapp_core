@@ -1,0 +1,82 @@
+id: o!_keja
+title: Keja
+hid_titles: []
+text_authors:
+  - Jerzy Porębski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cwLiYMmdYUU
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Gdzie ta keja, przy niej ten jacht
+    Gdzie ta koja wymarzona w snach
+    Gdzie te wszystkie sznurki od tych szmat
+    Gdzie ta brama na szeroki świat
+    Gdzie ta keja, a przy niej ten jacht
+    Gdzie ta koja wymarzona w snach
+    W każdej chwili płynę w taki rejs
+    Tylko gdzie to jest, no gdzie to jest
+  chords: |-
+    a E a
+    C G C
+    C7 A7 d
+    a E
+    a E a
+    C G C
+    C7 A7 d
+    a E a
+  shift: true
+parts:
+  - text: |-
+      Gdyby tak ktoś przyszedł i powiedział: "Stary czy masz czas
+      Potrzebuję do załogi jakąś nową twarz
+      Amazonka, Wielka Rafa, oceany trzy
+      Rejs na całość, rok - dwa lata" – odpowiedziałbym
+    chords: |-
+      a E a
+      C G C
+      C7 d
+      a E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzieś na dnie wielkiej szafy leży ostry nóż
+      Stare dżinsy wystrzępione impregnuje kurz
+      W kompasie igła zardzewiała, lecz kierunek znam
+      Biorę wór na plecy i przed siebie gnam
+    chords: |-
+      a E a
+      C G C
+      C7 d
+      a E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Przeszły lata zapyziałe, rzęsą zarósł staw
+      A na przystani czółno stało, kolorowy paw
+      Zaokrągliły się marzenia, wyjałowił step
+      Lecz dalej marzy o załodze ten samotny łeb
+    chords: |-
+      a E a
+      C G C
+      C7 d
+      a E a
+    shift: false
+  - refren: 1

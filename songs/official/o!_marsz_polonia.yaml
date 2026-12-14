@@ -1,0 +1,189 @@
+id: o!_marsz_polonia
+title: Marsz Polonia
+hid_titles:
+  - Marsz, marsz Polonia
+  - Marsz Polonii
+  - Marsz Czachowskiego
+text_authors: []
+composers: []
+performers: []
+release_date: "1863-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: fGVkjD71xi4
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+refren:
+  text: |-
+    Marsz, marsz Polonia
+    Nasz dzielny narodzie
+    Odpoczniemy po swej pracy
+    W ojczystej zagrodzie
+  chords: |-
+    F
+    C A
+    d
+    A d
+  shift: true
+parts:
+  - text: |-
+      Już was żegnam niskie strzechy
+      Ojców naszych chatki
+      Już was żegnam bez powrotu
+      Ojcowie i matki
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Już was żegnam bracia, siostry
+      Krewni, przyjaciele
+      Póki w ręku miecz jest ostry
+      Nie zginie nas wiele
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Marsz przytomnie, śmiało, dzielnie
+      Jako przynależy
+      Godnym synom ojców naszych -
+      Polaków rycerzy
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Polak pada dla narodu
+      Dla matki Ojczyzny
+      Chętnie znosi głód i trudy
+      A najczęściej blizny
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy zabrzmi trąbka nasza
+      Pocwałują konie
+      Poprowadzi nas Czachowski
+      Na ojczyste błonie
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Łączmy ramię do ramienia
+      Bracia Galicjanie
+      Gdy uderzym wszyscy razem -
+      Polska zmartwychwstanie!
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy nieprzyjaciół naszych
+      Dumę poskromimy
+      Kochajmy się, żyjmy razem
+      Nigdy nie zginiemy
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Rozproszeni po wszem świecie
+      Gnani w obce wojny
+      Zgromadziliśmy się przecie
+      W jedno kółko zbrojne
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Z wiosną zabrzmi trąbka nasza
+      Pocwałują konie
+      Sławą polskiego pałasza
+      Zagrzmią nasze błonie!
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Od Krakowa bitą drogą
+      Do Warszawy wrócim
+      Co zastaniem, resztę wroga
+      Na łeb w Wisłę wrzucim
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Marsz na Lublin i Warszawę
+      Wypędzim Moskali
+      Czas okaże męstwo nasze
+      Dalej bracia, dalej!
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Przejdziem Wisłę, przejdziem Wołyń
+      Popasiem w Kijowie
+      Zimą przy węgierskim winie
+      Staniemy w Krakowie
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Na Królewski dwór zhańbiony
+      Wzięci Orlę Białe
+      Hukną działa, jękną dzwony
+      Polakom na chwałę!
+    chords: |-
+      d
+      A d
+      d
+      A d C7
+    shift: false
+  - refren: 1

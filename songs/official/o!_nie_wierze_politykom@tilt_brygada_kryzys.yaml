@@ -1,0 +1,97 @@
+id: o!_nie_wierze_politykom@tilt_brygada_kryzys
+title: Nie wierzę politykom
+hid_titles: []
+text_authors:
+  - Tomasz Lipiński
+composers:
+  - Tomasz Lipiński
+performers:
+  - Tilt, Brygada Kryzys
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WhGD5SYdXeI
+add_pers:
+  - person:
+      name: Szymon Barczyk
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: ""
+      srodowisko:
+        hufiecSlug: warszawa_ursus_wlochy
+        hideOrg: true
+      comment: null
+    email_ref: null
+    user_key_ref: null
+  - person:
+      name: Szymon Barczyk
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: ""
+      srodowisko:
+        hufiecSlug: warszawa_ursus_wlochy
+      comment: null
+    email_ref: szbarsz5@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: szbarsz5@gmail.com
+  contribution_date: "2026-08-15T16:20:01.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Historyczne"
+  - "#Popularne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Nie wierzę politykom nie
+    Nie wierzę politykom
+    Nie wierzę politykom nie
+    Nie wierzę politykom
+  chords: |-
+    A G
+    D
+    A G
+    D
+  shift: true
+parts:
+  - refren: 2
+  - text: |-
+      To oni wytyczyli granice
+      To oni zbudowali mur
+      To oni podzielili nas
+      To oni patrzą na nas z góry
+      To oni mają swoje sprawy
+      O których my nic nie wiemy
+      To oni wywołują wojny
+      Na których to my giniemy
+    chords: |-
+      A G
+      D
+      A G
+      D
+      A G
+      D
+      A G
+      D
+    shift: false
+  - refren: 2
+  - text: |-
+      Ha ha ha ha ha ha ha ha ha ha ha ha
+      Ciągle jeszcze mamy parę metrów do dna
+      Ho ho ho ho ho ho ho
+      Ciągle spadamy to jeszcze nie jest dno
+      We własnym domu trudno być prorokiem
+      Ale mówię to co widzę ze swoich okien
+      I nie chcę was straszyć ale zobaczycie sami
+      Że najciekawsze dopiero przed nami
+    chords: |-
+      A G
+      D
+      A G
+      D
+      A G
+      D
+      A G
+      D
+    shift: false
+  - refren: 4

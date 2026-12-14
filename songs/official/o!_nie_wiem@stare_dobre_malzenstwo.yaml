@@ -1,0 +1,111 @@
+id: o!_nie_wiem@stare_dobre_malzenstwo
+title: Nie Wiem
+hid_titles: []
+text_authors:
+  - Jan Rybowicz
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: "2008-07-07T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: eqCXeEalRvU
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Przyjdą z młodymi twarzami
+      Niecierpliwi trochę przerażeni
+      I będą pytali pytali
+      I będą pytali pytali
+    chords: |-
+      F B F B
+      F B F B
+      F B F B
+      F B C F
+    shift: false
+  - text: |-
+      Dlaczego niebo jest niebieskie
+      Odpowiem nie wiem
+      Dlaczego trawa jest zielona
+      Gdzie jest Bóg
+      Jak przyciągają się magnesy
+      Po co żyjemy
+      Dlaczego świeci słońce
+      Co to jest miłość
+    chords: |-
+      B C
+      F B C
+      B C
+      F B C
+      B C
+      F B C
+      B C
+      F B C
+    shift: false
+  - text: |-
+      Czy muszą być wojny
+      Dlaczego nic nie wiesz
+      Czy naprawdę nie wiesz
+      Co w takim razie robiłeś przez tyle lat
+      Co za sens jest w tym wszystkim
+      Odpowiem nie wiem
+
+      Wiem tylko że kiedyś przyjdą do was
+    chords: |-
+      B
+      C
+      F B
+      F B C
+      B C
+      F B C
+      F B C
+      C B
+    shift: false
+  - text: |-
+      Przyjdą z młodymi twarzami
+      Niecierpliwi trochę przerażeni
+      Znów będą pytali pytali
+      Znów będą pytali pytali
+    chords: |-
+      F B F B
+      F B F B
+      F B F B
+      F B C F
+    shift: false
+  - text: |-
+      Przyjdą z młodymi twarzami
+      Niecierpliwi trochę przerażeni
+      Wciąż będą pytali pytali
+      Wciąż będą pytali pytali
+
+      Wciąż będą pytali pytali
+      Wciąż będą pytali pytali
+
+      Wciąż będą pytali pytali
+      Wciąż będą pytali pytali
+    chords: |-
+      F B F B
+      F B F B
+      F B F B
+      F B C F
+
+      F B F B
+      F B C F
+
+      F B F B
+      F B C F
+    shift: false

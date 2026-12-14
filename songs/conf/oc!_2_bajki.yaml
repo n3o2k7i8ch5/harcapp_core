@@ -1,0 +1,97 @@
+id: oc!_2_bajki
+title: "2 bajki"
+hid_titles: []
+text_authors:
+  - Dorota Rabczewska
+composers:
+  - Tomasz Lubert
+performers:
+  - Virgin
+  - Doda
+release_date: "2005-04-08T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_ooIFXZWQgA"
+add_pers:
+  - person:
+      name: Barbara Radosz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Snem było życie, dopóki Ty
+    Nie pojawiłeś się wtedy w nim
+    Obudzić chcę się wreszcie lecz
+    Nie jestem pewna czy też chcesz
+  chords: |-
+    C a
+    d G
+    e a
+    d G
+  shift: true
+parts:
+  - text: |-
+      Nigdy nie pomyślałabym, że mnie
+      Spotka miłość, którą kochać chcę
+      Tego któremu zabroniona ja i on mi też
+      Mój stróż widział to inaczej
+      Ułożył piękną bajkę, w której już
+      Księciu jestem przeznaczona
+      Ale Ty nie jesteś nim
+      To nie jesteś Ty
+    chords: |-
+      C
+      a
+      d G
+      C
+      a
+      d
+      G
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiem że Ty też masz królową
+      Nigdy nie znałam bólu jakim jest
+      Myśl, że ja nią być nie mogę
+      Nasze bajki różnią się
+      Lecz serce jedno jest
+    chords: |-
+      C
+      a
+      d
+      G
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Snem było życie, dopóki Ty
+      Nie pojawiłeś się wtedy w nim
+      Obudzić chcę się wreszcie lecz
+      Nie jestem pewna czy też chcesz
+    chords: |-
+      D h
+      e A
+      fis h
+      e A
+    shift: true
+  - text: |-
+      Snem było życie, dopóki Ty
+      Nie pojawiłeś się wtedy w nim
+      Obudzić chcę się wreszcie lecz
+      Nie jestem pewna czy też chcesz
+    chords: |-
+      D h
+      e A
+      fis h
+      e A
+    shift: true

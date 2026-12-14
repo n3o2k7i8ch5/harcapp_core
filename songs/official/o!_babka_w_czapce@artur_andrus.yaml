@@ -1,0 +1,124 @@
+id: o!_babka_w_czapce@artur_andrus
+title: Babka w czapce
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers:
+  - Łukasz Borowiecki
+performers:
+  - Artur Andrus
+release_date: "2018-03-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: Ec53V4YVFD8
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Może to genetyczny błąd
+    Mam tak od dziecka, moja kochana
+    Boję się kobiet puszysty blond
+    Ale jak babka nałoży czapkę
+    Zaczynam ufać babce w czapce
+    I jest akceptowana
+  chords: |-
+    g F C d
+    g F C d
+    F g A d
+    C d
+    C d
+    F g A d
+  shift: true
+parts:
+  - text: |-
+      Kartkę wywiesił ktoś na klamce
+      I były komentarze liczne
+      Tutaj mieszkają same samce
+      I wszystkie są charyzmatyczne
+
+      Kiedy się noc na miasto kładzie
+      Ja się do snu układam grzecznie
+      A w tym typowo męskim stadzie
+      Czuję się pewnie i bezpiecznie
+    chords: |-
+      d
+      g
+      C d
+      F g d
+
+      F a
+      B F C
+      B C F d
+      g A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Przeżyłem kilka ziemi trzęsień
+      A przez Agnieszkę strasznie schudłem
+      Ona strzelała w każdy mięsień
+      A ja się zasłaniałem pudłem
+
+      Nieraz przeszedłem serca zawał
+      Miłość to destrukcyjna siła
+      Nade mną chirurg, chłopa kawał
+      Mówi O, małpka się zbudziła
+    chords: |-
+      d
+      g
+      C d
+      F g d
+
+      F a
+      B F C
+      B C F d
+      g A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz mnie wiozą do więzienia
+      Jak wieźli mnie na komisariat
+      Złamałem kości przedramienia
+      Bo mały jestem, ale wariat
+
+      Jedzie więzienna limuzyna
+      Migają światła kolorowe
+      A ty już nie strasz mnie, blondyna
+      No nałóż wreszcie coś na głowę!
+    chords: |-
+      d
+      g
+      C d
+      F g d
+
+      F a
+      B F C
+      B C F d
+      g A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Może to genetyczny błąd
+      Mam tak od dziecka, moja kochana
+      Boję się kobiet puszysty blond
+      Ale jak babka nałoży czapkę
+      Zaczynam ufać babce w czapce
+      Chyba, że farbowana!
+    chords: |-
+      g F C d
+      g F C d
+      F g A d
+      C d
+      C d
+      F g A d
+    shift: true

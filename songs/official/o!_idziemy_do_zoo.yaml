@@ -1,0 +1,116 @@
+id: o!_idziemy_do_zoo
+title: Idziemy do zoo
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: "2013-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: rXz-hKkUvoM
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Żywe"
+refren:
+  text: |-
+    Idziemy do zoo, zoo, zoo
+    Idziemy do zoo, zoo, zoo
+    Idziemy do zoo
+    Zoo, zoo, zoo
+  chords: |-
+    C
+    G
+    F
+    C G
+  shift: true
+parts:
+  - refren: 2
+  - text: |-
+      W pierwszej klatce małpy skaczą
+      Hop, hop, hop
+      W pierwszej klatce małpy skaczą
+      Hop, hop, hop
+      Za ogony siebie łapią
+      I na linach się bujają
+      W pierwszej klatce małpy skaczą
+      Hop, hop, hop
+    chords: |-
+      C
+      G C
+      C
+      G C
+      F
+      C
+      C
+      G C
+    shift: false
+  - text: |-
+      A papugi wciąż gadają
+      Daj, daj, daj
+      A papugi wciąż gadają
+      Daj, daj, daj
+      Ciągle skrzeczą, piszczą, wrzeszczą
+      Daj mi loda, ciastko, żelka
+      A papugi wciąż gadają
+      Daj, daj, daj, daj, daj
+    chords: |-
+      C
+      G C
+      C
+      G C
+      F
+      C
+      C
+      G C
+    shift: false
+  - refren: 2
+  - text: |-
+      Słonie trąbą wodę piją
+      Chlup, chlup, chlup
+      Słonie trąbą wodę piją
+      Chlup, chlup, chlup
+      Bo tak już jest to zrobione
+      Trąbą piją wodę słonie
+      Słonie trąbą wodę piją
+      Chlup, chlup, chlup
+    chords: |-
+      C
+      G C
+      C
+      G C
+      F
+      C
+      C
+      G C
+    shift: false
+  - text: |-
+      No a hieny wciąż się śmieją
+      Hi, hi, hi
+      No a hieny wciąż się śmieją
+      Hi, hi, hi
+      Nie wiadomo wciąż dlaczego
+      Humor dopisuje hienom
+      No a hieny wciąż się śmieją
+      Hi, hi, hi, hi, hi
+    chords: |-
+      C
+      G C
+      C
+      G C
+      F
+      C
+      C
+      G C
+    shift: false
+  - refren: 2

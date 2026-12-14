@@ -1,0 +1,119 @@
+id: oc!_1944_w_okopie
+title: "1944 w okopie"
+hid_titles: []
+text_authors:
+  - Eugeniusz Olejarczyk
+composers:
+  - Eugeniusz Olejarczyk
+performers:
+  - KSU
+release_date: "1988-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: SLRE56LIY5s
+add_pers:
+  - person:
+      name: Koper
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Rozkaz, rozkaz, idziemy ze śpiewem!
+    Rozkaz, rozkaz, a sztandar powiewa nasz!
+  chords: |-
+    a C G
+    a C G F
+  shift: true
+parts:
+  - text: |-
+      Kiedyś dadzą Ci karabin
+      Każą równo stać
+      Kiedyś każą załadować
+      Potem oddać strzał
+      Siłą wpędzą do okopu
+      Błoto wbiją w twarz
+      Potem padnie rozkaz Umrzyj!
+      I skończy się czas
+    chords: |-
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+    shift: false
+  - text: |-
+      Rozkaz, rozkaz, idziemy ze śpiewem!
+      Rozkaz, rozkaz, a sztandar powiewa nasz!
+    chords: |-
+      a C G
+      a C G F
+    shift: true
+  - text: |-
+      Tamten frajer z drugiej strony
+      To odwieczny wróg
+      Rozkaz padł, rzucasz granat
+      On już jest bez nóg
+      Miał dwadzieścia lat jak Ty
+      I chciał rzucić też
+      Ty dostaniesz wielki order
+      Z niego tryska krew
+    chords: |-
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+    shift: false
+  - text: |-
+      Rozkaz, rozkaz, idziemy ze śpiewem!
+      Rozkaz, rozkaz, a sztandar powiewa nasz!
+    chords: |-
+      a C G
+      a C G F
+    shift: true
+  - text: |-
+      Deszcze niespokojne potargały sad
+      A my na tej wojnie ładnych parę lat
+
+      Deszcze niespokojne
+      Potargały sad
+      A my na tej wojnie
+      Ładnych parę lat
+      Do domu wrócimy
+      W piecu napalimy
+      Nakarmimy szarika
+      A potem Gustlika
+    chords: |-
+      a G a C E
+      a G F G a
+
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+    shift: false
+  - text: |-
+      Rozkaz, rozkaz, idziemy ze śpiewem!
+      Rozkaz, rozkaz, a sztandar powiewa nasz!
+    chords: |-
+      a C G
+      a C G F
+    shift: true

@@ -1,0 +1,133 @@
+id: oc!_33_zawody@grzmiaca_pollitrowa
+title: "33 zawody"
+hid_titles: []
+text_authors:
+  - Marek Kojro
+composers:
+  - Marek Kojro
+performers:
+  - Grzmiąca pollitrówa
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FU7Y6zl1nmQ
+add_pers:
+  - email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-06-28T13:49:33.562"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    Trzydzieści trzy zawody, dwadzieścia parę lat
+    I ciągle czegoś szukam i ciągle czegoś mi brak
+  chords: |-
+    C C F C
+    F C G C
+  shift: true
+parts:
+  - text: |-
+      Spójrz na dom ten za zielonym wzgórze
+      Tak niedawno był tam tylko pisty plac
+      Przy budowie jego stary majster
+      Uczył mnie jak cegły kłaść
+      Nie zapomnę nigdy tamtych dni
+      Gdy na głowę lał się z nieba żar
+      Do dziś jeszcze od roboty tej
+      Ręce wapnem zżarte mam
+    chords: |-
+      C
+      F C
+      C
+      C G
+      C
+      F C
+      C
+      G G7 C
+    shift: false
+  - refren: 2
+  - text: |-
+      Znowu pytasz, chociaż dobrze wiesz
+      Że ja wszystkie drogi na południu znam
+      Na tym zdjęciu ciężarówka stara
+      Obok brudas ten to właśnie ja
+      Pomagałem ludziom ile sił
+      Przewoziłem swą staruszką co się da
+      Do dziś jeszcze od roboty tej
+      Zza paznokci wydłubuję smar
+    chords: |-
+      C
+      F C
+      C
+      C G
+      C
+      F C
+      C
+      G G7 C
+    shift: false
+  - refren: 2
+  - text: |-
+      Śmiejesz się, ale znam te góry
+      Tam przyjaciół dobrych jeszcze kilku mam
+      Nie uwierzysz, gdy opowiem ci
+      Że był kiedyś ze mnie niezły drwal
+      Harowałem ciężko cały dzień
+      By wieczorem przy ognisku wódę chlać
+      Do dziś jeszcze od roboty tej
+      Ręce po kolana mam
+    chords: |-
+      C
+      F C
+      C
+      C G
+      C
+      F C
+      C
+      G G7 C
+    shift: false
+  - refren: 2
+  - text: |-
+      Facet ten, co przed chwilą właśnie
+      Kłaniał nam się tak z szacunkiem w pas
+      Zjeździł ze mną dawno temu
+      Świata tego niezły szmat
+      Pieściliśmy swoją ciuchcię
+      Byle tylko gnała dalej, byle w przód
+      Do dziś jeszcze od roboty tej
+      Gra mi w głowie stukot kół
+    chords: |-
+      C
+      F C
+      C
+      C G
+      C
+      F C
+      C
+      G G7 C
+    shift: false
+  - refren: 2
+  - text: |-
+      A pamiętasz, kiedy ja stukałem
+      Do drzwi Twoich przez miesiące chyba trzy
+      I codziennie dziwnie uśmiechnięta
+      Odbierałaś z dłoni mojej list
+      Sam już nie wiem, jak to było
+      Kiedy zamiast listu miałem w ręku kwiat
+      Do dziś jeszcze od roboty tej
+      Klnę jak szewc na cały świat
+    chords: |-
+      C
+      F C
+      C
+      C G
+      C
+      F C
+      C
+      G G7 C
+    shift: false
+  - refren: 2

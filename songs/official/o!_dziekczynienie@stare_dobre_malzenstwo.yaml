@@ -1,0 +1,91 @@
+id: o!_dziekczynienie@stare_dobre_malzenstwo
+title: Dziekczynienie
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: b1YY6W6ivLU
+add_pers:
+  - person:
+      name: Stanisław Wojciechowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stasiu2w2@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Wielkie ci dzięki, szczytne źródełko, za twoje piosenki
+      Wielkie ci dzięki, bystry potoku, za twoje piosenki
+    chords: |-
+      G C
+      D C G
+    shift: false
+  - text: |-
+      Wielkie ci dzięki, z gór kaskaderko, za twoje piosenki
+      Wielkie ci dzięki, polna pasterko, za twoje piosenki
+    chords: |-
+      G C
+      D C G
+    shift: false
+  - text: |-
+      Wielkie ci dzięki, rzeki rzeczona, za twoje piosenki
+      Wielkie ci dzięki, morski grzebieniu, za twoje piosenki
+    chords: |-
+      G C
+      D C G
+    shift: false
+  - text: |-
+      Wielkie ci dzięki, liściu naziemny, za twoje piosenki
+      Wielkie ci dzięki, liściu nadrzewny, za twoje piosenki
+    chords: |-
+      G C
+      D C G
+    shift: false
+  - text: |-
+      Wielkie ci dzięki, szumie koronny, za twoje piosenki
+      Wielkie ci dzięki, pstry koguciku, za twoje piosenki
+    chords: |-
+      G C
+      D C G
+    shift: false
+  - text: |-
+      Wielkie ci dzięki, żabko kumoszko, za twoje piosenki
+      Wielkie ci dzięki, świerszczu świerszczący, za twoje piosenki
+    chords: |-
+      G C
+      D C G
+    shift: false
+  - text: |-
+      Wielkie ci dzięki, gromie dudniący, za twoje piosenki
+      Wielkie ci dzięki, deszczu bebniący, za twoje piosenki
+    chords: |-
+      G C
+      D C G
+    shift: false
+  - text: |-
+      Wielkie ci dzięki, wietrze świszczacy, za twoje piosenki
+      Wielkie ci dzięki, ogniu strzelisty, za twoje piosenki
+    chords: |-
+      G C
+      D C G
+    shift: false
+  - text: |-
+      Wielkie wam dzięki, chóry naniebne, za wasze piosenki
+      Wielkie ci dzięki, Edwardzie Stachuro, za twoje piosenki
+    chords: |-
+      G C
+      D C G
+    shift: false

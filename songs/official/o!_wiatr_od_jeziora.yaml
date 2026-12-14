@@ -1,0 +1,73 @@
+id: o!_wiatr_od_jeziora
+title: Wiatr od jeziora
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QCahfExvIw0
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    Rzuciłbym wszystko, aby raz jeszcze
+    Stanąć przy ogniu twarzy gorących
+    Posłuchać pieśni dumnych na wietrze
+    Na nowo stanąć w harcerskim słońcu
+  chords: |-
+    a d
+    G C
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Wiatr od jeziora uderza
+      W struny harcerskich wspomnień
+      Przynosi z deszczem zmoknięty namiot
+      Cisza powraca pachnąca ogniem
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Sami w leśnych przestworzach ciszy
+      Z lasu na skrzydłach z krzyża utkanych
+      Rzucamy własne wyzwanie sile
+      Chcemy być lepsi, stawać się z czasem
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Mundur harcerski jak dumną flagę
+      Założyć z szereg zielony, wspaniały
+      Wieczornym hymnem zakończyć lato
+      I wrócić z twarzą jak cień ogorzałą
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1

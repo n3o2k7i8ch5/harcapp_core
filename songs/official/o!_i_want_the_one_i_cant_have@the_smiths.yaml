@@ -1,0 +1,144 @@
+id: o!_i_want_the_one_i_cant_have@the_smiths
+title: I want the one I can't have
+hid_titles: []
+text_authors:
+  - Steven Patrick Morrissey
+composers: []
+performers:
+  - The Smiths
+release_date: "1985-02-11T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "42fzkIaHaW4"
+add_pers:
+  - person:
+      name: ćwik Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janberg7272@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      On the day that your mentality
+      Decides to try to catch up with your biology
+      Come 'round
+    chords: |-
+      C D e b C D G
+      C D b C D e b C D
+      e b C D
+    shift: false
+  - text: |-
+      'Cause I want the one I can't have
+      And it's driving me mad
+      It's all over, all over, all over my face
+    chords: |-
+      a b
+      C D
+      a b C D
+      e
+    shift: true
+  - text: |-
+      On the day that your mentality
+      Catches up with your biology
+    chords: |-
+      C D e b C D
+      C D e b C d
+    shift: false
+  - text: |-
+      I want the one I can't have
+      And it's driving me mad
+      It's all over, all over, all over my face
+    chords: |-
+      a b
+      C D
+      a b C D
+    shift: true
+  - text: |-
+      A double-bed
+      And a stalwart lover, for sure
+      These are the riches of the poor
+    chords: |-
+      G C
+      D b
+      C D e b C D
+    shift: false
+  - text: |-
+      A double-bed
+      And a stalwart lover, for sure
+      These are the riches of the poor
+    chords: |-
+      G C
+      D b
+      C D e b C
+      e b C D
+    shift: false
+  - text: |-
+      And I want the one I can't have
+      And it's driving me mad
+      It's all over, all over, my face
+    chords: |-
+      a b
+      C D
+      a b C D
+      e
+    shift: true
+  - text: |-
+      A tough kid who sometimes swallows nails
+      Raised on Prisoner's Aid
+      He killed a policeman when he was 13
+      And somehow that really impressed me
+      But it's written all over my face
+    chords: |-
+      C b e b C D
+      a b e b C D
+      a b
+      C D
+      a b C D
+      G C D b
+    shift: false
+  - text: These are the riches of the poor
+    chords: |-
+      C D e b C D
+      G C D b
+    shift: false
+  - text: These are the riches of the poor
+    chords: |-
+      C D e b C D
+      e b C D
+    shift: false
+  - text: |-
+      I want the one I can't have
+      And it's driving me mad
+      It's written all over my face
+    chords: |-
+      a b
+      C D
+      a b C D
+      e
+    shift: true
+  - text: |-
+      On the day that your mentality
+      Catches up with your biology
+    chords: |-
+      C D e b C D
+      C D e b C D
+    shift: false
+  - text: |-
+      And if you ever need self-validation
+      Just meet me in the alley by the railway-station
+      It's all over my face
+    chords: |-
+      a b
+      C D
+      a b C D
+      e
+    shift: false

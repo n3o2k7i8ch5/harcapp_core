@@ -1,0 +1,92 @@
+id: o!_zbieg_okolicznosci_lagodzacych
+title: Zbieg okoliczności łagodzących
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EFiZb8sUR6c
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+refren:
+  text: |-
+    A przecież mogłem być
+    Przed twoją erą
+    A przecież mogłaś być
+    Przed moją erą
+  chords: |-
+    e
+    A D
+    G e
+    Fis h
+  shift: true
+parts:
+  - text: |-
+      Szliśmy do siebie ty i ja
+      A drogi nasze wciąż mroczne były
+      Lecz znalazł się ktoś
+      I pomógł nam się spotkać
+      Wśród zielonej naszej równiny
+
+      Wyszliśmy piękni dla siebie
+      I tacy zadziwieni
+      Nasze serca gorące
+      Bić równo zaczęły
+      Jakby same tylko były na Ziemi
+    chords: |-
+      h e
+      A D
+      G
+      e
+      Fis h
+
+      Fis h
+      A D
+      e
+      h
+      G Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Zbiegliśmy razem ty i ja
+      Z gór ośnieżonych w ciepłą dolinę
+      Kto tak dobry był
+      I pomógł nam się spotkać
+      W tej oszalałej gęstwinie
+
+      Wyszliśmy nadzy dla siebie
+      Z nocy na światło dzienne
+      Nasze zegarki ślepe
+      Chodzić nagle zaczęły
+      O jednej i tej samej godzinie
+    chords: |-
+      h e
+      A D
+      G
+      e
+      Fis h
+
+      Fis h
+      A D
+      e
+      h
+      G Fis
+    shift: false
+  - refren: 1

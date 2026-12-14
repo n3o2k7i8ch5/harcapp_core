@@ -1,0 +1,78 @@
+id: o!_pamietam
+title: Pamiętam
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HbCOyAH1RfY
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+refren:
+  text: |-
+    I pomimo to nie widzę przeszkód
+    Byś mnie maltretował jeszcze lat dwadzieścia
+    I pomimo to nie widzę przeszkód
+    Byśmy byli ze sobą jeszcze dwieście lat
+  chords: |-
+    G F C
+    G F C
+    G F C
+    G F C
+  shift: true
+parts:
+  - text: |-
+      Pamiętam prawie wszystko
+      Twój nieświeży oddech gdy leżeliśmy nad Wisłą
+      Pamiętam też jak zapomniałeś
+      Mnie odebrać po zabiegu ze szpitala
+      Pamiętam jak wytarłeś się smalcem
+      W moją pierwszą, jedyną sukienkę z kokardą
+      Też tego raczej nie zapomnę
+      Jak na działce moją mamę poparzyłeś wrzątkiem
+    chords: |-
+      G F
+      C
+      G F
+      C
+      G F
+      C
+      G F
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Pamiętam prawie wszystko
+      Obrzygałeś cały parkiet, choć przyniosłam tobie miskę
+      Pamiętam Twoje słone dłonie
+      Herbatę z solą, ziemniaki posłodzone
+      Pamiętam, bo mam dobrą pamięć
+      Jak mnie wziąłeś na barana i potknąłeś się o kamień
+      A tego sobie nie przypomnę
+      Kiedy pomyślałam, że i tak jest chyba dobrze
+    chords: |-
+      G F
+      C
+      G F
+      C
+      G F
+      C
+      G F
+      C
+    shift: false
+  - refren: 1

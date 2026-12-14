@@ -1,0 +1,73 @@
+id: o!_slodkiego_milego_zycia
+title: Słodkiego, miłego życia
+hid_titles: []
+text_authors:
+  - Marek Dutkiewicz
+composers: []
+performers:
+  - Kombi
+release_date: "1984-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ovhzZnaAl5A
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Czy to już znasz kochanie
+    Czy nie wiesz jak to jest
+    Czy wierzysz im bez granic
+    Czy zechcesz wierzyć mnie
+
+    Słodkiego, miłego życia
+    Bez chłodu, głodu i bicia
+    Słodkiego, miłego życia
+    Jest tyle gór do zdobycia
+  chords: |-
+    a
+    a
+    a
+    a
+
+    d C d C G d
+    F e d C G a
+    d C d C G d
+    F e d C G a
+  shift: true
+parts:
+  - text: |-
+      Dobre stopnie za chamstwo masz, to jest to
+      W nowym zwarciu za faulem faul, nim gruchnie gong
+      Mówią: szmal określa byt, trzymaj tak
+      Twarde łokcie pomogą ci i giętki kark
+    chords: |-
+      a G d F
+      a G d F
+      a G d F
+      a G d F
+    shift: false
+  - refren: 1
+  - text: |-
+      Kto przegrany, nie liczy się, odpada z gry
+      Całuj klamkę, pohamuj wstręt, pohamuj sny
+      A nagrodę dostaniesz za piękny kurs
+      Rada głuchych nagrodzi cię bez zbędnych słów
+    chords: |-
+      a G d F
+      a G d F
+      a G d F
+      a G d F
+    shift: false
+  - refren: 1

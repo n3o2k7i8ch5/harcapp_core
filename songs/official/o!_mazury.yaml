@@ -1,0 +1,86 @@
+id: o!_mazury
+title: Mazury
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: dh. Karol Podolski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: karol.podolski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Hej, Mazury, jak wy cudne!
+    Gdzie jest taki drugi kraj!
+    Tu zapomnisz chwile trudne
+    Tu przeżyjesz życia maj
+  chords: |-
+    E A7 d
+    G C
+    d a
+    E7 a
+  shift: true
+parts:
+  - text: |-
+      Błękit jeziora dokoła
+      A tam w oddali gdzieś las
+      Słońce i przestrzeń nas woła
+      Tutaj więc spędź wolny czas
+    chords: |-
+      a
+      d a
+      d a
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Piękna jest nasza kraina
+      Domy bielutkie jak śnieg
+      A nad jeziorem dziewczyna -
+      Chciałbym z nią przeżyć choć wiek
+    chords: |-
+      a
+      d a
+      d a
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Harcerz z harcerką ze wzgórza
+      Patrzą na las w głębi wód
+      Słońce się w falach zanurza
+      Nadchodzi zmierzch, powiał chłód
+    chords: |-
+      a
+      d a
+      d a
+      E7 a
+    shift: false
+  - text: |-
+      Do namiotu od ogniska
+      Trzeba wracać, pora, czas
+      Już nadchodzi nocka bliska
+      Hej, Mazury, żegnam was!
+    chords: |-
+      E A7 d
+      G C
+      d a
+      E7 d
+    shift: false

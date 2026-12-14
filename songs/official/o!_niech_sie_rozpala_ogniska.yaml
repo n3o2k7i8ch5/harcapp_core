@@ -1,0 +1,78 @@
+id: o!_niech_sie_rozpala_ogniska
+title: Niech się rozpalą ogniska
+hid_titles: []
+text_authors:
+  - Lucjan Grzyb
+composers: []
+performers:
+  - "2 BDH Orły"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: o9KOzQEwpAc
+add_pers:
+  - person:
+      name: odk. Robert Rybotycki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Bo czas mija dni lecą
+    Już cień zasnuwa nam twarze
+    Ale nam nikt nie odbierze
+    Ni wspomnień naszych ni marzeń
+  chords: |-
+    D e
+    D e
+    G D
+    D e
+  shift: true
+parts:
+  - text: |-
+      Niech się rozpalą ogniska
+      Niech iskry sypią się złote
+      Niech słowa nasze gorące
+      Popłyną ponad namiotem
+      I w kręgu z rąk zaplecionych
+      Niech każdy słowem przyrzeknie
+      Że przyjaźń nasza zostanie
+      Chodź czas i życie ucieknie
+    chords: |-
+      D e
+      D e
+      G D
+      D e
+      D e
+      D e
+      G D
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      A przyjaźń nasza harcerska
+      Chodź nie przeżyje wieczności
+      Pomoże nam przejść przez życie
+      Troszkę harcerskiej miłości
+      I choć powiedzą Ci kiedyś
+      Że nic nie warte wspomnienia
+      Ty żyjesz, żyjesz naprawdę
+      Póki masz jeszcze marzenia
+    chords: |-
+      D e
+      D e
+      G D
+      D e
+      D e
+      D e
+      G D
+      D e
+    shift: false

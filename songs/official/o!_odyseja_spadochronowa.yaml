@@ -1,0 +1,83 @@
+id: o!_odyseja_spadochronowa
+title: Odyseja spadochronowa
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Ewa Bystrzyńska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    A po nocach śniła się im Warszawa
+    A po nocach słyszeli bitewną wrzawę
+    A po nocach widzieli Warszawy dym
+    A po nocach mieli już dość
+  chords: |-
+    F G a
+    F G a
+    F G a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Opowiem Wam historię o naszym generale
+      Co wiódł brygadę swoją ku zwycięstwu i chwale
+      Do kraju chciał z nią skakać, gdy wybuchł żar powstania
+      Lecz cele były w Holandii w miejscowości Driel
+    chords: |-
+      a G a G a
+      a G a G a
+      C D G a
+      a G a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Pikujący orzeł był znakiem pierwszej samodzielnej
+      Choć przeszkód było wiele, oni naprzód szli
+      A d boju wiódł ich dowódca, który wierzył w swych żołnierzy
+      Lecz cele były w Holandii w miejscowości Driel
+    chords: |-
+      a G a G a
+      a G a G a
+      C D G a
+      a G a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak grom chcieli spaść z nieba na swoich spadochronach
+      By przynieść Polsce wolność jako jedni z pierwszych
+      Kochali swą ojczyznę jak nikt inny na świecie
+      Lecz cele były w Holandii w miejscowości Driel
+    chords: |-
+      a G a G a
+      a G a G a
+      C D G a
+      a G a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Opowiem Wam historię o naszym generale
+      Co wiódł brygadę swoją ku zwycięstwu i chwale
+      Do kraju chciał z nią wrócić, lecz cóż, nie wyszło, trudno
+      Pozostała po nim legenda i jego spadochroniarze
+    chords: |-
+      a G a G a
+      a G a G a
+      F a G a
+      a G a G a
+    shift: false
+  - refren: 1

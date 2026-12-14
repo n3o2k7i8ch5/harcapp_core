@@ -1,0 +1,86 @@
+id: o!_cant_help_falling_in_love@elvis_presley
+title: Can't Help Falling in Love
+hid_titles: []
+text_authors:
+  - Hugo Peretti
+  - Luigi Creatore
+  - George David Weiss
+composers:
+  - Hugo Peretti
+  - Luigi Creatore
+  - George David Weiss
+performers:
+  - Elvis Presley
+release_date: "1961-10-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vGJTaP6anOU
+add_pers:
+  - person:
+      name: Maria Stacharska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maria.f.stacharska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Like a river flows
+    Surely to the sea
+    Darling, so it goes
+    Some things are meant to be
+  chords: |-
+    e B7
+    e B7
+    e B7
+    e A7 d G
+  shift: true
+parts:
+  - text: |-
+      Wise men say
+      Only fools rush in
+      But I can't help falling in love with you
+    chords: |-
+      C e a
+      F C G
+      F G a F C G C
+    shift: false
+  - text: |-
+      Shall I stay?
+      Would it be a sin
+      If I can't help falling in love with you?
+    chords: |-
+      C e a
+      F C G
+      F G a F C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Take my hand
+      Take my whole life, too
+      For I can't help falling in love with you
+    chords: |-
+      C e a
+      F C G
+      F G a F C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Take my hand
+      Take my whole life, too
+      For I can't help falling in love with you
+      For I can't help falling in love with you
+    chords: |-
+      C e a
+      F C G
+      F G a F C G C
+      F G a F C G C
+    shift: false

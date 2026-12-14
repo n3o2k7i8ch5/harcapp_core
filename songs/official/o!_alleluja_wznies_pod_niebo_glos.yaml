@@ -1,0 +1,53 @@
+id: o!_alleluja_wznies_pod_niebo_glos
+title: Alleluja! Wznieś pod niebo głos
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WD3jpFJh9hE
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Alleluja
+    Wznieś pod niebo głos
+    Pan dał chleba moc
+    Alleluja
+  chords: |-
+    D
+    D A
+    A G
+    A D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jezus Pan komunią dla nas
+      Co dzień staje się
+      On rozrywa grzechu pęta złe
+      Cóż uczyni mi człowiek
+      Kiedy ze mną Pan
+      Bóg podnosi, podtrzymuje mnie
+    chords: |-
+      G A
+      D h
+      G A D D7
+      G A
+      D h
+      G A D
+    shift: false

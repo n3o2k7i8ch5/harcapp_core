@@ -1,0 +1,99 @@
+id: o!_dla_przyjaciela@dom_o_zielonych_progach
+title: Dla przyjaciela
+hid_titles: []
+text_authors:
+  - Wojtek Szymański
+composers:
+  - Wojtek Szymański
+performers:
+  - Dom o Zielonych Progach
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: N7XRVRz3XtA
+add_pers:
+  - person:
+      name: Witold Basiura
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: witold.basiura@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    A na razie proza życia przed nami
+    Zakuła nas do kanciastych ram
+    Nie widać nieba nad głowami
+    Choć na horyzoncie słońce jawi się
+  chords: |-
+    a e
+    F C G
+    a e
+    F C
+  shift: true
+parts:
+  - text: ""
+    chords: a e F C G
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: C F C F
+    shift: false
+  - text: |-
+      Kiedyś, kiedy nie będziemy jeszcze starzy
+      Choć młodzi nie jesteśmy już
+      Usiądziemy na górskim kamieniu
+      I spojrzymy górom w twarz
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+    shift: false
+  - text: |-
+      Nasze żony będą wreszcie szczęśliwe
+      A dzieci pobiegną w świat
+      A my spoza chmur zobaczymy
+      Jak słońce, słońce śmieje się z nas
+    chords: |-
+      a e
+      F C G
+      a e
+      F C G
+    shift: false
+  - refren: 2
+  - text: ""
+    chords: C F C F
+    shift: false
+  - text: |-
+      Czy pamiętasz przyjacielu
+      Ile wiary było w nas?
+      Czy pamiętasz przyjacielu
+      Marzenia z naszych snów?
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+    shift: false
+  - text: |-
+      Czy pamiętasz mi proszę powiedz
+      Jak to jest życiu śmiać się w twarz?
+      Jacy ufni byliśmy, jak wierzyliśmy
+      Że góry można przenosić ot, tak
+    chords: |-
+      a e
+      F C G
+      a e
+      F C G
+    shift: false
+  - refren: 2
+  - text: ""
+    chords: C F C F
+    shift: false

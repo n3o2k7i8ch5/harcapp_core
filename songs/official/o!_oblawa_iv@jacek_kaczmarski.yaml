@@ -1,0 +1,121 @@
+id: o!_oblawa_iv@jacek_kaczmarski
+title: Obława IV
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RPBS8iC8Apk
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Myśliwy jeszcze ma broń i trzyma smycze
+    Lecz las jest nasz i łąki też są nasze!
+    Wilk wolny wyje, na smyczy pies skowycze
+    I bać się musi i swoich braci straszyć
+  chords: |-
+    e a
+    C H7 e
+    e a
+    C H7 e
+  shift: true
+parts:
+  - text: |-
+      Oto i ja, w skrzepłej posoce osaczony
+      Ja - wilk trójłapy pośród sfory płatnych łapsów
+      Staję i warczę, kaleki i bezbronny
+      Szczuty jak pies od niepamiętnych czasów
+      Uciekać dalej nie będę już i nie chcę
+      Więc pysk w pysk staję z myśliwym i nagonką
+      Mdławy niewoli zapach nozdrza łechce
+      I nagła cisza unosi się nad łąką
+    chords: |-
+      e G e
+      e G e
+      e G e
+      e G e
+      a F a
+      a C a
+      a F a
+      F H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Popatrzcie na mnie, gończe psy zziajane
+      Bite za próżną pogoń za swym bratem
+      Stoję przed wami, po stokroć zabijany
+      Z blizną na karku, z odgryzioną łapą
+      Nie ufam wam, ale i nie chcę zaufania
+      Swoje za sobą mam i macie wy za swoje
+      Byłem ścigany, byliście oszukani
+      A oszukanych sfor ja się nie boję
+    chords: |-
+      e G e
+      e G e
+      e G e
+      e G e
+      a F a
+      a C a
+      a F a
+      F H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Podejdźcie do mnie wy, karmione z ręki
+      Kikut i blizna to wolności cena
+      Sam tylko zapach jej zaciska szczęki
+      Psa, w którym skomle zapomniany szczeniak
+      Po lasach jeszcze wciąż żyją wilki młode
+      Porozpraszane przez bezrozumne salwy
+      Silne i wściekłe, i strasznej zemsty głodne
+      I ja je kocham i tak mi bardzo żal ich
+    chords: |-
+      e G e
+      e G e
+      e G e
+      e G e
+      a F a
+      a C a
+      a F a
+      F H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Niejeden z was, co się na miskę łaszczy
+      Zapominając swoje niespokojne sny
+      Wie wszak, że bije ręka, która głaszcze
+      Na pierwszy objaw jedynego zewu krwi
+      Skomleć o łaskę niegodne psa, ni wilka
+      Dać się tresować i na rozkazy czekać!
+      Nasza ma być najkrótsza życia chwilka
+      I być wyborem przyjaźń do człowieka
+    chords: |-
+      e G e
+      e G e
+      e G e
+      e G e
+      a F a
+      a C a
+      a F a
+      F H7
+    shift: false
+  - refren: 1

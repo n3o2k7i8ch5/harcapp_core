@@ -1,0 +1,73 @@
+id: o!_potwor_z_lasu
+title: Potwór z lasu
+hid_titles: []
+text_authors:
+  - Szczep harcerski „Bordowa Brać"
+composers:
+  - Szczep harcerski „Bordowa Brać"
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Weronika Matecka Hufiec ZHP Poznań-Jeżyce 31JGZ „Bordowe Wilczęta"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.matecka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Wielki potwór siedzi w lesie
+    Ze mną sobie gada
+    O przygodach naszych wielkich
+    Znika czekolada
+    Przez drzwi razem przechodzimy
+    Do innego świata
+    Znowu w podróż wyruszymy
+    No bo szkoda lata
+  chords: |-
+    G A
+    D h
+    D A
+    h
+    G A
+    D h
+    D A
+    h
+  shift: true
+parts:
+  - text: |-
+      Idę z głową w chmurach dalej i dalej
+      Znajdę to, co mi jeszcze odnaleźć dane
+      Widzę ślady potwora, wiodą do lasu
+      Dam mu czekoladę z resztek zapasów
+    chords: |-
+      D h G A
+      D h G A
+      D h G A
+      D h G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Potwór, potwór napotkał naszych przyjaciół
+      Nie mógł ich przestraszyć, bardzo się starał
+      Oni się nie boją zębów pazurów
+      Więc z nami przygodę wielką dziś zaczynają
+    chords: |-
+      D h G A
+      D h G A
+      D h G A
+      D h G A
+    shift: false
+  - refren: 1

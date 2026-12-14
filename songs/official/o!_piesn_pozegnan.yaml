@@ -1,0 +1,72 @@
+id: o!_piesn_pozegnan
+title: Pieśń pożegnań
+hid_titles: []
+text_authors:
+  - Piotr Kowalewicz, Marcin Pacholski
+composers: []
+performers:
+  - Mietek Folk "Spisek Collinsa"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rxIjrjd6-DU
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Roztańczonych ulic gwar
+    W wodzie nocą ciągle gra
+    Nad masztami księżyc świeci
+    Pod pokładem ciężkie sny
+  chords: |-
+    d g A
+    d g A
+    d g A
+    g A
+  shift: true
+parts:
+  - text: |-
+      Wiele smutnych, długich lat
+      W ciężkiej służbie dzień za dniem
+      Setki bander zmienił czas
+      Na dnie morza dał im sen
+    chords: |-
+      d g A
+      d g A
+      d g A
+      g A
+    shift: false
+  - refren: 1
+  - text: |-
+      Śnimy o tysiącach wysp
+      Wielu statkach, bitwach, łzach
+      Zawsze w sztormie świateł błysk
+      Co na lądzie wabił nas
+    chords: |-
+      d g A
+      d g A
+      d g A
+      g A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie umiemy spotkać się
+      Z przyjaciółmi z dawnych lat
+      Każdy z nas zapomniał i nie wierzy
+      Ciągle płonie ogień w nas
+    chords: |-
+      d g A
+      d g A
+      d g A
+      g A
+    shift: false

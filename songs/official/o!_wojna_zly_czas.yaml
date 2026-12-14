@@ -1,0 +1,97 @@
+id: o!_wojna_zly_czas
+title: Wojna zły czas
+hid_titles: []
+text_authors:
+  - Monika Magdalena Kaczała
+composers:
+  - Monika Magdalena Kaczała
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Monika Magdalena Kaczała HR
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: moma_mu@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Było serce młode, był w nim wielki żar
+      Lecz treafiło na niepogodę - próba wojna. Strat!
+      Było serce młode, grała młoda krew
+      Młode serce chciało złu uczynić wbrew
+      Wojnie czynić wbrew, złu uczynić wbrew
+
+      Wojna - zły czas
+      Młodemu sercu uśmiech przyćmiewa
+      Góry czy las
+      - płaczą przez wojnę drzewa
+    chords: |-
+      d a d G
+      d a F G a
+      d a d G
+      d a F G a
+      F G C F G a
+
+      d a
+      C G d F
+      a G
+      F G a
+    shift: false
+  - text: |-
+      Serce młode stanęło, do walki chciało się brać
+      Lecz złe kule trafiły - melodię przestało grać
+      Młode to serce teraz zamarłe w pieśni swej
+      Nadal ludzi zdumiewa, że wciąż pamiętać chce
+      Ciągle pamiętać chce, wciąż pamiętać chce
+
+      Że wojna - zły czas
+      Każdemu sercu uśmiech przesłania
+      Wojna - zły czas
+      Dla wielu serc czas konania
+    chords: |-
+      d a d G
+      d a F G a
+      d a d G
+      d a F G a
+      F G C F G a
+
+      d a
+      C G d F
+      a G
+      F G a
+    shift: false
+  - text: |-
+      A dla nas - harcerzy - co też serca młode mają
+      Serca tych czasów echem wciąż melodię grają
+      Otuchy melodię grają, echcem melodię grają
+
+      Wojna - zły czas
+      Każde serce przed wojną się wzdraga
+      Wojna - zły czas
+      - ta myśl pokojowi pomaga
+      Ta myśl pokojowi pomaga
+    chords: |-
+      d a d G
+      d a F G a
+      F G C F G a
+
+      d a
+      C G d F
+      a G
+      F G a
+      F G a
+    shift: false

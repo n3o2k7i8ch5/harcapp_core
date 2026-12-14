@@ -1,0 +1,77 @@
+id: o!_wychowanie
+title: Wychowanie
+hid_titles: []
+text_authors:
+  - Zygmunt (Muniek) Staszczyk
+composers: []
+performers:
+  - T.Love
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tp2F8C6vD7o
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Ojczyznę kochać trzeba i szanować
+    Nie deptać flagi i nie pluć na godło
+    Należy też w coś wierzyć i ufać
+    Ojczyznę kochać i nie pluć na godło
+  chords: |-
+    D e h A
+    D e h A
+    D e h A
+    D e h A
+  shift: true
+parts:
+  - text: |-
+      Dziękuję mamie i tacie za opiekę
+      Za ciepło rodzinne i kłótnie przy kolacji
+      Dziękuję szkole za pierwsze kontakty
+      Za dzikie wakacje i nerwy w ubikacji
+    chords: |-
+      e h C h
+      e h C h
+      e h C h
+      e h C h
+    shift: false
+  - refren: 1
+  - text: |-
+      Cześć, gdzie uciekasz, skryj się pod mój parasol
+      Tak strasznie leje i mokro wszędzie
+      Ty dziwnie oburzona odpowiadasz: nie trzeba
+      Odchodzisz w swoją stronę, bo tak cię wychowali
+    chords: |-
+      e h C h
+      e h C h
+      e h C h
+      e h C h
+    shift: false
+  - refren: 1
+  - text: |-
+      Wydaje mi się, że jesteś gdzieś daleko
+      Tak się tylko wydaje, bo właściwie ciebie nie ma
+      Tak bardzo chciałbym, abyśmy zwariowali
+      Tak bardzo chciałbym, lecz tak nas wychowali
+    chords: |-
+      e h C h
+      e h C h
+      e h C h
+      e h C h
+    shift: false
+  - refren: 1

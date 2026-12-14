@@ -1,0 +1,81 @@
+id: o!_piec_glosow_z_kraju___bieszczady@jacek_kaczmarski
+title: Pięć głosów z kraju - Bieszczady
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1989-10-20T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xBWH4-QSlsE
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Co ty tam robisz jeszcze na Zachodzie
+      Czy cię tam forsa trzyma, czy układy?
+      Przyjedź i mojej zawierz raz metodzie
+      Ja zawsze, gdy jest jakiś ruch w narodzie
+      Wyjeżdżam w Bieszczady
+    chords: |-
+      C d
+      G7 a
+      a G
+      G a
+      e a
+    shift: false
+  - text: |-
+      Mówią, że Polska o głodzie i chłodzie
+      No cóż, na głód i chłód nie znajdziesz rady
+      Lecz po co tłuszcz ma spływać nam po brodzie
+      Gdy można żyć o owocach i o wodzie
+      Jadąc w Bieszczady
+    chords: |-
+      C d
+      G7 a
+      a G
+      G a
+      e a
+    shift: false
+  - text: |-
+      Tam niespodzianki cię czekają co dzień
+      Gdy w połoniny wyruszasz na zwiady
+      A potem patrzysz o słońca zachodzie
+      Siadłszy na drzewa przewalonej kłodzie
+      Jak żyją Bieszczady
+    chords: |-
+      C d
+      G7 a
+      a G
+      G a
+      e a
+    shift: false
+  - text: |-
+      Przyjeżdżaj zaraz, jeśliś jest na chodzie
+      Rzuć politykę, panny i ballady
+      Tutaj jesienią jak w rajskim ogrodzie
+      Oprócz istnienia nic cię nie obchodzi
+      Przyjeżdżaj w Bieszczady
+    chords: |-
+      C d
+      G7 a
+      a G
+      G a
+      e a
+    shift: false

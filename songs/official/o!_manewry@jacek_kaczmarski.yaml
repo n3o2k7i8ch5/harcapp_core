@@ -1,0 +1,153 @@
+id: o!_manewry@jacek_kaczmarski
+title: Manewry
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ojw8SwCDZWA
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Bez ruchu każą tkwić nam tu
+      Jak długo - nie pamiętam już
+      Brak nam powietrza słów i snu
+      W gardłach - zaschniętej śliny kurz
+      Jak okiem sięgnąć w strony dwie
+      Okopów linie ciągną się
+      A my czekamy - mija czas
+      I do ataku wciąż nie posyłają nas!
+    chords: |-
+      a
+      a d
+      d a
+      F E7
+      a
+      a d
+      d a
+      F E7
+    shift: false
+  - text: |-
+      Powiecie - śpieszyć się nie ma gdzie!
+      I to jest prawda - co tu kryć?
+      Lecz gdy w okopy nas się śle
+      To kiedyś atak musi być!
+      Jedna jest tylko droga stąd
+      Gdzie horyzonty wrogie się mglą
+      Inaczej zaś polowy sąd
+      A dać się swoim - to już gruby błąd!
+    chords: |-
+      a
+      a E
+      E E7
+      E7 a
+      A7 d
+      d a
+      F a
+      F E7
+    shift: false
+  - text: |-
+      Wszak to manewry tylko są
+      Na wzgórzach lornet błyszczą szkła
+      Wszystko jest strategiczną grą
+      W której brać udział muszę ja!
+      Kolega pyta raz po raz
+      Co będzie jeśli trafią nas
+      Odpowiedź jedna musi być
+      Po prostu nie będziemy żyć!
+    chords: |-
+      a G a
+      a G C
+      F a
+      F E7
+      a d a d
+      a d
+      d a
+      F E7
+    shift: false
+  - text: |-
+      Krzyk! I ruszamy do ataku
+      Na odsłonięte stoki wzgórz
+      Wokół wybuchy czarnych krzaków
+      Dym! Huk! I nic nie widać już!
+      W głowie panicznie mi się trzepie
+      Jak w klatce ptak spłoszony - puls
+      Więc żyję! Czy to naboje ślepe?
+      Czy może to ślepota kul!?
+    chords: |-
+      a
+      a E
+      E E7
+      E7 a
+      A7 d
+      d a
+      F a
+      F E7
+    shift: false
+  - text: |-
+      Wtem w miejscu zatrzymuję się
+      Gdzie jest przyjaciel, gdzie jest wróg?!
+      Nie widzę go! On widzi mnie!
+      Strzał! Ból! I lecę z nóg!
+      Leżę - przy ziemi trzymam twarz
+      Swój własny oddech czuję z niej
+      Z dali co mój wchłonęła wrzask
+      Idą sanitariusze trzej
+    chords: |-
+      a G a
+      a G C
+      F a
+      F E7
+      a d a d
+      a d
+      d a
+      F E7
+    shift: false
+  - text: |-
+      Co chwila słyszę suchy strzał
+      Wstrzymuję przerażony dech
+      To tych co przeżyli boju szał
+      Dobija tamtych trzech!
+      Już są tuż tuż! Zastygam i
+      Podchodzą, nachylają się
+      Widzę znajome twarze trzy
+      Strzał! Dobili mnie
+    chords: |-
+      a
+      a d
+      d a
+      F E7
+      a
+      a d
+      d a
+      F E7
+    shift: false
+  - text: |-
+      Zbudź się - Otwieram oczy - pole
+      Kolega - okop - flagi żerdź
+      Zmrok. Wciąż czekamy na swą kolej
+      Żyjemy. Śniąc śmierć
+    chords: |-
+      d a
+      E F
+      d a
+      F E7 a
+    shift: false

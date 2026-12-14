@@ -1,0 +1,87 @@
+id: o!_wlasny_kat@michal_zielen
+title: Własny kąt
+hid_titles: []
+text_authors:
+  - Michał Zieleń
+composers:
+  - Michał Zieleń
+performers:
+  - Michał Zieleń
+release_date: "2020-03-18T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: s1OQUbDSsic
+add_pers:
+  - person:
+      name: Zofia Zbruk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: anonusiauvu@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Tam gdzie falę ciężko biją w burty brzeg
+    Nie wiesz sam, nie wiesz czy i nie wiesz gdzie
+    Znajdziesz kiedyś ten swój upragniony ląd
+    Nazywając go tak ciepło... własny kąt!
+  chords: |-
+    F G d
+    F G d
+    F G d
+    d C d
+  shift: true
+parts:
+  - text: |-
+      Rozkaz padł, odchodzić czas
+      Nam w morze
+      Ciepłe łoże pozostawić gdzieś tam
+      Kto go wydał? Nie wiesz
+      Dobry Boże?
+      Czy pomoże ktoś, gdy sił mi będzie brak?
+    chords: |-
+      d F
+      C G
+      F G D
+      d F
+      C G
+      F G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zachód za rufą znikł
+      I znowu w ciemność brniesz
+      Pomimo słów, pomimo płaczu, błagań też
+      Kochałeś Ją, lecz w twoim sercu zadra
+      Ciągle tkwi
+      Uronisz łzę dopiero kiedy nastanie świt
+    chords: |-
+      d
+      F
+      C G
+      d
+      F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak już parę lat przemierzasz
+      Świat, choć dobrze wiesz
+      Że złość i żal porzucić czas, ze sobą w zgodę wejść
+      Więc nieś tę wieść tym wszystkim co
+      Podobnie jak ty tkwią
+      Rozdartość - nie sprzyja słowu dom
+    chords: |-
+      d
+      F
+      C G
+      d
+      F
+      C G
+    shift: false
+  - refren: 1

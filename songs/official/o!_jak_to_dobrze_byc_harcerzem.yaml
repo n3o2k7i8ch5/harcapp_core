@@ -1,0 +1,75 @@
+id: o!_jak_to_dobrze_byc_harcerzem
+title: Jak to dobrze być harcerzem (Sosenka)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Hf6dyS2-cgA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+refren:
+  text: |-
+    Hej las, mówię wam
+    Szumi las, mówię wam
+    A w lesie, mówię wam, sosenka
+    Spodobała mi się jeden raz
+    Harcerka Marysieńka
+  chords: |-
+    a
+    d
+    E a
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Jak to dobrze być harcerzem
+      Na obozie spędzać czas
+      Na północy pojezierze
+      Na południu szumi las
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Sama woda łódkę niosła
+      Łódkę niosła w siną dal
+      A on zamiast trzymać wiosła
+      Objął ją i śpiewał tak
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Całuj, całuj druhu miły
+      Całuj, całuj póki czas
+      Bo gdy przyjdzie czas rozstania
+      To już nas nie będzie tam
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1

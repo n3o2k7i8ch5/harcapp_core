@@ -1,0 +1,153 @@
+id: o!_ballada_o_zamku
+title: Ballada o zamku
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - HZM Arse
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tcGBPq9kMvU
+add_pers:
+  - person:
+      name: Kacper Koźluk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper@kozluk.pl
+    user_key_ref: null
+  - person:
+      name: Tomasz Cimek
+      rankHarc: ZhrCwik
+      rankInstr: null
+      druzyna: "5 Toruńska Drużyna Harcerzy im. Andrzeja Małkowskiego"
+      srodowisko:
+        orgSlug: zhr
+      comment: null
+    email_ref: tomasz.cimek.bazinga@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: tomasz.cimek.bazinga@gmail.com
+  contribution_date: "2026-07-25T14:33:05.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Żywe"
+parts:
+  - text: |-
+      Stał kiedyś zamek, który twierdzą
+      Niezdobytą był
+      Potężne mury, czarna fosa
+      Stalą kute drzwi
+      Łuczników wielka, zbrojna moc
+      Strzegła zamku dzień i noc
+      By żaden nieproszony człek
+      Przez bramy nie, o nie mógł przejść
+    chords: |-
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+    shift: false
+  - text: |-
+      A żył tam pewien stary mag
+      Co włosy białe miał jak śnieg
+      I pewien bardzo młody bard
+      Co z myśli splatał pieśń
+      I chociaż czas rozdzielił ich
+      Dekadą długich lat
+      Z jednego dzbana pili wciąż
+      Młody bard i stary mag
+    chords: |-
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+    shift: false
+  - text: |-
+      Najechał kiedyś zamek ten
+      Pewien bardzo możny pan
+      Najemnych setki zebrał dwie
+      By wznieść podwoje bram
+      I rozgorzał wielki bój
+      Z ran toczyła się krew
+      Na wieży białowłosy mag
+      Słał swój magi-magiczny zew
+    chords: |-
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+    shift: false
+  - text: |-
+      I spłynął z rozwścieczonych chmur
+      Pan huraganów - wiatrów król
+      I na lawinie ludzkich ciał
+      Błyskawic swoje armie słał
+      I wygrał bitwę zamku pan
+      Ostały się podwoje bram
+      A ten kto żyw ku wieży biegł
+      Aby magowi pokłon nieść
+    chords: |-
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+    shift: false
+  - text: |-
+      Lecz przerwał tupot kroków ich
+      Czerwonej strzały wściekły świst
+      Mag zachwiał się a potem zbladł
+      Szepcząc zaklęcie z wieży spadł
+      Nim rozbił się o kamieni brzeg
+      Zaklęcia błysk rozjaśnił dzień
+      Wieczornym niebem przemknął ptak
+      Ciągnąc za sobą nocy cień
+    chords: |-
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+    shift: false
+  - text: |-
+      Zostało po nim kilka ksiąg
+      Niedopitego miodu dzban
+      Nikt nigdy już nie widział go
+      I młody bard pozostał sam
+      Gdy nucił smutnej pieśni ton
+      Gdy skuwał mróz gałęzie drzew
+      To blady świt rozjaśniał mrok
+      Białego ptaka niosąc śpiew
+    chords: |-
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+      d F
+      C d
+    shift: false

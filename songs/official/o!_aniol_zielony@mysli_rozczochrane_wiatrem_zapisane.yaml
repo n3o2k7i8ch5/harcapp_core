@@ -1,0 +1,67 @@
+id: o!_aniol_zielony@mysli_rozczochrane_wiatrem_zapisane
+title: Anioł zielony
+hid_titles: []
+text_authors:
+  - Katarzyna Abramczyk
+composers:
+  - Katarzyna Abramczyk
+performers:
+  - Myśli Rozczochrane Wiatrem Zapisane
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YW6yFDRULlY
+add_pers:
+  - person:
+      name: Jan Kraszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-03-09T23:57:28.342"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Choć do nieba ci tęskno nie odlatuj jeszcze
+    Do twarzy tobie w oczekiwaniuuu
+    A gdy dźwięcznie zaśpiewasz nutą słodką poszarpaną
+    W krawędziach słońca zachowaj wspomnienia
+  chords: |-
+    C G D A
+    C G D A
+    C G D A
+    C G D
+  shift: true
+parts:
+  - text: |-
+      Aniele zielony pachnący wiatrem
+      Dokąd powiódł cię twój bieszczadzki taniec
+      Twe oczy anielskie dziś takie sierpniowe
+      Czyżbyś suknię lata w dłonie zwiewne pochwycił
+    chords: |-
+      D A e h
+      D A e G
+      D A e h
+      D A e G
+    shift: false
+  - refren: 2
+  - text: |-
+      Aniele zielony pachnący wiatrem
+      Dokąd powiódł cię twój bieszczadzki taniec
+      Twe oczy anielskie dziś takie sierpniowe
+      Czyżbyś suknię lata w dłonie zwiewne pochwycił
+    chords: |-
+      D A e h
+      D A e G
+      D A e h
+      D A e G
+    shift: false
+  - refren: 2

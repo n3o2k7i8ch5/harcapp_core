@@ -1,0 +1,115 @@
+id: o!_kwiat_dzikiej_rozy
+title: Kwiat dzikiej róży
+hid_titles: []
+text_authors:
+  - Tomasz Wierzbicki
+composers:
+  - Tomasz Wierzbicki
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maja Wojtyniak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: m.wojtyniak@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Włosy ciemne, oczy bystre
+    Język cięty, serce czyste
+    Lecz czy Ona mnie kojarzy
+    I czasami o mnie marzy
+  chords: |-
+    C G
+    a e
+    F C
+    F G
+  shift: true
+parts:
+  - text: |-
+      Kiedy siedzisz przy ognisku
+      I krwawe promienie
+      Oświetlają twoją twarz
+    chords: |-
+      C E
+      a F
+      C E a
+    shift: false
+  - text: |-
+      To uczucie grozi
+      Straszy, mrozi i zabija
+      Taniec ze śmiercią przypomina
+    chords: |-
+      C E
+      a F
+      C E a
+    shift: false
+  - text: |-
+      Gdy w ciemnościach moich uczuć
+      Jesteś jedynym światłem
+      Jak polaris na nocnym niebie
+    chords: |-
+      C E
+      a F
+      C E a
+    shift: false
+  - text: |-
+      Chciałbym abyś była
+      Moim kwiatem dzikiej róży
+      Moje myśli wciąż mkną do ciebie
+    chords: |-
+      C E
+      a F
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Pragne razem z Tobą
+      Oglądać zachody i wschody
+      Płomiennego Słońca
+    chords: |-
+      C E
+      a F
+      C E a
+    shift: false
+  - text: |-
+      Chciałbym Ciebie słuchać
+      Od nocy aż do rana
+      Tak bez końca
+    chords: |-
+      C E
+      a F
+      C E a
+    shift: false
+  - text: |-
+      I chciałbym aby
+      Nasze spojrzenia się spotkały
+      Aby móc się w Twoich oczach topić
+    chords: |-
+      C E
+      a F
+      C E a
+    shift: false
+  - text: |-
+      Chciałbym abyś była
+      Moim kwiatem dzikiej róży
+      Moje myśli wciąż mkną do ciebie
+    chords: |-
+      C E
+      a F
+      C E a
+    shift: false
+  - refren: 1

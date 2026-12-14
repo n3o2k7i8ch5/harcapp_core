@@ -1,0 +1,123 @@
+id: o!_chwile_jak_te@kamil_bednarek
+title: Chwile jak te
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kamil Bednarek
+release_date: "2024-09-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QSS_PZw_iek
+add_pers:
+  - person:
+      name: Marcel Michalik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michalikmsp@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Bo takie chwile jak te
+    Nie zdarzają się zbyt często
+    Bo takie chwile jak te
+    To nasze zwycięstwo
+  chords: |-
+    a C e
+    G a
+    a C e
+    G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Mocą dobrych wspomnień znów oddycham
+      To jest mój dzień dlatego biorę wolne od życia
+      Ku chwale spontaniczności
+      Łapie chwile nie ufając przyszłości
+    chords: |-
+      a C
+      e G
+      a C
+      e G
+    shift: false
+  - text: |-
+      To idealny moment
+      Aby poczuć znów
+      Energię ludzi których
+      Rozumiesz bez słów
+      Do wszystkich świata stron!
+      Wysyłam tę energię
+      Teraz wszyscy łapy w górę bo!
+    chords: |-
+      a C
+      e
+      G
+      a
+      C
+      e
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Uwierz, że są chwile
+      Dla których warto żyć
+      Uwierz, że masz siłę
+      By przebić się przez mur swych słabości
+
+
+      Poza granicami rzeczywistości
+      Poszerzamy kręgi świadomości
+    chords: |-
+      a C
+      e G
+      a C
+      e G
+
+
+      a C
+      e G
+    shift: false
+  - text: |-
+      Wiele bym dał by te chwile z bandą
+      Trwały dłużej niż trasa LA - Bangkok
+      By zostały w głowie jak pierwszy raz
+      To dla mnie priorytet i wierz mi brat
+      Po co hajs, to nie problem
+      Kiedy uśmiechasz się jak na reklamach Colgate
+      I oby tak dalej a ten kawałek
+      Będzie stale nakręcał Cię jak zegarek
+      Bang!
+      Przejdą
+      Jakbyś odpalił przester z gitary
+      I nie do wiary kolumny płoną
+      A dźwięki uleczą Cię niczym duomox
+      Powiedz ziomom, niech wrzucą na luz
+      Jak pasję na loop, a nie gorzką de luxe
+      Do życia nie podchodź poważnie za nadto
+      A każdą z chwil traktuj jak ostatnią
+    chords: |-
+      a
+      C
+      e
+      G
+      a
+      C
+      e
+      G
+      a
+      a
+      C
+      e
+      G
+      a
+      C
+      e
+      G
+    shift: false
+  - refren: 1

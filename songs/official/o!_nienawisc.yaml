@@ -1,0 +1,80 @@
+id: o!_nienawisc
+title: Nienawiść
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Myslovitz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cynRS4F_yUY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Ale ty nigdy nie poddasz się
+    Ale ty nigdy nie poddasz się
+  chords: |-
+    a F C
+    a F C
+  shift: true
+parts:
+  - text: |-
+      I nagle skończy się
+      To wszystko, w co wierzysz
+      Co kochasz zasypie śnieg
+    chords: |-
+      a F
+      C
+      C
+    shift: false
+  - text: |-
+      Dziki uniesie cię wiatr
+      Upuści cię nagle
+      Uderzysz ufałeś mu tak
+    chords: |-
+      a F
+      C
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wierz nigdy nie
+      W tych co ciągle udają
+      I ciągle uśmiechają się
+    chords: |-
+      a F
+      C
+      C
+    shift: false
+  - text: |-
+      Nie wierz nigdy nie
+      W to niebo które
+      Zawsze niebieskie jest
+    chords: |-
+      a F
+      C
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      	Chcesz zabić i zniszczyć
+      	Zniewolić nienawiść ja też
+    chords: |-
+      a
+      F C
+    shift: false
+  - refren: 1

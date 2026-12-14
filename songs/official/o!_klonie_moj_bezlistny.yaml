@@ -1,0 +1,72 @@
+id: o!_klonie_moj_bezlistny
+title: Klonie mój bezlistny
+hid_titles: []
+text_authors:
+  - Sergiusz Jesienin
+composers:
+  - dh. Filip Piela
+performers: []
+release_date: "2026-06-04T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T15:11:27.928"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Klonie mój bezlistny, klonie lodem skuty
+      Czemu stoisz, zgięty, wśród zamieci lutej?
+    chords: |-
+      a e
+      F G a
+    shift: false
+  - text: |-
+      Czyś tam co wypatrzył? Usłyszał co w głuszy?
+      Jakbyś na przechadzkę za wioskę wyruszył
+    chords: |-
+      a e
+      F G a
+    shift: false
+  - text: |-
+      I, jak stróż pijany, wyszedłszy na drogę
+      Ugrzązłeś w sumiocie, odmroziłeś nogę
+    chords: |-
+      F G a
+      F G e a
+    shift: false
+  - text: |-
+      Ach, sam jestem dzisiaj chwiejny i niemrawy
+      Nie dojdę do domu z brackiej popijawy
+    chords: |-
+      a e
+      F G a
+    shift: false
+  - text: |-
+      Tam dostrzegłem wierzbę, tam sosnę spotkałem
+      Pieśni im o lecie w tak wichru śpiewałem
+    chords: |-
+      a e
+      F G a
+    shift: false
+  - text: |-
+      Wydałem się sobie takim samym klonem
+      Tylko nie bez liści, a całym zielonym
+    chords: |-
+      F G a
+      F G e
+    shift: false
+  - text: |-
+      I, wyzbyty wstydu, w sztok spity gorzałą
+      Niczym cudzą żonę brzózkem ściskał śmiało
+    chords: |-
+      F G e a
+      F G e a
+    shift: false

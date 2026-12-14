@@ -1,0 +1,120 @@
+id: o!_triumfy_krola_niebieskiego@arka_noego
+title: Triumfy króla niebieskiego
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Arka Noego
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: y_QqoIPT124
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Żywe"
+parts:
+  - text: |-
+      Tryumfy Króla Niebieskiego
+      Zstąpiły z nieba wysokiego
+      Tryumfy Króla Niebieskiego
+      Zstąpiły (hej!) z nieba wysokiego
+    chords: |-
+      A E A E A
+      A E A E A
+      A E A E A
+      A E A E
+    shift: false
+  - text: |-
+      Pobudziły pasterzy, pobudziły pasterzy
+      Śpiewaniem!
+      Pobudziły pasterzy, dobytku swego stróżów
+      Śpiewaniem!
+      Pobudziły, pobudziły, pobudziły pasterzy
+      Śpiewaniem!
+      Pobudziły pasterzy, dobytku swego stróżów
+      Śpiewaniem!
+    chords: |-
+      A D
+      A E
+      A D
+      A E
+      A D
+      A E
+      A D
+      A E
+    shift: true
+  - text: |-
+      Chwała bądź Bogu w wysokości
+      A ludziom pokój na niskości
+      Chwała bądź Bogu w wysokości
+      A ludziom (hej!) pokój na niskości
+    chords: |-
+      A E A E A
+      A E A E A
+      A E A E A
+      A E A E
+    shift: false
+  - text: |-
+      Narodził się nam, narodził się nam
+      Zbawiciel!
+      Narodził się nam, narodził się nam
+      Zbawiciel!
+      Niesłychana to nowina, Panna porodziła Syna
+      Jezusa!
+      Niesłychana to nowina, Panna porodziła Syna
+      Jezusa!
+    chords: |-
+      A D
+      A E
+      A D
+      A E
+      A D
+      A E
+      A D
+      A E
+    shift: true
+  - text: |-
+      Od Boga Światłem oświeceni
+      Pokornie przed nim uniżeni
+      Od Boga Światłem oświeceni
+      Pokornie (hej!) przed nim uniżeni
+    chords: |-
+      A E A E A
+      A E A E A
+      A E A E A
+      A E A E
+    shift: false
+  - text: |-
+      Aniołowie się radują, aniołowie się radują
+      Radują!
+      Jezusowi śpiewają, Jezusowi śpiewają
+      Śpiewają
+      Niesłychana to nowina, Panna porodziła Syna
+      Jezusa!
+      Niesłychana to nowina, Panna porodziła Syna
+      Jezusa!
+    chords: |-
+      A D
+      A E
+      A D
+      A E
+      A D
+      A E
+      A D
+      A E
+    shift: true
+  - text: |-
+      Gloria, gloria
+      Gloria
+      Gloria, gloria
+      Gloria
+    chords: |-
+      A D
+      A E
+      A D
+      A E
+    shift: false

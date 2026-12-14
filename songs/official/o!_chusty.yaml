@@ -1,0 +1,96 @@
+id: o!_chusty
+title: Chusty
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: dh Wojciech Zielinski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Gdyby powiązać chusty harcerskie
+    W jeden ogromny sznur
+    Można by nimi opasać ziemię
+    Ponad szczytami gór
+    Gdyby rozłożyć chusty szeroko
+    Tam, gdzie harcerski szlak
+    To by rozkwitła nam ziemia wiosną
+    Paletą wszystkich barw
+  chords: |-
+    G e
+    a D
+    G e
+    a D
+    G e
+    a D
+    G e
+    a D
+  shift: true
+parts:
+  - text: |-
+      Nie policzy nas wiatr
+      Nie zatrzyma nas burza
+      W harcerskich mundurach
+      Idziemy przez świat
+      Słońce wstało zza chmur
+      Nasze chusty maluje
+      A ptaki usiadły w zadumie
+    chords: |-
+      G
+      e
+      a
+      D
+      G
+      e
+      a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Może także i Ty
+      Pójdziesz z nami daleko
+      Z harcerską piosenką
+      Tak dobrze nam iść
+      Chusty zmoczy nam deszcz
+      A osuszy je słońce
+      I będą naprawdę najdroższe
+    chords: |-
+      G
+      e
+      a
+      D
+      G
+      e
+      a D
+    shift: false
+  - text: |-
+      Więc upnij swoją
+      Chustę u ramion
+      Jak skrzydła
+      Z orlich piór
+      Będziemy drogę
+      Wskazywać ptakom
+      Wysoko pośród chmur
+    chords: |-
+      G
+      e
+      a
+      D
+      G
+      e
+      a D
+    shift: false

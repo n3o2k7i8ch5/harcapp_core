@@ -1,0 +1,71 @@
+id: o!_nie_sprzedawajcie_swych_marzen@ekt_gdynia
+title: Nie sprzedawajcie swych marzeń
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: H1u6l3s9M4A
+add_pers:
+  - person:
+      name: phm Michał Sawiak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.sawiak66@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: michal.sawiak66@gmail.com
+  contribution_date: "2026-03-10T00:39:46.087"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Ludzie - nie sprzedawajcie swych marzeń
+    Nie wiadomo co się jeszcze wydarzy
+    W waszych snach
+    Może taka mała chwila zadumy
+    Sprawi, że te marzenia pofruną
+    Jeszcze raz
+    Jeszcze raz
+  chords: |-
+    D G D
+    G D
+    e A
+    D G D
+    G D
+    e A
+    G D
+  shift: true
+parts:
+  - text: |-
+      Samotni ze sobą nie możemy znaleźć
+      Miejsca i czasu na zadumy chwilę
+      Uciekamy do nikąd - pod prąd wyobraźni
+      Zostawiając sny jak bezbronne motyle
+    chords: |-
+      D G
+      A D
+      D G
+      A G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wstawcie w okna tęczę, szykujcie witraże
+      Na które wiatr swawolny gwiazd wam nawieje
+      Na pewno przyjdzie wiosna z uśmiechem na twarzy
+      By jak matka dzieciom rozdawać nadzieję
+    chords: |-
+      D G
+      A D
+      D G
+      A G D
+    shift: false
+  - refren: 1

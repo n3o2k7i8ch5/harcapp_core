@@ -1,0 +1,74 @@
+id: o!_mam_czas
+title: Mam czas
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Ola Galij
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleksandra.galij@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Gdy zaśpiewajmy wróci słońce ( na pewno)
+    I znów cieplejsze przyjdą dni ( na pewno)
+    A serca będą tak gorące ( na pewno)
+    Że zakochany się i my
+  chords: |-
+    D A E
+    D A E
+    D A E
+    G A H
+  shift: true
+parts:
+  - text: |-
+      Mam czas, nie śpieszę się
+      Zaczekam może ktoś pokocha I mnie
+      Mam czas, po prostu mam, mam czas
+      A tutaj jeszcze grzyby, ryby i las
+    chords: |-
+      E
+      E
+      A
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam czas , nie muszę gnać
+      A jeśli zechcę mogę leżeć i spać
+      Mam czas, zwyczajnie mam, a Ty
+      A Ty odwiedzasz moje myśli i sny
+    chords: |-
+      E
+      E
+      A
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam czas , po prostu mam
+      Dlatego absolutnie nie chce być sam
+      Mam czas, więc odwiedź mnie , mam czas
+      Bo zakochałem się po uszy po pas
+    chords: |-
+      E
+      E
+      A
+      E
+    shift: false
+  - refren: 1

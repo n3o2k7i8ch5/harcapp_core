@@ -1,0 +1,71 @@
+id: o!_piosenka_instruktorska
+title: Piosenka instruktorska
+hid_titles: []
+text_authors:
+  - A. Dylikowa
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6uNO2zNSjas"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+parts:
+  - text: |-
+      Tam w lesie nad jeziorem wśród wysokich smukłych drzew
+      Wesoły ogień płonie i echo niesie śpiew
+      Najmilej nam się gwarzy w tę letnią, jasną noc
+      Młodzi, starzy z ognia czerpią swoją moc
+      Płyną pieśni w jasną noc
+      Tam młodzi, starzy z ognia czerpią moc
+    chords: |-
+      F C G C
+      F C G C
+      F C G7 C
+      F G C7 F
+      F B
+      F C7 F
+    shift: false
+  - text: |-
+      Idziemy prostą drogą, by o nowy walczyć ład
+      O nowe lepsze jutro, o nowy lepszy świat
+      Idziemy ramię w ramię w ten letni jasny dzień
+      A nad nami instruktorska płynie pieśń
+      Ramię w ramię! Jasny dzień
+      Niech nam harcerska niesie nasza pieśń
+    chords: |-
+      F C G C
+      F C G C
+      F C G7 C
+      F G C7 F
+      F B
+      F C7 F
+    shift: false
+  - text: |-
+      Podajmy sobie dłonie i mocny zwiążmy krąg
+      Niech iskra twórczej pracy przenika z rąk do rąk
+      Romantyzm naszych marzeń
+      W powszedni wplećmy dzień
+      Chodźmy dalej, chodźmy wyżej, ponad cień
+      Instruktorski wiążmy krąg
+      Niech przyjaźń krzepi siłę naszych rąk
+    chords: |-
+      F C G C
+      F C G C
+      F C G7 C
+      F G C7 F
+      F B
+      F C7 F
+    shift: false

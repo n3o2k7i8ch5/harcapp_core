@@ -1,0 +1,65 @@
+id: o!_kopyto
+title: Kopyto
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: M-1Xgfb6Lq4
+add_pers:
+  - email_ref: oluczak390@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    O jak dobrze mi, jak dobrze
+    Że nie muszę dzisiaj pieszo iść!
+    O, jak dobrze mi
+    Że nie muszę dzisiaj pieszo iść!
+  chords: |-
+    G
+    C
+    D
+    G
+  shift: true
+parts:
+  - text: |-
+      Kopyto za kopytem
+      Stary koń ciągnie brykę
+      A na bryce siedzę ja
+      Melodyjkę sobie gram
+    chords: |-
+      G
+      C
+      D
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kopyto za kopytem
+      Wiatr popycha starą brykę
+      I choć głos ochrypły ma
+      Razem ze mną śpiewa tak
+    chords: |-
+      G
+      C
+      D
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kopyto za kopytem
+      Krzywe koło chwieje brykę
+      W kłębach kurzu bryka ta
+      Melodyjkę dalej gra
+    chords: |-
+      G
+      C
+      D
+      G
+    shift: false
+  - refren: 1

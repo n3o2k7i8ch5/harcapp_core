@@ -1,0 +1,101 @@
+id: o!_szukaj_mnie@edyta_geppert
+title: Szukaj mnie
+hid_titles: []
+origins:
+  - type: film
+    value: Kogel-mogel
+text_authors:
+  - Marek Dagnan
+composers:
+  - Seweryn Krajewski
+performers:
+  - Edyta Geppert
+release_date: "1988-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+refren:
+  text: |-
+    Szukaj mnie, cierpliwie
+    Dzień po dniu
+    Staraj się podążać moim śladem
+    Szukaj mnie, bo sama
+    Nie wiem już
+    Bo nie wiem, kiedy sama się odnajdę
+  chords: |-
+    d g
+    A
+    g A d g A
+    d g
+    A
+    g A d g A
+  shift: true
+parts:
+  - text: |-
+      Na chwilę przed odlotem
+      Wśród ptasich stad
+      W zawiłym horoskopie
+      Na tysiąc lat
+      W otwartym nagle oknie
+      W cieniu za firanką
+      Wśród ludzi na przystanku
+      W słońcu i we mgle
+    chords: |-
+      d
+      g7 A
+      d
+      g7 A
+      g
+      B C
+      g
+      C A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wśród siedmiu dni tygodnia
+      Jednakich tak
+      W tańczących deszczu kroplach
+      Zawodu łzach
+      Po lustra obu stronach
+      W nowych wciąż marzeniach
+      Gdzie jestem, gdzie mnie nie ma
+      Już nie bardzo wiem
+    chords: |-
+      d
+      g7 A
+      d
+      g7 A
+      g
+      B C
+      g
+      C A
+    shift: false
+  - refren: 2
+  - text: |-
+      Szukaj mnie, cierpliwie
+      Dzień po dniu
+      Staraj się podążać moim śladem
+      Szukaj mnie, bo sama
+      Nie wiem już
+      Bo nie wiem, kiedy sama się odnajdę
+    chords: |-
+      d g
+      A
+      g A d g A
+      d g
+      A
+      g A d g A d
+    shift: false

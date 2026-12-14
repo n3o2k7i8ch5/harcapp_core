@@ -1,0 +1,155 @@
+id: o!_powrot
+title: Powrót
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Przemysław Gintrowski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Dn4-tAFdOxY
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Ścichł wrzask szczęk i śpiew
+      Z ust wypluwam lepki piach
+      Przez bezludny step
+      Wieje zimny wiatr
+      Tu i ówdzie strzęp
+      Lub stopy ślad
+      Przysypany
+    chords: |-
+      e
+      a
+      a
+      e h
+      e
+      h
+      e
+    shift: false
+  - text: |-
+      Dokąd teraz pójdę kiedy
+      Nie istnieją już narody
+      Zapomniany przez anioły
+      Porzucony w środku drogi
+      Nie ma w kogo wierzyć
+      Nie makochać nienawidzić kogo
+      I nie dbają o mnie światy
+      Martwy zmierzch nad moją drogą
+      Gdzie mój ongiś raj
+      Chcę wrócić tam
+      Jak najprościej
+    chords: |-
+      e
+      a7
+      e
+      a7
+      e
+      a7
+      e
+      a7
+      e
+      h
+      e
+    shift: true
+  - text: |-
+      Szukasz raju
+      Szukasz raju
+      Na rozstajach wypatrując śladu gór
+      Szukasz raju
+      Szukasz raju
+      Opasuje ziemię tropów twoich sznur
+    chords: |-
+      e
+      e
+      a
+      e
+      e
+      a
+      e a e h e h
+    shift: false
+  - text: |-
+      Sam też mogę żyć
+      Żyć dopiero mogę sam
+      Niepokorna myśl
+      Zyska wolny kształt
+      Tu i ówdzie błysk
+      Lub słowa ślad
+      Odkrywany
+    chords: |-
+      e
+      a
+      a
+      e h
+      e
+      h
+      e
+    shift: false
+  - text: |-
+      Wszystkie drogi teraz moje
+      Kiedy wiem jak dojść do zgody
+      Żadna burza cisza susza
+      Nie zakłóci mojej drogi
+      Nie horyzont coraz nowy
+      Nowa wciąż fatamorgana
+      Ale obraz świata sponad
+      Szczytu duszy oglądany
+      Tam dziś wspiąłem się
+      Znalazłem raj
+      Raj bez granic
+    chords: |-
+      e
+      a7
+      e
+      a7
+      e
+      a7
+      e
+      a7
+      e
+      h
+      e
+    shift: true
+  - text: |-
+      Jesteś w raju
+      Jesteś w raju
+      Żaden tłum nie dotarł nigdy na twój szczyt
+      Jesteś w raju
+      Jesteś w raju
+      Gdzie spokojny słyszysz krwi i myśli rytm
+    chords: |-
+      e
+      e
+      a
+      e
+      e
+      a
+      e a
+    shift: false
+  - text: |-
+      Jesteś w raju
+      Jesteś w raju
+      Żaden tłum nie dotarł nigdy na twój szczyt
+      Jesteś w raju
+      Jesteś w raju
+      Gdzie spokojny słyszysz krwi i myśli rytm
+    chords: |-
+      e
+      e
+      a
+      e
+      e
+      a
+      e a e h e h
+    shift: false

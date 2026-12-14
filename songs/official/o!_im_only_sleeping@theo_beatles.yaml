@@ -1,0 +1,105 @@
+id: o!_im_only_sleeping@theo_beatles
+title: I'm only sleeping
+hid_titles: []
+text_authors:
+  - John Lennon
+composers:
+  - John Lennon
+  - Paul McCartney
+performers:
+  - Theo Beatles
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5XwXliCK19Y"
+add_pers:
+  - person:
+      name: Martyna Wasilewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martynawasilewska.1972@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      When I wake up early in the morning
+      Lift my head, Im still yawning
+      When Im in the middle of a dream
+      Stay in bed, float up stream
+    chords: |-
+      e a
+      G C G B7
+      e a
+      G C G C
+    shift: false
+  - text: |-
+      Please, don't wake me
+      No, don't shake me
+      Leave me where I am
+      I'm only sleeping
+    chords: |-
+      G
+      a
+      b a
+      e
+    shift: true
+  - text: |-
+      Everybody seems to think Im lazy
+      I dont mind, I think theyre crazy
+      Runnin everywhere at such a speed
+      Til they find theres no need
+    chords: |-
+      e a
+      G C G B7
+      e a
+      G C G C
+    shift: false
+  - text: |-
+      Please, don't spoil my day
+      Im miles away
+      And after all
+      I'm only sleeping
+    chords: |-
+      G a
+      b
+      a
+      e
+    shift: true
+  - text: |-
+      Keepin an eye on the world going by my window
+      Takin my time
+
+      Lyin there and staring at the ceiling
+      Waiting for a sleepy feeling
+    chords: |-
+      d E E7 a G
+      F
+
+      e a
+      G C G B7
+    shift: false
+  - text: |-
+      Please, don't spoil my day
+      Im miles away
+      And after all
+      I'm only sleeping
+    chords: |-
+      G a
+      b
+      a
+      e
+    shift: true
+  - text: |-
+      Keepin an eye on the world going by my window
+      Takin my time
+    chords: |-
+      d E
+      F
+    shift: false

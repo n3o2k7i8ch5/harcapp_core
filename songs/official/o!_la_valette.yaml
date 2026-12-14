@@ -1,0 +1,102 @@
+id: o!_la_valette
+title: La Valette
+hid_titles: []
+text_authors:
+  - Perły i Łotry
+composers:
+  - Perły i Łotry
+performers:
+  - Perły i Łotry
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wTCpQdsoKOc
+add_pers: []
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Popularne"
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Pierwszy raz kiedym stanął w La Valette
+    Bitwy smak poczuły usta me
+    Pierwszy raz kiedym stanął w La Valette
+    Bitwy smak poczuły usta me
+    Na prawo bić, na lewo lać
+    Na kolana Anglio, dzisiaj Francji czas
+    Na prawo bić, na lewo lać
+    Na kolana Anglio, dzisiaj Francji czas
+  chords: |-
+    B C
+    g
+    B C
+    g
+    B C
+    g
+    B C
+    g
+    B C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Z morza widzę Malty brzeg
+      Zbliża się wyzwanie
+      W gardłach armat lont już wrze
+      Kończyć ładowanie
+      Niespokojna żagli biel
+      Trzy kolory flagi
+      Dalej bracia, równać cel
+      Król zostanie nagi
+    chords: |-
+      g
+      C
+      g
+      C
+      g
+      C
+      g
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zaraz padnie pierwszy strzał
+      Już się wiara zbroi
+      Każdy z nas tej bitwy chciał
+      Dalej, bić Angoli
+      Kapitana groźny wzrok
+      Gromki krzyk załogi
+      Zaraz zrobi pierwszy krok
+      Vive la France przeraża wrogów
+    chords: |-
+      g
+      C
+      g
+      C
+      g
+      C
+      g
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapach prochu, błyski szpad
+      W słońcu lśni fregata
+      Pierwszy pocisk obok spadł
+      Dalej, bić psubrata
+      Dla Francuzów idziem w bój
+      Za wolności śladem
+      Trzy kolory to nasz strój
+      Trzęsie Angol zadem
+    chords: |-
+      g
+      C
+      g
+      C
+      g
+      C
+      g
+      C
+    shift: false

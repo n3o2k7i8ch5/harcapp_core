@@ -1,0 +1,83 @@
+id: o!_zielony_dom
+title: Zielony dom
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tX03K95MYIE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Coraz dalej mi do domu
+      Wszystkie klucze pogubione
+      Dom za rzeką już się rozmył
+      Dom zielony z Ogrodowej
+    chords: |-
+      A D A
+      fis D A
+      D A
+      h E A
+    shift: false
+  - text: |-
+      	A przecież tam wszystko zostało
+      	Zegarek ojca obrączka po matce
+      	Srebrna dziesiątka z Piłsudskim
+      	Po babci Annie złoty naparstek
+    chords: |-
+      fis cis
+      D A
+      h fis
+      D E
+    shift: false
+  - text: |-
+      	I te spotkania pod balkonem
+      	Kiedy wino szło do głowy
+      	Gdy przychodziłaś taka piękna
+      	Krokiem z lekka majowym
+    chords: |-
+      fis cis
+      D A
+      h fis
+      D E
+    shift: false
+  - text: |-
+      	I odkrywaliśmy mowę piwonii
+      	Kwiecistą mowę i bujną
+      	Jan Sopel grał na harmonii
+      	Znaną melodię upojną
+    chords: |-
+      fis cis
+      D A
+      h fis
+      D E
+    shift: false
+  - text: |-
+      Ta ostatnia niedziela
+      Dzisiaj się rozstaniemy
+      Dzisiaj się rozejdziemy
+      Na wieczny czas
+    chords: |-
+      fis
+      h7
+      Cis7
+      fis
+    shift: false

@@ -1,0 +1,83 @@
+id: o!_bieszczadzka_kolysanka
+title: Bieszczadzka kołysanka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "60n5VLMzUzM"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Śpij, bajkę ci daje
+    Bukiet róż welon korale
+    Śpij, może coś wyśnisz
+    Zaprosisz mnie na ślub
+  chords: |-
+    E H7 E H7
+    E H7 E H7
+    E H7 E H7
+    E H7 E H7
+  shift: true
+parts:
+  - text: |-
+      Codzienność gra bieszczadzkim traktem
+      Na gołoborze wyszedł wrzesień
+      Na połoniny ranną rosą
+      W krzakach jałowca złota jesień
+    chords: |-
+      E H7 E H7
+      E H7 A H7
+      E H7 E H7
+      cis A H7
+    shift: false
+  - text: |-
+      Babiego lata nitkę cienką
+      Aż po horyzont wiatr zaniesie
+      Senny krajobraz we mgle tonie
+      Pożółkłe liście z dróg wymiecie
+    chords: |-
+      E H7 E H7
+      E H7 A H7
+      E H7 E H7
+      cis A H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Grzbietami szczytów niebo znaczy
+      Smerek Chryszczata Hroń Tarnica
+      W ogromie bieli kwiatów niknie
+      Słońce co pali i zachwyca
+    chords: |-
+      E H7 E H7
+      E H7 A H7
+      E H7 E H7
+      cis A H7
+    shift: false
+  - text: |-
+      Wieczór tysiącem gwiazd zaczyna
+      Długie wśród nocy rozmyślania
+      Księżyc zatacza wielkie koło
+      Będzie tak krążył do świtania
+    chords: |-
+      E H7 E H7
+      E H7 A H7
+      E H7 E H7
+      cis A H7
+    shift: false
+  - refren: 1

@@ -1,0 +1,78 @@
+id: o!_szukalem_na_marne
+title: Szukałem na marne
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: "2022-07-11T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data:
+  email: wiktoria_sobolewska@interia.pl
+  contribution_date: "2026-09-20T17:35:07.587"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#PiosenkiŚrodowisk"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Szukałem na marne
+    Twoich oczu pośród pól
+    Pełnych kwiatów, których nie poczuje już
+    Znalazłem na marne
+    Twoją dłoń gdzieś poród bzu
+    Pod koniec wiosny już nie znajdę Ciebie tu
+  chords: |-
+    F G
+    C a
+    F G C a E
+    F G
+    C a
+    F G C a E
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      I chcę, żebyś mnie w końcu posłuchała
+      Już nie mogę więcej błagać Ciebie
+      Prosząc o to byś została
+      Przecież nie zatrzymam Cię
+      I chcę żebyś coś w końcu powiedziała
+      Boli strasznie, gdy się ze mną kłócisz
+      Bardziej kiedy nic nie mówisz
+      Proszę powiedz, że nie kochasz mnie
+    chords: |-
+      F G
+      C G
+      a e
+      F G C E
+      F G
+      C G
+      a e
+      F G C E
+    shift: false
+  - refren: 1
+  - text: |-
+      I wiem, że niepotrzebne mi to było
+      Ale skoro Cię znalazłem
+      Chciałbym poczuć więcej niż przypadek
+      Albo niespełniony sen
+      I wiem, że chce Cię mieć znów obok blisko
+      Jeśli jednak już zniszczyłaś wszystko
+      Pozwól proszę choć na chwilę
+      Poczuć wiosnę ten ostatni raz
+    chords: |-
+      F G
+      C G
+      a e
+      F G C E
+      F G
+      C G
+      a e
+      F G C E
+    shift: false
+  - refren: 1

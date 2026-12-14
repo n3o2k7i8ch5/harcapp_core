@@ -1,0 +1,75 @@
+id: o!_mimo_wszystko
+title: Mimo wszystko
+hid_titles: []
+text_authors:
+  - Katarzyna Nosowska
+composers:
+  - Paweł Krawczyk
+performers:
+  - Hey
+release_date: "2005-11-21T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VpXQ9JCHzY0
+add_pers:
+  - person:
+      name: Lilianna Lalek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Jeśli zwątpisz choć jeden raz
+    To choćbyś z pistoletem zaszedł mi drogę
+    Powrotów nie będzie
+  chords: |-
+    h G D
+    D e h
+    G D
+  shift: true
+parts:
+  - text: |-
+      Do niedzieli jakoś szło
+      Lukier, miód, liryczne cudo
+      Kochaj mnie mimo wszystko
+
+      Nagle coś, drobiażdżek wręcz
+      Na manowce złości wywiódł mnie
+      Kochaj mnie mimo wszystko
+    chords: |-
+      A h
+      A h
+      fis G D
+
+      A h
+      A h
+      fis G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasem coś, tyci czort
+      W zdaniach szyk przestawi mi
+      Kochaj mnie mimo wszystko
+
+      Lub slalomem, gubiąc krok
+      Wracam po dwóch głębszych - późno w noc
+      Kochaj mnie mimo wszystko
+    chords: |-
+      A h
+      A h
+      fis G D
+
+      A h
+      A h
+      fis G D
+    shift: false
+  - refren: 1

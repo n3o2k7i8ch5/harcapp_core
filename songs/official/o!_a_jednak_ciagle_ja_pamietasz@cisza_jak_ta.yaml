@@ -1,0 +1,117 @@
+id: o!_a_jednak_ciagle_ja_pamietasz@cisza_jak_ta
+title: A jednak ciągle ją pamiętasz
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Cisza Jak Ta
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ykTAJTkJZQ4
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+refren:
+  text: |-
+    Mówili, że nie była święta
+    A jednak ciągle ją pamiętasz
+  chords: |-
+    a F G a
+    a d G a
+  shift: true
+parts:
+  - text: |-
+      Była na wyciągnięcie dłoni
+      Chociaż do tego się nie przyzna
+      Śmieszność czekania chciała chronić
+      Chociaż mawiała, że mężczyzna
+      Potrafi tylko złamać serce
+      Rozrzucić rzeczy, trzasnąć drzwiami
+      Ona od życia chciała więcej
+      A jednak śniła cię nocami
+    chords: |-
+      a G
+      e a
+      a d
+      G C
+      F G
+      a e
+      F G
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Mówiła, że z kamieniem serca
+      Łatwiej, bo przecież nikt nie zrani
+      Tego kto w sercu nie ma miejsca
+      Na głupią miłość, głupią pamięć
+
+      Mówiła że do szczęścia trzeba
+      Jej tylko marzeń i dziur w niebie
+      Lecz gdy dotknęła wreszcie nieba
+      Nie chciała zostać tam bez ciebie
+      Nie chciała zostać tam bez ciebie
+      Nie chciała zostać tam
+    chords: |-
+      a G
+      e a
+      a d
+      G C
+
+      F G
+      a e
+      F G
+      F G a
+      F G a
+      F G a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Gdy ją zapytasz, pewnie skłamie
+      Wie, że się czasu nie da cofnąć
+      Kimkolwiek byłeś wtedy dla niej
+      Kimkolwiek byłeś
+      Gdy samotność
+
+
+      Oszukiwała w obcych rękach
+      Tanio kupując zapomnienie
+      Mówili, że nie była święta
+      Lecz nie dodali, że przez ciebie
+      Lecz nie dodali, że przez ciebie
+      Lecz nie dodali, że
+    chords: |-
+      F G a
+      a G
+      e a
+      a d
+      G
+      F G a
+      F G a
+
+      F G
+      a e
+      F G
+      F G a
+      F G a
+      F G a
+      F G a
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: F G a
+    shift: false

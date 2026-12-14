@@ -1,0 +1,93 @@
+id: o!_opowiadaj_mi_tak@zbigniew_wodecki
+title: Opowiadaj mi tak
+hid_titles: []
+text_authors:
+  - Leszek Długosz
+composers:
+  - Zbigniew Wodecki
+performers:
+  - Zbigniew Wodecki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JdQleI-ITNA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Słoneczko
+    Choć tyle wprawy mam
+    Tyle bajek znam
+    Ale tak jak ty nie czaruje nikt
+    Uwierz mi
+    Tak to nikt
+    Słoneczko
+    Ty opamiętaj się
+    Owszem czaruj, świeć
+    Tylko o tym wiedz
+    Ja ostrzegam cię
+    Chyba że chcesz spalić mnie
+  chords: |-
+    F7
+    B B7+
+    B6
+    B c7 F
+    c7 F
+    B7+ B6
+    F7
+    B B7+
+    B6
+    B
+    c7 F
+    c7 F B7+
+  shift: true
+parts:
+  - text: |-
+      Opowiadaj
+      Nikt nie opowiada tak, jak ty
+      Choć bajeczki te na pamięć znam
+      Jakże wszystko to cudownie brzmi
+      Siądź naprzeciw
+      Niech tam sobie leci, płynie czas
+      Chcę usłyszeć wszystko jeszcze raz
+    chords: |-
+      B7+ d7 cis7
+      c7 F7
+      c7 F7
+      B7+ B6
+      B7+ d7 cis7
+      c7 F7
+      c7 F7
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecą liście
+      No i oczywiście jesień już
+      Zaraz spadnie znowu biały puch
+      No i naturalnie wiatr i mróz
+      Cóż to dla mnie
+      Odkąd ciebie tylko odkąd znam
+      Łatwo sobie z zimą radę dam
+    chords: |-
+      B7+ d7 cis7
+      c7 F7
+      c7 F7
+      B7+ B6
+      B7+ d7 cis7
+      c7 F7
+      c7 F7
+    shift: false
+  - refren: 1

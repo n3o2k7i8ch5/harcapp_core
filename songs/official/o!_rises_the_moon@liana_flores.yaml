@@ -1,0 +1,91 @@
+id: o!_rises_the_moon@liana_flores
+title: Rises the moon
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Liana Flores
+release_date: "2019-04-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4ulbaSwsfKU"
+add_pers:
+  - person:
+      name: trop. Liliana Mirota
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lilianokotek@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+parts:
+  - text: |-
+      Days seem sometimes as if they'll never end
+      Sun digs its heels to taunt you
+      But after sunlit days, one thing stays the same
+      Rises the moon
+    chords: |-
+      a D7
+      a c7
+      F f
+      c7 C7
+    shift: false
+  - text: |-
+      Days fade into a watercolour blur
+      Memories swim and haunt you
+      But look into the lake, shimmering like smoke
+      Rises the moon
+    chords: |-
+      a D7
+      a c7
+      F f
+      c7 C7
+    shift: false
+  - text: |-
+      Oh-oh, close your weary eyes
+      I promise you that soon the autumn comes
+      To darken fading summer skies
+      Breathe, breathe, breathe
+    chords: |-
+      c7 F
+      f
+      c7 C7 F
+      f a c7
+    shift: false
+  - text: |-
+      Days pull you down just like a sinking ship
+      Floating is getting harder
+      But tread the water, child, and know that meanwhile
+      Rises the moon
+    chords: |-
+      a D7
+      a c7
+      F f
+      c7 C7
+    shift: false
+  - text: |-
+      Days pull you up just like a daffodil
+      Uprooted from its garden
+      They'll tell you what you owe, but know even so
+      Rises the moon
+    chords: |-
+      a D7
+      a c7
+      F f
+      c7 C7
+    shift: false
+  - text: |-
+      You'll be visited by sleep
+      I promise you that soon the autumn comes
+      To steal away each dream you keep
+      Breathe, breathe, breathe
+    chords: |-
+      c7 F
+      f
+      c7 C7 F
+      f a c7
+    shift: false

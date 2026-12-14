@@ -1,0 +1,69 @@
+id: o!_kolysanka_dla
+title: Kołysanka dla Joanny
+hid_titles: []
+text_authors:
+  - Wojciech Bellon
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_TwfW2SPj90"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+parts:
+  - text: |-
+      Zanim mi sen na oczy spłynie
+      Moje myśli szybują przez lufcik
+      Żeby cię ujrzeć w ową chwilę
+      Gdy włosy czeszesz przed lustrem
+    chords: |-
+      D A
+      h G
+      D A
+      h G
+    shift: false
+  - text: |-
+      A kiedy zaśniesz w ciepłej pościeli
+      Zmęczone długim przelotem
+      Jak ptaki głowy w skrzydła wtulają
+      Patrząc na sen swój spokojny
+    chords: |-
+      D A
+      h G
+      D A
+      h G
+    shift: false
+  - text: |-
+      	Niech ci się przyśnią pory roku
+      	Niech grają we śnie twoim i tańczą
+      	Jesień prężąca liście do lotu
+      	Lato w upale słonecznym
+
+      	A jeśli zima, to w śniegu cała
+      	Wiosna w miłków wiosennych łąkach
+      	Śpij, moje myśli nad tobą czuwają
+      	Na parapecie za oknem
+    chords: |-
+      A h
+      G D
+      A h
+      G D
+
+      A h
+      G D
+      A h
+      G D
+    shift: false

@@ -1,0 +1,78 @@
+id: o!_drogi_krajowe
+title: Drogi krajowe
+hid_titles: []
+text_authors:
+  - śpiewający jagodnik
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TBmlMOf5eDk
+add_pers:
+  - person:
+      name: Tomasz Kotowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomasz.kotowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ludowe"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Drogi krajowe weźcie mnie do domu
+    Do miejsca do którego należę
+    Zachodniopomorskie, morska mama
+    Weźcie mnie do domu drogi krajowe
+  chords: |-
+    G D7
+    e C
+    G D
+    C G
+  shift: true
+parts:
+  - text: |-
+      Prawie niebo zachodniopomorskie
+      Międzyzdroje, Zalew Szczeciński 20km od Szczecina
+      Stare życie, starsze jest od drzew
+      Młodsze jest od gór, których nie ma tam
+    chords: |-
+      G e
+      D C G
+      G e
+      D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Do mych wspomnień czasem wracam
+      Morska bryza szumem chandrę skraca
+      I paprykarz kiedyś lepszy był
+      Walne sobie starkę aż wykrzywi ryj
+    chords: |-
+      G e
+      D C G
+      G e
+      D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Znów wzywa mnie o porannych godzinach
+      Do mnie dzwoni radyjko przypomina
+      Że mój dom czeka tam Jadę krajowa droga
+      I czyje że powinien był wrócić wczoraj, wczoraj
+    chords: |-
+      G e
+      D C G
+      G e
+      D C G
+    shift: false
+  - refren: 1

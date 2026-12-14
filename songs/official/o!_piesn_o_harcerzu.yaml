@@ -1,0 +1,61 @@
+id: o!_piesn_o_harcerzu
+title: Pieśń o harcerzu
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Ta pieśń o harcerzu jest
+      Co życie dał i serce swe
+      O harcerzu
+    chords: |-
+      C a
+      F G
+      C a F G
+    shift: false
+  - text: |-
+      Ten chłopiec miał dziesięć lat
+      Niewielki był jego świat
+      Jak hełm
+    chords: |-
+      C a
+      F G
+      C a F G
+    shift: false
+  - text: |-
+      Lecz kiedy rozgorzał bój
+      On chwycił karabin swój
+      I biegł
+    chords: |-
+      C a
+      F G
+      C a F G
+    shift: false
+  - text: |-
+      Lecz snajper na dachu stał
+      Zobaczył go i oddał strzał
+      I trafił go prosto w pierś
+    chords: |-
+      C a
+      F G
+      C a F G
+    shift: false
+  - text: |-
+      Na warszawskim bruku
+      Rozrzucone dłonie
+      Spod hełmu widać
+      Dziecięce skronie
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+    shift: false

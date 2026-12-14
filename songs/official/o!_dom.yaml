@@ -1,0 +1,113 @@
+id: o!_dom
+title: Dom
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Bitamina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0srJ9m6WeUs"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Zbuduję Ci dom
+    Będziesz miała schron
+    Taki szałas na hałas
+
+    I zasadzę brzozę
+    Tuż za rogiem
+    Żebyś latem miała cień
+
+    Zawiozę do szkoły
+    Każde z naszych dwudziestu pięciu dzieci
+    I mowy nie ma
+    Żebyś musiała wstać
+
+    Nie będę palił
+    I nie będę pił
+    I nie będę oglądał zakazanych rzeczy
+    Nocą na TV
+
+    Kolacja u twojego taty i bat i bat i nic
+    Jeśli chcesz dla ciebie mogę tak żyć
+  chords: |-
+    dis
+    gis
+    Fis gis
+
+    dis
+    gis
+    Fis gis
+
+    dis
+    gis
+    Fis
+    gis
+
+    dis
+    gis
+    Fis
+    gis
+
+    dis gis
+    Fis gis
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Mówią o mnie na mieście
+      Że ponoć to spoko typ
+      Dużo pali
+      Ale spoko typ
+
+      Ciocia pyta
+      Kiedy coś wyskrobię
+      Cóż, ja jej odpowiem, nie ma co skrobać
+      Se nie poskrobię
+
+      Jedna głupia
+      Druga głupia, trzecia o mnie mówi
+      Że głupi jestem jak but
+      I że to cud, że w ogóle ktoś mi ufa
+
+      Daj mi jakąkolwiek
+      Choć najchętniej tą ze śląska
+      Dziouchę niech nam pierogi
+      Lepi, please
+    chords: |-
+      dis
+      gis
+      Fis
+      gis
+
+      dis
+      gis
+      Fis
+      gis
+
+      dis
+      gis
+      Fis
+      gis
+
+      dis
+      gis
+      Fis
+      gis
+    shift: false
+  - refren: 1

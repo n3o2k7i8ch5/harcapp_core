@@ -1,0 +1,67 @@
+id: o!_hej_chlopcy_bagnet_na_bron
+title: Hej, chłopcy, bagnet na broń
+hid_titles: []
+text_authors:
+  - Krystyna Krahelska „Danuta”
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: c9ULddhiXmQ
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Powstańcze"
+refren:
+  text: |-
+    Hej, chłopcy, bagnet na broń
+    Długa droga, daleka przed nami
+    Mocne serca, a w ręku karabin
+    Granaty w dłoniach i bagnet na broni
+  chords: |-
+    C G C
+    F C
+    F C
+    d G C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jasny świt się roztoczy
+      Wiatr owieje nam oczy
+      I odetchnąć da płucom, i rozgorzeć da krwi
+      I piosenkę, jak tęczę, nad nami roztoczy
+      W równym rytmie marsza: raz, dwa, trzy
+    chords: |-
+      C
+      C
+      F C
+      F C
+      d G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Ciemna noc się nad nami
+      Roziskrzyła gwiazdami
+      Białe wstęgi dróg w pyle, długie noce i dni
+      Nowa Polska, zwycięska, jest w nas i przed nami
+      W równym rytmie marsza: raz, dwa, trzy
+    chords: |-
+      C
+      C
+      F C
+      F C
+      d G C
+    shift: false
+  - refren: 1

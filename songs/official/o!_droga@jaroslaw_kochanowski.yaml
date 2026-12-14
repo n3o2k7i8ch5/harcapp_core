@@ -1,0 +1,81 @@
+id: o!_droga@jaroslaw_kochanowski
+title: Droga
+hid_titles: []
+text_authors:
+  - Jarosław Kochanowski
+composers:
+  - Jarosław Kochanowski
+performers:
+  - Jarosław Kochanowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Kajtek Mędyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kajetan_medyk@outlook.com
+    user_key_ref: null
+contributor_data:
+  email: Kajetan_Medyk@outlook.com
+  contribution_date: "2026-03-10T00:45:52.376"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+parts:
+  - text: |-
+      Gdy rzeka stanie na mej drodze
+      To rzekę przejdę w bród
+      Choć drugi brzeg daleko
+      Ja wnet tam stanę, dopomóż rzeko
+      Wynagródź, rzeko, za mój trud
+    chords: |-
+      C G C
+      C7 F
+      C G
+      F G a F
+      C G C
+    shift: false
+  - text: |-
+      Gdy kamień stanie na mej drodze
+      Z kamieniem zmierzę się
+      I będę jak on twardy
+      Już się nie cofnę, nie zegnę karku
+      Choć przegrać mogę, dobrze wiem
+    chords: |-
+      C G C
+      C7 F
+      C G
+      F G a F
+      C G C
+    shift: false
+  - text: |-
+      A gdy przyjaciół spotkam w drodze
+      To rekę podam im
+      Wyciągnę dłon do zgody
+      Kawałkiem chleba, kwaterką wody
+      Ugoszczę wszystkich w domu mym
+    chords: |-
+      C G C
+      C7 F
+      C G
+      F G a F
+      C G C
+    shift: false
+  - text: |-
+      Gdy śmierć napotkam na mej drodze
+      Zawołam jak się masz!
+      I pójdę z nią pod rękę
+      Hej, śmierci, prowadź, do nieba prowadź
+      Chyba, że lepsze miejsce znasz
+    chords: |-
+      C G C
+      C7 F
+      C G
+      F G a F
+      C G C
+    shift: false

@@ -1,0 +1,91 @@
+id: o!_nie_ma_mnie@kwiat_jabloni
+title: Nie ma mnie
+hid_titles: []
+text_authors:
+  - Jacek Sienkiewicz
+composers:
+  - Jacek Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vj8OKUIDWKs
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Nie ma mnie nie ma mnie (kiedy Ciebie nie ma)
+    Ja bez Ty Ty bez ja (jest nie do pomyślenia)
+    Nie ma mnie nie ma mnie (kiedy Ciebie nie ma)
+    Ja bez Ty Ty bez ja (jest nie do pomyślenia)
+  chords: |-
+    d g B
+    B C d
+    d g B
+    B C d
+  shift: true
+parts:
+  - text: |-
+      Siebie nie rozumiem, gdy mam przed sobą pustkę
+      W Tobie rozpoznaje się, jesteś moim lustrem
+      Czy jak opuszczę Cię, będzie mnie tu trochę mniej
+      I czy jak zostanę sam, nie rozerwie mi się świat
+    chords: |-
+      d g C
+      d g C
+      d g C
+      d g C
+    shift: false
+  - refren: 1
+  - text: |-
+      Stoimy razem bo boimy się innego
+      Im bliżej siebie tym bardziej przeciw niemu
+      Tak mało trzeba by przestało bić mu serce
+      Gdy tylko dzielisz świat na nas i na resztę
+    chords: |-
+      d g C
+      d g C
+      d g C
+      d g C
+    shift: false
+  - refren: 1
+  - text: Ja bez Ty Ty bez ja (jest nie do pomyślenia)
+    chords: B C d
+    shift: false
+  - text: |-
+      Gdy mówisz splatam się z Tobą w mojej głowie
+      Idziemy dalej wspinamy się po sobie
+      Wiem że gdy zostawię Cię, będzie mnie tu znacznie mniej
+      I że gdy zostanę sam to rozerwie mi się świat
+    chords: |-
+      d g C
+      d g C
+      d g C
+      d g C
+    shift: false
+  - refren: 2
+  - text: Ja bez Ty Ty bez ja (jest nie do pomyślenia)
+    chords: B C d
+    shift: false
+  - text: |-
+      Nie ma mnie nie ma mnie (kiedy Ciebie nie ma)
+      Ja bez Ty Ty bez ja (jest nie do pomyślenia)
+      Nie ma mnie nie ma mnie (kiedy Ciebie nie ma)
+      Ja bez Ty Ty bez ja (jest nie do pomyślenia)
+      Nie ma mnie nie ma mnie (kiedy Ciebie nie ma)
+      Ja bez Ty Ty bez ja (jest nie do pomyślenia)
+    chords: |-
+      d g B
+      C d
+      g B
+      C d
+      g B
+      C d
+    shift: false

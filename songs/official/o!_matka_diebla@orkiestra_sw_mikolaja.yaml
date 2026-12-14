@@ -1,0 +1,139 @@
+id: o!_matka_diebla@orkiestra_sw_mikolaja
+title: Matka Diebła
+hid_titles: []
+text_authors:
+  - Wanda Czubernatowa
+composers: []
+performers:
+  - Orkiestra św. Mikołaja
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Tadeusz K. Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Ludowe"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Widać Babiom Góre
+      Bez moje okienko
+      Przykryto chmureckom
+      Jak białom wełenkom
+    chords: |-
+      G
+      G D G
+      G
+      G D G
+    shift: false
+  - text: |-
+      To matusia Diebła
+      Ryktuje śniodanie
+      I gwizdo na ciorta
+      Przyjdź moje kochanie
+    chords: |-
+      G
+      G D G
+      G
+      G D G
+    shift: false
+  - text: |-
+      Już się w piecu poli
+      Warzom się grulecki
+      Przyjdź moje Dieblątko
+      Dom ci maślonecki
+    chords: |-
+      g
+      g e a
+      g
+      g e
+    shift: true
+  - text: |-
+      Matka Diebła ciepło
+      Jako piec we mrozy
+      Lubią jom ptosecki
+      Chrobocki i kozy
+    chords: |-
+      G
+      G D G
+      G
+      G D G
+    shift: false
+  - text: |-
+      Żyje w Babiej Górze
+      Od wiek wieków sama
+      Ceko i spoziyro
+      Ka piekielno brama
+    chords: |-
+      G
+      G D G
+      G
+      G D G
+    shift: false
+  - text: |-
+      Z mojego okienka
+      Widać Babiom Góre
+      Przylecioł pon Dieboł
+      Co mo carnom skóre
+    chords: |-
+      g
+      g e a
+      g
+      g e
+    shift: true
+  - text: |-
+      Na tyj cornyj skórze
+      Mo kudły cerwone
+      Na głowie dwa rózki
+      Tam ka trza ogonek
+    chords: |-
+      G
+      G D G
+      G
+      G D G
+    shift: false
+  - text: |-
+      Jednom nózkę kurzom
+      A drugie kopytko
+      Coz wom bedem godać
+      Poćwiara zeń brzydko
+    chords: |-
+      G
+      G D G
+      G
+      G D G
+    shift: false
+  - text: |-
+      Jesce pokantliwi
+      Z płota smaty kradnie
+      Drzewa łomie w lasak
+      Choć wiy, ze nie ładnie
+    chords: |-
+      g
+      g e a
+      g
+      g e
+    shift: true
+  - text: |-
+      Brzydok, zbój, kusiciel
+      Smołom ubabrany
+      Dla swojej Matusi
+      Synek ukochany
+    chords: |-
+      g
+      g e a
+      g
+      g e
+    shift: true

@@ -1,0 +1,118 @@
+id: o!_youre_still_the_one@shania_twain
+title: You're still the one
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Shania Twain
+release_date: "1997-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: KNZH-emehxA
+add_pers:
+  - person:
+      name: Antonina Chalińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: PWDH Gloria Mare
+      srodowisko:
+        custom: Hufiec Poznań-Jeżyce
+      comment: null
+    email_ref: chalinskatosia@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+parts:
+  - text: |-
+      Looks like we made it
+      Look how far we've come, my baby
+      We mighta took the long way
+      We knew we'd get there someday
+      They said, I bet they'll never make it
+      But just look at us holding on
+      We're still together, still going strong
+
+      Mm (you're still the one)
+      You're still the one I run to
+      The one that I belong to
+      You're still the one I want for life
+      (You're still the one)
+      You're still the one that I love
+      The only one I dream of
+      You're still the one I kiss goodnight
+
+      Ain't nothin' better
+      We beat the odds together
+      I'm glad we didn't listen
+      Look at what we would be missin'
+      They said, I bet they'll never make it
+      But just look at us holding on
+      We're still together, still going strong
+
+      Oh
+      You're still the one I run to
+      The one that I belong to
+      You're still the one I want for life
+      (You're still the one)
+      You're still the one that I love
+      The only one I dream of
+      You're still the one I kiss goodnight
+
+      Yeah (you're still the one)
+      You're still the one I run to
+      The one that I belong to
+      You're still the one I want for life
+      Oh yeah (you're still the one)
+      You're still the one that I love
+      The only one I dream of
+      You're still the one I kiss goodnight
+      I'm so glad we made it
+      Look how far we've come, my baby
+    chords: |-
+      D
+      G A
+      D
+      G A
+      D G A
+      D G A
+      D G A
+
+      G
+      D G
+      e A
+      D G A
+      G
+      D G
+      e A
+      D G A
+
+      D
+      G A
+      D
+      G A
+      D G A
+      D G A
+      D G A
+
+      G
+      D G
+      e A
+      D G A
+      G
+      D G
+      e A
+      D G A
+
+      G
+      D G
+      e A
+      D G A
+      G
+      D G
+      e A
+      D G A
+      D
+      G A
+    shift: false

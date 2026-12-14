@@ -1,0 +1,81 @@
+id: o!_jezus_malusienki
+title: Jezus malusieńki
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_mNZMxVoeIM"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Jezus malusieńki
+      Leży wśród stajenki
+      Płacze z zimna, nie dała Mu
+      Matula sukienki
+    chords: |-
+      a E
+      a E
+      d C
+      G C
+    shift: false
+  - text: |-
+      Bo uboga była
+      Rąbek z głowy zdjęła
+      W którym dziecię owinąszy
+      Siankiem Je okryła
+    chords: |-
+      a E
+      a E
+      d C
+      G C
+    shift: false
+  - text: |-
+      Nie ma kolebeczki
+      Ani poduszeczki
+      We żłobie Mu położyła
+      Siana pod główieczki
+    chords: |-
+      a E
+      a E
+      d C
+      G C
+    shift: false
+  - text: |-
+      Dziecina się kwili
+      Matusieńka lili
+      W nóżki zimno, żłóbek twardy
+      Stajenka się chyli
+    chords: |-
+      a E
+      a E
+      d C
+      G C
+    shift: false
+  - text: |-
+      Matusia truchleje
+      Serdeczne łzy leje
+      O mój synu wola Twoja
+      Nie moja się dzieje
+    chords: |-
+      a E
+      a E
+      d C
+      G C
+    shift: false

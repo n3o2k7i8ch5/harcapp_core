@@ -1,0 +1,102 @@
+id: o!_kantata@marek_grechuta
+title: Kantata
+hid_titles: []
+text_authors:
+  - Jan Zych
+composers:
+  - Jan Kanty Pawluśkiewicz
+performers:
+  - Marek Grechuta
+release_date: "1971-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: q2b16Wb1xZw
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Śniły mi się ptaki bez nieba
+      Śniły mi się konie bez ziemi
+    chords: ""
+    shift: false
+  - text: |-
+      Tu żadnej pory roku
+      Oprócz zimy nie ma
+      Tu miejsce na labirynt
+      I na głowę kamień
+      Obcy mur z obcym murem graniczy
+      Na łodyżce podwórka
+      Więdnie lniany kwiatek nieba
+    chords: |-
+      H
+      G h
+      G
+      H
+      G h
+      Fis
+      Fis
+    shift: false
+  - text: |-
+      A oni tam zboże sieją
+      Senne siano się zwozi
+      W sienie otwarte na oścież
+      Tam lato ze złotym berłem przechodzi
+    chords: |-
+      B Es
+      f
+      B Es
+      c B As B f
+    shift: false
+  - text: |-
+      Jeszcze z daleka, z samego Królestwa
+      Świeci ostatnie jabłko na jabłoni
+    chords: |-
+      f B Es
+      c f B Es
+    shift: false
+  - text: |-
+      Tu miejsce na labirynt
+      I na głowę kamień
+      I nikt nie krzyknie nawet
+      Kiedy upadnę w zgiełku
+      Zmotoryzowanym
+      Jak resztki lodu sprząta się
+      Przed wiosną
+      Obcego człowieka podniosą
+      Zbiegną się nagle wszystkie strony
+      I pory roku będą równocześnie
+    chords: |-
+      H h
+      h
+      G
+      G
+      h
+      h
+      h
+      h
+      G
+      h
+    shift: false
+  - text: |-
+      Wszystkie chwile uderzą naraz do serca
+      I spór będą wiodły
+      Do której z nich należę
+      I niech to będzie spowiedź
+      Ale bez rozgrzeszenia
+      Nie chcę, by okradano mnie
+      Z mojego życia
+    chords: |-
+      G D e h
+      G D
+      e h
+      G D
+      e h
+      G D
+      e h
+    shift: false

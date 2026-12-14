@@ -1,0 +1,103 @@
+id: o!_czeczenia@leszek_czajkowski
+title: Czeczenia
+hid_titles: []
+text_authors:
+  - Leszek Czajkowski
+composers:
+  - Leszek Czajkowski
+performers:
+  - Leszek Czajkowski
+  - Jakub Mędrzycki
+  - Paweł Piekarczyk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8cxOVLghZVo"
+add_pers:
+  - person:
+      name: Olga Jajko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olgajajko2004@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Potrafimy zaszlochać kiedy bity jest pies
+      Przez brudnego wściekłego sąsiada
+      Ale żadnych prawdziwych nie wytoczy nam łez
+      Obcych ludzi nieludzka zagłada
+    chords: |-
+      e E7 C d
+      C d F E
+      a E7 C d
+      C d E7 a
+    shift: false
+  - text: |-
+      Ulicami Groznego jadą czołgi a my
+      Wciąż wierzymy w imperium agonię
+      Lecz na Wschodzie niedługie o wolności są sny
+      I okrutny wolności jest koniec
+    chords: |-
+      G C G C
+      d E
+      a E7 C d
+      C d E7 a
+    shift: false
+  - text: |-
+      Jak potępić i poprzeć to powstanie ten bunt
+      Myślą siwi od trosk dyplomaci
+      Zginie naród Nie szkodzi Pokój z Rosją to grunt
+      Dla pokoju się wszystko opłaci
+    chords: |-
+      e E7 C d
+      C d F E
+      a E7 C d
+      C d E7 a
+    shift: false
+  - text: |-
+      Na ulicach Groznego Kain ostrą ma broń
+      Abel los swój zrozumiał i czeka
+      Czy dopiero gdy lufy pysk się oprze o skroń
+      Pogwałcone są prawa człowieka
+    chords: |-
+      G C G C
+      d E
+      a E7 C d
+      C d E7 a
+    shift: false
+  - text: |-
+      Czemu Bóg nad Czeczenią też udaje że śpi
+      Choć osacza Hiobowy go lament
+      Może kiedyś i w Niebie zakołacze do drzwi
+      Wojsko w ruskie mundury odziane
+    chords: |-
+      e E7 C d
+      C d F E
+      a E7 C d
+      C d E7 a
+    shift: false
+  - text: |-
+      Będą białe anioły czarną dławić się krwią
+      Nader łatwo niewinnych zabijać
+      I zawołać na trwogę już nie będzie miał kto
+      Odrodziła się Wiedźma
+      Odrodziła się Wiedźma
+      Odrodziła się Wiedźma Rassija
+    chords: |-
+      G C G C
+      d E
+      a E7 C d
+      C d
+      C d
+      C d E7 a
+    shift: false

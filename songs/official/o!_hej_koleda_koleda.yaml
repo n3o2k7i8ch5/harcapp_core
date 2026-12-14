@@ -1,0 +1,129 @@
+id: o!_hej_koleda_koleda
+title: Hej kolęda kolęda
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: z6ylIxZU3GQ
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Hej, w dzień narodzenia
+    Syna Jedynego
+    Ojca przedwiecznego
+    Boga prawdziwego
+    Wesoło śpiewajmy
+    Chwałę Bogu dajmy
+    Hej kolęda, kolęda
+
+    Panna porodziła
+    Niebieskie Dzieciątko
+    W żłobie położyła
+    Małe pacholątko
+    Pasterze śpiewają
+    Na multankach grają
+    Hej kolęda, kolęda
+
+    Kuba nieboraczek
+    Nierychło przybieżał
+    Śpieszno, ni tak, ni siak
+    Wszystkiego odbieżał
+    Panu nie miał co dać
+    Kazali mu śpiewać
+    Hej kolęda, kolęda
+
+    I tak wszyscy społem
+    Wokoło stanęli
+    Panu maleńkiemu
+    Wesoło krzyknęli
+    Funda, funda, funda
+    Tota tiribunda
+    Hej kolęda. Kolęda
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Hej, w dzień narodzenia
+      Syna Jedynego
+      Ojca przedwiecznego
+      Boga prawdziwego
+      	Wesoło śpiewajmy
+      	Chwałę Bogu dajmy
+      	Hej kolęda, kolęda
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D
+      G D
+      A
+      D A D
+    shift: false
+  - text: |-
+      Panna porodziła
+      Niebieskie Dzieciątko
+      W żłobie położyła
+      Małe pacholątko
+      	Pasterze śpiewają
+      	Na multankach grają
+      	Hej kolęda, kolęda
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D
+      G D
+      A
+      D A D
+    shift: false
+  - text: |-
+      Kuba nieboraczek
+      Nierychło przybieżał
+      Śpieszno, ni tak, ni siak
+      Wszystkiego odbieżał
+      	Panu nie miał co dać
+      	Kazali mu śpiewać
+      	Hej kolęda, kolęda
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D
+      G D
+      A
+      D A D
+    shift: false
+  - text: |-
+      I tak wszyscy społem
+      Wokoło stanęli
+      Panu maleńkiemu
+      Wesoło krzyknęli
+      	Funda, funda, funda
+      	Tota tiribunda
+      	Hej kolęda. Kolęda
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D
+      G D
+      A
+      D A D
+    shift: false

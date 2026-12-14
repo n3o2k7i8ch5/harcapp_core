@@ -1,0 +1,68 @@
+id: o!_ja_chcialbym_byc_slawny@modest_rucinski
+title: Ja chciałbym być sławny
+hid_titles: []
+text_authors:
+  - Greame Cornies, Dawn Toews
+composers:
+  - Greame Cornies, Dawn Toews
+performers:
+  - Modest Ruciński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YRcol6zpbaE
+add_pers: []
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#ZBajek"
+  - "#Żywe"
+refren:
+  text: |-
+    Na-na-na-na-na-na
+    Na-na-na-na-na
+    Na-na-na-na-na-na
+  chords: |-
+    A E
+    H
+    E
+  shift: true
+parts:
+  - text: |-
+      Mamo i tato, wszystko gra
+      Widzę was wciąż w moich snach
+      Kim chcę być - o to pytacie mnie
+      I myślę, że to już dobrze wiem
+      Ja chciałbym być... sławny
+    chords: |-
+      A E
+      H E
+      A E
+      H E
+      A H E
+    shift: false
+  - text: |-
+      Chcę blisko słońca sobie żyć
+      W tej drodze nie przeszkodzi mi nic
+      Spakowane torby na drogę już mam
+      Kiedyś dojdę tam!
+      Bo ja chciałbym być... sławny
+    chords: |-
+      A E
+      H E
+      A E
+      H E
+      A H E
+    shift: false
+  - refren: 1
+  - text: |-
+      Chcę sławny być, chcę sławny być!
+      Ja chciałbym być sławny!
+      Chcę sławny być, chcę sławny być!
+      Ja chciałbym być sławny!
+    chords: |-
+      A E
+      H E
+      A E
+      A H E
+    shift: false

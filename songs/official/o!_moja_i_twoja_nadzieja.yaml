@@ -1,0 +1,89 @@
+id: o!_moja_i_twoja_nadzieja
+title: Moja i twoja nadzieja
+hid_titles: []
+text_authors:
+  - Katarzyna Nosowska
+composers: []
+performers:
+  - Hey
+release_date: "1993-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: f5hooj3qKM4
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Nic naprawdę nic nie pomoże
+    Jeśli ty nie pomożesz dziś miłości
+    Nic naprawdę nic nie pomoże
+    Jeśli ty nie pomożesz dziś miłości
+  chords: |-
+    a G
+    F
+    a G
+    F
+  shift: true
+parts:
+  - text: |-
+      Spróbuj powiedzieć to
+      Nim uwierzysz, że
+      Nie warto mówić kocham
+    chords: |-
+      a G
+      F
+      F
+    shift: false
+  - text: |-
+      Spróbuj uczynić gest
+      Nim uwierzysz, że
+      Nic nie warto robić
+    chords: |-
+      a G
+      F
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Musisz odnaleźć nadzieje
+      I nie ważne że
+      Nazwą ciebie głupcem
+    chords: |-
+      a G
+      F
+      F
+    shift: false
+  - text: |-
+      Musisz pozwolić by
+      Sny
+      Sprawiły byś pamiętał, że
+    chords: |-
+      a G
+      F
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Moja i twoja nadzieja
+      Uczyni realnym krok w chmurach
+      Moja i twoja nadzieja
+      Pozwoli uczynić dziś cuda
+    chords: |-
+      a G F
+      a G F
+      a G F
+      a G F
+    shift: false
+  - refren: 1

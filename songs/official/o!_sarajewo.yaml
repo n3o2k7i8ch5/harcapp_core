@@ -1,0 +1,78 @@
+id: o!_sarajewo
+title: Sarajewo
+hid_titles: []
+text_authors:
+  - Jaromir Nohawica
+composers: []
+performers:
+  - Jaromir Nohawica
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bGvwP7-npLk
+add_pers:
+  - person:
+      name: pwd. Maciej Niemczycki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballada"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Jeszcze płonie ogień i szumi drzewo
+    A przed nami noc i sen
+    Za najbliższym wzgórzem jest Sarajewo
+    Tam jutro miła pobierzemy się
+  chords: |-
+    e a
+    D7 G H7
+    e a
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Po błoniach Galicji hula zimny wiatr
+      Wszystko co mieliśmy nam zabrał podły świat
+      Jak przelotne ptaki gdy zmieniają ląd
+      Jak bezdomne listy odfruniemy stąd
+    chords: |-
+      e D7
+      H7 e
+      e D7
+      H7 e H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ksiądz na wieki zwiąże nam przeguby rąk
+      Wieniec tamaryszku porwie rzeki prąd
+      I odpłynie z wodą w morzu znajdzie cel
+      My tam w dole a nad nami nieba biel
+    chords: |-
+      e D7
+      H7 e
+      e D7
+      H7 e H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wybuduję ci z kamieni biały dom
+      Dach z dębowych belek będzie wieńczył go
+      Tam miłosny azyl znajdzie dwoje ciał
+      My miniemy a on wiecznie będzie stał
+    chords: |-
+      e D7
+      H7 e
+      e D7
+      H7 e H7 e
+    shift: false
+  - refren: 1

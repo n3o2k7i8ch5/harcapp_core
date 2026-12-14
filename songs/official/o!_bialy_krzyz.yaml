@@ -1,0 +1,102 @@
+id: o!_bialy_krzyz
+title: Biały Krzyż
+hid_titles: []
+text_authors:
+  - Krzysztof Klenczon, Jan Kondratowicz
+composers: []
+performers:
+  - Czerwone Gitary
+release_date: "1968-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: VcsjIbbZcvQ
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Jak myśl sprzed lat
+    Jak wspomnień ślad
+    Wraca dziś pamięć o tych
+    Których nie ma
+  chords: |-
+    d G
+    C A7
+    d G C a
+    E
+  shift: true
+parts:
+  - text: |-
+      Gdy zapłonął nagle świat
+      Bezdrożami szli
+      Przez śpiący las
+      Równym rytmem młodych serc
+      Niespokojne dni
+      Odmierzał czas
+    chords: |-
+      d G7
+      C d
+      a E a A7
+      d G7
+      C d
+      a E a A7
+    shift: false
+  - text: |-
+      Gdzieś pozostał ognisk dym
+      Dróg przebytych kurz
+      Cień siwej mgły
+      Tylko w polu biały krzyż
+      Nie pamięta już
+      Kto pod nim śpi
+    chords: |-
+      d G7
+      C d
+      a E a A7
+      d G7
+      C d
+      a E a A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Żegnał ich wieczorny mrok
+      Gdy ruszali w bój
+      Gdy cichła pieśń
+      Szli by walczyć o twój dom
+      Wśród zielonych pól
+      O nowy dzień
+    chords: |-
+      d G7
+      C d
+      a E a A7
+      d G7
+      C d
+      a E a A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo nie wszystkim pomógł los
+      Wrócić z leśnych dróg
+      Gdy kwitły bzy
+      W szczerym polu biały krzyż
+      Nie pamięta już
+      Kto pod nim śpi
+    chords: |-
+      d G7
+      C d
+      a E a A7
+      d G7
+      C d
+      a E a A7
+    shift: false

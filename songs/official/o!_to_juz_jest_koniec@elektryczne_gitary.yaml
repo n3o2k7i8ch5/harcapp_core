@@ -1,0 +1,67 @@
+id: o!_to_juz_jest_koniec@elektryczne_gitary
+title: To już jest koniec
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Elektryczne gitary
+release_date: "2019-11-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WNnzw90vxrE
+add_pers:
+  - person:
+      name: Karolina Wiśniewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: carowis07@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    To już jest koniec nie ma już nic
+    Jesteśmy wolni możemy iść
+    To już jest koniec możemy iść
+    Jesteśmy wolni bo nie ma już nic
+  chords: |-
+    G D e C
+    G D e C
+    G D e C
+    G D e C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Robaczek w swej dziurce jak docent za biurkiem
+      I pszczółka na kwiatkach jak kontrol w tramwajach
+      Tak dłubie i gmera napiszę wymyśli
+      Obejdzie wokoło zabrudzi wyczyści
+      I krzaczek przy drodze i brat przy maszynie
+      Jak noga w skarpecie sprzedawca w kantynie
+      Kamyczek na polu i strażnik na straży
+      Lodówka wciąż ziębi kuchenka wciąż parzy
+      A po co a po co tak dłubie i dłubie
+      A za co a za co tak myśli i skubie
+      I tak się przykłada i mówi z ekranu
+      I bredzi latami wieczorem i ranooo
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 2

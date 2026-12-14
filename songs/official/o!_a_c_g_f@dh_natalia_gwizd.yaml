@@ -1,0 +1,89 @@
+id: o!_a_c_g_f@dh_natalia_gwizd
+title: a C G F
+hid_titles: []
+text_authors:
+  - dh Natalia Gwizd
+composers:
+  - dh Natalia Gwizd
+performers:
+  - dh Natalia Gwizd
+release_date: "2023-07-22T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd Mieszko Okrój
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mieszko.okroj@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Jak powstał świat, trzy wymiary i trzy czasy
+    Jak powstał świat deja vu już nie straszy
+    Jak powstał świat tajemnice i zagadki
+    Jak powstał świat nie wierzę już w przypadki
+  chords: |-
+    a C G F
+    a C G F
+    a C G F
+    a C G F
+  shift: true
+parts:
+  - text: |-
+      Spadając poprzez przestrzeń czasu
+      Po wschodzie znowu będzie mrok
+      Wszystko rozpocznie się na nowo
+      Nowe szanse i pytań sto
+    chords: |-
+      a C F G
+      a C F G
+      a C F G
+      a C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Spojrzenie wstecz uczy mnie
+      Że przemijanie zbyt szybkie jest
+      Pętla czasu co otacza nas
+      Daje nam koniec i nowy start
+    chords: |-
+      a C G F
+      a C G F
+      a C G F
+      a C G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Czas który biegnie wciąż do przodu
+      Twarze ludzie nabierają kolorów
+      Pełno tajemnic i nowych wątków
+      Zamknij oczy, a zaczniemy od początku
+    chords: |-
+      a C G F
+      a C G F
+      a C G F
+      a C G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Ooo
+      Tak powstał świat, trzy wymiary i trzy czasy
+      Tak powstał świat deja vu już nie straszy
+      Tak powstał świat tajemnice i zagadki
+      Tak powstał świat nie wierzę już w przypadki
+    chords: |-
+      a C G F
+      a C G F
+      a C G F
+      a C G F
+      a C G F
+    shift: false

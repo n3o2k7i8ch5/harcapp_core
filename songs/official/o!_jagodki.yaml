@@ -1,0 +1,63 @@
+id: o!_jagodki
+title: Jagódki
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2XPDxcObwrU"
+add_pers:
+  - person:
+      name: Zuzanna Nawrot
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzannanawrot5c@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Popularne"
+  - "#ZBajek"
+  - "#Żywe"
+refren:
+  text: |-
+    A kiedy dzień nadchodzi, dzień nadchodzi
+    Idziemy na jagody, na jagody
+    A nasze czarne serca, czarne serca
+    Biją nam radośnie bum tarara bum
+  chords: |-
+    d G
+    C a
+    d E
+    a
+  shift: true
+parts:
+  - text: |-
+      Jesteśmy jagódki, czarne jagódki
+      Mieszkamy w lesie zielonym
+      Oczka mamy czarne, buźki granatowe
+      A sukienki są zielone i seledynowe
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jesteśmy jagódki, leśne jagódki
+      Mieszkamy w lasach zielonych
+      Noski mamy śmieszne, rączki granatowe
+      A czapeczki też nosimy kiedy zimno w głowę
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1

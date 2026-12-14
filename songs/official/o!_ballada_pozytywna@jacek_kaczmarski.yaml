@@ -1,0 +1,135 @@
+id: o!_ballada_pozytywna@jacek_kaczmarski
+title: Ballada pozytywna
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1982-12-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9Yt4ODG71Gg"
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Nikt mi nigdy tego nie da, co mi moja buda da!
+    Buda moja! Buda moja! Buda moja! Buda ma!
+    Nikt mi nigdy tego nie da, co mi moja buda da!
+    Buda moja! Buda moja! Buda moja! Buda ma!
+  chords: |-
+    E A E A
+    E A E H E
+    E A E A
+    E A E H E
+    A H E A H E
+  shift: true
+parts:
+  - text: |-
+      Położymy płasko uszy
+      Pysk na kłódkę, ogon w ruch
+      Skowyt niech się tłucze w duszy
+      Kasza niech napełnia brzuch
+    chords: |-
+      E H E A
+      E H E H
+      E H E A
+      E H E A E
+    shift: false
+  - text: |-
+      Przecież tylko o to chodzi
+      Żeby hołdów było dość
+      Ta dłoń skarci, co nagrodzi -
+      Jeden kształt ma kij i kość
+    chords: |-
+      E H E A
+      E H E H
+      E H E A
+      E H E A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapomnimy dawne razy
+      Wyliżemy gorycz z blizn
+      Gesty starczą za rozkazy
+      A za gesty starczy gwizd
+    chords: |-
+      E H E A
+      E H E H
+      E H E A
+      E H E A E
+    shift: false
+  - text: |-
+      Jeśli kochasz swoją budę
+      To pokochaj łańcuch swój!
+      Śmierdzi gnojem twój ogródek?
+      - Przecież to twój własny gnój!
+    chords: |-
+      E H E A
+      E H E H
+      E H E A
+      E H E A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Zanim na złodzieja z kłami
+      Skoczysz w swej najkrwawszej z pian
+      Czekaj, aż ci ktoś oznajmi
+      Kto tu złodziej, kto twój pan
+    chords: |-
+      E H E A
+      E H E H
+      E H E A
+      E H E A E
+    shift: false
+  - text: |-
+      Kto potopił ci szczenięta
+      Słuch i węch zabierze, nim
+      Przyjdzie święta, choć przeklęta
+      Pieska śmierć po życiu psim
+    chords: |-
+      E H E A
+      E H E H
+      E H E A
+      E H E A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy zapomnisz już, żeś w pola
+      Jął pod płotem tunel ryć
+      Wtedy, ile tylko wola -
+      Będziesz wyć mógł, wyć i wyć!
+    chords: |-
+      e H e a
+      e H e H
+      e H C
+      C D G
+    shift: false
+  - text: |-
+      Nikt mi nigdy tego nie da, co mi moja buda da!
+      Buda moja! Buda moja! Buda moja! Buda ma!
+      Nikt mi nigdy tego nie da, co mi moja buda da!
+      Buda moja! Buda moja! Buda moja! Buda ma!
+    chords: |-
+      G C G C
+      G C G D G
+      G C G C
+      G C G D C
+      C D G C D G
+    shift: true

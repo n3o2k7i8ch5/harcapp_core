@@ -1,0 +1,70 @@
+id: o!_gdyby_mi_los_dac_cos_chcial@barbie_i_diamentowy_palac
+title: Gdyby mi los dać coś chciał
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0v9oiD1YrMM"
+add_pers:
+  - person:
+      name: Jolanta Ryś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szkolny77@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Spokojne"
+  - "#ZBajek"
+refren:
+  text: |-
+    Gdyby mi los dać coś chciał
+    Niech uśmiech Twój by mi dał
+    Gdziekolwiek chcesz iść
+    Przyjdę by przy Tobie żyć
+    Wyśnimy ten sen Ty i ja
+    Piosenka jest jedna choć są głosy dwa
+    Oooo... tak zawsze ma byyyć
+  chords: |-
+    G D
+    e C
+    G
+    D C
+    G D
+    e C
+    G D C
+  shift: true
+parts:
+  - text: |-
+      Tak trudno znaleźć uwierz mi
+      Drugiego kogoś kto by taki był jak Ty
+      Kto mówiłby w ten sposób, że
+      Świat by wydawał prostym się
+      I kto by się z mych żartów śmiał
+      Choć by je dobrze znał
+    chords: |-
+      C e G D
+      C e G D
+      C e
+      G D
+      C e
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Chodź taki wielki świat
+      To zawsze znajdziesz mnie
+      Zawołaj imię me, na pewno zjawię się
+    chords: |-
+      D
+      C e
+      D C
+    shift: false
+  - refren: 1

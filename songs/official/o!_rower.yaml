@@ -1,0 +1,108 @@
+id: o!_rower
+title: Rower
+hid_titles: []
+text_authors:
+  - Lech Janerka
+composers: []
+performers:
+  - Lech Janerka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0lYUrZdHx10"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Flaga na maszt
+    Irak jest nasz
+    A rower jest wielce okej
+    Rower to jest świat
+  chords: |-
+    C F
+    C F
+    B F
+    B F
+  shift: true
+parts:
+  - text: |-
+      Jadę na rowerze, słuchaj, do byle gdzie
+      Rower mam, posłuchaj, w taki różowy jazz
+      Może byś tak Damian wpadł popedałować
+      Ubierz się w obcisłe, bo to warto mieć styl
+      I depniemy sobie ode wsi dode wsi
+      Może byś tak Damian wpadł popedałować
+    chords: |-
+      F
+      C
+      d B F
+      F
+      C
+      d B F
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziki pies Patoldy, słuchaj, nie gadaj że
+      Też tam jest, a potrafi się wściec
+      Otóż rower nas ocala jak GROM Petroladę
+      Zup terroru Damian chyba mamy już dość
+      Deser się należy, bo od wojny masz szok
+      Może byś tak Damian wpadł popedałować
+    chords: |-
+      F
+      C
+      d B F
+      F
+      C
+      d B F
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja jestem spoko kolarz
+      I mam na imię Trish
+      A oto ludu wola
+      Cool na maxa, full i ekstra
+      Z powodu karambola
+      Obsunął mi się strój
+      I nie wiem czemu wołam
+      Cool na maxa, full i ekstra
+      Wołam
+    chords: |-
+      f
+      d
+      B
+      F
+      f
+      d
+      B
+      F
+      f
+    shift: false
+  - text: |-
+      Jadę na rowerze, słuchaj, do byle gdzie
+      Rower mam, posłuchaj, w taki różowy jazz
+      Może byś tak Damian wpadł popedałować
+      Ubierz się w obcisłe, bo to warto mieć styl
+      I depniemy sobie ode wsi dode wsi
+      Może byś tak Damian wpadł popedałować
+    chords: |-
+      F
+      C
+      d B F
+      F
+      C
+      d B F
+    shift: false
+  - refren: 1

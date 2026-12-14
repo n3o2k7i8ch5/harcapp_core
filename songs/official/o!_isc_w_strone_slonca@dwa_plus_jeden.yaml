@@ -1,0 +1,100 @@
+id: o!_isc_w_strone_slonca@dwa_plus_jeden
+title: Iść w stronę słońca
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers:
+  - Janusz Kruk
+performers:
+  - Dwa plus jeden
+release_date: "1981-03-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: aWQz6lrZ3Pw
+add_pers:
+  - person:
+      name: Ksenia Okrucinska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ksenia_okrucinska@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Iść, ciągle iść w stronę słońca
+      W stronę słońca aż po horyzontu kres
+      Iść, ciągle iść tak bez końca
+      Witać jeden przebudzony właśnie dzień
+      Wciąż witać go jak nadziei dobry znak
+      Z ufnością tą z jaką pierwszą jasność
+      Odśpiewuje ptak
+    chords: |-
+      C G
+      a F C
+      C G
+      a F C
+      E a F C
+      E a F D7
+      G
+    shift: false
+  - text: |-
+      Iść, ciągle być w tej podróży
+      Którą ludzie prozaicznie życiem zwą
+      Iść, zawsze iść jak najdłużej
+      Za plecami mieć nadciągającą noc
+      Z najprostszych słów swój poranny składać wiersz
+      W kolorach dwóch raz zobaczyć
+      To co niewidzialne jest
+    chords: |-
+      C G
+      a F C
+      C G
+      a F C
+      E a F C
+      E a F
+      D7 G
+    shift: false
+  - text: |-
+      Iść, ciągle iść trafiać celnie
+      W zawianej piaskiem prawdy ślad
+    chords: |-
+      C G
+      a F C
+    shift: false
+  - text: |-
+      Być, sobą być niepodzielnie
+      Oczami dziecka mierzyć świat
+      Iść, ciągle iść w stronę słońca
+      W stronę słońca aż po horyzontu kres
+    chords: |-
+      C G
+      a F C
+      C G
+      a F C
+    shift: false
+  - text: |-
+      Iść, ciągle iść w stronę słońca (w stronę słońca)
+      W stronę słońca aż po horyzontu kres
+    chords: |-
+      C G
+      a F C
+    shift: false
+  - text: |-
+      Iść, ciągle iść w stronę słońca
+      W stronę słońca aż po horyzontu kres
+      Iść, ciągle iść w stronę słońca
+      W stronę słońca aż po horyzontu kres
+    chords: |-
+      C G
+      a F C
+      C G
+      a F C
+    shift: false

@@ -1,0 +1,123 @@
+id: o!_straznik_raju@piotr_rubik
+title: Strażnik raju
+hid_titles: []
+text_authors:
+  - Zbigniew Książek
+composers:
+  - Piotr Rubik
+performers:
+  - Piotr Rubik
+release_date: "2011-11-07T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wIzQ4RlXL6c
+add_pers:
+  - person:
+      name: Jolanta Ryś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hrismas772@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Nie jest łatwo pojąć nawet to
+    To, że co rano słońce świeci
+    Że świat będzie jakim stworzą go
+    Niepoczęte jeszcze dzieci
+  chords: |-
+    h D
+    A e
+    h D
+    A e
+  shift: true
+parts:
+  - text: |-
+      Do bram raju aż się wspiąłem
+      Żeby ujrzeć wreszcie rajski świat
+      Rzekłem gadać chcę z Aniołem
+      Do siwego stróża spoza krat
+    chords: |-
+      h A
+      G A G
+      h A
+      G A h
+    shift: false
+  - text: |-
+      Spytał nieba stróż o powód
+      Mej wędrówki do niebieskich bram
+      Rzekłem chcę mieć jakiś dowód
+      Że gdy minie czas, nie będę sam
+    chords: |-
+      h A
+      G A G
+      h A
+      G A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapytałem o sens w życiu mym
+      I o prawdę zapytałem
+      Rzekł mój synu, problem leży w tym
+      Żeś pobłądził życiem całym
+    chords: |-
+      h A
+      G A G
+      h A
+      G A h
+    shift: false
+  - text: |-
+      Śmiał się nieba Stróż i wyznał, że
+      Szkoda czasu na gadanie
+      Bo choć nawet czegoś dowiem się
+      To i tak się nic nie stanie
+    chords: |-
+      h A
+      G A G
+      h A
+      G A h
+    shift: false
+  - text: Nie, nie, nie
+    chords: E E h
+    shift: false
+  - refren: 1
+  - text: |-
+      Co się stanie z całym światem, gdy
+      Odejdziemy w zapomnienie
+      I co zrobić ze swym życiem, by
+      Ciut na lepsze świat odmienić
+    chords: |-
+      d C
+      B C B
+      d C
+      B C d
+    shift: false
+  - text: |-
+      Nim meteor obok nóg nam spadł
+      Strażnik zabrał mnie do raju
+      A tam całkiem jak u babci sad
+      W którym śliwy zakwitają
+    chords: |-
+      d C
+      B C B
+      d C
+      B C d
+    shift: false
+  - text: |-
+      Nie jest łatwo pojąć nawet to
+      To, że co rano słońce świeci
+      Że świat będzie jakim stworzą go
+      Niepoczęte jeszcze dzieci
+    chords: |-
+      d F
+      C g
+      d F
+      C g
+    shift: true

@@ -1,0 +1,70 @@
+id: o!_zuzia
+title: Zuzia
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-FJ2NEPN19w"
+add_pers:
+  - person:
+      name: Jola Ryś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hrismas772@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Zuziu, Zuziu, daj się pocałować!
+    Zuziu, Zuziu, czemu buzię chowasz?
+    Zuziu, Zuziu, przecież nikt nie widzi nas!
+    Dokoła są góry i las!
+  chords: |-
+    C G
+    G C
+    C F
+    C G C
+  shift: true
+parts:
+  - text: |-
+      Dziś drużyna nasza uchwaliła
+      Że nie będzie z chłopcami chodziła
+      Że będziemy wierne swojej cnocie
+      Buziaka nie damy hołocie
+    chords: |-
+      C G
+      G C
+      C F
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zgrabne nóżki bez pończoszek miały
+      Same oczka za nimi latały
+      Chodź spódniczka była modnie kusa
+      Hołocie nie dały całusa!
+    chords: |-
+      C G
+      G C
+      C F
+      C G C
+    shift: false
+  - text: |-
+      Chociaż ciągle za nami chodzili
+      Chociaż modne dżinsy też nosili
+      Chociaż mieli włosy na Tytusa
+      Hołocie nie damy całusa
+    chords: |-
+      C G
+      G C
+      C F
+      C G C
+    shift: false

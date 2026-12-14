@@ -1,0 +1,74 @@
+id: o!_zycie_w_smutku_i_milosci@wiktor_lakomiec
+title: Życie w Smutku i Miłości
+hid_titles: []
+text_authors:
+  - Wiktor Łakomiec
+composers:
+  - Wiktor Łakomiec
+performers:
+  - Wiktor Łakomiec
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wiktor Łakomiec
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wiktorlakomiec79@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Hej czemu ciągle rozmyślam o nas
+    Hej czemu ciągle myśle o tobie
+    Hej czemu ciągle rozmyślasz o mnie
+    Daj mi zapomnieć o sobie
+  chords: |-
+    C a F G
+    C a F G
+    C a F G
+    C a F G
+  shift: true
+parts:
+  - text: |-
+      W przeszłości rzyłem własnym życiem
+      W przeszłości byłem całkiem sam jak ty
+      Aż w końcu zobaczyliśmy się na dniach
+      W przeszłości rozkochałaś mnie
+    chords: |-
+      C a F G
+      C a F G
+      C a F G
+      C a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Żyliśmy razem w tej zadumie przez rok
+      Lecz kłutnie powoli wpędzały nas w mrok
+      Żyliśmy razem lecz nie znaliśmy się
+      Dla tego rozstaliśmy się
+    chords: |-
+      C a F G
+      C a F G
+      C a F G
+      C a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz żałuje poznania cię
+      Kiedyś mażyłem a teraz już nie
+      Tylko muzyka ratuje już mnie
+      Bo twa osoba rujnuje mnie
+    chords: |-
+      C a F G
+      C a F G
+      C a F G
+      C a F G
+    shift: false
+  - refren: 1

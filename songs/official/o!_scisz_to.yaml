@@ -1,0 +1,90 @@
+id: o!_scisz_to
+title: Ścisz to
+hid_titles: []
+text_authors:
+  - Justyna Chowaniak
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: drp9SEoyfAs
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Mamo
+      W mojej głowie gra symfonia
+      A ty każesz mi tu sprzątać
+      Dźwięków tysiąc
+      Co naparza w skrzypki
+      W kątach wszystkich rośnie łąka
+      Mamo, zobacz
+    chords: |-
+      C
+      A
+      d
+      d
+      F
+      G
+      C
+    shift: false
+  - text: |-
+      Mamo
+      W mojej głowie bije wojna
+      Nie potrafię się zachować
+      Jak przystało
+      Na kobietę z łatą
+      W duchu czasu
+      Mogłabyś mieć przecież chłopca
+      Mamo
+      Mamo
+      Mamo
+    chords: |-
+      C
+      A
+      d
+      d
+      F
+      F
+      G
+      C
+      A
+      d
+    shift: false
+  - text: |-
+      Mamo
+      W mojej głowie ta melodia
+      A ty prosisz żeby zostać
+      Bardzo chciałabym
+      Ją oddać komuś
+      Pobyć z Tobą
+      Chciałabym, lecz się ulatnia
+      Mamo
+      Mamo
+      Mamo
+    chords: |-
+      C
+      A
+      d
+      d
+      F
+      F
+      G
+      C
+      A
+      d
+    shift: false

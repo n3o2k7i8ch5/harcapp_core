@@ -1,0 +1,76 @@
+id: o!_podroz
+title: Podróż
+hid_titles: []
+text_authors:
+  - Małgorzata Kałek
+  - Joanna Krosny
+composers:
+  - Angelika Gawlik
+  - Małgorzata Kałek
+  - Joanna Krosny
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jakub Klepacz HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.klepacz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Z gitarą w ręku przemierzam
+    Świat i wierzę, że odnajdę cel
+    Każdy dla mnie jest jak brat
+    Choć ze mną byle gdzie
+    Idźmy razem pod niebem pięknym
+    Gwiazd, które ma być w każdym z nas
+    I walczmy o dobro na ziemi
+    Razem więc!
+  chords: |-
+    d
+    B F a
+    d
+    B F
+    d
+    B F a
+    d B
+    F a
+  shift: true
+parts:
+  - text: |-
+      Lećmy w przestworza by zmieniać świat
+      Niestraszny nam śnieg, niestraszny nam wiatr
+      Będziemy iść dalej, choćby sto lat
+      Nasze wieczne duszę będą iść w dal
+    chords: |-
+      d C B a
+      B F d C
+      d C B a
+      B F d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapisz piosenkę w pamięci swej
+      By nie zapominać melodii tej
+      Nasza piosenka też jest podróżą
+      Której jedynie marzenia służą
+    chords: |-
+      d C B a
+      B F d C
+      d C B a
+      B F d C d
+    shift: false
+  - refren: 1

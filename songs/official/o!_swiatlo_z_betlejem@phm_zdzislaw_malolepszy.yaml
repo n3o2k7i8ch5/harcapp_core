@@ -1,0 +1,98 @@
+id: o!_swiatlo_z_betlejem@phm_zdzislaw_malolepszy
+title: Światło z Betlejem
+hid_titles: []
+text_authors:
+  - phm. Zdzisław Małolepszy
+composers:
+  - phm. Zdzisław Małolepszy
+performers:
+  - phm. Zdzisław Małolepszy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Y1FIxcFM5sU
+add_pers:
+  - person:
+      name: Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Światło z Betlejem
+    Nową światu da nadzieję
+    Pokoju płomyk
+    Niech ogrzewa nas
+  chords: |-
+    D A
+    h G
+    D A
+    h A
+  shift: true
+parts:
+  - refren: 2
+  - text: |-
+      Jak miła to nowina
+      Maryja porodziła Syna
+      W stajence ta ubogiej
+      Syna co jest naszym Bogiem
+    chords: |-
+      h G A
+      h G A h
+      h G A
+      h G A h
+    shift: false
+  - refren: 2
+  - text: |-
+      Na Łysej Polanie
+      Dzisiaj cud się stanie
+      Przeczysta Dziecina
+      Dzieło swe zaczyna
+    chords: |-
+      h G A
+      h G A h
+      h G A
+      h G A h
+    shift: false
+  - refren: 2
+  - text: |-
+      Słowo ciałem się stało!
+      I z nami zamieszkało
+      Dziwiliśmy się sami
+      Że w namiocie z harcerzami
+    chords: |-
+      h G A
+      h G A h
+      h G A
+      h G A h
+    shift: false
+  - refren: 2
+  - text: |-
+      Bratnie słowo sobie dajem
+      Że pomagać będziem wzajem
+      Druh druhowi, druhnie druh
+      Hasło znaj Czuj duch!
+    chords: |-
+      h G A
+      h G A h
+      h G A
+      h G A h
+    shift: false
+  - text: |-
+      Chwała na wysokości Bogu
+      A na ziemi pokój
+      Ludziom dobrej woli!
+    chords: |-
+      h
+      G
+      h
+    shift: false

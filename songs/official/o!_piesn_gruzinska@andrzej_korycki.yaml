@@ -1,0 +1,148 @@
+id: o!_piesn_gruzinska@andrzej_korycki
+title: Pieśń gruzińska
+hid_titles: []
+text_authors:
+  - Bułat Okudżawa
+composers:
+  - Bułat Okudżawa
+performers:
+  - Andrzej Korycki
+  - Dominika Żukowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gpXkrhR-bxg
+add_pers:
+  - person:
+      name: Kacper Bączkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.baczkowski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Spulchnię ziemię na zboczu
+      I pestkę winogron w niej złożę
+      A gdy winnym owocem gronowa obrodzi mi wić
+      Zwołam wiernych przyjaciół
+      I serce przed nimi otworzę
+      Bo, doprawdy, czyż warto inaczej na ziemi tej żyć?
+
+      Zwołam wiernych przyjaciół
+      I serce przed nimi otworzę
+      Bo, doprawdy, czyż warto inaczej na ziemi tej żyć?
+    chords: |-
+      a
+      d
+      G C E7
+      a
+      d
+      E7 a E7
+
+      a
+      d
+      E7 a G
+    shift: false
+  - text: |-
+      Więc - czym chata bogata!
+      Darujcie, że progi za niskie
+      Mówcie wprost, czy się godzi siąść przy nas
+      Ucztować i pić
+      Pan Bóg grzechy wybaczy i winy odpuści mi wszystkie
+      Bo, doprawdy, czyż warto inaczej na ziemi tej żyć?
+
+      Pan Bóg grzechy wybaczy i winy odpuści mi wszystkie
+      Bo, doprawdy, czyż warto inaczej na ziemi tej żyć?
+    chords: |-
+      C
+      A7 d
+      G
+      C E7
+      a d
+      E7 a E7
+
+      a d
+      E E7 a Fis7
+    shift: false
+  - text: |-
+      W czerni swej i czerwieni zaśpiewa mi znów moja Dali
+      Runę w czerni i bieli do stóp jej
+      Niech przędzie swą nić
+      I o wszystkim zapomnę, i umrę z miłości i żalu
+      Bo, doprawdy, czyż warto inaczej na ziemi tej żyć?
+
+      I o wszystkim zapomnę, i umrę z miłości i żalu
+      Bo, doprawdy, czyż warto inaczej na ziemi tej żyć?
+    chords: |-
+      h e
+      A7
+      D Fis7
+      h e
+      Fis7 h Fis7
+
+      h e
+      Fis7 h A
+    shift: false
+  - text: |-
+      Więc nim mrok się zakłębi
+      I cienie po kątach się splotą
+      Niech się ciśnie do oczu
+      Niech wiecznie pozwoli mi śnić
+      Płowy bawół i orzeł srebrzysty
+      I pstrąg szczerozłoty
+      Bo, doprawdy, czyż warto inaczej na ziemi tej żyć?
+
+      Płowy bawół i orzeł srebrzysty
+      I pstrąg szczerozłoty
+      Bo, doprawdy, czyż warto inaczej na ziemi tej żyć?
+    chords: |-
+      D
+      H7 e
+      A7
+      D Fis7
+      h
+      e
+      Fis7 h Fis7
+
+      h
+      e
+      Fis7 h Fis7
+    shift: false
+  - text: |-
+      Winagradnuju kostoczku w tiapłuju ziemlu zaroju
+      I łazu pacełuju, i spiełyje grazdja sorwu
+      I druziej sazawu, na ljubow swojo sierdce nastroju
+      A inacze zaczem na ziemle etaj wiecznoj żywu
+      Sabirajties-ka, gasti mai, na majo ugaszczenje
+      Gawaritie mnie priamo w lico, kiem pried wami sływu
+      Car niebiesnyj paszlot mnie
+      Proszczenije za priegreszenja
+      A inacze zaczem na ziemle etaj wiecznoj żywu
+
+      Car niebiesnyj paszlot mnie
+      Proszczenije za priegreszenja
+      A inacze zaczem na ziemle etaj wiecznoj żywu
+    chords: |-
+      h e
+      A7 D Fis7
+      h e
+      Fis7 h A
+      D H7 e
+      A7 D Fis7
+      h
+      e
+      Fis7 h Fis7
+
+      h
+      e
+      Fis7 h A D Fis7
+    shift: false

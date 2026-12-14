@@ -1,0 +1,59 @@
+id: o!_a_kiedy_przyjdzie_na_mnie_czas
+title: A kiedy przyjdzie na mnie czas
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mQQZwfnPN3s
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      A kiedy przyjdzie na mnie czas
+      I głowa zarośnie szronem
+      Kiedy zabraknie dla mnie lat
+      I gdy już będę w duszy zmęczony
+    chords: |-
+      C F G C
+      F G
+      C F G C
+      F G C
+    shift: false
+  - text: |-
+      Kiedy przeżyję swoje dni
+      Gdy życie o mnie zapomni
+      Gdy pozostanie kilka chwil
+      Tak przeznaczonych tylko dla wspomnień
+    chords: |-
+      C F G C
+      F G
+      C F G C
+      F G C
+    shift: false
+  - text: |-
+      	Wezmę wtedy gitarę
+      	Z pamięci zdmuchnę kurz
+      	Posypią się piosenki
+      	Zapomnienia rdzę, zegram ze strun
+    chords: |-
+      F G
+      C e a
+      F e
+      F G C
+    shift: false

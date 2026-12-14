@@ -1,0 +1,76 @@
+id: o!_jeden_swiat_jedno_przyrzeczenie
+title: Jeden świat, jedno przyrzeczenie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: BC8I5g4bkqQ
+add_pers:
+  - person:
+      name: Krystian Bulanda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krystian.bulanda@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Jeden Świat, jedno przyrzeczenie
+    Jedna prawda, którą zna każdy z nas
+    Jeden czas, jedno wydarzenie
+    Jeden uśmiech, który żyje sto lat
+  chords: |-
+    C d
+    F C
+    C d
+    F C
+  shift: true
+parts:
+  - refren: 2
+  - text: |-
+      Po różnych drogach się chodziło
+      Nie jedno już widziało się
+      Tysiące przygód się przeżyło
+      Lecz jedno tylko jedno jest
+    chords: |-
+      F G C
+      F G
+      F G C
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ruszajmy na spotkanie czasów
+      Słuchając głosów naszych serc
+      Z dala od zgiełku i hałasów
+      Wystarczy tylko mocno chcieć
+    chords: |-
+      F G C
+      F G
+      F G C
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      One world, one promise
+      One truth at so knows every one
+      One time, one event
+      Let time in power live for hundred year
+    chords: |-
+      D e
+      G D
+      D e
+      G D
+    shift: false
+  - refren: 1

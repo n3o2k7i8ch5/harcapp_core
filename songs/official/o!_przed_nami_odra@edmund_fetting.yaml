@@ -1,0 +1,84 @@
+id: o!_przed_nami_odra@edmund_fetting
+title: Przed nami Odra
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Edmund Fetting
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Franciszek Michalski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.michalski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Siódma kompania bój zawzięty toczy
+      I krew serdeczną wciąż wylewa z żył
+      Ranny porucznik w słup postawił oczy
+      Sanitariusze pracują co sił
+      Ranny porucznik w słup postawił oczy
+      Sanitariusze pracują co sił
+    chords: |-
+      a F C
+      a E a
+      d a
+      E E7
+      d a
+      E a
+    shift: false
+  - text: |-
+      A trzeci baon bagnety nasadza
+      Po pięć granatów przywiesza na pas
+      Każdy ma pietra, ale się nie zdradza
+      Ranny porucznik patrzy się na nas
+      Każdy ma pietra, ale się nie zdradza
+      Ranny porucznik patrzy się na nas
+    chords: |-
+      a F C
+      a E a
+      d a
+      E E7
+      d a
+      E a
+    shift: false
+  - text: |-
+      Przed nami Odra szarą wodą płynie
+      Stoi na brzegu pograniczny słup
+      Pomyśl o Polsce, pomyśl o dziewczynie
+      I z paru szkopów nieboszczyków zrób
+      Pomyśl o Polsce, pomyśl o dziewczynie
+      I z paru szkopów nieboszczyków zrób
+    chords: |-
+      a F C
+      a E a
+      d a
+      E E7
+      d a
+      E a
+    shift: false
+  - text: |-
+      Tawarisz salwą znak z katiuszy daje
+      A czołg jak buhaj ryczy pośród min
+      Siódma kompania z okopów powstanie
+      I z głośnym krzykiem pójdzie na Berlin!
+      Siódma kompania z okopów powstanie
+      I z głośnym krzykiem pójdzie na Berlin!
+    chords: |-
+      a F C
+      a E a
+      d a
+      E E7
+      d a
+      E a
+    shift: false

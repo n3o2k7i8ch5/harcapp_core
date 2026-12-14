@@ -1,0 +1,102 @@
+id: o!_evry_night@mandaryna
+title: ev'ry night
+hid_titles: []
+text_authors:
+  - Mandaryna
+composers: []
+performers:
+  - Mandaryna
+release_date: "2005-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: aehNWGscU3Y
+add_pers:
+  - person:
+      name: Hania
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.cisakowska2009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Let us be together
+    Baby give me ev'ry night
+    Ev'ry night
+    I want you
+    Let us be forever
+    Baby give me ev'ry night
+    Till the end of time
+  chords: |-
+    c f g
+    c f g
+    c f g
+    c f g
+    c f g
+    c f g
+    c f g
+  shift: true
+parts:
+  - text: |-
+      I wanna say to you now
+      How I feel when you're away
+      And you're not in my arms
+      This is gonna make me think
+      How my life would go on
+      If you don't come back to me
+      Can't you see, what you do
+      When you act like you do
+      Now think again
+      Show me you care
+      I want to be
+      With you alone
+    chords: |-
+      f g c
+      f g c
+      f g c
+      f g c
+      f g c
+      f g c
+      f g c
+      f g c
+      f g c
+      f g c
+      f g c
+      f g c
+    shift: false
+  - refren: 1
+  - text: |-
+      You look at me in a way
+      As if you would fall apart
+      And I say that I know
+      What is really in your heart
+      Don't be shy let me know
+      What you have to say to me
+      I will be close to you
+      Each and ev'ry day
+      So now think again
+      Show me you care
+      I want to be
+      With you alone
+    chords: |-
+      c f g
+      c f g
+      c f g
+      c f g
+      c f g
+      c f g
+      c f g
+      c f g
+      c f g
+      c f g
+      c f g
+      c f g
+    shift: false

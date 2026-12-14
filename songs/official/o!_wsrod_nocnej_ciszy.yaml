@@ -1,0 +1,94 @@
+id: o!_wsrod_nocnej_ciszy
+title: Wsród nocnej ciszy
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RKnyXsZ-1UM
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Wśród nocnej ciszy
+      Głos się rozchodzi
+      Wstańcie, pasterze
+      Bóg się wam rodzi
+      	Czym prędzej się wybierajcie
+      	Do Betlejem pospieszajcie
+      	Przywitać Pana
+    chords: |-
+      D A D
+      D G D
+      D A D
+      D G D
+      D G A
+      D G A
+      D A D
+    shift: false
+  - text: |-
+      Poszli, znaleźli
+      Dzieciątko w żłobie
+      Z wszystkimi znaki
+      Danymi sobie
+      	Jako Bogu cześć Mu dali
+      	A witając zawołali
+      	Z wielkiej radości
+    chords: |-
+      D A D
+      D G D
+      D A D
+      D G D
+      D G A
+      D G A
+      D A D
+    shift: false
+  - text: |-
+      Ach, witaj Zbawco
+      Z dawna żądany
+      Cztery tysiące
+      Lat wyglądany
+      	Na Ciebie króle, prorocy
+      	Czekali, a Tyś tej nocy
+      	Nam się objawił
+    chords: |-
+      D A D
+      D G D
+      D A D
+      D G D
+      D G A
+      D G A
+      D A D
+    shift: false
+  - text: |-
+      I my czekamy
+      Na Ciebie, Pana
+      A skoro przyjdziesz
+      Na głos kapłana
+      	Padniemy na twarz przed Tobą
+      	Wierząc, żeś jest pod osłoną
+      	Chleba i wina
+    chords: |-
+      D A D
+      D G D
+      D A D
+      D G D
+      D G A
+      D G A
+      D A D
+    shift: false

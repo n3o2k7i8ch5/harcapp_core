@@ -1,0 +1,70 @@
+id: o!_gaudete
+title: Gaudete
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Witold Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: u0021657761@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: u0021657761@gmail.com
+  contribution_date: "2025-12-23T23:41:48.003"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Historyczne"
+  - "#Kolędy"
+  - "#Religijne"
+refren:
+  text: |-
+    Gaudete, gaudete!
+    Christus est natus
+    Ex Maria Virgine
+    Gaudete!
+  chords: ""
+  shift: true
+parts:
+  - refren: 2
+  - text: |-
+      Tempus adest gratiae
+      Hoc quod optabamus
+      Carmina laetitiae
+      Devote reddamus
+    chords: ""
+    shift: false
+  - refren: 2
+  - text: |-
+      Deus homo factus est
+      Natura mirante
+      Mundus renovatus est
+      A Christo regnante
+    chords: ""
+    shift: false
+  - refren: 2
+  - text: |-
+      Ezechielis porta
+      Clausa pertransitur
+      Unde lux est orta
+      Salus invenitur
+    chords: ""
+    shift: false
+  - refren: 2
+  - text: |-
+      Ergo nostra contio
+      Psallat iam in lustro
+      Benedicat Domino
+      Salus Regi nostro
+    chords: ""
+    shift: false
+  - refren: 3

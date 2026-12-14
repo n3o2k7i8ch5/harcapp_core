@@ -1,0 +1,81 @@
+id: o!_porabana_noc@koniec_swiata
+title: Porąbana noc
+hid_titles: []
+text_authors:
+  - Jacek Stęszewski
+composers:
+  - Koniec Świata
+performers:
+  - Koniec Świata
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-0pfafS--Ns"
+add_pers:
+  - email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T15:02:57.158"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Bo wszystko czego chcę
+    Całe życie być przy Tobie
+    Niech nie zgaśnie nigdy ogień, który płonie w Tobie
+    Wszystko czego chcę
+    Całe życie być przy Tobie
+    Niech nie zgaśnie nigdy ogień, który płonie w Tobie
+  chords: |-
+    e C
+    G D
+    e C
+    G D
+    e c
+    G D
+  shift: true
+parts:
+  - text: |-
+      Ta porąbana noc i porąbane sny
+      Znów z łóżka trzeba wstać i dalej jakoś żyć
+      Choć czasem nie wiem jak
+      Życie to stromy głaz
+      Na który trzeba wejść by później z niego spaść
+    chords: |-
+      H7 e C
+      G D
+      e
+      C
+      G h
+    shift: false
+  - refren: 1
+  - text: |-
+      Potykam się co krok, czasami gubię sens
+      Lecz idę drogą swą, wiem dobrze gdzie to jest
+      Gdy droga skończy się
+      Dalej nie będzie nic
+      Choć chętnie by się szło nie będzie dokąd iść
+    chords: |-
+      e C
+      G D
+      e
+      C
+      G h
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy rankiem skoro świt zawleką mnie pod mur
+      Aniele stróżu mój pod tym murem ze mną stój
+      Ta porąbana noc i porąbany sen
+      Znów z łóżka trzeba wstać i zacząć jakoś dzień
+    chords: |-
+      e C
+      G D
+      e C
+      G h
+    shift: false
+  - refren: 1

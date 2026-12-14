@@ -1,0 +1,180 @@
+id: o!_dzamble
+title: Dżamble
+hid_titles: []
+text_authors:
+  - Edward Lear.
+  - Andrzej Nowicki
+composers: []
+performers:
+  - Wątli Kołodzieje
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zh8eI1ZS-uQ
+add_pers:
+  - person:
+      name: pwd. Zofia Fabrowska HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zofia.fabrowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Dalekie są kraje i bliskie są kraje
+    Gdzie Dżamble pędzą życie (w sicie, co za życie)
+    Zielone włosy mają, niebieskie ręce mają
+    I po morzu pływają w sicie
+  chords: |-
+    a C E
+    a C E
+    a G F d
+    F E a
+  shift: true
+parts:
+  - text: |-
+      Sitem płynęli, po morzu płynęli
+      Sitem płynęli po morzu
+      Mimo przyjaciół przestróg i rad
+      Ruszyli w wietrzny, niebezpieczny świat
+      Sitem płynęli po morzu
+      A gdy wyruszyli na morze w swym w swym sicie
+      Wszyscy krzyknęli Wy się potopicie!
+      A oni My płyniem, gdzie wiatry i burze
+      Co tam, że nasze sito nie jest duże
+      My sitem płyniemy po morzu
+    chords: |-
+      a G a G
+      a G a G
+      a G a G
+      a G C E
+      a G a
+      d
+      C
+      d
+      C E
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Sitem płynęli, po morzu płynęli
+      Bo sitem ich była łódeczka
+      Z welonu uszyli żagielek zielony
+      Maszt z fajki zrobili na sztorc postawionej
+      Za linę służyła wstążeczka
+      I mówił, kto widział, jak wyszli na morze
+      Że łatwo ich sito przewrócić się może
+      Że morze ciemnieje, że podróż daleka
+      I tysiąc strasznych przygód na nich czeka
+      Bo sitem płynęli po morzu
+    chords: |-
+      a G a G
+      a G a G
+      a G a G
+      a G C E
+      a G a
+      d
+      C
+      d
+      C E
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      I woda zaczęła napływać do środka
+      Zalewać ich z sita łódeczkę
+      Więc, żeby je trzymać i sucho, i zdrowo
+      Swe nóżki okryli bibułką różową
+      Zapiętą na śliczną szpileczkę
+      A nocą ich niby-kajutą był słoik
+      I każdy z nich mówił, że nic się nie boi
+      Choć niebo ciemnieje, i morze się burzy
+      A podróż daleka wciąż jeszcze się dłuży
+      Bo sito się kręci w kółeczko
+    chords: |-
+      a G a G
+      a G a G
+      a G a G
+      a G C E
+      a G a
+      d
+      C
+      d
+      C E
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Po Morzu Północnym płynęli, płynęli
+      I gdy się znów słońce schowało
+      Nucili cichutkim i sennym swym chórem
+      A gong okrętowy oddzwaniam im wtórem
+      A echo z gór odpowiadało
+      Hop siup, Mamalu, jak przyjemnie mi tu
+      W tym sicie i w tym słoiku od konfitur
+      Gdy niesie nas hen nasz żagielek zielony
+      Z bladym księżycem, w dalekie strony
+      By nic nam się złego nie stało
+    chords: |-
+      a G a G
+      a G a G
+      a G a G
+      a G C E
+      a G a
+      d
+      C
+      d
+      C E
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Po Morzu Zachodnim płynęli, płynęli
+      Do lądów pokrytych lasami
+      Kupili tam sobie niezbędny im wóz
+      I pełen srebrzystych kupili ul ós
+      I pyszny tort z orzechami
+      I prosię, i małpkę całą z czekolady
+      Oraz czterdzieści flaszek lemoniady
+      I ser szwajcarski z dziurami!
+    chords: |-
+      a G a G
+      a G a G
+      a G a G
+      a G C E
+      a G a
+      d
+      C E
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Po latach dwudziestu wrócili z podróży
+      Po latach dwudziestu lub dłużej
+      I każdy wykrzyknął, jak oni wyrośli
+      I byli u jezior, i w Górach byli Oślich
+      I w Strefie Strachu i Burzy
+      Więc pito ich zdrowie i bankiet wydano
+      Na którym ciasteczka drożdżowe podano
+      I każdy pomyślał Ach oddałbym życie
+      Gdybym jak oni mógł na tym sicie
+      W dalekie wyruszyć podróże!
+    chords: |-
+      a G a G
+      a G a G
+      a G a G
+      a G C E
+      a G a
+      d
+      C
+      d
+      C E
+      a G a
+    shift: false

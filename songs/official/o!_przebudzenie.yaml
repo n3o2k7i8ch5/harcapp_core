@@ -1,0 +1,93 @@
+id: o!_przebudzenie
+title: Przebudzenie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Buzu squat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zYMHFSc7Tsg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Nie wiesz, nie wiesz, nie rozumiesz nic
+    Nie wiesz, nie wiesz, nie rozumiesz nic
+  chords: |-
+    C G d a
+    C G d a
+  shift: true
+parts:
+  - text: |-
+      Słuchać w pełnym słońcu, jak pulsuje Ziemia
+      Uspokoić swoje serce i niczego już nie zmieniać
+      I uwierzyć w siebie porzucając sny
+      To twój bunt przemija, a nie ty
+    chords: |-
+      C G d a
+      C G d a
+      C G d a
+      C G d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Widzieć parę bobrów przytulonych nad potokiem
+      Nie zabijać ich więcej, cieszyć się widokiem
+      Nie wyjadać im wnętrzności, nie wchodzić w ich skórę
+      Stępić w sobie instynkt łowcy, wtopić w naturę i
+    chords: |-
+      C G d a
+      C G d a
+      C G d a
+      C G d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wybrać to, co dobre z mądrych starych ksiąg
+      Uszanować swoją godność doceniając ją
+      A gdy wreszcie uda się własne zło pokonać
+      Żeby zawsze mieć przy sobie czyjeś ramiona
+    chords: |-
+      C G d a
+      C G d a
+      C G d a
+      C G d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wyczuć taką chwilę, w której kocha się życie
+      I móc w niej być stale, na wieczność w zachwycie
+      W pełnym słońcu dumnie, na własnych nogach
+      Może wtedy będzie można ujrzeć uśmiech Boga
+    chords: |-
+      C G d a
+      C G d a
+      C G d a
+      C G d a
+    shift: false
+  - refren: 1
+  - text: |-
+      	Przejść Wielką Rzekę bez bólu i wyrzeczeń
+      	Przejść Wielką Rzekę bez bólu i wyrzeczeń
+      	Przejść Wielką Rzekę bez bólu i wyrzeczeń
+      	Przejść Wielką Rzekę bez bólu i wyrzeczeń
+    chords: |-
+      C G d a
+      C G d a
+      C G d a
+      C G d a
+    shift: false
+  - refren: 1

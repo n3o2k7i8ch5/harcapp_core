@@ -1,0 +1,105 @@
+id: o!_nantucket@the_longest_johns
+title: Nantucket
+hid_titles: []
+text_authors:
+  - Robbie Sattin
+composers: []
+performers:
+  - The Longest Johns
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8FtZ8oCKtM0"
+add_pers:
+  - person:
+      name: Michał Janas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Fire flies from the long nines
+    Shot-handlers run about
+    The captain says we'll holler
+    As though there was some doubt
+    And as we blow on the matches
+    And brace to take the shock
+    My mind is in Nantucket
+    Hauling whale meat into dock
+  chords: |-
+    Fis gis Fis
+    dis H
+    Fis H
+    Fis Cis Cis
+    Fis gis Fis
+    dis H
+    Fis H
+    Fis Cis Fis
+  shift: true
+parts:
+  - text: |-
+      I come from an island, an islander's ways
+      Breakers and Quakers and few of us stray
+      Hunting the oceans with men that won't tire
+      Nantucket sleigh rides and chimneys afire
+
+      Some may be wary and won't understand
+      Trading a spear for a flag in the hand
+      A jetsam that rides 'pon some shipping out east
+      Out to go hunting a different beast
+    chords: |-
+      Fis
+      dis H
+      Fis
+      dis H
+
+      Fis
+      dis H
+      Cis H Fis
+      E H Cis
+    shift: false
+  - refren: 1
+  - text: |-
+      I'm not used to bracing in weather so calm
+      Still making cheer when I hear the alarm
+      As iron and fire knock nails from the stern
+      The shores are no longer my biggest concern
+
+      Our skipper is canny, a droll kind of soul
+      He never sulked and he's still cracking jokes
+      Ah, Mr Starbuck, your aim is quite rare
+      Well, I aim to sink her beyond disrepair
+    chords: |-
+      Fis
+      dis H
+      Fis
+      dis H
+
+      Fis
+      dis H
+      Cis H Fis
+      E H Cis
+    shift: false
+  - refren: 1
+  - text: |-
+      History favours the bold and the brave
+      Conquer the mountains and weather the waves
+      Now I'm away with all liberty's sons
+      Off down the channel to stand by the guns
+    chords: |-
+      Cis b H Fis
+      Cis Fis H Fis
+      Cis H
+      H
+    shift: false
+  - refren: 2

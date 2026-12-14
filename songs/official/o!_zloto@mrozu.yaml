@@ -1,0 +1,107 @@
+id: o!_zloto@mrozu
+title: Złoto
+hid_titles: []
+text_authors:
+  - Mrozu
+  - Arkadiusz Sitarz
+composers:
+  - Mrozu
+  - Rubens
+performers:
+  - Mrozu
+release_date: "2021-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: mr4_R3qrKEc
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Daję słowo
+    Wszystko było po coś
+    To co traci kolor
+    Zamienimy w złoto
+    Reszta jest historią
+    Wszystko było po coś
+    To co traci kolor
+    Zamienimy w złoto
+    Złoto, złoto
+  chords: |-
+    D
+    fis E h
+    A E D
+    fis E h
+    A E D
+    fis E h
+    A E D
+    fis E h
+    A E Cis
+  shift: true
+parts:
+  - text: |-
+      Ten to nigdy nie dorośnie
+      Tak się tu martwili o mnie
+      Pełny plecak, pusty portfel
+      Nie ma nic na horyzoncie
+
+      Ciągle pod tym szarym blokiem
+      Ręce w dziurawych kieszeniach
+      Łatwo było snuć opowieść
+      O tym że się nic nie zmienia
+    chords: |-
+      fis
+      E H
+      fis
+      E H
+
+      fis
+      E H
+      fis
+      E H
+    shift: false
+  - refren: 1
+  - text: |-
+      Świat się jednak bez nas kręci
+      A nie chcieliśmy w to wierzyć
+      Nad głowami szklany sufit
+      Ktoś go musiał w końcu przebić
+
+      Szklanki do połowy puste
+      Wychylaliśmy przy stołach
+      Ciągle w gabinecie luster
+      Aż wybuchliśmy od środka
+    chords: |-
+      fis
+      E H
+      fis
+      E H
+
+      fis
+      E H
+      fis
+      E H
+    shift: false
+  - refren: 1
+  - text: |-
+
+      La, la, la, la, la, la
+
+      La, la, la, la, la, la
+    chords: |-
+      fis
+      E H
+      fis
+      E H
+    shift: false
+  - refren: 1

@@ -1,0 +1,97 @@
+id: o!_deska_do_deski
+title: Deska do deski
+hid_titles: []
+text_authors:
+  - Arkadiusz Piechowski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Dh. Amelia ;)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ameliaszalewicz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Bo deska do deski to już deski dwie!
+    A te dwie deski wykorzysta się
+    Zwiążę tę deski moje deski dwie
+    Związane deski to już łajba fest!
+  chords: |-
+    C F
+    C G
+    C F
+    G
+  shift: true
+parts:
+  - text: |-
+      Byłem zdziwiony i mnie bolał łeb
+      Gdy na tej wyspie obudziłem się
+      Leżę na piachu i dwie deski też
+      Jak mam te dechy to już nie jest źle
+    chords: |-
+      C F
+      C G
+      C F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Chociaż nieśmiały jestem bardzo hej
+      Na samą myśl zawstydziłem się
+      Ściągam koszulę szybko raz i dwa
+      Mam brzuszek na wierzchu lecz i żagiel mam!
+    chords: |-
+      C F
+      C G
+      C F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Lico mam zarośnięte strasznie hej
+      Więc by za pirata nie wzięli mnie
+      Kijek i gacie sprytnie złączy się
+      Gacie na kiju i bandera jest!
+    chords: |-
+      C F
+      C G
+      C F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Związane deski to już łajba hej
+      Żagiel z koszuli i bandera też
+      A że natura obdarzyła mnie
+      To wielkie działo także znajdzie się!
+    chords: |-
+      C F
+      C G
+      C F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Rano ból głowy, wyspa nie wiem gdzie
+      Gacie, koszula, kijek, deski dwie
+      Związałem deski i już pcha mnie wiatr
+      Płynę drewnianym pancernikiem w świat!
+    chords: |-
+      C F
+      C G
+      C F
+      G
+    shift: false
+  - refren: 1

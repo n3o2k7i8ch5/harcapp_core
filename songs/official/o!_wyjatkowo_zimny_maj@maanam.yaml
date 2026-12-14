@@ -1,0 +1,69 @@
+id: o!_wyjatkowo_zimny_maj@maanam
+title: Wyjątkowo zimny maj
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Maanam
+release_date: "1991-07-07T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: "3Skn4vxU9cA"
+add_pers:
+  - person:
+      name: Dariusz Dymek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dymek.daro@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    W moim śnie, cudownym śnie
+    Tylko kocham kocham, kocham
+    Bawię się, la la, la la!
+  chords: |-
+    b F
+    g F
+    c g F
+  shift: true
+parts:
+  - text: |-
+      Dzień za dniem pada deszcz
+      Słońce śpi, nie ma cię
+      Jest mi bardzo, bardzo źle
+      Zimny kraj, zimny maj
+      Koty śpią, miasto śpi
+      Czarodziejskie śnią się sny
+    chords: |-
+      g d
+      C c
+      g F
+      g d
+      C c
+      g F
+    shift: false
+  - refren: 1
+  - text: |-
+      W moim śnie, cudnym śnie
+      Przez zielonośc wolno płyniesz
+      I do brzegu zbliżasz się
+      Cudny kraj, cudny maj
+      Słońce mruży twoje oczy
+      Gdy całujesz, pieścisz mnie
+    chords: |-
+      g d
+      C c
+      g F
+      g d
+      C c
+      g F
+    shift: false
+  - refren: 1

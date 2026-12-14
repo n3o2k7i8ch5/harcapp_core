@@ -1,0 +1,116 @@
+id: o!_help@the_beatles
+title: Help
+hid_titles: []
+text_authors:
+  - John Lennon, Paul McCartney
+composers:
+  - John Lennon, Paul McCartney
+performers:
+  - The beatles
+release_date: "1965-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: MKUex3fci5c
+add_pers:
+  - person:
+      name: Jakub Michalski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: "6bmichalski@gmail.com"
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Help me if you can im feeling down
+    And i do appreciate you being round
+    Help me get my feet back on the ground
+    Won't you please please help me
+  chords: |-
+    h
+    G
+    E
+    A
+  shift: true
+parts:
+  - text: |-
+      (Help!)I need somebody
+      (Help!) not just anybody
+      (Help!) you know I need someone
+      (Help!)
+    chords: |-
+      h
+      G
+      E
+      A
+    shift: false
+  - text: |-
+      When i was younger
+      So much younger Than today
+      I never needed anybody's
+      Help in any way
+      But now those days are gone
+      Im not self-assured
+      Now i've change my mind
+      I've opend up the dors
+    chords: |-
+      A
+      cis fis
+      fis
+      D G A
+      A
+      cis fis
+      fis
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      And now my life has changed
+      In oh so many ways
+      My independence seemed to
+      Vanish in the haze
+      But every now and then
+      I feel so insecure
+      I know that i just need you like I've
+      Never done before
+    chords: |-
+      A
+      cis fis
+      fis
+      D G A
+      A
+      cis fis
+      fis
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      When i was younger
+      So much younger Than today
+      I never needed anybody's
+      Help in any way
+      But now those days are gone
+      Im not self-assured
+      Now i've change my mind
+      I've opend up the dors
+    chords: |-
+      A
+      cis fis
+      fis
+      D G A
+      A
+      cis fis
+      fis
+      D G A
+    shift: false
+  - refren: 1
+  - text: Help me, help me!
+    chords: A A6
+    shift: false

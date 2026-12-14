@@ -1,0 +1,64 @@
+id: o!_pan_wielki_jest@exodus_15
+title: Pan wielki Jest
+hid_titles: []
+text_authors:
+  - Exodus 15
+composers:
+  - Exodus 15
+performers:
+  - Exodus 15
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: m_Q5FnOoxpE
+add_pers:
+  - person:
+      name: Szymon Landorf
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.landorf@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: Pan wielki Jest
+  chords: F C
+  shift: true
+parts:
+  - text: |-
+      Miłość Swą dałeś nam
+      Jesteś światłem w ciemności
+      Serca w nas żyją znów
+      W Tobie mamy nadzieję
+    chords: |-
+      F C
+      G
+      F C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tchnąłeś w nas życia dar
+      A więc wielbimy Cię, wielbimy Cię
+      Tchnąłeś w nas życia dar
+      A więc wielbimy Cię, o Panie nasz
+    chords: |-
+      F C
+      G
+      F C
+      G
+    shift: false
+  - text: |-
+      Cała ziemia odda cześć
+      Zabrzmi pieśń skruszonych serc
+      Pan Wielki jest
+    chords: |-
+      C
+      G
+      F C
+    shift: false

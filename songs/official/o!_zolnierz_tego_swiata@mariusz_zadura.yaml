@@ -1,0 +1,116 @@
+id: o!_zolnierz_tego_swiata@mariusz_zadura
+title: Żołnierz tego świata
+hid_titles: []
+origins:
+  - type: rewrite
+    value: Universal Soldier
+text_authors:
+  - Mariusz Zadura
+  - Buffy Sainte-Marie
+composers:
+  - Buffy Sainte-Marie
+performers:
+  - Mariusz Zadura
+release_date: null
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Przeróbki"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Mierzy metr sześćdziesiąt pięć
+      Albo może metry dwa
+      W rękach dzierży granat albo zwykły łuk
+      Ma już siwą skroń
+      Albo osiemnaście lat
+      Już od wieków w uszach słyszy wojny huk
+    chords: |-
+      F G
+      C a
+      F G C
+      F G
+      C a
+      F d G
+    shift: false
+  - text: |-
+      Modli się do różnych bogów
+      Swej religii wierny jest
+      Czy katolik, czy buddysta, czy też żyd
+      Ale za mnie twoje życie
+      A za moje życie twe
+      Weźmie - wiedz, że nie przeszkodzi mu w tym nikt
+    chords: |-
+      F G
+      C a
+      F G C
+      F G
+      C a
+      F d G
+    shift: false
+  - text: |-
+      Ciągle walczy za Kanadę
+      Francję, Rosję, USA
+      W obowiązkach zdyscyplinowany jest
+      Swej ojczyźnie wiernie służy
+      O jej honor dzielnie dba
+      Myśląc że położy kiedyś wojnom kres
+    chords: |-
+      F G
+      C a
+      F G C
+      F G
+      C a
+      F d G
+    shift: false
+  - text: |-
+      Demokrację czy komunizm
+      Nosi na sztandarach swych
+      Chce by pokój po wsze czasy nastał już
+      To on właśnie decyduje
+      Kto ma umrzeć a kto żyć
+      Nie dostrzega już na ścianach ognia słów
+    chords: |-
+      F G
+      C a
+      F G C
+      F G
+      C a
+      F d G
+    shift: false
+  - text: |-
+      Czy bez niego mógłby Hitler
+      Na kolana rzucić świat?
+      Czy bez niego Cezar nie zostałby sam?
+      Czy bez niego dłoń na brata
+      Mógłby podnieść drugi brat?
+      Na wojenną broń swe własne ciało dał
+    chords: |-
+      F G
+      C a
+      F G C
+      F G
+      C a
+      F d G
+    shift: false
+  - text: |-
+      To on właśnie - żołnierz tego świata
+      Winny wojnie jest
+      Dziś rozkazy sobie już wydaje sam
+      Zrozum bracie nadszedł czas
+      By przestała płynąć krew
+      I że tylko pokój szczęście światu da
+    chords: |-
+      F G
+      C a
+      F G C
+      F G
+      C a
+      F d G
+    shift: false

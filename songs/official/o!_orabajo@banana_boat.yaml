@@ -1,0 +1,78 @@
+id: o!_orabajo@banana_boat
+title: Orabajo
+hid_titles: []
+text_authors:
+  - Banana boat
+composers:
+  - Banana boat
+performers:
+  - Banana boat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: l8TNLaF_vm4
+add_pers:
+  - person:
+      name: Piotr Kubowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ocwypyziuleh@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Choł choł orabałoja
+    Choł choł orabajo
+    Choł choł orabałoja
+    Choł choł orabajo
+    Choł choł orabałoja
+    Choł choł orabajo
+    Choł choł orabałoja
+    Choł choł orabajo
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Choć uciekł stąd ostatni szczur
+      Płyniemy! Ciągniemy!
+      Choć kadłub ma już tysiąc dziur
+      Ciągniemy ile sił!
+
+      Choć szkorbut wyżarł zęby nam
+      Płyniemy! Ciągniemy!
+      Choć w gębie tylko soli smak
+      Ciągniemy ile sił!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      W kambuzie stary ślepy kuk
+      Płyniemy! Ciągniemy!
+      Od dawna nasz najgorszy wróg
+      Ciągniemy ile sił!
+
+      Nie dla nas w głowach miły szum
+      Płyniemy! Ciągniemy!
+      Kapitan wypił cały rum
+      Ciągniemy ile sił!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć porwał nas zdradziecki prąd
+      Płyniemy! Ciągniemy!
+      Rekiny jak sępy czują swąd
+      Ciągniemy ile sił!
+
+      Choć lądu nie ma, a miał być
+      Płyniemy! Ciągniemy!
+      Trzeba żeglować żeby żyć!
+      -
+    chords: ""
+    shift: false
+  - refren: 1

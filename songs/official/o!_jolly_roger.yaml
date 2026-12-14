@@ -1,0 +1,114 @@
+id: o!_jolly_roger
+title: Jolly Roger
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Mietek Folk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dTKRxa8V6j4
+add_pers:
+  - person:
+      name: Jacek Pelczar
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jacek.pelczar@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Jolly Roger zmarnował życie mi
+    Jolly Roger w hiszpańskiej tonie krwi
+    Jolly Roger otuli was na dnie
+    Jolly Roger ukryjcie lepiej się
+  chords: |-
+    a G
+    C G
+    d a
+    F E7
+  shift: true
+parts:
+  - text: |-
+      Na na na (...)
+      Na na na (...)
+    chords: |-
+      a F C G E7
+      a F C G E7 a
+    shift: false
+  - text: |-
+      Śmiejesz się do mnie draniu gdy
+      Brew wznoszę swą do góry
+      I kiedy pokład pełen krwi
+      Gdy ginie wróg jak szczury
+      Gdy nagiel-zupa szkodzi mi
+      I batem grzbiet pocięty
+      Przedrzeźniasz wtedy moją twarz
+      Na płótnie rozciągnięty
+    chords: |-
+      a
+      F
+      C
+      G E7
+      F C
+      G E7
+      a G C
+      G E7
+    shift: false
+  - refren: 1
+  - text: |-
+      A on czerwony wkłada płaszcz
+      Na chude swe piszczele
+      Nikt jeńców dziś nie będzie brał
+      Ech co tu gadać wiele
+      I tylko szansę przeżyć ma
+      Ten kto się szybko podda
+      Gdy Jolly w czarnych szatach lśni
+      Na szczycie w blasku ognia
+    chords: |-
+      a
+      F
+      C
+      G E7
+      F C
+      G E7
+      a G C
+      G E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nad moją głową wisi wciąż
+      Ta niepokorna flaga
+      A pod nią co dzień krew i łzy
+      Tchórzostwo i odwaga
+      I choć widziałem już nie raz
+      Okryty okręt chmurą
+      Z Jollym zawsze śmiejemy się
+      Bo Jolly zawsze górą
+    chords: |-
+      a
+      F
+      C
+      G E7
+      F C
+      G E7
+      a G C
+      G E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Na na na (...)
+      Na na na (...)
+      Jolly Roger!
+    chords: |-
+      a F C G E7
+      a F C G E7 a
+      a
+    shift: false

@@ -1,0 +1,92 @@
+id: o!_ostatni_plomien@aleksandra_klejdysz
+title: Ostatni Płomień
+hid_titles: []
+text_authors:
+  - Aleksandra Klejdysz
+  - Maria Stacharska
+  - Maciej Ładoś
+composers:
+  - Aleksandra Klejdysz
+  - Maria Stacharska
+  - Maciej Ładoś
+performers:
+  - Aleksandra Klejdysz
+  - Maria Stacharska
+  - Maciej Ładoś
+release_date: "2025-07-26T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Aleksandra Klejdysz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olaklejdysz123@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Popłyniemy Enigmową rzeką
+    W jej nurcie ujrzymy życia piękno
+    W lesie gdzie cicho szepcze wiatr
+    Tam w oddali możesz ujrzeć nas
+  chords: |-
+    h G D
+    h G D
+    h G D
+    h G D
+  shift: true
+parts:
+  - text: |-
+      W górach wysoko
+      Gdzie wiatr cicho śpiewa
+      Tam serca płoną
+      Tam braterstwo dojrzew
+      Granatowe niebo
+      Jak nasze marzenia
+      Tu każdy dzień to chwila spełnienia
+    chords: |-
+      h
+      D
+      h
+      D
+      h
+      D
+      h A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Barwy nasze to siła i piękno
+      O falach wysokich przypomną Ci
+      Niech echo poniesie te pieśń w naturę
+      Złap mnie za ręke i razem pod górę
+    chords: |-
+      h D
+      h D
+      h D
+      h A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Pod nocnym niebem
+      Gdzie gwiazdy migoczą
+      Płonie ognisko, unoszq się skry
+      Głęboko w dolinie już ptaki śpiewają
+      Do tej melodii zanuć i ty
+    chords: |-
+      h
+      D
+      h D
+      h D
+      h A D
+    shift: false
+  - refren: 1

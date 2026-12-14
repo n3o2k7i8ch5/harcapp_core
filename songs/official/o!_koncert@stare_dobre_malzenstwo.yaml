@@ -1,0 +1,86 @@
+id: o!_koncert@stare_dobre_malzenstwo
+title: Koncert
+hid_titles: []
+text_authors:
+  - Stare Dobre Małżeństwo
+composers:
+  - Stare Dobre Małżeństwo
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PdHy5pulcQw
+add_pers:
+  - person:
+      name: Jaśmina Różycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rozyckajasmina@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Będę koncert grać - ten na trąbki i skrzypce
+    Tak, by dźwięki ułożyły się w wiersz
+    Będę łyżką światła rozweselać to wszystko
+    Żeby w tobie zaśpiewało coś
+  chords: |-
+    C G
+    C G
+    C G
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      W kołnierz wtulam twarz
+      Chowam się przed miastem
+      - jego cienie żłobią w mojej twarzy wąwóz
+      Trzeszczy, jak ułamek szkła
+      Mój codzienny niepokój
+      Jak wydostać się z cienia?
+      Może wtedy
+    chords: |-
+      H7 e
+      H7 e
+      C G H7
+      C G
+      a G
+      C G
+      H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Rośnie we mnie mgła
+      Jak ze studzien stu
+      Nie wiem, ilu trzeba ksiąg, by ją rozwiać
+      Jedno wiem, że muszę biec
+      Póki sił mi wystarczy
+      Póki tylko ta nuta - mam ją w sobie!
+    chords: |-
+      H7 e
+      H7 e
+      C G H7
+      C G
+      a G
+      C G
+      H7
+    shift: false
+  - text: |-
+      Gdyby koncert grać - ten na trąbki i skrzypce
+      Tak, by dźwięki ułożyły się w wiersz?
+      Gdyby łyżką światła rozweselić to wszystko
+      Żeby we mnie zaśpiewało coś też
+    chords: |-
+      C G
+      C G
+      C G
+      H7 e
+    shift: false

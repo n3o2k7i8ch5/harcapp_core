@@ -1,0 +1,75 @@
+id: o!_a_ja_wiatr
+title: A ja wiatr
+hid_titles: []
+text_authors:
+  - Michał "Lucjusz" Kowalczyk
+composers:
+  - Michał "Lucjusz" Kowalczyk
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: txP7wJh3AZY
+add_pers:
+  - person:
+      name: Piotr Chełminiak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wrutek2000@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    A ja wiatr i słońce
+    I horyzont bez końca
+    A ja wiatr i woda
+    Twoich słów szkoda
+  chords: |-
+    G D A D
+    G D A D
+    G D A D
+    G D A D
+  shift: true
+parts:
+  - text: |-
+      Chciałaś abym żył przy Tobie
+      Bym miał ułożone w głowie
+      Chciałaś abym w ruchach paru
+      Mógł zarobić sporo szmalu
+    chords: |-
+      D h A
+      D h A
+      D h A
+      D h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciałaś bym był elegancki
+      Punktualny szarmancki
+      Wybierałaś dla mnie buty
+      Garnitury i surduty
+    chords: |-
+      D h A
+      D h A
+      D h A
+      D h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Tłumaczyłaś co jest ważne
+      A co śmieszne niepoważne
+      Gdy kończyłaś to od nowa
+      Znowu słowa słowa słowa
+    chords: |-
+      D h A
+      D h A
+      D h A
+      D h A
+    shift: false
+  - refren: 1

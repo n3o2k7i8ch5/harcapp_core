@@ -1,0 +1,77 @@
+id: o!_killing_me_softly_with_his_song
+title: Killing me softly with his song
+hid_titles: []
+text_authors:
+  - Norman Gimbel
+  - Charles Fox
+composers: []
+performers:
+  - Fugees
+release_date: "1994-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: oKOtzIo-uYw
+add_pers:
+  - person:
+      name: Laura Fraszewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Spokojne"
+refren:
+  text: |-
+    Strumming my pain with his fingers
+    Singing my life with his words
+    Killing me softly with his song
+    Killing me softly with his song
+    Telling my whole life with his words
+    Killing me softly with his song
+  chords: |-
+    e a7
+    D7 G
+    e a7
+    D C
+    G C
+    F E
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      I heard he sang a good song
+      I heard he had a style
+      And so I came to see him
+      To listen for a while
+      And there he was, this young boy
+      A stranger to my eyes
+    chords: |-
+      a7 D
+      G C
+      a7 D
+      e
+      a7 D7
+      G H7
+    shift: false
+  - refren: 1
+  - text: |-
+      I felt all flushed with fever
+      Embarrassed by the crowd
+      I felt hed found my letters
+      And read each one out loud
+      I prayed that he would finish
+      But he just kept right on
+    chords: |-
+      a7 D
+      G C
+      a7 D
+      e
+      a7 D7
+      G H7
+    shift: false
+  - refren: 1

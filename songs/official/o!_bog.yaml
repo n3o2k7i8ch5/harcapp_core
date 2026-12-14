@@ -1,0 +1,122 @@
+id: o!_bog
+title: Bóg
+hid_titles: []
+text_authors:
+  - Zygmunt Staszczyk
+composers: []
+performers:
+  - T.Love
+  - Dawid Podsiadło
+release_date: "1994-06-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: IeabWixUCMc
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Tak bardzo chciałbym zostać
+    Kumplem Twym
+    Tak bardzo chciałbym
+
+    Tak bardzo chciałbym zostać
+    Kumplem Twym
+    Tak bardzo chciałbym
+
+    Tak bardzo chciałbym zostać
+    Kumplem Twym
+    Tak bardzo chciałbym
+
+    Tak bardzo chciałbym zostać
+    Kumplem Twym
+  chords: |-
+    F C
+    g
+    B C F
+
+    F C
+    g
+    B C F
+
+    F C
+    g
+    B C F
+
+    F C
+    g
+  shift: true
+parts:
+  - text: |-
+      Daleko tak daleko, daleko tak
+      Daleko tak daleko, daleko tak
+      Daleko tak daleko, daleko tak
+      Daleko tak daleko, daleko tak
+    chords: |-
+      d a B
+      g C d
+      d a B
+      g C d
+    shift: false
+  - text: |-
+      Jesteś tak daleko ode mnie
+      Czasami jednak blisko tak
+      Mogę porozmawiać z tobą czasem
+      Czasem znajdujesz dla mnie czas
+      Chciałbym coś powiedzieć o tobie
+      Tak często czuję twoją siłę
+      Nic się nie dzieje przypadkowo
+      Chociaż tak często w to wątpiłem
+    chords: |-
+      d a
+      B g C d
+      a B
+      g C d
+      a
+      B g C d
+      a B
+      g C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Daleko tak daleko, daleko tak
+      Daleko tak daleko, daleko tak
+      Daleko tak daleko, daleko tak
+      Daleko tak daleko, daleko tak
+    chords: |-
+      d a B
+      g C d
+      d a B
+      g C d
+    shift: false
+  - text: |-
+      Jesteś tak daleko ode mnie
+      Czasami jednak blisko tak
+      Wyszedłem z domu, nie było nikogo
+      Zgubiłem sens, upadłem na twarz
+      Nocą ulice są złe
+      Samotność gnębi mocno tak
+      Poczułem wtedy, że jesteś
+      Czasem znajdujesz dla mnie czas
+    chords: |-
+      d a
+      B g C d
+      a B
+      g C d
+      a
+      B g C d
+      a B
+      g C F
+    shift: false
+  - refren: 1

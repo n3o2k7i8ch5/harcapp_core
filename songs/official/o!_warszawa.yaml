@@ -1,0 +1,99 @@
+id: o!_warszawa
+title: Warszawa
+hid_titles: []
+text_authors:
+  - Zygmunt (Muniek) Staszczyk
+composers: []
+performers:
+  - T.Love
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "59JGY-K0BeQ"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Gdy patrzę w twe oczy zmęczone jak moje
+    To kocham to miasto zmęczone jak ja
+    Gdzie Hitler i Stalin zrobili, co swoje
+    Gdzie wiosna spaliną oddycha
+  chords: |-
+    E H cis A
+    E H cis A
+    E H cis A
+    E H cis A
+  shift: true
+parts:
+  - text: |-
+      Za oknem zimowo zaczyna się dzień
+      Zaczynam kolejny dzień życia
+      Wyglądam przez okno, na oczach mam sen
+      A Grochów się budzi z przepicia
+      Wypity alkohol uderza w tętnice
+      Autobus tapla się w śniegu
+      Przez szybę oglądam betonu stolicę
+      Już jestem na drugim jej brzegu
+    chords: |-
+      H
+      cis A
+      H
+      cis A
+      H
+      cis A
+      H
+      cis A
+    shift: false
+  - refren: 1
+  - text: |-
+      Krakowskie przedmieście zalane jest słońcem
+      Wirujesz jak obłok, wynurzasz się z bramy
+      A ja jestem głodny, tak bardzo głodny
+      Kochanie, nakarmisz mnie snami
+      Zielony Żoliborz, pieprzony Żoliborz
+      Rozkwita na drzewach na krzewach
+      Ściekami z rzeki kompletnie pijany
+      Chcę krzyczeć, chcę ryczeć, chcę śpiewać
+    chords: |-
+      H
+      cis A
+      H
+      cis A
+      H
+      cis A
+      H
+      cis A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jesienią zawsze zaczyna się szkoła
+      A w knajpach zaczyna się picie
+      Jest tłoczno i duszno, olewa nas kelner
+      I tak skończymy o świcie
+      Jesienią zawsze myślę o latach
+      Tak starych jak te kamienice
+      Jesienią wychodzę z tobą na spacer
+      Przez pełne kasztanów ulice
+    chords: |-
+      H
+      cis A
+      H
+      cis A
+      H
+      cis A
+      H
+      cis A
+    shift: false
+  - refren: 1

@@ -1,0 +1,82 @@
+id: o!_szary_kurz
+title: Szary kurz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ta6HNFT44aQ
+add_pers:
+  - person:
+      name: pwd. Dominika Hochmańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+refren:
+  text: |-
+    W strumykach coraz więcej nieba
+    W potokach coraz więcej gwiazd
+    Wędrówkę naszą kończyć trzeba
+    Do domu wracać czas
+
+    Ogniska dym - sieje wokół szary kurz
+    Do ciepłych stron - umyka lato już
+    Czerwienią gór - pierwsze liście strąca wiatr
+    Usypia w nim jarzębinowy kwiat
+  chords: |-
+    e
+    D
+    C
+    H7 e
+
+    e
+    D
+    C
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Na leśnych ściezkach, polnych drogach
+      Pierwszy się legnie kurz
+      A pod głogami i na głogach
+      Wrzosami pachnie miód
+    chords: |-
+      e
+      D e
+      e
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Przerwały świerszcze nocny koncert
+      Partytut srebrną nić
+      A babie lato już na łące
+      Przestało babim być
+    chords: |-
+      e
+      D e
+      e
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Po sadach psy kulawe drzemią
+      Chocholich strzegą snów
+      A nad zmęczoną naszą ziemią
+      Księżyca wisi nów
+    chords: |-
+      e
+      D e
+      e
+      D e
+    shift: false
+  - refren: 1

@@ -1,0 +1,87 @@
+id: o!_lemata
+title: Łemata (Idę dołem a ty górą)
+hid_titles: []
+text_authors:
+  - Wojtek "Neron" Warchoł
+composers: []
+performers:
+  - Dom o Zielonych Progach
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: o-dsY05GEOo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Idę dołem a ty górą
+    Jestem słońcem, ty wichurą
+    Ogniem ja, wodą ty
+    Śmiechem ja, ty ronisz łzy
+  chords: |-
+    C G
+    a e
+    F C
+    G a G
+  shift: true
+parts:
+  - text: |-
+      Pamiętam, tylko tabun chmur się rozwinął
+      I cichy wiatr wiejący ku połoninom
+      Jak kamień plecak twardy pod moją głową
+      I czyjaś postać, co okazała się tobą
+    chords: |-
+      C G a e
+      F C G a G
+      C G a e
+      F C G a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Byłaś jak słońce w tę zimną noc
+      Jak wielkie szczęście, co zesłał mi los
+      Lecz nie na długo było cieszyć się nam
+      Te kłótnie bez sensu, skąd ja to znam
+    chords: |-
+      C G a e
+      F C G a G
+      C G a e
+      F C G a G
+    shift: false
+  - refren: 1
+  - text: |-
+      I tłumaczyłem, jak naprawdę to jest
+      Że mam swój świat, a w nim setki tych swoich spraw
+      A moje gwiazdy to z daleka do mnie lśnią
+      Śmiechem i łzami witają mój bukowy dom
+    chords: |-
+      C G a e
+      F C G a G
+      C G a e
+      F C G a G
+    shift: false
+  - refren: 1
+  - text: |-
+      I czas zakończyć rozważania te
+      Przy wodospadzie, tam, gdzie słychać śpiew
+      W źródlanej wodzie, czas zanurzyć dłoń
+      Już żegnam was, dziś odchodzę stąd
+    chords: |-
+      C G a e
+      F C G a G
+      C G a e
+      F C G a G
+    shift: false
+  - refren: 1

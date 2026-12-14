@@ -1,0 +1,85 @@
+id: o!_bosman
+title: Bosman
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: wojo29j9@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Szanty"
+parts:
+  - text: |-
+      Na pokładzie od rana ciągle słychać bosmana
+      Bezustannie cholernie się drze
+      Choćbyś ręce poranił bosman zawsze cię zgani
+      I powiada zrobione jest źle
+    chords: |-
+      a
+      d a
+      d a
+      E a
+    shift: false
+  - text: |-
+      Cóż wam chłopcy się stało jeszcze raz czyścić działo
+      Jak do żarcia to każdy się rwie
+      Trzeba wiedzieć od dziecka to nie balia ni niecka
+      Tylko okręt wojenny RP
+    chords: |-
+      a
+      d a
+      d a
+      E a
+    shift: false
+  - text: |-
+      Lecz to czasem się zdarzy, że się bosman rozmarzy
+      Każdy bosman uczucie to zna
+      Gdy go wtedy poprosisz swą harmonię przynosi
+      Siada w kącie na rufie i gra
+    chords: |-
+      a
+      d a
+      d a
+      E a
+    shift: false
+  - text: |-
+      Opowiada o morzach o bezkresnych przestworzach
+      I o walkach co przeżył on sam
+      O dziewczynach z Bombaju co bezkresne kochają
+      I całują tak mocno do krwi
+    chords: |-
+      d
+      d a
+      d a
+      E a
+    shift: false
+  - text: |-
+      A gdy spytasz go tyko o czym marzył przed chwilką
+      Czemu nagle pojaśniał mu wzrok
+      Mówi w Gdyni, w Orłowie będę chodził na głowie
+      Tak mi przypadł do serca ten port
+    chords: |-
+      a
+      d a
+      d a
+      E a
+    shift: false
+  - text: |-
+      Bosman skończył, wiatr ścicha, aż tu nagle u licha
+      Pojaśniało coś nagle we mgle
+      Poznał bosman, jak cała Polska w blaskach wstawała
+      Na pokładzie okrętu RP
+    chords: |-
+      a
+      d a
+      d a
+      E a
+    shift: false

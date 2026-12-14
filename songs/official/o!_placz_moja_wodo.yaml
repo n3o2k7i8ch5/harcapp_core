@@ -1,0 +1,98 @@
+id: o!_placz_moja_wodo
+title: Płacz moja wodo
+hid_titles: []
+text_authors:
+  - Krzysztof Daukszewicz
+composers:
+  - Krzysztof Daukszewicz
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vdsLl5FFPD8
+add_pers:
+  - person:
+      name: phm. Rafał Reczkin
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rafal.reczkin@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+parts:
+  - text: |-
+      Powiedz jak można tak długo wytrzymać
+      Gdy zima i mrozy, i mrozy i zima
+      A Ty znów jesteś za wodą, za rzeką
+      I nie wiem, znów nie wiem jak bardzo daleko
+      Stoję na brzegu a przepaść jest blisko
+      I tłum się gromadzi jak na widowisko
+      Dlaczego tak nagle się wszyscy zjawili
+      I po co też mają kamienie u szyji
+      Bo kto mnie pożegna gdy tylu nas jest
+      Płacz moja wodo, rzeką łez
+    chords: |-
+      G D
+      C G
+      C G
+      a D
+      G D
+      C G
+      C G
+      a D G
+      C G
+      a D G
+      G
+    shift: false
+  - text: |-
+      Stoi kolejka szeregiem dalekim
+      I każdy z kamieniem, i każdy do rzeki
+      I nikt tu nie płacze, nie krzyczy, nie woła
+      Bo łzy się skończyły już wczoraj z wieczora
+      Z tyłu ktoś ludzi bez przerwy pociesza
+      Że spotkał na drodze nowego mojżesza
+      Że pewnie podąża już do nas w te strony
+      I przyszedł, i stanął, i też był znużony
+      Więc nikt go nie witał choć tylu nas jest
+      Płacz moja wodo, rzeką łez
+    chords: |-
+      G D
+      C G
+      C G
+      a D
+      G D
+      C G
+      C G
+      a D G
+      C G
+      a D G
+      G
+    shift: false
+  - text: |-
+      Wtedy na brzegu pojawił się diabeł
+      Do Ciebie nad wodą zbudował przeprawę
+      Tłumacząc się skromnie przed smutnym mesjaszem
+      Że w tej sytuacji nie będzie Judaszem
+      I każdy z nas ruszył przed most ten nad rzeką
+      Lecz Ciebie nie było a w świat za daleko
+      Więc diabeł raz jeszcze w niedoli nam pomógł
+      I każdy powrócił z kamieniem do domu
+      Lecz nikt nas nie witał choć tylu nas jest
+      Płacz moja wodo, rzeką łez
+    chords: |-
+      G D
+      C G
+      C G
+      a D
+      G D
+      C G
+      C G
+      a D G
+      C G
+      a D G
+      G
+    shift: false

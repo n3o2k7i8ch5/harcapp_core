@@ -1,0 +1,123 @@
+id: o!_do_muzy_suplikacja_przy_ostrzeniu_piora@jacek_kaczmarski
+title: Do muzy suplikacja przy ostrzeniu pióra
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ACEKsJkXgjs
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+parts:
+  - text: |-
+      Obdaruj, Muzo, Twego ucznia
+      Czarem wieczornej kurtyzany
+      Ażebym miał, nim zabrzmi jutrznia
+      Kształt Twej bytności zapisany
+      Wargom mym podaj pierś kokoty
+      Jaką śni więzień w kazamatach
+      I biodra w takie wpraw obroty
+      Bym do roboty ręce zatarł
+    chords: |-
+      D A D A D A D G
+      D G A7 D
+      D A D A D A D G
+      D G A7 D
+      A D
+      H7 e A7
+      D A D A D A D G
+      D G A7 D
+    shift: false
+  - text: |-
+      Nie oddaj mi się bez przekory
+      Podrażnij mnie, lecz nie za długo
+      Żeby zbyt łatwo me utwory
+      Przedwczesną nie trysnęły strugą
+      Niechaj chłopięca w nich nerwowość
+      Drży z niepewności i pragnienia
+      Niech z trudem się dobywa słowo
+      Opisujące jęk spełnienia
+    chords: |-
+      d a
+      B F
+      c g
+      Gis D
+      Gis g
+      f c g
+      g d
+      d Dis A4 A
+    shift: true
+  - text: |-
+      Z gęsi sarmackiej moje pióro
+      Które łacińską żądzą ostrzę
+      Ocieka tłuszczem, pachnie skórą
+      I pryska, kiedy się rozzłoszczę
+      Inkaust z krwi i okowity
+      Z patoki złości, z pieszczot kropel
+      Tylko przy tobie z piórem zżyty
+      Nie ścina się w jałowy sopel
+    chords: |-
+      D A D A D A D G
+      D G A7 D
+      D A D A D A D G
+      D G A7 D
+      A D
+      H7 e A7
+      D A D A D A D G
+      D G A7 D
+    shift: false
+  - text: |-
+      Córką pamięci jesteś - wiem ja
+      A tyle wierszy się pamięta
+      Że krzykną zaraz mądre gremia
+      Która skąd fraza jest ściągnięta
+      Lecz chociaż tylu wielkich znałaś
+      Upodobania i zachcianki
+      Może i ja z Twojego ciała
+      Dobędę szczery dreszcz kochanki
+    chords: |-
+      d a
+      B F
+      c g
+      Gis D
+      Gis g
+      f c g
+      g d
+      d Dis A4 A
+    shift: true
+  - text: |-
+      Tylko się pierwszy raz daj objąć
+      A niech już sobie krytyk kracze!
+      Choć mnodzy wciąż to z Tobą robią
+      Wszak każdy robi to - inaczej
+      Tylko się pierwszy raz daj objąć
+      A niech już sobie krytyk kracze!
+      Choć mnodzy wciąż to z Tobą robią
+      Daj wierzyć - zrobię to inaczej
+    chords: |-
+      D A D A D A D G
+      D G A7 D
+      D A D A D A D G
+      D G A7 D
+      A D
+      H7 e A7
+      D A D A D A D G
+      D G A7 D
+    shift: false

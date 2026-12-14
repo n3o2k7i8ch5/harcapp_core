@@ -1,0 +1,86 @@
+id: o!_coffee_god__cigarettes@mischief_brew
+title: Coffee, God & Cigarettes
+hid_titles: []
+text_authors:
+  - Erik Petersen
+composers:
+  - Erik Petersen
+performers:
+  - Mischief Brew
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KKclBgisCMA
+add_pers:
+  - email_ref: kamil.iwanicki08@wp.pl
+    user_key_ref: null
+contributor_data:
+  email: kamil.iwanicki08@wp.pl
+  contribution_date: "2026-04-06T00:00:00.000"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Żywe"
+refren:
+  text: |-
+    Coffee, God and cigarettes are all that I need
+    It's all that I need just to break this routine
+    Coffee, God and cigarettes are all that you need
+    It's all that you need just to be as free as me
+  chords: |-
+    D G D
+    G D A
+    D G D
+    G D A
+  shift: true
+parts:
+  - text: |-
+      I used to worship whiskey, now I only drink the lord
+      And I take my coffee, cream and seven sugars
+      Before we meet we stand out on the sidewalk
+      As it pours
+      Swappin' one addiction for another
+    chords: |-
+      D h
+      G D A
+      D
+      h
+      G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      When I run into me old friends still drinkin'
+      From that cup
+      I never stay too long lest I be tempted
+      I say you know you drink the devil's brew, you know
+      It's just a crutch
+      No longer must you live your life dependent
+    chords: |-
+      D
+      h
+      G D A
+      D
+      D h
+      G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Now what made me give
+      Turn off the road that ends at the cliff?
+      Took the car out for a spin
+      Crashed the party, blood run thin
+      Was it wakin' up with fifty stitches in my gourd?
+      Was it dreamin' about bourbon in the trauma ward?
+      Well, I knew I was surely gonna end up dead
+      If I didn't embrace coffee, God and cigarettes
+    chords: |-
+      h A G
+      A h A G
+      A h A G
+      A h A G
+      A h A G
+      A h A G
+      A h A G
+      A h G A D
+    shift: false
+  - refren: 1

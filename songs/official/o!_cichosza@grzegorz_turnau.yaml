@@ -1,0 +1,153 @@
+id: o!_cichosza@grzegorz_turnau
+title: Cichosza
+hid_titles: []
+text_authors:
+  - Michał Zabłocki
+  - Grzegorz Turnau
+composers:
+  - Grzegorz Turnau
+performers:
+  - Grzegorz Turnau
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: m98MBACe1xk
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+parts:
+  - text: |-
+
+
+
+
+
+
+      Po cichu
+      Po wielkiemu cichu
+      Idu sobie ku miastu na zwiadu
+      I idu
+      I patrzu
+    chords: |-
+      D G D
+      D G D G D
+      D G e A
+      A G A
+      A D G D
+
+      D G D
+      D G D G D
+      D G e A
+      A G A
+      A D G D
+    shift: false
+  - text: |-
+
+
+
+
+      Na ulicach cichosza
+      Na chodnikach cichosza
+      Nie ma Mickiewicza
+      I nie ma Miłosza
+
+      Tu cichosza tam cicho
+      Szaro brudno i zima
+      Nie ma Słowackiego
+      I nie ma Tuwima
+    chords: |-
+      A d
+      A d
+      C F E A
+
+      A d
+      A d
+      C F
+      E A
+
+      A d
+      A d
+      C F
+      E A
+    shift: true
+  - text: |-
+      Po cichu
+      Po wielkiemu cichu
+      Idu sobie i idu i idu
+      I patrzu
+      I widzu
+    chords: |-
+      D G D
+      D G D G D
+      D G e A
+      A G A
+      A D G D
+    shift: false
+  - text: |-
+      W rękach w głowach cichosza
+      W ustach w oczach cichosza
+      Nie ma samozwańców
+      I nie ma rokoszan
+
+      Tu cichosza tam cicho
+      Szaro brudno i śnieży
+      Nie ma kosmonautów
+      I nie ma papieży
+
+      Na ulicach cichosza
+      Na chodnikach cichosza
+      Nie ma Mickiewicza
+      I nie ma Miłosza
+
+      Tu Cichosza tam cicho
+      Szaro brudno i śnieży
+      Nie ma kosmonautów
+      I nie ma papieży
+    chords: |-
+      A d
+      A d
+      C F
+      E A
+
+      A d
+      A d
+      C F
+      E A
+
+      A d
+      A d
+      C F
+      E A
+
+      A d
+      A d
+      C F
+      E A
+    shift: true
+  - text: |-
+      Tu cichosza tam cicho
+      I w ogóle nic ni ma
+      Wiosna to czy lato
+      Jesień albo zima
+    chords: |-
+      A d
+      A d
+      C F
+      E A
+    shift: true
+  - text: ""
+    chords: |-
+      D G D
+      D G D G D
+      A G A D
+    shift: false

@@ -1,0 +1,87 @@
+id: o!_harcerskie_ognisko
+title: Harcerskie ognisko
+hid_titles: []
+text_authors:
+  - nieznany
+composers:
+  - nieznany
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Bo harcerskieo ognisko łączy wszystkich ludzi
+    I jego ogień działa właśnie tak
+    Że mali wokół niego są wielkim równi
+    A każdy człowiek przy nim to nasz brat
+  chords: |-
+    C D e
+    C D e
+    C D G e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Druhny i Druhowie siądźmy przy ognisku jasnym
+      Połączy nasze serca wspólna pieśń
+      Choć smolne drwa i ogień z nich kiedyś zgaśnie
+      Nie zgaśnie nigdy nasza przyjaźń, nie
+    chords: |-
+      C D e
+      C D e
+      C D G e
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Druhny i druhowie siądźmy przy ognisku jasnym
+      Podajmy sobie dłonie jako znak
+      Że przy płomieniach tych zawarte przyjaźnie
+      Będą istniały, żyły zawsze w nas
+    chords: |-
+      C D e
+      C D e
+      C D G e
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Druhny i druhowie siądźmy przy ognisku jasnym
+      I niech gitara nam umila czas
+      A my będziemy blisko siebie w kręgu ciasnym
+      Śpiewać o prawdzie, którą każdy zna
+    chords: |-
+      C D e
+      C D e
+      C D G e
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy już płomień zgaśnie i umilkną śpiewy
+      I gdy wrócimy do codziennych spraw
+      Nie ujrzysz na harcerskiej twarzy nigdy gniewu
+      Bo dla nas jeszcze to ognisko trwa
+    chords: |-
+      C D e
+      C D e
+      C D G e
+      C D e
+    shift: false

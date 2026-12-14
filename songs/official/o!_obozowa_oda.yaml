@@ -1,0 +1,127 @@
+id: o!_obozowa_oda
+title: Obozowa oda
+hid_titles: []
+text_authors:
+  - Mateusz Gach
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: "4 NDH \"Casus\", 1 PDH \"Borek\""
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: "4ndhcasus@gmail.com"
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Wołaj, krzycz z całej siły
+    Dosyć już, mam wyprute żyły
+    Wołaj, krzycz Mamo, tato
+    Przecież nie takie miało być to lato
+    Wołaj, krzycz, aż do rana
+    Jadę stąd, nie wrócę, nie kochana
+  chords: |-
+    a d C e
+    a d C e
+    a d C e
+    a d C e
+    a d C e
+    a d C e
+  shift: true
+parts:
+  - text: |-
+      Mówili jedź na obóz przeżyjesz przygodę
+      Dostałem raport karny teraz piszę odę
+      Posłuchajcie proszę tej mojej pieśni
+      Która o harcerstwie wam prawdę obwieści
+    chords: |-
+      a d C e
+      a d C e
+      a d C e
+      a d C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Spać na krzywej pryczy, myć się w zimnej wodzie
+      Obierać wciąż ziemniaki, wartować po obozie
+      Ja już nie chcę, druhu już nie mogę
+      Chcę do domu, muszę dać stąd nogę
+    chords: |-
+      a d C e
+      a d C e
+      a d C e
+      a d C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wszędzie te bąki, kleszcze i komary
+      Siniaków mam bez liku, zadrapań bez miary
+      W nocy za zimno, w dzień za gorąco
+      Myśli od upału w głowie mi się mącą
+    chords: |-
+      a d C e
+      a d C e
+      a d C e
+      a d C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie ma tu zasięgu, ani nie ma sklepu
+      Wolnego czasu nie ma, ni chwili, ni oddechu
+      Oto jest prawda o harcerskiej doli
+      Kto jej nie zaznał tego to nie boli
+    chords: |-
+      a d C e
+      a d C e
+      a d C e
+      a d C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Rosa o poranku, do Boga szept modlitwy
+      Każdego dnia zmaganie jakby w czasie bitwy
+      Wszystkie te trudy, każde wyrzeczenie
+      Tajemną ścieżką wiodły na Harcerskie Przyrzeczenie
+
+      To noc pełna gwiazd, watry płomień
+      Przyjaciół oblicza, niech będzie powiem
+      To był czas, który pozostanie
+      W mej pamięci jak pierwsze zakochanie
+    chords: |-
+      a d C e
+      a d C e
+      a d C e
+      a d C e
+
+      a d C e
+      a d C e
+      a d C e
+      a d C e
+    shift: false
+  - text: |-
+      Wołaj, krzycz, druhu mily
+      Jeszcze chcę, choć już nie mam siły
+      Wołaj, krzycz Komendancie
+      Pozwól tu do świtu zostać naszej bandzie
+      Wołaj, krzycz aż do rana
+      Tu na sercu ma harcerska szrama
+    chords: |-
+      a d C e
+      a d C e
+      a d C e
+      a d C e
+      a d C e
+      a d C e
+    shift: false

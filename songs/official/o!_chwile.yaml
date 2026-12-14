@@ -1,0 +1,88 @@
+id: o!_chwile
+title: Chwile
+hid_titles: []
+text_authors:
+  - J. Domaradzki
+composers:
+  - B. Klepacka
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: phm. Małgorzata Maśko-Horyza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: m.masko-horyza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Jak rozkołysany dzwon
+    Jest Nasz Dom
+    A każdy dźwięk to nowy ton
+    Wróćcie chwile minionych dni
+    Bije dzwon, bije dzwon
+  chords: |-
+    F g
+    B
+    F
+    d
+    C A
+  shift: true
+parts:
+  - text: |-
+      Zanim się dzisiaj na jutro zamieni
+      Zanim następną otworzymy bramę
+      Wołamy do dźwięków, świateł, barw i cieni
+      Wracajcie chwile zaczarowane
+    chords: |-
+      d
+      F g d
+      g d
+      g A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Chwilo z uśmiechem, chwilo z płomykiem
+      Chwilo z jeziorem, chwilo z kamykiem
+      Chwilo radości i chwilo cienia
+      Chwilo nagłego zauroczenia
+    chords: |-
+      d
+      F g d
+      g d
+      g A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Chwilo z poziomką, chwilo z biedronką
+      Chwilo pod księżycem, chwilo w Korzonku
+      Chwilo w szmaragdzie muzyką rzeźbiona
+      Chwilo, gdy po pracy zmęczone ramiona
+    chords: |-
+      d
+      F g d
+      g d
+      g A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Chwilo na wzgórzu, chwilo szczodra
+      Chwilo najjaśniejsza, zielona i modra
+      Chwilo w mosiądzu, chwilo w pajęczynie
+      Chwilo przy ogniu, co nigdy nie zginie
+    chords: |-
+      d
+      F g d
+      g d
+      g A7 d
+    shift: false
+  - refren: 1

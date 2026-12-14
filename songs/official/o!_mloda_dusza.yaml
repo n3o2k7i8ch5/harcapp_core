@@ -1,0 +1,125 @@
+id: o!_mloda_dusza
+title: Młoda Dusza
+hid_titles: []
+text_authors:
+  - Sebastian Sugalski
+composers: []
+performers:
+  - HarcBand
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iaJDWIR2KnA
+add_pers:
+  - person:
+      name: Jakub Kluczkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.kluczkowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+parts:
+  - text: |-
+      Lata minęły jak jeden dzień
+      Przemieniły się w doświadczenie
+      Które drzemie we mnie połączone z siłami
+      Dzięki którym jestem tu razem z wami
+
+      Pod krzyżem mam podkładkę czerwoną
+      Za sobą długą drogę przemierzoną
+      Która wchłonęła mój pot i pokaleczyła ręce
+      A blizn dodających sił jest coraz więcej
+    chords: |-
+      e G D
+      e G D
+      C D
+      C D D
+
+      e G D
+      e G D
+      C D
+      C D D
+    shift: false
+  - text: |-
+      A ja stale gonię za przygodą
+      Ponieważ mam w sobie dusze młodą
+      Jeszcze wiele kamienistych dróg
+      Dane mi będzie przejść!
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      C D
+    shift: true
+  - text: |-
+      Do końca mej trasy daleko wciąż
+      Aż po horyzont wije się jak wąż
+      Spoglądam na tych, co za mną podążają
+      Ich wiara i nadzieja do przodu mnie pchają
+    chords: |-
+      e G D
+      e G D
+      C D
+      C D
+    shift: false
+  - text: |-
+      A ja stale gonię za przygodą
+      Ponieważ mam w sobie dusze młodą
+      Jeszcze wiele kamienistych dróg
+      Dane mi będzie przejść!
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      C D
+    shift: true
+  - text: |-
+      Nie pozwól by życie Cię pożarło
+      By harcerskie serce w tobie zmarło
+      Niech to będzie tej wędówki hasło
+      Pilnuj ogniska by nie ugasło
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G
+    shift: false
+  - text: |-
+      A ja stale gonię za przygodą
+      Ponieważ mam w sobie dusze młodą
+      Jeszcze wiele kamienistych dróg
+      Dane mi będzie przejść!
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      C D
+    shift: true
+  - text: |-
+      A ja stale gonię za przygodą
+      Ponieważ mam w sobie dusze młodą
+      Jeszcze wiele kamienistych dróg
+      Dane mi będzie przejść!
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      C D
+    shift: true
+  - text: |-
+      A ja stale gonię za przygodą
+      Ponieważ mam w sobie dusze młodą
+      Jeszcze wiele kamienistych dróg
+      Dane mi będzie przejść!
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      C D
+    shift: true

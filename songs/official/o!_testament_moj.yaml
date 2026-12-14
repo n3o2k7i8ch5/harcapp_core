@@ -1,0 +1,84 @@
+id: o!_testament_moj
+title: Testament Mój
+hid_titles: []
+text_authors:
+  - Juliusz Słowacki
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Ste0I9KBtOE
+add_pers:
+  - person:
+      name: Julia Tyszkiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: julia.tyszkiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Jednak zostanie po mnie ta siła fatalna
+    Co mi żywemu na nic tylko czoło zdobi
+    Lecz po śmierci was będzie gniotła niewidzialna
+    Aż was zjadacze chleba w aniołów przerobi
+  chords: |-
+    C G
+    d E7 a
+    C G
+    d E7 a
+  shift: true
+parts:
+  - text: |-
+      Żyłem z wami cierpiałem i płakałem z wami
+      Nigdy mi kto szlachetny nie był obojętny
+      Dziś was rzucam i dalej idę w cień z duchami
+      A jak gdyby tu szczęście było idę smętny
+
+      Nie zostawiłem tutaj żadnego dziedzica
+      Ani dla mojej lutni ani dla imienia
+      Imię moje tak przeszło jako błyskawica
+      I będzie jak dźwięk pusty trwać przez pokolenia
+    chords: |-
+      a G d a
+      a G F G
+      a G d a
+      a G F G
+
+      C G
+      d E7 a
+      C G
+      d E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Co do mnie ja zostawiam maleńką tu drużbę
+      Tych co mogli pokochać serce moje dumne
+      Znać że srogą spełniłem twardą bożą służbę
+      I zgodziłem się tu mieć niepłakaną trumnę
+
+      Kto drugi tak bez świata oklasków się zgodzi
+      Iść taką obojętność jak ja mieć dla świata
+      Być sternikiem duchami napełnionj łodzi
+      I tak cicho odlecieć jak duch gdy odlata
+    chords: |-
+      a G d a
+      a G F G
+      a G d a
+      a G F G
+
+      C G
+      d E7 a
+      C G
+      d E7 a
+    shift: false
+  - refren: 1

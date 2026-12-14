@@ -1,0 +1,119 @@
+id: o!_ja_nie_spie_ja_snie@robert_kasprzycki
+title: Ja nie śpię, ja śnię
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Robert Kasprzycki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nGr6LfdtTpI
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Ja nie śpię
+    Ja nie śpię
+    Ja śnię
+
+    Ja nie śpię
+    Ja nie śpię
+    Ja śnię
+
+    Ja nie śpię
+    Ja nie śpię
+    Ja śnię
+
+    Ja nie śpię
+    Ja nie śpię
+    Ja śnię
+  chords: |-
+    H
+    A
+    E
+
+    H
+    A
+    E
+
+    H
+    A
+    E
+
+    H
+    A
+    E
+  shift: true
+parts:
+  - text: |-
+      Nie słyszę głosu nie dotykam
+      Nie dotyczę was
+      Czas zastygł w szklance
+      Z niedopitą herbatą
+      Patrzę na świat zza szyb
+      Widzę coraz mniej
+      Wielkie problemy są teraz
+      Takie małe
+
+      Nie słyszę głosu nie dotykam
+      Nie dotyczę was
+      I pogubiłem
+      Wszystkie słowa klucze
+      Powycierały się zbyt często
+      Używane
+      Już nie otworzę nimi żadnych serc
+      I żadnych bram
+    chords: |-
+      E E7
+      A
+      E E7
+      A
+      E E7
+      A
+      E E7
+      A
+
+      E E7
+      A
+      E E7
+      A
+      E E7
+      A
+      E E7
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie słyszę głosu nie dotykam
+      Nie dotyczę was
+      Twarz chowam w dłoniach nie
+      Nie będę płakał
+      Czy widzieliście kiedyś kamień
+      Gdzieś na samym dnie
+      Głębokiej rzeki
+      Dawno nie byłem tak
+    chords: |-
+      E E7
+      A
+      E E7
+      A
+      E E7
+      A
+      E E7
+      A
+    shift: false
+  - refren: 1

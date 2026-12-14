@@ -1,0 +1,87 @@
+id: o!_mniej_niz_zero
+title: Mniej niż zero
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers: []
+performers:
+  - Lady Pank
+release_date: "1983-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: JFHanoST-vI
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Mniej niż zero
+    Mniej niż zero
+    Mniej niż zero
+    Mniej niż zero
+  chords: |-
+    e D
+    e D
+    e D
+    e D
+  shift: true
+parts:
+  - text: |-
+      Myślisz może, że więcej coś znaczysz
+      Bo masz rozum, dwie ręce i chęć
+      Twoje miejsce na Ziemi tłumaczy
+      Zaliczona matura na pięć
+      Są tacy - to nie żart
+      Dla których jesteś wart
+    chords: |-
+      e D
+      e D
+      e D
+      e D
+      C D
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zawodowi macherzy od losu
+      Specjaliści od śpiewu i mas
+      Choćbyś nie chciał i tak znajdą sposób
+      Na swej wadze położą nie raz
+      Choć to fizyce wbrew
+      Wskazówka cofa się
+    chords: |-
+      e D
+      e D
+      e D
+      e D
+      C D
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Myślisz może, że więcej coś znaczysz
+      Bo masz rozum, dwie ręce i chęć
+      Twoje miejsce na Ziemi tłumaczy
+      Zaliczona matura na pięć
+      Są tacy - to nie żart
+      Dla których jesteś wart
+    chords: |-
+      e D
+      e D
+      e D
+      e D
+      C D
+      C D
+    shift: false
+  - refren: 1

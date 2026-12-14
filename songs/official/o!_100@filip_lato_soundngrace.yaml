@@ -1,0 +1,77 @@
+id: o!_100@filip_lato&soundngrace
+title: "100"
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Filip Lato
+  - Sound'n'Grace
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sDmUjj6i5GI
+add_pers:
+  - person:
+      name: Krzysztof Banik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krystofb2010@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Swój czas weź w garść swój czas
+    Zanim ci życie powie że pass
+    I odholuje, weź w garść i idź
+    Zacznij na sto nie na pięć procent żyć
+  chords: |-
+    C F C
+    a F C
+    C F C
+    a F C
+  shift: true
+parts:
+  - text: |-
+      Będzie to co ma być nie inaczej
+      Rozpromieni się ktoś, ktoś zapłacze
+      Nie dowiesz się wcześniej, chyba że we śnie
+      Ale czy chcesz nie wiedzieć dobrze jest
+      Za czym tak gnasz po co ci to
+      Zabierzesz ze sobą, gdybyś poszedł na dno
+      Ołówek weź, teraz kartkę i pisz
+      Kupiłem wszystko, a wciąż nie mam nic
+    chords: |-
+      C
+      a
+      F
+      C
+      a
+      F
+      C
+      a F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Wielkie ma oczy strach gdy się boisz
+      To co złe wnieca i dwoi troi
+      Pokochaj goręcej i weź na ręce dziecko bo
+      Ono przywoła dom
+      Nie wzbraniają się bierz wszytko jak jest
+      Bo życie po równo dzięki wydech i wdech
+      Ołówek weź teraz kartkę i pisz
+      Już nie uciekam bo we mnie jest mistrz
+    chords: |-
+      C
+      a
+      F
+      C
+      a
+      F
+      C
+      a F C
+    shift: false
+  - refren: 3

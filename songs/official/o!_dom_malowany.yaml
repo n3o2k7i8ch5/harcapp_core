@@ -1,0 +1,85 @@
+id: o!_dom_malowany
+title: Dom malowany
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zzkNmebgsZc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dom malowany przy starym murze
+    Dom malowany w niebieskie róże
+    Ma cztery kąty i cztery ściany
+    Dom malowany, zaczarowany Dom
+  chords: |-
+    C G
+    d a
+    C G
+    d a
+  shift: true
+parts:
+  - text: |-
+      Czy ktoś widział, czy ktoś słyszał, czy ktoś wie
+      Jak tam w Czarcim Jarze drzewom źle?
+      Jak szeleszczą, jak dygocą, w liściach szumie, w ptaków śpiewie
+      Tego nawet ciemną nocą licho nie wie
+      Tylko stoi tam, samotnie stoi wciąż
+      Z naszych marzeń zbudowany stary dom
+    chords: |-
+      d G E a
+      d E E7 a
+      d G E a
+      d G E a
+      d E E7 a
+      d G E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy ktoś widział, czy ktoś słyszał, czy ktoś wie
+      Jak tam w Czarcim Jarze nam harcerzom źle?
+      Jak idziemy polną drogą, wciąż z nadzieją i przed siebie
+      Tego nawet ciemną nocą licho nie wie
+      Tylko stoi tam, samotnie stoi wciąż
+      Z naszych marzeń zbudowany stary dom
+    chords: |-
+      d G E a
+      d E E7 a
+      d G E a
+      d G E a
+      d E E7 a
+      d G E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyjdzie kiedyś czas odwetu, przyjdą dni
+      Że w tym domku zamieszkamy ja i ty
+      Na kominku będzie ogień tak od dawna wymarzony
+      I się spełnią nasze słowa, nasze sny
+      Ale jeszcze w Czarcim Jarze wrzaski wron
+      I tak stoi wymarzony stary dom
+    chords: |-
+      d G E a
+      d E E7 a
+      d G E a
+      d G E a
+      d E E7 a
+      d G E a
+    shift: false
+  - refren: 1

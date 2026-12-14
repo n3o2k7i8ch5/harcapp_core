@@ -1,0 +1,95 @@
+id: o!_wspomnienie_cieplych_dni
+title: Wspomnienie Ciepłych Dni
+hid_titles: []
+text_authors:
+  - Mira Raghavacharya (Lykosia)
+composers: []
+performers:
+  - Primavera
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4TrzqNc-BG4"
+add_pers:
+  - person:
+      name: pwd. Jadwiga Bilińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Czarna chusta, czarny beret
+    Uśmiechy, spojrzeń dwa
+    I chociaż mundur szary
+    To życie pełne barw
+    Tutaj znajdziesz swą rodzinę
+    Przyjaciół po sam grób
+    Więc nie smuć się dziewczyno
+    Wrócimy kiedyś tu
+    Wrócimy kiedyś tu
+  chords: |-
+    a F
+    C G
+    a F
+    C G
+    a F
+    C G
+    a F C
+    G C F a
+    G C F a G
+  shift: true
+parts:
+  - text: |-
+      Za górami, za lasami
+      Pożegnamy się z drzewami
+      Z jeziorem naszym też
+      Z jeziorem naszym też
+    chords: |-
+      C F a G
+      C F a
+      G C F a
+      G C F a G
+    shift: false
+  - text: |-
+      Będzie mi was brakować
+      Do poduszki twarz przykładając
+      Wasz zapach będę czuć
+      Wasz zapach będę czuć
+    chords: |-
+      C F a G
+      C F a
+      G C F a
+      G C F a G
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy już tam powrócimy
+      Na polanie będzie widniał
+      Ogniska czarny ślad
+      Ogniska czarny ślad
+    chords: |-
+      C F a G
+      C F a
+      G C F a
+      G C F a G
+    shift: false
+  - text: |-
+      Zasiądziemy wszyscy razem
+      Tak jak to było kiedyś
+      Za dobrych, starych lat
+      Za dobrych, starych lat
+    chords: |-
+      C F a G
+      C F a
+      G C F a
+      G C F a G
+    shift: false
+  - refren: 1

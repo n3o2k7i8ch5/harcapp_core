@@ -1,0 +1,82 @@
+id: o!_poddaj_sie_flow@aldaron
+title: Poddaj się flow
+hid_titles: []
+text_authors:
+  - Paweł Czekalski
+composers:
+  - Paweł Czekalski
+performers:
+  - Aldaron
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZgaA9ZDNwcQ
+add_pers:
+  - person:
+      name: Aleksandra Kruszewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: a.krusz3wska@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: a.krusz3wska@gmail.com
+  contribution_date: "2026-09-20T19:30:28.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Puść kontrolę poddaj się flow
+    Twe emocje nie tobą są
+    Jesteś świadomością je odczuwającą
+    Przeżyj je, puść to na śpiewająco
+  chords: |-
+    G D
+    A A
+    G D
+    A A
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Co Twa wola woła gdy słyszysz kontrola
+      Z upartością woła wołasz hejże hola
+      No zrób że tak jak mówię uprzesz się i pójdziesz
+      W samozapętlanie panowie i panie
+      A może wyskoczysz z tej pętelki w locie
+      Prawdzie prosto w oczy spojrzysz i zaskoczysz
+      Co to w tobie robi że ktoś coś tam robi
+      Czemu reagujesz? Na co fokusujesz?
+    chords: |-
+      h D
+      A A
+      h D
+      A A
+      e G
+      D D
+      e G
+      D D
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy kontrola twoja nade mną i moja
+      Nad tobą to zbroją by nie dostać doła
+      Nie wybrana droga to też wybór ma droga
+      Mój drogi odnoga tej drogi to poddać
+      I pryska kontrola i błyska zrozumienie
+      Mojej twojej ocenie nie podlegać ocenie
+      Się zmieniam i jeszcze nie raz siebie zmienię
+      W tym mocnym czasie piękno smutnym szalenie
+    chords: |-
+      h D
+      A A
+      h D
+      A A
+      e G
+      D D
+      e G
+      D D
+    shift: false
+  - refren: 1

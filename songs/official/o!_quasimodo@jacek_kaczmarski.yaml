@@ -1,0 +1,102 @@
+id: o!_quasimodo@jacek_kaczmarski
+title: Quasimodo
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ilqJMS2uESM
+add_pers:
+  - person:
+      name: Hubert Milerowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertmilerowicz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Katedra w rękach wroga
+      Mór, głód, ofiary krwi
+      Cierpliwy naród w progach
+      U zatrzaśniętych drzwi
+      Pociągnął wróg za sznury
+      By kłamać zaczął dzwon
+      Ale nie runął, z góry
+      Oczekiwany ton
+    chords: |-
+      a d a
+      d E
+      a d a
+      d E a
+      a d a
+      d E
+      a d a
+      d E a
+    shift: false
+  - text: |-
+      Bo garbus u jego serca wisi
+      I w spiż parszywym tłucze łbem
+      Rozbrzmiewa w niespodziewanej ciszy
+      Jego ni rechot, ni to jęk
+      On ceni czyste dzwonu dźwięki
+      Prostują mu garbaty los
+      Więc widząc kto wziął sznur do ręki
+      Odebrał Panu jego głos
+    chords: |-
+      C G
+      G C
+      C G
+      E a E7
+      a E
+      E7 a
+      C G
+      E7 a
+    shift: false
+  - text: |-
+      Więc rodzi wściekłą burzę
+      I tłumny plac i gmach
+      Przeklina wróg przy sznurze
+      Przeklina tłum we łzach
+      Uwolnij dzwon poczwaro
+      Nie ma co jeść co pić
+      Nasycić daj się wiarą
+      Daj chociaż dzwonom bić
+    chords: |-
+      a d a
+      d E
+      a d a
+      d E a
+      a d a
+      d E
+      a d a
+      d E a
+    shift: false
+  - text: |-
+      Dopóki sznura wroga dotyka
+      Niech chuczy w nawach próżna złość
+      Ja będę wisieć Panu u języka
+      Aż któryś z nas będzie miał dość
+      Lecz nawet gdy mnie diabli wezmą
+      Poświadczy świętych figur rząd
+      Że jeden garbus karku nie zgiął
+      Wśród upodlonych klątw
+    chords: |-
+      C G
+      G C
+      C G
+      E a
+      a E
+      E7 a
+      C G
+      E7 a
+    shift: false

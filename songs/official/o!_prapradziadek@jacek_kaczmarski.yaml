@@ -1,0 +1,140 @@
+id: o!_prapradziadek@jacek_kaczmarski
+title: Prapradziadek
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UgIxQIWixWg
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      W dogasającym palenisku
+      Iskra skwierczy
+      Wzrok prapradziadka lśni od błysków
+      Krwiożerczych
+      Pewnie podąża wśród uśpionych
+      Za ofiarą
+      A z nim w ciemnościach przyczajony
+      Mój praród
+      Na znak unosi w ciemne niebo
+      Złomek kija
+      I wali z całych sił gdzie trzeba
+      Zabija
+    chords: |-
+      a d a d
+      a d a
+      a d a d
+      a E a
+      C F C G
+      C G C
+      C F C G
+      F E a
+      C F C F
+      C G0 F E7
+      F a F a
+      F E a
+    shift: false
+  - text: |-
+      W podbitym nocą koczowisku
+      Ognie płoną
+      Wzrok prapradziadka lśni od błysków
+      Łakomych
+      Kroi pękniętym wzdłuż krzemieniem
+      Tors człowieka
+      Wybrany ochłap nad płomieniem
+      Opieka
+      Czeka aż palce mu oparzy
+      Krew prawdziwa
+      Zbliża dymiący kęs ku twarzy
+      Spożywa
+    chords: |-
+      a d a d
+      a d a
+      a d a d
+      a E a
+      C F C G
+      C G C
+      C F C G
+      F E a
+      C F C F
+      C G0 F E7
+      F a F a
+      F E a
+    shift: false
+  - text: |-
+      W dogasającym palenisku
+      Wciąż coś syczy
+      Wzrok prapradziadka lśni od błysków
+      Magicznych
+      Wzdyma policzki, dmucha w popiół
+      Jak natchniony
+      Obiema dłońmi w kościach kopie
+      Zwęglonych
+      Spać mu nie daje znów, jak nieraz
+      Rozkosz grozy
+      Palcem po skale tłuszcz rozciera
+      Tworzy
+    chords: |-
+      a d a d
+      a d a
+      a d a d
+      a E a
+      C F C G
+      C G C
+      C F C G
+      F E a
+      C F C F
+      C G0 F E7
+      F a F a
+      F E a
+    shift: false
+  - text: |-
+      W zwierzęcych futer legowisku
+      Coś się rusza
+      Na prapradziadka łydką błyska
+      Pokusa
+      Pradreszcz mu cały świata zburzy
+      Wizerunek
+      Dopadnie weźmie i przedłuży
+      Gatunek
+      Źrenic mu nagły ruch łuczywa
+      Blask rozszerzy
+      Na nicość w której coś ożywa
+      Na nicość w której coś ożywa
+      Na nicość w której coś ożywa
+      Wierzy
+    chords: |-
+      a d a d
+      a d a
+      a d a d
+      a E a
+      C F C G
+      C G C
+      C F C G
+      F E a
+      C F C F
+      C G0 F E7
+      F a F a
+      F a F a
+      F a F a
+      F E d
+    shift: false

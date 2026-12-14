@@ -1,0 +1,73 @@
+id: o!_harcerska_rodzina_wieczorem@mariusz_gabrych
+title: Harcerska rodzina (wieczorem)
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Mariusz Gabrych
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: M_PSLAKnQPk
+add_pers:
+  - person:
+      name: dh. Jowita Buczyńska 23 ZDH "Zorza"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jowitabuczynska947@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    Bo wszyscy harcerze, to jedna rodzina
+    Starszy czy młodszy, chłopak czy dziewczyna
+    Bo wszyscy harcerze, to jedna rodzina
+    Starszy czy młodszy, chłopak czy dziewczyna
+  chords: |-
+    C a
+    F G
+    C a
+    F G
+  shift: true
+parts:
+  - text: |-
+      Wieczorem, wieczorem
+      Gdy ogniska płoną już
+      Wieczorem, wieczorem
+      Płona gwiazdy naszych dusz
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      A w nocy, a w nocy
+      Gdy na warcie stoisz ty
+      A w nocy, a w nocy
+      Cały obóz spokojnie śpi
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy, a kiedy
+      Obóz nasz zakończy się
+      To wtedy, to wtedy
+      Znów po latach rozpoznamy się
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+    shift: false

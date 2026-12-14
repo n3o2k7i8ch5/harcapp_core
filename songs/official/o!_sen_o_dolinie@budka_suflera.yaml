@@ -1,0 +1,72 @@
+id: o!_sen_o_dolinie@budka_suflera
+title: Sen o dolinie
+hid_titles: []
+text_authors:
+  - Adam Sikorski
+composers:
+  - Bill Withers
+performers:
+  - Budka Suflera
+release_date: "1974-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ICQBxUzN0vs
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Późno, późno, późno jest
+    Sam wiem, że zbyt późno jest
+    By zaczynać wszystko znów
+  chords: |-
+    a
+    d
+    a e G a
+  shift: true
+parts:
+  - text: |-
+      Znowu w życiu mi nie wyszło
+      Uciec pragnę w wielki sen
+      Na dno tamtej mej doliny
+      Gdzie sprzed dni doganiam dzień
+      W tamten czas lub jego cień
+    chords: |-
+      a e G a
+      e G a
+      e
+      d
+      a e G a
+    shift: false
+  - text: |-
+      Znowu obłok ten różowy
+      Pod nim dom i tamta sień
+      Wszystko w białej tej dolinie
+      Gdzie sprzed dni doganiam dzień
+      Jeszcze głębiej zapaść w sen
+    chords: |-
+      a e G a
+      e G a
+      e
+      d
+      a e G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Znowu szarych dni pagóry
+      Znów codziennych rzeczy las
+      Wolę swoich snów dolinę
+      Obok której płynie czas
+      Szuka jej, kto był tu raz
+    chords: |-
+      a e G a
+      e G a
+      e
+      d
+      a e G a
+    shift: false

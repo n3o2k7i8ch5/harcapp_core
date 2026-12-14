@@ -1,0 +1,84 @@
+id: o!_z_rozkazu_serca_ognia_powietrza_i_wody
+title: Z rozkazu serca, ognia, powietrza i wody
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare dobre małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: AJLBVU18_ZE
+add_pers:
+  - person:
+      name: Marcin Jankowiak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Z rozkazu serca ognia powietrza i wody
+    Wchodziliśmy razem po gorących schodach
+  chords: |-
+    D E fis
+    D E fis
+  shift: true
+parts:
+  - text: |-
+      Piersi twe pięknie wezbrane całowałem
+      Włosy twe falowały rozrzucone w trawie
+      Powietrze na amen samo się składało
+      Czasem tylko uklękło na jedno kolano
+    chords: |-
+      fis H9 H7
+      cis E fis
+      fis H9 H7
+      cis E fis
+    shift: false
+  - text: |-
+      W modlitwie ważki nieruchomo stały
+      Nad liściem zadumane czy nad sobą
+      Z rozkazu serca ognia powietrza i wody
+      Wchodziliśmy razem po gorących schodach
+    chords: |-
+      D E fis
+      D E fis
+      D E fis
+      D E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak sarny spłoszone biegły nasze dłonie
+      Bo za ręce nas prowadził biały topór słońca
+      Obcinał gałęzie sosnom te strzelały w niebo
+      Coraz bardziej szalone w ucieczce przed śmiercią
+    chords: |-
+      fis H9 H7
+      cis E fis
+      fis H9 H7
+      cis E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      I nagle wybuchła równina przed nami
+      Szeroko otwarte oczy dziwiły się same
+      Mówiłaś jak w gorączce pokazując dzwonki
+      Że ich ślady prosto do nieba prowadzą
+    chords: |-
+      fis H9 H7
+      cis E fis
+      fis H9 H7
+      cis E fis
+    shift: false
+  - refren: 1

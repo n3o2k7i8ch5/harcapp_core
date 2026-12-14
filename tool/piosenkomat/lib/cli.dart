@@ -68,7 +68,7 @@ class _Runner extends CommandRunner<int> {
 
   @override
   String get usageFooter => '\nPrzebieg jest jeden naraz: scan --push → przegląd na stronie → '
-      'review --push → wklejenie final-* do all_songs → finalize --push.\n'
+      'review --push → import final-* do śpiewnika → finalize --push.\n'
       'Odpowiedzi do autorów czekają w szkicach: reply --push, kiedy chcesz.\n'
       'Bez --push nic w Gmailu się nie zmienia. Flagi komendy: ./piosenkomat <komenda> --help';
 }

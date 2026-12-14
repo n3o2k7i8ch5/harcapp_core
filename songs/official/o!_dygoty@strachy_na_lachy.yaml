@@ -1,0 +1,147 @@
+id: o!_dygoty@strachy_na_lachy
+title: Dygoty
+hid_titles: []
+text_authors:
+  - Grabarz
+composers: []
+performers:
+  - Strachy na Lachy
+release_date: "2003-01-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VO-SV70pQeM
+add_pers:
+  - person:
+      name: Ćwik Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janberg7272@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Dygoty, dygo-dygoty
+    Dygoty, dygo-dygoty
+    Dygoty, dygo-dygoty
+    Dygoty, dygo-dygoty
+  chords: |-
+    e C
+    e C
+    e C
+    e C
+  shift: true
+parts:
+  - text: |-
+      Wieje na wieczór wiatr
+      Śmieje się skrycie
+      Na rozwidleniu dróg czekają na nas
+      Strzygi i topielice
+      Mam głowy zawroty daj mi jakiś znak
+      Mam głowy zawroty daj mi jakiś znak
+      Mam głowy zawroty daj mi jakiś znak
+      Daj mi jakiś znak
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam srebrny pierścień i nóż
+      Cień pada na twoją szyję
+      Już migotają mi ślepia dziś
+      Twoją krew wypije
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - text: |-
+      Jak mnie zapalisz, wtedy zapłonę
+      Jak mnie zapalisz, wtedy zapłonę
+      Co do sekundy o księżyca wschodzie
+      Ja będę gotów, ja będę godzien
+      Wtedy cuda staną się w mig
+      Mam głowy zawroty, daj mi jakiś znak
+      A wtedy cuda staną się w mig
+      Mam głowy zawroty, daj mi jakiś znak
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kalinowy sad
+      Dziad i czarodziej
+      Ranem rosa z drzew kropla po kropli
+      Kapie mu po brodzie
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - text: |-
+      Mam głowy zawroty, daj mi jakiś znak
+      Mam głowy zawroty, daj mi jakiś znak
+      Mam głowy zawroty, daj mi jakiś znak
+      Daj mi jakiś znak
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Usta mam czerwone jak krew
+      Rozbiegam się po polach
+      Maki spod sukienki
+      Masa cała napalona
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - text: |-
+      Jak mnie zapalisz, wtedy zapłonę
+      Jak mnie zapalisz, wtedy zapłonę
+      Chodzę po wodzie, zawracam łodzie
+      Ja jestem Cygan, złodziej na głodzie
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - text: |-
+      Usta pól są pełne krwi
+      Mam głowy zawroty, daj mi jakiś znak
+      A usta pól są pełne krwi
+      Mam głowy zawroty, daj mi jakiś znak
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - refren: 3

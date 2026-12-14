@@ -1,0 +1,79 @@
+id: o!_ramon_perez@bra_de_li
+title: Ramon Perez
+hid_titles: []
+text_authors:
+  - Joanna Wiśniewska
+composers:
+  - Traditional
+performers:
+  - Bra-De-Li
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9y9LiJoK6iI"
+add_pers:
+  - person:
+      name: Patrycja Dudzinska
+      rankHarc: ZhpHOd
+      rankInstr: null
+      druzyna: "88 Drużyna Wędrownicza \"Wierchy\""
+      srodowisko: null
+      comment: null
+    email_ref: dudzinska.patrycjaa@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: dudzinska.patrycjaa@gmail.com
+  contribution_date: "2026-08-26T11:49:47.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Ramon Perez, Ramon Perez, Ramon Perez
+    To łajba z Santa Fe
+    Ramon Perez, Ramon Perez, Ramon Perez
+    W powrotny płynie rejs
+  chords: |-
+    a G F
+    E
+    a G F
+    E
+  shift: true
+parts:
+  - text: |-
+      Wasz stary okręt łajba taka aż się serce rwie
+      Wszystkie panny oczy tracą szukając go we mgle
+      O Juanito po co łzy przybędą lada dzień
+      Pół nagie umęczone ciała oddadzą w ręce twe
+    chords: |-
+      a G
+      F E
+      a G
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Już wasze ręce ciągną szmaty widać was we mgle
+      Za wami groźne wyją skały i oceanu jęk
+      Przed wami usta zakochane portowych dziewek wdzięk
+      Już serce woła by powrócić do życia w Santa Fe
+    chords: |-
+      a G
+      F E
+      a G
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy sztormu dzikie fale ogarnie błędny rytm
+      Gdyby wezwać waszym krzykiem przebyte setki mil
+      Stanęły razem w korowodzie błękitnookie łby
+      Karnawał morski będzie szaleć a w pierwszej parze my
+    chords: |-
+      a G
+      F E
+      a G
+      F E
+    shift: false
+  - refren: 1

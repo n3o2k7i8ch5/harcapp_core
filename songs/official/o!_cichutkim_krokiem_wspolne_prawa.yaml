@@ -1,0 +1,99 @@
+id: o!_cichutkim_krokiem_wspolne_prawa
+title: Cichutkim krokiem (Wspólne prawa)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6Je8FCFBjqs"
+add_pers:
+  - person:
+      name: Marcin Sobkowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: m.sobkovicz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    To wspólne prawa łącza nas
+    Płomienie ognisk światło gwiazd
+    Oddechy wiatru ukrytego gdzieś wśród drzew
+    Wspomnienia przeminionych dni
+    Służba pełniona wedle sił
+    Więzy przyjaźni które wciąż hartuje czas
+  chords: |-
+    a
+    e
+    H7 e
+    a
+    e
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Cichutkim krokiem idzie noc
+      Mrokiem otacza ognia krąg
+      Zapachem ziemi wonią traw
+      Upaja się wieczorny wiatr
+    chords: |-
+      e H7 e
+      a H7 e
+      a e
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ognisko płonie sypie skry
+      Snuje się w dal błękitny dym
+      Płynie ku niebu rzewna pieśń
+      Gdzieś w kręgu ognia wódz nasz jest
+    chords: |-
+      e H7 e
+      a H7 e
+      a e
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Czuwaj druhu ciemna noc
+      Braterskim gestem splećmy krąg
+      Niech dreszczem iskier zadrży mrok
+      Czuwaj druhu ciemna noc
+    chords: |-
+      e H7 e
+      a H7 e
+      a e
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ognisko płonie sypie skry
+      Snuje się w dal błękitny dym
+      Płynie ku niebu rzewna pieśń
+      Gdzieś w kręgu ognia wódz nasz jest
+    chords: |-
+      e H7 e
+      a H7 e
+      a e
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ognisko płonie sypie skry
+      Snuje się w dal błękitny dym
+      Płynie ku niebu rzewna pieśń
+      Gdzieś w kręgu ognia wódz nasz jest
+    chords: |-
+      e H7 e
+      a H7 e
+      a e
+      H7 e
+    shift: false

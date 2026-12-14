@@ -1,0 +1,100 @@
+id: o!_zielony_namiot@igor_solecki&konrad_kalinowski
+title: Zielony namiot
+hid_titles: []
+text_authors:
+  - Igor Solecki
+  - Konrad Kalinowski
+composers:
+  - Igor Solecki
+  - Konrad Kalinowski
+performers:
+  - Igor Solecki
+  - Konrad Kalinowski
+release_date: "2025-08-26T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Igor Solecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mrk282665@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Zielony Namiot w obozie, dziś idealna noc
+    Więc na przud wciąż na przud po te proporce
+    Błażej w namiocie łapie mych ludzi
+  chords: |-
+    D G D A
+    D G D A
+    D G D A
+  shift: true
+parts:
+  - text: |-
+      W kadrówce naszej i w podobozie
+      Rozlega się krzyk zbiórka w szeregu
+      Znowu mistrz musztry Igor prowadzi
+      Kto dziś odpadnie a kto dziś wygra
+    chords: |-
+      D G D A
+      D G D A
+      D G D A
+      D G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      W stołówce naszej jest mało żarcia
+      Lecz mamy sposób bo mamy paczki
+      W paczkach jedzenie Dużo go mamy
+      Każdy ma paczke oprócz Igora
+    chords: |-
+      D G D A
+      D G D A
+      D G D A
+      D G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      W szym potoku jest zimną wodą
+      Lecz nasze morsy w niej morsują
+      Jest tam też tama która chamuje
+      Dzięki niej mamy dużo wody
+    chords: |-
+      D G D A
+      D G D A
+      D G D A
+      D G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Podczas wędrówce było pod górkę
+      A potem z górki i do sklepu
+      Były kajaki wszyscy w nich zmokli
+      A po kajakach wszyscy żygali
+    chords: |-
+      D G D A
+      D G D A
+      D G D A
+      D G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      W naszej drużynie jest zastęp Pionek
+      A w ich namiocie tworzą piosenkę
+      Która ma nazwę Zielony Namiot
+    chords: |-
+      D G D A
+      D G D A
+      D G D A
+    shift: false
+  - refren: 1

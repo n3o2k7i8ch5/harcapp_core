@@ -1,0 +1,78 @@
+id: o!_jelesnia_'90
+title: Jeleśnia '90
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Filip Świderek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    W góry pełne przygód
+    W góry niebezpieczne
+    W dzikie puszcze, lasy
+    Otchłanie bezkresne
+  chords: |-
+    C D
+    G h
+    C D
+    e
+  shift: true
+parts:
+  - text: |-
+      Gdy siedzę przy ognisku
+      Wspominam tamte czasy
+      Gdy razem z drużyną
+      Chodziłem w góry i lasy
+      Przez łąki i pola zielone
+      Przed siebie zielonym szlakiem
+      Nudziły mnie miejskie mury
+      I zawsze gnało mnie w góry
+    chords: |-
+      G h
+      C D
+      G h
+      C D
+      G h
+      C D
+      G h
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz mam już rodzinę
+      Na góry brak mi czasu
+      Lecz ciągle żyję nadzieją
+      Że wrócę w tamte czasy
+      W domu płaczą dzieci
+      Żona ciągle narzeka
+      A ja mam ochotę
+      Powrócić w tamte lasy
+    chords: |-
+      G h
+      C D
+      G h
+      C D
+      G h
+      C D
+      G h
+      C D
+    shift: false
+  - refren: 1

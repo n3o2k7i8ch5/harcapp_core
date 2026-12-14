@@ -1,0 +1,145 @@
+id: o!_opowiesc_zimowa
+title: Opowieść Zimowa
+hid_titles: []
+text_authors:
+  - Tomasz Budzyński
+composers: []
+performers:
+  - Armia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CyblGH-qsfA
+add_pers:
+  - person:
+      name: Pvnk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zwamiciul@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kostek.bula@gmail.com
+  contribution_date: "2025-09-28T19:28:09.019"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Ballady"
+  - "#Ludowe"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+
+
+    Czy ryby jeszcze drżą w oceanie
+    Czy wiatr się zrywa czy bije dzwon
+    Czy przyjdziesz znów daleko stąd
+    Czy będę jeszcze Twoim przyjacielem
+  chords: |-
+    e fis D
+    e fis D
+    C C D e
+    C C D e
+    C D e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Intro
+      E x12 G C
+    chords: |-
+      e G C
+      e G C
+    shift: false
+  - text: |-
+      Jest w lesie ptak na wieży dzwon
+      Jest w lesie ptak na wieży dzwon
+      Jak dotąd tylko ja
+      Jak dotąd tylko Ty
+      Jak warto żyć gdy serce drży
+      W zimową noc niech nie wie nic
+      Zły
+    chords: |-
+      e G C F H
+      e G C F H
+      e G C
+      e G C
+      e G C e G C
+      F
+      H
+    shift: false
+  - refren: 1
+  - text: |-
+      I skąd ten blask ten w dali ptak
+      Skąd w białej mgle zniszczony płaszcz
+      Nie mogę znieść
+      Nie mogę Ci nic powiedzieć
+      Pustynia śpi zabija świat
+      Pustynia śpi zabija świat
+      Jak cicho obok nas
+      Jak cicho tu i tam
+    chords: |-
+      C D e
+      C D e
+      C D e
+      C D e Fis F
+      e G C F H
+      e G C F H
+      e G C
+      e G C
+    shift: false
+  - text: |-
+      I niemy krzyk
+      Gdy serce drży
+      W zimową noc niech nie wie nic
+      Zły
+      Zły zły zły zły zły zły zły zły
+    chords: |-
+      e G C
+      e G C
+      F H
+      H
+      e fis D e fis D
+    shift: false
+  - refren: 1
+  - text: |-
+      I gdzie ten świat za którym się
+      Nie goni nawet i we śnie
+      Nie mogę Ci nic powiedzieć
+      Nie mogę Ci nic powiedzieć
+      Tyle co nic tyle co nic
+      W długą zimową noc
+    chords: |-
+      C D e G
+      C D e
+      e G C
+      e G C Fis5 F
+      e fis D
+      e fis D
+    shift: true
+  - text: |-
+      Uśmiech na dnie głupiec na chmurze
+      Uśmiech na dnie głupiec na chmurze
+      Trzy bajki jeszcze raz
+      Trzy bajki cały czas
+      Niech bestia śpi gdy serce drży
+      W zimową noc niech nie wie nic
+      Zły
+      Zły zły zły
+      Tyle co nic tyle co nic
+      W długą zimową noc
+    chords: |-
+      e G C F H
+      e G C F H
+      e G C
+      e G C
+      e G C
+      F H
+      H
+      e fis D
+      G Fis5 F
+      G Fis5 F
+    shift: false

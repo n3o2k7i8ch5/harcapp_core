@@ -1,0 +1,134 @@
+id: o!_hustawka
+title: Huśtawka
+hid_titles: []
+text_authors:
+  - Jacek Kleyff
+composers: []
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LDFo6vk5QUk
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      A czy przyroda kolebka
+      Myślała kiedyś dokładnie
+      Po co jej wielkie mamuty
+      Ani wygląda to ładnie
+      Ani z nich skóra na buty
+    chords: |-
+      D
+      A
+      h
+      G
+      A
+    shift: false
+  - text: |-
+      Nie ma co pytać koledzy
+      Robiła i tak jej wyszło
+      Nikt nie wymyślał specjalnie
+      Tego w czym żyć nam przyszło
+      Uprzedzam o tym lojalnie
+    chords: |-
+      D
+      A
+      h
+      G
+      A
+    shift: false
+  - text: |-
+      Jeden jest rytm, jeden rytm
+      Jeden jest wydech i wdech
+      Nasyć się równym oddechem
+      Nasyć się dzisiaj za trzech, bo
+      Raz tylko dany ten czas, i
+      Ani on twój ani czyj
+      Z czasem się wszystko ustoi więc
+      Żyj na huśtawce żyj
+    chords: |-
+      D
+      A
+      h
+      G A
+      D
+      A
+      h
+      G A
+    shift: true
+  - text: |-
+      Nie skacz tak zaraz na szyny
+      Jeszcze nie o tę grasz stawkę
+      W wesołym miasteczku dziewczyny
+      Chcą z tobą iść na huśtawkę
+      Lepiej ci będzie nimi
+    chords: |-
+      D
+      A
+      h
+      G
+      A
+    shift: false
+  - text: |-
+      Pachnie tak mocno siano
+      Kwiaty się gną od motyli
+      Jeździ słońce po niebie
+      Światło ucieka, ślad myli
+      Miasteczko czeka na ciebie
+    chords: |-
+      D
+      A
+      h
+      G
+      A
+    shift: false
+  - text: |-
+      Jeden jest rytm, jeden rytm
+      Jeden jest wydech i wdech
+      Nasyć się równym oddechem
+      Nasyć się dzisiaj za trzech, bo
+      Raz tylko dany ten czas, i
+      Ani on twój ani czyj
+      Z czasem się wszystko ustoi więc
+      Żyj na huśtawce żyj
+    chords: |-
+      D
+      A
+      h
+      G A
+      D
+      A
+      h
+      G A
+    shift: true
+  - text: |-
+      Jeden jest rytm, jeden rytm
+      Jeden jest węgiel i tlen
+      Zwykłą losu koleją
+      Praca posiłek i sen, i
+      Jeden przypada na dzień
+      Świt jeden, jeden zmrok
+      Pierwsi się łudzą nadzieją
+      A drudzy równają krok
+    chords: |-
+      D
+      A
+      h
+      G A
+      D
+      A
+      h
+      G A
+    shift: false

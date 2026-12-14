@@ -1,0 +1,155 @@
+id: o!_pochwala_wojny@jacek_kowalski
+title: Pochwała wojny
+hid_titles: []
+text_authors:
+  - Bertran de Born
+composers: []
+performers:
+  - Jacek Kowalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-m4Kvw2FKzo"
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Uwielbiam Wielkanocny czas
+      Gdy szary zielenieje las
+      Wesoły czas, gdy kwitnie kwiat
+      A w lesie się odzywa ptak
+      I las mu odpowiada
+      Na polach zaś namiotów rząd
+      Proporce, co się złotem skrzą
+      I radość mi to sprawia
+      Kiedy rycerstwo dzierży broń
+      I rży pod panem świetny koń
+    chords: |-
+      D5
+      D5
+      G5
+      G5 A5 G5 Fis5 E5
+      G5 A5 G5 Fis5 E5
+      E5
+      E5
+      G5 A5 G5 Fis5 E5
+      E5 G5 A5 E5
+      E5 G5 A5 E5
+    shift: false
+  - text: |-
+      Uwielbiam kiedy jazdy zwał
+      Po chamskich karkach leci w cwał
+      Spod kopyt tryska taki syn
+      Dalej ich prać i gnać i w dym
+      To lubię i to śpiewam
+      Lub gdy się zamek broni sam
+      I wióry z mostu, drzazgi z bram
+      A mury tłum zalewa
+      Do muru przez szalony szturm
+      Na murze krew i pada mur
+    chords: |-
+      D5
+      D5
+      G5
+      G5 A5 G5 Fis5 E5
+      G5 A5 G5 Fis5 E5
+      E5
+      E5
+      G5 A5 G5 Fis5 E5
+      E5 G5 A5 E5
+      E5 G5 A5 E5
+    shift: false
+  - text: |-
+      Uwielbiam kiedy hardy pan
+      Na wrogie szyki leci sam
+      Koń parska, rycerz tnie za dwóch
+      W drużynie dziarski rośnie duch
+      Bo przykład to nie lada
+      Rycerzem się zaczyna być
+      Gdy można rąbać, kłuć i bić
+      Co wielką radość sprawia
+      A kto się boi ten i sam
+      Jest prostak, tchórz i zwykły cham
+    chords: |-
+      D5
+      D5
+      G5
+      G5 A5 G5 Fis5 E5
+      G5 A5 G5 Fis5 E5
+      E5
+      E5
+      G5 A5 G5 Fis5 E5
+      E5 G5 A5 E5
+      E5 G5 A5 E5
+    shift: false
+  - text: |-
+      Hełm się rozrywa, oczy w słup
+      Tarcza rozdarta, leci trup
+      Uwielbiam, tak to musi być
+      Rycerzy tłum chce prać i bić
+      I wielką radość czują
+      Gdy trupa wlecze ranny koń
+      A oni nie żałują go
+      I jeszcze go tratują
+      Bo lepiej zginąć zamiast żyć
+      I podłym niewolnikiem być
+    chords: |-
+      D5
+      D5
+      G5
+      G5 A5 G5 Fis5 E5
+      G5 A5 G5 Fis5 E5
+      E5
+      E5
+      G5 A5 G5 Fis5 E5
+      E5 G5 A5 E5
+      E5 G5 A5 E5
+    shift: false
+  - text: |-
+      Ach mówię wam, nie znaczy nic
+      Kochać czy jeść czy spać czy pić
+      Kiedy usłyszę bij! Hura!
+      Ze stron obydwu broń już gra
+      W lesie się z koni zsiada
+      Potem Ratunku, Boże mój!
+      We fosie grzęźnie straszny bój
+      Gdzie z dużym mały pada
+      Po boju w trupach sztorcem tkwią
+      Proporce umazane krwią
+    chords: |-
+      D5
+      D5
+      G5
+      G5 A5 G5 Fis5 E5
+      G5 A5 G5 Fis5 E5
+      E5
+      E5
+      G5 A5 G5 Fis5 E5
+      E5 G5 A5 E5
+      E5 G5 A5 E5
+    shift: false
+  - text: |-
+      Rycerze oto zdanie me
+      - Zastawcie zamki, miasta, wsie
+      I bijcie się to moja rada
+      Walczcie to moja rada
+      Bijcie się to moja rada
+    chords: |-
+      D5
+      D5
+      D5
+      D5
+      D5
+    shift: false

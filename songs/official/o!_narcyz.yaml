@@ -1,0 +1,94 @@
+id: o!_narcyz
+title: Narcyz
+hid_titles: []
+text_authors:
+  - Adam Konkol
+composers:
+  - Adam Konkol
+performers:
+  - Łzy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Xz_TGLt7vXU
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Niech dziś mój pocałunek na ustach innej gości
+    Byś mogła się przekonać jak ona Ci zazdrości
+    Niech moje słodkie ręce dziś pieszczą innej ciało
+    Byś mogła się przekonać jak krzyczy, Mało! Mało!
+    Niech dziś mój pocałunek na ustach innej gości
+    Byś mogła się przekonać jak ona Ci zazdrości
+    Niech moje słodkie ręce dziś pieszczą innej ciało
+    Byś mogła się przekonać jak krzyczy, Mało! Mało!
+  chords: |-
+    C G
+    a F
+    C G
+    a F
+    C G
+    a F
+    C G
+    a F
+  shift: true
+parts:
+  - text: |-
+      To ja, Narcyz się nazywam
+      Przepraszam i dziękuję, ja tych słów nie używam
+      Jestem piękny i uroczy
+      Popatrzcie w moje oczy
+      Jestem przecież najpiękniejszy
+      A na pewno najskromniejszy
+    chords: |-
+      C G a F
+      C G a F
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - text: |-
+      To ja, Narcyz się nazywam
+      Powodzenia oraz proszę, ja tych słów nie używam
+      Jestem śliczny jak kwiatuszek
+      Który wabi setki muszek
+      Niepotrzebne mi podboje
+      Aby wszystkie były moje
+    chords: |-
+      C G a F
+      C G a F
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - refren: 1
+  - text: |-
+      To ja, Narcyz się nazywam
+      Przepraszam i dziękuję, ja tych słów nie używam
+      Jestem piękny i uroczy
+      Popatrzcie w moje oczy
+      Jestem przecież najpiękniejszy
+      A na pewno najskromniejszy
+    chords: |-
+      C G a F
+      C G a F
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - refren: 2

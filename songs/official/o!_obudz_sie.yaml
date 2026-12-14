@@ -1,0 +1,125 @@
+id: o!_obudz_sie
+title: Obudź się
+hid_titles: []
+text_authors:
+  - Krzysztof Jaryczewski
+composers: []
+performers:
+  - Oddział Zamknięty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: b7l6ksWZi-8
+add_pers: []
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Moi przyjaciele mówią mi
+    Bracie, co ci jest?
+    Nie żałuj nic wyobraź sobie
+    Że to był tylko sen
+    Obudź się i z nami chodź
+    Skończyła się już noc
+  chords: |-
+    F a
+    D
+    F a
+    D
+    F a
+    D
+  shift: true
+parts:
+  - text: |-
+      Przyjaciel mój wyjeżdżał
+      Mówi do mnie: masz tu klucze
+      Przez ten czas, jak mnie nie będzie
+      Możesz mieszkać z nią, u mnie
+    chords: |-
+      G
+      D C e
+      F
+      D C D
+    shift: false
+  - text: |-
+      Wyjechał i nie było go
+      Przez tydzień, może dłużej
+      Nie zamieniłbym tych paru dni
+      Za żaden skarb, za nic
+    chords: |-
+      G
+      D C e
+      F
+      D C D
+    shift: false
+  - text: |-
+      W trasy brałem ją
+      Koncerty, później cichy hotel
+      Obiad w mlecznym barze
+      Spacer po bulwarze z nią, razem
+    chords: |-
+      G
+      D C e
+      F
+      D C D
+    shift: false
+  - text: |-
+      Autokar czeka, wiosło kładę
+      Siadam w miękki fotel
+      To były najpiękniejsze chwile
+      Nie zapomnę ich, nigdy
+    chords: |-
+      G
+      D C e
+      F
+      D C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gorący piasek parzy
+      Oprócz nas na plaży pusto
+      Zwariowana kąpiel w morzu
+      Do utraty sił
+    chords: |-
+      G
+      D C e
+      F
+      D C D
+    shift: false
+  - text: |-
+      Wieczory pełne marzeń
+      Przeżytych wcześniej wrażeń mnóstwo
+      Nie zamieniłbym tych paru dni
+      Za żaden skarb, za nic
+    chords: |-
+      G
+      D C e
+      F
+      D C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Była przy mnie, nie myślałem
+      O kłopotach wcale
+      To były najpiękniejsze chwile
+      Nie zapomnę ich, nigdy
+    chords: |-
+      G
+      D C e
+      F
+      D C D
+    shift: false
+  - text: |-
+      Teraz trochę więcej piję
+      Trochę więcej palę
+      O, tak. To były najpiękniejsze chwile
+      Nie zapomnę ich, nigdy
+    chords: |-
+      G
+      D C e
+      F
+      D C D
+    shift: false
+  - refren: 1

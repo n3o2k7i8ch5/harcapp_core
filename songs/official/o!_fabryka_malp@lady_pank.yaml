@@ -1,0 +1,82 @@
+id: o!_fabryka_malp@lady_pank
+title: Fabryka małp
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Lady Pank
+release_date: "1983-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: sAMSa5wF0-M
+add_pers:
+  - email_ref: zuzubiala08@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Fabryka małp, fabryka psów
+    Rezerwat dzikich stworzeń
+    Zajadłych tak, że nawet Bóg
+    I Bóg im nie pomoże
+  chords: |-
+    G D e
+    C D
+    G D e
+    C D
+  shift: true
+parts:
+  - text: |-
+      Ktoś łapie mnie i zaciska palce
+      Na gardle tak, że aż tracę dech
+      Zabijam go, po morderczej walce
+      Budzę się i gdzie, już jestem wiem
+    chords: |-
+      G D h C D
+      G D h C D
+      G D h C D
+      G D h C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Miliony głów, łap w pazury zbrojnych
+      Gotowych do walk o byle co
+      Dokoła wre stan totalnej wojny
+      Zabijać się to jedyny sport
+    chords: |-
+      G D h C D
+      G D h C D
+      G D h C D
+      G D h C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pomoże
+      Nie pomoże
+
+      Gdzie spojrzę dookoła dżungla
+      Gdzie spojrzę dookoła dżungla
+      Dżungla, dżungla
+    chords: |-
+      D
+      D
+
+      G e
+      G e
+      D
+    shift: true
+  - text: |-
+      Otwieram drzwi i znów dzień jak co dzień
+      Donośmy huk stu i więcej dział
+      Coś dzieje się wciąż na Bliskim Wchodzie
+      Za progiem znów mój normalny świat
+    chords: |-
+      G D h C D
+      G D h C D
+      G D h C D
+      G D h C D
+    shift: false
+  - refren: 2

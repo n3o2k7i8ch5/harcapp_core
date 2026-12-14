@@ -1,0 +1,91 @@
+id: o!_co_ty_tutaj_robisz
+title: Co ty tutaj robisz
+hid_titles: []
+text_authors:
+  - Jakub Sienkiewicz
+composers: []
+performers:
+  - Elektryczne Gitary
+release_date: "1997-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "5-GFHbkd6Vs"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Już każdy powiedział to co wiedział
+    Trzy razy wysłuchał dobrze mnie
+    Wszyscy zgadzają się ze sobą
+    A będzie nadal tak jak jest
+  chords: |-
+    d F G
+    d F G
+    C e
+    F G
+  shift: true
+parts:
+  - text: |-
+      I co ja robię tu (u-u, co ty tutaj robisz)
+      Dwanaście ciężkich szczerozłotych koron moją głowę zdobi
+      Jest tyle różnych dróg (u-u, co ty tutaj robisz)
+      Kolejny piękny marmurowy pomnik koło domu stoi
+    chords: |-
+      C G
+      F C G
+      C G
+      F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      I co ja robię tu (u-u, co ty tutaj robisz)
+      Są takie rzeczy że nikt nie zaprzeczy
+      Po co tu się głowić?
+      Z daleka słychać szum (u-u, co ty tutaj robisz)
+      Dla wielkich oraz osłów, by się rzucić z mostu
+      No i łowić
+    chords: |-
+      C G
+      F C
+      G
+      C G
+      F C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      I co ja robię tu (u-u, co ty tutaj robisz)
+      Mieć te przestrzenie na jedno skinienie wiele wynagrodzi
+      Nie trzeba tęgich głów (u-u, co ty tutaj robisz)
+      Takie okazje bale i lokale chcą bym się narodził
+    chords: |-
+      C G
+      F C G
+      C G
+      F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      I co ja robię tu (u-u, co ty tutaj robisz)
+      Dwanaście ciężkich szczerozłotych koron moją głowę zdobi
+      Jest tyle różnych dróg (u-u, co ty tutaj robisz)
+      Kolejny piękny marmurowy pomnik koło domu stoi
+    chords: |-
+      C G
+      F C G
+      C G
+      F C G
+    shift: false
+  - refren: 1

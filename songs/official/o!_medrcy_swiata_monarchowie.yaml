@@ -1,0 +1,102 @@
+id: o!_medrcy_swiata_monarchowie
+title: Mędrcy świata, monarchowie
+hid_titles: []
+text_authors:
+  - Stefan Bortkiewicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FxVnTj9QYcE
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+parts:
+  - text: |-
+      Mędrcy świata, monarchowie
+      Gdzie spiesznie dążycie?
+      Powiedzcie nam trzej królowie
+      Chcecie widzieć Dziecię?
+      Ono w żłobie nie ma tronu
+      I berła nie dzierży
+      A proroctwo Jego zgonu
+      Już się w świecie szerzy
+    chords: |-
+      C F C
+      G7 C
+      C F G7
+      C G7 C
+      G7 C
+      G7 C G7
+      C F G7
+      C G7 C
+    shift: false
+  - text: |-
+      Mędrcy świata, złość okrutna
+      Dziecię prześladuje
+      Wieść to straszna, wieść to smutna
+      Herod spisek knuje
+      Nic monarchów nie odstrasza
+      Ku Betlejem spieszą
+      Gwiazda Zbawcę im ogłasza
+      Nadzieją się cieszą
+    chords: |-
+      C F C
+      G7 C
+      C F G7
+      C G7 C
+      G7 C
+      G7 C G7
+      C F G7
+      C G7 C
+    shift: false
+  - text: |-
+      Przed Maryją stoją społem
+      Niosą Panu dary
+      Przed Jezusem biją czołem
+      Składają ofiary
+      Trzykroć szczęśliwi królowie
+      Któż wam nie zazdrości?
+      Cóż my damy, kto nam powie
+      Pałając z miłości
+    chords: |-
+      C F C
+      G7 C
+      C F G7
+      C G7 C
+      G7 C
+      G7 C G7
+      C F G7
+      C G7 C
+    shift: false
+  - text: |-
+      Tak, jak każą nam kapłani
+      Damy dar troisty
+      Modły, pracę niosąc w dani
+      I żar serca czysty
+      To kadzidło, mirrę, złoto
+      Niesiem, Jezu szczerze
+      Co dajemy Ci z ochotą
+      Od nas przyjm w ofierze
+    chords: |-
+      C F C
+      G7 C
+      C F G7
+      C G7 C
+      G7 C
+      G7 C G7
+      C F G7
+      C G7 C
+    shift: false

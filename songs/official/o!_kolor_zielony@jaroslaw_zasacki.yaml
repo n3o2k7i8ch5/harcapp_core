@@ -1,0 +1,97 @@
+id: o!_kolor_zielony@jaroslaw_zasacki
+title: Kolor zielony
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Jarosław Zasacki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uPGlyahjmnQ
+add_pers:
+  - person:
+      name: odkr. Kacper Oroń (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacperoron28@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Mój ulubiony kolor zielony
+    Ogień pachnący sosnowym drzewem
+    I te wędrówki we wszystkie strony
+    Spacery pod gołym niebem
+  chords: |-
+    d G C a
+    d G C a
+    d G C a
+    d G C a
+  shift: true
+parts:
+  - text: |-
+      Można swe życie wieść rozmaicie
+      Stojąc na przykład przy budce z piwem
+      Ale mieć można ciekawsze życie
+      Myśmy wybrali szczęśliwe
+    chords: |-
+      d G C a
+      d G C a
+      d G C a
+      d G C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc chciałbym zawsze chłopcem być małym
+      Znocnych podchodów wracać nad ranem
+      Żeby na zawsze z nami zostały
+      Te chwile nie zapomniane
+    chords: |-
+      d G C a
+      d G C a
+      d G C a
+      d G C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Żachniesz się kiedyś, że to dziecinne
+      Albo, że z krótkich wyrosłeś spodni
+      Ale czasami myśli masz inne
+      I wtedy sobie przypomnisz
+    chords: |-
+      d G C a
+      d G C a
+      d G C a
+      d G C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc chciałbym zawsze chłopcem być małym
+      Z harcerskim krzyżem jak z talizmanem
+      Żeby na zawsze z nami zostały
+      Te chwile nie zapomniane
+    chords: |-
+      d G C a
+      d G C a
+      d G C a
+      d G C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Można swe życie wieść rozmaicie
+      Stojąc na przykład przy budce z piwem
+      Ale mieć można ciekawsze życie
+      Myśmy wybrali szczęśliwe
+    chords: |-
+      d G C a
+      d G C a
+      d G C a
+      d G C a
+    shift: false
+  - refren: 1

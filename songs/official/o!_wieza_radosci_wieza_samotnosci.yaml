@@ -1,0 +1,63 @@
+id: o!_wieza_radosci_wieza_samotnosci
+title: Wieża radości, wieża samotności
+hid_titles: []
+text_authors:
+  - Jarosław Kisiński
+composers: []
+performers:
+  - Sztywny pal Azji
+release_date: "1987-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: NYHZwPT0f80
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Stawiam świat na głowie, do góry nogami
+    Na odwrót i wspak, bawię się słowami
+    Na białym, czarnym kreślę jakieś plamy
+    Jutro będę duży, dzisiaj jestem mały
+  chords: |-
+    e a
+    e a
+    e a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Mieszkam w wysokiej wieży otoczonej fosą
+      Mam parasol, który chroni mnie przed nocą
+      Oddycham głęboko, stawiam piedestały
+      Jutro będę duży, dzisiaj jestem mały
+    chords: |-
+      a C F G
+      a C F G
+      a C F G
+      a C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Mieszkam w wysokiej wieży, ona mnie obroni
+      Nie walczę już z nikim, nie walczę już o nic
+      Palą się na stosie moje ideały
+      Jutro będę duży, dzisiaj jestem mały
+    chords: |-
+      a C F G
+      a C F G
+      a C F G
+      a C F G
+    shift: false
+  - refren: 1

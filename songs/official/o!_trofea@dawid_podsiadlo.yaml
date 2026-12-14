@@ -1,0 +1,123 @@
+id: o!_trofea@dawid_podsiadlo
+title: Trofea
+hid_titles: []
+text_authors:
+  - Dawid Podsiadło
+composers:
+  - Dawid Podsiadło
+  - Bartosz Dziedzic
+performers:
+  - Dawid Podsiadło
+release_date: "2018-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ZW9L4mlqnnk
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:47:40.144"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Staję się potworem, bo wtedy czuję, że
+    Choć jestem, tak naprawdę nie ma mnie
+    To dzięki temu mogę na stary rower wsiąść
+    Zamieszkać w kamienicy, nie myć rąk
+  chords: |-
+    C d a G
+    C d a
+    C d a G
+    C d a
+  shift: true
+parts:
+  - text: |-
+      Muza muzą a w pokoju sam
+      Moim kumplem nieustanny stres
+      Na odbite palmy przyszedł czas
+      Mam sodowej wody pełny zlew
+    chords: |-
+      F a
+      e G
+      F a
+      e G
+    shift: false
+  - text: |-
+      Nie robię zdjęcia, nie podpiszę tobie płyt
+      Nie mogę zmieścić historii waszych żyć
+      Gdy pojadę windą, będę śledził ślady stóp
+      Słowem uznania wytrę lewy kącik ust
+    chords: |-
+      a G
+      e G
+      a G
+      e G
+    shift: false
+  - text: |-
+      Skrzynka pełna, nie wysyłaj nic
+      Powoli tracę głos
+      Jeszcze kilka przyjemnych płyt
+      Wyjadę w końcu stąd
+    chords: |-
+      F C G
+      e a
+      F e a
+      d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Codziennie słyszę Znów coś wygrałeś
+      Zaraz braknie miejsca na kolejny diament
+      Tak psujesz mnie
+      Psujesz mnie
+    chords: |-
+      d e
+      d e
+      d e
+      d e
+    shift: false
+  - text: |-
+      Anonimu smak poczuję, gdy
+      Za granicę zrobię drobny skok
+      Jakoś dziwnie tęskno wtedy mi
+      Kiedy przezroczysty stawiam krok
+    chords: |-
+      a
+      e G
+      F a
+      e G
+    shift: false
+  - text: |-
+      W kraju nad Wisłą
+      Każdy mówi mi na ty
+      A moje nazwisko
+      To czytany głośno szyld
+    chords: |-
+      a
+      G
+      e
+      G
+    shift: false
+  - text: |-
+      Skrzynka pełna, nie wysyłaj nic
+      Powoli tracę głos
+      Jeszcze kilka przyjemnych płyt
+      Wyjadę w końcu stąd
+    chords: |-
+      F C G
+      e a
+      F e a
+      d E
+    shift: false
+  - refren: 1

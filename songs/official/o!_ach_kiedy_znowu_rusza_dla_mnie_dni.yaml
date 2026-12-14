@@ -1,0 +1,87 @@
+id: o!_ach_kiedy_znowu_rusza_dla_mnie_dni
+title: Ach, kiedy znowu ruszą dla mnie dni
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Kzfw9qEepG0
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    Ach, kiedy znowu ruszą dla mnie dni?
+    Noce i dni i pory roku
+    Krążyć zaczną znów
+    Jak obieg krwi
+    Lato, jesień, zima, wiosna
+    Do Boliwii droga prosta
+    Wiosna, lato, jesień, zima
+    Nic mi się nie przypomina
+  chords: |-
+    Fis G0
+    h G
+    D C G
+    D
+    Fis G0
+    h G
+    D C G
+    D A7
+  shift: true
+parts:
+  - text: |-
+      Minęło wiele miesięcy
+      Ale mnie nic nie minęło
+      Czas dla mnie w miejscu przystanął
+      Takie jest, chłopcy, takie jest piekło
+      Na odgłos kroków po schodach
+      Serce wciąż skacze do gardła
+      Że może jednak to ona
+      Ona - to: piękna moja zagłada
+    chords: |-
+      D e
+      G D
+      D e
+      G A D
+      D e
+      G D
+      D e
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ni żyć już można, ni umrzeć
+      Wypłakane łzy doszczętnie
+      Oddycham ledwie i z bólem
+      Kością mi w gardle staje powietrze
+      Czy tak już będzie i będzie
+      Boże mój, Boże, mój Boże
+      Zawsze i wszędzie w obłędzie
+      Boże mój, wbiłeś we mnie wszystkie noże
+    chords: |-
+      D e
+      G D
+      D e
+      G A D
+      D e
+      G D
+      D e
+      G A D
+    shift: false
+  - refren: 1

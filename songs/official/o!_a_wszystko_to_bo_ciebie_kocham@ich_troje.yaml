@@ -1,0 +1,122 @@
+id: o!_a_wszystko_to_bo_ciebie_kocham@ich_troje
+title: A wszystko to bo ciebie kocham
+hid_titles: []
+text_authors:
+  - Michał Wiśniewski
+composers:
+  - Andreas Frege
+performers:
+  - Ich Troje
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "869mcrMEysE"
+add_pers:
+  - person:
+      name: Kacper Kroschel
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kroschelkacper@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kroschelkacper@gmail.com
+  contribution_date: "2025-12-23T23:33:20.250"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    A wszystko to, bo ciebie kocham!
+    I nie wiem jak bez Ciebie mógłbym żyć
+    Chodź! pokażę ci czym moja miłość jest
+    Dla ciebie zabije się!
+  chords: |-
+    G C E a G
+    C G
+    C E a F
+    C G C G
+  shift: true
+parts:
+  - text: |-
+      Czy wiesz malutka może jak ciebie mi brak?
+      Czy czujesz to co ja, gdy jestem sam?
+      Jestem opętany jak w niewoli pies
+      Kto jest temu winien, wiesz?
+
+      Nie ma takich prostych słów
+      Co oddadzą to co boli mnie
+      Przeczucie mam, że jednak spyta ktoś
+      Czy ta bajka się nie skończy źle?
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+
+      a F
+      G E
+      a F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      To tylko zazdrość zżera mnie
+      Zawsze wtedy kiedy obok ciebie nie ma mnie
+      Raz jestem doktor Jekyll, raz Mr. Hyde
+      Transformacja trwa - nie zatrzymam jej!
+
+      Oko w oko stań. Co za twarz!
+      No powiedz ... Boisz się
+      Za późno już, zwalam stąd
+      Będzie lepiej jak zapomnisz mnie!
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+
+      a F
+      G E
+      a F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zdarza mi się być na haju, wiesz jak jest
+      Dziwne wizje wchodzą, nie pożądasz mnie
+      Pragniesz kogoś bardziej, żegnaj więc
+      Nie chcesz nic tłumaczyć, no to odwal się!
+
+      Ochoty nie mam słuchać i stać
+      Na milczenie nie stać mnie
+      Przechodzi nas oboje zimny dreszcz
+      Czy ta bajka się nie skończy źle?
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+
+      a F
+      G E
+      a F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Oko w oko stań. Co za twarz!
+      No powiedz ... Boisz się
+      Za późno już, zwalam stąd
+      Będzie lepiej jak zapomnisz mnie!
+    chords: |-
+      a F
+      G E
+      a F
+      G
+    shift: false
+  - refren: 1

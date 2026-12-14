@@ -1,0 +1,97 @@
+id: o!_wolnosc__te_deum@marek_balata
+title: Wolność - Te Deum
+hid_titles: []
+text_authors:
+  - Roman Kołakowski
+composers: []
+performers:
+  - Marek Bałata
+release_date: "2018-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Cp54Dokf8ac
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Religijne"
+parts:
+  - text: |-
+      Za tę wolność, którą w Polsce
+      Z łaskawości Twojej mamy
+      Tobie, Boże, dziękujemy
+      Ciebie, Boga, wysławiamy
+    chords: |-
+      c f6 G c
+      c Dis F B
+      Dis g c f g
+      c g c B Dis
+    shift: false
+  - text: |-
+      Za tę wolność i za pokój
+      Którym cieszyć się możemy
+      Ciebie, Boga, wysławiamy
+      Tobie, Boże, dziękujemy
+    chords: |-
+      c f6 G c
+      c Dis F B
+      Dis g c f g
+      c g c B Dis
+    shift: false
+  - text: |-
+      Za tę wolność, którą czasem
+      Trudnym losem nazywamy
+      Tobie, Boże, dziękujemy
+      Ciebie, Boga, wysławiamy
+    chords: |-
+      c f6 G c
+      c Dis F B
+      Dis g c f g
+      c g c B Dis
+    shift: false
+  - text: |-
+      Za tę wolność i za szanse
+      Które co dzień marnujemy
+      Ciebie, Boga, wysławiamy
+      Tobie, Boże, dziękujemy
+    chords: |-
+      c f6 G c
+      c Dis F B
+      Dis g c f g
+      c g c B Dis
+    shift: false
+  - text: |-
+      Za tę wolność, której bronić
+      Aż do śmierci przysięgamy
+      Tobie, Boże, dziękujemy
+      Ciebie, Boga, wysławiamy
+    chords: |-
+      c f6 G c
+      c Dis F B
+      Dis g c f g
+      c g c B Dis
+    shift: false
+  - text: |-
+      Za tę wolność wymarzoną
+      Której sprostać nie umiemy
+      Ciebie, Boga, wysławiamy
+      Tobie, Boże, dziękujemy
+    chords: |-
+      c f6 G c
+      c Dis F B
+      Dis g c f g
+      c g c B Dis
+    shift: false
+  - text: |-
+      Za tę wolność, którą z troską
+      Twej opiece powierzamy
+      Tobie, Boże, dziękujemy
+      Ciebie, Boga, wysławiamy
+    chords: |-
+      c f6 G c
+      c Dis F B
+      Dis g c f g
+      c g c B Dis
+    shift: false

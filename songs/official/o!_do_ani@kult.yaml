@@ -1,0 +1,108 @@
+id: o!_do_ani@kult
+title: Do Ani
+hid_titles: []
+text_authors:
+  - Kazik Staszewski
+composers: []
+performers:
+  - Kult
+release_date: "1986-09-04T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: VNAmqtRmp28
+add_pers:
+  - person:
+      name: Aśka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: joanna.karczewska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Tak bardzo, bardzo kocham Cię
+    Tak bardzo potrzebuję Cię
+    Tak bardzo, bardzo kocham Cię
+    Tak bardzo potrzebuję Cię
+  chords: |-
+    a C
+    G D
+    a C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Czekam trzeci dzień, patrzę na drzwi
+      Czy przyjdzie ktoś od Ciebie, czy przyjdziesz Ty
+      Czy wiesz, że Twoje oczy spalają mnie jak ogień
+      Gdy patrzę w Twoje oczy zaczyna się dzień
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+    shift: false
+  - refren: 2
+  - text: |-
+      Ja czekam czwarty dzień, patrzę na drzwi
+      Czy przyjdzie ktoś od Ciebie, czy przyjdziesz Ty
+      Czy wiesz, że gdy odjeżdżam, umieram dziewięć razy
+      Umieram stojąc w oknie na korytarzu
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja czekam trzeci dzień, patrzę na drzwi
+      Czy przyjdzie ktoś od Ciebie, czy przyjdziesz Ty
+      Czy wiesz, że Twoje oczy spalają mnie jak ogień
+      Gdy patrzę w Twoje oczy zaczyna się dzień
+      Ja czekam czwarty dzień, patrzę na drzwi
+      Czy przyjdzie ktoś od Ciebie, czy przyjdziesz Ty
+      Czy wiesz, że gdy odjeżdżam, umieram dziewięć razy
+      Umieram stojąc w okno na korytarzu
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+      a C
+      G D
+      a C
+      G D
+    shift: false
+  - refren: 1
+  - text: To przecież wiesz!
+    chords: a
+    shift: false
+  - text: |-
+      Czekam trzeci dzień, patrzę na drzwi
+      Czy przyjdzie ktoś od Ciebie, czy przyjdziesz Ty
+      Czy wiesz, że Twoje oczy spalają mnie jak ogień
+      Gdy patrzę w Twoje oczy zaczyna się dzień
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+    shift: false
+  - text: |-
+      Czekam trzeci dzień, patrzę na drzwi
+      Czy przyjdzie ktoś od Ciebie, czy przyjdziesz Ty
+      Czy wiesz, że Twoje oczy spalają mnie jak ogień
+      Gdy patrzę w Twoje oczy zaczyna się dzień
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+    shift: false

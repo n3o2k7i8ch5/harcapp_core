@@ -1,0 +1,156 @@
+id: o!_gdzie_ten_ktory_powie_mi@brathanki
+title: Gdzie ten, który powie mi
+hid_titles: []
+text_authors:
+  - Zbigniew Książek
+composers:
+  - Brathanki
+performers:
+  - Brathanki
+release_date: "2000-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ClMjWj-y5Io
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Gdzie ten, który powie mi
+    Że do końca swoich dni
+    Że do ostatniego tchu
+    Będę całym życiem mu
+    Gdzie ten, który powie mi
+    Że do końca swoich dni
+    Że do ostatniego tchu
+    Będę całym życiem mu
+  chords: |-
+    Dis
+    B
+    c
+    Dis D
+    Dis
+    B
+    c
+    Dis D
+  shift: true
+parts:
+  - text: |-
+      Gdzież ten, co go czekam tak
+      Że mi tchu aż w piersiach brak
+      Gdzież ten, co obieca mi
+      Miłość do ostatnich dni
+      Gdzież ten, co go czekam tak
+      Że mi tchu aż w piersiach brak
+      Gdzież ten, co obieca mi
+      Miłość do ostatnich dni
+    chords: |-
+      g
+      Dis
+      g
+      Dis D
+      g
+      Dis
+      g
+      g F
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak jak tratwę morski prąd
+      Niesie tam, gdzie suchy ląd
+      Tak ja chcę tą tratwą być
+      By nareszcie zacząć żyć
+      Pragnę tak jak polny mak
+      Co mu pól w wazonie brak
+      Nie chcę więcej makiem być
+      Chcę nareszcie zacząć żyć
+    chords: |-
+      g
+      Dis
+      g
+      Dis D
+      g
+      Dis
+      g
+      g F
+    shift: false
+  - text: |-
+      Gdzie ten, który powie Ci
+      Że do końca Twoich dni
+      Że do ostatniego tchu
+      Będziesz całym życiem mu
+      Gdzie ten, który powie mi
+      Że do końca swoich dni
+      Że do ostatniego tchu
+      Będę całym życiem mu
+    chords: |-
+      Dis
+      B
+      c
+      Dis D
+      Dis
+      B
+      c
+      Dis D
+    shift: false
+  - text: |-
+      Bez kochania ginę tak
+      Jak zamknięty w klatce ptak
+      Nie chcę więcej ptakiem być
+      Chcę nareszcie zacząć żyć
+    chords: |-
+      a
+      F
+      a
+      F E
+    shift: false
+  - text: |-
+      Gdzie ten, który powie mi
+      Że do końca swoich dni
+      Że do ostatniego tchu
+      Będę całym życiem mu
+      Gdzie ten, który powie mi
+      Że do końca swoich dni
+      Że do ostatniego tchu
+      Będę całym życiem mu
+    chords: |-
+      F
+      C
+      d
+      F E
+      F
+      C
+      d
+      F E
+    shift: false
+  - text: |-
+      Gdzie ten, który powie mi
+      Że do końca swoich dni
+      Że do ostatniego tchu
+      Będę całym życiem mu
+      Gdzie ten, który powie mi
+      Że do końca swoich dni
+      Że do ostatniego tchu
+      Będę całym życiem mu
+    chords: |-
+      F
+      C
+      d
+      F E
+      F
+      C
+      d
+      F E
+    shift: false

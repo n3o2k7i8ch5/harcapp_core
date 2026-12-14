@@ -1,0 +1,100 @@
+id: o!_papierowy_ksiezyc@halina_frackowiak
+title: Papierowy księżyc
+hid_titles: []
+text_authors:
+  - Janusz Kondratowicz
+composers:
+  - Jarosław Kukulski
+performers:
+  - Halina Frąckowiak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rlkzBab-wjA
+add_pers:
+  - person:
+      name: Zuzanna Grzesiak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gzuzia415@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Papierowy księżyc z nieba spadł
+    Skończył się video film
+    Może to był romans, może żart
+    Dziś nie obchodzi mnie to
+    Dziś już nie martwię się tym
+
+    Papierowy księżyc z nieba spadł
+    Umarł król, niech żyje król
+    Znów taksówką sama jadę w świat
+    W którym nie liczy się nic
+    Prócz paru szaleństw i bzdur
+  chords: |-
+    C G a
+    C G C
+    C G a
+    a G a
+    F G a
+
+    C G a
+    C G C
+    C G a
+    a G a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Nie, nie będę w San Francisco
+      To nie to miejsce i czas
+      Juatro dla mnie Fto już przyszłość
+      Inna kreacja i twarz
+      Schną na szybie ślady łez
+      Pora już dograć ten akt
+      Kto z nas kiedyś patrząc wstecz
+      Wspomni love story sprzed lat
+
+      Wspomni love story sprzed lat
+    chords: |-
+      a F
+      a G a
+      a F
+      a G a
+      C G
+      a G C
+      C G
+      a G a
+      a G a
+      a G E
+    shift: false
+  - refren: 1
+  - text: |-
+      Marzy mi się Jokohama
+      Hotel z obłoków i szkła
+      Jak mam zmienić fałsz i banał
+      Życie co byle jak trwa
+      Schną na szybie ślady łez
+      Ktoś musi dziś wyjść na plus
+      Taki mały dramat lecz
+      Wszystko w nim jasne jest już
+
+      Wszystko w nim jasne jest już
+    chords: |-
+      a F
+      a G a
+      a F
+      a G a
+      C G
+      a G C
+      C G
+      a G a
+      a G a
+      a G E
+    shift: false
+  - refren: 1

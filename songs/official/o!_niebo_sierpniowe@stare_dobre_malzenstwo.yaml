@@ -1,0 +1,123 @@
+id: o!_niebo_sierpniowe@stare_dobre_malzenstwo
+title: Niebo sierpniowe
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1XR6FpCKp3M"
+add_pers:
+  - person:
+      name: Damian Szyszka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: damianoszyszka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Nie płacz bracie gdy smutek
+      Zapuka w Twoje progi
+      Nie daj się kiedy los
+      Jest Ci mniej łaskawy
+      Przecież dobrze wiesz
+      Że na końcu drogi
+      Wciąż wierne jak pies
+      Czekają sierpniowe Bieszczady
+    chords: |-
+      C
+      F C
+      F C
+      d a G
+      F C
+      a F G
+      F C
+      F G C
+    shift: false
+  - text: |-
+      Trawa na jedno kolanko
+      Klęka w zachwycie porannym
+      I łąka cicho śpiewa
+      Swoje zielone psalmy
+      A sarny rodem z Balnicy
+      Schodzą na letnią spowiedź
+      I jedno jest takie niebo
+      Bieszczadzkie niebo sierpniowe
+      I jedno jest takie niebo
+      Bieszczadzkie niebo sierpniowe
+    chords: |-
+      C
+      F C
+      F C
+      d a G
+      F C
+      a F G
+      F C
+      F G C
+      F C
+      F G C
+    shift: false
+  - text: |-
+      W niebie cerkiewki pękate
+      Rozmodlone nad podziw
+      Za ręce je prowadzą
+      Same Bieszczadzkie Anioły
+    chords: |-
+      a e
+      F C
+      F C
+      F G
+    shift: false
+  - text: |-
+      Nie płacz siostro gdy smutek
+      Zapuka w Twoje progi
+      Nie daj się kiedy los
+      Jest Ci mniej łaskawy
+      Przecież dobrze wiesz
+      Że na końcu drogi
+      Wciąż wierne jak pies
+      Czekają sierpniowe Bieszczady
+    chords: |-
+      C
+      F C
+      F C
+      d a G
+      F C
+      a F G
+      F C
+      F G C
+    shift: false
+  - text: |-
+      Trawa na jedno kolanko
+      Klęka w podziwie o zmroku
+      I łąka cicho się kładzie
+      Na swym zielonym boku
+      Jelenie gdzieś od Wetliny
+      Niebo chcą trącić rogiem
+      Bo jedno jest takie niebo
+      Bieszczadzkie niebo sierpniowe
+      Bo jedno jest takie niebo
+      Bieszczadzkie niebo sierpniowe
+    chords: |-
+      C
+      F C
+      F C
+      d a G
+      F C
+      a F G
+      F C
+      F G C
+      F C
+      F G C
+    shift: false

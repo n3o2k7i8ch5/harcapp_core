@@ -1,0 +1,84 @@
+id: o!_druh_wicek
+title: Druh Wicek
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VIPKMOpWCe0
+add_pers:
+  - person:
+      name: Maks
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: makskoz0405@gmial.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    Tu na rozstajach, na ziemskich szlakach
+    Gdzie wschodem słońca nowe dni płoną
+    Wiedz, że my zawsze jesteśmy z tobą
+    Druhu Wicku! Tys naszą drogą
+  chords: |-
+    G D
+    e C
+    G D
+    e C
+  shift: true
+parts:
+  - text: |-
+      Wszystko co miałeś, życie i chleb
+      Oddać pragnąłeś, by szczęście mieć
+      Nie chciałeś wiele by w pełni żyć
+      Na twardej pryczy umiałeś śnić
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - text: |-
+      Umiałeś dostrzec w człowieku to
+      Co w nim najlepsze nie samo zło
+      Swoją pokorą walczyłeś dzielnie
+      Rękami twymi Bóg zbawiał ziemię
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Dręczyły Ciebie problemy te
+      Z którymi młodzież boryka się
+      Wiedziałeś jednak, jak nie dać się
+      Walczyć wciąż z sobą, choć ciężko jest
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Prowadź nas prosto do nieba bram
+      Ścieżką harcerską przez łąkę, las
+      W wieczornej watrze zerkaj płomnieniem
+      Bądź nam patronem, bądź przyjacielem
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1

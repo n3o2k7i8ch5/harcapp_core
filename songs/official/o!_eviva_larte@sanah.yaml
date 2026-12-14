@@ -1,0 +1,110 @@
+id: o!_eviva_larte@sanah
+title: Eviva l'arte
+hid_titles: []
+text_authors:
+  - Kazimierz Przerwa-Tetmajer
+composers: []
+performers:
+  - Sanah
+  - Krzysztof Zalewski
+release_date: "2025-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "3rSfE43nEl4"
+add_pers:
+  - email_ref: szkolny77@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Choć życie nasze splunięcia niewarte
+    Eviva l'arte! Eviva l'arte!
+    I tak wykrzykniem, gdy wszystko nic warte
+    Eviva l'arte! Eviva l'arte!
+    Eviva l'arte!
+  chords: |-
+    D fis A E
+    D fis A E
+    D fis A E
+    D fis A E
+    D fis A E
+    D fis A E
+  shift: true
+parts:
+  - text: |-
+      Eviva l'arte! Człowiek zginąć musi
+      Cóż, kto pieniędzy nie ma, jest pariasem
+      Nędza porywa za gardło i dusi
+      Zginąć, to zginąć, jak pies, a tymczasem
+    chords: |-
+      fis A E h
+      fis A E h
+      fis A E h
+      fis A E h
+    shift: false
+  - text: |-
+      Eviva l'arte! Niechaj pasie brzuchy
+      Nędzny filistrów naród! My artyści
+      My, którym często na chleb braknie suchy
+      My, do jesiennych tak podobni liści
+    chords: |-
+      fis A E h
+      fis A E h
+      fis A E h
+      fis A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Eviva l'arte! Duma naszym bogiem
+      Sława nam słońcem, nam, królom bez ziemi
+      Możemy z głodu skonać gdzieś pod progiem
+      Ale jak orły z skrzydły złamanemi
+    chords: |-
+      fis A E h
+      fis A E h
+      fis A E h
+      fis A E h
+    shift: false
+  - text: |-
+      Eviva l'arte! W piersiach naszych płoną
+      Ognie przez Boga samego włożone
+      Więc patrzym na tłum z głową podniesioną
+      Laurów za złotą nie damy koronę
+    chords: |-
+      fis A E h
+      fis A E h
+      fis A E h
+      fis A E
+    shift: false
+  - text: |-
+      Choć życie nasze splunięcia niewarte
+      Eviva l'arte! Eviva l'arte!
+      I tak wykrzykniem, gdy wszystko nic warte
+      Eviva l'arte! Eviva l'arte!
+
+      Więc naprzód! Cóż jest prócz sławy, co warte?
+      Eviva l'arte! Eviva l'arte!
+      I chociaż życie nasze nic warte
+      Eviva l'arte! Eviva l'arte!
+      Eviva l'arte!
+      Eviva l'arte!
+      Eviva l'arte!
+    chords: |-
+      D fis A E
+      D fis A E
+      D fis A E
+      D fis A E
+
+      D fis A E
+      D fis A E
+      D fis A E
+      D fis A E
+      D fis A E
+      D fis A E
+      D fis A E
+      D fis A E
+    shift: true

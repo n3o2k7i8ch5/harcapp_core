@@ -1,0 +1,76 @@
+id: o!_sen_o_victorii@dzem
+title: Sen o Victorii
+hid_titles: []
+text_authors:
+  - Ryszard Riedel
+composers:
+  - Paweł Berger i Ryszard Riedel
+performers:
+  - Dżem
+release_date: "1991-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "2xuq71bLtj8"
+add_pers:
+  - person:
+      name: Bartekaczko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: malyjurekbartlomiej@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    O Victorio, moja Victorio
+    O Victorio ma
+    O Victorio, moja Victorio
+    O Victorio ma
+  chords: |-
+    C F
+    C F
+    C F
+    F C
+  shift: true
+parts:
+  - text: |-
+      Dzisiaj miałem piękny sen
+      Naprawdę piękny sen
+      Wolności moja śniłem, że
+      Wziąłem z tobą ślub
+    chords: |-
+      C F
+      C F
+      C F
+      d F C
+    shift: false
+  - text: |-
+      Słońce nas błogosławiło
+      I księżyc też tam był
+      Wszystkie gwiazdy nieba, nieba
+      Wszystkie gwiazdy pod
+    chords: |-
+      C F
+      C F
+      C F
+      d F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Och, gdyby tak wszyscy ludzie
+      Mogli przeżyć taki jeden dzień
+      Gdy wolność wszystkich, wszystkich zbudzi
+      I powie Idźcie tańczyć to nie sen
+    chords: |-
+      C F
+      C F
+      C F
+      d F C
+    shift: false
+  - refren: 2

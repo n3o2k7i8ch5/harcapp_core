@@ -1,0 +1,118 @@
+id: o!_pokrzywa
+title: Pokrzywa
+hid_titles: []
+text_authors:
+  - harcerze z 12 hdp im Krzysztofa Kamila Baczyńskiego (chyba) (moje konddolencje jeśli tekst jest inny)
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Magdalena biniak
+      rankHarc: null
+      rankInstr: null
+      druzyna: "5 wodna dh Im Floriana Marciniaka"
+      srodowisko:
+        hufiecSlug: szamotuly
+      comment: null
+    email_ref: magdalena2013b@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: magdalena2013b@gmail.com
+  contribution_date: "2026-09-20T12:09:18.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Przeróbki"
+  - "#Turystyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Gdzie strumyk płynie z wolna
+      Rozsiewa zioła maj
+      Pokrzywa rosła polna
+      A nad nią szumiał gaj
+      Pokrzywa rosła polna
+      A nad nią szumiał gaj
+      Zielony gaj
+    chords: |-
+      G
+      G D
+      a
+      G C G
+      C D G e
+      a D G
+      D G
+    shift: false
+  - text: |-
+      W tym gaju tak ponuro
+      Że aż przeraża mnie
+      Ptaszęta wyginęły
+      A mnie samotnej źle
+      Ptaszęta wyginęły
+      A mnie samotnej źle
+      Samotnej źle
+    chords: |-
+      G
+      G D
+      a
+      G C G
+      C D G e
+      a D G
+      D G
+    shift: false
+  - text: |-
+      Wtem śmieciarz idzie z wolna
+      Pokrzywo, witam cię
+      Twój urok mnie zachwyca
+      Czy chcesz być mą, czy nie?
+      Twój urok mnie zachwyca
+      Czy chcesz być mą, czy nie?
+      Czy nie, czy nie?
+    chords: |-
+      G
+      G D
+      a
+      G C G
+      C D G e
+      a D G
+      D G
+    shift: false
+  - text: |-
+      Pokrzywa się zgodziła
+      I poszli w ciemny las
+      A śmieciarz taki gapa
+      Że w chemikalia wlazł
+      A śmieciarz taki gapa
+      Że w chemikalia wlazł
+      Po pas, po pas
+    chords: |-
+      G
+      G D
+      a
+      G C G
+      C D G e
+      a D G
+      D G
+    shift: false
+  - text: |-
+      A ona, ona, ona
+      Cóż biedna robić ma
+      Nad trupem pochylona
+      I śmieje się ha, ha
+      Nad trupem pochylona
+      I śmieje się ha, ha
+      Ha, ha, ha, ha
+    chords: |-
+      G
+      G D
+      a
+      G C G
+      C D G e
+      a D G
+      D G
+    shift: false

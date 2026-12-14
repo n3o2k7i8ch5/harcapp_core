@@ -1,0 +1,101 @@
+id: o!_remedium_wsiasc_do_pociagu@maryla_rodowicz
+title: Remedium (Wsiąść do pociągu)
+hid_titles: []
+text_authors:
+  - Magda Czapińska
+composers:
+  - Seweryn Krajewski
+performers:
+  - Maryla Rodowicz
+release_date: "1978-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: artsSNNUM8k
+add_pers:
+  - person:
+      name: Nathan Julian Lewkowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nathan.lewkowicz07@gmail.com
+    user_key_ref: null
+  - person:
+      name: Nathan Julian Lewkowicz
+      rankHarc: ZhpCwik
+      rankInstr: null
+      druzyna: "6 KDW Lux in Tenebris"
+      srodowisko:
+        custom: Kętrzyn
+      comment: null
+    email_ref: nathan.lewkowicz@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: nathan.lewkowicz@zhp.pl
+  contribution_date: "2026-07-29T09:39:22.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Wsiąść do pociągu byle jakiego
+    Nie dbać o bagaż, nie dbać o bilet
+    Ściskając w ręku kamyk zielony
+    Patrzeć jak wszystko zostaje w tyle
+  chords: |-
+    G G6 G7 G6
+    G G6 G7 G6
+    a D7 h e
+    C7 D7
+  shift: true
+parts:
+  - text: |-
+      Światem zaczęła rządzić jesień
+      Topi go w żółci i czerwieni
+      A ja tak pragnę czemu nie wiem
+      Uciec pociągiem od jesieni
+    chords: |-
+      G C G
+      C G D
+      C G a
+      C D C G
+    shift: false
+  - text: |-
+      Uciec pociągiem od przyjaciół
+      Wrogów, rachunków, telefonów
+      Nie trzeba długo się namyślać
+      Wystarczy tylko wybiec z domu i
+    chords: |-
+      G C G
+      C G D
+      C G a
+      C D C G
+    shift: false
+  - refren: 2
+  - text: |-
+      W taką podróż chcę wyruszyć
+      Gdy podły nastrój i pogoda
+      Zostawić łóżko, ciebie, szafę
+      Niczego mi nie będzie szkoda
+    chords: |-
+      G C G
+      C G D
+      C G a
+      C D C G
+    shift: false
+  - text: |-
+      Zegary staną niepotrzebne
+      Pogubię wszystkie kalendarze
+      W taką podróż chcę wyruszyć
+      Tylko czy kiedyś się odważę?
+    chords: |-
+      G C G
+      C G D
+      C G a
+      C D C G
+    shift: false
+  - refren: 1

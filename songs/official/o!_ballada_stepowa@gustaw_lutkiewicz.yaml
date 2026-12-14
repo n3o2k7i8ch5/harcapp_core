@@ -1,0 +1,86 @@
+id: o!_ballada_stepowa@gustaw_lutkiewicz
+title: Ballada Stepowa
+hid_titles:
+  - Ballada kresowa o obrońcach Rzeczypospolitej
+text_authors:
+  - Gustaw Lutkiewicz
+composers:
+  - Gustaw Lutkiewicz
+performers:
+  - Gustaw Lutkiewicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: x3kCevw9jxA
+add_pers:
+  - person:
+      name: Wojciech Soból
+      rankHarc: null
+      rankInstr: null
+      druzyna: "7MDH \"Wypustki\" im. Kazimierza Sobolewskiego"
+      srodowisko:
+        hufiecSlug: myslenice
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: wojciech.sobol@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Stepie płowy, milczeć umiesz
+      Stepie cichy, czemu milczysz ty?
+      Rankiem zginę, już na atak grają
+      Ostanę li żyw?
+    chords: |-
+      cis gis
+      E cis fis D
+      E gis h cis
+      Fis Gis
+    shift: false
+  - text: |-
+      W dłoń miecz, broń rubieży
+      Gdzie wróg niech uderzy
+      Chan niestraszny nam
+      Szedł tu w wysokości
+      Patrz - dziś białe kości
+      Serca nasze męstwem natchnij
+      Marsie, tyś nasz pan
+    chords: |-
+      cis
+      H Gis
+      cis H A Gis
+      E H Cis
+      fis gis
+      cis H
+      cis gis cis
+    shift: true
+  - text: |-
+      Mój bachmacie, biegać umiesz
+      Koniu wierny, czemuś smutny ty?
+      Nocką zginę, dniem mnie pochowają
+      Ostanę li żyw?
+    chords: |-
+      cis gis
+      E cis fis D
+      E gis h cis
+      Fis Gis
+    shift: false
+  - text: |-
+      Nic to, strzeż rubieży
+      Pierzchł wróg, nie uderzy
+      Chan niestraszny nam
+      Szedł tu w wysokości
+      Legł w step, białe kości
+      Serca nasze męstwem natchnij
+      Marsie, tyś nasz pan
+    chords: |-
+      cis
+      H Gis
+      cis H A Gis
+      E H Cis
+      fis gis
+      cis H
+      cis gis cis
+    shift: true

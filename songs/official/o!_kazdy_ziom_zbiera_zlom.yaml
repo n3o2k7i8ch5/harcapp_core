@@ -1,0 +1,97 @@
+id: o!_kazdy_ziom_zbiera_zlom
+title: Każdy ziom zbiera złom
+hid_titles: []
+text_authors:
+  - Git Fresh
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vfweJ6lLPvc
+add_pers:
+  - person:
+      name: Michał Cholewczyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.cholewczynski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Żywe"
+refren:
+  text: |-
+    Każdy ziom, zbiera złom
+    Sprzedaj pralkę, sprzedaj łom
+    Opal kable, przetop druty
+    Żeby mieć na nowe buty
+  chords: |-
+    a F
+    C G
+    a F
+    C G
+  shift: true
+parts:
+  - text: |-
+      Pan ekolog zowią mnie
+      Choć na faunie nie znam się
+      Chyba, że na żubrach z puszki
+      Co wypijam na dwa duszki
+      Później aluminium mam
+      I do skupu szybko gnam
+      Trochę kasy już w kieszeni
+      Zaraz nastrój się odmieni
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Aluminium, mosiądz, miedź
+      Wszystkie te metale mieć
+      To marzenie mam jedynie
+      By wzbogacić się na szynie
+      Takie życie jest zbieracza
+      Żeby nigdy nie mieć kaca
+      Co dzień sprzedać jakiś towar
+      Żeby później mieć na browar
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zacne buty już kupione
+      Wąsy, broda ogolone
+      Teraz mówią na mnie Pan
+      Lecz problemy nowe mam
+      Za korupcję wsadzą mnie
+      Bo ja na tym nie znam się
+      Rzucam całą tę robotę
+      Wole puszki zgniatać młotem
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+    shift: false

@@ -1,0 +1,72 @@
+id: o!_kompozytor
+title: Kompozytor
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr Kwapień
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.kwapien@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Heja, hej, na na na na
+    Heja, hej, na na na na
+    Heja, hej, na na na na
+    Heja, hej
+  chords: |-
+    C
+    d
+    G
+    C
+  shift: true
+parts:
+  - text: |-
+      W ciemną noc do moich drzwi zapukał ktoś, to byłeś ty
+      W ciemną noc do moich drzwi zapukał ktoś
+      Nie wiedziałam, czy to sen, nie wiedziałam czy to ty
+      Nie wiedziałam. czy to sen, czy to ty
+    chords: |-
+      C d
+      G C
+      C d
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Raz nadworny kompozytor pisał list do swej królewny
+      O miłości, o rozstaniu dwojga serc
+      Byłeś ty i byłam ja, a w okół nas nie było nic
+      Byłeś ty i byłam ja i była mgła
+    chords: |-
+      C d
+      G C
+      C d
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Raz na warcie harcerzyna pisał list do swej harcerki
+      O miłości, o rozstaniu dwojga serc
+      Byłeś ty i byłam ja, a w okół nas był ciemny las
+      Byłeś ty i byłam ja i była mgła
+    chords: |-
+      C d
+      G C
+      C d
+      G C
+    shift: false
+  - refren: 1

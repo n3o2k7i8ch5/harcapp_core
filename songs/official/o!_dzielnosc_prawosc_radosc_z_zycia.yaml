@@ -1,0 +1,76 @@
+id: o!_dzielnosc_prawosc_radosc_z_zycia
+title: Dzielność, prawość, radość z życia
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Julianna Klus
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: julianna.klus@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      W słońca ramionach budzę się do życia
+      Dobrem się dziele jak wodą do picia
+      Prawda jest we mnie nic do ukrycia
+      Dzielność, prawość, radość z życia
+    chords: |-
+      C F a G
+      C F a G
+      G a F C
+      C F a G
+    shift: false
+  - text: |-
+      Kiedyś rycerze walczyli z oddaniem
+      Ja jestem kruszyną bić się nie potrafię
+      Lecz gdy u wrót doliny usłyszę wołanie
+      Komuś otworzę me serce małe
+    chords: |-
+      C F a G
+      C F a G
+      G a F C
+      C F a G
+    shift: false
+  - text: |-
+      Kamień i kropla, zło i dobro
+      Zastanów się co robisz może kogoś to ubodło
+      I w pewnym momencie pochylisz swą głowę
+      Zobaczysz jak ciężki jest twój worek
+    chords: |-
+      C F a G
+      C F a G
+      G a F C
+      C F a G
+    shift: false
+  - text: |-
+      Fala na wodzie, cisza w otchłani
+      Burza w ogrodzie i ryk morskiej piany
+      Deszczu strumienie i poranne zorze
+      Wszystko to bliższe sercu tworzę
+    chords: |-
+      C F a G
+      C F a G
+      G a F C
+      C F a G
+    shift: false
+  - text: |-
+      Prawda jest we mnie nic do ukrycia
+      Dzielność, prawość, radość z życia
+    chords: |-
+      G a F C
+      C F a G
+    shift: false

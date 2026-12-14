@@ -1,0 +1,144 @@
+id: o!_upadek_ikara@jacek_kaczmarski
+title: Upadek Ikara
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: v4L49lnd5bQ
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Odurzone nieba skalą
+    Morze marszczy się beztrosko
+    Z migotliwą tańczy falą
+    Białe piórko z kroplą wosku
+  chords: |-
+    C0 e
+    C0 H7
+    e C0 e
+    B0 H7 e
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      e6 e6 e
+      e6 e6 e
+    shift: false
+  - text: |-
+      Pług rozgryza grudy bure
+      Karnie dźwiga brzemię wół
+      Szumne drzewa rosną w górę
+      Szumne rzeki płyną w dół
+      Tłustą ziemią oracz kroczy
+      Płytki w niej odciska ślad
+      Całym światem jego oczu
+      Ociężały wołu zad
+      Całym światem jego oczu
+      Ociężały wołu zad
+    chords: |-
+      e a e
+      a C H7 e
+      e a e
+      a C H7 e
+      H7 e
+      e a e
+      a C H7 e
+      e a e
+      a C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wodzi kręty szlak wędrowca
+      Wąwozami w cieniu wzgórz
+      Wodzi pasterz bierne owce
+      Pod nożyce i pod nóż
+      W płynnym świetle oddalenia
+      Drży niepewny siebie cel
+      Miasto blasku, port wytchnienia
+      Szmaragd, błękit, róż i biel
+      Miasto blasku, port wytchnienia
+      Szmaragd, błękit, róż i biel
+    chords: |-
+      e a e
+      a C H7 e
+      e a e
+      a C H7 e
+      H7 e
+      e a e
+      a C H7 e
+      e a e
+      a C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Mrówczy ruch na wantach statku
+      W słońce godzi masztu grot
+      Nie rozmyśla o upadku
+      Kto na rychły liczy wzlot
+      Lśnienie płaszczyzn nie zna granic
+      Dla bezliku dróg i miejsc
+      Nie zagląda w głąb otchłani
+      Kogo żagiel niesie w rejs
+    chords: |-
+      e a e
+      a C H7 e
+      e a e
+      a C H7 e
+      C C0 e
+      C C0 C
+      e C0 e
+      C0 C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Śpiewa pasterz, beczy owca
+      Klaszczą żagle, stęka wół
+      Fala dźwiga tors żaglowca
+      Drzewa w górę, rzeki w dół
+      Nad urwiskiem gnie się gałąź
+      Znieruchomiał na niej ptak
+      Ptasim wzrokiem objął całość
+      Lecz nie pojął jej i tak
+      Ptasim wzrokiem objął całość
+      Lecz nie pojął jej i tak
+    chords: |-
+      e a e
+      a C H7 e
+      e a e
+      a C H7 e
+      H7 e
+      e a e
+      a C H7 e
+      e a e
+      a C H7 e
+    shift: false
+  - text: |-
+      Porażone nieba skalą
+      Morze cierpnie gęsią skórką
+      Z migotliwą znika falą
+      Z kroplą wosku martwe piórko
+    chords: |-
+      C0 e
+      C0 H7
+      e C0 e
+      B0 H7 e
+    shift: true

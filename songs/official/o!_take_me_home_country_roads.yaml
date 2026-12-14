@@ -1,0 +1,93 @@
+id: o!_take_me_home_country_roads
+title: Take me home, country roads
+hid_titles: []
+text_authors:
+  - Mary C. Nivert
+  - Bill Danoff
+composers:
+  - John Denver
+performers:
+  - John Denver
+release_date: "1970-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "1vrEljMfXYo"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Country roads, take me home
+    To the place I belong
+    West Virginia, mountain mama
+    Take me home, country roads
+  chords: |-
+    G D7
+    e C
+    G D
+    C G
+  shift: true
+parts:
+  - text: |-
+      Almost heaven, West Virginia
+      Blue Ridge Mountains, Shenandoah River
+      Life is old there, older than the trees
+      Younger than the mountains, growin like a breeze
+    chords: |-
+      G e
+      D C G
+      G e
+      D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      All my memories gather round her
+      Miners lady, stranger to blue water
+      Dark and dusty, painted on the sky
+      Misty taste of moonshine, teardrop in my eye
+    chords: |-
+      G e
+      D C G
+      G e
+      D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      I hear her voice
+      In the mornin hour, she calls me
+      The radio reminds me
+      Of my home far away
+      Drivin down the road, I get a feelin
+      That I shouldve been home yesterday
+      Yesterday
+    chords: |-
+      e D
+      G
+      C G
+      D
+      e F C
+      G D
+      D7
+    shift: false
+  - refren: 2
+  - text: |-
+      Take me home, (down) country roads
+      Take me home, (down) country roads
+    chords: |-
+      D G
+      D G
+    shift: false

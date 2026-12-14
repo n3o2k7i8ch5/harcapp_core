@@ -1,0 +1,102 @@
+id: o!_hanging_tree@jennifer_lawrence
+title: Hanging tree
+hid_titles: []
+text_authors:
+  - S. Collins
+composers:
+  - J. Fraites
+  - W. Schultz
+performers:
+  - Jennifer Lawrence
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZKAM_Hk4eZ0
+add_pers:
+  - person:
+      name: Maria Magdalena Deskur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nenadeskur12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Strange things did happen here
+    No stranger would it be
+    If we met at midnight
+    In the hanging tree
+  chords: |-
+    a F
+    a D
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Are you, are you
+      Coming to the tree?
+      They strung up a man
+      They say who murdered three
+    chords: |-
+      a d
+      a E
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Are you, are you
+      Coming to the tree?
+      Where dead man called out
+      For his love to flee
+    chords: |-
+      a d
+      a E
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Are you, are you
+      Coming to the tree?
+      Where I told you to run
+      So wed both be free
+    chords: |-
+      a d
+      a E
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Are you, are you
+      Coming to the tree?
+      Wear a necklace of hope
+      Side by side with me
+    chords: |-
+      a d
+      a E
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Are you, are you
+      Coming to the tree?
+      Where I told you to run
+      So wed both be free
+    chords: |-
+      a d
+      a E
+      a d
+      E a
+    shift: false
+  - refren: 1

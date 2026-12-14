@@ -1,0 +1,72 @@
+id: o!_zielona_noc
+title: Zielona noc
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Anonim
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zibenziben123ajnc@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Może jeszcze spotkamy się
+    Tu czy tam nie wiem gdzie
+    Przy ognisku czy nie, na zawsze będę pamiętać cię
+  chords: |-
+    F a G C0
+    F a G C0
+    F a G C0
+  shift: true
+parts:
+  - text: |-
+      Pamiętasz już zapach mórz i oceanów
+      Ten smak kiedy piach wpadł ci w twarz
+      Małe upominki, muszelki z plaży i inne drobinki
+      Kiedy śmialiśmy się gdy złote karty zgubiły się
+    chords: |-
+      a G C d
+      a G C d
+      a G C d
+      a G C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Długie rozmowy, bieg do namiotu kiedy warta szła
+      Wysokie brzozy, i wspólna butelka wody
+      Częste wizyty, tobie mówiłam wszystko co się działo
+      Brązowe włosy, te twoje czarujące niebieski oczy
+    chords: |-
+      a G C d
+      a G C d
+      a G C d
+      a G C d
+    shift: false
+  - refren: 1
+  - text: |-
+      W zieloną noc, kiedy druhny nad nami czuwały
+      Leżałam na tobie, do godziny czwartej
+      Gadałam głupoty, dusiłam w sobie lęk
+      Bałam ci powiedzieć że, kocham cię
+    chords: |-
+      a G C d
+      a G C d
+      a G C d
+      a G C d
+    shift: false
+  - refren: 2

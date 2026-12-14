@@ -1,0 +1,91 @@
+id: o!_gwiezdzista_noc@lesne_granie
+title: Gwieździsta noc
+hid_titles: []
+text_authors:
+  - Maja Orbik
+composers:
+  - Maja Orbik
+performers:
+  - Leśne Granie
+  - "12 DH Silva"
+release_date: "2025-05-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kJPFTCq8q60
+add_pers:
+  - person:
+      name: Mateusz Miklaszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.miklaszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Gdy nadchodzi ciemna noc
+    Usiądź tu, gdzie braterski krąg
+    Śpiewaj z nami cały czas
+    Aż zgaśnie płomień nasz
+    Wspomnień tutaj tyle mam
+    Jak tysiące pięknych gwiazd
+    Moje serce bije tam
+    Gdzie wy
+  chords: |-
+    B C
+    F d
+    B C
+    F d
+    B C
+    F d
+    B C
+    d
+  shift: true
+parts:
+  - text: |-
+      Gdy spotkamy się wśród gwiazd
+      Tam, gdzie obóz nasz
+      Wspomnień przyjdzie cała garść
+      Jak to było tam
+      Pierwsze smutki i radości
+      I ogniska blask
+      Dzisiaj nowe znajomości
+      To jest piękny czas, piękny czas
+    chords: |-
+      d a
+      d a
+      d a
+      g a7
+      d a
+      d a
+      d a
+      g a7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Miliony dróg przemierzam
+      I biegnę w dobrą stronę
+      Przyjaźni wielka rzeka
+      Porwała mnie
+      Gdy gwiazdy są na niebie
+      Spoglądam w dal
+      I zawsze widzę tylko
+      Harcerską brać, naszą brać
+    chords: |-
+      d a
+      d a
+      d a
+      g a7
+      d a
+      d a
+      d a
+      g a7 d
+    shift: false
+  - refren: 1

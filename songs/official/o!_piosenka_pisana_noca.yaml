@@ -1,0 +1,90 @@
+id: o!_piosenka_pisana_noca
+title: Piosenka pisana nocą
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Coma
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tA46Q0G_jM4
+add_pers:
+  - person:
+      name: Alan Filas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alan.filas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    A może ja jestem opowieść zmęczonych ust
+    Znudziłem się bogu w połowie
+
+    Nie ma już nic
+    Nie ma już nic
+    Nie ma już nic po tamtej stronie
+    Nie ma już nic
+    Nie ma już nic
+    Nie ma już nic za ścianą powiek
+  chords: |-
+    F a G D
+    F a G D
+
+    C
+    e
+    G D
+    C
+    e
+    G D
+  shift: true
+parts:
+  - text: |-
+      Zapomniałem nakręcić czas
+      I zapomniałem rozpocząć nowy dzień
+      Zagubionej przestrzeni trwam
+      A cały świat płynie obok gdzieś
+    chords: |-
+      F a
+      G D F
+      F a
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie potrafię dokończyć spraw
+      Nie potrafię wypełnić własnych snów
+      Jutro zginie ostatni ślad
+      Zapomnicie, że byłem tu
+    chords: |-
+      F a
+      G D F
+      F a
+      G D F
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze raz spróbuje zmienić kształt
+      Rozpiąć skrzydła i frunąć nie zważając na strach
+      Jeszcze raz przecież sposób znam
+      Tylko nie mam już siły tylko nie wiem jak
+
+      Nie wiem jak
+    chords: |-
+      e D e D
+      e D e D
+      e D e D
+      e D e F
+      A G D
+      F
+    shift: false
+  - refren: 1

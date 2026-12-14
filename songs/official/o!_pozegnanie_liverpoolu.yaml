@@ -1,0 +1,86 @@
+id: o!_pozegnanie_liverpoolu
+title: Pożegnanie Liverpoolu
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Cztery Refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EBxorz5MOxo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    A więc żegnaj mi, kochana ma!
+    Za chwilę wypłyniemy w długi rejs
+    Ile miesięcy cię nie będę widział, nie wiem sam
+    Lecz pamiętać zawsze będę cię
+  chords: |-
+    C G F C
+    C G7
+    C F C
+    C G7 C
+  shift: true
+parts:
+  - text: |-
+      Żegnaj nam, dostojny, stary porcie
+      Rzeko Mersey, żegnaj nam
+      Zaciągnąłem się na rejs do Kalifornii
+      Byłem tam już nie jeden raz
+    chords: |-
+      C F C
+      C G
+      C F C
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zaciągnąłem się na herbaciany kliper
+      Dobry statek, choć sławę ma złą
+      A że kapitanem jest tam stary Burgess
+      Pływającym piekłem wszyscy go zwą
+    chords: |-
+      C F C
+      C G
+      C F C
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Z kapitanem tym płynę już nie pierwszy raz
+      Znamy się od wielu, wielu lat
+      Jeśliś dobrym żeglarzem radę sobie dasz
+      Jeśli nie toś cholernie wpadł
+    chords: |-
+      C F C
+      C G
+      C F C
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Żegnaj nam, dostojny, stary porcie
+      Rzeko Mersey, żegnaj nam
+      Wypływamy już na rejs do Kalifornii
+      Gdy wrócimy opowiemy wam
+    chords: |-
+      C F C
+      C G
+      C F C
+      C G C
+    shift: false
+  - refren: 1

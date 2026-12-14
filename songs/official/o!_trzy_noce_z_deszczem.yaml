@@ -1,0 +1,71 @@
+id: o!_trzy_noce_z_deszczem
+title: Trzy noce z deszczem
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Robert Gawliński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "17Yhra6l2tM"
+add_pers:
+  - person:
+      name: Zuzanna Nawrot
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzannanawrot5c@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Biegłaś ulicą i padał deszcz
+    On był pijany i ona też
+    Jak opowiedzieć dziś o tym mam
+    Że w moim życiu jest coś nie tak
+
+    Biegłaś ulicą
+    Biegłaś ulicą
+    Biegłaś ulicą
+    Biegłaś ulicą i padał deszcz
+  chords: |-
+    F G C a
+    F G C a
+    F G C a
+    F G C a
+
+    F G C a
+    F G C a
+    F G C a
+    F G C a
+  shift: true
+parts:
+  - text: |-
+      Pogasly światła i zamknęli niebo
+      W pewien zwyczajny dzień odeszłaś stąd
+      Trzy noce płakałem z deszczem bojąc się tego
+      Malując na piersiach krzyż swoją krwią, swoją krwią
+
+      Trzy noce płonęły jak niebo i ziemia
+      Tylko we snach jestem z tobą wciąż
+      Biegniemy po łące nie znając imienia
+      Malując na piersiach krzyż swoją krwią, swoją krwią
+    chords: |-
+      a C G F
+      a C G F
+      a C G F
+      a C F G E
+
+      a C G F
+      a C G F
+      a C G F
+      a C F G E
+    shift: false
+  - refren: 1

@@ -1,0 +1,81 @@
+id: o!_lazurowe_spojrzenie@baciary
+title: Lazurowe spojrzenie
+hid_titles: []
+text_authors:
+  - Baciary
+composers:
+  - Baciary
+performers:
+  - Baciary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RF8JI1224C8
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "1. KDHS „Świt”"
+      srodowisko:
+        hufiecSlug: podkrakowski
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T15:04:40.356"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Za twe cudne lazurowe spojrzenie
+    Morskich głębin odwieczne pragnienie
+    Za twe cudne oczy niebieskie
+    Dziś oddałbym cały świat
+  chords: |-
+    B F
+    c g
+    B F
+    c D g
+  shift: true
+parts:
+  - text: |-
+      Pewnego letniego i słonecznego dnia
+      Nadmorską plażą ona sobie szła
+      Jedno spojrzenie jej sprawiło wierzcie, że
+      W błękicie oczu zakochałem się
+    chords: |-
+      g
+      D g
+      g
+      D g
+    shift: false
+  - refren: 1
+  - text: |-
+      Złociste włosy jej lekko kołysał wiatr
+      A smukłą postać promyk słońca grzał
+      Zamknąłem oczy, by ten obraz w sercu mieć
+      I wtedy ona gdzieś zgubiła się
+    chords: |-
+      g
+      D g
+      g
+      D g
+    shift: false
+  - refren: 1
+  - text: |-
+      Wreszcie spotkałem ją raz deszczowego dnia
+      Kiedy zmoknięta plażą szła
+      Jedno spojrzenie me sprawiło wtedy, że
+      Dziewczyna we mnie zakochała się
+    chords: |-
+      g
+      D g
+      g
+      D g
+    shift: false
+  - refren: 1

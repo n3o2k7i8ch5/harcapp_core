@@ -1,0 +1,78 @@
+id: o!_poziomki
+title: Poziomki
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Nowak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lolekmarian.200@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Bo, to tak, jak gdybym całował
+    Czerwone poziomki zebrane do ręki
+    Kto, to tak, ten świat zaczarował
+    Tu rzucił czerwień, tam zieleń, tu błękit
+    Dla ciebie! Aaaa
+    Dla ciebie! Aaaa
+  chords: |-
+    d
+    F C a
+    d
+    F C a
+    d C
+    C d
+  shift: true
+parts:
+  - text: |-
+      Piękne jest dla nas to niebo nad głową
+      Słońca promienie się tulą do gwiazd
+      Pachnie majowo, czerwcowo, lipcowo
+      Ptaki aż chrypną od śpiewu i skarg
+    chords: |-
+      C d G C
+      C d G C
+      C d G C
+      C d G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Drzewa konary schylają w ukłonach
+      W takt szumu wiatru kołysze się las
+      Przyjdź moja miła, podaj mi swe dłonie
+      W imieniu lata całuje Cię tak
+    chords: |-
+      C d G C
+      C d G C
+      C d G C
+      C d G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy staniesz w cieniu zielonej tej trawie
+      Popatrzę wtedy w twe oczy bez dna
+      Ty mi na ucho szepniesz kochany
+      Pójdziemy razem w lipcowy ten świat
+    chords: |-
+      C d G C
+      C d G C
+      C d G C
+      C d G C
+    shift: false
+  - refren: 1

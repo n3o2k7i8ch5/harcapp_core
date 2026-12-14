@@ -1,0 +1,106 @@
+id: o!_gwiazda_z_powiatu_down@_roza_wiatrow
+title: Gwiazda z powiatu Down
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Róża Wiatrów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2WhegLgT5U0"
+add_pers:
+  - person:
+      name: Kacper Wietrzykowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.wietrzykowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Szanty"
+refren:
+  text: |-
+    Od Bountry Bay aż do Derry Quay
+    I od Galway do Dublin Town
+    Najpiękniejsza jest, każdy zgodzi się
+    Moja Rosie z powiatu Down
+  chords: |-
+    C G
+    a e
+    a C G
+    a e a
+  shift: true
+parts:
+  - text: |-
+      Białej mewy krzyk ucho pieścił mi
+      Chłodny wiatr zapach morza niósł
+      Poprzez zieleń traw, gdzieś od Bainbridge Town
+      Zobaczyłem ją pierwszy raz
+
+      Ach piękna tak, kiedy bosa szła
+      Czarowała uśmiechem swym
+      Zwinna niby elf, zakochałem się
+      W rudowłosej Rose McCann
+    chords: |-
+      a C G
+      a e
+      a C G
+      a e a
+
+      C G
+      a e
+      a C G
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie widziałem jej, kiedym poszedł w rejs
+      Nie wiem, rok może trochę mniej
+      Lecz jej oczu blask podczas długich wacht
+      Lepiej niż whisky budził mnie
+
+      Gdym wreszcie już na nabrzeżu stał
+      Uwierzyłem, że szczęście mam
+      Czas nie liczył się, przywitała mnie
+      Lśniły jak ogień włosy jej
+    chords: |-
+      a C G
+      a e
+      a C G
+      a e a
+
+      C G
+      a e
+      a C G
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Całe Bainbridge Town mej radości szał
+      Niby burza ogarnął wnet
+      Dzwon kościoła bił, gdyśmy razem szli
+      Skrzypce śpiewały swoją pieśń
+
+      I teraz wiem, każdy długi rejs
+      Choćby nie wiem jak podły był
+      Wreszcie skończy się i przywita mnie
+      Moja gwiazda Rose McCann
+    chords: |-
+      a C G
+      a e
+      a C G
+      a e a
+
+      C G
+      a e
+      a C G
+      a e a
+    shift: false
+  - refren: 1

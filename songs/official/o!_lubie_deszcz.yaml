@@ -1,0 +1,92 @@
+id: o!_lubie_deszcz
+title: Lubię deszcz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3vWbWljjvrc"
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Niech pada, niech pada
+    Niech zaleje świat zaleje
+    Niech się przed deszczem
+    Nic nie ukryje
+    Niech pada, niech pada
+    Niech zaleje świat zaleje
+    Niech się stanica
+    W strugach rozpłynie
+  chords: |-
+    G A7
+    C D G
+    G A7
+    C D G
+    G A7
+    C D G
+    G A7
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Lubię deszcz, czuwaj!
+      A co, a jak, ja lubię deszcz
+      Zwłaszcza kiedy nagle
+      Z nieba sobie lunie
+      A ludzie się chowają
+      I pod dach uciekają
+    chords: |-
+      G A7
+      C D G
+      G A7
+      C D G
+      G A7
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Lubię deszcz, czuwaj!
+      A co, a jak, ja lubię deszcz
+      Zwłaszcza kiedy ludzi
+      Parasoli pochód
+      Nagle ochlapie
+      Pędzący samochód
+    chords: |-
+      G A7
+      C D G
+      G A7
+      C D G
+      G A7
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Lubię deszcz, czuwaj!
+      A co, a jak, ja lubię deszcz
+      Zwłaszcza kiedy siedzę
+      I patrzę sobie w okno
+      A ludzie na ulicy
+      Jak frajerzy mokną
+    chords: |-
+      G A7
+      C D G
+      G A7
+      C D G
+      G A7
+      C D G
+    shift: false
+  - refren: 1

@@ -1,0 +1,72 @@
+id: o!_wichrom
+title: Wichrom
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: dubaniewiczmaja@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: ""
+  chords: |-
+    G D C G
+    G D C G
+  shift: true
+parts:
+  - text: |-
+      Wichrze, wichrze cierpiała ma dusza w niemocy
+      Że krzyk jej jest jak cisza, jęk jak ciszy dzwonek
+      Aż przyszła fala twoja silnej ciepłej mocy
+      Stąpając ciężko przez sady po głowach
+      Stąpając ciężko przez sady po głowach
+      Stąpając ciężko przez sady po głowach
+      Jabłonek
+    chords: |-
+      G D G
+      G D G
+      a D a D
+      G D C G
+      G D C G
+      G D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Widać i tobie, wichrze wraca młodość z trumny
+      Wichrze szczęśliwy, wiczrze chciwy, wichrze młody
+      Bo byś tak nie biegał z czołem nisko przez ogrody
+      Rzuciwszy włosów swoich nić w prąd
+      Rzuciwszy włosów swoich nić w prąd
+      Rzuciwszy włosów swoich nić w prąd
+      Szumny
+    chords: |-
+      G D G
+      G D G
+      a D a D
+      G D C G
+      G D C G
+      G D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Z obaloną w tył głową prężąc dzike ręce
+      O tak jak mnie miejsca zabrakło ci na świecie
+      O tak ja, ty buegniesz będny swojej męce
+      Szarp szarp moją niemocą
+      Szarp szarp moją niemocą
+      Szarp szarp moją niemocą
+    chords: |-
+      G D G
+      G D G
+      a D a D
+      G D C G
+      G D C G
+      G D C G
+    shift: false

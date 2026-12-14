@@ -1,0 +1,190 @@
+id: o!_tango_na_glos_orkiestre_i_jeszcze_jeden_glos@maryla_rodowicz&grzegorz_tomczak
+title: Tango na głos, orkiestrę i jeszcze jeden głos
+hid_titles:
+  - Tango na głos
+  - Ja to mam szczęście
+text_authors:
+  - Grzegorz Tomczak
+composers:
+  - Grzegorz Tomczak
+performers:
+  - Maryla Rodowicz
+  - Grzegorz Tomczak
+release_date: "1991-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: qxUE3DCNZLc
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+parts:
+  - text: |-
+
+      Było ciemno, więc niewiele sam widziałem
+      I pamiętam też niewiele
+      Było ciemno, wiem, że z pochyloną głową
+      Stałem tak, jak stoi się w kościele
+      A więc: stałem, nie widziałem, było ciemno
+      Lecz słyszałem wciąż
+      Ten głos, ten głos
+      Ten głos, ten głos
+    chords: |-
+      G Gis G Gis G Gis G
+      G c
+      c
+      G7
+      c
+      Gis D7
+      G7
+      Gis G7 Gis G7
+      Gis G7 Gis G7
+    shift: false
+  - text: |-
+      Podejdź bliżej, więc podszedłem
+      Jak skruszony obywatel do przedstawiciela władzy
+      Podejdź bliżej, już wiedziałem
+      Że ucieczka błyskawiczna tu niczemu nie zaradzi
+      Więc podszedłem, posłuchałem
+      Było ciemno, lecz słyszałem wciąż
+      Ten głos, ten głos
+      Ten głos, ten głos
+    chords: |-
+      G
+      c
+      G7
+      c
+      Gis
+      D7 G7
+      Gis G7 Gis G7
+      Gis G7 Gis G7
+    shift: false
+  - text: |-
+      To nie wróg był, bo głos cichy i subtelny
+      Ale polski i nieskazitelny
+      To nie wróg był, ten by zaraz mnie zapytał
+      Czy mój światopogląd celny
+      Więc to nie był wróg na pewno, bo nad głową
+      Tuż nade mną usłyszałem
+      Ten głos, ten głos
+      Ten głos, ten głos
+    chords: |-
+      G c
+      c
+      G7 c
+      c
+      Gis D7
+      G7
+      Gis G7 Gis G7
+      Gis G7 Gis G7
+    shift: false
+  - text: |-
+      Ty to masz szczęście
+      Że w tym momencie
+      Żyć ci przyszło w kraju nad Wisłą
+      Ty to masz szczęście
+      Twój kraj szczęśliwy
+      Piękny, prawdziwy
+      Ludzie uczynni, w sercach niewinni
+      Twój kraj szczęśliwy
+    chords: |-
+      c G7 c G7
+      c G7 c C7
+      f B7 Dis f
+      c G7 c G7
+      c G7 c G7
+      c G7 c C7
+      f B7 Dis f
+      c G7 c
+    shift: true
+  - text: |-
+      Było ciemno, więc nie mogłem stwierdzić
+      Komu pomyliły się epoki lub stulecia
+      Było ciemno, może to Mickiewicz jaki
+      Bo tak zgrabnie romantyczną wiarę krzesał
+      Trochę niezorientowany, bo w tym kraju tak kochanym
+      Dawno nie był już widziany
+    chords: |-
+      G
+      c
+      G7 c
+      c
+      Gis
+      D7 G7
+    shift: false
+  - text: |-
+
+      Może Norwid, bo coś plótł, że łza gdzieś
+      Znad planety spada i groby przecieka
+      Ale skąd by, skąd by wiedział, że na jego słowa
+      Ktoś tu jeszcze może czekać
+      Teraz w modzie nie Norwidy, filozofy
+      Okryjbidy, więc czyj
+      Ten głos, ten głos
+      Ten głos, ten głos
+    chords: |-
+      Gis G7 Gis G7 Gis G7 Gis G7
+      G
+      c
+      G7 c
+      c
+      Gis D7
+      G7
+      Gis G7 Gis G7
+      Gis G7 Gis G7
+    shift: false
+  - text: |-
+      Było ciemno, sam nie wiem, jak do
+      Domu wprost doszedłem i do siebie
+      Było ciemno, a ja czułem się jak w niebie
+      Lecz dlaczego - nie wiem, nie wiem
+      Z pochyloną głową stałem. Wierzcie -
+      Ja nie zwariowałem, lecz jak dziecko powtarzałem
+      Ten głos, ten głos, ten głos
+    chords: |-
+      G
+      c
+      G7 c
+      c
+      Gis
+      D7 G7 Gis G7
+      Gis G7 Gis G7 Gis G7
+    shift: false
+  - text: |-
+      Ja to mam szczęście
+      Że w tym momencie
+      Żyć mi przyszło w kraju nad Wisłą
+      Ja to mam szczęście
+      Mój kraj szczęśliwy
+      Piękny, prawdziwy
+      Ludzie uczynni, w sercach niewinni
+      Mój kraj szczęśliwy
+      Ja to mam szczęście
+      Że w tym momencie
+      Żyć mi przyszło w kraju nad Wisłą
+      Ja to mam szczęście
+      Mój kraj szczęśliwy
+      Piękny, prawdziwy
+      Ludzie uczynni, w sercach niewinni
+      Mój kraj szczęśliwy
+    chords: |-
+      c G7 c G7
+      c G7 c C7
+      f B7 Dis f
+      c G7 c A7
+      d A7 d A7
+      d A7 d D7
+      g C7 F g
+      d A7 d A7
+      d A7 d A7
+      d A7 d D7
+      g C7 F g
+      d A7 d A7
+      d A7 d A7
+      d A7 d D7
+      g C7 F g
+      d A7 d
+    shift: true

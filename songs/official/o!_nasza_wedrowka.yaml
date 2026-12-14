@@ -1,0 +1,83 @@
+id: o!_nasza_wedrowka
+title: Nasza wędrówka
+hid_titles: []
+text_authors:
+  - G. Waszkiewicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zigyI-ROmm0
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Dopóki tylko nogi, nogi dwie, będą nosić mnie
+    Dopóki z mej gitary będzie płynął śpiew
+    Dopóki tylko góry i jeziora będą witać nas
+    To zawsze na wędrówkę, zawsze będzie czas
+  chords: |-
+    a7 D7 G
+    a7 D7 G
+    a7 D G e7
+    a7 D7 G
+  shift: true
+parts:
+  - text: |-
+      Ideałów twych małą kolekcję
+      Codzienności patyna już kryje
+      I ambicja z wolna usypia
+      Mrucząc: ale tyję
+
+      I choć głowę odwracasz od burzy
+      W miękkich kapciach młodość swą chowasz
+      Wiatr wesołą melodię ci niesie
+      A z melodią słowa
+    chords: |-
+      G
+      a7
+      D7
+      G a7 D
+
+      G
+      a7
+      D7
+      G a7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Spakuj więc odkurzone marzenia
+      Starych wspomnień porcję niemałą
+      Potem nogą pchaj w plecak to wszystko
+      Choćby wejść nie chciało
+
+      I poszukaj nas na starych szlakach
+      My będziemy jak zawsze ci sami
+      Stare miejsce odszukaj przy ogniu
+      I zaśpiewaj z nami
+    chords: |-
+      G
+      a7
+      D7
+      G a7 D
+
+      G
+      a7
+      D7
+      G a7 D
+    shift: false
+  - refren: 1

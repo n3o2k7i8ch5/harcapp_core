@@ -1,0 +1,116 @@
+id: o!_wesole_jest_zycie_staruszka@kabaret_starszych_panow
+title: Wesołe jest życie staruszka
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Wiesław Michnikowski
+release_date: "1960-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: p4cvakHiSz4
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Wesołe jest życie staruszka
+    Wesołe jak piosnka jest ta
+    Gdzie stąpnie, zakwita mu dróżka
+    I świat doń się śmieje: ha ha
+    Gdzie stąpnie, zakwita mu dróżka
+    I świat doń się śmieje: ha ha
+  chords: |-
+    C F
+    C G7 C
+    F C
+    G7 C
+    F C
+    G7 C
+  shift: true
+parts:
+  - text: |-
+      Jeszcze tylko parę wiosen
+      Jeszcze parę przygód z losem
+      Jeszcze tylko parę zim
+      I refrenem zabrzmisz tym
+    chords: |-
+      G
+      e7 a7 d E7
+      a7 D7
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      To, że będzie się dotkniętym
+      Przez dla płci indyferentyzm
+      To nie znaczy jeszcze, żeć
+      Miłych wrażeń nie da płeć
+    chords: |-
+      G
+      e7 a7 d E7
+      a7 D7
+      G
+    shift: false
+  - text: |-
+      Wesołe jest życie staruszka
+      Gdzie spojrzy, tam bóstwo co krok
+      Tu biuścik zachwyci, tam nóżka
+      Bo nie ten, bo nie ten już wzrok
+      Tu biuścik zachwyci, tam nóżka
+      Bo nie ten, bo nie ten już wzrok
+    chords: |-
+      C F
+      C G7 C
+      F C
+      G7 C
+      F C
+      G7 C
+    shift: false
+  - text: |-
+      Jeszcze tylko parę wiosen
+      Jeszcze parę przygód z losem
+      I kłopotów będzie mniej
+      Ach, cierpliwość tylko miej
+    chords: |-
+      G
+      e7 a7 d E7
+      a7 D7
+      G
+    shift: false
+  - text: |-
+      Wesołe jest życie staruszka
+      Choć wczoraj zmoczyła go łza
+      Suchutki już dzisiaj wstał z łóżka
+      Bo pamięć, bo pamięć nie ta
+      Suchutki już dzisiaj wstał z łóżka
+      Bo pamięć, bo pamięć nie ta
+    chords: |-
+      C F
+      C G7 C
+      F C
+      G7 C
+      F C
+      G7 C
+    shift: false
+  - text: |-
+      Trzęsiesz się z niecierpliwości
+      Żeby dożyć tych radości
+      Guzik rwiesz i wdzianko mniesz
+      Tak już być staruszkiem chcesz
+    chords: |-
+      G
+      e7 a7 d E7
+      a7 D7
+      G
+    shift: false
+  - refren: 1

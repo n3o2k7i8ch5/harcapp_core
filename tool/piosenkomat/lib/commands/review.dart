@@ -29,7 +29,7 @@ class ReviewCommand extends PiosenkomatCommand {
   final description = 'Po przeglądzie na stronie: piosenka w reviewed-* → „${SongLabel.readyToAdd.label}”, '
       'skasowana albo ze zgaszonym przełącznikiem → „${SongLabel.rejectedAfterReview.label}” '
       '(z odpowiedzią do autora — „${SongLabel.replyReviewNote.label}”). Składa final-*.hrcpsng '
-      'do wklejenia w all_songs i people.dart, zakłada szkice z tekstem do autora. Wolno powtarzać. '
+      'do dodania do śpiewnika i people.dart, zakłada szkice z tekstem do autora. Wolno powtarzać. '
       'Z kandydatów można wywalać i edytować, nie dodawać: obca piosenka, zły rodzaj albo '
       'sprzeczne kopie → STOP.';
 
@@ -84,7 +84,7 @@ class ReviewCommand extends PiosenkomatCommand {
     await syncDrafts(mailbox, threads, push: push, written: written);
     if (push) run.writeDrafts(written);
     if (dryRun('przestawi etykiety, zapisze final-* i people.dart i założy szkice')) return 0;
-    stdout.writeln('\nDalej: wklej final-*.hrcpsng do all_songs, potem ./piosenkomat finalize --push. '
+    stdout.writeln('\nDalej: dodaj final-*.hrcpsng do śpiewnika (w harcapp_core: dart run tool/song_book.dart import <plik>), potem ./piosenkomat finalize --push. '
         'Odpowiedzi do autorów: ./piosenkomat reply --push, kiedy przejrzysz szkice.');
     return 0;
   }
@@ -255,6 +255,6 @@ void _writePeople(RunDir run, PeopleReport people) {
   }
   if (people.newContributors.isNotEmpty) {
     stdout.writeln('Doklej nowe do lib/values/people/data.dart, '
-        'zanim wkleisz piosenki do all_songs.');
+        'zanim dodasz piosenki do śpiewnika.');
   }
 }

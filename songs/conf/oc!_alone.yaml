@@ -1,0 +1,142 @@
+id: oc!_alone
+title: Alone
+hid_titles: []
+text_authors:
+  - Alan Walker
+composers: []
+performers:
+  - Alan Walker
+release_date: "2016-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "1-xGerv5FOk"
+add_pers:
+  - person:
+      name: dh Wojciech Zielinski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+refren:
+  text: |-
+    If this night is not forever
+    At least we are all together
+    I know I'm not alone
+    I know I'm not alone
+    Anywhere, whenever
+    Apart but still together
+    I know I'm not alone
+    I know I'm not alone
+
+    I know I'm not alone
+
+    I know I'm not alone
+  chords: |-
+    e
+    C
+    G
+    D
+    e
+    C
+    G
+    D
+    e C G
+    D e
+    e C G
+    D e
+  shift: true
+parts:
+  - text: |-
+      Lost in your mind
+      I wanna know
+      Am I losing my mind?
+      Never let me go
+    chords: |-
+      e C G
+      D
+      e C G
+      D
+    shift: false
+  - text: |-
+      If this night is not forever
+      At least we are all together
+      I know I'm not alone
+      I know I'm not alone
+      Anywhere, whenever
+      Apart but still together
+      I know I'm not alone
+      I know I'm not alone
+
+      I know I'm not alone
+
+      I know I'm not alone
+    chords: |-
+      e
+      C
+      G
+      D
+      e
+      C
+      G
+      D
+      e C G
+      D e
+      e C G
+      D e
+    shift: true
+  - text: |-
+      Unconscious mind
+      I'm wide awake
+      Wanna feel one last time
+      Take my pain away
+    chords: |-
+      e C G
+      D
+      e C G
+      D
+    shift: false
+  - text: |-
+      If this night is not forever
+      At least we are all together
+      I know I'm not alone
+      I know I'm not alone
+      Anywhere, whenever
+      Apart but still together
+      I know I'm not alone
+      I know I'm not alone
+
+      I know I'm not alone
+
+      I know I'm not alone
+    chords: |-
+      e
+      C
+      G
+      D
+      e
+      C
+      G
+      D
+      e C G
+      D e
+      e C G
+      D e
+    shift: true
+  - text: |-
+      I'm not alone, I'm not alone
+      I'm not alone, I know I'm not alone
+      I'm not alone, I'm not alone
+      I'm not alone, I know I'm not alone
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+    shift: false

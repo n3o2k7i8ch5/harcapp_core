@@ -1,0 +1,81 @@
+id: o!_nie_poganiaj_mnie_bo_trace_oddech@maanam
+title: Nie poganiaj mnie, bo tracę oddech
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Maanam
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: myNF5B86rWw
+add_pers:
+  - person:
+      name: Magdalena Mielnik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: melizaikk@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Nie poganiaj mnie, bo tracę oddech
+    Nie poganiaj mnie, bo gubię rytm
+    Nie poganiaj mnie, bo tracę oddech
+    Nie poganiaj mnie, bo gubię rytm
+  chords: |-
+    e D C G
+    e D C G
+    e D C G
+    e D C
+  shift: true
+parts:
+  - text: |-
+      Świat pełen jest tajemnic
+      I ciepłych miękkich brązów
+      Świat lśniący jest od klamek
+      I taki rozedrgany
+
+      Świat pełen jest zapachów
+      Pajęczych lepkich śladów
+      Świat w złocie i w koronkach
+      I rozedrganych dzwonkach
+    chords: |-
+      G e
+      G e
+      G e
+      D
+
+      G e
+      G e
+      G e
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam swoje drogi kręte
+      Mam krecie korytarze
+      Wiem, kiedy o mnie myślisz
+      Wiem, kiedy o mnie marzysz
+
+      Lecz dziś mnie nie poganiaj
+      Bo świat jest cały w brązach
+      Świat w złocie i w koronkach
+      I rozedrganych dzwonkach
+    chords: |-
+      G e
+      G e
+      G e
+      D
+
+      G e
+      G e
+      G e
+      D
+    shift: false
+  - refren: 1

@@ -1,0 +1,85 @@
+id: o!_krakow@myslovitz&marek_grechuta
+title: Kraków
+hid_titles: []
+text_authors:
+  - Jacek Kuderski
+  - Wojciech Kuderski
+  - Wojciech Powaga
+  - Przemysław Myszor
+  - Artur Rojek
+composers:
+  - Jacek Kuderski
+  - Wojciech Kuderski
+  - Wojciech Powaga
+  - Przemysław Myszor
+  - Artur Rojek
+performers:
+  - Myslovitz
+  - Marek Grechuta
+release_date: "2003-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: qKV3KATvl74
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:47:02.241"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Widzę Cię - Tak, wiem -
+    Nie zrobię więcej zdjęć - tak, wiem
+    Nie będę prosił, lecz - tak, wiem
+    To przecież żaden grzech - tak, wiem
+  chords: |-
+    D Fis
+    G D Fis
+    G D Fis
+    G D Fis
+  shift: true
+parts:
+  - text: |-
+      Kraków jeszcze nigdy tak jak dziś
+      Nie miał w sobie takiej siły, i
+      Może to ten deszcz, może przez tę mgłę -
+      Ale w każdej twarzy ciągle, widzę Cię
+    chords: |-
+      h G
+      h G
+      Fis h
+      G Fis
+    shift: false
+  - text: |-
+      Wśród turystów Rynek tonie znów
+      Ktoś zakrzyknął głośno, błysnął flesz
+      Na Gołębiej twój płaszcz zaczepił mnie
+      W wystawowym oknie, w tłumie gdzieś
+    chords: |-
+      h G
+      h G
+      Fis h
+      G Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Kraków hejnał gra - tak wita mnie
+      Patrzy na mnie jakby wiedział, że
+      Wracam po to by, choć na kilka chwil
+      Zamknąć oczy i móc uwierzyć, że
+    chords: |-
+      h G
+      h G
+      Fis h
+      G Fis
+    shift: false
+  - refren: 2

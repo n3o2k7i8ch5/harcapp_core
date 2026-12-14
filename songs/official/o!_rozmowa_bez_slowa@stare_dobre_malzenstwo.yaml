@@ -1,0 +1,66 @@
+id: o!_rozmowa_bez_slowa@stare_dobre_malzenstwo
+title: Rozmowa bez słowa
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: "1996-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "18xok-UooTk"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+refren:
+  text: |-
+    Włosy twe kochane
+    Oczy twe kawowe
+    Jakże cię podziwiam
+    W tej cichej rozmowie
+  chords: |-
+    dis gis
+    dis gis
+    E Fis
+    H Hsus4 cis7
+  shift: true
+parts:
+  - text: |-
+      Z tobą choćby pomilczeć
+      Jakże jest ciekawie
+      Gdy siedzisz cała piękna
+      Przy swej małej kawie
+    chords: |-
+      H
+      Hsus4
+      cis7
+      H Hsus4 cis7
+    shift: false
+  - text: |-
+      I podnosisz filiżankę
+      Nie nazbyt wysoko
+      Jakbyś chciała sprawdzić
+      Czy jeszcze jest po co
+    chords: |-
+      H
+      Hsus4
+      cis7
+      H Hsus4 cis7
+    shift: false
+  - refren: 2
+  - text: |-
+      W tej cichej rozmowie
+      W tej cichej rozmowie
+      W tej cichej rozmowie
+    chords: |-
+      H Hsus4 cis7
+      H Hsus4 cis7
+      H Hsus4 cis7
+    shift: false

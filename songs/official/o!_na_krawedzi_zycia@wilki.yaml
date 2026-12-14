@@ -1,0 +1,64 @@
+id: o!_na_krawedzi_zycia@wilki
+title: Na krawędzi życia
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wilki
+release_date: "2018-05-11T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: v0POSswM8wI
+add_pers:
+  - person:
+      name: Jan Myszczyszyn
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: myszyn08@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Na krawędzi życia tańczę, jak na linie dziś
+    I nie umiem przegnać mroku, który we mnie tkwi
+    Jak upadły anioł, chwytam każdą światła nić
+    Na krawędzi życia tańczę, jak na linie dziś
+  chords: |-
+    cis A E
+    cis A E
+    cis A E
+    cis A E
+  shift: true
+parts:
+  - text: |-
+      Nie mam w sercu Boga, nie mam od lat
+      Nie mam też i diabła, nie jestem ich wart
+      Czuję w sobie pustkę, otchłań bez dna
+      Ja kontra ja
+    chords: |-
+      cis H
+      E fis
+      cis H
+      A H
+    shift: false
+  - refren: 1
+  - text: |-
+      Po nieprzespanej nocy, poranny chłód
+      Dzień porywa myśli, mniejszy jest ból
+      Zostają piosenki i dźwięki wśród słów
+      By zdarzył się cud
+    chords: |-
+      cis H
+      E fis
+      cis H
+      A H
+    shift: false
+  - refren: 2

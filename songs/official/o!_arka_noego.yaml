@@ -1,0 +1,137 @@
+id: o!_arka_noego
+title: Arka Noego
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GzxeaC896mU
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+parts:
+  - text: |-
+      W pełnym słońcu w środku lata
+      Wśród łagodnych fal zieleni
+      Wre zapamiętała praca
+      Stawiam łódź na suchej ziemi
+      Owad w pąku drży kwitnącym
+      Chłop po barki brodzi w życie
+      Ja pracując w dzień i w nocy
+      Mam już burty i poszycie
+    chords: |-
+      e D
+      e D
+      e D
+      e D h a e
+      e D
+      e D
+      e D
+      e D h a e
+    shift: false
+  - text: |-
+      Budujcie Arkę przed potopem
+      Dobądźcie na to swych wszystkich sił
+      Budujcie Arkę przed potopem
+      Choćby tłum z waszej pracy kpił
+      Ocalić trzeba co najdroższe
+      A przecież tyle już tego jest
+      Budujcie Arkę przed potopem
+      Odrzućcie dziś każdy zbędny gest
+    chords: |-
+      e a e
+      D a h e
+      e a e
+      D a h e a
+      e a e
+      D a h e a
+      e a e
+      D a h e a
+    shift: true
+  - text: |-
+      Muszę taką łódź zbudować
+      By w niej całe życie zmieścić
+      Nikt nie wierzy w moje słowa
+      Wszyscy mają ważne wieści
+      Ktoś się o majątek kłóci
+      Albo łatwy węszy żer
+      Zanim się ze snu obudzi
+      Będę miał już maszt i ster
+    chords: |-
+      e D
+      e D
+      e D
+      e D h a e
+      e D
+      e D
+      e D
+      e D h a e
+    shift: false
+  - text: |-
+      Budujcie Arkę przed potopem
+      Niech was nie mami głupców chór
+      Budujcie Arkę przed potopem
+      Słychać już grzmot burzowych chmur
+      Zostawcie kłótnie swe na potem
+      Wiarę przeczuciom dajcie raz
+      Budujcie Arkę przed potopem
+      Zanim w końcu pochłonie was
+    chords: |-
+      e a e
+      D a h e
+      e a e
+      D a h e a
+      e a e
+      D a h e a
+      e a e
+      D a h e a
+    shift: true
+  - text: |-
+      Każdy z was jest łodzią w której
+      Może się z potopem mierzyć
+      Cało wyjść z burzowej chmury
+      Musi tylko w to uwierzyć
+      Lecz w ulewie grzmot za grzmotem
+      I za późno krzyk na trwogę
+      I za późno usta z błotem
+      Wypluwają mą przestrogę
+    chords: |-
+      e D
+      e D
+      e D
+      e D h a e
+      e D
+      e D
+      e D
+      e D h a e
+    shift: false
+  - text: |-
+      Budujcie Arkę przed potopem
+      Słyszę sterując w serce fal
+      Budujcie Arkę przed potopem
+      Krzyczy ten co się przedtem śmiał
+      Budujcie Arkę przed potopem
+      Naszych nad własnym losem łez
+      Budujcie Arkę przed potopem
+      Na pierwszy i na ostatni chrzest
+    chords: |-
+      fis h fis
+      E h cis fis
+      fis h fis
+      E h cis fis
+      fis h fis
+      E h cis fis
+      fis h fis
+      E h cis fis
+    shift: true

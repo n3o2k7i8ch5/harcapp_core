@@ -1,0 +1,183 @@
+id: o!_nic_do_stracenia@mrozu
+title: Nic do stracenia
+hid_titles: []
+text_authors:
+  - Mrozu
+composers:
+  - Mrozu
+performers:
+  - Mrozu
+  - Sound'n'Grace
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZuHakRzq5yE
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Nie mamy nic nie mamy nic
+    Ooo, Do stracenia
+    Nie mamy nic nie mamy nic
+    Ooo, Do stracenia
+  chords: |-
+    E G
+    h A E
+    E G
+    h A E
+  shift: true
+parts:
+  - text: |-
+      Podnosimy się upadamy
+      Gubimy I znów szukamy
+      Odchodzimy wciąż powracamy
+      Po drodze tam gdzie zmierzamy
+
+      Zarwiemy noc potłuczemy szkła
+      Zedrzemy głos kolejny raz
+      Ooo
+    chords: |-
+      h Fis
+      A E
+      h Fis
+      A E
+
+      G
+      Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Na pomoc nie używajmy szyfrów
+      Wyciągnij z labiryntu mnie
+      Na pomoc potrzebujemy prawdy
+      Czy teraz nam wystarczy jej
+
+      Ten niepewny ton i kłamcy syndrom
+      Musi zniknąć to ich widmo
+      Na przeszkodzie staje nam
+      Mmm, potłuczemy szkła
+      Zedrzemy głos kolejny raz
+      Ooo
+    chords: |-
+      h Fis
+      A E
+      h Fis
+      A E
+
+      h Fis
+      A E
+      G
+      G
+      Fis
+    shift: false
+  - text: |-
+      Nie mamy nic nie mamy nic
+      Ooo, Do stracenia
+      Nie mamy nic nie mamy nic
+      Ooo
+    chords: |-
+      E G
+      h A E
+      E G
+      h A
+    shift: true
+  - text: |-
+      Musimy przenosić góry
+      I biec pod wiatr
+      Tak by runęły mury
+      Co dzielą nas
+      Nie mamy nic nie mamy nic
+      Ooo, do stracenia
+    chords: |-
+      E
+      G
+      h
+      A
+      E G
+      h A E
+    shift: false
+  - text: |-
+      Za mało bywa w nas empatii
+      Zakładamy maski złe
+      Za mało potrafimy dostrzec
+      Musimy z tego podnieść się
+
+      Zapamiętajcie to
+      Bracia I siostry
+      Po co palić mosty
+      Wyciągnijmy wnioski
+      To co dajesz wraca wnet
+      Mmm Potłuczemy szkła
+      Zedrzemy głos kolejny raz
+      Ooo
+    chords: |-
+      h Fis
+      A E
+      h Fis
+      A E
+
+      h
+      Fis
+      A
+      E
+      G
+      G
+      Fis
+    shift: false
+  - text: |-
+      Nie mamy nic do stracenia w nas
+      Stanowimy jedność
+      Nie mamy nic do stracenia w nas
+      Nic już tego nie zmieni
+      Nie mamy nic do stracenia w nas
+      Wiem to na pewno
+      Nie mamy nic (Ooo Ooo)
+    chords: |-
+      E
+      E
+      G
+      G
+      h
+      h
+      Fis
+    shift: false
+  - text: |-
+      Nie mamy nic nie mamy nic
+      Ooo, Do stracenia
+      Nie mamy nic nie mamy nic
+      Ooo
+    chords: |-
+      E G
+      h A E
+      E G
+      h A
+    shift: true
+  - text: |-
+      Musimy przenosić góry
+      I biec pod wiatr
+      Tak by runęły mury
+      Co dzielą nas
+    chords: |-
+      E
+      G
+      h
+      A
+    shift: false
+  - text: |-
+      Nie mamy nic nie mamy nic
+      Ooo, do stracenia
+    chords: |-
+      E G
+      h A E
+    shift: true

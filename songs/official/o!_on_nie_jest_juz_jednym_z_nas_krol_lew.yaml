@@ -1,0 +1,123 @@
+id: o!_on_nie_jest_juz_jednym_z_nas_krol_lew
+title: On nie jest już jednym z nas
+hid_titles: []
+text_authors:
+  - Filip Łobodziński
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wa1x6_3GcmY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#ZBajek"
+parts:
+  - text: |-
+      	Oszukać
+      	I zwieść
+      	Z dala go zdradza
+      	I skaza i sierść
+    chords: |-
+      h
+      G
+      D
+      A
+    shift: false
+  - text: |-
+      	Oszukać
+      	I zwieść
+      	On od początku
+      	Wcieleniem był zła
+    chords: |-
+      h
+      G
+      D
+      A
+    shift: false
+  - text: |-
+      	Oszukać
+      	I zwieść
+      	Z dala go zdradza
+      	I skaza i sierść
+    chords: |-
+      h
+      G
+      D
+      A
+    shift: false
+  - text: |-
+      	Oszukać
+      	I zwieść
+      	On od początku
+      	Wcieleniem był zła
+    chords: |-
+      h
+      G
+      D
+      A
+    shift: false
+  - text: |-
+      We krwi ma zło i gniew
+      Tulił do snu zdrady śpiew
+      Niechaj gna
+      Niechaj trwa
+      Nie chcemy zapomnieć
+      Więc pieśń nasza łka
+    chords: |-
+      e h
+      e h
+      A
+      h
+      Fis
+      G A h
+    shift: false
+  - text: |-
+      On nie jest już jednym z nas
+      W swoim sercu on skazę ma
+      To nasz głos, to nasz sąd
+      Nie jest stąd
+    chords: |-
+      h A
+      G D A
+      h A
+      Fis
+    shift: false
+  - text: |-
+      Kiedyś ktoś zdradził nas
+      Zniszczył wiarę w świat
+      Dziś to wiemy i wyrok nasz trwa
+      Skazy syn stać nie może się jednym z nas
+      Nie jest już jednym z nas
+    chords: |-
+      h A
+      G D
+      e A h
+      G A h
+      h A
+    shift: false
+  - text: |-
+      Oszukać i zwieść
+
+      Oszukać i zwieść
+
+      Oszukać
+    chords: |-
+      h G
+      D A
+      h G
+      D A
+      h
+    shift: false

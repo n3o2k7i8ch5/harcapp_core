@@ -1,0 +1,79 @@
+id: o!_modlitwa_bonawentury@oratorium
+title: Modlitwa Bonawentury
+hid_titles:
+  - Modlitwa
+text_authors:
+  - Jan Romocki
+composers:
+  - Lech Gralak
+performers:
+  - Oratorium
+release_date: "1979-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: dcUPLdyUhmg
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Religijne"
+parts:
+  - text: |-
+      Od wojny, nędzy i od głodu
+      Sponiewieranej krwi narodu
+      Od łez wylanych obłąkanie
+      Uchroń nas Panie!
+    chords: |-
+      G h a
+      D7 G
+      a G C
+      G D7 G
+    shift: false
+  - text: |-
+      Od niepewności każdej nocy
+      Od rozpaczliwej rąk niemocy
+      Od lęku przed tym, co nastanie
+      Uchroń nas Panie!
+    chords: |-
+      G h a
+      D7 G
+      a G C
+      G D7 G
+    shift: false
+  - text: |-
+      Od bomb, granatów i pożogi
+      I gorszej jeszcze w sercu trwogi
+      Od trwogi strasznej jak konanie
+      Uchroń nas Panie!
+    chords: |-
+      e h
+      e h
+      a G C
+      G D7 G
+    shift: true
+  - text: |-
+      Od rezygnacji w dobie klęski
+      Lecz i od pychy w dzień zwycięski
+      Od krzywd, lecz i od zemsty za nie
+      Uchroń nas Panie!
+    chords: |-
+      G h a
+      D7 G
+      a G C
+      G D7 G
+    shift: false
+  - text: |-
+      Uchroń od zła i nienawiści
+      Niechaj się odwet nasz nie ziści
+      Na przebaczenie im przeczyste
+      Wlej w nas moc, o Chryste!
+      Wlej w nas moc, o Chryste!
+    chords: |-
+      e h
+      e h
+      a G C
+      G D7 G
+      G D7 G
+    shift: true

@@ -1,0 +1,75 @@
+id: o!_austeria@justyna_steczkowska
+title: Austeria
+hid_titles: []
+text_authors:
+  - Justyna Steczkowska
+composers: []
+performers:
+  - Justyna Steczkowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cnyKrOEYLD8
+add_pers:
+  - person:
+      name: Szymon Credo
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.credo@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+refren:
+  text: |-
+    Austeria - Dom - Shalom! -
+    Gościnny, ciepły i bezpieczny!
+    Dom - Szalom!
+    Odpocznie tu Żyd Tułacz Wieczny!
+    Aj, diri daj! Diri daj, diri daj, diri daj! Hevenu
+    Shalom Alejchem! Shalom! Shalom!
+  chords: |-
+    D E
+    E B
+    B
+    B
+    E B
+    A B
+  shift: true
+parts:
+  - text: |-
+      Dobrze znałam drogę, drogę do austerii
+      Wieczny Tułacz ze mną ruszył za horyzont aż
+      Pewnie łatwiej wygrać fortunę na loterii
+      Niż zobaczyć Aswerusa twarz
+    chords: |-
+      E B
+      B
+      E A
+      A B
+    shift: false
+  - text: |-
+      Nadal nie wiem dokąd Wieczny Tułacz zmierza -
+      Będzie aż do Dnia Sądnego szedł, jak głosi wieść
+      Ptaki ma w rękawach, motyle zza kołnierza
+      Wyfruwają, by nam radość nieść
+    chords: |-
+      E B
+      B
+      E A
+      A B
+    shift: false
+  - text: |-
+      Kiedy przemierzyłam do austerii drogę
+      Chciałem, żeby Wieczny Tułacz w niej zatrzymał się
+      Lecz Aswerus milcząc pożegnał mnie przed progiem
+      Gdzie jest teraz? Jeden Bóg wie gdzie!
+    chords: |-
+      E B
+      B
+      E A
+      A B
+    shift: false

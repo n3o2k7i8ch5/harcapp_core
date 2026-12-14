@@ -1,0 +1,80 @@
+id: o!_wierze_w_ciebie_panie
+title: Wierzę w Ciebie panie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "42zfgE9Fybc"
+add_pers:
+  - person:
+      name: sam. Jaśmina Różycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kontrabasistka5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Wierzę w Ciebie Panie coś, mnie obmył win
+      Wierzę, że człowiekiem stał się Boży Syn
+      Miłość Ci kazała krzyż na plecy brać
+      W tabernakulum zostałeś aby z nami trwać
+      Jesteś przewodnikiem nam do wieczności bram
+      Tam przygarniesz nas do siebie
+
+      Tyś jest moim życiem, boś Ty żywy Bóg
+      Tyś jest moją drogą, najpiękniejszą z dróg
+      To jest moją prawdą, co oświeca mnie
+      Boś odwiecznym Synem Ojca, który wszystko wie
+      Nic mnie nie zatrwoży już wśród najcięższych burz
+      Bo Ty Panie jesteś ze mną
+
+      Tyś jest moją siłą, w Tobie moja moc
+      Tyś jest mym pokojem w najburzliwszą noc
+      Tyś jest mym ratunkiem, gdy zagraża toń
+      Moją słabą ludzką rękę ujmij w swoją dłoń
+      Z Tobą przejdę poprzez świat w ciągu życia lat
+      I nic złego mnie nie spotka
+
+      Tobie Boże miłość, wiarę swoją dam
+      W Tobie Synu Boży ufność swoją mam
+      Duchu Święty Boże w serce moje zstąp
+      I miłości Bożej ziarno rzuć w me serce w głąb
+      W duszy mojej rozpal żar, siedmioraki dar
+      Daj mi stać się Bożą rolą
+    chords: |-
+      e C D h
+      e C D G
+      a D G C
+      a D G H7
+      a D G C
+      a D E
+
+      e C D h
+      e C D G
+      a D G C
+      a D G H7
+      a D G C
+      a D E
+
+      e C D h
+      e C D G
+      a D G C
+      a D G H7
+      a D G C
+      a D E
+
+      e C D h
+      e C D G
+      a D G C
+      a D G H7
+      a D G C
+      a D E
+    shift: false

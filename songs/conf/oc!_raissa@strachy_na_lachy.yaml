@@ -1,0 +1,114 @@
+id: oc!_raissa@strachy_na_lachy
+title: Raissa
+hid_titles: []
+text_authors:
+  - Strachy Na Lachy
+composers:
+  - Strachy Na Lachy
+performers:
+  - Strachy Na Lachy
+release_date: "2003-12-08T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: tQMCjaNWgKY
+add_pers:
+  - person:
+      name: hm. Kamil Żebrowski HR
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zebos121@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    No chodź, chodź ze mną do łóżka
+    Zrobię to byś bać się przestała
+    Będę całował twoje palce
+    Będę dotykał twoje nagie ciało
+    No chodź, chodź ze mną do łóżka
+    Ja będę w tobie, a ty będziesz we mnie
+    No chodź, chodź ze mną do łóżka
+    Poczujemy się wzajemnie
+    No chodź, chodź ze mną do łóżka
+    No chodź
+  chords: |-
+    a G C E
+    a G C E
+    a G C E
+    a G C E
+    a G C E
+    a G C E
+    a G C E
+    a G C E
+    a G C E
+    a G C E
+  shift: true
+parts:
+  - text: |-
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa, Rai
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa, Rai
+    chords: |-
+      a
+      F
+      a
+      F
+      a
+      F
+    shift: false
+  - refren: 2
+  - text: |-
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa, Rai
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa, Rai
+    chords: |-
+      a
+      F
+      a
+      F
+      a
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa, Rai
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa, Rai
+    chords: |-
+      a
+      F
+      a
+      F
+      a
+      F
+    shift: false
+  - text: |-
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa, Rai
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa
+      Raissa, Raissa, Raissa, Raissa, Rai
+    chords: |-
+      a
+      F
+      a
+      F
+      a
+      F
+    shift: false

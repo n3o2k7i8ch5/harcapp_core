@@ -1,0 +1,72 @@
+id: o!_przyjaciela_mam
+title: Przyjaciela mam
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - TGD
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rYPmObg0gGI
+add_pers:
+  - person:
+      name: pwd. Hanna Rybacka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.rybacka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Przyjaciela mam
+      Co pociesza mnie
+      Gdy o Jego ramię
+      Oprę się
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - text: |-
+      W Nim nadzieję mam
+      Uleciał strach
+      On najbliżej jest
+      Zawsze troszczy się
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - text: |-
+      Królów Król
+      Z nami Bóg
+      Królów Król
+      Z nami Bóg
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - text: |-
+      Jezus
+      Jezus
+      Jezus
+      Jezus
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+    shift: false

@@ -1,0 +1,134 @@
+id: o!_gloria
+title: Gloria
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_KxPMhL3Ijw"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Chwała najsampierw komu
+      Komu gloria
+      Na wysokościach
+    chords: |-
+      G e
+      G a
+      C D G G7
+    shift: false
+  - text: |-
+      Chwała najsampierw tobie
+      Trawo przychylna każdemu
+      Kraino na dół od Edenu
+      Gloria! Gloria
+    chords: |-
+      C D
+      e
+      C D C
+      D G
+    shift: true
+  - text: |-
+      Chwała tobie, słońce
+      Odyńcu ty samotny
+      Co wstajesz rano z trzęsawisk nocnych
+    chords: |-
+      G e
+      G a
+      C D G G7
+    shift: false
+  - text: |-
+      I w górę bieżysz
+      W niebo sam się wzbijasz
+      I chmury czarne białym kłem przebijasz
+      I to wszystko bezkrwawo - brawo, brawo
+      I to wszystko złociście, i nikogo nie boli
+      Gloria! Gloria in excelsis soli
+    chords: |-
+      C D
+      e
+      C D C
+      C D C
+      C D C
+      C D G
+    shift: true
+  - text: |-
+      Z słońcem pochwalonym
+      Teraz pędźmy razem
+      Na nim, na odyńcu galopujmy dalej
+    chords: |-
+      G e
+      G a
+      C D G G7
+    shift: false
+  - text: |-
+      Chwała tobie, wietrze
+      Wieczny, ty młodziku
+      Sieroto świata, ulubieńcze losu
+      Od złego ratuj i kąkoli w zbożu
+      Łagodnie kołysz tych co są na morzu
+      Gloria! Gloria in excelsis eoli
+    chords: |-
+      C D
+      e
+      C D C
+      C D C
+      C D C
+      C D G
+    shift: true
+  - text: |-
+      Z wiatrem pochwalonym
+      Teraz pędźmy społem
+      Na nim, na koniku galopujmy polem
+    chords: |-
+      G e
+      G a
+      C D G G7
+    shift: false
+  - text: |-
+      Chwała wam ptaszki
+      Śpiewające
+      Chwała wam ryby pluskające
+      Chwała wam zające na łące
+      Zakochane w biedronce
+    chords: |-
+      C D
+      e
+      C D C
+      C D C
+      C D G
+    shift: true
+  - text: |-
+      Chwała wam zimy, wiosny
+      Lata i jesienie
+      Chwała temu co bez gniewu idzie
+      Poprzez śniegi, deszcze, blaski oraz cienie
+      W piersi pod koszulą całe jego mienie
+      Gloria! Gloria
+      Gloria! Gloria
+    chords: |-
+      C D
+      e
+      C D C
+      C D C
+      C D C
+      C D C
+      C D G
+    shift: true

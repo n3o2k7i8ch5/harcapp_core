@@ -1,0 +1,98 @@
+id: o!_czarownica
+title: Czarownica
+hid_titles: []
+text_authors:
+  - Anna Filipowska
+  - Marek Sochacki
+composers:
+  - Marek Sochacki
+performers:
+  - Marek Sochacki
+release_date: "1993-09-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: trop. Zofia Zawadzka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Pożądliwi widowiska, krwi bezbożnej dziewki
+      Eksplodują wściekle jadem czarnej nienawiści
+      Wieńcem z jeżyn i tarniny umaili skronie
+      Patrzcie ludzie jak na stosie czarownica płonie
+      Śmiech na gębach zczerwieniałych, a gdzieniegdzie trwoga
+      Zapalimy święty ogień, pochwalimy boga
+      Niech oczyści się od grzechu w płomieniach jej dusza
+      Dym ofiarny idzie w górę spazmem krzyku bucha
+    chords: |-
+      a G F G a
+      a G F G a
+      C G F E
+      a G F G a
+      a G F G a
+      a G F G a
+      C G F E
+      a G F E a
+    shift: false
+  - text: |-
+      A mówiła, że z powietrza snu uprzędzie nitki
+      Zakochanych leczyć będzie, kubek mleka da włóczędze
+      A lubczyku wszystkim
+      Zaś dwu chłopców omamiła zielem, czarną sztuką
+      Że jej ciała zapragnęli, że nożami się pocięli
+      I już nic nie mówią
+    chords: |-
+      d d a
+      C G C G
+      F E a
+      d d a
+      C G G C
+      F E a
+    shift: false
+  - text: |-
+      Ona miała rude włosy, splotły się z płomieniem
+      I sięgały aż do ziemi, splątaniem i lśnieniem
+      I nie jeden, co patrzyli, cichł w pół śmiechu, niemiał
+      Od ognistej jej urody w świecę się zamieniał
+      Stos już dawno się dopalił, wyżarzyły węgle
+      A nazajutrz już na przyzbie nucił ktoś piosenkę
+      I śpiewają ją do dzisiaj po wsiach ludzie prości
+      Jak spłonęła czarownica z ognistej miłości
+    chords: |-
+      a G F G a
+      a G F G a
+      C G F E
+      a G F G a
+      a G F G a
+      a G F G a
+      C G F E
+      a G F G a
+    shift: false
+  - text: |-
+      A mówiła, że z powietrza snu uprzędzie nitki
+      Zakochanych leczyć będzie, kubek mleka da włóczędze
+      A lubczyku wszystkim
+      A kto patrzył jak goreje w ogniu jej uroda
+      Ten pomyślał, że kochania, nie powstrzyma żadna rana
+      Płomienie ni woda
+    chords: |-
+      d d a
+      C G C G
+      F E a
+      d d a
+      C G C G
+      F E a
+    shift: false

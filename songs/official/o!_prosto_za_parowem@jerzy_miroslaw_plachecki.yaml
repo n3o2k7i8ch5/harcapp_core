@@ -1,0 +1,100 @@
+id: o!_prosto_za_parowem@jerzy_miroslaw_plachecki
+title: Prosto za parowem
+hid_titles: []
+text_authors:
+  - Jerzy Mirosław Płachecki
+composers:
+  - Jerzy Mirosław Płachecki
+performers:
+  - Jerzy Mirosław Płachecki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2mFordtFIQ4"
+add_pers:
+  - person:
+      name: Łukasz Wiśniewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wisnia.wita@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+refren:
+  text: |-
+    Konik bułany, złotem pas dziany
+    Na łbie pokrętny czub
+    Czapka magierka, szabla węgierka
+    Diabły sproszę na ślub
+  chords: |-
+    C G C E
+    a E a E
+    C G C E
+    a E a E
+  shift: true
+parts:
+  - text: |-
+      Prosto za parowem, jarem tarninowym
+      Stoi biało kwietny sad
+      Przy sadzie w modrzewiu, na ganeczku śpiewa
+      Pan, co z Panem Bratem Brat
+    chords: |-
+      C G C E
+      a E a E
+      C G C E
+      a E a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wśród ścian malowanych, rozparły się tany
+      Sunie Młody przy kapeli
+      Obok drobnym kroczkiem, w bieli modrooka
+      Czas weselny rozweseli
+    chords: |-
+      C G C E
+      a E a E
+      C G C E
+      a E a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Stanął złu u progu, jedną kurzą nogą
+      Druga haftowany but
+      Zarzucił rękawy, który tu do sprawy
+      Może by Pan młody w przód
+    chords: |-
+      C G C E
+      a E a E
+      C G C E
+      a E a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Błysną Pan Brat stalą, gwiazdy pozapalał
+      Jak w Mazurze dziarsko pląsa
+      Dostał zły po łapie, uciekł precz i sapie
+      Gryząc w bezsilności wąsa
+    chords: |-
+      C G C E
+      a E a E
+      C G C E
+      a E a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wlazł do dziupli w drzewie i skoczywszy w gniewie
+      Płacze po zachodzie słońca
+      W polskiej dłoni szabli, nie poradzą diabli
+      To i wierzba stąd płaczaca
+    chords: |-
+      C G C E
+      a E a E
+      C G C E
+      a E a E
+    shift: false
+  - refren: 1

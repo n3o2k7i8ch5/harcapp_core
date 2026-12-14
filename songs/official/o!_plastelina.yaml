@@ -1,0 +1,96 @@
+id: o!_plastelina
+title: Niewidzialna plastelina
+hid_titles: []
+text_authors:
+  - Danuta Wawiłow
+composers: []
+performers:
+  - After Szklanka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: X_sJj7Dq2MM
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    La la la
+    La la la la la la la la la la la la
+    La la la
+    La la la la la la la la la la la la
+  chords: |-
+    F
+    C
+    d C B g
+    C
+  shift: true
+parts:
+  - text: |-
+      Ulepiłem sobie domek
+      Z niewidzialnej plasteliny
+      Dwa okienka, dwa kominy
+      Z niewidzialnej plasteliny
+    chords: |-
+      F
+      C
+      d C B g
+      C
+    shift: false
+  - text: |-
+      A w okienkach kwiatki bratki
+      Z niewidzialnej plasteliny
+      I dla taty krawat w kwiatki
+      Z niewidzialnej plasteliny
+    chords: |-
+      F
+      C
+      d C B g
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Ulepiłem sobie pieska
+      Łaciatego z czarnym pyszczkiem
+      Lalki Basię i Tereskę
+      I pistolet na siostrzyczkę
+    chords: |-
+      F
+      C
+      d C B g
+      C
+    shift: false
+  - text: |-
+      Namęczyłem się ogromnie
+      Zbiłem łokieć stłukłem szklankę
+      Mamo, tato - chodźcie do mnie
+      Mam ja dla Was niespodziankę
+    chords: |-
+      F
+      C
+      d C B g
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Czemu na mnie tak patrzycie
+      I zdziwione macie miny
+      Czyście nigdy nie widzieli
+      Niewidzialnej plasteliny
+    chords: |-
+      F
+      C
+      d C B g
+      C
+    shift: false
+  - refren: 1

@@ -1,0 +1,61 @@
+id: o!_kraina_brzoz@zespol_wichry
+title: Kraina brzóz
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Zespół Wichry
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8fozPDYOiWM"
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+refren:
+  text: |-
+    Jezior błękit, groza skał
+    To jest ojczyzna ma
+    Jezior błękit, groza skał
+    To jest ojczyzna ma
+  chords: |-
+    A fis
+    D E
+    A fis
+    D E
+  shift: true
+parts:
+  - text: |-
+      Kraina brzóz, żeremia bobrów
+      Łosi potężny ryk niesie wiatr
+    chords: |-
+      A fis
+      D E
+    shift: false
+  - refren: 1
+  - text: |-
+      Srebrna toń lasu, słońce w dolinach
+      Kiedy zobaczę wierzchołki drzew
+    chords: |-
+      A fis
+      D E
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy powrócę zbuduję wigwam
+      Gdzie rzeki nurt, urwisty brzeg
+    chords: |-
+      A fis
+      D E
+    shift: false
+  - refren: 1

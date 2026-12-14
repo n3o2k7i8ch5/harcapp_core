@@ -1,0 +1,93 @@
+id: o!_powiedz_stary_gdzies_ty_byl@czerwone_gitary
+title: Powiedz stary gdzieś ty był
+hid_titles: []
+text_authors:
+  - Janusz Kondratowicz, Jan Świąć
+composers:
+  - Krzysztof Klenczon
+performers:
+  - Czerwone Gitary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OAU6_Bv9RCY
+add_pers:
+  - person:
+      name: Wojciech Kucharski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kucharskiwojciech4@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Stara wiara znów przygarnie cię - szkoda słów!
+    Więc uśmiechnij się i do góry głowa!
+  chords: |-
+    C E7 a E7 a
+    F B D7
+  shift: true
+parts:
+  - text: |-
+      Powiedz, stary, gdzieś ty był? Dziwną minę masz
+      Pewnieś zwiedził Rzym lub Krym już nie jeden raz
+      Możeś wiatry w polu gnał, aż zgubiłeś ślad?
+      Powiedz, gdzieś pod rynnę wpadł?
+    chords: |-
+      G D7 G
+      G A D7
+      G H e
+      C G D7 G
+    shift: false
+  - text: |-
+      Powiedz, stary, gdzieś ty był? Ileś soli zjadł?
+      Może urwał ci się film u podnóża Tatr?
+      Coś przed nami ukryć chcesz lecz nie zwiedziesz nas!
+      Powiedz! Już najwyższy czas!
+    chords: |-
+      G D7 G
+      G A D7
+      G H e
+      C G D7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz, stary, gdzieś ty był przez okrągły rok?
+      Pewnie świat nie szczędził ci zmartwień ani trosk
+      I choć grałeś, nie dał los tych najlepszych kart
+      Siadaj! Może byś coś zjadł?
+    chords: |-
+      G D7 G
+      G A D7
+      G H e
+      C G D7 G
+    shift: false
+  - text: Ra pa pa
+    chords: |-
+      G D7 G
+      G A D7
+      G H e
+      C G D7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      To nieważne, gdzieś ty był! Byłeś diabła wart!
+      To nieważne, gdzieś ty był! Nie udał ci się start
+      Słuchaj, stary, sekret znam, by uratować cię
+      Już najwyższy czas - zakochaj się!
+      Już najwyższy czas - zakochaj się!
+      Już najwyższy czas - zakochaj się!
+    chords: |-
+      G D7 G
+      G A D7
+      G H e
+      C G D7 G
+      C G D7 G
+      C G D7 G
+      G Fis G
+    shift: false

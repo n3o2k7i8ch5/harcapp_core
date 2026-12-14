@@ -1,0 +1,82 @@
+id: o!_szyszke_daj_harcerzowi@12_dh_silva
+title: Szyszkę daj harcerzowi
+hid_titles: []
+text_authors:
+  - "12 DH Silva"
+composers:
+  - Jaskier
+performers:
+  - "12 DH Silva"
+release_date: "2022-06-30T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: dh. Mateusz Miklaszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.miklaszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Szyszkę daj harcerzowi
+    Choinką potrząśnij, choinką potrząśnij
+    Szyszkę daj harcerzowi
+    Kolację przyrządzi
+  chords: |-
+    a E C
+    D a D a
+    a E C
+    D E E7
+  shift: true
+parts:
+  - text: |-
+      Tę balladę wam
+      Śpiewa skromny druh
+      Co z harcerzami z Silvy
+      Wyruszył na łów
+
+      Siemę spotkali tam
+      Szukali z nim szyszek
+      By wypełnić na wieczór
+      Cały garnuszek
+    chords: |-
+      a D
+      d
+      G
+      D G E
+
+      a D
+      d
+      G
+      D G E
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecz chwycił Dawid gar
+      I nektar wylał nasz
+      Czy przyjdziesz nam z pomocą
+      I szyszkę nam dasz?
+
+      Oto nasza pieśń
+      Choć niewielu nas jest
+      Zrobimy znów zupę
+      Bo jesteśmy the Best
+    chords: |-
+      a D
+      d
+      G
+      D G E
+
+      a D
+      d
+      G
+      D G E
+    shift: false
+  - refren: 1

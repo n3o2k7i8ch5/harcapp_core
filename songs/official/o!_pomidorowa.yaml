@@ -1,0 +1,141 @@
+id: o!_pomidorowa
+title: Pomidorowa
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Letni chamski podryw
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RleTwu7ueac
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+parts:
+  - text: |-
+      	Jutro znowu będzie pomidorowa
+      	Zrobiona z rosołu z wczoraj
+      	Wielki gar stoi w kuchni, no zobacz
+      	Trzeba zjeść
+    chords: |-
+      F
+      G
+      a
+      C
+    shift: false
+  - text: |-
+      Znów pełno jej w garze
+      Jak wody w Niagarze
+      Dwa metry ma gar
+      Kto tu będzie to żarł
+    chords: |-
+      C
+      a
+      F
+      G
+    shift: false
+  - text: |-
+      Solniczkę pieprzniczkę
+      Na stole postawię
+      Ta zupa jest mdła
+      Więc doprawię
+    chords: |-
+      C
+      a
+      F
+      G
+    shift: false
+  - text: |-
+      Nie chcę ciebie jeść zawsze
+      Nie schowasz się na dnie
+      Tak dużo wciąż ciebie jest
+      I wiem, że teraz nie patrzysz
+      Więc wybacz, przepraszam
+      Nie chciałem jej więcej jeść
+    chords: |-
+      F G
+      a
+      C
+      F G
+      a
+      E
+    shift: false
+  - text: |-
+      	Jutro znowu będzie pomidorowa
+      	Zrobiona z rosołu z wczoraj
+      	Wielki gar stoi w kuchni, no zobacz
+      	Trzeba zjeść, co się będzie marnować
+    chords: |-
+      F
+      G
+      a
+      C
+    shift: false
+  - text: |-
+      Już mało jej w garze
+      Jak serca w kanarze
+      Ostatni już dzień
+      Żrę tą zupę
+    chords: |-
+      C
+      a
+      F
+      G
+    shift: false
+  - text: |-
+      I myśl mnie rozpiera
+      Że jutro niedziela
+      Nareszcie zjem coś
+      W czym pomidorów nie ma
+    chords: |-
+      C
+      a
+      F
+      G
+    shift: false
+  - text: |-
+      I wiem, że teraz nie patrzysz
+      Więc wybacz, przepraszam
+      Nie chciałem jej więcej jeść
+    chords: |-
+      F G
+      a
+      C
+    shift: false
+  - text: |-
+      	Dzisiaj nie ma już pomidorowej
+      	Jemy rosół z kury i schabowe
+      	Zdejm kapotę i usiądź przy stole
+      	Zobacz sam jaką dobrą masz żonę
+    chords: |-
+      F
+      G
+      a
+      C
+    shift: false
+  - text: A co będzie na obiad jutro?
+    chords: ""
+    shift: false
+  - text: |-
+      	Jutro znowu będzie pomidorowa
+      	Zrobiona z rosołu z wczoraj
+      	Wielki gar stoi w kuchni, no zobacz
+      	Trzeba zjeść, co się będzie marnować
+    chords: |-
+      F
+      G
+      a
+      C
+    shift: false

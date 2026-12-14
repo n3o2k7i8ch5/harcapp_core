@@ -1,0 +1,98 @@
+id: o!_strumien_harcerskiej_przygody@7_sh_ruczaj
+title: Strumień Harcerskiej Przygody
+hid_titles: []
+text_authors:
+  - Michał Rzeźnikiewicz
+composers:
+  - "7 SH „Ruczaj”"
+performers:
+  - "7 SH „Ruczaj”"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: "104 WDH „Strumień”"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rzeznikiewiczmichal@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Niech płoną ognie w naszych dłoniach
+    Niech niesie echo nasze słowa
+    Wędrujemy, bo tak trzeba
+    Pod harcerskim, czystym niebem
+  chords: |-
+    G
+    C
+    G
+    D
+  shift: true
+parts:
+  - text: |-
+      Wszystko zaczęło się tam, gdzie wiatr
+      Na wyspie Brownsea, przed tylu lat
+      Baden-Powell dał nam znak
+      By iść przez świat, by nie być sam
+    chords: |-
+      G
+      D
+      e
+      C
+    shift: false
+  - text: |-
+      W Polsce przyszła nowa myśl
+      By wolnym być, odważnie żyć
+      Małkowski słowa w czyn nam zmienił
+      W sercach płomień rozpalił
+    chords: |-
+      G
+      D
+      e
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      W czas wojenny przyszedł mrok
+      Ale skaut nie cofał krok
+      Szare Szeregi młodość, siła
+      Za wolność kraj swój broniła
+    chords: |-
+      G
+      D
+      e
+      C
+    shift: false
+  - text: |-
+      Dziś nasz ślad znów w lesie lśni
+      W dłoniach mapa naszych dni
+      I wciąż ta sama w sercu droga
+      Czuwaj! brzmi harcerska mowa
+    chords: |-
+      G
+      D
+      e
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś ktoś przejmie nasz ślad
+      W dłoniach pochodnię poniesie w świat
+      Dopóki w sercach płonie płomień
+      Skautów ścieżka nigdy nie zginie
+    chords: |-
+      G
+      D
+      e
+      C
+    shift: false

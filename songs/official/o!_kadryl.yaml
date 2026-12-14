@@ -1,0 +1,73 @@
+id: o!_kadryl
+title: Kadryl
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: aRbZMlt5iDE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+refren:
+  text: |-
+    Raz i dwa jak pięknie gra
+    Wakacyjny kadryl nasz
+    Hej, hej nie rób jaj
+    Graj kadryla graj
+  chords: |-
+    D G
+    A D
+    D G
+    A D
+  shift: true
+parts:
+  - text: |-
+      Zapraszamy do kadryla
+      Tę melodię każdy zna	
+      Tu melodia się zaczyna
+      I tu też swój koniec ma
+    chords: |-
+      D G
+      A D
+      D G
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dam wam radę moi mili
+      Dziś nie traćcie ani chwili
+      Póki jeszcze na to czas
+      Niech zaśpiewa każdy z nas
+    chords: |-
+      D G
+      A D
+      D G
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy deszcz o namiot puka
+      Niebo chowa swoją twarz
+      Inni nudzą się i marzą
+      Ale ty kadryla znasz
+    chords: |-
+      D G
+      A D
+      D G
+      A D
+    shift: false
+  - refren: 1

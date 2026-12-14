@@ -1,0 +1,53 @@
+id: o!_jezior_blekit
+title: Jezior błękit
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4rD4PzM53Mo"
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: Jezior błękit, grozaa skał to jest ojczyzna ma
+  chords: G e C D
+  shift: true
+parts:
+  - text: |-
+      Kraina srebrnych brzóz, żeremia bobrów
+      Łosi potężny ryk, wiatr niesie w dal
+    chords: |-
+      G e
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś powrócę tam, zbuduję wigwam
+      Gdzie rzeki bystry nurt, urwisty brzeg
+    chords: |-
+      G e
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Srebrna toń wody, słońce w dolinach
+      Kiedy zobaczę znów, wierzchołki gór
+    chords: |-
+      G e
+      C D
+    shift: false
+  - refren: 1

@@ -1,0 +1,78 @@
+id: o!_ogniu@zmnikt
+title: Ogniu
+hid_titles: []
+text_authors:
+  - Zmnikt
+composers:
+  - Zmnikt
+performers:
+  - Zmnikt
+release_date: "2009-05-05T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fG6MDAUA3Cs
+add_pers:
+  - person:
+      name: Jakub Klepacz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.klepacz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I świeć mocno świeć
+    Wleć do zmarzniętych dusz i serc
+  chords: |-
+    e h
+    D A
+  shift: true
+parts:
+  - text: |-
+      Ogniu który rozświetlasz
+      Dumnie cztery świata strony
+      Ogniu który rozgrzewasz
+      Nawet w najzimniejszą noc
+      Ogniu spełnionych marzeń
+      I tych nigdy niespełnionych
+      Ogniu ach! Żywy ogniu
+      Daj nam poczuć swoją moc!
+    chords: |-
+      e
+      h
+      D
+      A
+      e
+      h
+      D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ogniu który jednoczysz
+      W sobie myśli różnych ludzi
+      Ogniu - niema modlitwo
+      Co okalasz echem las
+      Ogniu, jutrzenko cicha
+      Ty do życia wszystko budzisz
+      Ogniu nasz przyjacielu
+      Nie opuszczaj nigdy nas!
+    chords: |-
+      e
+      h
+      D
+      A
+      e
+      h
+      D
+      A
+    shift: false
+  - refren: 1

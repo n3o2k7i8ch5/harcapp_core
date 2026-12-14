@@ -1,0 +1,71 @@
+id: o!_naprzod_lewa_prawa
+title: Naprzód lewa prawa
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    A więc naprzód lewa prawa
+    W górę uszy, w górę nos
+    Za tym lasem, za tą rzeką
+    Czeka cię szczęśliwy los
+  chords: |-
+    C
+    d
+    G
+    F C
+  shift: true
+parts:
+  - text: |-
+      Gdy przychodzi taka chwila
+      Że już masz wszystkiego dość
+      Pakuj plecak, ruszaj z nami
+      Wszystkim troskom swym na złość
+    chords: |-
+      C
+      d
+      G
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak to miło jest wędrować
+      Gdy przyjaciół w koło masz
+      I choć plecak trzeba dźwigać
+      Uśmiech zdobi każdą twarz
+    chords: |-
+      C
+      d
+      G
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      A wieczorem, gdy namiotów
+      Ustawimy w lesie krąg
+      Wiatr zanuci, las zaśpiewa
+      I przyniesie zapach łąk
+    chords: |-
+      C
+      d
+      G
+      F C
+    shift: false
+  - refren: 1

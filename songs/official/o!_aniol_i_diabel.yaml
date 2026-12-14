@@ -1,0 +1,88 @@
+id: o!_aniol_i_diabel
+title: Anioł i diabeł
+hid_titles: []
+text_authors:
+  - Agnieszka Osiecka
+composers:
+  - Andrzej Zieliński
+performers:
+  - Łucja Prus
+release_date: "1972-03-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: "4cmeLvIIp6Q"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Żywe"
+refren:
+  text: |-
+    Piwa, nalejcie piwa
+    Dobrego piwa, ze starej beczki od barmana!
+    Kiwa, się głowa kiwa
+    Od tego piwa, ze starej beczki od barmana!
+  chords: |-
+    e C
+    D e
+    e C
+    D e
+  shift: true
+parts:
+  - text: |-
+      Idzie diabeł ścieżką krzywą pełen myśli złych
+      Nie pożyczył mu na piwo, nie pożyczył nikt
+      Słońce praży go od rana, wiatr upalny dmucha
+      Diabeł się z pragnienia słania, w ten piekielny upał
+    chords: |-
+      e C D e
+      e C D e
+      e C D G H7
+      e C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Idzie anioł wśród zieleni, dobrze mu się wiedzie
+      Pełno forsy ma w kieszeni, i przyjaciół wszędzie
+      Nagle przystanęli obaj na drodze pod śliwką
+      Patrzą, a tu idzie do nich barman naprzeciwko
+    chords: |-
+      e C D e
+      e C D e
+      e C D G H7
+      e C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie ma szczęścia na tym świecie ni sprawiedliwości
+      Anioł pije piwo trzecie, diabeł mu zazdrości
+      Postaw kufla - mówi diabeł - Bóg ci wynagrodzi
+      My artyści w taki upał żyć musimy w zgodzie
+    chords: |-
+      e C D e
+      e C D e
+      e C D G H7
+      e C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Na to anioł zatrzepotał skrzydeł pióropuszem
+      „Dam ci nawet całą dychę w zamian za twą duszę!”
+      Musiał diabeł duszę wściekłą aniołowi sprzedać
+      I stworzyli sobie piekło z odrobiną nieba
+    chords: |-
+      e C D e
+      e C D e
+      e C D G H7
+      e C D e
+    shift: false
+  - refren: 1

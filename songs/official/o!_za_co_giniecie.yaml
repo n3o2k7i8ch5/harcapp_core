@@ -1,0 +1,73 @@
+id: o!_za_co_giniecie
+title: Za co giniecie? (Chłopcy)
+hid_titles: []
+text_authors:
+  - Koperkiewicz/Gluziński
+composers: []
+performers:
+  - Andrzej Żarnecki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr "Pietrucha" Ziembikiewicz HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    O czym wy chłopcy mówicie?
+    O czym wy chłopcy myślicie?
+    Za co wy chłopcy giniecie?
+    A o czym wy chłopcy
+  chords: |-
+    e a H7 e
+    e a H7 e
+    e a H7 e
+    e a H7
+  shift: true
+parts:
+  - text: |-
+      Teraz kiedy przetrwanie jest sprawą przesądzoną
+      A jednym łaknieniem jest metraż, szynka i metraż
+      I jeszcze 500 złotych, krzyż srebrny czy brązowy
+      I jak przekroczyć przeciętność
+    chords: |-
+      e a H7 e
+      e a H7 e
+      C G a H7
+      C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Przecież wszystko zostało przemyślane, powiedziane
+      Przewidzianych nie będzie żadnych niespodzianek
+      Tylko wciąż lepiej i lepiej, coraz więcej przedmiotów
+      Coraz mniej wątpliwości
+    chords: |-
+      e a H7 e
+      e a H7 e
+      C G a H7
+      C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy zawał i nałóg stał się tylko namiastką
+      I wszyscy dobrze wiemy, że ginie się tylko na czczo
+      Wsród pustych witryn, za wolność i sprawiedliwość
+      Na pulsującej wściekłością ulicy
+    chords: |-
+      e a H7 e
+      e a H7 e
+      C G a H7
+      C H7 e
+    shift: false
+  - refren: 1

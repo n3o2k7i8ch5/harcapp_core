@@ -1,0 +1,98 @@
+id: o!_splynal_mrok@natalia_piotrowska_paciorek
+title: Spłynął mrok
+hid_titles:
+  - Shadowland
+origins:
+  - type: musical
+    value: Król Lew
+text_authors:
+  - Dorota Kozielska
+composers:
+  - Hans Zimmer
+  - Lebo M
+  - Mark Mancina
+performers:
+  - Natalia Piotrowska-Paciorek
+release_date: "2019-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "2Rtkqum8Qzk"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Fatshe leso lea halalela
+      Fatshe leso lea halalela
+    chords: |-
+      a F G a
+      a F G a
+    shift: false
+  - text: |-
+      Spłynął mrok
+      I okrył ziemię
+      Spustoszył kraj
+      Gdzie był nasz dom
+      Wyschniętych rzek
+      Spękanej ziemi
+      Nie zroszą łzy
+      Więc muszę iść
+    chords: |-
+      a
+      F
+      a
+      G
+      a
+      F
+      C
+      E
+    shift: false
+  - text: |-
+      Niech mnie modlitwa prowadzi
+      Niech mnie chroni od zła
+      Choć muszę dzisiaj opuścić was
+      Zachowam w sercu mój kraj
+    chords: |-
+      a
+      F a
+      a G a
+      E F
+    shift: false
+  - text: |-
+      W mroku choć muszę iść
+      W cieniu wiem, że wrócę tu
+      W smutku lea halalela
+      W żalu
+      Zawsze wrócę tu
+      Wszędzie odpłynie mrok
+      Z tobą lea halalela
+      Wiecznie
+    chords: |-
+      F
+      G
+      A4
+      A
+      F
+      G
+      A4
+      A
+    shift: false
+  - text: |-
+      Niech cię modlitwa prowadzi
+      Niech cię chroni od zła
+      Choć musisz odejść daleko stąd
+      Zachowaj w sercu swój kraj
+      Giza buyabo, powrócę tu
+      Beso bo, mój kraju, beso bo
+    chords: |-
+      a
+      F a
+      a G a
+      E a
+      a G a
+      F G a
+    shift: false

@@ -1,0 +1,65 @@
+id: o!_rowerki
+title: Rowerki
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Florian Pelec
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: florian.pelec@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Nogi unieś w górę, kręć rowerki raźno
+    Teraz twoje dłonie uwerturę klaszczą
+    Teraz unieś głowę tam, gdzie świata dach
+    Zrób pożytek z ramion-pitu, pitu, pach
+  chords: |-
+    E A
+    E A
+    E A
+    H7 E
+  shift: true
+parts:
+  - text: |-
+      Kiedy przy ognisku robi się już ciasno
+      Kiedy w twoich żyłach resztki ciepła gasną
+      Kiedy gdzieś ucieka twój zmęczony duch
+      Co jest najważniejsze?
+      Oczywiście ruch
+    chords: |-
+      E A
+      E A
+      E A
+      H7
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wszystkie nasze ruchy pozornie bez sensu
+      Na pewno wyśmieją beksy i piecuchy
+      My tam wiemy swoje, na co blady strach
+      Zwłaszcza że im w krzyżach-trachu, trachu, trach
+    chords: |-
+      E A
+      E A
+      E A
+      H7 E
+    shift: false

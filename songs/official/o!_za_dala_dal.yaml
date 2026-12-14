@@ -1,0 +1,62 @@
+id: o!_za_dala_dal
+title: Za dalą dal
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tAs1OotSh0w
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    I ciągle dal, za dalą dal
+    Zawieje, śnieżyce i żar, i kurz
+    I nie wiem nawet już, czy tam gdzieś będzie kres
+    Czy tam gdzieś będzie kres
+  chords: |-
+    G e
+    C D h e
+    C D G e
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Ja wiem, wiem, że gór tych siedem jest
+      Wiem też wiem, przejść muszę siedem rzek
+    chords: |-
+      G e C D
+      h e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Już w żadnych oczach nie będę mieszkać mógł
+      Już w każdych włosach zobaczę wstęgę dróg
+    chords: |-
+      G e C D
+      h e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja wiem czemu zaszumiał nagle wiatr
+      Słyszę mówi, że w drogę na mnie czas
+    chords: |-
+      G e C D
+      h e C D
+    shift: false
+  - refren: 1

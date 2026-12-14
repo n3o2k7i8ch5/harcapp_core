@@ -1,0 +1,87 @@
+id: o!_madrosc_liscia
+title: Mądrość liścia
+hid_titles: []
+text_authors:
+  - Wojciech Fiwek
+composers:
+  - Zbigniew Piasecki
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9lScTzRAIBk"
+add_pers:
+  - person:
+      name: st. trop. Wiktoria Pruszyńska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wkpruszynska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Uczmy się od dziś jak mądry jest liść
+    Jak mądre są pszczoły i zioła
+    I ćwiczmy nasz słuch, by poznać bez słów
+    Gdy pąk o ratunek woła
+    Ratujmy nasz świat od klęsk ludzkich plag
+    Na ziemi w powietrzu i wodzie
+    Stwórzmy bratni krąg, z czystych serc i rąk
+    Pomóżmy bezbronnej przyrodzie
+  chords: |-
+    G a
+    D G
+    e a
+    D G
+    G a
+    D G
+    e a
+    D G
+  shift: true
+parts:
+  - text: |-
+      Jeśli serce masz tak czułe
+      Piękna cenisz każdy ślad
+      To dlaczego tak bez żalu
+      Mijasz zadeptany kwiat
+      Jeśli kochasz wszelkie życie
+      I dobroci tyle masz
+      Czy uronisz łzę choć skrycie
+      Gdy umiera z wolna las
+    chords: |-
+      G D
+      D G
+      E a
+      D G
+      G D
+      D G
+      E a
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pozwólmy przyjaciele
+      Aby w dymach błękit bladł
+      By marniała żywa zirleń
+      Żeby karlał miejski park
+      Chrońmy każdy promień słońca
+      On nam daje życia ład
+      Mały liść to nasz obrońca
+      Dzięki niemu żyje świat
+    chords: |-
+      G D
+      D G
+      E a
+      D G
+      G D
+      D G
+      E a
+      D G
+    shift: false

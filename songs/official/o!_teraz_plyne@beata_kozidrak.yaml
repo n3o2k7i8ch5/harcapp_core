@@ -1,0 +1,101 @@
+id: o!_teraz_plyne@beata_kozidrak
+title: Teraz płynę
+hid_titles: []
+text_authors:
+  - Beata Kozidrak
+composers:
+  - Adam Abramek
+  - Paweł Sot
+performers:
+  - Beata Kozidrak
+release_date: "2005-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Sq-udBd9iy0
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Wtedy płynę, płynę
+    Chwytam w żagle wiatr
+    Jakby szczęście miało chwilę trwać
+    Wtedy płynę, płynę
+    Znów się uczę jak
+    Można kochać świat
+  chords: |-
+    fis cis
+    D A7+
+    fis D E4 E
+    fis cis
+    D A7+
+    G
+  shift: true
+parts:
+  - text: |-
+      Życie to grzech
+      Ile wiary trzeba
+      By opisać je
+      Życie to gra
+      Czasem tylko kilka
+      Pięknych dźwięków ma
+      Budzi mnie szary świt
+      Widzę Cię przy mnie i
+    chords: |-
+      E
+      E
+      E h
+      E
+      E
+      E h
+      fis D7+ fis D7+
+      fis D7+ cis7
+    shift: false
+  - refren: 1
+  - text: |-
+      Życie to cud
+      Lecz od Ciebie wciąż zależy
+      Każdy ruch
+      Życie to zew
+      Ale tylko z Tobą
+      Warto przeżyć je
+      Budzi mnie szary świt
+      Widzę Cię przy mnie i
+    chords: |-
+      E
+      E
+      E h
+      E
+      E
+      E h
+      fis D7+ fis D7+
+      fis D7+ cis7
+    shift: false
+  - refren: 1
+  - text: |-
+      Można kochać świat
+      Można kochać świat
+    chords: |-
+      E
+      E
+    shift: false
+  - text: |-
+      Budzi mnie szary świt
+      Widzę Cię przy mnie i
+    chords: |-
+      fis D7+ fis D7+
+      fis D7+ cis7
+    shift: false
+  - refren: 2
+  - text: |-
+      Można kochać świat
+      Można kochać świat
+    chords: |-
+      E
+      G
+    shift: false

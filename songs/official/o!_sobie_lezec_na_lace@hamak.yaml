@@ -1,0 +1,88 @@
+id: o!_sobie_lezec_na_lace@hamak
+title: Sobie leżeć na łące
+hid_titles: []
+text_authors:
+  - Jagoda Ciszewska
+composers: []
+performers:
+  - HamaK
+release_date: "2025-03-15T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: CblG0wqDcUM
+add_pers:
+  - person:
+      name: Natalia Strzelecka
+      rankHarc: ZhpTropicielka
+      rankInstr: null
+      druzyna: "41 PDH \"Orle Gniazdo\" im. Olgi Drahonowskiej-Małkowskiej"
+      srodowisko:
+        hufiecSlug: pionkowski_darzbor_harcerek
+      comment: null
+    email_ref: strzeleckanatalia@gmail.com
+    user_key_ref: null
+  - person:
+      name: Natalia Strzelecka
+      rankHarc: ZhrSamarytanka
+      rankInstr: null
+      druzyna: "41 PDH \"Orle Gniazdo\" im. Olgi Drahonowskiej-Małkowskiej"
+      srodowisko:
+        hufiecSlug: pionkowski_darzbor_harcerek
+      comment: null
+    email_ref: nstrzelecka15@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: nstrzelecka15@gmail.com
+  contribution_date: "2026-08-12T20:34:38.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    I nie wiem jak
+    Oszukać czas
+    Rzucić wszystko, bo chciałbym tak
+
+    Sobie leżeć na łące
+    Na kocu z kwiatów i ziół
+    Żeby grzało mnie słońce
+    Zgadywać kształty chmur
+  chords: |-
+    C D
+    h e
+    C D e
+
+    e a
+    D e
+    e a
+    D e
+  shift: true
+parts:
+  - text: |-
+      Na próżno próbuję stąd myślami uciec daleko
+      Za późno stawiam krok, autobus dawno odjechał
+    chords: |-
+      e C D h
+      e C D H
+    shift: false
+  - refren: 1
+  - text: |-
+      W snach nawet nie zdarza się, że autobus zawraca
+      Już na mnie czeka dom, wygoda, rutyna i praca
+    chords: |-
+      e C D h
+      e C D H
+    shift: false
+  - refren: 1
+  - text: |-
+      To dziwne nie jestem sam
+      Na przystanku znajome twarze
+      Autostop zgarnął nas, z nimi się wreszcie odważę
+    chords: |-
+      e C
+      D h
+      e C D H
+    shift: false
+  - refren: 1

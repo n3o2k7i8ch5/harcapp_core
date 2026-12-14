@@ -1,0 +1,104 @@
+id: o!_all_my_loving@the_beatles
+title: All my loving
+hid_titles: []
+text_authors:
+  - Paul McCartney
+composers:
+  - Paul McCartney
+performers:
+  - The Beatles
+release_date: "1963-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: TSpiwK5fig0
+add_pers:
+  - person:
+      name: Agata Mońko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: czainak@o2.pl
+    user_key_ref: null
+contributor_data:
+  email: czainak@o2.pl
+  contribution_date: "2026-07-27T22:04:23.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    All my loving
+    I will send to you
+    All my loving
+    Darling I'll be true
+  chords: |-
+    h D
+    h D
+    h D
+    h D
+  shift: true
+parts:
+  - text: |-
+      Close your eyes and I'll kiss you
+      Tomorrow I'll miss you
+      Remember I'll always be true
+      And then while I'm away
+      I'll write home every day
+      And I'll send all my loving to you
+    chords: |-
+      e A7
+      D h
+      G e C A7
+      e A7
+      D h
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      I'll pretend that I'm kissing
+      The lips I am missing
+      And hope that my dreams will come true
+      And then while I'm away
+      I'll write home every day
+      And I'll send all my loving to you
+    chords: |-
+      e A7
+      D h
+      G e C A7
+      e A7
+      D h
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Close your eyes and I'll kiss you
+      Tomorrow I'll miss you
+      Remember I'll always be true
+      And then while I'm away
+      I'll write home every day
+      And I'll send all my loving to you
+    chords: |-
+      e A7
+      D h
+      G e C A7
+      e A7
+      D h
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      All my loving
+      All my loving oh
+      All my loving
+      I will send to you
+    chords: |-
+      h
+      D
+      D h
+      h D
+    shift: true

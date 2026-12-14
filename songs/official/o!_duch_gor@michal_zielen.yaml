@@ -1,0 +1,128 @@
+id: o!_duch_gor@michal_zielen
+title: Duch gór
+hid_titles: []
+text_authors:
+  - phm. Wiktoria Grześkowiak
+composers: []
+performers:
+  - Michał Zieleń
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-z7zI2rgXIM"
+add_pers:
+  - person:
+      name: Kacper Tomczyk Hufiec Września "Wrzos" ZHP im. Dzieci Wrzesińskich 77 Wrzesińska Drużyna Wędrownicza "Huragan"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: celnysnajper@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+refren:
+  text: |-
+    Czas w góry iść, znów w góry iść
+    Czasem pod wiatr, a czasem
+    Z nim. Nie ważne jak a ważne z kim
+    Czas w góry iść, znów w góry iść
+    Czasem pod wiatr, a czasem z nim
+    Lecz ważne kto przy boku twym
+
+    Laj laj la la la la la la laj
+    La la laj, la la la la la laj
+    Laj la la laj laj la la la la la
+    La la laj, la la la la laj
+  chords: |-
+    G a e
+    e
+    G a e
+    G a e
+    e
+    G a e
+
+    e D
+    a
+    C h
+    e
+  shift: true
+parts:
+  - text: |-
+      Laj laj la la la la la la laj
+      La la laj, la la la la la laj
+      Laj la la laj laj la la la la la
+      La la laj, la la la la laj
+
+      Życzenie takie mam, aby
+      Znaleźć się wśród skał
+      Z przyjaciółmi swymi móc wyruszyć
+      W szlak
+
+      I choć pogoda zła
+      Dobrze wiem, że Duch Gór
+      Sprzyja tym, co na ustach dzierżą
+      Pieśń
+    chords: |-
+      e D
+      a
+      C h
+      e
+
+      e D
+      a
+      C h
+      e
+
+      e D
+      a
+      C h
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Przeczucie takie mam
+      Że zaraz uderzy grad
+      Silny tak, że połamie laski
+      Nam
+
+      Więc do schroniska ile sił
+      Schować trzeba się!
+      Duch Gór, właśnie taki cynk nam
+      Dał
+    chords: |-
+      e D
+      a
+      C h
+      e
+
+      e D
+      a
+      C h
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      W ciepłym schronie przygód sto - wspominam
+      Sobie, jak to szło
+      Tysiąc nowych w głowie mieni
+      Się
+
+      Popijając czeski pils, myślę
+      Z kim wyruszę znów
+      Duch gór gdzieś wysoko niesie
+      Pieśń
+    chords: |-
+      e D
+      a
+      C h
+      e
+
+      e D
+      a
+      C h
+      e
+    shift: false
+  - refren: 1

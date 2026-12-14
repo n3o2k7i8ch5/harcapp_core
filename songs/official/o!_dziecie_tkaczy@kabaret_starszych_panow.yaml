@@ -1,0 +1,95 @@
+id: o!_dziecie_tkaczy@kabaret_starszych_panow
+title: Dziecię tkaczy
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Wiesław Michnikowski
+release_date: "1963-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "75laDL8kqgo"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    Tatka tka i matka tka
+    A praczka czka
+    I czkając tka
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Tata z mamą w domku naszym
+      By dobrobyt zawsze trwał
+      Cichy warsztat na poddaszu
+      Mieli, który głośno tkał
+      Pomagała tkać im praczka
+      Którą czkawki wstrząsał szok
+      Gdy pełzałem na czworaczkach
+      Już nade mną cały rok
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Rosłem sobie na smarkaczka
+      Nerwowego, bo wśród gier
+      Cichy warsztat głośno warczał
+      I zadręczał mnie ten szmer
+      Na dobitkę praczki czkawki
+      Nie ustają jak na złość
+      Z rączek lecą mi zabawki
+      Bo nade mną wciąż, psiakość!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdym na tyle był dojrzały
+      By do dziewcząt trochę lgnąć
+      Dziunię oczy me ujrzały
+      I nie mogłem ich z niej zdjąć
+      Czas na łąkach się pędziło
+      Chociaż nieraz zimno nam
+      No bo w domu jak by było?
+      Tutaj wielbię ją, a tam
+    chords: ""
+    shift: false
+  - text: |-
+      Tatka tka i matka tka
+      A praczka czka
+      I też tam tka
+    chords: ""
+    shift: false
+  - text: |-
+      Gdy dożyliśmy tej chwili
+      Kiedy ślub nam przyszło brać
+      To rodzice się zgodzili
+      Lecz zaczęli więcej tkać
+      Ledwie trochę jadła skubną
+      I już pędzą wątek pleść
+      I na przykład w noc poślubną
+      Nagle tuż nad nami cześć!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      W kilka lat zrządzeniem losu
+      Pracowity tata zgasł
+      Potem mama w ten sam sposób
+      Z praczką opuściły nas
+      Potem żona po kryjomu
+      Znikła z panem z vis a vis
+      Może teraz spokój w domu?
+      Gdzie tam! W nocy straszą i
+    chords: ""
+    shift: false
+  - refren: 1

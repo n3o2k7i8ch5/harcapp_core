@@ -1,0 +1,89 @@
+id: o!_umowiony_znak@ted_nemeth
+title: Umówiony znak
+hid_titles: []
+text_authors:
+  - Patryk Pietrzak
+composers:
+  - Patryk Pietrzak
+  - Mateusz Dziworski
+  - Wojciech Wierzba
+  - Michał Gibki
+performers:
+  - Ted Nemeth
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: u-3hjBHF_o8
+add_pers:
+  - person:
+      name: Jakub Klepacz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.klepacz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Pożyczam Ci moje serce na jakiś czas
+    Na umówiony znak odeslij mi je w krwawej kopercie
+    Zazwyczaj jestem miły ale zdarzy się tak
+    Że nie wytrzymam a wtedy trzymaj mnie za ręce
+  chords: |-
+    D fis
+    h fis E A
+    D fis
+    h fis E A
+  shift: true
+parts:
+  - text: |-
+      Zdarza mi się upadać
+      Muszę przyznać Ci rację
+      Jestem mistrzem problemów
+      Bo mam podły charakter
+
+      Myślę tylko o sobie
+      I przeważnie głupoty
+      Chcę mieć złoty zegarek
+      Chcę nie wpadać w kłopoty
+    chords: |-
+      D
+      A
+      D
+      A
+
+      D
+      fis A
+      D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Musimy stąd wyjechać
+      Najlepiej jak najdalej
+      Stoję tutaj i czekam na ciebie
+      Między kamienicami
+
+      Twój zapach ma kolory
+      Znam za mało słów
+      Na końcu zniknę
+      Zostanie tylko kurz
+    chords: |-
+      D
+      A
+      D
+      A
+
+      D
+      fis A
+      D
+      A
+    shift: false
+  - refren: 1

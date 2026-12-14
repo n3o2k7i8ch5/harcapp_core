@@ -1,0 +1,132 @@
+id: o!_jest_taki_samotny_dom@budka_suflera
+title: Jest taki samotny dom
+hid_titles: []
+text_authors:
+  - Adam Sikorski
+composers:
+  - Romuald Lipko
+  - Krzysztof Cugowski
+performers:
+  - Budka Suflera
+release_date: "1975-05-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wT_ObQMSs3U
+add_pers:
+  - person:
+      name: Malwina Truszkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: malwina.truszkowska@zhp.net.pl
+    user_key_ref: "801309"
+contributor_data: null
+tags:
+  - "#Ballady"
+refren:
+  text: |-
+    A po nocy przychodzi dzień
+    A po burzy spokój
+    Nagle ptaki budzą mnie
+    Tłukąc się do okien
+  chords: |-
+    g F g
+    F C
+    g F g
+    F C
+  shift: true
+parts:
+  - text: |-
+      Uderzył deszcz, wybuchła noc
+      Przy drodze pusty dwór
+      W katedrach drzew, w przyłbicach gór
+      Wagnerowski ton
+    chords: |-
+      g d
+      c D4 D
+      g d c
+      D g d c D
+    shift: false
+  - text: |-
+      Za witraża dziwnym szkłem
+      Pustych komnat chłód
+      W szary pył rozbity czas
+      Martwy, pusty dwór
+    chords: |-
+      g d
+      c D4 D
+      g d
+      c D4 D
+    shift: false
+  - text: |-
+      Dorzucam drew
+      Bo ogień zgasł
+      Ciągle burza trwa
+      Nagle feeria barw i
+      Mnóstwo świec
+      Ktoś na skrzypcach gra
+      Gotyckie odrzwia chylą się
+      I skrzypiąc suną w bok
+      I biała pani płynie z nich
+      W brylantowej mgle
+    chords: |-
+      g
+      F
+      c D
+      g
+      F
+      c D
+      g F
+      c D
+      g F
+      c D
+      g d c D
+    shift: false
+  - text: |-
+      Zawirował z nami dwór
+      Rudych włosów płomień
+      Nad górami lecę, lecę z nią
+      Różę trzymam w dłoni
+    chords: |-
+      g F
+      c D
+      g F
+      c D
+    shift: false
+  - refren: 2
+  - text: |-
+      A po nocy przychodzi dzień
+      A po burzy spokój
+      (Znowu szary, pusty dom
+      Gdzie schroniłem się)
+      Nagle ptaki budzą mnie
+      Tłukąc się do okien
+      (I najmilsza z wszystkich, z wszystkich mi
+      Na witraża szkle)
+      A po nocy przychodzi dzień
+      A po burzy spokój
+      (Znowu w drogę, w drogę trzeba iść
+      W życie się zanurzyć)
+      Nagle ptaki budzą mnie
+      Tłukąc się do okien
+      (Chociaż w ręce jeszcze tkwi
+      Lekko zwiędła róża)
+    chords: |-
+      g F g
+      F C
+
+
+      g F g
+      F C
+
+
+      g F g
+      F C
+
+
+      g F g
+      F C
+    shift: false
+  - refren: 2

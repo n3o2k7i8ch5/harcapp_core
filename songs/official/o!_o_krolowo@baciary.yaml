@@ -1,0 +1,100 @@
+id: o!_o_krolowo@baciary
+title: O królowo
+hid_titles: []
+text_authors:
+  - Baciary
+composers:
+  - Baciary
+performers:
+  - Baciary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xWAZM6PhxI4
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "1. KDSH „Świt”"
+      srodowisko:
+        hufiecSlug: podkrakowski
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T15:17:34.290"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Och jakże chciałbym, ujrzeć dziewczynę
+      Tę którą kocham w moim śnie
+      Och jakże chciałbym mieć ją przy sobie
+      I czule szeptać Kocham Cię
+      I love you
+    chords: |-
+      G e
+      C a D
+      D7 G e
+      C a D
+      D
+    shift: false
+  - text: |-
+      O Królowo moich marzeń
+      O Królowo moich snów
+      Może kiedyś Cię zobaczę
+      Może kiedyś ujrzę Cię znów
+    chords: |-
+      D7 G e
+      a D
+      G e
+      a D
+    shift: false
+  - text: |-
+      Marzenia miną, jak w nocny trop
+      Wtedy otworzysz oczy na świat
+      Będziesz wylewać, swe gorzkie łzy
+      Że ja nie będę o tobie śnił
+    chords: |-
+      G e
+      C a D
+      D7 G e
+      C a D
+    shift: false
+  - text: |-
+      O Królowo moich marzeń
+      O Królowo moich snów
+      Może kiedyś Cię zobaczę
+      Może kiedyś ujrzę Cię znów
+    chords: |-
+      D7 G e
+      a D
+      G e
+      a D
+    shift: false
+  - text: |-
+      Szybko mijały miłość i dni
+      A dnia pewnego dostałem list
+      W liście tym pisze, że ma innego
+      I że dla niego serce swe da
+    chords: |-
+      A fis
+      D E
+      A fis
+      D E
+    shift: false
+  - text: |-
+      O Królowo moich marzeń
+      O Królowo moich snów
+      Może kiedyś Cię zobaczę
+      Może kiedyś ujrzę Cię znów
+    chords: |-
+      A fis
+      D E
+      A fis
+      D E
+    shift: false

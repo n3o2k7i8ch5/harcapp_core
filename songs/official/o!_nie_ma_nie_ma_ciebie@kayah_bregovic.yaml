@@ -1,0 +1,112 @@
+id: o!_nie_ma_nie_ma_ciebie@kayah_bregovic
+title: Nie ma nie ma Ciebie
+hid_titles: []
+text_authors:
+  - Kayah
+composers:
+  - Goran Bregović
+performers:
+  - Kayah
+release_date: "1999-07-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: hEqJ6L7YHRk
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Hej
+    Moje góry i doliny
+    Widziałyście może dziś
+    Dokąd odszedł mój jedyny
+    Hej Bóg się rodzi
+    Moc truchleje
+    Nie ma nie ma ciebie
+
+    Hej
+    Moje góry i doliny
+    Odpowiecie może mi
+    Dokąd odszedł mój jedyny
+    Hej Bóg się rodzi
+    Moc truchleje
+    Nie ma nie ma ciebie
+  chords: |-
+    C d
+    a d
+    a d
+    a d
+    F
+    F
+    C E a
+
+    C d
+    a d
+    a d
+    a d
+    F
+    F
+    C E a
+  shift: true
+parts:
+  - text: |-
+      Zima na ramiona moje spadła
+      Niewinnością białym śniegiem
+      Pierwsza gwiazda już na niebie
+      Nie ma nie ma ciebie
+    chords: |-
+      a C d
+      d a G
+      d a G
+      C E a
+    shift: false
+  - text: |-
+      Ogień tańczyć zaczął już w kominie
+      A choinka się zieleni
+      Serca ludziom opromieni
+      Moje w kamień zmieni
+    chords: |-
+      a C d
+      d a G
+      d a G
+      C E a
+    shift: false
+  - text: |-
+      Śnieg zasypał dzisiaj wszystkie drogi
+      Niewinnością białym płaszczem
+      Twoich śladów nie wypatrzę
+      Nie mam cię na zawsze
+    chords: |-
+      a C d
+      d a G
+      d a G
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zima na ramiona moje spadła
+      Niewinnością białym śniegiem
+      Pierwsza gwiazda już na niebie
+      Nie ma nie ma ciebie
+    chords: |-
+      a C d
+      d a G
+      d a G
+      C E a
+    shift: false
+  - text: |-
+      Śnieg zasypał dzisiaj wszystkie drogi
+      Niewinnością białym płaszczem
+      Twoich śladów nie wypatrzę
+      Nie mam cię na zawsze
+    chords: |-
+      a C d
+      d a G
+      d a G
+      C E a
+    shift: false
+  - refren: 1

@@ -1,0 +1,129 @@
+id: o!_could_you_be_loved@bob_marley_&_wailers
+title: Could you be loved
+hid_titles: []
+text_authors:
+  - Bob Marley
+composers: []
+performers:
+  - Bob Marley & Wailers
+release_date: "1980-05-16T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: g3t6YDnGXAc
+add_pers:
+  - person:
+      name: Ćwik Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janberg7272@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Could you be loved and be loved?
+    Could you be loved and be loved?
+  chords: |-
+    D h G D
+    D h G D
+  shift: true
+parts:
+  - text: |-
+      Don't let them fool ya
+      Or even try to school ya! Oh, no!
+      We've got a mind of our own
+      So go to hell if what you're thinking is not right!
+      Love would never leave us alone
+      Ay, in the darkness there must come out the light
+    chords: |-
+      h e
+      h e
+      h
+      G Fis e
+      h
+      G Fis A
+    shift: false
+  - refren: 1
+  - text: Could you be loved and be loved?
+    chords: h
+    shift: true
+  - text: |-
+      The road of life is rocky and you may stumble too
+      So while you point your fingers
+      Someone else is judging you
+      Love your brotherman!
+    chords: |-
+      h
+      h
+      h
+      h
+    shift: false
+  - text: |-
+      Could you be, could you be, could you be loved
+      Could you be, could you be loved
+      Could you be, could you be, could you be loved
+      Could you be, could you be loved
+    chords: |-
+      h
+      h
+      h
+      h
+    shift: true
+  - text: |-
+      Don't let them change ya
+      Oh! buddum ba-ba-dum baba dum dum
+      Buddum ba-ba-dum baba dum dum
+      Or even rearrange ya!
+      Oh! buddum ba-ba-dum baba dum dum
+      Buddum ba-ba-dum baba dum dum
+      We've got a life to live. Ooh, ooh, ooh
+      They say only, only
+      Only the fittest of the fittest shall survive
+      Stay alive! Eh!
+    chords: |-
+      h
+      e
+      e
+      h
+      e
+      e
+      h G Fis e
+      h
+      G Fis
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      You ain't gonna miss your water
+      Until your well runs dry
+      No matter how you treat him
+      The man will never be satisfied
+      Say something!
+      (Could you be, could you be, could you be loved
+      Could you be, could you be loved)
+      Say something!
+      (Could you be, could you be, could you be loved)
+      Say something!
+      (Could you be, could you be, could you be loved)
+      Say something! Say something!
+    chords: |-
+      h
+      h
+      h
+      h
+      h
+      h
+      h
+      h
+      h
+      h
+      h
+      h
+    shift: false

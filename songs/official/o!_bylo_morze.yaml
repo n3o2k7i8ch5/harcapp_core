@@ -1,0 +1,79 @@
+id: o!_bylo_morze
+title: Było morze
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Gabriela Sikora
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gabrielasikora2012@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+parts:
+  - text: |-
+      Było morze, w morzu kołek
+      A na kołku był wierzchołek
+      Na wierzchołku siedział zając
+      I nogami przebierając śpiewał tak
+    chords: |-
+      c f
+      c g
+      c f
+      c g c
+    shift: false
+  - text: |-
+      Moje nóżki pachną cudnie
+      W wieczór, rano i w południe
+      A najpiękniej pachną latem
+      Pachnąc świeżym, leśnym kwiatem
+    chords: |-
+      c f
+      c g
+      c f
+      c g c
+    shift: false
+  - text: |-
+      Kto powącha jedną nogę
+      Ten upadnie na podłogę
+      Kto powącha obie nogi
+      Ten nie wstanie z tej podłogi przez sto lat!
+    chords: |-
+      c f
+      c g
+      c f
+      c g c
+    shift: false
+  - text: |-
+      Łysy ojciec, łysa matka
+      Łysy sąsiad i sąsiadka
+      I ja także łysy byłem
+      I się z łysą ożeniłem
+    chords: |-
+      c f
+      c g
+      c f
+      c g c
+    shift: false
+  - text: |-
+      Łysy ksiądz nam błogosławił
+      Łysy organista grał
+      A po roku coś przybyło
+      I to także łyse było
+    chords: |-
+      c f
+      c g
+      c f
+      c g c
+    shift: false

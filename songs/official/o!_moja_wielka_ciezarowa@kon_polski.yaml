@@ -1,0 +1,115 @@
+id: o!_moja_wielka_ciezarowa@kon_polski
+title: Moja wielka ciężarówa
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Koń Polski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DzCMaypByQg
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Moja wielka ciężarówa ma 48 ton
+    Moja wielka ciężarówa to po prostu jest mój dom
+    Sam już nawet nie policzę ile razy przez granicę
+    Przejeżdżałem, gdy nad cłami radził rząd
+  chords: |-
+    F C
+    F C G
+    C F D
+    C G C
+  shift: true
+parts:
+  - text: |-
+      Czwarta rano, wstaje świt
+      Łyk herbaty w ustach śmig
+      Moje dłonie czule pieszczą kierownicę
+      Mam przed sobą drogi szmat
+      Muszę ruszać więc na szlak
+      300 koni czas pogonić na granicę
+    chords: |-
+      C
+      F
+      C D G
+      C
+      F D
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zgodnie z listem przewozowym
+      Mam na pace pięć ton bobu
+      Trochę słomy, gęsi smalec i krasnale
+      W beczce - smalcu na trzy palce
+      Tak dla picu, bo pod smalcem
+      Sto wagonów papierosów marki Camel
+    chords: |-
+      C
+      F
+      C D G
+      C
+      F D
+      C G C
+    shift: false
+  - text: |-
+      W głębi między tymi krasnalami
+      Stoi pudło z żółwikami
+      Które przeszły przez granicę z Ukrainą
+      Te krasnale zamiast z gliny
+      Całe są z amfetaminy
+      A te żółwie nakarmione są platyną
+    chords: |-
+      C
+      F
+      C D G
+      C
+      F D
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      W osiach mam aktywny pluton
+      A na osi - kryty jutą
+      Siedzi Rumun, który Reich kojarzy z rajem
+      W tylnym moście trzech Bułgarów
+      Piją wódkę z samowaru
+      Jak wypiją, skoczą z mostu się zabiją
+    chords: |-
+      C
+      F
+      C D G
+      C
+      F D
+      C G C
+    shift: false
+  - text: |-
+      Mam w szoferce zdjęcie żony
+      Obok wiszą dwie ikony
+      I proporczyk klubu Bayer-Leverkusen
+      Celnik zajrzy mi do środka
+      Powiem - Witam pana Włodka
+      Bo ten celnik to jest Włodek, żony kuzyn
+    chords: |-
+      C
+      F
+      C D G
+      C
+      F D
+      C G C
+    shift: false
+  - refren: 1

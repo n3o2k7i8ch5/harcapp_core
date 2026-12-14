@@ -1,0 +1,103 @@
+id: o!_ocean
+title: Ocean
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-EAd3xXbBFg"
+add_pers:
+  - person:
+      name: Kinga Sierakowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Szanty"
+parts:
+  - text: |-
+      Oceanie sinowłosy
+      Białe statki ku mnie wyślij
+      Dwa kamyki moje myśli
+      Na otwartych dłoniach niosę
+      Daj mi miejsce w głębi morza
+      Szczyptę lądu, szczyptę skały
+      Tu zbuduję zamek biały
+      Tutaj gniazdo swe założę
+    chords: |-
+      A G
+      D A
+      A G
+      D A
+      A E
+      G D
+      A G
+      D A
+    shift: false
+  - text: |-
+      Gdzieś daleko w stu stolicach
+      Żyją ludzie biją w dzwony
+      Niezliczone bataliony
+      Przyczajone na granicach
+      Marszałkowie szklanoocy
+      Palą owce i dziewczęta
+      Kto o kwiatach dziś pamięta
+      Szumią giełdy w głębi nocy
+    chords: |-
+      A G
+      D A
+      A G
+      D A
+      A E
+      G D
+      A G
+      D A
+    shift: false
+  - text: |-
+      W głębi morza zabłąkany
+      Nie chcę nic o ludziach słyszeć
+      Biały kolor, kolor ciszy
+      W moim zamku białe ściany
+      W moim zamku gdzieś w ogrodzie
+      Będę czytać wschodnie baśnie
+      Zanim słońce w morzu zgaśnie
+      Aby z morza powstać co dzień
+    chords: |-
+      A G
+      D A
+      A G
+      D A
+      A E
+      G D
+      A G
+      D A
+    shift: false
+  - text: |-
+      Kiedy ludzie wypełnieni
+      Nienawiścią w jednej chwili
+      Zniszczą wszystko co stworzyli
+      Wielkim ogniem z wnętrza ziemi
+      Znikną lądy, zniknie morze
+      Nie wie nikt co będzie potem
+      W białych światach ja z powrotem
+      W łonie matki się ułożę
+    chords: |-
+      A G
+      D A
+      A G
+      D A
+      A E
+      G D
+      A G
+      D A
+    shift: false

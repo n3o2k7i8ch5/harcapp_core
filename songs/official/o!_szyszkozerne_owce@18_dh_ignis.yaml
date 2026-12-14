@@ -1,0 +1,78 @@
+id: o!_szyszkozerne_owce@18_dh_ignis
+title: Szyszkożerne owce
+hid_titles: []
+text_authors:
+  - Zastęp szyszkożerne owce
+composers: []
+performers:
+  - "18 DH Ignis"
+release_date: "2024-07-05T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Eliza Patan
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: e.patan@interia.pl
+    user_key_ref: null
+contributor_data:
+  email: e.patan@interia.pl
+  contribution_date: "2026-03-10T00:03:08.061"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+  - "#Przeróbki"
+refren:
+  text: |-
+    Moje szyszki gdzieś zniknęły
+    Nie zostało więcej ich
+    Ktoś mi ukradł moje szyszki
+    Jakaś owca zjadła je
+  chords: |-
+    a
+    C
+    G
+    a
+  shift: true
+parts:
+  - text: |-
+      Mokosz się nie zlitowała
+      I zabrała szyszki nam
+      Co ma teraz owca zjadać
+      Kiedy szyszek teraz brak
+    chords: |-
+      a
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Idzie owca szyszkę żuje
+      Myśli sobie to już kres
+      Wszyskie szyszki się skończyły
+      Teraz nie ma już co jeść
+    chords: |-
+      a
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak brzmi słowiańska historia
+      Szyszko-owiec nie ma już
+      Teraz owce jedzą trawę
+      Szyszek nie pojedzą już
+    chords: |-
+      a
+      C
+      G
+      a
+    shift: false
+  - refren: 2

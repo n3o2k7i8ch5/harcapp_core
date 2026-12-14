@@ -1,0 +1,78 @@
+id: o!_piesn_odchodzacych
+title: Pieśń odchodzących
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zdjLIjRntTw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Pod naszym niebem na naszej ziemi
+    W tym domu który zbudujemy sami
+    Nigdy nie braknie nam siebie
+  chords: |-
+    F G C a
+    F G C a
+    F G C a
+  shift: true
+parts:
+  - text: |-
+      Wśród tylu naszych szalonych marzeń
+      Wśród myśli niepoukładanych
+      Wchodzimy w życie niepewnie jak dzieci
+      Jak małe wątłe bańki mydlane
+
+      Kolejne lata odciśnięte na stopach
+      O przeszłych dniach nie dają zapomnieć
+      Jak zawsze rano dzień się budzi
+      Rośniemy tak dla innych ludzi
+    chords: |-
+      C G a e
+      d F G
+      C G a e
+      d F G
+
+      C G a e
+      d F G
+      E a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć niebo czasem chowa swe gwiazdy
+      A droga wciąż się wije bez celu
+      Gdy czasem sił nam zabraknie by szukać
+      A ziemia pachnie zmęczoną ziemią
+
+      W tedy ta jedna zostaje nadzieja
+      Że kiedyś jeszcze lepiej nam będzie
+      I z czterolistną koniczyną
+      Zdążymy złapać nasze szczęście
+    chords: |-
+      C G a e
+      d F G
+      C G a e
+      d F G
+
+      C G a e
+      d F G
+      E a
+      d G
+    shift: false
+  - refren: 1

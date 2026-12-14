@@ -1,0 +1,126 @@
+id: o!_chodzmy_nad_wode
+title: Chodźmy nad wodę
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kwiat Jabłonii
+release_date: "2019-02-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FOjIK75vo8g
+add_pers:
+  - person:
+      name: wyw. Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janberg7272@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    A woda szeroka
+    Chłodna głęboka
+    Śpiewam i szepczę
+    Jeszcze jeszcze
+  chords: |-
+    E H D A
+    E H D A
+    H
+    E
+  shift: true
+parts:
+  - text: |-
+      Wróciło lato i noce są jasne
+      Chcę znowu spotkać Cię po raz pierwszy
+      Aaa
+      Chodźmy nad wodę
+      Na Twoich kolanach zasnę
+      Wymyślę więcej dobrych wierszy
+      Aaa
+      Chodźmy nad wodę
+    chords: |-
+      E G
+      A E
+      E G A
+      E
+      E G
+      A E
+      E G A
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Razem możemy więcej
+      Razem możemy więcej
+      Razem możemy więcej
+    chords: |-
+      A
+      E
+      E
+    shift: true
+  - text: |-
+      Odpowiem na każde Twoje pytanie
+      Zrozumiem Cię bez słów
+      Aaa
+      Teraz już mogę
+      Wstanę pewnie wcześnie nad ranem
+      Pośród innych niebieskich głów
+      Aaa
+      Chodźmy nad wodę
+    chords: |-
+      E G
+      A E
+      E G A
+      E
+      E G
+      A E
+      E G A
+      E
+    shift: false
+  - text: |-
+      A woda szeroka
+      Chłodna głęboka
+      Śpiewam i szepczę
+      Jeszcze jeszcze
+      Razem możemy więcej
+    chords: |-
+      E H D A
+      E H D A
+      H
+      E
+      A
+    shift: true
+  - text: |-
+      A woda szeroka
+      Chłodna głęboka
+      Śpiewam i szepczę
+      Jeszcze jeszcze
+      Razem możemy
+    chords: |-
+      E H D A
+      E H D A
+      H
+      E
+      A
+    shift: true
+  - text: |-
+      A woda szeroka
+      Chłodna głęboka
+      Śpiewam i szepczę
+      Jeszcze jeszcze
+      Razem możemy więcej
+    chords: |-
+      E H D A
+      E H D A
+      H
+      E
+      A
+    shift: true

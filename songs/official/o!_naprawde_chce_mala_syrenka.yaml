@@ -1,0 +1,174 @@
+id: o!_naprawde_chce_mala_syrenka
+title: Naprawdę chcę
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Natalia Piotrowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sQFczOidy5o
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#ZBajek"
+refren:
+  text: |-
+
+    Chcę mieszkać tam, kiedy jest cień
+    Lub w słońcu brodzić dzień cały
+    Wśród ludzi żyć
+    W ich świecie być
+    Naprawdę chcę
+
+    Marzę, by stąd uciec na ląd nazwany Ziemią
+    Śnię o tym, że przytuli mnie nadmorski piach
+    Na ziemi tej, dzieciom jest lżej
+    Ojcowie córki rozumieją
+    Bez zmuszania do pływania
+    Mija tam czas
+
+    Chcę poznać już, co z nich każdy wie
+    Chcę na pytania me odpowiedzi
+    Co to ogień i czemu on rozprasza cień?
+    Gdy przyjdzie czas
+    Chciałabym raz
+    Wreszcie zobaczyć świat wspaniały
+    W tym świecie żyć
+    Wolną już być
+    Naprawdę chcę
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Spójrz na ten zbiór
+      To jasna rzecz
+      Że więcej już chyba
+      Nie da się mieć
+      Można zazdrościć mi, że
+      Wszystko mam, czego chcę
+    chords: |-
+      C
+      D
+      C
+      D
+      D e
+      C D
+    shift: false
+  - text: |-
+      Czy widzisz ten
+      Cudowny blask?
+      Tych skarbów dotąd
+      Nie widział nikt z was
+      Do szczęścia mało mi brak
+      Wiem, że uważasz tak
+    chords: |-
+      C
+      D
+      C
+      D
+      D e
+      C D
+    shift: false
+  - text: |-
+      Mam przydasiów pokłady niemałe
+      I cotosie w kolekcji są mej
+      Chcesz, to mogę ci dać
+      Są wspaniałe
+      Ale cóż, kiedy ja
+      Więcej chcę?
+    chords: |-
+      C h
+      G e
+      a
+      e
+      A
+      D
+    shift: false
+  - text: |-
+      Chciałabym być tam, gdzie ludzie są
+      Zobaczyć ich najprawdziwszy taniec
+      Jak płyną lekko tak
+      Przy pomocy, ach, nóg
+      Płetwy na ziemi nie sprawdzą się, bo
+      Stopy mieć trzeba, by stanąć na nich
+      I po ulicach móc
+      Jak oni mówią to?
+
+      Iść
+    chords: |-
+      G D
+      C D
+      G D
+      C D
+      G D
+      C D
+      G
+      D
+      C
+      D
+    shift: false
+  - text: |-
+      Chcę mieszkać tam, kiedy jest cień
+      Lub w słońcu brodzić dzień cały
+      Wśród ludzi żyć
+      W ich świecie być
+      Naprawdę chcę
+    chords: |-
+      G h
+      C D
+      e
+      D
+      G
+    shift: false
+  - text: |-
+      Marzę, by stąd
+      Uciec na ląd nazwany Ziemią
+      Śnię o tym, że
+      Przytuli mnie nadmorski piach
+      Na ziemi tej, dzieciom jest lżej
+      Ojcowie córki rozumieją
+      Bez zmuszania do pływania
+      Mija tam czas
+    chords: |-
+      C
+      D h
+      C
+      D h
+      C D
+      h e
+      a e
+      F G
+    shift: false
+  - text: |-
+      Chcę poznać już, co z nich każdy wie
+      Chcę na pytania me odpowiedzi
+      Co to ogień i czemu on
+      Rozprasza cień?
+      Gdy przyjdzie czas, chciałabym raz
+      Wreszcie zobaczyć świat wspaniały
+      W tym świecie żyć
+      Wolną już być
+      Naprawdę chcę
+    chords: |-
+      G D
+      C D
+      G D
+      C D
+      G D
+      C D
+      G
+      D
+      C D G
+    shift: false

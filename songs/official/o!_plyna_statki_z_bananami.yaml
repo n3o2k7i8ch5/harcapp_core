@@ -1,0 +1,53 @@
+id: o!_plyna_statki_z_bananami
+title: Płyną statki z bananami
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dhXtuu-0iSc
+add_pers:
+  - person:
+      name: Krzysztof Malinowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztofwmalinowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Szanty"
+  - "#Żywe"
+parts:
+  - text: |-
+      Płyną statki z bananami w siną dal
+      Łabi du daj daj
+      Łabi du daj
+      A każdy marynarz śpiewa tak
+      Łabi du daj daj
+      Łabi du daj
+
+      Podaj, podaj
+      Podaj mi proszę bananów kosz
+
+      Podaj, podaj
+      Podaj mi proszę bananów kosz
+    chords: |-
+      C F C
+      F C
+      G C
+      C F C
+      F C
+      G C
+
+      C F C
+      F C G C
+
+      C F C
+      F C G C
+    shift: false

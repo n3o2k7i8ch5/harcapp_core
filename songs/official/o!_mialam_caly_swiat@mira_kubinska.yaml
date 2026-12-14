@@ -1,0 +1,66 @@
+id: o!_mialam_caly_swiat@mira_kubinska
+title: Miałam cały świat
+hid_titles: []
+text_authors:
+  - Zbigniew Stawiecki
+composers:
+  - Breakout
+performers:
+  - Mira Kubińska
+release_date: "1971-12-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yCPasMEY5nE
+add_pers:
+  - email_ref: antonikoszniec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+refren:
+  text: |-
+    Spadało dla nas tyle gwiazd
+    Kochałam chyba pierwszy raz
+    Czy dobra droga czy też zła
+    Cygańska nutka z nami szła
+    Czy dobra droga czy też zła
+    Cygańska nutka z nami szła
+  chords: |-
+    F C
+    F C
+    F G C a
+    d G7 C
+    F G C a
+    d G7 C
+  shift: true
+parts:
+  - text: |-
+      Na własność miałam cały świat
+      Z miłością żyłam za pan brat
+      A leśne licho jak mu tam
+      Cygańską nutkę dało nam
+    chords: |-
+      F C
+      F C
+      F G C a
+      d G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jesienią zbladła wyznań treść
+      I miłość nam przepadła gdzieś
+      Osobno dzisiaj co to da
+      Nucimy sobie ty i ja
+      Osobno dzisiaj co to da
+      Nucimy sobie ty i ja
+    chords: |-
+      F C
+      F C
+      F G C a
+      d G7 C
+      F G C a
+      d G7 C
+    shift: false

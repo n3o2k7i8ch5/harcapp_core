@@ -1,0 +1,63 @@
+id: o!_bialy_kompas@stare_dobre_malzenstwo
+title: Biały kompas
+hid_titles: []
+text_authors: []
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "43d9b49FG0E"
+add_pers:
+  - person:
+      name: Damian Szyszka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: damianoszyszka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+refren:
+  text: |-
+    Niebo całe zapisane jest
+    Pismem obrazkowym gwiazd
+    Więc czytasz głośno aż puchną Ci oczy
+    Pod oknem drzewa chodzą na wietrze samotnie
+  chords: |-
+    F C G
+    F C G
+    F C G e
+    G e a
+  shift: true
+parts:
+  - text: |-
+      Ciemna wódka nocy cieknie przez próg
+      I lepi się do nóg jak ślepy pies
+      Biały kompas, z białą gorączką
+      Wychyla się w stronę świtu
+    chords: |-
+      a G C
+      F C G
+      a C G
+      F e a
+    shift: false
+  - refren: 2
+  - text: |-
+      Mroczna wódka toczy kamień przez noc
+      Na trwogę bije dzwon ma ciemny ton
+      Biały kompas nie da odpocząć
+      Dobija się w stronę świtu
+    chords: |-
+      a G C
+      F C G
+      a C G
+      F e a
+    shift: false
+  - refren: 2

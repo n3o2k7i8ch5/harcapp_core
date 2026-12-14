@@ -1,0 +1,88 @@
+id: o!_dziki_wloczega
+title: Dziki włóczęga
+hid_titles: []
+text_authors:
+  - Henryk Czekała
+composers: []
+performers:
+  - Trzy majtki z prądem
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MA9xoIZ3Zbo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Już nie wrócę morze
+    Nigdy więcej o nie!
+    Wreszcie koniec włóczęgi
+    Na pewno to wiem
+  chords: |-
+    A A7
+    D G
+    D G
+    A7 D
+  shift: true
+parts:
+  - text: |-
+      Byłem dzikim włóczęgą przez tak wiele dni
+      Przepuściłem pieniądze na dziwki i dżin
+      Dzisiaj wracam do domu, pełny grosza mam trzos
+      I zapomnieć chcę wreszcie jak podły był los
+    chords: |-
+      D A7 D G
+      D A7 D
+      D A7 D G
+      D A7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      I poszedłem do baru gdzie bywałem nie raz
+      Powiedziałem barmance, że forsy mi brak
+      Poprosiłem o kredyt, powiedziała - idź precz!
+      Mogę mieć ty stu takich na skinienie co dzień
+    chords: |-
+      D A7 D G
+      D A7 D
+      D A7 D G
+      D A7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy błysnąłem dziesiątką, to skoczyła jak kot
+      I butelkę najlepszą przysunęła pod nos
+      Powiedziała zalotnie co chcesz mogę ci dać
+      Ja jej na to ty flądro, spadaj znam inny bar
+    chords: |-
+      D A7 D G
+      D A7 D
+      D A7 D G
+      D A7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy stanąłem przed domem, przez otwarte drzwi
+      Zobaczyłem rodziców czy przebaczą mi?
+      Matka pierwsza spostrzegła jak w sieni wciąż tkwię
+      Zobaczyłem ich radość i przyrzekłem, że
+    chords: |-
+      D A7 D G
+      D A7 D
+      D A7 D G
+      D A7 D
+    shift: false
+  - refren: 1

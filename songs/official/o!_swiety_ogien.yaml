@@ -1,0 +1,77 @@
+id: o!_swiety_ogien
+title: Święty ogień
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: z-vDsqwzKFs
+add_pers:
+  - person:
+      name: Krystian Bulanda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krystian.bulanda@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Brzozową korą rozpalisz święty ogień
+    W braterskim siądziesz kręgu
+    By dłonie przy nim grzać
+  chords: |-
+    C d F a
+    d a
+    E a
+  shift: true
+parts:
+  - text: |-
+      W leśnym gąszczu wśród prastarych drzew
+      Gdzie dąb wzrasta i kaliny krzew
+      Lśni polana słychać drewien trzask
+      Iskier wulkan ognia ciepły blask
+      Krąg postaci chwiejny rzuca cień
+      Trawy, dumny modrzew chyli ku nam pień
+      Starą pieśń unosi smętny wiatr
+      Pieśń z równiny, pieśń z harcerskich watr
+    chords: |-
+      a E
+      a E
+      C G
+      C E a E
+      a E
+      a E
+      C G
+      C E a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Zasiądźmy przy nim wszyscy niech pieśń ta dalej mknie
+      Porzućmy swoje żale zostawmy troski swe
+      A ty ogniu pal się jasno dla nas świeć
+      I harcerskie hufce wprost do Boga nieś
+      Wskaż nam drogę którą mamy iść
+      Jak osiągnąć ten świetlany krzyż
+      Ideałów skautowych wyżyn szczyt
+      Powiedz ogniu, powiedz jak dziś żyć
+    chords: |-
+      a E
+      a E
+      C G
+      C E a E
+      a E
+      a E
+      C G
+      C E a E
+    shift: false
+  - refren: 1

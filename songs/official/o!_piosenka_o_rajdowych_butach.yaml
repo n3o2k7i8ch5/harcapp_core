@@ -1,0 +1,74 @@
+id: o!_piosenka_o_rajdowych_butach
+title: Piosenka o rajdowych butach
+hid_titles: []
+text_authors:
+  - W. Jarosz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1h5Gdrgv8cQ"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Te buty, te buty, te buty rajdowe
+    Nie stare, podarte - i nie całkiem nowe
+    Na deszcz, na śnieg, na słońce i wiatr
+    W sam raz na rajdowy szlak
+  chords: |-
+    G D H7 e
+    C A7 D
+    G C H7 e
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Gdy wiosną słoneczko uśmiechem nas wita
+      Skowronki radosne koncerty rozdają
+      Rajd studencki rusza kolorowym szlakiem
+      Nogi same niosą, choć buty uwierają
+    chords: |-
+      G F C G
+      G C A7 D
+      G F C G
+      G C A7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nareszcie kres trasy, ognisko, pieśń stara
+      Zdziwiony księżyc patrzy na zasłuchany krąg
+      Śpią liście na drzewach, gitara sennie ziewa
+      I śpią mokre buty rzucone gdzieś w kąt
+    chords: |-
+      G F C G
+      G C A7 D
+      G F C G
+      G C A7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecz kiedyś zapomnisz piosenki tej słowa
+      Z siwymi włosami przybędzie Ci lat
+      I łza się zakręci, i serce zabije
+      Pomarzysz, jak niosły Cię kiedyś przez świat
+    chords: |-
+      G F C G
+      G C A7 D
+      G F C G
+      G C A7 D
+    shift: false
+  - refren: 1

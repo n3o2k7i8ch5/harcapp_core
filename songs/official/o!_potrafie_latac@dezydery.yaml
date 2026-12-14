@@ -1,0 +1,116 @@
+id: o!_potrafie_latac@dezydery
+title: Potrafię Latać
+hid_titles: []
+text_authors:
+  - Dezydery
+composers:
+  - Dezydery
+performers:
+  - Dezydery
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hNwDIcOSNWY
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Śniło mi się, że potrafię latać
+    Mój cień przykrywał innych
+    Czułem się jak pan
+    Ciężko stwierdzić, zaśmiać się czy płakać?
+    Szybuję nad chmurami, lecz zupełnie sam
+  chords: |-
+    g d
+    F
+    Dis
+    g d
+    F Dis
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Wiem, że już trochę Cię korci
+      W końcu ile można gapić się na mapę i błądzić?
+      Bo droga, którą idziesz takim prawem się rządzi
+      Im szybciej się zaczyna, tym szybciej się kończy
+      Ostrożnie w sieci, bo możesz się zaplątać
+      Uważaj co mówisz, a nie na to jak wyglądasz
+      Internet bywa wstrętny
+      A skacząc z trendów na trendy łatwo wybić sobie zęby
+
+      Chcesz swoje pięć minut?
+      Zostań na dłużej
+      Chcesz swoje pięć minut?
+      Zostaję dłużej
+      Drzwi otwarte, trzeba tylko mocno kopnąć
+      Nie czekaj na proszę, bo na dworze oczy mokną
+    chords: |-
+      g d
+      g d
+      Dis d
+      Dis d
+      g d
+      g d
+      Dis d
+      Dis d
+
+      d
+      d
+      d
+      d
+      Dis d
+      Dis d
+    shift: false
+  - refren: 1
+  - text: |-
+      Więcej rób, mnij myśl, jeszcze będzie dobrz
+      Liczby to nie wszystko, twórz historię, nie kontent
+      Spokojnie, jeszcze będzie dobrze
+      Nie patrz w dół, na wietrze
+      Słychać echa wyrzuconych słów
+      Szkielety chciały kasy, teraz nie mają głów
+      Po prostu rób
+      Obyś nigdy się nie najadł, tylko dalej czuł głód
+    chords: |-
+      g d
+      g d
+      Dis d
+      g d
+      g
+      d Dis
+      d
+      Dis d
+    shift: false
+  - refren: 1
+  - text: |-
+      Dam ci jeszcze jedną radę na przyszłość
+      Możesz myśleć, że wygrałeś już wszystko
+      Zawsze polegaj na moralnym kręgosłupie
+      I dobrze dbaj o ludzi, którzy kopią cię po
+      Gramy teraz w niebezpieczną grę
+      Pełen fałszu, zawiści, zdradliwy biznes
+      Trzymaj się z dala, jeśli z nóg to powala
+      Wyrzuć te śmieci, bo zrobisz sobie krzywdę
+    chords: |-
+      g d
+      g d
+      Dis d
+      g d
+      g
+      d Dis
+      d
+      Dis d
+    shift: false
+  - refren: 2

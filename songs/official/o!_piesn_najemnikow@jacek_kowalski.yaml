@@ -1,0 +1,74 @@
+id: o!_piesn_najemnikow@jacek_kowalski
+title: Pieśń najemników
+hid_titles: []
+text_authors:
+  - Jacek Kowalski
+composers: []
+performers:
+  - Jacek Kowalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: T2RvuWebqUA
+add_pers:
+  - person:
+      name: Jakub Noga HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.noga@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Powstańcie Pikardczycy i Burgundczycy też!
+    Kto możesz tęgą lagę do garści zaraz bierz!
+    Bo już wiosenny nów o sobie daje znać
+    Będziemy mogli znów na wojnie bić i prać!
+  chords: |-
+    d F G A
+    F C F F C F
+    F C d a
+    B g C d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      O wojnie gada ten co nie wie o niej nic
+      Powiadam wam że wojna to niezbyt śmieszny wic
+      Niejeden mężny mąż niejeden dobry druh
+      Na wojnie stracił życie kapelusz albo but
+    chords: |-
+      d F G A
+      F C F F C F
+      F C d a
+      B g C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie książę austriackie? śród niderlandzkich gmin
+      Pośrodku równin Flandrii a Pikardczycy z nim!
+      Niezmiennie dzień i noc wciąż nalegają nań
+      By wiódł ich do Burgundii by ją zdobyli dlań
+    chords: |-
+      d F G A
+      F C F F C F
+      F C d a
+      B g C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Żegnajcie nam Salę Salę i Bezansą
+      I dobre miasto Bone gdzie dobre wina są!
+      Wypili Pikardczycy po cztery grosze litr
+      Zapłacą Flamandowie a nie to wezmą w pysk!
+    chords: |-
+      d F G A
+      F C F F C F
+      F C d a
+      B g C d
+    shift: false
+  - refren: 1

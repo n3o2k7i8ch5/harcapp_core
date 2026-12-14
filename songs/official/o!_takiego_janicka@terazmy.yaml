@@ -1,0 +1,71 @@
+id: o!_takiego_janicka@terazmy
+title: Takiego Janicka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - TerazMy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: g9FLzhKFDqc
+add_pers:
+  - person:
+      name: Julia Bołoz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bolozjulia2@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Takiego Janicka serdusko by chciało
+    Coby se zatańcył zaśpiwoł wesoło
+  chords: |-
+    G D e C
+    G D C G
+  shift: true
+parts:
+  - text: |-
+      Jesce jo se nie wiem
+      Ka moje kochanie
+      Kiedy się mi jaki
+      Chłopocek dostanie
+    chords: |-
+      G
+      h
+      C G
+      D
+    shift: false
+  - refren: 2
+  - text: |-
+      Może jest tu blisko
+      A może daleko
+      Kiedy się to moje
+      Serdusko doceko
+    chords: |-
+      G
+      h
+      C G
+      D
+    shift: false
+  - refren: 2
+  - text: |-
+      Zawseś mi matusiu
+      Jedno powtarzała
+      Żebych się w bogactwie
+      Nigdy nie kochała
+    chords: |-
+      G
+      h
+      C G
+      D
+    shift: false
+  - refren: 2

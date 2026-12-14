@@ -1,0 +1,84 @@
+id: o!_santo@piotr_rubik
+title: Santo
+hid_titles: []
+text_authors:
+  - Jacek Cygan
+composers:
+  - Piotr Rubik
+performers:
+  - Piotr Rubik
+release_date: "2009-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+parts:
+  - text: |-
+      Santo, Santo, Santo
+      Na tę chwilę czeka świat
+      Santo, Santo, Santo
+      Ukochany papież nasz
+      To co w nim dla nas było święte
+      Jego głos, dobroć
+      Jego myśl
+      To co w nim choć to niepojęte
+      Na ołtarzach zacznie żyć
+    chords: |-
+      h D h
+      h
+      h D h
+      h
+      G A
+      e
+      G
+      G A
+      e A
+    shift: false
+  - text: |-
+      Santo, Santo, Santo
+      Boży pielgrzym trudnych lat
+      Santo, Santo, Santo
+      Zwykły człowiek jeden z nas
+      To co w nim dla nas było święte
+      Jego głos, dobroć
+      Jego myśl
+      To co w nim choć to niepojęte
+      Sam Bóg przyjął dziś
+    chords: |-
+      h D h
+      h
+      h D h
+      h
+      G A
+      e
+      G
+      G A
+      e A
+    shift: false
+  - text: |-
+      To co w nim owoc Ziemi tej
+      Który będzie trwał
+      Poza czas, poza czas
+      To co w nim serce naszych serc
+      To co w nim
+      Nasz Pan!
+    chords: |-
+      G A
+      e
+      G
+      G A
+      e
+      A
+    shift: false

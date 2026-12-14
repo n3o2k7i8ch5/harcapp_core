@@ -1,0 +1,119 @@
+id: o!_ostatnie_pozegnanie@piotr_glanc
+title: Ostatnie pożegnanie
+hid_titles: []
+text_authors:
+  - Billy Boyd
+composers:
+  - Howard Shore
+performers:
+  - Piotr Glanc
+release_date: "2018-03-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dpM62Ed4OM8
+add_pers:
+  - person:
+      name: Kuba Bryła
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakubbryla05@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Noc na świat spływa
+    Zgasł już ten dzień
+    A mnie szlak mój wzywa
+    Już czas ruszać weń
+    Pośród drzew, zboczami gór
+    Przez ląd gdzie nie padł słońca blask
+    Wodami rzek co do mórz toczą się
+  chords: |-
+    e C
+    G D
+    e C
+    G D
+    e C
+    a C
+    G C D
+  shift: true
+parts:
+  - text: |-
+      Widziałem blask spod niebios bram
+      Wiatru śpiew stęskniony znam
+      Moich towarzyszy skrył całun ciszy
+      Tu się przyszło żegnać nam
+    chords: |-
+      G
+      G
+      e C e C
+      G C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Z biegiem chmur, pod okiem gwiazd
+      Poprzez śnieg w zimowe dnie
+      Powracam tam, gdzie dom czeka mnie
+      Gdzie dalej mnie los poniesie
+      Pokaże czas
+      Dróg przeszliśmy szmat
+      A dziś kazał świat
+      Pożegnać mi was
+    chords: |-
+      e C
+      a C
+      G C D
+      a C e
+      D
+      a C
+      e
+      D
+    shift: true
+  - text: |-
+      Tyle już przebytych mil
+      Tyle ciężkich było chwil
+      A choć płynie wciąż czas
+      Nie zapomnę was
+      Towarzyszy tamtych dni
+    chords: |-
+      G C G
+      G C G
+      e C
+      e C
+      G C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Te wspomnienia będą żyć
+      Z nimi dalej będę iść
+      By wrócić tam, gdzie dom czeka mnie
+      Gdzie dalej mnie los poniesie
+      Pokaże czas
+      Dróg przeszliśmy szmat
+      A dziś kazał świat
+      Pożegnać mi was
+    chords: |-
+      e C
+      a C
+      G C D
+      a C e
+      D
+      a C
+      e
+      D
+    shift: true
+  - text: |-
+
+      Po czasy wsze, pożegnać się
+      Już czas
+    chords: |-
+      C e
+      C e
+      G
+    shift: true

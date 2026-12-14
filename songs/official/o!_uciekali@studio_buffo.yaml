@@ -1,0 +1,110 @@
+id: o!_uciekali@studio_buffo
+title: Uciekali
+hid_titles: []
+text_authors:
+  - Janusz Stoklosa
+composers:
+  - Janusz Stoklosa
+performers:
+  - Studio Buffo
+release_date: "1994-01-10T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: vUObNyjRDaU
+add_pers:
+  - person:
+      name: Magdalena Bajer
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: magdbajer@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Uciekali uciekali uciekali
+    Na osiołku przez pustyni żar
+    Jak najdalej jak najdalej jak najdalej
+    Ukryć Dziecię bezcenny ich skarb
+  chords: |-
+    C e a
+    F G
+    C e a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Tej nocy Anioł przyszedł do Józefa
+      Zbudźcie dzieciątko co tak słodko śpi
+      Judea dziś to niebezpieczna strefa
+      I policzone małych chłopców dni
+    chords: |-
+      a G a
+      F G a
+      a G a
+      F G a
+    shift: false
+  - text: |-
+      Namiestnik Herod ciągle drży w obawie
+      Że chociaż władzę dzierży jego dłoń
+      I rzymski cesarz patrzy nań łaskawie
+      To w rączkach dziecka może kryć się broń
+    chords: |-
+      G C
+      G E
+      a G a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ciężko ojczyznę wspominać w pustyni
+      Mieliśmy jakoś zapewniony byt
+      Choć czasem patrol mijał drzwi świątyni
+      Zawsze się modlić mógł pobożny Żyd
+    chords: |-
+      a G a
+      F G a
+      a G a
+      F G a
+    shift: false
+  - text: |-
+      Lecz może trzeba szlakiem iść wygnania
+      Tak jak przodkowie nasi kiedyś szli
+      Może nie tu jest Ziemia Obiecana
+      Może gdzie indziej będzie rósł nasz Syn
+    chords: |-
+      G C
+      G E
+      a G a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze nie wiemy co nam przeznaczone
+      I choć przeczucia czasem dręczą złe
+      Ojciec Niebieski weźmie nas w obronę
+      I znowu Anioł zjawi się we śnie
+    chords: |-
+      a G a
+      F G a
+      a G a
+      F G a
+    shift: false
+  - text: |-
+      Piasek przysypał szlaki do Betlejem
+      Zabłądzić łatwo trudny każdy krok
+      Tak mało mamy tylko tę nadzieję
+      Która rozjaśnia nam codzienny mrok
+    chords: |-
+      G C
+      G E
+      a G a
+      F G a
+    shift: false
+  - refren: 1

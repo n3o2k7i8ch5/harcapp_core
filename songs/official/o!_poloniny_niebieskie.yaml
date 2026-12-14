@@ -1,0 +1,83 @@
+id: o!_poloniny_niebieskie
+title: Połoniny niebieskie
+hid_titles: []
+text_authors:
+  - Adam Drąg
+composers: []
+performers:
+  - Adam Drąg
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QT63BJHYfOU
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Gdy nie zostanie po mnie nic
+      Oprócz pożółkłych fotografii
+      Błękitny mnie przywita świt
+      W miejscu, co nie ma go na mapie
+    chords: |-
+      C F C
+      C F C
+      e F C G
+      C F C F
+    shift: false
+  - text: |-
+      A kiedy sypną na mnie piach
+      Gdy mnie okryją cztery deski
+      To pójdę tam, gdzie wiedzie szlak
+      Na połoniny, na niebieskie
+    chords: |-
+      C F C
+      C F C
+      e F C G
+      C F C F
+    shift: false
+  - text: |-
+      Podwiezie mnie błękitny wóz
+      Ciągnięty przez błękitne konie
+      Przez świat błękitny będzie wiózł
+      Aż zaniebieszczy w dali błonie
+    chords: |-
+      C F C
+      C F C
+      e F C G
+      C F C F
+    shift: false
+  - text: |-
+      Od zmartwień wolny i od trosk
+      Pojdę wygrzewać się na trawie
+      A czasem, gdy mi przyjdzie chęć
+      Z góry na Ziemię się pogapię
+    chords: |-
+      C F C
+      C F C
+      e F C G
+      C F C F
+    shift: false
+  - text: |-
+      Popatrzę, jak wśród smukłych malw
+      Wiatr w przedwieczornej ciszy kona
+      Trochę mi tylko będzie żal
+      Że trawa u was tak zielona
+    chords: |-
+      C F C
+      C F C
+      e F C G
+      C F C F
+    shift: false

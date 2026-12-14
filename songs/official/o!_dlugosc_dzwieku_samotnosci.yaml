@@ -1,0 +1,95 @@
+id: o!_dlugosc_dzwieku_samotnosci
+title: Długość dźwięku samotności
+hid_titles: []
+text_authors:
+  - Wojciech Powaga
+  - Przemysław Myszor
+  - Artur Rojek
+composers: []
+performers:
+  - Myslovitz
+release_date: "1999-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: qCIyK3ec4kE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I nawet kiedy będę sam
+    Nie zmienię się, to nie mój świat
+    Przede mną droga którą znam
+    Która ja wybrałem sam
+  chords: |-
+    F d
+    a G
+    F d
+    a G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Tak, zawsze genialny
+      Idealny muszę być
+      I muszę chcieć, super luz i już
+      Setki bzdur i już, to nie ja
+    chords: |-
+      B F
+      d C
+      B F
+      d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiesz, lubię wieczory
+      Lubię się schować na jakiś czas
+      I jakoś tak, nienaturalnie
+      Trochę przesadnie, pobyć sam
+      Wejść na drzewo i patrzeć w niebo
+      Tak zwyczajnie, tylko ze
+      Tutaj też wiem kolejny raz
+      Nie mam szans być, kim chcę
+    chords: |-
+      B F
+      d C
+      B F
+      d C
+      B F
+      d C
+      B F
+      d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Noc, a nocą gdy nie śpię
+      Wychodzę choć nie chce spojrzeć na
+      Chemiczny świat, pachnący szarością
+      Z papieru miłością, gdzie ty i ja
+      I jeszcze ktoś, nie wiem kto
+      Chciałby tak przez kilka lat
+      Zbyt zachłannie i trochę przesadnie
+      Pobyć chwile sam, chyba go znam
+    chords: |-
+      B F
+      d C
+      B F
+      d C
+      B F
+      d C
+      B F
+      d C
+    shift: false
+  - refren: 1

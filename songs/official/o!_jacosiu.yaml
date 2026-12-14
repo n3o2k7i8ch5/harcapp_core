@@ -1,0 +1,129 @@
+id: o!_jacosiu
+title: Jacósiu
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sJxCI30e3Sg
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+parts:
+  - text: |-
+      Czułam od tygodnia
+      Że mnie nie chcesz kochać
+      Tak jak w innym czasie
+      Zrobił inny chłopak
+      Że już w listach piszesz
+      Suchą rzeczywistość
+      I zanim odejdę
+      Chcesz by uschło mi to
+    chords: |-
+      C
+      e
+      C
+      e
+      F
+      G
+      a
+      F G
+    shift: false
+  - text: |-
+      Pomyślałam: dobra
+      Nic nie zrobię przecież
+      Mija drugie lato
+      I nie przyjdzie trzecie
+      Zima zmrozi ślady
+      Które wydeptałeś
+      I że znów zatacza
+      W sercu koło kamień
+    chords: |-
+      C
+      e
+      C
+      e
+      F
+      G
+      a
+      F G
+    shift: false
+  - text: |-
+      Jacusiu! czy jak tam Ci było
+      Z tego wszystkiego przybrałam trzy kilo
+      I przekaż kolegom serdecznie
+      Już się nie bawię w miłość
+
+      Maciusiu! czy jak tam Ci będzie
+      Daruj zaloty, kwiatuszki, gry wstępne
+      I przekaż kolegom na przyszłość
+      Już się nie bawię w miłość
+    chords: |-
+      C e
+      F G
+      C d
+      F G
+
+      C e
+      F G
+      C d
+      F G
+    shift: false
+  - text: |-
+      Czułam od tygodnia
+      Że mnie nie chcesz kochać
+      Tak jak w innym czasie
+      Zrobił inny chłopak
+      Więc do drugiej zwrotki
+      Resztę dopisz sam, bo
+      Szkoda mi marnować
+      Już na Ciebie czas
+    chords: |-
+      C
+      e
+      C
+      e
+      F
+      G
+      a
+      F G
+    shift: false
+  - text: |-
+      Jacusiu! czy jak tam Ci było
+      Z tego wszystkiego przybrałam trzy kilo
+      I przekaż kolegom serdecznie
+      Już się nie bawię w miłość
+
+      Maciusiu! czy jak tam Ci będzie
+      Daruj zaloty, kwiatuszki, gry wstępne
+      I przekaż kolegom na przyszłość
+      Już się nie bawię
+      Już się nie bawię
+      Już się nie bawię w miłość
+    chords: |-
+      C e
+      F G
+      C d
+      F G
+
+      C e
+      F G
+      C d
+      F
+      G
+      a F G C
+    shift: false

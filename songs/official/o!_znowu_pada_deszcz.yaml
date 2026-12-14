@@ -1,0 +1,74 @@
+id: o!_znowu_pada_deszcz
+title: Znowu pada deszcz
+hid_titles: []
+text_authors:
+  - Janusz Panasewicz
+composers: []
+performers:
+  - Lady Pank
+release_date: "1997-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: qyoFl1ux2z8
+add_pers:
+  - person:
+      name: Tomek Pycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Nie chcę wiedzieć jak i co
+    Po co mówić - to nie to
+    Nie umiałem kochać wprost
+    Znowu zakpił los
+
+    Jeszcze wczoraj chciałem zmienić w sobie coś
+    I odlecieć byle gdzie
+    Jeszcze wczoraj mogłem być daleko stąd
+    Dzisiaj znowu pada deszcz
+  chords: |-
+    D h G
+    A D
+    h
+    G A
+
+    B C F A
+    B C F A
+    B C F A
+    B C D
+  shift: true
+parts:
+  - text: |-
+      Pada deszcz - tak już było wczoraj
+      "Znowu Ty" - to są twoje słowa
+      W moich snach nic się nie zmieniło
+      Dzień jak dzień - tak już przecież było
+    chords: |-
+      F5 G5 B5 C5
+      F5 G5 B5 C5
+      F5 G5 B5 C5
+      F5 G5 B5 C5
+    shift: false
+  - refren: 1
+  - text: |-
+      Wołasz mnie - słyszę swoje imię
+      Płynę więc - przecież wszystko płynie
+      Mówisz, że nic się nie zmieniło
+      Tak już jest - tak już przecież było
+    chords: |-
+      F5 G5 B5 C5
+      F5 G5 B5 C5
+      F5 G5 B5 C5
+      F5 G5 B5 C5
+    shift: false
+  - refren: 1

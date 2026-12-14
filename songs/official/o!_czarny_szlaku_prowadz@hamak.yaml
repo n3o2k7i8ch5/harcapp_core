@@ -1,0 +1,83 @@
+id: o!_czarny_szlaku_prowadz@hamak
+title: Czarny szlaku prowadź
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - HamaK
+release_date: "2025-05-24T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: H-tpnnk_TC8
+add_pers:
+  - person:
+      name: Natalia Strzelecka
+      rankHarc: ZhrTropicielka
+      rankInstr: null
+      druzyna: "41 PDH \"Orle Gniazdo\" im. Olgi Drahonowskiej-Małkowskien"
+      srodowisko:
+        hufiecSlug: pionkowski_darzbor_harcerek
+      comment: null
+    email_ref: strzeleckanatalia@zhr.pl
+    user_key_ref: null
+contributor_data:
+  email: nstrzelecka15@gmail.com
+  contribution_date: "2026-08-12T19:46:59.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Droga
+    Kilometry w nogach
+    Wciąż do góry
+    Tam jest nasz cel
+    Prowadź
+    Czarny szlaku prowadź
+    Ponad chmury
+    I korony drzew
+  chords: |-
+    g
+    d
+    A
+    d D7
+    g
+    d
+    C
+    G d
+  shift: true
+parts:
+  - text: |-
+      Potok wskaże drogę
+      I ugasi pragnienie
+      On przewodnikiem i najlepszym przyjacielem
+      Brudny trud wędrówki
+      Zmyje z naszych stóp
+      I zmęczenie porwie w rzeki nurt
+    chords: |-
+      d
+      F
+      B F A
+      g C
+      d
+      B C A
+    shift: false
+  - refren: 1
+  - text: |-
+      Skała poda rękę
+      Pomóc zawsze gotowa
+      Drzewa wsparciem, wyciągają swe ramiona
+      Gubią liście, my krokiem
+      Gramy ich muzykę
+      Odkrywając szlaku tajemnice
+    chords: |-
+      d
+      F
+      B F A
+      g C
+      d
+      B C A
+    shift: false
+  - refren: 1

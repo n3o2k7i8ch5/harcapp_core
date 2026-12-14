@@ -1,0 +1,134 @@
+id: o!_drzewo_genealogiczne@jacek_kaczmarski
+title: Drzewo genealogiczne
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: E36wq1um7b0
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Rodowód mój nie sięga bursztynowych szlaków
+      Mój praszczur się nie najadł na ciele Popiela
+      I kiedy nie od razu budowano Kraków
+      Zabrakło także mojej krwi przedstawiciela
+
+      Czy byli pod Grunwaldem - milczą kronikarze
+      Jeżeli wzięli Moskwę - to ich tam zjedzono
+      Brakuje mi pradziadów w głównym nurcie zdarzeń
+      Bym mógł ich dać za przykład pro publico bono
+    chords: |-
+      D A
+      D A
+      h e
+      A D
+
+      d a
+      d a
+      B F
+      C d
+    shift: false
+  - text: |-
+      Za to jacyś przodkowie (widzę po swych ustach
+      Których krój Epikura psuje wstyd nieszczery)
+      Musieli czuć się dobrze przy Saskich Augustach
+      I z Ciołkiem zwiedzać chętnie ogrody Wenery
+    chords: |-
+      F C B F
+      F C d
+      F C B F
+      F C d
+    shift: true
+  - text: |-
+      A ponoć moim krewnym był żołnierz-poeta
+      Co za Kościuszki szyj chciał biskupów, magnatów
+      Ach czyżbym po nim przejął jakobiński nietakt
+      I czci brak dla błękitnej krwi i purpuratów?
+
+      Nie słychać o mym rodzie w Noc Listopadową
+      I nie zasilał chyba styczniowych patroli
+      Z Syberii żaden z moich z posiwiałą głową
+      Nie wracał, by napisać księgę swych niedoli
+    chords: |-
+      D A
+      D A
+      h e
+      A D
+
+      d a
+      d a
+      B F
+      C d
+    shift: false
+  - text: |-
+      Za to jakiś zmarznięty francuski gwardzista
+      Miło ogrzał się w jednym z litewskich powiatów
+      A znów Tatar Potockich czarnym okiem błyskał
+      Do stołecznej działaczki Proletaryatu
+    chords: |-
+      F C B F
+      F C d
+      F C B F
+      F C d
+    shift: true
+  - text: |-
+      Najświeższe drzewa rodu mojego gałązki
+      Spłonęły za murami w getcie i w Powstaniu
+      Lub w powojennym gruncie przyjęły się grząskim
+      I wypuściły pączek - o nim w jednym zdaniu
+
+      Chodziłem do kościoła - oglądać witraże
+      W komunistycznej szkole miałem same piątki
+      Od dziecka byłem głodny podróży i wrażeń
+      Nieświadom, że to złego miłe są początki
+    chords: |-
+      D A
+      D A
+      h e
+      A D
+
+      d a
+      d a
+      B F
+      C d
+    shift: false
+  - text: |-
+      Nie mam blizn po kajdankach, napletek posiadam
+      Na świat przyszedłem w czepku, nie pod ułańskim czakiem
+      Po dekadzie wygnania - polskim jeszcze władam
+      Proszę więc o dokument, że jestem Polakiem
+
+      Nie ma blizn po kajdankach, napletek posiada
+      Na świat ten przyszedł w czepku, nie pod ułańskim czakiem
+      Po dekadzie wygnania - polskim jeszcze włada
+      Prosi nas (!) o dokument, że jest Polakiem!
+    chords: |-
+      F C B F
+      F C d
+      F C B F
+      F C d
+
+      F C B F
+      F C d
+      F C B F
+      F C d
+    shift: true

@@ -1,0 +1,104 @@
+id: o!_byle_dalej@andrzej_korycki_i_dominika_zukowska
+title: Byle dalej
+hid_titles: []
+text_authors:
+  - J. Chmielewski
+composers:
+  - Andrzej Korycki
+performers:
+  - Andrzej Korycki i Dominika Żukowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: oR5G7cy1qmg
+add_pers:
+  - person:
+      name: Kamil Organista
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: k.organista@onet.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Móc nie słuchać cudzych rad
+    Byle w uszach szumiał wiatr
+    Z wędrującą falą gnać
+    Byle dalej
+
+    Nie żegnając dawnych dróg
+    W żaglach sen odnaleźć mógł
+    Aż po brzegów zawołanie
+    Byle dalej
+  chords: |-
+    C
+    d
+    G F
+    C
+
+    C
+    d
+    G F
+    C
+  shift: true
+parts:
+  - text: |-
+      Byle dalej i dalej, i dalej, i dalej, i dalej
+
+      W mroku na przystanku wsiadam
+      W tłumie zapomnianych dłoni
+      Razem z deszczem na mnie spada
+      Sen wyśniony, wymarzony
+
+      Znowu wieczór, powrót z pracy
+      W szybie cień zmęczonej twarzy
+      I latarni światła spacer
+      Chcę inaczej żyć Inaczej
+    chords: |-
+      d G C
+
+      d G
+      C a
+      d G
+      C C7
+
+      d G
+      C a
+      d G
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Byle dalej i dalej, i dalej, i dalej, i dalej
+
+      Zakołysał się autobus
+      Na pustkowiu drzwi otwarte
+      Może złapię w kroplach deszczu
+      Chwycę prawdę, że odnajdę
+
+      W nocy sny wzburzone biją
+      W odchodzących burty kutrów
+      Ku wzburzonym pędząc wichrom
+      Może minie świat mych smutków?
+    chords: |-
+      d G C
+
+      d G
+      C a
+      d G
+      C C7
+
+      d G
+      C a
+      d G
+      F C
+    shift: false
+  - text: ""
+    chords: ""
+    shift: false

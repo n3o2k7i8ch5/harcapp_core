@@ -1,0 +1,155 @@
+id: o!_lego@kwiat_jabloni
+title: Lego
+hid_titles: []
+text_authors:
+  - Kwiat Jabłoni
+composers:
+  - Kwiat Jabłoni
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OxCxrmzfzyI
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Na niebie grzmi
+    Od wiatru lecą łzy
+    Już dawno bym się rozsypał, gdyby nie ty
+
+    Na niebie grzmi
+    Wali z całych sił
+    Jeśli chcę, do ciebie muszę iść
+  chords: |-
+    F
+    g
+    C F
+
+    F
+    g
+    C F
+  shift: true
+parts:
+  - text: |-
+      Czasami chciałbym być zrobiony z klocków lego
+      Byś mogła mi wymienić głowę, gdy ją mam za ciężką
+      Dłonie miałbym trochę mniej skomplikowane
+      Ale mógłbym nimi chwycić wszystko
+      Co od ciebie dostanę
+      Co od ciebie dostanę
+
+      I pewnie mógłbym mocno trzymać się podstawy
+      Nawet gdybyś wywróciła mi świat do góry nogami
+      Do góry nogami
+      I można byłoby nawet rzucić mną o ścianę
+      A ja miałbym pewność, że i tak wtedy
+      Nic mi się nie stanie
+      Nic mi się nie stanie
+    chords: |-
+      B
+      B C d C
+      B
+      B
+      C d
+      C
+
+      B
+      B C d
+      C
+      B
+      B
+      C d
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasami chciałbym być zupełnie pusty w środku
+      By chociaż przez chwilę poczuć trochę większy spokój
+      Trochę większy spokój
+      Nie ważne gdzie bym był i czego bym nie robił
+      Miałbym przyklejony uśmiech
+      Do mojej małej głowy
+      Mojej małej głowy
+
+      Bez cienia wątpliwości, bez niepewnych kroków
+      I w kółko zadawanych pytań, czy już jestem gotów
+      Ooo
+      Czasami chciałbym być zrobiony z klocków lego
+      Bo nie mógłbym zrobić ci wtedy
+      Niczego złego
+      Niczego złego
+    chords: |-
+      B
+      B C d
+      C
+      B
+      B
+      C d
+      C
+
+      B
+      B C d
+      C
+      B
+      B
+      C d
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Na niebie grzmi
+      Od wiatru lecą łzy
+      Już dawno bym się rozsypał, gdyby nie ty (ooo ooo)
+
+      Ooo, ooo
+      Ooo, ooo
+      Ooo, ooo
+
+      Ooo, ooo
+      Ooo, ooo
+      Ooo, ooo
+      Ooo, ooo
+    chords: |-
+      F
+      g
+      C B
+
+      C d
+      C
+      B
+
+      B
+      C d
+      C
+      B
+    shift: false
+  - refren: 1
+  - text: |-
+      Na niebie grzmi
+      Od wiatru lecą łzy
+      Jeśli chcę, do ciebie muszę iść
+      Jeśli chcę, do ciebie muszę iść
+      Tak bardzo chcę do ciebie, więc muszę iść
+    chords: |-
+      F
+      g
+      C d
+      C d
+      C F
+    shift: false

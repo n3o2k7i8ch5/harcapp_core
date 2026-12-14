@@ -1,0 +1,92 @@
+id: o!_chcialem_byc
+title: Chciałem być
+hid_titles: []
+text_authors:
+  - Krzysztof Krawczyk
+composers: []
+performers:
+  - Krzysztof Krawczyk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3z-jNRAwSHk"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Przemierzyłem cały świat
+    Od Las Vegas po Krym
+    Zgrałem tysiąc talii kart
+    Które lubią dym
+    Skasowałem kilka bryk
+    Nie żałuję dziś
+    Nie żałuję dziś
+  chords: |-
+    G
+    C D
+    G
+    C D
+    G
+    C D G
+    C D
+  shift: true
+parts:
+  - text: |-
+      Chciałem być marynarzem
+      Chciałem mieć tatuaże
+      Podróżować, zwiedzać świat
+      Pięknie żyć, garściami życie brać
+    chords: |-
+      G C G
+      G e
+      D
+      D G
+    shift: false
+  - text: |-
+      Chciałem być piosenkarzem
+      Chciałem mieć pełne sale
+      Podróżować, zwiedzać świat
+      I wiele pięknych, pięknych kobiet znać
+    chords: |-
+      G C G
+      G e
+      D
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciałem dać coś dobrego
+      Dałem tylko siebie
+      Los okrutnie ze mnie drwił
+      Gorzkich nauk nie oszczędził mi
+    chords: |-
+      G C G
+      G e
+      D
+      D G
+    shift: false
+  - text: |-
+      Chciałem wnieść coś nowego
+      Chciałem mieć więcej wiary
+      Los okrutnie ze mnie drwił
+      Mojej wiary nie odebrał mi
+    chords: |-
+      G C G
+      G e
+      D
+      D G
+    shift: false
+  - refren: 1

@@ -1,0 +1,94 @@
+id: o!_finski_noz@fonetyka
+title: Fiński Nóż
+hid_titles: []
+text_authors:
+  - Andrzej Bursa
+composers:
+  - Daniel Zaklinowski
+performers:
+  - Fonetyka
+  - Wiesław Michnikowski
+release_date: "2013-09-04T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ceK5sJPklUU
+add_pers:
+  - person:
+      name: Mateusz Moczydłowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mmoczydlowski4@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Miałem błyszczący fiński nóż
+      Z napisem made in finland
+      Gdy zmierzch podmiejskich sięgał wzgórz
+      We flechtach krew tętniła
+    chords: |-
+      a
+      G
+      d
+      a E a
+    shift: false
+  - text: |-
+      Bawoła mogłem zabić nim
+      Ciąć na ogniska trzaski
+      A gdy się wlókł już gęsty dym
+      Rzeźbić psi łeb na lasce
+    chords: |-
+      a
+      G
+      d
+      a E a
+    shift: false
+  - text: |-
+      Aż raz gdy noc zapadła już
+      Szmer obcy w krwi zatętnił
+      Więc chciałem sięgnąć po swój nóż
+      Gdy stanął przy mnie księżyc
+    chords: |-
+      a
+      G
+      d
+      a E a
+    shift: false
+  - text: |-
+      Piętnastoletnich głupich ust
+      Uściski wśród bzów mokrych
+      I zgasł jak świeczka fiński nóż
+      W szufladzie rdzą się okrył
+    chords: |-
+      a
+      G
+      d
+      a E a
+    shift: false
+  - text: |-
+      Miałem błyszczący fiński nóż
+      Bawoła bym nim zabił
+      Gdy zmierzch podmiejskich sięga wzgórz
+      Dobywam go z szuflady
+    chords: |-
+      a
+      G
+      d
+      a E a
+    shift: false
+  - text: |-
+      W kącikach flechtów wieczór już
+      Lśni jak porzeczka krwawa
+      Ukradkiem z rdzy wycieram nóż
+      I między bajki wkładam
+    chords: |-
+      a
+      G
+      d
+      a E a
+    shift: false

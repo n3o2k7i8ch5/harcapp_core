@@ -1,0 +1,74 @@
+id: o!_manekiny
+title: Manekiny
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TFYNvwKRUQk
+add_pers:
+  - person:
+      name: Ignacy Dudziak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ignacydudziak@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Manekiny, manekiny
+    Przyglądają się z daleka
+    Komu ręce marzną w zimie
+    Ten wygląda na człowieka
+  chords: |-
+    a C d E
+    a C d E
+    a C d E
+    a C d E
+  shift: true
+parts:
+  - text: |-
+      Gdy wieczór rozpala latarnie i witryny
+      Na puste ulice miasta wychodzą manekiny
+      A wszystkie takie same o jednakowych twarzach
+      Że nawet noc ich rysów nie umie przeobrażać
+    chords: |-
+      a C d E
+      a C d E
+      a C d E
+      a C d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Na czołach czarną farbą ktoś cenę namalował
+      Na plecach mają kartki ''sprzedaż sezonowa''
+      Tak stoją i przechodzą, chowając się po bramach
+      A wszystkie takie same, a z nimi noc ta sama
+    chords: |-
+      a C d E
+      a C d E
+      a C d E
+      a C d E
+    shift: false
+  - refren: 1
+  - text: |-
+      A ty się budzisz z krzykiem, to nic to koszmar minie
+      To tylko lęk bez sensu, że jesteś manekinem
+      Że stoisz wypłowiały po tamtej stronie szyby
+      Że wszystko jest naprawdę lecz wszystko jest na niby
+    chords: |-
+      a C d E
+      a C d E
+      a C d E
+      a C d E
+    shift: false
+  - refren: 1

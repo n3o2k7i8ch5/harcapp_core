@@ -1,0 +1,64 @@
+id: o!_przyszla_noc_pora_czuwania
+title: Przyszła noc (pora czuwania)
+hid_titles: []
+text_authors:
+  - Jarosław Lisiecki
+composers:
+  - Jerzy Niedźwiedzki
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pion. Marlena Bania
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marlena.bania6474@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    To noc, przyszła noc, pora czuwania
+    I jak w taką noc myśleć o spaniu?
+    Rozmowa trwa, coć milczy każdy
+    Bo po co słowa w kręgu przyjaźni
+  chords: |-
+    F G7 C C7
+    F C7 d G7 C7
+    F B b
+    F G7 C7 F
+  shift: true
+parts:
+  - text: |-
+      Zobacz, ostatni płomień zgasł
+      Tylko żar się czerwieni
+      Słuchaj, już cichnie ognia trzask
+      Nic się do rana nie zmieni
+    chords: |-
+      d B g A7
+      d B g A7
+      d B g A7
+      d A7 d C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Zobacz, gdzieś okruch gwiazdy spadł
+      Spełni Twoje marzenia
+      Słuchaj, do ucha szepcze wiatr
+      Nic się do rana nie zmieni
+    chords: |-
+      d B g A7
+      d B g A7
+      d B g A7
+      d A7 d C7
+    shift: false
+  - refren: 1

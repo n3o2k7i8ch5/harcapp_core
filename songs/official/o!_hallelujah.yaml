@@ -1,0 +1,123 @@
+id: o!_hallelujah
+title: Hallelujah
+hid_titles: []
+text_authors:
+  - Leonard Cohen
+composers: []
+performers: []
+release_date: "1983-06-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: kMxsswrVxdM
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+refren:
+  text: |-
+    Hallelujah, hallelujah
+    Hallelujah, hallelujah
+  chords: |-
+    F a
+    F C G C
+  shift: true
+parts:
+  - text: |-
+      I’ve heard there was a secret chord
+      That David played and it pleased the Lord
+      But you don’t really care for music do you?
+
+      It goes like this, the fourth, the fifth
+      The minor fall, the major lift
+      The baffled King composing Hallelujah
+    chords: |-
+      C a
+      C a
+      F G C G
+
+      C F G
+      a F
+      G e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Your faith was strong but you needed proof
+      You saw her bathing on the roof
+      Her beauty in the moonlight overthrew you
+
+      She tied you to a kitchen chair
+      She broke your throne, and she cut your hair
+      And from your lips she drew the hallelujah
+    chords: |-
+      C a
+      C a
+      F G C G
+
+      C F G
+      a F
+      G e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Maybe I’ve been here before
+      I know this room, I’ve walked this floor
+      I used to live alone before I knew you
+
+      I’ve seen your flag on the marble arch
+      Love is not a victory march
+      It’s a cold and it’s a broken hallelujah
+    chords: |-
+      C a
+      C a
+      F G C G
+
+      C F G
+      a F
+      G e a
+    shift: false
+  - refren: 1
+  - text: |-
+      There was a time when you let me know
+      What’s real and going on below
+      But now you never show it to me, do you?
+
+      And remember when I moved in you
+      The Holy Dark was moving too
+      And every breath we drew was hallelujah
+    chords: |-
+      C a
+      C a
+      F G C G
+
+      C F G
+      a F
+      G e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Maybe there’s a God above
+      And all I ever learned from love
+      Was how to shoot at someone who outdrew you
+
+      And it’s not a cry you can hear at night
+      It’s not somebody who’s seen the light
+      It’s a cold and it’s a broken hallelujah
+    chords: |-
+      C a
+      C a
+      F G C G
+
+      C F G
+      a F
+      G e a
+    shift: false
+  - refren: 1

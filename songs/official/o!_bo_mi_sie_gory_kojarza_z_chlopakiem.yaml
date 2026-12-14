@@ -1,0 +1,86 @@
+id: o!_bo_mi_sie_gory_kojarza_z_chlopakiem
+title: Bo mi się góry kojarzą z chłopakiem
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: ćw. Dawid Łoboda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dawidekk728@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Bo mnie się góry kojarzą z chłopakiem
+    Co miał we włosach zapach leśnych traw
+    Nie mogłam za nim nadążyć na szlaku
+    Pijany wiatrem i przygodą gnał
+  chords: |-
+    e H7 e
+    D H7
+    a e
+    fis H7
+  shift: true
+parts:
+  - text: |-
+      Zielone zbocze zapachniało wiosną
+      Las jak niedźwiedź ze snu budzi się
+      A w moim domu pustka i samotność
+      Znów mnie dopadło, do gór mi się chce
+    chords: |-
+      e H7 e
+      D H7
+      a e
+      fis H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Najpiękniej było nam tamtego lata
+      Gdyśmy we dwoje przepadli na wiek
+      A potem całe połoniny w kwiatach
+      Ach ten zapach poczuć znowu chcę
+    chords: |-
+      e H7 e
+      D H7
+      a e
+      fis H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Jesienią w Tatrach spurpurowiał cały
+      Włóczył się pewnie nie wiadomo z kim
+      A on mi na to - z bukowiną spałem
+      Eh za tym draniem pobiegłabym dziś
+    chords: |-
+      e H7 e
+      D H7
+      a e
+      fis H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Aż wreszcie zniknął za jakimś zakrętem
+      Zimą tak trudno w śniegu brnąć po pas
+      Sama zostałam, góry jak zaklęte
+      Milczą i kuszą - spróbuj jeszcze raz
+    chords: |-
+      e H7 e
+      D H7
+      a e
+      fis H7
+    shift: false
+  - refren: 1

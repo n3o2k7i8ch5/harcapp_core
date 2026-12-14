@@ -1,0 +1,74 @@
+id: o!_superbohater
+title: Superbohater
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Sekcja muzyczna kołątajowskiej kuźni prawdziwych mężczyzn
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cF0MnY31X14
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+refren:
+  text: |-
+    Chciałbym mieć supermoc jak superbohater
+    Może wtedy zwróciłbym na siebie Twoją uwagę
+    Ale nie mam supermocy jak superbohater
+    Nie mam też Twojej uwagi, bo jestem zwykłym chłopakiem
+  chords: |-
+    C a
+    e
+    C a
+    e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Gdybym miał supermoc, mógłbym zawrócić Ci w głowie
+      I byś moje, a nie jego cerowała superstroje
+      To moja superszczoteczka byłaby w Twojej łazience
+      I to o mnie by kręcili filmy, mnie robili zdjęcie
+      A jak przyszłoby do tego, że musiałbym świat ratować
+      Nasza miłość zwyciężyłaby każdego wroga
+    chords: |-
+      C a
+      e
+      C a
+      e
+      C a
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Mógłbym cofnąć czas, gdy spóźnisz się do pracy
+      Gdy ktoś krzywo by się patrzył, miałbym w moich oczach laser
+      Jednym gestem dłoni przesuwałbym budynki
+      A drugą ręką wręczałbym Ci drobne upominki
+      Chciałbym mieć taką moc, by móc się Tobie przyśnić
+      Lub móc zmieniać się w gąbkę, żebyś brała mnie pod prysznic
+      Ale nie jest ze mnie żaden superbohater
+      I nie mam superklaty tylko zwykłą klatę
+    chords: |-
+      C a
+      e
+      C a
+      e
+      C a
+      e
+      C a
+      e
+    shift: false

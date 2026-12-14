@@ -1,0 +1,128 @@
+id: o!_czarno_czerwony
+title: Czarno-czerwony
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - "11 Wielopoziomowa Drużyna Harcerska \"Wega\""
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Od przyrzeczenia czarno-czerwony
+    Ogień i woda czarno-czerwone
+    Ziemia, powietrze czarno-czerwone
+    Aż do mogiły czarno-czerwony
+  chords: |-
+    C E a
+    C E a
+    C E a
+    C E a
+  shift: true
+parts:
+  - text: |-
+      Chusto moja, chusto jedyna
+      Każdy z nas barwy w sercu Twe trzyma
+      Idziesz na zbiórkę w nią przystrojony
+      Jesień czy zima Czarno-czerwony
+    chords: |-
+      C E a
+      C E a
+      C E a
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Pytasz dlaczego czerń to i czerwień?
+      Powstańczą krwią splamiony węgiel!
+      Hałaczek, Margiciok, Siatka Augusta
+      Państwo Podziemne, Polska Walcząca
+    chords: |-
+      C E a
+      C E a
+      C E a
+      C E a
+    shift: false
+  - text: |-
+      Od przyrzeczenia czarno-czerwony
+      Ogień i woda czarno-czerwone
+      Ziemia, powietrze czarno-czerwone
+      Dusza i ciało czarno-czerwone
+      Aż do mogiły czarno-czerwony
+    chords: |-
+      C E a
+      C E a
+      C E a
+      C E a
+      C E a
+    shift: false
+  - text: |-
+      Dembczyk też chciał Prusom krwi popsuć
+      Walczył o Polskę, walczył o wolność
+      Zginął zaborczą kulą trafiony
+      Pewnie i on byłby czarno- czerwony!
+    chords: |-
+      C E a
+      C E a
+      C E a
+      C E a
+    shift: false
+  - text: |-
+      Od przyrzeczenia czarno-czerwony
+      Ogień i woda czarno-czerwone
+      Ziemia, powietrze czarno-czerwone
+      Dusza i ciało czarno-czerwone
+      Niebo i piekło czarno-czerwone
+      Aż do mogiły czarno-czerwony
+    chords: |-
+      C E a
+      C E a
+      C E a
+      C E a
+      C E a
+      C E a
+    shift: false
+  - text: |-
+      Ich już tu nie ma, są w mej pamięci
+      Oni w tej ziemi są dziś zaklęci
+      Teraz Ojczyzny będziesz Ty bronił
+      Obrońco Polski Czarno-czerwony
+    chords: |-
+      C E a
+      C E a
+      C E a
+      C E a
+    shift: false
+  - text: |-
+      Od przyrzeczenia czarno-czerwony
+      Ogień i woda czarno-czerwone
+      Ziemia, powietrze czarno-czerwone
+      Dusza i ciało czarno-czerwone
+      Niebo i piekło czarno-czerwone
+      Aż do mogiły czarno-czerwony
+    chords: |-
+      C E a
+      C E a
+      C E a
+      C E a
+      C E a
+      C E a
+    shift: false
+  - text: |-
+      Od przyrzeczenia czarno-czerwony
+      Od przyrzeczenia czarno-czerwony
+      Od przyrzeczenia czarno-czerwony
+    chords: |-
+      C E a
+      C E a
+      C E a
+    shift: false
+  - text: Aż na wieki wieków, amen
+    chords: C E a
+    shift: false

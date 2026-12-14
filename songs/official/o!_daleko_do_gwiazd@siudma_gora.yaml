@@ -1,0 +1,97 @@
+id: o!_daleko_do_gwiazd@siudma_gora
+title: Daleko do gwiazd
+hid_titles: []
+text_authors:
+  - Zbigniew Siudy
+composers:
+  - Zbigniew Siudy
+performers:
+  - Siudma Góra
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OVYeWyoq_Z8
+add_pers:
+  - person:
+      name: Tomasz Bukowiecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomasz.bukowiecki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Daleko do gwiazd
+    Całe życie, pod górę się wspinaj
+    Prowadzi nas dźwięk, serca siła
+    Daleko do gwiazd
+    Całe życie, krótka to chwila
+    Prowadzi nas miłość i tyle
+  chords: |-
+    C G
+    H7 e D
+    C G H7
+    C G
+    H7 e D
+    C G H7
+    e D C H7
+  shift: true
+parts:
+  - text: |-
+      Obudził nas dzień
+      Gdy noc dopiero co śniła
+      Do płuc wdarł się tlen
+      Jak balon uczucia rozdymał
+    chords: |-
+      e D
+      C H7
+      e D
+      C H7
+      e D C H7
+    shift: false
+  - text: |-
+      Tak piękny jak sen
+      Ten świat co w ramionach go trzymam
+      Chodź, mówię Ci wiem
+      Teraz nasz się taniec zaczyna
+    chords: |-
+      e D
+      C H7
+      e D
+      C H7
+      e D C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      A Miłość tak lśni
+      Jak w kałuży garść monet
+      Zbyt mocno zmącona
+      Odbiciem gwiazd płonie
+    chords: |-
+      e D
+      C H7
+      e D
+      C H7
+      e D C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie zbieraj na zapas
+      Dwa razy się nic nie zaczyna
+      Za pasem miej nóż
+      I otwieracz do wina
+    chords: |-
+      e D
+      C H7
+      e D
+      C H7
+      e D C H7
+    shift: false
+  - refren: 1

@@ -1,0 +1,83 @@
+id: o!_imperatyw
+title: Imperatyw
+hid_titles: []
+text_authors:
+  - Piotr Bakal
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4c78gBBaIPA"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Z wiarą w następny zakręt drogi
+    Co znów okaże się nie ten
+    W tajne przymierze z Panem Bogiem
+    W naszego trudu jakiś sens
+  chords: |-
+    F C G
+    C F G
+    C G E
+    a F
+  shift: true
+parts:
+  - text: |-
+      Będziemy szli nieprzerwanie
+      W ulewie, skwarze, huraganie
+      Przez chwiejne mosty, grząskie bagna
+      Chaszcze, pustynie i mokradła
+
+      Będziemy szli przez zamiecie
+      Przez grudnie, marce, czerwce, sierpnie
+      Upalne lata, mroźne zimy
+      Będziemy szli - nie zawrócimy
+    chords: |-
+      a F
+      d C E7
+      C F C
+      d C E7
+
+      a F a F
+      d C E7
+      F a
+      d C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Będziemy szli bez wytchnienia
+      Upadający ze zmęczenia
+      Bez gromkich fanfar i okrzyków
+      Bez pozy dumnych wojowników
+
+      Będziemy szli - wbrew logice
+      Powolnym marszem całe życie
+      Będziemy mówić, że już dosyć
+      I dalej, dalej, dalej kroczyć
+    chords: |-
+      a F
+      d C E7
+      C F C
+      d C E7
+
+      a F a F
+      d C E7
+      F a
+      d C E7
+    shift: false
+  - refren: 1

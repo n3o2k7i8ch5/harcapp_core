@@ -1,0 +1,129 @@
+id: o!_honor_legionisty@horytnica
+title: Honor legionisty
+hid_titles: []
+text_authors:
+  - Horytnica
+composers:
+  - Horytnica
+performers:
+  - Horytnica
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rFo1ukiPWXg
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2025-11-05T10:53:39.049"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+refren:
+  text: |-
+    Wołasz za mną Polsko ale już nie słyszę
+    Wiatr nad mogiłą suchy liść kołysze
+    Płyną twoje słowa, rozpalając serca
+    Mniej masz w swym oddziale o jednego strzelca
+    Tam gdzie moja żona, a z nią dwoje dzieci
+    Płynie myśl ostatnia, ku niej właśnie leci
+    Do mojej córeczki i do mego syna
+    Trafił list ostatni, smutna to godzina
+  chords: |-
+    F G
+    a C G C
+    F G
+    a C G C
+    F G
+    a C G C
+    F G E
+    a
+  shift: true
+parts:
+  - text: |-
+      Wracali z powstania obdarci bojowcy
+      Zakopali sztandar tam na skraju wioski
+      Będzie jeszcze Polska, szeptał mi mój ojciec
+      Zabrali go rankiem, poszedł na katorgę
+      Tuż przed samą śmiercią wrócił mój chorąży
+      Prawił o wolności,ale jej nie dożył
+      Ból przeszywał myśli, ból straty rodziny
+      Wielu w nich rzucało szyderstwa i drwiny
+    chords: |-
+      a G
+      C G C E
+      a G
+      C G C E
+      a G
+      C G C E
+      a G
+      C G C E
+    shift: false
+  - text: |-
+      Mijał czas dzieciństwa wśród głodu i chłodu
+      Polska nam się śniła przez lata zaborów
+      Drogo przyszło płacić za okruch przekory
+      Samotnością w tłumie dekadenckiej sfory
+      Więźniowie sumienia brnęli wbrew większości
+      Niósł się z cel więziennych duch niepodległości
+      Wśród zobojętnienia, zdrady, nienawiści
+      Maszerowaliśmy - pierwsi legioniści
+    chords: |-
+      a G
+      C G C E
+      a G
+      C G C E
+      a G
+      C G C E
+      a G
+      C G C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Niósł pod swym mundurem żołnierz słowa ojca
+      Nigdy nie ustawaj, będzie jeszcze Polska
+      Odkopany sztandar, choć podarty w walce
+      Prowadził straceńców na oprawcy szańce
+      W korowodzie bitew rosła jego chwała
+      Rozkaz komendanta zasnąć nie pozwalał
+      Honor legionisty to zwycięstwo w walce
+      Zatem szli zwyciężać zdobywając szańce
+    chords: |-
+      a G
+      C G C E
+      a G
+      C G C E
+      a G
+      C G C E
+      a G
+      C G C E
+    shift: false
+  - text: |-
+      Z cynicznym uśmiechem patrzyli zaborcy
+      Na płomienne duchy, na siłę młodości
+      Sycił się nią płomień, światłem wielu ofiar
+      Kładł swój los na szali, kto tę ziemię kochał
+      Sami przeciw wszystkim, iskra pośród mroku
+      Trwaliśmy w swej woli, testamencie przodków
+      Który w listopadzie został wypełniony
+      Gdy sen stał się jawą w tym dniu upragnionym
+    chords: |-
+      a G
+      C G C E
+      a G
+      C G C E
+      a G
+      C G C E
+      a G
+      C G C E
+    shift: false
+  - refren: 1

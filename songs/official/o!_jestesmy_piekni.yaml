@@ -1,0 +1,44 @@
+id: o!_jestesmy_piekni
+title: Jesteśmy piękni
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wzsUFqZUxeo
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+parts:
+  - text: |-
+      Jesteśmy piękni Twoim pięknem, Panie
+      Jesteśmy piękni Twoim pięknem, Panie
+    chords: |-
+      G D e C
+      G D e C
+    shift: false
+  - text: |-
+      Ty otwierasz nasze oczy na piękno Twoje, Panie
+      Ty otwierasz nasze oczy, Panie
+      Ty otwierasz nasze oczy na piękno Twoje, Panie
+      Ty otwierasz nasze oczy, Panie
+      Na Twoje piękno
+    chords: |-
+      a e D
+      a e D
+      a e D
+      a e D
+      G
+    shift: false

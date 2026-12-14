@@ -1,0 +1,76 @@
+id: o!_sercem_kocham_jezusa
+title: Sercem kocham Jezusa
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vhiu1I5a_0E
+add_pers:
+  - person:
+      name: Aleksander Bil
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bil.olek2010@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: bil.olek2010@gmail.com
+  contribution_date: "2026-03-09T20:05:42.262"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Sercem kocham Jezusa
+    Sercem kocham Jezusa
+    Zawsze będę Go kochać
+    On pierwszy ukochał mnie
+  chords: |-
+    D h
+    e D G
+    D h
+    e A D
+  shift: true
+parts:
+  - text: |-
+      Jest jedno Imię drogie mi
+      Najdroższe w świecie tym
+      Muzyką słodką to Imię brzmi
+      Wpisane w sercu mym
+    chords: |-
+      D h
+      e D G
+      D h
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Miłości dzieje głosi mi
+      Miłości aż po krzyż
+      Osładza wszystkie moje dni
+      Do nieba wiedzie wzwyż
+    chords: |-
+      D h
+      e D G
+      D h
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      To Jezus, mój Zbawiciel, Pan
+      To o nim śpiewać chcę
+      On nam zbawienie wszystkim da
+      Miłuje także mnie
+    chords: |-
+      D h
+      e D G
+      D h
+      e A D
+    shift: false
+  - refren: 1

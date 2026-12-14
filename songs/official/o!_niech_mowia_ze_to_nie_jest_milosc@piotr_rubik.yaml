@@ -1,0 +1,159 @@
+id: o!_niech_mowia_ze_to_nie_jest_milosc@piotr_rubik
+title: Niech mówią, że to nie jest miłość
+hid_titles: []
+text_authors:
+  - Zbigniew Książek
+composers:
+  - Piotr Rubik
+performers:
+  - Piotr Rubik
+release_date: "2005-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "5ClSiK5N2Gs"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Niech mówią, że to nie jest miłość
+    Że tak się tylko zdaje nam
+    Byle się nigdy nie skończyło
+    To wszystko co od ciebie mam
+  chords: |-
+    e a
+    e H
+    e a
+    e H e
+  shift: true
+parts:
+  - text: |-
+      Mówią, mówią że
+      Mówią, że to nie jest miłość... nie
+      Że się tylko zdaje, zdaje im
+      Że już się nie złożą w żaden rym
+      Mówią, mówią że
+      Mówią, że to wszystko skończy się
+      Koraliki wspólnych lat i zim
+      Fotki, gdzie na zawsze ona z nim
+    chords: |-
+      h
+      h
+      D
+      h Fis
+      h
+      h
+      D
+      h
+    shift: false
+  - text: |-
+      Mówią, mówią że
+      Mówią, że to nie jest miłość... nie
+      Że się tylko zdaje im
+      Że dawno już przegrali z losem złym
+      Mówią, że już nie
+      Mówią, że to wszystko skończy się
+      Wspólne radowanie byle czym
+      Tym, że on w jej myślach - ona w nim
+    chords: |-
+      G
+      A D
+      G
+      A D Fis
+      h
+      h
+      D
+      h Fis
+    shift: false
+  - text: |-
+      To co mam
+      To co się zdarzyło nam
+      To pachnący chlebem dom
+      Z roześmianą buzią twą
+      To co mam
+      To co się zdarzyło nam
+      Twój policzek, kiedy mróz
+      Na pierzynie Wielki Wóz
+    chords: |-
+      h e
+      h e
+      a D
+      G Fis4 Fis
+      h e
+      h e
+      a D
+      G H
+    shift: false
+  - refren: 1
+  - text: |-
+      Mówią, mówią że
+      Mówią, że to nie jest miłość... nie
+      Że się tylko zdaje, zdaje im
+      Że dawno już przegrali z losem złym
+      Mówią, że już nie
+      Mówią, że to wszystko skończy się
+      Wspólne radowanie byle czym
+      Tym, że on w jej myślach - ona w nim
+    chords: |-
+      G
+      A D
+      G
+      A D Fis
+      h
+      h
+      D
+      h Fis
+    shift: false
+  - text: |-
+      To co mam
+      To co się zdarzyło nam
+      Całe Tatry wzdłuż i wszerz
+      Tęcza wstążki, kiedy deszcz
+      To co mam
+      To co się zdarzyło nam
+      Zmierzchy z nagłym brakiem tchu
+      Noce bez godziny snu
+    chords: |-
+      h e
+      h e
+      a D
+      G Fis4 Fis
+      h e
+      h e
+      a D
+      G H
+    shift: false
+  - refren: 2
+  - text: |-
+      Niech mówią, że to nie jest miłość
+      Że tak się tylko zdaje nam
+      Byle się nigdy nie skończyło
+      To wszystko co od ciebie mam
+    chords: |-
+      C e
+      C e
+      C e
+      C G
+    shift: false
+  - text: |-
+      Niech mówią, że to nie jest miłość
+      Że tak się tylko zdaje nam
+      Byle się nigdy nie skończyło
+      To wszystko co od ciebie mam
+    chords: |-
+      C e
+      C e
+      C e
+      C G
+    shift: false

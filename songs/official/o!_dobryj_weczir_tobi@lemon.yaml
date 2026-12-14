@@ -1,0 +1,98 @@
+id: o!_dobryj_weczir_tobi@lemon
+title: Dobryj weczir tobi
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - LemON
+release_date: "2015-01-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LQdkk61RxG0
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Dobryj weczir tobi
+      Pane hospodaru
+      Radujsia
+      Oj radujsia zemle
+      Syn Bożyj narodywsia
+    chords: |-
+      a G C G
+      F C G
+      C G C
+      F C E
+      a G C G a
+    shift: false
+  - text: |-
+      Zastełajte stoły
+      Ta wsie kilimami
+      Radujsia
+      Oj radujsia zemle
+      Syn Bożyj narodywsia
+    chords: |-
+      a G C G
+      F C G
+      C G C
+      F C E
+      a G C G a
+    shift: false
+  - text: |-
+      Taj pridut do tebe
+      Tri prazdniki w hosti
+      Radujsia
+      Oj radujsia zemle
+      Syn Bożyj narodywsia
+    chords: |-
+      a G C G
+      F C G
+      C G C
+      F C E
+      a G C G a
+    shift: false
+  - text: |-
+      A perszy to prazdnik
+      Rożdiestwo Christowo
+      Radujsia
+      Oj radujsia zemle
+      Syn Bożyj narodywsia
+    chords: |-
+      a G C G
+      F C G
+      C G C
+      F C E
+      a G C G a
+    shift: false
+  - text: |-
+      A druhi to prazdnik
+      Swiatoho Wasyla
+      Radujsia
+      Oj radujsia zemle
+      Syn Bożyj narodywsia
+    chords: |-
+      a G C G
+      F C G
+      C G C
+      F C E
+      a G C G a
+    shift: false
+  - text: |-
+      A tretij to prazdnik
+      Swiato-Wodochryszcza
+      Radujsia
+      Oj radujsia zemle
+      Syn Bożyj narodywsia
+    chords: |-
+      a G C G
+      F C G
+      C G C
+      F C E
+      a G C G a
+    shift: false

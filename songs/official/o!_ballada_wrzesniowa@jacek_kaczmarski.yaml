@@ -1,0 +1,138 @@
+id: o!_ballada_wrzesniowa@jacek_kaczmarski
+title: Ballada Wrześniowa
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XHZSp9VUw4A
+add_pers:
+  - person:
+      name: mł. Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Długośmy na ten dzień czekali
+      Z nadzieją niecierpliwą w duszy
+      Kiedy bez słów Towarzysz Stalin
+      Na mapie fajką strzałki ruszy
+    chords: |-
+      e
+      a
+      Fis
+      H7
+    shift: false
+  - text: |-
+      Krzyk jeden pomknął wzdłuż granicy
+      I zanim zmilkł, zagrzmiały działa
+      To w bój z szybkością nawałnicy
+      Armia Czerwona wyruszała
+    chords: |-
+      e
+      a
+      Fis
+      H7
+    shift: false
+  - text: |-
+      A cóż to za historia nowa?
+      Zdumiona spyta Europa
+      Jak to? To chłopcy Mołotowa
+      I sojusznicy Ribbentropa
+      Jak to? To chłopcy Mołotowa
+      I sojusznicy Ribbentropa
+    chords: |-
+      e
+      G
+      a e
+      H7 e E7
+      a e
+      H7 e
+    shift: true
+  - text: |-
+      Zwycięstw się szlak ich serią znaczy
+      Sztandar wolności okrył chwałą
+      Głowami polskich posiadaczy
+      Brukują Ukrainę całą
+    chords: |-
+      e
+      a
+      Fis
+      H7
+    shift: false
+  - text: |-
+      Pada Podole, w hołdach Wołyń
+      Lud pieśnią wita ustrój nowy
+      Płoną majątki i kościoły
+      I Chrystus z kulą w tyle głowy
+    chords: |-
+      e
+      a
+      Fis
+      H7
+    shift: false
+  - text: |-
+      Nad polem bitwy dłonie wzniosą
+      We wspólną pięść, co dech zapiera
+      Nieprzeliczone dzieci Soso
+      Niezwyciężony miot Hitlera
+      Nieprzeliczone dzieci Soso
+      Niezwyciężony miot Hitlera
+    chords: |-
+      e
+      G
+      a e
+      H7 e E7
+      a e
+      H7 e
+    shift: true
+  - text: |-
+      Już starty z map wersalski bękart
+      Już wolny Żyd i Białorusin
+      Już nigdy więcej polska ręka
+      Ich do niczego nie przymusi
+    chords: |-
+      e
+      a
+      Fis
+      H7
+    shift: false
+  - text: |-
+      Nową im wolność głosi Prawda
+      Świat cały wieść obiega w lot
+      Że jeden odtąd łączy sztandar
+      Gwiazdę, sierp, hakenkreuz i młot
+    chords: |-
+      e
+      a
+      Fis
+      H7
+    shift: false
+  - text: |-
+      Tych dni historia nie zapomni
+      Gdy stary ląd w zdumieniu zastygł
+      I święcić będą nam potomni
+      Po pierwszym września siedemnasty
+      I święcić będą nam potomni
+      Po pierwszym siedemnasty
+    chords: |-
+      e
+      G
+      a e
+      H7 e E7
+      a e
+      H7 e
+    shift: true

@@ -1,0 +1,89 @@
+id: o!_bialy_latawiec@janusz_&_przyjaciele
+title: Biały Latawiec
+hid_titles: []
+text_authors:
+  - Ewa Lipska
+composers:
+  - Jan Wojdak, Andrzej Zygierewicz
+performers:
+  - Janusz & Przyjaciele
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MaLcrciIthU
+add_pers:
+  - person:
+      name: hm. Janusz Orluta HR
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janusz.orluta@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Płyną, płyną, płyną nad ciszą
+    Pewnie siebie już nie usłyszą
+    On ją woła, ona nie słyszy
+    Sen bezsenny, sen ją kołysze
+    On latawcem białym na niebie
+    Ona płynie dokoła siebie
+    Płoną chmury w pijanej bieli
+    Rozpłynęli się rozpłynęli
+  chords: |-
+    a D7
+    G e
+    a D7
+    G H7
+    a D7
+    G e
+    a D7
+    G D
+  shift: true
+parts:
+  - text: |-
+      Białym latawcem dzień wypłynął
+      Nad wzgórzami biała sukienka
+      Sen się skończył, ale nie minął
+      Stoi w oknie, stoi panienka
+      Popłyniemy białym latawcem
+      On przyrzeka, ona mu wierzy
+      Wiatr na wzgórzach zbiera dmuchawce
+      Ktoś na alarm w chmurę uderzył
+    chords: |-
+      G H7
+      e E7
+      a D7
+      G a D7
+      G H7
+      e E7
+      a D7
+      G H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Białym latawcem dzień wypłynął
+      Białe wino jeziora w szklance
+      Przyjechało ruchome kino
+      Świat się kręci w szalonym tańcu
+      Popłyniemy białym latawcem
+      On przyrzeka ona mu wierzy
+      Będę twoim nadwornym krawcem
+      Centymetrem miłość wymierzę
+    chords: |-
+      G H7
+      e E7
+      a D7
+      G a D7
+      G H7
+      e E7
+      a D7
+      G H7
+    shift: false

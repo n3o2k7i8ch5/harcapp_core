@@ -1,0 +1,87 @@
+id: o!_nasz_polski_lesie
+title: Nasz polski lesie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xcDPKussnLY
+add_pers:
+  - person:
+      name: Karol Frankowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: karol.frankowski@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Żywe"
+refren:
+  text: |-
+    Przyjdzie kiedyś odwetu czas
+    Przyjdzie jak wicher porwie nas
+    Wtedy będą nam steny grały
+    Będą się serca rwały
+    Wtedy porzucim las
+    Wolności zabłyśnie nam jutrzenka
+    Popłynie w dal piosenka
+    W szeroki świat
+  chords: |-
+    a E7
+    E7 a
+    d a
+    a E7
+    E7 a
+    d a
+    a E7
+    E7 a
+  shift: true
+parts:
+  - text: |-
+      Nasz polski lesie
+      Dlaczego tak kochamy ciebie
+      Bo w twoim gąszczu
+      Czujemy się jak gdyby w niebie
+      Pod twoim skrzydłem
+      Na wrogów swoich szykujemy broń
+      A w głębi lasów, naszych szałasów
+      Pieśń zemsty płynie doń
+    chords: |-
+      a
+      a E7
+      E7
+      E7 a
+      a A7
+      A7 d
+      d a
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech partyzanckiej
+      Usłyszą naszej pieśni słowa
+      Niech się wróg dowie
+      Jaka jest naszych serc rozmowa
+      Steny granaty
+      Co w głębi lasu dziś wołają nas
+      A gdy zagrają, wolność nam dają
+      I niosą pokój dusz
+    chords: |-
+      a
+      a E7
+      E7
+      E7 a
+      a A7
+      A7 d
+      d a
+      E7 a
+    shift: false
+  - refren: 1

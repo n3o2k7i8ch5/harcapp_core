@@ -1,0 +1,87 @@
+id: o!_agnieszka_20@lzy
+title: Agnieszka 2.0
+hid_titles: []
+text_authors:
+  - Adam Konkol
+composers:
+  - Adam Konkol
+performers:
+  - Łzy
+release_date: "2021-11-05T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cvEGr5cwoeU
+add_pers:
+  - person:
+      name: Tymoteusz Jaworski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tymekjaworski36@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Agnieszka przestała kochać Leszka
+    Agnieszka przestała kochać Leszka
+    Agnieszka przestała kochać Leszka O nie, o nie, nie, nie
+    Agnieszka przestała kochać Leszka
+  chords: |-
+    F d C
+    F d C
+    F d C
+    F d c
+  shift: true
+parts:
+  - text: |-
+      Była mroźna zima, dziś już takich nie ma
+      Śnieg przysypał samochody, ona młoda, on był młody
+      Powiedziała mu po prostu, że na imię ma Agnieszka
+      Że poznała latem chłopca, który wciąż w jej sercu mieszka
+    chords: |-
+      F C
+      d B
+      C d
+      B
+    shift: false
+  - text: |-
+      On nie poddał się tak łatwo i powoli kruszył mury
+      Robił dla niej rzeźby z lodu i zabierał w piękne góry
+      Czasem kładli się na śniegu i patrzyli razem w niebo
+      Lecz to wszystko nic nie dało, nic nie dało, bo kochała wciąż innego
+    chords: |-
+      F C
+      d B
+      C d
+      B
+    shift: false
+  - text: |-
+      Pod jej domem czekał często długimi godzinami
+      Czasem cały był zmarznięty w okna rzucał śnieżkami
+      A gdy kiedyś tak leżeli, bardzo zimno wtedy było
+      On ją nagle pocałował no i wszystko się zmieniło
+    chords: |-
+      F C
+      d B
+      C d
+      B
+    shift: false
+  - refren: 1
+  - text: |-
+      Bardzo szybko mu znudziła się zimowa przygoda
+      Gdy się tylko pojawiła dziewczyna całkiem nowa
+      Pojechała więc Agnieszka na wakacje znów do Leszka
+      Lecz my wiemy, co powiedział jej nasz dzielny koleżka
+    chords: |-
+      F C
+      d B
+      C d
+      B
+    shift: false
+  - refren: 1

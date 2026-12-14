@@ -1,0 +1,83 @@
+id: o!_kaszubskie_noce
+title: Kaszubskie noce
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nX8eIxpg86Y
+add_pers:
+  - person:
+      name: pwd. Zofia Fabrowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zofia.fabrowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    To szumi las, kołysze drzewa
+    Fala jeziora, brzegi zalewa
+    Tu mały Giewont, czoło pochyla
+    A my siedzimy, harcerska brać
+  chords: |-
+    C a d G
+    C a d G
+    C a d G
+    C a d G
+  shift: true
+parts:
+  - text: |-
+      Kaszubskie noce, nad nami śniące
+      Harcerski krąg, ogniska blask
+      Gdy się tu znajdziesz, wtedy zrozumiesz
+      Że wszystko to, łączy nas
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      I choć Ojczyzna, jest tak daleko
+      Lecz nasze myśli, wciąż do niej mkną
+      Tam też wśród nocy, płoną ogniska
+      Harcerskie piosnki, unosi wiatr
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy drużyna, znowu jest razem
+      Płonie ognisko, gitara gra
+      Znów wspominamy, pierwsze wyprawy
+      Trudy radości, wspaniały czas
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy ty pamiętasz, pierwsze ognisko
+      Pierwsze spojrzenie, cudowna noc
+      Gwiazdy na niebie, byłaś tak blisko
+      Mówiłaś wtedy Kocham Cię
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1

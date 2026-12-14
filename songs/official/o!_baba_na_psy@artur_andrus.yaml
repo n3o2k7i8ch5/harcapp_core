@@ -1,0 +1,120 @@
+id: o!_baba_na_psy@artur_andrus
+title: Baba na psy
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers:
+  - Artur Andrus
+performers:
+  - Artur Andrus
+release_date: "2015-03-04T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0XIQwEkUYDw"
+add_pers:
+  - person:
+      name: ćwik Franciszek Haluch
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.haluch@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Baba na psy, baba na psy
+    Ten świat cały psu na budę
+    Baba na psy, baba na psy
+    Zwłaszcza na rude
+  chords: |-
+    d g
+    C F A
+    d g
+    A d
+  shift: true
+parts:
+  - text: |-
+      Tak ogólnie to był słaby
+      Chorowity i nie wielki
+      Ale straszny pies na baby
+      Zwłaszcza na XL'ki
+      Kiedyś wreszcie się ożenił
+      Mówi do niej per kobieto
+      Nikt jej nie zna po imieniu
+      Ale wszyscy wiedzą, że to
+    chords: |-
+      d
+      g
+      C
+      F A
+      d
+      g
+      C
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Życie tak ją nauczyło
+      Rudy pies czy ruda suka
+      Wie co to prawdziwa miłość
+      I cię nie oszuka
+      Facet kosę wbije w piersi
+      Choćby był rodzonym bratem
+      Taki z sierścią czy bez sierści
+      Facet wredny jest a zatem
+    chords: |-
+      d
+      g
+      C
+      F A
+      d
+      g
+      C
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Rudy pies ma więcej błysku
+      I polotu niż mężczyzna
+      Głos wybrzeża nosi w pysku
+      Choć to Lubelszczyzna
+      Nigdy w życiu nie miał kaca
+      Nie tłumaczy się kolegom
+      Że za chwile musi wracać
+      Bo tam w domu czeka jego
+    chords: |-
+      d
+      g
+      C
+      F A
+      d
+      g
+      C
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś ludzie uwierzycie
+      W bezgraniczną moc miłości
+      Pies na baby spędzi życie
+      Z kobietą przy kości
+      A jak odejść będzie trzeba
+      Jakąś wiosna albo lato
+      Wezmą ich do psiego nieba
+      Bo zapracowała na to
+    chords: |-
+      d
+      g
+      C
+      F A
+      d
+      g
+      C
+      A
+    shift: false
+  - refren: 2

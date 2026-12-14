@@ -1,0 +1,155 @@
+id: o!_etna@vito_bambino
+title: Etna
+hid_titles: []
+text_authors:
+  - Mateusz Dopieralski, Franciszek Kempa.
+composers:
+  - Mateusz Dopieralski, Amar Ziembiński, Moo Latte
+performers:
+  - Vito Bambino
+release_date: "2023-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: IfrH3qTr71w
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Czy ty lubisz chamów?
+    Bo jeśli tak to ja znam paru panów
+    (Boli, boli mnie)
+    (Boli, boli mnie)
+
+    I weź ty się zastanów
+    Co dokładnie powiesz w następnym zdaniu!
+    (Boli, boli mnie)
+    (Boli, boli mnie)
+  chords: |-
+    h
+    fis
+    A
+    E
+
+    h
+    fis
+    A
+    E
+  shift: true
+parts:
+  - text: |-
+      Boli, boli, boli mnie dusza
+      Chyba wolę tego nie poruszać
+      Soli dodam, soli z łez
+      Bo smutna to pieśń (Niestety jest)
+
+      Bo tak boli, boli, boli, boli mnie dusza
+      Trzy nieodebrane od Jezusa
+      Ostatnio coś zakłóca
+      On by mi zdradził jak się zmuszać (wow)
+
+      Podam ci rękę i lepiej ją weź
+      (Podam ci rękę i lepiej ją weź)
+      Od słowa do słowa zapominam treść
+      (Od słowa do słowa zapominam)
+      Kto co spowodował i komu z tym źle?
+      Czy jutro od nowa i czy jutro też?
+    chords: |-
+      h
+      fis
+      A
+      E
+
+      h
+      fis
+      A
+      E
+
+      h
+      fis
+      A
+      E
+      H E fis
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Coś we mnie się piętrzy i zbiera na zaś
+      (Demogorgon! Demogorgon!)
+      Gdy zaciskam pięści nie mogę wziąć
+      W garść (Demogorgon!)
+      Bo ja bym na zbyt małej powierzchni się zmieścił
+      I upchał swój świat (Upchał swój świat)
+      Byś teraz była taka offensive
+      A jutro przekręcisz to w żart
+      (Nikt tego nie robi jak ty!)
+    chords: |-
+      h
+      fis
+      A
+      E
+      h
+      fis
+      A
+      A
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Bym pozwolił sobie na wybuch
+      Nie ukrywam, że mnie korci
+      Lecz póki co to jeszcze trwa wybór
+      Skupiam się na tym co nas łączy
+
+      Ty jesteś w moim DNA chill'uj
+      Nikt tu niczego nie kończy
+      Ja bym nie wiedział i tak ryju
+      Jak bez ciebie oddech brać
+
+      Lecz moje serce, moje serce ma dość
+      I jak na mięsień, coraz częściej dostaje w kość
+      Moje serce, moje serce ma dość
+    chords: |-
+      h
+      D
+      A
+      E
+
+      h
+      D
+      fis
+      E
+
+      h fis
+      A E
+      h fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy ty lubisz chamów?
+      Bo jeśli tak to ja znam paru panów
+      (Boli, serce boli)
+      I weź ty się zastanów
+      Co dokładnie powiesz w następnym zdaniu!
+      (Boli serce)
+    chords: |-
+      h
+      fis
+      A E
+      h
+      fis
+      A E
+    shift: true

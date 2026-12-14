@@ -1,0 +1,143 @@
+id: o!_romantycznosc@jacek_kaczmarski
+title: Romantyczność
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qZilSW-IwTc
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "1. KDHS „Świt”"
+      srodowisko:
+        hufiecSlug: podkrakowski
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T15:16:50.808"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Wspomnij, Alusiu, jakeśmy byli
+      Na wzgórzu ponad jeziorem
+      Pewni wieczności, niepewni chwili
+      Piątego lipca wieczorem
+    chords: |-
+      C G7 C G7
+      C G7 C A
+      d A d A
+      d A d H7
+    shift: false
+  - text: |-
+      Na drugim brzegu wędkarz, jak ważka
+      Rozsyłał kręgi po wodzie
+      Nad którą słońca miedziana blaszka
+      W las się toczyła jak co dzień
+    chords: |-
+      e H7 e H7
+      e H7 e E
+      F G0 d A
+      d G7 C
+    shift: false
+  - text: |-
+      Nagle, na pustym już nieboskłonie
+      Rosną bezkresne witraże
+      Jezioro płonie i niebo płonie
+      I w jednym stoją pożarze
+    chords: |-
+      a E a E
+      a E a A
+      d A d A
+      d A d H7
+    shift: false
+  - text: |-
+      Tkwimy pośrodku ognistej tęczy
+      Jak rozżarzone polana
+      Ciebie coś dręczy i mnie coś dręczy
+      Udręka to niezrównana
+    chords: |-
+      e H7 e a
+      e D G E
+      F G0 d A
+      d G7 C
+    shift: false
+  - text: |-
+      Potem w półmroku zległa dolina
+      W oczekiwaniu księżyca
+      I resztki światła ze szklanic wina
+      Błyskały w naszych źrenicach
+    chords: |-
+      C G7 C G7
+      C G7 C A
+      d A d A
+      d A d H7
+    shift: false
+  - text: |-
+      Jam ci powoli wsuwał w usteczka
+      Homara grzbiet samo zdrowie
+      I potoczyła się kropeleczka
+      Ale którędy nie powiem
+    chords: |-
+      e H7 e H7
+      e H7 e E
+      F G0 d A
+      d G7 C
+    shift: false
+  - text: |-
+      Tyś mi ostrygę dała świeżutką
+      Jam w pasji morskość jej wsysał
+      Ale doznanie trwało zbyt krótko
+      Żebym je zdołał opisać
+    chords: |-
+      a E a E
+      a E a A
+      d A d A
+      d A d H7
+    shift: false
+  - text: |-
+      Co było potem? Oboje młodzi
+      A noc lipcowa gorąca
+      Nieśmiało nasze zapały chłodził
+      Liliowy podmuch miesiąca
+    chords: |-
+      e H7 e a
+      e D G E
+      F G0 d A
+      d G7 C
+    shift: false
+  - text: |-
+      Pozostał po nas pancerz homara
+      Ostryg puzderka otwarte
+      Co w nas zostało? Powiem ci zaraz
+      I nie zasłonię się żartem
+    chords: |-
+      C G7 C G7
+      C G7 C A
+      d A d A
+      d A d H7
+    shift: false
+  - text: |-
+      Bo po tym, cośmy wtedy przeżyli
+      Może jesteśmy mniej rzewni
+      Już pewni siebie i pewni chwili
+      Za to wieczności niepewni
+    chords: |-
+      H7 e H7
+      e H7 e E
+      F G0 d A
+      d G7 C
+    shift: false

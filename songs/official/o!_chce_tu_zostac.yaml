@@ -1,0 +1,72 @@
+id: o!_chce_tu_zostac
+title: Chcę tu zostać
+hid_titles: []
+text_authors:
+  - Joanna Kozak
+composers: []
+performers:
+  - Farba
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yihUfPJ_WiY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Chcę tu zostać i zawsze z Tobą być
+    Nawet kiedy będzie źle
+    Chcę tu zostać, bo bez Ciebie to
+    Nie mam siły, by dalej żyć
+  chords: |-
+    G D
+    C D
+    G D
+    C D
+  shift: true
+parts:
+  - text: |-
+      Wszystko wokół się zmienia
+      Nawet Ty
+      Nasze wspólne marzenia
+      To my
+      Małe i duże problemy
+      Przeżyjemy, to nic dla Nas
+      Razem wszystko przetrwamy
+      Nawet złe dni
+    chords: |-
+      G D
+      C D
+      G D
+      C D
+      G D
+      C D
+      G D
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Chcę przy Tobie umierać
+      I rodzić się
+      Chociaż czasem mnie ranisz
+      To i tak wybaczam Ci
+    chords: |-
+      G D
+      C D
+      G D
+      C D
+    shift: false
+  - refren: 1

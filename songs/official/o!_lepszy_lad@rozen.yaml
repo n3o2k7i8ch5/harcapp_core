@@ -1,0 +1,93 @@
+id: o!_lepszy_lad@rozen
+title: Lepszy Ląd
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Rozen
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Mms3ShdpYaQ
+add_pers:
+  - person:
+      name: dh Jagienka Kulczycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jagienkakulczycka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Hooo hooo
+    Podobno tam gdzieś czeka lepszy ląd
+    Hooo hooo
+    Nim przyjdzie świt daleko będę stąd
+  chords: |-
+    G D
+    A G
+    h D
+    A G D
+  shift: true
+parts:
+  - text: |-
+      To dzisiaj gdy nastanie noc
+      Spakuję kilka rzeczy i
+      Otworzę okno wymknę się
+      Wyruszę by odwrócić los
+    chords: |-
+      D
+      D
+      D
+      A G D
+    shift: false
+  - text: |-
+      Gdy rano walić będą w drzwi
+      Aż w końcu wejdą przez mój próg
+      Odkryją w lóżku zamiast mnie
+      Pod pościelą zwinięty koc
+    chords: |-
+      D
+      D
+      D
+      A G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zabije w dzwon pożarna straż
+      Sąsiedzi szukać będą mnie
+      Na pierwszej stronie moja twarz
+      Ktokolwiek widział ktokolwiek wie
+    chords: |-
+      D
+      D
+      D
+      A G D
+    shift: false
+  - text: |-
+      A w telewizji burmistrz tak
+      Powie obniżając głos
+      Nagrodę przyznam temu co
+      Do domu przyprowadzi go
+    chords: |-
+      D
+      D
+      D
+      A G D
+    shift: false
+  - refren: 3
+  - text: |-
+      Hooo hooo
+      Podobno tam gdzieś czeka lepszy ląd
+    chords: |-
+      G D
+      A G
+    shift: false

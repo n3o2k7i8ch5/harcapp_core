@@ -1,0 +1,90 @@
+id: o!_hamaczek_lezaczek_slonko_i_palemka@michal_przybysz
+title: Hamaczek, leżaczek, słonko i palemka
+hid_titles: []
+text_authors:
+  - Michał Przybysz
+composers:
+  - Michał Przybysz
+performers:
+  - Michał Przybysz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maciej Przybysz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciej.przybysz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Refleksyjne"
+refren:
+  text: Hamaczek, leżaczek, słonko i palemka
+  chords: G e C D
+  shift: true
+parts:
+  - text: |-
+      Popatrzmy z dystansu, co Feliks nasz przeżył
+      W krainie swobody z innymi się zderzył
+      Miał wszystko i wszystko utracił prócz pustki
+      A ludzie z Utupu to leniwe kluski
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Następnie za ścianę przyszłości zaglądnął
+      Lecz nie chciał tam siedzieć bez wypadłych z promu
+      W samotność wnet uciekł przed ludzką głupotą
+      Na wyspę bez ludzi, by spotkać tam swoją
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Już szczęście ma Feliks - cel swego zachodu
+      Pobiegłszy wgłąb siebie odnalazł je w Bogu
+      Więc kiedy stąd wyjdziesz, to w sercu zachowaj
+      Koniecznie przed rób, co chcesz musi wejść kochaj!
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - text: |-
+      Miłość cierpliwa jest
+      Miłość jest łaskawa
+      I prawdą się cieszy
+      Bóg jest miłością
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - text: |-
+      Miłość cierpliwa jest
+      Miłość jest łaskawa
+      I prawdą się cieszy
+      Bóg jest miłością
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false

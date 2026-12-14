@@ -1,0 +1,119 @@
+id: o!_plonie_ognisko
+title: Płonie ognisko
+hid_titles: []
+text_authors:
+  - Jerzy Braun
+composers: []
+performers:
+  - Jerzy Braun
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WpPT_yd2pJ8
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Płonie ognisko i szumią knieje
+      Drużynowy jest wśród nas
+      Opowiada starodawne dzieje
+      Bohaterski wskrzesza czas
+    chords: |-
+      d A7 d
+      A A7 d
+      d A7 d
+      A A7 d
+    shift: false
+  - text: |-
+      	O rycerstwie spod kresowych stanic
+      	O obrońcach naszych polskich granic
+      	A ponad nami wiatr szumny wieje
+      	I dębowy huczy las
+    chords: |-
+      F C
+      A7 d
+      d A7 d
+      A7 d
+    shift: false
+  - text: |-
+      Płonie ogień jak serca gorący
+      Rzuca w niebo iskry gwiazd
+      Jedna przeszłość i przyszłość nas łączy
+      Szumi wokół senny las
+    chords: |-
+      d A7 d
+      A A7 d
+      d A7 d
+      A A7 d
+    shift: false
+  - text: |-
+      	W blasku iskier jawi się historia
+      	Tyle zdarzeń miało barwę ognia
+      	Przy ognisku zasiadły wspomnienia
+      	Dziejów kraju uczą nas
+      	(A dokoła jak Polska szeroka
+      	Płoną ognie młodych serc)
+    chords: |-
+      F C
+      A7 d
+      d A7 d
+      A7 d
+      d A7 d
+      A A7 d
+    shift: false
+  - text: |-
+      Już do powrotu głos trąbki wzywa
+      Alarmując ze wszech stron
+      Wstaje wiara w ordynku szczęśliwa
+      Serca biją w zgodny ton
+    chords: |-
+      d A7 d
+      A A7 d
+      d A7 d
+      A A7 d
+    shift: false
+  - text: |-
+      	Każda twarz się z uniesienia płoni
+      	Każdy laskę krzepko dzierży w dłoni
+      	A z młodzieńczej się piersi wyrywa
+      	Pieśń potężna pieśń jak dzwon
+    chords: |-
+      F C
+      A7 d
+      d A7 d
+      A7 d
+    shift: false
+  - text: |-
+      Gaśnie ognisko i szumią drzewa
+      Spojrzyj weń ostatni raz
+      Niech ci w duszy radośnie zaśpiewa
+      To co zawsze łączy nas
+    chords: |-
+      d A7 d
+      A A7 d
+      d A7 d
+      A A7 d
+    shift: false
+  - text: |-
+      	Wspólne troski i radości życia
+      	Serc harcerskich zjednoczone bicia
+      	I ta przyjaźń najszczersza na świecie
+      	Co na zawsze łączy nas
+    chords: |-
+      F C
+      A7 d
+      d A7 d
+      A7 d
+    shift: false

@@ -1,0 +1,116 @@
+id: o!_kamyk
+title: Kamyk
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iLYBZhsuRDY
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+  - person:
+      name: Tymoteusz Rudowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tymoteusz.rudowicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    Kamykiem wciąż zwiemy Cię i każdy zuch
+    Dzielnym chce tak jak Antek być
+    Wskazałeś nam całym życiem swoim jak
+    Lepszym się stać
+    Jak trzeba żyć
+    On zawsze będzie jednym z nas
+  chords: |-
+    F C d
+    F C d
+    F C d
+    F C d
+    F C d
+    F C d
+  shift: true
+parts:
+  - text: |-
+      Nie znaliśmy Cię
+      Nie znaliśmy Cię
+      Ty nie znałeś nas
+      Ty nie znałeś nas
+      Połączył nas Krzyż
+      Połączył nas Krzyż
+      A rozdzielił czas
+      A rozdzielił czas
+      Nieubłagany zimny czas
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Bywało że wiatr
+      Bywało że wiatr
+      Zły w oczy nam wiał
+      Zły w oczy nam wiał
+      Lecz Kamyk jak mur
+      Lecz Kamyk jak mur
+      Przy prawdzie stał
+      Przy prawdzie stał
+      Jak szaniec pod ostrzałem kul
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Ty wodzem nam bądź
+      Ty wodzem nam bądź
+      I poprowadź nas
+      I poprowadź nas
+      Gdzie ogniska moc
+      Gdzie ogniska moc
+      I harcerski szlak
+      I harcerski szlak
+      Byśmy też mogli być jak Ty
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+    shift: false
+  - refren: 1

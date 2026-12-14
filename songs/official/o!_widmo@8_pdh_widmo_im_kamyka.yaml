@@ -1,0 +1,66 @@
+id: o!_widmo@8_pdh_widmo_im_kamyka
+title: Widmo
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - "8. PDH \"Widmo\" Im. Kamyka"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: keska.nina@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Niewidzialne, niesłyszalne
+    Zwinne i nieprzemakalne
+    Widma czają się we mgle
+    Obóz zasnął, a my nie
+  chords: |-
+    G e
+    C D
+    G e
+    C D
+  shift: true
+parts:
+  - text: |-
+      Kiedy księżyc świeci już nad lasem
+      A senność rozwija swoje skrzydła
+      Wypełzają z ciemnch dziur z hałasem
+      Szare widma, kosmate straszydła
+    chords: |-
+      G e
+      C D
+      G e
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy znajdziesz swą menażkę daleko
+      Tam gdzieś jej pewnie nie zostawił
+      Gdy na śniadanie znowu słone mleko
+      Wiesz ze widmo zrobiło ci kawał
+    chords: |-
+      G e
+      C D
+      G e
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wyłażą widma ze śpiworów
+      Rano gdy na apel trwa pobudka
+      Wstają i ziewają i pytają
+      Czemu ta noc była taka krótka
+    chords: |-
+      G e
+      C D
+      G e
+      C D
+    shift: false
+  - refren: 1

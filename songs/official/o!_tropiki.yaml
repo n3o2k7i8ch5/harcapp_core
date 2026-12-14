@@ -1,0 +1,86 @@
+id: o!_tropiki
+title: Tropiki
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Ćw. Ksawery Tworkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ksawery.tworkowski@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Tropiki, tropiki, tropiki
+    Ach, upalny jest wasz urok dziki, dziki (ahaha)
+    Tropiki, tropiki, tropiki
+    Ach, upalny jest wasz urok dziki, dziki (ahaha)
+  chords: |-
+    D A7
+    A7 D
+    D A7
+    A7 D
+  shift: true
+parts:
+  - text: |-
+      Przez afrykański busz
+      Nie przejdziesz ani rusz
+      I nikt nie przedrze się bez noża
+      Jest tylko jeden mąż
+      Co piersią pruje gąszcz
+      To noso, noso, noso-rożec
+    chords: |-
+      D
+      D
+      A7
+      D
+      D
+      A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Murzynów czarnych stu
+      Na bębnach bum, bum, bum
+      Co przy ognisku piją wodę
+      W szuwarach słychać szum
+      Krokodyl wciąga brzuch
+      A słoń wyciąga, ciąga trąbę
+    chords: |-
+      D
+      D
+      A7
+      D
+      D
+      A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Na dworze ciemna noc
+      Jakbyś założył koc
+      I nic nie widać, chociaż świeci lampa
+      I nagle skoczył kot
+      Lecz nie mógł to być kot
+      To pewno, pewno, pewno lampart!
+    chords: |-
+      D
+      D
+      A7
+      D
+      D
+      A7
+    shift: false
+  - refren: 1

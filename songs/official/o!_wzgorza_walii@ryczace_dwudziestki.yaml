@@ -1,0 +1,99 @@
+id: o!_wzgorza_walii@ryczace_dwudziestki
+title: Wzgórza Walii
+hid_titles: []
+text_authors:
+  - H. Czekała
+composers: []
+performers:
+  - Ryczące Dwudziestki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eNWs0o7Tf4s
+add_pers:
+  - person:
+      name: Gabriel Siorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gabriel.siorek09@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: gabriel.siorek09@gmail.com
+  contribution_date: "2026-07-03T20:42:20.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Czerwona róża jest
+    W ogrodzie, w domu mym
+    W mym domu, w wiosce gdzieś
+    W mojej Walii
+    Tak, jak przed laty
+    Strumyków cichy szept
+    Szum drzew, ptaków śpiew
+    Niknie w dali
+  chords: |-
+    D h
+    G A
+    D h
+    G fis
+    G D
+    e A
+    D G
+    A D
+  shift: true
+parts:
+  - text: |-
+      Powroćmy do wzgórz
+      Irlandzkich, groźnych fal
+      Powroćmy do wzgórz mojej Walii
+      Do oczu dziewczyny
+      Błyszczących, pełnych łez
+      Jej cichy głos płynie przez fale
+    chords: |-
+      D h
+      G A
+      D h G fis
+      G D
+      e A
+      D G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez mgłę widzę jak
+      Na skrzydłach szybko gna
+      Wśród gwiazd wiedzie nas księżyc stary
+      Przez doliny fal
+      Przez grzbiety w bryzgach pian
+      Już chciałbym zobaczyć brzeg Walii
+    chords: |-
+      D h
+      G A
+      D h G fis
+      G D
+      e A
+      D G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      To nic, że w mym sercu
+      Tak ostry kolec tkwi
+      To nic że tam gdzieś sieją ziarni
+      Wśród łąk, żyznych pól
+      Pszczoły niosą słodki miód
+      Na zawsze zostanę w swej Walii
+    chords: |-
+      D h
+      G A
+      D h G fis
+      G D
+      e A
+      D G A D
+    shift: false
+  - refren: 1

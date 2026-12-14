@@ -1,0 +1,174 @@
+id: o!_lubie_wracac_tam_gdzie_bylem
+title: Lubię wracać tam, gdzie byłem
+hid_titles: []
+text_authors:
+  - Wojciech Młynarski
+composers:
+  - Zbigniew Wodecki
+performers:
+  - Zbigniew Wodecki
+release_date: "1980-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: WyBcLh-fF_8
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Lubię
+    Lubię wracać tam, gdzie byłem już
+    Pod ten balkon pełen pnących róż
+    Na uliczki te
+    Znajome tak
+    Do znajomych drzwi
+    Pukać, myśląc, czy
+    Czy nie stanie w nich czasami
+    Ta dziewczyna z warkoczami
+
+    Lubię wracać w strony, które znam
+    Po wspomnienia zostawione tam
+    By się przejrzeć w nich
+    Odnaleźć w nich
+    Choćby nikły cień
+    Pierwszych serca drżeń
+    Kilka nut i kilka wierszy z czasów
+    Gdy kochałaś pierwszy raz
+  chords: |-
+
+    C
+    e
+    A
+    d
+    G
+    C
+    d
+    G
+
+    C
+    e
+    A
+    d
+    G
+    C
+    d
+    G C
+  shift: true
+parts:
+  - text: |-
+      Co dzień nas gna
+      W nowe strony
+      Zadyszany czas
+      Sto dat
+      Sto spraw
+      Wciąga nas
+      Gna nas
+    chords: |-
+      C e
+      A
+      d
+      G
+      C
+      d
+      G
+    shift: false
+  - text: |-
+      I moje dni
+      Wszechobecny pośpiech
+      Czasu znak
+      Naznaczył
+      I
+      Może przez to
+      Tak
+    chords: |-
+      C e
+      A d
+      G
+      C
+      d
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      I ty nie raz
+      W samym środku
+      Zdyszanego dnia
+      Oglądasz się
+      Tak, jak ja
+      Jak ja
+    chords: |-
+      C e
+      A
+      d
+      G
+      C
+      d
+      G
+    shift: false
+  - text: |-
+      Oglądasz się
+      Tam, gdzie miłość
+      Zostawiłaś swą
+      Ty jedna
+      Mnie
+      Umiesz
+      Pojąć, bo
+    chords: |-
+      C e
+      A
+      d
+      G
+      C
+      d
+      G
+    shift: false
+  - text: |-
+      	Lubisz
+      	Lubisz wracać tam, gdzie byłaś już
+      	Pod ten balkon pełen pnących róż
+      	Na uliczki te
+      	Znajome tak
+      	Do znajomych drzwi
+      	Pukać, myśląc, czy
+      	Czy nie stanie w nich czasami
+      	Tamten chłopak ze skrzypcami
+
+      	Lubisz wracać w strony, które znasz
+      	Do mej twarzy zwrócić twoją twarz
+      	By się przejrzeć w niej
+      	Odnaleźć w niej
+      	Choćby nikły cień
+      	Pierwszych serca drżeń
+      	Kilka nut i kilka wierszy z czasów
+      	Gdy kochałaś pierwszy raz
+    chords: |-
+
+      C
+      e
+      A
+      d
+      G
+      C
+      d
+      G
+
+      C
+      e
+      A
+      d
+      G
+      C
+      d
+      G C
+    shift: false

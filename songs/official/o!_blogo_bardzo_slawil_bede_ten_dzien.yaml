@@ -1,0 +1,71 @@
+id: o!_blogo_bardzo_slawil_bede_ten_dzien
+title: Błogo bardzo sławił będę ten dzień
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eBgmkxPTFWM
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+parts:
+  - text: |-
+      Błogo bardzo sławił będę ten dzień
+      Kiedy na nowo się narodzę
+      Nawet gdy to będzie śmierci mej dzień
+      Może jednak narodzę się wcześniej
+    chords: |-
+      a C G a
+      C G a e G
+      F d G a
+      F G a e G
+    shift: false
+  - text: |-
+      Nie będzie za mną chodził mój cień
+      Kiedy na nowo się narodzę
+      Straszny i zwęglony czarny mój cień
+      Drzewo gromem rażone w lesie
+    chords: |-
+      a C G a
+      C G a e G
+      F d G a
+      F G a e G
+    shift: false
+  - text: |-
+      Spał będę w nocy a nie spał w dzień
+      Kiedy na nowo się narodzę
+      Jasny bez demonów będzie mój sen
+      Zaś na jawie nie zjedzą mnie pleśnie
+    chords: |-
+      a C G a
+      C G a e G
+      F d G a
+      F G a e G
+    shift: false
+  - text: |-
+      Pójdę bezpowrotnie daleko hen
+      Kiedy na nowo się narodzę
+      Wszędzie na miłość głuchy jak pień
+      Będę w sadach obrywał czereśnie
+    chords: |-
+      a C G a
+      C G a e G
+      F d G a
+      F G a e G
+    shift: false

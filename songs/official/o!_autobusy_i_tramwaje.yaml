@@ -1,0 +1,84 @@
+id: o!_autobusy_i_tramwaje
+title: Autobusy i tramwaje
+hid_titles: []
+text_authors:
+  - Zygmunt Staszczyk
+composers: []
+performers:
+  - T.Love
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5rFSliN392U"
+add_pers:
+  - person:
+      name: Tomek Pycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Autobusy i tramwaje
+    Autobusy i tramwaje
+    Autobusy i tramwaje
+    Autobusy i tramwaje
+  chords: |-
+    c Gis B
+    c Gis B
+    c Gis B
+    c Gis B
+  shift: true
+parts:
+  - text: |-
+      Takie zwykłe masz ciało, takie szare
+      Takie nudne są dni, bo takie same
+      Gdy o świcie do pracy, swojej wstajesz
+      Takie zwykłe masz ciało, bo takie szare
+    chords: |-
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B
+    shift: false
+  - refren: 1
+  - text: |-
+      Takie złe i zmęczone ludzkie twarze
+      Alkoholem skropione bez wyrazu
+      Toczą życie o świcie po trotuarze
+      Takie złe i zmęczone ludzkie twarze
+    chords: |-
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B
+    shift: false
+  - text: |-
+      	Taksówkarze i cinkciarze
+      	Taksówkarze i cinkciarze
+      	Taksówkarze i cinkciarze
+      	Taksówkarze i cinkciarze
+    chords: |-
+      c Gis B
+      c Gis B
+      c Gis B
+      c Gis B
+    shift: false
+  - text: |-
+      Takie zwykłe masz ciało, takie szare
+      Takie nudne są dni, bo takie same
+      Gdy o świcie do pracy, swojej wstajesz
+      Takie zwykłe masz ciało, bo takie szare
+    chords: |-
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B
+    shift: false

@@ -1,0 +1,79 @@
+id: o!_reality@lost_frequencies&janieck_devy
+title: Reality
+hid_titles: []
+text_authors:
+  - Felix de Laet
+  - Janieck van de Polder
+  - Radboud Miedema
+composers: []
+performers:
+  - Lost Frequencies
+  - Janieck Devy
+release_date: "2015-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: v-xQ133zt7I
+add_pers:
+  - person:
+      name: Julia Jarek
+      rankHarc: ZhpSamarytanka
+      rankInstr: null
+      druzyna: ""
+      srodowisko:
+        orgSlug: zhp
+      comment: null
+    email_ref: julia.m.jarek@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: julia.jarek@zhp.pl
+  contribution_date: "2026-09-20T16:39:43.481"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Decisions as I go, to anywhere I flow
+    Sometimes I believe, at times when I should know
+    I can fly high, I can go low
+    Today I got a million, tomorrow, I don't know
+  chords: |-
+    E gis
+    cis A
+    E gis
+    cis A
+  shift: true
+parts:
+  - refren: 2
+  - text: |-
+      Stop claiming what you own dont think about the show
+      We're all playing the same game, waiting on our loan
+      We're unknown and known, special and a clone
+      Hate will make you cautious, love will make you glow
+    chords: |-
+      E gis
+      cis A
+      E gis
+      cis A
+    shift: false
+  - text: |-
+      Make me feel the warmth, make me feel the cold
+      Its written in our stories, its written on the walls
+      This is our call, we rise and we fall
+      Dancing in the moonlight, don't we have it all?
+    chords: |-
+      E gis
+      cis A
+      E gis
+      cis A
+    shift: false
+  - refren: 1
+  - text: |-
+      Make me feel the warmth, make me feel the cold
+      Its written in our stories, its written on the walls
+      This is our call, we rise and we fall
+      Dancing in the moonlight, don't we have it all?
+    chords: |-
+      E gis
+      cis A
+      E gis
+      cis A
+    shift: false

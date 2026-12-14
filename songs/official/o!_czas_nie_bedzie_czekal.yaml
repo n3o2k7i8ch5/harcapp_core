@@ -1,0 +1,87 @@
+id: o!_czas_nie_bedzie_czekal
+title: Czas nie będzie czekał
+hid_titles: []
+text_authors:
+  - Paweł Rurak-Sokal
+composers: []
+performers:
+  - Blue Cafe
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UmJKQ50LrXQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Czas nie będzie na nas czekał
+    Więc wybaczmy sobie to co było w nas złe
+    Nie umiem żyć bez Ciebie
+    Teraz dobrze to wiem
+  chords: |-
+    a D G a
+    a D G E7 a
+    D G a
+    C H7 e
+  shift: true
+parts:
+  - text: |-
+      Po niepowstrzymane łzy
+      Nigdy nie spełnione sny
+      Słowa, których było brak
+      Dziś do siebie mam żal
+    chords: |-
+      e D a H7
+      e D a H7
+      e D a H7
+      C H7 e
+    shift: false
+  - text: |-
+      Wciąż tłumiony w sobie krzyk
+      Ból co zadrą we mnie tkwi
+      Strach przed tym co piękne jest
+      Dziś zapomnieć już chcę
+    chords: |-
+      e D a H7
+      e D a H7
+      e D a H7
+      C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Po stracony przez nas czas
+      W gruzach wymarzony świat
+      Wojny kto z nas racje miał
+      Dzisiaj do nas mam żal
+    chords: |-
+      e D a H7
+      e D a H7
+      e D a H7
+      C H7 e
+    shift: false
+  - text: |-
+      Z niespełnionych marzeń stos
+      Żalem przepełniony głos
+      To co tak bolało mnie
+      Dziś zapomnieć już chcę
+    chords: |-
+      e D a H7
+      e D a H7
+      e D a H7
+      C H7 e
+    shift: false
+  - refren: 1

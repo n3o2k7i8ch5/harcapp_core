@@ -1,0 +1,119 @@
+id: o!_marynarski_flet@stara_kuznia
+title: Marynarski flet
+hid_titles: []
+text_authors:
+  - Halina Giewoń
+composers:
+  - Stara Kuźnia
+performers:
+  - Stara Kuźnia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WLL-Tu_LiuU
+add_pers:
+  - person:
+      name: Krzysztof Stabla
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krss20t10@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Więc polej aż po brzeg
+    Ja dziś stawiam whisky dzban
+    I wypijmy za dziewczyny
+    Nim nas morze porwie w tan
+  chords: |-
+    F C
+    d F
+    C a
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Do portu znów sprowadził nas
+      Opiekun naszych dusz
+      I chciałoby się zostać tu
+      Nie ruszać w morze już
+      Do pięknych dziewczyn tulić się
+      Smakować trunku w moc
+      Dopóki jeszcze forsa jest
+      Dopóki trwa ta noc
+    chords: |-
+      C a
+      C G
+      C d
+      C G C
+      F a
+      F G
+      C F
+      d G C
+    shift: false
+  - refren: 1
+  - text: |-
+      W tawernie dziewczę tuląc się
+      Zapyta słodko czy
+      Tęskniłem za nią tam wśród fal
+      Przez długie zimne dni
+      Odpowiem jej że w moich snach
+      Widziałem ją co noc
+      I jeśli pragnie może poznać
+      Moich pieszczot moc
+    chords: |-
+      C a
+      C G
+      C d
+      C G C
+      F a
+      F G
+      C F
+      d G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Gorącej nocy chłodny świt
+      Przyniesie jednak kres
+      Pożegnam ją bo przecież znów
+      Na morze ruszam w rejs
+      A gdy poprosi ożeń się
+      Obrączki złote kup
+      Nic z tego powiem miła ma
+      Już z morzem wziąłem ślub
+    chords: |-
+      C a
+      C G
+      C d
+      C G C
+      F a
+      F G
+      C F
+      d G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Już dziewki w portach wiedzą że
+      Choć słodki jest ten lep
+      Niejedną na manowce zwiódł
+      Nasz marynarski flet
+      Urzeknie ją, rozpali ją
+      By rozwiać jak dym
+      A na pamiątkę pozostanie
+      Córka albo syn
+    chords: |-
+      C a
+      C G
+      C d
+      C G C
+      F a
+      F G
+      C F
+      d G C
+    shift: false
+  - refren: 2

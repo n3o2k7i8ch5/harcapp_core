@@ -1,0 +1,114 @@
+id: o!_wesola_nowine
+title: Wesołą nowinę
+hid_titles: []
+text_authors: []
+composers:
+  - Józef Wygrzewalski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2q-R5ysydXI"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+refren:
+  text: |-
+    Jak miła ta nowina
+    Mów, gdzie jest ta Dziecina
+    Byśmy tam pobieżeli
+    I ujrzeli
+  chords: |-
+    D G
+    A D
+    h e
+    A D
+  shift: true
+parts:
+  - text: |-
+      Wesołą nowinę
+      Bracia, słuchajcie
+      Niebieską Dziecinę
+      Ze mną witajcie
+    chords: |-
+      D G
+      A D
+      h G
+      A G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Bogu chwałę wznoszą
+      Na wysokości
+      Pokój ludziom głoszą
+      Duchy światłości
+    chords: |-
+      D G
+      A D
+      h G
+      A G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Panna nam powiła
+      Boskie Dzieciątko
+      Pokłonem uczciła
+      To Niemowlątko
+    chords: |-
+      D G
+      A D
+      h G
+      A G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Którego zrodziła
+      Bogiem uznała
+      I Panną jak była
+      Panną została
+    chords: |-
+      D G
+      A D
+      h G
+      A G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Królowie na wschodzie
+      Już to poznali
+      I w judzkim narodzie
+      Szukać jechali
+    chords: |-
+      D G
+      A D
+      h G
+      A G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gwiazda najśliczniejsza
+      Ich oświeciła
+      Do szopy w Betlejem
+      Zaprowadziła
+    chords: |-
+      D G
+      A D
+      h G
+      A G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Znaleźli to Dziecię
+      I Matkę Jego
+      Tam idźcie, znajdziecie
+      Syna Bożego!
+    chords: |-
+      D G
+      A D
+      h G
+      A G D
+    shift: false
+  - refren: 1

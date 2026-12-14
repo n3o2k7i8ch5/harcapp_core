@@ -1,0 +1,119 @@
+id: o!_historia_jednej_znajomosci@czerwone_gitary
+title: Historia jednej znajomości
+hid_titles: []
+text_authors:
+  - Jerzy Kossela
+composers:
+  - Krzysztof Klenczon
+performers:
+  - Czerwone Gitary
+release_date: "1966-07-06T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: MVFvIK7IRkw
+add_pers:
+  - person:
+      name: Gaja Turecka
+      rankHarc: null
+      rankInstr: null
+      druzyna: "71 WDH Iter"
+      srodowisko:
+        hufiecSlug: warszawa_praga_pn
+      comment: null
+    email_ref: u766789314@gmail.com
+    user_key_ref: null
+  - person:
+      name: Gaja Turecka
+      rankHarc: null
+      rankInstr: null
+      druzyna: "71 WDH Iter"
+      srodowisko:
+        hufiecSlug: warszawa_praga_pn
+      comment: null
+    email_ref: u7666789314@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: u7666789314@gmail.com
+  contribution_date: "2026-08-14T05:35:58.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Sia-la-la-la-la-la-la-la-la-la
+    Sia-la-la-la-la-la-la-la-la-la
+  chords: |-
+    a d E
+    a d E
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Morza szum, ptaków śpiew
+      Złota plaża pośród drzew
+      Wszystko to w letnie dni
+      Przypomina Ciebie mi
+      Przypomina Ciebie mi
+    chords: |-
+      a
+      a E a
+      C
+      C F
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Szłaś przez skwer, z tyłu pies
+      Głos Wybrzeża w pysku niósł
+      Wtedy to pierwszy raz
+      Uśmiechnęłaś do mnie się
+      Uśmiechnęłaś do mnie się
+    chords: |-
+      a
+      a E a
+      C
+      C F
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Odtąd już dzień po dniu
+      Upływały razem nam
+      Rano skwer, plaża lub
+      Molo gdy zapadał zmierzch
+      Molo gdy zapadał zmierzch
+    chords: |-
+      a
+      a E a
+      C
+      C F
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Płynął czas, letni czas
+      Aż wakacji nadszedł kres
+      Przyszedł dzień, w którym już
+      Rozstać musieliśmy się
+      Rozstać musieliśmy się
+    chords: |-
+      a
+      a E a
+      C
+      C F
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Morza szum, ptaków śpiew
+      Złota plaża pośród drzew
+      Wszystko to w letnie dni
+      Przypomina Ciebie mi
+      Przypomina Ciebie mi
+    chords: |-
+      a
+      a E a
+      C
+      C F
+      C E a
+    shift: false
+  - refren: 1

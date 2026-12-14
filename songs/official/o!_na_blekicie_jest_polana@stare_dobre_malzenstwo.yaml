@@ -1,0 +1,74 @@
+id: o!_na_blekicie_jest_polana@stare_dobre_malzenstwo
+title: Na błękicie jest polana
+hid_titles: []
+text_authors:
+  - Krzysztof Myszkowski
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wXPH2XxqPP4
+add_pers:
+  - email_ref: justynabober271@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Na błękicie jest polana
+    Dwa obłoki to hosanna
+    Jeden chłopak, drugi panna
+  chords: |-
+    d G
+    C A
+    d G C
+  shift: true
+parts:
+  - text: |-
+      Powiedz mi, powiedz mi co byś chciała
+      Cuda ja czynię, cuda moja mała
+      Martwe zamieniam w żywe
+      Zgasłe w płonącą grzywę
+      Powiedz nmi co byś chciała
+    chords: |-
+      C F C G
+      C F C G
+      d G
+      C A
+      d G C A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli chcesz jeszcze więcej
+      Wezmę cię ja na ręce
+      W góry uniosę dzikie
+      Zaprzęg latawców skrzyknę
+      Jeśli chcesz jeszcze wyżej
+    chords: |-
+      C F C G
+      C F C G
+      d G
+      C A
+      d G C A
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz mi, powiedz mi co byś chciała
+      Cuda ja czynię cuda moja mała
+      Chęć masz na lody może
+      Albo na młode zboże
+      Wszystko dla ciebie zrobię
+    chords: |-
+      C F C G
+      C F C G
+      d G
+      C A
+      d G C A
+    shift: false
+  - refren: 1

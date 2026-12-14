@@ -1,0 +1,79 @@
+id: o!_ballada_rajdowa
+title: Ballada rajdowa
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xy9cClT6ubg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    Naszej ziemi śpiewamy ziemi pokłon składamy	
+    Taki prosty, serdeczny, harcerski
+    Niechaj echo poniesie tę balladę rajdową
+    W nowe jutro i przyszłość nową
+  chords: |-
+    G D
+    C G
+    G D
+    C G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Właśnie tu na tej ziemi młody harcerz meldował
+      Swą gotowość umierać za Polskę
+      Tak jak ty niesiesz plecak on niósł w rękach karabin
+      W sercu miłość nadzieje i troskę
+      Może tu w Nowej Słupi, w Daleszycach, Bielicach
+      Brzozowymi krzyżami znaczonych
+      Swą dziewczynę pożegnał nic nie wiedząc, że tylko
+      Kilka dni życia mu przeznaczonych
+    chords: |-
+      G D
+      C G
+      G D
+      C G
+      G D
+      C G
+      G D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Na pomniku wyryto że szesnaście miał wiosen
+      Że był śmiały odważny radosny
+      Kiedy padał płakała cała puszcza jodłowa
+      Nie doczekał czekanej tak wiosny
+      I choć on nie doczekał to nie zginął tak sobie
+      Przetarł szlak którym dzisiaj wędrujesz
+      I gdy tak przy ognisku śpiewasz swoją balladę
+      Tak jak on w sercu ojczyznę czujesz
+    chords: |-
+      G D
+      C G
+      G D
+      C G
+      G D
+      C G
+      G D
+      C G
+    shift: false
+  - refren: 1

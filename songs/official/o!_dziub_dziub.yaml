@@ -1,0 +1,113 @@
+id: o!_dziub_dziub
+title: Dziub Dziub
+hid_titles:
+  - Dziub Dziub
+text_authors:
+  - Kaczki z Nowej Paczki
+composers:
+  - Kaczki z Nowej Paczki
+performers: []
+release_date: "2019-06-07T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VdaV_myNzzc
+add_pers:
+  - person:
+      name: Karol Maliński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gamektoja@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#ZBajek"
+  - "#Żywe"
+refren:
+  text: |-
+    A kto widział Dziub Dziuba? Jak wygląda Dziub Dziub?
+    Komu w końcu się uda odpowiedzieć jak z nut?
+    Czy to fruwa czy lata? Czy ma dzioba czy dziób?
+    Czy ktoś widział Dziub Dziuba?
+    Gdzie się schował Dziub Dziub?
+  chords: |-
+    h fis G D
+    h fis G D
+    G D G D
+    h fis
+    A D
+  shift: true
+parts:
+  - text: |-
+      Znamy wszyscy różne ptaki, są sikorki i sokoły
+      Wciąż pytają się pytaki W szkole kują zaś dzięcioły
+      Indor zawsze jest nadęty widać jego rola taka
+      Pingwin ptasim dyrygentem
+      Nie zdejmuje nigdy fraka
+    chords: |-
+      D
+      h
+      fis
+      G
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Głowę w piasek kładą strusie
+      Słowik trele treli ładnie
+      Kanar jeździ w autobusie
+      W którym sroka portfel kradnie
+      Bocian Francuz, bo żabojad spać na jednej nodze może
+      Sójka czeka wciąż na pojazd
+      Co wywiezie ją za morze
+    chords: |-
+      D
+      D
+      h
+      h
+      fis
+      G
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wróbla spotkasz w parku miejskim
+      Czaple znajdziesz na jeziorach
+      Kaczkę na podwórku wiejskim
+      A w pociągu zaś kondziora
+      W polu jest, choć szpaków gęsto
+      Gdy wiosenne przyjdą siewy
+      W portowych barach często
+      Przesiadują zwinne mewy
+    chords: |-
+      D
+      D
+      h
+      h
+      fis
+      fis
+      G
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      A papugi dla igraszki przedrzeźniają i gaworzą
+      Znane są niebieskie ptaszki
+      Co nie sieją i nie orzą
+      A na drzewie nastroszona
+      Patrząc okiem złym na wszystko
+      Siedzi zasępiona wrona
+      Bo ponure to ptaszysko (krrrraaa)
+    chords: |-
+      D
+      h
+      h
+      fis
+      fis
+      G
+      A
+    shift: false
+  - refren: 2

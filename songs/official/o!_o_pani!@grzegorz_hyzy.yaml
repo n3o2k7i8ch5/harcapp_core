@@ -1,0 +1,80 @@
+id: o!_o_pani!@grzegorz_hyzy
+title: O Pani!
+hid_titles: []
+text_authors:
+  - Grzegorz Hyży
+composers: []
+performers:
+  - Grzegorz Hyży
+release_date: "2017-03-03T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: "3ssoWhPH2eI"
+add_pers:
+  - person:
+      name: ćw. Łukasz Wernik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lukasz.wernik@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Zabierz mnie do gwiazd, bym kolejny raz
+    Modlił się i błagał Cię o więcej
+    Zabierz mnie do gwiazd, jeszcze jeden raz
+    Przecież dobrze wiesz nic nie trwa wiecznie
+
+    Zabierz mnie do gwiazd, ten kolejny raz
+
+    Zabierz mnie do gwiazd, bym kolejny raz
+    Modlił się i błagał Cię o więcej
+
+    Ło ho ho, yeah yeah, chcę błagać Cię o więcej
+    Ło ho ho, yeah yeah, ja błagam Cię o więcej
+  chords: |-
+    C a
+    e e
+    C a
+    e e
+
+    C a e D
+
+    C a
+    e e
+
+    C a e e
+    C a e D
+  shift: true
+parts:
+  - text: |-
+      O pani, pozostaw mnie świadomym i niepełnym
+      Nie pozwól, bym upadł nieprzytomny na bruk
+      Nie będzie drugich szans, nie będzie drugich nas
+      Zaczynaj, niech wina się podzieli na pół
+    chords: |-
+      C a e e
+      C a e e
+      C a e e
+      C a e e
+    shift: false
+  - refren: 1
+  - text: |-
+      O pani, tak bardzo Ci do twarzy w tej sukience
+      Nie pozwól, by za szybko spadła na bruk
+      Twój dotyk koi mnie, kiedy rozpadam się
+      Nie czekaj, poskładaj mnie na nowo i znów
+    chords: |-
+      C a e e
+      C a e e
+      C a e e
+      C a e e
+    shift: false
+  - refren: 1

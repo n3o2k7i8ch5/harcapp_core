@@ -1,0 +1,97 @@
+id: o!_ciche_dni@kaska_sochacka
+title: Ciche dni
+hid_titles: []
+text_authors:
+  - Kaśka Sochacka
+  - Agata Trafalska
+composers:
+  - Lesław Matecki
+  - Aleksander Świerkot
+  - Kaśka Sochacka
+performers:
+  - Kaśka Sochacka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cPtAuw9i-EY
+add_pers:
+  - person:
+      name: Patrycja Polowczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: patrycjapolo09@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dam znać
+    Kiedy już ochłonę
+    A ty
+    Wtedy chciej przyjść do mnie
+
+    Daj znać
+    Że już wszystko dobrze
+    A ja
+    Może zdarzę zmądrzeć
+  chords: |-
+    a
+    C
+    G
+    F
+
+    a
+    C
+    G
+    F
+  shift: true
+parts:
+  - text: |-
+      Nie dziś
+      Dziś nie przeproszę wybacz mi
+      Jeszcze mi głupio, jeszcze wstyd
+      Nie jestem gotowa nie przyjdą te słowa
+
+      Znasz mnie
+      Chyba gdzieś głębiej muszę zejść
+      Cała się trzęsę, jest mi źle
+      Bałagan mam w głowie nie myślę rozsądnie
+    chords: |-
+      a
+      C
+      G
+      F
+
+      a
+      C
+      G
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Bądź tu
+      Dużo wymagam ale spójrz
+      Mamy za sobą tyle już
+      Ja też się z tym mecze zaufaj mi Jeszcze
+
+      To strach
+      Że przez ten upór stracę nas
+      I że przetaniesz o to dbać
+      Za bardzo się boję że wszystko odsłonie
+    chords: |-
+      a
+      C
+      G
+      F
+
+      a
+      C
+      G
+      F
+    shift: false
+  - refren: 1

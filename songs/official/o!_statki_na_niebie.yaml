@@ -1,0 +1,85 @@
+id: o!_statki_na_niebie
+title: Statki na niebie
+hid_titles: []
+text_authors:
+  - Marek Kościkiewicz
+composers:
+  - Marek Kościkiewicz
+  - Andrzej Krzywy
+  - Robert Chojnacki
+performers:
+  - De Mono
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PO9RNqr91MY
+add_pers:
+  - person:
+      name: Danusia Morawska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    I widzę tylko Twoje kapelusze
+    Jak statki na niebie
+    Jak statki na niebie
+    Jak statki na niebie
+  chords: |-
+    G a F G
+    C F
+    C F
+    C F d e
+  shift: true
+parts:
+  - text: |-
+      Tak się nagle zachmurzyło
+      Szaro-sine ciężkie niebo
+      Zobaczyłem cię za oknem
+      Wejdź do domu, to nie zmokniesz
+
+      Może Ciebie tam nie było
+      Tylko ze mną coś się stało
+      Znów mnie oszukała miłość
+      Tak pragnąłem twego ciała
+    chords: |-
+      a d
+      a d
+      a d
+      C G
+
+      a d
+      a d
+      a d
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ciemne chmury wiatr przegonił
+      Kiedy chciałem je dogonić
+      I zmieniła się pogoda
+      Wiem, że jutro cię tu spotkam
+
+      Teraz sobie przypominam
+      Dzisiaj tutaj być nie mogłaś
+      Przecież jeszcze nie wróciłaś
+      Może lepiej, bo nie zmokłaś
+    chords: |-
+      a d
+      a d
+      a d
+      C G
+
+      a d
+      a d
+      a d
+      C G
+    shift: false
+  - refren: 1

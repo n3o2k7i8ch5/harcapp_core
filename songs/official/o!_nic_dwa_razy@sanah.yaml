@@ -1,0 +1,137 @@
+id: o!_nic_dwa_razy@sanah
+title: Nic dwa razy
+hid_titles: []
+text_authors:
+  - Wisława Szymborska
+composers:
+  - sanah
+performers:
+  - sanah
+release_date: "2022-10-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rR001X7JQy8
+add_pers:
+  - person:
+      name: Antonina Pierzchała
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: antonina.pierzchala@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Wczoraj, kiedy twoje imię
+    Ktoś wymówił przy mnie głośno
+    Tak mi było, jakby róża
+    Przez otwarte wpadła okno
+    Wczoraj, kiedy twoje imię
+    Ktoś wymówił przy mnie głośno
+    Tak mi było, jakby róża
+    Przez otwarte wpadła okno
+  chords: |-
+    G D
+    e C
+    G D
+    e C
+    G D
+    e C
+    G D
+    e C
+  shift: true
+parts:
+  - text: |-
+      Nic dwa razy się nie zdarza
+      I dlatego z tej przyczyny
+      Zrodziliśmy się bez wprawy
+      I pomrzemy bez rutyny
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - text: |-
+      Choćbyśmy uczniami byli
+      Najtępszymi w szkole świata
+      Nie będziemy repetować
+      Żadnej zimy ani lata
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - text: |-
+      Żaden dzień się nie powtórzy
+      Nie ma dwóch podobnych nocy
+      Dwóch tych samych pocałunków
+      Dwóch tych samych spojrzeń w oczy
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziś, kiedy jesteśmy razem
+      Odwróciłam twarz ku ścianie
+      Róża? Jak wygląda róża?
+      Czy to kwiat? A może kamień?
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - text: |-
+      Czemu ty się, zła godzino
+      Z niepotrzebnym mieszasz lękiem?
+      Jesteś - a więc musisz minąć
+      Miniesz - a więc to jest piękne
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Uśmiechnięci, współobjęci
+      Próbujemy szukać zgody
+      Choć różnimy się od siebie
+      Jak dwie krople czystej wody
+      Uśmiechnięci, współobjęci
+      Próbujemy szukać zgody
+      Choć różnimy się od siebie
+      Jak dwie krople czystej wody
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+    shift: true
+  - text: |-
+      Czemu ty się, zła godzino
+      Z niepotrzebnym mieszasz lękiem?
+      Jesteś - a więc musisz minąć
+      Miniesz - a więc to jest piękne
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false

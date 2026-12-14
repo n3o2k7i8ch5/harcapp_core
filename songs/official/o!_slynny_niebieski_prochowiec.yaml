@@ -1,0 +1,146 @@
+id: o!_slynny_niebieski_prochowiec
+title: Słynny niebieski prochowiec
+hid_titles: []
+text_authors:
+  - Leonard Cohen
+composers: []
+performers:
+  - Maciej Zembaty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: oltIM2qDNac
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Jest czwarta nad ranem, już kończy się grudzień
+      List piszę do Ciebie: Czy dobrze się czujesz?
+      W New Yorku jest zimno, poza tym w porządku
+      Muzyka na Clinton Street gra na okrągło
+    chords: |-
+      a F
+      d e E
+      a F
+      d e E
+    shift: false
+  - text: |-
+      Podobno budujesz
+      Swój własny dom w głębi pustyni
+      Od życia nie chcesz już nic
+      Lecz musiałeś zachować wspomnienia
+    chords: |-
+      a h
+      a h
+      a h
+      a h G
+    shift: false
+  - text: |-
+      A Jane do dziś kosmyk włosów ma Twych
+      Wiem, że gdy dawałeś go jej
+      Myślałeś o tym by zwiać
+      Lecz niełatwo jest zwiać
+    chords: |-
+      C G
+      G a
+      a h G
+      F e7 E
+    shift: false
+  - text: |-
+      Gdy tu byłeś ostatnio, wyglądałeś jak starzec
+      Podniszczyłeś swój słynny niebieski prochowiec
+      Do każdego pociągu wychodziłeś na dworzec
+      Bez swej Lili Marlen pojechałeś do domu
+    chords: |-
+      a F
+      d e E
+      a F
+      d e E
+    shift: false
+  - text: |-
+      Dałeś mojej kobiecie
+      Swego życia ledwie strzęp
+      Nie jest już moją żoną
+      I Twoją też nie
+    chords: |-
+      a h
+      a h
+      a h
+      a h G
+    shift: false
+  - text: |-
+      Ciągle widzę Cię z tą różą w zębach, choć wiem
+      Ze to tani był greps
+      Lecz spodobał się Jane
+      Jane pozdrawia Cię też
+    chords: |-
+      C G
+      G a
+      a h G
+      F e7 E
+    shift: false
+  - text: |-
+      Cóż mam Ci powiedzieć, mój bracie, mój kacie?
+      Sam nie wiem, czy pisać, czy nie?
+      Brakuje mi Ciebie, przebaczam od siebie
+      To dobrze żeś w drogę mi wszedł
+    chords: |-
+      a F
+      d e E
+      a F
+      d e E
+    shift: false
+  - text: |-
+      A może byś tak tutaj wpadł
+      Do mnie lub do Jane
+      Pomyśl, Twój wróg sypia twardo
+      A żona nudzi się
+    chords: |-
+      a h
+      a h
+      a h
+      a h G
+    shift: false
+  - text: |-
+      Więc dziękuję Ci, że
+      Wypędziłeś jej z oczu ten żal
+      Ja myślałem, że musi być tak
+      Nie starałem się więc
+    chords: |-
+      C G
+      G a
+      a h G
+      F e7 E
+    shift: false
+  - text: |-
+      A Jane do dziś kosmyk włosów ma Twych
+      Wiem, że gdy dawałeś go jej
+      Myślałeś już o tym by zwiać
+
+
+
+      Z poważaniem
+      Leonard Cohen
+    chords: |-
+      C G
+      G a
+      a h G
+      C G
+      G a
+      a h G
+      F
+      E a
+    shift: false

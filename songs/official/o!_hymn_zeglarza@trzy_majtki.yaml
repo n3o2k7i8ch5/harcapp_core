@@ -1,0 +1,102 @@
+id: o!_hymn_zeglarza@trzy_majtki
+title: Hymn Żeglarza
+hid_titles: []
+text_authors:
+  - E. Hańcza
+  - Ł. Zięba
+composers:
+  - E. Hańcza
+  - Ł. Zięba
+performers:
+  - Trzy Majtki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rJJI_RPE4zg
+add_pers:
+  - person:
+      name: pwd. Piotr Pęcherski (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.pecherski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Bywałem tu i bywałem tam
+    Żaden mój rejs nigdy nie był taki sam
+    Czasem wielki sztorm, czasem martwe morze
+    Kołysało mnie
+  chords: |-
+    D
+    D A
+    G
+    D A D
+  shift: true
+parts:
+  - text: |-
+      Jak dobrze jest żeglarzem być
+      Odkrywać wciąż ten świat od nowa
+      W niejednym porcie wino pić
+      I kumpli wszędzie mieć
+      Na oceanach srebrną nić
+      Swojego życia wciąż haftować
+      Pełną piersią wdychać wiatr
+      Na cały śpiewać głos
+    chords: |-
+      D
+      D
+      D
+      G A
+      D
+      D
+      D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć czasem ciężka dola jest
+      I fala wielka Cię zalewa
+      Wiesz, że Twego Ducha chart
+      Jest twardy niczym stal
+      Gdy już ucichnie sztormu ryk
+      Przeminie wicher i ulewa
+      Ty zwycięski prężysz tors
+      Na cały śpiewasz głos
+    chords: |-
+      D
+      D
+      D
+      G A
+      D
+      D
+      D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy przybędzie Ci już lat
+      I czas na morzu Twój przeminie
+      O przygodach wnukom swym
+      Historie będziesz snuł
+      W marzeniach znowu ujrzysz świat
+      Co z żagli, wiatru, śpiewu słynie
+      Z przyjaciółmi z dawnych lat
+      Zaśpiewasz jeszcze raz
+    chords: |-
+      D
+      D
+      D
+      G A
+      D
+      D
+      D
+      G A D
+    shift: false
+  - refren: 1

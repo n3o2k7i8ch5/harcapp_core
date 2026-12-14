@@ -1,0 +1,95 @@
+id: o!_sina_mgla@ang_the_chieftains_ft_sinead_oconnor
+title: Sina Mgła
+hid_titles: []
+text_authors:
+  - Jacek Wojtyna wg "Foggy Dew"
+composers:
+  - irlandzka melodia ludowa
+performers:
+  - ang. The Chieftains ft. Sinéad O'Connor
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: stefan.paciorek@zhr.pl
+    user_key_ref: null
+  - person:
+      name: Stefan Paciorek
+      rankHarc: ZhrHRc
+      rankInstr: Phm
+      druzyna: "23 WGZ-ów Zgrani Górale"
+      srodowisko:
+        custom: WHHy "Saska Kępa"
+      comment: null
+    email_ref: stefan.paciorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Powstańcze"
+  - "#Spokojne"
+parts:
+  - text: |-
+      W wielkanocny świt w dolinie mgły
+      Gdzie na jarmark droga wiodła mnie
+      Zobaczyłem jak Irlandii kwiat
+      Szwadronami znikał w sinej mgle
+      Gdy piszczałki głos melodię grał
+      Nad wzgórzami zawisł grozy cień
+      Anioł Pański brzmiał od Liffey w dal
+      Dzwonu ton zastygał w sinej mgle
+    chords: |-
+      a G
+      F G a
+      a G
+      F G a
+      C G C
+      A5 G F
+      a G
+      F G a
+    shift: false
+  - text: |-
+      A w sztandary wplótł odwagę wiatr
+      Gdy stanęli u Dublina bram
+      Lepiej zginąć wśród Irlandii traw
+      Niż pod Suvla czy pod Sud-el-Bar
+      Na równinach, gdzie wróg panoszył się
+      Siłę ramion niosła chyżość nóg
+      Gdy spowity w śmierć brytyjski wróg
+      Płynął cicho poprzez siną mgłę
+    chords: |-
+      a G
+      F G a
+      a G
+      F G a
+      C G C
+      A5 G F
+      a G
+      F G a
+    shift: false
+  - text: |-
+      Zginął młody las i w zmierzchu czas
+      Dzwon żałobny coraz ciszej brzmi
+      Tym co w Wielkąnoc głowy okrył mrok
+      U przedwiośnia pełnych słońca dni
+      Tak nas poznał świat i uwierzył nam
+      W naród co tyranii zerwał sieć
+      Nawet w podły czas dumnych oczu blask
+      Będzie lśnił na przekór sinej mgle
+
+      Nawet w podły czas dumnych oczu blask
+      Będzie lśnił na przekór sinej mgle
+    chords: |-
+      a G
+      F G a
+      a G
+      F G a
+      C G C
+      A5 G F
+      a G
+      F G a
+
+      a G
+      F G a
+    shift: false

@@ -1,0 +1,137 @@
+id: o!_pompuj@banana_boat
+title: Pompuj
+hid_titles:
+  - Zęza
+text_authors: []
+composers: []
+performers:
+  - Banana Boat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YpLuih5yeeo
+add_pers:
+  - person:
+      name: pwd. Joanna Raczko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: joanna.raczko@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Pompuj, pompuj, wypompuj zęzę
+    Choć pompa, przy pompie
+    Brakuje już rąk
+    Tajfun tsunami, musimy się sprężyć
+    Bo leje tonami
+    Więc dalej do pomp
+  chords: |-
+    F
+    Dis
+    F
+    F
+    Dis
+    F
+  shift: true
+parts:
+  - text: |-
+      Kolejna fala zalała pokład
+      Choć pompa, przy pompie
+      Brakuje już rąk
+      Starego koja także zamogła
+      Bo leje tonami
+      Więc dalej do pomp
+    chords: |-
+      F
+      Dis
+      F
+      F
+      Dis
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      No, cukier na słono, herbata gnije
+      Choć pompa, przy pompie
+      Brakuje już rąk
+      No, pompuj na Boga, może przeżyjesz
+      Bo leje tonami
+      Więc dalej do pomp
+    chords: |-
+      F
+      Dis
+      F
+      F
+      Dis
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Pompuj, no pompuj, wytężaj siły
+      Choć pompa, przy pompie
+      Brakuje już rąk
+      No musisz człowieku wyszarpać żyły
+      Bo leje tonami
+      Więc dalej do pomp
+    chords: |-
+      F
+      Dis
+      F
+      F
+      Dis
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś ocean ucichnie wreszcie
+      Choć pompa, przy pompie
+      Brakuje już rąk
+      Lecz teraz trzeba sprężyć się jeszcze
+      Bo leje tonami
+      Więc dalej do pomp
+    chords: |-
+      F
+      Dis
+      F
+      F
+      Dis
+      F
+    shift: false
+  - text: |-
+      Pompuj, no pompuj, hej ramię w ramię
+      Choć pompa, przy pompie
+      Brakuje już rąk
+      Gdy razem walczymy nic nam się nie stanie
+      Choć leje tonami
+      Wystarczy nam pomp
+    chords: |-
+      F
+      Dis
+      F
+      F
+      Dis
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Pompuj, pompuj, wypompuj zęzę
+      Choć pompa, przy pompie
+      Brakuje już rąk
+      Tajfun tsunami, musimy się sprężyć
+      Choć leje tonami, wystarczy nam
+      No pomp nam wystarczy
+    chords: |-
+      F
+      Dis
+      F
+      F
+      Dis
+      F
+    shift: false

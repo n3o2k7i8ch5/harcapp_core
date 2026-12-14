@@ -1,0 +1,86 @@
+id: o!_odpowie_ci_wiatr@jarek_zasadzki
+title: Odpowie ci wiatr
+hid_titles: []
+text_authors:
+  - Maryla Rodowicz
+composers: []
+performers:
+  - Jarek Zasadzki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iZyocbMwPXI
+add_pers:
+  - person:
+      name: Jakub Duda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakubduda2006@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Odpowie ci wiatr
+    Wiejący przez świat
+    Odpowie ci bracie tylko wiatr
+  chords: |-
+    e A
+    D G
+    e A D
+  shift: true
+parts:
+  - text: |-
+      Przez ile dróg musi przejść każdy z nas
+      By móc człowiekiem się stać?
+      Przez ile mórz lecieć ma biały ptak
+      Nim w końcu opadnie na piach?
+      Przez ile lat będzie kanion trwał
+      Nim w końcu rozkruszy go czas?
+    chords: |-
+      D G D h
+      D G A
+      D G D h
+      D G A
+      D G D h
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez ile lat przetrwa ten górny szczyt
+      Nim deszcz go na mórz zniesie dno?
+      Przez ile ksiąg pisze się ludzki byt
+      Nim wolność w nim wpisze ktoś?
+      Przez ile lat nie odważy się nikt
+      Zawołać że czas zmienić świat?
+    chords: |-
+      D G D h
+      D G A
+      D G D h
+      D G A
+      D G D h
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez ile lat ludzie giąć będą kark
+      Nie wiedząc że niebo jest tuż?
+      Przez ile łez ile bólu i skarg
+      Przejść trzeba i przeszło się już?
+      Jak blisko śmierć musi przejść obok nas
+      By człowiek zrozumiał swój los?
+    chords: |-
+      D G D h
+      D G A
+      D G D h
+      D G A
+      D G D h
+      D G A
+    shift: false
+  - refren: 2

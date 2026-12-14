@@ -1,0 +1,132 @@
+id: o!_poczekalnia
+title: Poczekalnia
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LTC97LojAJI
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballada"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+parts:
+  - text: |-
+      Siedzieliśmy w poczekalni, bo na zewnątrz deszcz i ziąb
+      Do pociągu sporo czasu jeszcze było -
+      Można zatem wypić kawę albo rzucić coś na ząb
+      Bo nikt nie wie, kiedy człek znów napcha ryło
+    chords: |-
+      a E7 a
+      G E7
+      A E7 a
+      G E7
+    shift: false
+  - text: |-
+      Wtem słyszymy kół stukoty i lokomotywy świst
+      Więc rzucamy się do wyjścia na perony
+      Ale w miejscu nas zatrzymał megafonów zgrzyt i pisk
+      - To nie wasz pociąg - ogłosiły megafony
+      Uwierzyliśmy megafonom uprzejmie wszak ostrzegły nas
+      Po co stać w deszczu na peronie skoro przed nami jeszcze czas?
+    chords: |-
+      a G
+      F E
+      a G F E
+      F E
+      a G a E a
+      G c E a G a
+    shift: false
+  - text: |-
+      Żarcie szybko się skończyło, nuda zagroziła nam
+      Zaczęliśmy drzemać, marzyć i flirtować
+      Ktoś przygrywał na gitarze, zanucili tu i tam
+      Zaciążyły nam do tyłu nasze głowy
+    chords: |-
+      a E7 a
+      G E7
+      A E7 a
+      G E7
+    shift: false
+  - text: |-
+      Wtem słyszymy kół stukoty i lokomotywy świst
+      Więc ospale podnosimy się z foteli
+      Ale w miejscu nas zatrzymał megafonów zgrzyt i pisk
+      - To nie wasz pociąg - przez megafon powiedzieli
+      Uwierzyliśmy megafonom pomarzyć w cieple - dobra rzecz
+      Po co stać w deszczu na peronie zamiast w fotelu miękkim lec?
+    chords: |-
+      a G
+      F E
+      a G F E
+      F E
+      a G a E a
+      G c E a G a
+    shift: false
+  - text: |-
+      Po marzeniach przyszła kolej na dziewczyny oraz łyk
+      Co pozwolił nam zapomnieć o czekaniu
+      Gdy tymczasem za oknami n-ty już się puszył świt
+      I poczuliśmy się trochę oszukani
+    chords: |-
+      a E7 a
+      G E7
+      A E7 a
+      G E7
+    shift: false
+  - text: |-
+      Więc gdy znowu kół stukoty usłyszeliśmy i świst -
+      W garść się wzięliśmy i dalej! - na perony
+      Lecz zatrzymał nas na progu już znajomy zgrzyt i pisk
+      - To nie wasz pociąg! - Ogłosiły megafony
+      Uwierzyliśmy megafonom w końcu nie było nam tak źle
+      Po co stać w deszczu na peronie gdzie z wszystkich stron wichura dmie?
+    chords: |-
+      a G
+      F E
+      a G F E
+      F E
+      a G a E a
+      G c E a G a
+    shift: false
+  - text: |-
+      Uderzyło nas jak gromem, spojrzeliśmy wreszcie w krąg
+      A już wiele, wiele świtów przeminęło
+      I patrzymy w starcze oczy, powstrzymując drżenie rąk -
+      Zadziwieni, gdzie się życie nam podziało?
+    chords: |-
+      a E7 a
+      G E7
+      A E7 a
+      G E7
+    shift: false
+  - text: |-
+      Wybiegamy na perony, lecz na torach leży rdza
+      Semafory, hen pod lasem - opuszczone
+      Żaden pociąg nie zabierze już z tej poczekalni nas
+      Milczą teraz niepotrzebne megafony
+      I gorzko się zapatrzyliśmy w zabrane nam dalekie strony
+      I w duszach swych przeklinaliśmy tę łatwą wiarę w megafony
+    chords: |-
+      a G
+      F E
+      a G F E
+      F E
+      a G a E a
+      G c E a G a
+    shift: false

@@ -1,0 +1,89 @@
+id: o!_cieply_sen_o_bieszczadach
+title: Ciepły sen o Bieszczadach
+hid_titles: []
+text_authors:
+  - Mariusz Borowiec
+composers:
+  - Mariusz Borowiec
+performers:
+  - Cisza jak ta
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ciQ2dDrqZgg
+add_pers:
+  - person:
+      name: Julia Siudmak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+refren:
+  text: |-
+    Twoje włosy jak połoniny
+    Spalone słońcem, pachnące wolnością
+    Twoje oczy jak górskie potoki
+    Co chłodzą me skronie w wędrówce bez końca
+  chords: |-
+    a h e
+    C D h e
+    a h e
+    D h e
+  shift: true
+parts:
+  - text: |-
+      Za oknem znów wieje i pada śnieg
+      Cienie na szybie tańczą w rytmie świecy
+      W jej ciepłym płomieniu wracają dziś sny
+      Śnią się góry i Twoja ciepła twarz
+    chords: |-
+      G D C G
+      a D e
+      G D a e
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli mam się obudzić, to tylko w Bieszczadach
+      Gdzie Księżyc mieszka w chacie z liści malin
+      Gdzie w strumykach się przegląda Wielka Niedźwiedzca
+      I gdzie nie poznasz, kto Anioł a kto Bies
+    chords: |-
+      G D C G
+      a D e
+      G D a e
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      W moich myślach się przewija, album ze zdjęciami
+      Które jeszcze pachną letnią mokrą trawą
+      Albo Tobą i marzeniem realnym aż do bólu
+      Chcę Ci patrzeć w oczy, grając świtem w Cisnej
+    chords: |-
+      G D C G
+      a D e
+      G D a e
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Przewija się album ze zdjęciami
+      Które jeszcze pachną letnią, mokrą trawą
+      I marzeniem realnym aż do bólu
+      Chcę Ci patrzeć prosto w oczy, grając świtem w Cisnej
+    chords: |-
+      a h e
+      C D h e
+      a h e
+      D h e
+    shift: false
+  - refren: 1

@@ -1,0 +1,80 @@
+id: o!_aleksander_siergiejewicz_puszkin
+title: Aleksander Siergiejewicz Puszkin
+hid_titles: []
+text_authors:
+  - Bułat Okudżawa
+composers: []
+performers:
+  - A. Korycki, D. Żukowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uHmKenbY9Uo
+add_pers:
+  - person:
+      name: dh. Wojciech Zielinski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Co było nie wróci i szaty rozdzierać by próżno
+      Cóż każda epoka ma własny porządek i ład
+      A przecież mi żal, że tu w drzwiach nie pojawi się Puszkin
+      Tak chętnie bym dziś choć na kwadrans na koniak z nim wpadł
+    chords: |-
+      a E a
+      C G C A7
+      d a
+      E7 a A7
+    shift: false
+  - text: |-
+      Dziś już nie musimy piechotą się wlec na spotkanie
+      I tyle już aut, i rakiety unoszą nas w dal
+      A przecież mi żal, że po Moskwie nie suną już sanie
+      I nie ma już sań, i nie będzie już nigdy, a żal
+    chords: |-
+      a E a
+      C G C A7
+      d a
+      E7 a A7
+    shift: false
+  - text: |-
+      Pozdrawiam i wielbię mój wiek, mego stwórcę i mistrza
+      Pojętny mój wiek, zdolny wiek mój chcę cenić i czcić
+      A przecież mi żal, że jak dawniej śnią nam się bożyszcza
+      I jakoś tak jest, że gotowiśmy czołem im bić
+    chords: |-
+      a E a
+      C G C A7
+      d a
+      E7 a A7
+    shift: false
+  - text: |-
+      No cóż, nie na darmo zwycięstwem nasz szlak się uświetnił
+      I wszystko już jest: cicha przystań, "non iron" i wikt
+      A przecież mi żal, że nad naszym zwycięstwem niejednym
+      Górują cokoły, na których nie stoi już nikt
+    chords: |-
+      a E a
+      C G C A7
+      d a
+      E7 a A7
+    shift: false
+  - text: |-
+      Co było - nie wróci... Wychodzę wieczorem na spacer
+      Spojrzałem na Arbat i nagle - ach, co za gość
+      Rżą konie u sań, Aleksander Siergiejewicz przechadza się
+      Ach, głowę bym dał, że już jutro wydarzy się coś
+    chords: |-
+      a E a
+      C G C A7
+      d a
+      E7 a A7
+    shift: false

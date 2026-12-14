@@ -1,0 +1,103 @@
+id: o!_absolutnie_absolutnie@sorry_boys
+title: Absolutnie, absolutnie
+hid_titles: []
+text_authors:
+  - Bela Komoszyńska
+composers:
+  - Tomasz Dąbrowski
+  - Bela Komoszyńska
+performers:
+  - Sorry Boys
+release_date: "2019-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: L_JjrcAGW4o
+add_pers:
+  - person:
+      name: Aleksandra Klejdysz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olaklejdysz123@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Raz na zachód, raz na wschód
+    Absolutnie, absolutnie
+    Będę z tobą aż po grób
+    Absolutnie, absolutnie
+    Doprowadzasz mnie do łez
+    Absolutnie, absolutnie
+    Ale tak mi dobrze jest
+  chords: |-
+    h A
+    G
+    h A
+    G
+    h A
+    G
+    h A G
+  shift: true
+parts:
+  - text: |-
+      Niewygodna prawda ta
+      Że to jednak trochę trwa
+      Zanim wszystko się ułoży
+      Jest pod górę
+      Kiedy wszystko jest nie tak
+      Kiedy halny wieje wiatr
+      Dumnie jak u wielkich dam
+      Głowa w górę
+      Przepłakane morze łez
+      Ale teraz dobrze jest
+    chords: |-
+      G h
+      fis
+      h fis
+      G
+      h fis
+      G
+      h fis
+      G
+      h fis
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Mija dwa tysiące lat
+      A historia nadal trwa
+      I zatacza swoje kręgi na podwórzach
+      W moim domu także jest
+      Tej historii spory kęs
+      Co wyrywa teraz się i serce w górę
+      Przepłakane morze łez
+      Ale teraz dobrze jest
+    chords: |-
+      h fis
+      G
+      h fis
+      G
+      h fis
+      G
+      h fis
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      I jeśli kolejny raz jest pod górę
+      Nie mów pas
+      Nie poddawaj nigdy się
+      Bo na końcu czeka cię
+    chords: |-
+      e fis G a e
+      fis G A
+      e fis G a e
+      fis G A
+    shift: false
+  - refren: 1

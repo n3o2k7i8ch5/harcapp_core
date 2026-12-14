@@ -1,0 +1,141 @@
+id: o!_kim_wlasciwie_byla_ta_piekna_pani@stare_dobre_malzenstwo
+title: Kim właściwie była ta piękna pani
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XrMz5HtX4Ds
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Nikt nie zna ścieżek gwiazd
+      Wybrańcem kto wśród nas
+      Zapukał ktoś
+      To do mnie gość
+    chords: |-
+      a G
+      e a
+      d
+      C G
+    shift: false
+  - text: |-
+      Włóczyłem się jak cień
+      Czekałem na ten dzień
+      I stoisz w drzwiach
+      Jak dziwny ptak
+    chords: |-
+      a G
+      e a
+      d
+      C G
+    shift: false
+  - text: |-
+      Więc bardzo proszę, wejdź
+      Tu siadaj, rozgość się
+      I zdradź mi, kim tyś jest, Madame
+      Albo nie zdradzaj mi
+      Lepiej nie mówmy nic
+      Lepiej nie mówmy nic
+    chords: |-
+      F G
+      e a
+      F C
+      e a
+      G
+      F C
+    shift: true
+  - text: |-
+      Więc bardzo proszę, wejdź
+      Tu siadaj, rozgość się
+      I zdradź mi, kim tyś jest, Madame
+      Albo nie zdradzaj mi
+      Lepiej nie mówmy nic
+      Lepiej nie mówmy nic
+    chords: |-
+      F G
+      e a
+      F C
+      e a
+      G
+      F C
+    shift: true
+  - text: |-
+      Nieśmiało sunie brzask
+      Zatrzymać chciałbym czas
+      Inaczej jest
+      Czas musi biec
+    chords: |-
+      a G
+      e a
+      d
+      C G
+    shift: false
+  - text: |-
+      Gdzieś w dali zapiał kur
+      Niemodny wdziewasz strój
+      Już stoisz w drzwiach
+      Jak dziwny ptak
+    chords: |-
+      a G
+      e a
+      d
+      C G
+    shift: false
+  - text: |-
+      Więc jednak musisz pójść
+      Posyłasz mi przez próg
+      Ulotny uśmiech swój, Madame
+      Lecz będę czekać, przyjdź!
+      Gdy tylko zechcesz, przyjdź!
+      Będziemy razem żyć
+    chords: |-
+      F G
+      e a
+      F C
+      e a
+      G
+      F C
+    shift: true
+  - text: |-
+      Więc jednak musisz pójść
+      Posyłasz mi przez próg
+      Ulotny uśmiech swój, Madame
+      Lecz będę czekać, przyjdź!
+      Gdy tylko zechcesz, przyjdź!
+      Będziemy razem żyć
+    chords: |-
+      F G
+      e a
+      F C
+      e a
+      G
+      F C
+    shift: true
+  - text: |-
+      Ja będę czekać, przyjdź
+      Gdy tylko zechcesz przyjdź
+      Będziemy razem żyć
+    chords: |-
+      e a
+      G
+      F C
+    shift: false

@@ -1,0 +1,88 @@
+id: o!_hej_z_gory_z_gory
+title: Hej, z góry, z góry
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0y87GLlItPk"
+add_pers:
+  - person:
+      name: Amelia Mielnik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: amelia.mi@op.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Ludowe"
+  - "#Turystyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Hej z góry z góry
+      Jadą mazury
+      Jedzie jedzie mazureczek
+      Wiezie wiezie mi wianeczek
+      Rozmarynowy
+
+      Przyjechał w nocy
+      Koło północy
+      Stuka puka w okieneczko
+      Otwórz otwórz panieneczko
+      Koniom wody dać
+
+      Jakże ja mam wstać
+      Koniom wody dać
+      Kiedy mama zakazała
+      Żebym chłopcom nie dawała
+      Trzeba jej się bać
+
+      A ty się nie bój
+      Siadaj na koniu
+      Pojedziemy w obce kraje
+      Tam są inne obyczaje
+      Malowany wóz
+
+      Nocą jechali
+      Ludzie wołali
+      Co to co to za dziewczyna
+      Co to co to za jedyna
+      Jedzie z chłopcami
+    chords: |-
+      C G7 C
+      C G7 C C7
+      F
+      C
+      G7 C
+
+      C G7 C
+      C G7 C C7
+      F
+      C
+      G7 C
+
+      C G7 C
+      C G7 C C7
+      F
+      C
+      G7 C
+
+      C G7 C
+      C G7 C C7
+      F
+      C
+      G7 C
+
+      C G7 C
+      C G7 C C7
+      F
+      C
+      G7 C
+    shift: false

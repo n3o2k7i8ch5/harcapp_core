@@ -1,0 +1,75 @@
+id: o!_zmierzch@kabaret_starszych_panow
+title: Zmierzch
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Kalina Jędrusik
+release_date: "1961-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: UM9UHyJOvJY
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Zmierzch wszedł cicho przez sień
+    Twój profil jak cień
+    Rozpłynął się w mroku
+    Zmierzch, więc – chyba już czas
+    Twój uśmiech mi zgasł
+    I smutno jest wokół
+    Na zmierzch otworzę cichutko drzwi
+    I nie zobaczysz, jak ciężko mi
+    Jak bardzo ciężko mi iść
+    Gdy zmierzch twą zakrył mi twarz
+    I nie wiem, czy masz
+    W oczach żal
+    Czy może – zmierzch?
+  chords: |-
+    C G F G
+    e a
+    d C F G
+    C G F G
+    e a
+    d e F G
+    F
+    B
+    C d C a
+    d G C G F G
+    E7 A
+    d
+    G C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jest między nami wiele ciszy
+      I bardzo mało słów
+      Słów więcej boję się usłyszeć
+      Powiedzieć „mów”
+      Nie wiem, co się za ciszą kryje
+      Nie wiem, czy wiedzieć chcesz
+      Więc może lepiej niech okryje
+      Słowa i ciszę zmierzch
+    chords: |-
+      C
+      F G
+      e a
+      d E
+      a
+      a d
+      C c
+      d G
+    shift: false
+  - refren: 1

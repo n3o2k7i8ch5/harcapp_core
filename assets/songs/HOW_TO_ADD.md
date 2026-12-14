@@ -6,6 +6,9 @@ Jedno polecenie „dodaj piosenki: …” znaczy cały poniższy przebieg. Odpow
 2. **Research w necie, nie z pamięci.** Tekst, chwyty, autor tekstu, kompozytor, wykonawca, rok, YouTube. Każdą daną potwierdź w ≥2 źródłach; źródło jedno albo sprzeczne → `null`/pusto i napisz to w odpowiedzi. Tekst bierz z transkrypcji, popraw literówki. Zgodę na używanie piosenek użytkownik ma.
 3. **Zapis do `new_songs.hrcpsng` w korzeniu `harcapp_core`** (nie do `all_songs`). Plik istnieje → dopisz wpisy, nie nadpisuj; dopisz `index` kolejny. Wartość `index` wystarczy rosnąca.
 4. **Odpowiedź:** co dodane, co niepotwierdzone, co pominięte jako duplikat. Źródła tylko, gdy pytam.
+5. **Do śpiewnika — dopiero na prośbę użytkownika:** `dart run tool/song_book.dart import new_songs.hrcpsng` w korzeniu `harcapp_core`. Piosenki trafiają jako pliki YAML do `songs/official/` (`oc!_…` do `songs/conf/`), a `all_songs.hrcpsng` generuje się od nowa.
+
+**Źródło śpiewnika to pliki `songs/official/*.yaml` i `songs/conf/*.yaml`** (jeden plik na piosenkę, id w polu `id`, kolejność liczona z tytułu). `all_songs.hrcpsng` i `all_songs.version` są z nich generowane — nigdy nie edytuj ich ręcznie. Po ręcznej zmianie YAML-a: `dart run tool/song_book.dart build`.
 
 ## Format
 

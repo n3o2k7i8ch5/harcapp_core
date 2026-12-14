@@ -1,0 +1,109 @@
+id: o!_bo_tak_cie_kocham@cisza_jak_ta
+title: Bo tak Cię kocham
+hid_titles: []
+text_authors:
+  - M. Łangowski
+composers:
+  - M. Łangowski
+  - T. Fojgt
+performers:
+  - Cisza Jak Ta
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZtPlO6QBzN4
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Tak Cię kocham
+    Jak nikogo na Ziemi
+    W obłoki frunie każda myśl
+    Każda myśl zielona
+
+    Tak Cię kocham
+    I to już się nie zmieni
+    Niech te słowa w Twoje włosy wplecie wiatr
+  chords: |-
+    F G
+    C a
+    F G
+    d7 G
+
+    F G
+    C G a
+    F G F C
+  shift: true
+parts:
+  - text: |-
+      Gdy już będziemy wraz
+      Na grzbietach dzikich koni
+      Ku połoninie gnać
+      Spłoszone ptaki gonić
+      I myśli, płoche słowa
+      Ubierać w zieleń drzew
+      Gdy wtedy spytasz o czym myślę
+      Odpowiedź wplotę w wiatru śpiew
+    chords: |-
+      a G
+      C F
+      e F
+      a G
+      F G
+      C G a
+      F G
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy kolorowe będą światy
+      I złote liście pokryją szlak
+      Tak pięknie się w źrenicach mienią
+      Nie mogąc się nadziwić jak
+      Kwietniowa zieleń Twoich oczu
+      Z wrześniową tęczą łączy się
+      Ja chciałbym tonąć w tej zieleni
+      I po tej tęczy z Tobą biec
+
+      Gdy ponad dachy szarych miast
+      Chmur ciężkich zimna moc napłynie
+      By zetrzeć naszych wspomnień czar
+      Nasz pierwszy świt na połoninie
+      A wokół pełen prozy świat
+      Zabrania snom się wciąż zielenić
+      Lecz co połączył górski wiatr
+      Tego już nikt nie może zmienić
+    chords: |-
+      a G
+      C F
+      e F
+      a G
+      F G
+      C G a
+      F G
+      F C
+
+      a G
+      C F
+      e F
+      a G
+      F G
+      C G a
+      F G
+      F C
+    shift: false
+  - refren: 1

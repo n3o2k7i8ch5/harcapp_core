@@ -1,0 +1,101 @@
+id: o!_wiej_wietrze_wiej@stara_kuznia
+title: Wiej, wietrze wiej
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Stara kuźnia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kaAwr9a0v_A
+add_pers:
+  - person:
+      name: Jan Kraszewski
+      rankHarc: ZhpHOc
+      rankInstr: null
+      druzyna: "50 TDSH \"Impeesa\""
+      srodowisko: null
+      comment: null
+    email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-06-28T14:42:53.236"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Na, na-na, na-na, na-na
+    Na, na-na, na-na, na-na
+    Na, na-na, na-na, na-na
+    Na-na-na, na-na, na-na
+  chords: |-
+    C G D e
+    C G D e
+    C G D e
+    a h e
+  shift: true
+parts:
+  - text: |-
+      Gdy z portu ruszał kliper nasz
+      Wiej wietrze, wiej
+      Opuścić bliskich przyszło nam
+      Wiej wietrze, wiej
+      Już rok na morzu, mija czas
+      Wiej wietrze, wiej
+      Do domu szybko prowadź nas
+      Wiej wietrze, wiej
+    chords: |-
+      e D e
+      G D G e D
+      e a
+      D h e e D
+      e D e
+      G D G e D
+      e a
+      D h e e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Po morzach tłukłem się nie raz
+      Wiej wietrze, wiej
+      Już dosyć tej roboty mam
+      Wiej wietrze, wiej
+      Dziś morza sztorm i zęzy smród
+      Wiej wietrze, wiej
+      I zgniłe mięso co zwala z nóg
+      Wiej wietrze, wiej
+    chords: |-
+      e D e
+      G D G e D
+      e a
+      D h e e D
+      e D e
+      G D G e D
+      e a
+      D h e e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiej wietrze dobry, siłę wzmóż
+      Wiej wietrze, wiej
+      Bo siły nikt z nas nie ma już
+      Wiej wietrze, wiej
+      Choć będę tęsknił, już to wiem
+      Wiej wietrze, wiej
+      Nie wrócę na morze już nigdy nie
+      Wiej wietrze, wiej
+    chords: |-
+      e D e
+      G D G e D
+      e a
+      D h e e D
+      e D e
+      G D G e D
+      e a
+      D h e e D
+    shift: false

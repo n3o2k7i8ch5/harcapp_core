@@ -1,0 +1,81 @@
+id: o!_mlodych_niemcow_sen
+title: Młodych Niemców sen
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: f96O1h5KQXI
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+parts:
+  - text: |-
+      Patrzę na młodych Niemców sen
+      Mocny, spokojny i bez winy
+      Pociąg przejeżdża wieczny Ren
+      W falach kołyszą się kominy
+    chords: |-
+      D A7 D
+      D G D
+      D G D
+      D A7 D
+    shift: false
+  - text: |-
+      Mundur, przepustka, piwo, sznaps
+      I każdy w porę się obudzi
+      Żeby w jednostce być na czas
+      Tam uczą ich zabijać ludzi
+
+      Ale tymczasem ufnie śpi
+      Głowa na zgiętym łokciu leży
+      I nie o krwi zapewne śni
+      I w śmierć prawdziwą też nie wierzy
+    chords: |-
+      D A7 D
+      D G D
+      D G D
+      D A7 D
+
+      A Fis7 h
+      G A7 D
+      A Fis7 h
+      G A7 D
+    shift: false
+  - text: |-
+      A pięćset kilometrów stąd
+      Gdzie jeszcze czuć swąd ludzkich pieców
+      Ich rówieśników nocny ront
+      Do robotniczych strzela pleców
+
+      I myśli się natrętne tlą
+      Gdy patrzę na uśpione głowy
+      To hitlerowców dzieci są
+      A tam, to wojsko jest ludowe
+    chords: |-
+      D A7 d
+      D g d
+      D g d
+      D A7 d
+
+      A Fis7 h
+      G A D
+      G A7 D
+      G A7 D
+    shift: false

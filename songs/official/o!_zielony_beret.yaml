@@ -1,0 +1,76 @@
+id: o!_zielony_beret
+title: Zielony beret
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Aleksandra
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ola210411@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: ola210411@gmail.com
+  contribution_date: "2026-03-10T00:00:06.009"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+refren:
+  text: |-
+    Nie pozwól zniweczyć marzeń ci bliskich
+    Ucz się piękno kochać i ludzi wszystkich
+    Boś ty jest harcerzem wędrujesz po świecie
+    Z odwagą w sercu, w zielonym berecie
+  chords: |-
+    a F G a
+    a F G E
+    a E E7 a
+    a F G a
+  shift: true
+parts:
+  - text: |-
+      Zachodzi już. słońce za wzgórza dalekie
+      Tak życie przemija i młodość wraz z wiekiem
+      Cóż po nas zostanie prócz garści prochu
+      Prócz wspomnień kilku i lasów szlochu
+    chords: |-
+      a F G a
+      a F G E
+      a E E7 a
+      a F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Masz wzrok sokoli co przecina chmury
+      Myśli twe wzlecą wysoko do góry
+      Więc prawda niech będzie twoją busolą
+      A dobro innych wiarą i wolą
+    chords: |-
+      a F G a
+      a F G E
+      a E E7 a
+      a F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdyby ktoś spytał po co to wszystko
+      Rzekniesz by być sercem przy sercu blisko
+      By można było spojrzeć sobie w oczy
+      By razem z innymi przez życie kroczyć
+    chords: |-
+      a F G a
+      a F G E
+      a E E7 a
+      a F G a
+    shift: false

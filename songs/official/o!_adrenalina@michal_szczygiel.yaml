@@ -1,0 +1,158 @@
+id: o!_adrenalina@michal_szczygiel
+title: Adrenalina
+hid_titles: []
+text_authors:
+  - Michał Szczygieł
+composers:
+  - Michał Szczygieł
+performers:
+  - Michał Szczygiel
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PIb_JdfPxTs
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Los mi sprzyja
+    Buzuje adrenalina
+    W takich chwilach
+    Wymyślam, jak się nazywam
+    Nie pytaj
+    Kiedy będę znał swoje miejsce
+    Nie wie tego nikt
+    Mam podejście, że wejdę wszędzie
+    Najlepiej na szczyt
+  chords: |-
+    d a
+    C G
+    d a
+    C G
+
+    d a
+    C G
+    d a
+    C G
+  shift: true
+parts:
+  - text: |-
+      Los mi sprzyja
+      Buzuje adrenalina
+    chords: |-
+      d a
+      C G
+    shift: true
+  - text: |-
+      Nie wiem, jak ty, ja mogę iść sam
+      Wolę odwrócić wzrok
+      Nie wiem, jak ty, ja staram się wyjść
+      Z miejsc, w których mieszka mrok
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: false
+  - text: |-
+      Serce z kamienia
+      Mam, jakbym grał w grę
+      To bez znaczenia
+      Czy ktoś ratuje mnie
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: true
+  - refren: 1
+  - text: |-
+
+      Nie złamie mnie nic
+
+      Gdy znajdę swój rytm
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: true
+  - text: |-
+      Muszę być tam, gdzie nie dotarł nikt
+      Ostrożnie stawiam krok
+      Liczę się z tym, że pewnego dnia
+      Mogę popełnić błąd
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: false
+  - text: |-
+      Serce z kamienia
+      Mam, jakbym grał w grę
+      To bez znaczenia
+      Czy ktoś ratuje mnie
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: true
+  - refren: 1
+  - text: |-
+
+      Nie złamie mnie nic
+
+      Gdy znajdę swój rytm
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: true
+  - text: |-
+      Wiele nowych dróg na horyzoncie
+      Każdą chciałbym biec
+      Zakochuję się w tym bezpowrotnie
+      Uzależnia mnie
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Nie złamie mnie nic
+
+      Gdy znajdę swój rytm
+
+      Nie złamie mnie nic
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+      d a
+      C G
+    shift: true
+  - text: |-
+      Los mi sprzyja
+      Buzuje adrenalina
+    chords: |-
+      d a
+      C G
+    shift: true

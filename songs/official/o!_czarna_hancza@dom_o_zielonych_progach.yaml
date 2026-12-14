@@ -1,0 +1,73 @@
+id: o!_czarna_hancza@dom_o_zielonych_progach
+title: Czarna Hańcza
+hid_titles: []
+text_authors:
+  - Wojtek Szymański
+composers:
+  - Wojtek Szymański
+performers:
+  - Dom o Zielonych Progach
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pNUDule5JVk
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Płyń płyń płyń Czarna Hańczo
+    Znów za rok tutaj przyjadę
+    Znowu będziesz moją rzeką
+    Znowu będziesz mnie prowadzić
+  chords: |-
+    a C G E
+    a C d E
+    a C d E
+    a E a
+  shift: true
+parts:
+  - text: |-
+      Tysiące zakrętów przemierzasz po drodze
+      Pośród trzcin zielonych jezior niebieskich
+      I chociaż każde z nich chce być tylko jedynym Twoim
+      Ty ciągle płyniesz piękna płyniesz wolna
+    chords: |-
+      a F7 C7 e
+      a F7 C7 e
+      a d7 G C
+      a d7 E4 E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Pośród łąk zielonych biegniesz sobie wesoło
+      Uśmiechasz się do kwiatów dla ptaków jesteś jak matka
+      Księżyc blaskiem oświetla
+      Twoją drogę przejrzystym światłem
+      Wiatr wieczornej ciszy do snu Cię układa
+    chords: |-
+      a F7 C7 e
+      a F7 C7 e
+      a d7
+      G C
+      a d7 E4 E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Przed południa skwarem chłodem mnie chronisz
+      Zmęczonym stopom pozwalasz wypocząć
+      A wieczorem gdy wszystko do snu się już układa
+      Szmerem swoim bajki mi opowiesz
+      Pozwolisz dotrwać do rana
+    chords: |-
+      a F7 C7 e
+      a F7 C7 e
+      a d7 G C
+      a d7
+      E4 E7
+    shift: false
+  - refren: 1

@@ -1,0 +1,106 @@
+id: o!_na_drodze_tej_vaiana
+title: Na drodze tej
+hid_titles: []
+text_authors:
+  - Michał Wojnarowski
+composers: []
+performers:
+  - Kuba Jurzyk, Kamil Bijoś
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_LrwPM4cYHY"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+  - "#Żywe"
+refren:
+  text: |-
+    Aue, Aue
+    Już blisko ląd za mgłą
+    Na horyzoncie rośnie wyspy brzeg
+    Aue, aue
+    W pamięci ciągle mamy dom
+    I kiedyś go znajdziemy
+    Na drodze tej
+
+    Aue Aue
+    Czytamy z księgi odkryć, każdy znak
+    Historia przodków nie pozwoli
+    Na mieliznę nigdy wejść
+    Aue, aue
+    Te fenua, te mālie
+    Nā heko hakilia
+    Na drodze tej
+  chords: |-
+    D
+    A
+    E A
+    D
+    A
+    E
+    E
+
+    D
+    A
+    E
+    E
+    D
+    A
+    E
+    E
+  shift: true
+parts:
+  - text: |-
+      Tatou o tagata folau e vala’auina
+      E le atua o le sami tele e o mai
+      Ia ava’e le lu’itau e lelei
+      Tapenapena
+
+      Aue, aue
+      Nuku i mua
+      Te manulele e tataki e
+      Aue, aue
+      Te fenua, te malie
+      Nae ko hakilia mo kaiga e
+    chords: |-
+      A
+      A
+      D
+      E A
+
+      D
+      A
+      E
+      D
+      A
+      E
+    shift: false
+  - text: |-
+      Weź kurs na niebo i wiatr
+      Tam gdzie słońca ślad
+      Poniosą nas grzbiety fal
+      Żeglujemy w dal
+      Pod okiem nocy i gwiazd
+      Ta droga jest w nas
+      I każdy tu zna swoje Ja
+    chords: |-
+      A
+      A
+      A
+      A
+      D E
+      A
+      A
+    shift: false
+  - refren: 1

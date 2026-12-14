@@ -1,0 +1,139 @@
+id: o!_sweater_weather
+title: Sweater Weather
+hid_titles: []
+text_authors:
+  - Jesse James Rutherford
+  - Jeremiah Freedman
+  - Zachary Abels
+composers:
+  - Jesse James Rutherford
+  - Jeremiah Freedman
+  - Zachary Abels
+performers:
+  - The Neighbourhood
+release_date: "2012-03-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GCdwKhTtNNw
+add_pers:
+  - person:
+      name: Hanna Kucińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.kucinska@vp.pl
+    user_key_ref: null
+contributor_data:
+  email: hanna.kucinska@vp.pl
+  contribution_date: "2026-04-23T01:02:52.641"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Cause it's too cold
+    For you here
+    And now
+    So let me hold
+    Both your hands in the holes of my sweater
+  chords: |-
+    C a
+    e
+    G
+    C a
+    e G
+  shift: true
+parts:
+  - text: |-
+      And all I am is a man
+      I want the world in my hands
+      I hate the beach
+      But I stand in California
+      With my toes in the sand
+      Use the sleeves of my sweater
+      Let's have an adventure
+      Head in the clouds but my gravity centered
+      Touch my neck and I'll touch yours
+      You in those little high waisted shorts, oh
+    chords: |-
+      C a
+      e G
+      C
+      a
+      e G
+      C
+      a
+      e G
+      C a
+      e G
+    shift: false
+  - text: |-
+      Oh, she knows what I think about
+      And what I think about
+      One love, two mouths
+      One love, one house
+      No shirt, no blouse
+      Just us, you find out
+      Nothing that I wouldn't wanna tell you about, no
+    chords: |-
+      C
+      a
+      e
+      G
+      C
+      a
+      e G
+    shift: false
+  - refren: 1
+  - text: |-
+      And if I may just take your breath away
+      I don't mind if there's not much to say
+      Sometimes the silence guides a mind
+      To move to a place so far away
+      The goosebumps start to raise
+      The minute that my left hand meets your waist
+      And then I watch your face
+      Put my finger on your tongue
+      'cause you love to taste Yeah
+      These hearts adore
+      Everyone the other beats hardest for
+      Inside this place is warm
+      Outside it starts to pour
+    chords: |-
+      C
+      a
+      e
+      G
+      C
+      a
+      e G
+      C
+      a
+      e
+      G C a
+      e
+      G C
+    shift: false
+  - text: |-
+      Coming down
+      One love, two mouths
+      One love, one house
+      No shirt, no blouse
+      Just us, you find out
+      Nothing that I
+      Wouldn't wanna tell you about no
+    chords: |-
+      a
+      e
+      G
+      C
+      a
+      e
+      G
+    shift: false
+  - refren: 3

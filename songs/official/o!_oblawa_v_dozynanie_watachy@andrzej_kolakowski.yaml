@@ -1,0 +1,122 @@
+id: o!_oblawa_v_dozynanie_watachy@andrzej_kolakowski
+title: Obława V (Dożynanie watachy)
+hid_titles: []
+text_authors:
+  - Andrzej Kołakowski
+composers:
+  - Andrzej Kołakowski
+performers:
+  - Andrzej Kołakowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: chvdHfPnxok
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Znowu chcą nam wytyczyć granice
+    Zamknąć świat czerwonymi szmatami
+    W krwi potopić szczenięta
+    Albo dausze nam spętać
+    Mocniejszymi od śmierci więzeami
+  chords: |-
+    C G
+    a e
+    C
+    a
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Już spuścili ogary ze smyczy
+      Cały las cuchnie zdrady zapachem
+      Echo niesie psów skowyt
+      I komendę myśliwych
+      Która brzmi trzeba dorżnąć watahę!
+
+      Nie czujemy już bólu, ni strachu
+      Nie na strach w chwilach próby jest pora
+      I - choć chroni nas las
+      Przed wrogimi oczami -
+      Nie będziemy się chronić po norach
+    chords: |-
+      e H7
+      C G
+      a
+      C
+      C H7
+
+      e H7
+      C G
+      a
+      C
+      C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      My, prawnuki trójłapych basiorów
+      Których kości po lasach bieleją
+      Choć giniemy w obławach
+      I nie dla nas są prawa
+      Wciąż jesteśmy dla świata nadzieją
+
+      Więc pędzimy przez leśne ostępy
+      Dzikie, dumne, zrodzone o brzasku
+      I jak nasi przodkowie
+      Kiedy chwytał ich człowiek
+      Wyrywamy swe łapy z potrzasków
+    chords: |-
+      e H7
+      C G
+      a
+      C
+      C H7
+
+      e H7
+      C G
+      a
+      C
+      C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Będą tropić nas wiki skundlone
+      I za naszych podawać się braci
+      Lecz kto wybrał obrożę
+      Ten żyć z nami nie może
+      Bo za wolność krwią trzeba zapłacić
+    chords: |-
+      e H7
+      C G
+      a
+      C
+      C H7
+    shift: false
+  - text: |-
+      I nie zasną spokojnie myśliwi
+      W budach będą drżeć dusze sobeacze
+      Gdy zmierzwionej cień sierści
+      Dech zatrzayma im w piersi
+      Gdy usłyszą nasz skowyt nad lasem
+    chords: |-
+      C G
+      a e
+      C
+      a
+      H7 e
+    shift: true

@@ -1,0 +1,314 @@
+id: o!_przyjazn@jeden_osiem_l
+title: Przyjaźń
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Jeden Osiem L
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5mdISLA3Rmg"
+add_pers:
+  - person:
+      name: Mikołaj Kurpias
+      rankHarc: null
+      rankInstr: null
+      druzyna: Grupa Szturmowa "Marian"
+      srodowisko: null
+      comment: null
+    email_ref: mikkurp@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: mikkurp@gmail.com
+  contribution_date: "2026-06-28T15:22:36.027"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    To przyjaźń zdejmuje z Ciebie
+    Pasmo milczenia
+    Wierne słowo chłopaczyny
+    Który pracę twą docenia
+    Ile dróg z nimi przebytych
+    Ile dróg z chłopakami
+    Ile godzin za nami
+    Czy jesteśmy tacy sami?
+    Dziwnie postrzegani
+    A świat wokół nas się kręci
+    To właśnie dla tych wszystkich
+    Którzy są w naszej pamięci
+    Pozdrawiam serdecznie
+    Rada - trochę wyobraźni
+    To dla Was ten kawałek
+    W dowód łączącej przyjaźni
+  chords: |-
+    h
+    G
+    D
+    A
+    h
+    G
+    D
+    A
+    h
+    G
+    D
+    A
+    h
+    G
+    D
+    A
+  shift: true
+parts:
+  - text: |-
+      Poprzez piaskownice
+      Boiska i nagrania
+      Poprzez ławki szkolne
+      I codzienne spotkania
+      Moi powiernicy
+      Prosto z Mazowsza stolicy
+      Z tej najbliższej okolicy
+      Ci ubodzy zawodnicy
+      Z nimi zawarte przymierze
+      Sojusz na mocy przyjaźni
+      To dla Was ten kawałek
+      W dowód łączącej przyjaźni
+      Jeśli będziesz ich oczerniać
+      Sam wystawiasz się na mukę
+      Z nimi tworzę sztukę
+      Każdy dzień daje naukę
+    chords: |-
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+    shift: false
+  - text: |-
+      Poparcie, szacunek
+      Wiara i siła
+      Sztuka prawdziwej przyjaźni
+      Która z tropu nas nie zbiła
+      Wiele spięć i krzywych akcji
+      Wtedy on przymruży oko
+      Były nieciekawe dni
+      Najważniejsze, że jest spoko
+      Trzeba z dnia na dzień żyć
+      Kiedyś przyjdą lepsze czasy
+      Ja tak bardzo w to wierzę
+      I wierzą też chłopacy
+      To co stawia nas wyżej
+      I to, co dodaje chęci
+      To najcenniejszy skarb
+      Przyjaźń, która nie zniechęci
+    chords: |-
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+    shift: false
+  - text: |-
+      Wolę zdechnąć, niż być sam
+      Kroczyć po życia zakrętach
+      Kogoś masz za plecami
+      No to wtedy nie pękasz
+      Po tamtej stronie marzeń
+      Stoją oni gdzieś w oddali
+      To prawdziwi przyjaciele
+      Stoją tam, gdzie zawsze stali
+      Mogą zniknąć pieniądze
+      Bo znikają w jednej chwili
+      To co szczere zawsze będzie
+      Pozostają ci, co byli
+    chords: |-
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D A
+    shift: false
+  - text: Pozostaną ci co byli, pozostaną
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      W pamięci pozostają
+      Najlepsze życia sceny
+      Przy Was nie mam tremy
+      Dobrze wiemy, czego chcemy
+      Dzięki Wam staję się lepszy
+      Dzięki Wam wiara tak mocna
+      Fortyfikacja celu
+      To praca też owocna
+      Nie ma rzeczy niemożliwych
+      Przekonałem się, przyznaję
+      Rozpędziłem się, nie stanę
+      Czekaj na nowe nagranie
+    chords: |-
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+    shift: false
+  - text: |-
+      A Ty siedzisz sam w domu
+      Tylko Ty i te pieniądze
+      Dupę wypiąłeś po latach
+      Czy ktoś powie cześć - nie sądzę
+      Naraziłeś się na zgubę
+      Gdzie są Twoi przyjaciele?
+      Czy wiesz, że oprócz pieniędzy
+      Pozostało tak niewiele?
+      Naucz się szanować bliskich
+      Bo to bardzo ważna sprawa
+      Po raz kolejny powtarzam
+      Życie to nie jest zabawa
+    chords: |-
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ramię w ramię wciąż idę
+      Jak Flap razem z Flipem
+      Zapieprzamy przez życie
+      Cel to znaleźć się na szczycie
+      Każdy trzyma swoją kartę
+      Którą los go obdarował
+      Kiedyś będzie dobrze
+      Niejeden dawniej tak skandował
+      Teraz życie prawdziwe
+      Nowe stawia wyzwania
+      Przyjaźń wystawia na próbę
+      Twarze szczere odsłania
+      Rzuca kłody pod nogi
+      Ktoś oczernia za plecami
+      Przyjaciele prawdziwi
+      Cieszy mnie to, że ich mamy
+    chords: |-
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+    shift: false
+  - text: |-
+      Dotrzymuję kroku tym
+      Których szczere są intencje
+      Wobec tych fałszywych
+      Wyciągnę wkrótce konsekwencje
+      Wiem, czasem robię głupstwa
+      I mój sposób bycia drażni
+      To dla Was ten kawałek
+      W dowód łączącej przyjaźni
+      Rzeczy, które cieszą
+      Nie pozwolą nam zapomnieć
+      Te spędzone razem chwile
+      Ławki szkolne setki wspomnień
+      Nie ma takiej możliwości
+      Wstęga przyjaźni nie pęka
+      Przyjaciele prawdziwi
+      Cały czas o Was pamiętam
+    chords: |-
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+    shift: false
+  - text: |-
+      Idę za nimi
+      Bo oni idą za mną
+      Wiesz jak się to nazywa?
+      To lojalność
+      Nie popadną w skrajność
+      Mają misję do spełnienia
+      Ramię w ramię wciąż idą
+      A więc zacznij to doceniać
+    chords: |-
+      h
+      G
+      D
+      A
+      h
+      G
+      D
+      A
+    shift: false
+  - refren: 1

@@ -1,0 +1,88 @@
+id: o!_czarny_staw@miron_tomczyk
+title: Czarny Staw
+hid_titles: []
+text_authors:
+  - Miron Tomczyk
+composers:
+  - Miron Tomczyk
+performers:
+  - Miron Tomczyk
+release_date: "2021-01-24T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yWc-P-DccRM
+add_pers:
+  - person:
+      name: Kacper Kotecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: panszkrzyneczka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+parts:
+  - text: |-
+      Cichy las a w nim staw czarny śpi
+      W nocy czas ognia blask w tafli skrzy
+      Czarny stawie leśny druhu
+      Tyle ognisk już widziałeś
+      Tyle zbiórek nad twym brzegiem
+      Szumem wiatru przyjmowałeś
+    chords: |-
+      a G a
+      a G a
+      C G
+      C G
+      a G
+      F G a
+    shift: false
+  - text: |-
+      Cichy las a w nim staw czarny śpi
+      Głucha noc w blasku gwiazd serce drży
+      Czarny stawie nad twym brzegiem
+      Tyle ognisk rozpalano
+      Tyle razy pod tym niebem
+      Krzyż do piersi przypinano
+    chords: |-
+      a G a
+      a G a
+      C G
+      C G
+      a G
+      F G a
+    shift: false
+  - text: |-
+      Cichy las a w nim staw czarny śpi
+      Przyszedł czas kiedy nikt nie śpiewa ci
+      Czarny stawie leśny druhu
+      Tyle razy już słyszałeś
+      Pieśń harcerską przy ognisku
+      Do jej rytmu zasypiałeś
+    chords: |-
+      a G a
+      a G a
+      C G
+      C G
+      a G
+      F G a
+    shift: false
+  - text: |-
+      Cichy las a w nim staw czarny śpi
+      Ognia żar dawno zgasł obóz śni
+      Czarny stawie leśny druhu
+      Tylko warta nuci dziś
+      Czarny stawie przyjacielu
+      Dzięki Ci
+    chords: |-
+      a G a
+      a G a
+      C G
+      C G
+      a G
+      a G a
+    shift: false

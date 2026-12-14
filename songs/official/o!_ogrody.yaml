@@ -1,0 +1,36 @@
+id: o!_ogrody
+title: Ogrody
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-bJMbQm2jbY"
+add_pers:
+  - person:
+      name: Gabriela Tworkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gabi.tworko@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: gabi.tworko@gmail.com
+  contribution_date: "2025-11-13T19:38:45.973"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Religijne"
+parts:
+  - text: |-
+      Już teraz we mnie kwitną Twe ogrody
+      (Twoje ogrody, o Panie)
+      Już teraz we mnie Twe królestwo jest
+    chords: |-
+      A7 G D A
+      A
+      G e A
+    shift: false

@@ -1,0 +1,56 @@
+id: o!_o_maryjo
+title: O Maryjo
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Anna Rajewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+refren:
+  text: |-
+    O Maryjo, z Tobą każdy dzień
+    Jest łatwiejszy, Ty poprowadź mnie
+    O Maryjo, z Tobą każda noc
+    Jest jaśniejsza w Tobie Boża moc
+  chords: |-
+    D A h
+    G e A
+    h D G
+    e A
+  shift: true
+parts:
+  - text: |-
+      Stoję, siedzę, oddycham, śpię
+      Mama Maryja blisko jest
+      Do Jezusa prowadzi mnie
+      Bezpiecznie czuję się
+    chords: |-
+      D A G h
+      D A G D
+      D A G h
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Do Jezusa prowadzi mnie
+      Bo Maryja najlepsza jest
+    chords: |-
+      D A G D
+      h fis7 G D
+    shift: false
+  - refren: 1

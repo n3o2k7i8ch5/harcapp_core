@@ -1,0 +1,127 @@
+id: o!_duma_jednej_belki@pod_wielka_bela
+title: Duma jednej belki
+hid_titles:
+  - Roast na pchanie po schodach harcerskich
+text_authors:
+  - mł. Maciej Grzelązka
+composers:
+  - mł. Maciej Grzelązka
+performers:
+  - Pod Wielką Belą
+release_date: "2024-01-10T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maciej Grzelązka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciej.grzelazka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    A ja mam Młodzika i jestem z tego dumny
+    Lubię tak tą belkę że wezmę ją do trumny
+    Kiedy wszyscy zatrzymują się przed rwącą rzeką
+    To zdejmuję belkę i po niej idę daleko
+  chords: |-
+    D G A D
+    D G A D
+    D G A D
+    D G A D
+  shift: true
+parts:
+  - text: |-
+      Bez stopnia czy też biszkopt gdzie każdy zaczynał
+      To że nie masz stopnia to na pewno twoja wina
+      Daj sobie czas zdecyduj w życiu co cię cieszy
+      Nie każdy musi błyszczeć gwiazdą wśród kamer i
+      Fleszy
+    chords: |-
+      D G A D
+      D G A D
+      D G A D
+      D G A
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie chcę się w to bawić mimo że co drugi każe
+      Wolę z moją belką przeganiać was stażem
+      Dlaczego patrząc na mnie, aż tak nalegasz
+      A belki swoim oku nadal nie dostrzegasz
+    chords: |-
+      D G A D
+      D G A D
+      D G A D
+      D G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wywiadowca nie pojmuje jaką szansę stracił
+      Każdy młodzik przecież wie że belka nie ma braci
+      Nie dam sobie wmówić że mi coś brakuje
+      Tak jak belka do pary ambicja też paruje
+    chords: |-
+      D G A D
+      D G A D
+      D G A D
+      D G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy belka ci się złamie, Nie jesteś już młodzikiem
+      Młodość przeminęła, odkryłeś Amerykę!
+      W domu zwanym stopniami bo o tym ta ballada
+      Belka jest podporą a na krokiewkę ciągle pada
+    chords: |-
+      D G A D
+      D G A D
+      D G A D
+      D G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Czuwaj druchu ćwoku, piękna dziś pogoda
+      Nazwać stopień głupio to też jest metoda
+      Nie oburzaj na to się co wszyscy mówili
+      Każdemu i z o może się pomylić
+    chords: |-
+      D G A D
+      D G A D
+      D G A D
+      D G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dostajesz gwiazdkę, pięć ramion, piąta próba
+      Cały czas próbujesz może teraz ci się uda
+      Konstelacje tworzysz podczas Hufcowego zjazdu
+      I tak do młodzików nie macie podjazdu
+    chords: |-
+      D G A D
+      D G A D
+      D G A D
+      D G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dwie Gwiazdy po co mi, tyle ich na niebie
+      Jeśli spojrzę w lustro i tak zobaczę siebie
+      Nie ma lepszych nie ma gorszych, Jesteśmy harcerzami
+      A morał z tej piosenki wydedukujecie sami
+    chords: |-
+      D G A D
+      D G A D
+      D G A D
+      D G A D
+    shift: false
+  - refren: 1

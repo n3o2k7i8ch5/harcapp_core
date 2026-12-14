@@ -1,0 +1,89 @@
+id: o!_kocham_cie_jak_irlandie
+title: Kocham cię jak Irlandię
+hid_titles: []
+text_authors:
+  - Andrzej Michorzewski
+composers: []
+performers:
+  - Kobranocka
+release_date: "1990-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "5gSroh2XP-0"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    A Ty się temu nie dziwisz
+    Wiesz dobrze co było by dalej
+    Jakbyśmy byli szczęśliwi
+    Gdybym nie kochał Cię wcale
+  chords: |-
+    C e
+    a d
+    B F
+    C G C
+  shift: true
+parts:
+  - text: |-
+      Mieszkałaś gdzieś w domu nad Wisłą
+      Pamiętam to tak dokładnie
+      Twoich czarnych oczu bliskość
+      Wciąż kocham Cię jak Irlandię
+    chords: |-
+      C e
+      a d
+      B F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      I przed szczęściem żywisz obawę
+      Z nadzieją, że mi ją skradniesz
+      Wlokę ten ból przez Włocławek
+      Kochając Cię jak Irlandię
+    chords: |-
+      C e
+      a d
+      B F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzieś na ulicy Fabrycznej
+      Spotkać nam się wypadnie
+      Lecz takie są widać wytyczne
+      By kochać Cię jak Irlandię
+    chords: |-
+      C e
+      a d
+      B F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy mi to kiedyś wybaczysz
+      Działałem tak nieporadnie
+      Czy to dla Ciebie coś znaczy
+      Że kocham Cię jak Irlandię
+    chords: |-
+      C e
+      a d
+      B F
+      C G
+    shift: false
+  - refren: 1

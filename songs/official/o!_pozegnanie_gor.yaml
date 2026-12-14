@@ -1,0 +1,83 @@
+id: o!_pozegnanie_gor
+title: Pożegnanie gór
+hid_titles: []
+text_authors:
+  - M. Dutkiewicz
+composers: []
+performers:
+  - Zespół Adama Drąga
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZxZvfR18jRE
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+parts:
+  - text: |-
+      Słońca dysk zaginął gdzieś w konarach
+      Na polanę spłynął szary mrok
+      Smętnie zadzwoniła gdzieś gitara
+      W ciemnej ciszy czyjaś zamiera krok
+    chords: |-
+      a d a
+      A7 d G7 C A7
+      d G7 a
+      d E7 a
+    shift: false
+  - text: |-
+      Przy ognisku wędrowców gromada
+      W blasku iskier zamarł cieni krąg
+      Wysłuchując struny opowiadań
+      Zasłyszanych gdzieś daleko stąd
+    chords: |-
+      a d a
+      A7 d G7 C A7
+      d G7 a
+      d E7 a
+    shift: false
+  - text: |-
+      Pięciolinią wyznaczonym szlakiem
+      Błądzi zapomniany wieczny cień
+      A w swych troskach smętnie zadumany
+      Żegna świątek odchodzący cień
+    chords: |-
+      a d a
+      A7 d G7 C A7
+      d G7 a
+      d E7 a
+    shift: false
+  - text: |-
+      Znika w dali kalejdoskop twarzy
+      Zgasłych ognisk dym już sięga chmur
+      Pomyśl, ile niespełnionych marzeń
+      Łączy z sobą pożegnanie gór
+    chords: |-
+      a d a
+      A7 d G7 C A7
+      d G7 a
+      d E7 a
+    shift: false
+  - text: |-
+      Już nie znikną góry z twoich wspomnień
+      Oczy ikon, nieprzetarty szlak
+      Szumu jodeł nie da się zapomnieć
+      Będziesz do nich wracał w swoich snach
+    chords: |-
+      a d a
+      A7 d G7 C A7
+      d G7 a
+      d E7 a
+    shift: false

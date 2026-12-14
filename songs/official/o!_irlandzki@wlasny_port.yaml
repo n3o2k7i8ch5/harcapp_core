@@ -1,0 +1,127 @@
+id: o!_irlandzki@wlasny_port
+title: Irlandzki
+hid_titles: []
+text_authors: []
+composers:
+  - Własny Port
+performers:
+  - Własny Port
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DuXrmNGfe14
+add_pers:
+  - person:
+      name: Szymon Jackiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymbro300@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Bo choćbyś był herosem
+    To prawdą jest od lat
+    Że baba rządzi światem
+    To straszny dla nas fakt
+    Bo każda z nich potrafi
+    Wykręcić rufą dziób
+    Uciekaj póki możesz
+    Lub zacznij kopać grób
+  chords: |-
+    C
+    G a
+    a
+    F G a
+    C
+    G a
+    a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Mój pradziad był wikingiem
+      I hełm z rogami miał
+      Zbroczoną we krwi klingę
+      Bo trup się wszędzie słał
+      Drakarem swym wypływał
+      I grabił co się da
+      Prababkę moją porwał
+      Tak przepadł po nim ślad
+    chords: |-
+      a
+      G a
+      a
+      G C
+      a
+      G a
+      a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój dziadek był piratem
+      Hiszpanom łoił zad
+      Angoli smagał batem
+      I postrach wszędzie siał
+      Fregatą swą zatopił
+      Kupiecki mały bark
+      Gdy bakę mą wyłowił
+      Tak przepadł po nim ślad
+    chords: |-
+      a
+      G a
+      a
+      G C
+      a
+      G a
+      a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój ojciec był rybakiem
+      Każdy rekin przed nim mdlał
+      Walenie łapał hakiem
+      I butem czerpał tran
+      Na kutrze swoim robił
+      Co tylko kiedy chciał
+      W tawernie poznał matkę
+      Tak przepadł po nim ślad
+    chords: |-
+      a
+      G a
+      a
+      G C
+      a
+      G a
+      a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja jestem dziś dokerem
+      Na morza gdzie mi tam
+      Ja w porcie wolę siedzieć
+      I piwo dumnie chlać
+      Lecz wiem że kiedyś przecież
+      Przede mną stanie kat
+      I poznam moją śliczną
+      Przepadnie po mnie ślad
+    chords: |-
+      a
+      G a
+      a
+      G C
+      a
+      G a
+      a
+      F G a
+    shift: false
+  - refren: 1

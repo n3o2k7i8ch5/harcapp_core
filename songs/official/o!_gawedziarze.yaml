@@ -1,0 +1,104 @@
+id: o!_gawedziarze
+title: Gawędziarze
+hid_titles: []
+text_authors:
+  - Bogusław Nowicki
+composers:
+  - Jarosław Dzierżak
+performers: []
+release_date: "1977-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: CKZxaPbufos
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    O tym jak kiedyś w górach
+    Na pomoc ktoś krzyczał głośno
+    O tym jak na Mazurach
+    Ktoś złamał wiosło
+    O tym jak patyk trzasnął
+    Gdy wiatr za mocno dmuchał
+    I chyba każdy już zasnął
+    Tylko autor słuchał
+  chords: |-
+    D
+    D e
+    D
+    D e
+    G D
+    a e
+    G D
+    a e
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      e D G
+      D e D e
+    shift: false
+  - text: |-
+      Takie zwykłe takie małe
+      Tutaj mają wielką wagę
+      Wykrzykniki kolorowe
+      Wyglądają wciąż jak nowe
+    chords: |-
+      e D e
+      D e
+      D e
+      D e
+    shift: false
+  - text: |-
+      Gawędziarze gawędziarze
+      Odgrzebują stare sprawy
+      Przy ognisku i przy kawie
+      Nieciekawe i ciekawe
+    chords: |-
+      D e
+      D e
+      D e
+      D e
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      e D G
+      D e D e
+    shift: false
+  - text: |-
+      Oczy szerzej się otworzą
+      I przypomną i pomarzą
+      Oni już nie mają czasu
+      Ale dzieciom się przydadzą
+    chords: |-
+      e D e
+      D e
+      D e
+      D e
+    shift: false
+  - text: |-
+      Opowieści opowieści
+      Takie tanie no bo własne
+      Uśmiechają się a jeśli
+      Przesadziłeś coś nie zasną
+    chords: |-
+      D e
+      D e
+      D e
+      D e
+    shift: false
+  - refren: 1

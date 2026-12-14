@@ -1,0 +1,218 @@
+id: o!_rokosz@jacek_kaczmarski
+title: Rokosz
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sXasr0NxkNI
+add_pers:
+  - person:
+      name: Krzysztof P. Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    Niech z czeluści piekieł bestie
+    Wyciągają ku nam szpony
+    Hufce bronią nas niebieskie
+    Świetliste bastiony
+    Niech diabelskim wynalazkom
+    Bije ciemny świat pokłony
+    Nas czekają z bożą łaską
+    Niedoczesne trony
+  chords: |-
+    d g d
+    d g d
+    F g
+    A a d
+    d g d
+    d g d
+    F g
+    A a d
+  shift: true
+parts:
+  - text: |-
+      Dosyć mamy tego co było
+      Panowie szlachta W górę brzuchy
+      Nie da dobrocią się to siłą
+      Strzec przed hetmanem praw swych zguby
+      Furda podpisy i układy
+      Kłamie inkaust krew jest szczera
+      Układ by powód był do zdrady
+      Podpis jest by się go wypierać
+    chords: |-
+      d B d
+      B d
+      C
+      B A7
+      d B d
+      B d
+      Dis d
+      E A7
+    shift: false
+  - text: |-
+      Dalej na Zamek
+      Dalej Dalej
+      Precz z hetmanem
+      Precz
+      W potrzebie wzywa nas ku chwale
+      Pospolita Rzecz
+    chords: |-
+      d C
+      d g
+      d B
+      d
+      F g
+      A A7 d
+    shift: false
+  - text: |-
+      Dalej na Zamek
+      Dalej Dalej
+      Precz z hetmanem
+      Precz
+      W potrzebie wzywa nas ku chwale
+      Pospolita Rzecz
+    chords: |-
+      d C
+      F g
+      d B
+      d
+      F g
+      E A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Dosyć mamy tego co jest
+      Panowie szlachta Do pałaszy
+      Starczy po gardle ostrza gest
+      A kundel kanclerz się wystraszy
+      Furda odezwy sądy pozwy
+      Łżą płaczki żeśmy rokoszanie
+      Ich matactw my ofiarne kozły
+      Padnie kraj jeśli nas nie stanie
+    chords: |-
+      d B d
+      B d
+      C
+      B A7
+      d B d
+      B d
+      Dis d
+      E A7
+    shift: false
+  - text: |-
+      Dalej na wieżę
+      Dalej Dalej
+      Precz z kanclerzem
+      Precz
+      W potrzebie wzywa nas ku chwale
+      Pospolita Rzecz
+    chords: |-
+      d C
+      d g
+      d B
+      d
+      F g
+      A A7 d
+    shift: false
+  - text: |-
+      Dalej na wieżę
+      Dalej Dalej
+      Precz z kanclerzem
+      Precz
+      W potrzebie wzywa nas ku chwale
+      Pospolita Rzecz
+    chords: |-
+      d C
+      F g
+      d B
+      d
+      F g
+      E A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Dosyć mamy tego co będzie
+      Panowie szlachta Po buławy
+      Niech jeden z nas na tronie siędzie
+      I weźmie w ręce nasze sprawy
+      Uniesiem razem władzy ciężar
+      W zamian ojczyzny skarbiąc miłość
+      Wiedział nasz pradziad jak zwyciężać
+      Niech zatem będzie tak jak było
+    chords: |-
+      d B d
+      B d
+      C
+      B A7
+      d B d
+      B d
+      Dis d
+      E A7
+    shift: false
+  - text: |-
+      Dalej na szańce
+      Dalej Dalej
+      Precz z pomazańcem
+      Precz
+      W potrzebie wzywa nas ku chwale
+      Pospolita Rzecz
+    chords: |-
+      d C
+      d g
+      d B
+      d
+      F g
+      A A7 d
+    shift: false
+  - text: |-
+      Dalej na szańce
+      Dalej Dalej
+      Precz z pomazańcem
+      Precz
+      W potrzebie wzywa nas ku chwale
+      Pospolita Rzecz
+    chords: |-
+      d C
+      F g
+      d B
+      d
+      F g
+      E A7
+    shift: false
+  - text: |-
+      Niech nam obce chwalą wzory
+      Niemce Szwedy Angielczyki
+      Nie nauczą nas pokory
+      Czarcie ich praktyki
+      Niechaj słucha się litery
+      Kto się nie ma za człowieka
+      Nas za wiarę w zapał szczery
+      Wiekuistość czeka
+    chords: |-
+      d g d
+      d g d
+      F g
+      A a d
+      d g d
+      d g d
+      F g
+      A a d
+    shift: true

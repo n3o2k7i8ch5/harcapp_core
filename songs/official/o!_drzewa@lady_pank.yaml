@@ -1,0 +1,64 @@
+id: o!_drzewa@lady_pank
+title: Drzewa
+hid_titles: []
+text_authors:
+  - Wojciech Byrski
+composers:
+  - Jan Borysewicz
+performers:
+  - Lady Pank
+release_date: "2021-02-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3B1flDAyb48"
+add_pers:
+  - person:
+      name: Michał Janas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Jak te drzewa wichrem poszarpane
+    Tak nasze życie się chwieje cały czas
+    Jak te drzewa burzą połamane
+    Mojego serca ciągle słyszę trzask
+  chords: |-
+    fis E
+    h A
+    fis E
+    h A
+  shift: true
+parts:
+  - text: |-
+      Kreskę rysują nam
+      I równo po niej karzą przejść
+      Jak ja to zrobić mam
+      Upadek znaczy pewną śmierć
+    chords: |-
+      fis E
+      h A
+      fis E
+      h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ręce wystawiam w bok
+      Tak jakbym nad przepaścią szedł
+      I nagle spadam w mrok
+      A z góry słyszę
+    chords: |-
+      fis E
+      h A
+      fis E
+      h A
+    shift: false
+  - refren: 4

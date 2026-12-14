@@ -1,0 +1,108 @@
+id: o!_doskonale
+title: Doskonale
+hid_titles: []
+text_authors:
+  - Mela Koteluk
+composers: []
+performers:
+  - Mela Koteluk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: t5TlhYK4L_8
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Nie próbuj wytłumaczyć wojny
+    Wtedy zaczynasz ją
+    Zapada cisza
+
+    Szczeliny rany klei błoto
+    Które jak woda
+    Przemywa je
+  chords: |-
+    g B d C
+    g B
+    d C
+
+    g B d C
+    g B
+    d C
+  shift: true
+parts:
+  - text: |-
+      Budzę się
+      Wybudzam
+      Prowadzę wzrok w kierunku lustra i
+      Widzę cię
+      Widzę cię
+    chords: |-
+      g C d
+      g C d
+      g C d
+      g C d
+      g C d
+    shift: false
+  - text: |-
+      Uciekasz
+      Na wspólne terytorium ogień wpadł
+      Zawiał wiatr
+    chords: |-
+      g C d
+      g C d
+      g C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Niepokój
+      Niepokój gra
+      Zaprasza nas do tańca
+      Wypijamy go do dna
+    chords: |-
+      g
+      C
+      d
+      C
+    shift: false
+  - text: |-
+      Gubię rytm
+      Hamuję
+      I wiem, że jesteś tylko częścią snu
+      Złego snu
+    chords: |-
+      g
+      C
+      d
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      	Kochanie, doskonale wiem
+      	Odczarowany świat
+      	Już nie przeraża mnie
+    chords: |-
+      g B d C
+      g B
+      d C
+    shift: false
+  - text: |-
+      	Wyrzucam z okna ten nadbagaż
+      	Zaparzam kawę i
+      	Tak dobrze mi
+    chords: |-
+      g B d C
+      g B
+      d C
+    shift: false

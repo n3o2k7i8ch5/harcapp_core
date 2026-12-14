@@ -1,0 +1,100 @@
+id: o!_sprzysiezeni@wolna_grupa_bukowina
+title: Sprzysiężeni
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: huJBeQ63w3Y
+add_pers:
+  - person:
+      name: phm. Aleksandra Szklarczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olaszklarczyk94@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Mija dzień, koło się toczy
+    Marzeniami kładą się cienie
+    I odradza się każdej nocy
+    I odradza się każdy nocy
+    Sprzysiężenie górskiego kamienia
+  chords: |-
+    a C G E
+    a C D F
+    a G E
+    a C D F
+    C E a
+  shift: true
+parts:
+  - text: |-
+      Sprzysiężeni budząc się świtem
+      Przykrywają palcami oczy
+      By zatrzymać chociaż przez chwilę
+      Nić wysnutą z osnowy nocy
+
+      Nić co nieba barwą się mieniąc
+      Diretissimę w ścianie kreśli
+      Potem dnia zakładają brzemię
+      I ruszaj w drogę ku szczęściu
+    chords: |-
+      a E D
+      F C E
+      a G D
+      C E F G
+
+      C D
+      C D
+      h A
+      C E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Sprzysiężeni - przyjazne dłonie
+      Plotą węzeł nad ogniem watry
+      I wpatrzeni w gasnący płomień
+      Nucą pieśni pachnące wiatrem
+
+      Nie rozplotą ni burze, ni waśnie
+      Tego co złączone przez ogień
+      Słońce wokół wciąż jaśnie,j jaśniej
+      Zakwitł kamień dziś górskim głogiem
+    chords: |-
+      a E D
+      F C E
+      a G D
+      C E F G
+
+      C D
+      C D
+      h A
+      C E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy wiatr sprzysiężonym w oczy zawieje
+      Bliski uśmiech w cień nocy odejdzie
+      Bukowina opuszcza ramiona
+      Bukowina łeb pochyla siwy
+      Czad odpływa, z czasem smutek kona
+      Lecz wspomnienia pozostają żywe
+    chords: |-
+      a C G a
+      a C G a
+      d a
+      d a E
+      a C G
+      a E a
+    shift: false

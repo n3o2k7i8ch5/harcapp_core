@@ -1,0 +1,154 @@
+id: o!_wojna_postu_z_karnawalem@jacek_kaczmarski
+title: Wojna postu z karnawałem
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: "1992-11-20T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: clr9gqqZ6jg
+add_pers:
+  - person:
+      name: Agata Majewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: agattam2004@gmail.com
+    user_key_ref: null
+  - person:
+      name: Krzysztof Piotr Aleksander Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Oszalało miasto całe
+    Nie wie starzec ni wyrostek
+    Czy to post jest karnawałem
+    Czy karnawał - postem!
+  chords: |-
+    e C e D C D C D
+    C D e
+    e C e D C D e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Niecodzienne zbiegowisko na śródmiejskim rynku
+      W oknach, bramach i przy studni
+      W kościele i w szynku
+      Straganiarzy, zakonników, błaznów i karzełków
+      Roi się pstrokate mrowie, roi się wśród zgiełku
+    chords: |-
+      e
+      e
+      e
+      e
+      e
+    shift: false
+  - text: |-
+      Praca stała się zabawą, a zabawa - pracą
+      Toczą się po ziemi kości, z kart się sypią wióry
+      Nic nie znaczy ten, kto nie gra, ci co grają - tracą
+      Ale nie odróżnić w ciżbie który z nich jest który
+    chords: |-
+      e D C D C D e
+      e D C D C D e
+      e D C D C D e
+      e D C D C D e
+    shift: false
+  - text: |-
+      W drzwiach świątyni na serwecie
+      Krzyże po trzy grosze
+      Rozgrzeszeni wysypują się bocznymi drzwiami
+      Klęczą jałmużnicy w prochu pomiędzy mnichami
+      Nie odróżnić, który święty, a który świętoszek
+    chords: |-
+      e D G D
+      C D e
+      e D G D C D e
+      e D G D C D e
+      e D G D C D e
+    shift: false
+  - refren: 2
+  - text: |-
+      Dosiadł stulitrowej beczki kapral kawalarzy
+      Kałdun - tarczą, hełmem - rechot na rozlanej twarzy
+      Zatknął na swej kopii upieczony łeb prosięcia
+      Będzie żarcie, będzie picie, będzie łup do wzięcia
+    chords: |-
+      e
+      e
+      e
+      e
+    shift: false
+  - text: |-
+      Przeciw niemu - tron drewniany zaprzężony w księży
+      A na tronie wychudzony tkwi apostoł postu
+      Już przeprasza Pana Boga za to, że zwycięży
+      A do ręki zamiast kopii wziął Piotrowe Wiosło
+    chords: |-
+      e D C D C D e
+      e D C D C D e
+      e D C D C D e
+      e D C D C D e
+    shift: false
+  - text: |-
+      Prześcigają się stronnicy w hasłach i modlitwach
+      Minstrel śpiewa jak to stanął brat przeciwko bratu
+      W przepełnionej karczmie gawiedź czeka rezultatu
+      Dziecko macha chorągiewką - będzie wielka bitwa
+    chords: |-
+      e D G D C D e
+      e D G D C D e
+      e D G D C D e
+      e D G D C D e
+    shift: false
+  - refren: 2
+  - text: |-
+      Siedzę w oknie, patrzę z góry, cały świat mam w oku
+      Widzę co kto kradnie, gubi, czego szuka w tłoku
+      Zmierzchem pójdę do kościoła, wyspowiadam grzeszki
+      Nocą przejdę się po rynku i pozbieram resztki
+    chords: |-
+      e
+      e
+      e
+      e
+    shift: false
+  - text: |-
+      Z nich karnawałowo-postną
+      Ucztą jak się patrzy
+      Uraduję bliski sercu
+      Ludek wasz żebraczy
+      Żeby w waszym towarzystwie
+      Pojąć prawdę całą
+      Dusza moja - pragnie postu
+      Ciało - karnawału!
+    chords: |-
+      e C e D C D C D
+      C D e
+      e C e D C D e
+      C D e
+      e C e D C D C D
+      C D e
+      e C e D C D e
+      C D e
+    shift: true

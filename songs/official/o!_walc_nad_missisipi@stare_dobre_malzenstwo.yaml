@@ -1,0 +1,96 @@
+id: o!_walc_nad_missisipi@stare_dobre_malzenstwo
+title: Walc nad Missisipi
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VTnqnmCvxMk
+add_pers:
+  - person:
+      name: Stanisław Wojciechowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stasiu2w2@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+parts:
+  - text: |-
+      Siedzimy Jim i ja
+      Gdzie Missisipi łan
+      Złociste liście drzew
+      Na głowy lecą dwie
+    chords: |-
+      E7
+      E7
+      A7
+      A7 E7
+    shift: false
+  - text: |-
+      Jim z głowy pisze wiersz
+      Ja z głowy snuję walc
+      La-raj, la-raj, la-raj
+      La-raj, La-ra!
+    chords: |-
+      H7
+      A7
+      E7
+      H7 E7
+    shift: false
+  - text: |-
+      Ech Miss, ech Missisipi
+      Pragnienie jedno wycisz
+      Jest tysiąc pragnień innych
+      Jest tysiąc innych winnic
+    chords: |-
+      E7
+      E7
+      A7
+      A7 E7
+    shift: false
+  - text: |-
+      Wciąż głód, i głód, i głód
+      I głód, i zawsze głód
+      Ruszyłem ja znad Wisły
+      Do ciebie, Missisipi!
+    chords: |-
+      H7
+      A7
+      E7
+      H7 E7
+    shift: false
+  - text: |-
+      Jim skończył pisać wiersz
+      Ja do połowy walc
+      Złociste liście drzew
+      Koronie wieńczą nas
+    chords: |-
+      E7
+      E7
+      A7
+      A7 E7
+    shift: false
+  - text: |-
+      Lecz coś by warto zjeść
+      Głód to do siebie ma
+      La-raj, la-raj, la-ra
+      La-raj, la-raj, la-ra
+      La-raj, la-ra!
+    chords: |-
+      H7
+      A7
+      E7
+      H7
+      H7 E7
+    shift: false

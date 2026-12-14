@@ -1,0 +1,84 @@
+id: o!_powiedz@ich_troje
+title: Powiedz
+hid_titles: []
+text_authors:
+  - Michał Wiśniewski
+  - Kamila Lenarczyk
+composers:
+  - Jacek Łągwa
+performers:
+  - Ich Troje
+release_date: "2001-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: j0U4lrfzv6U
+add_pers:
+  - person:
+      name: druh Paweł P.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Wstań, powiedz nie jestem sam
+    I nigdy więcej już nikt
+    Nie powie sępie miłości
+    Nie kochasz
+    Ja jestem panią mych snów
+    Moich marzeń i lęków
+    Moich straconych dni
+    Moich łez wylanych - łez
+  chords: |-
+    C G
+    a
+    F
+    G
+    C G
+    a
+    F
+    G
+  shift: true
+parts:
+  - text: |-
+      Powiedz, powiedz czemu
+      Świat twój milczy cały blady od wzruszeń
+      Niczym słońce zaćmione przez księżyc
+      Czekające na chwile poruszeń?
+    chords: |-
+      C G
+      a e
+      F G a
+      F C G
+    shift: false
+  - text: |-
+      Powiedz, czemu pragniesz
+      Dojrzeć w oknach świata część odległą
+      Niczym drzewo więdnące bez skargi
+      Czekające na deszcze z nadzieją!
+    chords: |-
+      C G
+      a e
+      F G a
+      F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Poczekajcie
+      Sen rozpłynął się w świtu płomieniach
+      Nie chcesz chyba powrócić jak Eos
+      W lekkich jak motyl marzeniach
+    chords: |-
+      C G
+      a e
+      F G a
+      F C G
+    shift: false
+  - refren: 1

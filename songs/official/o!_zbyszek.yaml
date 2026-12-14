@@ -1,0 +1,74 @@
+id: o!_zbyszek
+title: Zbyszek
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: t1lxeJQpOwE
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    A ja lubiłam Zbyszka takim jak był
+    Granatowe oczy kiedy był zły
+    Oranżowe stopy w nich płynie czas
+    Który poszedł ze Zbyszkiem w las
+  chords: |-
+    E
+    A
+    E
+    A E A
+  shift: true
+parts:
+  - text: |-
+      Zbyszek nie był faworytem na długim dystansie
+      Szukał zwady i podkradał rentę matce
+      Jak jadł chleb z pasztetem ukruszył się cały
+      Jego wieś milczała a on kotki w rzece topił
+    chords: |-
+      A h A
+      cis h
+      D cis
+      A E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Tu nie było takiej co nie znała Zbyszka
+      Ciągnął w krzaki i całował je z opryszczką
+      Pod paznokciem trzymał serce i swój świat
+      Które zjadał jak mu wódki było brak
+    chords: |-
+      A h A
+      cis h
+      D cis
+      A E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Zbyszek miał trzydzieści osiem lat i przepadł
+      Zmyła woda kroki jego co wydeptał
+      Ludzie mówią, że go diabli może wzięli
+      Że takiego tylko diabły mogą brać
+    chords: |-
+      A h A
+      cis h
+      D cis
+      A E A
+    shift: false
+  - refren: 1

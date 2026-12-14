@@ -1,0 +1,126 @@
+id: o!_ballada_z_trupem@kabaret_starszych_panow
+title: Ballada z trupem
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Bronisław Pawlik
+release_date: "1970-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "1uWEI3v--MU"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Ach strach, strach
+    Rany boskie, rany boskie
+  chords: |-
+    d a
+    a E
+  shift: true
+parts:
+  - text: |-
+      Ballada z trupem, z trupem ballada
+      Otwieram szafę, facet wypada
+      Wprost z Białowieży wracam i łup
+      Jak długi leży trup u mych stóp
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Może nie trup, to może to kukła
+      Z szafy do stóp mi jak długa gruchła
+      Gdybym się uparł, mógłbym ją tknąć
+      Eee, lecz głupio trupa tak tknąć jak bądź
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc zaraz wołam żonę mą Władkę
+      I pytam, czy to nie trup przypadkiem
+      Włos się jej zjeżył, serce jej łup
+      I Władka leży też u mych stóp
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Myślę – do trupa za chwilę wrócę
+      Lecz najpierw żonę Władkę ocucę
+      I na kanapkę taszczę tup, tup
+      Żonę mą Władkę z oczami w słup
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tylko że myślę – gdy się ocuci
+      Znów trupa widok w niebyt ją rzuci
+      Zaś nie ponowi jej się ten szok
+      O... jeśli się dowie, że nie ma zwłok
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Reasumując, naprawię gafę
+      Trupa pakując z powrotem w szafę
+      I tu enigmat ciemny jak grób
+      Trupa już nie ma tam, gdzie był trup
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecę na schody, zbiegam w piwnice
+      Nigdzie ni śladu trupa nie widzę
+      Wracam na górę – a niech to kat
+      Po mojej żonie też przepadł ślad
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Trafu widocznie takiego łupem
+      Padłem, że żona mi uciekła z trupem
+      Trafy przeklęte, gdy ci do stóp
+      Z szafy wypada przystojny trup
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1

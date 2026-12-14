@@ -1,0 +1,83 @@
+id: o!_piec_glosow_z_kraju___pochwala@jacek_kaczmarski
+title: Pięć głosów z Kraju - Pochwała
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1989-10-20T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PvBdybSbV1k
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+parts:
+  - text: |-
+      Pokazała Polska światu
+      Szybkość naszych przemian, bracie
+      Premier - prosto z internatu
+      Kumple w sejmie i w senacie
+    chords: |-
+      e
+      A7
+      H
+      e
+    shift: false
+  - text: |-
+      W polityce wrze, jak w ulu
+      Lechu, rząd, Michnika klika
+      Dwóch Kaczyńskich, czterech Królów
+      Kosy chłop na sztorc zatyka
+    chords: |-
+      e
+      A7
+      Fis
+      H7
+    shift: true
+  - text: |-
+      Całe szczęście, że kos mało
+      I że lud się ciągle dzieli
+      Bo już by się tutaj miało
+      Wojnę pięciu PSL-i
+    chords: |-
+      e
+      A7
+      H
+      e
+    shift: false
+  - text: |-
+      Co się ziści, co nie ziści
+      Dziś najtęższe głowy radzą
+      Nie dziw już, że komuniści
+      Tak się chcieli dzielić władzą
+    chords: |-
+      e
+      A7
+      Fis
+      H7
+    shift: true
+  - text: |-
+      Jak to długo potrwa wszystko
+      Nie wie nikt na tym etapie
+      Przyjedź szybko, zobacz z bliska
+      Może jeszcze się załapiesz!
+    chords: |-
+      e
+      A7
+      H
+      e
+    shift: false

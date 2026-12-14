@@ -1,0 +1,149 @@
+id: o!_przeczucie_cztery_pory_niepokoju@jacek_kaczmarski
+title: Przeczucie (Cztery pory niepokoju)
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jBB8-nApYTY
+add_pers:
+  - person:
+      name: "Druh Hubert :)"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubert.weclawek78@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Wiosną lody ruszyły, Panowie Przysięgli
+      Zakwitają pustynie, śnieg się w słońcu zwęglił
+      Bóg umiera na Krzyżu, ale zmartwychwstaje
+      Kurczak z pluszu wysiedział Wielkanocne Jaje
+      Baran z cukru nie martwi się losu koleją
+      Świtem ptaki w niebieskim zapachu szaleją
+      Tyle razy to wszystko już się wydarzyło
+      Więc dlaczego przed strachem chowamy się w miłość?
+    chords: |-
+      d a
+      d a
+      d a
+      A7
+      d G7 c
+      d G7 c
+      A7
+      d E7
+    shift: false
+  - text: |-
+      Bo za oknem wiosenny wiatr drzewami szarpie
+      Budzą się do pracy upiory i harpie
+      Nie ufaj w wieczory, wstań, zaciągnij story
+      Upiory i harpie, harpie i upiory
+    chords: |-
+      a d A
+      a d A
+      F
+      E7
+    shift: false
+  - text: |-
+      Latem cierpkie owoce pęcznieją słodyczą
+      W tańcu pracy pszczoły na urodzaj liczą
+      Słońce szczodrze wytrząsa swoją gęstą grzywę
+      Na ludzi ospałych, na miasta leniwe
+      Matka Boska się pławi w złocie i zieleniach
+      Pustoszeją w święto narodowe więzienia
+      Tak co roku nas lato spokojem kołysze
+      Więc dlaczego przed strachem chowamy się w ciszę?
+    chords: |-
+      d a
+      d a
+      d a
+      A7
+      d G7 c
+      d G7 c
+      A7
+      d E7
+    shift: false
+  - text: |-
+      Bo za oknem grzmot się ściga z błyskawicą
+      W letnią burzę tańczą Wodnik z Topielicą
+      Zakochani w zbrodni, ofiar wiecznie głodni
+      Wodnik i Topielica, Topielica i Wodnik
+    chords: |-
+      a d A
+      a d A
+      F
+      E7
+    shift: false
+  - text: |-
+      Jesień kładzie słoneczne wspomnienia w słoiki
+      Pachną zioła, pęcznieją worki i koszyki
+      Przyjaciele wracają z podróży dalekich
+      Obmywają stopy w nurcie własnej rzeki
+      Pod wieńcem i zniczem usypiają zmarli
+      Zapomniawszy już o tym, co życiu wydarli
+      Poeci o jesieni powielają sztampy
+      Więc dlaczego przed strachem zapalamy lampy?
+    chords: |-
+      d a
+      d a
+      d a
+      A7
+      d G7 c
+      d G7 c
+      A7
+      d E7
+    shift: false
+  - text: |-
+      Bo za szybą jesienna ulewa zajadła
+      Podchodzą do okien strzygi i widziadła
+      Odwróć się od szyby, rozmawiaj na migi
+      Strzygi i widziadła, widziadła i strzygi
+    chords: |-
+      a d A
+      a d A
+      F
+      E7
+    shift: false
+  - text: |-
+      Zima dzieli istnienia na czarne i białe
+      Zimą ciało ogrzejesz tylko innym ciałem
+      Paleniska buzują, ciemnieją kominy
+      Gęsim puchem piernaty wabią i pierzyny
+      Trzej Królowie przybędą Panu bić pokłony
+      Złożą dary bogate na wiechciu ze słomy
+      Już lat dwa tysiące powraca to święto
+      Więc skąd nad stołami milczące memento?
+    chords: |-
+      d a
+      d a
+      d a
+      A7
+      d G7 c
+      d G7 c
+      A7
+      d E7
+    shift: false
+  - text: |-
+      Bo za oknem śnieżyca, chichoty i wycie
+      Przed którymi na próżno chowamy się w życie
+      Ten niepokój dopadnie nas zawsze i wszędzie
+      Pamiętamy, co było, więc wiemy, co będzie
+    chords: |-
+      a d A
+      a d A
+      F
+      E7
+    shift: false

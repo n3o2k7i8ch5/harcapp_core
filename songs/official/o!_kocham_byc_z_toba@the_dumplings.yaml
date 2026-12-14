@@ -1,0 +1,122 @@
+id: o!_kocham_byc_z_toba@the_dumplings
+title: Kocham być z tobą
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The Dumplings
+release_date: "2015-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: CxQeXltiI0o
+add_pers:
+  - email_ref: julia.karas@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: julia.karas@zhp.pl
+  contribution_date: "2026-05-19T14:21:32.055"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Miała znów sen
+    Łamiesz jej kości
+    Wyrywasz włosy
+    Uderzasz głową
+
+    Ona kocha być z Tobą
+    Kocha być z Tobą
+    Kocha być z Tobą
+  chords: |-
+    F
+    G
+    a
+    a
+
+    F
+    G
+    a
+  shift: true
+parts:
+  - text: |-
+      Nie chcę zasypiać już
+      Nie chcę zasypiać już
+      Męczą ją nocne podróże
+
+      Nie chce zasypiać już
+      Nie chce zasypiać już
+      Wyrzuci łóżko i pościel
+    chords: |-
+      F G
+      a
+      F G a
+
+      F G
+      a
+      F G a
+    shift: false
+  - refren: 2
+  - text: |-
+      Ona kocha być z Tobą
+      Kocha być z Tobą
+      Kocha być z Tobą
+    chords: |-
+      F
+      G
+      a
+    shift: false
+  - text: |-
+      Nie chce odwiedzać już
+      Nie chce odwiedzać już
+      Fikcyjnych miejsc i postaci
+
+      Nie chce zasypiać już
+      Nie chce zasypiać już
+      Męczą ją nocne podróże
+    chords: |-
+      F G
+      a
+      F G a
+
+      F G
+      a
+      F G a
+    shift: false
+  - refren: 3
+  - text: |-
+      Miałam znów sen
+      Łamiesz mi kości
+      Wyrywasz włosy
+      Uderzasz głową
+
+      A ja kocham być z Tobą
+      Kocham być z Tobą
+      Kocham być z Tobą
+
+      A ja kocham być z Tobą
+      Kocham być z Tobą
+      Kocham być z Tobą
+
+      A ja kocham być z Tobą
+      Kocham być z Tobą
+      Kocham być z Tobą
+    chords: |-
+      F G
+      a
+      F G
+      a
+
+      F
+      G
+      a
+
+      F
+      G
+      a
+
+      F
+      G
+      a
+    shift: false

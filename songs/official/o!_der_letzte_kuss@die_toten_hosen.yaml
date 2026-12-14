@@ -1,0 +1,99 @@
+id: o!_der_letzte_kuss@die_toten_hosen
+title: Der letzte Kuss
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Die Toten Hosen
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7Uq1IDouyns"
+add_pers:
+  - email_ref: andrzejlistowiecki@wp.pl
+    user_key_ref: null
+contributor_data:
+  email: andrzejlistowiecki@wp.pl
+  contribution_date: "2026-05-19T21:30:15.542"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Irgendwann kommt fur jeden der Tag
+      An dem man fur alles bezahlt
+      Dann stehn' wir da
+      Denken, wie schon es mal war
+      Bereuen unsere Fehler
+      Hatten gern alles anders gemacht
+      Hatten all unsere Boshaftigkeiten niemals getan
+    chords: |-
+      e G D e
+      G D e
+      G D
+      G D e
+      C
+      D e
+      C D e
+    shift: false
+  - text: |-
+      Wir leben versteckt, wischen all unsere Spuren weg
+      Vor den anderen und vor uns selbst
+      Damit kein Mensch jemals sieht
+      Wer wir in Wahrheit sind
+    chords: |-
+      e G D e
+      G D e
+      G D e
+      G D C
+    shift: false
+  - text: |-
+      Wo ist der Ort fur den ehrlichsten Kuss
+      Ich weiss, dass ich ihn fur uns finden muss
+      Auf 'ner Strasse im Regen
+      Auf 'nem Berg nah beim Mond
+      Oder kann man ihn nur vom Totenbett holen
+      Wo ist der Ort fur einen ehrlichen Kuss
+      Den einzigen, den ich Dir noch geben muss
+    chords: |-
+      G D
+      a C
+      G
+      D
+      a C
+      e D
+      a C
+    shift: false
+  - text: |-
+      All denen, die uns am nachsten steh'n
+      Tun wir am liebsten weh
+      Und die Frage warum das so ist
+      Bleibt unser Leben lang steh'n
+    chords: |-
+      e G D e
+      G D e
+      G D e
+      G D C
+    shift: false
+  - text: |-
+      Wann ist die Zeit fur einen ehrlichen Kuss
+      Der all unsere Lugen ausloschen muss
+      Gib' mir die Zeit fur einen ehrlichen Kuss
+      So wollen wir uns kussen, wenigstens am Schluss
+      Es wird ein Kuss sein, der alles verzeiht
+      Der alles vergibt und uns beide befreit
+      Du musst ihn mir schenken - ich bin zwar ein Dieb
+      Doch gestohlen ist er wertlos
+      Und dann brauch ich ihn nicht
+    chords: |-
+      G D
+      a C
+      G D
+      a C
+      e D
+      a C
+      G D
+      a
+      C
+    shift: false

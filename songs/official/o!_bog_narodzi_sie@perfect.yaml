@@ -1,0 +1,120 @@
+id: o!_bog_narodzi_sie@perfect
+title: Bóg narodzi się
+hid_titles:
+  - Dziś wszystkim z nas Bóg narodzi się
+text_authors:
+  - Jacek Skubikowski
+composers:
+  - Ciro Dammicco
+  - Dario Baldan Bembo
+performers:
+  - Perfect
+release_date: "2005-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: yvvDY4Z3o4k
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dziś wszystkim z nas
+    Bóg narodzi się
+  chords: |-
+    G
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Nadziei blask
+      Aż po nieba kres
+      Wigilii czas
+      Płonie światłem świec
+      Poprzez ciszy mgłę
+      Z dala słychać śpiew
+    chords: |-
+      C
+      G C
+      F
+      G
+      F
+      G C Am
+    shift: false
+  - refren: 1
+  - text: |-
+      Życzenia szept
+      Mknie ku gwiazdom wprost
+      O dobry sen
+      O spokojny los
+      Teraz każda myśl
+      Jasna jest jak śnieg
+    chords: |-
+      C
+      G C
+      F
+      G
+      F
+      G C Am
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pytaj mnie
+      Jak wypada żyć
+      Niewiele wiem
+      Błądzę tak jak Ty
+      Wśród szaleństwa dni
+      Jak wytchnienia cień
+    chords: |-
+      C
+      G C
+      F
+      G
+      F
+      G C Am
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć w sercu swym
+      Nosisz tylko lód
+      Ten jeden raz
+      Uwierz w prawdy cud
+      Gdy podniesiesz wzrok
+      Nagle pojmiesz, że
+    chords: |-
+      C
+      G C
+      F
+      G
+      F
+      G C Am
+    shift: false
+  - refren: 1
+  - text: |-
+      W stajence
+      Gdzie od pokoleń stu
+      Dzieciątka sen
+      Wkoło świat bez tchu
+      Przez otchłanie lat
+      Aż po czasu kres
+    chords: |-
+      C
+      G C
+      F
+      G
+      F
+      G C Am
+    shift: false
+  - refren: 1
+  - text: |-
+      Poprzez ciszy mgłę
+      Z dala słychać śpiew
+    chords: |-
+      F
+      G C Am
+    shift: false
+  - refren: 1

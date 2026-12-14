@@ -1,0 +1,105 @@
+id: o!_noc_w_bieszczadach
+title: Noc w bieszczadach
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FmdyfFRcGv0
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    Noc w Bieszczadach, noc w Bieszczadach
+    Dobrze że nie jestem sam
+    Noc w Bieszczadach, noc w Bieszczadach
+    Najdziwniejsza, jaką znam
+    Za jej uśmiech, za jej uśmiech
+    Za jej lekko gorzki smak
+    Tysiąc nocy, tysiąc nocy
+    W wielkim mieście mogę dać
+  chords: |-
+    a C
+    d E
+    a C
+    d E
+    a C
+    d E
+    a C
+    d E
+  shift: true
+parts:
+  - text: |-
+      Milkną słowa, milkną słowa
+      Nie potrzeba więcej ich
+      Gaśnie watra, gaśnie watra
+      Chociaż nastrój w nas się tli
+      Jeszcze chwilę, jeszcze chwilę
+      Jeszcze tylko jeden gest
+      Kilka iskier, kilka iskier
+      Cierpki dym i parę łez
+    chords: |-
+      a C
+      d E
+      a C
+      d E
+      a C
+      d E
+      a C
+      d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Milkną drzewa, milkną drzewa
+      Nad głowami cisza trwa
+      Nie przerywaj, nie przerywaj
+      Lepiej nie krzycz, czekaj dnia
+      Możesz zbudzić, możesz zbudzić
+      Co zapadło w wielki sen
+      Lepiej zaśnij, lepiej zaśnij
+      Wtedy nic nie stanie się
+    chords: |-
+      a C
+      d E
+      a C
+      d E
+      a C
+      d E
+      a C
+      d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy w domu, kiedy w domu
+      Cztery ściany, ciepły kąt
+      Drzwi zamknięte, drzwi zamknięte
+      Jak bezpieczna jest ta noc
+      Chciałbym wrócić, chciałbym wrócić
+      Chciałbym poczuć znowu lęk
+      Pod tym wichrem, pod tym wichrem
+      Co w Bieszczadach drzemie gdzieś
+    chords: |-
+      a C
+      d E
+      a C
+      d E
+      a C
+      d E
+      a C
+      d E
+    shift: false
+  - refren: 1

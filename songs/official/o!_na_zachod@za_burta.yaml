@@ -1,0 +1,127 @@
+id: o!_na_zachod@za_burta
+title: Na zachód
+hid_titles: []
+text_authors:
+  - Grzegorz Janczak
+composers:
+  - Grzegorz Janczak
+performers:
+  - Za Burtą
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: kontrabasistka5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Na zachód, na zachód
+    Na zachód trzeba mi iść
+  chords: |-
+    C G C G
+    C G a
+  shift: true
+parts:
+  - text: |-
+      Był to rejs, bardzo ciężki rejs
+      Jeden z tych przed którymi wiesz
+      Że pożegnać się z żoną warto jest
+      Każdy w życiu raz płynie w taki rejs
+      Już wczesnym rankiem zniknął portu brzeg
+      Morze połknęło śpiący ląd
+      I nagle wtedy w sercu usłyszałem dziwny głos
+      Że już na zawsze odpływamy stąd
+    chords: |-
+      a G C G
+      a G a
+      a G C G
+      a G a
+      a G C G
+      a G a
+      a G C G
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ile mil przed nami ile za nami już
+      Tego zliczyć nie mógł nikt
+      Żagiel łapał wiatr i do przodu wciąż
+      Kurs na zachód, płynęliśmy ile sił
+      Nagle ustał wiatr jakby potężny ktoś
+      Siłą wielką zatrzymał czas
+      Kapitan uniósł głowę i przeżegnał się
+      Wielka flauta ogarnęła nas
+    chords: |-
+      a G C G
+      a G a
+      a G C G
+      a G a
+      a G C G
+      a G a
+      a G C G
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tamta cisza trwała 7 długich dni
+      Pierwszy dyżur przy beczce rumu miał
+      Za dnia słońce piekło, nocą łapał mróz
+      Bardzo dziwny nas ogarnął wtedy szał
+      Bo ile było w beczce tyle było w nas
+      Zaczęliśmy tańczyć zaczęliśmy grać
+      Rum wypełniał nasze serca aż w końcu przelał się
+      Kilku z nas poszło rekinom w mordę dać
+    chords: |-
+      a G C G
+      a G a
+      a G C G
+      a G a
+      a G C G
+      a G a
+      a G C G
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nagle dmuchnął wiatr i ruszyło coś
+      A pół załogi sił nie miało, aby wstać
+      Zaczął padać deszcz, piorun walnął w maszt
+      Tam do wody poszło wtedy kilku z nas
+      Rozkaz Żagle w dół, w rufę łapać wiatr!
+      Ściany fal rzucały lód na jacht
+      Potem góra dół i kolejny trzask
+      Lewą burtą zaczęliśmy wodę brać
+    chords: |-
+      a G C G
+      a G a
+      a G C G
+      a G a
+      a G C G
+      a G a
+      a G C G
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ostatnie, co widziałem to jak wielka fala bije w nas
+      Nie wiem ile trwał oceanu gniew
+      Pociągnęło mnie w dół, byłem jak na wietrze liść
+      Potem słońce obudziło mnie
+      Gdy otworzyłem oczy by rozejrzeć się
+      Zobaczyłem mych kamratów wokół mnie
+      Wszyscy spali pijani, statkiem kołysał wiatr
+      A nasz okręt płynął nie wiadomo gdzie
+    chords: |-
+      a G C G
+      a G a
+      a G C G
+      a G a
+      a G C G
+      a G a
+      a G C G
+      a G a
+    shift: false

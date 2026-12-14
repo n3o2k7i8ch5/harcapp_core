@@ -1,0 +1,131 @@
+id: o!_piechota_do_lata@bajm
+title: Piechotą do lata
+hid_titles: []
+text_authors:
+  - Beata Kozidrak
+composers:
+  - Jarosław Kozidrak
+performers:
+  - Bajm
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VZ7As8RlkH4
+add_pers:
+  - person:
+      name: dh. Katarzyna Trześniowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kasiat.trzesniowska@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kasiat.trzesniowska@gmail.com
+  contribution_date: "2026-03-09T21:15:20.530"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+parts:
+  - text: |-
+      Znów przyjdzie maj
+      A z majem bzy
+      I czekać mam na lepsze dni
+      Znów przyjdzie mi
+      Nosić przykrótkie sny
+      Do lata, do lata, do lata
+      Piechotą będę szła
+      Ah ah
+      Yeah yeah
+      Uh uh
+    chords: |-
+      E c
+      f7 B7
+      E c f7 B7
+      E g7
+      c F7
+      E c f7
+      B7 E
+      c
+      f7
+      B7
+    shift: false
+  - text: |-
+      Znów kupisz mi
+      Coś na imieniny
+      Hmm ja to wiem i czuję że
+      Znów przyjdzie mi
+      Nosić przykrótkie sny
+      Do lata, do lata, do lata
+      Piechotą będę szła
+      Ah ah
+      Yeah yeah yeah
+      Ah ah ah
+    chords: |-
+      E c
+      f7 B7
+      E c f7 B7
+      E g7
+      c F7
+      E c f7
+      B7 E
+      c
+      f7
+      B7
+    shift: false
+  - text: |-
+      Przykrótkie sny nie w porę
+      Zbyt lekko się ubiorę
+      Noc długa świt w szronach
+      I wiosna spóźniona
+      I Twoje słowa zimne, że nie ma drogi innej
+      Do lata, do lata, do lata tak dłuży się czas
+    chords: |-
+      A
+      a
+      E
+      e E7
+      F7
+      B C B
+    shift: false
+  - text: |-
+      Gdybyś tylko chciał
+      To byłoby to lato już
+      I słońce i szaleństwo burz
+      Lecz dajesz mi
+      Tylko przykrótkie sny
+      Do lata, do lata, do lata
+      Piechotą będę szła
+      Ah ah
+      Yeah yeah
+      Uh uh
+    chords: |-
+      E c
+      f7 B7
+      E c f7 B7
+      E g7
+      c F7
+      E c f7
+      B7 E
+      c
+      f7
+      B7
+    shift: false
+  - text: |-
+      Lecz dajesz mi
+      Tylko przykrótkie sny więc
+      Do lata, do lata, do lata
+      Piechotą będę szła
+      Ah ah
+      Yeah yeah yeah
+      Uh
+    chords: |-
+      E G7
+      c F7
+      E c f7
+      B7 E
+      A7
+      E F7
+      E7
+    shift: false

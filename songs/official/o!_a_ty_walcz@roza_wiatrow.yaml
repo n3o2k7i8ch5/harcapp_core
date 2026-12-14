@@ -1,0 +1,90 @@
+id: o!_a_ty_walcz@roza_wiatrow
+title: A ty walcz
+hid_titles: []
+text_authors:
+  - Robert Ciesielski
+  - Andrzej Konieczny
+composers:
+  - Robert Ciesielski
+performers:
+  - Róża Wiatrów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wU3Uy75UQ_8
+add_pers:
+  - person:
+      name: Jakub Tarnowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakubtar14@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Powstańcze"
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    A ty walcz! Za zwycięstwo w bitwie tej
+    A ty walcz! Niechaj wroga płynie krew
+    A ty walcz! Zmień na złoto życie swe
+    Kiedy zginiesz na dnie morza znajdziesz się
+  chords: |-
+    e D
+    h A
+    e D
+    h A
+  shift: true
+parts:
+  - text: |-
+      Wczesnym rankiem, w sinej gęstej mgle
+      Zobaczyliśmy galeon Hiszpan niósł w nim złoto swe
+      Zanim Stary do ataku rozkaz dał
+      Już Hiszpanie do nas pruli ze swych wielkich dział
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Burta w burtę, wnet okręty zderzą się
+      Hej, Abordaż! pora przelać wrogą krew
+      Rzucać haki, śmierci nie wywiną się
+      Tylko złoto albo koja gdzieś na dnie
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Bitwy gwar, dookoła tylko krzyk
+      Poprzez dym rąbiesz wroga ile sił
+      Precz za burty! Tam rekiny czają się
+      Dla nas Gloria, a Hiszpanom ból i śmierć
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze skarb! Pod pokładem gdzieś tam jest
+      Pełno sztab! Pora więc wydobyć je
+      Za nasz trud, za zwycięstwo w bitwie tej
+      Pełny trzos! No i w porcie panny hej!
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - refren: 1

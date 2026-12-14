@@ -1,0 +1,77 @@
+id: o!_adresy
+title: Adresy
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Natasza Olszańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: natasza.olszańska1@g-mail.com
+    user_key_ref: null
+  - email_ref: benedykjulia976@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: benedykjulia976@gmail.com
+  contribution_date: "2026-03-10T00:24:19.610"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    A tu nie ma już nikogo
+    Nie ma tu nie ma tu harcerzy
+    Plecak pełen wspomnień wzięli
+    Łaba daj adres zostawili
+  chords: |-
+    D G
+    A D
+    D G
+    A D
+  shift: true
+parts:
+  - text: |-
+      Połoniny już zasnęły
+      Wspominając nas
+      Już umilkły wszystkie wzgórza
+      Ucichł nawet las
+    chords: |-
+      D G
+      A D
+      D G
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Odjeżdżamy stąd do domu
+      Tam czekają nas
+      Po rzucone w kąt zeszyty
+      Kurze zetrzeć czas
+    chords: |-
+      D G
+      A D
+      D G
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zasiądziemy przy ognisku
+      Zaśpiewamy wraz
+      O przygodzie i o rajdzie
+      Który woła nas
+    chords: |-
+      D G
+      A D
+      D G
+      A D
+    shift: false
+  - refren: 1

@@ -1,0 +1,79 @@
+id: o!_koniec@aria_martelle
+title: Koniec
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Aria Martelle
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: h1G93nlQrsk
+add_pers:
+  - email_ref: hubert.janik@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Teraz i tu nie trzeba słów
+    Więc przytul mnie znów
+    Póki jeszcze mnie masz
+    Eśli to jest nasz ostatni raz
+
+    Jeśli teraz kończy nam się świat
+    Może kiedyś przyjdzie lepszy czas
+    Nawet jak pęknie - nam serce
+
+    Jeśli to jest nasz ostatni raz
+    Po prostu musiało tak się stać
+    Lepiej będzie kiedy każde z nas
+    Pójdzie w swoją stronę, to Koniec
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      To Koniec
+      To Koniec
+      To Koniec
+    chords: ""
+    shift: false
+  - text: |-
+      Dobrze Cię znowu widzieć
+      Zawsze kiedy jesteś, jest mi lżej
+      Nikt z nas by nie powiedział
+      Że kiedyś nadejdzie taki dzień
+
+      Który zmieni to jak patrzymy na zdjęcia
+      Który zmieni to jak mijam nasze miejsca
+      I te małe rzeczy, które dawały szczęście
+      Dziś dają pustkę i chłód, jak nigdy wcześniej
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie przedłużajmy tego, to już nie uniknione
+      Będzie lepiej jak pójdziemy w swoją stronę
+      Wiesz, że ciężko mi patrzeć gdy łzy płyną po tobie
+      Jeszcze ciężej jest mi po prostu odejść
+
+      Powiedzieć Ci - cześć, pa-pa jak gdyby nigdy nic
+      Nie znaczyło to co między nami miało być
+      Teraz tak spędźmy parę chwil
+      Złap mnie za rękę i nie mów nic
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      To Koniec
+      To Koniec
+      Zostańmy jeszcze na moment
+
+      To Koniec
+      To Koniec
+      To Koniec
+    chords: ""
+    shift: false

@@ -1,0 +1,57 @@
+id: o!_pokolenie_kontrastu@steeped
+title: Pokolenie kontrastu
+hid_titles: []
+text_authors:
+  - Estera Kukier
+  - Sara Kukier
+  - Kacper Kukier
+composers: []
+performers:
+  - Steeped
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fjKJMVYJaI0
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+refren:
+  text: |-
+    Pokolenie kontrastu
+    Dziedzice królestwa
+    Niosący różnice
+    Kapłani życia
+  chords: |-
+    F G a
+    F G a
+    F G a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Chemy widzieć ponad falami
+      Pokaż nam więcej prowadź nas dalej
+      Nie pozwól nam zatrzymać się na własnej perspektywie
+      Ale objaw nam swoje postrzeganie
+    chords: |-
+      F G a
+      F G a
+      F G a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      To my, to my, to my, to my
+      Kapłani życia
+      To ja to ty, to ja to ty
+      Kapłani życia
+    chords: |-
+      F G
+      a
+      F G
+      a
+    shift: false
+  - refren: 1

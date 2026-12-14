@@ -1,0 +1,75 @@
+id: o!_krolewna
+title: Królewna
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: sam. Weronika Puścian
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.puscian@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+refren:
+  text: |-
+    A przecież wczoraj (ooo)
+    Obiecałaś mi na pewno (ooo)
+    Że zostaniesz mą królewną (ooo)
+    Choć na jedną noc
+    Może dwie, może trzy, kto wie
+  chords: |-
+    G e C D
+    G e C D
+    G e C D
+    G
+    e C D
+  shift: true
+parts:
+  - text: |-
+      Nie widziałem twoich oczu z bliska
+      Zapragnąłem więc zobaczyć je
+      To jest sprawa nader oczywista
+      Z tobą tylko z tobą chodzić chcę
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Na spotkaniu chciałem ci coś wyznać
+      Lecz uznałaś że to chwila zła
+      Kiedy chciałem ciebie pocałować
+      Powiedziałaś że innego masz
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Twe wyznanie było dla mnie znakiem
+      Bym od ciebie z dala trzymał się
+      Lecz ja jestem w tobie zakochany
+      Z tobą tylko z tobą chodzić chcę
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1

@@ -1,0 +1,125 @@
+id: o!_dla_ciebie_jestem_soba@kabaret_starszych_panow
+title: Dla ciebie jestem sobą
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Kalina Jędrusik
+release_date: "1961-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: mRMD71-Atag
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dla ciebie jestem sobą
+    I choć to tak mało jest
+    Nie potrafię być przed tobą
+    Nikim więcej
+  chords: |-
+    d7 G7
+    C7+ a7
+    d7 G7
+    e7 a7
+  shift: true
+parts:
+  - text: |-
+      Los, jak wszystkim
+      Dał mi jedną tylko postać
+      I nie nazbyt nią ucieszył mnie
+      Ale zawsze potrafiłam inną zostać
+      Gdy wchodziła duża stawka w grę
+      Dziś posiadam różnych twarzy
+      Cały rejestr
+      W których lepiej, niż we własnej mi
+      O, jak dobrze umieć być tym
+      Kim się nie jest
+      Ja umiałam, nim przyszedłeś ty
+    chords: |-
+      G
+      G
+      G
+      C7+
+      e7 a7
+      d7
+      d7
+      G
+      F
+      G
+      e a7
+    shift: false
+  - refren: 1
+  - text: |-
+      Sztuczny wdzięk odbierasz słowom
+      Czynisz zwykłym każdy gest
+      I znów jestem tą tysięczną
+      Wśród tysięcy
+      Tak mi z sobą nie do twarzy
+      Tak powinnam siebie kryć
+      Ale kiedy na mnie patrzysz
+      Już nie umiem inną być
+    chords: |-
+      d7 G7
+      C7+ a7
+      d7 G7
+      G7+ C7
+      F
+      E7 dis7
+      G7
+      F7 E7 a7
+    shift: false
+  - refren: 1
+  - text: |-
+      Dostosować sposób gry do nowych reguł
+      W efektownym fałszu ukryć się
+      Potrafiłabym to zrobić dla innego
+      A dla ciebie, a dla ciebie nie
+      Już nie umiem mojej
+      Prawdy minąć granic
+      I to chyba jest niedobry znak
+      Że przed innym nie odkryłabym
+      Jej za nic
+      A przed tobą, a przed tobą tak
+    chords: |-
+      G
+      F
+      C7+ g7
+      d7
+      G7
+      G7
+      G
+      F
+      F
+      e7 a7
+    shift: false
+  - refren: 1
+  - text: |-
+      Sztuczny wdzięk odbierasz słowom
+      Czynisz zwykłym każdy gest
+      I znów jestem tą tysięczną
+      Wśród tysięcy
+      Tak mi z sobą nie do twarzy
+      Tak powinnam siebie kryć
+      Ale kiedy na mnie patrzysz
+      Już nie umiem inną być
+    chords: |-
+      d7 G7
+      C7+ a7
+      d7 G7
+      G7+ C7
+      F
+      E7 dis7
+      G7
+      F7 E7 a7
+    shift: false

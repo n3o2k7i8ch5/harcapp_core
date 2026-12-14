@@ -1,0 +1,85 @@
+id: o!_kolejarz
+title: Kolejarz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6T-1yb0V7CU"
+add_pers:
+  - person:
+      name: Wojciech Kucharski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kucharskiwojtek4@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Hej panie Kolejrzu
+    Otwórz wszystkie semafory
+    Niech ten pociąg który wiezie moją panią
+    Wjedzie na prawdziwe tory
+  chords: |-
+    C h e
+    C h e
+    G A D h
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Za oknami deszcz pada, ja stoję i czekam
+      Na słoneczny pociąg, pociąg z daleka
+      A zegary na stacji wciąż odmierzają czas
+      Czas wiecznego trwania, w którym nie ma nas
+    chords: |-
+      G D C G
+      G D h e
+      G D h e
+      G D h G
+    shift: false
+  - refren: 1
+  - text: |-
+      A deszcz ciągle pada kropla po kropelce
+      Nawet stary dróżnik zgrabiałe grzeje ręce
+      Cały wielki świat dziwi się okropnie
+      Że ja tutaj stoję i tak bardzo modne
+    chords: |-
+      G D C G
+      G D h e
+      G D h e
+      G D h G
+    shift: false
+  - refren: 1
+  - text: |-
+      I przyjechał pociąg żółty jak słonecznik
+      A w nim pełno ludzi samotnych z wycieczki
+      Ale mojej pani w tym pociągu nie było
+      I wydaję mi się, że wszystko mi się śniło że
+    chords: |-
+      G D C G
+      G D h e
+      G D h e
+      G D h G
+    shift: false
+  - text: |-
+      Przyjechał pociąg kolorowy
+      W którym pełno jest miłości
+      Tej miłości, której dla mnie i dla ciebie
+      Tak mało, Tak mało, tak mało
+    chords: |-
+      C h e
+      C h e
+      G A D h
+      C D G
+    shift: false
+  - refren: 1

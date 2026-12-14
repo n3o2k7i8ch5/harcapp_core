@@ -1,0 +1,111 @@
+id: o!_kubanski_szlak@ekt_gdynia
+title: Kubański Szlak
+hid_titles: []
+text_authors:
+  - EKT Gdynia
+composers:
+  - EKT Gdynia
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UnphEGot_Gs
+add_pers:
+  - person:
+      name: Hania Kucińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.kucinska@vp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Do Amsterdamu zawinąć choć raz
+    Resztę załatwi czas
+    Do Amsterdamu zawinąć choć raz
+    Resztę załatwi czas
+  chords: |-
+    g C a d
+    B C d
+    g C a d
+    B C d d
+  shift: true
+parts:
+  - text: |-
+      Przeklęty niech będzie ten kubański szlak
+      Bo szkorbut, bo szczury, bo smród
+      Czy starczy mi życia, by poznać ten świat
+      Gdzie forsy, gdzie forsy jest w bród
+    chords: |-
+      d a
+      B C d d
+      C
+      B C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak szczyna parszywa parszywy mam rum
+      Bo szkorbut, bo szczury, bo smród
+      I w kółko z nim pływam - pić nie chcą go tam
+      Gdzie forsy, gdzie forsy jest w bród
+    chords: |-
+      d a
+      B C d d
+      C
+      B C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Kobiety nie miałem już chyba od świąt
+      Bo szkorbut, bo szczury, bo smród
+      Bo tu się zaczyna, tam kończy Golfsztrom
+      Gdzie forsy, gdzie forsy jest w bród
+    chords: |-
+      d a
+      B C d d
+      C
+      B C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Złe oczy dokoła i tłum wkoło zły
+      Bo szkorbut, bo szczury, bo smród
+      Tam czyste diamenty się błyszczą jak łzy
+      Gdzie forsy, gdzie forsy jest w bród
+    chords: |-
+      d a
+      B C d d
+      C
+      B C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Spód w łajbie wyrąbię i puszczę na dno
+      Bo szkorbut, bo szczury, bo smród
+      I gdzie zamustruję zapyta mnie kto
+      Gdzie forsy, gdzie forsy jest w bród
+    chords: |-
+      d a
+      B C d d
+      C
+      B C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Przeklęty niech będzie ten kubański szlak
+      Bo szkorbut, bo szczury, bo smród
+      Czy starczy nam życia, by poznać ten świat
+      Gdzie forsy, gdzie forsy jest w bród
+    chords: |-
+      d a
+      B C d d
+      C
+      B C F
+    shift: false
+  - refren: 1

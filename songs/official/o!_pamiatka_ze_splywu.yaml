@@ -1,0 +1,74 @@
+id: o!_pamiatka_ze_splywu
+title: Pamiątka ze spływu
+hid_titles: []
+text_authors:
+  - J. Borowicz
+composers: []
+performers:
+  - SETA
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Qq6X5h76xUg
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+refren:
+  text: |-
+    Dobranoc, niebo
+    Dobranoc, wodo
+    Dobranoc już
+    Dobranoc
+  chords: |-
+    a D
+    G C
+    a
+    e E
+  shift: true
+parts:
+  - text: |-
+      Żegnamy gasnący dzień
+      I mgły co nad wodą
+      I wiatr co w szuwarach zaplątał się tak
+      Jak mucha we włosach rozczochranych
+      I cień lipcowej nocy
+      Co błądzi gdzieś po dnie
+      Z parą pasiastych okoni
+    chords: |-
+      e H7 e
+      e H7 e E
+      a D G C
+      a H7
+      a D
+      G C
+      a H7 E
+    shift: false
+  - refren: 1
+  - text: |-
+      Już pora rozbijać namioty
+      I zbierać chrust na ognisko
+      Chleb kroić powszedni i z wiadrem po wodę
+      Iść do zagrody
+      Lecz jeszcze popatrzmy
+      Jezioro się złoci
+      Słońce czerwone tak nisko
+    chords: |-
+      e H7 e
+      e H7 e E
+      a D G C
+      a H7
+      a D
+      G C
+      a H7 E
+    shift: false
+  - refren: 1

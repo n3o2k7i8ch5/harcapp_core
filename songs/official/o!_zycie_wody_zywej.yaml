@@ -1,0 +1,102 @@
+id: o!_zycie_wody_zywej
+title: Życie (Wody żywej!)
+hid_titles: []
+text_authors:
+  - o. Tomasz Maniura
+composers:
+  - Adam "Szewc" Szewczyk
+performers:
+  - "3 dni 3 noce"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: G8x_rnNU6RQ
+add_pers:
+  - person:
+      name: Pvnk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zwamiciul@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kostek.bula@gmail.com
+  contribution_date: "2025-09-28T19:27:52.669"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#PiosenkiŚrodowisk"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Wody żywej daj nam Panie
+    Niech popłynie strumieniami
+    Tu i teraz niech się stanie życia cud
+    W uwielbieniu wznieśmy dłonie
+    Chwała Twoja ponad nami
+    Tu i teraz niech zapłonie ogień Twój
+  chords: |-
+    G
+    e
+    C G
+    G
+    e
+    C C7 G D
+  shift: true
+parts:
+  - text: |-
+      Z pustyni życia
+      Z tego biegu za wielkim złudzeniem
+
+      Z duchowej pustki co zabija
+      W nas nieba pragnienie
+      Bez wiary w to
+      Że na tej wojnie można ocalić siebie
+
+      Spragnieni wody żywej
+      Dziś przychodzimy do Ciebie
+      Czy wy wiecie
+      Czy wierzycie śmierć przegrała
+      Wojnę z życiem !!!
+    chords: |-
+      e
+      C G
+      h
+      e C
+      G D
+      e
+      C G
+      h7
+      e
+      C G
+      a7
+      b7
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Z tej wirtualnej sieci
+      W której pomału giniemy
+
+      Samotni w wielkim tłumie
+      Gdzie mamy iść nie wiemy
+      Bez wiary w to
+      Że świętość jest dzisiaj jeszcze możliwa
+
+      Spragnieni wody żywej
+      Co z Twego Serca wypływa
+    chords: |-
+      e
+      C G
+      h
+      e C
+      G D
+      e
+      C G
+      h7
+      e
+      C G
+    shift: false
+  - refren: 1

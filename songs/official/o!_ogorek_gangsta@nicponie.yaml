@@ -1,0 +1,106 @@
+id: o!_ogorek_gangsta@nicponie
+title: Ogórek Gangsta
+hid_titles: []
+text_authors:
+  - Dorota Gellner
+composers:
+  - Coolio
+performers:
+  - Nicponie
+release_date: "2023-05-21T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: lsbiZu54Sz8
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: emilia.witkowska@zhp.net.pl
+  contribution_date: "2026-01-15T10:41:34.300"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#DlaDzieci"
+  - "#Humorystyczne"
+  - "#Popularne"
+  - "#Przeróbki"
+refren:
+  text: |-
+    Ogórek, ogórek, ogórek
+    Zielony ma garniturek
+    I czapkę i sandały
+    Zielony, zielony jest cały
+
+    Ogórek, ogórek, ogórek
+    Zielony ma garniturek
+    I czapkę i sandały
+    Zielony, zielony jest cały
+  chords: |-
+    gis f
+    G c
+    gis f
+    G c
+
+    gis f
+    G c
+    gis f
+    G c
+  shift: true
+parts:
+  - text: |-
+      Wesoło jesienią w ogródku na grządce
+      Tu ruda marchewka, tam strączek
+      Tu dynia jak słońce, tam główka sałaty
+      A w kącie ogórek wąsaty
+    chords: |-
+      gis f
+      G c
+      gis f
+      G c
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasami jesienią w ogródku na grządce
+      Deszczowa pogoda przychodzi
+      Parasol ma w ręku, konewkę ma z chmurki
+      I deszczem podlewa ogórki
+    chords: |-
+      gis f
+      G c
+      gis f
+      G c
+    shift: false
+  - refren: 1
+  - text: |-
+      Ogórek, Ogórek, tak na mnie wołają
+      Buraki z mego miasta, pewnie oni rację mają
+      Bo Ogórek Ogórek to właśnie ja
+      A ty jesteś pomidor nanana
+    chords: |-
+      gis f
+      G c
+      gis f
+      G c
+    shift: false
+  - text: |-
+      Po co nasze swary głupie
+      Wnet i tak zginiemy w zupie
+      Po co nasze swary głupie
+      Wnet i tak zginiemy w zupie
+      Po co nasze swary głupie
+      Wnet i tak zginiemy w zupie
+    chords: |-
+      gis f
+      G c
+      gis f
+      G c
+      gis f
+      G c
+    shift: false
+  - refren: 1

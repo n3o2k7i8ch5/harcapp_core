@@ -1,0 +1,65 @@
+id: o!_gory_moje_w_nieskonczonosc_zaklete@mysli_rozczochrane_wiatrem_zapisane
+title: Góry moje w nieskończoność zaklęte
+hid_titles: []
+text_authors:
+  - Myśli rozczochrane wiatrem zapisane
+composers:
+  - Myśli rozczochrane wiatrem zapisane
+performers:
+  - Myśli rozczochrane wiatrem zapisane
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MEds_nR5VGk
+add_pers:
+  - person:
+      name: Jan Kraszewski
+      rankHarc: ZhpHOc
+      rankInstr: null
+      druzyna: "50 TDSH \"Impeesa\""
+      srodowisko:
+        hufiecSlug: torun
+      comment: null
+    email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-06-28T15:19:01.032"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Góry moje w nieskończoność zaklęte
+      Góry moje w nieskończoność zaklęte
+      Góry moje w nieskończoność zaklęte
+      Obejmijcie mnie swym ramieniem
+      Obejmijcie mnie swym spojrzeniem
+      Nim duszę mą złożę u waszych stóp
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C d
+    shift: false
+  - text: |-
+      W leśnej głuszy spotkałam milczenie
+      W leśnej głuszy spotkałam milczenie
+      W leśnej głuszy spotkałam milczenie
+      Dotknij mnie bezkresną ciszą
+      Dotknij mnie nim usłyszą
+      Który wiatr zapisał imię me
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C d
+    shift: false

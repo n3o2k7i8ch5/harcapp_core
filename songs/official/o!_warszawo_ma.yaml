@@ -1,0 +1,94 @@
+id: o!_warszawo_ma
+title: Warszawo ma
+hid_titles: []
+text_authors:
+  - Andrzej Włast (Gustaw Baumritter)
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vNLzQxZdaKs
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Przez mur przekradam się
+    I biegnę tu jak zgoniony pies
+    Choć tropi mnie pan władza
+    Żandarm, gestapo i SS
+  chords: |-
+    f b7 Gis
+    b7 Gis b7 f
+    f b7 Gis
+    b7 Gis b7 f
+  shift: true
+parts:
+  - text: |-
+      Warszawo ma
+      O, Warszawo ma
+      Wciąż płaczę, gdy Ciebie zobaczę
+      Warszawo
+      Warszawo ma
+    chords: |-
+      f
+      b7 f
+      b7 Gis
+      b
+      f
+    shift: false
+  - text: |-
+      Tam w getcie głód
+      I nędza, i chłód
+      I gorsza od głodu, od chłodu
+      Tęsknota
+      Warszawo ma
+    chords: |-
+      f
+      b7 f
+      b7 Gis
+      b
+      f
+    shift: false
+  - refren: 1
+  - text: |-
+      Warszawo ma
+      Patrz, w oku mym łza
+      Bo nie wiem, czy jeszcze zobaczę Cię
+      Jutro
+      Warszawo ma
+    chords: |-
+      f
+      b7 f
+      b7 Gis
+      b
+      f
+    shift: false
+  - refren: 1
+  - text: |-
+      Warszawo ma
+      Patrz, w oku mym łza
+      Bo nie wiem, czy jeszcze zobaczę Cię
+      Jutro
+      Warszawo ma
+    chords: |-
+      f
+      b7 f
+      b7 Gis
+      b
+      f
+    shift: false

@@ -1,0 +1,145 @@
+id: o!_grille
+title: Grille
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Czołówka piekła
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: idx3orZUuKk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      	Baba, baba, mama, tata, dziadzia
+      	Dziadzia, baba, mama, tata, ja
+      	Baba, baba, mama, tata, ciocia
+      	Ula
+
+      	Baba, baba, mama, tata, dziadzia
+      	Dziadzia, baba, mama, tata, ja
+      	Baba, baba, mama, tata, ciocia
+      	I pies Max
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      Siedzimy razem ogarnięci dymem z grilla
+      Cała rodzina, wszyscy tak jak w transie
+      Kiełbaski z Lidla się kołyszą
+      Nade mną chmury wiszą
+      Wszystko jest takie łatwe i paradoksalne
+    chords: |-
+      a F
+      C G
+      a F
+      C
+      G
+    shift: false
+  - text: |-
+      	Z baba, baba, mama, tata, dziadzia
+      	Z dziadzia, baba, mama, tata, ja
+      	Z baba, baba, mama, tata, ciocia
+      	I pies Max
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      Zadowolony te kiełbaski niosę w rzędzie
+      Ciągle się uśmiecham, wiem z musztardą dobra będzie
+      Wbijam w nią widelec, tłuszczem pryska mi w prezencie
+      Buduję swoją dietę na wędliny fundamencie
+
+      Te grille są z nami
+      I nikt nie zabierze ich dopóki my
+      Będziemy tu grillowali
+      Z radością obracać nasze kiełbasy
+      Bo te grille są z nami
+      I nikt nie zabierze ich nikt
+      Nie zabierze ich
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      G
+    shift: false
+  - text: |-
+      Bo te grille są z nami
+      I nikt nie zabierze ich dopóki my
+      Będziemy tu grillowali
+      Z radością obracać nasze kiełbasy
+      Bo te grille są z nami
+      I nikt nie zabierze ich nikt
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      Siedzimy razem ogarnięci smutną ciszą
+      Jak miotły pod myszą, czy odwrotnie nie wiem
+      Pies Max pod kołdrą już położon (dlaczego) bo wygłodzon
+      Nic nie jest takie łatwe i paradoksalne
+
+      Grilli nie ma z nami
+      I nikt nie zabierze ich Bednarkowi
+      Będziemy więc spożywali
+      Z radością kiełbasy w innej postaci
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      	Biała, biała, bia-bia-biała z wody
+      	Biała, biała, bia-bia-biała raz
+      	Biała, biała, bia-bia-biała z wody
+      	Raz o mniam
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false

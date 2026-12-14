@@ -1,0 +1,91 @@
+id: o!_zlota_jerozolima
+title: Złota Jerozolima
+hid_titles: []
+text_authors:
+  - Leszek Aleksander Moczulski
+composers:
+  - Jacek Zieliński
+performers:
+  - Skaldowie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Phz4fZNjop4
+add_pers:
+  - person:
+      name: Paula Pala ZHP Hufiec Ziemi Wadowickiej
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: paulinapala2000@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: paulinapala2000@gmail.com
+  contribution_date: "2025-12-23T23:36:12.167"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+refren:
+  text: |-
+    Do szopy, do szopy wszyscy
+    Kto ogrzać pragnie ręce
+    Z darami, z darami, z darami
+    By odtajało serce
+    Do szopy, do szopy wszyscy
+    Kto ogrzać pragnie ręce
+    Z darami, z darami, z darami
+    By odtajało serce
+  chords: |-
+    a G a
+    F D E7
+    d G7 a
+    F e a
+    a G a
+    F D E7
+    d G7 a
+    F e a
+  shift: true
+parts:
+  - text: |-
+      Zawieja i beznadzieja
+      Złota Jerozolima
+      A w biednym Betlejem Pani
+      Syneczka w grocie powiła
+      Zima się ludzi trzyma
+      Złote denary wszędzie
+      Bieda straszna w Betlejem
+      Tam tylko Pan przybędzie!
+    chords: |-
+      a G a
+      C D E7
+      F C d a
+      d e a
+      a G a
+      C D E7
+      F C d a
+      d e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie do złota i mirry
+      Nie do różanych pachnideł
+      Ale do szopy w zawieję
+      Tej nocy Pan do nas przybył
+      Nie do wieży z księgami
+      Gdzie mędrcy świata najwięksi
+      Ale do szopy w zawieję
+      Gdzie pastuszkowie są pierwsi
+    chords: |-
+      a G a
+      C D E7
+      F C d a
+      d e a
+      a G a
+      C D E7
+      F C d a
+      d e a
+    shift: false
+  - refren: 2

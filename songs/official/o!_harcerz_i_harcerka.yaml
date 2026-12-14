@@ -1,0 +1,107 @@
+id: o!_harcerz_i_harcerka
+title: Harcerz i Harcerka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: AltgekZAQOs
+add_pers:
+  - person:
+      name: Szymon Dropek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon111drop@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Czerwona róża, biały kwiat
+      Czerwona róża, biały kwiat
+      Wędruj, harcerko, harcerko, wędruj
+      Wędruj, harcerko, ze mną w świat
+    chords: |-
+      a E a
+      C E a
+      C E a
+      E E7 a
+    shift: false
+  - text: |-
+      A jakże ja mam wędrować
+      A jakże ja mam wędrować
+      Będą się ludzie, ludzie się będą
+      Będą się ludzie dziwować
+    chords: |-
+      a E a
+      C E a
+      C E a
+      E E7 a
+    shift: false
+  - text: |-
+      A niech się ludzie dziwują
+      A niech się ludzie dziwują
+      Harcerz z harcerką, z harcerką harcerz
+      Harcerz z harcerką wędrują
+    chords: |-
+      a E a
+      C E a
+      C E a
+      E E7 a
+    shift: false
+  - text: |-
+      Zawędrowali w ciemny las
+      Zawędrowali w ciemny las
+      Tutaj harcerko, harcerko tutaj
+      Tutaj harcerko, obóz nasz
+    chords: |-
+      a E a
+      C E a
+      C E a
+      E E7 a
+    shift: false
+  - text: |-
+      A kto nas tutaj obudzi
+      A kto nas tutaj obudzi
+      Kiedy daleko, daleko kiedy
+      Kiedy daleko od ludzi
+    chords: |-
+      a E a
+      C E a
+      C E a
+      E E7 a
+    shift: false
+  - text: |-
+      Obudzi nas tu ptaszyna
+      Obudzi nas tu ptaszyna
+      Kiedy wybije, wybije kiedy
+      Kiedy wybije godzina
+    chords: |-
+      a E a
+      C E a
+      C E a
+      E E7 a
+    shift: false
+  - text: |-
+      Godzina bije raz, dwa, trzy, tarara
+      Godzina biją raz dwa trzy
+      Wstawaj harcerko harcerko wstawaj
+      Wstawaj harcerko do pracy
+    chords: ""
+    shift: false
+  - text: |-
+      Harcerka wstawać nie chciała
+      Harcerka wstawać nie chciała
+      Ale rozkazów rozkazów ale
+      Ale rozkazów słuchała
+    chords: |-
+      a E a
+      C E a
+      C E a
+      E E7 a
+    shift: false

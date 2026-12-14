@@ -1,0 +1,126 @@
+id: o!_warta
+title: Warta
+hid_titles: []
+text_authors:
+  - dh. Zuzanna Jankowska
+composers:
+  - dh. Zuzanna Jankowska
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Zuzanna Jankowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: niebieskizozolek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Daj mi się pożegnać z moją dziewczyną
+    Śpi zaraz w namiocie obok
+    Chcę ją pocałować ten ostatni raz
+    Zanim odejdę stąd
+    Daj mi się pożegnać z moją dziewczyną
+    To jedyne czego pragnę
+    Spojrzeć w jej oczy, powiedzieć że ją kocham
+    Po tym weź mnie na wieczną wartę
+  chords: |-
+    e C
+    G D
+    e C
+    G D
+    e C
+    G D
+    e C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Dobijała trzecia nad ranem
+      Noc gęsta jak krew
+      Spruchniałe ściany starej wartowni
+      Chyba pamiętają wojnę
+      Do pewnego harcerza, który pełnił tam służbę
+      Dosiadła się śmierć
+      Chciała pogadać zanim go stamtąd zabierze
+      A on odrzekł spokojnie
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Śmierć pozwoliła, mógł się pożegnać
+      On ucieszył się jak nikt
+      Latarkę chwycił, mundur powrawił
+      I do jej namiotu ruszył
+      Obudził ją cicho, w oczach miał łzy
+      Wiedział że to raz ostatni
+      Kiedy spojrzał jej w oczy i usta pocałował
+      Poczuł to sercem i duszą
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Już był spełniony, już mógł umierać
+      Bo z ukochaną się pożegnał
+      Wrócił do wartowni, czekał na rozwój zdarzeń
+      Już się nie bał ani trochę
+      Zamknął swe oczy już na wieki
+      Serce zabiło mu po raz ostatni
+      Ostatnim tchem w płucach wykrztusił cicho
+      Że ją bardzo kocha
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - text: |-
+      Śmierć dała mu się pożegnać z jego dziewczyną
+      Ona poszła znów spać nieświadoma
+      Że ją pocałował ostatni raz
+      A teraz już nie ma go
+      Śmierć dała mu się pożegnać z jego dziewczyną
+      To jedyne czego pragnął
+      Teraz broni obozu z nieba nad Bieszczadami
+      Cieszy się swoją wieczną wartą
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false

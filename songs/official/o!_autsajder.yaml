@@ -1,0 +1,85 @@
+id: o!_autsajder
+title: Autsajder
+hid_titles: []
+text_authors:
+  - Ryszard Riedel
+composers: []
+performers:
+  - Dżem
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7ZTknQzY7qc"
+add_pers:
+  - person:
+      name: Wojciech Wolnik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Ale jedno wiem po latach
+    Prawdę musisz znać i ty
+    Zawsze warto być człowiekiem!
+    Chodź tak łatwo zejść na psy
+  chords: |-
+    F
+    F
+    D
+    G G7
+  shift: true
+parts:
+  - text: |-
+      Chociaż puste nam kieszenie
+      No i wódy czasem brak
+      Ja już nigdy się nie zmienię
+      Zawsze będę żył już tak
+
+      Nie słuchałem nigdy ojca
+      Choć przestrzegał zgnoją cię!
+      Z naiwności w oczach chłopca
+      Dziś już wielu śmieje się
+    chords: |-
+      C C5 C4
+      C C5 C4
+      G G7
+      C C5 C4
+
+      C C5 C4
+      C C5 C4
+      G G7
+      C C5 C4
+    shift: false
+  - refren: 1
+  - text: |-
+      Kumpel zdradził mnie nie jeden
+      I nie jeden przegnał lecz
+      Nie szukałem zemsty w niebie
+      Każdy robi to co chce
+
+      Ta dziewczyna którą miałem
+      Chciała w życiu tylko mnie
+      Teraz z innym jest na stałe
+      Każdy kocha tak jak chce
+    chords: |-
+      C C5 C4
+      C C5 C4
+      G G7
+      C C5 C4
+
+      C C5 C4
+      C C5 C4
+      G G7
+      C C5 C4
+    shift: false
+  - refren: 1

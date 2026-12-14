@@ -1,0 +1,67 @@
+id: o!_harcerska_dola_radosna
+title: Harcerska Dola (radosna)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: POjhuVMKj_s
+add_pers:
+  - person:
+      name: Ola Galij
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleksandra.galij@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Radosna, radosna, radosna tak radosna
+    Radosna, radosna, radosna tak radosna
+  chords: |-
+    D h G A
+    D h G A
+  shift: true
+parts:
+  - text: |-
+      Z miejsca na miejsce z wiatrem wtór ( oooooo)
+      Z lasu do lasu z pól do pól ( oooooo)
+      Wszędzie nas pędzi wszędzie gna ( aaaaa)
+      Harcerska dola radosna, tak radosna
+    chords: |-
+      D h G A
+      D h G A
+      D h G A
+      D h G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nam trud nie straszny ani znój (oooo)
+      Bo myśmy złu wydali bój ( ooooo)
+      I z nim do walki wciąż nas gna ( aaaa)
+      Harcerska dola radosna, tak radosna
+    chords: |-
+      D h G A
+      D h G A
+      D h G A
+      D h G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nasza pogoda jasny wzrok ( oooo)
+      Niechaj rozjaśnia ludziom mrok ( oooo)
+      Niechaj i innym szczęście da ( aaaa)
+      Harcerska Dola radosna, tak radosna
+    chords: |-
+      D h G A
+      D h G A
+      D h G A
+      D h G A
+    shift: false

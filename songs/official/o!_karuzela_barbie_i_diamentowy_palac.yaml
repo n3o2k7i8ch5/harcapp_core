@@ -1,0 +1,72 @@
+id: o!_karuzela_barbie_i_diamentowy_palac
+title: Karuzela
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Ola Galij
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleksandra.galij@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+refren:
+  text: |-
+    Ty mnie pilnujesz, ja czuje
+    Gdy stawiam nowy krok twój wiedzie mnie wzrok
+    Tak blisko, wiesz wszystko
+    Przy tobie się nic nie zakończy źle
+    A tego nie zniszczy ( 3 razy) nic
+    Mam Ciebie, Ty za to masz mnie
+  chords: |-
+    F C a G
+    F C a G
+    F C a G
+    F C a G
+    F C a G
+    F C a G
+  shift: true
+parts:
+  - text: |-
+      Kręć się szybciej karuzelo, którą życiem zwą
+      Ja trzymam Cie mocno, by nie wypasc
+      Zaciśnietą dłonią swą
+      Choć droga ta, wije się wciaż
+      To wiem że sama nie jestem nie
+      Bo Ciebie mam, Ty nie opuścisz nigdy mnie
+    chords: |-
+      F C a G
+      F C a
+      G
+      F C
+      a G
+      F C a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie przez przypadek, los rozdzielił kiedyś nas
+      A teraz czuje, że w mym sercu mogę znowu
+      Nieść Twój blask
+      Bo dałaś mi, co chciałam mieć
+      I niech najdłużej będzie już tak
+      Sprawiłaś to, że znów poznałam siły smak
+    chords: |-
+      F C a G
+      F C a
+      G
+      F C
+      a G
+      F C a G
+    shift: false
+  - refren: 1

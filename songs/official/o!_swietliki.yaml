@@ -1,0 +1,102 @@
+id: o!_swietliki
+title: Świetliki
+hid_titles: []
+text_authors:
+  - Zuzanna Szyszka
+composers:
+  - Amelia Springman
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Zuzanna Szyszka
+      rankHarc: ZhpOchotniczka
+      rankInstr: null
+      druzyna: "4ŁDH Niewidzialna Ręka"
+      srodowisko:
+        hufiecSlug: paluki
+      comment: null
+    email_ref: zuziaszyszka8@icloud.com
+    user_key_ref: null
+contributor_data:
+  email: zuziaszyszka8@icloud.com
+  contribution_date: "2026-09-19T11:31:49.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Świetliki nad nami lśnią
+    Niczym gwiazdy na niebie
+    Wśród koron drzew latają
+    Ciemny las nam oświetlają
+    Prowadząc nas przez cały czas
+    W ciemną noc i ciemny las
+    Bo na końcu czeka nas
+    Ognia ciepły blask
+  chords: |-
+    G
+    D
+    e
+    C
+    G
+    D
+    e
+    C
+  shift: true
+parts:
+  - text: |-
+      Gdy na wyprawę wyruszaymy
+      Zostawimy wszystkie troski
+      I karzdą trugną sprawę
+      Bo z drużyną mą harcerską
+      Myśli idą drogą leśną
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy przy ognisku zasiądziemy
+      Wszyscy razem tu będziemy
+      Pod gwiazdami i księżycem
+      Na gitarze grać będziemy
+      Śpiewem ciemność rozwiejemy
+      Lecz nie na długo tu zostaniemy
+      Bo przygoda wzywa nas
+      W głębię lasu cały czas
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy do celu dojdziemy
+      Przez cały las przejdziemy
+      Przyjdzie już porzegnań czas
+      A w naszych sercach blask
+      Błyszczy niczym świetlik nasz
+      Bo już pożegnań nadszedł czas
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+    shift: false

@@ -1,0 +1,89 @@
+id: o!_jeszcze_jeden_mazur_dzisiaj
+title: Jeszcze jeden mazur dzisiaj
+hid_titles:
+  - Ostatni mazur
+text_authors:
+  - Ludwik Ksawery Pomian-Łubieński
+composers: []
+performers: []
+release_date: "1863-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "4aD_4edaxBs"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+parts:
+  - text: |-
+      Jeszcze jeden mazur dzisiaj
+      Choć poranek świta
+      Czy pozwoli panna Krysia
+      Młody ułan pyta
+      I tak długo błaga, prosi
+      Boć to w polskiej ziemi
+      W pierwszą parę ją unosi
+      A sto par za niemi
+      W pierwszą parę ją unosi
+      A sto par za niemi
+    chords: |-
+      d
+      A7 d
+      d
+      A7 d
+      C F
+      C7 F
+      d
+      A7 d
+      d
+      A7 d
+    shift: false
+  - text: |-
+      On jej czule szepcze w uszko
+      Ostrogami dzwoni
+      W pannie tłucze się serduszko
+      I liczko się płoni
+      Cyt, serduszko, nie płoń liczka
+      Bo ułan niestały
+      O pół mili wre potyczka
+      Słychać pierwsze strzały
+      O pół mili wre potyczka
+      Słychać pierwsze strzały
+    chords: |-
+      d
+      A7 d
+      d
+      A7 d
+      C F
+      C7 F
+      d
+      A7 d
+      d
+      A7 d
+    shift: false
+  - text: |-
+      Słychać strzały, głos pobudki
+      Dalej na koń, hura!
+      Lube dziewczę porzuć smutki
+      Zatańczym mazura
+      Jeszcze jeden krąg dokoła
+      Jeden uścisk bratni
+      Trąbka budzi, na koń woła
+      Mazur to ostatni!
+      Trąbka budzi, na koń woła
+      Mazur to ostatni!
+    chords: |-
+      d
+      A7 d
+      d
+      A7 d
+      C F
+      C7 F
+      d
+      A7 d
+      d
+      A7 d
+    shift: false

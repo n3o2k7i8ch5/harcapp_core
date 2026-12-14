@@ -1,0 +1,74 @@
+id: o!_pojde_boso
+title: Pójdę boso
+hid_titles: []
+text_authors:
+  - Bartłomiej Kudasik, Sebastian Karpiel-Bułecka
+composers: []
+performers:
+  - Zakopower
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: csSefjNCXn0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    I dopiero gdy zawoła Bóg
+    To pożegnam wszystkie te rzeczy i znów
+    Pójdę boso
+    Pójdę boso
+    Pójdę boso
+    Pójdę boso
+  chords: |-
+    C h
+    C h
+    a
+    a7
+    D
+    D
+  shift: true
+parts:
+  - text: |-
+      Nieużyty frak, dziurawy płaszcz, znoszony but
+      Zapomniany szal zaszył się w kąt niemodny już
+      Każda rzecz o czymś śni odstawiona
+      Jeszcze chce modna być zanim cicho skona
+    chords: |-
+      e C
+      e C
+      D C
+      D C H
+    shift: false
+  - refren: 1
+  - text: |-
+      Zagubiony gdzieś parasol, z nim czekam na deszcz
+      Zegar nie wie jak bez moich rąk ma życie wieść
+      W wielki stos piętrzą się odłożone
+      Każda chce żeby ją wziąć na druga stronę
+    chords: |-
+      e C
+      e C
+      D C
+      D C H
+    shift: false
+  - refren: 1
+  - text: |-
+      Zamkną za mną drzwi (pójdę boso)
+      Nie zabiorę nic (pójdę boso)
+    chords: |-
+      e D G a
+      e D G a
+    shift: false
+  - refren: 1

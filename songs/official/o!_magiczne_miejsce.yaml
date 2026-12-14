@@ -1,0 +1,75 @@
+id: o!_magiczne_miejsce
+title: Magiczne miejsce
+hid_titles: []
+text_authors:
+  - Marek Majewski
+composers:
+  - Marek Majewski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JitEZdvs0aQ
+add_pers:
+  - person:
+      name: Asia Pietrulewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: joanna.pietrulewicz@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Spokojne"
+refren:
+  text: |-
+    Bo w teatrze, w teatrze, w teatrze
+    Czarodziejskie jest to, na co patrzę
+    Gdy się tylko podnosi kurtyna
+    To od razu czar działać zaczyna
+  chords: |-
+    C D G
+    C D G
+    C D e
+    A7 D
+  shift: true
+parts:
+  - text: |-
+      Teatr to jest widownia i scena
+      Niby nic magicznego w tym nie ma
+      Aż do chwili gdy nagle na scenie
+      Dziwne zacznie się dziać przedstawienie
+    chords: |-
+      G D
+      D7 G
+      E a
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Każda bajka się staje prawdziwa
+      Gaśnie światło i scena ożywa
+      Wszystko może się zdarzyć na scenie
+      Działa czar, póki trwa przedstawienie
+    chords: |-
+      G D
+      D7 G
+      E a
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Teatr gra, każdy ma, czego szuka
+      A to wszystko nazywa się sztuka
+      Gdy dorosnę, to może tu wrócę
+      Żeby zagrać na scenie w tej sztuce
+    chords: |-
+      G D
+      D7 G
+      E a
+      A D
+    shift: false
+  - refren: 1

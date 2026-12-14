@@ -1,0 +1,92 @@
+id: o!_co_w_duszach_gra
+title: Co w duszach gra
+hid_titles: []
+text_authors:
+  - pwd. Agnieszka Piekarska
+  - dh. Kacper Kwinta
+composers:
+  - dh Kinga Boruta
+  - dh Kacper Kwinta
+performers: []
+release_date: "2025-07-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-7M4ieZa7og"
+add_pers:
+  - person:
+      name: pwd. Agnieszka Piekarska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: agapiekarskaa@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Dziś zaśpiewaj co w duszy gra
+    Oddaj w tym swój trud
+    Głos twój niech nad Bieszczady gna
+    Niosąc się w czasie twych prób
+  chords: |-
+    a G d F
+    a G d
+    a G d F
+    a G d
+  shift: true
+parts:
+  - text: |-
+      Kiedy wyruszasz sam w daleką podróż
+      Z pełnym plecakiem nieznajomych dróg
+      Gdy w sercu ci świeci ideałów stróż
+      Przypomnij sobie i pozbądź się trwóg
+    chords: |-
+      a G d F
+      a G d F
+      a G d F
+      a G d G d
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy pod nogami nie brak ci kłód
+      I twoje życie pod górę wciąż mknie
+      Ręce przyjaciół przy sobie miej
+      Głowa do góry, niech niesie się śpiew
+    chords: |-
+      a G d F
+      a G d F
+      a G d F
+      a G d G d
+    shift: false
+  - refren: 1
+  - text: |-
+      Z serca Miechowa wyruszył twój krok
+      W świetle ogniska jest znajomy blask
+      Choćbyś przemierzał już tysięczny stok
+      Wciąż niesiesz ze sobą rodzinny brzask
+    chords: |-
+      a G d F
+      a G d F
+      a G d F
+      a G d G d
+    shift: false
+  - refren: 1
+  - text: |-
+      Wspomnienia zostaną na zawsze już
+      Przeminą te lata młodości Twej
+      W sercu na zawsze harcerska moc
+      Trwajmy w tym teraz więc do przodu hej!
+    chords: |-
+      a G d F
+      a G d F
+      a G d F
+      a G d G d
+    shift: false
+  - refren: 2

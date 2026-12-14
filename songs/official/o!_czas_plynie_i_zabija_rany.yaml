@@ -1,0 +1,110 @@
+id: o!_czas_plynie_i_zabija_rany
+title: Czas płynie i zabija rany
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rjFAJV288g0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Posłuchaj, porzucony przez nią
+      Nieznany mój przyjacielu
+      W rozpaczy swojej
+      Nie wychodź na balkon nie wychodź
+      Do bruku z góry
+      Nie przychodź, nie przychodź, nie przychodź
+      Na smugę cienia nie wbiegaj
+      Zaczekaj, trochę zaczekaj
+    chords: |-
+      e G
+      D D7
+      C
+      G D D7
+      C
+      G D D7
+      e G
+      C G D G
+    shift: false
+  - text: |-
+      Posłuchaj, porzucona przezeń
+      Nieznana mi przyjaciółko
+      W rozpaczy swojej nie wychodź na balkon
+      Nie wychodź
+      Do bruku z góry
+      Nie przychodź, nie przychodź, nie przychodź
+      Na smugę cienia nie wbiegaj
+      Zaczekaj, trochę zaczekaj
+    chords: |-
+      e G
+      D D7
+      C
+      G D D7
+      C
+      G D D7
+      e G
+      C G D G
+    shift: false
+  - text: |-
+      	Przysięgam wam, że płynie czas
+      	Że płynie czas i zabija rany
+      	Przysięgam wam, przysięgam wam
+      	Przysięgam wam, że płynie czas
+      	Że zabija rany, przysięgam wam
+
+      	Tylko dajcie mu czas
+      	Dajcie czasowi czas
+      	Zwólcie czarnym potoczyć się chmurom
+      	Po was, przez was i między ustami
+      	I oto dzień przychodzi, nowy dzień
+      	One już daleko, daleko za górami
+      	Tylko dajcie mu czas
+      	Dajcie czasowi czas
+    chords: |-
+      e G
+      C G
+      e D
+      e G
+      C G D
+
+      e
+      D e
+      C G D
+      C G
+      C G D
+      C G D
+      e
+      D e
+    shift: false
+  - text: |-
+      Bo bardzo, bardzo
+      Bardzo szkoda
+      Byłoby nas
+
+      Tylko dajcie mu czas
+    chords: |-
+      C
+      G
+      D
+
+      e
+    shift: false

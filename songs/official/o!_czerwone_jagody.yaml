@@ -1,0 +1,72 @@
+id: o!_czerwone_jagody
+title: Czerwone Jagody
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Guzowianki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MZ7lmNOiNSM
+add_pers:
+  - person:
+      name: pion. Marlena Bania
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marlena.bania6474@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ludowe"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Urodo, urodo, żebym ja cię miała
+    Dostałabym chłopca, jakiego bym chciała
+    Urodo, urodo, żebym ja cię miała
+    Dostałabym chłopca, jakiego bym chciała
+  chords: |-
+    g
+    d
+    A
+    d
+  shift: true
+parts:
+  - text: |-
+      Czerwone jagody wpadają do wody
+      Powiadają ludzie, że nie mam urody
+    chords: |-
+      d A
+      d A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Raz mi matuś rzekła, córuś moja droga
+      Przecież masz majątek, po co ci uroda?
+    chords: |-
+      d A
+      d A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć urody nie mam, ale serce czyste
+      Za pana nie pójdę, byle kogo nie chcę
+    chords: |-
+      d A
+      d A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Stworzył Pan Bóg raka, żeby tyłem chodził
+      Stworzył i chłopaka, żeby Panny zwodził
+    chords: |-
+      d A
+      d A d
+    shift: false
+  - refren: 2

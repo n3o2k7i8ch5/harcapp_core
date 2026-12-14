@@ -1,0 +1,90 @@
+id: o!_za_strumieniem@7_sh_ruczaj
+title: Za Strumieniem
+hid_titles: []
+text_authors:
+  - Michał Rzeźnikiewicz
+composers:
+  - "7 SH „Ruczaj”"
+performers:
+  - "7 SH „Ruczaj”"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Michał Rzeźnikiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rzeznikiewiczmichal@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Spokojne"
+  - "#Żywe"
+refren:
+  text: |-
+    Hej, przygodo, wołasz nas!
+    Las i rzeka, słońca blask
+    Zawsze razem, jeden szlak
+    Braterstwo trwa, jak silny silny wiatr
+  chords: |-
+    G C D E
+    G C D E
+    G C D E
+    G C D E
+  shift: true
+parts:
+  - text: |-
+      Gdy słońce budzi nowy dzień
+      W plecaku marzeń mamy sto
+      Przed nami ścieżka, las i cień
+      W sercach ognisko płonie wciąż
+      Razem idziemy w dal, bez trosk
+      Bo harcerski prowadzi nas los
+    chords: |-
+      G C D e
+      G C D e
+      G C D e
+      G C D e
+      G C D e
+      G C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Pod niebem pełnym jasnych gwiazd
+      Ognisko płonie ciepłem słów
+      Tu każdy przyjaciela ma
+      Tu wierność trwa wśród setek prób
+      Zaufaj sercu, zrób ten krok
+      Harcerzem jesteś to twój dom
+    chords: |-
+      G C D e
+      G C D e
+      G C D e
+      G C D e
+      G C D e
+      G C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy przyjdzie w życiu trudny czas
+      Gdy świat się zmienia wokół nas
+      My wciąż idziemy, w sercach blask
+      Przyjaźń nie gaśnie będzie trwać
+      Razem na zawsze, jeden cel
+      Harcerski ogień w duszy lśni
+    chords: |-
+      G C D e
+      G C D e
+      G C D e
+      G C D e
+      G C D e
+      G C D e
+    shift: false
+  - refren: 1

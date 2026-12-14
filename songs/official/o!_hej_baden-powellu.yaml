@@ -1,0 +1,77 @@
+id: o!_hej_baden-powellu
+title: Hej Baden-Powellu
+hid_titles: []
+text_authors:
+  - Jacek Pacut z 1 Beskidzkiej Drużyny Starszoharcerskiej z Hufca Andrychów
+composers:
+  - Jacek Pacut z 1 Beskidzkiej Drużyny Starszoharcerskiej z Hufca Andrychów
+performers:
+  - Jacek Pacut z 1 Beskidzkiej Drużyny Starszoharcerskiej z Hufca Andrychów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Krzysztof Malikiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.malikiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Już nigdzie nie ma munduru skauta
+      Zjadły go miasta, zjadły go auta
+      Hej, hej, hej Baden-Powellu
+      Zjadły go miasta, zjadły go auta
+    chords: |-
+      d C d C
+      d C d C
+      F C d
+      C d C
+    shift: false
+  - text: |-
+      Od kuli zginął skautowy znaczek
+      Lecz nie na wojnie, trochę inaczej
+      Hej, hej, hej Baden-Powellu
+      W dwudziestym wieku, skautowy znaczek
+    chords: |-
+      d C d C
+      d C d C
+      F C d
+      C d C
+    shift: false
+  - text: |-
+      Gdzie się podziało szlachectwo białe
+      Splamił je człowiek i zniszczył całe
+      Hej, hej, hej Baden-Powellu
+      Splamił je człowiek i zniszczył całe
+    chords: |-
+      d C d C
+      d C d C
+      F C d
+      C d C
+    shift: false
+  - text: |-
+      Daj nam swe siły choćby i z nieba
+      Bo Twej pomocy tak nam potrzeba
+      Hej, hej, hej Baden Powellu
+      W dwudziestym wieku Ciebie nam trzeba
+    chords: |-
+      d C d C
+      d C d C
+      F C d
+      C d C
+    shift: false
+  - text: |-
+      Hej, hej, hej Baden Powellu
+      Ciebie nam trzeba
+    chords: |-
+      F C d
+      C d C
+    shift: false

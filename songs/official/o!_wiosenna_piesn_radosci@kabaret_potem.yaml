@@ -1,0 +1,104 @@
+id: o!_wiosenna_piesn_radosci@kabaret_potem
+title: Wiosenna Pieśń Radości
+hid_titles: []
+text_authors:
+  - PAKA
+composers:
+  - PAKA
+performers:
+  - Kabaret POTEM
+release_date: "2001-04-21T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: N17YbVsM5xU
+add_pers:
+  - person:
+      name: Zuzia Dziedzic
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: z_dziedzic@icloud.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Oo idzie wiosna
+    Oo dłuższe dnie
+    Oo kwiatki rosną
+    Oo głupie, nie?
+  chords: |-
+    D G C a
+    D G C a
+    D G C a
+    D G E7
+  shift: true
+parts:
+  - text: |-
+      Idzie sobie wiosna
+      Słychać świergot ptaka
+      Ładna to piosenka
+      Ale głupia taka
+
+      Już przyleciał bocian
+      I w kałuży dłubie
+      Mnie to nie przeszkadza
+      Dalej będzie głupiej
+    chords: |-
+      a
+      d
+      a
+      E
+
+      a
+      d
+      a
+      a
+    shift: true
+  - refren: 1
+  - text: |-
+      Rozmarzają rzeki, płynie kra do morza
+      Zwrotka nie najgorsza, tylko rymu nie ma
+      Budzi się przyroda, już wesoło wszędzie
+      Bać się nie ma czego, znowu refren będzie
+    chords: |-
+      a d
+      A E
+      A d
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Słońce raźniej świeci, dym się w polu snuje
+      Zupełnie bez sensu, ale się rymuje
+      Stokrotki na polach, już się cieszą dzieci
+      Bo dla nich jest wiosna dla nas refren trzeci
+    chords: |-
+      A d
+      A E
+      A d
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Rosną sobie kwiatki, w gniazdach są pisklęta
+      Przyroda jak zwrotka niedorozwinięta
+    chords: |-
+      a d
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiosna już po zimie, w myśl ludowych przysłów
+      Ja już nie mam zdrowia do tych idiotyzmów
+      Kończy się piosenka, śniegu nie ma prawie
+      Głosić głupie teksty nawet ja potrafię
+    chords: |-
+      a d
+      A E
+      A d
+      A E
+    shift: false
+  - refren: 1

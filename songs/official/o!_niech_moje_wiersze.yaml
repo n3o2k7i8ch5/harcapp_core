@@ -1,0 +1,63 @@
+id: o!_niech_moje_wiersze
+title: Niech moje wiersze
+hid_titles: []
+text_authors:
+  - J. Kurek
+composers: []
+performers:
+  - Zgórmysyny
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: v4TiL_eV-Ns
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Bo jeśli piąć się - to tylko szczytem
+    Jeśli szumieć - to wichrem halnym
+    Trwać niebem i granitem
+    A pić ze źródeł skalnych
+  chords: |-
+    a d
+    G C E
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Niech moje wiersze w Tatrach zostaną, niechaj tu krążą
+      Jak źródła nad otchłanią cieknąc mgłę czarną drążą
+    chords: |-
+      a d G C E
+      a d E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Będą tu stały murem granitu, słupem powietrza
+      Póki bić będzie w te skały odwieczna myśl człowiecza
+    chords: |-
+      a d G C E
+      a d E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Będą te wiersze nas drążyły kropelka po kropelce
+      I będzie dla nas biło kryształem ludzkie serce
+    chords: |-
+      a d G C E
+      a d E a
+    shift: false
+  - refren: 1

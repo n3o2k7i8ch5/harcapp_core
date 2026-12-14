@@ -1,0 +1,88 @@
+id: o!_naprawde_nie_dzieje_sie_nic
+title: Naprawdę nie dzieje się nic
+hid_titles: []
+text_authors:
+  - Michał Zabłocki
+composers: []
+performers:
+  - Grzegorz Turnau
+release_date: "1991-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "-qJkAosmEZM"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Zwieść cię może ciągnący ulicami tłum
+
+    Wódka w parku wypita albo zachód słońca
+    Lecz pamiętaj: naprawdę nie dzieje się nic
+    I nie stanie się nic - aż do końca
+  chords: |-
+    a G C G C
+    F C F
+    a G C F G
+    d a e g
+    g d e a
+  shift: true
+parts:
+  - text: |-
+      Czy zdanie okrągłe wypowiesz
+      Czy księgę mądrą napiszesz
+      Będziesz zawsze mieć w głowie
+      Tę samą pustkę i ciszę
+    chords: |-
+      a
+      g d
+      d a
+      g d D
+    shift: false
+  - text: |-
+      Słowo to zimny powiew
+      Nagłego wiatru w przestworze
+      Może orzeźwi cię, ale
+      Donikąd dojść nie pomoże
+    chords: |-
+      a
+      g d
+      d a
+      g d D
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy zdanie okrągłe wypowiesz
+      Czy księgę mądrą napiszesz
+      Będziesz zawsze mieć w głowie
+      Tę samą pustkę i ciszę
+    chords: |-
+      a
+      g d
+      d a
+      g d D
+    shift: false
+  - text: |-
+      Zaufaj tylko warg splotom
+      Bełkotom niezrozumiałym
+      Gestom w próżni zawisłym
+      Niedoskonałym
+    chords: |-
+      a
+      g d
+      d a
+      g d D
+    shift: false
+  - refren: 1

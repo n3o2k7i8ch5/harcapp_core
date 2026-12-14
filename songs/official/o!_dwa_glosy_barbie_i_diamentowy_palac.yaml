@@ -1,0 +1,76 @@
+id: o!_dwa_glosy_barbie_i_diamentowy_palac
+title: Dwa głosy
+hid_titles: []
+text_authors: []
+composers:
+  - Mattel Entertainment
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Gn1Ee16m0H4
+add_pers:
+  - person:
+      name: Maria Stacharska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maria.f.stacharska@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: maria.f.stacharska@gmail.com
+  contribution_date: "2026-03-09T23:34:27.862"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#DlaDzieci"
+  - "#Popularne"
+  - "#ZBajek"
+refren:
+  text: |-
+    Gdyby mi los dać coś chciał
+    Niech uśmiech Twój by mi dał
+    Gdziekolwiek chcesz iść
+    Przyjdę by przy Tobie żyć
+    Wyśnimy ten sen ty i ja
+    Piosenka jest jedna choć są głosy dwa
+    Oooo... Tak zawsze ma być
+  chords: |-
+    G D
+    G C
+    e
+    D C
+    G D
+    G C
+    e C G
+  shift: true
+parts:
+  - text: |-
+      Tak trudno znaleźć uwierz mi
+      Drugiego kogoś kto by taki był jak ty
+      Kto mówiłby w ten sposób, że
+      Świat by wydawał prostym się
+      I kto by się z mych żartów śmiał
+      Choćby je dobrze znał
+    chords: |-
+      C G
+      C e D
+      C G
+      e G
+      C G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć taki wielki świat
+      To zawsze znajdziesz mnie
+      Zawołaj imię me
+      Na pewno zjawię się
+    chords: |-
+      D
+      G
+      D
+      C G
+    shift: false
+  - refren: 1

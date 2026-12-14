@@ -1,0 +1,68 @@
+id: o!_gdy_szedlem_raz_od_warty
+title: Gdy szedłem raz od warty
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Be11pocVOrg
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Powstańcze"
+parts:
+  - text: |-
+      Gdy szedłem raz od warty
+      Sam jeden w ciemną noc
+      Stał o swą broń oparty
+      Wielkopolski harcerz, brat
+    chords: |-
+      G C G
+      D G
+      G C G
+      D G
+    shift: false
+  - text: |-
+      Ty młody skaucie, powiedz nam
+      Co ty tu robisz w nocy sam?
+      Ja stoję dla Ojczyzny mej
+      Ojczyzno moja żyj!
+    chords: |-
+      D G
+      D G
+      G C G
+      D G
+    shift: false
+  - text: |-
+      Co ty tu robisz w późny czas
+      Sam jeden w ciemną noc
+      Na niebie świecą gwiazdy
+      Promienista jest ich moc
+    chords: |-
+      G C G
+      D G
+      G C G
+      D G
+    shift: false
+  - text: |-
+      Gdy wspomnę o rodzinie mej
+      I o mej lubej, kochanej
+      Ja stoję dla Ojczyzny mej
+      Ojczyzno moja, żyj!
+    chords: |-
+      D G
+      D G
+      D C G
+      D G
+    shift: false

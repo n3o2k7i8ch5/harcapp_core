@@ -1,0 +1,93 @@
+id: o!_piosenka_weterana@wolosatki
+title: Piosenka weterana
+hid_titles: []
+text_authors:
+  - M. Souczek
+composers:
+  - R. Pomorski
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7qgOMvkwzF8"
+add_pers:
+  - person:
+      name: Kamil Organista
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: k.organista@onet.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Jeszcze plącze się w pamięci Czas powrotów
+    Jesień w górach i Bieszczadzki trakt
+    Jeszcze budzisz się ze słoną łezką w oku
+    I wyruszyć chcesz z plecakiem gdzieś na szlak
+    Już nie twoje buty całkiem przemoczone
+    I nie tobie samby, bluesy świerszczyk gra
+    Jeszcze łudzisz się nadzieją, że nie koniec
+    Że tam wrócisz, że Biesczadzki koncert trwa
+  chords: |-
+    F7+ G e7 a7
+    F7+ D d7 G
+    e7 F7+ d7 G
+    F d7 G C E7
+    a7 D G
+    d7 E7 a a7
+    F7+ D C G a7
+    F7+ d7 G7 C E
+  shift: true
+parts:
+  - text: |-
+      Tyle kartek papieru zapisanych
+      Tyle nutek zawiązanych pięciolinią
+      Fotografii stos bez liku
+      I gitara gdzieś na strychu
+      Tyle lat, a jednak ciągle żal
+    chords: |-
+      C e a a7
+      F7+ D G G7
+      e7 a7
+      F7+
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Tyle ścieżek na pamięć wydeptanych
+      Tyle ognisk wypalonych aż po brzask
+      A wspomnienia spać nie dają
+      I po głowie się tułają
+      Tyle lat, a jednak ciągle żal
+    chords: |-
+      C e a a7
+      F7+ D G G7
+      e7 a7
+      F7+
+      F G C
+    shift: false
+  - text: |-
+      Jeszcze plącze się w pamięci Czas powrotów
+      Jesień w górach i Bieszczadzki trakt
+      Jeszcze budzisz się ze słoną łezką w oku
+      I wyruszyć chcesz z plecakiem gdzieś na szlak
+      Już nie twoje buty całkiem przemoczone
+      I nie tobie samby, bluesy świerszczyk gra
+      Jeszcze łudzisz się nadzieją, że nie koniec
+      Że tam wrócisz, że Biesczadzki koncert trwa
+    chords: |-
+      F7+ G e7 a7
+      F7+ D d7 G
+      e7 F7+ d7 G
+      F d7 G C E7
+      a7 D G
+      d7 E7 a a7
+      F7+ D C G a7
+      F7+ d7 G7 C E
+    shift: false

@@ -1,0 +1,127 @@
+id: o!_bieszczadzkie_anioly
+title: Bieszczadzkie anioły
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: t1-ZicnIpw8
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Anioły bieszczadzkie
+    Bieszczadzkie anioły
+    Dużo w was radości
+    I dobrej pogody
+    Bieszczadzkie anioły
+    Anioły bieszczadzkie
+    Gdy skrzydłem cię dotkną
+    Już jesteś ich bratem
+  chords: |-
+    C G
+    a
+    C
+    G a
+    C G
+    a
+    C
+    G a
+  shift: true
+parts:
+  - text: |-
+      Anioły są takie ciche
+      Zwłaszcza te w Bieszczadach
+      Gdy spotkasz takiego w górach
+      Wiele z nim nie pogadasz
+      Najwyżej na ucho ci powie
+      Gdy będzie w dobrym humorze
+      Że skrzydła nosi w plecaku
+      Nawet przy dobrej pogodzie
+
+      Anioły są całe zielone
+      Zwłaszcza te w Bieszczadach
+      Łatwo w trawie się kryją
+      I w opuszczonych sadach
+      W zielone grają ukradkiem
+      Nawet karty mają zielone
+      Zielone mają pojęcie
+      A nawet zielony kielonek
+    chords: |-
+      a
+      G
+      a
+      e
+      C G
+      C F
+      C G
+      a e a
+
+      a
+      G
+      a
+      e
+      C G
+      C F
+      C G
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Anioły są całkiem samotne
+      Zwłaszcza te w Bieszczadach
+      W kapliczkach zimą drzemią
+      Choć może im nie wypada
+      Czasem taki anioł samotny
+      Zapomni dokąd ma lecieć
+      I wtedy całe Bieszczady
+      Mają szaloną uciechę
+    chords: |-
+      a
+      G
+      a
+      e
+      C G
+      C F
+      C G
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Anioły są wiecznie ulotne
+      Zwłaszcza te w Bieszczadach
+      Nas też czasami nosi
+      Po ich anielskich śladach
+      One nam przyzwalają
+      I skrzydłem wskazują drogę
+      I wtedy w nas się zapala
+      Wieczny bieszczadzki ogień
+    chords: |-
+      a
+      G
+      a
+      e
+      C G
+      C F
+      C G
+      a e a
+    shift: false
+  - refren: 1

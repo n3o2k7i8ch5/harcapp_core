@@ -1,0 +1,92 @@
+id: o!_plonie_ognisko_w_lesie
+title: Płonie ognisko w lesie
+hid_titles:
+  - Czuj, czuj, czuwaj
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-mo_BmYHe3g"
+add_pers:
+  - person:
+      name: Krystian Bulanda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krystian.bulanda@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Patriotyczne"
+refren:
+  text: |-
+    Czuj, czuj, czuwaj!
+    Czuj, czuj, czuwaj!
+    Rozlega się dokoła
+    Czuj, czuj, czuwaj!
+    Czuj, czuj, czuwaj!
+    Najstarszy druh zawoła
+  chords: |-
+    C
+    C
+    G C
+    C
+    C
+    G C
+  shift: true
+parts:
+  - text: |-
+      Płonie ognisko w lesie
+      Wiatr smętną piosnkę niesie
+      Przy ogniu zaś drużyna
+      Gawędę rozpoczyna
+    chords: |-
+      G C
+      C
+      G C
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Przestańcie się już bawić
+      I czas swój marnotrawić
+      Niech każdy z was się szczerze
+      Do pracy swej zabierze
+    chords: |-
+      G C
+      C
+      G C
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiatr w lesie cicho gwarzy
+      Śpią wszyscy oprócz straży
+      A ponad śpiących głowy
+      Rozlega się krzyk sowy
+    chords: |-
+      G C
+      C
+      G C
+      C
+    shift: false
+  - text: |-
+      Puhu! Puhu!
+      Puhu! Puhu!
+      Wiatr w lesie cicho gwarzy
+      Puhu! Puhu!
+      Puhu! Puhu!
+      Rozlega się krzyk sowy
+    chords: |-
+      C
+      C
+      G C
+      C
+      C
+      G C
+    shift: true

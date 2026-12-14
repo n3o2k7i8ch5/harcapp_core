@@ -1,0 +1,90 @@
+id: o!_w_kregu_watry
+title: W kręgu watry
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Kacper Tomczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: celnysnajper@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    A ja pójdę dalej
+    Drogą przez świat
+    Gdzieś pod sosnami (pod sosnami)
+    Smutne pieśni gwiżdże wiatr
+  chords: |-
+    a d
+    G7 C E7
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Zapłonęło już ognisko
+      Gdzieś daleko światła miast
+      Siądźmy wszyscy w kręgu ognia
+      Już za nami trudy dnia
+      Słońce śpi za horyzontem
+      Smutne pieśni nuci las
+      Noc nadeszła z piosenkami
+      Które nuci każdy z nas
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+      a d
+      G7 C E7
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Już za nami kilometry
+      Nowych przygód, nowych dróg
+      Słońce zaszło, noc nadchodzi
+      Czas ułożyć się do snu
+      Zgasła nieba pięciolinia
+      Wraz z nią zgasły nuty gwiazd
+      Noc odeszła z piosenkami
+      Które nucił każdy z nas
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+      a d
+      G7 C E7
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Już czerwona kula słońca
+      Długi rozpoczyna marsz
+      I, jak niegdyś, w kręgu watry
+      Blady świt zastaje nas
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1

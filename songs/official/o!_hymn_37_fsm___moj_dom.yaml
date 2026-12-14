@@ -1,0 +1,74 @@
+id: o!_hymn_37_fsm___moj_dom
+title: Hymn 37. FSM - Mój Dom
+hid_titles: []
+text_authors:
+  - Marcelina Skała
+  - Dawid Juraszek
+composers:
+  - Dawid Juraszek
+  - Jakub Jankiewicz
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Moim domem jesteś Ty
+    Nie zatopi mnie już nic
+    Moim domem jesteś Ty
+    Moim domem jesteś Ty
+  chords: |-
+    F a
+    C G F
+    F a
+    C G F
+  shift: true
+parts:
+  - text: |-
+      Nie widzę brzegu pośrodku morza
+      A każda z fal chce zgubić mnie
+      Ty nie przestraszysz się
+      Uciszysz wszystko wokół mnie
+      Tak bym usłyszał Twój głos
+    chords: |-
+      a G F
+      a G F
+      a G
+      F
+      a G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Chcę ufać, kiedy zasypia dzień
+      Bo łaska Twa otacza mnie
+      Ty nie poddajesz się
+      Uciszysz burzę w głębi mnie
+      Tak bym usłyszał Twój głos
+    chords: |-
+      a G F
+      a G F
+      a G
+      F
+      a G F
+    shift: false
+  - refren: 1
+  - text: |-
+      To Ty rozjaśniasz nic
+      Wyciągasz mnie z głębiny morza
+      To Ty uciszasz sztorm
+      By pokazać mi dom
+    chords: |-
+      a G
+      F
+      a G
+      F
+    shift: false
+  - refren: 1

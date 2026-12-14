@@ -1,0 +1,143 @@
+id: o!_ballada_z_gor@stare_dobre_malzenstwo
+title: Ballada z Gór
+hid_titles: []
+text_authors:
+  - Józef Baran
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KB-3k0CVZdE
+add_pers:
+  - person:
+      name: Szymon Padok
+      rankHarc: ZhpCwik
+      rankInstr: null
+      druzyna: "9. WDH „Wataha” im. Józefa Gołębiowskiego"
+      srodowisko:
+        hufiecSlug: gorzow_wielkopolski
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: szymon.padok@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: szymon.padok@zhp.pl
+  contribution_date: "2026-06-28T15:35:58.231"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Rosną skrzydła u ramion
+    Czas się w wieczność przemienia
+    Obłocznieją wszystkie ziemskie sprawy
+    Gdy zbliżamy się do szczytu po kamieniach
+    Rosną skrzydła u ramion
+    Czas się w wieczność przemienia
+    Góry i wolność dokoła
+    Chyba dostąpimy tu wniebowstąpienia
+  chords: |-
+    e
+    C7+
+    a
+    H7
+    e
+    C7+
+    a
+    H7
+  shift: true
+parts:
+  - text: |-
+      Tu króluje zeszłoroczny czas
+      Na posłaniu z liści buczynowych
+      Stąd do ziemi dalej niż do gwiazd
+      Zachwytu swego nie wysłowisz
+    chords: |-
+      G C D
+      B F C
+      a h e
+      C D G
+    shift: false
+  - text: |-
+      Rosną skrzydła u ramion
+      Czas się w wieczność przemienia
+      Obłocznieją wszystkie ziemskie sprawy
+      Gdy zbliżamy się do szczytu po kamieniach
+      Rosną skrzydła u ramion
+      Czas się w wieczność przemienia
+      Góry i wolność dokoła
+      Chyba dostąpimy tu wniebowstąpienia
+    chords: |-
+      e
+      C7+
+      a
+      H7
+      e
+      C7+
+      a
+      H7
+    shift: false
+  - text: |-
+      A w schronisku Święty Piotr z herbatą
+      I widoki nieziemskie na świat
+      Przy ognisku rozłożymy się z gitarą
+      Posłuchamy co nam w duszy gra
+      Z pleców góry zrzucimy do stóp
+      I zmęczenie rozzujemy z nóg
+      To schronisko to prawdziwy raj
+      Niechaj wieczny odpoczynek trwa
+    chords: |-
+      G C D
+      B F C
+      a h e
+      C D G
+      G C D
+      B F C
+      a h e
+      C D G
+    shift: false
+  - text: |-
+      Rosną skrzydła u ramion
+      Rosną przepastne błękity
+      Życie pełne olśnień i zachwytów
+      Tyś wędrówką najwytrwalszą ku szczytom
+      Góry tu wszystko jest święte
+      Tu wspinaczki nasze wniebowzięte
+      W górach los ma Światowida twarz
+      Od ogniska bije jeszcze baśni blask
+    chords: |-
+      e
+      C7+
+      a
+      H7
+      e
+      C7+
+      a
+      H7
+    shift: false
+  - text: |-
+      Tu króluje zeszłoroczny czas
+      Na posłaniu z liści buczynowych
+      Stąd do ziemi dalej niż do gwiazd
+      Zachwytu swego nie wysłowisz
+      Tu króluje zeszłoroczny czas
+      Na posłaniu z liści buczynowych
+      Stąd do ziemi dalej niż do gwiazd
+      Zachwytu swego nie wysłowisz
+    chords: |-
+      G C D
+      B F C
+      a h e
+      C D G
+      G C D
+      B F C
+      a h e
+      C D G
+    shift: false

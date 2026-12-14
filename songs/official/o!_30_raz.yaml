@@ -1,0 +1,97 @@
+id: o!_30_raz
+title: "30 raz"
+hid_titles: []
+text_authors:
+  - Jakub Kawalec
+composers: []
+performers:
+  - happysad
+release_date: "2005-10-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uApa5SyJAOA
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Ale nie jest źle
+    Przecież wiem że i tak kochasz mnie
+    Wszak i ja
+    Kocham Ciebie i tak
+  chords: |-
+    G D
+    e Fis
+    G D
+    e Fis
+  shift: true
+parts:
+  - text: |-
+      Odchodzisz już trzydziesty raz
+      Trzydziesty raz zabierasz psa
+      W kuchni nie pachnie już smażonym jajkiem
+      Chyba naprawdę mało cię znam
+    chords: |-
+      e A h
+      e A h
+      e A h
+      G D e Fis
+    shift: false
+  - text: |-
+      Na szafce tu obok przy drzwiach
+      Niedokończona paczka fajek
+      Nasze radio wciąż gra
+      A ty odchodzisz trzydziesty raz
+    chords: |-
+      e A h
+      e A h
+      e A h
+      G D e Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Odchodzisz już trzydziesty raz
+      Trzydziesty raz zostaję sam
+      Ale nie krzyczysz nie płaczesz nie trzaskasz drzwiami
+      Nawet nie przewracasz oczami
+    chords: |-
+      e A h
+      e A h
+      e A h
+      G D e Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Niezapłacony prąd i gaz
+      Wyczerpany zapas miodu
+      Kto temu winien wszystkiemu
+      No kto jak nie ja?
+    chords: |-
+      e A h
+      e A h
+      e A
+      h G
+    shift: false
+  - text: |-
+      Ale proszę cię wróć do mnie
+      Ale proszę cię wróć do mnie
+      Ale proszę cię wróć do mnie
+      Ale proszę cię wróć do mnie trzydziesty raz
+    chords: |-
+      G D e Fis
+      G D e Fis
+      G D e Fis
+      G D e Fis
+    shift: false

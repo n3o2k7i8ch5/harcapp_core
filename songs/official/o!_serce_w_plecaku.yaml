@@ -1,0 +1,81 @@
+id: o!_serce_w_plecaku
+title: Serce w plecaku
+hid_titles: []
+text_authors:
+  - Michał Zieliński
+composers: []
+performers: []
+release_date: "1933-06-18T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jkxrMq2jD-0
+add_pers:
+  - person:
+      name: Szymon Padok
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: abeber444@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#OMiłości"
+  - "#Żywe"
+refren:
+  text: |-
+    Tę piosenkę, tę jedyną
+    Śpiewam dla ciebie dziewczyno
+    Może także jest w rozterce
+    Zakochane czyjejś serce
+
+    Może potajemnie kochasz
+    I po nocach tęsknisz, szlochasz?
+    Tę piosenkę, tę jedyną
+    Śpiewam dla ciebie dziewczyno
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Z młodej piersi się wyrwało
+      W wielkim bólu i rozterce
+      I za wojskiem poleciało
+      Zakochane czyjeś serce
+    chords: ""
+    shift: false
+  - text: |-
+      Żołnierz drogą maszerował
+      Nad serduszkiem się użalił
+      Więc je do plecaka schował
+      I pomaszerował dalej
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Nad Żołnierza nie masz pana
+      Nad karabin nie ma żony
+      O dziewczyno ukochana
+      Oczka twoje zasmucone
+
+      Tam po łące po zielonej
+      Żołnierz młody szedł na boje
+      A w plecaku miał czerwone
+      Zakochane serce twoje
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Poszedł żołnierz na wojenkę
+      Poprzez góry lasy pola
+      L ze śmiercią szedł pod rękę
+      Taka jest żołnierska wola
+
+      I choć go trapiły wielce
+      Kule gdy szedł do ataku
+      Żołnierz śmiał się bo w plecaku
+      Miał w zapasie drugie serce
+    chords: ""
+    shift: false
+  - refren: 1

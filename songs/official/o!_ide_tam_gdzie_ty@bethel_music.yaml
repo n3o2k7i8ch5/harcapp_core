@@ -1,0 +1,72 @@
+id: o!_ide_tam_gdzie_ty@bethel_music
+title: Idę tam gdzie Ty
+hid_titles: []
+text_authors:
+  - Bethel Music
+composers:
+  - Bethel Music
+performers:
+  - Bethel Music
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7zEhbKf461k"
+add_pers:
+  - person:
+      name: Szymon Landorf
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.landorf@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+refren:
+  text: |-
+    Jezus czynił to, co u ciebie widział
+    Mówił tylko to, co u ciebie słyszał
+    W każdym dziele swym, tobie był poddany
+    Idąc za Twym sercem, idąc za Twym Duchem
+
+    Tak jak On nie mogę iść bez Ciebie
+    Tak jak On poddaję swoje drogi
+    Tak jak On nie mogę żyć bez Ciebie
+    Bo jesteś moim Bogiem godnym wszelkiej czci
+  chords: |-
+    a G
+    d
+    a G
+    d
+
+    a G
+    d
+    a G
+    d E
+  shift: true
+parts:
+  - text: |-
+      Idę tam gdzie Ty
+      Mówię to co Ty
+      Modlę się jak Ty
+      Modlę się jak Ty
+    chords: |-
+      a
+      G
+      d
+      d
+    shift: false
+  - refren: 1
+  - text: |-
+      Idę tam gdzie Ty
+      Mówię to co Ty
+      Modlę się jak Ty
+      Modlę się jak Ty
+    chords: |-
+      a
+      G
+      d
+      d
+    shift: false

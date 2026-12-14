@@ -1,0 +1,107 @@
+id: o!_fajna_ferajna
+title: Fajna ferajna
+hid_titles: []
+text_authors:
+  - Andrzej Nowicki
+composers: []
+performers:
+  - Cztery Refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_30gFXXacYA"
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Fajna ferajna nas tam szła
+    Jim, Pat O'Kinah, Szpunt i ja
+    Fajna ferajna nas tam szła
+    Jim, Pat O'Kinah, Szpunt i ja
+  chords: |-
+    a E7 a E7 a
+    e H7 e H7
+    a E7 a E7 a
+    e H7 e
+  shift: true
+parts:
+  - text: |-
+      Szliśmy we czterech, jasny gwint
+      Dął przez dni szereg ostry wind
+      W ciemnej pomroce dyszał port
+      Szliśmy ponurzy, jak na mord
+    chords: |-
+      e H7 e
+      G D G E7
+      a E7 a E7 a
+      e H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze się wściekał, jeszcze łkał
+      Szkwał, co chmurzyska nisko gnał
+      Zimno okrutnie, trudno znieść
+      Może by wódy dali gdzieś?
+    chords: |-
+      e H7 e
+      G D G E7
+      a E7 a E7 a
+      e H7 e
+    shift: false
+  - text: |-
+      Piliśmy dużo, no bo cóż
+      Każdy w kieszeni miał swój nóż
+      Fajna ferajna nas tam szła
+      Jim, Pat O'Kinah, Szpunt i ja
+    chords: |-
+      e H7 e
+      G D G E7
+      a E7 a E7 a
+      e H7 e
+    shift: false
+  - text: |-
+      Rachunek w knajpie zliczył Szpunt
+      Funtów szterlingów cały funt
+      "Zapłacić nożem" - wyrzekł Pat
+      I cztery noże w stołu blat
+    chords: |-
+      e H7 e
+      G D G E7
+      a E7 a E7 a
+      e H7 e
+    shift: false
+  - text: |-
+      Szynkarz się zgodził, no bo cóż
+      Kiedy zobaczył w stole nóż
+      Szynkarz się zgodził, noże wziął
+      A my poszliśmy dalej z mgłą
+    chords: |-
+      e H7 e
+      G D G E7
+      a E7 a E7 a
+      e H7 e
+    shift: false
+  - text: |-
+      A gdy na statku wybuchł bunt
+      To na ostatku strzelał Szpunt
+      Ja wtedy szczeniak, ale już
+      W ręce pistolet, w drugiej nóż
+    chords: |-
+      e H7 e
+      G D G E7
+      a E7 a E7 a
+      e H7 e
+    shift: false
+  - refren: 1

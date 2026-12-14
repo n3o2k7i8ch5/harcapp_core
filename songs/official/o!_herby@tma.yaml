@@ -1,0 +1,149 @@
+id: o!_herby@tma
+title: Herby
+hid_titles: []
+text_authors:
+  - Aleksander Chodźko
+composers:
+  - Dawid Hallman
+performers:
+  - TMA
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1GLytMcoOWU"
+add_pers:
+  - person:
+      name: BW
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: brygida.wais@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Cóż to rycerzu Litwy
+      Z lackiej wracasz bitwy
+      Pałasz goły unosisz nad głową
+      Twój końkoń bielszy od śniegu
+      Wiatry wyściga w biegu
+      Iskry sypie rzęsiste podkową?
+    chords: |-
+      e
+      e
+      C G a
+      e
+      e
+      C G a
+    shift: false
+  - text: |-
+      Jestem pogoń Litwinów
+      Niosę pałasz dla synów
+      Pałasz jeszcze lechicką krwią dymi
+      Niech się wcześnie poznają
+      S krwią co niegdyś lać mają
+      Hojnie, szczodrze, jak lałem przed nimi
+    chords: |-
+      e
+      e
+      C G a
+      e
+      e
+      C G a
+    shift: false
+  - text: |-
+      A gdy legnę w kurhanie
+      Niech zawiszą na ścianie
+      Ten miecz obok z lemieszem i kosą
+      Ile razy zobaczą
+      Niechaj po mnie nie płaczą
+      Lecz taki dar swym dzieciom przyniosą
+    chords: |-
+      e
+      e
+      C G a
+      e
+      e
+      C G a
+    shift: false
+  - text: |-
+      Gdzież to orle mój biały
+      Lecisz z litewskiej skały?
+      Twój dziób jasny jak ostrze u włóczni
+      Lecz twe piersi i szpony
+      Znój oszpecił czerwony
+      Postój, obmyj się w Niemnie, odpocznij!
+    chords: |-
+      e
+      e
+      C G a
+      e
+      e
+      C G a
+    shift: false
+  - text: |-
+      Jestem orzeł Polaków
+      Śpieszę do ziomków- ptaków
+      Z dobrą wieścią bo z naszych wygraną
+      Żarłem mózgi, wnętrzności
+      Dziób wytarłem o kości
+      Pierś i szpony niech we krwi zostaną
+    chords: |-
+      e
+      e
+      C G a
+      e
+      e
+      C G a
+    shift: false
+  - text: |-
+      To krew z litewskiej żyły!
+      Niosę przysmak ten miły
+      Na próbkę dla mych orląt, mych dzieci
+      Niech skosztują Litwina
+      Moja żona orlina
+      Wnet po resztę zdobyczy poleci
+    chords: |-
+      e
+      e
+      C G a
+      e
+      e
+      C G a
+    shift: false
+  - text: |-
+      Dość dość orle, pogoni!
+      Nie ostrz dzioba i broni
+      Na sąsiednich narodów dwóch mękę
+      Bo po groźbach, po trwogach
+      Wieloletnich pożogach
+      Litwin Lachom braterską dał rękę
+    chords: |-
+      e
+      e
+      C G a
+      e
+      e
+      C G a
+    shift: false
+  - text: |-
+      Obaj w zgodzie, w pokoju
+      Biegną razem do boju
+      Niby jednych rodziców dwa syny
+      Na puklerzu ich świecą
+      Na chorągwi ich lecą
+      Pogoń z orłem po wspólne wawrzyny
+    chords: |-
+      e
+      e
+      C G a
+      e
+      e
+      C G a
+    shift: false

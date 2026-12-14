@@ -1,0 +1,65 @@
+id: o!_podnoza_moich_gor
+title: Podnóża moich gór
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: j4PbKoGws_4
+add_pers:
+  - person:
+      name: phm. Jadwiga Bilińska sam.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Podnóża moich gór
+      Osnuły szare mgły
+      Nad nimi pasma chmur
+      Rzęsiste ronią łzy
+      Lecz dumne czoła mych skał
+      Nie znosząc mroków tych mąk
+      Przez chmur przebiły się wał
+      I w słońca patrzą krąg
+    chords: |-
+      d A7 d
+      g A7 d
+      d A7 d
+      g A7 d
+      d A7 d
+      B C7 E
+      d Gis0 A
+      d A7 d
+    shift: false
+  - text: |-
+      Choć smutków tyle w krąg
+      I prób nieznany kres
+      Nie wolno łamać rąk
+      Ni próżnych ronić łez
+      Lecz śmiało w górę wznieść skroń
+      I wierzyć, że mroków tych cień
+      Słoneczną kryje gdzieś toń
+      I wielki jasny dzień
+    chords: |-
+      d A7 d
+      g A7 d
+      d A7 d
+      g A7 d
+      d A7 d
+      B C7 E
+      d Gis0 A
+      d A7 d
+    shift: false

@@ -1,0 +1,100 @@
+id: o!_nie_chce_cie_obchodzic@anna_wyszkoni
+title: Nie chcę cię obchodzić
+hid_titles: []
+text_authors:
+  - Wojciech Byrski
+composers:
+  - Jan Borysewicz
+performers:
+  - Anna Wyszkoni
+release_date: "2017-03-08T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: IZS2_H2Q0z8
+add_pers:
+  - person:
+      name: Patrycja Dudzinska
+      rankHarc: ZhpHOd
+      rankInstr: null
+      druzyna: "88. Drużyna Wędrownicza „Wierchy”"
+      srodowisko:
+        orgSlug: zhp
+      comment: null
+    email_ref: dudzinska.patrycjaa@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: dudzinska.patrycjaa@gmail.com
+  contribution_date: "2026-08-26T11:50:50.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Świecie mój, daj mi żyć
+    Z dala stój, nie patrz w moją stronę
+    Świecie mój, daj mi żyć
+    Z dala stój i mnie odpuść sobie
+  chords: |-
+    G D
+    A h
+    G D
+    A h
+  shift: true
+parts:
+  - text: |-
+      Jak wczorajszy śnieg, który stopniał
+      Chcę ci z oczu zejść, byś zapomniał
+      Nic, nic a nic, nie chcę cię obchodzić
+      Jak pod meble kurz zamieciony
+      Wyparować jak kropla wody
+      Nic, nic a nic, nie chcę cię obchodzić
+      Nic, nic a nic, nie chcę cię obchodzić
+    chords: |-
+      h
+      D e
+      G A h
+      h
+      D e
+      G A h
+      G A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Zamiast słuchać wciąż, że ci mało
+      Chcę być słowem, co uleciało
+      Nic, nic a nic, nie chcę cię obchodzić
+      Zamiast ciągłych walk chcę na co dzień
+      Być odłamkiem szkła gdzieś przy drodze
+      Nic, nic a nic, nie chcę cię obchodzić
+    chords: |-
+      h
+      D e
+      G A h
+      h
+      D e
+      G A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Oo-oo-oo, oo-oo
+      Odpuść sobie, ee-ee, oo-oo
+      Odpuść sobie, ee-ee, oo-oo
+      Odpuść sobie, nie patrz w moją stronę
+      Ah-ha
+      Ah-ha
+      Nie patrz w moją stronę, nic, nic a nic
+      Nie chcę cię obchodzić
+      Nic, nic a nic
+      Nic, nic a nic, nie chcę cię obchodzić
+    chords: |-
+      G D
+      A h
+      G D
+      A h
+      G
+      D
+      A h G D A
+      h
+      G D
+      A h
+    shift: false

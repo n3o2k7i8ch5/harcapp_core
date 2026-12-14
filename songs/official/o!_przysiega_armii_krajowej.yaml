@@ -1,0 +1,58 @@
+id: o!_przysiega_armii_krajowej
+title: Przysięga Armii Krajowej
+hid_titles: []
+text_authors:
+  - Komendant Główny A.K. generał „Grot"
+composers: []
+performers: []
+release_date: "1942-12-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2yYtR9P8Mk0"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Patriotyczne"
+parts:
+  - text: |-
+      W obliczu Boga Wszechmogącego
+      I Najświętszej Marii Panny Królowej Korony Polskiej
+      Kładę swe ręce na ten święty Krzyż
+      Znak męki i Zbawienia
+      Przysięgam być wiernym Ojczyźnie mej
+      Rzeczpospolitej Polskiej
+      Stać nieugięcie na straży Jej honoru
+      I o wyzwolenie Jej z niewoli
+      Walczyć ze wszystkich sił
+      Aż do ofiary mego życia
+    chords: ""
+    shift: false
+  - text: |-
+      Prezydentowi Rzeczypospolitej
+      I rozkazom Naczelnego Wodza
+      Oraz wyznaczonemu przezeń dowódcy Armii Krajowej
+      Będę bezwzględnie posłuszny
+      A tajemnicy dochowam niezłomnie
+      Cokolwiek by mnie spotkać miało
+      Tak mi dopomóż Bóg
+    chords: ""
+    shift: false
+  - text: |-
+      Przyjmuję cię w szeregi żołnierzy Armii Polskiej
+      Walczącej z wrogiem w konspiracji
+      O wyzwolenie Ojczyzny
+      Twym obowiązkiem będzie walczyć z bronią w ręku
+      Zwycięstwo będzie twoją nagrodą
+      Zdrada karana jest śmiercią
+    chords: ""
+    shift: true

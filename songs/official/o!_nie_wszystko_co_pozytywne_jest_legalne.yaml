@@ -1,0 +1,98 @@
+id: o!_nie_wszystko_co_pozytywne_jest_legalne
+title: Nie wszystko co pozytywne jest legalne
+hid_titles: []
+text_authors:
+  - Krzysztof "Grabaż" Grabowski
+composers: []
+performers:
+  - Pidżama Porno
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: IvVed-s28w0
+add_pers: []
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Nam nad głowami rosną chmury
+    Kłęby, dymy, grzyby, obłoki
+    I jeszcze widzimy kontury
+    Rzeczy kolorów boki
+  chords: |-
+    e C
+    e C
+    e C
+    e C
+  shift: true
+parts:
+  - text: |-
+      Nie wszystko co pozytywne
+      Jest legalne
+      Nie wszystko co takie legalne
+      Pozytywne jest
+      Nie wszystko co pozytywne
+      Jest realne
+      Więc dlaczego dziwisz się że widzę
+      To o czym ty czytałeś
+      Tylko w książkach
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój przyjacielu wiesz już o co chodzi?
+      Mój przyjacielu widzę, że cię bierze
+      Mój przyjacielu rozumiemy się już lepiej
+      Widzimy dziś inaczej i słyszymy szerzej
+    chords: |-
+      a e
+      a e
+      a e
+      a e
+    shift: false
+  - text: |-
+      Nie wszystko co pozytywne
+      Jest legalne
+      Nie wszystko co takie legalne
+      Pozytywne jest
+      Nie wszystko co pozytywne
+      Jest realne
+      Więc dlaczego dziwisz się że widzę
+      To o czym ty czytałeś
+      Tylko w książkach
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój przyjacielu wiesz już o co chodzi?
+      Mój przyjacielu widzę, że cię bierze
+      Mój przyjacielu rozumiemy się już lepiej
+      Widzimy dziś inaczej i słyszymy szerzej
+    chords: |-
+      a e
+      a e
+      a e
+      a e
+    shift: false
+  - refren: 1

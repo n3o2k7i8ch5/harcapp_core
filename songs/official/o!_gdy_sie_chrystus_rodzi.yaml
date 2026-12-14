@@ -1,0 +1,145 @@
+id: o!_gdy_sie_chrystus_rodzi
+title: Gdy się Chrystus rodzi
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3_5nq-nN5wY"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+refren:
+  text: |-
+    Gloria, gloria, gloria
+    In excelsis Deo
+  chords: |-
+    D G A
+    D G D A D
+  shift: true
+parts:
+  - text: |-
+      Gdy się Chrystus rodzi
+      I na świat przychodzi
+      Ciemna noc w jasności
+      Promienistej brodzi
+      Aniołowie się radują
+      Pod niebiosy wyśpiewują
+    chords: |-
+      D G A D
+      D A D
+      D G A D
+      D A D
+      A D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Mówią do pasterzy
+      Którzy trzód swych strzegli
+      Aby do Betlejem
+      Czym prędzej pobiegli
+      Bo się narodził Zbawiciel
+      Wszego świata Odkupiciel
+    chords: |-
+      D G A D
+      D A D
+      D G A D
+      D A D
+      A D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      O niebieskie Duchy
+      I posłowie nieba
+      Powiedzcież wyraźniej
+      Co nam czynić trzeba
+      Bo my nic nie pojmujemy
+      Ledwo od strachu żyjemy
+    chords: |-
+      D G A D
+      D A D
+      D G A D
+      D A D
+      A D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Idźcież do Betlejem
+      Gdzie Dziecię zrodzone
+      W pieluszki powite
+      W żłobie położone
+      Oddajcie Mu pokłon boski
+      On osłodzi wasze troski
+    chords: |-
+      D G A D
+      D A D
+      D G A D
+      D A D
+      A D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy pastuszkowie
+      Wszystko zrozumieli
+      Zaraz do Betlejem
+      Śpieszno pobiezeli
+      I zupełnie tak zastali
+      Jak anieli im zeznali
+    chords: |-
+      D G A D
+      D A D
+      D G A D
+      D A D
+      A D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      A stanąwszy na miejszu
+      Pełni zdumienia
+      Iż się Bóg tak zniżył
+      Do swego storzenia
+      Padli przed Nim na kolana
+      I uczcili swego Pana
+    chords: |-
+      D G A D
+      D A D
+      D G A D
+      D A D
+      A D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wreszcie kiedy pokłon
+      Panu już oddali
+      Z wielką wesołością
+      Do swych trzód wracali
+      Że się stali być godnymi
+      Boga widzieć na tej ziemi
+    chords: |-
+      D G A D
+      D A D
+      D G A D
+      D A D
+      A D
+      A D
+    shift: false
+  - refren: 1

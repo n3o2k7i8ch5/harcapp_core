@@ -1,0 +1,64 @@
+id: o!_kwiaty@farben_lehre
+title: Kwiaty
+hid_titles: []
+text_authors: []
+composers:
+  - Cela nr 3
+performers:
+  - Farben Lehre
+  - Cela nr 3
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rGW9TtsXfqg
+add_pers:
+  - person:
+      name: Szymon Barczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szbarsz5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Najpiękniejsze kwiaty człowiek dostaje
+    Na swoim pogrzebie
+    Najpiękniejsze kwiaty człowiek dostaje
+    Na swoim pogrzebie
+    Najpiękniejsze kwiaty człowiek dostaje
+    Na swoim pogrzebie
+    Najpiękniejsze kwiaty człowiek dostaje
+    Na pogrzebie
+  chords: |-
+    C G
+    F G
+    C G
+    F G
+    C G
+    F G
+    C G
+    F G
+  shift: true
+parts:
+  - text: |-
+      Dzisiaj Twoje osiemnaste urodziny
+      Wszystkiego najlepszego i szczęśliwych lat
+      Róża tylko jedna jakże jest przyjemna
+      Nie martw się mała
+      Na kwiaty przyjdzie jeszcze czas
+      Na kwiaty przyjdzie jeszcze czas
+    chords: |-
+      C G F G
+      C G F G
+      C G F G
+      C G
+      F G C
+      G F F G
+    shift: false
+  - refren: 1

@@ -1,0 +1,105 @@
+id: o!_tylko_w_twoich_dloniach@eleni
+title: Tylko w Twoich dłoniach
+hid_titles: []
+text_authors:
+  - Jacek Bukowski
+composers:
+  - Aleksander Białous
+performers:
+  - Eleni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qKsbkESwZ_4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Tylko w Twoich dłoniach
+    Jestem jak melodia
+    Tylko w Twoich rękach
+    Jestem jak piosenka
+    Tylko w Twoim kręgu
+    Umiem żyć bez lęku
+    Tylko w Twej miłości
+    Nie brak mi radosnych dni
+  chords: |-
+    D
+    h
+    e
+    A
+    D
+    h
+    e
+    A
+  shift: true
+parts:
+  - text: |-
+      Nie odchodź nigdy za daleko
+      Bo słońce gaśnie
+      Kiedy ciebie brak
+      Motyle marzeń tracą lekkość
+      Układam wiersze
+      Jakbym szła pod wiatr
+      Nie odchodź nigdy ode mnie za daleko
+      Za siódmą górę albo las
+      Jestem dla ciebie gwiazdą na niebie
+      Na zimę, wiosnę, lato, jesień
+    chords: |-
+      D h
+      G
+      A
+      D h
+      G
+      A
+      D Fis7
+      h E
+      G D
+      e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie traćmy dni na gorzkie słowa
+      Nie wyliczajmy sobie
+      Drobnych wad
+      Z miłością lepiej nie żartować
+      Bo tylko ona
+      Uzasadnia świat
+      Nie traćmy czasu na żal
+      I ciche wojny skoro żyjemy tylko raz
+      Bądźmy dla siebie ziemią i niebem
+      Na zimę, wiosnę, lato, jesień
+    chords: |-
+      D h
+      G
+      A
+      D h
+      G
+      A
+      D Fis7
+      h E
+      G D
+      e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Bądźmy dla siebie ziemią i niebem
+      Na zimę, wiosnę, lato, jesień
+    chords: |-
+      h Fis7
+      D E
+    shift: false
+  - refren: 1

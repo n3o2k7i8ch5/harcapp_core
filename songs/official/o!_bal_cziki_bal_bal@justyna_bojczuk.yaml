@@ -1,0 +1,122 @@
+id: o!_bal_cziki_bal_bal@justyna_bojczuk
+title: Bał cziki bał bał
+hid_titles:
+  - Gitchee gitchee goo
+text_authors:
+  - Dan Povenmire
+  - Jeff “Swampy” Marsh
+  - Jon Colton Barry
+composers:
+  - Dan Povenmire
+  - Jeff “Swampy” Marsh
+  - Jon Colton Barry
+performers:
+  - Justyna Bojczuk
+  - Wit Apostolakis-Gluziński
+  - Monika Pikuła
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DnvouYdclVg
+add_pers:
+  - person:
+      name: HO Aleksandra Kwapisz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleksandra.kwapisz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#ZBajek"
+  - "#Żywe"
+refren:
+  text: |-
+    Bał, cziki, bał, bał
+    Tak miły mówi mi
+    Mał, mał, mał
+    Moje serce bije
+    Czki, cziki, czuła
+    Nie zatrzyma się
+    Glitchi-glitchi-goo znaczy kocham cię
+  chords: |-
+    C
+    C
+    G
+    G
+    G
+    G
+    C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Dziewczyna moja mówi dziwacznie
+      Uczucia chce wyrazić swe
+      I kiedy już rozmowa się zacznie
+      To brzmi to tak, że nie połapię się
+    chords: |-
+      C
+      D e
+      F
+      D G
+    shift: false
+  - text: |-
+      Relacja to nie typowa
+      Czasami wolałbym rozmawiać wprost
+      Ale kiedy słyszę słodkie słowa (słowa)
+      Budujemy z uczucia most
+      I brzmi to wtedy tak
+    chords: |-
+      C
+      D e
+      F
+      D G
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie potrzeba więcej słów
+      (Żadnych więcej słów)
+      Śmiało naszą gadkę mów
+      (Naszą gadkę mów)
+      I teraz pewnie już wiesz
+      (Pewnie teraz już wiesz)
+      Że ci odpowie, glitchi ciebie też!
+      (Glitchi glitchi ciebie też!)
+      Glitchi glitchi ciebie też!
+      (Glitchi glitchi ciebie też!)
+    chords: |-
+      D
+      D
+      C
+      C
+      D
+      D
+      G
+      G
+      G
+      G
+    shift: false
+  - text: Nie trzeba nic tłumaczyć
+    chords: G
+    shift: false
+  - refren: 2
+  - text: |-
+      Glitchi-glitchi-goo znaczy kocham cię
+      Glitchi-glitchi-goo to znaczy, że kocham
+      Kocham, kocham, kocham
+      (Kocham, kocham, kocham, kocham)
+      Glitchi-glitchi-goo znaczy kocham cię
+    chords: |-
+      F
+      D
+      G
+      G
+      C
+    shift: false

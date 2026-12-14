@@ -1,0 +1,108 @@
+id: o!_moje_jedyne_marzenie@anna_jantar
+title: Moje jedyne marzenie
+hid_titles: []
+text_authors:
+  - Bogdan Olewicz
+composers:
+  - Jarosław Kukulski
+performers:
+  - Anna Jantar
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jSOaftTju_0
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Przetańczyć z Tobą chcę całą noc
+      I nie opuszczę Cię już na krok
+      Czekałam jak we śnie
+      Abyś Ty objął mnie
+      Więc teraz już wszystko wiesz
+    chords: |-
+      A fis
+      A fis
+      D E
+      A fis
+      H7 E
+    shift: false
+  - text: |-
+      Przetańczyć z Tobą chcę całą noc
+      Niech na nas gapią się, no i co?
+      Już każdy o tym wie
+      Że Ty też kochasz mnie
+      Więc wszystkim na złość
+      Przetańczmy tę noc
+      Bo życie tak krótkie jest
+    chords: |-
+      A fis
+      A fis
+      D E
+      A fis
+      D E
+      cis7 Fis7
+      h7 E A Cis7
+    shift: false
+  - text: |-
+      Ja za tę noc chętnie oddam
+      Pięć najpiękniejszych lat
+      Nie liczy dni
+      Kto szczęście swe śni
+      Stąd taki gest dzisiaj mam
+    chords: |-
+      fis h
+      E A
+      D E
+      cis7 Fis7
+      H7 E
+    shift: false
+  - text: |-
+      Przetańczyć z Tobą chcę całą noc
+      Wirować jak Twój cień cały rok
+      Niech inni idą spać
+      A my tak razem w takt
+      Wraz z nocą tą chodźmy w świat
+    chords: |-
+      A fis
+      A fis
+      D E
+      A fis
+      H7 E
+    shift: false
+  - text: |-
+      Ja za tę noc chętnie oddam
+      Pięć najpiękniejszych lat
+      Nie liczy dni
+      Kto szczęście swe śni
+      Stąd taki gest dzisiaj mam
+    chords: |-
+      fis h
+      E A
+      D E
+      cis7 Fis7
+      H7 E F
+    shift: false
+  - text: |-
+      Przetańczyć z Tobą chcę całą noc
+      I nie opuszczę Cię już na krok
+      Czekałam jak we śnie
+      Abyś Ty objął mnie
+      Więc tak jak chce los
+      Przetańczmy tę noc
+      Bo życie tak krótkie jest
+    chords: |-
+      B g
+      B g
+      Dis F
+      B g
+      Dis F
+      d7 G7
+      c7 F B
+    shift: false

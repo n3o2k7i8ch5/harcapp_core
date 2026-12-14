@@ -1,0 +1,83 @@
+id: o!_odynie@yank_shippers
+title: Odynie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Yank Shippers
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sQWSPIPHC4A
+add_pers:
+  - person:
+      name: Robert Liszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: liszewskir25@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Szanty"
+refren:
+  text: |-
+    Odynie siłę daj, niech ostry topór w ręku lśni
+    Bo jeszcze kilka chwil do Valhalli zastukamy drzwi
+  chords: |-
+    F E a F E a
+    F E a F E a
+  shift: true
+parts:
+  - text: |-
+      Tak dobrze to pamiętam, to był grudniowy dzień
+      Gdy nasze trzy drakkary po łup wybrały się
+      Na lądzie wystraszony tubylec walił w dzwon
+      To znaczy, że w tej wiosce pisany wszystkim zgon
+    chords: |-
+      a e a e
+      a e a e a
+      a e a e
+      a e a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy w fiordy już wpływali, to wiatr zachodni wiał
+      Na burcie wyprężony już każdy z naszych stał
+      Hej, bogu wojny, nie oszczędzaj nas
+      Niech ręka nie zadrży, uderza na raz
+    chords: |-
+      a e a e
+      a e a e a
+      a e a e
+      a e a e a
+    shift: false
+  - refren: 2
+  - text: |-
+      Walki czas już nadszedł, trzeba łupy brać
+      I zrównać wszystko z ziemią, wikinga to jest ślad
+      Kto przeżył niech się śmieje, bo śmierć nie groźna nam
+      Bo w oczy nie zagląda, boś rudobrody drań
+    chords: |-
+      a e a e
+      a e a e a
+      a e a e
+      a e a e a
+    shift: false
+  - refren: 2
+  - text: |-
+      Złota pełne sakwy, skóry, no i broń
+      Na pokładzie leżą okupione krwią
+      Czas wracać nam do domu i w winie zmoczyć twarz
+      Nalejcie mi do pełna, opowiem jeszcze raz
+    chords: |-
+      a e a e
+      a e a e a
+      a e a e
+      a e a e a
+    shift: false
+  - refren: 2

@@ -1,0 +1,99 @@
+id: o!_alleluja_pl
+title: Alleluja
+hid_titles: []
+text_authors:
+  - Maciej Zembaty
+composers: []
+performers:
+  - Maciej Zembaty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VaAhUGpsKgk
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Alleluja, alleluja
+    Alleluja, alleluja
+  chords: |-
+    F a
+    F C G C
+  shift: true
+parts:
+  - text: |-
+      Tajemny akord kiedyś brzmiał
+      Pan cieszył się gdy Dawid grał
+      Ale muzyki dziś tak nikt nie czuje
+      Kwarta i kwinta tak to szło
+      Raz wyżej w dur, raz niżej w mol
+      Nieszczęsny król ułożył: Alleluja
+    chords: |-
+      C a
+      C a
+      F G C G
+      C F G
+      a F
+      G e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Na wiarę nic nie chciałeś brać
+      Lecz sprawił to księżyca blask
+      Że piękność jej na zawsze cię podbiła
+      Kuchenne krzesło tronem twym
+      Ostrzygła cię, już nie masz sił
+      I z gardła ci wydarła: Alleluja
+    chords: |-
+      C a
+      C a
+      F G C G
+      C F G
+      a F
+      G e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Dlaczego mi zarzucasz wciąż
+      Że nadaremnie wzywam Go
+      Ja przecież nawet nie znam Go z Imienia
+      Jest w każdym słowie światła błysk
+      Nie ważne czy usłyszysz dziś
+      Najświętsze czy nieczyste: Alleluja
+    chords: |-
+      C a
+      C a
+      F G C G
+      C F G
+      a F
+      G e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak staram się, ale cóż
+      Dotykam tylko zamiast czuć
+      Lecz mówię prawdę, nie chcę was oszukać
+      I chociaż wszystko poszło źle
+      Przed Panem pieśni stawię się
+      Na ustach mając tylko: Alleluja
+    chords: |-
+      C a
+      C a
+      F G C G
+      C F G
+      a F
+      G e a
+    shift: false
+  - refren: 1

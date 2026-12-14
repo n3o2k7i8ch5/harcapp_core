@@ -1,0 +1,167 @@
+id: o!_boulevard_of_broken_dreams@green_day
+title: Boulevard of Broken Dreams
+hid_titles: []
+text_authors:
+  - Billie Joe Armstrong
+composers:
+  - Billie Joe Armstrong
+  - Mike Dirnt
+  - Tré Cool
+performers:
+  - Green Day
+release_date: "2004-09-21T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Soa3gO7tL-c
+add_pers:
+  - person:
+      name: Wojciech Poniewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: "5. Wodna Drużyna Harcerska"
+      srodowisko:
+        hufiecSlug: szamotuly
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: wojtek.poniewski@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: wojtek.poniewski@gmail.com
+  contribution_date: "2026-06-30T16:46:22.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    My shadow's the only one that walks
+    Beside me
+    My shallow heart's the only thing
+    That's beating
+    Sometimes I wish someone out there
+    Will find me
+    Till then I walk alone
+  chords: |-
+    C G D e
+    e
+    C G D e
+    e
+    C G D e
+    e
+    C G E7
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      e G D A
+      e G D A
+    shift: true
+  - text: |-
+      I walk a lonely road, the only one that I
+      Have ever known
+      Don't know where it goes, but it's home to
+      Me and I walk alone
+    chords: |-
+      e G D A
+      e
+      G D
+      A e
+    shift: false
+  - text: ""
+    chords: e G D A
+    shift: true
+  - text: |-
+      I walk this empty street, on the
+      Boulevard of broken dreams
+      Where the city sleeps, and I'm the only
+      One and I walk alone
+    chords: |-
+      e G D
+      A e
+      G D
+      A e
+    shift: false
+  - text: |-
+      I walk alone, I walk alone
+      I walk alone, I walk a
+    chords: |-
+      e G D A e
+      e G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ah-Ah, Ah-Ah, Ah-Ah, Ahhh-Ah
+      Ah-Ah, Ah-Ah, Ah-Ah
+    chords: |-
+      e G D A e
+      G D A
+    shift: true
+  - text: |-
+      I'm walking down the line
+      That divides me somewhere in my mind
+      On the border line of the edge
+      And where I walk alone
+    chords: |-
+      e G
+      D A e
+      G D
+      A e
+    shift: false
+  - text: ""
+    chords: e G D A
+    shift: true
+  - text: |-
+      Read between the lines
+      What's fucked up and everything's alright
+      Check my vital signs, to know I'm still
+      Alive
+      And I walk alone
+    chords: |-
+      e G
+      D A e
+      G D
+      A
+      e
+    shift: false
+  - text: |-
+      I walk alone, I walk alone
+      I walk alone, I walk a
+    chords: |-
+      e G D A e
+      e G D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ah-Ah, Ah-Ah, Ah-Ah, Ahhh-Ah
+      Ah-Ah, Ah-Ah, Ah-Ah
+    chords: |-
+      e G D A e
+      G D A
+    shift: true
+  - text: ""
+    chords: |-
+      C G D e
+      C G D e
+      C G D e
+      C G E7
+    shift: false
+  - text: |-
+      I walk this empty street, on the boulevard
+      Of broken dreams
+      Where the city sleeps, and I'm the only
+      One and I walk a
+    chords: |-
+      e G D A
+      e
+      G D
+      A
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      e C D A G
+      e C D A G
+    shift: false

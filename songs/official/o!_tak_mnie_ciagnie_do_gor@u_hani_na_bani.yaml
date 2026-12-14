@@ -1,0 +1,124 @@
+id: o!_tak_mnie_ciagnie_do_gor@u_hani_na_bani
+title: Tak mnie ciągnie do gór
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - U Hani Na Bani
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ucKU2UYXm2w
+add_pers:
+  - person:
+      name: Izabela Moskal
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: izabela.moskal@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: izabela.moskal@zhp.pl
+  contribution_date: "2026-03-09T20:23:26.278"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur (hej!)
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur (o jezu jak mnie ciągnie)
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur (o jezusicku złoty)
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur
+    chords: |-
+      A D
+      E A
+      A D
+      E A
+      A D
+      E A
+      A D
+      E A
+    shift: false
+  - text: |-
+      Żyją ludzie w wielkich miastach
+      Żyją w małych wsiach
+      Ja nie mogę znaleźć miejsca
+      Ciągle mnie gdzieś gna
+      Wciąż niepokój w sercu drzemie
+      Myśli plączą się
+      W głowie jedno mam marzenie
+      Znów coś woła mnie (ło je je jej!)
+    chords: |-
+      A E
+      D E A
+      A D
+      A E A
+      A E
+      D E A
+      A D
+      A E A
+    shift: false
+  - text: |-
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur (ło je je jej!)
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur (o kruca jak mnie ciągnie)
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur
+    chords: |-
+      A D
+      E A
+      A D
+      E A
+      A D
+      E A
+      A D
+      E A
+    shift: false
+  - text: |-
+      Góry wznoszą się do nieba
+      Bliżej z nich do chmur
+      W niebie każda dusza śpiewa
+      Gra anielski chór (ło je je jej!)
+      Mnie do szczęścia gór potrzeba
+      W góry ciągnie mnie
+      We mnie tylko dusza śpiewa
+      Los mnie w góry gna (ło je je jej!)
+    chords: |-
+      A E
+      D E A
+      A D
+      A E A
+      A E
+      D E A
+      A D
+      A E A
+    shift: false
+  - text: |-
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur (ło je je jej!)
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur (ło je je jej!)
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur
+      Tak mnie ciągnie do gór
+      Jak anioły do chmur
+    chords: |-
+      A D
+      E A
+      A D
+      E A
+      A D
+      E A
+      A D
+      E A
+    shift: false

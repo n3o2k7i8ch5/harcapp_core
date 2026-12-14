@@ -1,0 +1,115 @@
+id: o!_son_of_the_blue_sky@wilki
+title: Son Of The Blue Sky
+hid_titles: []
+text_authors:
+  - Robert Gawliński
+composers:
+  - Robert Gawliński
+performers:
+  - Wilki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: O5VHSBO-dnI
+add_pers:
+  - email_ref: bartosz.gorecki@zhp.pl
+    user_key_ref: null
+  - person:
+      name: Bartosz Górecki
+      rankHarc: ZhpCwik
+      rankInstr: null
+      druzyna: "76 DH „Łącznicy”"
+      srodowisko:
+        custom: Podkrakowski
+      comment: null
+    email_ref: bartek.gorecki@outlook.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Mmmmmm
+    Son of the blue sky
+    Mmmmmm
+    Son of the blue sky
+  chords: |-
+    G a
+    e C
+    G a
+    e C
+  shift: true
+parts:
+  - text: |-
+      Every time of midnight
+      Every time we muddle again
+      Hold on lovely memories
+      Every sound you bring out
+      Every time we suffer again
+      Holding lovely memories
+    chords: |-
+      G a
+      e C
+      G a e C
+      G a
+      e C
+      G a e
+    shift: false
+  - text: |-
+      Every stand of no way
+      Every town we muddle again
+      Call, I hold your memories
+      Every game of no sense
+      Every shame we offer in game
+      Hold on lovely memory
+    chords: |-
+      G a
+      e C
+      G a e C
+      G a
+      e C
+      G a e
+    shift: false
+  - refren: 2
+  - text: |-
+      Every time of midnight
+      Every time we muddle again
+      Call and hold flash memory
+      Every time of midnight
+      Every time of midnight
+      Call and hold flash memory
+    chords: |-
+      G a
+      e C
+      G a e C
+      G a
+      e C
+      G a e
+    shift: false
+  - text: |-
+      I'd rather say
+      Feeding some birds lost in a cage
+      Kicking one's hells havings no way to go
+      Strolling musicians up on the way
+      Pulling one's leg having no way to go
+      Feeding some birds lost in a cage there
+      Being so free, finding the way to be
+      Wondering how smart it happens to be, happens to be
+    chords: |-
+      A e
+      A e
+      A e
+      A e
+      A e
+      A e
+      A e
+      A e
+      e C
+    shift: false
+  - refren: 2

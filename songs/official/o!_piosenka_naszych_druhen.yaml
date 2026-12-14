@@ -1,0 +1,75 @@
+id: o!_piosenka_naszych_druhen
+title: Piosenka naszych druhen
+hid_titles: []
+text_authors:
+  - E. Gazda
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pMaiaOj8lts
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Piosenka śpiewana na powitanie
+    Piosenka śpiewana na pożegnanie
+    Piosenka
+    Najmilszą z wszystkich druhen jest
+  chords: |-
+    D h G A
+    D h G A
+    D h
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Usiadła gdzieś pod płotem, na poboczu
+      W gęstwinie się schowała, pośród traw
+      Ale echo od czasu do czasu
+      Niesie jej radosny śpiew
+    chords: |-
+      D h G A
+      D h G A
+      D A Fis7 h
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Raz na rajdzie z wiatrem gna
+      Potem znowu woła nas
+      I ze świerszczem swych próbuje sił
+      Aby duet powstał z nich
+    chords: |-
+      D h G A
+      D h G A
+      D A Fis7 h
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ale kiedy przyjdzie noc
+      I piosenka pójdzie spać
+      Wtedy w głowie będziesz słyszał głos
+      Wyśpiewując refren wciąż
+    chords: |-
+      D h G A
+      D h G A
+      D A Fis7 h
+      G A D
+    shift: false
+  - refren: 1

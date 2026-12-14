@@ -1,0 +1,69 @@
+id: o!_powiedz_tylko_slowo
+title: Powiedz tylko słowo
+hid_titles: []
+text_authors:
+  - Paweł Wszołek
+composers: []
+performers:
+  - Przyjdź Królestwo Twe
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: f-qefFqg4-0
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Uwielbiam Ciebie Jezu
+    Uwielbiam Ciebie Jezu
+  chords: |-
+    G A
+    h E
+  shift: true
+parts:
+  - text: |-
+      Chrystus Pan
+      Mesjasz, Król
+      Na drzewo krzyża
+      Podniósł ciężar mój
+    chords: |-
+      h
+      A
+      D
+      G
+    shift: false
+  - text: |-
+      Boży syn
+      Panów Pan
+      Posłuszny Ojcu
+      Został całkiem sam
+    chords: |-
+      h
+      A
+      D
+      G
+    shift: false
+  - text: |-
+      Powiedz tylko słowo
+      A będzie uzdrowiona dusza ma
+      Powiedz tylko słowo
+      Panie mój
+    chords: |-
+      h G
+      D fis G
+      h G
+      D fis A
+    shift: false
+  - refren: 2

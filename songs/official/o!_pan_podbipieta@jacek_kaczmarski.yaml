@@ -1,0 +1,125 @@
+id: o!_pan_podbipieta@jacek_kaczmarski
+title: Pan Podbipięta
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qr693t47seg
+add_pers:
+  - person:
+      name: Kacper Ciesielski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: yorunokoibito@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      - Krwi, krwi, krwi! - krzyczał pan Zagłoba
+      Na widok trupa pana Podbipięty
+      - Krwi! - zawrzasnęła zbaraska załoga
+      A Litwin chwiał się, do belek przybity
+      Święty Sebastian strzałami przeszyty
+      Słodki, niewinny, cichy, obojętny
+    chords: |-
+      h A h h A h
+      A Fis7
+      h A h h A h
+      A D
+      e h
+      G Fis7 h
+      A h h A h
+    shift: false
+  - text: |-
+      Rycerz bez skazy, co jak smok gruchotał
+      Czerń (co jest czerń? Dzisiaj nie ma czerni)
+      Na jasnej twarzy ślad grotu i cnota
+      Której się Longin radośnie wyzbyłby
+      Po tym, jak jednym ciosem zerwał trzy łby
+      Ludzi, o których wierzył - że niewierni
+    chords: |-
+      h A h h A h
+      A Fis7
+      h A h h A h
+      A D
+      e h
+      G Fis7 h
+      A h h A h
+    shift: false
+  - text: |-
+      Lecz przecież krew ta jest tak miła Bogu
+      Że zaraz kreskę w niebieskim rejestrze
+      Zarabiał szlachcic siekąc tępych wrogów
+      Co tylko po to wchodzili w granice
+      Słabej, lecz wiecznej Rzeczypospolitej
+      Aby się mogła na ich trupach wesprzeć
+    chords: |-
+      D A
+      D A
+      h G
+      Fis
+      h
+      G Fis h
+      A h
+    shift: true
+  - text: |-
+      Kiedy Zagłoba pił miód (nie dla chamów)
+      Picie to było inne, niż Bohuna
+      Horyłka, beczka dziegciu, wymiar stanu
+      Nieszczęśliwego, dzielnego Kozaka
+      Co śmiał kniaziównę kochać - zawadiaka -
+      Cham, co boskiego się nie zląkł pioruna
+    chords: |-
+      h A h h A h
+      A Fis7
+      H A h h A h
+      A D
+      e h
+      G Fis7 h
+      A h h A h
+    shift: false
+  - text: |-
+      I na paliki zaostrzone świeżo
+      Gładko nizali się stron cierpiętnicy
+      Król płakał, modlił się, głęboko wierząc
+      Że hekatomba historię oczyści
+      Jak wiatr las czyści ze sczerniałych liści
+      By pole bitwy gniło dla winnicy
+    chords: |-
+      D A
+      D A
+      h A
+      G Fis7
+      G Fis7
+      G Fis7 h
+    shift: true
+  - text: |-
+      - Krwi, krwi, krwi! - krzyczał pan Zagłoba
+      I krew się lała sprawiedliwie, szczodrze
+      Lecz pan Longinus, rycerstwa ozdoba
+      Nie mógł pozornych tryumfów być już świadkiem
+      Grymasem śmierci dając znać ukradkiem
+      Że wie zbyt wiele, by było mu dobrze
+    chords: |-
+      h A h h A h
+      A Fis7
+      h A h h A h
+      A D
+      e h
+      G Fis7 h
+      A h h A h
+    shift: false

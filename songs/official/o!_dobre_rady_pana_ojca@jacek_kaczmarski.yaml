@@ -1,0 +1,187 @@
+id: o!_dobre_rady_pana_ojca@jacek_kaczmarski
+title: Dobre rady Pana Ojca
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Zbigniew Łapiński
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: atio51Azl3E
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Słuchaj młody ojca grzecznie
+      A żyć będziesz pożytecznie
+      Stamtąd czekaj szczęśliwości
+      Gdzie twych przodków leżą kości
+      Nie wyjeżdżaj w obce kraje
+      Bo tam szpetne obyczaje
+      Bo tam szpetne obyczaje
+    chords: |-
+      e A
+      C D e
+      e A
+      C D e
+      G D
+      G D
+      C h7 e
+    shift: false
+  - text: |-
+      Nalej ojcu, gardło spłucz
+      Ucz się na Polaka, ucz
+      Bo tam szpetne obyczaje
+    chords: |-
+      G D
+      G D
+      C h7 e
+    shift: true
+  - text: |-
+      One Niemce i Francuzy
+      Mają pludry i rajtuzy
+      Niechrześcijańską miłość głoszą
+      I na wierzchu jajca noszą
+      Pyski w pudrach i w pomadkach
+      Wszy w perukach, franca w zadkach
+      Wszy w perukach, franca w zadkach
+    chords: |-
+      e A
+      C D e
+      e A
+      C D e
+      G D
+      G D
+      C h7 e
+    shift: false
+  - text: |-
+      Nalej ojcu, gardło spłucz
+      Ucz się na Polaka, ucz
+      Wszy w perukach, franca w zadkach
+    chords: |-
+      G D
+      G D
+      C h7 e
+    shift: true
+  - text: |-
+      Cudzoziemskich ksiąg nie czytaj
+      Czego nie wiesz księdza pytaj
+      Ucz się siodła, szabli, dzbana
+      A poznają w tobie pana
+      Z targowiska nie bierz złota
+      To żydowska jest robota
+      To żydowska jest robota
+    chords: |-
+      f B
+      Cis Dis f
+      f B
+      Cis Dis f
+      Gis Dis
+      Gis Dis
+      Cis c7 f
+    shift: false
+  - text: |-
+      Nalej ojcu, gardło spłucz
+      Ucz się na Polaka, ucz
+      To żydowska jest robota
+    chords: |-
+      Gis Dis
+      Gis Dis
+      Cis c7 f
+    shift: true
+  - text: |-
+      Twoja sprawa strzec ojczyzny
+      Czyli własnej ojcowizny
+      Nie wiesz, gdzie się czai zdrada
+      Uczyń zajazd na sąsiada
+      Jak już musisz być w stolicy
+      Patrz, co robią politycy
+      Na elekcjach dawaj kreskę
+      Nie za słowa, a za kieskę
+      Nie za słowa, a za kieskę
+    chords: |-
+      f B
+      Cis Dis f
+      f B
+      Cis Dis f
+      Gis Dis
+      Gis Dis
+      Gis Dis
+      Gis Dis
+      Cis c7 f
+    shift: false
+  - text: |-
+      Nalej ojcu, gardło spłucz
+      Ucz się na Polaka, ucz
+      Nie za słowa, a za kieskę
+    chords: |-
+      Gis Dis
+      Gis Dis
+      Cis c7 f
+    shift: true
+  - text: |-
+      Bierz od wszystkich z animuszem
+      Dawaj na mszę za swą duszę
+      Bóg cnotliwe czyta chęci
+      I zachowa je w pamięci
+      Żeń się młodo, dzieci rób
+      By miał kto o twój dbać grób
+      Tu przez wieki twoje dziady
+      Dały nauk tych przykłady
+      Tu przez wieki twoje wnuki
+      Nie przepomną tej nauki
+    chords: |-
+      fis
+      fis
+      g
+      g
+      gis
+      gis Cis
+      fis H
+      D E fis
+      fis H
+      D E fis
+    shift: false
+  - text: |-
+      Nalej ojcu, gardło spłucz
+      Ucz się na Polaka, ucz
+      Nie przepomną tej nauki
+    chords: |-
+      A E
+      A E
+      D cis7 fis
+    shift: true
+  - text: |-
+      Nalej ojcu, gardło spłucz
+      Ucz się na Polaka, ucz
+      Nie przepomną tej nauki
+    chords: |-
+      A E
+      A E
+      D cis7 fis
+    shift: true
+  - text: |-
+      Taką Polska stoi racją
+      Na pohybel innym nacjom!
+    chords: |-
+      g C
+      Dis F g
+    shift: false

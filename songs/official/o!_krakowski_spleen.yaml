@@ -1,0 +1,99 @@
+id: o!_krakowski_spleen
+title: Krakowski spleen
+hid_titles: []
+text_authors:
+  - Olga "Kora" Jackowska
+composers:
+  - Marek Jackowski
+performers:
+  - Maanam
+release_date: "1983-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: "1BO_XWAYl0M"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Czekam na wiatr, co rozgoni
+    Ciemne skłębione zasłony
+    Stanę wtedy na raz
+    Ze słońcem twarzą w twarz
+  chords: |-
+    d F
+    F C
+    C g
+    d C
+  shift: true
+parts:
+  - text: |-
+      Chmury wiszą nad miastem
+      Ciemno i wstać nie mogę
+      Naciągam głębiej kołdrę
+      Znikam, kulę się w sobie
+      Powietrze lepkie i gęste
+      Wilgoć osiada na twarzach
+      Ptak smętnie siedzi na drzewie
+      Leniwie pióra wygładza
+    chords: |-
+      d
+      d
+      d
+      d
+      g
+      g
+      d
+      d
+    shift: false
+  - text: |-
+      Poranek przechodzi w południe
+      Bezwładnie mijają godziny
+      Czasem zabrzęczy mucha
+      W sidłach pajęczyny
+      A słońce wysoko, wysoko
+      Świeci pilotom w oczy
+      Ogrzewa niestrudzenie
+      Zimne niebieskie przestrzenie
+    chords: |-
+      d
+      d
+      d
+      d
+      g
+      g
+      d
+      d
+    shift: false
+  - refren: 1
+  - text: |-
+      Ulice mgłami spowite
+      Toną w ślepych kałużach
+      Przez okno patrzę znużona
+      Z tęsknotą myślę o burzy
+      A słońce wysoko, wysoko
+      Świeci pilotom w oczy
+      Ogrzewa niestrudzenie
+      Zimne niebieskie przestrzenie
+    chords: |-
+      d
+      d
+      d
+      d
+      g
+      g
+      d
+      d
+    shift: false
+  - refren: 1

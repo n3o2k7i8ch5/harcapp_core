@@ -1,0 +1,125 @@
+id: o!_syn_marnotrawny@jacek_kaczmarski_przemyslaw_gintrowski_zbigniew_lapinski
+title: Syn marnotrawny
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Jacek Kaczmarski, Przemysław Gintrowski, Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "1. KDSH „Świt”"
+      srodowisko:
+        orgSlug: zhp
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T14:34:16.682"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Religijne"
+parts:
+  - text: |-
+      Jestem młody, nie mam nic i mieć nie będę
+      Wokół wszyscy na wyścigi się bogacą
+      Są i tacy, którym płacą nie wiem za co
+      Ale cieszą się szacunkiem i urzędem
+      Bo czas możliwości wszelakich ostatnio nam nastał
+    chords: |-
+      a
+      e
+      F
+      G
+      a F G a
+    shift: false
+  - text: |-
+      Mogę włóczyć się i żyć z czego popadnie
+      Mogę okraść kantor, kościół czy przekupkę
+      Żyć z nierządu albo doić chętną wdówkę
+      Paradować syty i ubrany ładnie -
+      A chyłkiem jak złodziej o zmroku wymykam się z miasta
+    chords: |-
+      a
+      e
+      F
+      G
+      a F G a
+    shift: false
+  - text: |-
+      Mogłem uczyć się na księdza lub piekarza
+      (Duch i ciało zawsze potrzebują strawy)
+      Na wojaka mogłem iść i zażyć sławy
+      Co wynosi i przyciąga bo przeraża
+      A młodość to ponoć przygoda, a wojsko to szkoła
+    chords: |-
+      a
+      e
+      F
+      G
+      a F G a
+    shift: false
+  - text: |-
+      Mogłem włączyć się do bandy rzezimieszków
+      Niepodzielnie rządzić lasem lub rozstajem
+      Zostać mnichem i dalekie zwiedzać kraje
+      Rozgrzeszając niespokojne dusze z grzeszków
+      A chyłkiem przez życie przemykam i drżę, gdy ktoś woła
+    chords: |-
+      a
+      e
+      F
+      G
+      a F G a
+    shift: false
+  - text: |-
+      Jestem młody, jestem nikim - będę nikim
+      Na gościńcach zdarłem buty i kapotę
+      Nie obchodzi mnie co będzie ze mną potem
+      Tylko chciałbym gdzieś odpocząć od paniki
+      Co goni mnie z miejsca na miejsce o głodzie i chłodzie
+    chords: |-
+      a
+      e
+      F
+      G
+      a F G a
+    shift: false
+  - text: |-
+      Ludzie, których widzę - stoją do mnie tyłem
+      Ten pod bramą leje, ów na pannę czeka
+      Nawet pies znajomy na mój widok szczeka
+      Sam się z życia nader sprawnie obrobiłem
+      Więc chyłkiem powracam do domu o zmroku - jak złodziej
+    chords: |-
+      a
+      e
+      F
+      G
+      a F G a
+    shift: false
+  - text: |-
+      Jakaś ciepła mnie otacza cisza wokół
+      Padam z nóg i czuję ręce na ramionach
+      Do nóg czyichś schylam głowę, jak pod topór
+      Moje stopy poranione świecą w mroku
+      Lecz panika - nie wiem skąd wiem - jest już dla mnie skończona
+    chords: |-
+      a
+      e
+      F
+      G
+      a F G a
+    shift: false

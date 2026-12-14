@@ -1,0 +1,39 @@
+id: o!_idzie_noc
+title: Idzie noc
+hid_titles: []
+text_authors:
+  - Olga Drahonowsko-Małkowska
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Cf6ChiCSpvA
+add_pers:
+  - person:
+      name: Wojciech Kita
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtix912@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Popularne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Idzie noc
+      Słońce już
+      Zeszło z gór
+      Zeszło z pół
+      Zeszło z mórz
+      W cichym śnie
+      Spocznij już
+      Bóg jest tuż
+      Bóg jest tuż
+    chords: ""
+    shift: false

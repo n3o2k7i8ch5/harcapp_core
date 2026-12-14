@@ -1,0 +1,74 @@
+id: o!_zaleczanska_ballada
+title: Załęczańska ballada
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZlsIMss4Dik
+add_pers:
+  - person:
+      name: pwd. Maciej Niemczycki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballada"
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Że prócz ogniska o coś nam chodzi
+    Że prócz piosenek coś w sercu tkwi
+    Że prócz wędrówki coś trzeba zrobić
+    Że bez przyjaciół nie można żyć
+  chords: |-
+    g A7 d
+    G A7 d A7
+    g C7 F d
+    g A7 d A7 d
+  shift: true
+parts:
+  - text: |-
+      Czasem nam do głowy wpada, by głęboką nocą
+      Powędrować na kraj świata i nie pytaj po co?
+      Z marzeniami na wyścigi pędzimy w nieznane
+      A tu Warta opowiada dziwy niesłychane
+    chords: |-
+      d D D7 g
+      C F E7 A7
+      d D D7 g
+      C F E7 A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Księżyc rozsiadł się na młynie, rzeka baje plecie
+      Przykucnęła noc przy ogniu, ciepło jej tu przecież
+      Przy płomieniach, w naszym kręgu miejsce zawsze czeka
+      Zanuć z nami, siądź przy ogniu, przyszedłeś z daleka
+    chords: |-
+      d D D7 g
+      C F E7 A7
+      d D D7 g
+      C F E7 A7
+    shift: false
+  - text: |-
+      Bo prócz ogniska o coś nam chodzi
+      Bo prócz piosenek coś w sercu tkwi
+      Bo prócz wędrówki coś trzeba zrobić
+      Bo bez przyjaciół nie można żyć
+    chords: |-
+      g A7 d
+      G A7 d A7
+      g C7 F d
+      g A7 d A7 d
+    shift: false

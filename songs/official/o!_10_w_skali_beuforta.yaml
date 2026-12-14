@@ -1,0 +1,97 @@
+id: o!_10_w_skali_beuforta
+title: "10 w skali Beuforta"
+hid_titles: []
+text_authors:
+  - Janusz Kondratowicz
+composers:
+  - Krzysztof Klenczon
+performers:
+  - Krzysztof Klenczon
+release_date: "1970-01-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: oB45Tl9tDuw
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    A bosman tylko zapiął płaszcz
+    I zaklął: ech, do czorta
+    Nie daję łajbie żadnych szans
+    Dziesięć w skali Beauforta
+  chords: |-
+    F C F C
+    F E7 a
+    F G a E7 a
+    F E7 a
+  shift: true
+parts:
+  - text: |-
+      Kołysał nas zachodni wiatr
+      Brzeg gdzieś za rufą został
+      I nagle ktoś jak papier zbladł
+      Sztorm idzie, panie bosman
+    chords: |-
+      a d
+      E7 a
+      d a
+      H7 E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Z zasłony ołowianych chmur
+      Ulewa spadła nagle
+      Rzucało nami w górę, w dół
+      I fala zmyła żagle
+    chords: |-
+      a d
+      E7 a
+      d a
+      H7 E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie został ciepły, cichy kąt
+      I brzegu kształt znajomy?
+      Zasnuły mgły daleki ląd
+      Dokładnie, z każdej strony
+    chords: |-
+      a d
+      E7 a
+      d a
+      H7 E7
+    shift: false
+  - refren: 1
+  - text: |-
+      O pokład znów uderzył deszcz
+      I padał już do rana
+      Piekielnie ciężki to był rejs
+      Szczególnie dla bosmana
+    chords: |-
+      a d
+      E7 a
+      d a
+      H7 E7
+    shift: false
+  - text: |-
+      A bosman tylko zapiął płaszcz
+      I zaklął ech, do czorta
+      Przedziwne sny się czasem ma
+      Dziesięć w skali Beauforta
+    chords: |-
+      F C F C
+      F E7 a
+      F G a E7 a
+      F E7 a
+    shift: true

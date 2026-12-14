@@ -1,0 +1,134 @@
+id: o!_trudno_tak
+title: Trudno tak
+hid_titles: []
+text_authors:
+  - Edyta Bartosiewicz, Łukasz Lubiatowski
+composers: []
+performers:
+  - Krzysztof Krawczyk, Edyta Bartosiewicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kpUWMl0gLEQ
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Trudno tak
+    Razem być nam ze sobą
+    Bez siebie nie jest lżej
+    Lecz trzeba nam
+    Trzeba dbać o tą miłość
+    Nie wolno stracić jej
+    Nam nie wolno stracić jej
+  chords: |-
+    e
+    a H e
+    a H
+    e
+    a H e
+    a H
+    e
+  shift: true
+parts:
+  - text: |-
+      	Trudno tak
+      	Razem być nam ze sobą
+      	Bez siebie nie jest lżej
+    chords: |-
+      e
+      a H e
+      a H
+    shift: false
+  - text: |-
+      Ulice odbijają
+      Szary smutek nieba
+      W sercu czuję chłód
+      Samotnej nocy
+      Zapach czarnej kawy
+      Filiżanki ciepło
+      Jak przystań gdy wokoł
+      Burzy się szaleństwo
+    chords: |-
+      e
+      e
+      a
+      H
+      e
+      e
+      a
+      H
+    shift: false
+  - text: |-
+      Zasłonięte okna
+      Cieniste podwórza
+      Tych cichych dramatów
+      Sceny nie zliczone
+      Gdy sił mi brak śnię
+      O słonecznych czasach
+      Tak wspólnie z tobą
+      Spędzanych
+    chords: |-
+      e
+      e
+      a
+      H
+      e
+      e
+      a
+      H
+    shift: false
+  - refren: 1
+  - text: |-
+      W twoim śnie jestem gwiazdą
+      Ze starego romansu
+      Twe łzy niczym kołdra
+      Na moim nagim ciele
+      Smak kawy cię budzi
+      A minuty wciąż płyną
+      Myśli ciążą bardziej
+      Niż wczorajsze wino
+    chords: |-
+      e
+      e
+      a
+      H
+      e
+      e
+      a
+      H
+    shift: false
+  - text: |-
+      Zasłonięte okna
+      Cieniste podwórza
+      Tych cichych dramatów
+      Sceny nie zliczone
+      Gdy sił mi brak śnię
+      O słonecznych czasach
+      Tak wspólnie z tobą
+      Spędzanych
+    chords: |-
+      e
+      e
+      a
+      H
+      e
+      e
+      a
+      H
+    shift: false
+  - refren: 1

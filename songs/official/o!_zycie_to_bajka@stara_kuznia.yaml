@@ -1,0 +1,121 @@
+id: o!_zycie_to_bajka@stara_kuznia
+title: Życie to bajka
+hid_titles: []
+text_authors:
+  - Grzegorz Ostrowski
+composers: []
+performers:
+  - Stara Kuźnia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GGucqVmady4
+add_pers:
+  - person:
+      name: Julia Szozda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jszozdaaa@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Hej, hej życie to bajka
+    Gdy Wiatr szumi na wantach
+    Hej-o hej-o hej
+    Piwo do kufla lej
+  chords: |-
+    G D
+    e h
+    C G
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Horyzont zniknął gdzieś w oddali
+      Kapitan krzyknął - Hej
+      Czy piwo z lądu żeście brali?
+      Bo suszy mnie, że hej
+    chords: |-
+      e D e D
+      G D G
+      C G h e
+      D e
+    shift: false
+  - text: |-
+      W tym porcie miałem taką dziewkę
+      I przehulałem noc
+      Bo takie już żeglarza serce
+      Dziewczyny śpiew i grog
+    chords: |-
+      e D e D
+      G D G
+      C G h e
+      D e
+    shift: false
+  - refren: 2
+  - text: |-
+      Lecz teraz trzeba nam żeglować
+      Przez szereg długich dni
+      Z falami sobie pofiglować
+      Gdy morze wokół lśni
+    chords: |-
+      e D e D
+      G D G
+      C G h e
+      D e
+    shift: false
+  - text: |-
+      Ta łajba jest nam dziś kochanką
+      Jej urok żeglarz zna
+      Za sztormy wichry huragany
+      Wypijmy aż do dna
+    chords: |-
+      e D e D
+      G D G
+      C G h e
+      D e
+    shift: false
+  - refren: 2
+  - text: |-
+      Gdy białe płachty naszych żagli
+      Wiatr poniesie znów
+      Swą chandrę smutki oraz żale za
+      Burtę wyrzuć tu
+    chords: |-
+      e D e D
+      G D G
+      C G h e
+      D e
+    shift: false
+  - text: |-
+      Gdy przyjdzie wracać nam do domu
+      I z morzem rozstać się
+      Wspominać będziem z kapitanem
+      Sztormowe chwile te
+    chords: |-
+      e D e D
+      G D G
+      C G h e
+      D e
+    shift: false
+  - refren: 2
+  - text: |-
+      Hej, o hej, o hej
+      Hej, o hej, o hej
+      Hej, o hej, o hej
+      Hej, o hej, o hej
+      Hej!
+    chords: |-
+      e D e
+      e D e
+      e D e
+      e D e
+      e
+    shift: false

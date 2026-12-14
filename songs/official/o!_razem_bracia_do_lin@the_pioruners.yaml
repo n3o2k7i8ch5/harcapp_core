@@ -1,0 +1,113 @@
+id: o!_razem_bracia_do_lin@the_pioruners
+title: Razem bracia do lin
+hid_titles: []
+text_authors:
+  - Robert Domurat
+  - Bogdan Piorunek
+  - Szymon Bubienko
+  - Mariusz Siemion
+composers:
+  - Robert Domurat
+performers:
+  - The Pioruners
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: a1on2l3gRFU
+add_pers:
+  - person:
+      name: Jakub Tarnowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakubtar14@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Razem bracia do lin!
+    W długim rejsie trud zmorzy nas zuchwale
+    Jeszcze tylko rumu łyk
+    A do domu powrócimy w mig
+  chords: |-
+    G D
+    G C D
+    G D G C
+    D G
+  shift: true
+parts:
+  - refren: 2
+  - text: |-
+      A przed nami jeszcze tyle setek mil
+      Razem bracia do lin
+      Pracy tyle czeka, lecz to nic nie szkodzi
+      Jeszcze tylko rumu łyk
+      A do domu powrócimy w mig. Hej!
+    chords: |-
+      G D C
+      G D
+      G D C D
+      G D G C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nałapiemy w sieci setki tłustych ryb
+      Razem bracia do lin
+      Pracy tyle czeka, lecz to nic nie szkodzi
+      Jeszcze tylko rumu łyk
+      A do domu powrócimy w mig. Hej!
+    chords: |-
+      G D C
+      G D
+      G D C D
+      G D G C
+      D G
+    shift: true
+  - refren: 1
+  - text: |-
+      Już panienki w łóżkach grzeją skarby swe
+      Razem bracia do lin
+      Pracy tyle czeka, lecz to nic nie szkodzi
+      Jeszcze tylko rumu łyk
+      A do domu powrócimy w mig. Hej!
+    chords: |-
+      G D C
+      G D
+      G D C D
+      G D G C
+      D G
+    shift: true
+  - refren: 1
+  - text: |-
+      W porcie znowu mordy zalejemy w sztok
+      Razem bracia do lin
+      Pracy tyle czeka, lecz to nic nie szkodzi
+      Jeszcze tylko rumu łyk
+      A do domu powrócimy w mig. Hej!
+    chords: |-
+      G D C
+      G D
+      G D C D
+      G D G C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      A przed nami jeszcze tyle setek mil
+      Razem bracia do lin
+      Pracy tyle czeka, lecz to nic nie szkodzi
+      Jeszcze tylko rumu łyk
+      A do domu powrócimy w mig. Hej!
+    chords: |-
+      G D C
+      G D
+      G D C D
+      G D G C
+      D G
+    shift: false

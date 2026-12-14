@@ -1,0 +1,103 @@
+id: o!_kiedy_nie_spia_sny@justyna_bojczuk
+title: Kiedy nie śpią sny
+hid_titles: []
+text_authors:
+  - Justyna Bojczuk
+composers: []
+performers:
+  - Justyna Bojczuk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: aO69osXwF6A
+add_pers:
+  - person:
+      name: Magdalena Kroszczyńska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: madzik.kroszczyk@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#ZBajek"
+refren:
+  text: |-
+    Serce mi drży
+    I jak żywioł w niebo mknie!
+    Nie śpią już sny
+    Przeminęło to, co złe!
+    Skończyły się łzy
+    I nic nie zatrzyma mnie!
+    Idą takie dni
+    Kiedy nie śpią sny
+  chords: |-
+    C F
+    F C
+    C a
+    e G
+    C a
+    F G
+    F G
+    C
+  shift: true
+parts:
+  - text: |-
+      Budzi się wiatr
+      Rumieńcem wstaje świt
+      Przez nocne mgły
+      W lesie słońca ślad
+      Prowadzi prosto tam
+      Gdzie nie śpią sny
+      Gdzie nie śpią sny
+    chords: |-
+      C
+      C
+      C a
+      C
+      G C
+      C F
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Może nie dziś
+      Lecz kiedyś znajdę klucz
+      Do Twoich drzwi
+      Ważne, że strach
+      To przeszłość. Dość mam sił
+      By zbudzić sny
+      By zbudzić sny
+    chords: |-
+      C
+      C
+      C a
+      C
+      G C
+      C F
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Tu na szczycie
+      Powietrze nieznany ma smak
+      A tam gdzie horyzont
+      Zaczyna się świat
+      Mój świat
+      Tam jest mój świat
+      O tak!
+      Tam jest mój świat!
+    chords: |-
+      a
+      F C G
+      a F
+      C G
+      a
+      F G
+      a
+      F G
+    shift: false
+  - refren: 1

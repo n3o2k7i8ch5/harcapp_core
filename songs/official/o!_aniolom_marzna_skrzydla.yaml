@@ -1,0 +1,132 @@
+id: o!_aniolom_marzna_skrzydla
+title: Aniołom marzną skrzydła
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2epJ-ufa7G4"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Co można w nocy
+    Gdy śpią żurawie
+    Co można w bloku
+    Gdy sen na jawie
+    Co można w życiu
+    Na siódmym piętrze
+    Winda do nieba
+    Rzadkie powietrze
+
+    Co można w nocy
+    Gdy śpią parafianie
+    Co można w bloku
+    Wkrótce świt wstanie
+    Co można w życiu
+    Na siódmym piętrze
+    Winda się psuje
+    Wisi nieszczęście
+  chords: |-
+    C
+    F
+    a
+    d
+    F
+    E
+    a
+    G
+
+    C
+    F
+    a
+    d
+    F
+    E
+    a
+    G C
+  shift: true
+parts:
+  - text: |-
+      Skarży się wdowa po kasjerze
+      Czasem nachodzą ją tęsknoty
+      I resztę renty z sobą bierze
+      W pobliżu nawet jest sklep nocny
+
+      Już wino tanio na nią kiwa
+      I życie takie patykiem pisane
+      Na chwilę tylko sen zawita
+      Lecz strach obudzi ją nad ranem
+    chords: |-
+      a e
+      F C
+      F d
+      E
+
+      F E
+      a G
+      F
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Pan Edek zbiera myśli w sobie
+      I zapałczane etykiety
+      Czasem pokłóci się z rodziną
+      Charakter ma podobno ciężki
+
+      Mało kto wie o grzechach Edka
+      A żona jego spokojna kobieta
+      Lecz kiedy trafi się okazja
+      Ona od męża chce uciekać
+    chords: |-
+      a e
+      F C
+      F d
+      E
+
+      F E
+      a G
+      F
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie uciec - myśli żona Edka
+      I patrzy - smutna - w dal przez okno
+      W dół jest aż siedem pięter
+      Dla niej to wcale nie wysoko
+
+      Czarnym aniołom skrzydła marzną
+      Samotnie stają na parapecie
+      Do lotu cicho się zbierają
+      Gdzieś je po prostu niesie
+    chords: |-
+      a e
+      F C
+      F d
+      E
+
+      F E
+      a G
+      F
+      E a
+    shift: false
+  - refren: 1

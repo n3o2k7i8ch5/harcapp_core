@@ -1,0 +1,88 @@
+id: o!_zyje_w_tym_miescie@houk
+title: Żyje w tym mieście
+hid_titles: []
+text_authors:
+  - Dariusz Malejonek
+composers:
+  - HOUK
+performers:
+  - HOUK
+release_date: "1995-11-20T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bR9dGWmmbyc
+add_pers:
+  - person:
+      name: Szymon Barczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szbarsz5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    A ja żyję żyję żyję w tym mieście już tyle lat
+    A ja żyję żyję żyję w tym mieście cały czas
+    A ja żyję żyję żyję w tym mieście już tyle lat
+    Czekam czekam kiedy nareszcie przyjdzie czas
+  chords: |-
+    G h e a
+    G h e a
+    G h e a
+    G h e a
+  shift: true
+parts:
+  - text: |-
+      Cały dzień całą noc
+      Na ulicach mego miasta mrok
+      Wkoło wkoło wkoło tyle domów
+      W domach tylu ludzi
+      Tylu żyje w kłamstwie i w obłudzie
+    chords: |-
+      G h e a
+      G h e a
+      G h
+      e a
+      G h e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Na ulicach mego miasta ktoś wypuścił wściekłe psy
+      Na ulicach mego miasta możesz być wtedy ty
+      To oni chcą cię sprzedać
+      To oni chcą cię kupić
+      A ty nie daj się ogłupić
+    chords: |-
+      G h e a
+      G h e a
+      G h
+      e a
+      G h e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tutaj jest tak trudno żyć
+      Codziennie musisz walczyć
+      Tu jak w dżungli rządzi strach
+      Zasadzki co krok
+      A my tylko chcemy żyć
+      Bez strachu i bez nienawiści
+      Pośród tylu brudnych spraw
+      Musimy zostać czyści
+    chords: |-
+      G h e a
+      G h e a
+      G h e a
+      G h e a
+      G h e a
+      G h e a
+      G h e a
+      G h e a
+    shift: false
+  - refren: 1

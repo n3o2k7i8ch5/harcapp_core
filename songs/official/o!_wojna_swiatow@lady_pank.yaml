@@ -1,0 +1,119 @@
+id: o!_wojna_swiatow@lady_pank
+title: Wojna Światów
+hid_titles: []
+text_authors:
+  - Tomasz Organek
+composers:
+  - Jan Borysewicz
+performers:
+  - Lady Pank
+release_date: "2023-01-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zADP2jR8oL4
+add_pers:
+  - person:
+      name: Michał
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Ty jesteś niepodległa
+    Taką cię chcę
+
+    Czasami zbyt uległa
+    Nie mówisz nie
+
+    Nie umiem cię zostawić
+    Tak od lat
+    Od tylu lat
+  chords: |-
+    F C
+    a G
+
+    F C
+    a G
+    F C
+    a G
+    F C
+    a G
+  shift: true
+parts:
+  - text: |-
+      Chciałbym wierzyć, że ten czas
+      Skończy się jak sen
+      Ten, co męczy cię od lat
+
+      Wojna światów znów
+      Wokół tylko lęk
+      Skąd ja to tak dobrze znam?
+
+      Jesteś przy mnie, czekasz
+      Jesteś przy mnie, zawsze byłaś tu
+    chords: |-
+      a F C
+      E a
+      F C E
+
+      a F C
+      E a
+      F C E
+
+      a F C E
+      a F C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ulicami ludzie mkną
+      Jakby chcieli znów
+      Uciec gdzieś daleko stąd
+
+      Wiem, że nie wyjadę już
+      Choćbym nawet mógł
+      Dobrze mi z tym, co tu mam
+
+      Jesteś przy mnie, czekasz
+      Jesteś przy mnie, zawsze byłaś tu
+    chords: |-
+      a F C
+      E a
+      F C E
+
+      a F C
+      E a
+      F C E
+
+      a F C E
+      a F C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wojna światów dookoła nas
+      Dookoła tylko wojna
+      Nie wyjadę stąd, to nie jest czas
+      Mimo wszystko, jesteś wolna
+      Wiesz, że kocham cię od tylu lat
+      Nie wiem jak bym mógł bez ciebie
+      Teraz kiedy znowu płonie świat
+      Mocno przytul mnie do siebie
+    chords: |-
+      F C
+      a G
+      F C
+      a G
+      F C
+      a G
+      F C
+      a G
+    shift: false

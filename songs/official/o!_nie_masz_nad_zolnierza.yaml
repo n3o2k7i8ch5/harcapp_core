@@ -1,0 +1,61 @@
+id: o!_nie_masz_nad_zolnierza
+title: Nie masz nad żołnierza
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: n9_f0nALsVs
+add_pers:
+  - person:
+      name: Szymon Padok
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: abeber444@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#OMiłości"
+  - "#Żywe"
+parts:
+  - text: |-
+      Nie masz nad żołnierza dzielniejszego człeka
+      Chociaż kule świszczą, to on nie ucieka
+      A chociaż go nawet trafi kulek trzysta
+      Maszeruje dalej i tak sobie śwista
+    chords: ""
+    shift: false
+  - text: |-
+      Zimno, mróz na dworze, wiatr śniegiem zacina
+      W podartym mundurze idzie chłopaczyna
+      Drwi z mrozu i śniegu, bo to legionista
+      Maszeruje dalej i tak sobie śwista
+    chords: ""
+    shift: false
+  - text: |-
+      Haniś, moja Haniś, ty moje kochanie
+      Pożycz mi sto złotych na ślubne ubranie
+      Pieniądze mu dała, a on spekulista
+      Maszeruje dalej i tak sobie śwista
+    chords: ""
+    shift: false
+  - text: |-
+      Nie płaczże, dziewczyno, jeszcze się nie topię
+      Ożenię się z tobą zaraz po urlopie
+      Syna wychowamy, będzie legionista
+      Niechaj maszeruje i tak sobie śwista
+    chords: ""
+    shift: false
+  - text: |-
+      Urlop mu się kończy, dziewczę śni o Janku
+      Nie ma, nie ma ciebie, drogi mój kochanku!
+      Poszedł z kolegami, gdzieś do diabłów trzysta
+      Maszeruje dalej i tak sobie śwista
+    chords: ""
+    shift: false

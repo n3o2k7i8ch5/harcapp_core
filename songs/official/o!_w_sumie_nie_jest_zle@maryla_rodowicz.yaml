@@ -1,0 +1,75 @@
+id: o!_w_sumie_nie_jest_zle@maryla_rodowicz
+title: W sumie nie jest źle
+hid_titles: []
+text_authors:
+  - Witold Łukaszewski
+composers:
+  - Witold Łukaszewski
+performers:
+  - Maryla Rodowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "57DlCDmkZEA"
+add_pers:
+  - person:
+      name: Tomasz Bukowiecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomasz.bukowiecki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    W sumie nie jest źle, no bo cóż
+    Ręce sprawne mam i parę nóg
+    Głowa kręci się, szyja też
+    Powoli przesuwam się
+
+    W sumie nie jest źle, nie boli nic
+    Wstaje i od razu chce się żyć
+    I na tyle lat, co już mam
+    Całkiem niezły jest mój stan
+  chords: |-
+    d a
+    C G
+    d a
+    C G
+
+    d a
+    C G
+    d a
+    C G
+  shift: true
+parts:
+  - text: |-
+      Ogólnie rzecz biorąc nie jest źle
+      Z knajpy do knajpy przesuwam się
+      Wiem gdzie stopa, wiem gdzie noga
+      Tam jest sufit, tu podłoga
+    chords: |-
+      d a C G
+      d a C G
+      d a C G
+      d a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ogólnie rzecz biorąc to mam fart
+      Wybrałam asa z talii kart
+      Dotykam głowy i reszty ciała
+      I chyba dobrze wszystko działa
+    chords: |-
+      d a C G
+      d a C G
+      d a C G
+      d a C G
+    shift: false
+  - refren: 1

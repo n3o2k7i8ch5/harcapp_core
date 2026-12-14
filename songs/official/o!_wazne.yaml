@@ -1,0 +1,122 @@
+id: o!_wazne
+title: Ważne
+hid_titles: []
+text_authors:
+  - Kasia Wilk
+composers: []
+performers:
+  - Mezo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: N2yRRgFUhxA
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Ważne że potrafisz widzieć dobro
+    Ważne że doceniasz jego ogrom
+    To tworzy twój światopogląd
+    Musi wyjść, musi
+  chords: |-
+    F
+    C
+    d
+    C
+  shift: true
+parts:
+  - text: |-
+      Ważne że potrafisz widzieć dobro
+      Ważne że dostrzegasz jego ogrom
+      To kształtuje twój światopogląd
+      Człowiek tu musi wejść w krwiobieg
+    chords: |-
+      F
+      C
+      d
+      C
+    shift: false
+  - text: |-
+      Po raz setny powtarzasz że świat jest szpetny
+      Taki z ciebie sceptyk na bok sentymenty
+      Mnie od wygranej dzielą centymetry
+      Finisz, a ty mnie wciąż za to winisz
+      Masz prawo do własnej opinii, okej
+      Ja mam prawo mieć swoją filozofię
+      Ten imidż, optymizm jest ważny
+      Bez niego świat był by straszny
+      A wszystko zaczyna się w waszych głowach
+      Możesz przyjąć co zawarte w naszych słowach
+      Albo powtarzać hasła że wszyscy kradną
+      A Polska to jedno wielkie bagno
+      To nie poprawi raczej sytuacji
+      W naszej demokracji nie wykorzystano okazji
+      By jeszcze raz uwierzyć w słowo „człowiek”
+      Uwierzyć tak aby to weszło w krwiobieg
+    chords: |-
+      F
+      C
+      d
+      C
+      F
+      C
+      d
+      C
+      F
+      C
+      d
+      C
+      F
+      C
+      d
+      C
+    shift: false
+  - refren: 2
+  - text: |-
+      Gdybym nie wierzył w żaden ideał
+      Już dawno schowałbym mikrofon w futerał
+      Rap teatr dawno by mnie strawił
+      Goliat rzeczywistości by mnie zabił
+      Ktoś sprawił że mam chęć walczyć jak Dawid
+      I powstrzymywać bieg pędzących lawin
+      To chyba ważne że utrzymuję tą basztę
+      I po burzy czekam na tęczę nad miastem
+      Ważne gdy patrzysz z nadzieją że ta niedziela
+      Nie będzie ostatnią niedzielą
+      Że jak sobie pościelą ludzie tak się wyśpią
+      Jaką postawę przyjmą taką ujrzą przyszłość
+      Dla tych wszystkich pozdrowienia
+      Mamy sporo do zrobienia by świat pozmieniać
+      Przeszłość jest tatuażem – nikt jej nie zmaże
+      Ważne że potrafimy żyć tu razem
+    chords: |-
+      F
+      C
+      d
+      C
+      F
+      C
+      d
+      C
+      F
+      C
+      d
+      C
+      F
+      C
+      d
+      C
+    shift: false
+  - refren: 2

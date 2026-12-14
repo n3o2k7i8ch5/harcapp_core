@@ -1,0 +1,63 @@
+id: o!_krew_boga@kult
+title: Krew Boga
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - KULT
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8BZAyM6fcHA"
+add_pers:
+  - person:
+      name: Szymon Harazim
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.harazim@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Religijne"
+refren:
+  text: |-
+    Ja jednak widzę krew Boga
+    Ja ciągle widzę krew Boga
+    Ja dalej widzę krew Boga
+    Ja ciągle widzę krew Boga
+  chords: |-
+    D E fis
+    D E fis
+    D E fis
+    D E fis
+  shift: true
+parts:
+  - text: |-
+      Wszystko wydaje się takie samo
+      A jednak inne jest wszystko
+      Ja dalej widzę krew Boga
+      Za wasz czyn spotka was Kara sroga
+    chords: |-
+      D E fis
+      D E fis
+      D E fis
+      D E fis D E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Obejrzyjcie swe dłonie i twarze
+      Są czerwone od Boga krwi
+      Zastanówcie się co zrobiliście
+      Czy naprawdę Go zabiliście
+    chords: |-
+      D E fis
+      D E fis
+      D E fis
+      D E fis D E fis
+    shift: false
+  - refren: 1

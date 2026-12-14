@@ -1,0 +1,108 @@
+id: o!_pochodnia_marzen@wszystkiego_najlepszego
+title: Pochodnia Marzeń
+hid_titles: []
+text_authors:
+  - Wiesław Sikorski
+composers:
+  - Maciej Rzeźnikowski
+performers:
+  - Wszystkiego Najlepszego
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: H3va3goh5c0
+add_pers:
+  - person:
+      name: Ola Kostrzewa
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ola.kostrzewa@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Żarzy się żarzy pochodnia marzeń
+    Marzą się marzą lepsze dni
+    Ale na razie wśród szarych zdarzeń
+    Trzeba żyć
+  chords: |-
+    F e
+    d a
+    F a
+    E
+  shift: true
+parts:
+  - text: |-
+
+      Usiądź przyjemnie przy ogniu
+      Swe ręce ogrzej i twarz
+      Jeśli życiorys się pogniótł
+      Wrzuć go w ognia żar
+    chords: |-
+      a A0 d E
+      a e
+      G0 d
+      F a
+      Gis E
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Strzelają iskry ku niebu
+      Marzenia niosą do gwiazd
+      Niech ogień strawi kolego
+      To co już strawił czas
+    chords: |-
+      a A0 d E
+      a e
+      G0 d
+      F a
+      Gis E
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Widzą nas chyba z daleka
+      Jasność rozchodzi się w krąg
+      Łatwiej dostrzeżesz człowieka
+      Gdy się rozproszy mrok
+    chords: |-
+      a A0 d E
+      a e
+      G0 d
+      F a
+      Gis E
+    shift: false
+  - refren: 1
+  - text: |-
+
+      W tym ogniu jest jakaś siła
+      Tajemna ukryta moc
+      Jakby nadzieja się tliła
+      Że dniem się stanie noc
+    chords: |-
+      a A0 d E
+      a e
+      G0 d
+      F a
+      Gis E
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Życiorys spali się do cna
+      W ognisku tak musi być
+      Lecz nowa kartka jest pusta
+      Zacznij pisać od dziś
+    chords: |-
+      a A0 d E
+      a e
+      G0 d
+      F a
+      Gis E
+    shift: false
+  - refren: 2

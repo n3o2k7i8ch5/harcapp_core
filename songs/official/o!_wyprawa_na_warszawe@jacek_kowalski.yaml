@@ -1,0 +1,113 @@
+id: o!_wyprawa_na_warszawe@jacek_kowalski
+title: Wyprawa na Warszawę
+hid_titles: []
+text_authors:
+  - Jacek Kowalski
+composers:
+  - Jacek Kowalski
+performers:
+  - Jacek Kowalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5A5OUZ_u64c"
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Jedzie Malczewski Skarbek Ignacy
+      Z nim krakowiacy i poznaniacy
+      Jadą zdobywać miasto plugawe
+      Zdezinsektować wszawą Warszawę
+      Dziesięć tysięcy jedzie w komendzie
+      Jakoś to będzie, jakoś to będzie!
+    chords: |-
+      G C G
+      C G D G
+      G C G
+      C G D G
+      C G a e
+      C G D G
+      C G D G
+    shift: false
+  - text: |-
+      - Wodzu kochany, jakie masz plany?
+      - Plany mam cacy rzecze Ignacy
+      - Sotnie się potnie lub sprytnie wytnie
+      A Stasia króla wsadzi do ula
+      Rząd katolicki władzę zdobędzie
+      Jakoś to będzie, jakoś to będzie!
+    chords: |-
+      G C G
+      C G D G
+      G C G
+      C G D G
+      C G a e
+      C G D G
+      C G D G
+    shift: false
+  - text: |-
+      Król Staś ich dostrzegł lunetą swoją
+      Włosy na głowie wszystkie mu stoją
+      Serce mu puka, spada peruka
+      Aż Repnin rzecze - W garść weź się, człecze!
+      Skończże te szlochy, popraw pończochy
+      Jakoś to będzie, jakoś to będzie!
+    chords: |-
+      G C G
+      C G D G
+      G C G
+      C G D G
+      C G a e
+      C G D G
+      C G D G
+    shift: false
+  - text: |-
+      Już od Warszawy są cztery mile
+      Damy warszawskie wdzięczą się mile
+      Konfederackich spragnione gości
+      Król Staś to widząc, zeżółkł z zazdrości
+      - Naprzód, rodacy! woła Ignacy
+      Jakoś to będzie, jakoś to będzie!
+    chords: |-
+      G C G
+      C G D G
+      G C G
+      C G D G
+      C G a e
+      C G D G
+      C G D G
+    shift: false
+  - text: |-
+      A kiedy byli przy samym mieście
+      Wyszło nad rzekę Moskalów dwieście
+      Moskale wpadli, w dym uderzyli
+      I pięć tysięcy naszych zabili
+      Drugie pięć w rzece się utopiło
+      Jakoś tak było, jakoś tak było
+    chords: |-
+      G C G
+      C G D G
+      G C G
+      C G D G
+      C G a e
+      C G D G
+      C G D G
+    shift: false

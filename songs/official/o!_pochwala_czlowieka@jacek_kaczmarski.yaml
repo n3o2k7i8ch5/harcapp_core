@@ -1,0 +1,96 @@
+id: o!_pochwala_czlowieka@jacek_kaczmarski
+title: Pochwała człowieka
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: aVNtYlYp_0U
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Gloria
+    Gloria
+    Gloria
+    Gloria
+  chords: |-
+    d B0
+    A d
+    d B0
+    A d
+  shift: true
+parts:
+  - text: |-
+      Z krzyżowych wypraw przywożą herezje
+      Z zamorskich rejsów szkorbut i syfilis
+      Na ból istnienia wdychają poezję
+      Kiedy przerasta ich to co odkryli
+
+      Budują miasta na pobojowiskach
+      W pobojowiska zamieniają miasta
+      Każda im gwiazda Zwiastowaniem błyska
+      I byle rafa okręty roztrzaska
+    chords: |-
+      d A7 d
+      d C F
+      C0 g
+      d A7
+
+      d A7 d
+      d C F
+      C0 g
+      d A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Strażnika ognia uwiedzie Pandora
+      I świętokradztwo pomszczą faraoni
+      Rozpaczą dzisiaj co nadzieją wczoraj
+      Nie jest wymysłem klątwa co skarb chroni
+
+      Sporządzą serum z jadu każdej żmii
+      A z główki maku truciznę wycisną
+      Z czaszek pradziadów amulet na szyi
+      A w głowach tajfun bezsennych umysłów
+    chords: |-
+      d A7 d
+      d C F
+      C0 g
+      d A7
+
+      d A7 d
+      d C F
+      C0 g
+      d A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Zniszczą odtworzą zbudują połamią
+      Żadne się na nich nie znajdzie lekarstwo
+      Gdy skrzydła światła przypną już do ramion
+      Poniosą w kosmos genialne bestialstwo
+    chords: |-
+      d A7 d
+      d C F
+      C0 g
+      d A7
+    shift: false
+  - refren: 1

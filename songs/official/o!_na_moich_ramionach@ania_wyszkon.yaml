@@ -1,0 +1,73 @@
+id: o!_na_moich_ramionach@ania_wyszkon
+title: Na moich ramionach
+hid_titles:
+  - Biegnij przed siebie
+text_authors:
+  - Ania Wyszkoń
+composers:
+  - Robert Gawliński
+performers:
+  - Ania Wyszkoń
+release_date: "2014-09-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vj-gtxNXcCc
+add_pers:
+  - person:
+      name: Tymoteusz Jaworski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tymekjaworski36@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Biegnij przed siebie, uciekaj
+    Zanim złapie cię czas
+    Pewnie przed siebie idź
+    Nim zmęczenie da o sobie znać
+    Świat dla nikogo się nie zatrzyma
+    Zdradzi cię nie raz
+    Biegnij przed siebie, kierunek trzymaj
+    Z wiatrem lub pod wiatr
+  chords: |-
+    F C
+    E a
+    F
+    C E a
+    F C
+    E a
+    F C
+    E a
+  shift: true
+parts:
+  - text: |-
+      Na moich ramionach niosę twój świat
+      Trzymam cię za rękę, przez noc prowadzę do dnia
+      Zanim z rąk wyfruniesz jak niebieski ptak
+      Usiądź tu wygodnie - mam kilka rad
+    chords: |-
+      F a G a
+      F a G a
+      F a G a
+      F a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasu nie oszukasz, dzień wstaje za dniem
+      Kiedyś i tobie przyjdzie, wybrać być, czy mieć
+      Zanim zechcesz odkryć, po swojemu ten świat
+      Usiądź i posłuchaj - mam kilka rad
+    chords: |-
+      F a G a
+      F a G a
+      F a G a
+      F a G a
+    shift: false
+  - refren: 2

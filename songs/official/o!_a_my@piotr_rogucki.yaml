@@ -1,0 +1,72 @@
+id: o!_a_my@piotr_rogucki
+title: A My
+hid_titles: []
+text_authors:
+  - Piotr Rogucki
+composers: []
+performers:
+  - Piotr Rogucki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: i4pdZEcSyxA
+add_pers:
+  - person:
+      name: Patryk Wolski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wolskipatryk4@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Noc jest z milczenia skrzydeł ptasich
+      Gwiazdy z mądrości swoich oczu
+      Rozkute w planetarnym czasie
+      Po grzbiecie nieba światło toczą
+    chords: |-
+      a G a a
+      a G F D
+      a G D D
+      a G F E7
+    shift: false
+  - text: |-
+      Modlitwa jest z wzniosłości dzwonów
+      Z zadumy kaplic i organów
+      Z różańca wpół uśpionych domów
+      Co na mszę pod kościołem staną
+    chords: |-
+      a G a a
+      a G F D
+      a G D D
+      a G F E7
+    shift: false
+  - text: |-
+      A my- z wiecznego niepokoju
+      Z przelotów wiatru, z garści cienia
+      Z brzóz przedwieczornych, które stoją
+      Nad cichą rzeką zamyślenia
+    chords: |-
+      a C G D
+      a G D D
+      a G D D
+      a G D D
+    shift: false
+  - text: |-
+      A my- z harmonii i rozdźwięku
+      Z niecierpliwości strun spragnionych
+      Które od bólu łzami pękną
+      Pod gniewem rozpalonych dłoni
+    chords: |-
+      a C G D
+      a G D D
+      a G D D
+      a G D D
+    shift: false

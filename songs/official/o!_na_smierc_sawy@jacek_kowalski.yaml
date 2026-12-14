@@ -1,0 +1,120 @@
+id: o!_na_smierc_sawy@jacek_kowalski
+title: Na śmierć Sawy
+hid_titles:
+  - O potrzebie smutku
+text_authors:
+  - Jacek Kowalski
+composers:
+  - Jacek Kowalski
+performers:
+  - Jacek Kowalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ocQTGviQV1E
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Kielich stłucz, niech z Twych ócz
+      Żal się napije
+      Nie mów cyt! To nie wstyd
+      Sawa nie żyje!
+    chords: |-
+      h
+      G e
+      h
+      G e
+    shift: false
+  - text: |-
+      Popłyńcie łez strumienie
+      Szeroko, niewzruszenie
+      Wzruszenia objawienie
+      Dające
+      Do głębi przenikajcie
+      Nic nas nie oszczędzajcie
+      I serca nasze krajcie
+      Mdlejące
+    chords: |-
+      h
+      h7+
+      h7
+      h6+ Fis
+      D G D
+      h e h
+      G e
+      Fis h
+    shift: false
+  - text: |-
+      Świecę zgaś, niechaj zaś
+      Zbędnie się nie tli
+      Żalu bicz niechaj znicz
+      Wspomnień rozświetli
+    chords: |-
+      h
+      G e
+      h
+      G e
+    shift: false
+  - text: |-
+      Popłyńcie łez potoki
+      Szeroko, bez odwłoki
+      Opłaczcie nieb wyroki
+      Okrutne!
+      Wyraźcie żal głęboki
+      Wyżłóbcie twarde stoki
+      I skruszcie serc opoki
+      Wierutne
+    chords: |-
+      h
+      h7+
+      h7
+      h6+ Fis
+      D G D
+      h e h
+      G e
+      Fis h
+    shift: false
+  - text: |-
+      Ty się ciesz, rajskich rzesz
+      Chwało i Sławo!
+      Ale nam przyznał Pan
+      Do płaczu prawo
+    chords: |-
+      h
+      G e
+      h
+      G e
+    shift: false
+  - text: |-
+      Popłyńcie łez krynice
+      Przez hardych ócz źrenice
+      Niechaj obrócą lice
+      Do nieba
+      Niechajże bólu lwice
+      Wywrócą im na nice
+      Wnętrzności tajemnice
+      Tak trzeba
+    chords: |-
+      h
+      h7+
+      h7
+      h6+ Fis
+      D G D
+      h e h
+      G e
+      Fis h
+    shift: false

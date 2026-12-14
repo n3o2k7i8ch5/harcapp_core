@@ -1,0 +1,83 @@
+id: o!_fala@paulina_osowska
+title: F.A.L.A
+hid_titles:
+  - bo my chcemy z siłą fali
+  - falą być
+  - fala
+  - młodzieży polski kwiatod dziś nie do dziś
+text_authors:
+  - Paulina Osowska
+composers: []
+performers:
+  - Paulina Osowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lRCFyu8Ygd8
+add_pers:
+  - person:
+      name: Agata Pionke
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pionkeagata9@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Bo my chcemy z siłą fali
+    Płynąć na przód zmieniać świat
+    Kształcić uczyć i pomagać
+    Jak młodzieży polskiej kwiat
+  chords: |-
+    D A
+    h G A
+    D A
+    h G A
+  shift: true
+parts:
+  - text: |-
+      Ku ideałom, piąć się chcemy nie od dziś
+      Wspomnienia marzeń, tego aby wzorem być
+      By wraz z innymi po szczeblach wiedzy w górę iść
+      Nie tracąc siły, pamiętać co to słowo my
+    chords: |-
+      D A h G A
+      D A h G A
+      D A h G A
+      D A h G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Asertywność naszą cechą jest
+      Trzymać się będziemy jej
+      Ambicje są wysokie więc, trzeba starać się
+      I choć motywacji czasem brak
+      My jesteśmy wciąż na tak
+    chords: |-
+      D A h
+      G D
+      A h G D
+      A h
+      G D A h g
+    shift: false
+  - refren: 1
+  - text: |-
+      Od dziś, nie do dziś
+      Nie do jutra, lecz na zawsze
+      Od dziś, nie do dziś
+      Nie do jutra, lecz na zawsze
+
+      Falą być
+    chords: |-
+      D A
+      h G
+      D A
+      h G
+
+      D
+    shift: false

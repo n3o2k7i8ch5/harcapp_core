@@ -1,0 +1,83 @@
+id: o!_ulepimy_dzis_balwana
+title: Ulepimy dziś bałwana
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Magdalena Wasylik
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9-iYaVIJtIs"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#ZBajek"
+parts:
+  - text: |-
+      Ulepimy dziś bałwana?
+      No chodź zrobimy to
+      Tak dawno nie widziałam cię
+      Nie chowaj się, uciekłaś gdzieś, czy co?
+      Bawiłyśmy się razem, a teraz nie
+      Dlaczego tak jest, czy wiesz
+      Ulepimy dziś bałwana
+      Albo zrobimy coś innego
+      	Anka! Idź sobie
+      No to cześć
+    chords: |-
+      C
+      G
+      a
+      F G
+      a C
+      a E F
+      C
+      F
+
+      C
+    shift: false
+  - text: |-
+      Ulepimy dziś bałwana
+      Na rower może wolisz iść
+      Czy długo jeszcze tutaj czekać mam
+      Bo do obrazów zacznę gadać tu jak nic
+      	Jedziesz, Joanna
+      I tak mi jakoś ciężko samej wśród tych ścian
+      Tykanie zegara znieść
+    chords: |-
+      C
+      G
+      a
+      F G
+
+      a C
+      a E F
+    shift: false
+  - text: |-
+      Wiem, że tam cię znajdę
+      Ludzie pytają, co i jak
+      Mówią odwagi i choć ciężko mi
+      Chce otrzeć twoje łzy czy dasz mi znak
+      Nie mamy nic prócz siebie, ciebie ja, ty mnie
+      Jak mamy dalej żyć
+      Ulepimy dziś bałwana
+    chords: |-
+      C
+      G
+      a
+      F G
+      a C
+      a E F
+      C
+    shift: false

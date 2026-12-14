@@ -1,0 +1,92 @@
+id: oc!_magda_i_krzys
+title: Magda i Krzyś
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jDHA_yIi4u8
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    A Magda i Krzyś, a Magda i Krzyś
+    Pofolgują sobie dziś do rana
+    Nie chcemy spać! Nie, nie, nie, nie, nie
+    Późna godzina je, je, je, je, je
+    Nie chcemy spać
+    Późna godzina
+  chords: |-
+    a e F G
+    a e F G
+    a e F G
+    a e F G
+    a e F G
+    a e F G
+  shift: true
+parts:
+  - text: |-
+      Za oknem zima i chwycił mróz
+      Księżyc, dynia, wielki wóz na czaszce nieba
+      Woła spać już trzeba, późna godzina
+      Staś już kima, śpi Halina jak rodzina
+    chords: |-
+      a e F G
+      a e F G
+      a e F G
+      a e F G
+    shift: false
+  - text: |-
+      A Magda i Krzyś, a Magda i Krzyś
+      Pofolgują sobie dziś do rana
+      Nie chcemy spać! Nie, nie, nie, nie, nie
+      Późna godzina je, je, je, je, je
+      Nie chcemy spać
+      Późna godzina
+    chords: |-
+      a e F G
+      a e F G
+      a e F G
+      a e F G
+      a e F G
+      a e F G
+    shift: true
+  - text: |-
+      Za oknem zima, a w sercach żar
+      Krzyś Magdę trzyma oburącz tak, jakby ją stracić miał
+      Krzysiu! Co? To łóżko skrzypi! No
+      A ty jak dziki tylko byś brał, tylko byś brał
+    chords: |-
+      a e F G
+      a e F G
+      a e F G
+      a e F G
+    shift: false
+  - text: |-
+      A Magda i Krzyś, a Magda i Krzyś
+      Pofolgują sobie dziś do rana
+      Nie chcemy spać! Nie, nie, nie, nie, nie
+      Późna godzina je, je, je, je, je
+      Nie chcemy spać
+      Późna godzina
+    chords: |-
+      a e F G
+      a e F G
+      a e F G
+      a e F G
+      a e F G
+      a e F G
+    shift: true

@@ -1,0 +1,70 @@
+id: o!_z_aniolami@yeskiezsirumem
+title: Z Aniołami
+hid_titles: []
+text_authors:
+  - Piotr Podgórski
+composers:
+  - Piotr Podgórski
+performers:
+  - YesKiezSirumem
+release_date: "1996-04-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: L5LO9lLYbh8
+add_pers:
+  - person:
+      name: Anna Szcześniak
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: szczesniak.ania@wp.pl
+    user_key_ref: null
+contributor_data:
+  email: belfermatma@gmail.com
+  contribution_date: "2026-07-13T20:43:46.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Wielkiego miasta krzyk
+    Obudził się i znikł
+    Zdjąl z powiek łuski snu
+    I pognał do gwiazd co tchu
+
+    Poczułem wtedy broń
+    Anioła bratnią dłoń
+    Nie będę się więcej bał
+    Aniołów wokół mam
+  chords: |-
+    G D G
+    C G D
+    G D e C
+    G D G
+
+    G D G
+    C G D
+    G D e C
+    G D G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      A tymczasem zanim przyjdzie sen
+      I oczy szklące mi zamknie powieką
+      Weź proszę moje ręce dwie
+      I ponieś je, ponieś, daleko, daleko
+    chords: |-
+      G D G
+      C G D D7
+      G D G G7
+      C G D D7 G
+    shift: false
+  - refren: 1

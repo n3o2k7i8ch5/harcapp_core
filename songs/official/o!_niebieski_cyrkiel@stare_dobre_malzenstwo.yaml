@@ -1,0 +1,89 @@
+id: o!_niebieski_cyrkiel@stare_dobre_malzenstwo
+title: Niebieski cyrkiel
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: "2002-07-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: "1Z7XOZCMFdg"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Wciąż uczę się żyć
+    Na własnej skórze
+
+    I płacę jak umiem
+    Ten dziwny
+    Rachunek
+  chords: |-
+    G D
+    A
+    A
+    G A
+    A
+    h h5 h h5
+  shift: true
+parts:
+  - text: |-
+      Na chwilę mi dałeś
+      Miejsce
+      Na Twej Ziemi cienkie linie dróg
+      Cyrklem wyznaczyłeś
+    chords: |-
+      h
+      D
+      G A
+      A
+      h h5 h h5
+    shift: false
+  - text: |-
+      I wodzisz mnie wciąż
+      Po ścieżkach krętych
+      Gdzie nawet trawy szepczą
+      Twoje imię
+    chords: |-
+      h
+      D
+      G A
+      A
+      h h5 h h5
+    shift: false
+  - refren: 2
+  - text: |-
+      Czasem hymn śpiewam
+      Na Twoją chwałę
+      A czasem coś w złości
+      Syczę przez zęby
+    chords: |-
+      h
+      D
+      G A
+      A
+      h h5 h h5
+    shift: false
+  - text: |-
+      Bo tyle skrajnych
+      Dawno już
+      Przekroczonych i tyle decyzji
+      Tak do końca błędnych
+    chords: |-
+      h
+      D
+      G A
+      A
+      h h5 h h5
+    shift: false
+  - refren: 2

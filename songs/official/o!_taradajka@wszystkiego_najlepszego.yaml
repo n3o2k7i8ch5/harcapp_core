@@ -1,0 +1,84 @@
+id: o!_taradajka@wszystkiego_najlepszego
+title: Taradajka
+hid_titles: []
+text_authors:
+  - Krystyna Berndt
+composers:
+  - Maciej Rzeźnikowski
+performers:
+  - Wszystkiego Najlepszego
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: c1tFbR6XKtE
+add_pers:
+  - person:
+      name: Ola Kostrzewa
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ola.kostrzewa@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Taradaj taradajka
+    Jak z dzieciństwa bajka
+    Przez dojrzałe ciężko dudni lata!
+    Wyboiste wertepy to są życia sekrety
+    Taradaj taradajka
+    Chleb z omastą, gorzałka!
+  chords: |-
+    a e
+    F C
+    a e d G
+    a e F G
+    a e
+    d G
+  shift: true
+parts:
+  - text: |-
+      Siadam w bryczkę drewnianą, wysłużoną dwukółkę
+      Obok stawiam sakwojaż i zarządzam woźnicy
+      Prowadź panie gdzie oczy poniosą
+      Byle nie po próżnicy!
+      Do dobrego postoju, do krainy spokoju
+    chords: |-
+      C F7 C G
+      C f7+ C G
+      a e
+      F C
+      d a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy w samotnej podróży nieco czas mi się dłuży
+      To zapraszam do stołu jak ja zbłąkanych aniołów
+      Na biesiadę w napotkanej gospodzie
+      Wieko kufra uchylam, kufel do dna wypijam. Sto lat!
+      Żyjmy w szczęściu i zgodzie!
+    chords: |-
+      C F7+ C G
+      C F7+ C G
+      a e
+      F C
+      d a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja musiałem na chwilę swą kompanię opuścić
+      By wam zdradzić sekretnie, co w kuferka czeluści
+      Schowałem na wieki wieków klucze, wytrychy i kłódki
+      Co otwierają i zamykają
+      Drzwi do lasu i do raju bram!
+    chords: |-
+      C F7+ C G
+      C F7+ C G
+      a e
+      F C
+      d a C G
+    shift: false
+  - refren: 1

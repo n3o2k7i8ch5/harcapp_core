@@ -1,0 +1,99 @@
+id: o!_lajza
+title: Łajza
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Michał Zieleń
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: BXCFjZWo508
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+refren:
+  text: |-
+    Bo była łajzą, niedorajdą
+    I kaleką w życiu była
+    Nauczyć chciałem jej wszystkiego
+    Prosiłem, błagałem
+    Lecz nie umiała zrozumieć tego
+  chords: |-
+    B
+    C
+    d a
+    B
+    C d
+  shift: true
+parts:
+  - text: |-
+      Poznałem ją w takiej ciemnej ulicy
+      Włosy miała jak druty
+      Spuszczoną twarz i uśmiech do dupy
+      A ja patrzyłam na nią wciąż
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: false
+  - text: |-
+      Na głowie miała zielony berecik
+      Dookoła śmiały się z niej dzieci
+      Poczułem nagle potrzebę pomocy
+      Zabrania jej ze sobą
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: false
+  - refren: 2
+  - text: |-
+      Po kilku dniach tak wytężonej nauki
+      Miałem już jej dosyć
+      Wpakować wiedzę do takiej ciemnej makówki
+      Trzeba mieć cierpliwość
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: false
+  - text: |-
+      A przy finiszu, co się okazało
+      Kto tu kogo uczył
+      Ta młoda dama z takiej ciemnej ulicy
+      Miłości potrafi nauczyć
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: false
+  - text: |-
+      	Choć była łajzą, niedorajdą
+      	To kobietą w życiu była
+      	Nie umiałem spostrzec tego
+      	Pod płaszczem ciemnoty
+      	Miała coś w sobie niezwykłego
+    chords: |-
+      B
+      C
+      d a
+      B
+      C d
+    shift: false
+  - refren: 1

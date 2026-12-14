@@ -1,0 +1,132 @@
+id: o!_ballada_o_wikingach
+title: Ballada o wikingach
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rLfdkqqYg_8
+add_pers:
+  - email_ref: zawieruchaweronika570@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: tymoteuszmkrzak@gmail.com
+  contribution_date: "2026-01-15T11:42:46.789"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Hej, ludzie, chodźcie tu, zaśpiewam wam
+    Niech znów naleją nam wina dzban
+    Hej, ludzie, wrzućcie grosz do torby mej
+    Niech zabrzmi dalszy ciąg ballady
+
+    Łam, dam, dagadaj
+    Łaga dam dam daga dam daj
+    Łam, dam, dagadaj
+    Łaga dam dam daga dam daj
+  chords: |-
+    e A
+    C D e
+    e A
+    C D e
+
+    e C
+    e C
+    e C
+    e C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Zaśpiewam wam balladę
+      Którą przyniósł mi wiatr
+      Ocean ją wyrzucił
+      Na brzeg z poszumem fal
+    chords: |-
+      G A D C E
+      G A D C E
+      G A D C E
+      G A D C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak kiedyś rudy Wiking
+      Kamratów zebrał swych
+      Długą łódź zbudował
+      I pożeglował w dal
+    chords: |-
+      G A D C E
+      G A D C E
+      G A D C E
+      G A D C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak kiedyś rudy Wiking
+      Kamratów zebrał swych
+      Długą łódź zbudował
+      I pożeglował w dal
+    chords: |-
+      G A D C E
+      G A D C E
+      G A D C E
+      G A D C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Płynęli w dal przed siebie
+      Szukając przygód wciąż
+      Aż w końcu zapomnieli
+      Gdzie ich rodzinny dom
+    chords: |-
+      G A D C E
+      G A D C E
+      G A D C E
+      G A D C E
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy chcieli wrócić
+      Do fiordów i do żon
+      Nie było już powrotu
+      Najbliżej było dno
+    chords: |-
+      G A D C E
+      G A D C E
+      G A D C E
+      G A D C E
+    shift: false
+  - refren: 1
+  - text: |-
+      I Ty pamiętaj o tym
+      Gdy zechcesz płynąć w dal
+      Najcięższe są powroty
+      Z tych fal pieszczonych przez wiatr
+      Dam daga daj
+      Łaga dam dam daga dam daj
+    chords: |-
+      G A D C E
+      G A D C E
+      G A D C E
+      G A D C E
+      e A
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Zaśpiewam wam balladę
+      Którą przyniósł mi wiatr
+      Ocean ją wyrzucił
+      Na brzeg z poszumem fal
+    chords: |-
+      G A D C E
+      G A D C E
+      G A D C E
+      G A D C E
+    shift: false

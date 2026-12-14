@@ -1,0 +1,146 @@
+id: o!_ciezki_deszcz@jacek_kaczmarski
+title: Ciężki deszcz
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+  - Bob Dylan
+composers:
+  - Bob Dylan
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8UNITzFOLQ0"
+add_pers:
+  - person:
+      name: Jan Kraszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-03-09T20:21:22.134"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I jest ciężko, ciężko, ciężko, ciężko
+    Ciężki deszcz spadnie wkrótce na ziemię
+  chords: |-
+    D A D G
+    D A G D
+  shift: true
+parts:
+  - text: |-
+      Powiedz, gdzie byłeś, synu mój
+      Powiedz, gdzie byłeś, synu mój?
+      Byłem w wielkim lesie odciętym od świata
+      Byłem w dzikim kraju, gdzie brat zdradzał brata
+      Zwiedzałem pustynię, a na niej tłum ludzi
+      Co swoją pozorną potęgą się łudził
+    chords: |-
+      D G D
+      D G A
+      G A D
+      G A D
+      G A D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz, coś widział, synu mój
+      Powiedz, coś widział, synu mój?
+      Widziałem złotą drogę, droga była pusta
+      Policjantów z zawodową wściekłością na ustach
+      Widziałem małe dzieci z łańcuchem na dłoniach
+      Widziałem bandytów z wieńcami na skroniach
+    chords: |-
+      D G D
+      D G A
+      G A D
+      G A D
+      G A D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz, coś słyszał, synu mój
+      Powiedz, coś słyszał, synu mój?
+      Słyszałem straszne krzyki, krzyki ludzi niemych,G
+      Słyszałem proroctwa, że wszyscy zginiemy
+      Słyszałem jęk życia, które nagle stanęło
+      Słyszałem krzyk kobiety jej ciało płonęło
+      Słyszałem skargi ślepca drogi szukał w mroku
+      Słyszałem milczenie ludzi, którzy stali wokół
+    chords: |-
+      D G D
+      D G A
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz, kogoś spotkał, synu mój
+      Powiedz, kogoś spotkał, synu mój?
+      Spotkałem setki ludzi, którzy ust nie mieli
+      Spotkałem setki innych, którzy mieć ich nie chcieli
+      Ci pierwsi chcieli mówić nie dane im było
+      Ci drudzy mówić mogli, lecz sił nie starczyło
+      Spotkałem strach, obawę, uczucie zagrożenia
+      I miasta, w których wszyscy siedzieli w więzieniach
+    chords: |-
+      D G D
+      D G A
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz, co poznałeś, synu mój
+      Powiedz, co poznałeś, synu mój?
+      Poznałem tych, co od dziecka nade mną panują
+      I tych, co ruchami moimi kierują
+      Poznałem biel, czerń pierwsza ciemniejsza od drugiej
+      Poznałem mądrość i siłę mądrość siły sługą
+      Poznałem głos, co był szeptem mimo setek głośników
+      I inny, choć samotny podobny do krzyku
+      I tysiące mówców krzyczących do tłumu
+      I tłum, który mówców swoich nie rozumie
+      I stoję na brzegu, i widzę świat cały
+      I wszystko, co widzę we mnie pozostaje
+      I wszystko, co widzę we mnie pozostaje
+      I wszystko, co widzę we mnie pozostaje
+    chords: |-
+      D G D
+      D G A
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+      G A D
+    shift: false
+  - refren: 1

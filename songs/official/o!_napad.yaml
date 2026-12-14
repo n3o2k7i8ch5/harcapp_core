@@ -1,0 +1,138 @@
+id: o!_napad
+title: Napad
+hid_titles: []
+text_authors:
+  - Mrozu
+  - Arek Sitarz
+composers:
+  - Mrozu
+performers:
+  - Mrozu
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YFIUTGMhPUI
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: hubertcc007@gmail.com
+  contribution_date: "2025-10-20T11:57:23.936"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Hej-ije! Sam nie byłem święty
+    Uwierz mi, tańczę na krawędzi
+    Nadal ręce w górze trzymam, gdy ty
+    Robisz napad na moje najlepsze dni
+    Chcę się odwdzięczyć, oczekuj zemsty
+
+    Napad!
+  chords: |-
+    g
+    g
+    c
+    g
+    D Dis
+    g
+    g
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      g
+      fis f
+      g
+    shift: false
+  - text: |-
+      W małym palcu cały świat
+      Czarną noc wielkich miast znam na pamięć
+      Zaklętych rewirów smak
+      Zacierałem każdy ślad
+      I otwarty rachunek sumienia mam, mmm
+      Cały czas
+
+      Karma wciąż goni mnie, ale mija o włos
+      Znałem kod, znałem cel, znałem każdy twój krok
+      Mimo to
+    chords: |-
+      g
+      g
+      D Dis c g
+      g
+      g D
+      Dis g
+
+      c g
+      c g
+      D7 D d
+    shift: false
+  - refren: 1
+  - text: |-
+      Zostawiłaś tylko chłód
+      Dobrze, bo wolę zemstę na zimno
+      Uważaj z kim tańczysz
+
+      Karma wciąż goni mnie, ale mija o włos
+      Znałem kod, znałem cel, znałem każdy twój krok
+      Mimo to
+    chords: |-
+      g
+      g
+      D g Dis g
+
+      c g
+      c g
+      D7
+    shift: false
+  - text: |-
+      Hej-ije! Sam nie byłem święty
+      Uwierz mi, tańczę na krawędzi
+      Nadal ręce w górze trzymam, gdy ty
+      Robisz napad na moje najlepsze dni
+      Chcę się odwdzięczyć, oczekuj zemsty
+
+
+
+
+
+      Napad!
+    chords: |-
+      g
+      g
+      c
+      g
+      D Dis B
+      g
+      g fis f
+      G
+      g fis f
+      Gis B
+      B
+    shift: true
+  - refren: 1
+  - text: |-
+      Hej-ije! Sam nie byłem święty
+      Uwierz mi, tańczę na krawędzi
+      Nadal ręce w górze trzymam, gdy ty
+      Robisz napad na moje najlepsze dni
+      Chcę się odwdzięczyć, oczekuj zemsty
+    chords: |-
+      g
+      g
+      c
+      g
+      D7 d7 Dis
+      g
+      g fis f
+      B
+    shift: true

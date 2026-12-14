@@ -1,0 +1,74 @@
+id: o!_we_wtorek_w_schronisku_po_sezonie
+title: We wtorek w schronisku po sezonie
+hid_titles: []
+text_authors:
+  - Wiesław Buchcic
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: widsaF8LhbI
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    We wtorek w schronisku po sezonie
+    W doliny wczoraj zszedł ostatni gość
+    Za oknem plucha, kubek parzy w dłonie
+    I tej herbaty, i tych gór nie mam dość
+  chords: |-
+    C F G C
+    a D G
+    C F e7 a
+    F G C G
+  shift: true
+parts:
+  - text: |-
+      Złotym kobiercem wymoszczone góry
+      Jesień w doliny przyszła dziś nad ranem
+      Buki czerwienią zabarwiły chmury
+      Z latem się złotym właśnie pożegnałem
+    chords: |-
+      C F C
+      e F d G
+      C F e7 a
+      F G C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Szaruga niebo powoli zasnuwa
+      Wiatr już gałęzie pootrząsał z liści
+      Po wiatr pod górę znowu sam zasuwam
+      Może w schronisku spotkam kogoś z bliskich
+    chords: |-
+      C F C
+      e F d G
+      C F e7 a
+      F G C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ludzie tak wiele spraw muszą załatwić
+      A czas płynie wolno - panta rhei
+      Do siebie tylko już nie umiem trafić
+      Kochać to więcej z siebie dać czy mniej
+    chords: |-
+      C F C
+      e F d G
+      C F e7 a
+      F G C G
+    shift: false
+  - refren: 1

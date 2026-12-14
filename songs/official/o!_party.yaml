@@ -1,0 +1,100 @@
+id: o!_party
+title: Party
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Oddział Zamknięty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VQZrYtErNd0
+add_pers:
+  - person:
+      name: Kacper Wietrzykowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.wietrzykowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Zróbmy więc prywatkę jakiej nie przeżył nikt
+    Niech sąsiedzi walą walą walą walą do drzwi
+    Sztuczne ognie niech się palą palą palą a Ty
+    Tańcz i wino pij niech cały wiruje świat
+    Tańcz i wino pij niech cały wiruje świat
+  chords: |-
+    D C D
+    D C D
+    D C e
+    e G D C e G D C e
+    e G D C e G D C e
+  shift: true
+parts:
+  - text: |-
+      Siedem dni ma tydzień
+      I każdy z tych siedmiu dni
+      Gdyby nie sobota
+      Każdy taki sam by był
+      Każdy na nią czeka bo wie
+      Że w ten jeden dzień
+      Wszystko jest możliwe
+      Wszystko może zdarzyć się
+    chords: |-
+      G D
+      C e g D C e
+      G D
+      C e g D C e
+      G D
+      C e g D C e
+      G D
+      C e g D C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Dosyć masz siedzenia w domu
+      Widoku czterech ścian
+      Meble znane zimne szare
+      Ty dobrze znasz ten stan
+      Fantastyczne kształty mają
+      Gdy zapada zmrok
+      Coraz później jest
+      A jednak czekasz wciąż może zdarzy się coś
+    chords: |-
+      G D
+      C e G D C e
+      G D
+      C e G D C e
+      G D
+      C e G D C e
+      G D
+      C e G D C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Świtać już zaczyna
+      Jak zwykle nie możesz wstać
+      Znów do biura Czeszesz pióra
+      Pod nosem klnąc
+      Zakładasz płaszcz
+      Szare duchy na przystanku
+      Znajoma każda twarz
+      Już rzygać ci się chce już dosyć tego masz
+    chords: |-
+      G D
+      C e G D C e
+      G D
+      C e G D C e
+      G D
+      C e G D C e
+      G D
+      C e G D C e
+    shift: false
+  - refren: 1

@@ -1,0 +1,86 @@
+id: o!_nasz_bog
+title: Nasz Bóg
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lCdHW_B6SKM
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+refren:
+  text: |-
+    Nasz Bóg jest wielki, nasz Bóg jest silny
+    Boże nikt inny nie równa się z Tobą
+    Nasz Bóg uzdrawia, jest wszechmogący
+    Nasz Bóg, nasz Bóg
+  chords: |-
+    h G
+    D A
+    h G
+    D A
+  shift: true
+parts:
+  - text: |-
+      Wodę zamieniłeś w wino
+      Ślepi przy Tobie znów widzą
+      Któż jest jak Ty, tylko Ty
+    chords: |-
+      h G D
+      h G D
+      e A
+    shift: false
+  - text: |-
+      Blaskiem rozświetlasz ciemności
+      Człowiek powstaje z marności
+      Któż jest, jak Ty, tylko Ty
+    chords: |-
+      h G D
+      h G D
+      e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Blaskiem rozświetlasz ciemności
+      Człowiek powstaje z marności
+      Któż jest, jak Ty, tylko Ty
+    chords: |-
+      h G D
+      h G D
+      e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli nasz Bóg jest przy nas
+      Już nic nas nie zatrzyma
+      Jeśli nasz Bóg jest z nami
+      Któż jest przeciwko nam!
+
+      Jeśli nasz Bóg jest przy nas
+      Już nic nas nie zatrzyma
+      Jeśli nasz Bóg jest z nami
+      Któż jest przeciwko nam!
+    chords: |-
+      h
+      G
+      D
+      A
+
+      h
+      G
+      D
+      A
+    shift: false

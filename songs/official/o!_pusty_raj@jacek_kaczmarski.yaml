@@ -1,0 +1,142 @@
+id: o!_pusty_raj@jacek_kaczmarski
+title: Pusty Raj
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Zbigniew Łapiński
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: "1980-03-24T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: sBrihhUZLCo
+add_pers:
+  - person:
+      name: Szymon Opłocki-Niemiec (ZHP)                            Hufiec Warszawa Mokotów im. Szarych Szeregów                            Szczep 156 i 414 WDHiZ
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.oplocki.niemiec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Żywe"
+parts:
+  - text: |-
+      W pustym raju dni po wygnaniu
+      Stwórca trawi na długich spacerach
+      Nocą leży na chmurnym posłaniu
+      Jasność własna sen mu odbiera
+      Swoich praw się uczy na pamięć
+      Sam ich musi przestrzegać by trwały
+      W pustym raju niebo jak kamień
+      Pusty raj jest dla Stwórcy za mały
+    chords: |-
+      d B0 d
+      d B0 d e
+      f B0 f
+      f b C A7 d
+      d B0 d
+      d B0 d e
+      f B0 f
+      f b C A7 d E7
+    shift: false
+  - text: |-
+      A ludzi dwoje
+      W świecie brodzi
+      Adam poluje
+      Ewa dzieci rodzi
+    chords: |-
+      a a7 G
+      a6 Fis F E
+      F
+      d e a A7
+    shift: true
+  - text: |-
+      W pustym raju powietrze kwaśne
+      Jałowieje nietknięta ziemia
+      Zarastają ścieżki ostatnie
+      Nikt nie zbiera owoców stworzenia
+      W wielkiej ciszy prócz kroku swojego
+      Słyszy Stwórca rytm uporczywy
+      Z drzewa wiedzy dobrego i złego
+      Lecą jabłka w wysokie pokrzywy
+    chords: |-
+      d B0 d
+      d B0 d e
+      f B0 f
+      f b C A7 d
+      d B0 d
+      d B0 d e
+      f B0 f
+      f b C A7 d E7
+    shift: false
+  - text: |-
+      A tam deszcz pada
+      Wichry żałosne
+      Adam ma katar
+      Ewa sieka czosnek
+    chords: |-
+      a a7 G
+      a6 Fis F E
+      F
+      d e a A7
+    shift: true
+  - text: |-
+      W pustym raju archanioł Gabriel
+      Miecz ognisty czyści od święta
+      To przed Panem wypręży się nagle
+      To postraszy z nudów zwierzęta
+      Towarzyszy Stwórcy w przechadzkach
+      Lecz nie może Go bawić rozmową
+      Żadną myślą zaskoczyć znienacka
+      Obaj myślą wszak jednakowo
+    chords: |-
+      d B0 d
+      d B0 d e
+      f B0 f
+      f b C A7 d
+      d B0 d
+      d B0 d e
+      f B0 f
+      f b C A7 d E7
+    shift: false
+  - text: |-
+      Na ludzkim lądzie
+      Nagle już starzy
+      Adam wciąż błądzi
+      Ewa ciągle marzy
+    chords: |-
+      a a7 G
+      a6 Fis F E
+      F
+      d e a A7
+    shift: true
+  - text: |-
+      W pustym raju czas przejął władanie
+      Stwórca czeka z rękami wzdłuż ciała
+      Panujący światu skazaniec
+      Dożywocie wyłącznej chwały
+      Życie Pana jest wiecznym czuwaniem
+      Wśród niewysłowionych problemów
+      W pustym raju cokolwiek się stanie
+      Zawsze stanie się przeciw Niemu
+    chords: |-
+      d B0 d
+      d B0 d e
+      f B0 f
+      f b C A7 d
+      d B0 d
+      d B0 d e
+      f B0 f
+      f b f Cis C A7 d
+    shift: false

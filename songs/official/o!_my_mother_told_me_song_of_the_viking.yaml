@@ -1,0 +1,91 @@
+id: o!_my_mother_told_me_song_of_the_viking
+title: My mother told me (Song of the viking)
+hid_titles: []
+text_authors:
+  - Egil Skallagrímsson
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NAEH0UKFikg
+add_pers:
+  - person:
+      name: Tadeusz K. Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Spokojne"
+  - "#Szanty"
+parts:
+  - text: |-
+      My mother told me
+      Someday I will buy
+      Galleys with good oars
+      Sail to distant shores
+    chords: |-
+      a F
+      G a
+      a F
+      a G a
+    shift: false
+  - text: |-
+      My mother told me
+      Someday I will buy (buy)
+      Galleys with good oars
+      Sail to distant shores
+    chords: |-
+      a F
+      G a
+      a F
+      a G a
+    shift: false
+  - text: |-
+      Stand up on the prow
+      Noble barque I steer
+      (Steady) steady course to the haven
+      Hew many foe-men
+      Hew many foe-men
+    chords: |-
+      a F
+      G a
+      a F
+      a e a
+      a e a
+    shift: false
+  - text: Staroduński
+    chords: ""
+    shift: false
+  - text: |-
+      That maelti mín módhir
+      That mér skyldi kaupa
+      Fley ok fagrar árar
+      Fara á brott medh víkingum
+      Fara á brott medh víkingum
+    chords: |-
+      a F
+      G a
+      a F
+      a G a
+      a G a
+    shift: false
+  - text: |-
+      Standa upp í stafni
+      Stýra dýrum knerri
+      Halda svá til hafnar
+      Hoggva mann ok annan
+      Hoggva mann ok annan
+    chords: |-
+      a F
+      G a
+      a F
+      a e a
+      a e a
+    shift: false

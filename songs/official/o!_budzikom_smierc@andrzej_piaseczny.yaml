@@ -1,0 +1,87 @@
+id: o!_budzikom_smierc@andrzej_piaseczny
+title: Budzikom śmierć
+hid_titles: []
+text_authors:
+  - Andrzej Piaseczny
+composers:
+  - Robert Chojnacki
+performers:
+  - Andrzej Piaseczny
+  - Robert Chojnacki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4ggVYsZoZiA"
+add_pers:
+  - person:
+      name: Hubert ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    I do południa budzikom śmierć
+    A po północy niech dzwoni kto chce
+    Rano trzeba wstać, rano to jest
+    Tak gdzieś po pierwszej, bo później już nie
+  chords: |-
+    H A E H
+    A E A H
+    H A E H
+    A E A H
+  shift: true
+parts:
+  - text: |-
+      No jeszcze nie, nikt nie obudzi mnie
+      Właśnie przychodzi najlepszy sen
+      Już jestem w środku, genialnie cicho jest
+      Telefon dzwoni, a może go zjeść
+      Na dworze zima jak nie to leje deszcz
+      Naciągnę kołdrę tak lepiej, to wiem
+      Tu żar tropików i o czymś jeszcze śnię
+      Wstań jeśli musisz, bo ja chyba nie
+    chords: |-
+      H E A E
+      H E A H
+      H E A E
+      H E A H
+      H E A E
+      H E A H
+      H E A E
+      H E A H
+    shift: false
+  - refren: 1
+  - text: |-
+      Zdobywam skarb i całkiem niezłą... Tesz
+      Byłaby moja, a czuję, że gdzieś
+      Sąsiad z wiertarą morderczo skrada się
+      To cisza dzienna jest, bo ja jeszcze śpię
+    chords: |-
+      H E A E
+      H E A H
+      H E A E
+      H E A H
+    shift: false
+  - refren: 2
+  - text: |-
+      Świat lepszy jest, piękny jest świat
+      Gdy można spać
+
+      Śpij, oczy zmruż kotki dwa i
+      I takie tam
+    chords: |-
+      E H A
+      E H
+      H
+      E H A
+      E H
+      H
+    shift: false
+  - refren: 4

@@ -1,0 +1,84 @@
+id: oc!_papieros@pull_the_wire
+title: Papieros
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Pull The Wire
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: K8EraEVI3to
+add_pers:
+  - person:
+      name: Franek Puknel
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franekpuknel12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    I tak każdy skończy jak papieros wyoalony
+    W piach wdeptany, zapomniany
+    I tak każdy skończy jak papieros wypalony
+    W piach wdeptany, zapomniany
+  chords: |-
+    G F E F
+    G F E F
+    G F E F
+    G F E F
+  shift: true
+parts:
+  - text: |-
+      Świat się chyba coraz szybciej kręci
+      Życie szybciej się toczy
+      Nie mam czasu podać Tobie ręki
+      Nie mam czasu spojrzeć w oczy
+    chords: |-
+      G G E F
+      G G E F
+      G G E F
+      G G E F
+    shift: false
+  - text: |-
+      Każdy pędzi gdzieś każdy w swoją stronę
+      Pieniądz wyznacza drogę
+      Nie mam siły już wewnątrz cały płonę
+      Sensu znaleźć w tym nie mogę
+    chords: |-
+      G G E F
+      G G E F
+      G G E F
+      G G E F
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciwy obłęd trawi ludzkie myśli
+      Kradnie resztki rozumu
+      W głowie chaos nic już mi się nie śni
+      Oprócz pędzącego tłumu
+    chords: |-
+      G G E F
+      G G E F
+      G G E F
+      G G E F
+    shift: false
+  - text: |-
+      Każdy pędzi gdzieś, każdy w swoją stronę
+      Z zamkniętymi oczami
+      Każdy skończy bieg w swoim własnym grobie
+      Ze sztucznymi kwiatami
+    chords: |-
+      G G E F
+      G G E F
+      G G E F
+      G G E F
+    shift: false
+  - refren: 2

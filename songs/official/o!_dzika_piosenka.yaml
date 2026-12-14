@@ -1,0 +1,70 @@
+id: o!_dzika_piosenka
+title: Dzika piosenka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Ta piosenka gorąca
+    Z echa gór i drzew szumu płynąca
+    Ta harcerska melodia młodych serc
+    Ta melodia bez końca
+    Pcha twe kroki w górę, do słońca
+    Nawet wtedy, gdy sił już brak, by biec
+  chords: |-
+    C G
+    a G
+    C G F G
+    C G
+    a G
+    C G F G
+  shift: true
+parts:
+  - text: |-
+      Wciąż rozbrzmiewa w wielkim drzew ogrodzie
+      W grotach skał i jeziora wodzie
+      Woła nas
+      Słychać ją w każdym wilka kroku
+      W krzyku ptaka i zająca skoku
+      Cały czas
+    chords: |-
+      C G a
+      G F
+      G
+      C G a
+      G F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nocą cichnie, w dzień jest razem z nami
+      Leci górą, płynie dolinami
+      Tak jak my
+      W ciemnym borze gdzieś umyka
+      I zza krzaka mierzy wprost do dzika
+      Śpiewa z nim
+    chords: |-
+      C G a
+      G F
+      G
+      C G a
+      G F
+      G
+    shift: false

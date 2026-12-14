@@ -1,0 +1,107 @@
+id: o!_morza_psy@kill_water
+title: Morza psy
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kill Water
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: aKNAeKlezYs
+add_pers:
+  - person:
+      name: Robert Liszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: liszewskir25@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Mówiono o nich morza psy
+    Na każdy rozkaz w morze szli
+    Pod Elżbiety ręką zegną kark
+    Dla wielkiej chwały Brytanii
+  chords: |-
+    d C F d
+    d C F C
+    d C F d
+    C F
+  shift: true
+parts:
+  - text: |-
+      Był grudzień trzynastego
+      W Plymouyth wielki dzień
+      Golden Hind na morze dziś wypływa
+      A z nim Elizabeth, Swan i Marigold
+      Rozkazy wydała im królowa
+    chords: |-
+      d
+      C d
+      F d C
+      d C d
+      F d C
+    shift: false
+  - text: |-
+      Płynęli do Egiptu
+      Tak myślał każdy z nich
+      Na morzu jednak prawda zabolała
+      Armadę bić będziemy, Hiszpanom tylko śmierć
+      Czekają na was perły, złoto, chwała
+    chords: |-
+      d
+      C d
+      F d C
+      d C d
+      F d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Eskadrą tą dowodził
+      Pirat Francis Drake
+      Żeglarz i okrutnik jakich mało
+      Przyjaciół swoich zgładzał, z wrogami wino pił
+      Z walki tylko on wychodził cało
+    chords: |-
+      d
+      C d
+      F d C
+      d C d
+      F d C
+    shift: false
+  - refren: 1
+  - text: |-
+      U wybrzeży Peru
+      Panowanie miał
+      I skrzynie pełne złota i reali
+      Kapitan de Zarate gotów wszystko dać
+      By nie poddać się armatom Złotej Łani
+    chords: |-
+      d
+      C d
+      F d C
+      d C d
+      F d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Po latach trzech królowa
+      Znów przyjęła tych
+      Co hiszpańskiej pychy jęzor ukręcili
+      Francis Drake żeglarzem największym w Anglii był
+      Mniejsi na rękach go nosili
+    chords: |-
+      d
+      C d
+      F d C
+      d C d
+      F d C
+    shift: false
+  - refren: 1

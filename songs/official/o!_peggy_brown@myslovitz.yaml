@@ -1,0 +1,72 @@
+id: o!_peggy_brown@myslovitz
+title: Peggy Brown
+hid_titles: []
+text_authors:
+  - Myskovitz
+composers:
+  - Myslovitz
+performers:
+  - Myslovitz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UCPvqqZMxlw
+add_pers:
+  - person:
+      name: Inga Wierzbicka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ingawierzbicka1@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+refren:
+  text: |-
+    O Peggy Brown o Peggy Brown
+    Kto ciebie ukochać będzie umiał
+    O Peggy Brown o Peggy Brown
+    Kto ciebie ukochać będzie umiał
+  chords: |-
+    a C
+    G F
+    a C
+    G F
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jedyne o czym wciąż myślę
+      To ciemnowłosa dziewczyna
+      Choć nie chce dać czego proszę
+      W oddali od siebie mnie trzyma
+      Choć nie chce moich przysiąg
+      Nie słyszy nawet swej dumy o
+    chords: |-
+      a C
+      G F
+      a C
+      G F
+      a C
+      G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Jej głos jest dla mnie muzyką
+      Pulsuje jak ciche echo
+      Jej twarde białe piersi
+      Mleczniejsze są niż jej mleko
+      Jej suknia z miękkiej tafty
+      Dziś skromnie opuszczona
+    chords: |-
+      a C
+      G F
+      a C
+      G F
+      a C
+      G F
+    shift: false

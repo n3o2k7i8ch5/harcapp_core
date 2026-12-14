@@ -1,0 +1,75 @@
+id: o!_watra
+title: Watra
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Pal się watro ogniem jasnym
+    Niech twa moc oczyszczająca
+    Wypali w nas egoizm, rozpali nasze serca
+  chords: |-
+    h fis G A
+    h fis G A
+    h fis G A
+  shift: true
+parts:
+  - text: |-
+      W płomieniach harcerskiej watry
+      Szukamy naszych wspomnień
+      Odnajdziemy czas przeszły
+      Bo nie możemy zapomnieć
+      Chwil przy ogniu spędzonych
+      W kręgu braterskich myśli
+      Gdzie przyjaźń i braterstwo
+      Nie byłyby już tylko wymysłem
+    chords: |-
+      h fis G A
+      h fis G A
+      h fis G A
+      h fis G A
+      h fis G A
+      h fis G A
+      h fis G A
+      h fis G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez pryzmat jej gorąca
+      Słuchamy naszych wspomnień
+      Odnajdziemy czas przeszły
+      Bo nie możemy zapomnieć
+      Chwil przy ogniu spędzonych
+      W kręgu braterskich myśli
+      Gdzie przyjaźń i braterstwo
+      Nie byłyby już tylko wymysłem
+    chords: |-
+      h fis G A
+      h fis G A
+      h fis G A
+      h fis G A
+      h fis G A
+      h fis G A
+      h fis G A
+      h fis G A
+    shift: false
+  - refren: 1

@@ -1,0 +1,68 @@
+id: o!_erotyk_sloneczny@stare_dobre_malzenstwo
+title: Erotyk słoneczny
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Wojciech Czemplik
+performers:
+  - Stare Dobre Małżeństwo
+release_date: "1996-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: VvyC7uJSbGA
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    Bądźmy dla siebie sami
+    W obłąkaniu, w zadziwieniu
+    W słońca największym podniesieniu
+    Oślepieni sobą, oślepieni sobą
+    Oślepieni so-o-bą
+    Oślepieni sobą, oślepieni sobą
+    Oślepieni so-o-bą
+  chords: |-
+    G
+    d C G
+    G h D C
+    G F C G F C
+    G F C G
+    G F C G F C
+    G F C G
+  shift: true
+parts:
+  - text: |-
+      Ukryci przed światem
+      We włosach łąki
+      W zadyszeniu, w zapomnieniu
+      W nagłym naszym przytomnieniu
+      Odkrywamy się dla siebie
+    chords: |-
+      a d
+      C E
+      F C
+      G C
+      d C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Powietrze drży w twych oczach
+      To trzmiel w barwach ochronnych
+      Dogaduje się z latem
+      Językiem tylko sobie znanym
+      Więc dajmy spokój już
+    chords: |-
+      a e
+      C E
+      F C
+      G C
+      d C E a
+    shift: false
+  - refren: 1

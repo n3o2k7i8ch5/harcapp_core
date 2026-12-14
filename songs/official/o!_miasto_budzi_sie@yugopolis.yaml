@@ -1,0 +1,78 @@
+id: o!_miasto_budzi_sie@yugopolis
+title: Miasto budzi się
+hid_titles: []
+text_authors:
+  - Paweł Kukiz
+composers:
+  - Paweł Kukiz
+performers:
+  - Yugopolis
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: K_xWAxfdcks
+add_pers:
+  - email_ref: jsrwka@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: jsrwka@gmail.com
+  contribution_date: "2026-06-28T13:37:05.098"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Patrzę na moje miasto Kocham je
+    Ty jeszcze śnij i wyśnij dla nas sen
+    Miasto budzi się
+    Z naszymi marzeniami
+    Szumem ulic woła mnie
+    Miasto budzi się
+    Nie jesteśmy sami
+    Daj nam dzisiaj dobry dzień, dobry dzień
+  chords: |-
+    d a G
+    d a F G
+    C G
+    F G
+    C G F
+    G C G
+    F G
+    C G F
+  shift: true
+parts:
+  - text: |-
+      Poranek taki cichy, dzień powoli wstaje
+      Moje miasto budzi się
+      Słońce purpurą już okryło czarne dachy
+      W złoto zaraz zmieni je
+    chords: |-
+      a C G F
+      a C G G
+      a C G F
+      a C G
+    shift: false
+  - text: |-
+      Idę ulicą pustą, sławie co nad nami
+      Za tę ciszę, za ten świt
+      Że jesteś obok mnie, że nie poddałaś się
+      Za tę chwilę, która jest
+    chords: |-
+      a C G F
+      a C G G
+      a C G d
+      a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wieczorem gdy już cicho, Zamykamy oczy
+      W ciemną noc obejmę Cię
+      A potem tak jak zawsze Ja przed słońcem wstanę
+      By powitać nowy dzień
+    chords: |-
+      a C G F
+      a C G G
+      a C G d
+      a C G
+    shift: false
+  - refren: 1

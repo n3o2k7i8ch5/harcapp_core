@@ -1,0 +1,81 @@
+id: o!_zabojcy@bardbarian
+title: Zabójcy
+hid_titles: []
+text_authors:
+  - Bardbarian
+composers:
+  - Bardbarian
+performers:
+  - Bardbarian
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vSCUXvvT1z0
+add_pers:
+  - person:
+      name: Tadeusz K. Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+refren:
+  text: |-
+    To my zabójcy
+    Nasz ryk rozrywa góry
+    Nasz upór kruszy skały
+    A skóra w bliznach jest
+
+    To my Zabójcy
+    Się trolli pozbywamy
+    Gigantów obalamy
+    Demony też
+  chords: |-
+    F a
+    F a
+    F a
+    G a
+
+    F a
+    F a
+    F a
+    G a
+  shift: true
+parts:
+  - text: |-
+      Idziemy w dal niosąc nasze winy
+      Gardłowe głosy budzą w ludziach strach
+      Pomarańczowe włosy wykrzywione miny
+      Młotem robimy łup a toporem ciach
+    chords: |-
+      a G a
+      a G a
+      F a G a
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      W poszukiwaniu chwały codziennie wyruszamy
+      Kolejne tatuaże są mapą zwycięstw tych
+      Stawiamy czoła wrogom i często umieramy
+      By zmazać z kart historii haniebność czynów swych
+    chords: |-
+      a G a
+      a G a
+      F a G a
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      To my
+      To my
+    chords: |-
+      F
+      F
+    shift: false
+  - refren: 2

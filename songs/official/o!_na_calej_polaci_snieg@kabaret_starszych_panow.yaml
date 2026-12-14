@@ -1,0 +1,95 @@
+id: o!_na_calej_polaci_snieg@kabaret_starszych_panow
+title: Na całej połaci śnieg
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Kalina Jędrusik
+release_date: "1965-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: IhXtIWGutyI
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Śnieg
+      Śnieg
+      Śnieg
+    chords: |-
+      C C7 F7+
+      f C9
+      Cis7 d7 G7
+    shift: false
+  - text: |-
+      Na całej połaci – śnieg
+      W przeróżnej postaci – śnieg
+      Dla sióstr i dla braci
+      Zimowy plakacik – śnieg, śnieg
+    chords: |-
+      C a7 d7 G7
+      C a7 d7 G7
+      C C7
+      F f E7 a7 Gis7 G7
+    shift: false
+  - text: |-
+      Na naszą równinę – śnieg
+      Na każdą roślinę – śnieg
+      Na tłoczek przed kinem
+      Na ładną dziewczynę – śnieg, śnieg
+    chords: |-
+      C a7 d7 G7
+      C a7 d7 G7
+      C C7
+      F f C a7 G G7
+    shift: false
+  - text: |-
+      Na pociąg do Jasła
+      Na wzmiankę, że zgasła
+      Na napis „Brak masła”
+      Na zdarte dwa hasła
+      Na flaszki od wódki
+      Na gorsze ich skutki
+      Na puste ogródki
+      Na dzionek za krótki
+    chords: |-
+      C
+      C7
+      F
+      F7+
+      f
+      f7
+      C a7
+      d7 f
+    shift: false
+  - text: |-
+      Na w sinej mgle dale – śnieg
+      Na „Kocham cię stale!” – śnieg
+      Na żale, że wcale
+      I na tak dalej
+      Tak dalej, tak dalej
+      Tak dalej, tak dalej
+      Tak dalej, tak dalej
+      Tak dalej
+      Śnieg, śnieg, śnieg, śnieg
+    chords: |-
+      C a7 d7 G7
+      C a7 d7 G7
+      C C7
+      F f
+      C
+      a7
+      d7
+      G G7
+      C C7 F f C9 Cis7 F G7 C7+
+    shift: false

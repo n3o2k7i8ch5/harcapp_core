@@ -1,0 +1,77 @@
+id: o!_kiedy_bylem@breakout
+title: Kiedy byłem
+hid_titles: []
+text_authors:
+  - Bogdan Loebl
+composers:
+  - Tadeusz Nalepa
+performers:
+  - Breakout
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lWXSUuosxtk
+add_pers:
+  - person:
+      name: Jan Kwiatkowski
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: Chabrowa 18 Toruńska Drużyna Harcerska "Las" im. Emilii Plater
+      srodowisko:
+        hufiecSlug: torun
+      comment: null
+    email_ref: j.kwiat06@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: j.kwiat06@gmail.com
+  contribution_date: "2026-09-27T22:29:43.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Kiedy byłem
+      Kiedy byłem małym chłopcem, hej
+      Wziął mnie ojciec, wziął mnie ojciec
+      I tak do mnie rzekł
+      Najważniejsze co się czuje
+      Słuchaj zawsze głosu serca hej
+    chords: |-
+      h
+      h
+      E
+      E h
+      fis
+      E h
+    shift: false
+  - text: |-
+      Kiedy byłem
+      Kiedy byłem dużym chłopcem, hej
+      Wziął mnie ojciec, wziął mnie ojciec
+      I tak do mnie rzekł
+      Głosem serca się nie kieruj
+      Tylko forsa ważna w życiu jest
+    chords: |-
+      h
+      h
+      E h
+      E h
+      fis
+      E h
+    shift: false
+  - text: |-
+      Wicher wieje
+      Wicher słabe drzewa łamie, hej
+      Wicher wieje
+      Wicher silne drzewa głaszcze, hej
+      Najważniejsze to być silnym
+      Wicher silne drzewa głaszcze, hej
+    chords: |-
+      h
+      h
+      E
+      E h
+      fis
+      E h
+    shift: false

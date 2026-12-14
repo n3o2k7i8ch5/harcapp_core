@@ -1,0 +1,124 @@
+id: o!_piesn_kronika@marek_grechuta
+title: Pieśń Kronika
+hid_titles: []
+text_authors:
+  - Ernest Bryll
+composers:
+  - Katarzyna Gärtner
+performers:
+  - Marek Grechuta
+release_date: "1975-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "7_p4DmQFaSE"
+add_pers:
+  - person:
+      name: Mateusz Rusinek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.rusinek@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    W dalekich ziemiach za to umierali moi ojcowie
+    Za gniazdo bociana, za chleb, za tę równinę
+    Co niepokalana
+    Za to powietrze ze wszystkich mądrości najzdrowsze
+    Za ludzi mądrych, zgodnych i cierpliwych
+    Za najwierniejszych z wiernych uczciwych z uczciwych
+    Za mą Ojczyznę - Polszczyznę, Mazowsze
+    W dalekich ziemiach za to umierali
+  chords: |-
+    e h D
+    A C
+    G
+    Fis H7 G
+    D
+    a e
+    C G
+    fis H7 e
+  shift: true
+parts:
+  - text: |-
+      Ta ziemia taka czysta
+      Jakby umieciona skrzydłem anioła
+      Cicha i równinna, tyle już wycierpiała
+      A zawsze dziecinna Ufa
+      Że dobroć jest tylko dobrocią
+      A prawo takie jest prawem, jak pola się złocą
+      Kiedy żyto dojrzewa, jak zimą śnieg pada
+    chords: |-
+      e
+      h D A
+      C G Fis H7
+      G
+      D
+      e h C
+      a H7 e
+    shift: false
+  - text: |-
+      Tu wierzą wciąż
+      Że sąsiad szanuje sąsiada
+      Że chleb jest święty, jeszcze świętsza praca
+      Ta ziemia wielkiej myśli, kiedy ją zdeptano
+      Jak ogień tysiąc iskier -
+      Tysiąc wielkich ludzi rozrzuciła po świecie
+    chords: |-
+      e
+      h D A
+      C G Fis H7
+      G D
+      e h C
+      a H7 e
+    shift: false
+  - text: |-
+      Kto pustynię budził, kto gasił żar równika
+      Kto topił lodowiec, jeżeli nie iskry jej -
+      Wielcy synowie współumarli z tęsknoty
+      Teraz powróceni w jedno wspólne ognisko
+      Zbudują na ziemi więcej, niźli ktokolwiek -
+      Widzę to ja ślepy
+    chords: |-
+      e
+      h D A
+      C G Fis H7
+      G D
+      e h C
+      a H7 e
+    shift: false
+  - text: |-
+      Ta ziemia taka czysta
+      Jakby umieciona skrzydłem anioła
+      Cicha i równinna, tyle już wycierpiała
+      A zawsze dziecinna Ufa
+      Że dobroć jest tylko dobrocią
+      A prawo tak jest prawem, jak pola się złocą
+      Kiedy żyto dojrzewa, jak zimą śnieg pada
+    chords: |-
+      e
+      h D A
+      C G Fis H7
+      G
+      D
+      e h C
+      a H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Tu wierzą wciąż, że sąsiad szanuje sąsiada
+      Że chleb jest święty, jeszcze świętsza praca
+    chords: |-
+      e h D
+      A C G
+    shift: false
+  - refren: 1

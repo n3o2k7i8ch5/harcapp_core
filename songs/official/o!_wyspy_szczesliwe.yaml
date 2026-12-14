@@ -1,0 +1,85 @@
+id: o!_wyspy_szczesliwe
+title: Wyspy szczęśliwe
+hid_titles: []
+text_authors:
+  - Zejman i Garkumpel
+composers: []
+performers:
+  - Zejman i Garkumpel
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uA69V2gnyFA
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Znowu nam powieje dobry wiatr
+    Ulecimy żaglem pełnym gwiazd
+    Hej! Na wyspy szczęśliwe, na przekór złym snom
+    Bo wiem, że takie wyspy są
+
+    Znowu nam powieje dobry wiatr
+    Ulecimy żaglem pełnym gwiazd
+    Hej! Na wyspy szczęśliwe, na przekór złym snom
+    Bo wiem, że takie wyspy są
+  chords: |-
+    C d C F
+    d C A7
+    d C F A7
+    d C d
+
+    d C d C F
+    d C A7
+    d C F A7
+    d C d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Sztorm! Fale słów
+      Grom! Pięścią w stół
+
+      Gdzieś za burtą dobre słowa
+      A my razem gdzieś na dnie
+      Może zacząć tak od nowa?
+      Może tak, A może nie
+    chords: |-
+      d F
+      d A7
+
+      d C
+      F A7
+      F C
+      G d
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiatr w końcu znikł
+      Łzy otarł świt
+
+      Znowu szukam twojej ręki
+      Znowu wiatr przyjazny dmie
+      Za złe czasy, moje lęki
+      Głupią złość, przepraszam Cię
+    chords: |-
+      d F
+      d A7
+
+      d C
+      F A7
+      F C
+      G d
+    shift: false
+  - refren: 1

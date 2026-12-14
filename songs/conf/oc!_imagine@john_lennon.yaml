@@ -1,0 +1,97 @@
+id: oc!_imagine@john_lennon
+title: Imagine
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - John Lennon
+release_date: "1971-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: YkgkThdzX-8
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:46:43.283"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+refren:
+  text: |-
+    You may say I'm a dreamer
+    But I'm not the only one
+    I hope someday you'll join us
+    And the world will be as one
+  chords: |-
+    F G C C7+ E E7
+    F G C C7+ E E7
+    F G C C7+ E E7
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Imagine there's no heaven
+      It's easy if you try
+      No hell below us
+      Above us, only sky
+      Imagine all the people
+      Livin' for today
+    chords: |-
+      C C7+ F7+
+      C C7+ F7+
+      C C7+ F7+
+      C C7+ F7+
+      F a d d7
+      G G7 G6
+    shift: false
+  - text: |-
+      Imagine there's no countries
+      It isn't hard to do
+      Nothing to kill or die for
+      And no religion, too
+      Imagine all the people
+      Livin' life in peace
+    chords: |-
+      C C7+ F7+
+      C C7+ F7+
+      C C7+ F7+
+      C C7+ F7+
+      F a d d7
+      G G7 G6
+    shift: false
+  - refren: 1
+  - text: |-
+      Imagine no possessions
+      I wonder if you can
+      No need for greed or hunger
+      A brotherhood of man
+      Imagine all the people
+      Sharing all the world
+    chords: |-
+      C C7+ F7+
+      C C7+ F7+
+      C C7+ F7+
+      C C7+ F7+
+      F a d d7
+      G G7 G6
+    shift: false
+  - text: |-
+      You may say I'm a dreamer
+      But I'm not the only one
+      I hope someday you'll join us
+      And the world will live as one
+    chords: |-
+      F G C C7+ E E7
+      F G C C7+ E E7
+      F G C C7+ E E7
+      F G C
+    shift: false

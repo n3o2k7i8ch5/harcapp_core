@@ -1,0 +1,84 @@
+id: o!_druga_w_nocy@the_bill
+title: Druga w nocy
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The Bill
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: o8oNy1yeg7w
+add_pers:
+  - person:
+      name: Ignacy Kołtuniak
+      rankHarc: ZhrCwik
+      rankInstr: null
+      druzyna: "1 Jarosławska Drużyna Harcerzy \"Pościg\" im. Jana III Sobieskiego"
+      srodowisko:
+        hufiecSlug: poludniowo_wschodni_grody_harcerzy
+      comment: null
+    email_ref: ignacykolt534@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: ignacykolt534@gmail.com
+  contribution_date: "2026-07-30T11:06:31.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Daj mi siłę by wstać
+    Daj mi siłę by iść
+    Daj mi siłę by walczyć
+    Daj mi siłę by żyć
+  chords: |-
+    d
+    B
+    F
+    C
+  shift: true
+parts:
+  - text: |-
+      W pokoju zamknięty tworzę swój świat
+      Z pamięci przeszłość wymazuję
+      Czasem do mnie zagląda przyjaciel strach
+      Powietrza tu brakuje
+
+      Od ściany przemierzam świat co dnia
+      Czasem obłęd zamieni ze mną słowo
+      Samotność mą siostrą zwątpienie jak brat
+      Szukam nieba uciekam przed sobą
+    chords: |-
+      d
+      B
+      F
+      C
+
+      d
+      B
+      F
+      C
+    shift: false
+  - refren: 2
+  - text: |-
+      Brakiem nadziei marzenia zabijam raz po raz
+      A miłości nie pozwalam się odwiedzać
+      Sny się nie śnią noc się kończy i nie widać dnia
+      Szukam siebie przed sobą uciekam
+
+      Drzwi zamknięte a sił coraz mniej by wyjść
+      Zamazane obrazy w mojej głowie
+      Swe rany rozdrapuję oddech dławi lęk
+      Oto człowiek
+    chords: |-
+      d
+      B
+      F
+      C
+
+      d
+      B
+      F
+      C
+    shift: false
+  - refren: 4

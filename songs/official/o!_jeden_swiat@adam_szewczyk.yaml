@@ -1,0 +1,75 @@
+id: o!_jeden_swiat@adam_szewczyk
+title: Jeden świat
+hid_titles: []
+text_authors:
+  - Adam Szewczyk
+composers:
+  - Adam Szewczyk
+performers:
+  - Adam Szewczyk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Dh5JlJG9x-k
+add_pers:
+  - person:
+      name: Lukas Janonis
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janonislukas0@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Jeden świat, jedno przyrzeczenie
+    Jedna prawda, którą zna każdy z nas
+    Jeden czas, jedno wydarzenie
+    Jeden uśmiech, który żyje sto lat
+  chords: |-
+    C d
+    F C
+    C d
+    F C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Po różnych drogach się chodziło
+      Nie jedno już widziało się
+      Tysiące przygód się przeżyło
+      Lecz jedno tylko jedno jest
+    chords: |-
+      F G C
+      F G C
+      F G C
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ruszajmy na spotkanie czasów
+      Słuchajmy głosów naszych serc
+      Z dala od zgiełku i hałasów
+      Wystarczy tylko mocno chcieć
+    chords: |-
+      F G C
+      F G C
+      F G C
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      One world, one promise
+      One truth that Wach od i knows
+      One time, one event
+      One smile that lives for a hundred years
+    chords: |-
+      C d
+      F C
+      C d
+      F C
+    shift: false

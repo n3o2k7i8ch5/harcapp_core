@@ -1,0 +1,145 @@
+id: o!_podroz_trzech_kroli@jacek_kaczmarski
+title: Podróż trzech króli
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1975-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "0aHLPLZ7hl8"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Jechaliśmy dniem i nocą
+      Śnieg pod końmi się zapadał
+      Wiatr, bezdroża, dzicy ludzie
+      W drodze wstrzymywali nas
+      W myślach zaś nadzieja
+      Że się lżejszą stanie wiedza, władza
+      I nadzieję tę miał spełnić
+      Nadchodzący przyszły czas
+
+      Którejś nocy znikł przewodnik
+      Potem konie ukradziono
+      Potem ludzi nam wybito
+      Zamknął się nad nami świat
+      I staliśmy na bezdrożu
+      Trzej królowie w trzech koronach
+      Słabi, sami i bezbronni
+      W strzępach aksamitnych szat
+    chords: |-
+      a
+      a
+      a
+      a B
+      B
+      B
+      B
+      B a
+
+      a
+      a
+      a
+      a B
+      B
+      a
+      B
+      B a
+    shift: false
+  - text: |-
+      Raniąc stopy, marznąc, ślepnąc
+      Doszliśmy, gdzie dojść mieliśmy
+      Ale było już po wszystkim
+      Nie zdążyliśmy na czas
+      Na straganach garść pamiątek
+      Które zaraz schwyciliśmy
+      Zamiast prawdy - nowej prawdy
+      Która miała czekać nas
+
+      Wróciliśmy do swych krajów
+      Ciągle nic nie rozumiejąc
+      A z pamiątek garść symboli
+      Uczyniliśmy dla mas
+      Kiedy nagle pojaśniało
+      W głowach znaną już nadzieją
+      Co wyrosła z cierpień, które
+      W drodze dopadały nas
+    chords: |-
+      a
+      a
+      a
+      a B
+      B
+      B
+      B
+      B a
+
+      a
+      a
+      a
+      a B
+      B
+      a
+      B
+      B a
+    shift: false
+  - text: |-
+      Nagle wszystkośmy pojęli
+      Sens podróży, pretekst celu
+      Oraz wagę cierpień w drodze
+      Co tak umęczyła nas
+      Jak i prawdę oczywistą
+      Że mniej byśmy zrozumieli
+      Gdybyśmy - jak inni ludzie
+      Przyjechali tam na czas
+
+      Do narodów więc zwracamy się
+      Otwarcie bez zająknień
+      Rzućcie na bok te pozory!
+      Prawdy poszukajcie raz!
+      Ale one, zapatrzone
+      W przywiezione im pamiątki
+      Symbolami zastawione
+      Nie słuchają wcale nas
+    chords: |-
+      a
+      a
+      a
+      a B
+      B
+      B
+      B
+      B a
+
+      a
+      a
+      a
+      a B
+      B
+      a
+      B
+      B a
+    shift: false
+  - text: |-
+      Ale one, zapatrzone
+      W przywiezione im pamiątki
+      Symbolami zastawione
+      Nie słuchają wcale nas
+    chords: |-
+      B
+      a
+      B
+      B a
+    shift: true

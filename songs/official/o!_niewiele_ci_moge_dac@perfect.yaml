@@ -1,0 +1,109 @@
+id: o!_niewiele_ci_moge_dac@perfect
+title: Niewiele Ci mogę dać
+hid_titles: []
+text_authors:
+  - Bogdan Olewicz
+composers:
+  - Zbigniew Hołdys
+performers:
+  - Perfect
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Kwiatkowski
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: Chabrowa 18 Toruńska Drużyna Harcerska "Las" im. Emilii Plater
+      srodowisko:
+        hufiecSlug: torun
+      comment: null
+    email_ref: j.kwiat06@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: j.kwiat06@gmail.com
+  contribution_date: "2026-09-27T22:32:10.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Nie mogę Ci wiele dać
+    Nie mogę Ci wiele dać
+    Bo sam niewiele mam
+    Nie mogę dać wiele Ci
+    Nie mogę dać wiele Ci -
+    Przykro mi
+  chords: |-
+    G
+    e A
+    D H H7
+    G
+    d A
+    D G D
+  shift: true
+parts:
+  - text: |-
+      Sto gorących stów
+      Gdy na dworze mróz
+      W niewyspaną noc
+      Jeden koc
+      Solo moich ust
+      Gitarowy blues
+      Kilka dróg na skrót
+      Parę słów
+    chords: |-
+      D
+      h
+      G
+      D
+      D
+      h
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Osiem znanych nut
+      McCartneya but
+      Kilka niezłych płyt
+      Jeden kicz
+      Siedem chudych lat
+      Talię zgranych kart
+      Południowy głód
+      Kurz i brud
+    chords: |-
+      D
+      h
+      G
+      D
+      D
+      h
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nadgryziony wdzięk
+      Pustej szklanki brzęk
+      Niespełniony sen
+      Itp
+      Podzielony świat
+      Myśli warte krat
+      Zaleczony lęk -
+      Weż co chcesz
+    chords: |-
+      D
+      h
+      G
+      D
+      D
+      h
+      G
+      D
+    shift: false
+  - refren: 1

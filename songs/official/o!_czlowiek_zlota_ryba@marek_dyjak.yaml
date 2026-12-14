@@ -1,0 +1,120 @@
+id: o!_czlowiek_zlota_ryba@marek_dyjak
+title: Człowiek (złota ryba)
+hid_titles: []
+text_authors:
+  - Jacek Bieleński
+composers:
+  - Marek Dyjak
+performers:
+  - Marek Dyjak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ztOrpUGi46Y
+add_pers:
+  - person:
+      name: Aron Kodziński
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: aronkodzinski@gmail.com
+    user_key_ref: null
+  - person:
+      name: Aron Kodziński
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: zdrenka.jerzyk@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: zdrenka.jerzyk@gmail.com
+  contribution_date: "2026-08-02T17:14:57.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Masz do skrzydeł
+    Przywiązaną złotą rybę
+    Jeśli ty odfruniesz
+    Serce jej przestanie bić
+    Słuchaj, ptaku
+    W klatce nie jest Ci najgorzej
+    Źle jest wtedy
+    Kiedy nie chce się już żyć
+  chords: |-
+    e
+    a
+    H7
+    e
+    e
+    a
+    H7
+    e
+  shift: true
+parts:
+  - text: |-
+      Małe psy
+      Dopadały mnie po drodze
+      Każdy z nich
+      Chciał dla siebie urwać kęs
+      Choć czasami
+      Miałem tego dosyć
+      Trzeba było się
+      Tą drogą wlec
+    chords: |-
+      e
+      a
+      H7
+      e
+      e
+      a
+      H7
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy pukałem
+      Zamykano wszystkie bramy
+      Gdy waliłem
+      Ryglowano wszystkie drzwi
+      I mówili
+      Nie powinien między nami
+      Nie powinien między nami
+      Taki człowiek żyć
+    chords: |-
+      e
+      a
+      H7
+      e
+      e
+      a
+      H7
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiele razy
+      Dopadałem bramy piekieł
+      I niebieskie
+      Mnie kusiły często drzwi
+      W głowie pustka
+      Wszystko dawno się skończyło
+      Puste miejsca
+      Pozostały tylko sny
+    chords: |-
+      e
+      a
+      H7
+      e
+      e
+      a
+      H7
+      e
+    shift: false
+  - refren: 1

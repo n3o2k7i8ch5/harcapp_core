@@ -1,0 +1,100 @@
+id: o!_ballada_o_stefanie_mirowskim@21_druzyna_harcerska_im_hm_stefana_mirowskiego_blekitna_gwiazda
+title: Ballada o Stefanie Mirowskim
+hid_titles: []
+text_authors:
+  - "21. Drużyna Harcerska im. hm. Stefana Mirowskiego \"Błękitna Gwiazda\""
+composers: []
+performers:
+  - "21. Drużyna Harcerska im. hm. Stefana Mirowskiego \"Błękitna Gwiazda\""
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Trop. Karolina Hajduk 21DH im.hm Stefana Mirowskiego "Błękitna Gwiazda"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Historyczne"
+refren:
+  text: |-
+    Niech ta nasza drużyna, druha Bolka wspomina
+    Odważnego, dobrego harcerza
+    Niechaj gwiazdę błękitną swą mądrością prowadzi
+    By szczyty wysokie zdobywać
+  chords: |-
+    G D
+    C G
+    G D
+    C G
+  shift: true
+parts:
+  - text: |-
+      Gdzieś w Warszawie rodzony, w dniu 14 marca
+      Był harcerzem, warszawskiej drużyny
+      Podczas wielu wyjazdów, komendantem obozu
+      Był i niósł, dobre nowiny
+    chords: |-
+      G D
+      C G
+      G D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zaskoczony wybuchem II wojny światowej
+      Z Krakowa do swoich wyruszył
+      Wstąpił w Szare Szeregi jako harcerz 21
+      I swej tajnej służby nie rzucił
+    chords: |-
+      G D
+      C G
+      G D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Swą dziewczynę poślubił w dniu wybuchu powstania
+      Tak naprawdę, nic o nim nie wiedząc
+      Przyszła do nich wiadomość podczas tego wesela
+      Konspiracja do boju ruszyła
+    chords: |-
+      G D
+      C G
+      G D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy Bolek i Orsza przed wyborem stanęli
+      Czy harcerstwo w Polsce podzielić
+      Chociaż ci przyjaciele się pokłócili
+      To po latach do zgody wrócili
+    chords: |-
+      G D
+      C G
+      G D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Był wspaniałym harcmistrzem i przez ludzi ceniony
+      Za wytrwałość i wiarę w najmłodszych
+      Jego wielkie marzenie się wreszcie spełniło
+      I harcerstwo do WOSMu wróciło
+    chords: |-
+      G D
+      C G
+      G D
+      C G
+    shift: false
+  - refren: 1

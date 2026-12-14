@@ -1,0 +1,131 @@
+id: o!_moje_bieszczady_2@ksu
+title: Moje Bieszczady 2
+hid_titles: []
+text_authors:
+  - Maciej Augustyn
+composers:
+  - Eugeniusz Olejarczyk
+performers:
+  - KSU
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5-CN7ZBVN0I"
+add_pers:
+  - person:
+      name: Szymon Barczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szbarsz5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    To właśnie są
+    To właśnie moje Bieszczady
+    To właśnie są
+    To właśnie moje Bieszczady
+  chords: |-
+    e G h
+    e G h
+    e G h
+    e G h
+  shift: true
+parts:
+  - text: |-
+      Góry aż do nieba
+      I zieleni krzyk
+      Polna droga pośród kwiatów
+      I złamany krzyż
+
+      Strumień skryty w mroku
+      I zdziczały sad
+      Stara cerkiew pod modrzewiem
+      I pęknięty dzwon
+    chords: |-
+      h A h
+      A h
+      G D e
+      A h
+
+      h A h
+      A h
+      G D e
+      h G D
+    shift: false
+  - text: |-
+      Zarośnięty cmentarz
+      Na nim dzikie bzy
+      Ile łez i ile krzywdy
+      Ile ludzkiej krwi
+
+      Księżyc nad Otrytem
+      Niebo pełne gwiazd
+      Tańczą szare popielice
+      San usypia nas
+    chords: |-
+      h A h
+      A h
+      G D e
+      A h
+
+      h A h
+      A h
+      G D e
+      h G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zarośnięte olchą
+      Pola dawnej wsi
+      Kto je orał kto je zasiał
+      Nie pamięta nikt
+
+      Skrzypią martwe świerki
+      To drewniany płacz
+      Świat się kończy w Sokolikach
+      Dalej tylko las
+    chords: |-
+      h A h
+      A h
+      G D e
+      A h
+
+      h A h
+      A h
+      G D e
+      h G D
+    shift: false
+  - text: |-
+      Druty na granicy
+      Dzielą nacje dwie
+      Dzieli ściana nienawiści
+      I przeraża mnie
+
+      San jest taki płytki
+      Gdzie Beniowej brzeg
+      Dzieli ludzi dzieli myśli
+      Straszny jego gniew
+    chords: |-
+      h A h
+      A h
+      G D e
+      A h
+
+      h A h
+      A h
+      G D e
+      h G D
+    shift: false
+  - refren: 1

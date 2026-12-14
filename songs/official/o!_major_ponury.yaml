@@ -1,0 +1,119 @@
+id: o!_major_ponury
+title: Major ponury
+hid_titles: []
+text_authors:
+  - Przemysław Owczarek
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XK-C0uFdyY4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Mgła schodzi z lasu, Panie Majorze
+      Wiatr się zrywa z chaszczy jak ptak
+      Już się szkopy nie tułają po borze
+      Niejednego przez nas trafił szlag
+
+      Jutro do wsi pewnie zajdziemy
+      Pies nie szczeknie, przecież my swoi
+      U mej matuli cokolwiek zjemy
+      Potem do snu śpiewanie ukoi
+    chords: |-
+      e D
+      C G D
+      e h
+      C D
+
+      e D
+      C G D
+      e h
+      C D
+    shift: false
+  - text: |-
+      	I dobrze odpoczniem nim odejdziem w góry
+      	Lecz co Pan Major taki ponury
+    chords: |-
+      C D
+      e D
+    shift: false
+  - text: |-
+      Do diabła ze śmiercią, Panie Majorze
+      Pan szedł z nią razem w ‘39
+      Potem trza było się z wojskiem łączyć
+      I miecze ostrzyć daleko za morzem
+
+      Myśmy czekali bo wodza brakło
+      Lichy to zwierz, co walczy bez oka
+      Wieści przysłali i słowo się rzekło
+      Biały orzeł z góry spikował
+    chords: |-
+      e D
+      C G D
+      e h
+      C D
+
+      e D
+      C G D
+      e h
+      C D
+    shift: false
+  - text: |-
+      	I w piersi wroga wbił swe pazury
+      	Lecz co Pan Major taki ponury
+    chords: |-
+      C D
+      e D
+    shift: false
+  - text: |-
+      To nie był taki zwyczajny bój
+      Lufa się zgrzała jak klucze od piekła
+      Mocno się wrzynał w kieszeni nabój
+      I każda chwila się w wieczność wlekła
+
+      Strasznie Pan dostał, Panie Majorze
+      Jak mi Bóg miły nie mogło być gorzej
+      Krew się przelała przez głębokie rany
+      Archanioł Michał otworzył bramy
+    chords: |-
+      e D
+      C G D
+      e h
+      C D
+
+      e D
+      C G D
+      e h
+      C D
+    shift: false
+  - text: |-
+      	Pozdrówcie ode mnie Świętokrzyskie Góry
+      	Szepnął i skonał Major Ponury
+    chords: |-
+      C D
+      e D
+    shift: false
+  - text: |-
+      	Skonał i odszedł by znaleźć swe góry
+      	Z serca bohater Major Ponury
+    chords: |-
+      C D
+      e D
+    shift: false

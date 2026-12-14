@@ -1,0 +1,73 @@
+id: o!_blues_sierpniowy
+title: Blues sierpniowy
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Gościniec
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: e4620omjg3I
+add_pers:
+  - person:
+      name: Zuzanna Nawrot
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzannanawrot5c@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    I jesteś ty dotknięta latem
+    Z gęstym ogrodem pełnym sierpnia
+    Gdy szepczesz cicho mi do ucha
+    Warto ten sierpień zapamiętać
+  chords: |-
+    fis
+    h
+    cis
+    fis
+  shift: true
+parts:
+  - text: |-
+      Sierpień kołysze już kłosy do snu
+      Lato umiera z braku cienia
+      Dobrze, ze wiatr ma liście w garści
+      I czasem szeptem w liściach śpiewa
+    chords: |-
+      fis
+      h
+      cis
+      fis
+    shift: false
+  - refren: 1
+  - text: |-
+      I jest tęsknota liści wielka
+      Żarówka jeszcze ćmom jest rada
+      W pokoju chińska zapalniczka
+      Liście na żółto w ogrodzie podpala
+    chords: |-
+      fis
+      h
+      cis
+      fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Ten mały pokój daleki od wojny
+      Z oknem na góry sierpniowe
+      I jest ołówek cienko zastrugany
+      Na wszystkie nasze niepokoje
+    chords: |-
+      fis
+      h
+      cis
+      fis
+    shift: false
+  - refren: 1

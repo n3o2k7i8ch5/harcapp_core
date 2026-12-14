@@ -1,0 +1,104 @@
+id: o!_zazdrosny@joanna_i_lukasz_kupczynscy
+title: Zazdrosny
+hid_titles: []
+text_authors:
+  - Joanna i Łukasz Kupczyńscy
+composers:
+  - Joanna i Łukasz Kupczyńscy
+performers:
+  - Joanna i Łukasz Kupczyńscy
+release_date: "2018-12-02T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_SGhbpiq4_k"
+add_pers:
+  - person:
+      name: Maciej Witkowski HO
+      rankHarc: null
+      rankInstr: Pwd
+      druzyna: "1 WDH \"Delta\""
+      srodowisko: null
+      comment: null
+    email_ref: maciej.witkowski@zhr.pl
+    user_key_ref: null
+  - person:
+      name: Maciek Pawlik
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: profesorek.maciek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Mówisz mi że
+    Kochasz mnie i jesteś zazdrosny o mnie
+    Słowo jak miecz odcina mój lęk
+    Czuje miłości płomień
+    Pragnę Ci dać
+    Wszystko co mam
+    Serce niepodzielone
+    Ty i tylko Ty masz prawo wszystko wziąć
+  chords: |-
+    C a
+    e G
+    C a e
+    G
+    C a
+    e
+    G
+    F a G
+  shift: true
+parts:
+  - text: |-
+      Duch Twój o mnie się upomina
+      Głębina wzywa swoją głębinę
+      W miejsce gdzie budzi się pierwsza miłość
+      Zanosisz mnie gdy w słabości nie mogę już dalej iść
+    chords: |-
+      C a e
+      C a e
+      C a e
+      e C a e
+    shift: false
+  - refren: 1
+  - text: |-
+      Duch Twój o mnie się upomina
+      Głębina wzywa swoją głębinę
+      W miejsce gdzie budzi się pierwsza miłość
+      Zanosisz mnie gdy w słabości nie mogę już dalej iść
+    chords: |-
+      C a e
+      C a e
+      C a e
+      e C a e
+    shift: false
+  - refren: 1
+  - text: |-
+      Mówisz mi że
+      Nie ofiar mych chcesz
+      Tylko miłości mojej
+      Słowo jak miecz odcina mój lęk
+      Czuje wolności powiew
+      Pragnę Ci dać
+      Wszystko co mam
+      Serce niepodzielone
+      Ty i tylko Ty masz prawo wszystko wziąć
+    chords: |-
+      C a
+      e
+      G
+      C a e
+      G
+      C a
+      e
+      G
+      F a G
+    shift: false
+  - refren: 1

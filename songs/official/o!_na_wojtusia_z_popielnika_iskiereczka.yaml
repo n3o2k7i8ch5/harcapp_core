@@ -1,0 +1,112 @@
+id: o!_na_wojtusia_z_popielnika_iskiereczka
+title: Na Wojtusia z popielnika (iskiereczka)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Kuba Duda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakubduda2006@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#ZBajek"
+refren:
+  text: |-
+    Na Wojtusia z popielnika
+    Iskiereczka mruga
+    Choć opowiem ci bajeczkę
+    Bajka będzie długa
+  chords: |-
+    a
+    E
+    E
+    a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Była sobie raz królewna
+      Pokochała grajka
+      Król wyprawił im wesele
+      I skończona bajka
+    chords: |-
+      E7
+      a
+      G
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Była sobie Baba Jaga
+      Miała chatkę z masła
+      A w tej chatce same dziwy
+      Pst!...iskierka zgasła
+    chords: |-
+      E7
+      a
+      G
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Patrzy Wojtuś patrzy duma
+      Łzą zaszły oczęta
+      Jak mnie mogłaś tak oszukać
+      Wojtuś zapamięta
+    chords: |-
+      E7
+      a
+      G
+      E
+    shift: false
+  - text: ""
+    chords: |-
+      a E
+      E E7
+      d C
+      C a
+    shift: false
+  - text: |-
+      Już Ci nigdy nie uwierzę
+      Iskiereczko mała
+      Chwilę błyśniesz potem gaśniesz
+      Ot i bajka cała
+    chords: |-
+      a
+      E7
+      G
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziadziuś siwy wiąże sieci
+      W przedziwną mozaikę
+      I smutnemu Wojtusiowi
+      Dalej snuje bajkę
+    chords: |-
+      a
+      E7
+      G
+      E
+    shift: false
+  - text: ""
+    chords: |-
+      a E
+      E E7
+      d C
+      C a
+    shift: false

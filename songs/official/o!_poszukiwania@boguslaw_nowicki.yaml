@@ -1,0 +1,80 @@
+id: o!_poszukiwania@boguslaw_nowicki
+title: Poszukiwania
+hid_titles: []
+text_authors:
+  - Bogusław Nowicki
+composers:
+  - Bogusław Nowicki
+performers:
+  - Bogusław Nowicki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gzHyv8XoMSI
+add_pers:
+  - person:
+      name: Marcin Sobkowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: m.sobkovicz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Czuję w sobie obecność gwiazd
+    Ślepych w dzień czekających nadejścia nocy
+    Odpoczywam w uroku dnia
+    Przez chwilę czuję, że jestem wolny
+  chords: |-
+    D e
+    G D
+    D e
+    G D
+  shift: true
+parts:
+  - text: |-
+      Z plecakiem spakowanych myśli
+      Wyruszam znowu w świat
+      Kto i dlaczego mi to wyśnił
+      Z kim będę dzielił czas
+      O, głupie pory ostrogłowów
+      O, pocałunki warg
+      Spakuję jeszcze raz to wszystko
+      I znów wyruszę w świat
+    chords: |-
+      D G
+      A D
+      D G
+      A D
+      D G
+      A D
+      D G
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Spod grubych skorup kurzu drogi
+      Stary wyciągam sens
+      Z nagryzmolonych myśli nowe
+      Znów do plecaka tchnę
+      O, dzielne nogi, gdy powrotów
+      Więcej i więcej wciąż
+      Nie łudźcie nogi sensem potu
+      Gdy nie ma dokąd iść
+    chords: |-
+      D G
+      A D
+      D G
+      A D
+      D G
+      A D
+      D G
+      A D
+    shift: false
+  - refren: 1

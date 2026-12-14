@@ -1,0 +1,151 @@
+id: o!_mlody_las@jacek_kaczmarski
+title: Młody las
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1982-03-02T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VNZM9sYs18U
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Gdy wycinają młody las
+      I cieknie sok z przeciętych pni
+      Nie gaśnie żadna z ważnych gwiazd
+      Nic nie wstrzymuje biegu dni
+    chords: |-
+      e
+      e
+      e
+      e
+    shift: false
+  - text: |-
+      I słychać tylko siekier jęk
+      Bo nie jest skargą drzew ich trzask
+      W tej ciszy duma jest i lęk
+      Gdy wycinają las
+    chords: |-
+      e
+      e
+      e
+      e
+    shift: true
+  - text: |-
+      A kiedy zwożą młody las
+      Gałęzi rośnie gęsty stos
+      Za którymś ze strąconych gniazd
+      W rozpaczy ptak gdzieś krzyczy w głos
+    chords: |-
+      e
+      e
+      e
+      e
+    shift: false
+  - text: |-
+      Ale nie tonie nikt we łzach
+      Gdy pnie padają raz po raz
+      W tej ciszy godność jest i strach
+      Gdy zwożą młody las
+    chords: |-
+      e
+      e
+      e
+      e
+    shift: true
+  - text: |-
+      A kiedy palą młody las
+      To słychać jęk i pisk i huk
+      I dym przesłania słońca blask
+      A żar ogromny zwala z nóg
+    chords: |-
+      e
+      e
+      e
+      e
+    shift: false
+  - text: |-
+      I piją z drwalem drwal za trzech
+      Zyskowny chwaląc sobie czas
+      I słychać rzeczy wiecznych śmiech
+      Gdy palą młody las
+    chords: |-
+      e
+      e
+      e
+      e
+    shift: true
+  - text: |-
+      Po karczowisku błądzi wiatr
+      Eh eh eh ed ecis eE eC eh
+      Popiół rozwiany ogień zgasł
+      Eh eh eh ed ecis eE eC eh
+      Odeszli drwale do swych chat
+      Ea ea eh eh eG eG ea
+      I rośnie młody las
+    chords: |-
+      e
+      E e
+      e
+      E e
+      e
+      E e
+      e
+    shift: false
+  - text: |-
+      Gdy wycinają młody las
+      I cieknie sok z przeciętych pni
+      Nie gaśnie żadna z ważnych gwiazd
+      Nic nie wstrzymuje biegu dni
+    chords: |-
+      h h h d cis E C h
+      h h d cis G G a
+      a a h h G G a
+      G G a a e G e
+    shift: false
+  - text: |-
+      I słychać tylko siekier jęk
+      Bo nie jest skargą drzew ich trzask
+      W tej ciszy duma jest i lęk
+      Gdy wycinają las
+    chords: |-
+      E E cis E C E h
+      E E cis E C E h
+      a a h h G G a
+      e e G a e
+    shift: false
+  - text: |-
+      Po karczowisku błądzi wiatr
+
+      Popiół rozwiany ogień zgasł
+
+      Odeszli drwale do swych chat
+
+      I rośnie młody las
+    chords: |-
+      h h h d cis E C h
+      h h h d cis E C h
+      h h h d cis E C h
+      h h h d cis E C h
+      a a h h G G a
+      a a h h G G a
+      e e G a e
+    shift: false

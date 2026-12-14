@@ -1,0 +1,138 @@
+id: o!_ostatnia_piosenka_o_milosci@tilt
+title: Ostatnia piosenka o miłości
+hid_titles: []
+text_authors:
+  - Tomasz Lipiński
+composers:
+  - Tomasz Lipiński
+performers:
+  - Tilt
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4M7AZURUPyE"
+add_pers:
+  - person:
+      name: Szymon Barczyk
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: ""
+      srodowisko:
+        hufiecSlug: warszawa_ursus_wlochy
+      comment: null
+    email_ref: szbarsz5@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: szbarsz5@gmail.com
+  contribution_date: "2026-08-16T16:48:47.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Ufam, że racje masz
+    Musimy sobie dać czas
+    Choć tak trudno i tak boli
+    I czas płynie tak powoli
+    Ufam, że racje masz
+    Musimy sobie dać czas
+    Choć tak trudno i tak boli
+    I czas płynie tak powoli, tak powoli
+  chords: |-
+    h D A
+    A G h
+    h D A
+    A G h
+    h D A
+    A G h
+    h D A
+    A G
+  shift: true
+parts:
+  - text: |-
+      Czuję, że
+      Kochasz mnie
+
+      Myśli plączą się, ale
+      Twoje serce wie
+
+      Najcudowniejsza, czy Ty wiesz, że ja
+      Dla Ciebie się budzę każdego dnia
+      Co noc przytulam się do Ciebie, a Ty
+      Ciebie tu nie ma i ciężkie łzy
+      Kapią choć ich nie chce nikt
+      I znów samotny powraca świt
+      Ciągle modlę się o Ciebie
+    chords: |-
+      e G a G
+      F e G a G F
+
+      e G a G
+      F e G a G F
+
+      e G
+      a G F
+      e G
+      a G F
+      e G
+      a G F
+      e G a C
+    shift: false
+  - refren: 1
+  - text: |-
+      Przekonam cały świat
+      Że jestem Ciebie wart
+
+      Wiem, co muszę zrobić, by
+      Rozgonić ten czar zły
+
+      Kiedy ta burza uspokoi się
+      Znów będziemy razem, ja to wiem
+      Wszystkiego się wyrzeknę, tylko nie każ mi
+      Wyrzec się Ciebie do kresu mych dni
+      Ukochana, czy Ty wiesz, że ja
+      Dla Ciebie się budzę każdego dnia
+      W Twoje dłonie składam życie swe
+    chords: |-
+      e G a G
+      F e G a G F
+
+      e G a G
+      F e G a G F
+
+      e G
+      a G F
+      e G
+      a G F
+      e G
+      a G F
+      e G a
+    shift: false
+  - text: |-
+      Kocham Cię, kocham Cię, kocham Cię
+      Kocham Cię, kocham Cię, kocham Cię
+      Kocham Cię, kocham Cię, kocham Cię
+      Kocham Cię, kocham Cię, kocham Cię
+    chords: |-
+      a G F
+      e G a G F
+      e G a G F
+      e G a G F
+      e G a C
+    shift: false
+  - refren: 1
+  - text: |-
+      Czuję, że
+      Kochasz mnie
+
+      Myśli plączą się, ale
+      Twoje serce wie
+    chords: |-
+      e G a G
+      F e G a G F
+
+      e G a G
+      F e G a G F
+    shift: false

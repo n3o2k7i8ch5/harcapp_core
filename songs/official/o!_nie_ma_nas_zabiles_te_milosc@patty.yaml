@@ -1,0 +1,104 @@
+id: o!_nie_ma_nas_zabiles_te_milosc@patty
+title: Nie ma nas (Zabiłeś tę miłość)
+hid_titles: []
+text_authors:
+  - Patty
+composers:
+  - Patty
+  - Angelina Konkol
+performers:
+  - Patty
+release_date: "2012-12-21T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hjUtDjcej2s
+add_pers:
+  - person:
+      name: Izabela Moskal
+      rankHarc: ZhpHOd
+      rankInstr: null
+      druzyna: "5. Krośnieńska Drużyna Harcerek „Shenandu”"
+      srodowisko:
+        hufiecSlug: krosno
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: izabela.moskal.5@gmail.com
+  contribution_date: "2026-09-22T10:09:45.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Nie mów nic, daj mi żyć
+    Nie chce się męczyć znów
+    Szkoda słów, odejdź już
+    Nie ma i nie będzie mnie tu
+    Oddaliłam się od ciebie
+    Strata czasu
+    Nie chce więcej cierpieć i patrzeć jak
+    Jesteś z nią, dotykasz ją wciąż
+
+    Nie chce więcej słuchać twoich kłamstw
+    Zabiłeś te miłość, zabiłeś nas
+    Odejdź proszę, odejdź gdzie się da
+    Nie ma dla nas szans, już nie ma nas
+  chords: |-
+    a
+    F
+    C
+    G
+    a
+    F
+    C
+    G
+
+    a
+    F
+    C
+    G
+  shift: true
+parts:
+  - text: |-
+      Na-na-na, na-na-na-na-na
+      Na-na-na, na-na-na-na-na
+    chords: |-
+      a F
+      C G
+    shift: false
+  - text: |-
+      Mija wiele lat, to nie był nasz czas
+      Dużo się zmieniło, wszystko się skończyło
+      Walczę by zapomnieć, by już nie mieć wspomnień
+      Wybrałeś te drogę, już Ci nie pomogę
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jesteś gdzieś daleko
+      Już nie cofniesz tego
+      Upadałeś nisko i straciłeś wszystko
+      Pożegnałam się, już nie odzyskasz mnie
+      Zamknęłam ten dział, nie chce więcej ran
+    chords: |-
+      a
+      F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie chce więcej słuchać twoich kłamstw
+      Zabiłeś te miłość, zabiłeś nas
+    chords: |-
+      a F
+      C G
+    shift: false

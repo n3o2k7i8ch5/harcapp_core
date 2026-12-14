@@ -1,0 +1,112 @@
+id: o!_tanczacy_z_czasem@ksu
+title: Tańczący z czasem
+hid_titles: []
+text_authors:
+  - Eugeniusz Olejarczyk
+composers: []
+performers:
+  - KSU
+release_date: "2008-04-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VIjxWawVrck
+add_pers:
+  - person:
+      name: Szymon Brzeźny
+      rankHarc: null
+      rankInstr: null
+      druzyna: "1 ŚDH-y \"Pełnia\""
+      srodowisko:
+        hufiecSlug: polonia_minor_harcerzy
+      comment: null
+    email_ref: sznycel2011@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: sznycel2011@gmail.com
+  contribution_date: "2026-06-28T14:44:32.575"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Idzie, idzie, idzie tu
+    Tańczący z czasem
+    Czy widziałeś go? (aaah)
+    Płynie, płynie, płynie tam
+    Tańczący błazen
+    Czy powitasz go? (aaah)
+  chords: |-
+    e G D
+    a e
+    G D a
+    e G D
+    a e
+    G D a
+  shift: true
+parts:
+  - text: |-
+      Między niebem a murem
+      Zawieszony jak ptak
+      Między strachem a nocą
+      Zanurzony we łzach
+      Zapatrzony tak w bliską dal
+      Odrzuca stary ból
+      Zanurzony w odeszły czas
+      Ostatni wielki król
+    chords: |-
+      e C
+      G a
+      e C
+      G a
+      e C
+      G a
+      e C
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś błądził po drogach
+      Zagubiony pośród gór
+      Szukał podków w błocie
+      Uciekał od psów
+      Teraz milczy, gdy słyszy krzyk
+      Milionów czarnych kół
+      Jego tańca nie widzi nikt
+      Zbyt szybko żyje tłum
+    chords: |-
+      e C
+      G a
+      e C
+      G a
+      e C
+      G a
+      e C
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Idzie, idzie, idzie tu
+      Tańczący z czasem
+      Czy widziałeś go? (aaah)
+      Płynie, płynie, płynie tam
+      Tańczący błazen
+      Czy powitasz go? (aaah)
+      Idzie, idzie, idzie drogą
+      Tańczący błazen
+      Czy powitasz go? (aaah)
+      Tańczy, tańczy, tańczy sam
+      Na nocnym niebie
+      Czy widziałeś go? (aaah)
+    chords: |-
+      e G D
+      a e
+      G D a
+      e G D
+      a e
+      G D a
+      e G D
+      a e
+      G D a
+      e G D
+      a e
+      G D a
+    shift: false

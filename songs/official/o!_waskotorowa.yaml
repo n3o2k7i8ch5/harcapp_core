@@ -1,0 +1,61 @@
+id: o!_waskotorowa
+title: Wąskotorowa
+hid_titles:
+  - Autobiografia
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Małgorzata Orankiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: orankiewicz.gosia1@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Przeróbki"
+refren:
+  text: |-
+    Wąskotorowa, ciuchcia parowa
+    Powiezie mnie przez świat
+    Choć trochę stara, to w kotle para
+    Za nami drogi szmat
+  chords: |-
+    G h
+    C D
+    G h
+    C D
+  shift: true
+parts:
+  - text: |-
+      Gdy miałem dziesięć lat ujrzałem pierwszy raz
+      Na stacji Sieradz sen lokomotywy pęd
+      Urzekała zaraz mnie i zakochałem się
+      W żelaznym koniu co lokomotywą zwąaąą
+    chords: |-
+      G h
+      C D
+      G h
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Jej urok ciągle trwa choć ciuchcię zżarta rdza
+      Choć zeszła z oczu mi wciąż piękna mi się śni
+      I gwizd jej ciągle trwa ten sam od wielu lat
+      I chcę powrócić znów na szlak mojego snu
+    chords: |-
+      G h
+      C D
+      G h
+      C D
+    shift: false
+  - refren: 1

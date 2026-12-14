@@ -1,0 +1,86 @@
+id: o!_cykady_na_cykladach
+title: Cykady na Cykladach
+hid_titles: []
+text_authors:
+  - Kora / Olga Jackowska
+composers:
+  - Marek Jackowski
+performers:
+  - Maanam
+release_date: "1981-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: y97vh4CumoY
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Cykady na Cykladach
+    Cykady na Cykladach
+    W nocy gwiazdy spadają
+    A dyskoteka gra
+  chords: |-
+    A D E
+    A D E
+    A D E
+    A D h E
+  shift: true
+parts:
+  - text: |-
+      Jest bardzo bardzo bardzo cicho
+      Słońce rozpala nagie ciała
+      Morze i niebo ostro lśni
+      Dobrze mi, ach, jak dobrze mi
+    chords: |-
+      fis
+      fis E
+      E h
+      h fis
+    shift: false
+  - text: |-
+      Jem słodkie słodkie winogrona
+      Ty śpisz w moich w moich ramionach
+      Morze i niebo ostro lśni
+      Dobrze mi, ach, jak dobrze mi
+    chords: |-
+      fis
+      fis E
+      E h
+      h fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez bardzo, bardzo krótką chwilę
+      Dookoła widzę rój motyli
+      Stopy mam takie gorące
+      Gorące w ustach słońce
+    chords: |-
+      fis
+      fis E
+      E h
+      h fis
+    shift: false
+  - text: |-
+      Jem słodkie słodkie winogrona
+      Ty śpisz w moich w moich ramionach
+      Morze i niebo ostro lśni
+      Dobrze mi, ach, jak dobrze mi
+    chords: |-
+      fis
+      fis E
+      E h
+      h fis
+    shift: false
+  - refren: 1

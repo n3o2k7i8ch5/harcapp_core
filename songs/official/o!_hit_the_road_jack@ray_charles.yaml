@@ -1,0 +1,98 @@
+id: o!_hit_the_road_jack@ray_charles
+title: Hit the Road Jack
+hid_titles: []
+text_authors:
+  - Percy Mayfield
+composers: []
+performers:
+  - Ray Charles
+release_date: "1961-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: SrnWp5O0DEs
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Żywe"
+refren:
+  text: |-
+    Hit the Road Jack and don't you come back
+    No more no more no more no more
+    Hit the Road Jack and don't you come back
+    No more. What'd you say?
+    Hit the Road Jack and don't you come back
+    No more no more no more no more
+    Hit the Road Jack and don't you come back no more
+  chords: |-
+    a G F E7
+    a G F E7
+    a G F E7
+    a G F E7
+    a G F E7
+    a G F E7
+    a G F E7
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Old woman, old woman, don't treat me so mean
+      You're the meanest old woman that I've ever seen
+      I guess if you said so
+      I'll have to pack my things and go (that's right)
+    chords: |-
+      a G F E7
+      a G F E7
+      a G F E7
+      a G F E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Now baby, listen baby, don't ya treat me this way
+      'Cause I'll be back on my feet some day
+      (Don't care if you do 'cause it's understood)
+      (You ain't got no money, you just ain't no good)
+      Well, I guess if you say so
+      I'll have to pack my things and go (that's right)
+    chords: |-
+      a G F E7
+      a G F E7
+      a G F E7
+      a G F E7
+      a G F E7
+      a G F E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Well
+      (don't you come back no more)
+      Uh, what you say?
+      (Don't you come back no more)
+      I didn't understand you
+      (don't you come back no more)
+      You can't mean that
+      (don't you come back no more)
+      Oh, now baby, please
+      (don't you come back no more)
+      What you tryin' to do to me?
+      (Don't you come back no more)
+      Oh, don't treat me like that
+      (don't you come back no more)
+    chords: |-
+
+      a G F E7
+
+      a G F E7
+
+      a G F E7
+
+      a G F E7
+
+      a G F E7
+
+      a G F E7
+
+      a G F E7
+    shift: false

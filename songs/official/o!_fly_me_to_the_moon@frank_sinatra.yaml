@@ -1,0 +1,79 @@
+id: o!_fly_me_to_the_moon@frank_sinatra
+title: Fly me to the moon
+hid_titles: []
+text_authors:
+  - Bart Howard
+composers: []
+performers:
+  - Frank Sinatra
+release_date: "1954-11-14T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: JYuyWrkwpok
+add_pers:
+  - person:
+      name: Igancy Grabowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: igngrabowski@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: igngrabowski@gmail.com
+  contribution_date: "2025-12-23T23:12:09.829"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+parts:
+  - text: |-
+      Fly me to the moon
+      Let me play among the stars
+      Let me see what spring is like
+      On a, Jupiter and Mars
+      In other words, hold my hand
+      In other words, baby, kiss me
+    chords: |-
+      a d7
+      G7 C
+      F d
+      E7 a A7
+      d7 G7 a A7
+      d7 G7 C
+    shift: false
+  - text: |-
+      Fill my heart with song
+      And let me sing for ever more
+      You are all I long for
+      All I worship and adore
+      In other words, please be true
+      In other words, I love you
+    chords: |-
+      a d7
+      G7 C
+      F d
+      E a A7
+      d7 G7 e A7 E7
+      d7 G7 C
+    shift: false
+  - text: |-
+      Fill my heart with song
+      Let me sing for ever more
+      You are all I long for
+      All I worship and adore
+      In other words, please be true
+      In other words
+      In other words
+      I love you
+    chords: |-
+      a d7
+      G7 C
+      F d
+      E a A7
+      d7 G7 e A7
+      d7 G7
+      d7
+      G G7 C
+    shift: false

@@ -1,0 +1,79 @@
+id: o!_gwiazdy
+title: Gwiazdy
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cmONy6PqNzU
+add_pers:
+  - email_ref: patusiapietras2101@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Przecież wiem, wiem o tobie
+    To co z gwiazd wyczytac mogę
+    Przecież wiem, wiem o tobie
+    To co gwiazdy mówią mi
+  chords: |-
+    C G a
+    G
+    C G
+    F
+  shift: true
+parts:
+  - text: |-
+      Pod rozchwianym nieboskłonem
+      Przeglądamy swoje myśli
+      Jeszcze nie wiem czy ci powiem
+      To co dzisiaj mi się przyśni
+    chords: |-
+      C G
+      C G
+      C G
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Znowu Wielka Niedżwiedzica
+      Wielkim Wozem się zachwyca
+      Znów wyrusza na swój stary szlak
+      Może kiedyś się przekonam
+      Jak wyczytać z nieboskłonu
+      Swoje życie i swój cały świat
+    chords: |-
+      C G
+      C G
+      C G
+      C G
+      C G
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Pod rozchwianym nieboskłonem
+      Przeglądamy gwiezdne slajdy
+      Ty wiesz wszystko, Ja wiem wszystko
+      Słów nam nie potrzeba żadnych
+    chords: |-
+      C G
+      C G
+      C G
+      C G
+    shift: false
+  - text: |-
+      Teraz już oboje wiemy
+      Że ze sobą zostaniemy
+      Dobre gwiazdy, dobrze powróżyły
+      Nam
+    chords: |-
+      C G a
+      G
+      C G
+      F
+    shift: false

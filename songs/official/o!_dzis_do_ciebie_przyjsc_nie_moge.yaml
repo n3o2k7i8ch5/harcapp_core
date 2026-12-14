@@ -1,0 +1,90 @@
+id: o!_dzis_do_ciebie_przyjsc_nie_moge
+title: Dziś do ciebie przyjść nie mogę
+hid_titles:
+  - Kołysanka leśna
+text_authors:
+  - Stanisław Magierski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+parts:
+  - text: |-
+      Dziś do ciebie przyjść nie mogę
+      Zaraz idę w nocy mrok
+      Nie wyglądaj za mną oknem
+      W mgle utonie próżno wzrok
+      Po co ci, kochanie, wiedzieć
+      Gdzie dziś w nocy będę spać
+      Dłużej tu nie mogę siedzieć
+      Na mnie czeka leśna brać
+      Dłużej tu nie mogę siedzieć
+      Na mnie czeka leśna brać
+    chords: |-
+      a
+      a d
+      E7
+      E7 a
+      a
+      A7 d
+      d a
+      E7 a A7
+      d a
+      E7 a
+    shift: false
+  - text: |-
+      Księżyc zaszedł już za lasem
+      We wsi gdzieś szczekają psy
+      A nie pomyśl sobie czasem
+      Że do innej tęskno mi
+      Kiedy wrócę znów do ciebie
+      Może w dzień, a może w noc
+      Dobrze będzie nam jak w niebie
+      Pocałunków dasz mi moc
+      Dobrze będzie nam jak w niebie
+      Pocałunków dasz mi moc
+    chords: |-
+      a
+      a d
+      E7
+      E7 a
+      a
+      A7 d
+      d a
+      E7 a A7
+      d a
+      E7 a
+    shift: false
+  - text: |-
+      Gdy nie wrócę, niechaj wiosną
+      Rolę moją sieje brat
+      Kości moje mchem porosną
+      I użyźnią ziemi szmat
+      W pole wyjdź pewnego ranka
+      Na snop żyta dłonie złóż
+      I ucałuj jak kochanka
+      Ja żyć będę w kłosach zbóż
+      I ucałuj jak kochanka
+      Ja żyć będę w kłosach zbóż
+    chords: |-
+      a
+      a d
+      E7
+      E7 a
+      a
+      A7 d
+      d a
+      E7 a A7
+      d a
+      E7 a
+    shift: false

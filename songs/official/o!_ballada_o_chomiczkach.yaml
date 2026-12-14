@@ -1,0 +1,110 @@
+id: o!_ballada_o_chomiczkach
+title: Ballada o chomiczkach
+hid_titles: []
+text_authors:
+  - Krzysztofa Kiełpińskiego
+composers: []
+performers:
+  - Krzysztof Kiełpiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Ze9Tw59sfJI
+add_pers:
+  - person:
+      name: Marysieł
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: giyuu@op.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I nie spotkali się nie
+    Choć wąsikami wyczuwali się
+  chords: |-
+    a F
+    G E
+  shift: true
+parts:
+  - text: |-
+      Na pewnej wyspie zielonej od łez
+      Mieszkał chomiczek co cierpiał na stres
+      Bo na Atolu czarnym jak żar
+      Żyła chomiczka, co wolała cwał
+    chords: |-
+      a F
+      G E
+      a F
+      G E
+    shift: false
+  - refren: 1
+  - text: |-
+      Co noc jest dawał sygnały ogonkiem
+      Mogę zostać Twym małżonkiem lecz
+      Ona głucha na te zachęty
+      Wolała konika w morskich odmętach
+    chords: |-
+      a F
+      G E
+      a F
+      G E
+    shift: false
+  - refren: 1
+  - text: |-
+      Dla kogo chomikujesz usta swe?
+      Dla kogo chomikujesz oczy swe?
+
+      Dla kogo chomikujesz usta swe?
+      Dla kogo chomikujesz oczy swe?
+
+      Czyż nie widzisz, że chomiczek kocha Cię?!
+    chords: |-
+      a F
+      G E
+
+      a F
+      G E
+
+      a F
+    shift: false
+  - text: |-
+      Wziął się Chomiczek na sposób szalony
+      Buduje łódeczkę już pędzi do żony lecz
+      Ona kocha innego, morskiego amanta głębinowego
+
+      Prrr szalona!
+      Chomiczek Twój z żalu kona
+      Prrr nie dobra!
+      Skóra chomiczki, serce bobra
+    chords: |-
+      a F
+      G E
+      a F G E
+
+      a F
+      G E
+      a F
+      G E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wyczuwali
+
+      Nie, o nie, o nie nie spotkali nigdy się, nie nie
+      Ale się wyszalałem ale jej nie spotkałem
+    chords: |-
+      a
+
+      a F
+      G E
+    shift: false

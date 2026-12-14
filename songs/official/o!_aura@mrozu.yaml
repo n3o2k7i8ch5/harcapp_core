@@ -1,0 +1,192 @@
+id: o!_aura@mrozu
+title: Aura
+hid_titles: []
+text_authors:
+  - Robert Krawczyk
+  - Mrozu
+composers:
+  - Robert Krawczyk
+  - Mrozu
+performers:
+  - Mrozu
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JltxJ3h-dmI
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: hubertcc007@gmail.com
+  contribution_date: "2025-10-28T17:59:31.612"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Hej
+      Miałem znów o tobie sen!
+
+      Unosi mnie wiatr
+      Jak liście unosi jesienią
+
+      Hej
+      Mówili mi ze spotkam cię
+
+      To jakbym znał cię od lat
+      I ty też mnie znała na wylot
+    chords: |-
+      h
+      A Fis h
+      A Fis
+      h
+      A Fis h
+      A Fis
+      h
+      A Fis h
+      A Fis
+      h
+      A Fis h
+      A
+    shift: false
+  - text: |-
+      Dostaje zielone światło
+      I czuje
+
+      Czuje twoją aurę
+      Rezonują fale
+      Nigdy tego nie miałem
+      Ty nadajesz w mojej taśmie
+      Cała noc możemy się nie ruszać stąd
+      Czuje twoją aurę
+      Rezonują fale
+    chords: |-
+      D
+      Fis
+
+      D
+      A E
+      D
+      A E
+      D E h G
+      D
+      A E
+    shift: true
+  - text: |-
+      Chodź
+      Dywanem fioletowych łąk
+
+      Pokaże cię dach
+      Mieniącego się nieba
+
+      Chodź
+      W ramionach moich znajdziesz dom
+
+      Zakwita świat
+      W naszych promieniach
+    chords: |-
+      h
+      A Fis h
+      A Fis
+      h
+      A Fis h
+      A Fis
+      h
+      A Fis h
+      A Fis
+      h
+      A Fis h
+      A
+    shift: false
+  - text: |-
+      Dostałem zielone światło
+      I czuje
+
+      Czuje twoją aurę
+      Rezonują fale
+      Nigdy tego nie miałem
+      Ty nadajesz w mojej taśmie
+      Cała noc możemy się nie ruszać stąd
+      Czuje twoją aurę
+      Rezonują fale
+    chords: |-
+      D
+      Fis
+
+      D
+      A E
+      D
+      A E
+      D E h G
+      D
+      A E
+    shift: true
+  - text: |-
+      Przez cała noc
+      Le-Lewituje z tobą
+      Przez cała noc
+      Ty rezonujesz ze mną
+      Przez cała noc
+      Ja lewituję jak rezonuje
+    chords: |-
+      E
+      D
+      E
+      D
+      E
+      D
+    shift: false
+  - text: |-
+
+      Rezonują fale
+      Nigdy tego nie miałem
+      Ty nadajesz w mojej taśmie
+      Cała noc możemy się nie ruszać stąd
+      Czuje twoją aurę
+      Rezonują fale
+    chords: |-
+      D
+      A E
+      D
+      A E
+      D E h G
+      D
+      A E
+    shift: true
+  - text: |-
+      Przez cała noc
+      Le-Lewituje z tobą
+      Przez cała noc
+      Ty rezonujesz ze mną
+      Przez cała noc
+      Ja lewituję jak rezonuje
+
+      Przez cała noc
+      Le-Lewituje z tobą
+      Przez cała noc
+      Ty rezonujesz ze mną
+      Przez cała noc
+      Ja lewituję jak rezonuje
+    chords: |-
+      D A
+      A
+      E
+      E
+      D A
+      E
+
+      D A
+      A
+      E
+      E
+      D A
+      E
+    shift: false

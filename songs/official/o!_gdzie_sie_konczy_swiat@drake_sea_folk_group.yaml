@@ -1,0 +1,157 @@
+id: o!_gdzie_sie_konczy_swiat@drake_sea_folk_group
+title: Gdzie się kończy świat
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Drake Sea Folk Group
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gS8HPAhYyCg
+add_pers:
+  - person:
+      name: Robert Liszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: liszewskir25@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: liszewskir25@gmail.com
+  contribution_date: "2026-01-15T11:22:17.248"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Gdzie się kończy świat, gdzie się rodzi wiatr
+    Skąd wędrowne ptaki nam przynoszą wiosny smak
+    W którym morzu tonie noc, gdzie żegluje dzień
+    Ile skarbów kryje oceanów drugi brzeg
+  chords: |-
+    e D
+    C D e D
+    e D
+    C D e D
+  shift: true
+parts:
+  - text: |-
+
+      Kiedyś mogły twoje oczy całym światem dla mnie być
+      Wszystkie wschody i zachody słońca w blasku swoim skryć
+      Kiedyś mógł się w twoich dłoniach zmieścić cały świat
+      Szeptem ust dopisać mogłaś wszystko to co chciałem znać
+    chords: |-
+      e e e e
+      e D2
+      C D2 e D2
+      e D2
+      C D2 e D2
+    shift: false
+  - text: |-
+      Ale w końcu zimny wiatr
+      Przywiał opowieści czar
+      Szum przypływu tropił sny
+      I ciekawość budził w nich
+
+      Co noc
+    chords: |-
+      C D2 C
+      C D2 a D2
+      C D2 C
+      C D2 a
+
+      D2
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak ciekawość gnała mnie
+      Choć tęsknoty nasze dwie
+      Przemierzały setki mil
+      By ze sobą ciągle śnić
+
+      Co noc
+    chords: |-
+      C D2 C
+      C D2 a D2
+      C D2 C
+      C D2 a
+
+      D2
+    shift: false
+  - text: |-
+
+      Już Arkony kształt zamajaczył gdzieś we mgle
+      Na Atlantyk ze skalistych cieśnin wydostałem się
+      W ustach czułem smak pasatu, piasek południowych wysp
+      Zimny wiatr północnych sztormów lodem mi oszronił brwi
+    chords: |-
+      e e e e
+      e D
+      C D e D
+      e D
+      C D e D
+    shift: false
+  - text: |-
+      Opłynąłem cały świat
+      Morza i przylądki dwa
+      Ciągle gnałem ile sił
+      By móc opowiadać Ci
+
+      Co noc
+    chords: |-
+      C D2 C
+      C D2 a D2
+      C D2 C
+      C D2 a
+
+      D2
+    shift: false
+  - refren: 1
+  - text: |-
+      Ale czy ty słuchać chcesz?
+      Czy pamiętasz jeszcze mnie?
+      Czy czekałaś przez ten czas?
+      Czy cię inny nosił wiatr?
+
+      Co noc
+    chords: |-
+      C D2 C
+      C D2 a D2
+      C D2 C
+      C D2 a
+
+      D2
+    shift: false
+  - text: |-
+
+      Dzisiaj wiem że w swoim szale końca nie ma świat
+      Wiosna płynie z serca, wiatr się rodzi w każdym z nas
+      Noc nie tonie w morzu lecz się z każdym goni dniem
+      Niczym skarby bez miłości pełen wraków każdy brzeg
+    chords: |-
+      e D C D e D
+      e D
+      C D e D
+      e D
+      C D e D
+    shift: false
+  - text: |-
+      Lecz gdzie ciebie szukać mam?
+      Kto mi z tobą szczęście skradł?
+      Gdzie jest twoich oczu świat?
+      Komu świeci dziś ich blask?
+
+      Co noc
+    chords: |-
+      C D2 C
+      C D2 a D2
+      C D2 C
+      C D2 a
+
+      D2
+    shift: false

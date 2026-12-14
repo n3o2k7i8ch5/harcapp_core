@@ -1,0 +1,117 @@
+id: o!_bosy_pastuszek
+title: Bosy pastuszek
+hid_titles: []
+text_authors:
+  - Anna Warecka
+composers:
+  - Andrzej Seroczyński
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lhE1jT2F3Sw
+add_pers:
+  - person:
+      name: Zofia Kosider
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dziś do Betlejem
+    Trzeba nocą iść
+    Bo Narodzenia
+    Czas wypełnił dni
+    Tam gdzie stajenka
+    Razem z bydlątkami
+    Leży dzieciąteczku i na
+    Sianku śpi
+    Świat na to czekał
+    Wiele już lat
+    I Narodzenia
+    Dziś wita czas
+    Biegnij pastuszku
+    Jasną drogą niebo płonie
+    Na niebie pierwszej
+    Gwiazdy blask
+    Na niebie pierwszej
+    Gwiazdy blask
+  chords: |-
+    C
+    d
+    G
+    C
+    a
+    d
+    G
+    C
+    C
+    d
+    G
+    C
+    a
+    d
+    G
+    C
+    G
+    C
+  shift: true
+parts:
+  - text: |-
+      Był pastuszek bosy
+      Na fujarce grał
+      Pasał w górach owce
+      I w szałasie spał
+      Nagle aniołowie
+      Z nieba w bieli przyfrunęli
+      Obudzili go gdy
+      Spał gdy spał
+      Obudzili go gdy
+      Spał gdy spał
+    chords: |-
+      C
+      d
+      G
+      C
+      a
+      d
+      G
+      C
+      G
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Był pastuszek bosy
+      Zimne muszki miał
+      Ale dobry anioł
+      Piękne butki dał
+      Wziął pastuszek owce
+      Pobiegł tak jak wiatr przed siebie
+      A na niebie blask
+      Od gwiazd od gwiazd
+      A na niebie blask
+      Od gwiazd od gwiazd
+    chords: |-
+      C
+      d
+      G
+      C
+      a
+      d
+      G
+      C
+      G
+      C
+    shift: false
+  - refren: 1

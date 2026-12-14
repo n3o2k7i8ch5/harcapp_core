@@ -1,0 +1,66 @@
+id: o!_autobus_z_piekiel_bram
+title: Autobus z piekieł bram
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XLmUHhOs4WM
+add_pers:
+  - email_ref: michalski.jakub@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#ZBajek"
+  - "#Żywe"
+parts:
+  - text: |-
+      Wsiadajcie już, Zapnijcie pas
+      Melodię z dreszczem, ala was gram
+      Cztery koła czarne, Siedzeń rząd
+    chords: |-
+      e G
+      D a
+      C e
+    shift: false
+  - text: |-
+      Już gęsią skórkę mam
+      Autobus z piekieł bram
+      Autobus z piekieł bram
+    chords: |-
+      H7 e
+      H7 e
+      H7 e
+    shift: true
+  - text: |-
+      Od zmierzchu po świt kierowcy w nim brak
+      Zamiast ropy żłopie zło
+      Asfalt groźnie tnie, wciąż do przodu rwie
+    chords: |-
+      e G
+      D a
+      C e
+    shift: false
+  - text: |-
+      I zwierzęta rozgniata na proch
+      Oto autobus z piekieł bram
+      Autobus z piekieł bram
+    chords: |-
+      H7 e
+      H7 e
+      H7 e
+    shift: true
+  - text: |-
+      Rozjechał dwóch moich wujków
+      I jeszcze sześciu kuzynów
+      Podobno nie czuli bólu. Tak zgaduję
+      Autobus z piekieł bram!
+    chords: |-
+      C e
+      H7 e
+
+      H7 e
+    shift: false

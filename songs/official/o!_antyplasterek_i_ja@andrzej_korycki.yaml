@@ -1,0 +1,125 @@
+id: o!_antyplasterek_i_ja@andrzej_korycki
+title: Antyplasterek i ja
+hid_titles: []
+text_authors:
+  - Marek Szurawski
+composers: []
+performers:
+  - Andrzej Korycki
+  - Dominika Korycka
+  - Marek Szurawski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Kamil Organista
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: k.furiao@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Co złe to minęło, a dobre zostało
+    Otulam się w uśmiech przez łzy
+    Niech zawsze tak będzie jak dotąd bywało
+    Ten księżyc, łyk rumu i My
+  chords: |-
+    e a
+    C H7 e
+    e a
+    C H7 e H7
+  shift: true
+parts:
+  - text: |-
+      Pod koniec miłego dnia
+      (pod koniec miłego dnia)
+      Gdy księżyc nad lasem już wschodzi
+      To nie wiem jak Wy ale ja
+      (to nie wiem jak Wy ale ja)
+      Emocje chcę ciut wyłagodzić
+      Szklaneczka cieszy się bo
+      (szklaneczka cieszy bo)
+      I radość w sercu już wzbiera
+      Stuka już lód o jej dno
+      (stuka już lód o jej dno)
+      Z kropelką dobrego Passera
+    chords: |-
+      e
+      e
+      e a
+      a
+      a
+      H7 e
+      e
+      e
+      e a
+      a
+      a
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy myśli pojawią się złe
+      (gdy myśli pojawią się złe)
+      Wypływać w południe to dramat
+      W porządku, na honor się klnę
+      (w porządku na honor się klnę)
+      Jutro wypłynę od rana
+      Gdy rano ciało da znać
+      (gdy rano ciało da znać)
+      Że rano, wieczorem, pod kocyk
+      W porządku, a psia jego mać
+      (w porządku, a psia jego mać)
+      Mogę wypłynąć już w nocy
+    chords: |-
+      e
+      e
+      e a
+      a
+      a
+      H7 e
+      e
+      e
+      e a
+      a
+      a
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      W ten sposób choć jeży się włos
+      (w ten sposób choć jeży się włos)
+      I sterczy wysoko nad głową
+      Nareszcie, powiedzmy to w głos
+      (nareszcie, powiedzmy to w głos)
+      Pływamy już całodobowo
+      Bo nie ma, nie ma złych dni
+      (bo nie ma, nie ma złych dni)
+      A rum nawet przed śniadaniem
+      Przyniesie odpowiedź gdy
+      (przyniesie odpowiedź gdy)
+      Postawisz właściwe pytanie
+    chords: |-
+      e
+      e
+      e a
+      a
+      a
+      H7 e
+      e
+      e
+      e a
+      a
+      a
+      H7 e
+    shift: false
+  - refren: 1

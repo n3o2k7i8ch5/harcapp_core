@@ -1,0 +1,76 @@
+id: o!_o_starej_przyjazni@jakub_piotrowski
+title: O Starej Przyjaźni
+hid_titles: []
+text_authors:
+  - Jakub Piotrowski
+composers:
+  - Jakub Piotrowski
+performers:
+  - Jakub Piotrowski
+release_date: "2025-11-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: "42 ZDH ,,Brzask\" Jakub Piotrowski"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kuba.piotrowski2014@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kuba.piotrowski2014@gmail.com
+  contribution_date: "2025-12-23T23:18:42.212"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Spokojne"
+refren:
+  text: |-
+    Przyjaciółko wróć, bo tęsknię
+    Za naszymi chwilami, i za twoim szczęściem
+    Przyjaciółko wróć bo brakuje mi cię
+    Ale już cię nie ma i źle mi jest
+  chords: |-
+    F G
+    A C
+    A F
+    F e
+  shift: true
+parts:
+  - text: |-
+      Jestem już, wciąż nie ma cię
+      Czasami smutno robi się, bo cię nie ma
+      Przyjaciółko od miesięcy i przez dnie
+    chords: |-
+      G A
+      G F C
+      G A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Tego dnia stało się
+      Pokłóciliśmy bardzo się
+      Ty odeszłaś, nie wróciłaś
+      I tak pusto teraz jest
+    chords: |-
+      G A
+      G F
+      F A
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz gdy wróciłaś
+      Jakoś dziwnie czuję się
+      Bo znów jesteś, nie odeszłaś
+      Ale już nie kocham cię
+    chords: |-
+      G e
+      G a
+      F A
+      G D
+    shift: false
+  - refren: 1

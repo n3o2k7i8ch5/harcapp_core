@@ -1,0 +1,99 @@
+id: o!_letni_koncert
+title: Letni koncert
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pion. Marlena Bania
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marlena.bania6474@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Noce dzwoniące od skrzypiec
+    Gdzieś na leśnej polanie
+    Zatulimy białą ciszą
+    Świerszczy granie
+  chords: |-
+    a F
+    G C
+    d a
+    B E E7
+  shift: true
+parts:
+  - text: |-
+      Kiedy zakwitną rumianki
+      Trawy lata zielone
+      Rozpalimy nad jeziorem
+      Słońca płomień
+      Lata niebieskim wieczorem
+      Zbledną słońca czerwienie
+      Położymy wokół ognia
+      Nasze cienie
+    chords: |-
+      a D F
+      E a
+      C D
+      d E
+      a D F
+      E a
+      C D
+      d E E7
+    shift: false
+  - text: |-
+      Noce dzwoniące od skrzypiec
+      Gdzieś na leśnej polanie
+      Zatulimy białą ciszą
+      Świerszczy granie
+    chords: |-
+      a F
+      G C
+      d a
+      B E E7
+    shift: true
+  - text: |-
+      Noce gwieździste i ciche
+      Nad wód zieloną tonią
+      Zatulimy białą ciszą
+      Grzywy koniom
+      Letnim wspomnieniem zielonym
+      Szarością chłodnej jesieni
+      Zatulimy wiatru koncert
+      W kręgu cieni
+    chords: |-
+      a D F
+      E a
+      C D
+      d E
+      a D F
+      E a
+      C D
+      d E E7
+    shift: false
+  - text: |-
+      Noce dzwoniące od skrzypiec
+      Gdzieś na leśnej polanie
+      Zatulimy białą ciszą
+      Świerszczy granie
+    chords: |-
+      a F
+      G C
+      d a
+      B E E7
+    shift: true

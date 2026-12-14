@@ -1,0 +1,115 @@
+id: o!_opowiesc@cztery_refy
+title: Opowieść
+hid_titles: []
+text_authors:
+  - Marek Smolski
+composers:
+  - Alan Bell
+performers:
+  - Cztery Refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: As36IuN7kH8
+add_pers:
+  - person:
+      name: mł. Mikołaj Hordejuk (ZHR)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mgmiko813@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Postawcie choć wino, bo gardeł nam brak
+    Popatrzcie, tam w kącie nie człowiek lecz wrak
+    Na twarzy bruzdami podpisał się los
+    Ręce mu drżą i już nie ten głos
+    Hej stary, spójrz w koło, otoczył cię znów
+    Krąg ludzi spragniony soli twych słów
+    Wypij chodź szklankę i opowiedz nam
+    Gdzie błądzisz myślami, czy morze jest tam
+  chords: |-
+    D A D
+    G A
+    D h
+    e G A7 A
+    D A D
+    G D A
+    D h
+    e G A D
+  shift: true
+parts:
+  - text: |-
+      Jest gdzieś na pewno tawerna
+      Na pewno, bo wiele jest ich
+      Czy Boston to, czy też Belfast
+      To nie ma znaczenia już dziś
+
+      W półmroku, przy dębowych ławach
+      Wędrowców widziałem nie raz
+      I każdy się zaraz oddalał
+      Tylko jemu zatrzymał się czas
+    chords: |-
+      D
+      A
+      G e
+      A A7
+
+      D
+      A
+      G e
+      A A7
+    shift: true
+  - refren: 1
+  - text: |-
+      Podniósł siwiutką swą głowę
+      I ostrym spojrzeniem nas zdjął
+      I chociaż głowy z nas zdrowe
+      Niejednemu hardemu karku zgiął
+
+      I wtedy rozpoczął opowieść
+      O życiu złamanym przez wiatr
+      Jak samemu sobie chciał dowieść
+      Że ocean to jego brat
+    chords: |-
+      D
+      A
+      G e
+      A A7
+
+      D
+      A
+      G e
+      A A7
+    shift: true
+  - refren: 1
+  - text: |-
+      Gdy skończył, rzekł Słuchajcie dobrze
+      By życia nie stracić jak ja
+      Kotwicę rzućcie na lądzie
+      Niechaj morze zostanie wam w snach
+
+      I wtedy jeden z nas spytał
+      A gdyby tak mógł jeszcze raz
+      Swe życie na nowo poskładać
+      Czy też wtedy w morze by zwiał?
+    chords: |-
+      D
+      A
+      G e
+      A A7
+
+      D
+      A
+      G e
+      A A7
+    shift: true
+  - refren: 1

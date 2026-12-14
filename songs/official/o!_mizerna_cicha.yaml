@@ -1,0 +1,103 @@
+id: o!_mizerna_cicha
+title: Mizerna cicha
+hid_titles: []
+text_authors:
+  - Teofil Lenartowicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0e_kWQANamU"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+parts:
+  - text: |-
+      Mizerna, cicha, stajenka licha
+      Pełna niebieskiej chwały
+      Oto leżący, przed nami śpiący
+      W promieniach Jezus mały
+    chords: |-
+      a d a E
+      a F C E
+      a d a E
+      a F C a
+    shift: false
+  - text: |-
+      Przed nim anieli w locie stanęli
+      I pochyleni klęczą
+      Z włosy złotymi, z skrzydła białymi
+      Pod malowaną tęczą
+    chords: |-
+      a d a E
+      a F C E
+      a d a E
+      a F C a
+    shift: false
+  - text: |-
+      I oto mnodzy, ludzie ubodzy
+      Radzi oglądać Pana
+      Pełni natchnienia, pełni zdziwienia
+      Upadli na kolana
+    chords: |-
+      a d a E
+      a F C E
+      a d a E
+      a F C a
+    shift: false
+  - text: |-
+      Wielkie zdziwienie, wszelkie stworzenie
+      Cały świat orzeźwiony
+      Mądrość Mądrości, Światłość Światłości
+      Bóg - człowiek tu wcielony
+    chords: |-
+      a d a E
+      a F C E
+      a d a E
+      a F C a
+    shift: false
+  - text: |-
+      Długo wzdychali, długo czekali
+      Aż niebo rozgorzało
+      Piekło zawarte, niebo otwarte
+      Słowo się Ciałem stało
+    chords: |-
+      a d a E
+      a F C E
+      a d a E
+      a F C a
+    shift: false
+  - text: |-
+      Radość na ziemi, Pan nad wszystkimi
+      Roztacza blask poranny
+      Przepaść zawarta, upadek czarta
+      Zstępuje Pan nad pany
+    chords: |-
+      a d a E
+      a F C E
+      a d a E
+      a F C a
+    shift: false
+  - text: |-
+      Hej, ludzie prości, Bóg z nami gości
+      Skończony czas niedoli
+      On daje siebie, chwała na Niebie
+      Pokój wam dobrej woli
+    chords: |-
+      a d a E
+      a F C E
+      a d a E
+      a F C a
+    shift: false

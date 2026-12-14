@@ -1,0 +1,95 @@
+id: o!_psalm_122
+title: Psalm 122
+hid_titles:
+  - Dla miłości moich braci
+  - Jeruzalem
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9MlkFHwcHZM"
+add_pers:
+  - person:
+      name: Jakub Strączyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pancernu2@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+refren:
+  text: |-
+    Jeruzalem, Jeruzalem
+    Znowu odbudowane
+    Jeruzalem, Jeruzalem
+    Znowu odbudowane
+
+    Jeruzalem, Jeruzalem
+    Znowu odbudowane
+    Jeruzalem, Jeruzalem
+    Znowu odbudowane
+  chords: |-
+    e
+    a e
+    e
+    H7 e
+
+    e
+    a e
+    e
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Dla miłości moich braci
+      Dla miłości moich przyjaciół
+      Będę mówił, będę mówił
+      Pokój niech będzie tobie
+    chords: |-
+      e a
+      a e
+      e a
+      H7 e
+    shift: false
+  - text: |-
+      Radość gdy mi powiedziano
+      Pójdźmy do domu Pana
+      Już stoją nasze stopy
+      W twoich bramach, miasto święte
+    chords: |-
+      e
+      a e
+      e
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam występują razem
+      Pokolenia Pana
+      Według prawa Izraela
+      Aby wielbić Pana
+    chords: |-
+      e
+      e a
+      e
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Proście o pokój, proście o pokój
+      Dla Jeruzalem
+      Niech mają pokój, niech mają pokój
+      Ci którzy kochają
+    chords: |-
+      e
+      a e
+      e
+      H7 e
+    shift: false
+  - refren: 1

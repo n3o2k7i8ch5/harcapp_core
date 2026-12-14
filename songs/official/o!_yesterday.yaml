@@ -1,0 +1,66 @@
+id: o!_yesterday
+title: Yesterday
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The Beatles
+release_date: "1965-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Ho2e0zvGEWE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Yesterday all my troubles seemed so far away
+      Now it looks as though they're here to stay
+      Oh I believe in yesterday
+    chords: |-
+      C E a
+      F G C
+      F G F C
+    shift: false
+  - text: |-
+      Suddenly I'm not half the man I used to be
+      There's a shadow hanging over me
+      Oh yesterday come suddenly
+    chords: |-
+      C E a
+      F G C
+      F G F C
+    shift: false
+  - text: |-
+      Why she had to go
+      I don't know. She wouldn't stay
+      I said something wrong
+      Now I long for yesterday
+    chords: |-
+      C E a
+      F G C
+      C E a
+      F G F C
+    shift: false
+  - text: |-
+      Yesterday love was such an easy game to play
+      Now I need a place to hide away
+      Oh I believe in yesterday
+    chords: |-
+      C E a
+      F G C
+      F G F C
+    shift: false

@@ -1,0 +1,102 @@
+id: o!_hip_hip_hura@sanah
+title: Hip hip hura!
+hid_titles: []
+text_authors:
+  - Zuzanna Grabowska
+composers:
+  - Zuzanna Grabowska
+  - Jakub Galiński
+performers:
+  - Sanah
+release_date: "2024-02-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: npPaN-n7gCk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Kto nie skropił chleba łzami
+    Ten nie będzie apetytu miał
+    Każda kropla morzem dla mej łódki
+    Hip hip hura!
+    Dobry Bóg obdarzył mnie skrzydłami
+    Więc lecę do światełka tak jak ćma
+    Orle łzy wyleczą moje smutki
+    Hip hip hura!
+    Hip hip hura!
+  chords: |-
+    C
+    e
+    G
+    D
+    C
+    e
+    G
+    D
+    C
+  shift: true
+parts:
+  - text: |-
+      Wstał nowy dzień
+      Znów w mojej duszy melancholia
+      Staję na głowie, by lecieć do chmur
+      Do licha, spadam znów w dół
+      O najdroższy, na mnie czas
+      Dręczy i męczy metropolia
+      Wiem trudno kochać panienkę jak ja
+      Więc łatwiej odejść, no ba
+    chords: |-
+      e
+      C
+      a
+      e
+      e
+      C
+      a
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój kochany spójrz
+      Na sosny jak się pną ku górze
+      Choć niepowalający mój wzrost
+      Tam na niebie mam dom
+      A pozory gubią cię
+      I ufasz drobnej mej posturze
+      Dźwigam ciężar mej straty non stop
+      A dziś dołączę do wron
+    chords: |-
+      e
+      C
+      a
+      e
+      e
+      C
+      a
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Raz po raz
+      Znów pora zwiać
+      Nie będę się bać
+      Już czas
+    chords: |-
+      C
+      e
+      C
+      D
+    shift: false
+  - refren: 1

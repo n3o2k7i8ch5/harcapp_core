@@ -1,0 +1,98 @@
+id: o!_chce@leszek_kopec
+title: Chcę
+hid_titles: []
+text_authors:
+  - Leszek Kopeć
+composers:
+  - Leszek Kopeć
+performers:
+  - Leszek Kopeć
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CT6GYQRffBY
+add_pers:
+  - person:
+      name: pwd. Krzysztof Malikiewicz HR
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.malikiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Chcę biec do ludzi
+    Którzy wiedzą jak dziś jeszcze
+    Można trwać!
+    Chcę mocno wierzyć
+    W to, że jeszcze z głębi siebie
+    Mogę coś dać
+  chords: |-
+    C d7 C7+ F e
+    d7 G
+    C d7 G
+    C C7+ F e
+    d7 G
+    C
+  shift: true
+parts:
+  - text: |-
+      Dziś tak nam trudno
+      Wzbić się ponad szary dzień
+      Spojrzeć z obłoków na ten świat
+      Różowe okulary
+      Zagubiły się
+      Z oczu znika blask
+      Marzenia tracą kształt
+    chords: |-
+      C C7+
+      d7
+      f G C d7 G
+      C C7+
+      d7
+      E a
+      D7 d7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Trochę nam smutniej
+      Zima zawróciła znów
+      Zamiast pierwiosnków pada śnieg
+      Czekamy na wiosnę
+      Może coś nam spełni się
+      Pośród życia trosk
+      Znajdziemy własny los
+    chords: |-
+      C C7+
+      d7
+      f G C d7 G
+      C C7+
+      d7
+      E a
+      D7 d7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Trzeba zatrzymać się
+      Na chwilę w morzu spraw
+      Popatrzeć z bliska w czyjąś twarz
+      Odnaleźć ludzi
+      Którzy myślą tak jak ja
+      Przeczekać pośród nich
+      Aż nadejdzie lepszy czas
+    chords: |-
+      C C7+
+      d7
+      f G C d7 G
+      C C7+
+      d7
+      E a
+      D7 d7 G
+    shift: false
+  - refren: 1

@@ -1,0 +1,111 @@
+id: o!_zacznij_od_bacha@zbigniew_wodecki
+title: Zacznij od Bacha
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Zbigniew Wodecki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rDQHzGpwQNk
+add_pers:
+  - person:
+      name: Hubert Napierała
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: napieralahubert501@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Zacznij od Bacha
+    Nim słońce po dachach
+    Zeskoczy, jak kot po nocy ćmej
+    I zacznij od Bacha
+    Gdy w progu się waha
+    Ktoś, kto winien wejść, a może nie
+  chords: |-
+    a d
+    G C
+    F d
+    a d
+    G C
+    F d
+  shift: true
+parts:
+  - text: |-
+      Gdy musisz wstać
+      Choć tulisz tak pod głową
+      Obłoczek snu
+      I słów tyle znasz uczonych
+      Cicho przez noc
+      A tu dzień wstaje już
+      Kolorowo - witaj!
+
+      Gdy musisz wstać
+      Bo słońce już zawiesza
+      Na szczytach wież
+      Poranny swój szal i rusza
+      Cień w długi marsz
+      Wokół drzew krząta się
+      Ptaków rzesza - witaj!
+    chords: |-
+      a
+      d
+      G
+      C
+      F
+      d
+      E
+
+      a
+      d
+      G
+      C
+      F
+      d
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy musisz wstać
+      Choć tulisz tak pod głową
+      Obłoczek snu
+      I słów tyle znasz uczonych
+      Cicho przez noc
+      A tu dzień wstaje już
+      Kolorowo - witaj!
+
+      Gdy musisz wstać
+      Bo słońce już zawiesza
+      Na szczytach wież
+      Poranny swój szal i rusza
+      Cień w długi marsz
+      Wokół drzew krząta się
+      Ptaków rzesza - witaj!
+    chords: |-
+      a
+      d
+      G
+      C
+      F
+      d
+      E
+
+      a
+      d
+      G
+      C
+      F
+      d
+      E
+    shift: false
+  - refren: 1

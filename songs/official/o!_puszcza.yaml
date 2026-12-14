@@ -1,0 +1,70 @@
+id: o!_puszcza
+title: Puszcza
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Zk8hx1aSAjQ
+add_pers:
+  - person:
+      name: pion. Marlena Bania
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marlena.bania6474@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Puszcza, puszcza kraina baśni
+      I wymarzonych snów
+      Niechaj w dali chylą się drzewa
+      Aby zaszumieć znów
+    chords: |-
+      a C
+      E a
+      a C
+      E a
+    shift: false
+  - text: |-
+      Hej ha, szumi cały bór
+      A my za nim wtór
+      Chylimy kornie głowy, niech do taktu
+      Huczą nam sowy i cały leśny dwór
+    chords: |-
+      C a G
+      F
+      E
+      C E a
+    shift: true
+  - text: |-
+      Dębie stary, niech twe konary
+      Zawsze się ku nam gną
+      Dzieci twoje zawsze ci wierne
+      Otocz opieką swą
+    chords: |-
+      a C
+      E a
+      a C
+      E a
+    shift: false
+  - text: |-
+      Hej ha, życia trud i znój
+      Święty symbol twój
+      Chylimy kornie głowy, niech do taktu
+      Huczą nam sowy i cały leśny dwór
+    chords: |-
+      C a G
+      F
+      E
+      C E a
+    shift: true

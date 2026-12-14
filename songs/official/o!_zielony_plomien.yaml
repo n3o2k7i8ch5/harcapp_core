@@ -1,0 +1,102 @@
+id: o!_zielony_plomien
+title: Zielony płomień
+hid_titles: []
+text_authors:
+  - Boguław Choiński, Marek Dagnan
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: oJc3AG8p5j0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+parts:
+  - text: |-
+      W dąbrowy gęstym listowiu
+      Błyska zielona skra
+      Trzepocze z wiatrem jak płomień
+      Mundur harcerski nasz
+      Czapka troszeczkę na bakier
+      Dusza rogata w niej
+      Wiatr polny w uszach i ptaki
+      W pachnących włosach drzew
+    chords: |-
+      a G a G
+      a E a E
+      a G a G
+      a E C G
+      C G C G
+      C G a E7
+      a G a G
+      a E a E
+    shift: false
+  - text: |-
+      Gdzie niskie niebo usypia
+      Na rosochatych pniach
+      Gdziekolwiek namiot rozpinasz
+      Będzie kraina ta
+      Zieleń o zmroku wilgotna
+      Z niebieską plamką dnia
+      Cisza jak gwiazda ogromna
+      W grzywie złocistych traw
+    chords: |-
+      a G a G
+      a E a E
+      a G a G
+      a E C G
+      C G C G
+      C G a E7
+      a G a G
+      a E a E
+    shift: false
+  - text: |-
+      Tam gdzie się kończy horyzont
+      Leży nieznany ląd
+      Ziemia jest trochę garbata
+      Więc go nie widać stąd
+      Kreską przebiega błękitną
+      Strzępioną pasmem gór
+      Żeglują ku tej granicy
+      Białe okręty chmur
+    chords: |-
+      a G a G
+      a E a E
+      a G a G
+      a E C G
+      C G C G
+      C G a E7
+      a G a G
+      a E a E
+    shift: false
+  - text: |-
+      W dąbrowy gęstym listowiu
+      Błyska zielona skra
+      Trzepocze płomień zielony
+      Mundur harcerski nasz
+      Czapka troszeczkę na bakier
+      Lecz nie poprawiaj jej
+      Polny za uchem masz kwiatek
+      Duszy rogatej lżej
+    chords: |-
+      a G a G
+      a E a E
+      a G a G
+      a E C G
+      C G C G
+      C G a E7
+      a G a G
+      a E a E
+    shift: false

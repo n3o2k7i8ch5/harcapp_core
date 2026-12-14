@@ -1,0 +1,94 @@
+id: o!_master_of_none@beach_house
+title: Master of none
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - beach house
+release_date: "2006-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: EmRBqX2xbNU
+add_pers:
+  - person:
+      name: Zuzanna Grzesiak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gzuzia415@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      You always go to the parties
+      To pluck the feathers off all the birds
+      On your knees
+      I would not beg you please
+    chords: |-
+      G F C
+      a G C
+      F C E
+      a F C
+    shift: false
+  - text: |-
+      I want your picture but not your words
+      You know they'd want it, but there's no first
+      On your own
+      You cannot call it your home
+    chords: |-
+      G F C
+      a G C
+      F C E
+      a F C
+    shift: false
+  - text: |-
+      We always rub our hands too much
+      We know the reasons, but such and such
+      On your own
+      You will not catch your own bone
+    chords: |-
+      G F C
+      a G C
+      F C E
+      a F C
+    shift: false
+  - text: |-
+      We run our fingers together
+      You know it's easy, the devil's plan
+      On your own
+      You cannot call me your own
+    chords: |-
+      G F C
+      a G C
+      F C E
+      a F C
+    shift: false
+  - text: |-
+      Jack of all trades
+      Master of none
+      Cry all the time
+      'Cause I'm not having fun
+    chords: |-
+      E
+      B
+      F
+      D
+    shift: false
+  - text: |-
+      You always want to be forgiven
+      The devil does what you ask of him
+      On your knees
+      You cannot, you are not for free
+    chords: |-
+      G F C
+      a G C
+      F C E
+      a F C
+    shift: false

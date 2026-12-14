@@ -1,0 +1,114 @@
+id: o!_o_natalio
+title: O Natalio
+hid_titles: []
+text_authors:
+  - Wacław Bojarski „Marek Zaleski”
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZdfFXdBT1so
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Żywe"
+refren:
+  text: |-
+    O, Natalio, o, Natalio
+    Bez pamięci cię uwielbia
+    Nasz batalion
+    O, Natalio
+    O, Natalio
+    Pachniesz wiatrem, szumem leśnym i konwalią
+    O, Natalio, o, Natalio
+    To się musi skończyć raz
+    Wybierz wreszcie kogoś z nas
+    I potraktuj go na serio
+    I nad wdzięków twych imperium
+    Zapanować komuś daj
+  chords: |-
+    C F
+    G
+    F C
+    F
+    F
+    d G
+    C F
+    G
+    C G
+    F C
+    F C
+    d G
+  shift: true
+parts:
+  - text: |-
+      Raz Batalion Uderzenia
+      Kiedy walił poprzez wieś, poprzez wieś
+      Wychyliła się z okienka
+      Panienka, panienka
+      W piersi twarda, w sercu miękka
+      I westchnienie ku nim śle
+    chords: |-
+      Cis Gis
+      Gis Cis
+      Cis Gis
+      Gis Cis
+      Gis Fis f
+      Dis Gis
+    shift: false
+  - text: |-
+      Więc Batalion Uderzenia
+      Kiedy walił poprzez wieś, poprzez wieś
+      Śpiewał chórem
+      Śpiewał chórem
+      Na Natalii pięknej cześć
+    chords: |-
+      Cis Gis
+      Gis Cis
+      Gis
+      Cis
+      Gis Cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Panna dłonie załamała
+      Jak jednemu serce dam, serce dam
+      Gdy się także kocham w reszcie?
+      Ach, wierzcie mi, wierzcie
+      W sercu swym batalion zmieszczę
+      Wszystkim wam całusa dam
+    chords: |-
+      Cis Gis
+      Gis Cis
+      Cis Gis
+      Gis Cis
+      Gis Fis f
+      Dis Gis
+    shift: false
+  - text: |-
+      Więc Batalion Uderzenia
+      Kiedy przeszedł poprzez wieś, poprzez wieś
+      Brzmiało echo
+      Brzmiało echo
+      Na Natalii pięknej cześć
+    chords: |-
+      Cis Gis
+      Gis Cis
+      Gis
+      Cis
+      Gis Cis
+    shift: false
+  - refren: 1

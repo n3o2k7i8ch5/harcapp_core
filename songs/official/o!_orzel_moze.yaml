@@ -1,0 +1,111 @@
+id: o!_orzel_moze
+title: Orzeł może
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers:
+  - Artur Andrus
+performers:
+  - Artur Andrus
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: awieczorek24@st.swps.edu.pl
+  contribution_date: "2026-04-22T21:10:42.705"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+  - "#Patriotyczne"
+refren:
+  text: |-
+    Człowieku! No przecież
+    Jak sam nie chcesz, to się nie ciesz
+    Ale niech cię tak nie peszą
+    Ci, co się do ciebie cieszą
+    Chudzi, grubi
+    Starzy, młodzi
+    Daj się lubić
+    Co ci szkodzi?
+  chords: |-
+    E A
+    E
+    A
+    E
+    H
+    A
+    E
+    E
+  shift: true
+parts:
+  - text: |-
+      Możesz nosić okulary
+      Możesz kontratakować zboże
+      Czesać się jak Zygmunt Stary
+      Jesteś orzeł. Orzeł może
+      Spodnie możesz nosić szersze
+      A na bluzce wilkołaki
+      Ręcznie przepisywać wiersze
+      O, na przykład taki
+    chords: |-
+      E
+      A
+      E
+      cis
+      E
+      A
+      Fis
+      H
+    shift: false
+  - refren: 1
+  - text: |-
+      Możesz wracać z biblioteki
+      O nie przyzwoitej porze
+      Regulować brwi i rzeki
+      Jesteś orzeł. Orzeł może
+      Latem rzucać się na siano
+      Żeby sprawdzić jak się gniecie
+      Możesz też o czwartej rano
+      Śpiewać w Internecie
+    chords: |-
+      E
+      A
+      E
+      cis
+      E
+      A
+      Fis
+      H
+    shift: false
+  - refren: 1
+  - text: |-
+      Możesz poznać w leśnej głuszy
+      Miłych państwa z Państwa Środka
+      Jeśli z domu się nie ruszysz
+      Trudno będzie kogoś spotkać
+      Możesz poczuć w sercu kłucie
+      Może zrobić się przyjemnie
+      Tylko raz się do mnie uciesz
+      Uśmiechnij się ze mnie
+    chords: |-
+      E
+      A
+      E
+      cis
+      E
+      A
+      Fis
+      H
+    shift: false
+  - refren: 1

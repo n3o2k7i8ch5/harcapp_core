@@ -1,0 +1,85 @@
+id: o!_7_dh_iskra
+title: "7. DH \"Iskra\""
+hid_titles: []
+text_authors:
+  - "7. DH \"Iskra\""
+composers:
+  - "7. DH \"Iskra\""
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Szymon Klimuntowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: klimuntowskiszymon@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+  - "#Żywe"
+refren:
+  text: |-
+    Razem w marszu, w wieczornej mgle
+    Serce bije mocniej
+    Gdy Iskra jest przy mnie
+    Każdy dzień radości
+    Każdy krok i sny
+    7 DH Iskra, to my!
+  chords: |-
+    d h
+    d h
+    d h
+    d h
+    d h
+    d h
+  shift: true
+parts:
+  - text: |-
+      Góry nas wzywają
+      Lasy Witają dziś z daleka
+      Iskra na drzewach
+      Rozpromienia naszą drogę jak znak
+      Wspólnie ognisko zapalamy
+      Gwiazdy świecą jak sygnał
+      Przyjaciele wokoło
+      Serc tańcząca paczka
+    chords: |-
+      d h
+      d h
+      d h
+      d h
+      d h
+      d h
+      d h
+      d h
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Mgiełka poranna
+      Słońce wita z uśmiechem
+      Wędrowcy młodzi
+      Skrzydła marzeń w biegu
+      Złote chwile spędzamy
+      Wartość harcerskich serc
+      7 DH Iskra, przyjaciele
+      Zawsze razem w przygodzie w ciepłej nocy
+    chords: |-
+      d h
+      d h
+      d h
+      d h
+      d h
+      d h
+      d h
+      d h
+      d h
+    shift: false
+  - refren: 1

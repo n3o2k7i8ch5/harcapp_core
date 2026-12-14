@@ -1,0 +1,115 @@
+id: o!_kamienie@andrzej_korycki
+title: Kamienie
+hid_titles: []
+text_authors:
+  - Andrzej Korycki
+composers: []
+performers:
+  - Andrzej Korycki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: G5XjoUdoUkA
+add_pers:
+  - person:
+      name: Jan Myszczyszyn
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: "205 WDH AdReM"
+      srodowisko:
+        hufiecSlug: warszawa_praga_pn
+        hideChoragiew: true
+      comment: null
+    email_ref: myszyn08@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: myszyn08@gmail.com
+  contribution_date: "2026-07-28T08:23:41.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Szanty"
+parts:
+  - text: |-
+      Czy widzisz dziewczyno
+      Ten kamień nad wodą?
+      Jak kamień popłynie
+      Jak kamień popłynie
+      Ożenię się z Tobą
+      Jak kamień popłynie
+      Jak kamień popłynie
+      Ożenię się z Tobą
+    chords: |-
+      d C d
+      F C d
+      d C
+      B a
+      d C d
+      d C
+      B a
+      d C d
+    shift: false
+  - text: |-
+      Czy widzisz chłopaku
+      Te gwiazdki na niebie?
+      Jak wszystkie policzysz
+      Jak wszystkie policzysz
+      Ja wyjdę za Ciebie
+      Jak wszystkie policzysz
+      Jak wszystkie policzysz
+      Ja wyjdę za Ciebie
+    chords: |-
+      d C d
+      F C d
+      d C
+      B a
+      d C d
+      d C
+      B a
+      d C d
+    shift: false
+  - text: |-
+      Pójdzie woda z góry
+      I kamień potoczy
+      Ja gwiazdki policzę
+      Ja gwiazdki policzę
+      Wypatrzę swe oczy
+      Ja gwiazdki policzę
+      Ja gwiazdki policzę
+      Wypatrzę swe oczy
+    chords: |-
+      d C d
+      F C d
+      d C
+      B a
+      d C d
+      d C
+      B a
+      d C d
+    shift: false
+  - text: |-
+      Czyś Ty chłopcze widział
+      Żeby kamień pływał?
+      Czy jam Cię prosiła
+      Czy jam Cie prosiła
+      Żebyś u mnie bywał?
+      Czy jam Cię prosiła
+      Czy jam Cie prosiła
+      Żebyś u mnie bywał?
+    chords: |-
+      d C d
+      F C d
+      d C
+      B a
+      d C d
+      d C
+      B a
+      d C d
+    shift: false
+  - text: |-
+      Czy widzisz chłopaku
+      Czy widzisz dziewczyno
+    chords: |-
+      d C d
+      d a
+    shift: false

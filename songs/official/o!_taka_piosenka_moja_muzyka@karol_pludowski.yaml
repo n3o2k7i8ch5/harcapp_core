@@ -1,0 +1,89 @@
+id: o!_taka_piosenka_moja_muzyka@karol_pludowski
+title: Taka piosenka (Moja muzyka)
+hid_titles: []
+text_authors:
+  - Jerzy Porębski
+composers: []
+performers:
+  - Karol Płudowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Kornel Dąbkowski (0,5 próbna drużyna wędrownicza "Włóczykije" (Hufiec Trzcianka)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rener17011973@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Widzę ją, kiedy oczy zamykam
+    Słyszę ją, kiedy cisza trwa
+    Bo to jest taka moja muzyka
+    Co im ciszej, tym ładniej mi gra
+  chords: |-
+    a
+    C G C
+    C d a
+    F e a
+  shift: true
+parts:
+  - text: |-
+      Jest taka jedna piosenka we mnie
+      Zna ją, kto poznał wędrówki smak
+      W mieście jej szukać nadaremnie
+      W lesie zanuci ją każdy ptak
+    chords: |-
+      a
+      G
+      d
+      a E
+    shift: false
+  - text: |-
+      Tyle jest nowa o ile stara
+      Tyle jej we mnie, co za mną jest
+      Niczyja jak ten wiatr w konarach
+      Choć czasem czuje ją wiele serc
+    chords: |-
+      a
+      G
+      d
+      a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie ma jej w wierszach, co na papierze
+      Spisane z wiarą w słowa prawdy
+      W górach jej szukam, bo w liście wierzę
+      W drzewach jesiennych pełnych barw
+    chords: |-
+      a
+      G
+      d
+      a E
+    shift: false
+  - refren: 1
+  - text: |-
+      I piosenka żyję, choć ułomna
+      Bo nie ma nutek, brak jej słów
+      Lecz bez niej dusza ma bezdomna
+      Więc szukać muszę wciąż i znów
+    chords: |-
+      a
+      G
+      d
+      a E
+    shift: false
+  - refren: 2

@@ -1,0 +1,105 @@
+id: o!_blues_bujany@majka_jezowska
+title: Blues bujany
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Majka Jeżowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WFrbHpI5meU
+add_pers:
+  - person:
+      name: Marcjanna Ney
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marcjanna199@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+refren:
+  text: |-
+    Kto chce poznać bluesa
+    Niechaj z nami rusza
+    Mięciutko w biodrach
+    Jak jeźdźcy w siodłach
+    Lekko w kolanach
+    Jak w dżungli liana
+    Rytm nabijamy palcami
+    To jest blues, blues bujany
+  chords: |-
+    B E A
+    A E
+    B
+    E
+    A
+    F
+    E
+    F B E
+  shift: true
+parts:
+  - text: |-
+      Gdy jestem zmęczona
+      Na nogach się słaniam
+      To lubię się wybrać
+      Na lekcję bujania
+      Ta lekcja bujania
+      Nie uczy kłamania
+      Tam bujam się sama
+      Leciutko w kolanach
+    chords: |-
+      E
+      E
+      A
+      E
+      B
+      A
+      E
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Lubię gdy w chmurach
+      Bujają latawce
+      Lubię się pobujać
+      Luźno na huśtawce
+      Bo w takim bujaniu
+      Jest muzyczna dusza
+      A każda huśtawka
+      Pięknie czuje bluesa
+    chords: |-
+      E
+      E
+      A
+      E
+      B
+      A
+      E
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie bujaj w obłokach!
+      Tak w szkole mi mówią
+      Ja się bardzo dziwię
+      Czemu ich nie lubią
+      Te moje obłoki
+      Mają kształt gitary
+      Chcesz się pobujać?
+      Właśnie szukam pary
+    chords: |-
+      E
+      E
+      A
+      E
+      B
+      A
+      E
+      E A
+    shift: false
+  - refren: 1

@@ -1,0 +1,102 @@
+id: o!_pastuch
+title: Pastuch
+hid_titles: []
+text_authors:
+  - Jaromir Nohavica
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NDTnqazUPbc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Ja chciałbym mieć czapkę z pomponem z boku
+    Zbierać ulęgałki, pływać w potoku
+    I śpiewać przez cały dzień refrenik ten
+    Tak śpiewać
+
+    Pam pam padam pam pada dam
+    Pam pam padam pam pada dam
+    Pam pa da da dam pa da da da-am
+  chords: |-
+    A
+    A
+    D E A
+
+
+    A
+    A
+    D E A
+  shift: true
+parts:
+  - text: |-
+      Gdy byłem mały wciąż mi mówił tata
+      Że jeszcze zrobi ze mnie adwokata
+      Więc paragrafy musiałem wbijać do głowy
+    chords: |-
+      A
+      A
+      D E A
+    shift: false
+  - text: |-
+      Taki adwokat grubą forsę kosi
+      Siedzi w fotelu i dłubie palcem w nosie
+      A ja mu na to, że wolę wypasać krowy
+    chords: |-
+      A
+      A
+      D E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Stosy książek pod choinkę dawali mi
+      Ale nadal nie umiałem odnaleźć w nich
+      Prostej instrukcji – jak wypasa się krowy
+    chords: |-
+      A
+      A
+      D E A
+    shift: false
+  - text: |-
+      Pytałem starszych, lecz każdy się śmiał
+      I telefon do lekarza podać mi chciał
+      I pytał czy poza tym w domu wszyscy są zdrowi
+    chords: |-
+      A
+      A
+      D E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziś, choć podrosłem i swoje już wiem
+      Parę rzeczy mogę zmienić, a paru nie
+      To gdy mi smutno w mokrej kładę się trawie
+    chords: |-
+      A
+      A
+      D E A
+    shift: false
+  - text: |-
+      Z dłońmi za głową sobie leżę, a co
+      Gapię się w granatowe nieba tło
+      Gdzie wśród obłoków moje łaciate krowy się bawią
+    chords: |-
+      A
+      A
+      D E A
+    shift: false
+  - refren: 1

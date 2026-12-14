@@ -1,0 +1,131 @@
+id: oc!_wodospady@popek
+title: Wodospady
+hid_titles: []
+text_authors:
+  - Popek
+composers:
+  - Matheo
+performers:
+  - Popek
+  - Matheo
+release_date: "2015-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: rrKSc6lHeC4
+add_pers:
+  - person:
+      name: pwd. Michał Dyderski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.dyderski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Czasem mówią ci, że nie dasz rady
+    A ich słowa lecą w dół jak wodospady
+    Unieś w górę się ponad swoje wady
+    Możesz zdobyć cały świat nie będąc doskonałym
+  chords: |-
+    F
+    a
+    d
+    C G
+  shift: true
+parts:
+  - text: |-
+      To historia z życia wzięta, a zaczyna się tak
+      Od chłopaka z getta, który chciał zdobyć świat
+      Wierzył bardzo mocno w swój potencjał
+      I obiecał sobie, że spełni swe marzenia
+      Talentu i zaplecza to on raczej nie miał
+      Ale uparty był jak osioł i w muzyce kochał się
+      Stracił dla niej głowę i w świat z nią pojechał
+      I od tamtego momentu z nią spędza całe dnie
+
+      Sam podnosił poprzeczkę, łamał wszystkie zakazy
+      W nosie miał krytyków, pisząc swe bohomazy
+      Nie skończył żadnej szkoły, nie, może był tam ze dwa razy
+      Oddał serce muzyce i nawet nie zauważył
+      Po piętnastu latach zaczął zarabiać
+      I z muzyki zaczęło mu spływać siano
+      Mocno wierzył w siebie przez te wszystkie lata
+      Tylko na muzyce mu w sumie zależało
+      W końcu go zaczęli doceniać ludzie
+      Bo ten chłopak dla nich od serca grał
+      Czasem wysoko leciał se ludzie
+      Z muzyką odpływał w siną dal
+    chords: |-
+      a e
+      a e
+      a e
+      a e
+      d C
+      d C
+      d C
+      d G
+
+      a E
+      a E
+      a E
+      a E
+      d
+      C
+      d
+      C
+      d
+      C
+      d
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Sam se wystaw czek, sam o siebie dbaj
+      Se powtarzał jako małe dziecko
+      Jak se pościelisz, tak się wyśpisz, brat
+      Każdy wie, że nie ma lekko
+      On jest dziką różą, która wyrosła z betonu
+      Choć z twarzy wygląda tak jak chwast
+      Ma do siebie dystans i poczucie humoru
+      I do końca swoich dni będzie dla was grał
+
+      Już nie patrzą na niego jak na świra
+      Tylko jak na artystę
+      Widzą coś więcej niż tylko debila
+      Z pociętym pyskiem
+      Dziś jest na samym szczycie, odbiera diamentową płytę
+      I siedzi w garażu i pije kawę przy tym bicie
+      Z wiarą w siebie walcz, nigdy nie załamuj się
+      Prędzej podda się nadzieja, bo ja na pewno nie
+      Pokaż na co cię stać, pokaż ile jesteś wart
+      Dzieciak głowa do góry, u stóp masz cały świa
+    chords: |-
+      a e
+      a e
+      a e
+      a e
+      d C
+      d C
+      d C
+      d G
+
+      a
+      E
+      a
+      E
+      a E
+      a E
+      d C
+      d C
+      d C
+      d G
+    shift: false
+  - refren: 1

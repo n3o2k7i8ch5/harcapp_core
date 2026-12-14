@@ -1,0 +1,66 @@
+id: o!_pszczolka_maja
+title: Pszczółka Maja
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Zbigniew Wodecki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8pQalXmClNc"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#ZBajek"
+refren:
+  text: |-
+    Tę pszczółkę
+    Którą tu widzicie zowią Mają
+    Wszyscy Maję znają i kochają
+    Maja fruwa tu i tam
+    Świat swój pokazując nam
+    Dziś spotka
+    Was malutka zwinna pszczółka Maja
+    Śmiała, sprytna, rezolutna Maja
+    Mała przyjaciółka Maja
+    Maju (maju)
+    Maju (maju)
+    Maju cóż zobaczymy dziś
+  chords: |-
+    C F G
+    C d
+    G C
+    D
+    G C
+    C F G
+    C d
+    G C
+    C F
+    C
+    C
+    C d C
+  shift: true
+parts:
+  - text: |-
+      Jest gdzieś, lecz nie wiadomo gdzie
+      Świat, w którym baśń ta dzieje się
+      Malutka pszczółka mieszka w nim
+      Co wśród owadów wiedzie prym
+    chords: |-
+      C G
+      F C
+      C G
+      F C
+    shift: false
+  - refren: 1

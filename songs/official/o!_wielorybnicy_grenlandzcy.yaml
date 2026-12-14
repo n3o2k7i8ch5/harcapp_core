@@ -1,0 +1,70 @@
+id: o!_wielorybnicy_grenlandzcy
+title: Wielorybnicy grenlandzcy
+hid_titles: []
+text_authors:
+  - Andrzej Mendygrał
+composers: []
+performers:
+  - Ryczące Dwidziestki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YBOwlS5rLAI
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+parts:
+  - text: |-
+      Gotowe łodzie i wszystko jest klar
+      I harpuny w stojakach pokrył śnieg
+      Jeszcze kilka dni - wielkie stada muszą przyjść
+      Pod Grenlandii stromy brzeg
+    chords: |-
+      C G D G
+      F C G
+      C F G
+      C
+    shift: false
+  - text: |-
+      Trza upolować choć trzysta sztuk
+      By się zwrócił wyłożony grosz
+      Nie będziemy spać, by grosz kupcom w kabzy pchać
+      To wielorybnika los
+    chords: |-
+      C G D G
+      F C G
+      C F G
+      C
+    shift: false
+  - text: |-
+      Błękitne niebo i ostra lodu biel
+      Tak daleko rodzinny został próg
+      Jeszcze kilka dni i przed dziobem ujrzysz cel
+      Wypłyniemy po nasz łup
+    chords: |-
+      C G D G
+      F C G
+      C F G
+      C
+    shift: false
+  - text: |-
+      Grenlandio dzika i wolna ziemio ma
+      Widzę ciebie od wielu długich lat
+      Pośród czarnych skał przejdą noce, miną dni
+      Aż wystarczy nam już krwi
+    chords: |-
+      C G D G
+      F C G
+      C F G
+      C
+    shift: false

@@ -1,0 +1,85 @@
+id: o!_rycerzowa@adsu
+title: Rycerzowa
+hid_titles: []
+text_authors:
+  - Adam Suder
+composers:
+  - Adam Suder
+  - Wiktor Kuna
+performers:
+  - adsu
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JuK8eVJ_0Z0
+add_pers:
+  - person:
+      name: Jan Stanula
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stanulaja@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Na Rycerzowej cały dom na jednej Cegle stoi
+    A jego atmosferę nawet kornik w ścianie zna
+    Tam gościnność jak we wodzie
+    Wilgoć, dwoi się i troi
+    Więc ten nastrój chciałbyś zabrać
+    Nawet w dół, gdzie życie gna
+  chords: |-
+    C G D e
+    C G D
+    C G
+    D e
+    C G
+    D
+  shift: true
+parts:
+  - text: |-
+      Gdy po drodze gdzieś pod świerkiem
+      Uda ci się prozę miasta
+      Pozostawić, tak jak mały
+      Dokuczliwie ciężki garb
+      Jeśli umiesz wartkiej wodzie
+      Się pokłonić, gdy pragnienie
+      Uniżona, leczy chłodem
+      Wtedy może, to docenisz że
+    chords: |-
+      C G
+      D e
+      C G
+      D
+      C G
+      D e
+      C G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      To tak ważne z czym przychodzisz
+      O czym myślisz, kiedy mówisz
+      I co widzisz, gdy oglądasz góry
+      Słowa umyj zanim poczęstujesz
+      Mimo twardych reguł świata
+      Mimo ciężkich w życiu ról
+      Wciąż subtelne są gdzieś miejsca
+      Gdzie inaczej wieje wiatr
+    chords: |-
+      C G
+      D e
+      C G
+      D
+      C G
+      D e
+      C G
+      D
+    shift: false
+  - refren: 1

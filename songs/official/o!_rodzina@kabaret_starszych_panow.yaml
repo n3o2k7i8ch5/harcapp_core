@@ -1,0 +1,98 @@
+id: o!_rodzina@kabaret_starszych_panow
+title: Rodzina
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Andrzej Szczepkowski
+  - Jerzy Wasowski
+  - Jeremi Przybora
+release_date: "1962-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Ciz8YCCQXGc
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    Rodzina nie cieszy
+    Nie cieszy, gdy jest
+    Lecz kiedy jej nima
+    Samotnyś jak pies
+  chords: |-
+    e
+    h
+    G7 h7
+    Cis7 Fis7 h e h Fis7 h
+  shift: true
+parts:
+  - text: |-
+      Rodzina, rodzina
+      Rodzina, ach rodzina
+    chords: |-
+      h e
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Miał willę z ogródkiem
+      Miał garaż i auto
+      Że każdy, co nie ma
+      Zaraz by mieć chciał to
+      Telefon z plastiku
+      Adapter i frak
+      Więc czego, ach czego
+      Ach czego mu brak?
+    chords: |-
+      e
+      e
+      A
+      D Fis7
+      h
+      e
+      h Cis7
+      Fis7
+    shift: false
+  - text: |-
+      Rodziny, rodziny
+      Rodziny, ach rodziny
+    chords: |-
+      h e
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Sześć lat dostał skutkiem
+      Tej willi z ogródkiem
+      Spokojnie mijają
+      Mu w celi czyściutkiej
+      Lektura, spacery
+      Wikt niezły ma smak
+      Więc czegoż, ach czegoż
+      Ach czegoż mu brak?
+    chords: |-
+      e
+      e
+      A
+      D Fis7
+      h
+      e
+      h Cis7
+      Fis7
+    shift: false
+  - text: |-
+      Rodziny, rodziny
+      Rodziny, ach rodziny
+    chords: |-
+      h e
+      A D
+    shift: false
+  - refren: 1

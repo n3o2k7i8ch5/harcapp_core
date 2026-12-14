@@ -1,0 +1,162 @@
+id: o!_bilbo@ostatni_sojusz_ludzi_i_elfow
+title: Bilbo
+hid_titles: []
+text_authors:
+  - Ostatni Sojusz Ludzi i Elfów
+  - J.R.R Tolkien w tłumaczeniu Włodzimierza Lewika
+composers:
+  - Bartosz Bialik
+performers:
+  - Ostatni Sojusz Ludzi i Elfów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: C-nX39FD9lk
+add_pers:
+  - person:
+      name: Echo Tyl
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: echomotyl@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    A droga gna przed siebie
+    I nie skończy nigdy się
+    A ja za nią tak jak mogę
+    Dalej niż ostatni brzeg
+    I będziemy i będziemy i będziemy dalej biec
+    Bo ta droga gna przed siebie
+    Choć zasypie ślady śnieg
+
+    A droga gna przed siebie
+    I nie skończy nigdy się
+    A ja za nią tak jak mogę
+    Dalej niż ostatni brzeg
+    I będziemy i będziemy i będziemy dalej biec
+    Bo ta droga gna przed siebie
+    Choć zasypie ślady śnieg
+  chords: |-
+    fis
+    D
+    A
+    E
+    fis D
+    A
+    E
+
+    fis
+    D
+    A
+    E
+    fis D
+    A
+    F
+  shift: true
+parts:
+  - text: |-
+      Świat się kręci Ty wirujesz
+      Głowa pełna myśli jest
+      Czas coś zmienić, gdzieś wyruszyć
+      Jaki teraz obrać cel
+      Biegnę przed siebie
+      Tam gdzie wstaje dzień
+      Biegnę przed siebie
+    chords: |-
+      G
+      G
+      G
+      G
+      e
+      e
+      e
+    shift: false
+  - text: |-
+      Słońce wschodzi i zachodzi
+      I dla dobrych i dla złych
+      Cały świat oplata droga
+      Gdy Cię wzywa wstań i idź
+      Biegnę przed siebie
+      Tam gdzie wstaje dzień
+      Biegnę przed siebie
+    chords: |-
+      G
+      G
+      G
+      G
+      e
+      e
+      e
+    shift: false
+  - text: |-
+      Gdybym nawet musiał brodzić
+      Przez koryta rwących rzek
+      Gdybym nawet miał przemierzyć
+      Najciemniejsze z wszystkich miejsc
+      Gdybym szedł spaloną ziemią
+      Gdzie od lat nie padał deszcz
+      Będę szedł
+    chords: |-
+      C
+      G
+      D
+      e
+      C
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Pod gwiazdami w światłach nocy
+      Gdzie się kończy stary świat
+      Ty wyruszysz dalej w drogę
+      Pozostawisz nowy ślad
+      Biegnij przed siebie
+      Tam gdzie wstaje dzień
+      Biegnij przed siebie
+    chords: |-
+      G
+      G
+      G
+      G
+      e
+      e
+      e
+    shift: false
+  - text: |-
+      Gdybym nawet musiał brodzić
+      Przez koryta rwących rzek
+      Gdybym nawet miał przemierzyć
+      Najciemniejsze z wszystkich miejsc
+      Gdybym szedł spaloną ziemią
+      Gdzie od lat nie padał deszcz
+      Będę szedł
+    chords: |-
+      C
+      G
+      D
+      e
+      C
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      A droga wiedzie w przód i w przód
+      Choć się zaczęła tuż za progiem
+      I w dal przede mną mknie na wschód
+      A ja wciąż za nią tak jak mogę
+    chords: |-
+      C G D e
+      C G D
+      C G D e
+      C G D
+    shift: false
+  - refren: 1

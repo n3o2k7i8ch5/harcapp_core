@@ -1,0 +1,147 @@
+id: o!_jezdzcy@kult
+title: Jeźdźcy
+hid_titles: []
+text_authors:
+  - Kazimierz "Kazik" Staszewski
+composers:
+  - Kult
+performers:
+  - Kult
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iGz8xw3bEQY
+add_pers:
+  - person:
+      name: Hanna Bajer
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bajerhanna12@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: bajerhanna12@gmail.com
+  contribution_date: "2025-11-13T19:31:26.549"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Spokojne"
+refren:
+  text: |-
+
+    Jadą czterej jeźdźcy, jadą
+    Jadą czterej jeźdźcy
+    Jadą czterej jeźdźcy, jadą
+    Jadą czterej, jadą czterej
+    Jeźdźcy Jadą czterej, jadą
+  chords: |-
+    d d C G d d C G
+    d
+    a
+    C
+    G
+    G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+
+      Pierwszy niesie ci głód
+      Tak, pierwszy niesie ci głód
+      Pierwszy niesie ci głód
+      Pierwszy niesie ci głód
+      Niesie ci głód i pragnienie
+      Pierwszy niesie ci głód
+      Nie będziesz już nigdy syty
+      Nigdy nie będziesz już
+      Pierwszy niesie ci głód
+      Głód w każdym miejscu twego ciała
+      Niesie ci głód, którego nie chcesz, a który
+      Dostaniesz i tak
+    chords: |-
+
+      d
+      a
+      C
+      G
+      d
+      a
+      C
+      G
+      d
+      a
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Drugi niesie ci wojnę
+      Tak, drugi niesie ci wojnę
+      Drugi niesie ci wojnę
+      Drugi niesie ci wojnę
+      Niesie ci wojnę na wschodzie
+      Na zachodzie niesie ci
+      Nie zaznasz już spokoju
+      Huk armat budzić cię będzie
+      Drugi niesie ci wojnę
+      Wojnę wokół całego ciebie
+      Niesie ci wojnę, której nie chcesz
+      A którą dostaniesz i tak
+    chords: |-
+
+      d
+      a
+      C
+      G
+      d
+      a
+      C
+      G
+      d
+      a
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Trzeci niesie ci śmierć
+      Tak, trzeci niesie ci śmierć
+      Niesie śmierć twoim bliskim
+      Nieznajomym twym niesie ją
+      Trzeci niesie ci śmierć
+      Śmierć duszy twej i twego ciała
+      Niesie ci śmierć, której nie chcesz, a którą
+    chords: |-
+      d
+      a
+      C
+      G
+      d
+      a
+      C G
+    shift: false
+  - text: |-
+      Lecz nie trać nadziei
+      Nadziei nie trać
+      Nadziei nie trać
+      Tracić nie wolno
+      Czwarty niesie z nich
+      On potężniejszy jest od tamtych trzech
+      On niesie ci miłość i wiarę
+      I miłość, i wiarę, nadzieję dla ciebie ma
+      Niesie ci słońce i gwiazdy
+      On potężniejszy jest od tamtych trzech
+    chords: |-
+      d
+      d
+      C
+      C
+      G
+      G
+      d
+      C
+      G
+      G D
+    shift: false

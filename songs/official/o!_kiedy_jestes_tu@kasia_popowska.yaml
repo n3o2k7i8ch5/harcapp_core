@@ -1,0 +1,95 @@
+id: o!_kiedy_jestes_tu@kasia_popowska
+title: Kiedy jesteś tu
+hid_titles: []
+text_authors:
+  - Michał Wojnarowski
+composers:
+  - Alan Menken
+performers:
+  - Kasia Popowska
+  - Maciej Stuhr
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JGb0HTaWSa8
+add_pers:
+  - person:
+      name: Jolanta Ryś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hrismas772@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#ZBajek"
+refren:
+  text: |-
+    Po raz pierwszy widzę blask
+    Żadnych mgieł i chmur już nie ma
+    Po raz pierwszy widzę blask
+    Noc dorównać pragnie dniu
+    Tak się rodzi nowy czas
+    Moje życie się odmienia
+
+    Z dnia na dzień wszystko jest inaczej
+    Kiedy jesteś tu
+  chords: |-
+    F C
+    G C
+    F C
+    e a
+    F C
+    e F
+
+    C G C
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Tyle dni nieba nie dotykać
+      Tyle lat nie przeczuwać nic
+      Tyle chwil stracić bezpowrotnie
+      I w ciemności tkwić
+
+      Stoję tu patrzę prosto w światło
+      Stoję tu myśli mkną jak wiatr
+      Nagle wiem to nie jest sen
+      To tutaj jest mój świat!
+    chords: |-
+      C G C
+      C G C
+      F C G
+      C G G7
+
+      C G C
+      C G C
+      F e
+      a D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tyle dni gonić nieuchwytne
+      Tyle lat błądzić jak we mgle
+      Tyle chwil patrzeć i nie widzieć
+      Nic i mylić się
+
+      Stoi tu słońce nad słońcami
+      Stoję tu i od razu wiem
+      Jeden gest i jasny jest
+      Nieznany życia sens
+    chords: |-
+      C G C
+      C G C
+      F C G
+      C G G7
+
+      C G C
+      C G C
+      F e
+      a D G
+    shift: false
+  - refren: 1

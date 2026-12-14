@@ -1,0 +1,83 @@
+id: o!_dzieci
+title: Dzieci
+hid_titles: []
+text_authors:
+  - Jakub Sienkiewicz
+composers: []
+performers:
+  - Elektryczne Gitary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: q4EM1jSg92k
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Wszyscy mamy źle w głowach, że żyjemy
+    Hej hej la la la la hej hej hej hej
+  chords: |-
+    d C
+    d C
+  shift: true
+parts:
+  - text: |-
+      Dzieci wesoło wybiegły ze szkoły
+      Zapaliły papierosy, wyciągnęły flaszki
+      Chodnik zapluły, ludzi przepędziły
+      Siedzą na ławeczkach i ryczą do siebie
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Tony papieru, tomy analiz
+      Genialne myśli, tłumy na sali
+      Godziny modlitw, lata nauki
+      Przysięgi, plany, podpisy, druki
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Wzorce, przykłady, szlachetne zabiegi
+      Łańcuchy dłoni, zwarte szeregi
+      Warstwy tradycji, wieki kultury
+      Tydzień dobroci, ręce do góry
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzieci wesoło wybiegły ze szkoły
+      Zapaliły papierosy, wyciągnęły flaszki
+      Chodnik zapluły, ludzi przepędziły
+      Siedzą na ławeczkach i ryczą do siebie
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+    shift: false
+  - refren: 1

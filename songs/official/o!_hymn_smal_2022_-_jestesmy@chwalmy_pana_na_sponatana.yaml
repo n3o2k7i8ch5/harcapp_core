@@ -1,0 +1,84 @@
+id: o!_hymn_smal_2022_-_jestesmy@chwalmy_pana_na_sponatana
+title: Hymn SMAL 2022 - JesteśMY
+hid_titles: []
+text_authors:
+  - Grzegorz Wierzchowski
+composers:
+  - M. Mazur
+performers:
+  - Chwalmy Pana Na Sponatana
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fp-4ocw1ofA
+add_pers:
+  - person:
+      name: Dh. Emilia
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rozapodcieniem@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Jesteśmy nadzieją, solą ziemi
+    Jesteśmy Kościołem w nim zakorzenieni
+    Wezwałeś nas wszystkich po imieniu
+    Z otwartym sercem Panie przy Tobie jesteśmy
+  chords: |-
+    B F Dis F
+    B F Dis
+    B F Dis F
+    B F Dis B
+  shift: true
+parts:
+  - text: |-
+      Gromadzimy się tu wszyscy w Twoim wieczerniku
+      Aby razem głosić światu Twoje święte imię
+      Zbudowani na Chrystusie, napełnieni jednym Duchem
+      Uwielbiamy Twoje imię w Eucharystii wielkim cudzie
+    chords: |-
+      C F
+      C B
+      F B C
+      F Dis F
+    shift: false
+  - refren: 2
+  - text: |-
+      Chrystusowi zaufałem, na Pana go wybrałem
+      Kroczę razem we wspólnotach z łaską sakramentów
+      I nie straszne są mi burze, zawieruchy i upadki
+      On podniesie i pokrzepi dając miłość swojej Matki
+    chords: |-
+      C F
+      C B
+      F B C
+      F Dis F
+    shift: false
+  - refren: 2
+  - text: |-
+      Mocni wierni w Tobie jesteśmy
+      Mężni, ufni w Tobie jesteśmy
+      Mocni wierni w Tobie jesteśmy
+      Mężni, ufni w Tobie jesteśmy
+      Mocni wierni w Tobie jesteśmy
+      Mężni, ufni w Tobie jesteśmy
+      Mocni wierni w Tobie jesteśmy
+      Mężni, ufni w Tobie jesteśmy
+    chords: |-
+      F g B
+      F g B
+      F g B
+      F g B
+      F g B
+      F g B
+      F g B
+      F g B
+    shift: false
+  - refren: 2

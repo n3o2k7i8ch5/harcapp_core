@@ -1,0 +1,76 @@
+id: o!_lunatyczne_wyznania
+title: Lunatyczne wyznania
+hid_titles: []
+text_authors:
+  - J. Małecki
+composers: []
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: O-D5uP15po8
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    A ja nie wiem, nie wiem po co
+    Lubię chodzić ciemną nocą
+    Ciemną nocą chodzić w ciemny las
+  chords: |-
+    d G
+    C d
+    a H7 E7
+  shift: true
+parts:
+  - text: |-
+      Idę - drogę mi oświetlają gwiazdym
+      A ludzie w domach śpią
+      A ludzie w domach mrą
+    chords: |-
+      a d E7 a
+      d E7 a
+      a E7 a A
+    shift: false
+  - refren: 1
+  - text: |-
+      Zobacz jak ludzie lubią dzień
+      Jak boją się ciemności
+      Jak uciekają z mroku
+    chords: |-
+      a d E7 a
+      d E7 a
+      a E7 a A
+    shift: false
+  - refren: 1
+  - text: |-
+      Zobacz jak cudna toń jeziora
+      Jak księżyc złoty lśni
+      Jak złoty dukat lśni
+    chords: |-
+      a d E7 a
+      d E7 a
+      a E7 a A
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej Romane, hej Dziamare
+      Traderoma, hej Romane
+      Traderoma, traderoma hej
+    chords: |-
+      a d E7 a
+      d E7 a
+      a E7 a A
+    shift: false
+  - refren: 1

@@ -1,0 +1,89 @@
+id: o!_sweet_home_alabama@lynyrd_skynyrd
+title: Sweet Home Alabama
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Lynyrd Skynyrd
+release_date: "1974-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "-35W_FWCT9Q"
+add_pers:
+  - person:
+      name: Raczek Raczkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mail@raczkowski.us
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+refren:
+  text: |-
+    Sweet home Alabama
+    Where the skies are so blue
+    Sweet home Alabama
+    Lord I'm comin' home to you
+  chords: |-
+    D C G
+    D C G
+    D C G
+    D C G
+  shift: true
+parts:
+  - text: |-
+      Big wheels keep on turnin'
+      Carry me home to see my kin
+      Singin' songs about the south-land
+      I miss 'amy once again and I think it's a sin, yes
+    chords: |-
+      D C G
+      D C G
+      D C G
+      D C G
+    shift: false
+  - text: |-
+      Well I heard Mister Young sing about her
+      Well I heard ol' Neil put her down
+      Well I hope Neil Young will remember
+      A southern man don't need him around anyhow
+    chords: |-
+      D C G
+      D C G
+      D C G
+      D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      In Birmingham they love the governor (boo-hoo-hoo)
+      Now we all did what we could do
+      Now Watergate does not bother me
+      Does your conscience bother you? (Tell the truth)
+    chords: |-
+      D C G F C D
+      D C G
+      D C G
+      D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Now Muscle Shoals has got the Swampers
+      And they've been known to pick a song or two
+      (yes they do)
+      Lord they get me off so much
+      They pick me up when I'm feelin' blue
+      (Now how about you?)
+    chords: |-
+      D C G
+      D C G
+      G
+      D C G
+      D C G
+      G
+    shift: false
+  - refren: 2

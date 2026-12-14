@@ -1,0 +1,81 @@
+id: o!_zawsze_tam_gdzie_ty
+title: Zawsze tam gdzie ty
+hid_titles: []
+text_authors:
+  - Lady Pank
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fyoCXePXQF0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Już teraz wiem ze dni są tylko po to
+    By do Ciebie wracać każdą nocą złotą
+    Nie znam słów, co maja jakiś większy sens
+    Jeśli jedno tylko, jedno tylko wiem
+    Być tam zawsze tam gdzie Ty
+  chords: |-
+    F G
+    C a
+    F G
+    C a
+    F G
+  shift: true
+parts:
+  - text: |-
+      Zamienię każdy oddech w niespokojny wiatr
+      By zabrał mnie z powrotem tam gdzie masz swój świat
+      Poskładam wszystkie szepty w jeden ciepły krzyk
+      Żeby znalazł się aż tam gdzie pochowałaś sny
+    chords: |-
+      C a G G
+      C a G G
+      C a G G
+      C a G G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pytaj mnie o jutro to za tysiąc lat
+      Płyniemy białą łódką w niezbadany czas
+      Poskładam nasze szepty w jeden ciepły krzyk
+      By nie uciekły nam by wysuszyły łzy
+    chords: |-
+      C a G G
+      C a G G
+      C a G G
+      C a G G
+    shift: false
+  - refren: 1
+  - text: |-
+      Budzić się i chodzić spać we własnym niebie
+      Być tam zawsze tam gdzie ty
+      Żegnać się, co świt i wracać znów do Ciebie
+      Być tam zawsze tam gdzie ty
+      Budzić się i chodzić spać we własnym niebie
+      Być tam zawsze tam gdzie ty. Yeeee
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      C a
+      F G C
+    shift: false
+  - refren: 1

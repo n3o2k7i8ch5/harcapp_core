@@ -1,0 +1,65 @@
+id: o!_list_do_ogrodowej@stare_dobre_malzenstwo
+title: List do Ogrodowej
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7F3AY5C-LW0"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      W pierwszych słowach mego listu
+      Niech będzie pochwalony Jezus Chrystus
+      Ten z kapliczki przy Ogrodowej
+      Za to że niósł nam czysty płomień
+    chords: |-
+      d g
+      A7 d g A7 d
+      g A7 g A7
+      F g A7
+    shift: false
+  - text: |-
+      W drugich słowach mego listu
+      Niech będzie pochwalone domowe ognisko
+      Które płonęło przy Ogrodowej
+      Za to że niosło żywy ogień
+    chords: |-
+      d g
+      A7 d g A7 d
+      g A7 g A7
+      F g A7
+    shift: false
+  - text: |-
+      W trzecich słowach mego listu
+      Niech będzie pochwalony krzak agrestu
+      Ten z ogrodu przy Ogrodowej
+      Który ogniem zapłonął o zachodzie
+    chords: |-
+      d g
+      A7 d g A7 d
+      g A7 g A7
+      F g A7
+    shift: false
+  - text: |-
+      Na tym kończę list do Ogrodowej
+      Całe życie sercem pisany
+      I pozdrawiam każdy kamień
+      Ja wciąż wierny twój Adam Ziemianin
+    chords: |-
+      d g
+      A7 d g A7 d
+      g A7 g A7
+      F g A7
+    shift: false

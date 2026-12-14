@@ -1,0 +1,74 @@
+id: o!_wieczorne_krajobrazy
+title: Wieczorne krajobrazy
+hid_titles: []
+text_authors:
+  - Adam Asnyk
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OasTC5sqGsQ
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Posłuchaj w ciszy ognia i wkoło spójrz
+    Wieczorne krajobrazy czas zabiera
+    Wędrowcze stron dalekich - zamknij nasz krąg
+    Już dopalają się ostatnie drewna
+  chords: |-
+    G e
+    a7 D
+    G e
+    a7 D
+  shift: true
+parts:
+  - text: |-
+      Już zaszedł nad doliną złocisty słońca krąg
+      Odgłosy ciche płyną z zielonych pól i łąk
+      Dalekie ludzi głosy, daleki słychać śpiew
+      I szelest kropel rosy po drżących liściach drzew
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Promieni gra czerwona topnieje w sinej mgle
+      A świeży zapach siana skoszona łąka śle
+      Wraz z wonią polnych kwiatów gasnącym blaskiem zórz
+      Poezja krajobrazów w głąb ludzkich spływa dusz
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      W półmroku pierś olbrzymią podnoszą widma gór
+      Rzucają piękne suknie, wdziewają płaszcze snów
+      I wiążą swoje skrzydła, podparty kryją stok
+      Jak senne malowidła powoli płyną w mrok
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1

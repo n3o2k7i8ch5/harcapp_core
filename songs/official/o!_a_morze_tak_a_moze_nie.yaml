@@ -1,0 +1,83 @@
+id: o!_a_morze_tak_a_moze_nie
+title: A morze tak, a może nie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LsCFVQI-HXo
+add_pers:
+  - person:
+      name: "⚜️Maja⚜️(1DH \"Róże Pustyni\" im. Obrońców Tobruku)"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mizerja.i.kotlet@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    A może tak, a może nie?
+    Morze faluje zawsze tak, jak chce
+    A może tak, a może nie?
+    Woli nie próbuj mu narzucić swej
+  chords: |-
+    e D e
+    e D e
+    C D C
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Znaj swe miejsce młody żeglarzu
+      Bo twarde karki ocean gnie
+      Już niejeden mocno się sparzył
+      Morze przemożesz, a może nie
+    chords: |-
+      e C D
+      C D e
+      e C D
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      O wyprawach i władzy marzysz -
+      Nieustraszony, potężny lew!
+      Lecz rozkazy Twoje podważy
+      Morze co zechce, a może nie
+    chords: |-
+      e C D
+      C D e
+      e C D
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Widzisz siebie w sztormie na mostku -
+      Choć wkoło szał, nie wiesz, co to lęk!
+      Bohaterem z krwi być i kości
+      Morze pozwoli - a może nie
+    chords: |-
+      e C D
+      C D e
+      e C D
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Oceany wielkie podbijesz
+      Wielki Twój okręt i wielki cel
+      Wielkie żagle - sława i miłość
+      Morze przeżyjesz - a może nie?
+    chords: |-
+      e C D
+      C D e
+      e C D
+      C D e
+    shift: false

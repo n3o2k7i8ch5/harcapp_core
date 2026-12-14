@@ -1,0 +1,98 @@
+id: o!_kiedy_ojca_brali@leonard_luther
+title: Kiedy ojca brali
+hid_titles: []
+text_authors:
+  - Leonard Luther
+composers:
+  - Leonard Luther
+performers:
+  - Leonard Luther
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LWm9alOyFfQ
+add_pers:
+  - email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-06-28T14:00:09.830"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Kiedy ojca brali Bóg wie gdzie
+      Poprzez łzy poczułem wściekły gniew
+      I do dziś pamiętam jak przez mgłę
+      Jego dłoń na ramieniu i słowa te
+    chords: |-
+      G D G
+      G D G
+      C G D e
+      C G G
+    shift: false
+  - text: |-
+      Nie przejmuj się synu
+      To wszystko przeminie
+      Jak ludzie jak słowa jak czas
+      Zostanie tylko wiatr na połoninie
+      I słońce co oświetla szlak
+    chords: |-
+      D C
+      D C
+      D C G
+      D C D C
+      D C G
+    shift: false
+  - text: |-
+      Matka paczkę szykuje na święta
+      Wmiast pieczęci odciśnięta łza
+      Ja do paczki dołączam kopertę
+      Z zapachem miodu kolorem traw
+    chords: |-
+      G D G
+      G D G
+      C G D e
+      C G G
+    shift: false
+  - text: |-
+      Nie przejmuj się ojcze
+      To wszystko przeminie
+      Jak ludzie jak słowa jak czas
+      Zostanie tylko wiatr na połoninie
+      I słońce co oświetla szlak
+    chords: |-
+      D C
+      D C
+      D C G
+      D C D C
+      D C G
+    shift: false
+  - text: |-
+      Gdy Chrystusa brali Bóg wie gdzie
+      Sprawiedliwych tłum ogarnął gniew
+      Chrystus z tłumu wybrał właśnie mnie
+      Bym tobie powiedział że
+    chords: |-
+      G D G
+      G D G
+      C G D e
+      C G G
+    shift: false
+  - text: |-
+      Nie przejmuj się ojcze
+      To wszystko przeminie
+      Jak ludzie jak słowa jak czas
+      Zostanie tylko wiatr na połoninie
+      I słońce co oświetla szlak
+    chords: |-
+      D C
+      D C
+      D C G
+      D C D C
+      D C G
+    shift: false

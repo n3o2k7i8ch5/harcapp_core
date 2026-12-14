@@ -1,0 +1,97 @@
+id: o!_wdziecznosc@nof_worship
+title: Wdzięczność
+hid_titles: []
+text_authors:
+  - NOF Worship
+composers:
+  - NOF Worship
+performers:
+  - NOF Worship
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: w3DdQwTo0nM
+add_pers:
+  - person:
+      name: Szymon Landorf
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.landorf@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Więc podnoszę me ręce
+    I znowu oddaję Ci cześć
+    Bo wszystko, co mam dziś
+    To alleluja, alleluja
+    Nie wiem, co mogę dać
+    Z czego mógłby ucieszyć się Król
+    Prócz serca, co śpiewa Mu
+    Alleluja, alleluja
+  chords: |-
+    D
+    A
+    A
+    G h A
+    D
+    A
+    A
+    G h A D
+  shift: true
+parts:
+  - text: |-
+      Jakich użyć słów
+      Jak wyrazić to
+      Jak opisać mam
+      Całą wdzięczność mą
+    chords: |-
+      D
+      h
+      A
+      G
+    shift: false
+  - text: |-
+      Mogę śpiewać Ci
+      Co dzień inną pieśń
+      Chociaż czuję, że
+      To tak mała rzecz
+    chords: |-
+      D
+      h
+      A
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      To, co mogę dać
+      To ta jedna rzecz
+      Z całych moich sił
+      Będę wielbić Cię
+    chords: |-
+      D
+      h
+      A
+      G
+    shift: false
+  - text: |-
+      O, duszo ma
+      Nie milcz już więcej
+      I podnieś swój głos
+      Bo lew w tobie drzemie
+      Twój Bóg dał ci moc
+      Powstań, uwielbij Go
+    chords: |-
+      D
+      D
+      A
+      A
+      h
+      G A
+    shift: false

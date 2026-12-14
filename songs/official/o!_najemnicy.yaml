@@ -1,0 +1,86 @@
+id: o!_najemnicy
+title: Najemnicy
+hid_titles: []
+text_authors:
+  - Jurek Górecki
+composers: []
+performers:
+  - Darek Dzida
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: AfIUVkwHY_k
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Czerwone łuny na niebie, czarna dokoła noc
+    I naprzód wciąż, naprzód, najemni żołnierze
+    I viva la guerra i viva la mort
+    I viva la guerra i viva la mort
+  chords: |-
+    G D A
+    D G D A
+    D G D A
+    D G D
+  shift: true
+parts:
+  - text: |-
+      W dżunglach Katangi i w bagnach Konga
+      W stepach Jemenu, piaskach Sudanu
+      Gdzie śmierć swe żniwo zbiera codziennie
+      Walczą psy wojny - najemni żołnierze
+    chords: |-
+      D G D A
+      D G D A
+      D G D A
+      D G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy huczą działa, świszczą pociski
+      Gdy serce bije jak opętane
+      Brudni od kurzu, od potu ciemni
+      Biegną przed siebie, biegną w nieznane
+    chords: |-
+      D G D A
+      D G D A
+      D G D A
+      D G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dla tych, co w piaskach Zambii i Konga
+      I dla tych, co w bezimiennych grobach
+      Dla wszystkich, którzy polegli w walce
+      Bóg wojny wieniec niesie laurowy
+    chords: |-
+      D G D A
+      D G D A
+      D G D A
+      D G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy przy ognisku wieczorem siądą
+      I stare dzieje wspominać zaczną
+      Uśmiech rozjaśni zmęczone twarze
+      Gdy z bronią w ręku wśród dżungli zasną
+    chords: |-
+      D G D A
+      D G D A
+      D G D A
+      D G D A D
+    shift: false
+  - refren: 1

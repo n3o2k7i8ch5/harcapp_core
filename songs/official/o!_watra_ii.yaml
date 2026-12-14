@@ -1,0 +1,75 @@
+id: o!_watra_ii
+title: Watra II
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jolanta Ryś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hrismas772@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Hej!
+    Watro piękność twoją zna już cały świat
+    Watro jesteś sercem wszystkich górskich hal
+    Watro niesiesz radość spędzasz z oczu sen
+    Co jest twoją siłą , co jest twoją mocą
+    Że my wszyscy tak kochamy Cię?
+    Na na na na
+  chords: |-
+
+    D A
+    G e A D
+    D A
+    G e
+    G A D
+    fis G A D
+  shift: true
+parts:
+  - text: |-
+      W górskiej krainie na skraju lasu
+      Płonie ognisko słychać śpiew
+      W koło harcerze, tańczą na hali
+      Wiatr niesie echo hen
+      Płynie piosenka, ognia trzask
+      To watra zaprasza nas
+    chords: |-
+      D
+      A D
+      D
+      A D
+      G D
+      e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Świerki i jodły szumią w oddali
+      Strumień rozjaśnia ognia blask
+      Ptaki śpiewają harcerskie pieśni
+      Bawi się cały las
+      Płynie piosenka, ognia trzask
+      To watra zaprasza nas
+    chords: |-
+      D
+      A D
+      D
+      A D
+      G D
+      e A
+    shift: false

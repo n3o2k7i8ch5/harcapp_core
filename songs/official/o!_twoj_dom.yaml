@@ -1,0 +1,51 @@
+id: o!_twoj_dom
+title: Twój dom
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Tu jest Twój dom
+    Tutaj czeka na Ciebie Twoja smutna żona
+    Wracaj na ląd
+    Serce pełne tęsknoty, serce pełne tęsknoty
+    Serce pełne tęsknoty utul w swych ramionach
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Żeglujesz po morzach nieznanych
+      I sam nie wiesz, gdzie jest Twój dom
+      Minie jeszcze długi czas, nim zapukasz do jej drzwi
+      Znowu liczysz, znowu liczysz
+      Znowu liczysz rejsu długie dni
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Wspomnienia i zdjęcia to wszystko co masz
+      Już rok nie widziałeś się z nią
+      A w myślach wciąż widzisz jej zapłakaną twarz
+      Przecież wiesz, przecież dobrze wiesz
+      Przecież wiesz, że nie tak miało być
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Myślami gdzieś błądzisz, szukasz ciepła jej rąk
+      A przed Tobą nie jeden jeszcze port
+      Rozmawiasz z mewami i pytasz o dom
+      Bo masz już dość, masz już morza dość
+      Masz dość i chciałbyś wracać do domu
+    chords: ""
+    shift: false
+  - refren: 1

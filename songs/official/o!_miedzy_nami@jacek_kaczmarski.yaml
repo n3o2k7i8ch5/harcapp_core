@@ -1,0 +1,127 @@
+id: o!_miedzy_nami@jacek_kaczmarski
+title: Między Nami
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1997-05-29T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: r1vZATm6pRk
+add_pers:
+  - person:
+      name: Szymon Opłocki-Niemiec (ZHP)                            Hufiec Warszawa Mokotów im. Szarych Szeregów                            Szczep 156 i 414 WDHiZ
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.oplocki.niemiec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Między świtem a mgłą
+    Między okiem a łzą
+    Świat się rozszczepia
+    Między sercem a krwią
+    Między Tobą a mną
+    Zieje przepaść!
+  chords: |-
+    e B0 H7
+    e B0 H7
+    a7 H7 e
+    e B0 H7
+    e B0 H7
+    a7 H7 e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Znajdzie się słowo na każde słowo
+      Znajdzie się wiara na każdą wiarę
+      Znajdzie się robak na każdy owoc
+      Na świecę ogarek
+      Znajdzie się wina na każdą karę
+      Znajdzie się niechęć na każdą chęć
+      Na każdy umiar brak umiaru
+      Na każdą dłoń pięść
+    chords: |-
+      e H7
+      H7 e
+      C G
+      a H7
+      e H7
+      H7 C
+      G a
+      a7 H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Znajdzie się siła na każdą siłę
+      Na każdą wściekłość wściekłość
+      Przyjdzie nienawiść na każdą miłość
+      Na każde niebo piekło
+      Na objawienie będzie ślepota
+      A na głuchotę dzwon
+      Na każdą wierność zapach złota
+      Na każde życie zgon
+    chords: |-
+      e H7
+      H7 e
+      C G
+      a H7
+      e H7
+      H7 C
+      G a
+      a7 H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Na każdą pamięć jest inna pamięć
+      Na każdy język język
+      Na każdą tarczę miecz i ramię
+      Na każdą wolność więzy
+      Na każdą świętość jest bluźnierca
+      Na każdą otchłań spojrzenie wzwyż
+      Na każde serce ktoś bez serca
+      Na każdą boskość Krzyż
+    chords: |-
+      e H7
+      H7 e
+      C G
+      a H7
+      e H7
+      H7 C
+      G a
+      a7 H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nad tą przepaścią, tą rozpadliną
+      Tylko nabierać tchu
+      Na takiej grani kto jest bez winy
+      Ty tam? Ja tu?
+      Nic tylko szukać, szukać w otchłani
+      Ścieżek, mostów i bram
+      Byle nie zatrzeć granic
+      Kto tu! Kto tam!
+    chords: |-
+      f C7
+      C7 f
+      Cis Gis
+      b C7
+      f C7
+      C7 Cis
+      Gis b
+      b C7 b C7 b C7
+    shift: false
+  - refren: 1

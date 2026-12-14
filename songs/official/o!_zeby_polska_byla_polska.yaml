@@ -1,0 +1,96 @@
+id: o!_zeby_polska_byla_polska
+title: Żeby Polska była Polską
+hid_titles: []
+text_authors:
+  - Jan Pietrzak
+composers:
+  - Włodzimierza Korcza
+performers: []
+release_date: "1976-07-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: HO46vMAUALc
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Żeby Polska, żeby Polska
+    Żeby Polska była Polską!
+    Żeby Polska, żeby Polska
+    Żeby Polska była Polską!
+  chords: |-
+    b f
+    C7 f
+    b f
+    C7 f
+  shift: true
+parts:
+  - text: |-
+      Z głębi dziejów, z krain mrocznych
+      Puszcz odwiecznych, pól i stepów
+      Nasz rodowód, nasz początek
+      Hen, od Piasta, Kraka, Lecha
+      Długi łańcuch ludzkich istnień
+      Połączonych myślą prostą
+    chords: |-
+      F
+      F C7
+      C7
+      C7 F
+      b C7 f
+      b C7 f
+    shift: false
+  - refren: 1
+  - text: |-
+      Wtedy kiedy los nieznany
+      Rozsypywał nas po kątach
+      Kiedy obce wiatry gnały
+      Obce orły na proporcach
+      Przy ogniskach wybuchała
+      Niezmożona nuta swojska
+    chords: |-
+      F
+      F C7
+      C7
+      C7 F
+      b C7 f
+      b C7 f
+    shift: false
+  - refren: 1
+  - text: |-
+      Zrzucał uczeń portret cara
+      Ksiądz Ściegienny wznosił modły
+      Opatrywał wóz Drzymała
+      Dumne wiersze pisał Norwid
+      I kto szablę mógł utrzymać
+      Ten formował legion, wojsko
+    chords: |-
+      F
+      F C7
+      C7
+      C7 F
+      b C7 f
+      b C7 f
+    shift: false
+  - refren: 1
+  - text: |-
+      Matki, żony w mrocznych izbach
+      Wyszywały na sztandarach
+      Hasło Honor i Ojczyzna
+      I ruszała w pole wiara
+      I ruszała wiara w pole
+      Od Chicago do Tobolska
+    chords: |-
+      F
+      F C7
+      C7
+      C7 F
+      b C7 f
+      b C7 f
+    shift: false
+  - refren: 2

@@ -1,0 +1,72 @@
+id: o!_samotnosc@stare_dobre_malzenstwo
+title: Samotność
+hid_titles: []
+text_authors:
+  - Bolesław Leśmian
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: b0pQDB_UzXU
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Wiatr wie, jak trzeba nacichać
+      Za oknem - mrok się kołysze
+      Nie widać świata, nie słychać
+      Lecz ja coś widzę i słyszę
+    chords: |-
+      e h
+      C G
+      C h
+      D
+    shift: false
+  - text: |-
+      Ktoś z płaczem ku mnie z dna losu
+      Bezradną wyciąga rękę!
+      Nie znam obcego mi głosu
+      Ale znam dobrze tę mękę!
+    chords: |-
+      e h
+      C G
+      C h
+      D h e
+    shift: false
+  - text: |-
+      Zaklina, błaga i woła
+      Więc w mrok wybiegam na drogę
+      I nic nie widząc dokoła
+      Zrozumieć siebie nie mogę!
+    chords: |-
+      e h
+      C G
+      C h
+      D
+    shift: false
+  - text: |-
+      W brzozie mgła sępi się wiotka
+      Sen pusty!... Wracam do domu
+      Nie! Nikt się z nikim nie spotka!
+      Nikt nie pomoże nikomu!
+    chords: |-
+      e h
+      C G
+      C h
+      D h e
+    shift: false

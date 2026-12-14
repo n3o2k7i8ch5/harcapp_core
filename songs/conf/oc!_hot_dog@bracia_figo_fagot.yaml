@@ -1,0 +1,101 @@
+id: oc!_hot_dog@bracia_figo_fagot
+title: Hot dog
+hid_titles: []
+text_authors:
+  - Bracia Figo Fagot
+composers:
+  - Bracia Figo Fagot
+performers:
+  - Bracia Figo Fagot
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OHJuGEiI4uQ
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: aadam.wieczorek@gmail.com
+  contribution_date: "2026-04-23T01:13:01.839"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Zawsze w lato pod dyskoteką
+    Ze straganem stoi pan
+    Kabanos, serdel, parówka drobiowa
+    Kaszanka zwyczajna
+    Co zechcesz pakuje do buły
+    A ty to wpakuj do ust!
+    Ło-o, o hot dog! Hot dog!
+    Hot dog mniam mniam mniam!
+    Hot dog! Hot dog!
+    Hot doga pan da!
+  chords: |-
+    C e
+    F C
+    C e
+    F C
+    F G
+    F G
+    C e
+    F C
+    C e
+    F C
+  shift: true
+parts:
+  - text: |-
+      Jesteście gotowi na disco?
+      Jesteście gotowi na polo?
+      No to MYK!
+
+      Chwyć go mała w dłonie
+      Niech w rączkach twych utonie!
+      Masuj bejbe bułę
+      W tej bule ma parówę
+      Zimne ognie twojego języka
+      Ślizgają się po skórce pieczywa!
+      Niech majonez na kiecę nie kapnie -
+      Lepiej będzie jak go na raz chapniesz!
+    chords: |-
+      a G D C
+      a G D
+      C
+
+      A G
+      D C
+      A G
+      D C
+      A G
+      D C
+      A G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Lato już minęło
+      Pan hot dog już nie stoi
+      Ucichły dyskoteki
+      Nikt imprez już nie robi
+      W moim sercu wciąż gra muzyka
+      Disco-polo w myślach bryka
+      Tylko czekać na otwarcie sezonu -
+      Disco-polo zapanuje znowu!
+    chords: |-
+      A G
+      D C
+      A G
+      D C
+      A G
+      D C
+      A G
+      D
+    shift: false
+  - refren: 1

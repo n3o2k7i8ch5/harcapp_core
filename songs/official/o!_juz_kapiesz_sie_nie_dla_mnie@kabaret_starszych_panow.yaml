@@ -1,0 +1,150 @@
+id: o!_juz_kapiesz_sie_nie_dla_mnie@kabaret_starszych_panow
+title: Już kąpiesz się nie dla mnie
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Kalina Jędrusik
+  - Wiesław Michnikowski
+release_date: "1962-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: o2M07ZtzVuY
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    I tylko pomyśl sobie
+    W dogodniejszej porze
+    O tym, co już przez ciebie
+    Kąpać się nie może
+    Boże!
+    Już kąpiel twa nie dla mnie
+    Nie dla mnie plusk
+    Każda kropla w twej wannie
+    Mój drąży mózg
+    Smukłe ciało trąc frottém
+    Nie pamiętasz już o tem
+    Jak czekałem z łopotem
+    Spragnionych ust
+  chords: |-
+    c
+    g
+    c
+    A7
+    D7
+    g
+    g
+    c
+    c
+    c
+    g
+    c D7
+    g
+  shift: true
+parts:
+  - text: |-
+      Już kąpiesz się nie dla mnie
+      W pieszczocie pian
+      Nie dla mnie już przy wannie
+      Odkręcasz kran
+      Nie dla mnie już natryskiem
+      Zraszasz czary swe wszystkie
+      Wiem, że czeka, aż wyschniesz
+      Już inny pan
+      Korzystasz już nie dla mnie
+      Ze stacji pomp
+      Lecz choć ból w otchłań pcha mnie
+      Ty kąp się, kąp
+      Chcę, by schludność twa kwitła
+      Kąpiel tobie nie stygła
+      Choć podcięłaś mi skrzydła
+      Strąciłaś w głąb
+    chords: |-
+      g
+      g
+      g
+      c
+      c
+      g
+      c
+      D7
+      g
+      g
+      g
+      c
+      c
+      g
+      c
+      D7 g
+    shift: false
+  - refren: 1
+  - text: |-
+      To nie do wiary
+      Że niedawno tak to było
+      W słuchawce głos: "Kochany
+      Dzwonisz, jak to miło"
+      A gdy spytałem
+      Czy to z kranu gdzieś tak siąpie
+      Mówiła: "Tak, bo ja się często kąpię"
+      Tak jeszcze wczoraj powiedziałabyś
+      Tak jeszcze wczoraj, bo już dziś
+    chords: |-
+      g
+      D7
+      g
+      g
+      G7
+      c
+      A7 D7
+      c g
+      c A7 D7
+    shift: false
+  - text: |-
+      Ty kąpiesz się nie dla mnie
+      W pieszczocie pian
+      Nie dla mnie już przy wannie
+      Odkręcasz kran
+      Nie dla mnie już natryskiem
+      Zraszasz czary swe wszystkie
+      Wiem, że czeka, aż wyschniesz
+      Już inny pan
+      Korzystasz już nie dla mnie
+      Ze stacji pomp
+      Lecz choć ból w otchłań pcha mnie
+      Ty kąp się, kąp
+      Chcę, by schludność twa kwitła
+      Kąpiel tobie nie stygła
+      Choć podcięłaś mi skrzydła
+      Strąciłaś w głąb
+    chords: |-
+      g
+      g
+      g
+      c
+      c
+      g
+      c
+      D7
+      g
+      g
+      g
+      c
+      c
+      g
+      c
+      D7 g
+    shift: false
+  - refren: 1
+  - text: Spragnionych ust
+    chords: c G
+    shift: false

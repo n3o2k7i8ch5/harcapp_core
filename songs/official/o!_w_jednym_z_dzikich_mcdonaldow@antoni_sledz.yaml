@@ -1,0 +1,82 @@
+id: o!_w_jednym_z_dzikich_mcdonaldow@antoni_sledz
+title: W jednym z dzikich McDonaldów
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Antoni Śledz
+  - Marcel Kurczyński
+  - Antoni Mędrzycki
+  - Ignacy buczel
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Antek ś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: anteksledz444@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Humorystyczne"
+  - "#Przeróbki"
+refren:
+  text: |-
+    Lubiła jeść
+    Pełna kalori tak
+    Ciągle goniła smak
+    Spragniona coli wciąż
+    Zawsze jadła coś
+    Nie chciała żyć
+    Nie rozumiałem
+    Kiedy mówiła mi
+    Dzisiaj ostatni raz
+    Zjedzmy proszę tak
+    Jak gdyby zamkną się mack
+    Mówiła mi
+  chords: |-
+    F
+    G
+    e a
+    F
+    G
+    e a
+    F
+    G
+    e a
+    F
+    G
+    e a
+  shift: true
+parts:
+  - text: |-
+      Samochody w drive-trhu stał
+      Zapłaciłem za nas
+      Dotknąłem frytek Twych
+      Nie liczyliśmy kalori
+    chords: |-
+      C a
+      C a
+      C a
+      C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Mieliśmy wiecznie jeść
+      W jednym z dzikich maków
+      Chciałem ze wszystkich sił
+      Pozostać z Tobą tam
+    chords: |-
+      C a
+      C a
+      C a
+      C a
+    shift: false
+  - refren: 1

@@ -1,0 +1,132 @@
+id: o!_me_gustas_tu@manu_chao
+title: Me gustas tu
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Manu chao
+release_date: "2001-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: rs6Y4kZ8qtw
+add_pers:
+  - person:
+      name: Ryszard Łasecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lasecki.rysiu@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Qu voy a hacer?, je ne sais pas
+    Qu voy a hacer?, je ne sais plus
+    Qu voy a hacer?, je suis perdu
+    Qu horas son, mi corazón?
+  chords: |-
+    a
+    a
+    a
+    a
+  shift: true
+parts:
+  - text: |-
+      Me gustan los aviones, me gustas t
+      Me gusta viajar, me gustas t
+      Me gusta la maana, me gustas t
+      Me gusta el viento, me gustas t
+      Me gusta soar, me gustas t
+      Me gusta la mar, me gustas t
+    chords: |-
+      a
+      a
+      a
+      a
+      a
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Me gusta la moto, me gustas t
+      Me gusta correr, me gustas t
+      Me gusta la lluvia, me gustas t
+      Me gusta volver, me gustas t
+      Me gusta marihuana, me gustas t
+      Me gusta Colombiana, me gustas t
+      Me gusta la montaa, me gustas t
+      Me gusta la noche (me gustas t)
+    chords: |-
+      a
+      a
+      a
+      a
+      a
+      a
+      a
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Me gusta la cena, me gustas t
+      Me gusta la vecina, me gustas t (Radio Reloj)
+      Me gusta su cocina, me gustas t (una de la maana)
+      Me gusta camelar, me gustas t
+      Me gusta la guitarra, me gustas t
+      Me gusta el reggae, me gustas t
+    chords: |-
+      a
+      a
+      a
+      a
+      a
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Me gusta la cena, me gustas t
+      Me gusta la vecina, me gustas t (Radio Reloj)
+      Me gusta su cocina, me gustas t (una de la maana)
+      Me gusta camelar, me gustas t
+      Me gusta la guitarra, me gustas t
+      Me gusta el reggae, me gustas t
+    chords: |-
+      a
+      a
+      a
+      a
+      a
+      a
+    shift: false
+  - refren: 3
+  - text: |-
+      Qu horas son, mi corazón?
+      Qu horas son, mi corazón?
+      Qu horas son, mi corazón?
+      Qu horas son, mi corazón?
+      Qu horas son, mi corazón?
+    chords: |-
+      a
+      a
+      a
+      a
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Cuatro de la maana
+      A la bin, a la ban, a la bin-bon-bam
+      A la bin, a la ban, a la bin-bon-bam
+      Oblad oblad oblad-da-da
+      A la bin, a la ban, a la bin-bon-bam
+    chords: |-
+      a
+      a
+      a
+      a
+      a
+    shift: false

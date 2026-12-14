@@ -1,0 +1,89 @@
+id: o!_xyz@tlove
+title: XYZ
+hid_titles: []
+text_authors:
+  - Muniek Staszczyk
+composers: []
+performers:
+  - T.Love
+release_date: "2022-04-22T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PlR7Uv3oFSo
+add_pers:
+  - person:
+      name: Ćwik Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janberg7272@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Mój film to zawroty głowy
+    Mój film to neony kolorowe
+    Mój film to warszawska podła słota
+    Mój film to kara i zbrodnia, idiota
+  chords: |-
+    g c B d
+    g c B d
+    g c B d
+    g c B d
+  shift: true
+parts:
+  - text: |-
+      Wejdź w moje filmy, zapraszam cię
+      Kochanie spróbuj na tak, na nie
+      Kobiety przecież zmienne są
+      Kochają kino i zimny front
+    chords: |-
+      g
+      D7 g
+      F B
+      F B
+    shift: false
+  - text: |-
+      Mój film czasami nie kończy się
+      I nie zaczyna się nigdy też
+      Kiedy napisy mówią już stop
+      Mój film chce świateł
+      Gdy wokół mrok
+    chords: |-
+      g
+      D7 g
+      F B
+      F
+      B
+    shift: false
+  - refren: 1
+  - text: |-
+      Wejdź w moje filmy, nie polubisz ich
+      Może polubisz, bo prawda jest w nich
+      Trochę się boisz, a jednak chcesz
+      Wejdź w moje filmy, zapraszam cię
+    chords: |-
+      g
+      D7 g
+      F B
+      F B
+    shift: false
+  - text: |-
+      Choć za mym oknem filmy złe
+      Tak dzień po dniu przesuwa się
+      Kiedy napisy mówią już stop
+      Mój film chce świateł
+      Gdy wokół mrok
+    chords: |-
+      g
+      D7 g
+      F B
+      F
+      B
+    shift: false
+  - refren: 3

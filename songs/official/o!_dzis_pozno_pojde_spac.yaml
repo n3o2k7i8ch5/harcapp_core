@@ -1,0 +1,98 @@
+id: o!_dzis_pozno_pojde_spac
+title: Dziś późno pójdę spać
+hid_titles:
+  - Kasia Sienkiewicz
+text_authors:
+  - Jacek Sienkiewcz
+composers:
+  - Jacek Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FWDXwrgdm9w
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Choć nie chcę budzić się
+    Nie umiem spać
+    Świat dziwny jest jak sen
+    A sen jak świat
+  chords: |-
+    C d
+    G a
+    C d
+    G a
+  shift: true
+parts:
+  - text: |-
+      Dziś późno pójdę spać
+      Gdy wszyscy będą w łóżkach
+      Otwarte oczy mam
+      A głowa pełna i pusta
+      I nie wiem o czym myśleć mam
+      Żeby mi się przyśnił taki świat
+      W którym się nie boję spać
+      W którym się nie boję spać
+    chords: |-
+      a
+      e
+      a
+      e
+      a
+      e
+      a
+      e
+    shift: false
+  - text: |-
+      Już na mnie idzie tłum
+      I depcze wszystko po drodze
+      Nie mogę uciec mu
+      On też przed sobą nie może
+      Gwiazd już nie widać, no bo jak?
+      Kiedy łuna z ziemi bije tak
+      Jak gdyby chciała zalać świat
+      Jak gdyby chciała zalać świat
+    chords: |-
+      a
+      e
+      a
+      e
+      a
+      e
+      a
+      e
+    shift: false
+  - refren: 2
+  - text: |-
+      Nie mogę ruszyć w przód
+      Nogi sklejone taśmami
+      Zaczynam spadać w dół
+      Spadam do góry nogami
+      Myślę sobie, zaraz obudzę się
+      Lecz im bardziej spadam, tym bardziej widzę, że
+      To wszystko chyba nie jest sen
+      To wszystko chyba nie jest sen
+    chords: |-
+      a
+      e
+      a
+      e
+      a
+      e
+      a
+      e
+    shift: false
+  - refren: 2

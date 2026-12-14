@@ -1,0 +1,107 @@
+id: o!_purple_jaguar_eye@sterling_k_brown
+title: Purple Jaguar Eye
+hid_titles: []
+text_authors: []
+composers:
+  - Ben Mekler
+  - Daniel Rojas
+  - Michael Anthony Cionni
+performers:
+  - Sterling K. Brown
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yxud2gUntQs
+add_pers:
+  - person:
+      name: K. Janko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jankokinga9@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#ZBajek"
+parts:
+  - text: |-
+      Ah, ah, ah, ah
+      Ah, ah, ah, ah
+    chords: |-
+      d F A
+      d F A
+    shift: false
+  - text: |-
+      There's valley of Mega Dogs over our heads
+      And we're none the wiser like a wise one says
+      Hiding in the rocks, below the dirt
+      Life among glow worms where nobody gets hurt
+    chords: |-
+      d F
+      A d
+      F
+      A d
+    shift: false
+  - text: |-
+      Always have a meal like cave moss lasagna
+      'til late one night
+      There's a boom and it's gone, yeah
+      Shocked from our senses when the Earth crashes in
+      Something's going on underneath your skin
+    chords: |-
+      d F
+      A
+      d
+      d F
+      A B
+    shift: false
+  - text: |-
+      Ooh, oh oh
+      Ooooh ooooh
+    chords: |-
+      B C
+      A g
+    shift: false
+  - text: |-
+      Oh, purple jaguar eye
+      Open up and be alive
+      See the world in vivid color
+      There's no turning back
+
+      You've got all the love you need
+      To run sure-footed, newly freed
+      Oh, purple jaguar eye
+      Look at what's ahead for you and me
+
+      Ah, ah, ah, ah
+    chords: |-
+      d B
+      C A
+      d B
+      g A
+
+      d B
+      C A
+      d B
+      g A d
+
+      F A
+    shift: true
+  - text: |-
+      Playing a guitar with claws on your fingers
+      Leveling up from scorpion stingers
+      It feels so good though inconvenient
+      It never goes down the way that we meant
+
+      (The way that we meant)
+    chords: |-
+      d
+      F A
+      d
+      F A d
+
+      d F A
+    shift: false

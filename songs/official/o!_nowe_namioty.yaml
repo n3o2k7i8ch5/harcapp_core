@@ -1,0 +1,86 @@
+id: o!_nowe_namioty
+title: Nowe namioty
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pion. Marlena Bania
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marlena.bania6474@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Nowe namioty są jak marzenie
+    Nowe namioty robią wrażenie
+    Lecz stary namiot zachował twarz
+    Bo który namiot ma taki staż
+  chords: |-
+    G e A7 D
+    A7 D D7
+    G e A7 D
+    A7 D A7 D
+  shift: true
+parts:
+  - text: |-
+      Będziemy dumni niesłychanie
+      Gdy zastęp nowy namiot dostanie
+      Szyk niedościegły prosto spod igły
+      Ogólny podziw i uznanie
+    chords: |-
+      D
+      A
+      e E7
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Od wojska mamy go w prezencie
+      Czas wyrył na nim swoje pieczęcie
+      Jakie legendy, jakie gawędy
+      Drzemią ukryte w tym brezencie
+    chords: |-
+      D
+      A
+      e A7
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo w takiej podszytej wiatrem budzie
+      Pod skołatanym dachem płóciennym
+      Zżyli się ludzie w żołnierskim trudzie
+      A może nawet i wojennym
+    chords: |-
+      D
+      A
+      e A7
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Niejedna służba jest mu znana
+      Lepsza czy gorsza losu odmiana
+      Wytrzyma jeszcze burze i deszcze
+      Więc uszanujmy weterana
+    chords: |-
+      D
+      A
+      e A7
+      A D
+    shift: false
+  - refren: 1

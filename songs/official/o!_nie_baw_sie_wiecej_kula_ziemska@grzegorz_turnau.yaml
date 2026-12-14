@@ -1,0 +1,102 @@
+id: o!_nie_baw_sie_wiecej_kula_ziemska@grzegorz_turnau
+title: Nie baw się więcej kulą ziemską
+hid_titles: []
+text_authors:
+  - Ewa Lipska
+composers:
+  - Grzegorz Turnau
+performers:
+  - Grzegorz Turnau
+release_date: "1991-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: tV7CIH83SYE
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Nie baw się synku okrętami
+    Bo nie ma mórz
+    Nie baw się synku żołnierzami
+    Polegli już
+    Nie baw się światłem i nadzieją
+    Milczenia liść
+    Nie baw się więcej kulą ziemską
+    Nadchodzą sny
+    Nie baw się synku okrętami
+    Północny wiatr
+    Spadającymi planetami
+    Na suchy piach
+    Nie baw się światłem i nadzieją
+    Nadchodzi sen
+    Nie baw się więcej kulą ziemską
+    Zapomnij dzień
+  chords: |-
+    h G
+    A A7
+    h G
+    Fis7
+    h G
+    A A7
+    h G
+    Fis7
+    h G
+    A A7
+    h G
+    Fis7
+    h G
+    A A7
+    h C
+    A2
+  shift: true
+parts:
+  - text: |-
+      Jakie wymyślić słowa dla Ciebie
+      Gdy nie ma słów?
+      Jakie odnaleźć znaki na niebie
+      Pochmurnym już?
+      Płynie okręcik papierowy
+      Płyną różowe baloniki
+      Wymyślić noce kolorowe
+      Ciszę zapisać w pamiętniku
+      Ciszę zapisać
+    chords: |-
+      G D G a7
+      D C D G
+      G D G a
+      G C D7 G
+      Fis H7 e
+      Fis H7 C
+      G Fis
+      a D9
+      a D9
+    shift: false
+  - refren: 1
+  - text: |-
+      Jakie wymyślić słowa dla Ciebie
+      Gdy wokół mgła?
+      Jakie odnaleźć znaki na niebie
+      I kto je zna?
+      Płynie okręcik papierowy
+      Płyną różowe baloniki
+      Wymyślić noce kolorowe
+      Ciszę zapisać w pamiętniku
+      Ciszę zapisać
+    chords: |-
+      G D G a7
+      D C D G
+      G D G a
+      G C D7 G
+      Fis H7 e
+      Fis H7 C
+      G Fis
+      a D9
+      a D9
+    shift: false
+  - refren: 1

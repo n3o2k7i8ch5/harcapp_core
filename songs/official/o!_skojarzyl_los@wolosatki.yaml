@@ -1,0 +1,61 @@
+id: o!_skojarzyl_los@wolosatki
+title: Skojarzył los
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Anj_NQgUiHk
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Melodię zapisał kropelkami
+    Harcerskim związał sznurem
+    Harcerską krajką splótł
+    Harcerską krajką splótł
+  chords: |-
+    D E A cis
+    h7 E7 A
+    D d A
+    D d A
+  shift: true
+parts:
+  - text: |-
+      Skojarzył los ludzi, miasta i rzeczy
+      Marzenie przechodzące najśmielsze
+      Skojarzył los dwa słowa odległe na mapie
+      Bieszczady i Kielce
+    chords: |-
+      A cis
+      h7 E7 A
+      D d A fis
+      H7 E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Skojarzył los ziemie ci bliskie
+      I sam zdziwił się wielce
+      Skojarzył los na wspólne harcerskie życie
+      Bieszczady i Kielce
+    chords: |-
+      A cis
+      h7 E7 A
+      D d A fis
+      H7 E7
+    shift: false
+  - refren: 1

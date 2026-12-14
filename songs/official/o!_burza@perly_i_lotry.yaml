@@ -1,0 +1,86 @@
+id: o!_burza@perly_i_lotry
+title: Burza
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Perły i Łotry
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9aKewwqczMQ"
+add_pers:
+  - person:
+      name: Kornelia Przyczółka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alicjaspacer@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Rwijmy stąd bo burza na na nas wali
+    Łej hej bo burza na nas wali
+    Rwijmy stąd bo burza na nas wali
+    Burza niech to wszystko szlag!
+  chords: |-
+    A E fis
+    h E A
+    A E A
+    E A
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      A stary tander Jim bo tak go nazywali
+      Łej hej bo burza na nas wali
+      Bykiem spojrzał na mie i jak mi nie przywalił
+      Burza niech to wszystko szlag!
+    chords: |-
+      A
+      E A
+      A
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      A wszystko to bo wzrok mój spoczął na dziewczynie
+      Łej hej bo burza na nas wali
+      Pięknej niczym wiatr który w bryzgach piany płynie
+      Burza niech to wszystko szlag!
+    chords: |-
+      A
+      E A
+      A
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      I sama przyszła do mnie no musiał Jim się zdziwić
+      Łej hej bo burza na nas wali
+      Jej aksamitny głosczy mogę się posilić?
+      Burza niech to wszystko szlag!
+    chords: |-
+      A
+      E A
+      A
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      A teraz siedzę sam i tulę się do ściany
+      Łej hej bo burza na nas wali
+      Ktoś powiedział mi że ten dzień nie był zbyt udany
+      Burza niech to wszystko szlag!
+    chords: |-
+      A
+      E A
+      A
+      E A
+    shift: false
+  - refren: 1

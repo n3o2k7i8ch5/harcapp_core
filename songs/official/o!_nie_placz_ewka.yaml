@@ -1,0 +1,89 @@
+id: o!_nie_placz_ewka
+title: Nie płacz Ewka
+hid_titles: []
+text_authors:
+  - Bogdan Olewicz
+composers:
+  - Zbigniew Hołdys
+performers:
+  - Perfect, Grzegorz Markowski
+release_date: "1981-03-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: m54WNWCUAE8
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Żegnam was, już wiem
+    Nie załatwię wszystkich pilnych spraw
+    Idę sam, właśnie tam
+    Gdzie czekają mnie
+    Tam przyjaciół kilku mam od lat
+    Dla nich zawsze śpiewam, dla nich gram
+    Jeszcze raz żegnam was
+    Nie spotkamy się
+  chords: |-
+    d F
+    C G a
+    G F
+    C
+    d F
+    C G a
+    d F
+    C
+  shift: true
+parts:
+  - text: |-
+      Nie płacz Ewka, bo tu miejsca brak
+      Na Twe babskie łzy
+      Po ulicy miłość hula wiatr
+      Wśród rozbitych szyb
+      Patrz poeci śliczni prawdy sens
+      Roztrwonili w grach
+      W półlitrówkach pustych SOS
+      Wysyłają w świat
+    chords: |-
+      C a
+      G
+      C a
+      G
+      C a
+      G
+      C a
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Proza życia to przyjaźni kat
+      Pęka cienka nic
+      Telewizor, meble, mały Fiat
+      Oto marzeń szczyt
+      Hej prorocy moi z gniewnych lat
+      Obrastacie w tłuszcz
+      Już was w swoje szpony swoje dopadł szmal
+      Zdrada płynie z ust
+    chords: |-
+      C a
+      G
+      C a
+      G
+      C a
+      G
+      C a
+      G
+    shift: false
+  - refren: 1

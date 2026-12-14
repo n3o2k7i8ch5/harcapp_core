@@ -1,0 +1,119 @@
+id: o!_potega_smaku@przemyslaw_gintrowski&zbigniew_lapinski
+title: Potęga smaku
+hid_titles: []
+text_authors:
+  - Zbigniew Herbert
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: A-aFF5fiadg
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "1. KDHS „Świt”"
+      srodowisko:
+        hufiecSlug: podkrakowski
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T15:12:13.110"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      To wcale nie wymagało wielkiego charakteru
+      Nasza odmowa niezgoda i upór
+      Mieliśmy odrobinę koniecznej odwagi
+      Lecz w gruncie rzeczy była to sprawa smaku tak smaku
+      W którym są włókna duszy i chrząstki sumienia
+    chords: |-
+      a F G
+      a F G
+      a F G
+      a F G
+      a F G
+    shift: false
+  - text: |-
+      Kto wie gdyby nas lepiej i piękniej kuszono
+      Słano kobiety różowe płaskie jak opłatek
+      Lub fantastyczne twory z obrazów Hieronima Boscha
+      Lecz piekło w tym czasie było jakie
+      Mokry dół zaułek morderców barak
+      Nazwany pałacem sprawiedliwości
+      Samogonny Mefisto w leninowskiej kurtce
+      Posyłał w teren wnuczęta Aurory
+      Chłopców o twarzach ziemniaczanych
+      Bardzo brzydkie dziewczyny o czerwonych rękach
+    chords: |-
+      a C
+      G
+      F E7
+      a C
+      G
+      F E7
+      a C
+      G
+      F E7
+      F G
+      a F G
+    shift: false
+  - text: |-
+      Zaiste ich retoryka była aż nazbyt parciana
+      Marek Tulliusz obracał się w grobie
+      Łańcuchy tautologii parę pojęć jak cepy
+      Dialektyka oprawców żadnej dystynkcji w rozumowaniu
+      Składnia pozbawiona urody koniunktiwu
+    chords: |-
+      a F G
+      a F G
+      a F G
+      a F G
+      a F G
+    shift: false
+  - text: |-
+      Tak więc estetyka może być pomocna w życiu
+      Nie należy zaniedbywać nauki o pięknie
+    chords: |-
+      a F G
+      a F G
+    shift: false
+  - text: |-
+      Zanim zgłosimy akces trzeba pilnie badać
+      Kształt architektury rytm bębnów i piszczałek
+      Kolory oficjalne nikczemny rytuał pogrzebów
+    chords: |-
+      a F G
+      a F G
+      a F G
+    shift: false
+  - text: |-
+      Nasze oczy i uszy odmówiły posłuchu
+      Książęta naszych zmysłów wybrały dumne wygnanie
+    chords: |-
+      a F G
+      a F G
+    shift: false
+  - text: |-
+      To wcale nie wymagało wielkiego charakteru
+      Mieliśmy odrobinę niezbędnej odwagi
+      Lecz w gruncie rzeczy była to sprawa smaku tak smaku
+      Który każe wyjść skrzywić się wycedzić szyderstwo
+      Choćby za to miał spaść bezcenny kapitel ciała głowa
+    chords: |-
+      a F G
+      a F G
+      a F G
+      a F G
+      a F G
+    shift: false

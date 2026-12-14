@@ -1,0 +1,88 @@
+id: o!_the_leaving_of_liverpool@the_high_kings
+title: The Leaving of Liverpool
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The High Kings
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XDh2dAudJSM
+add_pers:
+  - person:
+      name: Jan Myszczyszyn
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: "205 WDH AdReM"
+      srodowisko:
+        hufiecSlug: warszawa_praga_pn
+      comment: null
+    email_ref: myszyn08@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: myszyn08@gmail.com
+  contribution_date: "2026-07-28T19:39:47.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    So fare thee well my own true love
+    When I return united we will be
+    It's not the leaving of Liverpool that grieves me
+    But my darling when I think of thee
+  chords: |-
+    G F C
+    C G G7
+    C C7 F C
+    C G C
+  shift: true
+parts:
+  - text: |-
+      Farewell to Princes' landing stage
+      River Mersey fare thee well
+      I am bound for California
+      A place I know right well
+    chords: |-
+      C C7 F C
+      C G G7
+      C C7 F C
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      I have signed on a Yankee Clipper ship
+      'Davy Crockett' is her name
+      And Burgess is the Captain of her
+      And they say she's a floating shame
+    chords: |-
+      C C7 F C
+      C G G7
+      C C7 F C
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      I have sailed with Burgess once before
+      He's a man I know right-well
+      If a man is a sailor, he can get along
+      And if nothin' he is sure in Hell
+    chords: |-
+      C C7 F C
+      C G G7
+      C C7 F C
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Now the sun is on the harbour, love
+      And I wish I could remain
+      For I know it will be a long, long time
+      Before I see you again
+    chords: |-
+      C C7 F C
+      C G G7
+      C C7 F C
+      C G C
+    shift: false
+  - refren: 2

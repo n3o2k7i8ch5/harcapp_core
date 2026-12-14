@@ -1,0 +1,105 @@
+id: o!_niech
+title: Niech
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xfbYKi9hMUI
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    A ty siej. A nuż coś wyrośnie
+    A ty - to, co wyrośnie - zbieraj
+    A ty czcij - co żyje radośnie
+    A ty szanuj to, co umiera
+  chords: |-
+    d A
+    d A
+    F C
+    B g A
+  shift: true
+parts:
+  - text: |-
+      Krwią niech szafuje - kto krew ma na zbyciu
+      Krzyk niech podnosi - kto zapomniał mowy
+      Zniszczeń niech żąda - kto w sobie ma nicość
+      Niech głową w mur bije - komu nie żal głowy
+      Forsą niech szasta - kto się w forsie tarza
+      Obietnicami - kto słowo ma za nic
+      Klątwy niech ciska - kto nie czci ołtarza
+      Niech bluźni, kto żadnych nie uznaje granic
+    chords: |-
+      f c
+      f c
+      g d
+      g d
+      a e
+      a e
+      F F0 a
+      E E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech wstydu się lęka - kto próżnią nadęty
+      Niech strachu się wstydzi - kto mężny głupotą
+      Niech pytań nie stawia - kto czuje się świętym
+      Wyroki niech miota - kto schlebia miernotom
+      Łzami niech kłamie - kto się współczuć wstydzi
+      Śmiechem niech szydzi - kto nie zaznał skruchy
+      W orszak niech wierzy - kto nie wie, gdzie idzie
+      Orkiestr niech słucha - kto na głos jest głuchy
+    chords: |-
+      f c
+      f c
+      g d
+      g d
+      a e
+      a e
+      F F0 a
+      E E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech nienawidzi - kto nie umie sławić
+      Niech łże - kto w pychy uwierzył bezkarność
+      Świat niech opluwa - kogo gorycz dławi
+      Życie niech trwoni - kto je ma za marność
+      Niech się nie zdziwi - kto wciąż zbawców słucha
+      Że będzie rabem kolejnych cezarów
+      Którzy okręcą kikut jego ducha
+      W po stokroć sprane bandaże sztandarów
+    chords: |-
+      f c
+      f c
+      g d
+      g d
+      a e
+      a e
+      F F0 a
+      E E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      I pamiętaj - że dana ci pamięć
+      Nie kłam sobie - a nikt ci nie skłamie
+    chords: |-
+      d A
+      B g A d
+    shift: false

@@ -1,0 +1,72 @@
+id: o!_ognisko_obozowe@nadia_stolar
+title: Ognisko obozowe
+hid_titles: []
+text_authors:
+  - Nadia Stolar, Filip Pluta,Iga Bielas, Marika Niewiadomska, Hanna Milczarek
+composers:
+  - Nieznany
+performers:
+  - Nadia Stolar
+release_date: "2024-07-19T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: vvRdiN4vHKc
+add_pers:
+  - person:
+      name: Nadia Stolar
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stolar.nadia14@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Ogień się pali, tylko nasi rano wstali
+    Ogień się pali, gdzie się wszyscy podziali?
+  chords: |-
+    cis fis
+    cis gis
+  shift: true
+parts:
+  - text: |-
+      Jesteśmy nie zniszczalni
+      Jak ogień i woda
+      Chodź czasem przegrywamy
+      Działamy jak ochrona
+      Ogrzewamy szczęściem innych
+      Gdy smutek panuje
+      A gdy ogień gaśnie
+      Iskierka pozostanie
+    chords: |-
+      cis
+      gis
+      b
+      fis
+      cis
+      gis
+      b
+      fis
+    shift: true
+  - refren: 1
+  - text: |-
+      W górę iskry lecą, nad ogniem się wznoszą
+      I chodź kiedyś może zgasną
+      W pamięci pozostaną
+    chords: |-
+      b fis
+      b gis
+      b fis
+    shift: false
+  - refren: 2

@@ -1,0 +1,134 @@
+id: o!_zoska@palacyk_michla&nadsanska_orkiestra_kameralna
+title: Zośka
+hid_titles: []
+text_authors:
+  - Donat Czerewacz
+composers:
+  - Donat Czerewacz
+  - Jerzy Zakrzewski
+performers:
+  - Zespół Wokalny Pałacyk Michla
+  - Nadsańska Orkiestra Kameralna
+release_date: "1944-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: n7FcdoP-LEQ
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Żywe"
+parts:
+  - text: |-
+      Szare hełmy błyszczą stalą
+      Rytm podkutych nóg
+      Twardo dudni bruk
+      Hej, niech zmyka wróg!
+      To szturmowcy drogą walą
+      Śpiewa chłopców chór
+      W cekaemów i peemów wtór
+      Do boju!
+    chords: |-
+      C
+      G7
+      G
+      C G
+      C
+      G7
+      D D7 G7
+      F C G
+    shift: false
+  - text: |-
+      Zośko, Zosiu, hej, Zosieńko!
+      Maszerować chodź, panienko
+      Przecież idziem w bój
+      W tan przy świście kul
+      Seryjką z peemu
+      W rytm tego refrenu
+      Wybijaj takt!
+    chords: |-
+      C Dm G C
+      Dm G
+      C F C
+      C7 F
+      C H
+      G C A
+      Dm G C
+    shift: false
+  - text: |-
+      Cóż, że czasem kula draśnie
+      Cóż, że tryśnie krew?
+      Brzmi szturmowy śpiew
+      Nasz bojowy zew!
+      A gdy który śmiercią zaśnie
+      To przyjemnych snów!
+      Spotkamy się jutro może znów
+      Kolego!
+    chords: |-
+      C
+      G7
+      G
+      C G
+      C
+      G7
+      D D7 G7
+      F C G
+    shift: false
+  - text: |-
+      Zośko, Zosiu, hej, Zosieńko!
+      Łezkę z oka otrzyj ręką
+      Chociaż może padł
+      Ten, co serce skradł
+      Szturmowa to dola
+      Śmierć, nigdy niewola
+      Geesa los!
+    chords: |-
+      C Dm G C
+      Dm G
+      C F C
+      C7 F
+      C H
+      G C A
+      Dm G C
+    shift: false
+  - text: |-
+      Hej, Zosieńko, hej, panienko!
+      Po cóż próżne łzy?
+      Wszakże z naszej krwi
+      Wolne wstaną dni!
+      I wdziejemy znów z piosenką
+      Panterkowy strój!
+      I z zabawą, chociaż krwawą, w bój
+      Kochanie!
+    chords: |-
+      C
+      G7
+      G
+      C G
+      C
+      G7
+      D D7 G7
+      F C G
+    shift: false
+  - text: |-
+      Zośko, Zosiu, hej, Zosieńko!
+      Weźmy wszyscy się pod rękę
+      W te radosne dni
+      Maj bzem będzie kwitł
+      Pójdziemy łanami
+      Tkanymi chabrami
+      Ty, ja i my!
+    chords: |-
+      C Dm G C
+      Dm G
+      C F C
+      C7 F
+      C H
+      G C A
+      Dm G C
+    shift: false

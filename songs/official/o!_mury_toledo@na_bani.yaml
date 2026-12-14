@@ -1,0 +1,95 @@
+id: o!_mury_toledo@na_bani
+title: Mury Toledo
+hid_titles: []
+text_authors:
+  - Tomasz Borkowski
+composers:
+  - Maria "Mysza" Michalska
+performers:
+  - Na Bani
+release_date: "2011-10-13T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: GobwaQjsusA
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Nagle zachwiały się mury Toledo
+    Tak wokół niej zwinął się w spazmach
+    Gdy zrozumiała, że chce tylko jego
+    Przeklęła imię swe - Esperanza
+
+    Kiedy nadzieja wsiąkła w bruk miasta
+    Które też miało serce z kamienia
+    Jak dzwon gdy pęknie, w jednej chwili zgasła
+    Stanęła tak niemo, że niemal jej nie ma
+  chords: |-
+    E F
+    E F
+    E F
+    E G F E
+
+    a G
+    F d E
+    a G
+    F d E F E
+  shift: true
+parts:
+  - text: |-
+      Było ich dwóch, oni dwaj przetrwali
+      Jej dumne gesty, jej próżne kaprysy
+      I jej spojrzenia z toledańskiej stali
+      Zostali dwaj w cieniu cyprysów
+
+      Lecz gdy ich klingi rozbłysnęły krzyżem
+      Gdy przeciw sobie rzucili z pogardą
+      Wszystko, co każdy z nich jej kiedyś przyrzekł
+      Jeden z nich zamarł z opuszczoną gardą
+    chords: |-
+      E F
+      E F G F
+      E F
+      E F E
+
+      E F
+      E F G F
+      E F
+      E F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Zerwały się struny napięte do granic
+      Nikt już przez rzekę mostów nie przerzuci
+      A przecież zaraz pobiegłaby za nim
+      Nim szpada spadła i dosięgła bruku
+
+      Jak potrzask wąskie stały się ulice
+      I tylko na dół ją schody wiodą
+      W tych murach nawet nie da się krzyczeć
+      Z żadnym nie będzie i nie będzie sobą
+    chords: |-
+      E F
+      E F G F
+      E F
+      E F E
+
+      E F
+      E F G F
+      E F
+      E F E
+    shift: false
+  - refren: 1

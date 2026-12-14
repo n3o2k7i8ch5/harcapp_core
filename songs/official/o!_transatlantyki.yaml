@@ -1,0 +1,110 @@
+id: o!_transatlantyki
+title: Transatlantyki
+hid_titles: []
+text_authors:
+  - Andrzej Waligórski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Gi9aHcp-GH4
+add_pers:
+  - person:
+      name: Grzegorz Frank
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: belfermatma@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: belfermatma@gmail.com
+  contribution_date: "2026-07-13T20:43:56.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Transatlantyki na ocenach
+    A krążowniki w rejsach ćwiczebnych
+    Każdy z nich musi mieć kapitana
+    Nam kapitan też jest potrzebny
+
+    Transatlantyki na ocenach
+    A krążowniki w rejsach ćwiczebnych
+    Każdy z nich musi mieć kapitana
+    Nasz kapitan też jest potrzebny
+  chords: |-
+    C G
+    a e
+    F C
+    F G
+
+    C G
+    a e
+    F C
+    F G
+  shift: true
+parts:
+  - text: |-
+      W Gdańsku mewy, wiatr i gotyk
+      Słońce świeci złotą strugą
+      Pan kapitanbiałej floty
+      Idzie przez ulicę długą
+      Idzie z marynarską fają
+      W oczach ma szelmowskie błyski
+      Przekupki go kochają
+      Podziwiają go turystki
+    chords: |-
+      C G
+      a e
+      F C
+      F G
+      C G
+      a e
+      F C
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Odskoczyły drzwi tawerny
+      Szmer uznania przebiegł salon
+      Wdzięk niezmierny, szyk cholerny
+      Na rękawie złoty galon
+      Duże piwko panno Helu
+      Jutro w rejs wyjdziemy może
+      To przywiozę Heli z Helu
+      I bursztyny i węgorze
+    chords: |-
+      C G
+      a e
+      F C
+      F G
+      C G
+      a e
+      F C
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Piwo w pianie, Bałtyk w pianie
+      Gdańsk za oknem kolorowym
+      Pańskie zdrowie kapitanie
+      Stary wilku zatokowy
+      W Gdańsku mewy, wiatr i gotyk
+      Neptun siusia w swoją studnię
+      Pan kapitan białej floty
+      Ma dziś wolne popołudnie
+    chords: |-
+      C G
+      a e
+      F C
+      F G
+      C G
+      a e
+      F C
+      F G
+    shift: false
+  - refren: 1

@@ -1,0 +1,62 @@
+id: o!_ballada_na_urodziny@stare_dobre_malzenstwo
+title: Ballada na urodziny
+hid_titles: []
+text_authors:
+  - Józef Baran
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: "1990-04-21T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: SWVczKaQyyM
+add_pers:
+  - person:
+      name: Tomasz Ludwig
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomasz.ludwig@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Jakby nigdy nic brodzę już w smudze cienia
+      I widzę jak zachodzi słonko ojca i matki
+      Jakby nigdy nic przyjaciół paru na cmentarzach
+      Jakby nigdy nic kwitną na nich kwiatki
+    chords: |-
+      G h C D
+      h e a D
+      G h C D
+      h e a D G
+    shift: false
+  - text: |-
+      Jakby nigdy nic słońce świeci innym
+      I kto inny ze światem się zżywa
+      Jakby nigdy nic żartujemy pijemy
+      Choć przy stole wciąż kogoś ubywa
+    chords: |-
+      G h C D
+      h e a D
+      G h C D
+      h e a D G
+    shift: false
+  - text: |-
+      Jakby nigdy nic kolejna jesień mija
+      Jakby nigdy nic życie ucieka
+      Jakby nigdy nic robię dobrą minę do złej gry
+      I z nadzieją na jutro czekam
+    chords: |-
+      G h C D
+      h e a D
+      G h C D
+      h e a D G
+    shift: false

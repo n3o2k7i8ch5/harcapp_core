@@ -1,0 +1,58 @@
+id: o!_wzywam_cie_duchu_przyjdz@ania_wyszkon
+title: Wzywam Cię, Duchu przyjdź
+hid_titles: []
+text_authors:
+  - Ania Wyszkoń
+composers:
+  - Grzegorz Szymański
+performers:
+  - Ania Wyszkoń
+release_date: "2007-07-20T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7K3bqodszZY"
+add_pers:
+  - person:
+      name: Tymoteusz Jaworski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tymekjaworski36@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Jak spragniona ziemia rosy, dusza ma
+    Tylko Ty możesz wypełnić serca głód, serca głód
+  chords: |-
+    F G a F G a
+    F G a F G C
+  shift: true
+parts:
+  - text: |-
+      Wzywam Cię, Duchu, przyjdź
+      Czekam wciąż, byś dotknął mnie
+      Wołam Cię, Panie, przyjdź
+      Jezu, Zbawco, do dzieci Twych
+    chords: |-
+      F G a F G a
+      F G a F G C
+      F G a F G a
+      F G a F G C
+    shift: false
+  - refren: 2
+  - text: |-
+      Głębio mórz, potęgo gór
+      Boże mój, nie mogę bez twej miłości żyć
+      Nie chcę bez Ciebie żyć
+    chords: |-
+      F G a F G a
+      F G a F G C
+      F G C
+    shift: false
+  - refren: 1

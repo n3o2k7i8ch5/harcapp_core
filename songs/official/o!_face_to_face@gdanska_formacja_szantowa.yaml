@@ -1,0 +1,118 @@
+id: o!_face_to_face@gdanska_formacja_szantowa
+title: Face to Face
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Gdańska Formacja Szantowa
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RszXlH2OVZ0
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Sam dziś sterem, oficerem
+    Sam okrętem, barometrem
+    Huraganem, oceanem
+    I bałwanem też
+  chords: |-
+    A D
+    A D
+    A D G
+    G A D
+  shift: true
+parts:
+  - text: |-
+      W morzu rok stawiałem szmaty
+      Taki ze mnie tęgi ćwik
+      Dzisiaj wreszcie dzień wypłaty
+      Schodzę na swój wikt!
+      Chwile dwie u armatora
+      Mordka w mordkę, face to face
+      Potem dutki na dno wora
+      I we własny ruszam rejs
+    chords: |-
+      D A D
+      G A
+      D A D
+      G A D
+      D A D
+      G A
+      D A D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Najpierw kadłub rozkołyszę
+      (bukszpryt z przodu, rufa w tle)
+      Krzyknę w barze harmoniście
+      Więcej sztormu chcę!
+      Wyrwę dziewkę do tupania-
+      Twarz ku twarzy, face to face
+      Wezmę taką, co się skłania
+      By przetrzymać ostry rejs
+    chords: |-
+      D A D
+      G A
+      D A D
+      G A D
+      D A D
+      G A
+      D A D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Pohalsuję bez kompasu
+      Bez kotwicy i bez dna
+      Gardło zedrę i obcasy
+      Kiedy pójdę w tan
+      Jeśli ktoś zastąpi drogę
+      (gęba w gębę, face to face)
+      Znaleźć wyjście mu pomogę
+      Żeby mi nie wchodził w rejs
+    chords: |-
+      D A D
+      G A
+      D A D
+      G A D
+      D A D
+      G A
+      D A D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Może zdarzyć się jednakże
+      (gdy na głowie stanie świat)
+      Że mnie w posuwistym transie
+      Senny złapie szkwał
+      Przytulony do kobiety
+      (buźka w buźkę, face to face)
+      Chrapnę wówczas i - niestety
+      W dalszy nie popłynę rejs
+    chords: |-
+      D A D
+      G A
+      D A D
+      G A D
+      D A D
+      G A
+      D A D
+      G A D
+    shift: false
+  - refren: 1

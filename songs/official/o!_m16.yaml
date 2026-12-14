@@ -1,0 +1,93 @@
+id: o!_m16
+title: M16
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    I zaśmierdziało bojowym gazem
+    Darłem przed siebie moim urazem
+    Znów padło trupów kilkanaście
+    Gdy kłucił się z uzi mój M-16
+  chords: |-
+    C G
+    e D
+    C G
+    e D
+  shift: true
+parts:
+  - text: |-
+      W bunkier na polu przez małe okienko
+      Wrzuciłem granat jedną ręką
+      Że środka buchnęły jakieś opary
+      Dwie dusze w morach jak senne mary
+    chords: |-
+      e D C G
+      e D C G
+      e D C G
+      e D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Dwóch bezszelestnie z tyłu podeszło
+      To było w nocy zaraz po deszczu
+      Znów to uczucie się pojawiło
+      Gdy doszedłem do siebie tych dwóch już nie żyło
+    chords: |-
+      e D C G
+      e D C G
+      e D C G
+      e D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy przyszli po mnie pod jesień już było
+      Wcisnęli czarny beret na moje ryło
+      Złomu w kieszenie ponapychali
+      Nie myśl zabijaj tak przykazali
+    chords: |-
+      e D C G
+      e D C G
+      e D C G
+      e D C G
+    shift: false
+  - text: |-
+      I jechaliśmy wszyscy razem
+      Już nie śmierdziało bojowym gazem
+      Polna dziewanno zielona pani
+      Chroń swych żołnierzy przed pociskami
+    chords: |-
+      C G
+      e D
+      C G
+      e D
+    shift: true
+  - text: |-
+      I jechaliśmy wszyscy razem
+      Już nie śmierdziało bojowym gazem
+      Polna dziewanno zielona pani
+      Chcemy być ludźmi nie mordercami
+    chords: |-
+      C G
+      e D
+      C G
+      e D
+    shift: true

@@ -1,0 +1,120 @@
+id: o!_po_co_ja_tu_jestem
+title: Po co ja tu jestem
+hid_titles: []
+text_authors:
+  - Natalia Grosiak
+composers: []
+performers:
+  - Mikromusic
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vjOjrItTiL4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Co w moim sercu na dnie
+    Tylko diabeł wie
+    Bo ja też nie wiem, nie
+  chords: |-
+    A
+    h
+    G
+  shift: true
+parts:
+  - text: |-
+      Po co ja tu jestem dom beze mnie schnie
+      A zostawiam go często by przed ludźmi spowiadać się
+      Nie umiem tańczyć uczę się słuchać
+      Nie umiem być sam na sam ze sobą
+      Po co ja tu jestem?
+    chords: |-
+      D h
+      G A
+      D h
+      G A
+      D
+    shift: false
+  - text: |-
+      Po co ja tu jestem? Co nie siłą to sercem
+      Choć serca nie mam do czekania
+      I cierpliwości uczę się po co ja tu jestem?
+      Bez wyczucia czy rozmachu
+      Namiętnie jem
+    chords: |-
+      D h
+      G A
+      D h
+      G A
+      D
+    shift: false
+  - text: |-
+      Z miłością jem a w stresie żrę
+      Po co ja tu jestem? Przed Tobą stoję, lecz
+      Nie zobaczysz mnie gdzie byłam
+      Gdy nie było mnie po co ja tu jestem?
+    chords: |-
+      D h
+      G A
+      D h
+      G A
+      D
+    shift: false
+  - text: |-
+      Po co ja tu jestem?
+      Po co ja tu jestem?
+      Po co ja tu jestem?
+    chords: |-
+      G
+      h
+      G
+    shift: false
+  - refren: 3
+  - text: |-
+      Po co ja tu jestem? Dla głupiego każdy dzień to święto
+      I ja też tak chcę głupio żyć
+      Ale też pytam i ciekawość na żywca mnie żre
+      Po co ja tu jestem?
+    chords: |-
+      D h
+      G A
+      D h
+      G A
+    shift: false
+  - text: |-
+      Coraz więcej wiem i coraz mniej
+      Jak krew w piach cały ten mój strach
+      Że jestem tu bez sensu że jestem tu bez celu
+      Jak krew w piach cały ten mój strach
+    chords: |-
+      D h
+      G A
+      D h
+      G A
+    shift: false
+  - text: |-
+      Po co ja tu jestem?
+      Po co ja tu jestem?
+      Po co ja tu jestem?
+    chords: |-
+      G
+      h
+      G
+    shift: false
+  - refren: 4
+  - text: Po co ja tu jestem?
+    chords: ""
+    shift: false

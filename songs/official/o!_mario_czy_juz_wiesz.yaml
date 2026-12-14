@@ -1,0 +1,226 @@
+id: o!_mario_czy_juz_wiesz
+title: Mario, czy już wiesz?
+hid_titles: []
+text_authors:
+  - Kuba Badach
+composers: []
+performers:
+  - Trzecia Godzina Dnia (TGD)
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iXztt14uFXw
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Spokojne"
+  - "#Żywe"
+refren:
+  text: |-
+    Mario, czy już wiesz
+    Kim okaże się twój syn, twój mały chłopiec
+    Mario, czy ty wiesz
+    Że te stópki dwie po wodzie będą kroczyć
+    Czy ty wiesz
+    Że ta mała dłoń powstrzyma wielki wiatr
+    Że dałaś życie temu, kto tobie życie da
+
+    Mario, czy już wiesz?
+    Że pewnego dnia przywróci wzrok ślepemu
+    Mario, czy już wiesz
+    Że twój synek ma wybawić nas od złego
+    Czy wy wiesz ze twój chłopiec już niebiańskie ścieżki zna
+    Że patrząc w jego oczy - najświętszą widzisz twarz
+    Mario
+    Mario
+
+    Ślepemu wzrok
+    Głuchemu dźwięk
+    Zmarłemu życia dar
+    Chromemu krok
+    Niememu pieśń
+    Przynosi Chrystus Pan
+
+    Mario czy ty wiesz
+    Kim naprawdę jest maleńki twój bohater
+    Mario czy ty wiesz, że pewnego dnia rządzić będzie światem
+    Czy ty wiesz, że to właśnie on pokona grzech i śmierć
+    Dziecko śpiące w twych ramionach, na imię ma
+    Jam jest
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Mario, czy już wiesz
+      Kim okaże się
+      Twój syn, twój mały chłopiec
+
+      Mario, czy ty wiesz
+      Że te stópki dwie
+      Po wodzie będą kroczyć
+
+      Czy ty wiesz
+      Że ta mała dłoń
+      Powstrzyma wielki wiatr
+
+      Że dałaś życie temu
+      Kto tobie życie da
+    chords: |-
+      h
+      A
+      G Fis
+
+      h
+      A
+      G Fis
+
+      G
+      A
+      D h
+
+      G
+      h Fis
+    shift: false
+  - text: |-
+      Mario, czy już wiesz?
+      Że pewnego dnia
+      Przywróci wzrok ślepemu
+
+      Mario, czy już wiesz
+      Że twój synek ma
+      Wybawić nas od złego
+
+      Czy ty wiesz
+      Że twój chłopiec już
+      Niebiańskie ścieżki zna
+
+      Że patrząc w jego oczy
+      Najświętszą widzisz twarz
+    chords: |-
+      h
+      A
+      G Fis
+
+      h
+      A fis
+      G Fis
+
+      G
+      A
+      D A h A
+
+      G
+      h Fis
+    shift: false
+  - text: |-
+      Mario, czy już wiesz
+      (O Mario, czy już wiesz)
+      O Mario, czy już wiesz
+      Czy już wiesz
+
+      Mario, czy już (wiesz)
+      Mario, czy już (wiesz)
+      Mario, czy już (wiesz)
+      Mario, czy już (wiesz)
+      Mario, czy już wiesz
+      Mario, czy już
+      Wiesz
+
+      Ślepemu wzrok
+      Głuchemu dźwięk
+      Zmarłemu życia dar
+
+      Chromemu krok
+      Niememu pieśń
+      Przynosi Chrystus Pan
+      Pan
+    chords: |-
+      h
+      A
+      G
+      Fis
+
+
+      h
+
+      A
+
+      G
+      Fis
+
+      G
+      A
+      h A
+
+      G
+      A
+      Fis
+      h Fis
+    shift: false
+  - text: |-
+      Mario czy ty wiesz
+      Kim naprawdę jest
+      Maleńki twój bohater
+
+      Mario czy ty wiesz
+      Że pewnego dnia
+      On rządzić będzie światem
+
+      Czy ty wiesz
+      Że to właśnie on
+      Pokona grzech i śmierć
+
+      Dziecko śpiące w twych ramionach
+      Na imię ma
+      Jam jest
+    chords: |-
+      h
+      A
+      G Fis
+
+      h
+      A
+      G Fis
+
+      G
+      A
+      D h A
+
+      G e
+      h
+      Fis h
+    shift: false
+  - text: |-
+      Mario, czy już (wiesz)
+      Mario, czy już
+      Wiesz
+      (Ooo)
+
+      Mario, czy już (wiesz)
+      Mario, czy już (wiesz)
+      Mario, czy już (wiesz)
+      Mario, czy już wiesz
+      Ooo
+    chords: |-
+      h
+      A
+      A G Fis
+
+
+
+      h
+
+      A
+      G Fis
+    shift: false

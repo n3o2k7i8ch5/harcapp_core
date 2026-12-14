@@ -1,0 +1,92 @@
+id: o!_kropla_deszczu@gabriel_fleszar
+title: Kroplą deszczu
+hid_titles: []
+text_authors:
+  - Gabriel Fleszar
+composers:
+  - Gabriel Fleszar
+performers:
+  - Gabriel Fleszar
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: G4FluV0hFgc
+add_pers:
+  - person:
+      name: Sławomir Milewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: slawomir.milewski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Kroplą deszczu namaluję Cię
+    A potem długo sam... sam w to nie uwierzę!
+    Kroplą deszczu spłynie Twoja twarz
+    W tej kropli będę ja i z sobą mnie zabierzesz
+  chords: |-
+    h D
+    e G A
+    h D
+    e G A
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      h A
+      fis G A
+    shift: false
+  - text: |-
+      Tak, to ja - widzisz bywa tak
+      W zimnym deszczu posłusznie moknę
+      Za rogiem człowiek, on to lepiej zna
+      Co znaczy czekać - on tu dłużej moknie!
+      Wpisany w los milczenia łyk
+      Zapisany wierszem
+      Poetą mistrz, a błaznem ja
+      Z datą wczorajszego dnia
+    chords: |-
+      h A
+      fis e
+      h A
+      fis e
+      h A fis
+      G A
+      h A fis
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak, to ja - moim sługą deszcz
+      Wielkich powstań i upadków mężem
+      Mrocznych pieśni, zapisanych nur
+      Swoich marzeń otępiałym więźniem!
+      Tak, to ja - a przy mnie Twoja twarz
+    chords: |-
+      h A
+      fis e
+      h A
+      fis e
+      h
+    shift: false
+  - refren: 1
+  - text: |-
+      Wpisany w los milczenia łyk
+      Zapisany wierszem
+      Poetą mistrz, a błaznem ja
+      Z datą wczorajszego dnia
+    chords: |-
+      h A fis
+      G A
+      h A fis
+      e
+    shift: false
+  - refren: 1

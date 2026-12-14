@@ -1,0 +1,85 @@
+id: o!_cisza_jak_ta@cisza_jak_ta
+title: Cisza (jak ta)
+hid_titles: []
+text_authors:
+  - Mariusz Borowiec
+composers:
+  - Mariusz Borowiec
+performers:
+  - Cisza jak ta
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RiPQSbauIns
+add_pers:
+  - person:
+      name: Hanna Kujawska (6 DSH Wataha)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.kujawska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    A my muzyką złączeni
+    Co w duszach śpiewnie nam gra
+    Jak tęcza barwnych cieni
+    Trzy słowa Cisza Jak Ta
+  chords: |-
+    C e
+    a e
+    F a
+    F E a
+  shift: true
+parts:
+  - text: |-
+      Jesienią liście spadają
+      Żółte od słońca promieni
+      Na strunach anioły siadają
+      W dźwięki je wrzesień zamienił
+
+      Od morza wiatr wiersze niesie
+      Ciężkie i mokre od płaczu
+      Poezja czai się w lesie
+      I w magii zielonych oczu
+    chords: |-
+      C e
+      a e
+      d F
+      F a
+
+      F C
+      h e
+      F C
+      h E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiosna znów kusi młodością
+      Piosenkom skrzydła wyrosły
+      Zakwitły w mieście miłością
+      Latarnie buki i sosny
+
+      Od Bieszczad ciepłe sny lecą
+      Świąteczny list je prowadzi
+      Zapachem chleba nas nęcą
+      Połonin trawy i szlaki
+    chords: |-
+      C e
+      a e
+      d F
+      F a
+
+      F C
+      h e
+      F C
+      h E a
+    shift: false
+  - refren: 1

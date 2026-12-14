@@ -1,0 +1,60 @@
+id: o!_za_malo
+title: Za mało
+hid_titles: []
+text_authors:
+  - Julia Klimowicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: H7E20FEp5kE
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Panie mój moje serce woła za Tobą
+      Proszę przyjdź napełnij duszę mą
+    chords: |-
+      C F
+      a G
+    shift: false
+  - text: |-
+      Ty jesteś moim marzeniem
+      Ty jesteś moim pragnieniem
+      Zapłacę każdą cenę by bliżej Ciebie być
+      Bliżej Ciebie być
+    chords: |-
+      C F
+      a G
+      C F
+      a G
+    shift: false
+  - text: |-
+      Wciąż mam Ciebie
+      Za mało za mało
+      Potrzebuje Ciebie więcej
+      Potrzebuję Ciebie głębiej
+    chords: |-
+      C
+      F
+      a
+      G
+    shift: false
+  - text: |-
+      Zrzuć ogień swój
+      Tak pragnę aby płoną we mnie
+      Rozpalaj dziś
+      Jeszcze mocniej moje serce
+    chords: |-
+      C
+      F
+      a
+      G
+    shift: false

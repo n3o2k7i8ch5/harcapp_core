@@ -1,0 +1,75 @@
+id: o!_harcerska_piosenka@janusz_&_przyjaciele
+title: Harcerska piosenka
+hid_titles: []
+text_authors:
+  - Małgorzata Gierałtowska
+composers:
+  - Małgorzata Gierałtowska
+performers:
+  - Janusz & Przyjaciele
+release_date: "2023-10-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: hm. Janusz Orluta
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janusz.orluta@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Idzie ze mną przez świat harcerska piosenka
+    Bardzo prosta, choć chwytów dziś nie pamiętam
+    Biegnie drogą tuż obok piosenka harcerska
+    Tak jak ja jej od lat, zawsze mi wierna
+  chords: |-
+    A h7
+    A h7
+    A A7 D d
+    A E7 A
+  shift: true
+parts:
+  - text: |-
+      Zapukała do serca piosenka
+      O bezdrożach, o polach, o lasach
+      Na ramieniu usiadła i śpiewa
+      Nuci baśń o minionych czasach
+    chords: |-
+      A h7
+      E7 A
+      A h7
+      E7 A
+    shift: false
+  - refren: 1
+  - text: |-
+      Zamieszkała w duszy piosenka
+      Raz wesoła, to smutna czy rzewna
+      W rytmie życia płynęła piosenka
+      Więc melodia jej była niejedna
+    chords: |-
+      A h7
+      E7 A
+      A h7
+      E7 A
+    shift: false
+  - refren: 1
+  - text: |-
+      A w piosence zaklęte wspomnienia
+      W niej blask ognisk, szum wiatru i deszcze
+      Rozbudzają tęskne marzenia
+      By to wszystko zdarzyło się jeszcze
+    chords: |-
+      A h7
+      E7 A
+      A h7
+      E7 A
+    shift: false
+  - refren: 1

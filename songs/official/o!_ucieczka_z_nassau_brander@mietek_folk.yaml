@@ -1,0 +1,72 @@
+id: o!_ucieczka_z_nassau_brander@mietek_folk
+title: Ucieczka z Nassau "Brander"
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Mietek Folk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9V2ItBUFER0"
+add_pers:
+  - person:
+      name: Emilia Jasińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia06jasinska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Brander, brander - ognisty okręt nasz
+    Płomienie liżą żagle, zapłonął stary maszt
+    Brander, brander - szaleje ogień zły
+    Czerwone niebo płonie już i pokład pełen krwi
+  chords: |-
+    G D C G
+    G D e
+    G D C G
+    G D e
+  shift: true
+parts:
+  - text: |-
+      Schwytano nas w pułapkę, kazano złożyć broń
+      Kapitan - stary dziwak Vane - unosi w górę dłoń
+      Na sygnał beczkę prochu wtaczają już pod maszt
+      Strzeliła iskra, gęsty dym otulił statek nasz
+    chords: |-
+      e C e
+      a H7 e
+      e C e
+      a H7 e
+    shift: false
+  - text: |-
+      To brander! - ktoś zawołał - Ciąć liny, póki czas
+      Nim plując ogniem stary słup usmaży wszystkich nas
+      Ruszyły się okręty - Za późno! - słychać krzyk
+      Czerwony okręt wpłynął już i pierwszy płonie bryg
+    chords: |-
+      e C e
+      a H7 e
+      e C e
+      a H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Spalone wraki statków ostatnią drogą szły
+      Zniknęły groźne działa pod płaszczem siwej mgły
+      Zwycięstwo nagrodzono - ze śmierci sobie drwij
+      Niech żyje stary brander! - okrętu zdrowie pij
+    chords: |-
+      e C e
+      a H7 e
+      e C e
+      a H7 e
+    shift: false
+  - refren: 1

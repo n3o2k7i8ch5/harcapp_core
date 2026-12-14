@@ -1,0 +1,87 @@
+id: o!_ballada_o_zdunie@slepowron_i_ludzie_do_zadan_specjalnych
+title: Ballada o Zdunie
+hid_titles: []
+text_authors:
+  - Bartłomiej Wernicki
+  - Franciszek Skubich
+composers: []
+performers:
+  - Ślepowron i ludzie do zadań specjalnych
+release_date: "2024-07-24T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Filip Jastrzębski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: filip8j@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Duży Krzysiu złocisty
+    W kadrówce srebrzystej
+    Pisze dziś dwa rozkazy
+    I nie pomaga mu kurczę nikt
+  chords: |-
+    C G
+    d a
+    C G
+    d a
+  shift: true
+parts:
+  - text: |-
+      Wyznaczyłeś Krzysiu mnie
+      Trzeci raz zastępem służbowym
+      Pionek był tylko raz
+      Bo w rozkazie było tak
+    chords: |-
+      a G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zdradziłeś Adamie mnie
+      Podwieczorków mi nie dałeś
+      Ale nie nie przejmuję się
+      Bo hamak twój dziś podpalę
+    chords: |-
+      a G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Oszukałeś Fatku mnie
+      Punktacja miała być w rozkazie
+      Ale nie nie było jej
+      Bo kiedy pisałeś to zaspałeś
+    chords: |-
+      a G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zgoliłeś Zdunie się
+      Nie wyglądasz teraz za ładnie
+      Ale nie nie przejmujmy się
+      Bo na profilowym masz to ładne
+    chords: |-
+      a G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1

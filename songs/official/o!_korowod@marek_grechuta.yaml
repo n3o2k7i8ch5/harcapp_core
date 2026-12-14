@@ -1,0 +1,120 @@
+id: o!_korowod@marek_grechuta
+title: Korowód
+hid_titles: []
+text_authors:
+  - Leszek Aleksander Moczulski
+composers:
+  - Marek Grechuta
+performers:
+  - Marek Grechuta
+release_date: "1971-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: vrZKEvEen0M
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Zapatrzeni w tańcu
+    Zapatrzeni w siebie
+    Zapatrzeni w słońcu
+    Zapatrzeni w niebie
+    Wciąż niepewni siebie
+    Siebie niewiadomi
+    Pytać wciąż będziemy
+    Pytać po kryjomu
+  chords: |-
+    A D
+    A D
+    H7 e
+    H7 e
+    A D
+    A D
+    H7 e
+    C D
+  shift: true
+parts:
+  - text: |-
+      Kto pierwszy szedł przed siebie?
+      Kto pierwszy cel wyznaczył?
+      Kto pierwszy w nas rozpoznał
+      Kto wrogów? Kto przyjaciół?
+      Kto pierwszy sławę wszelką
+      I włości swe miał za nic?
+      A kto nie umiał zasnąć
+      Nim nie wymyślił granic?
+    chords: |-
+      e C
+      H7 e
+      C D
+      G D
+      a e
+      G D
+      e C
+      H7 e
+    shift: false
+  - text: |-
+      Kto pierwszy w noc bezsenną
+      Wymyślił wielką armię?
+      Kto został bohaterem?
+      Kto żył i umarł marnie?
+      Kto pierwszy został panem?
+      Kto pierwszy został sługą?
+      Kto musiał wstawać wcześnie
+      A kto mógł spać za długo?
+    chords: |-
+      e C
+      H7 e
+      C D
+      G D
+      a e
+      G D
+      e C
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Kto pierwszy szedł przed siebie?
+      Kto pierwszy cel wyznaczył?
+      Kto pierwszy w nas rozpoznał
+      Kto wrogów? Kto przyjaciół?
+      Kto pierwszy sławę wszelką
+      I włości swe miał za nic?
+      A kto nie umiał zasnąć
+      Nim nie wymyślił granic?
+    chords: |-
+      e C
+      H7 e
+      C D
+      G D
+      a e
+      G D
+      e C
+      H7 e
+    shift: false
+  - text: |-
+      Kto pierwszy był fakirem?
+      Kto pierwszy astrologiem?
+      Kto pierwszy został królem?
+      A kto chciał zostać bogiem?
+      Kto z gwiazdozbioru Vega
+      Patrząc na ziemię zgadnie
+      Kto pierwszy był człowiekiem?
+      Kto będzie nim ostatni?
+    chords: |-
+      e C
+      H7 e
+      C D
+      G D
+      a e
+      G D
+      e C
+      H7 e
+    shift: false
+  - refren: 1

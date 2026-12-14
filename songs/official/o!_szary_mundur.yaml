@@ -1,0 +1,89 @@
+id: o!_szary_mundur
+title: Szary mundur
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: q0aztg5Tme0
+add_pers:
+  - person:
+      name: Jagoda Skowrońska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jagodaskowronska2021@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Szary mundur mały mundur na łokciach kilka łat
+    Szary mundur pod mundurem dwanaście tylko lat
+    Szary mundur mały mundur na łokciach kilka łat
+    Szary mundur mały mundur i wielki ducha hart
+  chords: |-
+    a E
+    a E
+    a E
+    a E
+  shift: true
+parts:
+  - text: |-
+      Harcerski mundur włożył gdy miał dwanaście lat
+      Na czapce biały orzeł a w sercu dumny chwat
+      Przemykal się zaułkiem by patrol wroga zwieść
+      W kieszeni miał bibułkę bo a w sercu krwawił też
+    chords: |-
+      a d E a
+      a d E a
+      a d E a
+      a d E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wyprasuj mamo mundur trza fason zawsze mieć
+      Nie żałuj swego trudu bo to już późno jest
+      Zmęczona jesteś mamo i męczysz się ja wiem
+      Lecz miłość twoja mamo uchroni mnie przed złem
+    chords: |-
+      a d E a
+      a d E a
+      a d E a
+      a d E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Oddany sercem sprawie waleczny mały smyk
+      Nikt nie znał tak Warszawy dzielniejsza nie był nikt
+      Przenosil i granaty gdy taki rozkaz padł
+      Odważny jak bohater choć miał 12 lat
+    chords: |-
+      a d E a
+      a d E a
+      a d E a
+      a d E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy nadszedł dzień sierpniowy huczący ogniem dział
+      Najmłodszy szeregowy na posterunku stał
+      Zwycięstwo jest już blisko Warszawo będziesz żyć!
+      Spadł strzał i to już wszystko a matce pozostał ten
+    chords: |-
+      a d E a
+      a d E a
+      a d E a
+      a d E a
+    shift: false
+  - refren: 1

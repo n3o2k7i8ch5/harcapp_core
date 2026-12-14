@@ -1,0 +1,126 @@
+id: o!_a_ja_nie_metro@robert_janowski
+title: A ja nie
+hid_titles: []
+text_authors:
+  - Agata Miklaszewska
+  - Maryna Miklaszewska
+composers:
+  - Janusz Stokłosa
+performers:
+  - Robert Janowski
+  - Edyta Górniak
+release_date: "1991-01-30T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: "8e8_H8UNbEo"
+add_pers:
+  - person:
+      name: Pola Bandyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pola.bandyk@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    A ja nie, po prostu nie
+    Mnie się to, mnie to się nie podoba
+    Niech się dzieje, niech dzieje się co chce
+    Nie pożyczam bo świat mi nie odda
+    Ja to znam, po prostu znam
+    I nie będę, nie będę następny
+    Który szuka, szuka choć wie
+    Że labirynt jest wszędzie zamknięty
+  chords: |-
+    F
+    G a
+    F
+    G a
+    F
+    G a
+    F
+    G a
+  shift: true
+parts:
+  - text: |-
+      Po pierwszym śniadaniu biegniecie za metrem
+      Powrotny autobus zabiera was z pracy
+      Potem szybkie dobranoc i parę słów szeptem
+      Bez nadziei, że będzie inaczej
+
+      Codzienne gazety, wieczorne dzienniki
+      Te same zajęcia w tych samych godzinach
+      Połykane co wieczór nasenne pastylki
+      Bardzo rzadkie wycieczki do kina
+    chords: |-
+      C
+      a C a
+      d
+      C a
+
+      C
+      a C a
+      d
+      C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Codziennie bez zmiany i wczoraj i jutro
+      Żyjecie dokładnie tak samo, jak dziś
+      Nastawiacie, jak zawsze, budziki na siódmą
+      Bo musicie co rano gdzieś iść
+
+      Idziecie przed siebie ze strachem o przyszłość
+      A czas nie pozwala przystanąć od lat
+      Zostawiacie przyjaciół, mówicie - tak wyszło
+      Odchodzicie, bo taki jest świat
+    chords: |-
+      C
+      a C a
+      d
+      C a
+
+      C
+      a C a
+      d
+      C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz śnię, po prostu śnię w zmęczonej wyobraźni
+      W ogrodzie wewnątrz mnie, skulony w moim śnie
+      Tylko to mi się zdarza naprawdę
+    chords: |-
+      F G a
+      F
+      G a
+    shift: false
+  - text: |-
+      Gdyby tak, móc jeszcze raz
+      To zrobił bym to samo
+      Odejdź już, zostaw mnie
+      Ja szukam w moim śnie
+    chords: |-
+      F G
+      a
+      F G
+      a
+    shift: false
+  - text: |-
+      Gęstych traw, kołyszących o zmierzchu
+      Ogrodów pełnych kwiatów
+      Pełnych kwiatów
+      Po deszczu
+    chords: |-
+      F G a
+      F
+      G
+      a
+    shift: false

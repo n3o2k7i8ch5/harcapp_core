@@ -1,0 +1,83 @@
+id: o!_scenariusz_dla_moich_sasiadow
+title: Scenariusz dla moich sąsiadów
+hid_titles: []
+text_authors:
+  - Jacek Kuderski
+  - Wojciech Kuderski
+  - Przemysław Myszor
+  - Wojciech Powaga
+  - Artur Rojek
+composers: []
+performers:
+  - Myslovitz
+release_date: "1997-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: AbyJ_h4xfRQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Wieczorem przed mym domem
+    Wystawie ekran i wyświetlę film
+    Coś o mnie i o tobie
+    Będę leczył chore sąsiadów sny
+  chords: |-
+    C E7
+    F C
+    C E7
+    F C E7
+  shift: true
+parts:
+  - text: |-
+      Kiedy powrócisz już
+      Ja będę czekał
+      Ulicą pójdę wzdłuż
+      Kupię gazetę
+      Zabiorę z sobą psa
+      Usiądę na ławce
+      Skończę scenariusz
+      By gotowy był wieczorem
+    chords: |-
+      A
+      G F E
+      A
+      G F E
+      A
+      G F E
+      A
+      G F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Z nieba przyleciał mój
+      Wielki przyjaciel
+      Kiedy lądował
+      Ja jadłem kanapkę
+      Wyśnił, że chyba jest
+      Chorym człowiekiem
+      Usiądź wygodnie i nie martw się
+      Bo wieczorem
+    chords: |-
+      A
+      G F E
+      A
+      G F E
+      A
+      G F E
+      A
+      G F E
+    shift: false
+  - refren: 1

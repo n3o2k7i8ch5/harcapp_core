@@ -1,0 +1,87 @@
+id: o!_pozegnanie@tomasz_szczesny
+title: Pożegnanie
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Mariusz Zadura
+performers:
+  - Tomasz Szczęsny
+release_date: "2019-12-06T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: L1MpmsRYubg
+add_pers:
+  - person:
+      name: phm. Dominik Betka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dominik.betka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Zostawiam was góry na łaskę i niełaskę nieba
+    Na wiatru i deszczu wieczne hulanie
+    Na bezlitosny wojsk jesieni przemarsz
+    By wiosną błagać o zmiłowanie
+  chords: |-
+    C D e
+    G D h7 A7
+    e D h7 A7
+    C D h7 A7
+  shift: true
+parts:
+  - text: |-
+      Przyprószone płowością jesieni gór skronie
+      Jarzębiny się stroją w purpurowe grona
+      Nad zębaty horyzont wznoszę puste dłonie
+      By odpędzić nostalgię i żal móc pokonać
+    chords: |-
+      e D D e
+      e G D G
+      G D D e
+      C D h7 A7
+    shift: false
+  - text: |-
+      Chmur okręty beztrosko żeglują po niebie
+      Liści grad kolorowy opada bezwolnie
+      Zima goni już jesień a ja chciałbym wreszcie
+      Znaleźć to, czego szukam niespokojny
+    chords: |-
+      e D D e
+      e G D G
+      G D D e
+      C D h7 A7
+    shift: false
+  - refren: 2
+  - text: |-
+      Pozostawiam spienione żyły strumieni
+      Śpiewającą cudownie po kamieniach wodę
+      Już opuszczam me lasy z ich żywicznym tchnieniem
+      I was smreki wiecznie zielone i młode
+    chords: |-
+      e D D e
+      e G D G
+      G D D e
+      C D h7 A7
+    shift: false
+  - text: |-
+      Do połonin niebieskich odwracam już oczy
+      Czekam wozu z błękitu z niebieskimi końmi
+      Sycę zmysły widokiem by duszę zamroczyć
+      Ale wiatr cieknie między wzniesionymi dłońmi
+    chords: |-
+      e D D e
+      e G D G
+      G D D e
+      C D h7 A7
+    shift: false
+  - refren: 2

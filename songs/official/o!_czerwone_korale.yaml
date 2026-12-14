@@ -1,0 +1,107 @@
+id: o!_czerwone_korale
+title: Czerwone korale
+hid_titles: []
+text_authors:
+  - Halina Mlynkova
+composers: []
+performers:
+  - Brathanki
+release_date: "2000-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: D1zHyVTsZLQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Czerwone korale, czerwone niczym wino
+    Korale z polnej jarzębiny
+    I łzy dziewczyny i wielkie łzy
+  chords: |-
+    d C
+    C d
+    C d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Z miasta płaszcz i korale me
+      On pochwalił i rzekł
+      Że ze mną zatańczyć chce
+      Jego dżins i mej bluzki biel
+      Zwarły się w tangu wnet
+      We włosy miał wtarty żel
+    chords: |-
+      d
+      d C
+      C d
+      d
+      d C
+      C d
+    shift: false
+  - text: |-
+      Potem mnie na wycieczkę wziął
+      I na wycieczce tej
+      Mą bieluśką bluzkę zmiął
+      Wszyscy mi zazdrościli tam
+      Gdy wróciłam i gdy
+      W pomiętej bluzeczce szłam
+    chords: |-
+      d
+      d C
+      C d
+      d
+      d C
+      C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Wczoraj też na tych tańcach był
+      A na włosach mu żel
+      Jak srebrzysty księżyc lśnił
+      Tyle, że z Kryśką cały czas
+      Tańczył, a w stronę mą
+      Nie spojrzał ni jeden raz
+    chords: |-
+      d
+      d C
+      C d
+      d
+      d C
+      C d
+    shift: false
+  - text: |-
+      Z innym zatańczę gdy
+      Z tą Kryśką będziesz ty
+      A potem czemu nie
+      Niech inny mą bluzkę zmnie
+    chords: |-
+      d
+      d C
+      C d
+      C d
+    shift: false
+  - text: |-
+      Laj laj laj laj la laj
+      Naj naj naj naj na naj
+      Na na na naj na naj
+      Na na na na na na na naj naj naj
+    chords: |-
+      d
+      d C
+      C d
+      C d
+    shift: false

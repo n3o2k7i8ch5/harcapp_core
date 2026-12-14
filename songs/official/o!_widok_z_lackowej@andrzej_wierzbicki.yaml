@@ -1,0 +1,70 @@
+id: o!_widok_z_lackowej@andrzej_wierzbicki
+title: Widok z Lackowej
+hid_titles: []
+text_authors:
+  - Andrzej Wierzbicki
+composers: []
+performers:
+  - Andrzej Wierzbicki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ycZWiPx--18
+add_pers:
+  - email_ref: szymon.padok@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: szymon.padok@zhp.pl
+  contribution_date: "2026-05-19T15:26:42.175"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    A my się dalej pniemy w jesienie
+    Wsłuchani w echa marzeń niedorosłych
+    Potem się damy oszukać od nowa
+    Nadchodzącym wiosnom
+  chords: |-
+    C D H7 e
+    C D e
+    a H7 e
+    Fis H7
+  shift: true
+parts:
+  - text: |-
+      Znowu czas odejść z gór
+      I po co nam była ta miłość
+      Widziana w twarzach panien płowych
+      Znowu czas odejść z gór
+      I prędko zapomnieć jak pachnie wino
+      Z czerwonych głogów, z jałowca herbem sinym
+    chords: |-
+      a H7 e
+      C D G
+      a H7 e
+      a H7 e
+      C D G
+      Fis H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Znowu czas odejść z gór
+      I po co nam była ta miłość
+      Do białych wiosek i ciszy przy drodze
+      Znowu czas odejść z gór
+      I prędko zapomnieć jak pachnie dymem
+      Dzień obudzony w cerkiewnej bani łkaniu
+    chords: |-
+      a H7 e
+      C D G
+      a H7 e
+      a H7 e
+      C D G
+      Fis H7
+    shift: false
+  - refren: 1

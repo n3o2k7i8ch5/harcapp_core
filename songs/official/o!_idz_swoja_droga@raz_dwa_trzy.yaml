@@ -1,0 +1,110 @@
+id: o!_idz_swoja_droga@raz_dwa_trzy
+title: Idź swoją drogą
+hid_titles: []
+text_authors:
+  - Wojciech Młynarski
+composers:
+  - Claude François
+  - Jacques Revaux
+performers:
+  - Raz, Dwa, Trzy
+release_date: "2007-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: UMVhaWAAW40
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Co dzień, gdy przejdziesz próg
+      Jest tyle dróg, co w świat prowadzą
+      I znasz sto mądrych rad
+      Co drogę w świat wybierać radzą
+      I wciąż ktoś mówi ci
+      Że właśnie w tym tkwi sprawy sedno
+      Byś mógł z tysiąca dróg
+      Wybrać tę jedną
+    chords: |-
+      D D7+
+      D7 H7
+      e e7
+      A7 D
+      D7 D9
+      G g
+      D A7
+      G D
+    shift: false
+  - text: |-
+      Gdy tak zrządzi traf
+      Że świata praw nie zechcesz zmieniać
+      I gdy kark umiesz zgiąć
+      Gdy siłą wziąć sposobu nie ma
+      Gdy w tym nie zgubisz się
+      Nie zwiodą cię niełatwe cele
+      Wierz mi, na drodze tej
+      Osiągniesz wiele
+    chords: |-
+      D D7+
+      D7 H7
+      e e7
+      A7 D
+      D7 D9
+      G g
+      D A7
+      G D
+    shift: false
+  - text: |-
+      Znajdziesz na tej jednej z dróg
+      I kobiet śmiech i forsy huk
+      Choćby cię kląć świat cały miał
+      Lecz w oczy nikt nie będzie śmiał
+      Chcesz łatwo żyć, to śmiało idź
+      Idź taką drogą
+    chords: |-
+      D D7
+      G
+      e7 A7
+      fis7 h7
+      e7 A7
+      G D
+    shift: false
+  - text: |-
+      I nim, nie raz, nie sto
+      Osiągniesz to, mój przyjacielu
+      I nim przetarty szlak
+      Wybierzesz, jak wybrało wielu
+      I nim w świat wejdziesz ten
+      By podług cen pochlebstwem płacić
+      Choć raz, raz pomyśl, czy
+      Czegoś nie tracisz
+    chords: |-
+      D D7+
+      D7 H7
+      e e7
+      A7 D
+      D7 D9
+      G g
+      D A7
+      G D
+    shift: false
+  - text: |-
+      Bo przecież jest niejeden szlak
+      Gdzie trudniej iść, lecz idąc tak
+      Nie musisz brnąć w pochlebstwa dym
+      I karku giąć przed byle kim
+      Rozważ tę myśl, a potem idź
+      Idź swoją drogą
+    chords: |-
+      D D7
+      G
+      e7 A7
+      fis7 h7
+      e7 A7
+      G D
+    shift: false

@@ -1,0 +1,73 @@
+id: o!_zycie_choc_piekne_tak_kruche_jest
+title: Życie choć piękne tak kruche jest
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Golden Life
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Pfk2Mfe0cfw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Życie, choć piękne tak kruche jest
+    Wystarczy jedna chwila by zgasić je
+    Życie, choć piękne tak kruche jest
+    Zrozumiał ten, kto otarł się o śmierć
+  chords: |-
+    F g
+    B d
+    F g
+    B d
+  shift: true
+parts:
+  - text: |-
+      Gdy matka tuli w ramionach dziecko swe
+      Jej miłość staje przeciw złym mocom
+      Tak ludzie modlą się o urodzajny deszcz
+      Jak ona czuwa nad nim nocą
+
+      Wyfruwa wreszcie z gniazda młody ptak
+      Bo przywilejem jest młodości
+      Zabawa, radość, przyjaźń a nie strach
+      Bo młodość nie chce wiedzieć o tym, że
+    chords: |-
+      d F
+      d F
+      d F
+      d F
+
+      d F
+      d F
+      g d
+      g C7
+    shift: false
+  - refren: 1
+  - text: |-
+      I nie do końca piękny jest ten świat
+      Gdy wciąż odwieczne prawa łamie
+      Zabiera miłość, młodość, słońca blask
+      Lecz my nie chcemy o tym wiedzieć, że
+    chords: |-
+      d F
+      d F
+      g d
+      g C7
+    shift: false
+  - refren: 1

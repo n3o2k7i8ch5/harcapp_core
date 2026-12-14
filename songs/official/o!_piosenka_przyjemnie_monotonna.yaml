@@ -1,0 +1,100 @@
+id: o!_piosenka_przyjemnie_monotonna
+title: Piosenka przyjemnie monotonna
+hid_titles: []
+text_authors:
+  - Kabaret Słuchajcie
+composers:
+  - Kabaret Słuchajcie
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: IdwKRWUpLpc
+add_pers:
+  - person:
+      name: Mateusz Dydo
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.dydo11@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: mateusz.dydo11@gmail.com
+  contribution_date: "2026-07-03T15:11:21.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Ballady"
+  - "#Ludowe"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Nie ma, nie ma, nie ma Ani
+      Ania, Ania, Ania, Ania z bani
+      Koniec, koniec, koniec, koniec z Anią
+      I nie, i nie, i nie tęsknię za nią
+    chords: |-
+      e
+      a
+      e
+      a B
+    shift: false
+  - text: |-
+      Było, było, było, było buzi
+      Teraz, teraz, teraz, teraz luzik
+      Wszystko, wszystko, wszystko, wszystko mija
+      Aniu, Aniu, Aniu, Aniu - wyjazd
+    chords: |-
+      e
+      a
+      e
+      a B
+    shift: false
+  - text: |-
+      Błoga, błoga, błoga, cisza
+      Ani, Ani, Ani, anim słyszał
+      Ledwie, ledwie, ledwie szmerek
+      Sam se, sam se, sam se sterem
+    chords: |-
+      e
+      a
+      e
+      a B
+    shift: false
+  - text: |-
+      Kiwam, kiwam nogą
+      Błogo, błogo leżę
+      Wierzę, wierzę w przyszłość
+      Wyszło, wyszło mi
+    chords: |-
+      e
+      a
+      e
+      a B
+    shift: false
+  - text: |-
+      Miało, miało, miało być na wieczność
+      Ale, ale, ale, ale przeszło
+      Wreszcie, wreszcie, wreszcie spokój
+      Wolny, wolny, wolny pokój
+    chords: |-
+      e
+      a
+      e
+      a B
+    shift: false
+  - text: |-
+      Kocham, kocham, kocham, kocham taniec
+      A nie, a nie, a nie, a nie Anię
+      La, la, la, la, la, la, la, la, la, la, la
+      Teraz, teraz, teraz - Ala
+    chords: |-
+      e
+      a
+      e
+      a B
+    shift: false

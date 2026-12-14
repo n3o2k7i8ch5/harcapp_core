@@ -1,0 +1,54 @@
+id: o!_cichutko_pomalenku@bez_jacka
+title: Cichutko, pomaleńku
+hid_titles: []
+text_authors:
+  - Bez Jacka
+composers:
+  - Bez Jacka
+performers:
+  - Bez Jacka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: g8LVH1F5Hyo
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+parts:
+  - text: |-
+      Cichutko, pomaleńku
+      Gdzie wiatr w gałęziach drzew
+      Dogania ciszę ptasich gniazd
+    chords: |-
+      e D
+      e D
+      C G D
+    shift: false
+  - text: |-
+      Gdzie gwiazd milczących dal
+      Odległa, niewiadoma
+      Ukryta w bezmiar swej piękności
+    chords: |-
+      e D
+      e D
+      C G D
+    shift: false
+  - text: |-
+      Cichutko, pomaleńku
+      Przez świata dziwny świat
+      Nie zważaj na okrutne oczy... dnia
+    chords: |-
+      e D
+      e D
+      C G D
+    shift: false

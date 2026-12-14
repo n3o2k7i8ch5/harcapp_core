@@ -1,0 +1,80 @@
+id: o!_ballada_i_szynce@julia_berger
+title: Ballada o szynce
+hid_titles: []
+text_authors:
+  - Julia Berger
+  - Agata Strzelec
+composers:
+  - Julia Berger
+  - Agata Strzelec
+performers:
+  - Julia Berger
+  - Agata Strzelec
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maja Gucik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gucikmaja@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Szynka szynka fajna jest
+    Od innych można kraść ja też
+    (Żeby ją mieć!)
+  chords: |-
+    G F G F
+    G C
+  shift: true
+parts:
+  - text: |-
+      Przychodzimy na kolację
+      Jemy sobie szynkę z chlebem
+      Aż tu nagle zaskoczenie (Oo!)
+    chords: |-
+      G F
+      G F
+      C a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Szynki zostało już niewiele
+      Chowam szynę za plecami
+      Aż tu nagle problem (Oo!)
+    chords: |-
+      G F
+      G F
+      C a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Już jest problem i pytanie
+      Gdzie jest szynka?
+      Tego nie wiem (Oo!)
+    chords: |-
+      G F
+      G F
+      C a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Drużynowa się domyśla
+      Gdzie jest szynka
+      I co teraz? Raport karny (Oo!)
+    chords: |-
+      G F
+      G F
+      C a G
+    shift: false
+  - refren: 1

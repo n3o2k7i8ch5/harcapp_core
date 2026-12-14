@@ -1,0 +1,75 @@
+id: o!_awejniak@dawid_podsiadlo
+title: Awejniak
+hid_titles: []
+text_authors: []
+composers:
+  - Jakub Galiński
+performers:
+  - Dawid Podsiadło
+  - Nosowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nTM5oLt07z8
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO (ZHP) Hufiec ZHP Ziemi Gliwickiej 1KDH im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Twoje włosy, ja tonę w nich, tonę w nich
+    Pachną wiatrem i zasłaniają
+    Niech to trwa, chcę przy
+    Tobie być, Tobie być musisz iść - idź
+  chords: |-
+    G e C D
+    G e C D
+    G e C D
+    G e C D
+  shift: true
+parts:
+  - text: |-
+      Do płuc wciągał tlen, a wydychał gniew
+      I pękł, i pękł, i pękał
+      W głowie miał dzień, gdy zabrał ją gdzieś
+      I pił i ją uwielbiał
+
+      Zielonych drzew i ścieżek
+      Co nikt ich jeszcze nie wydeptał
+      Jeśli mógłby chcieć to chciałby je mieć
+      I z nią się tam pałętać
+    chords: |-
+      D C e
+      D e D
+      D C e
+      D C e
+
+      D C e
+      D e D
+      D C e
+      D C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Bukiety róż bez kolców, bo znów
+      Je wszystkie wziął i zerwał
+      To wszystko to sen, co nie kończy się
+      I można tylko przegrać
+    chords: |-
+      D C e
+      D e D
+      D C e
+      D C e
+    shift: false
+  - refren: 1

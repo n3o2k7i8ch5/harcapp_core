@@ -1,0 +1,163 @@
+id: o!_ballada_o_polsce
+title: Ballada o Polsce
+hid_titles: []
+text_authors:
+  - Mikołaj Pomarański
+composers:
+  - Paweł Bańkowski
+  - Mateusz Bańkowski
+  - Mikołaj Pomarański
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Paweł Bańkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lolekmarian.200@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: pawel.bankowski@uczen.hoffmanowa.pl
+  contribution_date: "2025-10-28T17:56:00.248"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    Rozbicia, powstania, bitwy i rozbiory (I ZBIORY!)
+    Dumna ostała przetrzymując zmory (ZABORY!)
+    Polska ziemia, jedyna mi znana
+  chords: |-
+    G a D a e
+    G a D a e
+    G C D E
+  shift: true
+parts:
+  - text: |-
+      Wiele w swym życiu baśni słyszałem
+      Od młodych i starych uchem przyjmowałem
+      Jedna mi tylko w pamięci ostała
+      Historię powiada kraina wspaniała
+    chords: |-
+      C G D e
+      C G D e
+      e D C a D
+      G D C h a
+    shift: false
+  - text: |-
+      Wśród gnieźnieńskich ruin piszą stare runy
+      Słynna koronacja władca ponad ludy
+      Pierwszy on dzierżył koronę polską
+      Obiecał Chrobry nie poznać nas z klęską
+    chords: |-
+      C G D e
+      C G D e
+      e D C a D
+      G D C h a
+    shift: false
+  - refren: 1
+  - text: |-
+      Kolejny władca mniej zdecydowany
+      Bolesław Krzywousty zwykle był wołany
+      U schyłku Korony rozdzielił polaka
+      Kto by to widział by brat czyhał brata
+    chords: |-
+      C G D e
+      C G D e
+      e D C a D
+      G D C h a
+    shift: false
+  - text: |-
+      Król wkrótce inny zakończył dzielnice
+      Łokietek Władysław skleił jak donice
+      Dumny kolejny Kazimierz Wielki
+      Zostawił mury a zastał belki
+    chords: |-
+      C G D e
+      C G D e
+      e D C a D
+      G D C h a
+    shift: false
+  - text: |-
+      Piastów dynastia tak się zakończyła
+      Potomków nie było więc się wypaliła
+      Wkrótce Jadwiga zasiadła na tronie
+      Kto by to widział kobieta w koronie
+    chords: |-
+      C G D e
+      C G D e
+      e D C a D
+      G D C h a
+    shift: false
+  - refren: 1
+  - text: |-
+      Unia powstała z Litwą nawiązana
+      Małżeństwem z Jagiełłą przypieczętowana
+      Agresją się wkrótce Krzyżacy wykazali
+      Pod słynnym Grunwaldem sromotnie przegrali
+    chords: |-
+      C G D e
+      C G D e
+      e D C a D
+      G D C h a
+    shift: false
+  - text: |-
+      Później nam Prusy pocałunek dały
+      Się jako lenno Polsce poddały
+      Na Moskwę natarł Zygmunt trzeci Waza
+      I wkrótce zhańbił władzę cesarza
+    chords: |-
+      C G D e
+      C G D e
+      e D C a D
+      G D C h a
+    shift: false
+  - text: |-
+      Sobieski na Turków dumnie naciera
+      Pod Wiedniem z rąk wrogich miasto wydziera
+      Ciemne nadeszły czasy dla narodu
+      Rosja, Prusy, Austria zmniejszają nam obwodu
+    chords: |-
+      C G D e
+      C G D e
+      e D C a D
+      G D C h a
+    shift: false
+  - refren: 1
+  - text: |-
+      Uchwalił konstytucję trzeciego Poniatowski
+      Polacy poczuli słodki smak wolności
+      Lecz szybko nadzieja została zgaszona
+      Polska znów została zmniejszona
+    chords: |-
+      C G D e
+      C G D e
+      e D C a D
+      G D C h a
+    shift: false
+  - text: |-
+      Kościuszko ojczyznę wyzwolić chciał z łańcucha
+      Powstanie więc wzniecił, była zawierucha
+      Trzecia fala rozbiorów się zaczęła
+      Koniec dla Polski- z mapy zniknęła
+    chords: |-
+      C G D e
+      C G D e
+      e D C a D
+      G D C h a
+    shift: false
+  - text: |-
+      Lecz Polska jak Feniks-zawsze powraca
+      Patrzcie jak płonie patrzcie jak wraca
+    chords: |-
+      G a D a e
+      G C D E
+    shift: false

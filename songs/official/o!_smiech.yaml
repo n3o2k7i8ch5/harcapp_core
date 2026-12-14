@@ -1,0 +1,120 @@
+id: o!_smiech
+title: Śmiech
+hid_titles: []
+text_authors:
+  - Krzysztof Maria Sieniawski
+composers: []
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2GX1RodazZM"
+add_pers:
+  - person:
+      name: Kasia Studnicka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: katarzyna.studnicka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Bardzo śmiesznie jest umierać
+      Kiedy żyć byś chciał
+      Nosić miano Olivera
+      Kiedy jesteś Brown
+      Nosić miano Olivera
+      Kiedy jesteś Brown
+    chords: |-
+      G a
+      C G
+      C G
+      a H7 e
+      C G
+      a H7 e
+    shift: false
+  - text: |-
+      Jak zabawnie chcieć i nie móc
+      Lub nie chcieć i móc
+      Dziś Romulus jutro Remus
+      Jutro trup dziś wódz
+      Dziś Romulus jutro Remus
+      Jutro trup dziś wódz
+    chords: |-
+      G a
+      C G
+      C G
+      a H7 e
+      C G
+      a H7 e
+    shift: false
+  - text: |-
+      Chciałbyś lecieć za widnokrąg
+      Miasto ci się śni
+      Czemu żyć chcesz Pinokio
+      W korowodzie złych dni
+      Czemu żyć chcesz Pinokio
+      W korowodzie złych dni
+    chords: |-
+      G a
+      C G
+      C G
+      a H7 e
+      C G
+      a H7 e
+    shift: false
+  - text: |-
+      Bardzo śmiesznie wstawać rano
+      Kiedy spać byś chciał
+      I z twarzyczka zapłakaną
+      Wychodzić na raut
+      I z twarzyczka zapłakaną
+      Wychodzić na raut
+    chords: |-
+      G a
+      C G
+      C H
+      a H7 e
+      C H
+      a H7 e
+    shift: false
+  - text: |-
+      Jak zabawnie myśleć o czymś
+      Kiedy braknie słów
+      Prosto z pełni w sen wyskoczyć
+      W roześmiany nów
+      Prosto z pełni w sen wyskoczyć
+      W roześmiany nów
+    chords: |-
+      G a
+      C G
+      C G
+      a H7 e
+      C G
+      a H7 e
+    shift: false
+  - text: |-
+      Chciałbyś słońca musisz moknąć
+      Myśląc w to mi graj
+      Nie umieraj Pinokio
+      Jeszcze jedną noc trwaj
+      Nie umieraj Pinokio
+      Jeszcze jedną noc trwaj
+    chords: |-
+      G a
+      C G
+      C G
+      a H7 e
+      C G
+      a H7 e
+    shift: false

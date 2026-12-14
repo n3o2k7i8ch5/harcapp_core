@@ -1,0 +1,63 @@
+id: o!_jak_ziemia_pragnie_deszczu
+title: Jak ziemia pragnie deszczu
+hid_titles: []
+text_authors:
+  - Hillsong
+composers: []
+performers:
+  - SWE
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MHQoZkCDtqI
+add_pers:
+  - person:
+      name: Marysieł
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: giyuu@op.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Duchu Święty czyn co chcesz
+    Twojej woli dziś oddaje się
+    Duchu Święty czyń co chcesz
+
+    Wiej Wietrze wiej
+    Tchnieniem Swym ogarnij mnie
+
+    Wiej Wietrze wiej
+    Tchnieniem Swym ogarnij mnie
+  chords: |-
+    D A G
+    e7 G D
+    A G
+
+    h A G
+    e A G
+
+    h A G
+    e h A G
+  shift: true
+parts:
+  - text: |-
+      Jak ziemia pragnie deszczu, gdy sucha jest
+      Jak struchlałe małe dziecko, utlenia chce
+      Do Ciebie Duchu wołam, tak bardzo chcę
+      By Twoja łaska Panie, ogarnęła mnie!
+    chords: |-
+      D fis G D
+      fis G D
+      fis G D
+      fis G D
+    shift: false
+  - refren: 1

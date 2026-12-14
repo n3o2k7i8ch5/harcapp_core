@@ -1,0 +1,72 @@
+id: o!_obok_ciebie_@orkiestra_dni_naszych
+title: Obok ciebie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Orkiestra Dni Naszych
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0pKYnN9aae0"
+add_pers:
+  - person:
+      name: Zuza Piwko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzanna.piwko@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    A Ty miły szukasz czegoś stale
+    Na końcu świata albo jeszcze dalej w niebie
+    Przemierzając morza całe
+    A to coś jest obok Ciebie
+  chords: |-
+    D A
+    e h
+    G D
+    A
+  shift: true
+parts:
+  - text: |-
+      Pewnie nie zdążę opłynąć świata
+      Nie są mi dane Everesty sine
+      Ale do szczęścia wystarczyć może
+      Lekki podmuch nad Niegocinem
+    chords: |-
+      h G
+      e h Fis7
+      h G
+      e Fis7
+    shift: false
+  - refren: 2
+  - text: |-
+      Płyńcie koledzy w dalekie Horny
+      Zorza otuli nad biegunami
+      A moje szczęście bywa po prostu
+      Wschodem słońca nad Wigrami
+    chords: |-
+      h G
+      e h Fis7
+      h G
+      e Fis7
+    shift: false
+  - refren: 2
+  - text: |-
+      Nie chcą się spełniać wielkie marzenia
+      Chodzę po ziemi więc mocno, mój kotku
+      Prosty jest opis mojego szczęścia
+      To łajba, z Tobą w środku
+    chords: |-
+      h G
+      e h Fis7
+      h G
+      e Fis7
+    shift: false
+  - refren: 2

@@ -1,0 +1,138 @@
+id: o!_czarny_chleb_i_czarna_kawa@hetman
+title: Czarny chleb i czarna kawa
+hid_titles: []
+text_authors:
+  - Jerzy Filas
+composers: []
+performers:
+  - Hetman
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: JtvJU4HlK8U
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Czarny chleb i czarna kawa
+    Opętani samotnością
+    Myślą swą szukają szczęścia
+    Które zwie się wolnością
+  chords: |-
+    a
+    C
+    G d
+    a G
+  shift: true
+parts:
+  - text: |-
+      Kiedy oczy swe otwarłem
+      Jakiś żal ogarnął mnie
+      Łzy po sercu popłynęły
+      Zrozumiałem wtedy że
+      Zapach murów widok kraty
+      Wietrze ponieś moją pieśń
+      Pieśń goryczy pieśń rozpaczy
+      Matko moja jest mi źle
+    chords: |-
+      a
+      C
+      G d
+      a G
+      a
+      C
+      G d
+      a G
+    shift: false
+  - text: |-
+      Chciałem krzyczeć lecz nie mogłem
+      Chciałem śpiewać brak mi tchu
+      Serce moje mi wydarli
+      Serca mego nie ma już
+      Chciałem tylko mówić prawdę
+      Lecz zamknięto usta mi
+      Chciałem komuś podać ręce
+      Teraz ręce są we krwi
+    chords: |-
+      a
+      C
+      G d
+      a G
+      a
+      C
+      G d
+      a G
+    shift: false
+  - refren: 2
+  - text: |-
+      Czemu świat zieje żarem
+      A miłości tło jest fałszem
+      Chciałbym zasnąć lecz nie mogę
+      Chciałbym zasnąć lecz na zawsze
+      Gdy nadejdzie chwila błoga
+      I powstrzyma oddech mój
+      Ktoś wyniesie moje ciało
+      A na celi będzie znów
+    chords: |-
+      a
+      C
+      G d
+      a G
+      a
+      C
+      G d
+      a G
+    shift: false
+  - refren: 2
+  - text: |-
+      Czarny chleb i czarna kawa
+      Opętani samotnością
+      Myślą swą szukają szczęścia
+      Które zwie się wolnością
+    chords: |-
+      c
+      Dis
+      B f
+      c B
+    shift: true
+  - text: |-
+      Czarny chleb i czarna kawa
+      Opętani samotnością
+      Myślą swą szukają szczęścia
+      Które zwie się wolnością
+    chords: |-
+      c
+      Dis
+      B f
+      c B
+    shift: true
+  - text: |-
+      Ooo
+      Ooo
+      Ooo
+      Ooo
+      Ooo
+      Ooo
+      Ooo
+      Ooo
+    chords: |-
+      c
+      Dis
+      B f
+      c B
+      c
+      Dis
+      B f
+      c B
+    shift: false

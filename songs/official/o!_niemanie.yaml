@@ -1,0 +1,130 @@
+id: o!_niemanie
+title: Niemanie
+hid_titles: []
+text_authors:
+  - Paweł Czekalski
+composers: []
+performers:
+  - Paweł Czekalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pc9DYe9PJFM
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Mniej mam i mniemam, że nie mam ja mienia
+    Mnie nie omamia mania, mania mniemania
+    Ja mam imię a nie... nie mienię się mianem
+    Ja manie mam na "nie" a me imię - Niemanie
+  chords: |-
+    e h
+    D A
+    e h
+    D A
+  shift: true
+parts:
+  - text: |-
+      Kolejny przedmiot wyrzucam
+      Rozstaję się z kolejną rzeczą
+      Mnie takie rzeczy leczą
+      Że rzeczy oknem lecą a ściany pustką świecą
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - text: |-
+      I sam z jedną świecą w pokoju
+      Cienie drżą płaskie na ekranie ściany
+      A tylko mój cień, a tylko świecy cień
+      Kiwam się powoli śpiewając ze świeczką w pokoju
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wyrzucam ubranie ostatnie me manie
+      Teraz mnie w ciele bardzo, bardzo wiele
+      Topnienia potrzeba materii ponieważ
+      Płomieniem ogrzewam me całe niemienie
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Płomień, cztery ściany, wosk, knot i ja nieubrany
+      Ta chwila się stała ja wychodzę z ciała
+      Płomień, cztery ściany, wosk, knot i ja nieubrany
+      Ta chwila się stała ja wychodzę z ciała
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Patrzę w telewizor coraz bardziej się boję
+      Tych co nienawidzą lęku swego nie ukoję
+      Posiadanie bycie w stanie wiecznego nienasycenia
+      A przedmioty to kłopoty posiadanie stan więzienia
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - text: |-
+      Rzeczy tyle gromadzenia i potrzeba obronienia
+      Swej własności od tych gości tych co biegną od wolności
+      Coraz dalej a ja wcale nie odczuwam tego dreszczu
+      Ku wolności biec chcę stale oto sens jest mego questu
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - text: |-
+      Rzeczy posiadanie rodzi w końcu pytanie
+      Jaki ma to sens, czy istnieje zatrzymanie
+      Myślę że nie, a nie tylko ja mam takie zdanie
+      Mają ludzie z którymi mnie łączy tej muzyki granie
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - text: |-
+      Masz mą miłość Boże, Panie, dzięki Ci za dźwięki grane
+      Za muzykę narkotykiem ona jest na posiadanie
+      Kocham Ciebie, śpiewam siebie, jestem vege, śpiewam rege
+      Duszę swoją zbawiam, tuszę ze przysparzam wam ja wzruszeń
+    chords: |-
+      e h
+      D A
+      e h
+      D A
+    shift: false
+  - refren: 1

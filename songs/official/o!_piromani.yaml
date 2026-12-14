@@ -1,0 +1,70 @@
+id: o!_piromani
+title: Piromani
+hid_titles: []
+text_authors:
+  - Andrzej Garczarek
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vwk8EPS28CI
+add_pers:
+  - person:
+      name: Blanka Karczewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: blankakarczewska10@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+parts:
+  - text: |-
+      Rozpalimy w sobie ogień
+      Który wszystko opromieni
+      Siną kreską horyzontów
+      Oddzielimy się od cienia
+      Siną kreską horyzontów
+      Oddzielimy się od cienia
+    chords: |-
+      D A
+      h fis
+      G D
+      A D
+      G D
+      A C G D
+    shift: false
+  - text: |-
+      Narobimy sobie ciepła
+      Niepoprawni znów jak dzieci
+      W mrok pójdziemy jak do tańca
+      I będziemy idąc świecić
+      W mrok pójdziemy jak do tańca
+      I będziemy idąc świecić
+    chords: |-
+      D A
+      h fis
+      G D
+      A D
+      G D
+      A C G D
+    shift: false
+  - text: |-
+      Podzielimy się rolami
+      Ja zapałką a ty draską
+      Przelecimy jak kometa
+      W pełnym blasku, w pełnym blasku
+      Przelecimy jak kometa
+      W pełnym blasku, w pełnym blasku
+    chords: |-
+      D A
+      h fis
+      G D
+      A D
+      G D
+      A C G D
+    shift: false

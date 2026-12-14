@@ -1,0 +1,99 @@
+id: o!_free_bird@lynyrd_skynyrd
+title: Free bird
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Lynyrd Skynyrd
+release_date: "1973-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "0LwcvjNJTuM"
+add_pers:
+  - person:
+      name: Pvnk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zwamiciul@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    'Cause I'm as free as a bird now
+    And this bird you cannot change
+    Oh-oh-oh-oh-oh
+    And the bird you cannot change
+    And this bird you cannot change
+    Lord knows I can't change
+  chords: |-
+    G D e
+    F C D
+    e
+    F C D
+    F C D
+    G D e
+  shift: true
+parts:
+  - text: |-
+      If I leave here tomorrow
+      Would you still remember me?
+      For I must be traveling on, now
+      'Cause there's too many places I've got to see
+    chords: |-
+      G D e e
+      F C D
+      G D e e
+      F C D
+    shift: false
+  - text: |-
+
+      But if I stay here with you, girl
+      Things just couldn't be the same
+    chords: |-
+
+      G D e
+      F C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Bye-bye, baby, it's been a sweet love, yeah-yeah
+      Though this feeling I can't change
+      But, please, don't take it so badly
+      'Cause Lord knows I'm to blame
+    chords: |-
+      G D e
+      F C D
+      G D e e
+      F C D
+    shift: false
+  - text: |-
+      But, if I stay here with you, girl
+      Things just couldn't be the same
+    chords: |-
+      G D e
+      F C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Lord, help me, I can't change
+      Lord, I can't change
+      Won't you fly high, free bird, yeah
+    chords: |-
+      G D e
+      G D e
+      G D e
+    shift: false
+  - text: |-
+      Uwaga redaktora
+      Zamiast Ddur najlepiej użyć D'Fis
+    chords: |-
+      G D Fis e
+      G D Fis e
+    shift: false

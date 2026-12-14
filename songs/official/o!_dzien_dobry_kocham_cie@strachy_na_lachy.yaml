@@ -1,0 +1,175 @@
+id: o!_dzien_dobry_kocham_cie@strachy_na_lachy
+title: Dzień dobry kocham cię
+hid_titles: []
+text_authors:
+  - Krzysztof Grabowski
+composers:
+  - Krzysztof Grabowski
+performers:
+  - Strachy na Lachy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_EdZbopNeS8"
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Dzień dobry
+    Kocham cię
+    Już posmarowałem tobą chleb
+    Dzień dobry
+    Kocham cię
+    Nie chce cię z oczu stracić więc
+
+    Jeszcze więcej dzień dobry
+    Kocham cię
+    Podzielimy dziś ten ogień na dwoje
+    Dzień dobry
+    Kocham cię
+    To zapyziałe miasto niech o tym wie
+  chords: |-
+    D
+    fis
+    D E fis
+    D
+    fis
+    D E fis
+
+    D
+    fis
+    D E fis
+    D
+    fis
+    D E fis
+  shift: true
+parts:
+  - text: |-
+      Bo chodzi o to by od siebie
+      Nie upaść za daleko
+      Jak te dwa łyse kamienie nad rzeką
+      Chodzi o to by pierwsze
+      Chciało słuchać co mu to drugie
+      Powiedzieć chce do ucha że po mej głowie
+      Czasem się ich boje
+      Chodzą słowa nie do powiedzenia
+      Nie-do-powiedzenia (nie-do-powiedzenia)
+      Chodzą słowa nie do powiedzenia
+      Nie-do-powiedzenia
+    chords: |-
+      D fis
+      D
+      fis
+      D fis
+      D
+      fis
+      D
+      fis D
+      fis D
+      fis D
+      fis D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tu chodzi o to by od siebie
+      Nie upaść za daleko
+      Kiedy długo drugie
+      Nie widzi pierwszego
+      Bo gdy siedzi człek samemu
+      Z czarnymi myślami
+      Człowiek rzuca słuchawkami
+      Rzuca słuchawkami
+
+      Bo chodzi o to by od siebie
+      Nie upaść za daleko
+      Nawet jeśli czasem między nami
+      Wykipi mleko
+      Choćbyś nawet i wieczorem
+      Zasypiała zdołowana
+      Chciałbym ci zaśpiewać z rana
+      Móc ci zaśpiewać z rana
+      Kochana
+    chords: |-
+      D fis
+      D
+      fis
+      D
+      fis
+      D
+      fis
+      D fis
+
+      D fis
+      D
+      fis
+      D fis
+      D
+      fis
+      D
+      fis D
+      fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzień dobry
+      Kocham cię
+      Już posmarowałem tobą chleb
+      Dzień dobry
+      Kocham cię
+      Nie chce cię z oczu stracić więc
+
+      Jeszcze więcej Jeszcze więcej
+      Jeszcze więcej Dzień dobry
+      Kocham cię
+      Podzielimy dziś ten ogień na dwoje
+      Para-twoje
+      Para-moje
+      Onomatopeiczne
+      Paranormalne
+      Paranoje
+      We dwoje
+
+      Para-moje
+      Para-twoje
+      Onomatopeiczne
+      Paranormalne
+      Paranoje
+      We dwoje
+    chords: |-
+      D
+      fis
+      D E fis
+      D
+      fis
+      D E fis
+
+      fis
+      D
+      fis
+      D E fis
+      fis
+      fis
+      D
+      fis
+      D
+      E
+
+      fis
+      fis
+      D
+      fis
+      D
+      E fis
+    shift: true

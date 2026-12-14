@@ -1,0 +1,79 @@
+id: o!_starsi_panowie_dwaj@kabaret_starszych_panow
+title: Starsi panowie dwaj
+hid_titles:
+  - Kuplety starszych panów
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Jeremi Przybora
+  - Jerzy Wasowski
+release_date: "1958-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ansLXCLmh6s
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Starsi panowie
+    Starsi panowie
+    Starsi panowie dwaj
+    Już szron na głowie
+    Już nie to zdrowie
+    A w sercu ciągle maj
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      I znaleźliśmy się w wieku, trudna rada
+      Że się człowiek przestał
+      Dobrze zapowiadać
+      Ale za to, z drugiej strony, cieszy się
+      Że się również przestał zapowiadać źle
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      I ta trwoga, i ta trwoga, trudna rada
+      Że się nie wie
+      Czy się człowiek dla dam nada
+      Ale z drugiej strony
+      Z chwili takiej wdzięk
+      Gdy rozwieje dana dama taki lęk
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Za granicę raczej nikt nas już nie wyśle
+      Zostaniemy, trudna rada, my przy Wiśle
+      Ale z drugiej strony też się cieszy człek
+      Z geografii znając gorszych parę rzek
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie liczymy, trudna rada, też z kolegą
+      By na Marsa via sputnik się w ten tego
+      Ale z drugiej strony, czy na Marsie gra
+      Gdy w ankiecie się Ziemianin były ma
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Trudna rada, jeśli chodzi o karierę
+      To nie będzie
+      Już nie będzie się premierem
+      Ale z drugiej strony weźmy, co tu kryć
+      Jak to długo tym premierem trzeba być
+    chords: ""
+    shift: false
+  - refren: 1

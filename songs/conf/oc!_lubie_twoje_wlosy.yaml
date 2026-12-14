@@ -1,0 +1,61 @@
+id: oc!_lubie_twoje_wlosy
+title: Lubię twoje włosy
+hid_titles: []
+text_authors:
+  - Maciej Tacher
+composers:
+  - Sławek Załeński
+performers:
+  - Manchester
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cRrCkRikBA4
+add_pers: []
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Ale lubię twoje włosy
+    Glany, cienkie papierosy
+    Małą bliznę na kolanie, i że
+    Nie o wszystkim mówisz mamie
+  chords: |-
+    C
+    e
+    a
+    F
+  shift: true
+parts:
+  - text: |-
+      Niewierności Twej, zawsze bałem się jak nikt
+      Wiem poskromić cię, to jak zniszczyć Twoje Sny
+      Wolności swej dziś daj mi część, nie ufam ci
+    chords: |-
+      a C G F
+      a C G F
+      a C F G a C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pamiętam już, który raz uciekłaś mi
+      Znów zaszyłaś się, nie wiem po co? gdzie? i z kim?
+      Wolności swej dziś daj mi cześć, nie ufam ci
+    chords: |-
+      a C G F
+      a C G F
+      a C F G a C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Lubię gdy jesteś zawzięta
+      Kiedy walczysz o zwierzęta
+      Że masz dziary w dziwnych miejscach
+      Że się kochasz przy Beatlesach
+    chords: |-
+      C
+      e
+      a
+      F
+    shift: false

@@ -1,0 +1,126 @@
+id: o!_granatowa_woda@maria_kielin
+title: Granatowa woda
+hid_titles: []
+text_authors:
+  - Maria Kielin
+composers:
+  - Maria Kielin
+performers:
+  - Maria Kielin
+release_date: "2024-09-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maria Kielin
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zibenziben123ajnc@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Żywe"
+refren:
+  text: |-
+    Że ty myślisz o mnie kiedy gwiazdy są na niebie
+    Że siedzisz na łóżku oczekując listu ode mnie
+    Że jest ci trudno gdy ignoruje cię
+    Że mnie kochasz a nie tylko bawisz się
+  chords: |-
+    C G C G
+    a e a G
+    C G C G
+    a e a G
+  shift: true
+parts:
+  - text: |-
+      Minęło już tak długo
+      Odkąd widzieliśmy się
+      Ty wciąż łamiesz obietnice
+      I uciekasz ode mnie
+      Jak to ja bym była ogniem
+      Ale ogień w sercu mym
+      Ja cię kocham tyle ile mogę
+      A ty wciąż nic
+      Czy się starasz ja już nie wiem
+      Mówisz że mnie lubisz ale kochać nigdy
+      Czas tak z tobą szybko mija
+      Ale czy ty kiedyś powiesz mi
+    chords: |-
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Słońce już zachodzi
+      Ognista kula złotym światłem
+      Obchodzi Twoją piękną twarz
+      Ale to tylko wspomnienia
+      Fiolet róż pomarańcz czerwień
+      Widzę na tym pięknym niebie
+      Ale ciebie tu brakuje
+      Bo przytulam się do siebie
+      I czuję wiatr
+      Który błądzi po moich ustach
+      I widzę liście tańczące z melodią światł
+      Ja siedzę tu sama i wciąż marzę
+    chords: |-
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Słońce zaszło za horyzont
+      Teraz ciemny jest nieboskłon
+      Gwiazdy świecą najjaśniej
+      Księżyc w pełni jak ładnie
+      Siedzę nad tym jeziorem
+      Stopy mocze w zimnej wodzie
+      I choć trzęsę się cała
+      Do domu dziś nie wrócę
+      Zdjęłam moją nocną koszulę
+      I weszłam do granatowej wody
+      Weszłam tak głęboko
+      Że już nie usłyszę jak mówisz
+    chords: |-
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+      C e
+      C G
+    shift: false
+  - refren: 1

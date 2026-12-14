@@ -1,0 +1,81 @@
+id: o!_niekoniecznie_o_mezczyznie@hey
+title: Niekoniecznie o mężczyźnie
+hid_titles: []
+text_authors:
+  - Katarzyna Nosowska
+composers:
+  - Piotr Banach
+performers:
+  - Hey
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RjDsE2bEMsM
+add_pers:
+  - person:
+      name: dh. Zuzanna Chmiel
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: chmiel.zuzanna@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Nie lubię go
+    Nie lubię na na na na na
+    Nie lubię go
+    Nie lubię na na na na na
+  chords: |-
+    E Fis E
+    E Fis E
+    E Fis E
+    E Fis E
+  shift: true
+parts:
+  - text: |-
+      Nóżka na nóżkę tak go zwą
+      Guziczek przy szyjce Powietrze kradnie
+      Widelcami dwoma rybkę je
+      Lecz dłubie w nosie I o ścianę to
+      Na zawołanko z jego ust
+      Kłamstewka parami Biegną w świat
+      Fizyczność jego Żałosna jest
+      A w główce równie nieciekawie
+    chords: |-
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie mogę uciec od niego nie
+      Bo ramionami Zszyli nas
+      Kilka narządów wspólnych jest
+      Nawet nie mogę Mu życzyć źle
+      Dlatego by nie widzieć go
+      Wczoraj wykłułam Oczy swe
+      I by jego oddech Nie drażnił mnie
+      W nosie noszę watę
+    chords: |-
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+      E Fis E Fis
+    shift: false
+  - refren: 1

@@ -1,0 +1,97 @@
+id: o!_czarny_chleb_i_czarna_kawa
+title: Czarny chleb i czarna kawa
+hid_titles: []
+text_authors:
+  - Krzysztof Grabowski, Jerzy Filas
+composers: []
+performers:
+  - Strachy na lachy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gvDKuRP8vRE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Czarny chleb i czarna kawa
+    Opętani samotnością
+    Myślą swą szukają szczęścia
+    Które zwie się wolnością
+  chords: |-
+    a
+    C
+    G
+    a
+  shift: true
+parts:
+  - text: |-
+      Jedzie pociąg, złe wagony
+      Do więzienia wiozą mnie
+      Świat ma tylko cztery strony
+      A w tym świecie nie ma mnie
+    chords: |-
+      a
+      C
+      G
+      a
+    shift: false
+  - text: |-
+      Gdy swe oczy otworzyłem
+      Wielki żal ogarnął mnie
+      Po policzkach łzy spłynęły
+      Zrozumiałem wtedy, że
+    chords: |-
+      a
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Młodsza siostra zapytała
+      "Mamo, gdzie braciszek mój?"
+      (Brat twój w ciemnej celi siedzi)
+      Odsiaduje wyrok swój
+    chords: |-
+      a
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wtem do celi klawisz wpada
+      I zaczyna więźnia bić
+      Młody więzień na twarz pada
+      Serce mu przestaje bić
+    chords: |-
+      a
+      C
+      G
+      a
+    shift: false
+  - text: |-
+      I nadejdzie chwila błoga
+      Śmierć zabierze oddech mój
+      Moje ciało stąd wyniosą
+      A pod celą będą znów
+    chords: |-
+      a
+      C
+      G
+      a
+    shift: false
+  - refren: 1

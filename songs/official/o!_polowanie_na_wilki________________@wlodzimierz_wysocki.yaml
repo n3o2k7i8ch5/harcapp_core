@@ -1,0 +1,120 @@
+id: o!_polowanie_na_wilki_охота_на_волков@wlodzimierz_wysocki
+title: Polowanie na wilki (Охота на волков)
+hid_titles: []
+text_authors:
+  - Włodzimierz Wysocki
+composers:
+  - Włodzimierz Wysocki
+performers:
+  - Włodzimierz Wysocki
+release_date: "1968-08-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tbotAtBlxXU
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Idot okhota na volkov, idot okhota
+    Na serykh khishchnikov - matorykh i shchenkov
+    Krichat zagonshchiki, i layut psy do rvoty
+    Krov' na snegu i pyatna krasnyye flazhkov
+  chords: |-
+    a d
+    d a
+    d a
+    F E a
+  shift: true
+parts:
+  - text: |-
+      Rvus' iz sil, i iz vsekh sukhozhiliy
+      No segodnya opyat', kak vchera
+      Oblozhili menya, oblozhili
+      Gonyat veselo na nomera
+      Iz-za yeli khlopochut dvustvolki
+      Tam okhotniki pryachutsya v ten'
+      Na snegu kuvyrkayutsya volki
+      Prevrativshis' v zhivuyu mishen'
+    chords: |-
+      a d
+      G C A7
+      d a
+      F E
+      a d
+      A7 d
+      d a
+      d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ne na ravnykh igrayut s volkami
+      Yegerya. No ne drognet ruka!
+      Ogradiv nam svobodu flazhkami
+      B'yut uverenno, navernyaka!
+      Volk ne mozhet narushit' traditsiy
+      Vidno, v detstve, slepyye shchenki
+      My, volchata, sosali volchitsu
+      I vsosali nel'zya za flazhki!
+    chords: |-
+      a d
+      G C A7
+      d a
+      F E
+      a d
+      A7 d
+      d a
+      d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nashi nogi i chelyusti bystry
+      Pochemu zhe, vozhak, day otvet
+      My zatravlenno mchimsya na vystrel
+      I ne probuyem cherez zapret?
+      Volk ne mozhet, ne dolzhen inache!
+      Vot konchayetsya vremya moyo
+      Tot, kotoromu ya prednaznachen
+      Ulybnulsya i podnyal ruzh'yo
+    chords: |-
+      a d
+      G C A7
+      d a
+      F E
+      a d
+      A7 d
+      d a
+      d E
+    shift: false
+  - refren: 1
+  - text: |-
+      YA iz povinoveniya vyshel
+      Za flazhki zhazhda zhizni sil'ney
+      Tol'ko szadi ya radostno slyshal
+      Udivlonnyye kriki lyudey
+      Rvus' iz sil, iz vsekh sukhozhiliy
+      No segodnya ne tak, kak vchera
+      Oblozhili menya, oblozhili
+      No ostalis' ni s chem yegerya!
+    chords: |-
+      a d
+      G C A7
+      d a
+      F E
+      a d
+      A7 d
+      d a
+      d E
+    shift: false
+  - refren: 1

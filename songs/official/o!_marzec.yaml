@@ -1,0 +1,54 @@
+id: o!_marzec
+title: Marzec
+hid_titles: []
+text_authors:
+  - dh. Marta Kroc (Koślaga)
+composers:
+  - dh. Marta Kroc (Koślaga)
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: aleksandra.misiak@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    A tu trzy dni mróz ziemię katował
+    Trzy noce wichry się szamotały
+    Za bary wodząc i zmagjąc od nowa
+    W tumanach śnieżnego kurzu jęczały
+  chords: |-
+    a E C F E
+    a E C G a
+    a E C F E
+    a E C F E
+  shift: true
+parts:
+  - text: |-
+      W ciszy nocnej szumem kropel zbudził
+      Na nowiu miesiąca, falą z południa
+      Łaś ożył, las woła, już sen zgubił
+      Poświstem ruszyła się wnet studnia
+    chords: |-
+      a E
+      F E
+      a E F E
+      A E E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ruszyły duchy, wędrowne ptaki
+      Na gody namawiać, ruszyć wody
+      W koronach buków rajcują szpaki
+      Lasy zrzuciły zimowe brody
+    chords: |-
+      a E
+      F E
+      a E F E
+      a E F E
+    shift: false
+  - refren: 1

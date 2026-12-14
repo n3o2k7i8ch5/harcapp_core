@@ -1,0 +1,77 @@
+id: o!_nigdy_wspak
+title: Nigdy Wspak
+hid_titles: []
+text_authors:
+  - "27 DSH \"Drzewołazy\""
+composers:
+  - Natalia
+  - Agata
+  - Łukasz
+performers: []
+release_date: "2024-11-16T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: "27. DSH \"Drzewołazy\""
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Mundur włóż, spakuj nóż, za horyzont z nami rusz
+    Nie bój się, wilk Cię zje, razem lżej wędruje się
+    Ciemno już, serca dusz nam rozświetla gwiezdny kurz
+    Czasu brak, życia znak, on nie leci nigdy wspak
+  chords: |-
+    G D A
+    e D A
+    G D A
+    e D A
+  shift: true
+parts:
+  - text: |-
+      Pamiętasz czas, gdy harcerzem młodym byłeś ty
+      Już tyle lat wspominasz lasu smak
+      Na strychu masz pochowane swoje dawne sny
+      Zaśpiewaj z nami, obudź stary szlak
+    chords: |-
+      D A G
+      D A e h
+      D A G
+      D A e h
+    shift: false
+  - refren: 1
+  - text: |-
+      Wędrówka z krzyżem to nie zawsze łatwa rzecz
+      Lecz taki nasz harcerski wspólny los
+      Gdy brat i siostra z Tobą smutkom mówisz precz
+      Dalej przed siebie patrz, do góry nos
+    chords: |-
+      D A G
+      D A e h
+      D A G
+      D A e h
+    shift: false
+  - refren: 1
+  - text: |-
+      Trzymasz w swych dłoniach pełen ciepła żar miłości
+      By burzyć wielki samotności mur
+      Twe skrzydła niosą dla ludzkości wiatr wolności
+      Otwierasz splątanych umysłów wór
+    chords: |-
+      D A G
+      D A e h
+      D A G
+      D A e h
+    shift: false
+  - refren: 1

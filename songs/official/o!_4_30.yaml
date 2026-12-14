@@ -1,0 +1,89 @@
+id: o!_4_30
+title: "4:30"
+hid_titles: []
+text_authors:
+  - Dawid Podsiadło
+composers: []
+performers:
+  - Dawid Podsiadło
+release_date: "2014-01-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8w600YIpkoY"
+add_pers: []
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dalej
+    Dalej
+    Dalej
+    Dalej
+  chords: |-
+    a
+    D
+    a
+    D
+  shift: true
+parts:
+  - text: |-
+      Chciałbym powiedzieć ci
+      Opisać cały ból
+      Przypomnieć wielkość chwil
+      Używać małych słów
+      Z każdym paznokciem twój
+      Przywoływałem śmiech
+      Nie mogłem krzyczeć już
+      Omdlenie darem jest
+    chords: |-
+      a
+      D
+      a
+      D
+      a
+      D
+      a
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Szarość tak dumnie brzmi
+      Warta każdego dnia
+      By stanąć obok nich
+      Ratować ulic gwar
+      Dobrze pamiętam plan
+      Choć tak odległy jest
+      Czy to że sił mi brak
+      Zwiastuje koniec nas?
+    chords: |-
+      a
+      D
+      a
+      D
+      a
+      D
+      a
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie martw się proszę
+      Wszystko skończy się
+      Prędzej i mocniej
+      Odwaga zabija mnie
+      Nic się nie stało
+      Przecież dobrze wiesz
+      Oddałem wszystko
+      Żeby wszystko mieć
+    chords: |-
+      a
+      F
+      C
+      G
+      a
+      F
+      C
+      G
+    shift: false

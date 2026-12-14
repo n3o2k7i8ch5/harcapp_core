@@ -1,0 +1,97 @@
+id: o!_pare_chwil
+title: Parę chwil
+hid_titles: []
+text_authors:
+  - Wojciech Byrski
+composers: []
+performers:
+  - IRA
+release_date: "2004-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: V6E46qaySz4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Bo jest paru ludzi
+    Bo jest parę w życiu dobrych chwil
+    Bo jest parę złudzeń
+    Które warto mieć by żyć
+    Choć raz, tylko raz
+    Tu na ten świat Bóg nam
+    Pozwala przyjść
+    Zawsze lepsze coś niż nic
+  chords: |-
+    a F
+    C G
+    a F
+    C G
+    a F
+    C G
+    d
+    E
+  shift: true
+parts:
+  - text: |-
+      Pięć po dwunastej więc pora już wstać
+      Dzień mocno chwycić nim on złapie mnie
+      Otwieram oczy i biorę się w garść
+      Nie ma czym przejmować się
+    chords: |-
+      a G F C
+      a G F C
+      a G F C
+      d E
+    shift: false
+  - refren: 1
+  - text: |-
+      W kieszeni pusto czyli bez zmian
+      Nie będę przecież ganiał jak pies
+      Czy sięgnę nieba czy sięgnę do dna
+      Wszystko do przeżycia jest
+    chords: |-
+      a G F C
+      a G F C
+      a G F C
+      d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Z bagażem pełnym snów
+      Po wszystko i po nic
+      Wyruszam dziś donikąd znów
+      Lecz zawsze warto iść
+    chords: |-
+      F C
+      F C
+      E a
+      F G
+    shift: false
+  - text: |-
+      Przez dzień do nocy, od nocy po dzień
+      Bez planów życie to cały mój plan
+      Mieć mogłem więcej, mam za to dziś mniej
+      Nie bój się wystarczy nam
+    chords: |-
+      a G F C
+      a G F C
+      a G F C
+      d E
+    shift: false
+  - refren: 1
+  - text: Otwieram oczy i biorę się w garść
+    chords: a G F C
+    shift: false

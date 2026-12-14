@@ -1,0 +1,113 @@
+id: o!_a_kto_wie_czy_za_rogiem@desu
+title: A kto wie czy za rogiem
+hid_titles: []
+text_authors:
+  - Bożenna Intrator
+composers:
+  - Maciej Zieliński
+performers:
+  - DeSu
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Eq_vGXSeu8I
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    A kto wie, czy za rogiem
+    Nie stoją Anioł z Bogiem?
+    I warto mieć marzenia
+    Doczekać ich spełnienia
+
+    Kto wie, czy za rogiem
+    Nie stoją Anioł z Bogiem?
+    Nie obserwują zdarzeń
+    I nie spełniają marzeń?
+    Kto wie?
+    Kto wie?
+  chords: |-
+    D h
+    fis G
+    D h
+    fis G
+
+    D h
+    fis G
+    D h
+    fis G
+    e A
+    D
+  shift: true
+parts:
+  - text: |-
+      Bo kiedy miasto na święta się stroi
+      Niejeden z nas o przyszłość się boi
+      Niejeden z nas w marzenia ucieka
+      Wierząc, że spełnienie gdzieś czeka
+    chords: |-
+      D e
+      D G
+      A G
+      A G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Niejeden z nas czasem robi jakiś błąd
+      Czasem się zdarza dwa razy pod rząd
+      Ufa tym, co nie warci ufania
+      Kocha tych, co nie warci kochania
+    chords: |-
+      D e
+      D G
+      A G
+      A G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli zrobisz ten właściwy krok
+      Zanim znów upłynie życia rok
+      To wszystko będzie tak jak trzeba
+      Z udziałem lub bez udziału nieba
+    chords: |-
+      F G
+      F G
+      F G
+      G A
+    shift: false
+  - text: |-
+      A kto wie, czy za rogiem
+      Nie stoją Anioł z Bogiem?
+      I warto mieć marzenia
+      Doczekać ich spełnienia
+
+      Kto wie, czy za rogiem
+      Nie stoją Anioł z Bogiem?
+      Nie obserwują zdarzeń
+      I nie spełniają marzeń?
+      Kto wie?
+      Kto wie?
+    chords: |-
+      E cis
+      gis A
+      E cis
+      gis A
+
+      E cis
+      gis A
+      E cis
+      gis A
+      fis H
+      E
+    shift: true

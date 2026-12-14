@@ -1,0 +1,75 @@
+id: o!_wedrowka
+title: Wędrówka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    A ziemia się toczy, idzie za Tobą
+    Ty idziesz wraz z nią
+    Wymyśloną drogą
+    A góry, góry, aż pod chmury
+    Szczyty bielone, śniegiem zdobione
+  chords: |-
+    A E
+    H
+    E
+    A E
+    H A E
+  shift: true
+parts:
+  - text: |-
+      Zaczynasz wędrówkę, idziesz przed siebie
+      Wskazują Ci drogę gwiazdy na niebie
+      Splątane są drogi, nie widać ich końca
+      W dali horyzont błyszczy od słońca
+    chords: |-
+      E H
+      A E
+      E H
+      A H E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ciągniesz za sobą swój los zaklęty
+      Twe nogi ciągle potrzebują zachęty
+      By mogły Cię unieść czym dalej, czym prędzej
+      Byś mógł zobaczyć jak najwięcej
+    chords: |-
+      E H
+      A E
+      E H
+      A H E
+    shift: false
+  - refren: 1
+  - text: |-
+      Idziesz przez lasy, łąki i pola
+      W dali płacze samotna topola
+      Zostawiasz za sobą wędrowców strudzonych
+      Ze swą chorobą dusz potłuczonych
+    chords: |-
+      E H
+      A E
+      E H
+      A H E
+    shift: false
+  - refren: 1

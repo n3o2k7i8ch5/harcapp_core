@@ -1,0 +1,90 @@
+id: o!_czeka_na_nas_swiat@andrzej_i_eliza
+title: Czeka na nas świat
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Andrzej i Eliza
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2-O4kp-SG9I"
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Czeka na nas świat
+    Pełen cnót i wad
+    Jeśli dobrze poznasz go
+    To uwierzysz że jest piękny
+    Czeka na nas świat
+    Pełen kłamstw i prawd
+    Mamy jeden świat na pół
+    Ty i ja ty i ja
+  chords: |-
+    e D
+    C G
+    C G
+    D D7
+    e D
+    C G
+    C G
+    D D7
+  shift: true
+parts:
+  - text: |-
+      Spróbuj złapać promień światła
+      Kiedy łowi cień
+      Spróbuj wstrzymać czasu bieg
+      Kiedy niesie nowy dzień
+    chords: |-
+      D7 G h e G
+      C D7 C G D7
+      G h e G
+      C G C D7 G D7
+    shift: false
+  - text: |-
+      Spróbuj schwycić ptaka w locie
+      Gdy do gniazda mknie
+      Namalować dziecku świat
+      W którym życie bajką jest
+    chords: |-
+      D7 G h e G
+      C D7 C G D7
+      G h e G
+      C G C D7 G D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Spróbuj schylić się nad biednym
+      Rzuć mu groszem w dłoń
+      Pozwól ludziom śmiać się dziś
+      Spróbuj dostrzec własny błąd
+    chords: |-
+      D7 G h e G
+      C D7 C G D7
+      G h e G
+      C G C D7 G D7
+    shift: false
+  - text: |-
+      Wciąż podsycaj naszą miłość
+      Niech płomieniem się tli
+      Na dzień dobry całuj mnie
+      W białe noce o mnie śnij
+    chords: |-
+      D7 G h e G
+      C D7 C G D7
+      G h e G
+      C G C D7 G D7
+    shift: false
+  - refren: 1

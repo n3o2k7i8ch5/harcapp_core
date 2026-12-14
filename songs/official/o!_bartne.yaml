@@ -1,0 +1,130 @@
+id: o!_bartne
+title: Bartne
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Ze Starej Szuflady
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: H9b3ABiVBiI
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Dobry Pan mnie wiedzie wyboistą drogą
+    Dobry Pan życzenia moje zna
+
+    W górach myśli poszybują ku pradawnym bogom
+    A w kopułach cerkwi wieczność trwa
+
+    Na tej drodze różne słowa już padały
+    Słowa złe i dobre, miłość szła i gniew
+
+    Tylko buki w górach niewzruszone stoją
+    Jakby chciały się do nieba wznieść
+  chords: |-
+    C a
+    F E a
+    G F
+    d C
+    F G
+
+    C a
+    F E a
+    G F
+    d C
+    F G
+  shift: true
+parts:
+  - text: |-
+      Na zachodzie jeszcze słońce się toczy
+      I butelka na ławę rzuca cień
+
+      Wojtek Bellon zagląda mi w oczy
+      W Bartnem nad bacówką wstaje dzień
+
+      Mówią mi że gdy gram jego songi
+      Głos mi drży do snu płyn a łzy
+
+      Wojtek przez głośnik Cześka sławi
+      Jego pieśni ponad góry niosą mgły
+    chords: |-
+      C D G
+      F E a
+      G F
+      d C
+      F G
+
+      C D G
+      F E a
+      G F
+      d C
+      F G
+    shift: false
+  - text: |-
+      Utonęły w zieleni gór i w puchu nieba
+      W morzu liści i w zielonym swetrze traw
+
+      Moja pamięć, moje myśli niezbadane
+      Zaklęte w melodii ruskich chat
+
+      Gdzieś na krańcu świata, gdzie nie widać piekieł
+      Tylko niebo na ikonach srebrem lśni
+
+      Święty spokój ofiaruje nam Mikołaj
+      Święty spokój w jego skośnych oczach tkwi
+    chords: |-
+      C D G
+      F E a
+      G F
+      d C
+      F G
+
+      C D G
+      F E a
+      G F
+      d C
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nikt nie spieszy się, nie zżyma, nie złorzeczy
+      Życie musi mieć swój smak i stały takt
+
+      Wprawdzie życia tutaj nie da się zaprzeczyć
+      Każde słowo znaczy to co znaczyć ma
+
+      Nie ma miejsca na spojrzenia ukradkowe
+      Tutaj ludziom musisz patrzeć prosto w twarz
+
+      Tutaj serce na wszystko masz gotowe
+      Tu na szczytach blisko nieba wiecznie trwasz
+    chords: |-
+      C D G
+      F E a
+      G F
+      d C
+      F G
+
+      C D G
+      F E a
+      G F
+      d C
+      F G
+    shift: false
+  - refren: 1

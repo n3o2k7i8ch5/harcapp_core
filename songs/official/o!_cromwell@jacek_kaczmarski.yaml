@@ -1,0 +1,113 @@
+id: o!_cromwell@jacek_kaczmarski
+title: Cromwell
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowsk
+  - Zbigniew Łapiński
+release_date: "1990-10-15T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GiQZ4jL7H7M
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Idą na Londyn! Idą purytanie!
+      Siłą ich czystość czyli lęk przed grzechem
+      Lęk rodzi wściekłość, a wściekłość powstanie
+      Idą pokonać chrześcijan chrześcijanie
+      Mgłą dysząc zamiast oddechem
+    chords: |-
+      e
+      e
+      e
+      e
+      C D E
+    shift: false
+  - text: |-
+      Broni się grzeszny król i pomazaniec
+      Nie tyle władzy żal mu, co zasady
+      Żal płynie z winy, a z winy kajanie
+      Lecz nie kajania pragną purytanie
+      Muszą dowody mieć zdrady
+    chords: |-
+      e
+      e
+      e
+      e
+      C D E
+    shift: false
+  - text: |-
+      Dowodem zdrada. Ów zdrajca zdradzony
+      Przez własne siły (te, na które liczył)
+      Nie może przecież zachować korony
+      Skoro przez Boga został osądzony
+      I sądzą go jego stronnicy
+    chords: |-
+      a G a G a
+      a G a G a
+      a G a G a
+      a G a G a
+      F G A
+    shift: false
+  - text: |-
+      Jak zwykle chaos jest przy tym i zamęt
+      Ulica prawdę waży i rozdziela
+      O swoją przyszłość troszczy się parlament
+      Skazaniec łzawy szkicuje testament
+      Z myślą o losie Cromwella
+    chords: |-
+      a G a G a
+      a G a G a
+      a G a G a
+      a G a G a
+      F G A
+    shift: false
+  - text: |-
+      Turla się głowa królewska pod stopy
+      Sprawiedliwości stało się więc zadość
+      Dla zniewolonej wzór to Europy
+      Szafot wszak w końcu biskup sam pokropił
+      I wielka nastała radość!
+    chords: |-
+      e
+      e
+      e
+      e
+      C D E
+    shift: false
+  - text: |-
+      Wszystko to rankiem nadziei i wiary
+      Gdy strach i skrucha były zmian motorem
+      Wieczorem Cromwell rozpędza parlament
+      Sam się mianuje Lordem Protektorem
+      Ofiara własnej ofiary
+    chords: |-
+      a G a G a
+      a G a G a
+      a G a G a
+      a G a G a
+      F G A
+    shift: false
+  - text: Idą na Londyn! Idą purytanie!
+    chords: e
+    shift: false

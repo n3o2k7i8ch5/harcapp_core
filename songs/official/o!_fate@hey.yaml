@@ -1,0 +1,53 @@
+id: o!_fate@hey
+title: Fate
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Hey
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5XtVaY-fiuU"
+add_pers:
+  - email_ref: juliamaciag8310@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: juliamaciag8310@gmail.com
+  contribution_date: "2026-05-19T13:46:58.308"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Cause there is no one else for me
+
+    Nobody else can see me
+  chords: |-
+    E G fis D
+    fis D
+    E G fis D
+    fis D
+  shift: true
+parts:
+  - text: |-
+      Your creeping body
+      Lies on the carpet now
+      Head's full of wine
+      Trembling hands
+      And these empty eyes
+      It is not the first time
+      When you look that way
+      But it doesn't matter
+      You don't have to change yourself
+    chords: |-
+      fis D
+      fis D
+      fis D
+      fis
+      D
+      fis D
+      fis D
+      fis D
+      fis D
+    shift: false
+  - refren: 1

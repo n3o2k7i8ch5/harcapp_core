@@ -1,0 +1,114 @@
+id: o!_szarza_i_sen_husarski@jacek_kowalski
+title: Szarża I Sen Husarski
+hid_titles: []
+text_authors:
+  - Jacek Kowalski
+composers:
+  - Jacek Kowalski
+performers:
+  - Jacek Kowalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_0ZSxfVimC0"
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Niech nas zobaczą, niech policzą
+    Skrzydlato-konną Rzeczpospolitą
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Stanęliśmy w szerokim polu
+      Kształtnym, widnym na kształt stołu
+      Niebosiężnym, niedosiężnym, aż brak tchu
+      Spojrzeliśmy dokoła siebie
+      Ryga z góry, z dołu Wiedeń, Moskwa zaś o rzut beretem albo pół
+    chords: ""
+    shift: false
+  - text: |-
+      O, jakże wielką nam uwito
+      Niepospolitą Rzeczpospolitą
+    chords: ""
+    shift: true
+  - text: |-
+      A wtem Pan Hetman nam powiada
+      Ej, panowie, biada, biada!
+      Patrzcie, z Moskwy poprzez Rygę, Pcim i Krym
+      Hultajstwo tysiącami wali, zatem dalej, dalej, dalej!
+      Bronie w dłonie, konie w skok i w nich jak w dym!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Ruszyliśmy z początku stępa
+      Rysio, kłusem, tantum ergo przeszliśmy galopem w permanentny cwał
+      Więc skrzydła rosną nam jak ptakom, a pludrakom-papudrakom
+      Flaki prują się, a szał wygląda z gał!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Zdumione patrzą Londyn, Paryż i Muezin i Mandaryn
+      Kreml sfajczony, z cara się pinczerek stał!
+      A my Moskalów, Turków, Niemców, popaprańców i odmieńców
+      Perforujem preparując na feldgrau
+    chords: ""
+    shift: false
+  - text: |-
+      Bo będzie durszlak alias sito
+      Kto chce uderzyć Rzeczpospolitą
+    chords: ""
+    shift: true
+  - text: |-
+      Nim hetman zczaił, to my dalej
+      Boczkiem, boczkiem za Uralem
+      Od Dunaju po Dubaju do Phnom Pei
+      I na Kamczatce, przy herbatce
+      Rozbiór Azji przy Małmazji
+      Z Japońcami robim, huczy CNN
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Wtem hetman nas dogonił blady
+      Wrzeszcząc Dziady, bez przesady!
+      Co za obciach, ja wam, ja was nie chcę znać!
+      Już, zwijać skrzydła i proporce
+      Świeczki chować mi pod korcem
+      Morda w kubeł! I pod Giewont spać, spać, spać!
+    chords: ""
+    shift: false
+  - text: |-
+      Bo zniesmaczona cała Terra
+      Że Polak sfajczyć śmiał ciutkę Kremla
+    chords: ""
+    shift: true
+  - text: |-
+      Więc wstydem ciężkim się skłoniwszy
+      I po sobie położywszy uszy
+      Skrzydłom naszym wyszeptawszy pa
+      Pokładliśmy się ciemnym kątem
+      W ciasnej grocie pod Giewontem
+      Ale o tym, bardzo proszę, cicho-sza
+    chords: ""
+    shift: false
+  - text: |-
+      Niech nie wie o tym snem spowita
+      Niepospolita Rzeczpospolita
+    chords: ""
+    shift: true

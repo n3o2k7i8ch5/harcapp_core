@@ -1,0 +1,103 @@
+id: o!_corazon_coco
+title: Corazón
+hid_titles: []
+text_authors:
+  - Michał Wojnarowski
+composers:
+  - Germaine Franco
+performers:
+  - Michał Rosiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eq7XhqcPvCg
+add_pers:
+  - person:
+      name: sam. Natalia Szymaniak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nataliaszym009@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: nataliaszym009@gmail.com
+  contribution_date: "2025-10-20T12:35:22.479"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#ZBajek"
+refren:
+  text: |-
+    Ay mi familia razem śpiewamy
+    Chór naszych głosów jeden zna ton
+    Niech trwa nasza miłość
+    Na zawsze bez końca
+    Tym pulsem wciąż
+    Bije mi corazón
+  chords: |-
+    E A B
+    E A B
+    E A
+    B cis
+    E A
+    B E
+  shift: true
+parts:
+  - text: |-
+      To mnie nie boli
+      Gdy ktoś ze mnie kpi
+
+
+      Śniłem dziś sen
+      A w tym śnie ja i ty
+
+
+      Zaśpiewałem ci coś
+      I podałem ci dłoń
+      W rytmie wszystkich tych słów
+      Co tak bliskie nam są
+
+      W takt melodii co gra
+      Że aż serc struny drżą
+      Że aż w kościach to czujesz
+      I oczy się szklą
+
+      Niech trwa nasza miłość
+      Na zawsze bez końca
+      Tym pulsem wciąż bije mi corazón
+
+      Niech trwa nasza miłość
+      Na zawsze bez końca
+      Tym pulsem wciąż bije mi corazón
+    chords: |-
+      D C
+      G D
+      C G D
+
+      D C
+      G D
+      C G D A
+
+      G
+      G
+      A
+      A
+
+      D G
+      A D
+      D G
+      A b
+
+      b G
+      A b
+      D G A
+
+      b G
+      A b
+      D G A
+      b
+    shift: false
+  - refren: 2

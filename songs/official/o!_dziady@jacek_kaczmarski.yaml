@@ -1,0 +1,80 @@
+id: o!_dziady@jacek_kaczmarski
+title: Dziady
+hid_titles: []
+text_authors:
+  - Mieczysław Jastrun
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: w_rgXdZNjT0
+add_pers:
+  - person:
+      name: Kordian Latocha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: latochakordian@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Aaa aaa aaa aaa
+    Aaa aaa aaa aaa
+  chords: |-
+    e e a e
+    e e a6 e
+  shift: true
+parts:
+  - text: |-
+      Mmm mmm mmm mmm
+      Mmm mmm mmm mmm
+    chords: |-
+      e e a e
+      e e a6 e
+    shift: false
+  - text: |-
+      Powracają z pooranym czołem
+      Z wyplutymi na gwiazdy zębami
+      Szyje zgięte Polarnym Kołem
+      W oczach mroźnej pustyni firmament
+      Niby dziadom białym wołopasom
+      Długie rosną im brody śniegowe
+      Tak rozeszli się ze swoim czasem
+      Że stracili dawny wzrok i mowę
+    chords: |-
+      e D e
+      e D e
+      G D e
+      G D e
+      a h e
+      a h e
+      G D e
+      G D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Proszą tylko o chleb i o wódkę
+      Zaszywają się w kąty mieszkania
+      Słychać gulgot i dziąseł mlaskania
+      Tak, historia długa, życie krótkie
+    chords: |-
+      e a6 e
+      e a6 e
+      e a6 e
+      e a6 e
+    shift: false
+  - refren: 1

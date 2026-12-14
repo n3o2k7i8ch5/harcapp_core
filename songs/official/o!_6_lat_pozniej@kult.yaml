@@ -1,0 +1,121 @@
+id: o!_6_lat_pozniej@kult
+title: "6 lat później"
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kult
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YA-ZhiFqgVg
+add_pers:
+  - person:
+      name: Szymon Migas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.migas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dla Ciebie
+    O tym ja mówić chcę
+    Długo i głośno
+    Dla Ciebie
+    O tym ja mówić chcę
+    Długo i głośno
+  chords: |-
+    e G
+    G D
+    e G
+    G D
+    e G
+    G D
+  shift: true
+parts:
+  - text: |-
+      Słońce już zaszło, jest wieczór na niebie
+      Odprowadzam teraz do domu Ciebie
+      Lecz zanim zaczniesz myśleć o tym co się stało
+      Proszę Cię spotkajmy się rano
+      Już od tylu lat patrzę w Twoje oczy
+      Ty wiesz że mnie niczym nie zaskoczysz
+      Nie ma powodu do zazdrości
+      Czasem chciałbym nie mieć litości
+    chords: |-
+      e G
+      G D
+      e G
+      G D
+      e G
+      G D
+      e G
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ważny czuję się gdy obejmę Cię ramieniem
+      Nie jesteśmy w niebie chodzimy po ziemi
+      To wszystko co stało się przez ten czas
+      Jest w Tobie i we mnie zostało w nas
+      I czasem gdy się budzę i mogę być zły
+      Ale to nie zmienia niczego a Ty
+      Możesz poczuć czasem brak mojej solidności
+      Lecz zrozum nie ma wolności bez miłości
+    chords: |-
+      e G
+      G D
+      e G
+      G D
+      e G
+      G D
+      e G
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nowy dzień się zaczyna i słońce wschodzi
+      Uważajmy by się nie rozłączyć
+      I nowe rzeczy w sobie teraz odkrywamy
+      To nieprawda że do końca się znamy
+      Czasem bardzo niewiele czasu jest potrzeba
+      By zburzyć wszystko i wszystko pogrzebać
+      Zrozumieć trzeba jak groźne są pozory
+      Przecież nie ma miłości bez pokory
+    chords: |-
+      e G
+      G D
+      e G
+      G D
+      e G
+      G D
+      e G
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Księżyc zachodzi nowy dzień się przebudzi
+      Zimnica może w każdym coś ostudzić
+      Pomyślmy jak wiele trzeba mądrości
+      By stopić się w jedności
+      Już od tylu lat patrzę w Twoje oczy
+      Czy myślisz jednak że mnie czymś zaskoczysz
+      I złe dni bywają w bezmyślnej złości
+      Czasem jesteśmy bez litości
+    chords: |-
+      e G
+      G D
+      e G
+      G D
+      e G
+      G D
+      e G
+      G D
+    shift: false

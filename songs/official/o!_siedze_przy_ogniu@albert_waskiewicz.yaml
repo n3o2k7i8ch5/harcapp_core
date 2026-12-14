@@ -1,0 +1,84 @@
+id: o!_siedze_przy_ogniu@albert_waskiewicz
+title: Siedzę przy ogniu
+hid_titles: []
+text_authors: []
+composers:
+  - Albert Waśkiewicz
+performers:
+  - Albert Waśkiewicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wiktoria Becherka
+      rankHarc: ZhpOchotniczka
+      rankInstr: null
+      druzyna: GDH "Czarne Stopy"
+      srodowisko:
+        custom: Hufiec ZHP Głowno im. Kornela Makuszyńskiego
+      comment: null
+    email_ref: becherkawiktoria@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Siedzę przy ogniu i dumam
+      O tym, w co pamięć bogata
+      O kwiatkach polnych, motylach
+      W dawnych, minionych latach
+      O listkach żółtych i nitkach
+      Lekkich Jesiennych, pajęczyn
+      O mgle o słońcu, o wietrze
+      Co włos na głowie mi piętrzył
+
+      Siedzę przy ogniu i dumam -
+      Czy też tu będzie inaczej
+      Gdy zima przyjdzie bez wiosny -
+      I czy to kiedyś zobaczę
+      Boć rzeczy wiele jest na tym świecie
+      A jam ich widział niewiele
+      Na przykład w lesie co wiosny
+      Coraz to inna jest zieleń
+
+      Siedzę przy ogniu i dumam
+      O dawnych i przyszłych ludach -
+      I wiem - świat nowy zobaczą
+      A mnie już to się nie uda
+      Lecz cóż... wciąż siedzę i myślę
+      O czasach, które już przeszły
+      Słucham znajomych mi kroków
+      I głosów słucham zamierzchłych
+    chords: |-
+      e D G D
+      e D e
+      e D G D
+      e D e
+      e D G D
+      e D e
+      e D G D
+      e D e
+
+      e D G D
+      e D e
+      e D G D
+      e D e
+      e D G D
+      e D e
+      e D G D
+      e D e
+
+      e D G D
+      e D e
+      e D G D
+      e D e
+      e D G D
+      e D e
+      e D G D
+      e D e
+    shift: false

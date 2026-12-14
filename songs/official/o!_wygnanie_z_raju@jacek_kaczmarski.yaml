@@ -1,0 +1,139 @@
+id: o!_wygnanie_z_raju@jacek_kaczmarski
+title: Wygnanie z raju
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigiew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pf0npS8paYs
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Chodziłeś po dolinach i ogrodach
+      Najdoskonalszy swego władcy twór
+      Kwiatowy pył osiadał ci na stopach
+      Twarz chłodził tresowany wiatr
+      Zwierzęta grzały cię puszystą sierścią
+      W źrenicy tańczył strumieni błysk
+      A w zamian za to tylko posłuszeństwo
+      Uległość wobec Pana więcej nic
+      Tylko pokora wobec bezgwiezdnego nieba
+      Miłość do tego tylko co potrzeba
+      A ja nie mogłam bezczynnością żyć upojną
+      I zrobiłam to czego nie wolno
+    chords: |-
+      D G D
+      D G D
+      A e A
+      A e A
+      D G D
+      D G D
+      A e A
+      e Fis
+      e Fis
+      e Fis
+      D G D
+      G A h
+    shift: false
+  - text: |-
+      Zrobiłaś to się daje odczuć
+      Kaleczę sobie palce na kamieniach
+      A plecy jeszcze czują Archanioła miecz
+      I płaczesz idąc w dół po zboczu
+      U mojej szyi płaczesz ze zmęczenia
+      I nie masz nawet sił na starcie brudnych łez
+    chords: |-
+      c Dis
+      g c
+      B c
+      c Dis
+      g c
+      B c
+    shift: false
+  - text: |-
+      Dałam ci rozkosz
+      Dałaś ból
+      Dałam ci dumę
+      I wstyd
+      Więc powiedz, po co jeszcze każesz mi iść z sobą
+      Skoro nie cierpisz mnie i drwisz?
+    chords: |-
+      f
+      G
+      B
+      c
+      Gis B
+      Dis
+      Gis B
+      G7
+    shift: false
+  - text: |-
+      Utraciłem raj
+      Więc po bezdrożach pójdziesz, nie czekając cudu
+      Utraciłem raj
+      I będziesz walczył o każdy życia dzień
+      Utraciłem raj
+      Na próżno czekać będziesz końca swoich trudów
+      Utraciłem raj
+      Nie będziesz miał nikogo oprócz mnie
+    chords: |-
+      d A7
+      B g A7
+      d A
+      B g A7
+      d A7
+      B C A7
+      d A7
+      B C A7
+    shift: false
+  - text: |-
+      Utraciłam raj
+      Do końca nie zapomnę ci tej winy
+      Utraciłam raj
+      Będziesz cierpiała razem ze mną licząc dni
+      Utraciłam raj
+      I będę bił cię będę krzywdził bez przyczyny
+      Utraciłam raj
+      Jesteś słabością moją więc mi dodaj sił
+    chords: |-
+      d A7
+      g B A7
+      d A7
+      g B A7
+      d C
+      B g A7
+      d C
+      B g A7
+    shift: false
+  - text: |-
+      Pomóż mi przejść przez strumień
+      Rękę daj
+      Utraciliśmy
+      Utraciliśmy
+      Utraciliśmy raj
+    chords: |-
+      d g
+      A7
+      d A7
+      d A7
+      F C7 F
+    shift: false

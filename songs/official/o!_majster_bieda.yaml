@@ -1,0 +1,98 @@
+id: o!_majster_bieda
+title: Majster bieda
+hid_titles: []
+text_authors:
+  - Wojciech Bellon
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EfWw49bcGQo
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Spokojne"
+  - "#Turystyczne"
+parts:
+  - text: |-
+      Skąd przychodził, kto go znał
+      Kto mu rękę podał kiedy				
+      Nad rowem siadał, wyjmował chleb			
+      Serem przekładał i dzielił się z psem
+      Tyle wszystkiego co z sobą miał
+      	Majster Bieda
+    chords: |-
+      D G
+      D G A
+      D A
+      fis h
+      A G fis e
+      A D G fis e A D
+    shift: false
+  - text: |-
+      Czapkę z głowy ściągał gdy
+      Wiatr gałęzie chylił drzewom
+      Śmiał się do słońca i śpiewał do gwiazd
+      Drogę bez końca co przed nim szła
+      Znal jak piec palców, jak szeląg zły
+      	Majster Bieda
+    chords: |-
+      D G
+      D G A
+      D A
+      fis h
+      A G fis e
+      A D G fis e A D
+    shift: false
+  - text: |-
+      Nikt nie pytał skąd się wziął
+      Gdy do ognia się przysiadał
+      Wtulał się w krąg ciepła jak w kożuch
+      Znużony droga wędrowiec boży
+      Zasypiał długo gapiąc się w noc
+      	Majster Bieda
+    chords: |-
+      D G
+      D G A
+      D A
+      fis h
+      A G fis e
+      A D G fis e A D
+    shift: false
+  - text: |-
+      Aż nastąpił taki rok
+      Smutny rok tak widać trzeba
+      Nie przyszedł Bieda zieloną wiosną
+      Miejsce gdzie siadał zielskiem zarosło
+      I choć niejeden wytężał wzrok
+      Choć lato pustym gościńcem przeszło
+      Z rudymi liśćmi, jesieni schedą
+      Wiatrem niesiony popłynął w przeszłość
+      Wiatrem niesiony popłynął w przeszłość
+      Wiatrem niesiony popłynął w przeszłość
+      	Majster Bieda
+    chords: |-
+      D G
+      D D7 G A
+      D A
+      fis h
+      A G
+      A G
+      A G
+      A G
+      A G
+      A G
+      A D G fis e A D
+    shift: false

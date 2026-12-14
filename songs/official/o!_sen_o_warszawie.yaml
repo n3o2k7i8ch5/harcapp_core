@@ -1,0 +1,80 @@
+id: o!_sen_o_warszawie
+title: Sen o Warszawie
+hid_titles: []
+text_authors:
+  - Czesław Niemen
+composers: []
+performers:
+  - Czesław Niemen
+release_date: "1966-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ePNUSmH3dMI
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Gdybyś ujrzeć chciał nadwiślański świt
+    Już dziś wyruszaj ze mną tam
+    Zobaczysz jak, przywita pięknie nas
+    Warszawski dzień
+  chords: |-
+    G
+    a e
+    C H C G
+    C G
+  shift: true
+parts:
+  - text: |-
+      Mam tak samo jak ty
+      Miasto moje a w nim
+      Najpiękniejszy mój świat
+      Najpiękniejsze dni
+      Zostawiłem tam kolorowe sny
+    chords: |-
+      e D e D
+      e D G C
+      G C D C
+      G C D C
+      e D
+    shift: false
+  - text: |-
+      Kiedyś zatrzymam czas
+      I na skrzydłach jak ptak
+      Będę leciał co sił
+      Tam, gdzie moje sny
+      I warszawskie kolorowe dni
+    chords: |-
+      e D e D
+      e D G C
+      G C D C
+      G C D C
+      e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam tak samo jak ty
+      Miasto moje a w nim
+      Najpiękniejszy mój świat
+      Najpiękniejsze dni
+      Zostawiłem tam kolorowe sny
+    chords: |-
+      e D e D
+      e D G C
+      G C D C
+      G C D C
+      e D
+    shift: false
+  - refren: 1

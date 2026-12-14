@@ -1,0 +1,42 @@
+id: o!_sons_of_mars@farya_faraji
+title: Sons of Mars
+hid_titles: []
+text_authors:
+  - Farya Faraji
+composers:
+  - Farya Faraji
+performers:
+  - Farya Faraji
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3q9bCtSLUWI"
+add_pers:
+  - person:
+      name: Tadeusz Konstanty Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Ludowe"
+  - "#Patriotyczne"
+parts:
+  - text: |-
+      Per aspera ad astra
+      Per ardua ad astra
+      Exurge Mars, Mars Ultor
+      Roma et Imperator!
+    chords: ""
+    shift: false
+  - text: |-
+      Viribus unitis
+      Semper fidelis!
+      Sumus filii Lupae capitolinae!
+    chords: ""
+    shift: false

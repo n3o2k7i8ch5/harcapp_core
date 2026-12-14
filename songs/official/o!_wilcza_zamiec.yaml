@@ -1,0 +1,78 @@
+id: o!_wilcza_zamiec
+title: Wilcza zamieć
+hid_titles: []
+text_authors:
+  - A. Motyka
+composers:
+  - M. Przybyłowicz
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dpYXwYPj72Y
+add_pers:
+  - person:
+      name: Maria Magdalena Deskur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nenadeskur12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Z moich snów uciekasz nad ranem
+    Cierpka jak agrest, słodka jak bez
+    Chcę śnić czarne loki splątane
+    Fiołkowe oczy mokre od łez
+  chords: |-
+    d
+    B C
+    d
+    B A
+  shift: true
+parts:
+  - text: |-
+      Na szlak moich blizn poprowadź palec
+      By nasze drogi spleść gwiazdom na przekór
+      Otwórz te rany, a potem zalecz
+      Aż w zawiły losu ułożą się wzór
+    chords: |-
+      d g B C
+      d g C A
+      B g A
+      d
+    shift: false
+  - refren: 1
+  - text: |-
+      Za wilczym śladem podążę w zamieć
+      I twoje serce wytropię uparte
+      Przez gniew i smutek, stwardniałe w kamień
+      Rozpalę usta smagane wiatrem
+    chords: |-
+      d g B C
+      d g C A
+      B g A
+      d
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wiem, czy jesteś moim przeznaczeniem
+      Czy przez ślepy traf miłość nas związała
+      Kiedy wyrzekłem moje życzenie
+      Czyś mnie wbrew sobie wtedy pokochała?
+    chords: |-
+      d g B C
+      d g C A
+      B g A
+      d
+    shift: false
+  - refren: 1

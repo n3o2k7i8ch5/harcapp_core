@@ -1,0 +1,79 @@
+id: o!_dla_mamy
+title: Dla mamy
+hid_titles: []
+text_authors:
+  - Kortez
+composers: []
+performers:
+  - Kortez
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DevJ_DlYHOE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dam Ci za to polne kwiaty
+    Wyślę list, wezmę na spacer
+    Sam dla Ciebie prezent zrobię
+    Do snu bajkę Ci opowiem
+  chords: |-
+    a F
+    G C
+    a F
+    G C
+  shift: true
+parts:
+  - text: |-
+      Potłukę się, pogubię gdzieś
+      Okłamię Cię, powstrzymasz gniew
+      Zapragnę gwiazd, Ty wszystko dasz
+      A ja wezmę wszystko
+      Przetańczę noc, uwierzę w coś
+      Dosięgnę dna, obiegnę świat
+      Popełnię błąd, wykrzyczę złość
+      Bo Ty stoisz za mną
+    chords: |-
+      a
+      F
+      G
+      C
+      a
+      F
+      G
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Postawię się, osiągnę cel
+      Poczuję wstyd, i będę zły
+      Podniosę głos, zbuduję dom
+      A Ty będziesz dumna
+      Nie boję się, wiem czego chcę
+      I będę szedł, przed siebie szedł
+      Obejrzę się, poszukam Cię
+      I już nie odnajdę
+    chords: |-
+      a
+      F
+      G
+      C
+      a
+      F
+      G
+      C
+    shift: false
+  - refren: 1

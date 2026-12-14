@@ -1,0 +1,97 @@
+id: o!_poziomki@agata_budzynska
+title: Poziomki
+hid_titles: []
+text_authors:
+  - Agata Budzyńska
+composers:
+  - Agata Budzyńska
+performers:
+  - Agata Budzyńska
+  - Milano
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "17gI9c4J5Rc"
+add_pers:
+  - person:
+      name: Zofia Molecka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mzofia13@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Ludowe"
+  - "#Spokojne"
+refren:
+  text: |-
+    Lalalalalaj lalalalalalalalalalalalaj
+    Lalalalalaj lalalalalalala lalalalalaj
+    Lalalala lalalalalaj
+  chords: |-
+    A cis
+    A h
+    A
+  shift: true
+parts:
+  - text: |-
+      Po tamtej stronie lasu, gdzie kwitną poziomki
+      Mała Wiola tańczy na mojej dłoni
+      Zielona Agnieszka świat maluje na zielono
+    chords: |-
+      A
+      fis
+      E A
+    shift: false
+  - text: |-
+      Jabłkowy poeta gubi swe wiersze
+      A wiatr listonosz nieproszony
+      Roznosi je ludziom zamiast złych nowin
+    chords: |-
+      A
+      fis
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Po tamtej stronie lasu gdzie świat się kończy
+      Chcę abyś wiedział jest miejsce dla ciebie
+      Na twoja przyjaźń czeka też moja przyjaźń
+    chords: |-
+      A
+      fis
+      E A
+    shift: false
+  - text: |-
+      Biała kwitnąca pokorna poziomka
+      Pisze właśnie list do ciebie
+      Przyjedź możemy razem śpiewać
+    chords: |-
+      A
+      fis
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Błękitna jak obłok niezapominajka
+      Będzie zawsze o tobie pamiętać
+      I pozwoli ci odejść kiedy tylko zechcesz
+    chords: |-
+      A
+      fis
+      E A
+    shift: false
+  - text: |-
+      Po tamtej stronie lasu jest miejsce dla Ciebie
+      I wierz mi będzie cierpliwie czekać
+      Kwitnąca, mała poziomka
+    chords: |-
+      A
+      fis
+      E A
+    shift: false
+  - refren: 1

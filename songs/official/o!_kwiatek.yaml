@@ -1,0 +1,113 @@
+id: o!_kwiatek
+title: Kwiatek
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pZi8DZdVGbQ
+add_pers: []
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Nic po tobie, nic po wierszach
+    W smogu zapach twój utonie
+    Już pustynia coraz szersza
+    Już romantyczności koniec
+  chords: |-
+    D A e
+    D A e
+    D A e
+    D A e
+  shift: true
+parts:
+  - text: |-
+      Jesteś kwiatku pewny siebie
+      Wyrosłeś o kwiatku, luby
+      Lecz wszystkiego jeszcze nie wiesz
+      Bliskie są dni twojej zguby
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam gdzie rosłeś w tej Dąbrowie
+      Tam pobiegnie nowa trasa
+      Postarają się panowie
+      Aby był porządek w lasach
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      W grunt się weżrą buldożery
+      To co trzeba drwale wytną
+      Będę z tobą kwiatku szczery
+      Jak tu na betonie kwitnąć?
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      W gęstej i smolistej ropie
+      Giną nasze piękne ptaki
+      Z kominów sypie się popiół
+      Już się nie czerwienią maki
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Pszczoła złota też umiera
+      Więcej miodu już nie zbierze
+      A w zatrutej atmosferze
+      Umiera zatrute zwierzę
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Rybka swoją srebrną łuskę
+      Sennie obraca ku słońcu
+      I płynie z cichnącym pluskiem
+      Wszystko ma się ku końcu
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej harcerzu podnieś głowę
+      Obroń przyrodę swą matkę
+      Rozbij beton, zasiej trawę
+      Rozwiej dymy ponad kwiatkiem
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - refren: 1

@@ -1,0 +1,78 @@
+id: o!_dmuchawce_latawce_wiatr
+title: Dmuchawce, latawce, wiatr
+hid_titles: []
+text_authors:
+  - Marek Dutkiewicz
+composers: []
+performers:
+  - Urszula Kasprzak, Ewa Farna
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KoILNyPLFnM
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Nad nami dmuchawce, latawce, wiatr
+    Daleko z betonu świat
+    Jak porażeni
+    Bosko zmęczeni
+
+    Posłuchaj
+    Muzyka na smykach gra
+    Do Ciebie po niebie szłam
+    Tobą oddycham
+    Płonę i znikam
+
+    Chodź ze mną
+  chords: |-
+    G e G
+    G e G
+    a e C
+    a e D
+
+    G e G
+    G e G
+    a e C
+    a e D
+  shift: true
+parts:
+  - text: |-
+      Obudzimy się wtuleni
+      W południe lata
+      Na końcu świata
+      Na wielkiej łące
+      Ciepłej i drżącej
+    chords: |-
+      C
+      g B d
+      g B d
+      a e C
+      a e D
+    shift: false
+  - text: |-
+      Wszystko będzie takie nowe
+      I takie pierwsze
+      Krew taka gęsta
+      Tobie tak wdzięczna
+      Z tobą bezpieczna
+    chords: |-
+      C
+      g B d
+      g B d
+      a e C
+      a e D
+    shift: false
+  - refren: 2

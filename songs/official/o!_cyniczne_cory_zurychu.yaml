@@ -1,0 +1,143 @@
+id: o!_cyniczne_cory_zurychu
+title: Cyniczne córy Zurychu
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers:
+  - Artur Andrus
+performers:
+  - Artur Andrus
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Cyniczne córy Zurychu
+    Potępiam was wszystkie w czambuł
+    Cyniczne córy Zurychu
+    Płacze za wami Stambuł
+    A a a a a a a a
+  chords: |-
+    g
+    F
+    Dis
+    D
+    G
+  shift: true
+parts:
+  - text: |-
+      Ma stary tata Turek
+      Sześć zaradnych córek
+      Ajsze, Baszak, Fatma, Dżanan, Burczu i Raszida
+
+      Gdy się na córki złości
+      To w tej kolejności
+      Ajsze, Baszak, Fatma, Dżanan, Burczu i Raszida
+
+      Którejś nocy wyszły z domu
+      I uciekły po kryjomu
+      Ajsze, Baszak, Fatma, Dżanan, Burczu i Raszida
+
+      Dostał tata wieści, z których
+      Wyszło, że są w mieście Zurych
+      Tatę trafił szlag
+      I zakrzyknął tak
+    chords: |-
+      G
+      G
+      G
+
+      G
+      G
+      G
+
+      G
+      G
+      G
+
+      G
+      G
+      f G
+      f G
+    shift: false
+  - refren: 1
+  - text: |-
+      A już po latach paru
+      Wyszły za Szwajcarów
+      Ajsze, Baszak, Fatma, Dżanan, Burczu i Raszida
+
+      I stało im się bliskie
+      Jezioro Zuryskie
+      Ajsze, Baszak, Fatmie, Dżanan, Burczu i Raszidzie
+
+      Ich mężowie, śliczni chłopcy
+      Pięciu braci, jeden obcy
+      Simon, Lukas, Christian, Tobias, Jonas i Andreas
+
+      Dostał tata Turek zdjęcia
+      Każde z podobizną zięcia
+      Tatę porwał szał
+      Włosy z głowy rwał
+    chords: |-
+      G
+      G
+      G
+
+      G
+      G
+      G
+
+      G
+      G
+      G
+
+      G
+      G
+      f G
+      f G
+    shift: false
+  - refren: 1
+  - text: |-
+      Pracują wszystkie razem
+      Z Rosją handlują gazem
+      Ajsze, Baszak, Fatma, Dżanan, Burczu i Raszida
+
+      Statkami ślą przez Bosfor
+      Uran, miedź i fosfor
+      Ajsze, Baszak, Fatma, Dżanan, Burczu i Raszida
+
+      W tajemnicy przed mężami
+      Handlują też wyrzutniami
+      Ajsze, Baszak, Fatma, Dżanan, Burczu i Raszida
+
+      Tata zaś u życia kresu
+      Został gwiazdą show bussinesu
+      Radio Stambuł 2
+      Na okrągło gra
+    chords: |-
+      G
+      G
+      G
+
+      G
+      G
+      G
+
+      G
+      G
+      G
+
+      G
+      G
+      f G
+      f G
+    shift: false
+  - refren: 1

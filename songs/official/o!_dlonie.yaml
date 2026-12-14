@@ -1,0 +1,102 @@
+id: o!_dlonie
+title: Dłonie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Krzysztof Lubas HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.lubas@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Mamy jeszcze dłonie, mamy jeszcze wiarę
+    I tych kilka drobnych groszy na ofiarę
+    Mamy jeszcze wrogów, mamy krzywd rachunki
+    Trąby i fanfary, żołnierskie rynsztunki
+    Mamy jeszcze w dłoniach dębową gałązkę
+    Mamy jeszcze mądrość, mamy jeszcze Polskę
+  chords: |-
+
+    G e a D
+    G e a D
+    G e a D
+    G e a D
+    G e a D
+    G e a D G
+  shift: true
+parts:
+  - text: |-
+      Trzeba nam jeszcze ofiary
+      Na krzyżu wiszącej świtem
+      Jednolitej pragnieniami
+      I myślami jednolitej
+      Trzeba nam jeszcze wyrzeczeń
+      Żeby zaistnieć prawdziwie
+      By Polska Polskę znaczyła -
+      Trzeba nam padać w podziwie
+    chords: |-
+      e A7
+      e A7
+      e A7
+      a D
+      G e
+      a D
+      G e
+      a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Trzeba pozwolić nam krzyczeć
+      Bo tylko nasza myśl szczera
+      Polskę odnajdziemy na ziemi
+      A nie w żółknących papierach
+      Trzeba nam Polskę upolszczyć
+      Wskrzesić w ustach krzyk niemy
+      Słowo do słowa przycisnąć
+      Trzeba póki my żyjemy
+    chords: |-
+      e A7
+      e A7
+      e A7
+      a D
+      G e
+      a D
+      G e
+      a D
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy przyjdą bić i palić
+      Trzeba nam będzie mieć wiarę
+      I po kościuszkowsku stanąć
+      Pod biało-czerwonym sztandarem
+      Trzeba nam będzie pościnać
+      Wiszące sznury nad nami
+      Trzeba nam rzucić wyzwanie
+      Trzeba nam być Polakami
+    chords: |-
+      e A7
+      e A7
+      e A7
+      a D
+      G e
+      a D
+      G e
+      a D
+    shift: false
+  - refren: 1

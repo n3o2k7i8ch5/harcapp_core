@@ -1,0 +1,82 @@
+id: o!_osada
+title: Osada
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr Turowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.turowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Nie zapomnisz nigdy już
+    Tych lasów zielonych
+    Tej osady pośród wzgórz
+    Co tętni tak jak krew
+    Niech poniesie gromki śpiew
+    Nasz hymn ocalony
+    W tej osadzie pośród wzgórz
+    Gdzie czas nie liczy się już
+  chords: |-
+    C G
+    F C
+    C G
+    F C
+    C G
+    F C
+    C G
+    F C
+  shift: true
+parts:
+  - text: |-
+      Nad jeziorem las otwiera wrota swe
+      Więc rozbij namiot i nie przejmuj się
+      Wokół Ciebie bratnie serca są
+      One pomogą zabić w tobie zło
+    chords: |-
+      d G C a
+      d G C
+      d G C a
+      d G E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wciąż na nowo swój odkrywasz świat
+      Las dla ciebie zawsze jest jak brat
+      A więc przystań i zastanów się
+      Co nowego niesie nowy dzień
+    chords: |-
+      d G C a
+      d G C
+      d G C a
+      d G E
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy wyjechać masz już stąd to nie smuć się
+      Bo na pewno znów spotkamy się
+      I znów życie dobrą lekcję da
+      I znów zabrzmi piosenka ta
+    chords: |-
+      d G C a
+      d G C
+      d G C a
+      d G E
+    shift: false
+  - refren: 1

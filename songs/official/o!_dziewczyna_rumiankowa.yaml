@@ -1,0 +1,88 @@
+id: o!_dziewczyna_rumiankowa
+title: Dziewczyna Rumiankowa
+hid_titles: []
+text_authors:
+  - Leszek Kopeć
+composers:
+  - Leszek Kopeć
+performers:
+  - Leszek Kopeć
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1VQzb5izwwI"
+add_pers:
+  - person:
+      name: Krzysztof Kaniewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.kaniewski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+refren:
+  text: |-
+    Ile jabłek na jabłoni
+    Tyle lat Cię będę gonił
+    W mysiej dziurze czy na chmurze
+    Nie ukryjesz się na dłużej
+    Ile jabłek na jabłoni
+    Tyle lat Cię będę gonił
+    W mysiej dziurze czy na chmurze
+    Wszędzie znajdę cię
+  chords: |-
+    C G
+    a e
+    F C
+    d G
+    C G
+    a e
+    F C
+    d G
+  shift: true
+parts:
+  - text: |-
+      Przez okno wbiegłaś tu
+      Prosto do mojego snu
+      Gdzie rośnie tyle traw
+      Żeby mogły ukryć nas
+      Dziewczyna rumiankowa
+      Wsród białych kwiatów tańczy
+      O mnie mało sobie dba
+      Nie wie jeszcze, że to ja
+    chords: |-
+      a G
+      E7 a
+      C G
+      E7 a
+      a G
+      E a
+      F G E
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Z łąk jasnych zbiegłaś tu
+      Gdzie sosnowy szumi bór
+      Gdzie rośnie taki las
+      W którym nikt nie znajdzie nas
+      Herbaty zaparzone
+      Nad kubkiem twoje oczy
+      Co nie widzą jeszcze mnie
+      I nie wiedzą, że to my
+    chords: |-
+      a G
+      E7 a
+      C G
+      E7 a
+      a G
+      E a
+      F G E
+      G C
+    shift: false

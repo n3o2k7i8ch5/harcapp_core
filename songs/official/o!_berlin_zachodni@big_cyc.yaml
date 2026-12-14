@@ -1,0 +1,108 @@
+id: o!_berlin_zachodni@big_cyc
+title: Berlin Zachodni
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Big Cyc
+release_date: "1990-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: O497kcNfRP8
+add_pers:
+  - person:
+      name: Michał Przewoźnik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aksolot336@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: aksolot336@gmail.com
+  contribution_date: "2026-03-10T00:15:23.981"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Historyczne"
+  - "#Humorystyczne"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Berlin Zachodni, Berlin Zachodni
+    Tu stoi Polak co drugi chodnik
+    Za każdym rogiem czai się Turek
+    Sprzedasz mu wszystko tylko nie skórę
+  chords: |-
+    A D G Dadd11 e7
+    A D G Dadd11 e7
+    e7 A b
+    G D
+  shift: true
+parts:
+  - text: |-
+      (Achtung, Achtung!
+      Meine Damen und meine Herren
+      Herzlich willkommen
+      Und nicht verstehen)
+    chords: ""
+    shift: false
+  - text: |-
+      Jakaś karafka, stary zegarek
+      Trzeba zarobić te parę marek
+      Renta, stypendium, wyżyć się nie da
+      Tu kupisz, tam sprzedasz, nie weźmie Cię bieda
+    chords: |-
+      G D G
+      G D G
+      G D G
+      G D G A
+    shift: false
+  - refren: 2
+  - text: |-
+      Pilsnera wypić trzema łykami
+      Opylić fajki, kupić salami
+      Gdy Polizei to dawać chodu
+      Wrócisz do kraju, będziesz do przodu
+    chords: |-
+      G D G
+      G D G
+      G D G
+      G D G
+    shift: false
+  - text: |-
+      A w jeden dzień zarobisz tyle
+      Co górnik w miesiąc w brudzie i w pyle
+      A w jeden dzień zarobisz tyle
+      Co górnik w miesiąc w brudzie i w pylei
+    chords: |-
+      G D G
+      G D G
+      G D G
+      G D G A
+    shift: false
+  - refren: 2
+  - text: |-
+      Nasza bieda nas rozgrzesza
+      Polski handel, Trzecia Rzesza
+      Jedzie pociąg, koła stukocą
+      Parowóz gwiżdże, baby się pocą
+    chords: |-
+      G D G
+      G D G
+      G D G
+      G D G
+    shift: false
+  - text: |-
+      Przemytnicy i celnicy
+      Czyli orgazm na granicy
+      Przemytnicy i celnicy
+      Czyli orgazm na granicy
+    chords: |-
+      G D G
+      G D G
+      G D G
+      G D G A
+    shift: false
+  - refren: 4

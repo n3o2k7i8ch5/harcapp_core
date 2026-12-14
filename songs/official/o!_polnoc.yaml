@@ -1,0 +1,76 @@
+id: o!_polnoc
+title: Północ
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0_Ckmuml7pI"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Laj la laj la laj la laj
+    Laj la laj la laj la laj
+    Laj laj la laj laj la laj
+    Laj laj laj
+  chords: |-
+    C e
+    C e
+    F G a
+    a G
+  shift: true
+parts:
+  - text: |-
+      Północ jest cicha, ona pozwala
+      Z lekką pościelą w świat się oddalać
+      Jestem zbyt nisko, by spadać
+    chords: |-
+      C e
+      F G a
+      a G
+    shift: false
+  - text: |-
+      Do czasu kiedy, przy wielkim stole
+      Powiesz mój Panie, że na mnie kolej
+      Ja, jestem zbyt nisko, by spadać
+    chords: |-
+      C e
+      F G a
+      a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Północ jest cicha, ona pozwala
+      Z lekką pościelą w świat się oddalać
+      Jestem zbyt nisko, by spadać
+    chords: |-
+      C e
+      F G a
+      a G
+    shift: false
+  - text: |-
+      Do czasu kiedy, przy wielkim stole
+      Powiesz mój Panie, że na mnie kolej
+      Ja, byłam tak blisko i spadam
+    chords: |-
+      C e
+      F G a
+      a G
+    shift: false
+  - refren: 1

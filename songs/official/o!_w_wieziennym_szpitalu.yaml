@@ -1,0 +1,82 @@
+id: o!_w_wieziennym_szpitalu
+title: W więziennym szpitalu
+hid_titles: []
+text_authors:
+  - Aleksander Studniarski
+composers:
+  - The Animals
+performers:
+  - Imperium
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: AmTDXpH-Xcs
+add_pers:
+  - person:
+      name: Franek Żegliński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.zeglinski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+parts:
+  - text: |-
+      W więziennym szpitalu na zgniłym posłaniu
+      Nieznany młodzieniec umiera
+      Pierś mu się porusza przy wolnym konaniu
+      O matko ja syn twój umieram
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a E
+    shift: false
+  - text: |-
+      Przy jego posłaniu siostrzyczka więzienna
+      Młodemu więźniowi tłumaczy
+      Ty wrócisz do ojca ty wrócisz do matki
+      Nim róże zakwitną i bratki
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a E
+    shift: false
+  - text: |-
+      Gorączka się wzmaga to znowu opada
+      Wtem klawisz drzwi celi otwiera
+      Chce powstać nie może, łzy z oczu się leją
+      Ach matko ja syn twój umieram
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a E
+    shift: false
+  - text: |-
+      O szóstej nad ranem wynieśli go z celi
+      I skuli go w ciemnej mogile
+      Więźniowie jak stali, tak wszyscy płakali
+      Ich młodszy kolega nie żyje
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a E
+    shift: false
+  - text: |-
+      W więziennej kaplicy dwie świece się palą
+      A przy nich niewiasta wyblakła
+      Och boże jedyny to syn mój jedyny
+      Umiera zakuty w kajdany
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a
+    shift: false

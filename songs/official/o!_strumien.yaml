@@ -1,0 +1,93 @@
+id: o!_strumien
+title: Strumień
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gzTRPYmJ8k4
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+  - person:
+      name: Jakub Jonas
+      rankHarc: null
+      rankInstr: null
+      druzyna: "96. Drużyna Harcerska \"Antillia\""
+      srodowisko: null
+      comment: null
+    email_ref: kubajonas06@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kubajonas06@gmail.com
+  contribution_date: "2026-09-20T19:49:06.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Strumień cicho szumi w dole
+    I z drzewami gada
+    Żeby czar tych dni powrócił
+    Czy jest na to rada
+    Twarze już się rozpływają
+    Jak na deszczu szyby
+    Zima ziemią zawładnęła
+    Zakuła ją w dyby (dyby, dyby, dyby, dyby)
+  chords: |-
+    G A
+    D h
+    G A
+    h
+    G A
+    D h
+    G A
+    h
+  shift: true
+parts:
+  - text: |-
+      Idę w górę w marzeniach, dalej i dalej
+      Znajdę to co mi dane jeszcze odnaleźć
+      Widzę ślady ogniska, drewno szałasu
+      Zapach zupy - śmietnika z resztek zapasów
+    chords: |-
+      D h G A
+      D h G A
+      D h G A
+      D h G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Dobrze, dobrze się stało, że zima biała
+      Wspomnień nie zamroziła, bo nie umiała
+      Bo gdy, w życiu mym ciężkie chwile nastaną
+      Wszystko diabli gdzieś wezmą - one zostaną
+    chords: |-
+      D h G A
+      D h G A
+      D h G A
+      D h G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy ty pamiętasz jeszcze ogniska płomień
+      Czy wraca w twojej pamięci dotyk mych dłoni
+      Gdy wiatr gitary struny trąci leciutko
+      Wraca wspomnienie lata, ale na krótko
+    chords: |-
+      D h G A
+      D h G A
+      D h G A
+      D h G A
+    shift: false
+  - refren: 1

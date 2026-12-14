@@ -1,0 +1,115 @@
+id: o!_chcialbym@jan_kucza
+title: Chciałbym
+hid_titles: []
+text_authors:
+  - Jan Kucza
+composers:
+  - Jan Kucza
+performers:
+  - Jan Kucza
+release_date: "2024-07-20T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Chciałbym mieszkać w górach
+      Chciałbym mieszkać w lesie
+      Chciałbym nad jeziorem
+      I chciałbym na drzewie
+      Chciałbym mieszkać w spokoju
+      Chciałbym mieszkać sam z sobą
+      Chciałbym mieszkać w miłości
+      Chciałbym mieszkać z Tobą
+    chords: |-
+      C F
+      a G
+      C F
+      a G
+      C F
+      a G
+      C F
+      a G
+    shift: false
+  - text: |-
+      Chciałbym móc wędrować
+      Chciałbym móc odkrywać
+      Chciałbym móc poznawać
+      Chciałbym móc przeżywać
+      Chciałbym móc pomagać
+      Chciałbym móc być szczodrym
+      Chciałbym móc pocieszać
+      Chciałbym móc być dobrym
+    chords: |-
+      C F
+      a G
+      C F
+      a G
+      C F
+      a G
+      C F
+      a G
+    shift: false
+  - text: |-
+      Chciałbym mieć kolegów
+      Chciałbym mieć rodzinę
+      Chciałbym mieć przyjaciół
+      Chciałbym mieć dziewczynę
+      Chciałbym mieć z kim rozmawiać
+      Chciałbym być oddany
+      Chciałbym mieć kogo kochać
+      Chciałbym sam być kochanym
+    chords: |-
+      C F
+      a G
+      C F
+      a G
+      C F
+      a G
+      C F
+      a G
+    shift: false
+  - text: |-
+      Chciałbym być samotnikiem
+      Chciałbym być romantykiem
+      Chciałbym być podróżnikiem
+      Chciałbym być snusmumrikiem
+      Chciałbym być zgodny z sobą
+      Chciałbym być prawdziwy
+      Chciałbym być radosny
+      Chciałbym być szczęśliwy
+    chords: |-
+      C F
+      a G
+      C F
+      a G
+      C F
+      a G
+      C F
+      a G
+    shift: false
+  - text: |-
+      Chciałbym ufać i wierzyć
+      Chciałbym wielbić i kochać
+      Chciałbym wiedzieć i pragnąć
+      Chciałbym zobaczyć Boga
+    chords: |-
+      C F
+      a G
+      C F
+      a G
+    shift: false

@@ -1,0 +1,135 @@
+id: o!_nad_rzekami_babilonu@2tm23
+title: Nad rzekami Babilonu
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - "2Tm2,3"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kNs4Xkt7OHY
+add_pers:
+  - person:
+      name: Szymon Barczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szbarsz5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Religijne"
+parts:
+  - text: |-
+      Nad rzekami Babilonu
+      Usiedliśmy aby płakać
+      Wspominając zawsze Ciebie
+      Jeruzalem Jeruzalem aj
+    chords: |-
+      e G a
+      e G a
+      e G a
+      e G a
+    shift: false
+  - text: ""
+    chords: |-
+      e G a
+      e G a
+      e G a
+      e G a
+    shift: false
+  - text: |-
+      Śpiewajcie mówili wrogowie
+      Śpiewajcie mówili zbrodniarze
+      Chcieli od nas pieśni radości
+      Chcieli od nas pieśni Syjonu
+    chords: |-
+      e G a
+      e G a
+      e G a
+      e G a
+    shift: false
+  - text: |-
+      Jak miałbym śpiewać
+      Pieśń Pana w obcej ziemi
+      Jeśli bym o Tobie zapomniał
+      Moje miasto Jeruzalem
+    chords: |-
+      C e
+      a h
+      C e
+      a D
+    shift: false
+  - text: |-
+      Nad rzekami Babilonu
+      Usiedliśmy aby płakać
+      Wspominając zawsze Ciebie
+      Jeruzalem Jeruzalem aj
+    chords: |-
+      e G a
+      e G a
+      e G a
+      e G a
+    shift: false
+  - text: |-
+      Jak miałbym śpiewać
+      Pieśń Pana w obcej ziemi
+      Jeśli bym o Tobie zapomniał
+      Niech uschnie moja ręka
+
+      Jak miałbym śpiewać
+      Pieśń Pana w obcej ziemi
+      Jeśli bym o Tobie zapomniał
+      Niech mój język przyschnie do gardła
+    chords: |-
+      C e
+      a h
+      C e
+      a h
+
+      C e
+      a h
+      C e
+      a D
+    shift: false
+  - text: ""
+    chords: |-
+      e G a
+      e G a
+      e G a
+      e G a
+    shift: false
+  - text: |-
+      Nad rzekami Babilonu
+      Usiedliśmy aby płakać
+      Wspominając zawsze Ciebie
+      Jeruzalem Jeruzalem
+    chords: |-
+      e G a
+      e G a
+      e G a
+      e G a
+    shift: false
+  - text: |-
+      Jak miałbym śpiewać
+      Pieśń Pana w obcej ziemi
+      Jeśli bym o Tobie zapomniał
+      Moje miasto Jeruzalem
+      To o Panie ukarzesz
+      Zbrodniarzy na tronach
+      Tych którzy codziennie
+      Mordują Twoje dzieci
+    chords: |-
+      C e
+      a h
+      C e
+      a h
+      C e
+      a h
+      C e
+      a D
+    shift: false

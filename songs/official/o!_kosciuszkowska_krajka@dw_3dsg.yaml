@@ -1,0 +1,78 @@
+id: o!_kosciuszkowska_krajka@dw_3dsg
+title: Kościuszkowska krajka
+hid_titles: []
+text_authors:
+  - DW 3DSH
+composers: []
+performers:
+  - DW 3DSG
+release_date: "2023-08-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Agnieszka Piekarska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: agapiekarskaa@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Wiatr przynosi pieśń, harcerską melodię
+    O marzeniach i radości
+    Miechów na obozie, z nimi dziki w lesie
+    Leci opad z drzew (nie wiadomo gdzie)
+  chords: |-
+    d G C a
+    d E E7
+    d G C a
+    d E7 a E7
+  shift: true
+parts:
+  - text: |-
+      W lesie szumią drzewa, harcerze wędrują
+      Melodią kometa, serce im porusza
+      Na łące ognisko, płomień ciepło daje
+      Moralność i przyjaźń w nas wszystkich zostaje
+
+      Nasz komendant czuwa, harcerzy prowadzi
+      Kołysze ich Kania, po szerokiej plaży
+      Szyszki wciąż zjadają, cały dzień wędrują
+      Kościuszkowcy ducha w sercach zawsze mają
+    chords: |-
+      a E7
+      a F G
+      C d
+      E E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      W nocy pod gwiazdami, obóz pełen ciszy
+      A warta z daleka obserwuję drogę
+      Snujemy marzenia, nasze tajemnice
+      Przyjaźń i braterstwa każda dusza piła
+
+      Dziś harcerska droga, ku nowym przygodom
+      Za nami zostaną ślady pełne pasji
+      W lesie odkrywamy mistyczą naturę
+      I w sercach rozkwita miłość do przyrody
+    chords: |-
+      a E7
+      a F G
+      C d
+      E E7 a
+    shift: false

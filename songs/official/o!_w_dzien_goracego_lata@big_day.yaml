@@ -1,0 +1,138 @@
+id: o!_w_dzien_goracego_lata@big_day
+title: W dzień gorącego lata
+hid_titles: []
+text_authors:
+  - Marcin Ciurapiński
+composers:
+  - Marcin Ciurapiński
+performers:
+  - Big Day
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sdytkFL9b4o
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    A, a, a, w dzień gorącego lata
+    A, a, a, w dzień gorącego lata
+  chords: |-
+    D G
+    D G
+  shift: true
+parts:
+  - text: |-
+      Powietrze lekko drgało tak
+      W dzień gorącego lata
+      Nie wiem jak wpadłem na Twój ślad
+      W dzień gorącego lata
+      I wtedy to poznałem cię
+      W dzień gorącego lata
+      Wiedziałem, że przygarniesz mnie
+      W dzień gorącego lata
+    chords: |-
+      D G
+
+      D G
+
+      D G
+
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Był festyn spadających gwiazd
+      W dzień gorącego lata
+      Był zatrzymany dziwnie czas
+      W dzień gorącego lata
+      I ogień był i pierwsze łzy
+      W dzień gorącego lata
+      Istniałaś dla mnie tylko Ty
+      W dzień gorącego lata
+    chords: |-
+      D G
+
+      D G
+
+      D G
+
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Powietrze pachnie takim samym
+      Nonsensem
+      Jak wtedy kiedy poznałem Ciebie
+    chords: |-
+      H e H
+      e
+      H E A
+    shift: true
+  - text: |-
+      Znalazłem płomień wokół nas
+      W dzień gorącego lata
+      Znalazłem nas na szlaku gwiazd
+      W dzień gorącego lata
+      Może to Ty mi dałaś znak
+      W dzień gorącego lata
+      A może dałem Ci go ja
+      W dzień gorącego lata
+    chords: |-
+      D G
+
+      D G
+
+      D G
+
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Powietrze pachnie takim samym
+      Nonsensem
+      Jak wtedy kiedy poznałem Ciebie
+    chords: |-
+      H e H
+      e
+      H E A
+    shift: true
+  - text: |-
+      Powietrze lekko drgało tak
+      W dzień gorącego lata
+      Nie wiem jak wpadłem na Twój ślad
+      W dzień gorącego lata
+      I wtedy to poznałem cię
+      W dzień gorącego lata
+      Wiedziałem, że przygarniesz mnie
+      W dzień gorącego lata
+    chords: |-
+      D G
+
+      D G
+
+      D G
+
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Powietrze pachnie takim samym
+      Nonsensem
+      Jak wtedy kiedy poznałem Ciebie
+    chords: |-
+      H e H
+      e
+      H E A
+    shift: true
+  - refren: 2

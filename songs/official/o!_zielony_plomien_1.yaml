@@ -1,0 +1,118 @@
+id: o!_zielony_plomien_1
+title: Zielony Płomień (Czy pamiętasz)
+hid_titles: []
+text_authors:
+  - Cezary Guga
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6v9BzVi2ACo"
+add_pers:
+  - person:
+      name: XV ŁDH "Zielony Płomień"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+refren:
+  text: |-
+    Zielony Płomień, zielony mundur
+    Zielona chusta i czapka
+    Szara spódnica, szary mundur
+    Szara furażka
+  chords: |-
+    a d
+    G C
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Skoczyłeś przez ogień, zgasiłeś świeczkę
+      Swymi drżącymi palcami
+      Aby pokazać jaki jesteś odważny
+      Że już skończyłeś z beksami
+      Stanąłeś dumnie, wypiąłeś pierś
+      I głośno wyrzekłeś słowa
+      Zuch kocha Polskę! - pamiętasz to?
+      To obietnica zuchowa
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Aż okres próby przyszedł na ciebie
+      To już nie tylko zabawy
+      Teraz północy szukasz na niebie
+      W dzień zakasujesz rękawy
+      I ciągle czekasz, ciągle z nadzieją
+      Tej nocy, czy tego świtu
+      Kiedy Ci twoje życie odmienią
+      Otworzą drogę do szczytu
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Aż w końcu zbudzili, powiedli w las
+      Do światła małego ogniska
+      Powagi krąg otoczył nas
+      A ziemia stała się bliska
+      I szystkie słowa chwytała noc
+      Zostały tylko te męskie
+      Na słowie harcerza - pamiętasz to?
+      To przyrzeczenie harcerskie
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+      a d
+      G C
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Po wielu latach cóż mogę żec
+      Przysięgi strzec już nie muszę
+      Bo choćbym chciał na przełaj biec
+      To ona strzeże mą duszę
+      I wspomnień mam na lat chyba sto
+      Zebrane i w dzień i w nocy
+      Żar ostatniego ogniska to
+      I słowa bratniej pomocy
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+      a d
+      G C
+      a d
+      E a
+    shift: false

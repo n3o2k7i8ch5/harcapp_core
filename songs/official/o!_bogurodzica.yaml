@@ -1,0 +1,44 @@
+id: o!_bogurodzica
+title: Bogurodzica
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8m8xNz0Ihyk"
+add_pers:
+  - person:
+      name: Szymon Padok
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: abeber444@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Religijne"
+parts:
+  - text: |-
+      Bogurodzica dziewica
+      Bogiem sławiena Maryja
+      U twego syna, Gospodzina
+      Matko zwolena, Maryja!
+      Zyszczy nam, spuści nam
+      Kyrie eleison
+    chords: ""
+    shift: false
+  - text: |-
+      Twego dziela Krzciciela, Bożycze
+      Usłysz głosy, napełń myśli człowiecze
+      Słysz modlitwę, jąż nosimy
+      A dać raczy, jenoż prosimy
+      A na świecie zbożny pobyt
+      Po żywocie rajski przebyt
+      Kyrie eleison
+    chords: ""
+    shift: false

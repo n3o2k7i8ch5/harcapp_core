@@ -1,0 +1,96 @@
+id: o!_zmiana_wiatru@kapela_ogorki
+title: Zmiana Wiatru
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kapela Ogórki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YCxPRMUvGqQ
+add_pers:
+  - person:
+      name: Stefa Reczek
+      rankHarc: ZhpHOd
+      rankInstr: null
+      druzyna: "413 WDW Legion XII Fulminata"
+      srodowisko: null
+      comment: null
+    email_ref: stefania.reczek@zhp.net.pl
+    user_key_ref: null
+  - person:
+      name: Stefa Reczek
+      rankHarc: ZhpHOd
+      rankInstr: null
+      druzyna: "413 WDW Legion XII Fulminata"
+      srodowisko: null
+      comment: null
+    email_ref: stefrecz@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: stefrecz@gmail.com
+  contribution_date: "2026-07-29T14:49:34.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Zabierz mnie do magicznych chwil
+    I boskich nocy
+    Zobacz jak dzieci jutra nabierają mocy
+    I zmieniają świat
+  chords: |-
+    C d G d
+    C G
+    d G a
+    F G
+  shift: true
+parts:
+  - text: |-
+      Śladem za tym czymś rozumiejąc sny
+      Co nie mieszczą się w marzeniach
+      Spokój w domu mym wojsko jeszcze śpi
+      Słucha kiedy wiatr się zmienia
+      Dotknąć chcę tych chwil płynąć wiele mil
+      By oddzielić blask od cieni
+      Palić światło dnia poczuć wszędzie tam
+      Siłę wiatru co się zmieni
+    chords: |-
+      C d C
+      d a G
+      C d C
+      d a G
+      C d C
+      d a G
+      C d C
+      d a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Pamięć sięga tam w myśli które znam
+      W niekończące się pragnienia
+      By się spełnił czas i runęły w nas
+      Wszystkie mury i cierpienia
+    chords: |-
+      C d C
+      d a G
+      C d C
+      d a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zespolę nagle myśli swe
+      Kamienna droga kończy się
+      Wolności dzwony niosą mnie
+      Do twarzy czasu która młodsza jest
+      Mą duszę lekko niesie wiatr
+      Ma gitara śpiewać chce
+    chords: |-
+      a
+      G
+      a
+      G
+      C
+      d E
+    shift: false
+  - refren: 1

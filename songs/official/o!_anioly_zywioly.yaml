@@ -1,0 +1,78 @@
+id: o!_anioly_zywioly
+title: Anioły, żywioły
+hid_titles: []
+text_authors:
+  - Zejman & Garkumpel
+composers: []
+performers:
+  - Zejman & Garkumpel
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tL49ooqj_fY
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Anioły, żywioły
+    Diabły i co tam jeszcze
+    Żagiel co niebo rysuje
+    Dokoła wiatr woła
+    Chmury brzemienne deszczem
+    A ja uparcie żegluję
+  chords: |-
+    d F
+    g C
+    d F g A
+    d F
+    g C
+    d C d A
+  shift: true
+parts:
+  - text: |-
+      Spadł diabeł na wodę, zamącił pogodę
+      Ogonem wiatry zakotłował
+      Rozbujał fale i mąci dalej
+      Jezioro w grzywy domalował
+    chords: |-
+      d C g C
+      d C d A
+      d C A g
+      F C d A
+    shift: false
+  - refren: 1
+  - text: |-
+      Aż anioł zszedł nagle, za skrzydła miał żagle
+      Na ciemną wodę białość spadła
+      Osiodłał łodzie i wbrew pogodzie
+      Zaczął ujeżdżać nimi diabła
+    chords: |-
+      d C g C
+      d C d A
+      d C A g
+      F C d A
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak się mocują, do dzisiaj wojują
+      I tak już trwa tysiące lat
+      Trochę diabelski, trochę anielski
+      Taki zwyczajny, żeglarski świat
+    chords: |-
+      d C g C
+      d C d A
+      d C A g
+      F C d A
+    shift: false

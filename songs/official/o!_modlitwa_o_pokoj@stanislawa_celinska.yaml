@@ -1,0 +1,68 @@
+id: o!_modlitwa_o_pokoj@stanislawa_celinska
+title: Modlitwa o pokój
+hid_titles: []
+text_authors:
+  - Stanisława Celińska
+composers:
+  - Maciej Muraszko
+performers:
+  - Stanisława Celińska
+release_date: "2020-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Xh-HTjB6X00
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Proszę, pozwól zachować to, co mam
+    Niech złe moce już nie zagrożą nam
+    Chcemy bezpiecznie doczekać późnych lat
+    Ześlij, proszę, pokój na cały świat
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Panie mój, wszystko mam
+      Niczego nie brak mi
+      Dałeś talent i moc
+      Spełniłeś moje sny
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Naród poraniony wśród wojennych zamieci
+      Za wolność ginęli dorośli
+      Za wolność ginęły dzieci
+      Teraz pokojem cieszę się dni tyle
+      Chciałabym, mój Boże
+      Żyć jak dotąd żyję
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Panie, wiem, jak trudno
+      Wciąż walczyć ze złem
+      Ono ludzi zwodzi, często wierzą w nie
+      Chętnie pomożemy, bo świat to nasz dom
+      Serca swoje złączymy i pokonamy zło
+      Chcemy bezpiecznie doczekać późnych lat
+      Ześlij, proszę, pokój na cały świat
+      Ześlij, proszę, pokój na cały świat
+    chords: ""
+    shift: false
+  - text: |-
+      Pokój gołębiem na ramieniu siada
+      Nie zna, co nieszczęście
+      Wojna i zagłada
+      Mocno go przytrzymaj
+      Nie pozwól odlecieć
+      Niech z nami zostanie przez tysiąclecia
+    chords: ""
+    shift: false

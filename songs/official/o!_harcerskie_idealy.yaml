@@ -1,0 +1,88 @@
+id: o!_harcerskie_idealy
+title: Harcerskie ideały
+hid_titles:
+  - Makatka
+  - Ramię pręż
+text_authors:
+  - Robert Bochenek
+composers: []
+performers:
+  - Robert Bochenek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: G2GNJTnLE_o
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I świeć przykładem świeć
+    I leć w przestworza leć
+    I nieś ze sobą wieść
+    Że być harcerzem chcesz
+  chords: |-
+    G A D
+    G A D
+    G A D
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Na ścianie masz kolekcję swoich barwnych wspomnień
+      Suszony kwiat, naszyjnik, wiersz i liść
+      Już tyle lat przypinasz szpilką na tej słomie
+      To wszystko, co cenniejsze jest niż skarb
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - text: |-
+      Pośrodku sam generał Robert Baden-Powell
+      Rzeźbiony w drewnie lilijki smukły kształt
+      Jest krzyża znak i biały orzeł jest w koronie
+      A zaraz pod nim harcerskich 10 praw
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - text: |-
+      Ramię pręż słabość krusz i nie zawiedź w potrzebie
+      Podaj swą pomocą dłoń tym co liczą na ciebie
+      Zmieniaj świat zawsze bądź sprawiedliwy i odważny
+      Śmiało zwalczaj wszelkie zło niech twym bratem będzie każdy
+    chords: |-
+      D A e h
+      D A e h
+      D A e h
+      D A e h
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy spyta cię ktoś skąd ten krzyż na twojej piersi
+      Z dumą odpowiedz mu: "Taki mają najdzielniejsi"
+      I choć mało mam lat w swym harcerskim mundurze
+      Bogu, ludziom i Ojczyźnie na ich wieczną chwałę służę
+    chords: |-
+      D A e
+      D A e
+      D A e
+      D A e
+    shift: false
+  - refren: 1

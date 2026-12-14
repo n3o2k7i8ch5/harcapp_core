@@ -1,0 +1,94 @@
+id: o!_juz_nie_zapomnisz_mnie@aleksander_zabczynski
+title: Już nie zapomnisz mnie
+hid_titles: []
+origins:
+  - type: film
+    value: Zapomniana melodia
+text_authors:
+  - Ludwik Starski
+composers:
+  - Henryk Wars
+performers:
+  - Aleksander Żabczyński
+release_date: "1938-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: n4R5iJGDC2w
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+refren:
+  text: |-
+    Bo nie zapomnisz mnie
+    Gdy moją piosenkę spamiętasz
+    W melodii jest siła zaklęta
+    I czar, i moc
+    A choć zapomnisz mnie
+    Piosenkę usłyszysz tę rzewną
+    I tęsknić już będziesz na pewno
+    Co dzień, co noc
+  chords: |-
+    B A4 A7
+    f6 G7
+    c7 F7
+    B g7 c7 F
+    B A4 A7
+    f6 G7
+    c7 F7
+    B g7 A4 A7
+  shift: true
+parts:
+  - text: |-
+      Nocami w gwiazdy spoglądam
+      I myślę z lękiem
+      Że jutro może odejdziesz
+      Zapomnisz mnie
+      Lecz wiem, co zrobię
+      Zaśpiewam tobie piosenkę
+      I już mam spokój
+      I już nie lękam się
+    chords: |-
+      B7+ c7 dis6
+      B7+ Fis7 c7 F
+      B7+ c7 dis6
+      B7+ A4 A7
+      d
+      E7 A7 d d7+
+      F a Cis7
+      g7 C7 F F7 F
+    shift: false
+  - refren: 1
+  - text: |-
+      Piosenka zapachnie jak bzy
+      Piosenka wyciśnie ci łzy
+      Wspomnienia, wspomnienia
+      Silniejsze będą niż ty
+    chords: |-
+      d E7 A7
+      d E7 A7
+      d d7+ F
+      g7 C7 F F7 F
+    shift: false
+  - text: |-
+      Już nie zapomnisz mnie
+      Piosenka ci nie da zapomnieć
+      I tęsknić już będziesz ogromnie
+      Co dzień, co noc
+      Co dzień, co noc
+    chords: |-
+      B A4 A7
+      f6 G7
+      c7 F7
+      B g7 c7 F7
+      B g7 c7 F7 B
+    shift: false

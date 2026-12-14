@@ -1,0 +1,110 @@
+id: o!_leze_w_lesie_bialogora
+title: Leżę w lesie (Białogóra)
+hid_titles: []
+text_authors:
+  - Robert Zapora
+composers:
+  - Robert Zapora
+performers: []
+release_date: "2024-07-27T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data:
+  email: winkelmichal930@gmail.com
+  contribution_date: "2026-06-28T15:45:25.029"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Żywe"
+parts:
+  - text: |-
+      Leżę w lesie, leżę w lesie
+      Patrzę na sosny nie dzieje się nic
+      Leżę w lesie, leżę w lesie
+      Zerkam na obóz, a warta śpi
+    chords: |-
+      a a d a
+      a a d a
+      a a d a
+      a a d a
+    shift: false
+  - text: |-
+      Białogóra, Białogóra im się śni
+      Białogóra, Białogóra im się śni
+    chords: |-
+      F G a
+      F G a
+    shift: true
+  - text: |-
+      Żółty namiot, lśni po zmroku
+      Zastęp harcerzy kładzie się spać
+      Kadra krzyczy cisza nocna
+      Głowa w poduchę, nie trzeba się bać
+    chords: |-
+      a a d a
+      a a d a
+      a a d a
+      a a d a
+    shift: false
+  - text: |-
+      Białogóra, Białogóra mi się śni
+      Białogóra, Białogóra mi się śni
+    chords: |-
+      F G a
+      F G a
+    shift: true
+  - text: |-
+      Leżę na plaży, słońce pali
+      W ten nagle zbiórka, idziemy do wody
+      A ja nie chce, będę mokry
+      Będzie mi zimno, ja wolę na lody
+    chords: |-
+      a a d a
+      a a d a
+      a a d a
+      a a d a
+    shift: false
+  - text: |-
+      Białogóra, Białogóra mi się śni
+      Białogóra, Białogóra mi się śni
+    chords: |-
+      F G a
+      F G a
+    shift: true
+  - text: |-
+      I choć w domu jestem już
+      To myślami ciągle tu
+      W Białogórze na apelu
+      Stoję ciągle w mym mundurze
+      Śpiewam pląsam przy ognisku
+      Pływam w morzu, robię wszystko w Białogórze
+      I na warcie jestem sam
+      Strach ogarnia mnie że ach
+      Lato przeszło, szkoły czas
+      A ja ciągle jestem tam
+      W Białogórze na apelu
+      Stoję ciągle w mym mundurze
+    chords: |-
+      F G
+      a
+      F G
+      a
+      F G
+      a
+      F G
+      a
+      F G
+      a
+      F G
+      a
+    shift: false
+  - text: |-
+      Białogóra, Białogóra mi się śni
+      Białogórę, Białogórę mam we krwi!
+    chords: |-
+      F G a
+      F G a
+    shift: true

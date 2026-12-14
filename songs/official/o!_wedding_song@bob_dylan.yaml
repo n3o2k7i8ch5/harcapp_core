@@ -1,0 +1,118 @@
+id: o!_wedding_song@bob_dylan
+title: Wedding song
+hid_titles: []
+text_authors:
+  - Bob Dylan
+composers:
+  - Bob Dylan
+performers:
+  - Bob Dylan
+release_date: "1974-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "1. KDHS „Świt”"
+      srodowisko:
+        hufiecSlug: podkrakowski
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T14:32:32.739"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+parts:
+  - text: |-
+      I love you more than ever, more than time and more than love
+      I love you more than money and more than the stars above
+      Love you more than madness, more than waves upon the sea
+      Love you more than life itself, you mean that much to me
+    chords: |-
+      a C D
+      a C G
+      F C d
+      a C G
+    shift: false
+  - text: |-
+      Ever since you walked right in, the circles been complete
+      Ive said goodbye to haunted rooms and faces in the street
+      To the courtyard of the jester which is hidden from the sun
+      I love you more than ever and I havent yet begun
+    chords: |-
+      a C D
+      a C G
+      F C d
+      a C G
+    shift: false
+  - text: |-
+      You breathed on me and made my life a richer one to live
+      When I was deep in poverty you taught me how to give
+      Dried the tears up from my dreams and pulled me from the hole
+      Quenched my thirst and satisfied the burning in my soul
+    chords: |-
+      a C D
+      a C G
+      F C d
+      a C G
+    shift: false
+  - text: |-
+      You gave me babies one, two, three, what is more, you saved my life
+      Eye for eye and tooth for tooth, your love cuts like a knife
+      My thoughts of you dont ever rest, theyd kill me if I lie
+      Id sacrifice the world for you and watch my senses die
+    chords: |-
+      a C D
+      a C G
+      F C d
+      a C G
+    shift: false
+  - text: |-
+      The tune that is yours and mine to play upon this earth
+      Well play it out the best we know, whatever it is worth
+      Whats lost is lost, we cant regain what went down in the flood
+      But happiness to me is you and I love you more than blood
+    chords: |-
+      a C D
+      a C G
+      F C d
+      a C G
+    shift: false
+  - text: |-
+      Its never been my duty to remake the world at large
+      Nor is it my intention to sound a battle charge
+      Cause I love you more than all of that with a love that doesnt bend
+      And if there is eternity Id love you there again
+    chords: |-
+      a C D
+      a C G
+      F C d
+      a C G
+    shift: false
+  - text: |-
+      Oh, cant you see that you were born to stand by my side
+      And I was born to be with you, you were born to be my bride
+      Youre the other half of what I am, youre the missing piece
+      And I love you more than ever with that love that doesnt cease
+    chords: |-
+      a C D
+      a C G
+      F C d
+      a C G
+    shift: false
+  - text: |-
+      You turn the tide on me each day and teach my eyes to see
+      Just bein next to you is a natural thing for me
+      And I could never let you go, no matter what goes on
+      Cause I love you more than ever now that the past is gone
+    chords: |-
+      a C D
+      a C G
+      F C d
+      a C G
+    shift: false

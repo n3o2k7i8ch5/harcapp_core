@@ -1,0 +1,104 @@
+id: o!_wiem@stare_dobre_malzenstwo
+title: Wiem
+hid_titles: []
+text_authors:
+  - Jan Rybowicz
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: "2009-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Wiem, przyjdzie anioł jasnooki
+      I przyda sensu dniom jałowym
+      I pojaśnieją wasze oczy
+      I uniesiecie wyżej głowy
+      I pojaśnieją wasze oczy
+      I uniesiecie wyżej głowy
+    chords: |-
+      e C a
+      H7 e C7+ e7
+      G D
+      C H7 e C7+ e7
+      G D
+      C H7 e C7+ e7
+    shift: false
+  - text: |-
+      I zobaczycie sens i spokój
+      W anioła jasnych źrenic głębi
+      Wy, dziś stojący na uboczu
+      Wy, dziś nikomu niepotrzebni
+      Wy, dziś stojący na uboczu
+      Wy, dziś nikomu niepotrzebni
+    chords: |-
+      e C a
+      H7 e C7+ e7
+      G D
+      C H7 e C7+ e7
+      G D
+      C H7 e C7+ e7 C7+ e7 e
+    shift: false
+  - text: |-
+      Zlećcie się anioły jasnookie
+      Przydajcie sensu dniom jałowym
+      By pojaśniały moje oczy
+      Bym uniósł znów wysoko głowę
+      By pojaśniały moje oczy
+      Bym uniósł znów wysoko głowę
+    chords: |-
+      H7 C a
+      H7 e C7+ e7
+      G D
+      C H7 e C7+ e7
+      G D
+      C H7 e C7+ e7 C7+ e7 e
+    shift: false
+  - text: |-
+      Wiem, przyjdzie anioł jasnooki
+      I przyda sensu dniom jałowym
+      I pojaśnieją nasze oczy
+      Wysoko uniesiemy głowy
+      I pojaśnieją nasze oczy
+      Wysoko uniesiemy głowy
+    chords: |-
+      e C a
+      H7 e C7+ e7
+      G D
+      C H7 e C7+ e7
+      G D
+      C H7 e C7+ e7
+    shift: false
+  - text: |-
+      I zobaczymy sens i spokój
+      W anioła jasnych źrenic głębi
+      My, dziś stojący na uboczu
+      My, dziś nikomu niepotrzebni
+      My, dziś stojący na uboczu
+      My, dziś nikomu niepotrzebni
+    chords: |-
+      e C a
+      H7 e C7+ e7
+      G D
+      C H7 e C7+ e7
+      G D
+      C H7 e C7+ e7
+    shift: false

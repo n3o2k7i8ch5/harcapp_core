@@ -1,0 +1,137 @@
+id: o!_pejzaz_bez_ciebie@grzegorz_turnau
+title: Pejzaż bez ciebie
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Grzegorz Turnau
+release_date: "2004-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: dpG3j2Razf0
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dzień za dniem
+    Sen za snem
+    Pełnia i nów
+    I słońce znów
+    Noce i dni
+    Wciąż nazbyt ładne
+    Zmierzchy i świty bezradne
+  chords: |-
+    C7 f
+    B Dis
+    Gis f7
+    G c
+    C7 f
+    B Dis9
+    Gis f7 G c
+  shift: true
+parts:
+  - text: |-
+      Wrzesień jak dywan, jakich nie bywa
+      Często ostatnio
+      Płowo-zielony dywan zdobiony
+      Słońcem dostatnio
+      Pejzaż gorący rżysk i stygnących
+      Gwiazd w zimnym niebie
+      Smutku, co zawisł kluczem żurawi
+      Pejzaż bez ciebie
+    chords: |-
+      c Dis
+      F
+      f f7
+      c
+      Gis c
+      D
+      D D7
+      c G c
+    shift: false
+  - refren: 1
+  - text: |-
+      Rower zmęczony płosząc gawrony
+      Sunie drożyną
+      Jedzie listonosz już pod czerwoną
+      Jest jarzębiną
+      Na skwar narzeka, ma dla mnie przekaz
+      Złotych sto dziewięć!
+      Tą samą drogą wraca, nikogo
+      Pejzaż bez ciebie
+    chords: |-
+      c Dis
+      F
+      f f7
+      c
+      Gis c
+      D
+      D D7
+      c G c
+    shift: false
+  - refren: 1
+  - text: |-
+      Na horyzoncie topi się słońce
+      W złocie czerwonym
+      Rzeką nadpływa siwa flotylla
+      Mgiełek wieczornych
+      Idę przez pole, gdzie dwie topole
+      Drzewo przy drzewie
+      Patrzą z wysoka w przestrzeń jak otchłań
+      Pejzaż bez ciebie
+    chords: |-
+      c Dis
+      F
+      f f7
+      c
+      Gis c
+      D
+      D D7
+      c G c
+    shift: false
+  - refren: 1
+  - text: |-
+      Chyba to sprawił wrzesień, że prawie
+      Nic już nie czuję
+      Słucham, jak teraz upał zamiera
+      Cisza pulsuje
+      Pewno ci dobrze gdzieś o tej porze
+      Pewno przyjemnie
+      A wokolutko pejzaż bez smutku
+      Pejzaż beze mnie
+    chords: |-
+      c Dis
+      F
+      f f7
+      c
+      Gis c
+      D
+      D D7
+      c G c
+    shift: false
+  - text: |-
+      Dzień za dniem
+      Sen za snem
+      Pełnia i nów
+      I słońce znów
+      Noce i dni
+      O których nie wiesz
+      Jesień i pejzaż bez ciebie
+    chords: |-
+      C7 f
+      B Dis
+      Gis f7
+      G c
+      C7 f
+      B Dis9
+      Gis f7 G c
+    shift: false

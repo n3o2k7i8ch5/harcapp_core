@@ -1,0 +1,116 @@
+id: o!_tawerna_pod_pijana_zgraja@grzegorz_bukala
+title: Tawerna pod pijaną zgrają
+hid_titles: []
+text_authors:
+  - Grzegorz Bukała
+composers:
+  - Grzegorz Bukała
+performers:
+  - Grzegorz Bukała
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sfgwPOAg7b4
+add_pers:
+  - email_ref: michal.s.szafraniec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Do tawerny
+    Pod pijaną zgrają
+    Do tańczących
+    Rozhukanych ścian
+    I do dziewczyn co swe serca
+    Za złamany grosz oddają
+    Nie pytając czyś ty kiep czy drań
+  chords: |-
+    F G
+    C a
+    F G
+    C a
+    F G
+    C A7
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Kiedy niebo do morza
+      Przytula się z płaczem
+      Licho sosny garbate
+      Do reszty wykrzywia
+      Brzegiem nocy wędrują
+      Bezdomni tułacze
+      I nikt nie wie skąd idą
+      Jaki wiatr ich przywiał
+    chords: |-
+      C E7
+      a F
+      C G
+      d7 G7
+      C E7
+      a F
+      C F
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy wiatr noc pochmurną
+      Przegoni za wodę
+      Gdy pół słońca pół nieba
+      Mól morza rozpali
+      Opuszczają wędrowcy
+      Uśpioną gospodę
+      Z pierwszą bryzą znikają
+      W pomarszczonej dali
+    chords: |-
+      C E7
+      a F
+      C G
+      d7 G7
+      C E7
+      a F
+      C F
+      G7 C
+    shift: false
+  - text: |-
+      A w tawernie
+      Pod pijaną zgrają
+      Smutek spływa
+      Z okopconych ścian
+      A dziewczyny z półgrosików
+      Amulety układają
+      Na kochanie, na tęsknotę
+      I na żal
+    chords: |-
+      F G
+      C a
+      F G
+      C a
+      F G
+      C A7
+      F G
+      C
+    shift: true
+  - text: |-
+      Kiedy chandra jesienna
+      Jak mgła Cię otoczy
+      Kiedy wszystko postawisz
+      Na kartę przegraną
+      Zamiast siedzieć bezczynnie
+      I płakać lub psioczyć
+      Weź węzełek na plecy
+      Ruszaj w dal w nieznane
+    chords: |-
+      C E7
+      a F
+      C G
+      d7 G7
+      C E7
+      a F
+      C F
+      G7 C
+    shift: false
+  - refren: 1

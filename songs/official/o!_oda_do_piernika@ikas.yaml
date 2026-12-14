@@ -1,0 +1,115 @@
+id: o!_oda_do_piernika@ikas
+title: Oda do piernika
+hid_titles: []
+text_authors:
+  - Ikas
+composers:
+  - Ikas
+performers:
+  - Ikas
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Igor Kasperski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: igor.kasperski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: igor.kasperski@zhp.net.pl
+  contribution_date: "2025-12-23T23:26:26.008"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+  - "#Kolędy"
+  - "#OMiłości"
+refren:
+  text: |-
+    Na piernika
+    Chęć przenika
+    Więc w try miga
+    Piernik znika!
+  chords: |-
+    D
+    A
+    D
+    G D
+  shift: true
+parts:
+  - text: |-
+      O korzenny mój wypieku
+      Co na świąteczny robionyś czas!
+      Na smutek i troskę leku
+      Zaśpiewam o tobie wraz
+    chords: |-
+      D A
+      D G D
+      D A
+      D G D
+    shift: false
+  - text: |-
+      Długa jest jego historia
+      Wśród przepisów piernik od lat
+      Kuchni świątecznej on gloria
+      Piernikowi każdy jest rad!
+    chords: |-
+      D A
+      D G D
+      D A
+      D G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ze Wschodu ponoć on przyszedł
+      Teraz znany daleko hen
+      W Anglii jako gingerbread
+      A u Niemców- Lebkuchen!
+    chords: |-
+      D A
+      D G D
+      D A
+      D G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ten się może zwać człowiekiem
+      Kto jada piernika z mlekiem
+      Do piernika się też nada
+      Kawa, woda czy herbata
+    chords: |-
+      D A
+      D G D
+      D A
+      D G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Różnorodność jego kształtów
+      Wzrok koneserów zachwyca
+      Przed chwilą jeden leżał
+      Teraz mój bandzioch nasyca
+    chords: |-
+      D A
+      D G D
+      D A
+      D G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Cieszy się piernikiem dusza
+      Zmysłom wszystkim jest on miły
+      Ciało jednak się nie rusza
+      Bo od namiaru nie ma siły
+    chords: |-
+      D A
+      D G D
+      D A
+      D G D
+    shift: false
+  - refren: 1

@@ -1,0 +1,72 @@
+id: o!_dzien_jeden_w_roku@czerwone_gitary
+title: Dzień jeden w roku
+hid_titles: []
+text_authors:
+  - Czerwone Gitary
+composers:
+  - Czerwone Gitary
+performers:
+  - Czerwone Gitary
+release_date: "1967-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: XWRRK-ws2Sk
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Jest taki dzień bardzo ciepły, choć grudniowy
+      Dzień, zwykły dzień, w którym gasną wszelkie spory
+      Jest taki dzień, w którym radość wita wszystkich
+      Dzień, który już każdy z nas zna od kołyski
+    chords: |-
+      C e d G7
+      C e d G7
+      C e d G7
+      C e d G7
+    shift: false
+  - text: |-
+      Niebo - ziemi, niebu - ziemia
+      Wszyscy wszystkim ślą życzenia
+      Drzewa - ptakom, ptaki - drzewom
+      Tchenie wiatru - płatkom śniegu
+    chords: |-
+      F C F C
+      F C d G
+      F C F C
+      F C d G C F7+ C F7+
+    shift: true
+  - text: |-
+      Jest taki dzień tylko jeden raz do roku
+      Dzień, zwykły dzień, który liczy się od zmroku
+      Jest taki dzień, gdy jesteśmy wszyscy razem
+      Dzień, piękny dzień, dziś nam rok go składa w darze
+    chords: |-
+      C e d G7
+      C e d G7
+      C e d G7
+      C e d G7
+    shift: false
+  - text: |-
+      Niebo - ziemi, niebu - ziemia
+      Wszyscy wszystkim ślą życzenia
+      A gdy wszyscy usną wreszcie
+      Noc igliwia zapach niesie
+    chords: |-
+      F C F C
+      F C d G
+      F C F C
+      F C d G C F7+ C F7+
+    shift: true

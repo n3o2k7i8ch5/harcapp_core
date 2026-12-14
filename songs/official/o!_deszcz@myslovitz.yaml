@@ -1,0 +1,89 @@
+id: o!_deszcz@myslovitz
+title: Deszcz
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Myslovitz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Yj4X56dWymo
+add_pers:
+  - person:
+      name: Efa Biedniakova
+      rankHarc: null
+      rankInstr: null
+      druzyna: "119"
+      srodowisko: null
+      comment: null
+    email_ref: ashesbe1ley@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: ashesbe1ley@gmail.com
+  contribution_date: "2026-09-13T14:53:28.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Spokojne"
+parts:
+  - text: |-
+      Nadciąga deszcz
+      Na ulicach pusto robi się
+      Zapada zmrok, a latarnie światłem gaszą mrok
+      Cisza przed burzą przenika cały ciemny ląd
+      Błyski na niebie rozpoczynają ciemną noc
+    chords: |-
+      a e
+      f D
+      d
+      a
+      C
+    shift: false
+  - text: |-
+      Deszczowy dziń
+      Deszczowa noc
+      Jesienny sen
+      Wtopiony w mrok
+      Deszczowy dzień
+      Deszczowa noc
+      Jesienny sen
+    chords: |-
+      G e
+      b C
+      G e
+      b C
+      G e
+      b C
+      G e
+    shift: true
+  - text: |-
+      Krople łez po ziemi plyną
+      Dając szmer
+    chords: |-
+      e
+      D b
+    shift: false
+  - text: |-
+      Drzewa i kwiaty w rytmie wiatru
+      Kołyszą się
+    chords: |-
+      a
+      C
+    shift: false
+  - text: |-
+      Deszczowy dzień
+      Deszczowa noc
+      Jesienny sen
+      Wtopiony w mrok
+      Deszczowy dzień
+      Deszczowa noc
+      Jesienny sen
+    chords: |-
+      G e
+      b C
+      G e
+      b C
+      G e
+      b C
+      G e
+    shift: true

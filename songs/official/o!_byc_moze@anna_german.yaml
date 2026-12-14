@@ -1,0 +1,71 @@
+id: o!_byc_moze@anna_german
+title: Być może
+hid_titles:
+  - Być może gdzie indziej
+text_authors:
+  - Stanisław Ryszard Dobrowolski
+composers: []
+performers:
+  - Anna German
+release_date: "1970-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: D3MGBVdgrxQ
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Być może, gdzie indziej
+    Lecz sercu jest droższa
+    Piosenka nad Wisłą i piasek Mazowsza
+  chords: |-
+    a E
+    a d
+    d a E7 a
+  shift: true
+parts:
+  - text: |-
+      Być może, gdzie indziej
+      Są ziemie piękniejsze
+      I noce gwiaździstsze, i ranki jaśniejsze
+      Być może, bujniejsza, zieleńsza jest zieleń
+      I ptaki w gałęziach śpiewają weselej
+    chords: |-
+      a E7
+      E7 a
+      a d d6 a
+      a d G C
+      B a d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Są zmierzchy na fiordach i cienie piramid
+      I zorze polarne, i sen pod palmami
+      Stubarwne motyle, baśniowe ogrody
+      I miasta w ogrodach cudownej urody
+    chords: |-
+      a E7 a
+      a d d6 a
+      a d G C
+      B a d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Być może, być może
+      Że wszystko gdzieś lepsze
+      I ptaki, i gwiazdy, i śpiew, i powietrze
+      Że były gdzieś nawet szczęśliwsze narody
+      I drzewa wdzięczniejsze od wierzby u wody
+    chords: |-
+      a E7
+      E7 a
+      a d d6 a
+      a d G C
+      B a d E
+    shift: false
+  - refren: 1

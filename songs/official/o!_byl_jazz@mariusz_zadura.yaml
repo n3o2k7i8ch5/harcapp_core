@@ -1,0 +1,66 @@
+id: o!_byl_jazz@mariusz_zadura
+title: Był jazz
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Tomasz Szczęsny
+performers:
+  - Mariusz Zadura
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ebtV5k1Kz-0
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Czerwone krawaty już dawno zostały
+    Na strzępy przez mole pocięte
+    Czerwone plakaty na słońcu zetlały
+    A jazz był, jest z nami i będzie
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      A przecież oni tylko chcieli grać
+      Muzykę im tak bardzo bliską
+      Radości odrobinę ludziom dać
+      Ten rytm ich pociągał, ot i wszystko
+    chords: ""
+    shift: false
+  - text: |-
+      A przecież oni tylko chcieli mieć
+      Coś swego w tym bezimiennym tłumie
+      Sztandarów i haseł na czerwonym tle
+      Lecz nikt tego nie chciał zrozumieć
+    chords: ""
+    shift: false
+  - text: |-
+      I krzyczał półgłuchy
+      Towarzysz z urzędu
+      Z wściekłości aż stając na palcach
+      „Imperialistycznej muzyki nie będą
+      Nam tutaj rzępolić, grać walca!
+      Niech pieśni marszowe
+      Swym pięknem podniosłym
+      Rozpalą nas aż do euforii
+      Gdy ruszymy razem
+      Jak chciał Majakowski
+      Zajeździć kobyłę historii!”
+    chords: ""
+    shift: false
+  - text: |-
+      A przecież oni tylko chcieli być
+      Realni, nie bezpodmiotowi
+      Żadnemu nie przyszło nawet na myśl
+      Że stał się wrogiem klasowym
+    chords: ""
+    shift: false
+  - refren: 2

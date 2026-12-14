@@ -1,0 +1,79 @@
+id: o!_mewy
+title: Mewy
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Andrzej Korycki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Ww8-G5kaJCA
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Żeglarzom wracającym z morza
+    Na pamięć przywodzicie dom
+    Rozbitkom wasze skrzydła niosą
+    Nadzieję na zbawienny ląd
+  chords: |-
+    C D e
+    D H7 e
+    C D e
+    D H7 e
+  shift: true
+parts:
+  - text: |-
+      Mewy, białe mewy
+      Kołyszą się wśród fal
+      Szkrzydlate opiekunki
+      Okrętów odchodzących w dal
+      Kto wam szybować każe
+      Na horyzontu kres
+      W bezmierne oceany
+      Przez sztormów święty gniew
+    chords: |-
+      e C
+      D e
+      e C
+      D e
+      e C
+      D e
+      e C
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Mewy zapamiętane
+      Z dziecinnych moich lat
+      Drapieżnie spadające w dół
+      Ze skał na szary Skagierrak
+      Wiatr w grzywy czesał morze
+      Po falach skacząc lekko biegł
+      Pamiętam mewy, białe mewy
+      Przestworzy słonych zew
+    chords: |-
+      e C
+      D e
+      e C
+      D e
+      e C
+      D e
+      e C
+      D e
+    shift: false
+  - refren: 1

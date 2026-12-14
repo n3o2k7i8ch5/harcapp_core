@@ -1,0 +1,150 @@
+id: o!_punk_fu
+title: Punk Fu
+hid_titles: []
+text_authors:
+  - Daria Zawiałow
+composers:
+  - Daria Zawiałow
+  - Michał Kush
+  - Piotr Rubik
+performers:
+  - Daria Zawiałow
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9xkqFKo50nM"
+add_pers: []
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Czuję, że uciekam hen
+    Z każdą myślą, krótkim snem
+    W ziemię wpadam jednym tchem
+    Jakbym ulatniała w cień
+    Czuję, że wymykam się
+    O północy już nie będzie mnie
+    Nie będzie mnie, o nie
+  chords: |-
+    a C F
+    d d a
+    a C F
+    d d a
+    a C F
+    d d a
+    a C F d
+  shift: true
+parts:
+  - text: |-
+      Od jakiegoś czasu to przestało
+      Mi się podobać
+      Atakuje mnie wielka
+      Różnica w poglądach
+      Moja dwudziesta twarz
+      Wymusza uległość
+      Symetryczne zdania
+      Taka lekka jedność, oh-woah
+
+      Zmyłam z oczu piach
+      Zbędne złogi, kilogramy
+      Wdzięcznych słów
+      Oh-woah
+    chords: |-
+      a C
+      F d
+      a C
+      F d
+      a C
+      F d
+      a C
+      F d
+
+      a C
+      F d
+      a C
+      F d
+    shift: false
+  - refren: 1
+  - text: |-
+      Mamy wspólne pieniądze
+      I wspólne nałogi
+      Mamy kredyt zaufania
+      Niebotycznie wysoki
+      Mimo wszystko jednak
+      Brakuje w tym sensu
+      Na rozmytych drogach
+      Urwanych z kontekstu
+
+      Zmyłam z oczu strach
+      Zbędne złogi, kilka gramów
+      Wdzięcznych słów
+      Oh-woah
+    chords: |-
+      a C
+      F d
+      a C
+      F d
+      a C
+      F d
+      a C
+      F d
+
+      a C
+      F d
+      a C
+      F d
+    shift: false
+  - refren: 1
+  - text: |-
+      Na różowych okularach
+      Skrapla się różowa para
+      I przestaje być wygodnie
+      Robi się niemodnie
+      Kolosalne masz potyczki
+      Przeźroczyste rękawiczki
+      Rzucasz mnie na chybił trafił
+      Obyś nie przegapił
+    chords: |-
+      a C
+      F d
+      a C
+      F d
+      a C
+      F d
+      a C
+      F d
+    shift: false
+  - text: |-
+      Czuję, że uciekam hen
+      Z każdym zdaniem, krótkim snem
+      W ziemię wpadam jednym tchem
+      Jakbym wykradała w cień
+      Czuję, że wymykam się
+      Za dwa słowa już
+      Nie będzie mnie!
+      Nie będzie mnie!
+      Nie będzie mnie!
+      Nie będzie mnie!
+
+
+      Nie będzie mnie!
+      Nie będzie mnie!
+    chords: |-
+      a C F
+      d a
+      a C F
+      d a
+      a C F
+      d
+      a
+      C
+      F
+      d
+      a
+      C
+      F
+      d
+    shift: false

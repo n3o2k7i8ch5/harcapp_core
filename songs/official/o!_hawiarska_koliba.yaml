@@ -1,0 +1,70 @@
+id: o!_hawiarska_koliba
+title: Hawiarska Koliba
+hid_titles: []
+text_authors:
+  - Wiesław Witek
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fG9X-gOVnZo
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+parts:
+  - text: |-
+      Już księżyc na niebo wychodzi
+      Zapłoną dokoła ogniska
+      I wkrótce popłynie z Hawiarskiej Koliby
+      Melodia nam wszystkim tak bliska
+    chords: |-
+      C G C C7
+      F G C C7
+      F G C a
+      F G C
+    shift: false
+  - text: |-
+      Usiadła już brać rozśpiewana
+      Dokoła złotego ogniska
+      Wiatr niesie melodię z Hawiarskiej Koliby
+      Nad pola, nad lasy, nad urwiska
+    chords: |-
+      C G C C7
+      F G C C7
+      F G C a
+      F G C
+    shift: false
+  - text: |-
+      Zaniesie wiatr naszą melodię
+      Do domów Wołochów i Łemków
+      Piosenkę rajdową z Hawiarskiej Koliby
+      Piosenkę krakowskich studentów
+    chords: |-
+      C G C C7
+      F G C C7
+      F G C a
+      F G C
+    shift: false
+  - text: |-
+      Już księżyc blednie na niebie
+      I promień słońca już błyska
+      Pogasły ogniska w Hawiarskiej Kolibie
+      Do snu kładzie się cała izba
+    chords: |-
+      C G C C7
+      F G C C7
+      F G C a
+      F G C
+    shift: false

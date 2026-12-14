@@ -1,0 +1,107 @@
+id: o!_mow_mi_dobrze@happysad
+title: Mów mi dobrze
+hid_titles: []
+text_authors:
+  - Jakub "Quka" Kawalec
+composers: []
+performers:
+  - Happysad
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2zahfPA96BI"
+add_pers:
+  - person:
+      name: Julian Ślazyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: l.z.slazyk@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Bo ja na złe
+    Bo ja na złe, reaguję źle
+    I kurczę się, w sobie zamykam
+    I kurczę się, w sobie zamykam
+
+    Bo ja na złe
+    Bo ja na złe, reaguję źle
+    I kurczę się, w sobie zamykam
+    I kurczę się, w sobie zamykam
+
+    Bo ja na złe, reaguję źle
+    I kurczę się, w sobie zamykam
+
+    Bo ja na złe, reaguję źle
+    I kurczę się, w sobie zamykam
+  chords: |-
+    a
+    a d
+    d
+    d
+
+    a
+    a d
+    d
+    d
+
+    a d
+    G
+
+    a d
+    G
+  shift: true
+parts:
+  - text: |-
+      Mów mi dobrze, dobrze mi mów
+      Łaskocz czule, warkoczem ciepłych słów
+      Wilgotnym szeptem, przytul mnie
+      I mów mi dobrze, nie mów mi źle
+    chords: |-
+      a d
+      G a
+      d
+      G a
+    shift: false
+  - text: |-
+      Rozłóż przede mną, księgę zaklęć i wróżb
+      Okutą w obwolutę twoich ramion i ud
+      I czaruj we mnie, na ołtarz duszę złóż
+      I w dusznym kącie, rzuć na mnie urok swój
+    chords: |-
+      a d
+      G a
+      d
+      G a
+    shift: false
+  - text: |-
+      I niech utonę w gorących wodach mórz
+      Cichych westchnień, wyssanych z Twoich ust
+      I mów mi dobrze, językiem jakim chcesz
+      Mów mi dobrze, tylko nie mów mi źle
+    chords: |-
+      a d
+      G a
+      d
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Mów mi dobrze, dobrze mi mów
+      Mów mi dobrze, dobrze mi mów
+      Mów mi dobrze, mów dobrze mi
+      Mów mi dobrze, albo nie mów nic
+    chords: |-
+      a d
+      G a
+      d
+      G a
+    shift: false

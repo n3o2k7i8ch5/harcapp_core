@@ -1,0 +1,89 @@
+id: o!_procz_ciebie_nic@kayah&krzysztof_kiljanski
+title: Prócz ciebie, nic
+hid_titles:
+  - Prócz Ciebie nic
+text_authors:
+  - Kayah
+composers:
+  - Witold Cisło
+performers:
+  - Kayah
+  - Krzysztof Kiljański
+release_date: "2005-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: xEGrNHGXPdY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Co los chce dać lub zabrać mi
+    Dziś oprócz Ciebie
+    Wiem, nie mam nic
+  chords: |-
+    dis7 cis7
+    A7+ fis
+    Gis Cis2
+  shift: true
+parts:
+  - text: |-
+      Świat szybki jak młody wiatr
+      Pędzi co tchu
+      I nie ma czasu na miłość już
+      Więc proszę Cię, blisko bądź
+      Kochaj mnie, trwaj przy mnie, bo
+      Wokół wzburzone morze
+      Tylko Twoja dłoń – stały ląd
+    chords: |-
+      cis7 fis7 E
+      A
+      fis7 H6 A7+ H
+      e7 a7
+      G C2
+      a7 D6 G7+ C6
+      a H Cis2
+    shift: false
+  - text: |-
+      Żyj z całych sił
+      Życie tli się płomieniem, co
+      Wątły i łatwo zagasić go
+      Więc proszę Cię, blisko bądź
+      Kochaj mnie, trwaj przy mnie, bo
+      Wokół wzburzone morze
+      Tylko Twoja dłoń – stały ląd
+    chords: |-
+      cis7 fis7
+      E A2
+      fis7 H6 A7+ H
+      e7 a7
+      G C2
+      a7 D6 G7+ C6
+      a H Cis2
+    shift: false
+  - refren: 2
+  - text: |-
+      Więc blisko bądź
+      I kochaj mnie, trwaj przy mnie, bo
+      Wokół wzburzone morze
+      Tylko Twoja dłoń – stały ląd
+      Stały ląd
+    chords: |-
+      cis7 fis7
+      E A2
+      fis7 H6 E7+ A6
+      fis Gis Cis2
+      Cis2
+    shift: false

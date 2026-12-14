@@ -1,0 +1,92 @@
+id: o!_kluska
+title: Kluska
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Ranko Ukulele
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ml6w6KDNCzU
+add_pers:
+  - person:
+      name: Matylda Pieniążek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Bo jestem kluską, po prostu kluską
+    Choć bardzo staram się wyglądać na istotę ludzką
+    Tak naprawdę jestem pierogiem
+    Najchętniej cały dzień leżałaby odłogiem
+
+    Dlatego każdy wieczór, kiedy słońce znika
+    Zawijam się w koc i zamieniam w naleśnika
+    Bo bycie klucką właśnie tak wygląda
+    Przynajmniej kluska ze mnie jest porządna
+  chords: |-
+    G b7
+    A e
+    G b7
+    A e
+
+    G b7
+    A e
+    G b7
+    A e
+  shift: true
+parts:
+  - text: |-
+      Pytam Cię mój drogi, dlaczego tak nie mogę
+      Spakować się nad ranem, wyruszyć w daleką drogę?
+      Wyglądać przy tym cudnie, niezależnie od pogody
+      Z włosami pięknymi i po wyjściu z zimnej wody
+    chords: |-
+      G b7
+      e A
+      G b7
+      e A
+    shift: false
+  - text: |-
+      Pytam Cię, gdzie podziała się ta kobieca siła
+      Z którą w obcasach Mount Everst bym zdobyła
+      Zastanawiasz się nad tymi pytaniami kilka dni
+      Aż piątego dnia nad ranem nagle odpowiadasz mi
+    chords: |-
+      G b7
+      e A
+      G b7
+      e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz już wiem dlaczego zamiast mięśni mam ciasto
+      A najlepszy makijaż dla mnie to masło
+      Wiem, dlaczego moje nogi wyglądają jak serdelki
+      Gdy staram się włożyć jakieś zgrabne pantofelki
+    chords: |-
+      G b7
+      e A
+      G b7
+      e A
+    shift: false
+  - text: |-
+      Gdy pod kołdrą zapadam w zimowy sen
+      Na moich ustach jeszcze widać dżem
+      Dlatego, gdy znajomi zapraszają na przygodę
+      Bez wahania odpowiadam, że nie mogę
+    chords: |-
+      G b7
+      e A
+      G b7
+      e A
+    shift: false
+  - refren: 1

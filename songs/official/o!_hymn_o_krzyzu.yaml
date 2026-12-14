@@ -1,0 +1,121 @@
+id: o!_hymn_o_krzyzu
+title: Hymn o krzyżu
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qReUCYm6ApM
+add_pers:
+  - person:
+      name: Jaśmina Różycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kontrabasistka5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+parts:
+  - text: |-
+      Krzyżu Święty co świat obejmujesz
+      Który rozdartą ziemię ramionami dwoma
+      Jak dziecko słabe matka
+      Przed ciemnością bronisz
+      Zmiłuj się nad nami
+    chords: |-
+      e H7 e
+      G D G H7
+      e D
+      a e
+      a6 H7 e
+    shift: false
+  - text: |-
+      Z Tobą mury rozwalać
+      Tobą się osłonić
+      Tobie się ufnym sercem
+      Z miłością pokłonić
+    chords: |-
+      e H7 e D
+      G D G
+      C G D
+      C G D H7
+    shift: false
+  - text: |-
+      Krzyżu Święty masz moc pojednania
+      I północy z południem
+      I wschodu z zachodem
+      Który nienawiść łamiesz a niewolę kruszysz
+      Zmiłuj się nad nami
+    chords: |-
+      e H7 e
+      G D G H7
+      e D
+      a e
+      a6 H7 e
+    shift: false
+  - text: |-
+      Z Tobą mury rozwalać
+      Tobą się osłonić
+      Tobie się ufnym sercem
+      Z miłością pokłonić
+    chords: |-
+      e H7 e D
+      G D G
+      C G D
+      C G D H7
+    shift: false
+  - text: |-
+      Krzyżu Święty który ziemię spinasz
+      Jak gdy żelazną klamrą
+      Człowiek dom swój chroni
+      By się w gruzy nie rozpadł na zwęglonej ziemi
+      Zmiłuj się nad nami
+    chords: |-
+      e H7 e
+      G D G H7
+      e D
+      a e
+      a6 H7 e
+    shift: false
+  - text: |-
+      Z Tobą mury rozwalać
+      Tobą się osłonić
+      Tobie się ufnym sercem
+      Z miłością pokłonić
+    chords: |-
+      e H7 e D
+      G D G
+      C G D
+      C G D H7
+    shift: false
+  - text: |-
+      Krzyżu Święty nad nami wzniesiony
+      Litościwie jak bandaż
+      Ściągasz brzegi rany
+      By się nowe zaczęło w sercu wyleczonym
+      Zmiłuj się nad nami
+    chords: |-
+      e H7 e
+      G D G H7
+      e D
+      a e
+      a6 H7 e
+    shift: false
+  - text: |-
+      Z Tobą mury rozwalać
+      Tobą się osłonić
+      Tobie się ufnym sercem
+      Z miłością pokłonić
+    chords: |-
+      e H7 e D
+      G D G
+      C G D
+      C G D H7
+    shift: false

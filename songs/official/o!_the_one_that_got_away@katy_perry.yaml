@@ -1,0 +1,139 @@
+id: o!_the_one_that_got_away@katy_perry
+title: The one that got away
+hid_titles: []
+text_authors:
+  - Katy Perry
+composers:
+  - Katy Perry
+performers:
+  - Katy Perry
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Igor Solecki
+      rankHarc: ZhrWywiadowca
+      rankInstr: null
+      druzyna: Cichociemni
+      srodowisko:
+        choragiewSlug: mazowiecka_harcerzy
+      comment: null
+    email_ref: igorsolecki.58@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: igorsolecki.58@gmail.com
+  contribution_date: "2026-09-27T11:32:30.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    In another life
+    I would be your girl
+    We keep all our promises
+    Be us against the world
+
+    In another life
+    I would make you stay
+    So I don't have to say
+    You were the one that got away
+    The one that got away
+  chords: |-
+    C
+    E
+    A
+    F
+
+    C
+    E
+    A
+    F
+    f
+  shift: true
+parts:
+  - text: |-
+      Summer after high school when we first met
+      We make out in your Mustang to Radiohead
+      And on my 18th birthday we got
+      Matching tattoos
+      Used to steal your parents' liquor and
+      Climb to the roof
+      Talk about our future like we had a clue
+      Never planned that one day, I'd be losing
+      You
+    chords: |-
+      C
+      E
+      A
+      F
+      C
+      C
+      E
+      A
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      I was June and you were my Johnny Cash
+      Never one without the other we made a pact
+      Sometimes when I miss you
+      I put those records on
+      Someone said you had your tattoo removed
+      Saw you downtown singing the blues
+      Its time to face the music
+      I'm no longer your muse
+    chords: |-
+      C
+      E
+      A
+      F
+      C
+      E
+      A
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      The one that got away
+      The one the one the one
+      The one that got away
+    chords: |-
+      F C
+      E A F
+      G
+    shift: false
+  - text: |-
+      All his money can't buy me a time
+      Machine. no
+      Can't replace you with a million rings
+      No
+      I shoulda told you what you meant to me
+      Woe
+      Cause now I pay the price
+    chords: |-
+      A
+      D G
+      A D
+      G
+      A D
+      G
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      The one, the one, the one
+      In another life I would make you stay
+      So I don't have to say you were the one
+      That got away
+      The one that got away
+    chords: |-
+      E A F
+      C E
+      A
+      F
+      C
+    shift: false

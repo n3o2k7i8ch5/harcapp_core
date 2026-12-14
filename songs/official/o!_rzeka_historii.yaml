@@ -1,0 +1,108 @@
+id: o!_rzeka_historii
+title: Rzeka historii
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ciQQUej6mPM
+add_pers:
+  - person:
+      name: Piotr Turowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.turowski@zhp.net.pl
+    user_key_ref: null
+  - person:
+      name: Klaudia Skupień
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: klaudia.skupien@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Płyń nam zawsze i nie ustawaj
+    O wielka rzeko historii
+    Ogłaszaj światu przeszłość naszą
+    Ideały harcerskiej drogi
+  chords: |-
+    D E
+    fis
+    D A
+    E A
+  shift: true
+parts:
+  - text: |-
+      Powrócimy do naszych korzeni
+      Do źródła naszego istnienia
+      Gdzie lwowski harcerski strumyk
+      W rzekę historii się zmienia
+      Wodo gasząca pragnienia
+      Serc wielu skautów, harcerzy
+      W dzień odzyskania wolności
+      Na cały kraj się rozszerzysz
+    chords: |-
+      A E
+      D A
+      A E
+      D A
+      A E
+      D A
+      A E
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Stałaś się silna szeroka
+      Uczyłaś służby, braterstwa
+      Gdy twe nurty krwią zbroczono
+      Dałaś dowód odwagi i męstwa
+      Chciano cię zniszczyć, zgładzić
+      Ty broniłaś ofiarnie swych brzegów
+      Za które życie oddali
+      Harcerze z Szarych Szeregów
+    chords: |-
+      A E
+      D A
+      A E
+      D A
+      A E
+      D A
+      A E
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Próbowano cię zatrzymać
+      Zmienić bieg, kierunek i nazwę
+      Miałaś być rzeką czerwoną
+      My toczyliśmy o ciebie walkę
+      Dziś znów jesteś naszą drogą
+      Znaczoną przez krzyż i lilijkę
+      Wędrujemy ku tym ideałom
+      Śpiewając o tobie piosenkę
+    chords: |-
+      A E
+      D A
+      A E
+      D A
+      A E
+      D A
+      A E
+      D A
+    shift: false
+  - refren: 1

@@ -1,0 +1,94 @@
+id: o!_harcerski_krzyz@zastep_wilczy_grom
+title: Harcerski Krzyż
+hid_titles: []
+text_authors:
+  - Zastęp „Wilczy grom”
+composers:
+  - Maciej Pawlica
+  - Ignacy Rodzeń
+performers:
+  - Zastęp „Wilczy grom”
+release_date: "2023-07-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Kiedy ktoś dostaje to przypomina
+    Jak zdobyłeś go
+    Harcerskich dziesięć praw
+    I innych różnych spraw
+    By zdobyć go
+  chords: |-
+    fis h
+    e g
+    g
+    e
+    fis
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Miałem być jak Zawisza
+      Czysty chciałem żyć
+      Mieć myśli jak łza czysta
+      Posłusznym zawsze być
+    chords: |-
+      fis
+      h
+      e
+      Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz szczerą wolę mam
+      Oddać siebie Polsce, Bogu
+      Zawsze bliźnim pomagam
+      Nigdy nie stoję w rogu
+    chords: |-
+      fis
+      h
+      e
+      Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Mundur harcerki ważny jest
+      Czasem wygnieciony może być
+      Nawet taki jest the best
+      Dla każdego warto żyć
+    chords: |-
+      fis
+      h
+      e
+      Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      To trochę jak virtuti militari
+      Wieńce na krzyżu dwa mam ja
+      Harcerstwo to nie żadne safari
+      Każdy harcerz to rodzina ma
+    chords: |-
+      fis
+      h
+      e
+      Fis
+    shift: false
+  - refren: 2

@@ -1,0 +1,140 @@
+id: o!_modlitwa_wedrowcow@mysli_rozczochrane_wiatrem_zapisane
+title: Modlitwa wędrowców
+hid_titles: []
+text_authors:
+  - Katarzyna Abramczyk
+composers:
+  - Katarzyna Abramczyk
+performers:
+  - Myśli rozczochrane wiatrem zapisane
+release_date: "2022-12-26T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: W0pagMAxAl8
+add_pers:
+  - person:
+      name: Nena Deskur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nenadeskur12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I daj nam, Panie
+    Odkryć nowy szlak
+    Śpiewać połoninom
+    Wśród rzek i polnych traw
+  chords: |-
+    a
+    d a
+    d e
+    d a
+  shift: true
+parts:
+  - text: |-
+      Kiedy z cichą jutrzenką
+      Wyruszymy w drogę
+      Rozpal w sercach wędrowców
+      Żywy, jasny ogień
+      Ty, co z nieba spoglądasz
+      Stopy nasze prowadź
+      Kroki miej w opiece
+      Od złego nas zachowaj
+    chords: |-
+      a d
+      e a
+      F G
+      a
+      a d
+      e a
+      a d
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ukaż Twe drogowskazy
+      Wszak szlak włóczęgów znasz
+      I bądź pochwalony
+      Panie, przez brata wiatr
+      Niech sławi Cię wierzba
+      Łza jej rzewna
+      Drewniana kapliczka
+      Madonna starocerkiewna
+    chords: |-
+      a d
+      e a
+      F G
+      a
+      a d
+      e a
+      a d
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech gwiazdy i księżyc
+      Zorza poranna
+      Ślą przez doliny
+      Radosne Hosanna
+      A gdy ptaki podniebne
+      Znużą się lotem
+      Niechaj łany pszenicy
+      Wielbią Ciebie złotem
+    chords: |-
+      a d
+      e a
+      F G
+      a
+      a d
+      e a
+      a d
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      O powrót z wędrówki
+      Modlić nam się trzeba
+      Spraw, o Miłosierny
+      By nie zabrakło chleba!
+      A gdy wargi strumieniom
+      Spierzchną z pragnienia
+      Hołd niech Ci oddaje
+      Spękana Matka Ziemia
+    chords: |-
+      a d
+      e a
+      F G
+      a
+      a d
+      e a
+      a d
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy powieki zamkniemy
+      Pod sennym kurhanem
+      Na drugą stronę słońca
+      Wprowadź nas, o Panie
+      A gdy lasy zastygną
+      W świętym milczeniu
+      Niech wieki schylą głowy
+      W niemym uwielbieniu
+    chords: |-
+      a d
+      e a
+      F G
+      a
+      a d
+      e a
+      a d
+      e a
+    shift: false

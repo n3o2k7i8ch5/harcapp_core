@@ -1,0 +1,77 @@
+id: o!_polanka
+title: Polanka
+hid_titles: []
+text_authors:
+  - Zbigniew Stefański
+composers: []
+performers:
+  - Bez Jacka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uNbqIIPgDY0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    To zatańcz ze mną na polanie
+    Ot tak po prostu
+    To zatańcz ze mną na polanie
+    Choć raz prawdziwie zatańcz
+    Ze mną sobie
+  chords: |-
+    a d a
+    G F E
+    a d a
+    G F
+    E a
+  shift: true
+parts:
+  - text: |-
+      Liści zielenią zagra nam wiatr
+      A śpiewność ptaków tylko prawdę powie
+      Choć niepojęty ten cały świat
+      Choć nam nie wszystko chce zmieścić się w głowie
+    chords: |-
+      a d a
+      F E
+      a d a
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Spójrz drzewa takie są uśmiechnięte
+      A trawa oświadcza się ptakom
+      Choć nienazwane to piękne przepięknie
+      Oddają się wszystkim nie biorąc nic za to
+    chords: |-
+      a d a
+      F E
+      a d a
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Drzewa coś szepczą coś ciągle śpiewają
+      I pełno w ich szumie jest Twojej piękności
+      Choć już troszeczkę o jesieni bają to i tak
+      Las pełen jest naszej miłości
+    chords: |-
+      a d a
+      F E
+      a d a
+      F E
+    shift: false
+  - refren: 1

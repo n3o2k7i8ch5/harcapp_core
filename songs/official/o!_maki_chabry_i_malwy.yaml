@@ -1,0 +1,95 @@
+id: o!_maki_chabry_i_malwy
+title: Maki, chabry i malwy
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NeIlK8g-OVM
+add_pers:
+  - person:
+      name: Vee Poręcka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nelaporecka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Maki, chabry i malwy
+    Będę zbierał o świcie
+    Zaniosę je do mojej panny
+    Co ją kocham nad życie
+  chords: |-
+    d G
+    C E
+    d G C
+    E a
+  shift: true
+parts:
+  - text: |-
+      Słońce jak kleszcz się wbiło
+      W snopów złociste słupy
+      Coś nam z tych lat ubyło
+      Chyba tylko próchna z chałupy
+    chords: |-
+      d G
+      C E
+      d G
+      C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Drogi się polepszyły
+      Choć pogorszyła pogoda
+      Czasy w lepsze zmieniły
+      Starych też przecież szkoda
+    chords: |-
+      d G
+      C E
+      d G
+      C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasy czasy zmieniły
+      Święta zmieniły święta
+      Baby się nam roztyły
+      Któż jakie były pamięta
+    chords: |-
+      d G
+      C E
+      d G
+      C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Szable szkłem spakowane
+      Rzeczy ważne wyblakłe
+      Myśli sprecyzowane
+      Czucia gdzieś nam przepadły
+    chords: |-
+      d G
+      C E
+      d G
+      C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Konik nieosiodłany
+      Niedoczyszczona nań skóra
+      Znaczy się kończą ułany
+      Idzie emerytura
+    chords: |-
+      d G
+      C E
+      d G
+      C E
+    shift: false
+  - refren: 1

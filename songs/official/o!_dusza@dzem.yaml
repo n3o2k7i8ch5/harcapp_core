@@ -1,0 +1,173 @@
+id: o!_dusza@dzem
+title: Dusza
+hid_titles: []
+text_authors:
+  - Mirosław Bochenek
+composers:
+  - Jerzy Styczyński
+performers:
+  - Dżem
+release_date: "2025-04-15T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FjCbvxUTo-w
+add_pers:
+  - person:
+      name: phm. Krzysztof Malikiewicz HR /Hufiec ZHP Trzebinia/
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.malikiewicz@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Niewiele możemy
+    Bo świat jest silniejszy
+    Lecz wiemy, że warto
+    Mieć duszę otwartą
+    Niewiele możemy
+    Bo świat jest silniejszy
+    Lecz wiemy, że warto
+    Mieć duszę otwartą
+  chords: |-
+    h D A
+    h D A
+    e G
+    A
+    h D A
+    h D A
+    e G
+    A
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      h G A
+      h G A
+      h G A e A
+    shift: false
+  - text: |-
+      Od dziecka wiedziałeś
+      Że nie będzie łatwo
+      Grało Ci, śpiewało
+      Co do głowy wpadło
+
+      Nadszedł ten moment
+      Stałeś się muzyką
+      Słuchali Cię ludzie
+      Choć przyszedłeś znikąd
+
+      Przyszedłeś znikąd
+    chords: |-
+      h G A
+      h G A
+      h G A
+      e A
+
+      h G A
+      h G A
+      h G A
+      e A
+      G D e
+      G D A
+    shift: false
+  - text: |-
+      Tyle lat minęło
+      Niebo uchylone
+      A ja tak jak kiedyś
+      Patrzę w twoją stronę
+
+      I tak sobie myślę
+      Jak dziecku niewinnie
+      Że mi się nie stracisz
+      Zawsze będziesz przy mnie
+
+      Będziesz przy mnie
+    chords: |-
+      h G A
+      h G A
+      h G A
+      e A
+
+      h G A
+      h G A
+      h G A
+      e A
+      G D e
+      G D A
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      h G A
+      h G A
+      e A
+    shift: false
+  - text: |-
+      Tyle lat minęło
+      Niebo uchylone
+      A ja tak jak kiedyś
+      Patrzę w twoją stronę
+
+      I nadszedł ten moment
+      Stałeś się muzyką
+      Słuchali cię ludzie
+      A przyszedłeś znikąd
+    chords: |-
+      h G A
+      h G A
+      h G A
+      e A
+
+      h G A
+      h G A
+      h G A
+      e A
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      G D e
+      G D e
+      G D e e7 e
+      G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wiele możemy
+      Bo świat jest silniejszy
+      Lecz wiemy, że warto
+      Mieć duszę otwartą
+      Nie wiele możemy
+      Bo świat jest silniejszy
+      Lecz wiemy, że warto
+      Mieć duszę otwartą
+    chords: |-
+      h D A
+      h D A
+      e G
+      A
+      h D A
+      h D A
+      e G
+      A
+      G D e
+    shift: false
+  - text: |-
+
+
+
+      Że warto
+      Mieć duszę
+    chords: |-
+      G D e
+      G D e
+      G D A
+    shift: false

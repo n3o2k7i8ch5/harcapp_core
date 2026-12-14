@@ -1,0 +1,89 @@
+id: o!_jan@rafal_kaminski
+title: Jan
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Rafał Kamiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "680V4WTN6Ko"
+add_pers:
+  - person:
+      name: pwd Weronika Wicher HO (ZHP)  Hufiec Ziemi Gliwickiej  1 KDH im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Pusty dom, pusty dom
+    Czeka Cię nieznany ląd
+    Pusty dom, pusty dom
+    Młodość już daleko stąd
+
+    Walcz, walcz, walcz, walcz, bo pusty dom
+    Trwaj, trwaj, trwaj, trwaj daleki ląd
+  chords: |-
+    C F C
+    C F C
+    C F C
+    C F C
+
+    G C F
+    G C F
+  shift: true
+parts:
+  - text: |-
+      Odstaw rower, pora iść
+      Jeszcze tylko spójrz na dom
+      Z Twoich cegieł jest to dom
+      Całym sobą lepisz go
+
+      Pusty dom, pusty dom
+      Gdy Twoje ptaki odlecą stąd
+      Walcz, walcz, walcz, walcz, bo pusty dom
+      Trwaj, trwaj, trwaj, trwaj daleki ląd
+    chords: |-
+      G a G
+      G a G
+      G a G
+      a C G
+
+      C F
+      G C F
+      G C F
+      G C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Znów w ogrodzie ciepłe dni
+      Ty już wiatrem tylko brzmisz
+      Gdzieś w oddali widać ląd
+      Jednym z portów był nam on
+
+      Pusty dom, pusty dom
+      Gdy Twoje ptaki odlecą stąd
+      Walcz, walcz, walcz, walcz, bo pusty dom
+      Trwaj, trwaj, trwaj, trwaj daleki ląd
+    chords: |-
+      G a G
+      G a G
+      G a G
+      a C G
+
+      C F
+      G C F
+      G C F
+      G C F
+    shift: false
+  - refren: 1

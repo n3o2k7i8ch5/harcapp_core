@@ -1,0 +1,104 @@
+id: o!_przezylem_sztorm@mietek_folk_olsztyn
+title: Przeżyłem Sztorm
+hid_titles: []
+text_authors:
+  - Ireneusz "Messalina" Wójcicki
+composers:
+  - Waldemar Iłowski
+  - Waldemar Krasowski
+performers:
+  - Mietek Folk Olsztyn
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xy2h5Tkf-ac
+add_pers:
+  - person:
+      name: Piotr Mikołajczyk
+      rankHarc: ZhrMlodzik
+      rankInstr: null
+      druzyna: "84 ŁDH \"Cichociemni\" im. Spadochroniarzy AK"
+      srodowisko:
+        hufiecSlug: lodzki_polnoc_harcerzy
+      comment: null
+    email_ref: mikolajczyk838@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: mikolajczyk838@gmail.com
+  contribution_date: "2026-08-18T08:35:03.228"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Jakimś cudem przeżyłem ten sztorm
+    Nie pamiętam jak to się stało
+    Tylko setki błyskawic rozświetlało nam mrok
+    Jedno wiem - że lało i wiało! (x2)
+  chords: |-
+    d C d
+    B F
+    g d
+    B A
+  shift: true
+parts:
+  - text: |-
+      Od początku ten rejs zapowiadał się źle
+      Więc na pokład wchodziłem powoli
+      Prosto znad kufla piwa zaciągnąłem tam się
+      Dobrze wiecie, brak forsy boli
+      Wychodziliśmy w deszcz, bosman blady jak śmierć
+      Tyle rzec, pluł krwią i stękał
+      Przepłynęliśmy gdzieś, mil 50 i ćwierć
+      Gdy Neptuna dopadła nas ręka
+    chords: |-
+      d B
+      C F
+      g d
+      B A
+      d B
+      C F
+      g d
+      B A
+    shift: false
+  - refren: 1
+  - text: |-
+      Z góry buchły pioruny, z dołu wiatr silny dął
+      Znowu fale ogromne waliły
+      Stary szybko się poddał, raz się modlił, raz klnął
+      Wszystkie siły nas już opuściły
+      Pomyślałem - To koniec! Boże łaskaw mi bądź! -
+      Przyjdzie słoną wodą się upić
+      Coś mi spadło na łeb - rzecze Bóg 'W kącie siądź!'
+      Twoje winy się uda odkupić!
+    chords: |-
+      d B
+      C F
+      g d
+      B A
+      d B
+      C F
+      g d
+      B A
+    shift: false
+  - refren: 1
+  - text: |-
+      Potem nie wiem już nic, nie pamiętam nic stąd
+      Co robiłem, myślałem, gdzie byłem
+      Gdy mnie fala przypadkiem wyrzuciła na ląd
+      Zrozumiałem - Ja jeden przeżyłem!
+      Potem sobie przyrzekłem - Twoje życie to ląd!
+      Niech na morze się pchają frajerzy
+      Jednak wkrótce ponownie przyjdzie ruszyć mi stąd
+      Bo w tym fachu, na morzu forsa leży
+    chords: |-
+      d B
+      C F
+      g d
+      B A
+      d B
+      C F
+      g d
+      B A
+    shift: false
+  - refren: 1

@@ -1,0 +1,169 @@
+id: o!_all_star@smash_mouth
+title: All Star
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Smash Mouth
+release_date: "1999-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: L_jWHffIx5E
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#ZBajek"
+  - "#Żywe"
+refren:
+  text: |-
+    Hey now, you're an all star
+    Get your game on, go play
+    Hey now, you're a rock star
+    Get the show on, get paid
+    And all that glitters is gold
+    Only shooting stars break the mold
+  chords: |-
+    D G
+    E7 G
+    D G
+    E7 G
+    D G E7
+    G D C G
+  shift: true
+parts:
+  - text: |-
+      Somebody once told me
+      The world is gonna roll me
+      I ain't the sharpest tool in the shed
+      She was looking kind of dumb
+      With her finger and her thumb
+      In the shape of an L on her forehead
+    chords: |-
+      D A
+      e G
+      D A e G
+      D A
+      e G
+      D A e G
+    shift: false
+  - text: |-
+      Well, the years start coming
+      And they don't stop coming
+      Fed to the rules and I hit the ground running
+      Didn't make sense not to live for fun
+      Your brain gets smart, but your head gets dumb
+    chords: |-
+      D
+      A
+      e G
+      D A
+      e G
+    shift: false
+  - text: |-
+      So much to do, so much to see
+      So what's wrong with taking the back streets?
+      You'll never know if you don't go
+      You'll never shine if you don't glow
+    chords: |-
+      D A
+      e G
+      D A
+      e G
+    shift: false
+  - refren: 1
+  - text: |-
+      It's a cool place and they say it gets colder
+      You're bundled up now, wait 'til you get older
+      But the meteor men beg to differ
+      Judging by the hole in the satellite picture
+    chords: |-
+      D A
+      e G
+      D A
+      e G
+    shift: false
+  - text: |-
+      The ice we skate is getting pretty thin
+      The water's getting warm so you might as well swim
+      My world's on fire, how about yours?
+      That's the way I like it and I never get bored
+    chords: |-
+      D A
+      e G
+      D A
+      e G
+    shift: false
+  - refren: 1
+  - text: |-
+      Hey now, you're an all star
+      Get your game on, go play
+      Hey now, you're a rock star
+      Get the show on, get paid
+      And all that glitters is gold
+      Only shooting stars
+    chords: |-
+      D G
+      E7 G
+      D G
+      E7 G
+      D G E7
+      G D C
+    shift: true
+  - text: |-
+      Somebody once asked
+      Could I spare some change for gas?
+      I need to get myself away from this place
+      I said, Yep, what a concept
+      I could use a little fuel myself
+      And we could all use a little change
+    chords: |-
+      D A
+      e G
+      D A e G
+      D A
+      e G
+      D A e G
+    shift: false
+  - text: |-
+      Well, the years start coming
+      And they don't stop coming
+      Fed to the rules and I hit the ground running
+      Didn't make sense not to live for fun
+      Your brain gets smart, but your head gets dumb
+    chords: |-
+      D
+      A
+      e G
+      D A
+      e G
+    shift: false
+  - text: |-
+      So much to do, so much to see
+      So what's wrong with taking the back streets?
+      You'll never know if you don't go (go!)
+      You'll never shine if you don't glow
+    chords: |-
+      D A
+      e G
+      D A
+      e G
+    shift: false
+  - refren: 1
+  - text: |-
+      And all that glitters is gold
+      Only shooting stars break the mold
+    chords: |-
+      D G E7
+      G D C G
+    shift: true

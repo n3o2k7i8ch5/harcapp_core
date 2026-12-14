@@ -1,0 +1,97 @@
+id: o!_nie_zapomni_swiat
+title: Nie zapomni świat
+hid_titles: []
+text_authors:
+  - Adrianna Niedzielska
+  - Weronika Bondaruk
+composers:
+  - Kamila Niedzielska
+  - WeronikaBondaruk
+performers:
+  - Martyna Bielawska
+  - Paulina Godlewska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PO7EDG4fCZk
+add_pers:
+  - email_ref: dominik.przybylowski@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: dominik.przybylowski@zhp.pl
+  contribution_date: "2025-09-28T19:28:58.153"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    By wciąż serca biły, gdzie śmierć
+    Zostawiła swój ślad
+    Za białą ojczyznę co krwią chrzczona
+    Przez tyle lat
+    Chociaż czas upłynął bliscy nam
+    Niczym druh, niczym brat
+    O niezłomnej woli już nigdy
+    Nie zapomni świat
+  chords: |-
+    F a
+    C G
+    F a
+    C G
+    F a
+    C G
+    F a
+    C G
+  shift: true
+parts:
+  - text: |-
+      Prowadziła ich sprawiedliwość
+      W sercach szalała tęsknota
+      Wilcze ciała rwały do walki
+      Odwaga lśniła w ich oczach
+      Niosąc plecak żelaznej woli
+      Ogień nadziei wzniecilil
+      Strach rozmył się wraz z dymem
+      Gdy ślepo do walki ruszyli
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Swej wolności nie znaleźli
+      Dzierżąc oręż w dłoni
+      A szkarłatem szlak wydarty
+      Wsród siarkowej woni
+      Każdy miat być zapomniany
+      Każdy z nich wyklęty
+      Lecz my dzisiaj wspominamy
+      O śmiałkach legendy
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Chociaż czas upłynął bliscy nam
+      Niczym druh, niczym brat
+      O niezłomnej woli już nigdy
+      Nie zapomni świat
+    chords: |-
+      F a
+      C G
+      F a
+      C a
+    shift: false

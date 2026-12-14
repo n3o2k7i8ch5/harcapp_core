@@ -1,0 +1,83 @@
+id: o!_hej_przez_zywieckie_pola@kapela_pieczarki
+title: Hej przez żywieckie pola
+hid_titles: []
+text_authors:
+  - kapela pieczarki
+composers:
+  - kapela pieczarki
+performers:
+  - kapela pieczarki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XeVl3KzphBA
+add_pers:
+  - person:
+      name: HR Robert Łopatka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: robert.lopatka@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ludowe"
+  - "#Żywe"
+parts:
+  - text: |-
+      Hej przez zywiecki pola leci sarna
+      Hej nóskami przebiero boby zarła
+      Jo by tes tak przebierała kiebyk taki nóski miała
+      Hej jak ta sarna jak ta sarna
+    chords: |-
+      A E A
+      A E A
+      A A
+      A E A
+    shift: false
+  - text: |-
+      Hej przez zywiecki pola leci zając
+      Hej wesoło łogonkiem pomyrdając
+      Jo by tes tak pomyrdała kiebyk taki łogon miała
+      Hej jak ta sarna jak ta sarna
+    chords: |-
+      A E A
+      A E A
+      A A
+      A E A
+    shift: false
+  - text: |-
+      Hej z kamienia na kamień skace sarna
+      Hej dumno swej urody łeb zadarła
+      Jo by tes tak zadzierała kiebyk tom urode miała
+      Hej jak ta sarna jak ta sarna
+    chords: |-
+      A E A
+      A E A
+      A A
+      A E A
+    shift: false
+  - text: |-
+      Hej przez zywiecki pola leci sarna
+      Hej nóskami przebiero boby zarła
+      Jo by tes tak przebierała kiebyk taki nóski miała
+      Hej jak ta sarna jak ta sarna
+    chords: |-
+      A E A
+      A E A
+      A A
+      A E A
+    shift: false
+  - text: |-
+      Hej parcie parcie parcie na nos wszyscy
+      Hej my do tańcowania jako piscy
+      Muzykańci piknie grajom nóski nase podrygajom
+      Hej jak ta sarna jak ta sarna
+    chords: |-
+      A E A
+      A E A
+      A A
+      A E A
+    shift: false

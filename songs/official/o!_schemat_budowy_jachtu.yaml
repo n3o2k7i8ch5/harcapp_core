@@ -1,0 +1,139 @@
+id: o!_schemat_budowy_jachtu
+title: Schemat budowy jachtu
+hid_titles: []
+text_authors:
+  - Paweł Hutny
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jacek Pelczar
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jacek.pelczar@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+parts:
+  - text: |-
+      Dziób, burta, kadłub, maszt klepka pokładu
+      Rufa i rufowy kosz
+      Sztormreling, rolfok, sztag, zęza
+      Obło, pawęż, balast i dno
+      Watersztag, delfiniak, kabestan, kotwica
+      Achterpik, dwa zwoje lin
+      Wzdłużnik, pokładnik, dennik, kątnica
+      Dziobnica, stępka lub kil
+      Koło sterowe, światła burtowe
+      Hak, kluza lub kluzy pół
+      Kontrfał, wanta, sterociąg, planka
+      Lub klepka poszycia burt
+    chords: |-
+      C
+      C G7
+      G7
+      G7 C
+      C
+      C G7
+      G7 C
+      G C
+      C
+      C G7
+      G7 C
+      G C
+    shift: false
+  - text: |-
+      Ściągacz i beczka, nierdzewna zawleczka
+      Fały szoty i bras
+      Podwięź wantowa, płetwa sterowa
+      Achtersztag, talia, ref hals
+      Sztaksel, forsztaksel, kliwer i trajsel
+      Genaker, sztormowy fok
+      Latacz, bombramsel, topsel i marsel
+      Genua, spinaker, grot
+      Róg fałowy, szotowy, halsowy, iglica
+      Sztagownik, liklina i bryt
+      Refsejzing, remizka, refszkentla, głowica
+      Pełzacze na przedni lik
+    chords: |-
+      C
+      C G7
+      G7
+      G7 C
+      C
+      C G7
+      G7 C
+      G C
+      C
+      C G7
+      G7 C
+      G C
+    shift: false
+  - text: |-
+      Kolumna, stenga, jumpsaling, bezan
+      Grotmaszt, garda i pik
+      Likszpara, wręga, buchta i szkentla
+      Knaga, brest, cuma i szpring
+      Pilers, stenwanta, gródź, topenanta
+      Szpigaty, krawaty, top
+      Przenośna lampa, bulaj, refbanta
+      Krętlik, bloczek lub blok
+      Refpatent, bom, gafel, odbijacz
+      Kilwater czyli na wodzie za jachtem ślad
+      Wózek szotowy, maszt radarowy
+      Reling, słupek relingu i trap
+    chords: |-
+      C
+      C G7
+      G7
+      G7 C
+      C
+      C G7
+      G7 C
+      G C
+      C
+      C G7
+      G7 C
+      G C
+    shift: false
+  - text: |-
+      Kingston, jaskółka, kokpit, zejściówka
+      Para ratunkowych kół
+      Falszburta, siedziska, szprycbuda, bakista
+      Sztorcklapa, suwklapa, stół
+      Łańcuch i szekla, pazur, poprzeczka
+      Przetyczka, ramię i trzon
+      Kod sygnałowy, flara, róg mgłowy
+      Flagsztok, bandera i dzwon
+      Rewers i silnik, korba i wirnik
+      Obciągacz bomu, reflina
+      Szotowa szyna, na deku lajflina
+      Gdy bezpieczna marina i jacht już na linach
+      To stop maszyna, start koncertina
+      Butelka wina, toast na finał
+      W koi dziewczyna, ringabulina
+    chords: |-
+      C
+      C G7
+      G7
+      G7 C
+      C
+      C G7
+      G7 C
+      G C
+      C
+      C G7
+      G7 C
+      G
+      G
+      G
+      G C
+    shift: false

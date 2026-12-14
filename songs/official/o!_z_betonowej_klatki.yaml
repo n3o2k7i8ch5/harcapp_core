@@ -1,0 +1,95 @@
+id: o!_z_betonowej_klatki
+title: Z betonowej klatki
+hid_titles: []
+text_authors:
+  - Mikołaj Janik
+composers: []
+performers:
+  - Mikołaj Janik
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4ZxUKBZDJQQ"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Gdzie poezja sama ciśnie się na usta
+    Wiersze płyną o przyrodzie i o biustach
+    Wiatr wśród buków wciąż legendę śpiewa
+    Że z Beskidów najbliżej jest do nieba
+
+    Ludzie tylko autentyczni i prawdziwi
+    Reszta jak ten wers po prostu nie pasuje
+    A na szczycie babiej gdy już staniesz z nami
+    Wiesz że cały świat masz pod stopami
+  chords: |-
+    F7
+    C
+    F7
+    C G F
+
+    F7
+    C
+    F7
+    C G F
+  shift: true
+parts:
+  - text: |-
+      Jeżeli w środku gdzieś
+      Dość masz spalin i klaksonów
+      Nie wahaj dłużej się
+      Wyważ drzwi klatki z betonu
+    chords: |-
+      C
+      G
+      F
+      C G
+    shift: false
+  - text: |-
+      Na pewno zdziwisz się
+      Wcale Ci się nie zdawało
+      Brzmiąca cicho w głowie pieśń
+      Ostatnie z buków Cię wołają
+    chords: |-
+      C
+      G
+      F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      I choć będą boleć nogi
+      Pot zaperli się na skórze
+      I pojawią się wyzwania
+      Jedne małe inne duże
+    chords: |-
+      C
+      G
+      F
+      C G
+    shift: false
+  - text: |-
+      To za jakiś czas ponownie
+      Będziesz wrócić chciał na szlak
+      Bo gdzie indziej możesz poczuć
+      Tak prawdziwy życia smak
+    chords: |-
+      C
+      G
+      F
+      C G
+    shift: false
+  - refren: 1

@@ -1,0 +1,53 @@
+id: o!_pieciolatka@mariusz_zadura
+title: Pięciolatka
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Mariusz Zadura
+performers:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: HvYaLvh7cUg
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Pięć lat, długo czy krótko, dużo to czy mało
+    Zależy - czy odsiedzieć, czy beztrosko przeżyć
+    I ile takich jeszcze przed nami zostało
+    I jakim nowym wieszczom przyjdzie znów uwierzyć
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Poszarpane plakaty wiatr chłoszcze na murach
+      Spod papieru gdzieniegdzie czerni się ślad farby
+      Rozmazane w dziwacznych i niemych figurach
+      Smutne pozostałości haseł niegdyś hardych
+    chords: ""
+    shift: false
+  - text: |-
+      Z plakatami naprzemian tapety żałosne
+      Tanich klepsydr zrywanych potokami deszczu
+      Na nich litery imion tych co naszej wiosny
+      Już się nie doczekają i nie oni pierwsi
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Kto widział, jak wygląda bagażnik od środka?
+      Kto już próbował pływać przy związanych rękach?
+      Kto pewien jest, że jego nigdy to nie spotka
+      Że tylko przyszli święci konają na mękach?
+    chords: ""
+    shift: false
+  - refren: 1

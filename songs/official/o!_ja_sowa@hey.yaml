@@ -1,0 +1,72 @@
+id: o!_ja_sowa@hey
+title: Ja, sowa
+hid_titles: []
+text_authors:
+  - Katarzyna Nosowska
+composers:
+  - Piotr Banach
+performers:
+  - Hey
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: P5mdiAHcj7w
+add_pers:
+  - person:
+      name: Aleksandra Tkocz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nikiii2115@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+parts:
+  - text: |-
+      W dzień gdy najsilniejsza światła moc
+      Ma miłość się ukrywa bo jest sową
+      Nigdy nigdy się nie dowiesz jak wielki to ptak
+      Bo w tym sercu gniazdo wije, wije wróbel
+    chords: |-
+      e D e D
+      e D e D
+      e D e D
+      e D e D
+    shift: false
+  - text: |-
+      W dzień gdy najsilniejsza światła moc
+      Są słowa, których nigdy nie wypowiem
+      Wstyd jakiego nie znam w nocy, sznuruje mi usta
+      Obojętność jest królową, zimną nie czułą
+    chords: |-
+      e D e D
+      e D e D
+      e D e D
+      e D e D
+    shift: false
+  - text: |-
+      Teraz gdy noc
+      Sowa ze snu budzi się
+      Odwaga lwem
+      Krzyczy w śpiące ucho twe
+    chords: |-
+      F E
+      F E
+      F E
+      F E
+    shift: false
+  - text: |-
+      Nie będę jadła, kocham cię
+      Nie będę piła, kocham cię
+      O śnie zapomnę kocham cię
+      I gdy odejdę nie przestanę
+    chords: |-
+      G e
+      G e
+      G e
+      G e
+    shift: false

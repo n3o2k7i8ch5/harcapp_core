@@ -1,0 +1,86 @@
+id: o!_tylko_pisze@kasia_abramczyk
+title: Tylko piszę
+hid_titles: []
+text_authors:
+  - Kasia Abramczyk
+composers:
+  - Kasia Abramczyk
+performers:
+  - Kasia Abramczyk
+release_date: "2013-06-27T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: xPRo52-Cemo
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    Ale ja tylko piszę
+    Ja tylko piszę
+    Słowa kołyszę
+    Słowa kołyszę
+  chords: |-
+    h fis
+    G D A
+    h fis
+    G D A
+  shift: true
+parts:
+  - text: |-
+      Jaki byłeś nikt nie wiedział
+      Jaki jesteś wiatr mi powiedział
+      Jaki będziesz tego nie powiem
+      Zapytaj tej lipy co szepce - na zdrowie
+    chords: |-
+      h fis
+      G D A
+      h fis
+      G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Może i trudne zadajesz pytania
+      O kawie dźwięku nędzy pisania
+      Nie uciekam ani nie płaczę
+      Ja w wersach zanurzam życie tułacze
+    chords: |-
+      h fis
+      G D A
+      h fis
+      G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      A lipa szumi
+      Jakby chciała powiedzieć
+      Że jaka jestem -
+      Bóg raczy wiedzieć
+
+      A lipa szumi
+      Jakby chciała powiedzieć
+      Że jaka jestem -
+      Bóg raczy wiedzieć
+    chords: |-
+      h
+      fis
+      G
+      D A
+
+      h
+      fis
+      G
+      D A
+    shift: false
+  - refren: 1

@@ -1,0 +1,84 @@
+id: o!_bramy_dublina@atlantyda
+title: Bramy Dublina
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Atlantyda
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: SmQCgMRwutY
+add_pers:
+  - person:
+      name: Oliwia Majda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwia.majda@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Szanty"
+refren:
+  text: |-
+    Ten stary port, wąskich ulic gwar
+    Wciąż wspominam jak starą pieśń
+    Która niesie mnie poprzez noce i dnie
+    Do otwartych Dublina bram
+  chords: |-
+    C G
+    a e
+    a F C G
+    a G a
+  shift: true
+parts:
+  - text: |-
+      Chciałbym ptakiem być - pewien starzec mi rzekł -
+      I polecieć daleko tam
+      Gdzie przed laty stał rodzinny mój dom
+      Gdym opuszczał me Dublin Town
+    chords: |-
+      a F C G
+      a e
+      a F C G
+      a G a
+    shift: false
+  - text: |-
+      Młody byłem tak, pełen wiary, że świat
+      Czeka na to by odkryć go
+      Opuściłem dom, porwał mnie życia prąd
+      Związał z morzem historię mą
+    chords: |-
+      a F C G
+      a e
+      a F C G
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      W małym porcie, gdzie zacumował nasz ship
+      Zobaczyłem ją z koszem róż
+      Włosy niby len rozczesywał jej wiatr
+      Błękit oczu roztopił lód
+    chords: |-
+      a F C G
+      a e
+      a F C G
+      a G a
+    shift: false
+  - text: |-
+      Chciałem poznać ją, rzucić świat jej do stóp
+      Lecz odwagi zabrakło mi
+      Dzisiaj wiem - to błąd, trzeba szczęście swe brać
+      Kiedy stuka do Twoich drzwi
+    chords: |-
+      a F C G
+      a e
+      a F C G
+      a G a
+    shift: false
+  - refren: 1

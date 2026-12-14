@@ -1,0 +1,99 @@
+id: o!_zaloga_g
+title: Załoga G
+hid_titles: []
+text_authors:
+  - Maciej Kurowicki
+composers: []
+performers:
+  - Hurt
+release_date: "2005-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "8tpY2X2wWyQ"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Chciałbym być zawsze niewinny i prawdziwy
+    Chciałbym być zawsze pełen wiary i nadziei
+
+    Tak jak Bolek i Lolek
+    Tytus, Romek i A'tomek
+    Dzieci z Bullerbyn
+    Tomek na tropach Yeti
+    Tak jak król Maciuś pierwszy
+    Asterix i Obelix
+    Jak załoga G
+    McGyver i Pippii
+  chords: |-
+    h
+    G7 A
+
+    h
+    h7
+    A
+    E G
+    h
+    h7
+    A
+    E G
+  shift: true
+parts:
+  - text: |-
+      Bywa że nie jestem szczery
+      Czasem zwyczajnie kłamię
+      Jestem próżny, pazerny
+      Dbam tylko o swoje cztery litery
+    chords: |-
+      h
+      h7
+      A
+      E G
+    shift: false
+  - text: |-
+      Bywam małostkowy
+      Cyniczny i bezduszny
+      Osądzam bez litości
+      Bez serca i miłości
+    chords: |-
+      h
+      h7
+      A
+      E G
+    shift: false
+  - refren: 1
+  - text: |-
+      Miewam nieczyste intencje
+      Łamię własne zasady
+      Jestem niekonsekwentny
+      Drażliwy i nieznośny
+    chords: |-
+      h
+      h7
+      A
+      E G
+    shift: false
+  - text: |-
+      Nie potrafię słuchać
+      A sam bez przerwy gadam
+      Jak gdybym istniał tylko ja
+      A światem rządził szatan
+    chords: |-
+      h
+      h7
+      A
+      E G
+    shift: false
+  - refren: 1

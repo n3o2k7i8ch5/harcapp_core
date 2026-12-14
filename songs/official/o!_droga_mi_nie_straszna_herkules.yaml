@@ -1,0 +1,106 @@
+id: o!_droga_mi_nie_straszna_herkules
+title: Droga mi nie straszna
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Marek Sośnicki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JDjoWJLzNgU
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#ZBajek"
+parts:
+  - text: |-
+      Chyba musi być
+      Gdzieś daleko stąd
+      Takie miejsce gdzie ktoś
+      Wypatruje mnie
+    chords: |-
+      D E A
+      D E A
+      D E fis
+      h E
+    shift: false
+  - text: |-
+      Na mój widok zaś
+      Wyrósłby las rąk
+      Czy to dom mój? Nie wiem
+      Lecz bez przerwy o nim śnię
+    chords: |-
+      D E A
+      D E A
+      D E fis
+      h E
+    shift: false
+  - text: |-
+      	Pójdę szukać go
+      	Droga mi nie straszna
+      	Choćbym iść miał rok
+      	To wystarczy sił
+      	Po co czekać gdy
+      	Się spełniają sny
+      	Serce drży jak gdybym właśnie
+      	Prawie tam już był
+    chords: |-
+      A D E
+      A E
+      A D E
+      A E
+      A E
+      fis D
+      fis E
+      D E A
+    shift: false
+  - text: |-
+      	Idę znaleźć dom
+      	Droga mi nie straszna
+      	Cały zejdę świat
+      	Nie zabraknie sił
+      	Po co czekać gdy
+      	Się spełniają sny
+      	Serce drży jak gdybym właśnie
+      	Dawno tam już był
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+      C F
+      d F
+      F G C
+      F G C
+    shift: false
+  - text: |-
+      	Pójdę drogą tą
+      	Choćby na kraj świata
+      	Żaden znój czy trud
+      	Nie przeraża mnie
+      	W bogach ufność mam
+      	Droga mi nie straszna
+      	Swoje miejsce pragnę znać
+      	I wnet odnajdę dom
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+      C F
+      d F
+      F G C
+      F G C
+    shift: false

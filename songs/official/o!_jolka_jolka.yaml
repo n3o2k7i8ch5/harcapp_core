@@ -1,0 +1,121 @@
+id: o!_jolka_jolka
+title: Jolka Jolka
+hid_titles: []
+text_authors:
+  - Marek Dutkiewicz
+composers: []
+performers:
+  - Budka Suflera
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZkOuBC78qV8
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Emigrowałem z objęć Twych nad ranem		
+    Dzień mnie wyganiał, nocą znów wracałem
+    Dane nam było słońca zaćmienie
+    Następne będzie może za sto lat
+  chords: |-
+    d F C d F C
+    d F C d F G
+    d F C d F C
+    d F C d F G
+  shift: true
+parts:
+  - text: |-
+      Jolka, Jolka, pamiętasz lato ze snu
+      Gdy pisałaś: "tak mi źle
+      Urwij się choćby zaraz coś ze mną zrób
+      Nie zostawiaj tu samej, o nie"
+    chords: |-
+      C G a
+      C G a
+      C G d a
+      C G F
+    shift: false
+  - text: |-
+      Żebrząc wciąż o benzynę, gnałem przez noc
+      Silnik rzęził ostatkiem sił!
+      Aby być znowu w Tobie, śmiać się i kląć
+      Wszystko było tak proste w te dni
+    chords: |-
+      C G a
+      C G a
+      C G d a
+      C G F
+    shift: false
+  - text: |-
+      Dziecko spało za ścianą, czujne jak ptak
+      Niechaj Bóg wyprostuje mu sny!
+      Powiedziałaś, że nigdy, że nigdy aż tak
+      Słodkie były, jak krew Twoje łzy
+    chords: |-
+      C G a
+      C G a
+      C G d a
+      C G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Plażą szły zakonnice a słońce w dół
+      Wciąż spadało nie mogąc spaść
+      Mąż tam w świece za funtem odkładał funt
+      Na Toyotę przepiękną aż strach
+    chords: |-
+      C G a
+      C G a
+      C G d a
+      C G F
+    shift: false
+  - text: |-
+      Mąż twój wielbił porządek i pełne szkło
+      Narzeczoną miał kiedyś jak sen
+      Z autobusem Marabu zdradziła go
+      Nigdy nie był już sobą o nie
+    chords: |-
+      C G a
+      C G a
+      C G d a
+      C G F
+    shift: false
+  - refren: 1
+  - text: |-
+      W wielkiej żyliśmy wannie i rzadko tak
+      Wypełzaliśmy na suchy ląd
+      Czarodziejka gorzałka tańczyła w nas
+      Meta była o dwa kroki stąd
+    chords: |-
+      C G a
+      C G a
+      C G d a
+      C G F
+    shift: false
+  - text: |-
+      Nie wiem ciągle dlaczego zaczęło się tak
+      Czemu zgasło też nie wie nikt
+      Są wciąż różne koło mnie, nie budzę się sam
+      Ale nic nie jest proste w te dni
+    chords: |-
+      C G a
+      C G a
+      C G d a
+      C G F
+    shift: false
+  - refren: 1

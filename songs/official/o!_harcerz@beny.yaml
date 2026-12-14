@@ -1,0 +1,72 @@
+id: o!_harcerz@beny
+title: Harcerz
+hid_titles: []
+text_authors:
+  - Beny
+composers:
+  - Beny
+performers:
+  - Beny
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Jak od krzyża bijące promienie
+    Jak lilijki świetlany blask
+    Harcerz musi przecież nieść nadzieję
+    W ten szary, zakłamany świat
+  chords: |-
+    G A
+    G A D
+    G A D
+    D A D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Siedzimy razem przy ognisku
+      Wszystkich jednoczy płomień
+      Jest między nami wielki duch
+      Jak Baden-Powell wciąż chcę być
+      Choć ktoś mi powie
+      Którego nie dogoni
+      Jak dawni polscy rycerze
+      Do ideału dążyć chcę
+      Chodź ktoś mi powie
+      Nie wierze
+    chords: |-
+      d2 A4
+      G A
+      d2 A4
+      G A
+      d2 A4
+      G A
+      d2 A4
+      G A
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nim pierwsza iskra w niebo skoczy
+      Ktoś nam opowie gawędę
+      O tym jak Polskę duch walki przymroczył
+      Ktoś nam zaśpiewa piosenkę
+      Znów między nami się pojawią
+      Szarych Szeregów harcerze
+      I ktoś mi powie, że to głupota
+      A ja mu na to I tak w to wierzę
+    chords: |-
+      d2 A4
+      G A
+      d2 A4
+      G A
+      d2 A4
+      G A
+      d2 A4
+      D
+    shift: false

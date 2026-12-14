@@ -1,0 +1,138 @@
+id: oc!_prosze_ksiedza_bernardyna
+title: Proszę księdza Bernardyna
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Mikołaj Babraj
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mik.bab08@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+parts:
+  - text: |-
+      Raz do księdza bernardyna zajechała limuzyna
+      Z limuzyny ktoś wysiada i tak księdzu się spowiada
+      Proszę księdza bernardyna
+      Całowałem się z dziewczyną
+      Ależ chłopczę to wesoło!
+      Całowałeś dziewczę w czoło!
+    chords: |-
+      d a
+      E e
+      d a
+      E e
+      d a
+      E e
+    shift: false
+  - text: |-
+      Trochę niżej, trochę niżej
+      Proszę księdza bernardyna
+      Ależ chłopczę to rospusta !
+      Całowałeś dziewczę w usta!
+    chords: |-
+      d a
+      E e
+      d a
+      E e
+    shift: false
+  - text: |-
+      Trochę niżej, trochę niżej
+      Proszę księdza bernardyna
+      Ach mój chłopcze ja nie żyję!
+      Całowałeś dziewczę w szyję!
+    chords: |-
+      d a
+      E e
+      d a
+      E e
+    shift: false
+  - text: |-
+      Trochę niżej, trochę niżej
+      Proszę księdza bernardyna
+      Ach mój chłopczę ty masz gust!
+      Całowałeś dziewczę w biust!
+    chords: |-
+      d a
+      E e
+      d a
+      E e
+    shift: false
+  - text: |-
+      Trochę niżej, trochę niżej
+      Proszę księdza bernardyna
+      Ach mój chłopczę to występek!
+      Całowałeś dziewczę w pępek!
+    chords: |-
+      d a
+      E e
+      d a
+      E e
+    shift: false
+  - text: |-
+      Trochę niżej, trochę niżej
+      Proszę księdza bernardyna
+      Ależ chłopcze to obłuda!
+      Całowałeś dziewczę w uda!
+    chords: |-
+      d a
+      E e
+      d a
+      E e
+    shift: false
+  - text: |-
+      Trochę wyżej, wyżęj
+      Proszę księdza Bernardyna
+      Ale chłopcze ty masz tupet!
+      Całowałeś dziewczę w pupę!
+    chords: |-
+      d a
+      E e
+      d a
+      E e
+    shift: false
+  - text: |-
+      Nie z tej strony, nie z tej strony
+      Proszę księdza bernardyna
+      Ach grzeszniku niech Cię gwizdnę!
+      Całowałeś dziewczę w
+    chords: |-
+      d a
+      E e
+      d a
+      E e
+    shift: false
+  - text: |-
+      Niechaj będę rozgrzeszony
+      Całowałem z drugiej strony
+      Na to nie ma rozgrzeszenia
+      Spadaj stąd i do widzenia!
+    chords: |-
+      d a
+      E e
+      d a
+      E e
+    shift: false
+  - text: |-
+      Niechaj będę rozgrzeszony
+      Całowałem z drugiej strony
+      Niech ksiądz skróci moją mękę
+      Całowałem dziewczę... w rękę
+    chords: |-
+      d a
+      E e
+      d a
+      E e
+    shift: false

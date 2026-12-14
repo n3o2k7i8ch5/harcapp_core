@@ -1,0 +1,120 @@
+id: o!_aurora
+title: Aurora
+hid_titles: []
+text_authors:
+  - pwd. Patrycja Kulig HO
+composers:
+  - pwd. Patrycja Kulig HO
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Tomek Turniak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomaszturniak8@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Czuję jak me serce wrze i wrzeszczy
+    Gwiazdy nigdy nie pozwolą Ci stać
+    Bo musisz nas dosięgnąć kiedyś jeszcze
+    A strach zabierze Ci wszystko co masz
+    I wtedy ona oślepia wszystkich
+    I szepce spokojnie: ceń to co masz
+    A mam tą siłę i ten blask który
+    Podarowała mi właśnie ona
+  chords: |-
+    B A
+    C G
+    B A
+    C G
+    B A
+    d G
+    B A
+    d G
+  shift: true
+parts:
+  - text: |-
+      Tego dnia pamiętam tylko
+      Bardzo srogi deszcz
+      W mojej głowie same głosy
+      Nie podejmiesz się
+      A Ja w całym moim ciele
+      Ciągle mocno drżę
+      Na myśl, że nagle spadnę
+      I że potknę się
+      Droga ta jest bardzo ciężka
+      Jak na barki me
+      Myślę że już nie dam rady
+      I poddaję się
+      A na niebie ciemno-szarym i pokrytym złem
+      Z mego serca ona nagle, wnet wybija się
+    chords: |-
+      d
+      F
+      C
+      a7
+      d
+      F
+      C
+      a7
+      d
+      F
+      C
+      a7
+      d F
+      C A
+    shift: true
+  - refren: 1
+  - text: |-
+      I przedemną wielu ludzi jeszcze czai się
+      Takich którzy mnie kochają jest niestety mniej
+      Dzięki temu świetle w nocy w końcu słodko śpię
+      Cień tych którzy chcą mi źle już nie dosięga mnie
+      Gwiazdy coraz bliżej i zmęczenie męczy mnie
+      Mimo to idę do góry, ona mnie tam pchnie
+      Ciemność rozgarnęła, a ja walczę ze złem
+      Mą tarczą dziesięć praw, mieczem przyrzeczenie me
+    chords: |-
+      d F
+      C a7
+      d F
+      C a7
+      d F
+      C a7
+      d F
+      C a
+    shift: true
+  - text: |-
+      Czuję jak me serce wrze i wrzeszczy
+      Gwiazdy nigdy nie pozwolą Ci stać
+      Bo musisz nas dosięgnąć kiedyś jeszcze
+      A strach zabierze Ci wszystko co masz
+      I wtedy ona oślepia wszystkich
+      I szepce spokojnie ceń to co masz
+      A mam tą siłę i ten blask który
+      Podarowała mi właśnie ona
+      Aurora
+      Aurora
+    chords: |-
+      B A
+      C G
+      B A
+      C G
+      B A
+      d G
+      B A
+      d G
+      B A d G
+      B A d G
+    shift: true

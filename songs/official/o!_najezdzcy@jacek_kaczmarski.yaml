@@ -1,0 +1,101 @@
+id: o!_najezdzcy@jacek_kaczmarski
+title: Najeźdźcy
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: BZHKMq1VM6o
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Te żołnierzyki śmieszne
+    Te smutne nastolatki
+    Chyba ich geny najeźdźcze
+    Nie truły mleka matki
+  chords: |-
+    d
+    a
+    E
+    a
+  shift: true
+parts:
+  - text: |-
+      Te śmieszne żołnierzyki
+      Stojące tam i tu -
+      I każdy z nich z metryki
+      Synem twym być by mógł
+      A w obcych przecież krajach
+      Znajdują piekło, raj
+      Ucząc się przyzwyczajać
+      Do ról okrutnych znajd
+    chords: |-
+      a
+      a E
+      E
+      E a
+      a
+      a d
+      d
+      d E a
+    shift: false
+  - refren: 2
+  - text: |-
+      Ale są najeźdźcami
+      Czy tego chcą, czy nie
+      Nawet gdy mundur splami
+      Łza. Jakże łatwo o łzę
+      Łza może być orderem
+      A przemoc - przemocą jest
+      I jest szeregiem - szereg
+      Idący w bojowy chrzest
+    chords: |-
+      a
+      a E
+      E
+      E a
+      a
+      a d
+      d
+      d E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Popiją razem z nami
+      Sprzedadzą nam czasy
+      Współżyjąc z najeźdźcami
+      Uczymy się - i my
+      Bo w ich niewinnych grzechach
+      Naszego grzechu ton
+      Też zdobyć! Też najechać!
+      I takim być - jak on
+    chords: |-
+      a
+      a E
+      E
+      E a
+      a
+      a d
+      d
+      d E a
+    shift: false
+  - refren: 1

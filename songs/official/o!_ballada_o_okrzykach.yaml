@@ -1,0 +1,149 @@
+id: o!_ballada_o_okrzykach
+title: Ballada o okrzykach
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mA3jbTgpIAY
+add_pers:
+  - person:
+      name: Jan Kraszewski
+      rankHarc: ZhpHOc
+      rankInstr: null
+      druzyna: "50 TDSH \"Impeesa\""
+      srodowisko: null
+      comment: null
+    email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-07-13T08:46:48.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+parts:
+  - text: |-
+      Stałem wśród tłumu rzymskiej ulicy
+      Krzyczałem też jakieś słowa
+      Nad nami cesarz i dostojnicy
+      W szatach swych purpurowych
+      Szczytu sięgało to uniesienie
+      Gdzieniegdzie lśniła już broń!
+      Gdy nagle, jakby ponad tym wrzeniem
+      Cesarz wzniósł swoją dłoń
+
+
+      Zagrzmiały trąby! Bębny i kotły!
+      Zalśniły czerwień i złoto!
+      Kwaśne nastroje jakby wymiotło
+      Zakrzyknęliśmy z ochotą!
+      -On tu jest prawem! On tu jest siłą!
+      On sprawiedliwość wymierza!
+      No i powiaedzcie, jak można bayło
+      Nie krzyczeć mu AVE CAEZAR!
+    chords: |-
+      C C7
+      F G C F C
+      C C7
+      F G C F C
+      a e
+      F G
+      C F
+      C G C F C
+
+
+      a E a a E a
+      F G a E a
+      a E a a E a
+      F G a
+      a E a a E a
+      F G a
+      a G a a G a
+      F a G a G
+    shift: false
+  - text: ""
+    chords: ""
+    shift: false
+  - text: |-
+      Stałem wśród tłumu w gotyckiej kaplicy
+      W mroku ktoś perorował
+      Nad nami biskup i dostojnicy
+      W szatach swych purpurowych
+      Szczytu sięgało to uniesienie
+      Aż łomotała skroń!
+      W oczy strzeliło ołtarza lśnienie
+      A biskup podniósł dłoń!
+
+
+      Zagrzmiały groźnie wielkie organy
+      Zadrżały złote lichtarze!
+      Wszyscy padliśmy na kolana
+      A potem padliśmy na twarze!
+      Ach ta wspaniałość tego kościoła!
+      Ta wiara, co życie dała!
+      No i powiedzcie, jak tu nie wołać
+      BOGU NIECH BĘDZIE CHWAŁA!
+    chords: |-
+      C C7
+      F G C F C
+      C C7
+      F G C F C
+      a e
+      F G
+      C F
+      C G C F C
+
+
+      a E a a E a
+      F G a E a
+      a E a a E a
+      F G a
+      a E a a E a
+      F G a
+      a G a a G a
+      F a G a G
+    shift: false
+  - text: |-
+      Stałem wśród tłumu w centrum stolicy
+      Twarze wznieśliśmy ku górze
+      Pierwszy Sekretarz i dostojnicy
+      Stali w chorągwi purpurze
+      Szczytu sięgało już uniesienie
+      Choć potu dławiła woń
+      Gdy pierwszy sekretarz w pozdrowieniu
+      Do góry wzniósł swą dłoń!
+
+
+      Zagrzmiaały rozwieszone głośniki
+      Wśród domów ze szkła i stali
+      A myśmy na to wznosili okrzyki!
+      Transparentami machali!
+      Te hasła! Flagi których nie zliczę
+      Do dumy dość dają powodów!
+      No i powiaedzcie, jak tu nie krzyczeć
+      PROGRAM PARTII PROGRAMEM NARO-GO-DU!
+    chords: |-
+      C C7
+      F G C F C
+      C C7
+      F G C F C
+      a e
+      F G
+      C F
+      C G C F C
+
+
+      a E a a E a
+      F G a E a
+      a E a a E a
+      F G a
+      a E a a E a
+      F G a
+      a G a a G a
+      F a G a G
+    shift: false

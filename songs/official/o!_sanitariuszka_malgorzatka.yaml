@@ -1,0 +1,114 @@
+id: o!_sanitariuszka_malgorzatka
+title: Sanitariuszka Małgorzatka
+hid_titles: []
+text_authors:
+  - Mirosław Jezierski „Karnisz”
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WtliK3oa0-4
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Powstańcze"
+refren:
+  text: |-
+    Sanitariuszka Małgorzatka
+    To najpiękniejsza, jaką znam
+    Na pierwszej linii do ostatka
+    Wiosenny uśmiech niesie nam
+    A gdy nadarzy ci się gratka
+    Że cię postrzelą w prawy but
+    To cię opatrzy Małgorzatka
+    Słodsza niż przydziałowy miód
+  chords: |-
+    B c
+    F B
+    B c
+    F B
+    B7 Dis
+    C7 F7
+    B c
+    F B
+  shift: true
+parts:
+  - text: |-
+      Przed akcją była skromną panną
+      Mieszkała gdzieś w Alei Róż
+      Miała mieszkanko z dużą wanną
+      Pieska pinczerka, no i już
+    chords: |-
+      B
+      B c
+      c
+      F B
+    shift: false
+  - text: |-
+      I pantofelki na koturnach
+      I to, i owo, względnie lub
+      Trochę przekorna i czupurna
+      I tylko „Mewa” albo „Klub”
+    chords: |-
+      B
+      B c
+      c
+      F B
+    shift: false
+  - text: |-
+      Na plażę biegła wczesnym rankiem
+      Żeby opalić wierzch i spód
+      Dzisiaj opala się „Junakiem”
+      I razem z nami spija miód
+    chords: |-
+      D7 g
+      D7 g
+      C F
+      C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Ta Małgorzatka to unikat
+      Gdym na Pilicką dzisiaj wpadł
+      Czytała głośno komunikat
+      A w dali cicho szumiał piat
+    chords: |-
+      B
+      B c
+      c
+      F B
+    shift: false
+  - text: |-
+      Tak jakoś dziwnie się złożyło
+      Bo choć nie miałem żadnych szans
+      [tak] niespodziewanie przyszła miłość
+      Jak amunicja do pepanc
+    chords: |-
+      B
+      B c
+      c
+      F B
+    shift: false
+  - text: |-
+      Idylla trwałaby bez końca
+      Lecz mały szczegół zgubił mnie
+      Dziś z innym chodzi po Odyńca
+      Bo on ma stena, a ja nie
+    chords: |-
+      D7 g
+      D7 g
+      C F
+      C F
+    shift: false
+  - refren: 1

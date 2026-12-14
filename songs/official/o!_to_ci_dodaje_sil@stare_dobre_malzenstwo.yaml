@@ -1,0 +1,185 @@
+id: o!_to_ci_dodaje_sil@stare_dobre_malzenstwo
+title: To ci dodaje sił
+hid_titles: []
+text_authors:
+  - Krzysztof Myszkowski
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Xu3tYTAcgys
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Czasem czujesz potrzebę bez celu iść
+      W szare obojętne miasto
+      Między ludzi którzy przepychają się
+      Skupieni na swych małych sprawach
+      Między ludzi którzy grzeszą nawet gdy śpią
+      Na świętych ołtarzach
+    chords: |-
+      d C
+      B C d
+      d C
+      B C d
+      d C
+      B C d
+    shift: false
+  - text: |-
+      Nie chcesz być wtedy taki jak inni
+      I to ci dodaje sił
+      Nie chcesz być wtedy taki jak oni
+      I to ci dodaje sił
+
+      Nie chcesz być wtedy taki jak inni
+      I to ci dodaje sił
+      Nie chcesz być wtedy taki jak oni
+      I to ci dodaje sił
+    chords: |-
+      F C
+      B F C
+      F C
+      B C d
+
+      F C
+      B F C
+      F C
+      B C d
+    shift: true
+  - text: |-
+      Tak idąc przed siebie myślisz bez przerwy
+      O wielce istotnej sprawie
+      Czy to dobrze że ludzie zamiast się uśmiechać
+      Noszą zatroskane twarze
+      Czy to dobrze że ludzie zamiast sumienia
+      Mają kamienne serca
+    chords: |-
+      d C
+      B C d
+      d C
+      B C d
+      d C
+      B C d
+    shift: false
+  - text: |-
+      Nie chcesz być wtedy taki jak inni
+      I to ci dodaje sił
+      Nie chcesz być wtedy taki jak oni
+      I to ci dodaje sił
+
+      Nie chcesz być wtedy taki jak inni
+      I to ci dodaje sił
+      Nie chcesz być wtedy taki jak oni
+      I to ci dodaje sił
+    chords: |-
+      F C
+      B F C
+      F C
+      B C d
+
+      F C
+      B F C
+      F C
+      B C d
+    shift: true
+  - text: |-
+      Ich łatwa postać ginie w miasta mrowisku
+      Gdzie jesteś tylko jednym z wielu
+      Widać wyraźnie że taki stan rzeczy
+      Doskwiera ci mój marzycielu
+    chords: |-
+      d C
+      B C d
+      d C
+      B C d
+    shift: false
+  - text: |-
+      Nie chcesz po prostu być taki jak inni
+      I to ci dodaje sił
+      Nie chcesz po prostu żyć tak jak oni
+      I to ci dodaje sił
+    chords: |-
+      F C
+      B F C
+      F C
+      B C d
+    shift: true
+  - text: |-
+      Znużony wędrówką zmęczony myśleniem
+      Wracasz do pustego domu
+      Tutaj istoty swoich mrocznych refleksji
+      Nie wyjawisz nigdy nikomu
+
+      Wiesz już że wszyscy ludzie na świecie
+      Pragną tego samego
+      Wiesz już że wszyscy ludzie na świecie
+      Szukają tylko życia łatwego
+    chords: |-
+      d C
+      B C d
+      d C
+      B C d
+
+      d C
+      B C d
+      d C
+      B C d
+    shift: false
+  - text: |-
+      Dlatego stajesz się taki jak inni
+      I to ci dodaje sił
+      Dlatego stajesz się taki jak oni
+      I to ci dodaje
+
+      Dlatego stajesz się taki jak inni
+      I to ci dodaje sił
+      Dlatego stajesz się taki jak oni
+      I to ci dodaje sił
+
+      Zawsze już będziesz taki jak inni
+      Bo to ci dodaje sił
+      Zawsze już będziesz taki jak oni
+      Bo to ci dodaje sił
+
+      Zawsze już będziesz taki jak inni
+      Bo to ci dodaje sił
+      Zawsze już będziesz taki jak oni
+      Bo to ci dodaje sił
+    chords: |-
+      F C
+      B F C
+      F C
+      B C d
+
+      F C
+      B F C
+      F C
+      B C d
+
+      F C
+      B F C
+      F C
+      B C d
+
+      F C
+      B F C
+      F C
+      B C d
+    shift: true

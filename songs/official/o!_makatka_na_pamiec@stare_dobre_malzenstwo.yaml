@@ -1,0 +1,105 @@
+id: o!_makatka_na_pamiec@stare_dobre_malzenstwo
+title: Makatka na pamięć
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: IWUlnEnnYPw
+add_pers:
+  - person:
+      name: Damian Szyszka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: damianoszyszka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Na pamięć jadę do ciebie
+      Na pamięć majowego wieczoru
+      Kiedy to od lasu szła
+      Księżycowa pora przypływu
+    chords: |-
+      C
+      F C
+      F a
+      F G
+    shift: true
+  - text: |-
+      Na pamięć biegnę do ciebie
+      Na pamięć tamtych rozmów
+      Kiedy ćmy podsłuchiwały nas
+      Z rozdziawionymi skrzydłami
+    chords: |-
+      C
+      F C
+      F e a
+      F G
+    shift: true
+  - text: |-
+      Na pamięć lecę do ciebie
+      Na pamięć twoich oczu
+      Od bzów pięknie zdziwionych z rozkoszy
+      Przymkniętych do połowy
+    chords: |-
+      C
+      F C
+      F a
+      F G
+    shift: true
+  - text: |-
+      Na pamięć płynę do ciebie
+      Gdzie pagórki w sobie skupione
+      Modlą się strzeliście
+      Nad podziw świata
+    chords: |-
+      F C
+      F a
+      F e
+      G
+    shift: false
+  - text: |-
+      Moja pamięć - łagodna wyżyna
+      Porośnięta lekkim wiatrem
+      Przechodzi w wilgotną dolinę
+      Gdzie cisza mieszka
+    chords: |-
+      F C
+      F a
+      F e
+      G
+    shift: false
+  - text: |-
+      Anioły na pamięć schodzą
+      Po niewidzialnych schodkach
+      I nagle wniebogłośnieje
+      Ten niebieski orszak
+    chords: |-
+      F C
+      F a
+      F e
+      G
+    shift: false
+  - text: |-
+      Na pamięć jadę do ciebie
+      Na pamięć moją i twoją
+      Na pamięć jadę do ciebie
+      Na pamięć moją i twoją
+    chords: |-
+      C
+      F C
+      F e
+      F G C
+    shift: true

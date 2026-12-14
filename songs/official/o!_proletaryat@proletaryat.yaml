@@ -1,0 +1,81 @@
+id: o!_proletaryat@proletaryat
+title: Proletaryat
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Proletaryat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9rdOPjo5QLA"
+add_pers:
+  - person:
+      name: Paweł Szczygieł
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pawel.szczygiel@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: szczygielpawel@outlook.com
+  contribution_date: "2026-03-09T20:07:21.023"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Hej!
+    My nie damy nigdy się! (nigdy nie!)
+    Hej!
+    Nie złapiecie nas za łeb! (nigdy nie!)
+    Hej!
+    Nie zniszczycie marzeń nie! (nigdy nie!)
+    Hej!
+    Chcemy żyć jak nam się chce!
+  chords: |-
+    D
+    h G
+    D
+    h G
+    D
+    h G
+    D
+    h G
+  shift: true
+parts:
+  - text: |-
+
+
+
+
+      To my, ziemi naszej sól!
+      Z brudnych dzielnic i zapadłych dziur
+      To ulica naszą matką złą
+      Sami w sobie mamy własny dom!
+    chords: |-
+      D h G
+      D h G
+      D h G
+
+      D h G
+      D h G
+      D h G
+      D h G
+    shift: false
+  - refren: 1
+  - text: |-
+      To my, ziemi naszej sól!
+      Mrowie jeżów i wytartych skór
+      To hołota, mówią o nas tak
+      Kto z nas przegrał to pokaże czas!
+    chords: |-
+      D h G
+      D h G
+      D h G
+      D h G
+    shift: false
+  - refren: 3

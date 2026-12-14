@@ -1,0 +1,93 @@
+id: o!_ballada_o_smutnym_skinie@big_cyc
+title: Ballada o smutnym skinie
+hid_titles: []
+text_authors:
+  - Big Cyc
+composers:
+  - Big Cyc
+performers:
+  - Big Cyc
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Rewerski 173. WDH "Biała"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jarewerski@gmail.com
+    user_key_ref: null
+  - person:
+      name: Szymon Małczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomek02897@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Spokojne"
+refren:
+  text: |-
+    Nałóż czapkę skinie skinie nałóż czapkę
+    Kiedy wicher wieje gdy pogoda w kratkę
+    Uszka się przeziębią kark zlodowacieje
+    Resztki myśli z mózgu wiaterek przewieje
+  chords: |-
+    E A fis E
+    E A fis E
+    D E A
+    D E A
+  shift: true
+parts:
+  - text: |-
+      Skin jest całkiem łysy włosków on nie nosi
+      Glaca w słońcu błyszczy jakby kombajn kosił
+      Pejsów nie ma skin kitek nienawidzi
+      Boją się go Arrrabi Murzyni i Żydzi
+      Najgorsza dla skina jest co roku zima
+      Jak on ją przetrzyma przecież włosków ni ma
+    chords: |-
+      A A4 D A
+      A A4 D A
+      A A4 D A
+      A A4 D A
+      A A4 D A
+      A A4 D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Mamusia na drutach czapkę z wełny robi
+      Nałożysz ją skinie gdy się chłodniej zrobi
+      Wełna w główkę grzeje ciepło jest pod czaszką
+      Dwie komórki szare wówczas nie zamarzną
+    chords: |-
+      A A4 D A
+      A A4 D A
+      A A4 D A
+      A A4 D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nasz skin był odważny czapki nie założył
+      Całą zimę biegał łysy wiosny już nie dożył
+      Główka mu zsiniała uszka odmroziły
+      Czaszka na pół pękła szwy wewnątrz puściły
+    chords: |-
+      A A4 D A
+      A A4 D A
+      A A4 D A
+      A A4 D A
+    shift: false
+  - refren: 2
+  - text: I teraz już sami
+    chords: ""
+    shift: false
+  - refren: 1

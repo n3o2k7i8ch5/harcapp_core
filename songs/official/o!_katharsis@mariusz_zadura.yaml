@@ -1,0 +1,83 @@
+id: o!_katharsis@mariusz_zadura
+title: Katharsis
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+performers:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "6ilbUjGVxgI"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Co ci tam żona – dobroci kryształ
+    Byleby flaszka nigdy nie sucha
+    To twoja msza ze wszystkich najczystsza
+    Spiritus movens twojego ducha
+    Co ci tam diabły, Bóg czy anioły
+    Z każdym napijesz się wedle woli
+    Byleby były nakryte stoły
+    I nie mówili, żeś alkoholik
+  chords: |-
+    H7 e H7 e
+    D G D G
+    C G C G
+    H7 e H7 e
+    H7 e H7 e
+    D G D G
+    C G C G
+    H7 e H7 e
+  shift: true
+parts:
+  - text: |-
+      Deszcz cię obudził na rogu ulic
+      W pijanych latarń świetle przybladłym
+      Trawnik do piersi cię jeszcze tulił
+      Chłodząc twe czoło do krwi rozdarte
+      We łbie wirował ciągle świat cały
+      Jakie to miasto, która godzina
+      Tak zakończyłeś czarno-biały
+      Marnotrawnego sen skurwysyna
+    chords: |-
+      e a h e
+      e a D G
+      C G D
+      D h e
+      e a h e
+      e a D G
+      C G D
+      D h e
+    shift: false
+  - refren: 1
+  - text: |-
+      Piłat polewał przez cały wieczór
+      Judasz się skarżył, że musi zdradzić
+      Ty piłeś twardo, byleby nie czuć
+      Wódka na wszystko przecież poradzi
+      Nagle pojawił się czarny tunel
+      Świat się wywrócił do góry brzuchem
+      Stół się nad tobą pochylił czule
+      Szepcząc te słowa słodko za uchem
+    chords: |-
+      e a h e
+      e a D G
+      C G D
+      D h e
+      e a h e
+      e a D G
+      C G D
+      D h e
+    shift: false
+  - refren: 1

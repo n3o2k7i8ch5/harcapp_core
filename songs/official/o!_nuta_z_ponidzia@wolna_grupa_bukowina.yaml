@@ -1,0 +1,89 @@
+id: o!_nuta_z_ponidzia@wolna_grupa_bukowina
+title: Nuta z Ponidzia
+hid_titles: []
+text_authors:
+  - Wojciech Bellon
+composers:
+  - Wojciech Bellon
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: F2GraYQGHS0
+add_pers:
+  - person:
+      name: Franciszek Falenta
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.falenta@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Polami, polami, po miedzach, po miedzach
+      Po błocku skisłym, w mgłę I wiatr
+      Nie za szybko, kroki drobiąc
+      Idzie wiosna, idzie nam
+      Idzie wiosna, idzie
+    chords: |-
+      a d7 G6 C7+
+      d7 G6 C7+
+      h E7
+      a F
+      a G e a
+    shift: false
+  - text: |-
+      Rozłożyła wiosna spódnicę zieloną
+      Przykryła błota bury błam
+      Pachnie ziemia ciałem młodym
+      Póki wiosny, póki trwa
+      Póki wiosny, póki trwa
+    chords: |-
+      a d7 G6 C7+
+      d7 G6 C7+
+      h E7
+      a G6 F7+ G
+      a G e a
+    shift: false
+  - text: |-
+      Rozpuściła wiosna warkocze kwieciste
+      Zbarwiały łąki niczym kram
+      Będzie odpust pod Wiślicą
+      Póki wiosna, póki trwa
+      Póki wiosna, póki trwa
+    chords: |-
+      a d7 G6 C7+
+      d7 G6 C7+
+      h E7
+      a G6 F7+ G
+      a G e a
+    shift: false
+  - text: |-
+      Ponidzie wiosenne, Ponidzie leniwe
+      Prężysz się jak do słońca kot
+      Rozciągnięte po tych polach
+      Lichych lasach w pstrych łozinach
+      Skałkach w słońcu rozognionym
+      Nidą w łąkach roziskrzoną
+      Na Ponidziu wiosna trwa
+      Na Ponidziu wiosna trwa
+      Na Ponidziu
+    chords: |-
+      a d7 G6 C7+
+      d7 G6 C7+
+      h7 E7
+      h7 E7
+      h7 E7
+      h7 E7
+      a G6 F7+ G
+      a G6 F7+ G
+      a G e a
+    shift: false

@@ -1,0 +1,70 @@
+id: o!_tchnij_moc
+title: Tchnij moc
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: r8aT5yfL_9A
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Tchnij moc, tchnij miłość
+    I przenikaj życie me
+  chords: |-
+    e C
+    D e
+  shift: true
+parts:
+  - text: |-
+      Bo całym sercem swym oddaję Ci cześć
+      Bo każdą myślą swą oddaję Ci cześć
+      I z całej siły swej oddaję Ci cześć
+      O, Panie mój! O Panie mój
+    chords: |-
+      a H7 e
+      a H7 e
+      a H7 e
+      C D e
+    shift: false
+  - refren: 2
+  - text: |-
+      Bo całym sercem swym uwielbiać Cię chcę
+      Bo każdą myślą swą uwielbiać Cię chcę
+      I z całej siły swej uwielbiać Cię chcę
+      O, Panie mój!
+    chords: |-
+      a H7 e
+      a H7 e
+      a H7 e
+      C D e
+    shift: false
+  - refren: 2
+  - text: |-
+      Bo całym sercem chcę odnaleźć Twą twarz
+      Bo każdą myślą chcę odnaleźć Twą twarz
+      I z całej siły chcę odnaleźć Twą twarz
+      O, Panie mój! Panie mój!
+    chords: |-
+      a H7 e
+      a H7 e
+      a H7 e
+      C D e
+    shift: false
+  - refren: 2

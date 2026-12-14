@@ -1,0 +1,69 @@
+id: o!_niemozliwe@kwiat_jabloni
+title: Niemożliwe
+hid_titles: []
+text_authors:
+  - Kasia Sienkiewicz
+composers:
+  - Kasia Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wj5e-ur03f4
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Niemożliwe nam się dostało
+    Nie ma powodów do łez
+    A każdy mówi, że mało
+    Musisz więcej niż chcesz
+  chords: |-
+    h A E
+    h A E
+    h A E
+    h A E
+  shift: true
+parts:
+  - text: |-
+      Tłum ludzi biegnie przez mój pokój
+      Każdy chce powiedzieć to co doskonale wiem
+      A przecież miał być, miał być spokój
+      Chwila głuchej ciszy, twardy sen
+    chords: |-
+      h A E
+      h A E
+      h A E
+      h A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Zabierają rzeczy i wynoszą łóżko
+      Okna ani ściany nie są teraz moje
+      Wciąż nie widzę końca ale mówią mi że już niedługo
+      I że przyszli tylko po to by za chwilę odejść
+    chords: |-
+      h A E
+      h A E
+      h A E
+      h A E
+    shift: false
+  - refren: 2
+  - text: |-
+      Gdzie jestem nie wiem
+      Wyciągam ręce przed siebie
+      Gdzie jestem nie wiem
+      Wyciągam ręce do ciebie
+    chords: |-
+      h f
+      A E
+      h f
+      A E
+    shift: false
+  - refren: 2

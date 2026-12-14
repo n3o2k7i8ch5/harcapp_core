@@ -1,0 +1,89 @@
+id: o!_kobiety_z_portu@roman_roczen
+title: Kobiety z portu
+hid_titles: []
+text_authors:
+  - Jacek Reginia-Zacharski
+composers:
+  - Jacek Reginia-Zacharski
+performers:
+  - Roman Roczeń
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ea86luGwjck
+add_pers:
+  - person:
+      name: Sławomir Milewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: slawomir.milewski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Szanty"
+refren:
+  text: |-
+    A nasze kobiety w porcie są
+    Wypatrują swoje oczy od rana do nocy
+    A wieczorem stawiają w oknach świece zapalone
+    I mają nadzieję, że to godzin już niewiele
+  chords: |-
+    h fis e h
+    D A e Fis
+    G D e h
+    D e Fis h
+  shift: true
+parts:
+  - text: |-
+      Piękny połów rejs nam dał, widać los łaskawy był
+      Każdy myślał, gdyśmy już do domu szli
+      Na lądzie da się przeżyć miesiąc, dwa lub trzy
+      Ci, co żony mieli już liczyli dni
+    chords: |-
+      h fis D A
+      e D Fis
+      h fis D A
+      e d Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Bosman pierwszy poczuł to, a przygłuchy trochę był
+      Krzyknął - Chłopcy, kry nam kadłub drą!
+      Potem szybko poszło wszystko, maszt jak słomka cienka prysnął
+      I nasz szkuner z desek trzaskiem nieuchronnie szedł na dno
+    chords: |-
+      h fis D A
+      e D Fis
+      h fis D A
+      e d Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Kumple w falach przed chwilą, teraz wszyscy już są w Hilo
+      Szyper w oczy mi popatrzył i podążył tam
+      I z załogi kilkunastu, w martwej ciszy, już bez wrzasków
+      Uczepiony jakiejś belki pozostałem w morzu sam
+    chords: |-
+      h fis D A
+      e D Fis
+      h fis D A
+      e D Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Cud to chyba, że przeżyłem, chociaż w morzu długo byłem
+      A do portu, skąd wyszliśmy, jakoś wracać strach
+      Bo gdzie oczy swe podzieję? Gdy odbiorę im nadzieję?
+      Tym kobietom, których mężów głosy ciągle słyszę w snach
+    chords: |-
+      h fis D A
+      e D Fis
+      h fis D A
+      e D Fis
+    shift: false
+  - refren: 1

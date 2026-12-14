@@ -1,0 +1,85 @@
+id: o!_kolory_miasta
+title: Kolory miasta
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Myśli rozczochrane wiatrem zapisane
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QdXBONf4Oec
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+refren:
+  text: |-
+    Kolorami miasta namaluję cię
+    W kolorach miasta zamknę dłonie dwie
+    W kolorach miasta wyczaruję nasz świat
+    Choć od kolorów miasta uciekam od lat
+  chords: |-
+    cis gis
+    A E H7
+    cis gis
+    A H7 cis
+  shift: true
+parts:
+  - text: |-
+      Wiosna tu pachnie spaliną
+      Choć zapach wolności za bramą ukryty
+      Wyrzeźbiona szarością
+      Za szybą tramwaju cień twój rozmyty
+    chords: |-
+      cis gis
+      A E H7
+      cis gis
+      A H7 cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Szaleństwo chodzi ulicą
+      Biegnie i biegnie wciąż goni i goni
+      Wzroku podnieść się boję
+      Nade mną stukot szlabanu, szydercze neony
+    chords: |-
+      cis gis
+      A E H7
+      cis gis
+      A H7 cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Kropla pragnienia upadła
+      O płyty blokowisk odbiła się echem
+      Anonimowym bezładem, witają mnie ludzie
+      Szarym uśmiechem
+    chords: |-
+      cis gis
+      A E H7
+      cis gis
+      A H7 cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Cisza na placu zaległa
+      Księżyc z chodnikiem tango zatańczył
+      Włóczy się bladym przedświtem
+      Szukając po miejsku połówki pomarańczy
+    chords: |-
+      cis gis
+      A E H7
+      cis gis
+      A H7 cis
+    shift: false
+  - refren: 1

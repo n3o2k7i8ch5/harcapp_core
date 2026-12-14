@@ -1,0 +1,97 @@
+id: o!_addio_pomidory@kabaret_starszych_panow
+title: Addio pomidory
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Wiesław Michnikowski
+release_date: "1962-07-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: BlxelewpCY4
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+refren:
+  text: |-
+    Addio pomidory
+    Addio ulubione
+    Słoneczka zachodzące
+    Za mój zimowy stół
+    Nadchodzą znów wieczory
+    Sałatki niejedzonej
+    Tęsknoty dojmującej
+    I łzy przełkniętej wpół
+
+    To cóż, że jeść ja będę
+    Zupy i tomaty
+    Gdy pomnę wciąż wasz świeży miąższ
+    W te witaminy przebogaty
+
+    Addio pomidory
+    Addio utracone
+    Przez długie złe miesiące
+    Wasz zapach będę czuł
+  chords: |-
+    c
+    B Dis
+    f c
+    f G
+    c
+    B Dis
+    f c
+    G7 c
+
+    f B7
+    Dis G7
+    f B7
+    Dis G7
+
+    c
+    f c
+    Gis7 c
+    D7 G7 c
+  shift: true
+parts:
+  - text: |-
+      Minął sierpień minął wrzesień
+      Znów październik i ta jesień
+      Rozpostarła melancholii mglisty woal
+      Nie żałuję letnich dzionków
+      Róż poziomek i skowronków
+      Lecz jednego jedynego
+      Jest mi żal
+    chords: |-
+      c
+      f7
+      c f G
+      c
+      B7 Dis
+      f
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Owszem była i dziewczyna
+      I miłości pajęczyna
+      Co oplotła drżący dwukwiat naszych ciał
+      Porwał dziewczę zdrady poryw
+      I zabrała pomidory
+      Te ostatnie com schowane
+      Przed nią miał
+    chords: |-
+      c
+      f7
+      c f G
+      c
+      B7 Dis
+      f
+      G
+    shift: false
+  - refren: 1

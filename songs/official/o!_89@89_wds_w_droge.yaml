@@ -1,0 +1,109 @@
+id: o!_89@89_wds_w_droge
+title: "89"
+hid_titles: []
+text_authors:
+  - "89 WDS \"W drogę\""
+composers: []
+performers:
+  - "89 WDS \"W drogę\""
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Tosia Klepacka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: klepacka.tosia@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    89 W droge! W droge
+    Choć narzekam, że nie mogę
+    89 W droge! W droge
+    Podam ci pomocną nogę
+  chords: |-
+    a
+    F
+    C
+    G
+  shift: true
+parts:
+  - text: |-
+      Znowu wyjazd szykujemy
+      Znowu W Drogę wyruszamy
+      Pakujemy wielki plecak
+      I po lasach się chowamy
+    chords: |-
+      a
+      F
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Inni nas podchodzić chcą
+      Trzech na jedną w paszczę lwią
+      Primus dalej stoi tam
+      I rozświetla Drogę nam!
+    chords: |-
+      a
+      F
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kadra różne ma humorki
+      Więc wywala czasem korki
+      Adam, Michał i Marianna
+      To jedyna słuszna kadra
+    chords: |-
+      a
+      F
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy my się przebieramy
+      Adi wbija załamany
+      Poły zawsze nam zamyka
+      Oka na nas nie przymyka
+    chords: |-
+      a
+      F
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Michał robi nowe trasy
+      A my zapinamy pasy
+      Na rozruchu trzeba biegać
+      Dusza każe nam uciekać
+    chords: |-
+      a
+      F
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      I ostatnia jest Marianna
+      Nasza ulubiona panna
+      W nocy w Lisa się zamienia
+      I okrada nas z jedzenia
+    chords: |-
+      a
+      F
+      C
+      G
+    shift: false

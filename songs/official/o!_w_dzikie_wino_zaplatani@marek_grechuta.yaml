@@ -1,0 +1,154 @@
+id: o!_w_dzikie_wino_zaplatani@marek_grechuta
+title: W dzikie wino zaplątani
+hid_titles: []
+text_authors:
+  - Marek Grechuta
+composers:
+  - Jan Kanty Pawluśkiewicz
+performers:
+  - Marek Grechuta
+release_date: "1970-02-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: "4cqPwPcK-ws"
+add_pers:
+  - person:
+      name: dh. Maksymilian Spadło (101 DSH "Lupus")
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maks118119@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    Powiedz, kto mógł zasiać to dzikie wino!
+    Może to zrobiłaś Ty, ej, dziewczyno
+    Po co tu zasiałaś to dzikie wino?
+    Po co je tu dałaś?
+  chords: |-
+    D A D A G
+    D A D A G
+    D A D A G
+    D A D G A
+  shift: true
+parts:
+  - text: |-
+      W przydomowym ogrodzie
+      Życie prawie nad stan
+      Mogłabyś być moja, pani
+      Lecz cóż radzić na to mam
+      Nakrył ogród dziki łan
+      I myśmy tacy zaplątani
+    chords: |-
+      D G D
+      G D A
+      D G D G D A
+      D G D
+      G D A
+      D G D G D A
+    shift: false
+  - text: |-
+      Bo w ogrodzie rośnie pnącze
+      W dzikim winie świat się plącze
+      Bo w ogrodzie dzikie wino
+      Kto je tutaj siał dziewczyno?
+    chords: |-
+      A D H e
+      D G H e
+      D G H G
+      H e H e
+    shift: false
+  - text: |-
+      Bo w ogrodzie rośnie pnącze
+      W dzikim winie świat się plącze
+      Bo w ogrodzie dzikie wino
+      Kto je tutaj siał?
+    chords: |-
+      A G H e
+      D G H e
+      D G D G
+      H e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy ona mówi do mnie że
+      Karocą jechać chce
+      I mówi do mnie tak jak do ściany
+      Nie o to wcale chodzi, że
+      Karocy nie ma, nie
+      Ja jestem tylko cały zaplątany
+    chords: |-
+      D G D
+      G D A
+      D G D G D A
+      D G D
+      G D A
+      D G D G D A
+    shift: false
+  - text: |-
+      Bo w mym domu rośnie pnącze
+      Okno z drzwiami mi się plącze
+      Bo w mym domu dzikie wino
+      Kto je tutaj siał, dziewczyno?
+    chords: |-
+      A G H e
+      D G H e
+      D G D G
+      H e H e
+    shift: false
+  - text: |-
+      Bo w mym domu rośnie pnącze
+      Okno z drzwiami mi się plącze
+      Bo w mym domu dzikie wino
+      Kto je tutaj siał?
+    chords: |-
+      A G H e
+      D G H e
+      D G D G
+      H e
+    shift: false
+  - refren: 1
+  - text: |-
+      W zaciętości wpadam w gąszcz
+      I buszując w pnączu
+      Zrywam wszystko z drzwi i ze ściany
+      Ona nagle mówi, że
+      Wina pragnie, wina chce
+      Ja jestem w pustym domu zaplątany
+    chords: |-
+      D G D
+      G D A
+      D G D G D A
+      D G D
+      G D A
+      D G D G D A
+    shift: false
+  - text: |-
+      Gdzie to wino, dzikie pnącze?
+      Czemu już nas nie oplącze?
+      Mógłbym z Tobą w winie ginąć
+      I osłonę winną zwinąć ....x4
+    chords: |-
+      A G H e
+      D G H e
+      D G D G
+      H e H e
+    shift: false
+  - text: |-
+      Powiedz, kto zasieje nam dzikie wino
+      Może zrobisz dla mnie to, ej, dziewczyno
+      Powiedz, kto zasieje nam dzikie wino
+      Kto je tutaj da?
+    chords: |-
+      D A D A G
+      D A D A G
+      D A D A G
+      D A D
+    shift: false

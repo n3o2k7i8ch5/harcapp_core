@@ -1,0 +1,77 @@
+id: o!_ararat@jacek_kaczmarski
+title: Ararat
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MxYzedsrrbM
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Ta sama siła, co w górę wyniosła
+      Górę Ararat, z której puszczał Noe
+      Nad fale świata skrzydlatego posła
+      Górę co Dachem Ziemi i Kościołem
+      Tą samą siłą jest, co zdruzgotała
+      Owieczek bożych pastwiska soczyste
+      Bez nienawiści grzebiąc kruche ciała
+      W wiary w cierpienie kamienną kołyskę
+    chords: |-
+      e D G
+      G D e
+      C G
+      D H
+      G D e
+      h C
+      E a
+      B0 H7 e
+    shift: false
+  - text: |-
+      Ruchem warstw ziemi ktoś to wytłumaczy
+      Karą za grzechy inny ktoś - ze strachem
+      Inni znów ciesząc się z ludzkiej rozpaczy
+      - Allach jest z nami! - krzykną - My z Allachem!
+      Czy ktoś, kto zamiast betlejemskiej gwiazdy
+      Widzi nad sobą tylko beton władczy
+      Sławi za wyrok siłę, co go miażdży
+      Bo kocha Bóg tych, których doświadczył?
+    chords: |-
+      e D G
+      G D e
+      C G
+      D H
+      G D e
+      h C
+      E a
+      B0 H7 e
+    shift: false
+  - text: |-
+      Wiele jest śmierci. Śmierć z wyroku losu
+      Śmierć niewybredna od gromu, pomoru
+      Zdaje się gorsza od męczeńskich stosów
+      Bowiem człowieka - pozbawia wyboru
+    chords: |-
+      e C
+      B0 H7
+      e C
+      a7 B0 H7 e
+    shift: false

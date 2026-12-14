@@ -1,0 +1,110 @@
+id: o!_bim_bam_bom
+title: Bim Bam Bom
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rGywNB3tYO4
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#DlaDzieci"
+  - "#Żywe"
+refren:
+  text: |-
+    Bim bam bom, bimbam parara
+    Bim bam bom, bimbam parara
+    Bim bam bom, bimbam parara
+    Bim bam bom, bimbam parara
+  chords: |-
+    G
+    e
+    C
+    D
+  shift: true
+parts:
+  - text: |-
+      Niech Ci kwitną bzy, powoje
+      Niech Cię kocha serce moje
+      Niech Ci kwitnie róży kwiat
+      Niech Cię kocha cały świat!
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Szły pchły koło wody
+      Pchła, pchłę wepchała do wody
+      I ta druga pchła płakała
+      Że ją tamta pchła wepchała!
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Po angielsku I LOVE YOU
+      Po rosyjsku JA LUBJU
+      Po francusku JA ŻETEM
+      A po polsku KOCHAM CIĘ!
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Róże są piękne, choć kolce mają
+      I nie są trwałe bo przekwitają
+      A nasza miłość niech będzie szczera
+      Niech będzie szczera i nie umiera!
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Proszę Państwa oto miś
+      Miś jest bardzo grzeczny dziś
+      Chętnie Państwu łapę poda
+      Nie chce podać? A to szkoda!
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzik jest dziki, dzik jest zły
+      Dzik ma bardzo ostre kły
+      Kto spotyka w lesie dzika
+      Ten na drzewo szybko zmyka!
+    chords: |-
+      G
+      e
+      C
+      D
+    shift: false
+  - refren: 1

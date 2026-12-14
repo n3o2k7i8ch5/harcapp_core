@@ -1,0 +1,65 @@
+id: o!_teskniacz
+title: Tęskniacz
+hid_titles: []
+text_authors:
+  - M. Raczyński
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mYebN9-YcZo
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Prowadź, melodio ma
+      Prowadź mnie, moje granie
+      Poprzez góry i doliny
+      Aż po nieba kres
+      Aż po nieba kres
+    chords: |-
+      D G D G
+      D G D G
+      G A D h
+      G A D h
+      G A D
+    shift: false
+  - text: |-
+      Prowadź, melodio ma
+      Prowadź mnie, moje granie
+      Poprzez góry i doliny
+      Póki starczy mi sił
+      Póki starczy mi sił
+    chords: |-
+      D G D G
+      D G D G
+      G A D h
+      G A D h
+      G A D
+    shift: false
+  - text: |-
+      Prowadź, melodio ma
+      Prowadź mnie, moje granie
+      Poprzez góry i doliny
+      Aż po życia kres
+      Aż po życia kres
+    chords: |-
+      D G D G
+      D G D G
+      G A D h
+      G A D h
+      G A D
+    shift: false

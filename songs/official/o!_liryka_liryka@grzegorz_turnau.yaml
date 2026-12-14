@@ -1,0 +1,96 @@
+id: o!_liryka_liryka@grzegorz_turnau
+title: Liryka, liryka
+hid_titles: []
+text_authors:
+  - Grzegorz Turnau
+composers:
+  - Grzegorz Turnau
+performers:
+  - Grzegorz Turnau
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1wVRml4L7WA"
+add_pers:
+  - person:
+      name: Sofija Galicka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: sofija.galicka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Liryka, liryka
+    Tkliwa dynamika
+    Angelologia
+    I dal
+
+    Liryka, liryka
+    Tkliwa dynamika
+    Angelologia
+    I dał
+  chords: |-
+    e
+    h
+    e
+    D
+
+    e
+    h
+    e
+    D
+  shift: true
+parts:
+  - text: |-
+      Sam nie rozumiem skąd to mi się bierze
+      Że jestem mitologiczne zwierzę
+      Ni to świniobyk, ni to kotopies
+      W ogóle z innych stron
+
+      Idę powiedzmy, wieczorem z Arturem
+      I nagle księżyc wschodzi nad murem
+      Artur ostrzega, bo dobry kolega
+      Nie patrz- a ja jak bóbr
+    chords: |-
+      D A
+      D A
+      D h
+      A H
+
+      D A
+      D A
+      D h
+      A H
+    shift: false
+  - refren: 1
+  - text: |-
+      Wy się nie dziwcie śliczni panowie
+      Sześć lat po świecie tułał się człowiek
+      A tutaj Polska i harfa eolska
+      W ogóle cud jak z nut
+    chords: |-
+      D A
+      D A
+      D h
+      A H
+    shift: false
+  - refren: 1
+  - text: |-
+      A po pogrzebie pod korniszon
+      Niech epitafium mi napiszą
+      Tu leży magik i małpiszon
+      Pod spodem taki tekst
+    chords: |-
+      D A
+      D A
+      D h
+      A H
+    shift: false
+  - refren: 1

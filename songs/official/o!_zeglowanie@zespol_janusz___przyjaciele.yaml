@@ -1,0 +1,96 @@
+id: o!_zeglowanie@zespol_janusz_&_przyjaciele
+title: Żeglowanie
+hid_titles: []
+text_authors:
+  - Małgorzata Gierałtowska
+composers:
+  - Marcin Pisarek
+performers:
+  - Zespół Janusz & Przyjaciele
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: hm. Janusz Orluta HR , Krąg Instruktorski "Amfibia"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janusz.orluta@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    I fok i szot i fał
+    Gdy zrozumiesz co znaczą te słowa
+    To nie będziesz na brzegu stał
+    Twoje życie się zacznie od nowa
+  chords: |-
+    a D G
+    a D G
+    A D G
+    e a D G
+  shift: true
+parts:
+  - text: |-
+      Wiosenne słońce łodzie zbudziło
+      Co zimę długą spały w hangarze
+      Swe smukłe maszty w woal oblekły
+      Gotowe na spełnianie marzeń
+    chords: |-
+      G D C G
+      D C G
+      G D C G
+      D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Latawce żagli pokryły niebo
+      Odgłosy komend fale niosą
+      Do szotów, foka i postaw grota
+      Tak na jeziorach jest wiosną
+    chords: |-
+      G D C G
+      D C G
+      G D C G
+      D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      I żeglujemy w bezkres daleki
+      Odkrywać lądy, morza nieznane
+      By dotknąć świata, spełnić marzenia
+      Mieć najpiękniejsze rejsu wspomnienia
+    chords: |-
+      G D C G
+      D C G
+      G D C G
+      D C G
+    shift: false
+  - refren: 1
+  - text: |-
+      I fok i szot i fał
+      Gdy zrozumiesz co znaczą te słowa
+      To nie będziesz na brzegu
+      Stał, twoje życie się zacznie od nowa
+      I szot i fok i fał
+      Gdy zrozumiesz tych słów znaczenie
+      To nie będziesz na brzegu stał
+      Jacht poniesie Cię ku pragnieniom
+    chords: |-
+      a D G
+      a D G
+      A D G
+      e a D G
+      A D G
+      a D G
+      A D G
+      e a D G
+    shift: false

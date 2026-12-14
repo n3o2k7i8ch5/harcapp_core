@@ -1,0 +1,71 @@
+id: o!_prawda_jedyna
+title: Prawda jedyna
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3NTwc8DeD9o"
+add_pers:
+  - email_ref: kontrabasistka5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dzięki ci
+    Boże mój za ten krzyż
+    Który Jezus cierpiał za mnie
+    Jezus cierpiał za mnie
+  chords: |-
+    D A
+    fis cis
+    D A
+    fis cis
+  shift: true
+parts:
+  - text: |-
+      Prawda jedyna
+      Słowa Jezusa z Nazaretu
+      Że swego syna
+      Posłał z niebios bóg na świat
+      Aby niewinnie
+      Cierpiąc zmarł za nasze grzechy
+      I w pohańbieniu
+      Przyjął winy wszystkich nas
+    chords: |-
+      D A
+      fis cis
+      D A
+      fis cis
+      D A
+      fis cis
+      D A
+      fis cis
+    shift: false
+  - refren: 2
+  - text: |-
+      Uwierz w Jezusa
+      Przecież on za ciebie umarł
+      I z miłości do nas
+      Przyszedł z nieba na ten świat
+      Błogosławiony ten
+      Kto wierzy choć nie widział
+      Zaufaj dziś Bogu
+      A na wieki będziesz żyć
+    chords: |-
+      D A
+      fis cis
+      D A
+      fis cis
+      D A
+      fis cis
+      D A
+      fis cis
+    shift: false
+  - refren: 4

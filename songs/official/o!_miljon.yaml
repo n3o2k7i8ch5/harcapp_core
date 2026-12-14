@@ -1,0 +1,82 @@
+id: o!_miljon
+title: Miljon
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: P4djXabyhlo
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Ja wyceniam Cię na miljon
+      Dla mnie miljon to jak biljon - prawie
+      Więcej nawet
+      Świecy wart jesteś
+    chords: |-
+      F a
+      F a
+      B
+      C
+    shift: false
+  - text: |-
+      Nie przeszkadza Ci, że kruszę w łóżku
+      Tajne rzeczy trzymam pod poduszką
+      Powietrze wpuszczasz
+      Gdy się robi duszno
+    chords: |-
+      F a
+      F a
+      B
+      C
+    shift: false
+  - text: |-
+      Więc wyceniam Cię na miljon
+      Dla mnie miljon to jak biljon prawie
+      Więcej nawet
+      Świecy wart jesteś
+    chords: |-
+      F a
+      F a
+      B
+      C
+    shift: false
+  - text: |-
+      Kiedy nienawidzę świata
+      A czasami mi się zdarza jakoś
+      Z aprobatą
+      Stoisz przy mnie wartą
+    chords: |-
+      F a
+      F a
+      B
+      C
+    shift: false
+  - text: |-
+      Więc wyceniam cię na miljon
+      Dla mnie miljon to jak biljon - prawie
+      Więcej nawet
+      Świecy wart jesteś
+    chords: |-
+      F a
+      F a
+      B
+      C
+    shift: false

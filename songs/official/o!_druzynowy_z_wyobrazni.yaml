@@ -1,0 +1,86 @@
+id: o!_druzynowy_z_wyobrazni
+title: Drużynowy z wyobraźni
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Byłeś drużynowym
+    Drużynowym z mojej wyobraźni
+    Byłam drużynową
+    Nie wiedziałam, jak się zaprzyjaźnić z Tobą
+  chords: |-
+    C
+    G
+    a
+    F
+  shift: true
+parts:
+  - text: |-
+      Pamiętam byłeś tam
+      Gdzie ogniska szary blask dogasał już
+      Pamiętam byłeś tam
+      Gdzie na drodze szary kurz
+    chords: |-
+      C
+      G
+      a
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      I właśnie w taką noc
+      Chciałam poznać Twoje myśli
+      I właśnie w taką noc
+      Chciałam żebyś mi się przyśnił
+    chords: |-
+      C
+      G
+      a
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz nie wiem już
+      Co mam zrobić z moją wyobraźnią
+      Czy dalej iść
+      Czy zadowolić się tylko przyjaźnią
+    chords: |-
+      C
+      G
+      a
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      I muszę kończyć już
+      Te przyjemne rozmyślania
+      Bo na drodze czeka kurz
+      I ognia blask dogasa już
+    chords: |-
+      C
+      G
+      a
+      F
+    shift: false
+  - refren: 1

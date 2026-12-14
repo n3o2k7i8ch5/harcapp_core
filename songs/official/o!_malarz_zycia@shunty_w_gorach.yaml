@@ -1,0 +1,85 @@
+id: o!_malarz_zycia@shunty_w_gorach
+title: Malarz Życia
+hid_titles: []
+text_authors:
+  - Shunty w górach
+composers:
+  - Shunty w górach
+performers:
+  - Shunty w górach
+release_date: "2018-07-26T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wiktoria Popis
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wiktoria.popis@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Malarz ubiera nasze życie barwami
+    W sercu wichruje emocjami
+    Rozlewa kolory na płótnie życia
+    Prawda jest nie do ukrycia
+  chords: |-
+    A H cis
+    A H cis
+    A H cis
+    A H cis
+  shift: true
+parts:
+  - text: |-
+      Zaczyna się dzień od wschodu słońca
+      Otwieram oczy, ale nie do końca
+      Budzikiem mym jest szum strumienia
+      Który szepcze litery mego imienia
+      Pierwszy krok stawiam w chmurach
+      Pędzących po zielonych pagórach
+    chords: |-
+      cis gis
+      A E
+      cis gis
+      A E
+      cis gis
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Idę pod górę walcząc z myślami
+      Tułając się utartymi szlakami
+      W potoku widzę odbicia twarzy
+      O bliskości już nie muszę marzyć
+      Połączeni w spojrzeniu, zakochani myślami
+      Od teraz nie będziemy sami
+    chords: |-
+      cis gis
+      A E
+      cis gis
+      A E
+      cis gis
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Stoję na szczycie i nie chcę wracać
+      Tak jakbym dotarła na kraniec świata
+      Z promieni leci fala gorąca
+      Kończy się dzień zachodem słońca
+    chords: |-
+      cis gis
+      A E
+      cis gis
+      A E
+    shift: false
+  - refren: 2

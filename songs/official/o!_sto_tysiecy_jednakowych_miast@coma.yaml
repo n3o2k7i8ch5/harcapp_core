@@ -1,0 +1,147 @@
+id: o!_sto_tysiecy_jednakowych_miast@coma
+title: Sto tysięcy jednakowych miast
+hid_titles: []
+text_authors:
+  - Piotr Rogucki
+composers:
+  - Coma
+performers:
+  - Coma
+release_date: "2004-05-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uteGVgn4Hkc
+add_pers:
+  - person:
+      name: Wojtek Marciniak
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "9 WDH w Orzechowie"
+      srodowisko:
+        hufiecSlug: poznan_rejon
+      comment: null
+    email_ref: marciniakwe46@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: marciniakwe46@gmail.com
+  contribution_date: "2026-09-20T17:19:48.261"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Nauczyłem się umierać w sobie
+    Nauczyłem się ukrywać cały strach
+    Nie do wiary, że tak bardzo płonę
+    Nie do wiary, że rozumiem każdy znak
+  chords: |-
+    C
+    C e
+    C
+    C e
+  shift: true
+parts:
+  - text: |-
+      Przedostała się w parszywy czas
+      Przez ulicę zakażone bezradnością dni
+      Przez korytaż betonowytch spraw
+      Pewność, że my
+
+      Mimo wszystkich nieprzespanych nocy
+      Mimo prawdy porzuconej na rozstajach dróg
+      Potrafimy w rzeczywisty sposób
+      Znaleźć się już
+
+      W domu będzie ogień
+      A do domu proste drogi
+      Wiodą słusznie moje stopy
+      Nie zabraknie mi sił
+
+      Czas poplątał kroki
+      Jest łagodny i beztroski
+      Ma sielone kocie oczy
+      Tak samo jak ty
+    chords: |-
+      e D
+      e D
+      e D
+      G A
+
+      e D
+      e D
+      e D
+      G A
+
+      e D
+      e D
+      e D
+      G A
+
+      e D
+      e D
+      e D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapomniałem, że od kilku lat
+      Wszyscy giną jakby nigdy ich nie miało być
+      W stu tysiącach jednakowych miast
+      Giną jak psy
+
+      Dobre niebo, kiedy wszyscy śpią
+      Pochlipuje modlitwami niestrudzonych ust
+      Tylko błagam, nie załamuj rąk
+      Chroni nas Bóg
+
+      Ja mógłbym tyle słów utoczyć
+      Krągłych i beztroskich
+      Ze słonego ciasta zmierzchu
+      Jeśli zechcesz je znać
+
+      Wzrok przekroczył linię
+      Horyzontu aby zginąć
+      A ty przy mnie śpisz i żyjesz
+      Nieodległa w snach
+    chords: |-
+      e D
+      e D
+      e D
+      G A
+
+      e D
+      e D
+      e D
+      e D
+
+      e D
+      e D
+      e D
+      G A
+
+      e D
+      e D
+      e D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      To ja ten sam
+      Od tylu lat sam
+      Bo ciebie mi brak
+      Ciebie mi brak
+      To ja ten sam
+      Od tylu lat sam
+      Czekam
+    chords: |-
+      C
+      C
+      e
+      e
+      C
+      C
+      e D e D
+    shift: false

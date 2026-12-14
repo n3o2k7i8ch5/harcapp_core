@@ -1,0 +1,76 @@
+id: o!_lekcja_historii_klasycznej
+title: Lekcja historii klasycznej
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YgiqvHS3mcM
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Gallia est omnis divisa in partes tres
+    Quarum unam incolunt Belgae aliam Aquitani
+    Tertiam qui ipsorum lingua Celtae nostra Galli appellantur
+    Ave Caesar morituri te salutant
+  chords: |-
+    C G
+    d E
+    a F
+    F C G C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Nad Europą twardy krok legionów grzmi
+      Nieunikniony wróży koniec republiki
+      Gniją wzgórza galijskie w pomieszanej krwi
+      A Juliusz Cezar pisze swoje pamiętniki
+    chords: |-
+      C G
+      d E
+      a F
+      F C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Pozwól, Cezarze, gdy zdobędziemy cały świat
+      Gwałcić, rabować, sycić wszelkie pożądania
+      Proste prośby żołnierzy te same są od lat
+      A Juliusz Cezar milcząc zabaw nie zabrania
+    chords: |-
+      C G
+      d E
+      a F
+      F C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Cywilizuje podbite narody nowy ład
+      Rosną krzyże przy drogach od Renu do Nilu
+      Skargą, krzykiem i płaczem rozbrzmiewa cały świat
+      A Juliusz Cezar ćwiczy lapidarność stylu
+    chords: |-
+      C G
+      d E
+      a F
+      F C G C
+    shift: false
+  - refren: 1

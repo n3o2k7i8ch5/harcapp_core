@@ -1,0 +1,84 @@
+id: o!_cicho_powiedzane
+title: Cicho powiedzane
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tck62vRWsVs
+add_pers:
+  - person:
+      name: Olga Maciejewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+refren:
+  text: |-
+    Cicho powiedziane
+    W samochodzie gdzieś nad ranem
+    Nie wiem kiedy się spotkamy
+    Kiedy znowu będę tu
+  chords: |-
+    G C G
+    D e
+    C
+    D C D G
+  shift: true
+parts:
+  - text: |-
+      10 lat to kawał drogi
+      Jak stąd do Aachen może dalej
+      Co robiłeś do tej pory
+      Opowiadaj, najpierw piwa nalej
+      Nie chcieli cie tutaj i nie chcą cie tam
+      W złotym domu mieszkasz całkiem sam
+    chords: |-
+      G
+      D C
+      G
+      C D
+      e G
+      C
+    shift: false
+  - text: |-
+      W parku ławka ta na lewo
+      Nocą śpiewy malowane dziewczęta
+      Dwie gitary długie głosy
+      Tak długie jak tylko pamiętam
+      Moja dawna dziewczyna czekała wciąż
+      Dzisiaj dwoje dzieci dobry mąż
+    chords: |-
+      G
+      D C
+      G
+      C D
+      e G
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Tutaj chleb smakuje
+      Tak jak nigdzie tak jakoś inaczej
+      Nie mów stary ja to wiem
+      Nie potrzeba mi żadnych tłumaczeń
+      Żona dzieci samochód tak to bywa
+      10 lat nie ważne nalej piwa
+    chords: |-
+      G
+      D C
+      G
+      C D
+      e G
+      C
+    shift: false
+  - refren: 1

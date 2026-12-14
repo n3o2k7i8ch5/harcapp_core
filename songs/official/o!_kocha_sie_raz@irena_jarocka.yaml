@@ -1,0 +1,88 @@
+id: o!_kocha_sie_raz@irena_jarocka
+title: Kocha się raz
+hid_titles: []
+text_authors:
+  - Zbigniew Stawecki
+composers:
+  - Éric Charden
+performers:
+  - Irena Jarocka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pSrUm6ej_dM
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+refren:
+  text: |-
+    Kocha się raz, potem drugi
+    I trzeci i znów
+    Bo drzemie w nas tyle celów
+    I pragnień i snów
+    Kocha się raz, wierzy w gwiazdy
+    Kabały i sny
+    Słońce się rodzi nad naszą nadzieją
+    Że teraz to właśnie ty
+  chords: |-
+    A A7+ A
+    h
+    E7 h7
+    E7 A
+    A7
+    D
+    D A
+    h7 E7 A
+  shift: true
+parts:
+  - text: |-
+      Powiedz, dlaczego
+      Drażnisz się ze mną aż tak?
+      Robisz na przekór, jak możesz
+      Człowieku, no jak?
+      Ci, co się lubią
+      Chętnie się czubią, to fakt
+      Mówiąc najprościej, podobno
+      Miłości to znak
+    chords: |-
+      a
+      E7
+      E4
+      E7 a
+      a
+      E7
+      E4
+      E7 A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Długo szukałem
+      Aż cię spotkałem w dzień zły
+      Burza z wichrami i deszcz
+      Z piorunami, to ty
+      Przyznaj się, trudno
+      Było ci nudno, czyż nie?
+      Już nie udawaj, za życia
+      Przyprawę masz mnie
+    chords: |-
+      a
+      E7
+      E4
+      E7 a
+      a
+      E7
+      E4
+      E7 A E
+    shift: false
+  - refren: 2

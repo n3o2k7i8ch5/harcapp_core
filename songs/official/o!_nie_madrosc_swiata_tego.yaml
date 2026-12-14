@@ -1,0 +1,74 @@
+id: o!_nie_madrosc_swiata_tego
+title: Nie mądrość świata tego
+hid_titles: []
+text_authors:
+  - Jakub Blycharz
+composers: []
+performers:
+  - niemaGOtu
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8UM0uvO8uA0"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Nie mądrość świata tego
+    Lecz Pana ukrzyżowanego
+    Głosimy, aż przyjdzie znów
+  chords: |-
+    a C
+    G D a
+    C G D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Bo Chrystus Jezus skałą serca mego
+      Odsunął kamień, serce z Ciała dał mi swego
+      By nas na nowo zrodzić wstąpił w niebo
+      Aby Świętego Ducha zesłać nam, dlatego
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zbawienie swoje z wiarą spożywajcie
+      Zrodzeni w ogniu z Ducha, życiem rozgłaszajcie
+      Że Tego, któregośmy krzyżowali
+      Bóg wezwał z martwych i do swojej chwały wziął stąd
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Idźcie i głoście Syna Boga Panem
+      Krwią Jego imię wasze w niebie zapisane
+      W Jego miłości wszystkich zanurzajcie
+      Królestwa Jego: "Niechaj przyjdzie" przyzywajcie
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+    shift: false
+  - refren: 1

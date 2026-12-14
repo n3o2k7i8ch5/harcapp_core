@@ -1,0 +1,100 @@
+id: o!_zmartwychwstal_pan_i_zyje_dzis@wspolnota_milosci_ukrzyzowanej
+title: Zmartwychwstał Pan i żyje dziś
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wspólnota Miłości Ukrzyżowanej
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: r_vvXCUsMUs
+add_pers:
+  - email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Zmartwychwstał Pan i żyje dziś
+    Blaskiem jaśnieje noc
+    Nie umrę nie, lecz będę żył
+    Bóg okazał swą moc
+    Krzyż to jest brama Pana
+    Jeśli chcesz, przez nią wejdź
+    Zbliżmy się do ołtarza
+    Bogu oddajmy cześć!
+  chords: |-
+    e C
+    G D
+    e C
+    G D
+    a e
+    G D
+    a e
+    G D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Dzięki składajmy Mu
+      Bo wieczna jest jego łaska
+      Z grobu powstał dziś Pan
+      A noc jest pełna blasku
+      Chcę dziękować Mu
+      I chcę Go dziś błogosławić
+      Jezus mój Pan i Bóg
+      On przyszedł aby nas zbawić!
+    chords: |-
+      e D G
+      a H7
+      e D G
+      a H7
+      e D G
+      a H7
+      e D G
+      a H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Lepiej się uciec do Pana
+      Niż zaufać książętom
+      Pan - moja moc i pieśń
+      Podtrzymał, gdy mnie popchnięto
+      Już nie będę się bać
+      Cóż może zrobić mi śmierć
+      Nie, nie lękam się
+      I śpiewam chwały pieśń!
+    chords: |-
+      e D G
+      a H7
+      e D G
+      a H7
+      e D
+      a H7
+      e D G
+      a H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Odrzucony Pan
+      Stał się kamieniem węgielnym
+      Pan wysłuchał mnie
+      On jest zbawieniem moim
+      Cudem staje się noc
+      Gdy w dzień jest przemieniona
+      Tańczmy dla Niego dziś
+      Prawica Pańska wzniesiona!
+    chords: |-
+      e D G
+      a H7
+      e D G
+      a H7
+      e D G
+      a H7
+      e D G
+      a H7
+    shift: false
+  - refren: 1

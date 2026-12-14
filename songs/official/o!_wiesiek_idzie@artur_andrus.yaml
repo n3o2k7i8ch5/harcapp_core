@@ -1,0 +1,76 @@
+id: o!_wiesiek_idzie@artur_andrus
+title: Wiesiek idzie
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers: []
+performers:
+  - Artur Andrus
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PZdRvywyrJk
+add_pers:
+  - person:
+      name: Mieti
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mimich@onet.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Raz staruszka błądzącego w lesie
+      Ujrzał lisek przywiędły i blady
+      I pomyślał znowu idzie Wiesiek
+      Wiesiek idzie, nie ma na to rady
+
+
+      I podreptał do nory po ścieżce
+      I oznajmił stanąwszy przed chatą
+      Swojej żonie, lisicy Agneszce
+      Wiesiek idzie, nie ma na to rady
+    chords: |-
+      A D7 E7
+      A D7 a D7
+      A D7 E7
+      F e a
+      D7 a D7
+
+      F G C a
+      F G C a
+      F G C a
+      F e a
+      D7 a D7
+    shift: false
+  - text: |-
+      A był sierpień, pogoda prześliczna
+      I tętniło życie w zagajnikach
+      Oprócz lisów nikt chyba nie myślał
+      O nadejściu Wieśka kłusownika
+
+
+      Ale cóż, one żyły dość długo
+      Łby na karkach miały nie od parady
+      I wiedziały, że prędzej czy później
+      Wiesiek przyjdzie, nie ma na to rady
+    chords: |-
+      A D7 a
+      A7 D7 E7
+      A D7 a
+      F e a
+      D7 a D7
+
+      F G C a
+      F G C a
+      F G C a
+      F e a
+      D7 a D7
+    shift: false

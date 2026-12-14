@@ -1,0 +1,71 @@
+id: o!_do_domu@ekt_gdynia
+title: Do domu
+hid_titles: []
+text_authors:
+  - Krzysztof Jurkiewicz
+composers:
+  - Jan Wydra
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XKZzscrs_h4
+add_pers:
+  - email_ref: marcin.kowalicki@zhp.pl
+    user_key_ref: null
+  - person:
+      name: Marcin Kowalicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: "5 DH \"Twierdza\""
+      srodowisko:
+        custom: Hufiec Ziemi Dzierżoniowskiej ZHP
+      comment: null
+    email_ref: kowalickimarcin13@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kowalickimarcin13@gmail.com
+  contribution_date: "2026-05-19T21:29:26.277"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Szanty"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Bo do domu, do domu pociąg wiezie nas
+    Te same piosenki zaśpiewamy jeszcze raz
+    Refrenu wersety WARS już cały nuci
+    Niepotrzebne są bilety, konduktor nie wyrzuci
+  chords: |-
+    F C G C
+    F C G C
+    F e d a
+    F C G C
+  shift: true
+parts:
+  - text: |-
+      Nowych wrażeń i przygód nie zatarł jeszcze czas
+      Stukot kół miarowym taktem do snu utula nas
+      Choć zmęczenie się odbija na niejednej twarzy udnej
+      Stacja wciąż za stacją mija i już coraz mniej jest nudno
+    chords: |-
+      C G a e
+      C G a e
+      F C D G
+      F C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Nasiąknęły wspomnieniami herbata, sok i piwo
+      Wędrujemy znów drogami naszych barwnych opowiadań
+      I kolejne rozjazdy, nad br zegami nocy cień
+      Zaświeciły pierwsze gwiazdy, koniec rajdu - kończy się dzień
+    chords: |-
+      C G a e
+      C G a e
+      F C D G
+      F C G C
+    shift: false
+  - refren: 1

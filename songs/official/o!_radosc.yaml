@@ -1,0 +1,71 @@
+id: o!_radosc
+title: Radość
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd Agata Stala Ho
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: agata.stala@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: agata.stala@zhp.pl
+  contribution_date: "2026-08-26T18:29:12.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    Radość, radość ponad wszystko
+    Miłość, miłość ponad wszystko
+    Szczęście, szczęście ponad wszystko
+    A ze smutku śmiejmy się
+    Ha, ha, ha śmiać się już nie mogę
+    Ha, ha, ha, bo złamałem noge
+    Ha, ha, ha, sia la la la la la
+  chords: |-
+    C a d G
+    C a d G
+    C a d G
+    C a d G
+    C a d G
+    C a d G
+    C a d G
+  shift: true
+parts:
+  - text: |-
+      Słońce wzeszło dzień się budzi
+      Wkoło coraz więcej ludzi
+      Każdy z nich się o coś troszczy
+      A my tylko wiemy, że
+    chords: |-
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Słońce zaszło noc nadchodzi
+      My będziemy wiecznie młodzi
+      I z radością żyć będziemy
+      Bo my wszyscy wiemy, że
+    chords: |-
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+    shift: false
+  - refren: 1

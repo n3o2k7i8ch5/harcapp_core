@@ -1,0 +1,90 @@
+id: o!_wlasny_port@wlasny_port
+title: Własny Port
+hid_titles: []
+text_authors: []
+composers:
+  - Własny Port
+performers:
+  - Własny Port
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VuB8jvxKqrw
+add_pers:
+  - person:
+      name: Szymon Jackiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymbro300@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Oddam cumy na ląd
+    Worek rzucę w kąt
+    Będę łatał własny ship
+    Bo to miejsce to
+    Bo to miejsce to
+    Własny port pod numerem trzy
+  chords: |-
+    C G
+    C F
+    C G C
+    C G
+    C F
+    C G C
+  shift: true
+parts:
+  - text: |-
+      Przemierzyłem pół świata
+      Drugie pewnie przepłynę
+      Worek niosę na plecach
+      W nim poezji drobinę
+      Szukam portu na te zimę
+      Szukam portu gdzie zawinę
+    chords: |-
+      C F
+      F C
+      G
+      a
+      F G a
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś w końcu osiądę
+      Ileż można wędrować
+      W ludzi twarzach odnajdę
+      Zagubione gdzieś słowa
+      Szukam portu obok ciebie
+      Szukam portu czy to w niebie
+    chords: |-
+      C F
+      F C
+      G
+      a
+      F G a
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kupie butlę koniaku
+      I odnajdę chłopaków
+      Garść nut z wora wyciągnę
+      I do ognia dorzucę
+      Własny Port to ta muzyka
+      Własny Port jest w nas i kwita
+    chords: |-
+      C F
+      F C
+      G
+      a
+      F G a
+      F G C
+    shift: false
+  - refren: 1

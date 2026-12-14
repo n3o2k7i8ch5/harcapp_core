@@ -1,0 +1,87 @@
+id: o!_hymn_lecha_poznan
+title: Hymn Lecha Poznań
+hid_titles: []
+text_authors:
+  - Andrzej Sobczak
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5buhiOkF8Vo"
+add_pers:
+  - person:
+      name: Krzysztof Banik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krystofb2010@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: krystofb2010@gmail.com
+  contribution_date: "2026-03-09T23:46:07.810"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    W górę serca
+    Niech zwycięża Lech(Kolejorz)
+    Niech zwycięża Lech(Kolejorz)
+    Niech zwycięża Lech
+  chords: |-
+    G D
+    D G
+    G D
+    D G
+  shift: true
+parts:
+  - text: |-
+      Ludzi tłum przez miasto gna
+      Dziś Kolejorz mecz swój gra
+      W kasach ścisk biletów brak
+      Cały stadion pęka w szwach
+    chords: |-
+      G D C G
+      E A C G
+      G D C G
+      E A C G
+    shift: false
+  - refren: 2
+  - text: |-
+      Sędzia już rozpoczął mecz
+      Piłka znowu toczy się
+      Wnet z podania pada strzał
+      Na trybunach radość,szał
+    chords: |-
+      G D C G
+      A E C G
+      G D C G
+      A E C G
+    shift: false
+  - refren: 2
+  - text: |-
+      Kolejorz skanduje tłum
+      Kolejorz i piłka w ruch
+      Kolejorz na bramkę wal
+      Kolejorz i wreszcie gol!
+    chords: |-
+      D C G C
+      A E C G
+      D C G C
+      A E C G
+    shift: false
+  - refren: 2
+  - text: |-
+      Gdy się mecz zakończy już
+      Pusty stadion zamknie stróż
+      Tylko jeszcze długo w noc
+      Będzie brzmiał kibica głos
+    chords: |-
+      G D C G
+      A E C G
+      G D C G
+      A E C G
+    shift: false
+  - refren: 2

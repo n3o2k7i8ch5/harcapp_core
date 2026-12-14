@@ -1,0 +1,105 @@
+id: o!_exit_music_for_a_film@radiohead
+title: Exit Music (For a film)
+hid_titles: []
+text_authors:
+  - Radiohead
+composers:
+  - Radiohead
+performers:
+  - Radiohead
+release_date: "1997-05-21T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Bf01riuiJWA
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data:
+  email: maciek.pawlica@outlook.com
+  contribution_date: "2025-12-22T13:37:10.607"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Wake from your sleep
+      The drying of your tears
+      Today we escape
+      We escape
+
+      Pack and get dressed
+      Before your father hears us
+      Before all hell breaks loose
+    chords: |-
+      a E
+      C D
+      a E
+      C D
+
+      a E
+      C D
+      a E a A
+    shift: false
+  - text: |-
+      Breathe, keep breathing
+      Don't lose your nerve
+      Breathe, keep breathing
+      I can't do this alone
+    chords: |-
+      G D7
+      a a
+      G D7
+      a a
+      a E
+    shift: false
+  - text: |-
+      Sing us a song
+      A song to keep us warm
+      There's such a chill, such a chill
+    chords: |-
+      a E
+      C D
+      a E a A
+    shift: false
+  - text: |-
+      And you can laugh
+      A spineless laugh
+      We hope your rules and wisdom choke you
+    chords: |-
+      a H7
+      E F
+      h E
+    shift: false
+  - text: |-
+      And now we are one
+      In everlasting peace
+      We hope that you choke
+      That you choke
+    chords: |-
+      a E
+      C D
+      a E
+      a A
+    shift: false
+  - text: |-
+      We hope that you choke
+      That you choke
+      We hope that you choke
+      That you choke
+    chords: |-
+      a E
+      C D
+      a E
+      a A
+    shift: false

@@ -1,0 +1,116 @@
+id: o!_thia_kane@emerson_woolf__the_wishbones
+title: Thia Kane
+hid_titles: []
+text_authors:
+  - Emerson Woolf & The Wishbones
+composers:
+  - Emerson Woolf & The Wishbones
+performers:
+  - Emerson Woolf & The Wishbones
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CDLHr33oEDw
+add_pers:
+  - person:
+      name: Jakub Kruczkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jfkruczkowski@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kuba.kruczkowski@icloud.com
+  contribution_date: "2026-03-09T20:47:22.293"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Żywe"
+refren:
+  text: |-
+    Oh I, Ill never lie
+    Ill never steal, or cheat, or gamble, drink or die
+    Ive never breathed a thing that got me so damn high
+    Ill close the door in old deaths face
+    Oh Thia, be my Georgia bride
+  chords: |-
+    a d
+    F E
+    a d
+    F
+    a E a
+  shift: true
+parts:
+  - text: |-
+      Pretend you never met me
+      You were hers for all along
+      Pretend your eyes dont come back wandering to me
+      And you dont listen for my songs
+    chords: |-
+      a d
+      F E
+      a d
+      F E a
+    shift: false
+  - text: |-
+      I dont want to die from being shot by a gun
+      But all my redhat tweaked neighbors have the right
+      To carry one
+      No, I want to die in the arms of
+      Thia Kane from Sutton farms
+      Her daddy says Im trailer trash
+      Ill pay to have him shot in glass
+    chords: |-
+      a d
+      F
+      E
+      a
+      d
+      F
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Oh Thia Please, wont you be true
+      Like in my dreams you say youll do
+      Ill steal a horse, Ill learn to ride
+      Well leave here by tomorrow night
+      Whos that girl youre gon to see
+      What do you mean youre scared of me
+      I promise that my love is true
+      My heart beats just for you
+
+
+      If you should ever leave me
+      Lay me down by silver waters
+      Oh beloved, dont deceive me
+      Ill be dead before a martyr
+    chords: |-
+      a
+      d
+      F
+      E
+      a
+      d
+      F
+      E
+      a d F E
+      a d F E a
+      C
+      E
+      C
+      E
+    shift: false
+  - refren: 2
+  - text: ""
+    chords: ""
+    shift: true
+  - text: |-
+      Oh Thia, be my Georgia bride
+      Oh Thia, be my Georgia bride
+    chords: |-
+      a E a
+      a E a
+    shift: false

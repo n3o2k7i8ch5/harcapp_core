@@ -1,0 +1,120 @@
+id: o!_wycieczka_po_rade@wolosatki
+title: Wycieczka po radę
+hid_titles: []
+text_authors:
+  - Marcin Probola
+composers:
+  - Marcin Probola
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GM3UzslvIzc
+add_pers:
+  - person:
+      name: Kamil Organista
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: k.furiao@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Każdy ma jakieś miejsce na ziemi
+    Do którego sercem powraca
+    My w Bieszczadach razem żyjemy
+    Tu nasz dom nasze miejsce i praca
+  chords: |-
+    A fis
+    D E
+    D A
+    D d A E
+  shift: true
+parts:
+  - text: |-
+      Zakochani w bieszczadzkiej ziemi
+      Zapatrzeni w góry i lasy
+      Przy ognisku wśród ciepłych płomieni
+      Przysiadamy i gawędzimy czasem
+      O tym jak szumi sosna na wiosnę
+      Stary buk z młodą jodłą flirtuje
+      Jak nad górami mgła się unosi
+      Piękno szczytów i wzniesień wskazuje
+    chords: |-
+      A E
+      D A
+      h E
+      D d A E
+      A E
+      D A
+      h E
+      D d A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wędrujemy z piosenką przez życie
+      Poznajemy nieznane nam szlaki
+      Przed wieczorem, w południe, o świcie
+      Góry dają nam znajome znaki
+      Jak zwyciężyć zły los w smutnych chwilach
+      W którą stronę do kogo się zwrócić
+      Jak z otwartym sercem do ludzi
+      Iść pocieszyć, nikogo nie smucić
+    chords: |-
+      A E
+      D A
+      h E
+      D d A E
+      A E
+      D A
+      h E
+      D d A E
+    shift: false
+  - text: |-
+      Gdy poczujesz że nic nie wychodzi
+      Z kłopotami nie dajesz już rady
+      Pakuj plecak idź prosto na dworzec
+      I po radę wyruszaj w Bieszczady
+    chords: |-
+      A fis
+      D E
+      D A
+      D d A E
+    shift: false
+  - text: |-
+      Chociaż pierś mą ozdabia już medal
+      Chociaż mundur podarty i stary
+      Ja nikomu przekonać się nie dam
+      Że nie spotkam już znajomej wiary
+      Bo ja wierzę, że kiedyś na szlaku
+      Spoglądając w dół połoniny
+      Spotkam swoich znajomych chłopaków
+      Ujrzę zawsze wesołe dziewczyny
+    chords: |-
+      A E
+      D A
+      h E
+      D d a E
+      A E
+      D A
+      h E
+      D d A E
+    shift: false
+  - text: |-
+      Wtedy wszyscy czy młody czy stary
+      Czy wesoły, czy smutny, ponury
+      Zaśpiewamy przy dźwiękach gitary
+      My kochamy tę ziemię, te góry
+    chords: |-
+      A fis
+      D E
+      D A
+      D d A E
+    shift: false

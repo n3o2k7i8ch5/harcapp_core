@@ -1,0 +1,76 @@
+id: o!_piosenka_wiosenna
+title: Piosenka wiosenna
+hid_titles: []
+text_authors:
+  - Wojtek Belon
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gxCHicuPmQA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Graj nam, graj pieśni skrzydlata
+    Wiosna taniec nas niesie po łąkach
+    Zatańczmy się w sobie do lata
+    Zatańczymy się w siebie bez końca
+  chords: |-
+    G D C G
+    h C a D
+    G C G H7 e
+    G D C D G
+  shift: true
+parts:
+  - text: |-
+
+      Zagram dla ciebie na każdej gitarze świata
+      Na ulic fletach, na nitkach babiego lata
+      Wyśpiewam jak potrafię, księżyce na rozstajach
+      I wrześnie, i stycznie, i maje
+      I zagubione dźwięki, i barwy na płótnach Flaminka
+      I słońce wędrujące promienia ścieżyną
+    chords: |-
+      G D C G D C h
+      e h C D
+      e h C D
+      G D G C
+      h C a D
+      h a D
+      h C a D
+    shift: false
+  - refren: 1
+  - text: |-
+
+      A blask, co oświetla nam ręce, gdy piszę
+      Nabrzmiał potrzebą rozerwania ciszy
+      Przez okno wyciekł, pełno go teraz, chmara wronie
+      Dziobi się w dziobów końcach a w ogonach ogoni
+      A pieśń moja to niknie, to wraca
+      I nie wiem co bym zrobił, gdybym ją utracił
+    chords: |-
+      G D C G D C h
+      e h C D
+      e h C D
+      G D G C
+      h C a D
+      h a D
+      h C a D
+    shift: false
+  - refren: 1

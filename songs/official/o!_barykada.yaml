@@ -1,0 +1,79 @@
+id: o!_barykada
+title: Barykada
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: HO Tomasz Smołka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomasz.smolka@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Rośnie nasza barykada z dnia na dzień
+    Patrz, jak rzuca coraz dłuższy cień
+    Spójrz, złych ludzi dookoła coraz mniej
+    Mniej, mniej
+  chords: |-
+    h fis
+    h fis
+    h fis
+    E gis
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      E
+      E
+      E
+      E
+    shift: false
+  - text: |-
+      Zbudujemy mocną barykadę
+      Na naszej ulicy
+      I zobaczysz, że niebawem
+      Trudno będzie nas policzyć
+    chords: |-
+      fis E
+      fis cis
+      fis E
+      A gis
+    shift: false
+  - refren: 1
+  - text: |-
+      Zbudujemy mocną barykadę
+      Z mojego i twojego serca
+      I zobaczysz, że to nie przypadek
+      Że będziemy bronić właśnie tego miejsca
+    chords: |-
+      fis E
+      fis cis
+      fis E
+      A gis
+    shift: false
+  - refren: 1
+  - text: |-
+      Zbudujemy mocną barykadę
+      Zbudujemy
+
+      Nie zginiemy
+    chords: |-
+      fis E
+      fis cis
+      fis E
+      A gis
+    shift: false
+  - refren: 1

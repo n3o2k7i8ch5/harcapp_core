@@ -1,0 +1,76 @@
+id: o!_ocalenie
+title: Ocalenie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pwZqkgvvoec
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Ocalałeś bo byłeś ostatni
+    Bo sam, bo ludzie
+    Bo w lewo, bo w prawo
+    Bo padał deszcz
+    Bo padał cień
+  chords: |-
+    F G
+    a
+    a F
+    G
+    a
+  shift: true
+parts:
+  - text: |-
+      Zdarzyć się mogło
+      Zdarzyć się musiało
+      Zdarzyło się wcześniej
+      Później, bliżej, dalej
+      Zdarzyło się nie tobie
+      Ocalałeś bo byłeś pierwszy
+      Ocalałeś bo byłeś
+    chords: |-
+      C G
+      d a
+      C G
+      d a
+      C G
+      d a
+      C G d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc jesteś
+      Prosto z uchylonej chwili
+      Sieć jednooka
+      Ty przez to oko
+      Nie umiem się nadziwić
+      Namilczeć się temu
+      Posłuchaj jak mi prędko bije
+      Twoje serce
+    chords: |-
+      C G
+      d a
+      C G
+      d a
+      C G
+      d a
+      C G
+      C G d a
+    shift: false
+  - refren: 1

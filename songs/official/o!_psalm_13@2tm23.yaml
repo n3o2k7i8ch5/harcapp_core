@@ -1,0 +1,112 @@
+id: o!_psalm_13@2tm23
+title: Psalm 13
+hid_titles: []
+text_authors: []
+composers:
+  - Robert Friedrich
+  - Tomasz Budzyński
+performers:
+  - "2Tm2,3"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RpSFi94Hxpg
+add_pers:
+  - person:
+      name: Tadeusz Konstanty Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+refren:
+  text: |-
+    Baruch ata, Adonai
+    Baruch ata, Adonai
+    Baruch ata, Adonai
+  chords: |-
+    h G
+    h G
+    h G fis
+  shift: true
+parts:
+  - text: |-
+      Jak długo jeszcze
+      Będziesz zapominać mnie
+      I swe oblicze przede mną
+      Ciągle będziesz kryć
+    chords: |-
+      C G h F
+      C G h F
+      C G h F
+      C G h F E
+    shift: false
+  - text: |-
+      Jak długo jeszcze
+      Będziesz zapominać mnie
+      I swe oblicze przede mną
+      Ciągle będziesz kryć
+    chords: |-
+      C G h F
+      C G h F
+      C G h F
+      C G h F E
+    shift: false
+  - text: |-
+      Spojrzyj na mnie
+      Odpowiedz jahwe panie mój
+      Oświeć me oczy
+      By śmierć nie pogrążyła mnie
+    chords: |-
+      C G h F
+      C G h F
+      C G h F
+      C G h F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Aby mój wróg nie mówił
+      Zwyciężyłem go
+      Aby śmierć nie
+      Pogrążyła znowu mnie
+    chords: |-
+      C G h F
+      C G h F
+      C G h F
+      C G h F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja zaufałem twojej
+      Miłości panie mój
+      Twoim zbawieniem
+      Rozraduje się mój duch
+    chords: |-
+      C G h F
+      C G h F
+      C G h F
+      C G h F E
+    shift: false
+  - text: |-
+      Zaśpiewam jahwe
+      Zaśpiewam tobie panie mój
+      Zaśpiewam jahwe
+      Rozraduje się mój duch
+    chords: |-
+      C G h F
+      C G h F
+      C G h F
+      C G h F E
+    shift: false
+  - text: |-
+      O panie mój chciej się zatrzymać
+      O panie mój nie omijaj mnie
+    chords: |-
+      h G
+      h G fis
+    shift: false

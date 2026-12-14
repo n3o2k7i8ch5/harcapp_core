@@ -1,0 +1,74 @@
+id: o!_katyn_1940
+title: Katyń 1940 (Ostatni list)
+hid_titles: []
+text_authors:
+  - Lech Makowiecki
+composers: []
+performers:
+  - Lech Makowiecki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lPkOeUELczk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Skreślam dziś do Ciebie kilka słów
+      Chociaż wiem, nie dojdą pewnie znów
+      Piszę stąd do Ciebie ten ostatni raz
+      Żegnaj już Kochanie, na mnie czas
+    chords: |-
+      C D e
+      C D e
+      C D G e
+      C D e
+    shift: false
+  - text: |-
+      Nocą wciąż te same miewam sny
+      Piękną panną młodą jesteś w nich
+      Synek pewnie urósł, za mnie przytul go
+      Teraz jeszcze trudniej odejść stąd
+    chords: |-
+      C D e
+      C D e
+      C D G e
+      C D e
+    shift: false
+  - text: |-
+      W takiej jak ta chwili, chce się żyć
+      Wszystko jest nieważne, byle być
+      Lecz wyboru nie dał dobry Bóg
+      Stoję dziś u kresu moich dróg
+    chords: |-
+      C D e
+      C D e
+      C D G e
+      C D e
+    shift: false
+  - text: |-
+      Każą nam wysiadać, to już tu
+      Ten brzozowy lasek to mój grób
+      Jeszcze tylko westchnę jeden raz
+      Jeszcze myśl ostatnia
+      Kocham was
+    chords: |-
+      C D e
+      C D e
+      C D G e
+      C D e
+    shift: false

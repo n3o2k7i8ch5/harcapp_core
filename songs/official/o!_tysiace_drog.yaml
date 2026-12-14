@@ -1,0 +1,90 @@
+id: o!_tysiace_drog
+title: Tysiące dróg
+hid_titles: []
+text_authors:
+  - M. Paszkowski
+composers:
+  - M. Paszkowski
+performers: []
+release_date: "2021-09-24T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Zuza Kolis
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: koliszuzia@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Cały dzień na szlaku
+    A wieczorem ognia blask
+    Chociaż nueraz w brzuchu pusto
+    Zawsze sobie radę dam
+  chords: |-
+    C F C
+    d a
+    a C
+    G F C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Tysiące dróg mam za sobą już
+      Spocone czoło pokrtwa kurz
+      Lecz ciągle idę, woła mnie mój szlak
+      Na polnej drodze pozdrawiam wiatr
+      Czasem w strumieniu przemyję twarz
+      A przed zaśnięciem pytam o drogę gwiazd
+    chords: |-
+      C C7
+      F C
+      C C7 G
+      C C7
+      F C
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Spłukane deszczem niebo lśni
+      Czerwienią słońce barwi świt
+      Odrzucam koce, w drogę ruszać czas
+      Deszczowych pereł dywan skrzy
+      Królewskim gestem wiatr spędza mgły
+      Już bez wahania wkraczam na mój szlak
+    chords: |-
+      C C7
+      F C
+      C C7 G
+      C C7
+      F C
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Wędrówka kiedyś skończy się
+      Osiadłe życie zacznę wieść
+      Pieniądze żona dzieci pewnie też
+      Ale na pewno odnajdzie mnie
+      Znajomy refren piosenki tej
+      Wyruszam w drogę, niech dzieje się co chce
+    chords: |-
+      C C7
+      F C
+      C C7 G
+      C C7
+      F C
+      C G C
+    shift: false

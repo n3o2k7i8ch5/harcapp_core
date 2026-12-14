@@ -1,0 +1,151 @@
+id: o!_lot_ikara@jacek_kaczmarski
+title: Lot Ikara
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "2000-08-24T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: p6DThUwgpBI
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Ostrzegał mnie ojciec, gdy skrzydła majstrował
+      Przed lotem na własny rachunek
+      Lecz cel mój świst myśli zagłuszył te słowa
+      I ścięgna naciągnął jak strunę
+      Więc w górę! Nad głowy, nad stropy, nad ziemię!
+      W poszumie stroszących się piór!
+      Najwyższą świątynię zamyka sklepienie
+      A ja nad sklepieniem! Wskroś chmur!
+    chords: |-
+      e B0
+      C H7 e
+      e a
+      C0 e
+      e a
+      C0 e
+      E a
+      Fis H
+    shift: false
+  - text: |-
+      Wołają ślepota! Wołają, że pycha!
+      A ja ramionami w dół niebo odpycham
+      I chwytam w źrenice ogromy oddali
+      Gdzie wszystko jest małe i wszyscy są mali!
+    chords: |-
+      e
+      a
+      C0
+      e E7
+    shift: true
+  - text: |-
+      Ich rozgwar pochłania
+      Fanfara cisz
+      Im lecieć w otchłanie
+      Mnie wzwyż!
+    chords: |-
+      a
+      e C
+      F H7
+      e
+    shift: true
+  - text: |-
+      Ich miasto płat kory w labirynt poryty
+      Co martwy od pnia się odkruszył
+      Ich państwo garść wysp dryfujących w błękity
+      Istnienie ich trucht karaluszy
+      Chmur karki pokorne rozpędzam rozpędem
+      Gdzieś za mną wiatr wyje jak pies
+      Nie pytam o drogę, dróg szukać nie będę
+      Ja sam jestem drogą za kres!
+    chords: |-
+      e B0
+      C H7 e
+      e a
+      C0 e
+      e a
+      C0 e
+      E a
+      Fis H
+    shift: false
+  - text: |-
+      Wołali ślepota! Wołali, że pycha!
+      A ja ramionami w dół niebo odpycham
+      Strop światła rozbijam i jestem za kresem
+      Pomiędzy bogami! Nad nimi już lecę
+    chords: |-
+      e
+      a
+      C0
+      e E7
+    shift: true
+  - text: |-
+      Rwę skrzydła piorunem
+      Fanfarę cisz
+      I kosmos w dół runął!
+      Ja wzwyż!
+    chords: |-
+      a
+      e C
+      F H7
+      e
+    shift: true
+  - text: |-
+      Skrzydlaty i nagi, wśród światła okruszyn
+      W igrzyska wpatruję się boże
+      Ich uczty i walki jak trucht karaluszy
+      Ich Parnas labirynt na korze
+      Nie widzą mnie, krążąc wokoło jak słońca
+      Mgławicą nieludzkich lic
+      Aż któryś mnie żarem niechcący potrąca
+      I zrzuca bezwiednie w nic
+    chords: |-
+      e B0
+      C H7 e
+      e a
+      C0 e
+      e a
+      C0 e
+      E a
+      Fis H
+    shift: false
+  - text: |-
+      Na ciemnym tle nieba wypalam ślad jasny
+      Mój ślad już ostatni, przelotny, lecz własny
+      I spadam kometą, chwilowym płomieniem
+      Być może spełniając tym czyjeś marzenie
+    chords: |-
+      e
+      a
+      C0
+      e E7
+    shift: true
+  - text: |-
+      I lecę wśród cisz
+      Ja żar drążę ziąb
+      I wszystko mknie wzwyż
+      A ja w głąb
+    chords: |-
+      a
+      e C
+      F H7
+      e
+    shift: true

@@ -1,0 +1,46 @@
+id: o!_znad_wod
+title: Znad wód
+hid_titles:
+  - Cisza
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wojciech Kita
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtix912@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Znad wód rechot żab rozlega się
+      I słońce żegna szczyty gór w purpurze zórz
+      Czas kończyć obozowy dzień
+      Czas kończyć już
+    chords: ""
+    shift: false
+  - text: |-
+      Na apel, na apel, echo głos nasz nieś
+      Czuj, czuwaj, czuj, czuwaj
+      - sztandarowi cześć
+      Na apel, na apel czas - czuj, czuwaj
+      Czuj, czuwaj - odkrzyknął las
+    chords: ""
+    shift: false
+  - text: |-
+      Już zgasł słońca blask
+      Podaj mi dłoń, jak brat
+    chords: ""
+    shift: false

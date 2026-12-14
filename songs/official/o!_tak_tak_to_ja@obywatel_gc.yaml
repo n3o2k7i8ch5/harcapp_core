@@ -1,0 +1,155 @@
+id: o!_tak_tak_to_ja@obywatel_gc
+title: Tak... Tak... To ja
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Obywatel G.C.
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sOrXHaOqLL8
+add_pers:
+  - person:
+      name: Alan Filas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alan.filas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Tak tak tam w lustrze to niestety ja
+    Tak tak ten sa-a-a-a-am
+    Tak tak tam w lustrze to niestety ja
+    Tak tak ten sa-a-a-a-am
+  chords: |-
+    a C F G E
+    G a
+    a C F G E
+    G a
+  shift: true
+parts:
+  - text: |-
+      Chwyty
+      F7 - X 0 3 2 1 0
+      D9 - X 0 3 2 3 0
+    chords: |-
+      C
+      C
+      C
+    shift: false
+  - text: |-
+      W końcu powiem ci co myślę
+      Tak prosto w twarz
+      Kiedy cię widzę to się wstydzę
+      Że ciągle nosi ciebie świat
+    chords: |-
+      a F e G
+      a F e G
+      a F e G
+      a F e G
+    shift: false
+  - text: |-
+      I wiedz że... że teraz znam
+      Znam każdą odpowiedź
+      No powiedz coś
+      Na wszystko wszystko
+    chords: |-
+      F7
+      D9
+      F7
+      D9
+    shift: false
+  - text: |-
+      Mam odpowiedź ostrą
+      I nie uciekniesz teraz mi
+      Zakrywasz twarz przed ciosem
+      I robisz milion głupich min
+    chords: |-
+      a F e G
+      a F e G
+      a F e G
+      a F e G
+    shift: false
+  - text: |-
+      Poczekaj... poczekaj no
+      Już ja cię urządzę
+      Powtarzasz to
+      To wszystko co robię
+      Już mam cię dość
+      Tych oczu pustych
+      Poczekaj zaraz
+      Zbiję lustro tak tak
+    chords: |-
+      F7
+      D9
+      F7
+      D9
+      F7
+      D9
+      F7
+      D9
+    shift: false
+  - refren: 1
+  - text: |-
+      Dopiero teraz gdy nie słyszy nikt
+      Bądź spokojny w domu jesteś sam
+      Do wanny wlałeś ciepłą wodę i
+      Ogłaszasz w lustrze, że chcesz zmienić świat
+    chords: |-
+      a F e G
+      a F e G
+      a F e G
+      a F e G
+    shift: false
+  - text: |-
+      Ja wiem że... trochę się starasz
+      Lecz powiedz mi
+      Ile przed lustrem
+      Spędziłeś dni
+    chords: |-
+      F7
+      D9
+      F7
+      D9
+    shift: false
+  - refren: 1
+  - text: |-
+      Już nawet ja
+      Ja ci nie wierze
+      Uspokój się
+      Schowaj ten język
+      Dobrze wiem
+      Że się starałeś
+      Uspokój się
+      Wczoraj nie spałeś
+    chords: |-
+      F7
+      D9
+      F7
+      D9
+      F7
+      D9
+      F7
+      D9
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak! Tak! Tak! Tak!
+      Tak! Tak! Tak! Tak!
+      Tak! Tak! Tak! Tak!
+      Tak! Taaaak
+    chords: |-
+      F7 D9
+      F7 D9
+      F7 D9
+      F7
+    shift: false

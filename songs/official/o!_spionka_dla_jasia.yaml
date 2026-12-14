@@ -1,0 +1,75 @@
+id: o!_spionka_dla_jasia
+title: Śpionka dla Jasia
+hid_titles: []
+text_authors:
+  - Gliwicki Szczep Uroczysko
+composers: []
+performers:
+  - Ewa Seweryn
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lMrWlayYpdc
+add_pers:
+  - person:
+      name: pion. Marlena Bania
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marlena.bania6474@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    A jutro świt, a jutro świt przyniesie nowe barwy
+    Chciej swój dzień tak namalować ładnie
+    Bo jutro świt, bo jutro świt przyniesie nowe barwy
+    Chciej swój dzień tak namalować ładnie
+  chords: |-
+    G D e H
+    C G a H
+    G D e H
+    C G a D
+  shift: true
+parts:
+  - text: |-
+      Już, już na dobranoc czas
+      Już, już mały płomyk zgasł
+      Tylko zegar tyka, tyk, tyk, tyk
+      Tylko czas umyka myk, myk, myk
+    chords: |-
+      G D a D
+      G D A D
+      e h D A D
+      e h D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiatr, wiatr na konarach gra
+      Noc, noc w zamyśleniu trwa
+      Tylko puszczyk strącił listki trzy
+      Tylko warta nie śpi, no i my
+    chords: |-
+      G D a D
+      G D A D
+      e h D A D
+      e h D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Już, już do łóżeczek czas
+      Już, już sen ogarnia nas
+      Tylko gwiazdy w księżyc patrzą się
+      Tylko gwiazdom nie chce spać się, nie
+    chords: |-
+      G D a D
+      G D A D
+      e h D A D
+      e h D A D
+    shift: false
+  - refren: 1

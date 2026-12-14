@@ -1,0 +1,71 @@
+id: o!_syrenka@orkiestra_dni_naszych
+title: Syrenka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Orkiestra Dni Naszych
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UG6TTAQcHLo
+add_pers:
+  - person:
+      name: Ola Kowalska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kowalskaola057@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Tańczyła tak jak dotąd nikt
+    A piękność jej zakryła świt
+    Jej oczy przemawiały wręcz
+    Wymowniej niż cały świata głośny śpiew
+
+    Tańczyła tak jak morski ptak
+    Nad wodą ją unosił wiatr
+    I czasem słychać było że
+    Jej taniec to najczystszy morza śpiew
+  chords: |-
+    a C
+    d F
+    a C
+    d F a
+
+    h D
+    e G
+    h D
+    e G h
+  shift: true
+parts:
+  - text: |-
+      Była jak jacht spowity mgłą
+      Gdy pierwszy raz on ujrzał ją
+      Lecz była niema, cichsza od snu
+      Nie mogła śpiewać, tylko tańczyć mogła mu
+    chords: |-
+      g B
+      F c
+      g B
+      F c g
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz już razem wszędzie są
+      Żeglarz i ona spowita mgła
+      I będą w tańcu razem trwać
+      Dopóki morze będzie dla nich grać
+    chords: |-
+      g B
+      F c
+      g B
+      F c g
+    shift: false
+  - refren: 1

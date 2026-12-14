@@ -1,0 +1,87 @@
+id: o!_piosenka_milosna@ranko_ukulele
+title: Piosenka miłosna
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Ranko ukulele
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Q3zkvNjBl3U
+add_pers:
+  - person:
+      name: Jadzia Górska HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jdzgorska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I nie chcę się z tym za bardzo obnosić
+    Ale chciałabym Cię trochę pomiętosić
+    Tulić tak mocno aż kwikniesz
+    I już nigdy z oczu nie znikniesz
+    Lubię patrzeć na Twoją paszczę
+    I tak już będzie wszędzie zawsze
+    I wiedz że, nie musisz się prosić
+    Jeśli chciałbyś mnie też pomiętosić
+  chords: |-
+    B7+ C
+    a d
+    B7+ C
+    a d
+    B7+ C
+    A d
+    B7+ C
+    A d
+  shift: true
+parts:
+  - text: |-
+      Ta piosenka miłosna jest dla Ciebie
+      Bierz bo lepszej nie dostaniesz
+      Jak to dobrze, że znaleźliśmy siebie
+      Gdzieś w tym całym bałaganie
+    chords: |-
+      B7+ C
+      F7+ d
+      B7+ C
+      F7+ d
+    shift: false
+  - text: |-
+      Z Tobą wiem każdy dzień skaczemy w nieznane
+      Nawet jeśli potem mamy całkiem przechlapane
+      Zawsze razem jakoś staniemy na nogi
+      Gotowi do dalszej drogi
+    chords: |-
+      B7+ C
+      F7+ d
+      B7+ C
+      F7+ d
+    shift: false
+  - refren: 1
+  - text: |-
+      Różnie bywało różnie będzie
+      Ale teraz wiem, że wszędzie
+      Będę zawsze tam gdzie jesteś Ty
+      Choćbyś uciekał i się bronił
+      Moja miłość Cię dogoni
+      I razem kontra świat będziemy my
+    chords: |-
+      B7+ C
+      F7+ d
+      B7+ C
+      F7+ d
+      B7+ C
+      F7+ d
+    shift: false
+  - refren: 1

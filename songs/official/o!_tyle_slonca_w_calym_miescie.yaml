@@ -1,0 +1,100 @@
+id: o!_tyle_slonca_w_calym_miescie
+title: Tyle słońca w całym mieście
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Anna Jantar
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qeZvqvB9YBM
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Tyle słońca w całym mieście
+    Nie widziałeś tego jeszcze
+    Popatrz, o, popatrz
+    Szerokimi ulicami
+    Niosą szczęście zakochani
+    Popatrz, o, popatrz
+
+    Wiatr porywa ich spojrzenia
+    Biegnie światłem w smugę cienia
+    Popatrz, o, popatrz
+    Łączy serca, wiąże dłonie
+    Może nam zawróci w głowie też
+
+    La la la la la la la
+    La la la la la la la
+
+    La la la la la la la
+    La la la la la la la
+  chords: |-
+    d
+    d
+    g
+    A7
+    A7
+    d
+
+    D7
+    D7
+    g
+    A7
+    A7 d
+
+    d A7
+    A7 d
+
+    d A7
+    A7 d
+  shift: true
+parts:
+  - text: |-
+      Dzień, wspomnienie lata
+      Dzień, słoneczne ćmy, (aaa)
+      Nagle w tłumie, w samym środku miasta
+      Ty, po prostu ty
+    chords: |-
+      d A7
+      A7 d D7
+      g d
+      E7 A7
+    shift: false
+  - text: |-
+      Dzień, godzina zwierzeń
+      Dzień, przy twarzy twarz, (aaa)
+      Szuka pamięć poplątanych ścieżek
+      Lecz czy znajdzie nas?
+    chords: |-
+      d A7
+      A7 d D7
+      g d
+      E7 A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzień, powrotna podróż
+      Dzień, podanie rąk, (aaa)
+      Ale niebo całe jeszcze w ogniu
+      Chce zatrzymać wzrok
+    chords: |-
+      d A7
+      A7 d D7
+      g d
+      E7 A7
+    shift: false
+  - refren: 1

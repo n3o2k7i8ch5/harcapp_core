@@ -1,0 +1,127 @@
+id: o!_lemon_tree
+title: Lemon tree
+hid_titles: []
+text_authors:
+  - Peter Freudenthaler
+composers: []
+performers:
+  - Fool's Garden
+  - Volker Hinkel
+release_date: "1995-07-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: "7m9ivNr-HLE"
+add_pers:
+  - person:
+      name: dh Maciej Szolc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciekszolc12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+refren:
+  text: |-
+    I wonder how I wonder
+    Why yesterday you told me
+    About the blue blue sky
+    And all that I can see is just
+    A yellow lemon tree
+    Im turning my head up and down
+    Im turning turning turning turning
+    Turning around
+    And all that I can see is just
+    Another lemon tree
+  chords: |-
+    A
+    E fis
+    cis
+    D E
+    A
+    A E
+    fis
+    cis
+    D H7
+    E
+  shift: true
+parts:
+  - text: |-
+      Im sitting here in a boring room
+      Its just another
+      Rainy sunday afternoon
+      Im wasting my time
+      I got nothing to do
+      Im hanging around
+      Im waiting for you
+      But nothing ever happens - and I wonder
+    chords: |-
+      fis cis
+      fis
+      cis
+      fis
+      cis
+      fis
+      cis
+      h cis fis cis fis
+    shift: false
+  - text: |-
+      Im driving around in my car
+      Im driving too fast
+      Im driving too far
+      Id like to change my point of view
+      I feel so lonely
+      Im waiting for you
+      But nothing ever happens - and I wonder
+    chords: |-
+      fis cis
+      fis
+      cis
+      fis cis
+      fis
+      cis
+      h cis fis cis fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Im sitting here, I miss the power
+      Id like to go out taking a shower
+      But theres heavy cloud inside my head
+      I feel so tired, put myself into bed
+      Where nothing ever happens - and I wonder
+    chords: |-
+      fis cis
+      fis cis
+      fis cis
+      fis cis
+      h cis fis cis fis
+    shift: false
+  - text: |-
+      Isolation - is not good for me
+      Isolation - I dont want
+      To sit on a lemon tree
+    chords: |-
+      cis7 fis
+      E A
+      cis7
+    shift: false
+  - text: |-
+      Im stepping around
+      In a desert of joy, baby
+      Anyhow Ill get
+      Another toy and
+      Everything will happen
+      And youll wonder
+    chords: |-
+      fis
+      cis
+      fis
+      cis
+      h cis
+      fis cis fis
+    shift: false
+  - refren: 1

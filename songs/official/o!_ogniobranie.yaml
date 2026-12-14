@@ -1,0 +1,114 @@
+id: o!_ogniobranie
+title: Ogniobranie
+hid_titles: []
+text_authors:
+  - B. Klepacka
+composers:
+  - J. Domaradzki, B. Klepacka
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: phm. Małgorzata Maśko-Horyza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: malgorzata.masko-horyza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Trzeba tylko znać drogę
+    Trzeba chcieć tam dojść
+    Do tego miejsca ogniobrania
+    Do miejsca chciwego czerpania
+    I uważnie się rozglądać
+    By nikt nie czekał daremnie
+    I nie omijać tchórzliwie tego
+    Co twoim udziałem
+    I cierpliwie szukać światła
+    Choćby najsmutniej, najciemniej
+    I wierzyć w sprawy wielkie
+    Choć cię zmęczą nieważne i małe
+  chords: |-
+    a E a
+    d G C
+    a d
+    E a
+    a d
+    G C
+    a d
+    E a
+    a d
+    G C
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Tam czas nie jest tylko czekaniem
+      A godziny, jak paciorki barwne
+      Godziny urodzajne
+      Przesuwają się brane zachłannie
+      Czemuś taki zamyślony
+      W co tak smutnie zapatrzony?
+      Czy ci ktoś powiedział przykre słowo
+      Czy ci błędów twoich nie darował?
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      C a
+      F G
+      C a
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Pewnie nie wiesz, że jest takie miejsce
+      Miejsce ogniobrania
+      Trafisz tam o każdej porze
+      Tylko przed nim się nie wzbraniaj
+      Tam się bierze pełnymi garściami
+      Wesoły płomieni taniec
+      I radość, radość bez granic
+      Radość jak świtanie
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      C a
+      F G
+      C a
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdyś biegiem zwykłych spraw znużony
+      Gdy się wiara w ich sens zachwieje
+      Tam na jasnej znajdziesz polanie
+      Zielony dzbanuszek nadziei
+      Tam jak krągłe dojrzałe owoce
+      Dźwięki cię nagle otoczą
+      Temu dadzą radości miarkę
+      Tego zachwycą, tego zamroczą
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      C a
+      F G
+      C a
+      F G
+    shift: false
+  - refren: 1

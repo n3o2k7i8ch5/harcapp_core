@@ -1,0 +1,123 @@
+id: o!_dabi_dam_dam
+title: Dabi Dam Dam
+hid_titles: []
+text_authors:
+  - Wojtek Szumański
+composers: []
+performers:
+  - Wojtek Szumański
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sWGBr9Qpink
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Mogę to zobaczyć z bliska
+    Kiedy jestem z nimi tam
+    Skacząć z dzidą dookoła ogniska
+    Śpiewamy Dabi Dam Dam
+  chords: |-
+    E A
+    E B
+    E A
+    E B
+  shift: true
+parts:
+  - text: |-
+      Wyjechałem do Afryki
+      Wyjechałem, całkiem sam
+      Do plemienia Riki Tiki
+      By nauczyć ich dabi dam dam
+      Wstaje tam z samego rana
+      Ciągle na gitarze gram
+      I słuchając modłów ich kapłana
+      Nucę dabi dam dam
+    chords: |-
+      E A
+      E B
+      E A
+      E B
+      E A
+      E B
+      E A
+      E B
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyszedł do mnie wódz plemienia
+      Rzekł mi: "Umga Bumga Hyc"
+      Ja mu bez zastanowienia mówię
+      Że nie kumam nic
+      On też tego nie zrozumiał
+      Lecz na szczęście nie był cham
+      Bo zaśpiewać ze mną umiał
+      Słodkie Dabi Dam Dam
+    chords: |-
+      E A
+      E B
+      E A
+      E B
+      E A
+      E B
+      E A
+      E B
+    shift: false
+  - refren: 1
+  - text: |-
+      Ci murzyńscy innowiercy
+      Kiedyś zezłościli się
+      A że byli to ludożercy
+      W końcu zjedli mnie
+      Tym sposobem mnie wysłali
+      Aż po kraniec nieba bram
+      I dzień później wszyscy święci
+      Śpiewali najsłodsze Dabi Dam Dam
+    chords: |-
+      E A
+      E B
+      E A
+      E B
+      E A
+      E B
+      E A
+      E B
+    shift: false
+  - text: |-
+      Mogę to zobaczyć z bliska
+      Kiedy jestem z nimi tam
+      Skacząc z Bogiem dookoła ogniska
+      Śpiewamy Dabi Dam Dam
+      Skacze też Gabriel Archanioł
+      Jezus zaś przygrywa nam
+      Śpiewa z nami każdy anioł
+      Najsłodsze Dabi Dam Dam
+      Najsłodsze Dabi Dam Dam
+      Najsłodsze Dabi Dam Dam
+      Najsłodsze Dabi Dam Dam
+    chords: |-
+      E A
+      E B
+      E A
+      E B
+      E A
+      E B
+      E A
+      E B
+      E A
+      E B
+      E A
+    shift: false

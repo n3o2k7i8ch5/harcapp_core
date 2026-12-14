@@ -1,0 +1,86 @@
+id: o!_maly_oboz
+title: Mały obóz
+hid_titles: []
+text_authors:
+  - Piotr Snarski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: V0XgbPYujbo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    Ustawimy mały obóz
+    Bramę zbudujemy z serc
+    A z tych dusz, co tak gorące
+    Zbudujemy sobie piec
+    Rozpalimy mały ogień
+    A w tym ogniu będziesz piekł
+    Naszą przyjaźń, która łączy
+    Która da ci to, co chcesz
+  chords: |-
+    D
+    fis
+    D7
+    G
+    g
+    D
+    E7
+    A7
+  shift: true
+parts:
+  - text: |-
+      Kiedy razem ze skowronkiem
+      Powitamy nowy dzień
+      Rosy z trawy się napijesz
+      Pierwszy słońca promień zjesz
+      Potem wracać trzeba będzie
+      Pożegnamy rzekę, las
+      Bądźcie zdrowi nasi bracia
+      Bądźcie zdrowi, na nas czas
+    chords: |-
+      D
+      fis
+      D7
+      G
+      g
+      D
+      E7
+      A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej my jeszcze tu wrócimy
+      Nie za rok, no to za dwa
+      Więc dlaczego płacze rzeka
+      Więc dlaczego szumi las
+      Wszak przyjaźni naszej wielkiej
+      Nie rozerwie piorun zła
+      Ona mocna jest bezczelnie
+      Więc my wszyscy jeszcze raz
+    chords: |-
+      D
+      fis
+      D7
+      G
+      g
+      D
+      E7
+      A7
+    shift: false
+  - refren: 1

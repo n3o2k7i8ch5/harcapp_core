@@ -1,0 +1,89 @@
+id: o!_chlopcy@mariusz_zadura
+title: Chłopcy
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers: []
+performers:
+  - Mariusz Zadura
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "_zBnRAkh67U"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Przyszli przed świtem, przez sen błogi
+      Żebyś zobaczył, co to jest strach
+      Rozpruli ściany i podłogi
+      Od sutereny aż po dach
+      Smutni panowie w czarnych skórach
+      Z komiksu wzięci wszyscy trzej
+      Guma do żucia, wzrok ponury
+      Zza okularów ciemnych szkieł
+    chords: |-
+      e D
+      C D e
+      e D
+      C D e
+      a e
+      a H7
+      a H7
+      C D e
+    shift: false
+  - text: |-
+      Potem jak w filmie, światło w oczy
+      Na dobry wieczór kopniak w brzuch
+      Kilka przesłuchań jednej nocy
+      W przerwach piętnaście minut snu
+      Smutni panowie w ciemnych płaszczach
+      Spece od bicia i od łgarstw
+      Po pracy główki dzieci głaszczą
+      Sycąc rodzinnych ognisk żar
+    chords: |-
+      e D
+      C D e
+      e D
+      C D e
+      a e
+      a H7
+      a H7
+      C D e
+    shift: false
+  - text: |-
+      Rano pytania już znajome
+      Metoda stara jak ten świat
+      „Powiedz, to wypuścimy żonę
+      Przecież ci szkoda młodych lat”
+      Smutni panowie, tacy sami
+      Już od stuleci jeden typ
+      I tylko flagi nad gmachami
+      I w klapie inna blacha tkwi
+    chords: |-
+      fis E
+      D E fis
+      fis E
+      D E fis
+      h fis
+      h Cis
+      fis E
+      D E fis
+    shift: false
+  - text: |-
+      Smutni panowie, tacy sami
+      Na całym świecie jedna krew
+      I tylko flagi nad gmachami
+      I na portrecie inny szef
+    chords: |-
+      h fis
+      h Cis
+      fis E
+      D E fis
+    shift: false

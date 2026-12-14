@@ -1,0 +1,171 @@
+id: oc!_dezyderata
+title: Dezyderata
+hid_titles: []
+text_authors:
+  - Max Ehrmann
+composers:
+  - Piotr Walewski
+performers:
+  - Piwnica pod Baranami
+release_date: "1927-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Xg7p3LJZngU
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Przechodź spokojnie
+      Przez hałas i pośpiech
+      I pamiętaj, jaki spokój można
+      Znaleźć w ciszy
+      O ile to możliwe
+      Bez wyrzekania się siebie
+      Bądź na dobrej stopie ze wszystkimi
+    chords: |-
+      C
+      G
+      d
+      B
+      B7
+      B7
+      B7
+    shift: false
+  - text: |-
+      Wypowiadaj swoją prawdę
+      Jasno i spokojnie
+      Wysłuchaj innych
+      Nawet tępych i nieświadomych
+      Oni też mają swoja opowieść
+      Oni też mają opowieść
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+      a d G C
+      F d E4 E
+    shift: true
+  - text: |-
+      Unikaj głośnych i napastliwych
+      Unikaj głośnych, są udręką ducha
+    chords: |-
+      a d a d
+      a d a d
+    shift: true
+  - text: |-
+      Niech twoje osiągnięcia
+      Zarówno jak plany
+      Będą dla Ciebie
+      Źródłem radości
+      Bądź ostrożny w interesach
+      Bądź ostrożny w interesach
+      Na świecie bowiem pełno oszustwa
+    chords: |-
+      C
+      G
+      d
+      B
+      B7
+      B7
+      B7
+    shift: false
+  - text: |-
+      Bądź sobą, zwłaszcza
+      Nie udawaj uczucia
+      Ani też nie podchodź
+      Cynicznie do miłości
+      Bo ona jest wieczna jak trawa
+      Bo ona jest wieczna
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+      a d G C
+      F d E4 E
+    shift: true
+  - text: |-
+      Unikaj głośnych i napastliwych
+      Unikaj głośnych, są udręką ducha
+    chords: |-
+      a d a d
+      a d a d
+    shift: true
+  - text: |-
+      Przyjmij spokojnie
+      Co Ci lata doradzają
+      Z wdziękiem wyrzekając
+      Się spraw młodości
+      Jesteś dzieckiem wszechświata
+      Nie mniej niż drzewa i gwiazdy
+      Masz prawo być tutaj
+    chords: |-
+      C
+      G
+      d
+      B
+      B7
+      B7
+      B7
+    shift: false
+  - text: |-
+      Tak więc żyj w zgodzie z Bogiem
+      Czymkolwiek On ci się wydaje
+      W zgiełkliwym pomieszaniu
+      Życia zachowaj spokój
+      W zgiełkliwym pomieszaniu życia zachowaj
+      Spokój ze swą duszą
+    chords: |-
+      a d
+      G C
+      a d
+      E a
+      a d G C
+      F d E4 E
+    shift: true
+  - text: |-
+      Przy całej swej złudności
+      Znoju i rozwianych marzeniach
+      Jest to piękny świat
+      Jest to piękny świat
+    chords: |-
+      a d
+      G C
+      a d
+      E
+    shift: true
+  - text: |-
+      Znalezione w starym kościele
+      Św. Pawła w Baltimore
+      Datowane
+      1692r
+    chords: |-
+      a d
+      G C
+      a d
+      E
+    shift: true
+  - text: |-
+      Przy całej swej złudności
+      Znoju i rozwianych marzeniach
+      Jest to piękny świat
+      Jest to piękny świat
+    chords: |-
+      a d
+      G C
+      a d
+      E
+    shift: true

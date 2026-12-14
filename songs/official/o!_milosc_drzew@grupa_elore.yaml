@@ -1,0 +1,119 @@
+id: o!_milosc_drzew@grupa_elore
+title: Miłość drzew
+hid_titles: []
+text_authors:
+  - Radek "Kuna" Kunecki
+composers:
+  - Radek "Kuna" Kunecki
+performers:
+  - Grupa ELORE
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wAUtsld_djc
+add_pers:
+  - person:
+      name: Kacper Olejnik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.olejnik@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Ja tak pragnę do twoich ust
+    A ja tęsknię dotyku twego
+    Zasłuchani w szum własnych słów
+    Kochankowie lasu mojego
+  chords: |-
+    d G C
+    d E7 a
+    G a
+    d E a
+  shift: true
+parts:
+  - text: |-
+      Tam gdzie wiatr obejmuje wielkie góry ramieniem
+      Tam gdzie mocniej przytula nas cisza
+      Droga mleczna z drogami do miasta się kłóci
+      Która lepszym kompasem jest dzisiaj
+      Tam gdzie nocy majestat w burzy liści zielonych
+      Las tam nuci szumiącą wieść
+      Tam gdzie serca splecione kochankowie tej ziemi
+      W uniesieniu śpiewają swą pieśń
+    chords: |-
+      a e C
+      F E
+      a e C
+      F E
+      F7 G
+      C E7 a
+      G
+      E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Przytuleni szelestem, włosów liśćmi spleceni
+      Zamiast słów tylko ich serca krzyk
+      I tak blisko od siebie jednak wciąż za daleko
+      By ich usta spotkały się dziś
+      Oczy łzami znów zaszły deszcz obmywa kochanków
+      Wróży z gwiazd co w pierzynie chmur skrzą
+      Cały las co się patrzy na miłosny mezalians
+      Oni tylko dla siebie tu są
+    chords: |-
+      a e C
+      F E
+      a e C
+      F E
+      F7 G
+      C E7 a
+      G
+      E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Od jesieni do zimy i od wiosny do lata
+      W tańcu co nieruchomym się zdał
+      Nie zwracają uwagi na to czego nie wolno
+      Bo za mały i dla nich ten świat
+      Włosy w złotych kolorach rozrzucone dokoła
+      Jesień suknię zdejmuje dziś z niej
+      Stoją patrząc na siebie wstydu nie ma w ich oczach
+      W obcych wzroku maluje się cień
+    chords: |-
+      a e C
+      F E
+      a e C
+      F E
+      F7 G
+      C E7 a
+      G
+      E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak też trwali latami w pożądaniu tym tkwiąc
+      Kiedy żar objął ich cały świat
+      I spłonęli oboje wciąż wpatrzeni przez ogień
+      I dotknęli na moment swych ciał
+      Tyle lat namiętności co dla chwili w płomieniach
+      I przywarli tak do swoich ust
+      Pozostali na zawsze z węgla para kochanków
+      W tym spełnieniu miłosnych dusz
+    chords: |-
+      a e C
+      F E
+      a e C
+      F E
+      F7 G
+      C E7 a
+      G
+      E7
+    shift: false
+  - refren: 1

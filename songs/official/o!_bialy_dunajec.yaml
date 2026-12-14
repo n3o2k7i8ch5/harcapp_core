@@ -1,0 +1,127 @@
+id: o!_bialy_dunajec
+title: Biały Dunajec
+hid_titles:
+  - Dla oczu niewidoczne najważniejsze jest
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qpUMFyP8pjA
+add_pers:
+  - person:
+      name: Zuzanna Gugała
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzanna.gugala@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Na mapie biały punkt
+    Gdzie Dunajec rwie, tu przyspiesza puls
+    Kościół, kilka chat, ludzkich oczu blask
+    To mój cały świat
+
+    Na mapie biały punkt
+    Gdzie Dunajec rwie, tu przyspiesza puls
+    Kościół, kilka chat, ludzkich oczu blask
+    To mój cały świat
+  chords: |-
+    fis D
+    A E
+    fis D
+    A E
+
+    fis D
+    A E
+    fis D
+    A E
+  shift: true
+parts:
+  - text: |-
+      Czy znajdziesz parę chwil
+      Bym opowiedział Ci
+      Gdzie serce woła mnie, ooo
+      Gdzieś na skraju Tatr
+      Pewne miejsce znam
+      Posłuchaj więc, ooo
+
+      O o o o
+      O o o o
+      O o o o
+      O o o o
+
+      O o o o
+      O o o o
+      O o o o
+      O o o o
+    chords: |-
+      fis D
+      A
+      E fis
+      D
+      A
+      E
+
+      fis
+      D
+      A
+      E
+
+      fis
+      D
+      A
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ten mały, biały punkt co roku gości nas
+      Pociągiem zatłoczonym przyjeżdżamy do swych chat
+      Antoni, Anna, Most, Dominik, Xaver, Horeb
+      Choć rzeką podzieleni, jedna wiara łączy nas
+
+      W ten wrześniowy czas, wspólny mamy cel
+      Znaleźć radość w górach i przyjaźni odkryć sens
+      Choć cieszy widok gór, zapamiętaj, że
+      Dla oczu niewidoczne, najważniejsze jest
+    chords: |-
+      fis D
+      A E
+      fis D
+      A E
+
+      fis D
+      A E
+      fis D
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      O o o o
+      O o o o
+      O o o o
+      O o o o
+
+      O o o o
+      O o o o
+      O o o o
+      O o o o
+    chords: |-
+      fis
+      D
+      A
+      E
+
+      fis
+      D
+      A
+      E
+    shift: false

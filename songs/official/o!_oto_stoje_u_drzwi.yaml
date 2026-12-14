@@ -1,0 +1,43 @@
+id: o!_oto_stoje_u_drzwi
+title: Oto stoję u drzwi
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rYX5ZA1v0qw
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+parts:
+  - text: |-
+      Oto stoję u drzwi i kołaczę
+      Oto stoję u drzwi i kołaczę
+      Jeśli kto posłyszy mój głos
+      I drzwi otworzy
+      Wejdę do niego
+      I będę z nim wieczerzał
+      A on ze mną
+      A on ze mną
+    chords: |-
+      h A h fis
+      h A h fis
+      D A
+      h
+      h fis
+      D E h
+      D E
+      D h
+    shift: false

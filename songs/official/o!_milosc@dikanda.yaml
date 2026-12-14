@@ -1,0 +1,68 @@
+id: o!_milosc@dikanda
+title: Miłość
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Dikanda
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: y-QAEq6voLw
+add_pers:
+  - person:
+      name: Kajetan Ruszkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kajetan.ruszkowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    A ja wiem na pewno, to nie sen
+    Że jest miłość co nie kończy się
+  chords: |-
+    F G F G
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Ciemna noc, tyle łez
+      I tęsknota dręczy cię
+      Bębna rytm, wina smak
+      Nie ukoisz jej
+    chords: |-
+      a
+      F G
+      a
+      F G
+    shift: false
+  - refren: 2
+  - text: |-
+      Dzień za dniem goni cię
+      Dziwna pustka gdzieś na dnie
+      Ciepły wiatr, światło gwiazd
+      Nie wypełnisz jej
+    chords: |-
+      a
+      F G
+      a
+      F G
+    shift: false
+  - refren: 2
+  - text: |-
+      Nie wiesz jak patrzeć w dal
+      Zła niepewność dławi cię
+      Nie wiesz gdzie szukać jej
+      Czy w ogóle jest
+    chords: |-
+      a
+      F G
+      a
+      F G
+    shift: false
+  - refren: 2

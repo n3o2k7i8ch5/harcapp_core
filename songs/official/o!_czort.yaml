@@ -1,0 +1,56 @@
+id: o!_czort
+title: Czort (Skaut bez buta)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mZ2h2O9gt7s
+add_pers:
+  - person:
+      name: Ewa Bystrzyńska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Hej! Laski błyskają, a trapeczki stukają
+    Hej! Wesołe jest to życie skauta bez buta
+  chords: |-
+    d a
+    E E7 a A7
+  shift: true
+parts:
+  - text: |-
+      Czort niesie po lesie skauta bez buta
+      Bo skaut ubogi włożył sobie trep na nogi
+    chords: |-
+      a E7 a
+      E7 a A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej! Skaucie skaucie co Ty masz w tym bucie
+      Oj! Dziury same dziury od podeszwy aż do góry
+    chords: |-
+      a E7 a
+      E7 a A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Kozice skautki biegną do swej budki
+      A w budce ochrona - druhna drużynowa
+    chords: |-
+      a E7 a
+      E7 a A7
+    shift: false
+  - refren: 1

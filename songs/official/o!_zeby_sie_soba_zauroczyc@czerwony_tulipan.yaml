@@ -1,0 +1,95 @@
+id: o!_zeby_sie_soba_zauroczyc@czerwony_tulipan
+title: Żeby się sobą zauroczyć
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers:
+  - Stefan Brzozowski
+performers:
+  - Czerwony Tulipan
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rCyTne92vUI
+add_pers:
+  - person:
+      name: Vee Poręcka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nelaporecka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Ja mam rzekomo trochę wdzięku
+      Ty masz jaskrawo - smutne oczy
+      Znajdzie się zatem jakiś powód
+      Żeby się sobą... zauroczyć
+    chords: |-
+      d A d A
+      d C F C
+      B A g F
+      d A B A
+    shift: false
+  - text: |-
+      I żeby to zauroczenie
+      Ująć w banalnie wielkie słowa
+      Żeby się sobą pozachwycać
+      Żeby się sobą... rozkoszować
+    chords: |-
+      d A d A
+      d C F C
+      B A g F
+      d A B A
+    shift: false
+  - text: |-
+      Ja cię odszukam bez kłopotu
+      W tłumie tak zwanych zwykłych ludzi
+      Potem się tobą będę cieszyć
+      A ty się przy mnie nie zanudzisz
+    chords: |-
+      d A d A
+      d C F C
+      B A g F
+      d A B A
+    shift: false
+  - text: |-
+      Znajdziemy powód by być z sobą
+      Żadnych wymagań, planów żadnych
+      Ty będziesz piękna, a ty mądry
+      Ty będziesz dobra, a ty ładny
+    chords: |-
+      d A d A
+      d C F C
+      B A g F
+      d A B A
+    shift: false
+  - text: |-
+      A potem sam się znajdzie powód
+      By zwątpić czy to się opłaca
+      Znajdziemy powód by odchodzić
+      I sto powodów żeby wracać
+    chords: |-
+      d A d A
+      d C F C
+      B A g F
+      d A B A
+    shift: false
+  - text: |-
+      Gdzie nie zajrzymy będzie ładnie
+      Bo zamieszkamy wśród ogrodów
+      Znajdziemy powód by być z sobą
+      Albo będziemy... bez powodu
+    chords: |-
+      d A d A
+      d C F C
+      B A g F
+      d A B A
+    shift: false

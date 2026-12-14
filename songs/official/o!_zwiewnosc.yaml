@@ -1,0 +1,74 @@
+id: o!_zwiewnosc
+title: Zwiewność
+hid_titles: []
+text_authors:
+  - Bolesław Leśmian
+composers: []
+performers:
+  - Bez Jacka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CtWLUzkj3iw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    A jak dumnie się modrze u ciszy podnóża
+    Jak buńczucznie do boju z mgłą się napurpurza
+    A jest go tak niewiele, że mniej niż niebiesko
+    Nic prócz tła, biały obłok z liliową przekreską
+  chords: |-
+    a
+    G
+    F
+    E E7
+  shift: true
+parts:
+  - text: |-
+      Brzęk muchy w pustym dzbanie co stoi na półce
+      Smuga w oczach po znikłej za oknem jaskółce
+      Cień ręki na murawie a wszystko niczyje
+      Ledwo się zazieleni, już ufa, że żyje
+    chords: |-
+      a
+      G
+      F
+      E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Dal światła w oczach wróbla, spotkanie traw z ciałem
+      Szmery w studni, ja w lesie, mgłą byłeś bywałem
+      Usta Twoje w alei, świt pod groblą we młynie
+      Niebo w bramie na oścież, zgon pszczół w koniczynie
+    chords: |-
+      a
+      G
+      F
+      E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Chód po ziemi człowieka co na widnokręgu
+      Malejąc łatwo zwiewną gęstwę ciała niesie
+      I w tej gęstwie się modli i gmatwa co chwila
+      I wyziera z tej gęstwy w świat i na motyla
+    chords: |-
+      a
+      G
+      F
+      E E7
+    shift: false
+  - refren: 1

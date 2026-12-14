@@ -1,0 +1,93 @@
+id: o!_nigdy_nie_ulegne@jakub_jurzyk
+title: Nigdy nie ulegnę
+hid_titles: []
+text_authors:
+  - Bryan Adams
+composers:
+  - Bryan Adams
+performers:
+  - Jakub Jurzyk
+release_date: "2014-06-18T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: APnGVolzWO4
+add_pers:
+  - person:
+      name: Julia Bieniek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: juliamariabieniek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#ZBajek"
+  - "#Żywe"
+refren:
+  text: |-
+    Nie wiecie co w moim sercu się kryje
+    Chcę żyć i przeżyję
+    Nigdy nie ulegnę nigdy nie ulegnę wam nie
+    Kto nie dotrze do fal nie popłynie na ich grzbiecie
+    A wy tak właśnie chcecie
+    Nigdy nie ulegnę nigdy nie ulegnę wam nie
+    Chcę wolnym być chcę żyć
+  chords: |-
+    e
+    C
+    G D
+    e
+    C
+    G D
+    a7 D e
+  shift: true
+parts:
+  - text: |-
+      Jedno wiem nie poddam się
+      Galopem noc pokonać chcę
+      Idźcie stąd zostawcie mnie
+      Tam czeka dom a tu jest mi źle
+    chords: |-
+      e
+      D
+      C
+      D
+    shift: false
+  - text: |-
+      Do swoich wrócę stron
+      Mam twardy kark nie złamią go
+      Jestem zdrów zwyciężę znów
+      Żadnej przegranej- szkoda słów
+    chords: |-
+      e
+      D
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      To stale dręczy mnie
+      Dlaczego wszystko poszło źle
+      Chcę już odejść stąd
+      Nie jestem tam gdzie jest mój dom
+    chords: |-
+      e
+      D
+      C
+      D
+    shift: false
+  - text: |-
+      I jedno wiem nie poddam się
+      Ze wszystkich sił próbować chcę
+      Ni kroku wstecz to ważna rzecz
+      Wy z drogi mej zabierajcie się precz
+    chords: |-
+      e
+      D
+      C
+      D
+    shift: false
+  - refren: 1

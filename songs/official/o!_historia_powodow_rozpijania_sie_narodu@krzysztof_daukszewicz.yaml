@@ -1,0 +1,145 @@
+id: o!_historia_powodow_rozpijania_sie_narodu@krzysztof_daukszewicz
+title: Historia powodów rozpijania się narodu
+hid_titles: []
+text_authors:
+  - Krzysztof Daukszewicz
+composers: []
+performers:
+  - Krzysztof Daukszewicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0Iy1xKqNNCA"
+add_pers:
+  - person:
+      name: Jacek Antkiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jacek.ant11@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Stąd i okoliczny lud
+    Też wypijał wódki w bród
+  chords: |-
+    D7
+    G
+  shift: true
+parts:
+  - text: |-
+      Zacny człowiek pradziad mój
+      Który przeżył tu lat parę
+      Cały ziemski żywot swój
+      Spędził bijąc się wciąż z carem
+      Ciągle tylko szable w dłoń
+      Jak mawiała nasza niania
+      W domu rzadko Panicz był
+      Bo się szlajał po powstaniach
+      Ale kiedy czasem wpadł
+      Mówił cud, że jeszcze żyję
+      Potem do kredensu szedł
+      I do rana dawał w szyję
+    chords: |-
+      G
+      D
+      D7
+      G
+      G
+      C
+      D
+      D7 G
+      G
+      C
+      G
+      D7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      A z kolei dziadek mój
+      To się chował po jałowcach
+      Skąd granatem w każda noc
+      Rzucał wciąż do hitlerowca
+      Co dzień tylko broń za pas
+      I nie było w domu chłopa
+      Jak mawiała niania nam
+      Pan się szlaja po okopach
+      Ale kiedy czasem wpadł
+      Szepnął cud, że jeszcze żyję
+      Potem do piwnicy szedł
+      I do rana dawał w szyję
+    chords: |-
+      G
+      D
+      D7
+      G
+      G
+      C
+      D
+      D7
+      G
+      C
+      G
+      D7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Za to ojciec dobry mój
+      Chociaż zderzył się z urzędem
+      Tak do wuja mówił Ja
+      Przez komunę pić nie będę
+      I być może z racji tej
+      Nie wykluczam, Boże mój
+      Chociaż ojciec trzeźwym był
+      To się strasznie rozpił wuj
+      Tylko kiedy do nas wpadł
+      Szeptał cud, że jeszcze żyje
+      Potem ojca kartki brał
+      I przez partię dawał w szyję
+    chords: |-
+      G
+      D
+      D7
+      G
+      G
+      C
+      D
+      D7 G
+      G
+      C
+      G
+      D7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Potem mnie dopadło też
+      Żeby pić na własnych śmieciach
+      Lecz nieszczęściem moim jest
+      Że się ustrój wziął rozleciał
+      Ale przestać nie mam jak
+      Więc do kumpli i sumienia
+      Mówię przyszedł wreszcie czas
+      Żeby pić z przyzwyczajenia
+      Za to puenta gorzko brzmi
+      Że najgorzej dla narodu
+      Kiedy przestać nie ma jak
+      Choć nie widać już powodów
+    chords: |-
+      G
+      D
+      D7
+      G
+      G
+      C
+      D
+      D7 G
+      G
+      C
+      G
+      D7 G
+    shift: false
+  - refren: 1

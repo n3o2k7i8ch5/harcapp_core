@@ -1,0 +1,52 @@
+id: o!_kolysanka_dla_carnivoro@karol_kuter
+title: Kołysanka dla Carnivoro
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Karol Kuter
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sAx2CBP6YeI
+add_pers:
+  - person:
+      name: Michał Smulik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: smumichal@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+parts:
+  - text: |-
+      Choć ekstremalny głód
+      Dręczył twoje ciało
+      Miałeś nie wychodzić
+      Nie ważne co się będzie działo
+      Kiedyś obiecałam
+      Że nikomu nie powiem
+      I cały park rozrywki
+      Wyznaczyłam tobie
+      Za przekroczenie granic
+      Ogień go pochłonie
+      I albo ich wypuścisz
+      Albo ty też spłoniesz
+    chords: |-
+      C E
+      a d
+      C E
+      C7 G
+      C E
+      a C
+      a d
+      E a
+      C E
+      a d
+      a E
+      C a
+    shift: false

@@ -1,0 +1,75 @@
+id: o!_mrowka_i_pajak
+title: Mrówka i pająk
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: adMWxhtCEcc
+add_pers:
+  - person:
+      name: Julia Wieszołek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: julia.wieszolek@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Mrówka i pająk
+    Jak oni się kochają
+    Nie ma w całym Ohijo
+    Takiej pary jak ona i on
+  chords: |-
+    D e
+    A D
+    D e
+    A D
+  shift: true
+parts:
+  - text: |-
+      W pewnym mieście Ohio gdzie się leczy odciski
+      Stała mrówka przy barze lejąc mu coś do miski
+      On powiedział dzikuję ona jemu tez coś
+      A na mieście rozlegał się głos
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      On pojechał na prerie łapać muchy na lasso
+      Ona stała przy barze jadła bułkę z kiełbaską
+      On powiedział smacznego ona jemu też coś
+      A po prerii rozlegał się głos
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      On pojechał na prerie i zapomniał o Marry
+      Marry wyszła też za mąż miła córki aż cztery
+      Choć pojechał na prerie i zerwała się nić
+      To w piosence się śpiewa do dziś
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: false
+  - refren: 1

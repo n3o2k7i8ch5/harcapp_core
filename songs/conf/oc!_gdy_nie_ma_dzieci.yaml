@@ -1,0 +1,180 @@
+id: oc!_gdy_nie_ma_dzieci
+title: Gdy nie ma dzieci
+hid_titles: []
+text_authors:
+  - Kazimierz Staszewski
+composers: []
+performers:
+  - Kult
+release_date: "1998-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: I8NcELiIMHg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Wyjechali na wakacje
+    Wszyscy nasi podopieczni
+    Gdy nie ma dzieci w domu
+    To jesteśmy niegrzeczni
+    Wyjechali na wakacje
+    Wszyscy nasi podopieczni
+    Gdy nie ma w domu dzieci
+    To jesteśmy niegrzeczni
+  chords: |-
+    a
+    E
+    a
+    E
+    a
+    E
+    a
+    E
+  shift: true
+parts:
+  - text: |-
+      Jedna flaszka, druga flaszka
+      I też trzecia, kurde bele, leci
+      Dom stoi zupełnie pusty nocą
+      Kurzą się dookoła rupiecie
+      Wracamy chwiejnym krokiem
+      Po okrążeniu nad ranem
+      Po schodach na piechotę
+      Raczej rady nie damy
+    chords: |-
+      a
+      E
+      a
+      E
+      a
+      E
+      a
+      E
+    shift: false
+  - text: |-
+      Wyjechali na wakacje
+      Wszyscy nasi podopieczni
+      Gdy nie ma dzieci w domu
+      To jesteśmy niegrzeczni
+      Wyjechali na wakacje
+      Wszyscy nasi podopieczni
+      Gdy nie ma w domu dzieci
+      To jesteśmy niegrzeczni
+    chords: |-
+      a
+      E
+      a
+      E
+      a
+      E
+      a
+      E
+    shift: true
+  - text: |-
+      Trasa bardzo dobrze znana
+      Od jednego baru do baru
+      Poznaje się tych albo owych
+      I mamy troszeczkę kataru
+      Jeśli wiesz o czym ja mówię
+      Natomiast zupełnym rankiem
+      Wychylam patrząc tępo
+      Ostatnią bez gazu szklankę, he
+    chords: |-
+      a
+      E
+      a
+      E
+      a
+      E
+      a
+      E
+    shift: false
+  - text: |-
+      Wyjechali na wakacje
+      Wszyscy nasi podopieczni
+      Gdy nie ma dzieci w domu
+      To jesteśmy niegrzeczni
+      Wyjechali na wakacje
+      Wszyscy nasi podopieczni
+      Gdy nie ma w domu dzieci
+      To jesteśmy niegrzeczni
+    chords: |-
+      a
+      E
+      a
+      E
+      a
+      E
+      a
+      E
+    shift: true
+  - text: |-
+      Jeszcze kilka dni i nocy
+      I wszystko wróci do normy
+      Będziemy zorganizowani i poważni
+      Uczesani i przezorni
+      Jednak jeszcze dzisiaj i jutro
+      Pojutrze i popojutrze
+      Pozwól nocy kochana
+      Życiu nosa utrzeć
+    chords: |-
+      a
+      E
+      a
+      E
+      a
+      E
+      a
+      E
+    shift: false
+  - text: |-
+      Wyjechali na wakacje
+      Wszyscy nasi podopieczni
+      Gdy nie ma dzieci w domu
+      To jesteśmy niegrzeczni
+      Wyjechali na wakacje
+      Wszyscy nasi podopieczni
+      Gdy nie ma w domu dzieci
+      To jesteśmy niegrzeczni
+    chords: |-
+      a
+      E
+      a
+      E
+      a
+      E
+      a
+      E
+    shift: true
+  - text: |-
+      Wyjechali na wakacje
+      Wszyscy nasi podopieczni
+      Gdy nie ma dzieci w domu
+      To jesteśmy niegrzeczni
+      Wyjechali na wakacje
+      Wszyscy nasi podopieczni
+      Gdy nie ma w domu dzieci
+      To jesteśmy niegrzeczni
+    chords: |-
+      a
+      E
+      a
+      E
+      a
+      E
+      a
+      E
+    shift: true

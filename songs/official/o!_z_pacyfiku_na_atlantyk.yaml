@@ -1,0 +1,85 @@
+id: o!_z_pacyfiku_na_atlantyk
+title: Z Pacyfiku na Atlantyk
+hid_titles: []
+text_authors:
+  - Jan Wydra
+composers: []
+performers:
+  - EKT-Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: b7hEy5xfF-Q
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Z Pacyfiku na Atlantyk wiódł nasz kurs
+    Przez Wyjące Pięćdziesiątki, tęgi sztorm
+    Na Pasażu Drake'a nocą straszył lód
+    Lewą burtą mijaliśmy Horn
+  chords: |-
+    G D e h
+    e h A Fis
+    G D e h
+    e Fis h h
+  shift: true
+parts:
+  - text: |-
+      Już od Valparaiso wiał nam w mordę wiatr
+      Twarze nam spaliło słońce, żarła sól
+      Więc w cieśniny Patagonii poszedł jacht
+      Nie widziałem nigdy tak surowych gór
+    chords: |-
+      h h e G
+      h h e Fis
+      e Fis h G
+      h Fis h h
+    shift: false
+  - refren: 1
+  - text: |-
+      Ponad nami pas Oriona pełen gwiazd
+      Krzyż Południa nam wskazywał dobry kurs
+      Na wyścigi wieloryby wyzywały nas
+      Tak to trwało, aż do Antarktyki wód
+    chords: |-
+      h h e G
+      h h e Fis
+      e Fis h G
+      h Fis h h
+    shift: false
+  - refren: 1
+  - text: |-
+      Z siedmiu żagli został tylko mały strzęp
+      Połamane nogi i rozbite łby
+      Po to, by na własnym grzbiecie poznać te
+      Everestu Oceanów wściekłe kły
+    chords: |-
+      h h e G
+      h h e Fis
+      e Fis h G
+      h Fis h h
+    shift: false
+  - refren: 1
+  - text: |-
+      Całym sobą dziś zaświadczyć mogę Wam
+      Wszystkim, co przeżyłem i widziałem, że
+      Nieskończenie mądry jest nasz Stwórca Pan
+      Swoje dzieło dał obejrzeć również mnie
+    chords: |-
+      h h e G
+      h h e Fis
+      e Fis h G
+      h Fis h h
+    shift: false

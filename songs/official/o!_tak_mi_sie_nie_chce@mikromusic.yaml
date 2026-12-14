@@ -1,0 +1,99 @@
+id: o!_tak_mi_sie_nie_chce@mikromusic
+title: Tak mi się nie chce
+hid_titles: []
+text_authors:
+  - Natalia Grosiak
+composers:
+  - Natalia Grosiak, Dawid Korbaczyński
+performers:
+  - Mikromusic
+release_date: "2017-01-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OwABO_wB2fw
+add_pers:
+  - email_ref: mkustosik@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Tak mi się nie chce
+      Tak bardzo nie chce
+      Lecz kiedyś jeszcze będę seksi
+      Tak mi się nie chce
+      Tak bardzo nie chce
+      Lecz kiedyś jeszcze będę seksi
+    chords: |-
+      C
+      C
+      a G F G
+      C
+      C
+      a G F G
+    shift: false
+  - text: |-
+      Obiecuję sobie szczerze
+      Że z popiołów wyskoczę w kieckę
+      Tak mi się nie chce
+      Lecz kiedyś jeszcze będę seksi
+    chords: |-
+      G a
+      G C
+      C
+      a G F G
+    shift: false
+  - text: |-
+      Tak mi się nie chce
+      Tak bardzo nie chce
+      Lecz kiedyś jeszcze będę seksi
+    chords: |-
+      C
+      C
+      a G F G
+    shift: false
+  - text: |-
+      Tak mała wola
+      Jak w morzu kropla
+      Lecz kiedyś jeszcze będę seksi
+      Bez siły leżę
+      W pościeli zwiędłej
+      Lecz kiedyś jeszcze będę seksi
+    chords: |-
+      C
+      C
+      a G F G
+      C
+      C
+      a G F G
+    shift: false
+  - text: |-
+      Róż czerwień ust
+      Flirtów i bóstw
+      Perły przed wieprze
+      To wszytko pieprzę
+    chords: |-
+      f
+      C
+      a
+      f G
+    shift: false
+  - text: |-
+      Tak mi się nie chce
+      Tak bardzo nie chce
+      Lecz kiedyś jeszcze będę seksi
+      Tak mi się nie chce
+      Tak bardzo nie chce
+      Lecz kiedyś jeszcze będę seksi
+    chords: |-
+      D
+      D
+      h A G A
+      D
+      D
+      h A B C D
+    shift: false

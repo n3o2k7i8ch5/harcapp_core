@@ -1,0 +1,77 @@
+id: o!_szare_cienie
+title: Szare Cienie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZXCgRP2uGLY
+add_pers:
+  - person:
+      name: Nadia Ossowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nadia.ossowska.2007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Nie poddamy się
+    Bo chcemy, aby nasze dzieci
+    Miały własny dom
+    Nie poddamy się
+    A krzyże z naszych piersi
+    Oddadzą nam swą moc
+  chords: |-
+    e G
+    D C
+    e G D C
+    e G
+    D C
+    e G D C
+  shift: true
+parts:
+  - text: |-
+      Oni strzegli domów swych
+      A potem nie szczędzili krwi
+      Do ostatniego dnia
+      Im nie szkoda było sił
+      Gdzie wróg okrutny był i zły
+      W ich ustach gościł krzyk
+    chords: |-
+      C
+      e
+      C e
+      C
+      e
+      C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Dla nas przykładem winni być
+      Bo przez ich życie biegła myśl
+      By nie poddawać się
+      A gdy rozkaz padł by iść
+      I ginąć za rodaków swych
+      W ich ustach gościł krzyk
+    chords: |-
+      C
+      e
+      C e
+      C
+      e
+      C e
+    shift: false
+  - refren: 1

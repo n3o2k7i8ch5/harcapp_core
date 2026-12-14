@@ -1,0 +1,112 @@
+id: o!_z_wysokiego_pola@orkiestra_sw_mikolaja
+title: Z wysokiego pola
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Orkiestra Św. Mikołaja
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: glyIUOMBtMM
+add_pers:
+  - person:
+      name: Tadeusz K. Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Ludowe"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+parts:
+  - text: |-
+      Z wysokiego pola, z rajskiego podwórza
+      Zakochał się Jasio w Maniusi jak róża
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      Gdy się Mani matka o tym dowiedziała
+      Poszła do murarzy, murować kazała
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      Murarze, murarze, prośbę do was wnoszę
+      Wymurujcie wy mi, o co ja was proszę
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      Murarze, murarze prośbę wysłuchali
+      Nadobnej Maniusi więzień zbudowali
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      A gdy usłyszała pierwszy dzwonek z wieży
+      Puśćcie mnie matusiu, Jasio chory leży!
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      A gdy usłyszała drugi dzwonek z wieży
+      Puśćcie mnie matusiu, Jasio w trumnie leży!
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      A gdy usłyszała trzeci dzwonek z wieży
+      Puśćcie mnie matusiu, Jasio w grobie leży!
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      Ta niedobra matka puścić ją nie chciała
+      Maniusia w więzieniu trzy razy zemdlała
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      Jasia pochowali na środku cmentarza
+      A Maniusię jego zaraz koło niego
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      Na Jasiowym grobie wyrosła lelija
+      Na Maniusi grobie śliczna konwalija
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      Gdy się Mani matka o tym dowiedziała
+      Wzięła ostry sierpek, kwiaty pościnała
+    chords: |-
+      h
+      A h
+    shift: false
+  - text: |-
+      A gdy je ścinała krew się strugą lała
+      Jakie serce miała, że nie zapłakała!
+    chords: |-
+      h
+      A h
+    shift: false

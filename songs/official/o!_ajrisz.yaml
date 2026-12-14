@@ -1,0 +1,152 @@
+id: o!_ajrisz
+title: Ajrisz
+hid_titles: []
+text_authors:
+  - Jarosław Polak
+composers:
+  - Zygmunt (Muniek) Staszczyk
+performers:
+  - T.Love
+release_date: "2001-11-05T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4vpeFC_6KIg"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Prostych słów się boi
+    Największy nawet twardziel
+    Proste słowa z gardła
+    Nie chcą wyjść najbardziej
+
+    Mówisz że mnie kochasz
+    I że ze mną wzgardzisz
+    Prawdziwa moja miłość
+    Nazywa się Ajrisz
+    Nazywa się Ajrisz
+  chords: |-
+    e C
+    G D
+    e C
+    G D G
+
+    e C
+    G D
+    e C
+    C D G
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Zabieram cię do baru
+      Będzie 8:0 dla mnie
+      Zakładamy się
+      Że Polska pokona Anglię
+    chords: |-
+      G
+      D
+      C
+      C D G
+    shift: false
+  - text: |-
+      Drugi strong trzeci strong
+      Rozmawiamy bez wytchnienia
+      O uczuciu które jest
+      Najlepsze bez wątpienia
+    chords: |-
+      G
+      G C
+      G
+      C D G
+    shift: false
+  - text: |-
+      Ty mnie chyba nie znasz
+      I nie rozumiesz nic
+      Bo ty nie wiesz jak się tutaj pije
+      Kolejnej wiosny łyk
+      Kolejnej wiosny łyk
+      Kolejnej wiosny łyk
+      Ty nie wiesz jak się tutaj pije
+      Kolejnej wiosny łyk
+      Kolejnej wiosny łyk
+    chords: |-
+      G
+      D
+      C
+      C D G
+      C D G
+      G C
+      C
+      C D G
+      C D G
+    shift: false
+  - text: |-
+      Czwarty strong, piąty strong
+      Coraz bliżej twego ciała
+      Oczy moje lewitują
+      Odległość jest już mała
+    chords: |-
+      G
+      G C
+      G
+      C D G
+    shift: false
+  - text: |-
+      Dotknij mojej dłoni
+      I na zewnątrz wyjdźmy stąd
+      Ten spacer przeznaczeniem naszym
+      Mocno czuję to
+    chords: |-
+      G
+      D
+      C
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Już powinniśmy skończyć
+      Do domu już czas
+      Ja tak lubię z tobą pić
+      Kolejny raz
+    chords: |-
+      G
+      D
+      C
+      C D G
+    shift: false
+  - text: |-
+      Szósty strong siódmy strong
+      Rozmawiamy bez wytchnienia
+      O uczuciu które jest
+      Najlepsze bez wątpienia
+    chords: |-
+      G
+      G C
+      G
+      C D G
+    shift: false
+  - text: |-
+      Czujesz jak tu pachnie
+      Tak wygląda chyba raj
+      Najlepsze miesiące to
+      Kwiecień czerwiec maj
+    chords: |-
+      G
+      D
+      C
+      C D G
+    shift: false
+  - refren: 1

@@ -1,0 +1,87 @@
+id: o!_matura
+title: Matura
+hid_titles: []
+text_authors:
+  - Wojciech Wojda
+composers: []
+performers:
+  - Farben Lehre
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9rjn0vvcIGg"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Hura hura – dzisiaj matura
+    Marynara i fryzura - matura
+    Hura hura - Broniewski, Stachura
+    Marynara i fryzura - matura
+  chords: |-
+    D A h
+    D A h
+    D A h
+    D A h
+  shift: true
+parts:
+  - text: |-
+      Moja dziewczyna ma dzisiaj maturę
+      Nie ma czasu dla mnie w ogóle
+      Nie śpi po nocach, strasznie się boi
+      Szkoda mi dziewczyny mojej
+    chords: |-
+      h fis
+      h fis
+      h fis
+      h fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój kolega ma dzisiaj maturę
+      Nie ma czasu na piwo w ogóle
+      Puchną oczy, w gardle suszy
+      Szkoda mi tak młodej duszy
+    chords: |-
+      h fis
+      h fis
+      h fis
+      h fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie matura, a chęć szczera
+      Zrobi z Ciebie oficera
+      Warto byś o tym pamiętał
+      Gdybyś w razie nie zdał
+    chords: |-
+      h fis
+      h fis
+      h fis
+      h fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Warto byś o tym pamiętał
+      Gdybyś w razie nie zdał
+      Warto byś o tym pamiętała
+      Widząc generała
+    chords: |-
+      h fis
+      h fis
+      h fis
+      h fis
+    shift: false
+  - refren: 1

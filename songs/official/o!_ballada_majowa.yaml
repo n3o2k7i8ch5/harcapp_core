@@ -1,0 +1,88 @@
+id: o!_ballada_majowa
+title: Ballada majowa
+hid_titles: []
+text_authors:
+  - Józef Baran
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kn0zy6Ked5k
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    A teraz maj dookoła maj
+    Wyświęca ogrody
+    I cały ja i cały ja
+    Zanurzony w Jordanie pogody
+    A teraz maj i maj i maj
+    Dokoła się święci
+    Od wonnych bzów szalonych bzów
+    Wprost w głowie się kręci
+  chords: |-
+    D A
+    G0 h
+    G fis
+    G A
+    D A
+    G0 h
+    G D
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Brnąłem do ciebie maju
+      Przez mrozy i biele
+      Przez śnieżyce i zaspy
+      I lute zawieje
+      Przez bezbarwne szpitalne
+      Korytarze stycznia
+      W tych korytarzach słońce
+      Gasło ustawicznie
+    chords: |-
+      D A
+      G0 h
+      G fis
+      G A
+      D A
+      G0 h
+      G D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      I płyną przeze mnie dmuchawce
+      Jak dzieciństwa echa
+      I wielka jest majowa moc
+      Kiedy niebo się do ziemi uśmiecha
+      Śpi w twoim wnętrzu chłopiec
+      W chłopcu pierwszy zachwyt poznaję
+      Z twoich ziaren wyrosną sady
+      Strudzonemu pielgrzymką ulżyj dodaj wiary
+    chords: |-
+      D A
+      G0 h
+      G fis
+      G A
+      D A
+      G0 h
+      G D
+      G A D
+    shift: false
+  - refren: 1

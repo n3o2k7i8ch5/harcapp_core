@@ -1,0 +1,84 @@
+id: o!_the_hanging_tree@rachel_zegler
+title: The hanging tree
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Rachel Zegler
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: F3hTW9e20d8
+add_pers:
+  - email_ref: patrycja.kalinowska@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Are you, are you comin' to the tree?
+      Where they strung up a man they
+      Say murdered three
+      Strange things did happen here
+      No stranger would it be
+      If we met up at midnight
+      In the hangin' tree
+    chords: |-
+      a
+      a d
+      E
+      a d
+      a
+      a d E
+      a
+    shift: false
+  - text: |-
+      Are you, are you comin' to the tree?
+      Where the dead man called out
+      For his love to flee
+      Strange things did happen here, no
+      Stranger would it be
+      If we met up at midnight
+      In the hangin' tree
+    chords: |-
+      a d a
+      a d
+      E
+      a d
+      a
+      a d E
+      a
+    shift: false
+  - text: |-
+      Are you, are you comin' to the tree?
+      Where I told you to run so we'd both b free
+      Strange things did happen here
+      No stranger would it be
+      If we met up at midnight
+      In the hangin' tree
+    chords: |-
+      a d E
+      a d E
+      a d
+      a
+      a d E
+      a
+    shift: false
+  - text: |-
+      Are you, are you comin' to the tree?
+      Wear a necklace of rope side by side with me
+      Strange things did happen here, no
+      Stranger would it be
+      If we met up at midnight
+      In the hangin' tree
+    chords: |-
+      a d E
+      a d E
+      a d
+      a
+      a
+      a
+    shift: false

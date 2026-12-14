@@ -1,0 +1,96 @@
+id: o!_lato_w_afganistanie@big_cyc
+title: Lato w Afganistanie
+hid_titles:
+  - Lato w Afganistanie
+  - Big Cyc
+  - Lato
+  - Olimpia Elbląg
+text_authors:
+  - Big Cyc
+composers:
+  - Big Cyc
+performers:
+  - Big Cyc
+release_date: "2015-05-21T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KC8x7d51Ocs
+add_pers:
+  - person:
+      name: Golin                                                    97 EMDSH ,,Chetan"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: golinskipiotr48@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: golinskipiotr48@gmail.com
+  contribution_date: "2026-03-09T23:59:35.841"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Kończy się lato w Afganistanie
+    Chłopaki wracajcie do domu
+    Wielu z was tam na zawsze zostanie
+    Śmierć niepotrzebna nikomu
+  chords: |-
+    H5
+    Gis5
+    Cis5
+    Dis5
+  shift: true
+parts:
+  - text: |-
+      Śmigła wzbijają piasek pustyni
+      Myśli się piętrzą w mej głowie
+      Karetki gnają w stronę szpitala
+      W okopie umiera człowiek
+    chords: |-
+      E5
+      Dis5
+      E5
+      Dis5
+    shift: false
+  - text: |-
+      Z dala od bliskich w palącym słońcu
+      W nieznośnych tumanach kurzu
+      Strzępy obrazów, strzały, krzyk tłumu
+      Śmierć czyhająca na wzgórzu
+    chords: |-
+      E5
+      Dis5
+      E5
+      Dis5
+    shift: false
+  - refren: 2
+  - text: |-
+      Świetny dowódca, dobry kolega
+      Będzie nam go brakować
+      Zawsze w pamięci, trzymaj się stary
+      Nie czas by tego żałować
+    chords: |-
+      E5
+      Dis5
+      E5
+      Dis5
+    shift: false
+  - text: |-
+      Za co i po co, z kim przeciw komu?
+      Dlaczego znowu tak wielu?
+      Wśród potu i łez, krwi i rozpaczy
+      Cmentarze pełne bohaterów
+    chords: |-
+      E5
+      Dis5
+      E5
+      Dis5
+    shift: false
+  - refren: 4

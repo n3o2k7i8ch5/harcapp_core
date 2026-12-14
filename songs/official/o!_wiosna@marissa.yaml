@@ -1,0 +1,125 @@
+id: o!_wiosna@marissa
+title: Wiosna
+hid_titles: []
+text_authors:
+  - Marissa
+composers: []
+performers:
+  - Marissa
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OCgXpkPuZfo
+add_pers:
+  - person:
+      name: Hubert Janik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubert.janik@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: hubertjanik85@gmail.com
+  contribution_date: "2026-03-09T20:19:23.250"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    A nie ma Cię już drugą wiosnę, trzeci koncert
+    I tak mija ten czas
+    Wybiła czwarta w nocy, ciężkie oczy
+    A coś nie daje mi spać
+    Ułaj-ułaj-ułaj
+    A coś nie daje mi
+    Ułaj-ułaj-ułaj
+    Spać
+  chords: |-
+    E G
+    A C
+    E G
+    A C
+    E G A
+    C
+    E G A
+    C
+  shift: true
+parts:
+  - text: |-
+      Zapominam powoli jak było
+      Gdy miałam Ciebie blisko
+      I nie miał znaczenia czas
+      Dziś zegar bije za szybko
+      Gdzieś między niebem a ziemią
+      Błądzę daleko
+      Nie szuka mnie już prawie nikt
+      Czy warto było kochać
+      Czy nie
+      Przed szumem myśli bronię się
+      Gdy znów są o tobie
+      Może miało tak być
+      Miałam poczuć i stracić świat
+    chords: |-
+      E G
+      A
+      C
+      E G A
+      C E G
+      A
+      C E
+      G A
+      C
+      E G A
+      C E
+      G
+      A C
+    shift: false
+  - refren: 1
+  - text: |-
+      Patrzę jak rozkwita
+      Budzi się do życia
+      Jakby miał to być dobry dzień
+      Wieje wspomnieniami
+      Nie chcą mnie zostawić
+      A nie mam gdzie już dalej biec
+      Powiedz czy znasz sposób na brak
+      Tracę nadzieję na lepsze
+      Słyszałam nie raz
+      Bym wzięła się w garść
+      Jak wybrałeś drogę beze mnie
+    chords: |-
+      E
+      G
+      A C
+      E
+      G
+      A C
+      E G
+      A C
+      E
+      G
+      A C
+    shift: false
+  - refren: 1
+  - text: |-
+      Malujesz mi niebo kolorowe
+      A chcieliśmy podziwiać je oboje
+      Powiedz, ile to dla Ciebie nieskończone
+      Spać
+      Malujesz mi niebo kolorowe
+      A chcieliśmy podziwiać je oboje
+      Powiedz, ile to dla Ciebie nieskończone
+    chords: |-
+      E G A
+      C
+      E G A
+      C
+      E G A
+      C
+      E G A
+    shift: false

@@ -1,0 +1,138 @@
+id: o!_piosenka_o_smierci
+title: Piosenka o śmierci
+hid_titles: []
+text_authors:
+  - Jacek Stęszewski
+composers: []
+performers:
+  - Koniec Świata
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "67TRhymM03M"
+add_pers: []
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I błąka się po dolinach
+    I błąka się po dolinach
+  chords: |-
+    e C G D
+    e C G D
+  shift: true
+parts:
+  - text: |-
+      Czasem przychodzi powoli
+      Czasem przychodzi wieczorem
+      Przychodzi z upalnym latem
+      Razem z zimą razem z mrozem
+    chords: |-
+      e a
+      D G
+      e a
+      D G
+    shift: false
+  - text: |-
+      Zakopuje cię po cichu
+      Zakopuje tuż pod schodem
+      Starzeje się co już stare
+      Nie młodnieje to co młode
+    chords: |-
+      e a
+      D G
+      e a
+      D G
+    shift: false
+  - text: |-
+      Czasem przychodzą parami
+      Czasem przychodzą o świcie
+      Wchodzą prędko i chowają
+      W swoją kieszeń Twoje życie
+    chords: |-
+      e a
+      D G
+      e a
+      D G
+    shift: false
+  - text: |-
+      Czasem przychodzi powoli
+      Czasem spotkasz ją po drodze
+      Przyjdzie nawet tuż nad ranem
+      Abyś się nie zbudził się w porę
+    chords: |-
+      e a
+      D G
+      e a
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy przychodzi powoli
+      Kiedy przychodzi na ranem
+      W imię ojca z własnej woli
+      I na wieki wieków amen
+    chords: |-
+      e a
+      D G
+      e a
+      D G
+    shift: false
+  - text: |-
+      Czasem przychodzi po zmroku
+      Przyjdzie nawet gdy za ciasno
+      Kiedy wchodzi głuchną ściany
+      Dzwony milkną świece gasną
+    chords: |-
+      e a
+      D G
+      e a
+      D G
+    shift: false
+  - text: |-
+      Czasem przychodzi powoli
+      Czasem przychodzi na zmianę
+      W imię ojca z własnej roli
+      I na wieki wieków amen
+    chords: |-
+      e a
+      D G
+      e a
+      D G
+    shift: false
+  - text: |-
+      Czasem przyjdzie po dzienniku
+      Przyjdzie czasem po pogodzie
+      Wejdzie zawsze w złej godzinie
+      Przyjdzie zawsze o złej porze
+    chords: |-
+      e a
+      D G
+      e a
+      D G
+    shift: false
+  - text: |-
+      Czasem przychodzi w niedziele
+      Czasem przemyca się w zbrodniach
+      Mieszka czasem w samobójstwie
+      I normalnym dniu tygodnia
+    chords: |-
+      e a
+      D G
+      e a
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy przychodzi powoli
+      Kiedy przychodzi na ranem
+      W imię ojca z własnej woli
+      I na wieki wieków amen
+    chords: |-
+      e a
+      D G
+      e a
+      D G
+    shift: false

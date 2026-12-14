@@ -1,0 +1,71 @@
+id: o!_prawdziwy_swiat@gwiezdne_panny
+title: Prawdziwy świat
+hid_titles: []
+text_authors:
+  - Gwiezdne panny
+composers:
+  - Gwiezdne panny
+performers:
+  - Gwiezdne panny
+release_date: "2026-04-13T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Liliana Matuszyk
+      rankHarc: Dhd
+      rankInstr: null
+      druzyna: Boreasz
+      srodowisko:
+        hufiecSlug: ziemi_gliwickiej
+        custom: Róża wiatrów
+      comment: null
+    email_ref: fhuinzynier@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: fhuinzynier@gmail.com
+  contribution_date: "2026-07-22T15:39:33.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Warto dobrym być
+    Nawet gdy jest źle
+    I nic nie udaje się
+    To pamiętaj pomoc dostaniesz
+  chords: |-
+    G
+    e
+    G
+    e
+  shift: true
+parts:
+  - text: |-
+      Gdy zostałem harcerzem
+      To poznałem prawdziwy świat
+      Nie zawsze było kolorowo
+      Ale zawsze wiedziałam że
+    chords: |-
+      F
+      a
+      F
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      I nawet nie straszne ci
+      Góry lasy rzeki pola
+      I dalej w górę ją kniesz niczym ptak
+      A ja Zawsze wiedziałam że
+    chords: |-
+      a
+      a
+      F
+      F
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: ""
+    shift: false

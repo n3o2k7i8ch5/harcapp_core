@@ -1,0 +1,121 @@
+id: o!_szanta_narciarska
+title: Szanta narciarska
+hid_titles: []
+text_authors:
+  - Artura Andrusa
+composers:
+  - Artura Andrusa
+performers:
+  - Artur Andrus
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UiAvNcMDEw4
+add_pers:
+  - person:
+      name: Mikołaj Górecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mikolaj.gorecki.pl@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Caryco mokrego śniegu
+    Ratrakiem płynę do Ciebie pod prąd
+    Dobrze, że stoisz na brzegu
+    Bo ja właśnie schodzę na ląd
+  chords: |-
+    d
+    d B g
+    g d
+    B a d
+  shift: true
+parts:
+  - text: |-
+      Nazywali go marynarz
+      Bo opaskę miał na oku
+      Na każdym stoku dziewczyna
+      Dziewczyna na każdym stoku
+      Pochodzi spod Poznania
+      Podobno umie wróżyć z kart
+      Panny rwie na wiązania
+      Mężatki - na długość nart
+    chords: |-
+      d C d
+      d C F
+      g d
+      d A d
+      d C d
+      d C F
+      g d
+      B A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Nigdy się nie lękał biedy
+      I się nie przejmował jutrem
+      A jego ratrak był kiedyś
+      Zwyczajnym rybackim kutrem
+      I woził dorsze i śledzie
+      Zimą i latem, okrągły rok
+      Teraz jak nieraz przejedzie
+      Rybami czuć cały stok
+    chords: |-
+      d C d
+      d C F
+      g d
+      d A d
+      d C d
+      d C F
+      g d
+      B A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Wszyscy w porcie odetchnęli
+      Zwiał nim się zakończył sezon
+      Jeszcze się tam jak żagiel bieli
+      Jego czarny kombinezon
+      Odpłynął pod Ustrzyki
+      I przez kobiety wpadł w kłopoty
+      Forsę z polowań na orczyki
+      Przehulał na antybiotyk
+    chords: |-
+      d C d
+      d C F
+      g d
+      d A d
+      d C d
+      d C F
+      g d
+      B A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli kiedyś go zobaczysz
+      Na ratraku w podłym świecie
+      To powiedz mu, że w Karpaczu
+      Czekają na niego dzieci
+      I kiedy opuszcza statek
+      Żeby się znowu oddać złu
+      Każda z dwudziestu siedmiu matek
+      Dzieciątku śpiewa do snu
+    chords: |-
+      d C d
+      d C F
+      g d
+      d A d
+      d C d
+      d C F
+      g d
+      B A d
+    shift: false
+  - refren: 1

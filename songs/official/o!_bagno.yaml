@@ -1,0 +1,101 @@
+id: o!_bagno
+title: Bagno
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: "2013-03-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7BJZaNN_Sl0"
+add_pers:
+  - person:
+      name: Dawid Łoboda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dawidekk728@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Bagno, bagno
+    Gdzie nie spojrzę gdzie nie stanę
+    Bagno, bagno
+    Wciąga ciało me kochane
+    Bagno, bagno
+    Wokół wirująca masa
+    Bagno, bagno, bagno, bagno, bagno, bagno
+    Mnie otacza!
+  chords: |-
+    a C
+    F E
+    a C
+    F E
+    a C
+    F E
+    a C F
+    E
+  shift: true
+parts:
+  - text: |-
+      Idzie sobie człowiek czasem
+      Sam na sam z ogromnym lasem
+      Słucha jak mu ptaszek śpiewa
+      Slacha jak mu szumią drzewa
+      Głowa w górę uniesiona
+      Błądzi wzrokiem w drzew koronach
+      W dół nie patrzy bo zna droge
+      Wtem coś ciągnie go za nogę
+    chords: |-
+      a C
+      F E
+      a C
+      F E
+      a C
+      F E
+      a C
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy ide na wędrówkę
+      Biorę z sobą fest wałówkę
+      Po wyżerce nieuchronnie
+      Trzeba w miejsce iść ustronne
+      Ciało moje traci ciężar
+      Dupcia moja w czymś ugrzęzła
+    chords: |-
+      a C
+      F E
+      a C
+      F E
+      a C
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdy człowiek gdy byl mały
+      Nosił w sercu ideały
+      Dla każdego ideałem
+      Dyrektorski stołek mały
+      Gdy się już stanowisko
+      To już ma się w nosie wszystko
+      Ideałem jest kożuszek
+      Mały Fiat, okrągły brzuszek
+    chords: |-
+      a C
+      F E
+      a C
+      F E
+      a C
+      F E
+      a C
+      F E
+    shift: false

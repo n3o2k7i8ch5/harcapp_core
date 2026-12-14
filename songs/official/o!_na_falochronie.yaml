@@ -1,0 +1,127 @@
+id: o!_na_falochronie
+title: Na falochronie
+hid_titles: []
+text_authors:
+  - Paweł Kukiz
+composers: []
+performers:
+  - Emigranci
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vlBQbEhDd98
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Jeszcze dzień wyjdę stąd
+    Rzucę bagnet, rzucę broń
+    Przeskoczę każdy mur
+    Jeszcze dzień, wyjdę stąd
+    Przeskoczę każdy mur
+  chords: |-
+    a
+    G
+    C F G
+    a
+    G F
+  shift: true
+parts:
+  - text: |-
+      Powiedz mi, kto dał im prawo walk
+      Gdy moje serce chce bić
+      Żyć dla ciebie cały czas
+      Powiedz mi dlaczego mam się bać
+      Na baczność stawiać sny
+      Zapiąć się w brązowy pas
+    chords: |-
+      C a
+      a d
+      C G F
+      C a
+      a d
+      C G F
+    shift: false
+  - text: |-
+      Muszę już iść, na rozkaz zostawić Cię
+      Na rozkaz spać i jeść
+      I odliczać każdy dzień
+      Czekaj, napiszę długi list
+      Że zawsze tylko ty
+      Że jeszcze tylko parę dni
+    chords: |-
+      C a
+      a d
+      C G F
+      C a
+      a d
+      C G F
+    shift: false
+  - text: |-
+      Jeszcze dzień wyjdę stąd
+      Rzucę bagnet, rzucę broń
+      Przeskoczę każdy mur
+      Jeszcze dzień, wyjdę stąd
+      Przeskoczę każdy mur
+    chords: |-
+      a
+      G
+      C F G
+      a
+      G F
+    shift: true
+  - text: |-
+      Powiedz mi dlaczego tak ma być
+      Że liczę każdy dzień
+      Że w każdym mam te same łzy
+      Powiedz mi, kto dał im prawo walk
+      Na baczność stawiać sny
+      Zapiąć mnie w brązowy pas
+    chords: |-
+      C a
+      a d
+      C G F
+      C a
+      a d
+      C G F
+    shift: false
+  - text: |-
+      Jeszcze dzień wyjdę stąd
+      Rzucę bagnet, rzucę broń
+      Przeskoczę każdy mur
+      Jeszcze dzień, wyjdę stąd
+      Przeskoczę każdy mur
+    chords: |-
+      a
+      G
+      C F G
+      a
+      G F
+    shift: true
+  - text: |-
+      Powiedz mi, kto dał im prawo walk
+      Gdy moje serce chce bić
+      Żyć dla ciebie cały czas
+      Powiedz mi dlaczego mam się bać
+      Na baczność stawiać sny
+      Zapiąć się w brązowy pas
+    chords: |-
+      C a
+      a d
+      C G F
+      C a
+      a d
+      C G F
+    shift: false

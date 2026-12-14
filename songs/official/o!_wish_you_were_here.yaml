@@ -1,0 +1,90 @@
+id: o!_wish_you_were_here
+title: Wish you were here
+hid_titles: []
+text_authors:
+  - Roger Waters
+composers:
+  - David Gilmour
+  - Roger Waters
+performers:
+  - Pink Floyd
+release_date: "1975-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: K6qj09OHvjw
+add_pers:
+  - person:
+      name: dh. Katarzyna Trześniowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kasiat.trzesniowska@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kasiat.trzesniowska@gmail.com
+  contribution_date: "2026-03-09T21:08:30.043"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Spokojne"
+parts:
+  - text: |-
+      So, so you think you can tell
+      Heaven from hell?
+      Blue skies from pain?
+      And can you tell a green field
+      From a cold steel rail?
+      A smile from a veil?
+      Do you think you can tell?
+    chords: |-
+      G e G e
+      G e
+      A e A G
+      C D
+      a
+      G
+      D
+      C
+      a
+      G
+    shift: false
+  - text: |-
+      Did they get you to trade
+      Your heroes for ghosts?
+      Hot ashes for trees?
+      Hot air for a cool breeze?
+      Cold comfort for change?
+      Did you exchange
+      A walk-on part in the war
+      For a lead role in a cage?
+
+
+
+      How I wish, how I wish you were here
+      We're just two lost souls swimming in a fishbowl
+      Year after year
+      Running over the same old ground
+      What have we found? The same old fears
+      Wish you were here
+    chords: |-
+      C
+      D
+      a
+      G
+      D
+      C
+      a
+      G
+      G e G e
+      G e
+      A e A G
+      C D
+      a
+      G
+      D
+      C
+      a
+      G
+    shift: false

@@ -1,0 +1,136 @@
+id: o!_american_wedding@frank_ocean
+title: American Wedding
+hid_titles: []
+text_authors:
+  - Christopher Breaux
+composers:
+  - The Eagles
+performers:
+  - Frank Ocean
+release_date: "2011-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: jdf7RxdEa3k
+add_pers:
+  - person:
+      name: Antoni Atanassow
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hal133258007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    It's an American wedding
+    They don't mean too much
+    But we were so in love
+    We had an American wedding
+    Now what's mine is yours
+    That's American law
+  chords: |-
+    F C
+    E
+    a
+    F C
+    d
+    E
+  shift: true
+parts:
+  - text: |-
+      I took a walk with the palm trees
+      As the daylight fell
+      Sangria in a canteen
+      Talking to myself (I can't remember)
+      This tattoo on my left hand
+      Is turning purple-ish blue
+      Daydreams of the romance
+      Daydreams of you (you)
+      My pretty woman in a ballgown
+      I'm Richard Gere in a tux
+      Getting married in a courthouse
+      Writing vows in a rush
+      Making out before the judge
+      With my teenage wife
+      Got a wedding band done
+      That I just might die with
+    chords: |-
+      a
+      E
+      G
+      D
+      F
+      C
+      d
+      E
+      a
+      E
+      G
+      D
+      F
+      C
+      d
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      M-R-S dot Kennedy
+      She signed her name in pen
+      In the fancy, fancy cursive
+      Then turned her term papers in
+      A thesis on Islamic
+      Virgin brides and arranged marriage
+      Hijabs and polygamist husbands
+      Those poor un-American girls
+      After school she ran to me
+      Jumped in my 5.0
+      This is the home of the brave, land of the free
+      But your parents still didn't know
+      She said, I've had a hell of a summer
+      So, baby, don't take this hard
+      But maybe we should get an annulment
+      Before this goes way too far
+    chords: |-
+      a
+      E
+      G
+      D
+      F
+      C
+      d
+      E
+      a
+      E
+      G
+      D
+      F
+      C
+      d
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Well, you can have my Mustang
+      That's all I've got in my name
+      But Jesus Christ, don't break my heart
+      This wedding ring won't ever wipe off
+      But if you stay
+      Oh, if you stay (stay)
+      You'll probably leave later, anyway
+      It's love made in the USA
+    chords: |-
+      a
+      E
+      G
+      D
+      F
+      C
+      d
+      E
+    shift: false

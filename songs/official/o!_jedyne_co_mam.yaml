@@ -1,0 +1,76 @@
+id: o!_jedyne_co_mam
+title: Jedyne co mam
+hid_titles: []
+text_authors:
+  - Mariola Platte
+composers:
+  - Stefan Brzozowski
+performers:
+  - Czerwony Tulipan
+release_date: "1996-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: NUVsHCD-xas
+add_pers: []
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Jedyne, co mam, to złudzenia
+    Że mogę mieć własne pragnienia
+    Jedyne, co mam
+    To złudzenia Że mogę je mieć
+  chords: |-
+    h A h
+    h A h
+    A
+    h A h
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Miałam siebie na własność
+      Ktoś zabrał mi prywatność
+      Co mam zrobić bez siebie, jak żyć
+      Bez siebie, jak żyć
+    chords: |-
+      h A h
+      h A h
+      e G h
+      D fis h
+    shift: false
+  - text: |-
+      Miałam słowa własne
+      Ktoś stwierdził, że zbyt ciasne
+      Co mam zrobić bez słów, jak żyć
+      Bez słów, jak żyć
+    chords: |-
+      h A h
+      h A h
+      e G h
+      D fis h
+    shift: false
+  - refren: 2
+  - text: |-
+      Miałam serce dla wszystkich
+      Ktoś klucz do niego obmyślił
+      Co mam zrobić bez serca, jak żyć
+      Bez serca, jak żyć
+    chords: |-
+      h A h
+      h A h
+      e G h
+      D fis h
+    shift: false
+  - text: |-
+      Miałam myśli spokojne
+      Lecz ktoś wywołał w nich wojnę
+      Co mam zrobić teraz, jak żyć
+      Jak teraz żyć
+    chords: |-
+      h A h
+      h A h
+      e G h
+      D fis h
+    shift: false
+  - refren: 3

@@ -1,0 +1,80 @@
+id: o!_jest_juz_za_pozno
+title: Jest już za późno
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Y7S8p-UFKIk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Jest już za późno
+    Nie jest za późno
+    Jest już za późno
+    Nie jest za późno
+    Jest już za późno
+    Nie jest za późno
+  chords: |-
+    e
+    F
+    e
+    F
+    e
+    F d7 G
+  shift: true
+parts:
+  - text: |-
+      Jeszcze zdążymy w dżungli ludzkości siebie odnaleźć
+      Tęskność zawrotna przybliża nas
+      Zbiegną się wreszcie tory sieroce naszych dwóch planet
+      Cudnie spokrewnią się ciała nam
+    chords: |-
+      C d7 C
+      F C d G
+      C d7 C
+      F C d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze zdążymy tanio wynająć małą mansardę
+      Z oknem na rzekę lub też park
+      Z łożem szerokim, piecem wysokim, ściennym zegarem
+      Schodzić będziemy codziennie w świat
+    chords: |-
+      C d7 C
+      F C d G
+      C d7 C
+      F C d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze zdążymy naszą miłością siebie zachwycić
+      Siebie zachwycić i wszystko w krąg
+      Wojna to będzie straszna, bo czas nas będzie chciał zniszczyć
+      Lecz nam się uda zachwycić go
+    chords: |-
+      C d7 C
+      F C d G
+      C d7 C
+      F C d G
+    shift: false
+  - refren: 1

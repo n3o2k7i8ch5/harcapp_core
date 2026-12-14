@@ -1,0 +1,80 @@
+id: o!_zielona_droga@dwa_plus_jeden
+title: Zieloną drogą
+hid_titles: []
+text_authors:
+  - Ernest Bryl
+composers:
+  - Katarzyna Gaertner
+performers:
+  - Dwa plus Jeden
+release_date: "1972-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "-tq6oDbm1_Q"
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Kto z nami pójdzie przez świat?
+      Kto z nami będzie jadł chleb?
+      Z nami
+      Zieloną drogą będzie dalej szedł
+      Zieloną drogą szedł
+    chords: |-
+      C F C
+      C e F
+      C
+      F G G7 C
+      F G C
+    shift: false
+  - text: |-
+      Kto z nami pójdzie przez świat?
+      Pozna, co ogień i deszcz
+      Z nami
+      Zieloną drogą będzie dalej szedł
+      Zieloną drogą szedł
+    chords: |-
+      C F C
+      C e F
+      C
+      F G G7 C
+      F G C
+    shift: false
+  - text: |-
+      Kto z nami pójdzie przez świat?
+      Pozna, co smutek i gniew
+      Z nami
+      Zieloną drogą będzie dalej szedł
+      Zieloną drogą szedł
+    chords: |-
+      C F C
+      C e F
+      C
+      F G G7 C
+      F G C
+    shift: false
+  - text: |-
+      Kto z nami pójdzie przez świat?
+      Przez góry, kurze i brzeg
+      Z nami
+      Zieloną drogą będzie dalej szedł
+      Zieloną drogą szedł
+    chords: |-
+      C F C
+      C e F
+      C
+      F G G7 C
+      F G C
+    shift: false

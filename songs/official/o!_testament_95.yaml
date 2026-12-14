@@ -1,0 +1,93 @@
+id: o!_testament_95
+title: Testament 95
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Lapiński
+release_date: "1996-07-11T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: XL_26Xm7yV4
+add_pers:
+  - person:
+      name: mł Olaf Milerowicz (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: milerowicz.olaf@gmail.com.com
+    user_key_ref: null
+  - email_ref: milerowicz.olaf@gmail.com.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Żywe"
+parts:
+  - text: |-
+      W trzydziestym ósmym roku życia
+      Pod koniec dwudziestego wieku
+      Co nic już chyba do odkrycia
+      Nie ma ni w sobie, ni w człowieku
+      Za czarne pióro i atrament
+      Chwytam, by spisać swój testament
+    chords: |-
+      D A
+      h G A D
+      D A
+      fis E7 A
+      G g D h
+      D A D
+    shift: false
+  - text: |-
+      Za mną już liczba chrystusowa
+      Ofiarnym kozłom przypisana
+      Kiedy niewinna spada głowa
+      Za cudze grzechy czyli za nas
+      By z życia się wymknąwszy sideł
+      Uschnąć w relikwię wśród kadzideł
+    chords: |-
+      D A
+      h G A D
+      D A
+      fis E7 A
+      G H7 e g
+      D A D
+    shift: false
+  - text: |-
+      Przede mną dziesięć lat niepewnych
+      Gdy każdy zmierzch mężczyznę miażdży
+      Od wewnątrz pośpiech szarpie gniewny
+      A z nieba mu znikają gwiazdy
+      Który to przetrwa ten dożyjee
+      Zaszczytu, że sędziwie zgnije
+    chords: |-
+      h fis
+      a e
+      Cis0 h
+      F0 Fis
+      A Fis h
+      g D A D
+    shift: false
+  - text: |-
+      Jak ja bezczelni i bezradni
+      Spragnieni grzechu i spowiedzi
+      I jedną nogą już w zapadni
+      Dociekający co w nich siedzi
+      Co wciąż nieuchronności przeczy
+      Że może życie jest do rzeczy
+    chords: |-
+      a e
+      g d
+      B F
+      B A
+      G H7 C0 e
+      D A G g D
+    shift: false

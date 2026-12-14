@@ -1,0 +1,72 @@
+id: o!_dobranoc
+title: Dobranoc
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EGACR-dNUQ8
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+refren:
+  text: |-
+    Dobranoc, dobranoc
+    Jaka piękna jest ta noc
+    Takiej nocy życzę tobie
+    Przyjacielu - dobranoc
+  chords: |-
+    C G
+    a F
+    C G
+    a F C
+  shift: true
+parts:
+  - text: |-
+      Słońce zaszło gdzieś za lasem
+      I nastała ciemna noc
+      A ja tutaj przy ognisku
+      Śpiewam tobie: dobranoc
+    chords: |-
+      C G
+      a F
+      C G
+      a F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Życie to nie jest jeszcze życiorys
+      Życie się mieści w brudnopisie
+      Korzystajmy z wszystkiego powoli
+      By starczyło na całe życie
+    chords: |-
+      C G
+      a F
+      C G
+      a F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Wszak wielkiej siły nam potrzeba
+      By zmienić życie swe
+      Jeden cel nam dziś przyświeca
+      By być lepszym niż się jest
+    chords: |-
+      C G
+      a F
+      C G
+      a F C
+    shift: false
+  - refren: 1

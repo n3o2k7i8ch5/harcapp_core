@@ -1,0 +1,83 @@
+id: o!_miedzy_nami_tyle_sniegu@stare_dobre_malzenstwo
+title: Między nami tyle śniegu
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4_ozuWMvCMM"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Między nami tyle śniegu
+    Między nami tyle lodu
+    Czy trafimy znów na siebie
+    W naszych oknach szyby chłodu
+    Może wiosna cię odmieni
+    Może lato da zapomnieć
+    Czekam tylko do jesieni
+    Więc przypomnij sobie o mnie
+  chords: |-
+    d g
+    A d
+    B F
+    C C7
+    d A
+    B F
+    C C7
+    d A7 d
+  shift: true
+parts:
+  - text: |-
+      Ślady twoje zasypało
+      W śniegu całkiem się zgubiły
+      Szukać trudno wszędzie biało
+      Czekać też nad moje siły
+      Gdzie cię poniosło na tych saniach
+      Co ci się stało w środku zimy
+      A jeszcze latem byłaś ze mną
+      Czy w twoje życie wszedł ktoś inny
+    chords: |-
+      d B
+      A d
+      B F
+      C C7
+      d A
+      B F
+      C C7
+      A A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam po tobie listów kilka
+      I krzyżówkę bez dwóch haseł
+      Pięć biletów tramwajowych
+      Pewnie dzisiaj też nie zasnę
+      Bo wciąż w myślach biję się z sobą
+      Gdybyś dziś znów stanęła na progu
+      Ze śniegu pewnie bym się otrzepał
+      I dziękował sam nie wiem komu
+    chords: |-
+      d B
+      A d
+      B F
+      C C7
+      d A
+      B F
+      C C7
+      A A7
+    shift: false
+  - refren: 1

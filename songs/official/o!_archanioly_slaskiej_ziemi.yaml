@@ -1,0 +1,85 @@
+id: o!_archanioly_slaskiej_ziemi
+title: Archanioły śląskiej ziemi
+hid_titles: []
+text_authors:
+  - Michał Cieśla
+composers: []
+performers:
+  - "11 ADH \"Polana”"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: SblgqoHTZmE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Archanioły śląskiej ziemi
+    W naszych sercach lilia lśni
+    Archanioły śląskiej ziemi
+    Wierzymy też w lepsze dni
+    Archanioły śląskiej ziemi
+    Weźcie nas pod skrzydła swe
+    Archanioły śląskiej ziemi
+    Nie zmienię się!
+  chords: |-
+    e C
+    G D
+    e C
+    G D
+    e C
+    G D
+    e C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Katowickie słońce spowił czarnej wrony cień
+      Nadciągnęły chmury zła, zaczął padać krwisty deszcz
+      Młodzieńczy wiatr się zerwał, stawił opór siłom tym
+      Ich ołtarzem Wieża, pomnikiem jesteśmy my
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Strąceni niczym kamień w zapomnienia morze, śmierć
+      Nie upadli wcale, wciąż śpiewają pieśń
+      Hymn młodości szepce też bieszczadzki wiatr
+      Śląskie archanioły przemierzają świat
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć ślady stóp zatarte przez historii wiatr
+      Nie jesteśmy sami, wciąż wspierają nas
+      Płomienie gwiazd na niebie rozpalają gdy
+      Mrok ogarnia Ciebie, strach rozwiewa sny
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1

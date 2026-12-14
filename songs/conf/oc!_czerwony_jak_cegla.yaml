@@ -1,0 +1,113 @@
+id: oc!_czerwony_jak_cegla
+title: Czerwony jak cegła
+hid_titles: []
+text_authors:
+  - Kazimierz Galaś
+composers:
+  - Ryszard Riedel
+  - Jerzy Styczyński
+performers:
+  - Dżem
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eZtRqHildg8
+add_pers:
+  - person:
+      name: dh Maciej Szolc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciekszolc12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Czerwony jak cegła
+    Rozgrzany jak piec
+    Muszę mieć
+    Muszę ją mieć
+    Nie, nie mogę tak odejść
+    Gdy kusi mnie grzech
+    Muszę mieć
+    Muszę ją mieć
+  chords: |-
+    A
+    A
+    E
+    E
+    H
+    cis A
+    E
+    E H7
+  shift: true
+parts:
+  - text: |-
+      Nie wiem jak mam to zrobić
+      Ona zawstydza mnie
+      Strach ma tak wielkie oczy
+      Wokół ciemno jest
+      Czuje się jak Beniamin
+      I udaję, że śpię
+      Chyba walnę kilka drinków
+      Może nakręcą mnie
+      Nakręcą mnie
+    chords: |-
+      E A
+      E H7
+      E A
+      E H7
+      E A
+      E H7
+      E fis
+      A E
+      E H7
+    shift: false
+  - text: |-
+      Nie wiem jak mam to zrobić
+      By mężczyzną się stać
+      I nie wypaść ze swej roli
+      Tego co pierwszy raz
+      Gładzę czule jej ciało
+      Skradam się do jej ust
+      Wiem, że to jeszcze za mało
+      Aby ciebie mieć
+      Aby mieć
+    chords: |-
+      E A
+      E H7
+      E A
+      E H7
+      E A
+      E H7
+      E fis
+      A E
+      E H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wiem jak to się stało
+      Ona chyba już śpi
+      Leżę obok pełen wstydu
+      Krótki to był zryw
+      Będzie lepiej, gdy pójdę
+      Nie chcę patrzeć jej w twarz
+      Może kiedyś da mi szansę
+      Spróbować jeszcze raz
+      Jeszcze jeden, jeden raz
+    chords: |-
+      E A
+      E H7
+      E A
+      E H7
+      E A
+      E H7
+      E fis
+      A E
+      E H7
+    shift: false
+  - refren: 1

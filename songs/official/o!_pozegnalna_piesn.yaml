@@ -1,0 +1,99 @@
+id: o!_pozegnalna_piesn
+title: Pożegnalna Pieśń
+hid_titles: []
+text_authors:
+  - Norbert Sowa
+composers:
+  - Norbert Sowa
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: norbert.sowa2010@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+refren:
+  text: |-
+    Pożegnalna pieśń
+    Od od serca do ucha
+    Muszę się pożegnać
+    Lepsze to niż nic
+    Pożegnalna pieśń
+    Od serca do ucha
+    To wszystko kończy się
+    Nie miejcie mi za złe
+  chords: |-
+    G D
+    e
+    G D
+    e
+    G D
+    e
+    G D
+    e
+  shift: true
+parts:
+  - text: |-
+      Pełno dobrych wspomnień
+      Uśmiechów I łez
+      Turniejów wygranych (Przegranych)
+      Lecz tak to kończy się
+    chords: |-
+      e
+      G
+      D
+      e
+    shift: false
+  - text: |-
+      Nie chcę się jeszcze żegnac
+      Niech to nie kończy się
+      Wybaczcie mi lenistwo
+      I moją sklerozę
+    chords: |-
+      e
+      G
+      D
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Piach na kanadyjce
+      Nie wytrzepane koce
+      Bajzel na podłodze
+      I brak śledźi w namiocie
+    chords: |-
+      e
+      G
+      D
+      e
+    shift: false
+  - text: |-
+      Baranki na apelu
+      Za zgubione pantofle
+      Pompki przed przybocznym
+      Za uciekanie w nocy
+    chords: |-
+      e
+      G
+      D
+      e
+    shift: false
+  - refren: 2
+  - text: |-
+      Dziękuje za przyjaźnie
+      Lepsze czy też gorsze
+      Za wspieranie mnie w chwilach
+      Wtedy gdy miałem dosyć
+    chords: |-
+      e
+      G
+      D
+      e
+    shift: false
+  - refren: 1

@@ -1,0 +1,135 @@
+id: o!_ballada_o_niej@daria_zawialow
+title: Ballada o niej
+hid_titles: []
+text_authors:
+  - Daria Zawiałow
+  - Bartosz Dziedzic
+composers:
+  - Daria Zawiałow
+  - Bartosz Dziedzic
+performers:
+  - Daria Zawiałow
+release_date: "2023-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: HNVikWnPdcM
+add_pers:
+  - email_ref: kinga.jaskulska1@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: kinga.jaskulska1@zhp.net.pl
+  contribution_date: "2026-03-09T20:27:14.211"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Kto pogłaszcze mnie po głowie?
+    Kto mi powie, że wybrałam źle?
+    Czy słyszysz mnie kiedy płaczę?
+    Nie zakładam bocznych kółek
+    Spać już sama niby umiem
+    Lecz nie zadzwonisz przed snem
+  chords: |-
+    Dis F
+    g F B
+    c d
+    Dis F
+    g F
+    B c d
+  shift: true
+parts:
+  - text: |-
+      Trzecie piętro, stare drzwi
+      Obłędnie pachnie ciastem, pieczesz mi
+      Znów jakiś hit
+      Miałaś rzucić fajki dziś
+      Uśmiechasz się wciągając w płuca dym
+      W fotelu śpisz
+    chords: |-
+      B
+      B g
+      g
+      B
+      B g
+      g
+    shift: true
+  - text: |-
+      Rano czekam aż mi wyślesz
+      Cyberkartki tak wkurzały mnie
+      A dzisiaj chcę
+      Szukam cię na telefonie
+      Niedostępny masz abonent
+      Wiem, masz teraz dobrze się
+    chords: |-
+      c
+      c B
+      B
+      c
+      c
+      B F
+    shift: false
+  - refren: 1
+  - text: |-
+      Kto pogłaszcze mnie po głowie?
+      Kto mi powie, że wybrałam źle?
+      Czy słyszysz mnie kiedy płaczę?
+      Nie zakładam bocznych kółek
+      Spać już sama niby umiem
+      Lecz nie zadzwonisz przed snem
+    chords: |-
+      Dis F
+      g F B
+      c d
+      Dis F
+      g F
+      B c d
+    shift: false
+  - text: |-
+      Chciałaś dać mi super świat
+      Chłopca z kamerą, teraz wszystko mam
+      A ciebie brak
+      Już nie czekam na choinkę
+      Od ciebie nie chcę słuchać Darlene Love
+      Już nie chcę świąt
+    chords: |-
+      B
+      B g
+      g
+      B
+      B g
+      g
+    shift: false
+  - text: |-
+      Tak chciałam, żebyś ich poznała
+      Napisać ci gdy zaczną szkolny rok
+      Zgubiłam to
+      Co mam zrobić z wycinkami z gazet?
+      Nikt nie wierzył, ty wierzyłaś zawsze
+      Wiem, masz teraz dobrze się
+    chords: |-
+      c
+      c B
+      B
+      c
+      c
+      B F
+    shift: false
+  - refren: 1
+  - text: |-
+      Uuuuuuuuuuuuu
+      Uuuuuuuuuuuuu
+    chords: |-
+      Dis F g F B c d
+      Dis F g F B c d
+    shift: false
+  - refren: 1
+  - text: |-
+      Uuuuuuuuuuuuu
+      Uuuuuuuuuuuuu
+    chords: |-
+      Dis F g F B c d
+      Dis F g F B c d
+    shift: false

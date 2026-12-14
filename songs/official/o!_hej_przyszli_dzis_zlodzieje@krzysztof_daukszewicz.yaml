@@ -1,0 +1,55 @@
+id: o!_hej_przyszli_dzis_zlodzieje@krzysztof_daukszewicz
+title: Hej przyszli dziś złodzieje
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Krzysztof Daukszewicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: u6GWZwMo1gg
+add_pers:
+  - person:
+      name: Jacek Antkiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jacek.ant11@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Hej przyszli dziś złodzieje zabrać mi nadzieję
+      Pod sercem ukrywaną na przyszłość nieznaną
+      Hej proszę was serdecznie weźcie co innego
+      Nie czyńcie wy z człowieka aż tak ubogiego
+      Hej proszę was serdecznie weźcie co innego
+      Nie czyńcie wy z człowieka aż tak ubogiego
+    chords: |-
+      a E7 a
+      A7 d
+      G7 C
+      d a E7 a
+      A7 d
+      a E7 a
+    shift: false
+  - text: |-
+      Mam kożuch używany ręcznie haftowany
+      Co wam złodzieje szkodzi w baranicy chodzić?
+      W skrzypiące tęgie mrozy kożuch was ogrzeje
+      Ja zimy te przechodzę spowity w nadzieję
+      W skrzypiące tęgie mrozy kożuch was ogrzeje
+      Ja zimy te przechodzę spowity w nadzieję
+    chords: |-
+      E7 a
+      A7 d
+      G7 C
+      f
+      a
+      d
+    shift: false

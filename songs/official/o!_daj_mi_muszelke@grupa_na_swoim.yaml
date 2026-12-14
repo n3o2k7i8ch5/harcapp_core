@@ -1,0 +1,87 @@
+id: o!_daj_mi_muszelke@grupa_na_swoim
+title: Daj mi muszelkę
+hid_titles: []
+text_authors:
+  - Arkadiusz Piechowski
+composers: []
+performers:
+  - Grupa na Swoim
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: in8sPFNf-3I
+add_pers:
+  - person:
+      name: Marcin Kowalicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: "5. DH „Twierdza”"
+      srodowisko:
+        hufiecSlug: ziemi_dzierzoniowskiej
+        hideChoragiew: true
+        hideOkreg: true
+        hideOrg: true
+      comment: null
+    email_ref: marcin.kowalicki@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: kowalickimarcin13@gmail.com
+  contribution_date: "2026-07-22T18:04:43.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Przyjdź dziś wieczorem i daj mi muszelkę
+    Jutro odjedziesz, nie spotkam Cię więcej
+    Ja taki biedny a nie chcę nic więcej
+    Daj mi muszelkę na pamiątkę dziś kochana!
+    Przyjdź dziś wieczorem i daj mi muszelkę
+    Jutro odjedziesz, nie spotkam Cię więcej
+    To tak niewiele ja nie chcę nic więcej
+    Daj mi muszelkę na pamiątkę dziś!
+  chords: |-
+    C G
+    G C
+    C F
+    G C
+    C G
+    G C
+    C F
+    G
+  shift: true
+parts:
+  - text: |-
+      Mój kapelusz jest szczerbaty jednej muszli jest w nim brak
+      Patrzą na mnie się górale a w ich oczach cha cha cha
+      Zlituj się nade mną miła bo się jutro będą śmiać
+      Takie gwiazdy nad Tatrami a ty mi nie chciałaś dać
+    chords: |-
+      C G
+      G C
+      C F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jestem smutny nieszczęśliwy i do życia niechęć mam
+      Mój kapelusz jest szczerbaty jednej muszli jest w nim brak
+      Nie mów żebym jakąś inną o muszelkę prosił dziś
+      Jesteś przecież najpiękniejsza, najpiękniejszą przynieś mi!
+    chords: |-
+      C G
+      G C
+      C F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak błagając wszystkie damy które zaznać chciały Tatr
+      Teraz skrzynię z muszelkami i interes dobry mam
+      Wielki stragan na Krupówkach, kapeluszy sto w nim mam
+      Do każdego daję piórko żeby miło było wam!
+    chords: |-
+      C G
+      G C
+      C F
+      G
+    shift: false

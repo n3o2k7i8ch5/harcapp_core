@@ -1,0 +1,119 @@
+id: o!_squid_game@smileslow
+title: Squid Game
+hid_titles: []
+text_authors:
+  - SmileSlow
+composers:
+  - frontman
+performers:
+  - SmileSlow
+release_date: "2025-04-04T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CXFEbP7c-2Y
+add_pers:
+  - person:
+      name: smile slow
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwiajakub445@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#DlaDzieci"
+  - "#Historyczne"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Religijne"
+  - "#Spokojne"
+  - "#ZBajek"
+refren:
+  text: |-
+    Squid game, game, game, game
+    Lalka patrzy się
+    Idź na zielone, stój na czerwone
+    Squid game, game, game, game
+    Lalka patrzy się
+    Idź na zielone, stój na czerwone
+  chords: |-
+    e e e e
+    e e e
+    d d d
+    g g
+    g g g
+    e e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+
+      Patrzy się na mnie lalka
+      Nie mogę przegrać, to moja szansa
+      Zielony kolor i biegnę tam, tam
+      Nie wiem, czy zdążę, mam na to plan, plan
+      No bo chcę uciec z gry
+      Patrzy się na mnie ochroniarz gdy
+      Próbuję wydostać się z mapy
+      Czemu on jest taki poważny?
+      A ja się śmieję i bawię, zawijam stąd i po sprawie
+      Nie trzymam się z ochroniarzem
+      Tylko lider drogę mi wskaże
+      Jego posłucham i znowu wygram
+      Ja się nie poddam, do końca wytrwam
+      Przepraszam graczy co stoją koło mnie
+      Wygrałem w dagzi, to wygram całą grę
+    chords: |-
+      h g g
+      g g g g
+      g g g g
+      g g g
+      g g g
+      g g g
+      h g g
+      h g h
+      h g g
+      h h g g
+      g f f
+      g f f
+      g g g
+      h h h h
+      h h h
+      h
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Wycinam gwiazdkę z ciastka, myślę
+      Jak wydostać się z miasta
+      Zanim to jeszcze trochę zagram
+      Przynoszą kości na gongi
+      Czas, czas
+      Ja nie jestem w to dobry
+      Podrzucam, łapie te śmieszne kości
+      Chociaż tak serio mam już dość ich
+      Ale wiem, że lider gry tu rządzi
+      A nie chce
+      Żeby przyszedł po mnie, bo wtedy mogę już zapomnieć
+      O tym, by wygrać na spokojnie
+      Dlatego pierwszy przejdę tę grę
+    chords: |-
+      g g g
+      g
+      g
+      g
+      g
+      g
+      g
+      g
+      g
+      g
+      g
+      f f
+      g
+      f
+    shift: false
+  - refren: 1

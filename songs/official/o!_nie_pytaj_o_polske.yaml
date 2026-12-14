@@ -1,0 +1,189 @@
+id: o!_nie_pytaj_o_polske
+title: Nie pytaj o Polskę
+hid_titles: []
+text_authors:
+  - Grzegorz Ciechowski
+composers:
+  - Grzegorz Ciechowski
+performers:
+  - Obywatel G.C.
+release_date: "1986-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: zb9Obfsfhrw
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Nie pytaj mnie, dlaczego jestem z nią
+    Nie pytaj mnie, dlaczego z inną nie
+    Nie pytaj mnie, dlaczego myślę że
+    Że nie ma dla mnie innych miejsc
+  chords: |-
+    G
+    F
+    e
+    c7 D7
+  shift: true
+parts:
+  - text: |-
+      To nie karnawał ale tańczyć chcę
+      I będę tańczył z nią co dzień
+      To nie zabawa ale bawię się
+      Bezsenne noce, senne dnie
+    chords: |-
+      e C
+      D h7
+      e C
+      D h7
+    shift: false
+  - text: |-
+      To nie kochanka ale sypiam z nią
+      Choć śmieją ze mnie się i drwią
+      Taka zmęczona i pijana wciąż
+      Dlatego nie, nie pytaj więcej mnie
+    chords: |-
+      e C
+      D h7
+      e C
+      D h7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pytaj mnie, co ciągle widzę w niej
+      Nie pytaj mnie, dlaczego w innej nie
+      Nie pytaj mnie, dlaczego ciągle chcę
+      Zasypiać w niej i budzić się
+    chords: |-
+      G
+      F
+      e
+      c7 D7
+    shift: true
+  - text: |-
+      Te brudne dworce, gdzie spotykam ją
+      Te tłumy, które cicho klną
+      Ten pijak, który mruczy coś przez sen
+      Że póki my żyjemy ona żyje też
+    chords: |-
+      e C
+      D h7
+      e C
+      D h7 C
+    shift: false
+  - text: |-
+      Nie pytaj mnie
+      Nie pytaj mnie
+      Co widzę w niej
+    chords: |-
+      h7
+      C
+      h7
+    shift: false
+  - text: |-
+      Nie pytaj mnie, co ciągle widzę w niej
+      Nie pytaj mnie, dlaczego w innej nie
+      Nie pytaj mnie, dlaczego ciągle chcę
+      Zasypiać w niej i budzić się
+    chords: |-
+      G
+      F
+      e
+      c7 D7
+    shift: true
+  - refren: 1
+  - text: ""
+    chords: |-
+      e C
+      D h7
+      e C
+      D h7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pytaj mnie, co ciągle widzę w niej
+      Nie pytaj mnie, dlaczego w innej nie
+      Nie pytaj mnie, dlaczego ciągle chcę
+      Zasypiać w niej i budzić się
+    chords: |-
+      G
+      F
+      e
+      c7 D7
+    shift: true
+  - text: |-
+
+
+
+
+
+      Ooo, nie pytaj
+      Ooo, nie pytaj
+      Ooo, nie pytaj
+      Ooo, nie pytaj
+
+      Ooo, nie pytaj
+      Dlaczego jestem z nią
+
+      Ooo, nie pytaj
+      Dlaczego z inną nie
+
+      Ooo, nie pytaj
+      Co ciągle widzę w niej
+
+      Ooo, nie pytaj
+      Dlaczego w innej nie
+
+      Ooo, nie pytaj
+      Co ciągle widzę w niej
+
+      Ooo, nie pytaj
+      Dlaczego w innej nie
+
+      Ooo, nie pytaj
+      Dlaczego jestem z nią
+    chords: |-
+      e C
+      D h7
+      e C
+      D h7
+
+      C h7 e
+      C h7 e
+      C h7 e
+      C h7 e
+
+      C h7 e
+      e
+
+      C h7 e
+      e
+
+      C h7 e
+      e
+
+      C h7 e
+      e
+
+      C h7 e
+      e
+
+      C h7 e
+      e
+
+      C h7 e
+      e
+    shift: false

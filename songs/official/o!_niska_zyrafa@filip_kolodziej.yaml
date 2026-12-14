@@ -1,0 +1,64 @@
+id: o!_niska_zyrafa@filip_kolodziej
+title: Niska Żyrafa
+hid_titles: []
+text_authors:
+  - Filip Kołodziej
+composers:
+  - Filip Kołodziej
+performers:
+  - Filip Kołodziej
+release_date: "2025-07-26T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Filip Kołodziej
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: filipkolodziej10@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Bo, to niezwykłe słowo!
+    Bo, ujrzysz świat na nowo!
+    Bo, każdy je doceni!
+    Bo, wszystko wnet się zmieni!
+  chords: |-
+    C F G
+    C F G
+    C F G
+    C F G
+  shift: true
+parts:
+  - text: |-
+      Była se niska żyrafa
+      Była słodka no i mała
+      Własny język wymyśliła
+      To historia niezawiła
+    chords: |-
+      C F G
+      C F G
+      C F G
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak sobie gdzieś chodziła
+      Była zawsze bardzo miła
+      Bo umiała konwersować
+      Zwłaszcza słowo bo stosować
+    chords: |-
+      C F G
+      C F G
+      C F G
+      C F G
+    shift: false
+  - refren: 1

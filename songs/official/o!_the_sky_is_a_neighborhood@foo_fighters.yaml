@@ -1,0 +1,117 @@
+id: o!_the_sky_is_a_neighborhood@foo_fighters
+title: The Sky is a Neighborhood
+hid_titles: []
+text_authors:
+  - Dave Grohl
+composers: []
+performers:
+  - Foo Fighters
+release_date: "2017-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: TRqiFPpw2fY
+add_pers:
+  - person:
+      name: Ragu
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ragjubart@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#Spokojne"
+refren:
+  text: |-
+    The sky is a neighborhood
+    The sky is a neighborhood
+    Don't look now
+
+    Oh my dear heaven is a big bang now
+    Gotta get to sleep somehow
+    Bangin' on the ceiling
+    Bangin' on the ceiling
+    Keep it down
+
+    Oh my dear heaven is a big bang now
+    Gotta get to sleep somehow
+    Bangin' on the ceiling
+    Bangin' on the ceiling
+    Keep it down
+  chords: |-
+    a E C D
+    F a
+    D
+
+    a E C
+    C D
+    F
+    a
+    D
+
+    a E C
+    C D
+    F
+    a
+    D
+  shift: true
+parts:
+  - text: |-
+      The sky is a neighborhood
+      So keep it down
+      The heart is a storybook
+      A star burned out
+
+      The sky is a neighborhood
+      Don't make a sound
+      Lights coming up ahead
+      Don't look now
+    chords: |-
+      D a E
+      C D
+      F a
+      D
+
+      D a E
+      C D
+      F a
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      My mind is a battlefield
+      All hope is gone
+      Trouble to the right and left
+      Whose side you're on?
+
+      Thoughts like a minefield
+      I'm a ticking bomb
+      Maybe you should watch your step
+      Don't get lost
+    chords: |-
+      D a E
+      C D
+      F a
+      D
+
+      D a E
+      C D
+      F a
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Heart is a storybook
+      Thestar burned out
+      Something coming up ahead
+      Don't look now
+    chords: |-
+      D a E
+      C D
+      F a
+      D
+    shift: false

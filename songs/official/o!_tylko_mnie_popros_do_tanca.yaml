@@ -1,0 +1,119 @@
+id: o!_tylko_mnie_popros_do_tanca
+title: Tylko mnie poproś do tańca
+hid_titles: []
+text_authors:
+  - Bogdan Olewicz
+composers: []
+performers:
+  - Anna Jantar
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: aivT2GlyX1E
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Tylko mnie poproś do tańca
+    Ja na nic więcej nie liczę
+    Od krańca świata do krańca
+    Od piekła do nieba bram
+
+    Tylko mnie poproś do tańca
+    Jakbyś mnie kochał nad życie
+    Ja ci z nadziei różańca
+    Odpust dam
+
+    Tylko mnie poproś do tańca
+    Dopóki młoda godzina
+    Pożółknie zegara tarcza
+    Zanim wybije mój czas
+
+    Tylko mnie poproś do tańca
+    W którym się życie zatrzyma
+    Ta płyta chociaż już zdarta
+    Jeszcze gra
+  chords: |-
+    e a H
+    e a H
+    a e
+    a H7
+
+    e a H
+    e a H
+    a e
+    a H e
+
+    e a H
+    e a H
+    a e
+    a H7
+
+    e a H
+    e a H
+    a e
+    a H e
+  shift: true
+parts:
+  - text: |-
+      Ty co garść marzeń mych za nic masz
+      Za nic masz
+      Tak krótko trwa życie moje
+      Ty co dni w rok nie zliczasz czy wiesz
+      Czy ty wiesz
+      Co to jest strach
+      U schyłku dnia
+      Ty nie chodzisz spać
+      A ja się boję
+      Coraz bliżej kroki słyszę
+      Jedną chwilkę jeszcze tylko
+    chords: |-
+      a F
+      C
+      F C a G
+      a F
+      C
+      F C
+      a G
+      a C
+      F G
+      a G C D
+      D e a e H
+    shift: false
+  - refren: 1
+  - text: |-
+      Ty co sny nam układasz do gry
+      Myśli me znasz
+      I za nic masz szanse moje
+      Ty co słońca rozwieszasz ty wiesz
+      Dobrze wiesz
+      Wszystko ma kres
+      Czy boisz się
+      Raz wysłuchaj mnie
+      Nie myśl o sobie
+    chords: |-
+      a F
+      C
+      F C a G
+      a F
+      C
+      F C
+      a G
+      a C
+      F G
+      a G C D
+      D e a e H
+    shift: false
+  - refren: 1

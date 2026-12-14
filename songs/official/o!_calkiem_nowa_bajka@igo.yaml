@@ -1,0 +1,135 @@
+id: o!_calkiem_nowa_bajka@igo
+title: Całkiem Nowa Bajka
+hid_titles: []
+text_authors:
+  - Dominic Buczkowski
+  - Patryk Kumór
+  - Borys Przybylski
+  - Wojciech Sosnowski
+  - Krzysztof Gradowski
+composers:
+  - Dominic Buczkowski
+  - Patryk Kumór
+  - Emilian Waluchowski
+performers:
+  - IGO
+  - Kaśka Sochacka
+  - Mrozu
+  - Artur Rojek
+  - Brodka
+  - Ralph Kaminski
+  - Bedoes
+  - Sokół
+release_date: "2023-11-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KsawAjwGJWw
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Witajcie w naszej bajce
+    Gdzie nigdy nic na zawsze
+    Dopóki czas, nadziejo trwaj
+    Tu wszystko jest możliwe
+    Zwierzęta są szczęśliwe
+    Zatrzymaj świat póki jeszcze trwa
+
+    Niech nikt już nie zna głodu
+    Niech nikt nie czuje chłodu
+
+    Witajcie w naszej bajce
+
+    Witajcie w naszej bajce
+  chords: |-
+    C
+    a
+    e G
+    C
+    a
+    e G
+
+    C a e G
+    C a e
+
+
+    e C
+    H7
+    e C H7
+  shift: true
+parts:
+  - text: |-
+      Mówili, że nie kłamie tutaj nikt
+      Obiecali nam sny, z wielkiej płyty marzenia
+      Mówili tak czasami musi być
+      Żeby było jak jest a jest lepiej, gdy nie ma
+    chords: |-
+      e
+      C H
+      e
+      C H
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć napisali dla nas dobry plan
+      Idzie wiosna, no patrz, nikt nie skarży się mamie
+      Co jeśli możesz zmienić coś ot tak
+      Kilka src, jeden głos, by odrobić zadanie
+    chords: |-
+      e
+      C H
+      e
+      C H
+    shift: false
+  - refren: 1
+  - text: |-
+      Wyobraźni toń, w niej ukryty głos
+      Zbudź ze snu
+      Coraz więcej w nas sił, by zburzyć mur
+      To już czas na nową bajkę
+    chords: |-
+      a C
+      e H7
+      a C
+      e H7
+    shift: false
+  - text: |-
+      Usłyszałem w życiu tyle bajek, ile znałem ludzi
+      Jeśli opowiem ci moją, no to zaniemówisz
+      Wszędzie bloki, na nich smoki, obok nasze wrzuty
+      Witaj w mojej bajce, dawaj portfel i białe buty
+
+      Popatrz, bo masz cały świat
+      By kochać, bawić się i spać
+      Ja latam, zmieniam grę i tańczę
+    chords: |-
+      a
+      C
+      e
+      H7
+
+      a
+      C
+      e H7
+    shift: false
+  - text: |-
+      Witajcie w naszej bajce
+
+      Witajcie w naszej bajce
+    chords: |-
+
+      e C
+      H7
+      e C H7
+    shift: true

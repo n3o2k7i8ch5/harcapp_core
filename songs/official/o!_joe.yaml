@@ -1,0 +1,63 @@
+id: o!_joe
+title: Joe
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kortez
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: i2jdDATAlzU
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+parts:
+  - text: |-
+      Śnij, ach śnij
+      Zabierz mnie w te sny
+      Chciałbym znów
+      Blisko marzeń być
+      Podaj mi dłoń
+      Od tych czterech ścian gdzieś chodźmy jak najdalej
+      Wiesz, życie bym dał
+      Byś nie musiał bać się o to co straciłem sam
+    chords: |-
+      D A
+      D A
+      D A
+      D A
+      e A
+      e A
+      e A
+      e A D
+    shift: false
+  - text: |-
+      Śnij, ach śnij
+      Zabierz mnie w te sny
+      Nie chciałbym
+      Już nigdy zejść na psy
+      Tak wiele szans
+      Masz w swoich maleńkich jak muszelki rękach
+      Więc mocno je złap
+      Idź przez życie a ja będę zawsze obok stał
+    chords: |-
+      D A
+      D A
+      D A
+      D A
+      e A
+      e A
+      e A
+      e A D
+    shift: false

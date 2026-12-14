@@ -1,0 +1,111 @@
+id: o!_nowe_dni@kasia_popowska
+title: Nowe dni
+hid_titles: []
+origins:
+  - type: animation
+    value: Zaplątani
+text_authors:
+  - Michał Wojnarowski
+composers:
+  - Alan Menken
+performers:
+  - Kasia Popowska
+release_date: "2010-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: K189DzAmTOQ
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+  - "#Żywe"
+parts:
+  - text: |-
+      Kiedy o siódmej dzień
+      Już na dobre wstanie
+      Muszę się zbierać
+      Zajęć mnie czeka sto
+      Sprzątam, woskuję, myję i robię pranie
+      Zmiatam kurz, a tu już
+      Robi się kwadrans po
+    chords: |-
+      A
+      A D
+      A
+      A D
+      B F
+      A D
+      E7 A
+    shift: false
+  - text: |-
+      Przeczytać książkę chcę
+      Więc biorę wszystkie trzy
+      I namalować coś
+      Galeria mi się śni
+      Z drutami szarpię się
+      Upiekę ciasto i
+      Zaczekam, aż się odmienią dni
+    chords: |-
+      D G
+      e D
+      h e
+      G D
+      h e
+      G D h
+      E7 A D
+    shift: false
+  - text: |-
+      Coś tam ułożę, rzucę
+      I wyjmę z pieca
+      Papier-mâché, piruet
+      I mat jak nic
+      Lepię naczynia, milczę i robię świece
+      Tutaj skłon, tutaj krąg
+      Pnę się wzwyż, lubię szyć!
+    chords: |-
+      A
+      A D
+      A
+      A D
+      B F
+      A D
+      E7 A
+    shift: false
+  - text: |-
+      Już czytać nie ma co
+      Na pamięć wszystko znam
+      Malować nie ma gdzie
+      Nie widzę białych plam
+      A potem włosy, włosy
+      Póki siłę mam
+      Od lat w tej wieży zamkniętych drzwi
+      Cierpliwie czekam, i czekam
+      I czekam, i czekam
+      Aż przyjdą nowe dni
+    chords: |-
+      D G
+      e D
+      h e
+      G D
+      h e
+      G D h
+      e G D h
+      e D
+      G D h
+      e A D
+    shift: false
+  - text: |-
+      Już jutro jest urodzin mych dzień
+      Zmierzch zalśni znów światełkami
+      Gdzieś hen
+      Chcę pobiec tam i dotknąć ich chcę
+      Wreszcie dorosłam, może mama puści mnie
+    chords: |-
+      G D G
+      D G D
+      G A
+      h E7 A D7
+      G D G A
+    shift: false

@@ -1,0 +1,95 @@
+id: o!_nad_prosna@kabaret_starszych_panow
+title: Nad Prosną
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Jeremi Przybora
+  - Jerzy Wasowski
+release_date: "1964-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: nWnAyMoRIew
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+refren:
+  text: |-
+    Jak dobrze jest wiosną
+    Podumać nad Prosną
+    Lub snuć myśli w kółko
+    Nad inną rzeczułką
+    Nad jakąkolwiek rzeczułką
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      W cieniu drzew - liściastych
+      Ptasząt śpiew - pierzastych
+      A dzisiaj jest trzynasty
+      Czy to rdest, nie... narcyz
+      A ten ptak, co leci?
+      Chyba szpak, do dzieci
+      No a rak, rak - skorupiak
+      Ta natura jest niegłupia
+    chords: ""
+    shift: false
+  - text: |-
+      Wiesz... miałem sen nad ranem
+      Jaki? Ten z baranem? Tak
+      No to znam, nie, nie znasz
+      Patrz, no tam na pejzaż
+      Rzeka, las, nad lasem chmura
+      Oj, przemądra natura, natura jest
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiesz... mam myśl, no to pysznie
+      Chciałbyś dziś? Nie, dziś nie
+      Patrzę na gołębie, niebo ma tę głębię
+      Zając - kic przez zboże
+      Życia nic nie zmoże
+      Wyka? Nie, lucerna
+      Ta natura jest niezmierna!
+    chords: ""
+    shift: false
+  - text: |-
+      Ach, kto to tam tak, zza krzaków?
+      Niech ich szlag, krzyżaków
+      Pszczółka huczy w ulu
+      Długosz uczył królów
+      Wiosną z krajem więź rozczula
+      Oj, matula, matula z ojczyzny jest
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Kocha chłop swe pole
+      Będzie snop w stodole
+      A i Piast był kmieciem
+      Mniejszych miast dwie trzecie
+      No to co?, co no to
+      No po co to z tą kwotą?
+      Że tych miast dwie trzecie? No
+      Bardzo dobrze jest, gdy wie się
+    chords: ""
+    shift: false
+  - text: |-
+      Ach, piękny dzień, mój Boże
+      A żeń-szeń? No to korzeń
+      Tak jak chrzan? Podobnie
+      Patrz, ten pan zdjął spodnie... ha ha ha
+      W strumień wlazł i brodzi po dnie
+      Oj, swobodnie, swobodnie nasz żyje lud
+    chords: ""
+    shift: false
+  - refren: 1

@@ -1,0 +1,75 @@
+id: o!_gdy_zabraknie_mi_zagli
+title: Gdy zabraknie mi żagli
+hid_titles: []
+text_authors:
+  - Piotr Zadrożny
+composers:
+  - Piotr Zadrożny
+performers:
+  - Piotr Zadrożny
+release_date: "1997-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: FbPmndo6FxE
+add_pers:
+  - person:
+      name: Michał Janas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Gdy zabraknie mi żagli, pusty będzie mój świat
+    Gdy zabraknie mi żagli, co mi będzie grał wiatr?
+    Gdy zabraknie mi żagli, jaki będzie mój los?
+    Gdy zabraknie mi żagli... czy ucichnie mój głos?
+  chords: |-
+    a e D C
+    a e D G
+    a e D C
+    a e G C
+  shift: true
+parts:
+  - text: |-
+      Tylu starych przyjaciół tu spotykam od lat
+      Znane, nieznane porty, tam gdzie zaniósł nas wiatr
+      Siedząc w nocy na wachcie z trudem odpędzam sny
+      I czasami tak myślę, co będzie gdy
+    chords: |-
+      C F G C
+      C F G C
+      a e D G
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tę melodię wciąż śpiewa w linach wieczorny wiatr
+      Gdy od lądu zawieje, słuchaj, jak gra wśród want
+      Przy mazurskim ognisku, u Bornholmu skał
+      Gdy zabraknie mi żagli, co mi wiatr będzie grał?
+    chords: |-
+      C F G C
+      C F G C
+      a e D G
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy zabraknie mi żagli, jak w gitarze strun
+      Gdy zabraknie mi żagli, jak w śpiewniku nut
+      Gdy zabraknie mi żagli, pusty będzie mój świat
+      Nie znam innych melodii, prócz tych, które gra wiatr
+    chords: |-
+      C F G C
+      C F G C
+      a e D G
+      C F G
+    shift: false
+  - refren: 2

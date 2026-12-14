@@ -1,0 +1,115 @@
+id: o!_deby@jacek_kaczmarski
+title: Dęby
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Ro_62Qc-99Y
+add_pers:
+  - person:
+      name: Jan Kraszewski
+      rankHarc: ZhpHOc
+      rankInstr: null
+      druzyna: "50 TDSH \"Impeesa\""
+      srodowisko:
+        hufiecSlug: torun
+      comment: null
+    email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-07-13T08:46:45.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Humorystyczne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Pośród nas żyją ci, co przeżyli
+      Choć przeżyć przecież nie mieli prawa
+      I jeszcze cieszą się z każdej chwili
+      Którą ich los im zostawia
+
+      Żyją wyrokom wieku na przekór
+      Wieku, co siejąc śmierć sam umiera
+      Rano po mleko drepczą do sklepu
+      I sadzą dęby na skweracha
+
+      Prawem kaduka, w drodze wyjątku
+      Niepowtarzalni, jak starodruki
+      Żyją co dzień, dzień w dzień od początku
+      I troszczą się o prawnuki
+    chords: |-
+      e A e h
+      a C H7 e
+      e A e h
+      a C H7 e
+
+      e A e h
+      a C H7 e
+      e A e h
+      a C H7 e
+
+      C G a e
+      A H7 e H7
+      C G a e
+      a H7 e
+      C G a e A H7 e
+    shift: false
+  - text: |-
+      Przegapił Hitler, pogardził Stalin
+      Nie dały rady zawał, prostata
+      Czytają, czego nie przeczytali
+      I wciąż ciekawi są świata
+
+      Nie pysznią się bliźniacy stulecia
+      Że ich nie dorzucono do stosu
+      Ich życie ma się powtórzyć w dzieciach
+      Jesteśmy częścią kosmosu!
+
+      Częścią kosmosu popiół we włosach
+      Popiół tych wszystkich, co nie przeżyli
+      Nieusuwalna pamięć, jak osad
+      Spalonej kolekcji motyli
+    chords: |-
+      e A e h
+      a C H7 e
+      e A e h
+      a C H7 e
+
+      e A e h
+      a C H7 e
+      e A e h
+      a C H7 e
+
+      C G a e
+      A H7 e H7
+      C G a e
+      a H7 e
+      C G a e A H7 e
+    shift: false
+  - text: |-
+      Czasem się z losem godzi czas
+      Mleko, motyl, dąb w rozkwicie
+      Ci, co przeżyli żyją wśród nas
+      Tak obrażonych na życie
+      Ci, co przeżyli żyją wśród nas
+      Tak obrażonych na życie
+      Ci, co przeżyli żyją wśród nas
+    chords: |-
+      C G a e
+      C H7 e H7
+      C G a e
+      a H7 e
+      C G a e
+      a H7 e
+      C G a e
+      a H7 e
+    shift: false

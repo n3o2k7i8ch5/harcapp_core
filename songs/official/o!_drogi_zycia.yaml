@@ -1,0 +1,83 @@
+id: o!_drogi_zycia
+title: Drogi życia
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Pójdziemy razem gdzie słońce wschodzi nad horyzont
+      Dojdziemy dalej niż za nieba kres
+      Co mówią gwiazdy opowie nam kolejny ranek
+      Wspomnień dostarczy każdy nowy dzień
+    chords: |-
+      C G a G
+      C G a G
+      C G a G
+      C G a G
+    shift: false
+  - text: |-
+      I będę ja z bagażem moich marzeń
+      I będziesz Ty - szczęście mi pokażesz gdy
+      Słońce świeci w twarz a wiatr ci w oczy wieje
+      Na szlaku wiesz kto twoim przyjacielem
+    chords: |-
+      F G C a
+      F G C a
+      F G C a
+      F G C a
+    shift: false
+  - text: |-
+      Gdy słońce zaszło już ogień nas do snu układa
+      Jesteśmy razem, mamy jeden cel
+      Ale poranek radosny nie był tak jak wczoraj
+      Bo na swym szlaku pozostałem sam
+    chords: |-
+      C G a G
+      C G a G
+      C G a G
+      C G a G
+    shift: false
+  - text: |-
+      Choć deszcz zacina w twarz a ścieżka taka stroma
+      Ten ciężar niosę sam choć wrzyna się w ramiona ale
+      Cel przed sobą mam a w sercu ideały
+      Osiągnę to co chcę, przede mną jest świat cały
+    chords: |-
+      F G C a
+      F G C a
+      F G C a
+      F G C a
+    shift: false
+  - text: |-
+      Zamknąłem oczy, szukałem w myślach gwiazd uroku
+      Wtedy ujrzałem jesteś obok mnie
+      Choć drogi życia splątane nie są dziś ze sobą
+      To na ich końcu znów spotkamy się
+    chords: |-
+      G C a G
+      G C a G
+      G C a G
+      G C a G
+    shift: false
+  - text: |-
+      I będę ja z bagażem moich marzeń
+      I będziesz Ty - szczęście mi pokażesz gdy
+      Słońce świeci w twarz a wiatr ci w oczy wieje
+      Na szlaku wiesz kto twoim przyjacielem
+    chords: |-
+      F G C a
+      F G C a
+      F G C a
+      F G C a
+    shift: false

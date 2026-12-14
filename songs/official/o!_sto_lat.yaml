@@ -1,0 +1,74 @@
+id: o!_sto_lat
+title: Sto lat
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Sto lat, sto lat niech żyją, żyją nam
+      Sto lat, sto lat niech żyją, żyją nam
+      Jeszcze raz, jeszcze raz
+      Niech żyją, żyją nam, niech żyją nam
+    chords: |-
+      C F
+      F G C
+      C
+      C F G C
+    shift: false
+  - text: |-
+      Sto lat, sto lat, sto lat, sto lat
+      Niechaj żyją nam
+      Sto lat, sto lat, sto lat, sto lat
+      Niechaj żyją nam
+
+      Niech żyją nam, niech żyją nam
+      W zdrowiu, szczęściu, pomyślności
+      Niechaj żyją nam
+      Niech żyją nam, niech żyją nam
+      W zdrowiu, szczęściu, pomyślności
+      Niechaj żyją nam
+    chords: |-
+      C F
+      G C
+      C F
+      G C
+
+      C F G C
+      C F
+      G C
+      C F G C
+      C F
+      G C
+    shift: false
+  - text: |-
+      Jeszcze jeden i jeszcze raz
+      Sto lat, sto lat niech żyją nam
+      Sto lat, sto lat, sto lat niech żyją nam
+      I jeszcze jeden i jeszcze raz
+      Sto lat, sto lat niech żyją nam
+      Sto lat, sto lat, sto lat niech żyją nam
+    chords: |-
+      C G
+      G C
+      C F G C
+      C G
+      G C
+      C F G C
+    shift: false

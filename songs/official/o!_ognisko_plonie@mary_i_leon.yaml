@@ -1,0 +1,103 @@
+id: o!_ognisko_plonie@mary_i_leon
+title: Ognisko Płonie
+hid_titles: []
+text_authors:
+  - Leon i Mary
+composers:
+  - Mary
+performers:
+  - Mary i Leon
+release_date: "2023-06-22T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "46D6_i92y04"
+add_pers:
+  - person:
+      name: Mary
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nszzbga@gmail.comi
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Żywe"
+refren:
+  text: |-
+    Niech płonie ogień ogień ogień
+    Płonie pośród nas
+    Niech płonie ogień ogień ogień
+    Zobacz co ci dał świat
+  chords: |-
+    G C
+    G D
+    G C
+    G D
+  shift: true
+parts:
+  - text: ""
+    chords: G C D D
+    shift: false
+  - text: |-
+      Ognisko płonie i płonie
+      W naszych harcerskich sercach
+      Ogień jest tak gorący
+      Że harcerze wokół chcą śpiewać
+      Weź się w końcu w garść
+      I weź gitarę z plecakiem
+      Zagraj wszystko co znasz
+      I daj harcerzom znak
+    chords: |-
+      G C
+      D G
+      G C
+      D G
+      G C
+      D G
+      G C
+      D G
+    shift: false
+  - refren: 2
+  - text: |-
+      Intro
+      Pojedź z harcerzami na obóz
+      Schowaj się w ciemności pod namiotem
+      Buduj szałasy i rozpal ognisko
+      Bo jesteś przecie w drużynie uroczysko
+      Zdobywaj różne sprawności
+      Dla twojej przyjemności
+      Śpiewaj z nami przy ognisku
+      Ognisku i to ci szczęście da
+    chords: |-
+      G C D D
+      G C
+      D G
+      G C
+      D G
+      G C
+      D G
+      G C
+      D G
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: G C D D
+    shift: false
+  - text: |-
+      Niech płonie ogień ogień ogień
+      Płonie pośród nas
+      Niech płonie ogień ogień ogień
+      Zaśpoewaj z nami w ten czas
+    chords: |-
+      G C
+      G D
+      G C
+      G D
+    shift: false
+  - text: ""
+    chords: G C D D
+    shift: false

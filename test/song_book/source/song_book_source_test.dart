@@ -1,0 +1,55 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:harcapp_core/song_book/source/song_book_source.dart';
+
+void main(){
+
+  final SongBookFiles book = SongBookFiles.read('.');
+
+  test('plik dla apki zgadza się z YAML-ami (inaczej: dart run tool/song_book.dart build)', (){
+    final String hrcpsng = book.toHrcpsng();
+    expect(File(SongBookSource.assetFile).readAsStringSync() == hrcpsng, isTrue);
+    expect(File(SongBookSource.versionFile).readAsStringSync().trim(), SongBookFiles.versionOf(hrcpsng));
+  });
+
+  test('każda piosenka przeżywa zapis do YAML i odczyt', (){
+    for(final (id, song) in [...book.official, ...book.conf]){
+      final (readId, readSong) = songFromYaml(songToYaml(id, song));
+      expect(readId, id);
+      expect(jsonEncode(readSong), jsonEncode(song), reason: id);
+    }
+  });
+
+  test('trudne napisy', (){
+    final Map<String, Object?> song = {
+      'title': 'true',
+      'hid_titles': ['', ' spacja', 'a: b', '#tag', '- myślnik', '80 lat', 'null', '"cudzysłów"', 'ą@!'],
+      'parts': [
+        {'text': '  wcięta\nlinia', 'chords': 'a\n\n', 'shift': false},
+        {'text': 'x\n   \ny', 'chords': '\n\na', 'shift': true},
+        {'text': 'koniec\n', 'chords': 'tab\tw\nśrodku\r\n'},
+        {'refren': 1},
+      ],
+      'empty_map': {},
+      'nested': {'a': [1, 2.5, null], 'b': {'c': 'd'}},
+    };
+    final (id, read) = songFromYaml(songToYaml('o!_x/y?', song));
+    expect(id, 'o!_x/y?');
+    expect(jsonEncode(read), jsonEncode(song));
+  });
+
+  test('nazwa pliku z id', (){
+    expect(SongBookSource.fileNameOf('o!_winda_do_nieba_/_capo_5@2_plus_1'), 'o!_winda_do_nieba___capo_5@2_plus_1.yaml');
+    expect(SongBookSource.fileNameOf('o!_czy_tam?@michal_langowski'), 'o!_czy_tam_@michal_langowski.yaml');
+  });
+
+  test('kolejność z tytułu, przy tym samym tytule po id', (){
+    final titles = book.official.map((e) => e.$2['title'] as String).toList();
+    expect(titles.first, 'a C G F');
+    final burza = [for(final (id, s) in book.official) if(s['title'] == 'Burza') id];
+    expect(burza, [...burza]..sort());
+  });
+
+}

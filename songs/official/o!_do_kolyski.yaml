@@ -1,0 +1,91 @@
+id: o!_do_kolyski
+title: Do kołyski
+hid_titles: []
+text_authors:
+  - Maciej Balcar
+composers: []
+performers:
+  - Dżem
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TIuLL8reID0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Jak na deszczu łza
+    Cały ten świat
+    Nie znaczy nic a nic
+    Chwila, która trwa
+    Może być najlepszą
+    Z Twoich chwil
+  chords: |-
+    e A
+    h
+    e A G
+    e A
+    h
+    e A
+  shift: true
+parts:
+  - text: |-
+      Żyj z całych sił
+      I uśmiechaj się do ludzi
+      Bo nie jesteś sam
+      Śpij, nocą śnij
+      Niech zły sen Cię nigdy więcej nie obudzi
+      Teraz śpij
+    chords: |-
+      h A
+      G e
+      A h
+      h A
+      G e
+      A h
+    shift: false
+  - text: |-
+      Niech dobry Bóg
+      Zawsze cię za rękę trzyma
+      Kiedy ciemny wiatr
+      Porywa spokój
+      Siejąc smutek i zwątpienie
+      Pamiętaj, że
+    chords: |-
+      h A
+      G e
+      A h
+      h A
+      G e
+      A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Idź własną drogą
+      Bo w tym cały sens istnienia
+      Żeby umieć żyć
+      Bez znieczulenia
+      Bez niepotrzebnych niespełnienia
+      Myśli złych
+    chords: |-
+      h A
+      G e
+      A h
+      h A
+      G e
+      A h
+    shift: false
+  - refren: 1

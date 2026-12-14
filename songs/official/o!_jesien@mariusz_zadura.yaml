@@ -1,0 +1,102 @@
+id: o!_jesien@mariusz_zadura
+title: Jesień
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Mariusz Zadura
+performers:
+  - Mariusz Zadura
+release_date: null
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Postarzały nam się góry
+      Słońca twarz przybladła
+      Otuliły mglistym tiulem
+      Jeziorne zwierciadła
+      Odejdziemy stąd już jutro
+      A może za tydzień
+      Strojna w złotych liści futro
+      Jesień, jesień idzie
+      Odejdziemy stąd już jutro
+      A może za tydzień
+      Strojna w złotych liści futro
+      Jesień, jesień idzie
+    chords: |-
+      D
+      G A D
+      h
+      G A D
+      e
+      G D
+      e
+      G D
+      e
+      G D h
+      e
+      G D
+    shift: false
+  - text: |-
+      Spowszedniały nasze noce
+      W cierpkość pocałunków
+      Za oknami wrzesień kroczy
+      W purpury rynsztunku
+      Rozstaniemy się już jutro
+      A może za tydzień
+      Kiedy strojna w złote futro
+      Jesień, jesień przyjdzie
+      Rozstaniemy się już jutro
+      A może za tydzień
+      Kiedy strojna w złote futro
+      Jesień, jesień przyjdzie
+    chords: |-
+      D
+      G A D
+      h
+      G A D
+      e
+      G D
+      e
+      G D
+      e
+      G D h
+      e
+      G D
+    shift: false
+  - text: |-
+      Posmutniały moje wiersze
+      Struny już nie stroją
+      Snuję się jak tygrys w klatce
+      Z kąta w kąt pokoju
+      Wierząc, że powrócisz jutro
+      W księżyca nagości
+      Kiedy strojna w złote futro
+      Jesień się rozgości
+      Wierząc, że powrócisz jutro
+      W księżyca nagości
+      Kiedy strojna w złote futro
+      Jesień się rozgości
+    chords: |-
+      C
+      C G
+      C
+      C G A
+      e
+      G D
+      e
+      G D
+      e
+      G D h
+      e
+      G D
+    shift: false

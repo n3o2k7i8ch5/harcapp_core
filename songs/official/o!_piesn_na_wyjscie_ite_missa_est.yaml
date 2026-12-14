@@ -1,0 +1,87 @@
+id: o!_piesn_na_wyjscie_ite_missa_est
+title: Pieśń na wyjście (Ite missa est)
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: i-W_DwHFQe8
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Dla wszystkich starczy miejsca
+    Pod wielkim dachem nieba
+  chords: |-
+    C G a e
+    C G a e
+  shift: true
+parts:
+  - text: |-
+      Idź, człowieku, idź, rozpowiedz
+      Idźcie wszystkie stany
+      Kolorowi, biali, czarni
+      Idźcie zwłaszcza wy, ludkowie
+      Przez na oścież bramy
+    chords: |-
+      a
+      d
+      E
+      F G
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      	Rozejdźcie się po drogach
+      	Po łąkach po rozłogach
+      	Po polach, błoniach i wygonach
+      	W blasku słońca, w cieniu chmur
+    chords: |-
+      C e
+      a e
+      C e
+      a e
+    shift: false
+  - text: |-
+      Rozejdźcie się po niżu
+      Rozejdźcie się po wyżu
+      Rozejdźcie się po płaskowyżu
+      W blasku słońca, w cieniu chmur
+    chords: |-
+      F G
+      F G
+      F G
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      	Na ziemi, której ja i ty
+      	Nie zamienimy w bagno krwi
+      	Na ziemi, której ja i ty
+      	Nie zamienimy w bagno krwi
+      	Na ziemi, której ja i ty
+      	Nie zamienimy w bagno krwi
+    chords: |-
+      C e a
+      C e a
+      C e a
+      C e a
+      C e a
+      C e a
+    shift: false

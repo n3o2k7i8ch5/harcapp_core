@@ -1,0 +1,75 @@
+id: o!_nie_rozdziobia_nas_kruki
+title: Nie rozdziobią nas kruki
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: w8q_bi7ldiY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    Ruszaj się Bruno, idziemy na piwo
+    Niechybnie brakuje tam nas
+    Od stania w miejscu nie jeden już zginął
+    Niejeden zginął już kwiat
+  chords: |-
+    fis h
+    G D A
+    fis h
+    G D A D
+  shift: true
+parts:
+  - text: |-
+      Nie rozdziobią nas kruki
+      Ni wrony ani nic
+      Nie rozszarpią na sztuki
+      Poezji wściekłe kły
+    chords: |-
+      D G0 h G
+      fis e A7
+      D G0 h G
+      D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie omami nas forsa
+      Ni sławy pusty dźwięk
+      Inną ścigamy postać
+      Realnej zjawy tren
+    chords: |-
+      D G0 h G
+      fis e A7
+      D G0 h G
+      D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie zdechniemy tak szybko
+      Jak sobie roi śmierć
+      Ziemia dla nas za płytka
+      Fruniemy w góry gdzieś
+    chords: |-
+      D G0 h G
+      fis e A7
+      D G0 h G
+      D A G
+    shift: false
+  - refren: 1

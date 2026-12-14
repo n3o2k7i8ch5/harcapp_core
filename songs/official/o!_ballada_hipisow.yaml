@@ -1,0 +1,108 @@
+id: o!_ballada_hipisow
+title: Ballada Hipisów
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Zuzanna Nawrot
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzannanawrot5c@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Spokojne"
+refren:
+  text: |-
+    Grosza nie mam i nie będę
+    Nigdy swego domu miał
+    Ale za to robić mogę
+    To co tylko będę chciał
+  chords: |-
+    F C
+    d C d
+    d C
+    d C d
+  shift: true
+parts:
+  - text: |-
+      Ja o drogę się nie pytam
+      Bo nieważny dla mnie czas
+      Nie zabłądzę, bo nie mogę
+      Domu nie mam już od lat
+    chords: |-
+      d C
+      d C d
+      d C
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie nie, nie przejmuj się
+      Nikt ci drogi nie zastąpi, nie
+      Nie nie, nie przejmuj się
+      Sama droga zaprowadzi cię
+    chords: |-
+      d C
+      d C d
+      d C
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Jakiś drabkamieniem cisnął
+      Dzisiaj za mną jak za grzech
+      Czemuż dziwią się ludziska
+      Że coś tutaj ukraść chcę
+    chords: |-
+      d C
+      d C d
+      d C
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy za gardło głód mnie chwyci
+      To dwie ręce jeszcze mam
+      Znowu dziwią się ludziska
+      Że za chleb na gitarze gram
+    chords: |-
+      d C
+      d C d
+      d C
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Przy ognisku jest wesoło
+      A na szlaku każdy brat
+      Iskry sypią się wokoło
+      A jam wolny jest jak ptak
+    chords: |-
+      d C
+      d C d
+      d C
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Idź, idź, przed siebie idź
+      Nikt ci drogi nie zastąpi
+      O nic nie lękaj się
+      Droga sama zaprowadzi cię
+    chords: |-
+      d C
+      d C d
+      d C
+      d C d
+    shift: false

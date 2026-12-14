@@ -1,0 +1,58 @@
+id: o!_twoja_jest_chwala
+title: Twoja jest chwała
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+refren:
+  text: |-
+    Twoja jest chwała
+    Twoje Królestwo
+    Twoja jest moc na wieki, ameeen
+  chords: |-
+    C
+    a
+    e D
+  shift: true
+parts:
+  - text: |-
+      Nie odmawiasz nam swojej łaski
+      Nie odstępujesz od swej miłości
+      Tak było jest i będzie, tak było jest i będzie
+    chords: |-
+      C
+      a
+      e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ufam Twojej łasce
+      Ufam Twojej łasce
+      Dziś zanurzam się w niej głębiej
+    chords: |-
+      C
+      a
+      e D
+    shift: false
+  - text: |-
+      Oblubieniec nadchodzi
+      Oblubieniec nadchodzi
+      Oblubieniec nadchodzi
+      Oblubieniec nadchodzi
+    chords: |-
+      C
+      a
+      e
+      D
+    shift: false
+  - refren: 1

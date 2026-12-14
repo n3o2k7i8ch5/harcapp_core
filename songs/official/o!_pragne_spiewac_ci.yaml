@@ -1,0 +1,52 @@
+id: o!_pragne_spiewac_ci
+title: Pragnę śpiewać Ci
+hid_titles: []
+text_authors:
+  - Jednego Serca Jednego Ducha
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xoauqnsRqUs
+add_pers:
+  - person:
+      name: Anonim
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Pragnę śpiewać Ci najpiękniejszą pieśń
+    Z aniołami tak, będę śpiewał Ci
+    Pragnę śpiewać Ci najpiękniejszą pieśń
+    Z aniołami tak, będę śpiewał Ci
+  chords: |-
+    D G
+    D G
+    D G
+    D G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Święty, Święty, Święty jest Pan, Zastępów Pan
+      Święty, Święty, Święty jest Pan, Zastępów Pan
+      Cała ziemia jest pełna Jego chwały
+      Cała ziemia jest pełna Jego chwały
+      Cała ziemia jest pełna Jego chwały
+    chords: |-
+      D G
+      D G
+      D G
+      D G
+      D G
+    shift: false

@@ -1,0 +1,80 @@
+id: o!_miejcie_nadzieje
+title: Miejcie nadzieję
+hid_titles: []
+text_authors:
+  - Adam Asnyk
+composers: []
+performers:
+  - Jacek Wójcicki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3tOZvDO1iSk"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+parts:
+  - text: |-
+      Miejcie nadzieję, nie tę lichą, marną
+      Co rdzeń spróchniały w wątły kwiat ubiera
+      Lecz tę niezłomną, która tkwi jak ziarno
+      Przyszłych poświęceń w duszy bohatera
+    chords: |-
+      a E a
+      C G E
+      F G a
+      d E a
+    shift: false
+  - text: |-
+      Miejcie odwagę, nie tę jednodniową
+      Co w rozpaczliwym przedsięwzięciu pryska
+      Lecz te co wiecznie z podniesioną głową
+      Nie da się zepchnąć z swego stanowiska
+    chords: |-
+      a E a
+      C G E
+      F G a
+      d E a
+    shift: false
+  - text: |-
+      Miejcie odwagę nie te tchnącą szałem
+      Która na oślep leci bez oręża
+      Lecz tę co sama niezdobytym wałem
+      Przeciwne losy stałością zwycięża
+    chords: |-
+      a E a
+      C G E
+      F G a
+      d E a
+    shift: false
+  - text: |-
+      Przestańmy własną pieścić się boleścią
+      Przestańmy ciągłym lamentem się poić
+      Kochać się w skargach jest rzeczą niewieścią
+      Mężom przystoi w milczeniu się zbroić
+    chords: |-
+      a E a
+      C G E
+      F G a
+      d E a
+    shift: false
+  - text: |-
+      Lecz nie przestańmy czcić świętości swoje
+      I przechowywać ideałów czystość
+      Do nas należy dać im moc i zbroję
+      By z kraju marzeń przeszły w rzeczywistość
+    chords: |-
+      a E a
+      C G E
+      F G a
+      d E a
+    shift: false

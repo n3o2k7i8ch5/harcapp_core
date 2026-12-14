@@ -1,0 +1,82 @@
+id: o!_narodziny_swiata
+title: Narodziny świata
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KyJddI746wQ
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Oto pierwsze padły słowa: oto stało się
+      Każda rzecz ma raz początek czy kto chce czy nie
+      Rodzi się ziemi kula; rodzi się świat
+      Bezimienni wstają z mułu; idzie w górę las
+      Rodzi się wąż i robak; rodzi się ptak
+      Co to będzie, jak to będzie, nie wiadomo nic
+      Kto już za kim cicho tęskni; nie wiadomo nic
+    chords: |-
+      a e a
+      C G e
+      C e F
+      G C e
+      F G e
+      F C G C
+      F C G a
+    shift: false
+  - text: |-
+      Suną chmury, grzmią pioruny- oto pada deszcz
+      Pętla czasu się rozwija i do gardła lgnie
+      Rodzi się życie nowe; rodzi się śmierć
+      Człowiek stoi ponad wodą, własną zgłębia toń
+      Rodzi się płacz i lament; rodzi się moc
+      Ten się dźwiga, ten się garbi, w plecach stoi nóż
+      Słońce wschodzi i zachodzi, nie przeszkodzi ból
+    chords: |-
+      a e a
+      C G e
+      C e F
+      G C e
+      F G e
+      F C G C
+      F C G a
+    shift: false
+  - text: |-
+      Beznadziejne są nadzieje, wiara, lęk i żal
+      Starożytność, nowożytność a za dalą dal
+      Rodzi się ogień wieczny; rodzi się pleśń
+      Przegrać - wygrać, kochać - gardzić, poza cieniem blask
+      Rodzi się "nie" jak niemoc; rodzi się "tak"
+      Walą serca, krwawią stopy, gońmy wiatr
+      Walą serca, krwawią stopy, gońmy wiatr
+      Walą serca, krwawią stopy, gońmy wiatr
+      Walą serca, krwawią stopy, gońmy wiatr
+    chords: |-
+      a e a
+      C G e
+      C e F
+      G C e
+      F G e
+      F C G C
+      F C G a
+      F C G C
+      F C G a
+    shift: false

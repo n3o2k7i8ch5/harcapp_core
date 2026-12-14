@@ -1,0 +1,102 @@
+id: o!_bolero
+title: Bolero
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: n2Lviso7AVE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Żywe"
+refren:
+  text: |-
+    To bolero
+    Dla bogatych cavaleros
+    W tym bolero będziesz senior
+    Prezentował się jak struś
+    Na bolero cavaleros ty się skuś
+  chords: |-
+    a
+    E
+    a E
+    a E
+    F E
+  shift: true
+parts:
+  - text: |-
+      W małym miasteczku
+      Gdzieś na krańcach Hiszpanii
+      Stary krawiec Augusto
+      Szył bolera najtaniej
+      I czy pan był bogaty
+      Pan był biedny czy kmieć
+      Każdy takie bolero
+      Chciał mieć
+    chords: |-
+      a
+      G
+      F
+      E
+      a
+      G
+      F
+      E
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Jakie chcesz pan bolero
+      Białe, czarne, różowe
+      Zapinane od przodu
+      Czy wkładane przez głowę
+      Z przodu czarne guziki
+      Z tyłu patka czy nie
+      Jakie chcesz pan bolero
+      Ole
+    chords: |-
+      a
+      G
+      F
+      E
+      a
+      G
+      F
+      E
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Na corridę gdy pójdziesz
+      Tym bolero okryty
+      O biustkarter zabije
+      Serce twej seniority
+      No i ona zemdlona
+      Na twe łono bez sił
+      Padnie, szepcąc „Amigo
+      Kto to szył?"
+    chords: |-
+      a
+      G
+      F
+      E
+      a
+      G
+      F
+      E
+      F E
+    shift: false
+  - refren: 1

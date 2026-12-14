@@ -1,0 +1,111 @@
+id: o!_moja_przystan@8_mdh_przystan
+title: Moja Przystań
+hid_titles: []
+text_authors:
+  - "8 MDH “Przystań”"
+composers:
+  - "8 MDH “Przystań”"
+performers:
+  - "8 MDH “Przystań”"
+release_date: "2019-07-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PpcL8yqMWKs
+add_pers:
+  - person:
+      name: Lena Dolecka
+      rankHarc: ZhrTropicielka
+      rankInstr: null
+      druzyna: "8 Mełgiewska Drużyna Harcerek “Przystań”"
+      srodowisko:
+        hufiecSlug: lubelski_rzeka_harcerek
+        hideChoragiew: true
+        hideOkreg: true
+        hideOrg: true
+      comment: null
+    email_ref: lenadolecka1@gmail.com
+    user_key_ref: null
+  - person:
+      name: Hanna Goś (Gonia)
+      rankHarc: ZhrTropicielka
+      rankInstr: null
+      druzyna: "8 Mełgiewska Drużyna Harcerek “Przystań”"
+      srodowisko:
+        hufiecSlug: lubelski_rzeka_harcerek
+        hideChoragiew: true
+        hideOkreg: true
+        hideOrg: true
+      comment: null
+    email_ref: hania.gos@interia.pl
+    user_key_ref: null
+contributor_data:
+  email: lenadolecka1@gmail.com
+  contribution_date: "2026-08-07T13:53:25.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Jest takie miejsce, gdzie wyciszam się
+      I odpoczywam po trudach dnia (Aaah!)
+    chords: |-
+      C G
+      a G C
+    shift: false
+  - text: |-
+      Taka moja mała Przystań
+      To mój dom, to mój dom
+    chords: |-
+      C E a
+      G C
+    shift: true
+  - text: |-
+      Tam zapominam o troskach i zmartwieniach
+      Lubię tam w ciszy wieczoru
+      Przy muzyce siedzieć i śpiewać
+      I rozmyślać o nas (Hmm?)
+    chords: |-
+      F G C
+      F
+      E a
+      F
+    shift: false
+  - text: |-
+      I jest mi miło, gdy Ty do tej Przystani zaglądasz
+      Bo wtedy się wtulam w Twe ciepłe ramiona
+    chords: |-
+      C G
+      a G C
+    shift: false
+  - text: |-
+      Taka moja mała Przystań
+      To mój dom, to mój dom
+    chords: |-
+      C E a
+      G a
+    shift: true
+  - text: |-
+      I czuje się jak w niebie
+      Bo jestem blisko Ciebie
+      I tak wyobrażam sobie
+      Już niedługo za jakiś czas
+      Zbudujemy dla siebie
+      Taką nasza Przystań
+    chords: |-
+      F
+      G C
+      F
+      E a
+      F
+      G C
+    shift: false
+  - text: |-
+      Taka moja mała Przystań
+      To mój dom, (9x Przystań)
+      To mój dom
+    chords: |-
+      C E a
+      G
+      C
+    shift: true

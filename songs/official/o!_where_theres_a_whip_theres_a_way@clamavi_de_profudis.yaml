@@ -1,0 +1,105 @@
+id: o!_where_theres_a_whip_theres_a_way@clamavi_de_profudis
+title: Where there's a whip, there's a way
+hid_titles: []
+text_authors:
+  - Clamavi de Profudis
+composers:
+  - Clamavi de Profudis
+performers:
+  - Clamavi de Profudis
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rERo2BYdVnY
+add_pers:
+  - person:
+      name: Tadeusz K. Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#ZBajek"
+refren:
+  text: |-
+
+    Where there's a whip, there's a way
+    Where there's a whip, there's a way
+    Where there's a whip
+    We don't wanna go to war today
+    (there's a way)
+    But the Lord of the Lash says, Nay, nay, nay
+    (where there's a whip, there's a way)
+    We're gonna march all day, all day, all day
+    (where there's a whip, there's a way)
+    Where there's a whip, there's a way
+    Where there's a whip, there's a way
+    Where there's a whip, there's a way
+    Where there's a whip, there's a way
+    Left, right, left, right, left
+    Where there's a whip, there's a way
+    Left, right, left, right, left
+  chords: |-
+    e a
+    e a
+    e a
+    e
+    e a
+
+    F a
+
+    e a
+
+    e a
+    e a
+    e a
+    d a
+    e a
+    e a
+    e a
+  shift: true
+parts:
+  - text: |-
+      The crack on the back says we're gonna fight
+      We're gonna march all day and night and more
+      For we are the slaves of the Dark Lord's war
+      Left, right, left, right, left, right
+      Where there's a whip, there's a way
+      Where there's a whip, there's a way
+      Where there's a whip
+    chords: |-
+      d a
+      a
+      B
+      B C B
+      e a
+      e a
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      We don't wanna go to war today
+      But the Lord of the Lash says, Nay, nay, nay
+      We're gonna march all day, all day, all day
+      Where there's a whip, there's a way!
+      Left, right, left, right
+      Left, right, left, right
+      Left, right, left, right
+      Left, right, left, right
+    chords: |-
+      e a
+      e a
+      e
+      a
+      e a
+      F a
+      e a
+      e a
+    shift: false
+  - refren: 1

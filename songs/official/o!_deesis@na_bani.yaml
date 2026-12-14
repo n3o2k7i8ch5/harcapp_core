@@ -1,0 +1,149 @@
+id: o!_deesis@na_bani
+title: Deesis
+hid_titles: []
+text_authors:
+  - Tom Borkowski
+composers: []
+performers:
+  - Na Bani
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: BsaaArp94fs
+add_pers:
+  - person:
+      name: pwd. Jakub Świt HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.swit@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Na przekór podnieśmy ku niebu ektenie
+    Na próżno błagajmy błogosławienia
+    Za Łemkowynę módlmy się daremnie
+    Może dostąpimy jeszcze Przebóstwienia
+
+    Mgły poruszymy świętym wozduchem
+    Chramowe ikony podniesiemy z pyłu
+    Obudzimy chóry naszej wiary kruchej
+    Hospody pomyłuj
+    Hospody pomyłuj
+    Hospody pomyłuj
+
+    Hospody pomyłuj
+    Hospody pomyłuj
+    Hospody pomyłuj
+  chords: |-
+    a C
+    G D
+    a C
+    G F
+
+    a C
+    G D
+    a C
+    G
+    D
+    F
+
+    G
+    D
+    F
+  shift: true
+parts:
+  - text: |-
+      Tam las się pochyla prastarym chojarem
+      Nad ciemnym strumieniem niebo się zamyka
+      Tam buk rosochatym zakrywa konarem
+      Mogiły których nawet wiatr unika
+
+      Dla oczu ukryty niedostrzegły wzrokiem
+      Jedyny ślad wymarłej sadyby
+      Gasnąca drożyna spleciona z potokiem
+      Jakby nie była odeszła jak gdyby
+
+      Porosły drzewa gdzie umarły chaty
+      Zamknęły się cerkwi widmowe wierzeje
+      Opuścił sioło Chrystus Pantokrator
+      Zgięty w pół krzyż samotnie niszczeje
+    chords: |-
+      a a7 a
+      a a7 a
+      a a7 a
+      F D G a
+
+      a a7 a
+      B
+      a a7 a
+      B a
+
+      a G D a
+      e F d E7
+      a G D a
+      e F d E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Dlaczego przestałem być Rusnakom bratem?
+      Chociaż wzorem dla nas te same hermeneje?
+      Dokąd uleciały cheruby skrzydlate?
+      Czemu płomień w oczach już duszy nie grzeje?
+
+      Słupy dymu z nagła podparły ciężkie chmury
+      Gdy od nieba dzielił nas tylko ikonostas
+      Umilkły w bólu niewzruszone góry
+      Jedyne które miały tu pozostać
+
+      Ku czyjej chwale wzniosły się pochodnie?
+      Całopalne ofiary dla którego Boga?
+      Jacyż to święci tej krwi byli głodni?
+      W jakim obrządku ojców kto pochował?
+    chords: |-
+      a a7 a
+      a a7 a
+      a a7 a
+      F d G a
+
+      a a7 a
+      B
+      a a7 a
+      B a
+
+      a G D a
+      e F d E7
+      a G D a
+      e F d E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Na plecach wysoko ponieśmy ektenie
+      Chociaż niegodniśmy błogosławienia
+      Odprawmy na szczytach pokutę zmęczeniem
+      Może doprosimy się tym przebaczenia
+
+      Mgły poruszymy świętym wozduchem
+      Chramowe ikony podniesiemy z pyłu
+      Obudzimy chóry naszej wiary kruchej
+      Hospody pomyłuj, Hospody pomyłuj, Hospody pomyłuj
+    chords: |-
+      a C
+      G D
+      a C
+      G F
+
+      a C
+      G D
+      a C
+      G D F
+    shift: false

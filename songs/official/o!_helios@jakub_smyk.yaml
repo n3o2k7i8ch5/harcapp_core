@@ -1,0 +1,78 @@
+id: o!_helios@jakub_smyk
+title: Helios
+hid_titles: []
+text_authors:
+  - Jakub Smyk
+composers:
+  - Jakub Smyk
+performers:
+  - Jakub Smyk
+release_date: "2026-03-07T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jakub Smyk
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: "102 WDW \"RUDY\""
+      srodowisko:
+        hufiecSlug: wagrowiec
+      comment: null
+    email_ref: jakubsmyk23@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: jakubsmyk23@gmail.com
+  contribution_date: "2026-06-28T14:17:02.254"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Turystyczne"
+  - "#Żywe"
+parts:
+  - text: |-
+      Gdy Helios budzi mnie
+      Rozpromienia moją twarz
+      Wtedy właśnie czuję, że z łóżka jest już pora wstać!
+      I wtedy właśnie wiem
+      Nic nie powstrzyma mnie!
+      Żaden chwat, ani skrzat, ani czort!
+    chords: |-
+      D
+      G
+      C A
+      G
+      E
+      C A D
+    shift: false
+  - text: |-
+      Na dworze przygód sto
+      Albo dwieście, któż to wie?
+      Śniadanie zjadłem więc, do dzieła już się rwę!
+      I tak to właśnie jest!
+      Ja lecę no i cześć!
+      Za ten znak, za ten skręt i za miedz!
+    chords: |-
+      D
+      G
+      C A
+      G
+      E
+      C A D
+    shift: false
+  - text: |-
+      Kolejny piękny dzień
+      Niebo słońce no i wiatr!
+      Do lasu prędko mknę, tam dzisiaj spędzę czas!
+      I lubię takie dni
+      Nie przeszkadzają mi!
+      Nawet skwar, albo grad, albo deszcz!
+    chords: |-
+      D
+      G
+      C A
+      G
+      E
+      C A D
+    shift: false

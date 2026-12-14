@@ -1,0 +1,75 @@
+id: o!_mgla
+title: Mgła
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Chłód poranka, krople mgły na twarzy
+    Szum strumienia, lasu zapachy
+    Nad puszczą wznosi się mgła
+    Wiatr poplątał znowu twoje ścieżki
+    Zapomniałeś o urokach świata
+    Łzy płyną gdzieś w leśny mech
+  chords: |-
+    C e
+    C e
+    D e
+    C e
+    C e
+    D e
+  shift: true
+parts:
+  - text: |-
+      Przejrzysta wstaje mgła
+      Jej wstęgi splata dzień
+      Warkocze ciemnych traw
+      I słońca jasnych plam
+    chords: |-
+      e
+      e
+      D
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wtem blask nowego dnia
+      Nadzieje nowe budzi
+      I już nie jesteś sam
+      Uśmiechy obcych ludzi
+    chords: |-
+      e
+      e
+      D
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Poczułeś swoją moc
+      Gdy mogłeś kogoś kochać
+      Gdy świat garściami brałeś
+      Ten czas utonął w mgle
+    chords: |-
+      e
+      e
+      D
+      e
+    shift: false
+  - refren: 1

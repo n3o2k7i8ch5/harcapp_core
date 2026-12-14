@@ -1,0 +1,86 @@
+id: o!_czy_tam?@michal_langowski
+title: Czy tam...?
+hid_titles: []
+text_authors:
+  - Aleksandra Bacińska
+composers:
+  - Michał Łangowski
+performers:
+  - Michał Łangowski
+  - Martin Kac
+release_date: "2021-06-04T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: mm_tHutzaOM
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Nic mnie to nie obchodzi, ja nic o tym nie chcę wiedzieć
+    Ja chcę na życia łodzi z otwartą buzią siedzieć
+    I łapać wiatr we włosy i cieszyć się tą chwilą
+    I śpiewać wniebogłosy i płynąć, płynąć, płynąć
+  chords: |-
+    A D A
+    D A E
+    D E A fis
+    D E D E A
+  shift: true
+parts:
+  - text: |-
+      Czy tam po drugiej stronie ostatni gasi światło?
+      Czy kadr z napisem Koniec wyświetlą w noc ostatnią?
+      Czy pospadamy z drzewa żywota tak jak liście
+      I czy ostatni będą pierwszymi rzeczywiście?
+
+      Czy na niebieskiej grani zielona rośnie trawa?
+      Czy to co tu zabrali, tam będą rozdawać?
+      Czy będzie tutaj można po cichu czasem wracać
+      Popatrzeć i posłuchać, rachunki pozapłacać?
+    chords: |-
+      fis E D9 A
+      h fis A E
+      fis E D9 A
+      h E
+
+      cis D A
+      fis A E
+      cis D A
+      fis A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy dusza abonament wykupi w nowym ciele
+      I czy tam będą same soboty i niedziele?
+      Czy zmuszą nas do stałej myślowej prohibicji?
+      Czy białe będzie białe, a czarne na banicji?
+
+      Czy ktoś mnie tam rozpozna rozproszonego w prochach
+      I czy tam będzie można całować i się kochać?
+      Czy ktoś w ostatni taniec po prostu mnie zabierze
+      I co się ze mną stanie, jeśli nie uwierzę?
+    chords: |-
+      fis E D9 A
+      h fis A E
+      fis E D9 A
+      h E
+
+      cis D A
+      fis A E
+      cis D A
+      fis A E
+    shift: false
+  - refren: 1

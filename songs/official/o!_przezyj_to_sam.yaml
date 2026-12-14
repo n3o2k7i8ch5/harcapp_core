@@ -1,0 +1,83 @@
+id: o!_przezyj_to_sam
+title: Przeżyj to sam
+hid_titles: []
+text_authors:
+  - Andrzej Sobczak
+composers: []
+performers:
+  - Lombard
+release_date: "1982-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ZeE3wjUbiaA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Przeżyj to sam, przeżyj to sam
+    Nie zamieniaj serca w twardy głaz
+    Póki jeszcze serce masz
+  chords: |-
+    C G a d G
+    C G a
+    d G
+  shift: true
+parts:
+  - text: |-
+      Na życie patrzysz bez emocji
+      Na przekór czasom i ludziom wbrew
+      Gdziekolwiek jesteś w dzień, czy w nocy
+      Oczyma widza oglądasz grę
+    chords: |-
+      C G a
+      d G
+      C G a
+      d G G7
+    shift: false
+  - text: |-
+      Ktoś inny zmienia świat za ciebie
+      Nadstawia głowę, podnosi krzyk
+      A ty z daleka, bo tak lepiej
+      I w razie czego nie tracisz nic
+    chords: |-
+      C G a
+      d G
+      C G a
+      d G G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Widziałeś wczoraj znów w dzienniku
+      Zmęczonych ludzi, wzburzony tłum
+      I jeden szczegół wzrok twój przykuł
+      Ogromne morze ludzkich głów
+    chords: |-
+      C G a
+      d G
+      C G a
+      d G G7
+    shift: false
+  - text: |-
+      A spiker cedził ostre słowa
+      Od których nagła wzbierała złość
+      I począł w tobie gniew kiełkować
+      Aż pomyślałeś milczenia dość
+    chords: |-
+      C G a
+      d G
+      C G a
+      d G G7
+    shift: false
+  - refren: 1

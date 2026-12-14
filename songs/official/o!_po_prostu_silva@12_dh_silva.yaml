@@ -1,0 +1,79 @@
+id: o!_po_prostu_silva@12_dh_silva
+title: Po prostu Silva
+hid_titles: []
+text_authors:
+  - Maja Orbik
+composers:
+  - Maja Orbik
+performers:
+  - "12 DH Silva"
+release_date: "2024-03-16T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: dh Mateusz Miklaszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.miklaszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Hej wy, mówię wam
+    Szumi las, wokół nas
+  chords: |-
+    E gis
+    H Fis
+  shift: true
+parts:
+  - text: |-
+      Wędrujemy ścieżkami wokół cisza i spokój
+      Słuchamy szumu liści jak melodia wokół
+      Tu pali się ognisko, a wszyscy są blisko
+      Siedzimy i śpiewamy, a czas płynie tak szybko
+    chords: |-
+      E gis H E gis
+      E gis H E gis
+      E gis H E gis
+      E gis H E gis
+    shift: false
+  - refren: 1
+  - text: |-
+      Opowieści snujemy jak wędrowcy wśród gwiazd
+      W lesie wśród drzew harcerska siła jak
+      Błyskawica w mgle
+      Przyjaźń jednoczy nas jak węzeł trwały
+      Razem budujemy świat wszystko przetrwamy
+    chords: |-
+      E gis H E gis
+      E gis H
+      E gis
+      E gis H E gis
+      E gis H E gis
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyjaźń otacza nas jak ciepły koc
+      Wędrówki nasze to przygoda shoulder to shoulder
+      Razem jak woda
+      Przyjaźń i miłość to nasze skarby
+      Miłość w sercu płonie jak jasny płomień
+    chords: |-
+      E gis H E gis
+      E gis H
+      gis E
+      E gis H E gis
+      E gis H E gis
+    shift: false
+  - refren: 1

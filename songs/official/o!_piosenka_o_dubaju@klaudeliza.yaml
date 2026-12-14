@@ -1,0 +1,95 @@
+id: o!_piosenka_o_dubaju@klaudeliza
+title: Piosenka o Dubaju
+hid_titles: []
+text_authors:
+  - Klaudeliza
+composers:
+  - Klaudeliza
+performers:
+  - Klaudeliza
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: J3IksrRaqyc
+add_pers:
+  - person:
+      name: ćw. Jan Porwoł (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: johndumbdumb57@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Bo w Dubaju szczęście czeka
+    Bo w Dubaju radość nie ucieka!
+
+    Nie wiem, co zrobić mam
+    Ale wiem, że będę tam
+    Dzięki Wam
+
+    Dubaj - miasto marzeń i pięknych wrażeń
+    Dubaj - miasto marzeń i pięknych wrażeń
+
+    Bo w Dubaju szczęście czeka
+    Bo w Dubaju radość nie ucieka!
+  chords: |-
+    d
+    d
+
+    g d
+    g d
+    A
+
+    d
+    d
+
+    d
+    d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Plaża optymizmem zaraża
+      Plaża mą radość pomnaża
+      Dubaj, Bombaj, gdybaj
+      Bo w głowie mi wakacje
+      Nie żadne libacje
+      Słońce świeci mocno nad nami
+      I obdarza nas swoimi promieniami
+    chords: |-
+      h A
+      h A
+      d
+      D
+      D
+      h A
+      h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Zdjęcia arcyksięcia
+      A może bardziej szejka
+      Bo w Dubaju będzie mi jak w raju!
+      Bombaj, Dubaj, gdybaj
+      Bo w głowie mi wakacje
+      Nie żadne deklaracje
+      Plaża mnie na radość naraża
+      Fala me smutki oddala
+    chords: |-
+      h A
+      h A
+      h A
+      d
+      D
+      D
+      h A
+      h A
+    shift: false

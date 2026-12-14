@@ -1,0 +1,64 @@
+id: o!_ballada_na_do_widzenia@wolosatki
+title: Ballada na do widzenia
+hid_titles:
+  - Ballada pożegnalna
+text_authors: []
+composers: []
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: P-22VGe7WY0
+add_pers:
+  - person:
+      name: Maria Grzywacz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marysia.grzywacz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    To jest nasza ballada na do widzenia
+    Na lepszy los, pogodny sen, przychylność gwiazd
+    Nim czas, złośliwy czas wszystko pozmienia
+    Żegnamy was, żegnamy was
+  chords: |-
+    D G
+    C D G G7
+    C D G e
+    G D G7
+  shift: true
+parts:
+  - text: |-
+      Pora już radosny kończyć śpiew
+      Odejść stąd, przez szare życie nieść
+      Tę melodię ulotną jak wiatr
+      W słowach tych zaklętych kilka prawd
+    chords: |-
+      G D e e7
+      C G a D
+      G H7 e e7
+      C D G G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze dźwięk ostatni w strunach drży
+      Jeszcze ślad przygody w oczach masz
+      Zanim dnia zamykane trzasną drzwi
+      Zaśpiewajmy, zagrajmy jeszcze raz
+    chords: |-
+      G D e e7
+      C G a D
+      G H7 e e7
+      C D G G7
+    shift: false
+  - refren: 1

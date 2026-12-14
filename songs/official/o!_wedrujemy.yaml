@@ -1,0 +1,95 @@
+id: o!_wedrujemy
+title: Wędrujemy
+hid_titles: []
+text_authors:
+  - Tomasz Borkowski
+composers: []
+performers:
+  - Na Bani
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: si1r7UeakqY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Góry to nasze spiętrzone marzenia
+    W górach ludzie jak one rosną ku niebu
+    Morze szczytów nas w żeglarzy przemienia
+    Sterujących coraz dalej od brzegu
+
+    Góry to ludzie którzy je niosą w plecaku
+    Ludzie są jak góry które noszą w sobie
+    Gdzie oczy poniosą wędrujemy szlakiem
+    A u celu i tak czeka drugi człowiek
+  chords: |-
+    C G a F
+    C G a F
+    C G a F
+    C G a F
+
+    C G a F
+    C G a F
+    C G a F
+    C G a D F G A9
+  shift: true
+parts:
+  - text: |-
+      Wędruję ścieżką od ciebie do ciebie
+      Choć droga prowadzi tylko przez góry
+      Przez świat zatopiony wierzchołkami w niebie
+      Dwa światy znam - lecz ten mój to który?
+
+      Góry rozpadły się w stos fotografii
+      Poprzecinane wąwozami miasta
+      Ale ty mój świat ułożyć potrafisz
+      I świat znów zaczyna w góry się zrastać
+    chords: |-
+      A9
+      fis F A9
+      A9
+      fis F A9
+
+      D E7
+      A9 fis F A9
+      D E7
+      A9 fis F A9
+    shift: false
+  - refren: 1
+  - text: |-
+      Wędruję ścieżką od ciebie do ciebie
+      Choć nie ma drogi poza górami
+      Już poza tobą świata nie dostrzegam
+      Zawieszony między dwoma światami
+
+      Tęsknię za tobą na pustych szczytach
+      Lecz mój wzrok nie sięga w doliny
+      U świata krawędzi z chmur skłębionych czytam
+      Świat na tobie się kończy na tobie zaczyna
+    chords: |-
+      A9
+      fis F A9
+      A9
+      fis F A9
+
+      D E7
+      A9 fis F A9
+      D E7
+      A9 fis F A9
+    shift: false
+  - refren: 1

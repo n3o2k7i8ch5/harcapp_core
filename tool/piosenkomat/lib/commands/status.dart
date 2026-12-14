@@ -94,5 +94,5 @@ Future<String> _nextStep(Mailbox mailbox, RunDir run, RunPlan plan, Map<String, 
     return './piosenkomat review --push — eksport zmienił się po przeglądzie '
         '(nie zgadzają się: ${stale.join(', ')})';
   }
-  return 'wklej final-*.hrcpsng do all_songs, potem ./piosenkomat finalize --push';
+  return 'dodaj final-*.hrcpsng do śpiewnika (w harcapp_core: dart run tool/song_book.dart import <plik>), potem ./piosenkomat finalize --push';
 }

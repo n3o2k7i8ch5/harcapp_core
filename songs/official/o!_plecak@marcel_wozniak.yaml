@@ -1,0 +1,95 @@
+id: o!_plecak@marcel_wozniak
+title: Plecak
+hid_titles: []
+text_authors:
+  - Marcel Woźniak
+composers:
+  - Marcel Woźniak
+performers:
+  - Marcel Woźniak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Marcel Woźniak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marcel.woźniak.144@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Wędrujesz z plecakiem
+    Po lasach górach I dolinach
+    Wędrujesz z kompasem
+    Wskazującym drogę na połoninach
+  chords: |-
+    F C
+    G G
+    F C
+    G G
+  shift: true
+parts:
+  - text: |-
+      Idziesz z nami i z plecakiem
+      Patrzysz w górę jak zielono
+      To jest właśnie urok lasu
+      Wszędzie drzewa są w około
+
+      Stawiasz plecak i wyjmujesz
+      Bagaż pełen doświadczenia
+      Rozpalasz ognisko wspomnień
+      I zatracasz się w marzeniach
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Twoim przewidnikiem plecak
+      W lesie masz go na swych plecach
+      Gdy do celu cie kieruje
+      Dobra trasę obejmuje
+
+      Jak po górach znów Wędrujesz
+      Przyjaciela z boku czujesz
+      On ci daje dobre rady
+      I zabiera cie w Bieszczady
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Przeżyłeś dużo w harcerstwie
+      A przerzyjez jeszcze więcej
+      Całe twoje doświadczenie
+      Potem w życiu da tak wiele
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - refren: 1

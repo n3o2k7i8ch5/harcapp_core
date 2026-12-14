@@ -1,0 +1,78 @@
+id: o!_szwolezerowie
+title: Szwoleżerowie
+hid_titles: []
+text_authors:
+  - Włodzimierz Gilewski
+composers:
+  - Włodzimierz Gilewski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tK-XBiOu0iQ
+add_pers:
+  - person:
+      name: Kacper Rafał Wietrzykowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.wietrzykowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Żywe"
+refren:
+  text: |-
+    Więc pijmy zdrowie, szwoleżerowie
+    Niech troski zginą w rozbitym szkle
+    Gdy nas nie będzie, nikt się nie dowie
+    Czy dobrze było nam, czy źle
+  chords: |-
+    A7 d
+    C F
+    g d
+    E7 A7 d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Bo gdy cię rzuci luba dziewczyna
+      To nie rozpaczaj i nie lej łez
+      Lecz z kolegami napij się wina
+      A wszystkie smutki pójdą precz
+    chords: |-
+      A7 d
+      C F
+      g d
+      E7 A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Szare mundury, złote obdszycia
+      Ach, jak to wszystko przepięknie lśni
+      Lecz co jest na dnie w sercu ukryte
+      Tego nie będzie wiedział nikt
+    chords: |-
+      A7 d
+      C F
+      g d
+      E7 A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecz przyjdą czasy, że te kutasy
+      Będą przed nami na baczność stać
+      Ręka nie zadrży jak liść osiki
+      Gdy będziem w głupie mordy dprać
+    chords: |-
+      A7 d
+      C F
+      g d
+      E7 A7 d
+    shift: false
+  - refren: 1

@@ -1,0 +1,126 @@
+id: o!_kazdego_dnia@mesajah
+title: Każdego dnia
+hid_titles: []
+text_authors:
+  - Manuel Rengifo Diaz (Mesajah)
+composers:
+  - Manuel Rengifo Diaz (Mesajah)
+performers:
+  - Mesajah
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UFtiurXEgaQ
+add_pers:
+  - person:
+      name: Oliwia Stańczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwia.stanczyk@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: oliwia.stanczyk@zhp.net.pl
+  contribution_date: "2026-04-23T01:04:16.207"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Każdego dnia dziękuję Bodu za to, że Cię mam
+    Za to, że jesteś przy mnie
+    Bym nigdy nie czuł się sam
+    Każdego dnia nadajesz memu życiu nowy sens
+    Z Tobą mogę iść po jego kres
+  chords: |-
+    c f
+    g
+    c
+    c f
+    g c
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Bo bez Ciebie życie traci sens jakikolwiek
+      Bez Ciebie nie mogę nawet w nocy zmrużyć powiek
+      Każdy dzień i każdą noc chcę być tylko przy Tobie
+      Jesteś dla mnie najpiękniejszą
+      Najwspanialszą z kobiet
+    chords: |-
+      c f
+      g c
+      c f
+      g
+      c
+    shift: false
+  - text: |-
+      Więc kochaj mnie nie tylko dla przyjemności
+      Z Tobą chcę być już do końca, aż po sam grób
+      Ja Tobie oddaję się w całości
+      I zrobię dla Ciebie, ile tylko będę mógł
+    chords: |-
+      c f
+      g c
+      c f
+      g c
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo chcę być częścią Ciebie
+      Jak Ty jesteś częścią mnie
+      Chcę Tobie poświęcić me życie
+      Tylko z Tobą dzielić je
+      Ja jestem tylko Twój i tylko do Ciebie należę
+      Już na zawsze będę kochał Cię
+    chords: |-
+      c
+      f
+      g
+      c
+      c f
+      g c
+    shift: false
+  - text: |-
+      Twoje gorące ciało mnie rozpala, że aż płonę
+      Ja uwielbiam, kiedy nasze ciała są złączone
+      Uwielbiam, kiedy cały w Twoich objęciach tonę
+      Bo wiem, że trzymam w moich ramionach
+      Mą przyszłą żonę
+    chords: |-
+      c f
+      g c
+      c f
+      g
+      c
+    shift: false
+  - refren: 1
+  - text: |-
+      Kocham Twój delikatny dotyk jak aksamit
+      Kocham, gdy oddajesz mi w całości się nocami
+      Kocham, kiedy obsypujesz mnie pocałunkami
+      Nie do opisania jest uczucie między nami
+    chords: |-
+      c f
+      g c
+      c f
+      g c
+    shift: false
+  - text: |-
+      Bo moja miłość do Ciebie nie zna granic
+      Nigdy Cię nie oddam na Świecie nikomu za nic. (joł!)
+      Ja słucham Twoich rad
+      Dla Ciebie staram pozbyć się wad
+      Bo wokół Ciebie kręci się cały mój Świat
+    chords: |-
+      c f
+      g c
+      c
+      f
+      g c
+    shift: false
+  - refren: 2

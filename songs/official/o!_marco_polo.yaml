@@ -1,0 +1,98 @@
+id: o!_marco_polo
+title: Marco Polo
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Mechanicy Szanty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: v4VKFkvld3M
+add_pers:
+  - person:
+      name: Piotr Gasior
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.gasior@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Szanty"
+refren:
+  text: |-
+    Marco Polo
+    W królewskich liniach był
+    Marco Polo
+    Tysiące przyebył mil
+  chords: |-
+    e D C H7
+    e D e
+    e D C H7
+    e D e
+  shift: true
+parts:
+  - text: |-
+      Nasz Marco Polo to dzielny ship
+      Największe fale brał
+      W Australii będąc, widziałem go
+      Gdy w porcie przy kei stał
+      I urzekł mnie tak urodą swą
+      Że zaciągnąłem się
+      I powiał wiatr, w dali zniknął ląd
+      Mój dom i Australii brzeg
+    chords: |-
+      e G D e
+      e G
+      C e G D
+      e D e
+      e G D e
+      e G
+      C e G D
+      e D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Na jednej z wysp za korali sznur
+      Tubylec złoto dał
+      I poszli wszyscy w ten dziki kraj
+      Bo złoto mieć każdy chciał
+      I wielkie szczęście spotkało tych
+      Co wyszli na ten brzeg
+      Bo pełne złota ładownie są
+      I każdy bogaczem jest
+    chords: |-
+      e G D e
+      e G
+      C e G D
+      e D e
+      e G D e
+      e G
+      C e G D
+      e D e
+    shift: false
+  - refren: 1
+  - text: |-
+      W powrotnej drodze tak szalał sztorm
+      Że drzazgi poszły z rej
+      A statek wciąż burtą wodę brał
+      Do dna było coraz mniej
+      Ładunek cały trza było nam
+      Do morza wrzucić tu
+      Do lądu dojść i biedakiem być
+      Ratować choć żywot swój
+    chords: |-
+      e G D e
+      e G
+      C e G D
+      e D e
+      e G D e
+      e G
+      C e G D
+      e D e
+    shift: false
+  - refren: 2

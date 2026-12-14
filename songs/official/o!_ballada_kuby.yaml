@@ -1,0 +1,86 @@
+id: o!_ballada_kuby
+title: Ballada Kuby
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Franciszek Michalski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.michalski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Hej, hej, daleka drogo
+    Hej, hej, zielony lesie
+    Hej, hej, głęboka wodo
+    Hej, hej, serce nas niesie
+  chords: |-
+    G
+    G D
+    a C
+    D G
+  shift: true
+parts:
+  - text: |-
+      Szum drzew, poświst wiatru
+      I ballady w uszach głos
+      Mocne buty, pełen plecak
+      A za pasem pusty trzos
+    chords: |-
+      G e
+      a D G
+      G e
+      a D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gitara w ręku, a nuty w głowie
+      Wiatr nam zaśpiewa, echo odpowie
+      Echo podpowie słowa ballady
+      Bo na echo to nie ma rady
+    chords: |-
+      G e
+      a D G
+      G e
+      a D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Będą się snuły, słowa po lesie
+      Wiatr je rozgłosi, echo poniesie
+      Wiatr je poniesie na falach rzeki
+      W świat szeroki, w świat daleki
+    chords: |-
+      G e
+      a D G
+      G e
+      a D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Będzie ją śpiewał, harcerz w obozie
+      Dzielny marynarz, stangret na wozie
+      Słowa ballady z życiem się czubią
+      Harcerz ją kocha, zuchy ją lubią
+    chords: |-
+      G e
+      a D G
+      G e
+      a D G
+    shift: false
+  - refren: 1

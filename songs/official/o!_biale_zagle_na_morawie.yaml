@@ -1,0 +1,127 @@
+id: o!_biale_zagle_na_morawie
+title: Białe żagle na Morawie
+hid_titles: []
+text_authors:
+  - Sylwek Szweda
+composers:
+  - Sylwek Szweda
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_fP6vxEL41E"
+add_pers:
+  - person:
+      name: dh. Olek Palka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomaszml9236@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Na Morawie, na Morawie
+    Czas postawić białe żagle
+    Mocne liny z wiatrem marzeń
+    Naciągnięte jak w gitarze
+    Ten najlepszy kurs utrzymać
+    I na morze razem płynąć
+    Jeszcze tylko krótka chwila
+    Już przygoda się zaczyna
+    Hej! Hej! wypłyńmy razem
+    Na Ocean naszych marzeń
+    Tam gdzie słone morskie fale
+    Wyśpiewują szanty stale
+    Hej, Hej! na Morawie
+    W naszym małym czystym stawie
+    Tu gdzie podróż ma początek
+    Na najdalszy świata kątek
+  chords: |-
+    G H7
+    e D
+    G a
+    C D7
+    G H7
+    e D
+    G a
+    C D
+    G H7
+    e D
+    G a
+    C D7
+    G H7
+    e D
+    G a
+    C a
+  shift: true
+parts:
+  - text: |-
+      Twardy to jest trud żeglarski
+      Jednak u nas zawsze dziarski
+      Warto spełniać swe marzenia
+      Każdym słowem, każdym czynem
+      To co złe wypuścić z dymem
+      I każdego dnia się zmieniać
+    chords: |-
+      a D
+      G C
+      a G D
+      a D
+      G D
+      a D G D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Twardy to jest trud żeglarski
+      Jednak u nas zawsze dziarski
+      Oczy, uszy miej otwarte
+      Kiedy można komuś pomóc
+      Nie zamykaj się sam w domu
+      I do siebie podchodź z żartem
+    chords: |-
+      a D
+      G C
+      a G D
+      a D
+      G D
+      a D G D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Twardy to jest trud żeglarski
+      Jednak u nas zawsze dziarski
+      Warto spełniać swe marzenia
+      Każdym słowem, każdym czynem
+      To co złe wypuścić z dymem
+      I każdego dnia się zmieniać
+    chords: |-
+      a D
+      G C
+      a G D
+      a D
+      G D
+      a D G D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Twardy to jest trud żeglarski
+      Jednak u nas zawsze dziarski
+      To drużyna druha Zaruskiego
+      Gdybyś z nami zechciał zostać
+      Możesz śpiewać tu i rosnąć
+      Bo harcerstwo jest od tego
+    chords: |-
+      a D
+      G C
+      a G D
+      a D
+      G D
+      a D G D7
+    shift: false

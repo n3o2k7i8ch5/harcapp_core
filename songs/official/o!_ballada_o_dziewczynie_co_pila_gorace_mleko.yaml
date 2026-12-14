@@ -1,0 +1,93 @@
+id: o!_ballada_o_dziewczynie_co_pila_gorace_mleko
+title: Ballada o dziewczynie co piła gorące mleko
+hid_titles: []
+text_authors:
+  - Agnieszka Osiecka
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cLatbUywmaw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+refren:
+  text: |-
+    I nieraz chciałbym aby tu była
+    Może to miało by sens
+    Jak ona śmiesznie to mleko piła
+    Gapiąc się na mnie spod rzęs
+  chords: |-
+    G D
+    G D
+    G D
+    A D
+  shift: true
+parts:
+  - text: |-
+      Są małe stacje wielkich kolei
+      Nieznane jak obce imiona
+      Małe stacje wielkich kolei
+      Jakiś napis i lampa zielona
+      Na takiej stacji dawno już temu
+      Z daleka jadąc - daleko
+      Widziałem dziewczynę w niebieskim szaliku
+      Jak piła gorące mleko
+      Teraz tamtędy nigdy nie jeżdżę
+      I miasto moje daleko
+      A myślę czasami o tamtej dziewczynie
+      Jak piła gorące mleko
+    chords: |-
+      C E
+      G D
+      G D
+      e A
+      C E
+      G D
+      G D
+      A D
+      G D
+      G D
+      G D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam swoje sprawy, inne podróże
+      I nie tamtędy droga
+      Lubię ulice wesołe i długie
+      I kolorowe światła na rogach
+      Może ma chłopca tamta dziewczyna
+      Może wybrała się w świat
+      Albo po prostu jest głupia
+      Jak jej siedemnaście lat
+      Z resztą to przecież nie ma znaczenia
+      Mieszkam naprawdę daleko
+      A myślę czasem o tamtej dziewczynie
+      Jak piła gorące mleko
+    chords: |-
+      C E
+      G D
+      G D
+      e A
+      C E
+      G D
+      G D
+      A D
+      G D
+      G D
+      G D
+      A D
+    shift: false
+  - refren: 1

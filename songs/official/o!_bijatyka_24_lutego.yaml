@@ -1,0 +1,89 @@
+id: o!_bijatyka_24_lutego
+title: Bijatyka (24 lutego)
+hid_titles: []
+text_authors:
+  - Janusz Sikorski
+composers: []
+performers:
+  - Ryczące Dwudziestki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2kTefRMx73g"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    No i znów bijatyka
+    No i znów bijatyka
+    Bijatyka cały dzień
+    Porąbany dzień, porąbany łeb
+    Razem bracia - aż po zmierzch
+  chords: |-
+    C
+    C
+    C G
+    a
+    a G a
+  shift: true
+parts:
+  - text: |-
+      To dwudziesty czwarty był lutego
+      Poranna zrzedła mgła
+      Wyszło z niej siedem uzbrojonych kryp
+      Turecki niosły znak
+    chords: |-
+      C
+      G
+      a
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Już pierwszy zbliża się do burt
+      A zwie się "Goździk Lee"
+      Z Algieru pasza wysłał go
+      Żeby nam upuścił krwi
+    chords: |-
+      C
+      G
+      a
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Następnie zbliża się do burt
+      A zwie się "Róży pąk"
+      Plunęliśmy ze wszystkich luf
+      Bardzo prędko szedł na dno
+    chords: |-
+      C
+      G
+      a
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      W naszych rękach dwa i dwa na dnie
+      Cała reszta zwiała gdzieś
+      No a jeden z nich zabraliśmy
+      Na starej Anglii brzeg
+    chords: |-
+      C
+      G
+      a
+      a G a
+    shift: false
+  - refren: 1

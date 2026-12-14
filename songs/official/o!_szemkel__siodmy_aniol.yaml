@@ -1,0 +1,97 @@
+id: o!_szemkel,_siodmy_aniol
+title: Szemkel (Siódmy Anioł)
+hid_titles: []
+text_authors:
+  - M. Łangowski
+composers:
+  - T. Fojgt
+performers:
+  - Cisza jak ta
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xCRTaqNXwUQ
+add_pers:
+  - person:
+      name: Danusia Morawska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    I westchnął Szemkel smutno
+    Do lotu prostując skrzydła
+    Cóż winna ludzka miłość
+    Że nawet Aniołom zbrzydła
+  chords: |-
+    G A h A
+    G fis A e D
+    G A h A
+    G fis e D
+  shift: true
+parts:
+  - text: |-
+      Na dachu kamienicy
+      Prostując zmęczone kości
+      Przykucnął w słońcu Szemkel
+      Archanioł grzesznych miłości
+
+      Zmęczone skrzydła zwinął
+      Płacząc na dachu skraju
+      Tak trudno przemycać grzeszników
+      Przez bramy Boskiego raju
+    chords: |-
+      D
+      e
+      h
+      G A h cis
+
+      D
+      h
+      G fis
+      G fis e D
+    shift: false
+  - refren: 2
+  - text: |-
+      Śmiały się inne anioły
+      Że szary, zmęczony nieładny
+      Że skrzydła ma zmierzwione
+      Że kolor piór tak szkaradny
+
+      Że wielokrotnie karany
+      Za przemyt ludzkich słabości
+      Że dla takiego nie warto
+      Marnować Boskiej miłości
+    chords: |-
+      D
+      e
+      h
+      G A h cis
+
+      D
+      h
+      G fis
+      G fis e D
+    shift: false
+  - refren: 2
+  - text: |-
+      Puszyste, białe dostojne
+      I z rozwianymi lokami
+      Fruwały nad nim wyniośle
+      Zajęte ważnymi sprawami
+    chords: |-
+      Fis h
+      Fis h
+      Fis G D
+      G fis e G A D
+    shift: false
+  - refren: 1

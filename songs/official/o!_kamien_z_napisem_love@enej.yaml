@@ -1,0 +1,124 @@
+id: o!_kamien_z_napisem_love@enej
+title: Kamień z napisem LOVE
+hid_titles: []
+text_authors:
+  - Mirosław Ortyński
+composers:
+  - Piotr Sołducha
+  - Mirosław Ortyński
+performers:
+  - Enej
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vBj5P71Mci4
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Dałem Ci kamień z wielkim Love
+    No bo kwiaty szybko schną
+    Jedyne co Ci mogłem dać
+    To kamień z napisem Love
+    Ja dałem Ci kamień z wielkim Love
+    No bo kwiaty szybko schną
+    Jedyne co Ci mogłem dać
+    To kamień z napisem Love
+  chords: |-
+    a E a
+    C G C
+    d
+    F E
+    a E a
+    C G C
+    d
+    F E
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      W Jubilerskim dziale, wszystko drogie tam
+      Kupiłbym korale, jedne, może dwa
+      I pokochałabyś i uwielbiałabyś
+      Lecz na szyi dalej będzie, nic
+    chords: |-
+      a F
+      a F
+      d a
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam już parę złotych, zbieram drugą noc
+      Dałbym tobie kwiatów nawet cały kosz
+      I tak kochałabyś i pogłaskałabyś
+      Potem z głodu łokcie będę gryźć
+    chords: |-
+      a F
+      a F
+      d a
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ale ta historia ma też happy end
+      Bo ten zwykły kamień okazało się
+      Że on ze złota był, to chyba mi się śni!
+      Jedno wyjście pozostało mi (Sorry mała!)
+    chords: |-
+      a F
+      a F
+      d a
+      F E
+    shift: false
+  - text: |-
+      Zabrałem Ci kamień z wielkim Love
+      Teraz mam milionów sto
+      A Tobie dam, co chciałaś mieć
+      Te kwiaty za złotych pięć!
+      Zabrałem Ci kamień z wielkim Love
+      Teraz mam milionów sto
+      A Tobie dam, co chciałaś mieć
+      Te kwiaty za złotych pięć!
+    chords: |-
+      a E a
+      C G C
+      d
+      F E
+      a E a
+      C G C
+      d
+      F E
+    shift: true
+  - text: |-
+      Zabrałem Ci kamień z wielkim Love
+      Teraz mam milionów sto
+      A Tobie dam, co chciałaś mieć
+      Te kwiaty za złotych pięć!
+      Zabrałem Ci kamień z wielkim Love
+      Teraz mam milionów sto
+      A Tobie dam, co chciałaś mieć
+      Te kwiaty za złotych pięć!
+    chords: |-
+      a E a
+      C G C
+      d
+      F E
+      a E a
+      C G C
+      d
+      F E
+    shift: true

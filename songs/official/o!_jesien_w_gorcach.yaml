@@ -1,0 +1,121 @@
+id: o!_jesien_w_gorcach
+title: Jesień w Gorcach
+hid_titles: []
+text_authors:
+  - Wojciech Gawlik
+composers:
+  - Grzegorz Giemek
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: r6ct9oYIZuQ
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+parts:
+  - text: |-
+      Pusto w Gorcach jest jesienią
+      Chociaż w dole życie wre
+      Tutaj w górach tylko buki
+      Złocą się wśród innych drzew
+
+      Gdzieś w dolinę schodzą ślady
+      Ktoś niedawno siano zwiózł
+      Na polanie pozostawił
+      Trzy ostrewki puste już
+
+      Gdzieś w dolinę schodzą ślady
+      Ktoś niedawno siano zwiózł
+      Na polanie pozostawił
+      Trzy ostrewki puste już
+    chords: |-
+      d
+      A7 d
+      d
+      A7 d C
+
+      F
+      D7 g A7
+      d
+      A7 d C
+
+      F
+      D7 g A7
+      d
+      A7 d
+    shift: false
+  - text: |-
+      Chodźmy wyżej, popatrzymy
+      W zarośniętą stawu twarz
+      Może dojrzysz poprzez trzciny
+      Na dnie gdzieś zbójników skarb
+
+      Już niedługo spadną śniegi
+      Staw pogrążą w śnie głębokim
+      Słuchaj może w szelest liści
+      Wkradły się już zimy kroki
+
+      Już niedługo spadną śniegi
+      Staw pogrążą w śnie głębokim
+      Słuchaj może w szelest liści
+      Wkradły się już zimy kroki
+    chords: |-
+      d
+      A7 d
+      d
+      A7 d C
+
+      F
+      D7 g A7
+      d
+      A7 d C
+
+      F
+      D7 g A7
+      d
+      A7 d
+    shift: true
+  - text: |-
+      A w szałasie jeszcze ciepło
+      Jeszcze watra gdzieś się tli
+      Jeszcze przecież gryzie w oczy
+      Jałowcowy ostry dym
+
+      Może tutaj spotkasz szczęście
+      Co gdzieś pod gontami śpi
+      Szczęście, które wspomnisz nieraz
+      Jak i te jesienne dni
+
+      Może tutaj spotkasz szczęście
+      Co gdzieś pod gontami śpi
+      Szczęście, które wspomnisz nieraz
+      Jak i te jesienne dni
+    chords: |-
+      d
+      A7 d
+      d
+      A7 d C
+
+      F
+      D7 g A7
+      d
+      A7 d C
+
+      F
+      D7 g A7
+      d
+      A7 d
+    shift: false

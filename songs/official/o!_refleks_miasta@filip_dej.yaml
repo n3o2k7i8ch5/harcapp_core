@@ -1,0 +1,127 @@
+id: o!_refleks_miasta@filip_dej
+title: Refleks miasta
+hid_titles: []
+text_authors:
+  - Filip Dej
+composers:
+  - Filip Dej
+performers:
+  - Filip Dej
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hhMMSZ2dIJo
+add_pers:
+  - person:
+      name: Lena Danecka
+      rankHarc: ZhrSamarytanka
+      rankInstr: null
+      druzyna: "1 WDH \"Buczyna\" im. świętej Kingi"
+      srodowisko:
+        okregSlug: malopolski
+      comment: null
+    email_ref: "1wdh.buczyna@zhr.pl"
+    user_key_ref: null
+contributor_data:
+  email: "1wdh.buczyna@zhr.pl"
+  contribution_date: "2026-10-16T17:08:00.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Zapada noc
+      Znów światłem włada ciemność i cisza
+      Gaśnie lamp blask
+      Łzy miasta - kałuże - lśnią na chodnikach
+      Wiatr który wśród bloków zagubił się
+      W rozpaczy targa przechodniów za płaszcze
+    chords: |-
+      a d
+      F G a
+      a d
+      F G a
+      d E a F
+      F E G a
+    shift: false
+  - text: |-
+      Kończy się dzień
+      Wiele podobnych choć różnych osób
+      Nieruchomy
+      Księżyc wzywa gwiazdy na zgromadzenie
+      Debatują o tym jak im ciężko dziś
+      Zachwycić człowieka by choć spojrzał wzwyż
+    chords: |-
+      a d
+      F G a
+      a d
+      F G a
+      d E a F
+      F E G a
+    shift: false
+  - text: |-
+      Budzi mnie cisza i rzeczywistość
+      Biegnę do okna wtulam twarz w szybę
+      Szukam na zewnątrz żywego wiatru
+      Chcę mu pokazać właściwą drogę
+    chords: |-
+      a F e
+      a F d e
+      a d G F
+      a F d e
+    shift: false
+  - text: |-
+      Budzi mnie cisza i rzeczywistość
+      Nie ma księżyca, ani gwiazd szeptów
+      Po szkle spływają łzy bezsilności
+      Przytłacza mnie bezruch sufitu nieba
+    chords: |-
+      a F e
+      a F d e
+      a d G F
+      a F d e
+    shift: false
+  - text: |-
+      Zaplata się
+      Pajęczyna myśli między domami
+      Najbardziej ci
+      Wszyscy szczęśliwi co są nią spętani
+      Po niebie się snują próżne kłęby widm
+      W zerwanych nici strzępach -
+      Wściekły grom - ich krzyk
+    chords: |-
+      a d
+      F G a
+      a d
+      F G a
+      d E a F
+      F E
+      G a
+    shift: false
+  - text: |-
+      Martwe miasto
+      Gęsto oblepiają smugi szarości
+      Zniewolone
+      Światło z cel latarń złotym pasmem zwisa
+      Deszcz zmywa winy z blizn ziemi - ulic
+      Krwistym błotem płyną, nie znaczą już nic
+    chords: |-
+      a d
+      F G a
+      a d
+      F G a
+      d E a F
+      F E G a
+    shift: false
+  - text: |-
+      Wraz z snu fazami przemierzam wszechświaty
+      Nawet już szyba nad miastem nie płacze
+      Słońce brutalnie mnie z transu wybudza
+      Już świt, Już świt
+    chords: |-
+      a F e
+      a F d e
+      a d G F
+      a F d e
+    shift: false

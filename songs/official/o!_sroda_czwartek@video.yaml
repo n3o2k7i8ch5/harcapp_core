@@ -1,0 +1,97 @@
+id: o!_sroda_czwartek@video
+title: Środa, czwartek
+hid_titles: []
+text_authors:
+  - Wojciech Łuszczykiewicz
+composers: []
+performers:
+  - Video
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FBhwK89YTSs
+add_pers:
+  - person:
+      name: sam. Katarzyna Lisak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    I niech stanie w miejscu czas
+    Nikt nie patrzy na mnie tak jak ty
+    Niech się kręci cały świat
+    Zawsze niech już będzie tak jak dziś
+    Środa, czwartek, na, na, na
+    I tak dalej, na, na, na
+    I niech stanie w miejscu czas
+    Zawsze niech już będzie tak jak dziś
+    Jak dziś
+  chords: |-
+    a
+    F C G
+    a
+    F C G
+    a F
+    C G
+    a
+    F C G
+    a F C G
+  shift: true
+parts:
+  - text: |-
+      Światło zgaś, zamknij drzwi
+      Na początek, na początek
+      Lady Pank puszczę ci
+      Tylko nie z ostatnich płyt
+      Jedno z nas będzie dziś
+      Nieprzytomne, nieprzytomne
+      Jutro nam będzie wstyd
+      Teraz tańcz, nie mów nic
+    chords: |-
+      d G
+      C a
+      d G
+      C a
+      d G
+      C a
+      d G
+      C E
+    shift: false
+  - text: |-
+      I niech stanie w miejscu czas
+      Nikt nie patrzy na mnie tak jak ty
+      Niech się kręci cały świat
+      Zawsze niech już będzie tak jak dziś
+    chords: |-
+      a
+      F C G
+      a
+      F C G
+    shift: true
+  - text: |-
+      Stracić czas ze mną dziś
+      I pieniądze, i pieniądze
+      Życie trwa, to nie film
+      Nie da się przed końcem wyjść
+      Więc zapalmy i wpadnijmy
+      W melancholię, w melancholię
+      Zróbmy tak, żeby nic nie zapomnieć z tego i
+    chords: |-
+      d G
+      C a
+      d G
+      C a
+      d G
+      C a
+      d G C E
+    shift: false
+  - refren: 1

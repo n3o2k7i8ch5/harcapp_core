@@ -1,0 +1,81 @@
+id: o!_hogo_dogo
+title: Hogo dogo
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: SJ
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.dratwinski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Popularne"
+refren:
+  text: |-
+    Hogo dogo, hogo dogo
+    Hogo dogo jedną nogą
+    Hogo dogo, hogo dogo
+    Drugą nogą można też jeśli chcesz
+    Hogo dago, hogo dago
+    Hogo dago na wpół nago
+    Hogo dago, hogo dago
+    Całkiem na go można też, jeśli chcesz
+  chords: |-
+    E A7
+    E H7
+    E A7
+    E H7
+    E A7
+    E H7
+    E A7
+    E H7
+  shift: true
+parts:
+  - text: |-
+      Gdy na dworze siąpi deszczyk
+      A po plecach idzie dreszczyk
+      Gdy na dworze deszcz i plucha
+      A w namiocie jest dziewucha
+    chords: |-
+      E A7
+      E H7
+      E A7
+      E H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy na dworze słońce świeci
+      A oboźny z druchną leci
+      I tak lecą sobie razem
+      Co się stanie, czas pokaże
+    chords: |-
+      E A7
+      E H7
+      E A7
+      E H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy na dworze noc nastanie
+      Chodź tu do mnie, chodź kochanie
+      Kiedy ranne wstają zorze
+      Hogo dogo nie pomorze
+    chords: |-
+      E A7
+      E H7
+      E A7
+      E H7
+    shift: false

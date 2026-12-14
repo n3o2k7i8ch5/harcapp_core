@@ -1,0 +1,87 @@
+id: o!_jeden_swiat
+title: Jeden świat
+hid_titles: []
+text_authors:
+  - Janusz Strąkowski
+composers: []
+performers:
+  - Janusz Strąkowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "32wPrtYNhos"
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Bo ja mam tylko jeden świat
+    Słońce, góry, pola, wiatr
+    I nic mnie więcej nie obchodzi
+    Bom turystą się urodził
+  chords: |-
+    D e
+    A D
+    D e
+    A D
+  shift: true
+parts:
+  - text: |-
+      Kiedy w piątek słońce świeci
+      Serce mi do góry wzlata
+      Bo w sobotę wezmę plecak
+      W podróż do mojego świata
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dla mnie w mieście jest za ciasno
+      Wśród pojazdów, kurzu, spalin
+      Ja w zieloną jadę ciszę
+      W ścieżki pełne słodkich malin
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Myślę, leżąc pośród kwiatów
+      Czy w jęczmienia żółtym łanie
+      Czy przpadkiem za pół wieku
+      Coś z tym światem się nie stanie
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciałbym, żeby ten mój świat
+      Przetrwał jeszcze tysiąc lat
+      Żeby mogły nasze dzieci
+      Z tego świata też się cieszyć
+    chords: |-
+      D e
+      A D
+      D e
+      A D
+    shift: false
+  - refren: 1

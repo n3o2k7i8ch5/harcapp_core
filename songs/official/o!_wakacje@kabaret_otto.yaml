@@ -1,0 +1,156 @@
+id: o!_wakacje@kabaret_otto
+title: Wakacje
+hid_titles: []
+text_authors:
+  - Kabaret OT.TO
+composers: []
+performers:
+  - Kabaret OT.TO
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9zycbtSO098"
+add_pers:
+  - person:
+      name: dh. Maksymilian Spadło (101 DSH "Lupus")
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maks118119@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Żywe"
+refren:
+  text: |-
+    Wakacje znów będą wakacje
+    Na pewno mam rację wakacje będą znów
+  chords: |-
+    D G D G
+    h A D A
+  shift: true
+parts:
+  - text: |-
+      Chodzę do szkoły, różne stopnie zbieram
+      Szóstki i piątki, i jedynki nieraz
+      Uczę się dzielnie od niedzieli do soboty
+      Lecz ciągle po głowie mi chodzi taki motyw
+
+      Że jeszcze tylko
+      Wrzesień, październik, listopad, grudzień
+      Styczeń, luty, marzec, kwiecień, maj, czerwiec i
+    chords: |-
+      D A h G
+      D A h G
+      h G D A
+      h G D A
+
+      A
+      A
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Chodzę do szkoły tydzień za tygodniem
+      Często jest mi dobrze, czasem niewygodnie
+      Niewygodnie wtedy gdy się nauczyć trzeba
+      Lecz ciągle po głowie mi chodzi taki temat
+
+      Że jeszcze tylko
+      Listopad, grudzień, styczeń, luty, marzec
+      Kwiecień, maj, czerwiec i
+    chords: |-
+      D A h G
+      D A h G
+      h G D A
+      h G D A
+
+      A
+      A
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Chodzę do szkoły miesiąc za miesiącem
+      Zaraz będą święta, a w święta jest dobrze
+      Potem już półrocze, stopnie każdy widzi
+      No więc czemu tata chodzi i się dziwi
+
+      Że jeszcze tylko
+      Styczeń, luty, marzec, kwiecień
+      Maj, czerwiec i
+    chords: |-
+      D A h G
+      D A h G
+      h G D A
+      h G D A
+
+      A
+      A
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Chodzę do szkoły i chodzę z Agatą
+      Wiosna już przyszła, nie ma rady na to
+      Uczyć mi się nie chce, no ale się przymuszam
+      Po głowie chodzi myśl, która ciągle mnie wzrusza
+
+      Że jeszcze tylko
+      Kwiecień, maj, czerwiec i
+    chords: |-
+      D A h G
+      D A h G
+      h G D A
+      h G D A
+
+      A
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Chodzę do szkoły, bo każdy gdzieś chodzi
+      Starsi do pracy, a do szkoły młodzi
+      Często jest mi dobrze, a czasem niewygodnie
+      Wciąż ta myśl, nie mogę się uwolnić od niej
+
+      Że jeszcze tylko
+      Maj, czerwiec i
+    chords: |-
+      D A h G
+      D A h G
+      h G D A
+      h G D A
+
+      A
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Chodzę do szkoły, koniec roku za pasem
+      Stopnie na cenzurze, tata czeka z pasem
+      I róbta co chceta, ale najpierw pomyślta
+      Już koniec nauki, błąka mi się myśl ta
+
+      Że jeszcze tylko
+      No co? nic już nie zostało? To znaczy
+      Wakacje, znowu są wakacje!
+      Na pewno mam rację wakacje znowu są!
+      Wakacje, znowu są wakacje!
+      Na pewno mam rację wakacje znowu są!
+    chords: |-
+      D A h G
+      D A h G
+      h G D A
+      h G D A
+
+      A
+
+      D G D G
+      h A D A
+      D G D G
+      h A D A
+    shift: false

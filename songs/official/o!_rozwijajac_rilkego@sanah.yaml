@@ -1,0 +1,62 @@
+id: o!_rozwijajac_rilkego@sanah
+title: Rozwijając Rilkego
+hid_titles: []
+text_authors:
+  - Jacek Cygan
+composers:
+  - sanah
+performers:
+  - sanah
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HJ2BQaJhRag
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      W złożonych dłoniach strzępy ciszy
+      Co mogły być modlitwą
+      Niewiele, ale i to stracisz, Panie
+      Gdy one znikną
+    chords: |-
+      gis E
+      H Fis
+      gis E
+      H Fis
+    shift: false
+  - text: |-
+      I zachwyt na siatkówce oka
+      Nietrwały w końcu zapis
+      Twój hymn dla Twego dzieła, Panie
+      To także stracisz
+    chords: |-
+      gis E
+      H Fis
+      gis E
+      H Fis
+    shift: false
+  - text: |-
+      I natarczywe słowo próśb
+      Proście, a będzie Wam dane
+      Co ucho Twe pieściły, Panie
+      Tak, także ustaną
+      I moje miejsce w Twoim domu
+      Wygniecione przez stopy
+      Spojrzysz niby przypadkiem, Panie
+      A tam już tylko kurzu dotyk
+    chords: |-
+      E gis
+      H Fis
+      E gis
+      H Fis
+      E gis
+      H Fis
+      E gis
+      H Fis
+    shift: true

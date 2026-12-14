@@ -1,0 +1,63 @@
+id: o!_staruszek_jacht
+title: Staruszek Jacht
+hid_titles: []
+text_authors:
+  - Janusz Śmigielski
+composers:
+  - Janusz Śmigielski
+performers: []
+release_date: "1987-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: Rr4mtW4kiU4
+add_pers:
+  - person:
+      name: Wyw. Marek Bojarun
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: m.bojarun09@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Hej! Ruszajmy w rejs
+    Do portów naszych marzeń!
+    Jacht gotów jest
+    Chodźmy więc żeglarze
+  chords: |-
+    G C G
+    D e
+    D e
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Już dawno od morskiej wody, burty ściemniały
+      I żagle nie jednym wichrem osmagane
+      Staruszek jacht u kresu swoich dni
+      W przystani cichej o orzygodach śni
+    chords: |-
+      G D C D
+      G D C D
+      C G C G
+      D e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Staruszek jacht duma może o pierwszym sztormie
+      O rejsach, których nie może wciąż zapomnieć
+      Gdy żagli blask, na horyzoncie lśni
+      Wypłynąć chciałby jak za dawnych dni
+    chords: |-
+      G D C D
+      G D C D
+      C G C G
+      D e C D
+    shift: false
+  - refren: 1

@@ -1,0 +1,80 @@
+id: o!_jestes_lekiem_na_cale_zlo
+title: Jesteś lekiem na całe zło
+hid_titles: []
+text_authors:
+  - Bogdan Olewicz
+composers:
+  - Marek Stefankiewicz
+performers:
+  - Krystyna Prońko
+release_date: "1982-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: UWzRybtczLA
+add_pers: []
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Jesteś lekiem na całe zło
+    I nadzieją na przyszły rok
+    Jesteś gwiazdą w ciemności
+    Mistrzem świata w radości
+    Oto cały Ty
+
+    Jesteś lekiem na całe zło
+    I nadzieją na przyszły rok
+    Jesteś alfą omegą
+    Hymnem kolędą
+    Oto cały Ty, nienazwany Ty
+  chords: |-
+    a G9 a
+    F7 G F
+    d C9
+    d a
+    E
+
+    a G9 a
+    F7 G F
+    d C9
+    d a
+    E
+  shift: true
+parts:
+  - text: |-
+      Wypisujesz hasła w mojej dłoni
+      Potem szczotką ślad flamastra drzesz
+      Mówisz że nikogo się nie boisz
+      Że jak przyjdą do nas to ich zjesz cały ty
+    chords: |-
+      a F7
+      d7 a
+      a F7
+      d7 E7
+    shift: false
+  - text: |-
+      Liści z drzew spadają masłem na dół
+      Ty w tej samej kurtce szósty rok
+      Na koncertach krzyczysz więcej czadu
+      I czytając w wannie tracisz wzrok
+    chords: |-
+      a F7
+      d7 a
+      a F7
+      d7 E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy głupota z biedą już mnie mają
+      Robisz małpę i mam w domu cyrk
+      W oczach ognie znów się zapalają
+      I dla ciebie chcę znów żyć
+    chords: |-
+      a F7
+      d7 a
+      a F7
+      d7 E7
+    shift: false
+  - refren: 1

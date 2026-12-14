@@ -1,0 +1,111 @@
+id: oc!_lato_i_morze@bracia_figo_fagot
+title: Lato i morze
+hid_titles: []
+text_authors:
+  - Bracia Figo Fagot
+composers:
+  - Bracia Figo Fagot
+performers:
+  - Bracia Figo Fagot
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ke42mPStm6Y
+add_pers:
+  - person:
+      name: Adam Wieczore
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: aadam.wieczorek@gmail.com
+  contribution_date: "2026-04-23T01:13:08.048"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Lato i morze, i piwerko na dworze
+    Od nocy do rana bania, bania, bania, bania
+    Jak pies ze smyczy chłopak szuka zdobyczy
+    Od nocy do rana, gdzie jesteś kochana?
+  chords: |-
+    E D
+    G A
+    E D
+    G A
+  shift: true
+parts:
+  - text: |-
+      W pociągu tłok, tak jak w Sylwka na monopolu
+      Dziesięć godzin w korytarzu walki alkoboju
+      Wyrzynięci jak szmaty wytaczamy się z Klimczoka
+      Pierwsze kroki na plaże, choć barowa jest pogoda
+      Stopni 15, w wodzie 11
+      Wieje strasznie, zaczynam żyć!
+    chords: |-
+      E D
+      G A
+      E D
+      G A
+      E D
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Czwarty dzień pod namiotem, już nie pada od godziny
+      Teraz żrą nas komary, no coś za coś, więc łowimy
+      Ryby tu co prawda mało, mało nie wpadłem w bajoro
+      Z dala słychać znowu grzmoty
+      Super, w deszczu lepiej biorą
+      Unoszę wędzisko, nagle błysk
+      Nic już nie widzę, erka Olsztyn!
+    chords: |-
+      E D
+      G A
+      E D
+      G
+      A
+      E D
+      G
+    shift: false
+  - text: |-
+      Lato, Mazury, hektolitry wódy
+      Od nocy do rana bania, bania, bania, bania
+      Jak kleszcz leszczyny chłopak szuka dziewczyny
+      Od nocy do rana, gdzie jesteś kochana?
+    chords: |-
+      E D
+      G A
+      E D
+      G A
+    shift: true
+  - text: |-
+      Tydzień w Zakopanym droższy niż w Chorwacji miesiąc
+      Za to góry jakie piękne! Oscypek, ciupaga, Giewont
+      To pijany rycerz drzemie, gdy cepry wódkę piją
+      Dudki lecą w baranicę, w górach przecie kaca ni mo!
+      Wódeczka jak halny - odbija mi!
+      Unoszę stołeczek, dostaję w ryj!
+    chords: |-
+      E D
+      G A
+      E D
+      G A
+      E D
+      G
+    shift: false
+  - text: |-
+      Lato i góry, i w bacówkach awantury
+      Od nocy do rana bania, bania, bania, bania
+      Jak pies pasterski chłopak szuka partnerki
+      Od nocy do rana, gdzie jesteś kochana?
+    chords: |-
+      E D
+      G A
+      E D
+      G A
+    shift: true

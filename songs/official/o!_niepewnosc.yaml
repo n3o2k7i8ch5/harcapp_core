@@ -1,0 +1,95 @@
+id: o!_niepewnosc
+title: Niepewność
+hid_titles: []
+text_authors:
+  - Adam Mickiewicz
+composers:
+  - Jan Kanty Pawluśkiewicz
+performers:
+  - Anawa & Marek Grechuta
+release_date: "1969-03-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: krksWron54w
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+refren:
+  text: Daba daba
+  chords: C G C F C
+  shift: true
+parts:
+  - text: |-
+      Gdy cię nie widzę, nie wzdycham, nie płaczę
+      Nie tracę zmysłów, kiedy cię zobaczę
+      Jednakże gdy cię długo nie oglądam
+      Czegoś mi braknie, kogoś widzieć żądam
+      I tęskniąc sobie zadaję pytanie
+      Czy to jest przyjaźń? czy to jest kochanie?
+    chords: |-
+      C F C
+      C F C
+      C
+      D
+      G
+      E a e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Cierpiałem nieraz, nie myślałem wcale
+      Abym przed tobą szedł wylewać żale
+      Idąc bez celu, nie pilnując drogi
+      Sam nie pojmuję, jak w twe zajdę progi
+      I wchodząc sobie powtarzam pytanie
+      Co mnie tu wiodło? Przyjaźń czy kochanie?
+    chords: |-
+      C F C
+      C F C
+      C
+      D
+      G
+      E a e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy z oczu znikniesz, nie mogę ni razu
+      W myśli twojego odnowić obrazu
+      Jednakże nieraz czuję mimo chęci
+      Że on jest zawsze blisko mej pamięci
+      I znowu sobie zadaję pytanie
+      Czy to jest przyjaźń? Czy to jest kochanie?
+    chords: |-
+      C A
+      D H
+      G D
+      E a H
+      G
+      E a e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dla twego zdrowia życia bym nie skąpił
+      Po twą spokojność do piekieł bym zstąpił
+      Choć śmiałej żądzy nie ma w sercu mojem
+      Bym był dla ciebie zdrowiem i pokojem
+      I znowu sobie zadaję pytanie
+      Czy to jest przyjaźń? Czy to jest kochanie?
+    chords: |-
+      C F C
+      C F C
+      C
+      D
+      G
+      E a e D
+    shift: false
+  - refren: 1

@@ -1,0 +1,99 @@
+id: o!_religia_milosc_rozum@salezjanie
+title: Religia, miłość, rozum
+hid_titles: []
+text_authors:
+  - Grzegorz Golas SDB
+composers:
+  - Grzegorz Golas SDB
+performers:
+  - Salezjanie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FfH96wc8YwA
+add_pers:
+  - email_ref: karolinaczarnecka2007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Religia, miłość, rozum - te trzy
+    Każdy z nas chce być świętym, czy ty
+    Czujesz ten rytm, czy ty widzisz to, co Bosko
+    Czy chcesz widzieć niewidzialneg i umrzeć beztrosko
+  chords: |-
+    h G
+    D A
+    h G
+    D A
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Szatan boi się tych, którzy w życiu są radośni
+      Niech więc radość w życiu twoim dzisiaj zagości
+      W niebie jest Twój Ojciec, troszczy się o ciebie
+      Nigdy nie zostawi ciebie w biedzie!
+
+      Wznieś do góry swoje ręce, dotknij z nami nieba
+      Niechaj dzisiaj każdy z głębi serca swego śpiewa
+      Wyrusz w drogę z księdzem Bosko, razem pokonamy
+      Przeciwności w które jesteś zamieszany!
+    chords: |-
+      h G
+      D A
+      h G
+      D A
+
+      h G
+      D A
+      h G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Kochaj Boga swego całym sercem, tak jak życie
+      Twoje umiłował, gdy skonał na szczycie
+      Góry naszych grzechów - za nie wspólnie przepraszamy
+      I z radosnym sercem uciekamy się do Mamy!
+
+      Wspomożenie wiernych to nasz sztandar bojowy
+      Z Nią na walkę z grzechem zawsze będziesz gotowy
+      Za przyjaźniej się z Jezusem oraz z Maryją
+      To ksiądz Bosko nam poleca, gdy demony wyją!
+    chords: |-
+      h G
+      D A
+      h G
+      D A
+
+      h G
+      D A
+      h G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdy nas, Jego duchowych synów
+      Testament życia w cercu ma
+      Kochaj to, co kocha młodzież
+      A Jego miłość będzie trwa-a-ać!
+    chords: |-
+      h G
+      D A
+      h G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak jak my!
+
+      Tak jak my!
+    chords: |-
+      h
+      G D A
+      h
+    shift: false

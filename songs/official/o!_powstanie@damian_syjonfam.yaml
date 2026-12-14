@@ -1,0 +1,105 @@
+id: o!_powstanie@damian_syjonfam
+title: Powstanie
+hid_titles:
+  - Niech powstanie tu rzeka
+text_authors:
+  - Damian Syjonfam
+composers:
+  - Watzek Wawrzyniak
+performers:
+  - Damian Syjonfam
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Z4VUPMGSM0U
+add_pers:
+  - person:
+      name: Dh Tymoteusz Kasperski 13SDH
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tymkas11@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dobre słowo cenniejsze od chleba
+    Harmonie ducha dzisiaj tego nam potrzeba
+    Spraw by twój umysł był jak żyzna gleba
+    Nie próbuj tego rozumieć tylko czuj
+    Świat jest twój
+    Nie próbuj tego rozumieć
+  chords: |-
+    F
+    C
+    e
+    a
+    F
+    C
+  shift: true
+parts:
+  - text: |-
+      Niech powstanie tu rzeka przy której mógłbym żyć
+      Rzeka z której wodę mógł bym pić
+      Jak ci co byli tu przede mną
+      Niech kierowca nie czeka ja zostaje
+      Będę częścią tego co powstaje
+      Będę święcił zwykłe obyczaje
+      Jak ci co byli tutaj przed mną
+
+      Powstanie tutaj miejsce od innych trochę lepsze
+      Dla ludzi dobrej woli otworzyć się pozwoli
+      Dla prostych ludzi z wioski zostawią swoje troski
+      Spotkamy się na mieście
+      Tylko wszyscy ze sobą przynieście
+    chords: |-
+      F
+      C
+      e
+      a
+      F
+      C
+      e
+
+      a
+      F
+      C
+      e
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech powstanie tu rzeka przy której mógłbym żyć
+      Rzeka z której wodę mógł bym pić
+      Jak ci co byli tu przede mną
+      Niech kierowca nie czeka ja zostaje
+      Będę częścią tego co powstaje
+      Będę święcił zwykłe obyczaje
+      Jak ci co byli tutaj przed mną
+
+      Powstanie tutaj miejsce od innych trochę lepsze
+      Dla ludzi dobrej woli otworzyć się pozwoli
+      Dla prostych ludzi z wioski zostawią swoje troski
+      Spotkamy się na mieście
+      Tylko wszyscy ze sobą przynieście
+    chords: |-
+      F
+      C
+      e
+      a
+      F
+      C
+      e
+
+      a
+      F
+      C
+      e
+      a
+    shift: false
+  - refren: 1

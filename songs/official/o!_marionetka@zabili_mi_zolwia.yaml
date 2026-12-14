@@ -1,0 +1,109 @@
+id: o!_marionetka@zabili_mi_zolwia
+title: Marionetka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Zabili Mi Żółwia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fM5SW7mfZ9g
+add_pers:
+  - person:
+      name: pwd. Weronika Kołcz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.kolcz@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Marzenia zobaczyć nie mogę
+    Wrażenie zostawiam po sobie
+    Gesty którym nie podołam
+    Wmawiam je sobie
+    Cisza - której nie usłyszę
+    Hałas - nękający duszę
+    Myśli dookoła
+    Krew pulsuje jak szalona
+
+    W mojej głowie pojawiła się
+    Jakaś dziwna marionetka
+    Mam sznurki na rekach
+    Jak z banialuki kukiełka
+  chords: |-
+    D
+    F
+    a
+    a
+    D
+    F
+    a
+    a
+
+    B
+    F C
+    B
+    F C
+  shift: true
+parts:
+  - text: |-
+      Nie wiem czy wiecie
+      Świat zwariował, a ja razem z nim
+      Wszystkie myśli razem wzięte
+      Czyny i spojrzenia
+
+      Moje gesty, złe nawyki
+      Garść tabletek, dom bez klamek
+      Coraz czystsze, coraz czystsze
+      Me marzenia
+    chords: |-
+      D
+      F a
+      D
+      F a
+
+      D
+      F a
+      D
+      F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jakieś głosy każą mi
+      Nic nie robić w miejscu stać
+      Czuję się manipulowany
+      Tajemniczo sterowany
+
+      Te szepty, słowa, dźwięki, które słyszę
+      Czynią zamęt w głowie i z hałasu ciszę
+      I z hałasu ciszę, i z hałasu ciszę
+      Ciszę, ciszę, ciszę
+    chords: |-
+      D
+      F a
+      D
+      F a
+
+      D
+      F a
+      D
+      F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Marzenia, wrażenia
+      Gesty, spojrzenia
+      Marzenia, wrażenia
+      Gesty, urojenia
+    chords: |-
+      B
+      F
+      a
+      a
+    shift: false

@@ -1,0 +1,118 @@
+id: o!_w_deszczu_malenkich_zoltych_kwiatow@myslovitz
+title: W deszczu maleńkich żółtych kwiatów
+hid_titles: []
+text_authors:
+  - Jacek Kuderski
+  - Wojciech Kuderski
+  - Wojciech Powaga
+  - Przemysław Myszor
+  - Artur Rojek
+composers:
+  - Jacek Kuderski
+  - Wojciech Kuderski
+  - Wojciech Powaga
+  - Przemysław Myszor
+  - Artur Rojek
+performers:
+  - Myslovitz
+release_date: "2006-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "3-kApwni9jo"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Po drugiej stronie
+    Na pustej drodze
+    Tańczy mój czas
+    W strugach deszczu dni toną
+    Dotykam stopą dna
+    Po drugiej stronie
+    Na pustej drodze
+    Czy to ty?
+    Ktoś głaszcze mnie po włosach
+    Nie mówiąc prawie nic
+  chords: |-
+    e a
+    F
+    d
+    G
+    a e
+    e a
+    F
+    d
+    G
+    a e
+  shift: true
+parts:
+  - text: |-
+      Pójdziemy ze sobą powoli obok
+      Do końca wszystkiego żeby
+      Zacząć na nowo
+      Bez słowa i snu w zachwycie nocą
+      A bliskość rozproszy nasz
+      Strach przed ciemnością
+
+      Będziemy tam nago biegali po łąkach
+      Okryją nas drzewa
+      Gdy zajdą wszystkie słońca
+      I czując cię obok opowiem o wszystkim
+      Jak często się boję
+      I czuję się nikim
+    chords: |-
+      F
+      F
+      C E e
+      F
+      F
+      C e
+
+      F
+      F
+      C e
+      F
+      F
+      C e
+    shift: false
+  - text: |-
+      Twoje łzy miażdżą mi serce
+      I opadam i wzbijam się
+      I ciągle chcę więcej
+    chords: |-
+      d G a
+      d G
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      Pójdziemy ze sobą powoli obok
+      Do końca wszystkiego żeby
+      Zacząć na nowo
+      W deszczu maleńkich żółtych kwiatów
+      W spokoju przy sobie
+      Nie czując czasu
+    chords: |-
+      F
+      F
+      C E e
+      F
+      F
+      C e
+    shift: false
+  - text: |-
+      Twoje łzy miażdżą mi serce
+      I usycham i kwitnę
+      I ciągle chcę więcej
+    chords: |-
+      d G a
+      d G
+      a e
+    shift: false
+  - refren: 1

@@ -1,0 +1,105 @@
+id: o!_litwin@stary_olsa
+title: Litwin
+hid_titles: []
+text_authors:
+  - Zmicier Sasnołski
+composers: []
+performers:
+  - Stary Olsa
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FLxS2rE44Zo
+add_pers:
+  - person:
+      name: Tadeusz Konstanty Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Ludowe"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+parts:
+  - text: |-
+      Jechał Litwin dy pa Sinich Wodach
+      Try dni, try naczy
+      Try dni, try naczy
+      Miecz Krywawiaczy
+      Try dni, try naczy
+      Miecz Krywawiczy
+    chords: |-
+      g
+      g
+      c g
+      B g
+      c g
+      B g
+    shift: false
+  - text: |-
+      Chodził Litwin oj dy pa Hrunwaldu
+      Try dni, try naczy
+      Try dni, try naczy
+      Czepam hrajuczy
+      Try dni, try naczy
+      Czepam hrajuczy
+    chords: |-
+      g
+      g
+      c g
+      B g
+      c g
+      B g
+    shift: false
+  - text: |-
+      Hojsał Litwin oj dy pa Krapwinie
+      Try dni, try naczy
+      Try dni, try naczy
+      Dzidaj dzaliaczy
+      Try dni, try naczy
+      Dzidaj dzaliaczy
+    chords: |-
+      g
+      g
+      c g
+      B g
+      c g
+      B g
+    shift: false
+  - text: |-
+      Skokał Litwin oj dy pad Smalienskam
+      Try dni, try naczy
+      Try dni, try naczy
+      Szabliaj rubiaczy
+      Try dni, try naczy
+      Szabliaj rubiaczy
+    chords: |-
+      g
+      g
+      c g
+      B g
+      c g
+      B g
+    shift: false
+  - text: |-
+      Kliałsia Litwin u swiatoj Dubrowie
+      Na starym miaczy
+      Na starym miaczy
+      Czużyncał siaczy
+      Na starym miaczy
+      Czużynczał siaczy
+    chords: |-
+      g
+      g
+      c g
+      B g
+      c g
+      B g
+    shift: false

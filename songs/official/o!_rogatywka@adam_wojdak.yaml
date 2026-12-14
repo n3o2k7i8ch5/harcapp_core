@@ -1,0 +1,90 @@
+id: o!_rogatywka@adam_wojdak
+title: Rogatywka
+hid_titles: []
+text_authors:
+  - Ryszard Ulicki
+composers:
+  - Katarzyna Gaertner
+performers:
+  - Adam Wojdak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FgeJXEggFfA
+add_pers:
+  - person:
+      name: Kacper Wietrzykowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.wietrzykowski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Żywe"
+refren:
+  text: |-
+    Rogatywko ty rogata
+    Jak powstańczy duch
+    Twój najlepszy żołnierz, Polsko
+    Dzielny chłopak, zuch
+    Nie ma takiej strony świata
+    Gdzie by nie szedł w bój
+    Pod czapeczką, pod rogatą
+    Wierny zaciąg twój
+  chords: |-
+    F
+    B F
+    C C7
+    F C
+    F
+    B F
+    C d
+    g C F
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Gdy Ojczyzna zawołała
+      Z jednej szóstej świata
+      Po czapeczkę szli rogatą
+      Dusza w nich uparta
+      Kto tę czapkę miał z Orzełkiem
+      Kto się za nią bił
+      Komu bliski ton wydzwaniał w sercu
+      Bliżej Polski był!
+    chords: |-
+      F
+      B F
+      C
+      F C
+      F
+      B A
+      B F A d
+      g C
+    shift: false
+  - refren: 1
+  - text: |-
+      Rogatywki cztery rogi
+      Cztery strony świata
+      Dzielne, wierne twoje wojsko
+      Dusza w nim uparta
+      Znają ludzie w każdej stronie
+      Naszej pieśni ton
+      Bo wydzwania ją od tylu wieków
+      Serc żołnierskich dzwon
+    chords: |-
+      F
+      B F
+      C
+      F C
+      F
+      B A
+      B F A d
+      g C
+    shift: false
+  - refren: 1

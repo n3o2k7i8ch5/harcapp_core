@@ -1,0 +1,131 @@
+id: o!_sex_appeal@eugeniusz_bodo
+title: Sex appeal
+hid_titles: []
+origins:
+  - type: film
+    value: Piętro wyżej
+text_authors:
+  - Emanuel Schlechter
+composers:
+  - Henryk Wars
+performers:
+  - Eugeniusz Bodo
+release_date: "1937-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: EsxelCiuQHQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+  - "#Humorystyczne"
+refren:
+  text: |-
+    Sex appeal to nasza broń kobieca
+    Sex appeal to coś, co was podnieca
+    Wdzięk, styl, charme, szyk
+    Tym was zdobywamy w mig
+    Jeden znak, a już nie wiecie sami
+    Co i jak, wzdychacie godzinami
+    Ech, och, ach, ach
+    I męczycie się, że strach
+    Jeden uśmiech, jedna minka
+    Już każdy z was
+    Najtwardszy głaz
+    Od razu grzeczny jest
+    Serdeczny jest dla każdej z nas
+    Słaba płeć, a jednak najsilniejsza
+    Słaba płeć, a jednak najmocniejsza
+    Wdzięk, szyk, charme, styl
+    Nasza broń to sex appeal!
+  chords: |-
+    d D4 A
+    d D4 A
+    d A D g
+    D4 A d
+    d D4 A
+    d D4 A
+    d A D g
+    D4 A d
+    D7
+    G
+    C
+    A
+    A7
+    d D4 A
+    d D4 A
+    d A D g
+    D4 A d
+  shift: true
+parts:
+  - text: |-
+      Wy jesteście mocni, silni
+      My słaba płeć
+      Lecz my mamy coś
+      Co byście wy chcieli mieć
+      Co jest warta wasza siła
+      Wasza pięść i twarda dłoń?
+      My kobiety choć słabiutkie
+      Mamy na was jedną broń!
+    chords: |-
+      d
+      B A d
+      g
+      D4 A g
+      C F
+      C F
+      C F
+      E E7 A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ta ma auto, ta brylanty
+      Ta futer puch
+      Inna znowu pereł sznur
+      A ja parę nóg
+      I na twarzy dwa dołeczki
+      Ładne oczy, ładne brwi
+      To ważniejsze niż bogactwa
+      Bo w tym wszystkim właśnie tkwi
+    chords: |-
+      d
+      B A d
+      g
+      D4 A g
+      C F
+      C F
+      C F
+      E E7 A7
+    shift: false
+  - text: |-
+      Sex appeal
+      Sex appeal
+      Wdzięk, styl, charme, szyk
+      Sex appeal
+      Sex appeal
+      Ech, och, ach, ach
+      Sex appeal
+      Sex appeal
+      Wdzięk, styl, charme, szyk
+      Nasza broń to sex appeal!
+    chords: |-
+      d B A
+      d B A
+      d A D g D4 A d
+      d B A
+      d B A
+      d A D g D4 A d
+      d B A
+      d B A
+      d A D g
+      D4 A d
+    shift: false

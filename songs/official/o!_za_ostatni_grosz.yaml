@@ -1,0 +1,128 @@
+id: o!_za_ostatni_grosz
+title: Za ostatni grosz
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Budka Suflera
+release_date: "1982-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: PYpg4BypJoA
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Za ostatni grosz
+    Kupię dziś chociaż cień tamtych dni
+    Za ostatni grosz
+    Wino z zielonych lat chcę znów pić
+  chords: |-
+    a
+    D e
+    a
+    D e
+  shift: true
+parts:
+  - text: |-
+      Jaki jest wynik gry
+      Nie wiem, nie pytaj mnie
+      Jak na imię tej grze?
+      Tego nie wiem już też
+    chords: |-
+      e
+      a7 a
+      a7
+      a h7 e
+    shift: false
+  - text: |-
+      Wczoraj tak - było tak
+      Nie - znaczyło zaś nie
+      Nie mieszało się nam
+      Czarne z białym co dzień
+    chords: |-
+      e
+      a7 a
+      a7
+      a h7 e
+    shift: false
+  - text: |-
+      Wczoraj niewinni tak
+      Dzisiaj pionki w grze
+      Wczoraj błękitny wiatr
+      Dzisiaj duszny zły sen
+    chords: |-
+      e
+      a7 a
+      a7
+      a h7 e
+    shift: false
+  - text: |-
+      Z drugiej strony mych snów
+      Wszystko lepszy ma smak
+      Bo w powietrzu jest luz
+      I muzyka wciąż gra
+    chords: |-
+      e
+      a7 a
+      a7
+      a h7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy zaczął się wić
+      Kręty, pochyły szlak
+      Gdzie był pierwszy nasz krok
+      W rozpadlinę bez dna
+    chords: |-
+      e
+      a7 a
+      a7
+      a h7 e
+    shift: false
+  - text: |-
+      Gdy srebrników garść
+      Przekonała nas, że
+      Kiedy dają to brać
+      Każdy głupi to wie
+    chords: |-
+      e
+      a7 a
+      a7
+      a h7 e
+    shift: false
+  - text: |-
+      Bilans zysków i strat
+      Prowadzimy od lat
+      Nie ma czego w nim kryć
+      Nie ma czego się bać
+    chords: |-
+      e
+      a7 a
+      a7
+      a h7 e
+    shift: false
+  - text: |-
+      Skąd więc na lustra dnie
+      Z progu każdego dnia
+      Wita Cię najpierw wstręt
+      Potem brat jego strach
+    chords: |-
+      e
+      a7 a
+      a7
+      a h7 e
+    shift: false
+  - refren: 1

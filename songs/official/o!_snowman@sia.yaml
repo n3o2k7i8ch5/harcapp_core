@@ -1,0 +1,87 @@
+id: o!_snowman@sia
+title: Snowman
+hid_titles: []
+text_authors:
+  - Sia Furler
+  - Greg Kurstin
+composers: []
+performers:
+  - Sia
+release_date: "2017-11-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vade9s9t7qQ
+add_pers: []
+contributor_data:
+  email: izabela.moskal@zhp.pl
+  contribution_date: "2026-03-09T20:25:32.305"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Spokojne"
+refren:
+  text: |-
+    I want you to know that I'm never leaving
+    'Cause I'm Mrs. Snow, 'til death we'll be freezing, yeah
+    You are my home, my home for all seasons
+    So come on, let's go
+
+    Let's go below zero, and hide from the sun
+    I'll love you forever, where we'll have some fun
+    Yes, let's hit the North Pole and live happily
+    Please, don't cry no tears now, it's Christmas, baby
+
+    My snowman and me
+    My snowman and me
+    Baby
+  chords: |-
+    E7 a
+    G C
+    E7 a
+    F G
+
+    C E7
+    a F
+    C E7
+    a F
+
+    C E7 a F
+    C E7 a F
+    C
+  shift: true
+parts:
+  - text: |-
+      Don't cry, snowman, not in front of me
+      Who'll catch your tears if you can't catch me?
+      Darling
+      If you can't catch me, darling
+      Don't cry, snowman, don't leave me this way
+      A puddle of water can't hold me close, baby
+      Can't hold me close, baby
+    chords: |-
+      C d
+      G C
+      C
+      C a
+      d
+      G C
+      C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Don't cry, snowman, don't you fear the sun
+      Who'll carry me without legs to run, honey?
+      Without legs to run, honey
+      Don't cry, snowman, don't you shed a tear
+      Who'll hear my secrets if you don't have ears, baby?
+      If you don't have ears, baby
+    chords: |-
+      d
+      G C
+      C a
+      d
+      G C
+      C a
+    shift: false
+  - refren: 1

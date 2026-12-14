@@ -1,0 +1,160 @@
+id: o!_dziewczyna_sie_bala_pogrzebow@kult
+title: Dziewczyna się bała pogrzebów
+hid_titles: []
+text_authors:
+  - Stanisław Staszewski
+composers:
+  - Stanisław Staszewski
+performers:
+  - Kult
+  - Jacek Kaczmarskik
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yB53a4g-_kc
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Bo ona się bała pogrzebów
+    Co noc pełzły w spokój jej snów
+    Wóz czarny ze srebrem
+    I łzy niepotrzebne
+    Mdłe drżenie chryzantem i głów
+
+    Bo ona się bała pogrzebów
+    Jak pająk po twarzy pełzł strach
+    Gdy chude jak szczapy
+    Szły złe kare szkapy
+    Z czarnymi kitami na łbach
+  chords: |-
+    f c
+    G c
+    f
+    c
+    G
+
+    f c
+    G c
+    f
+    c
+    G c
+  shift: true
+parts:
+  - text: |-
+      Tak długo szukać i tak dziwnie
+      Nagle znaleźć się
+      Choć tak co wiosnę jest to jednak cud
+      Noc całą biały diabeł
+      Na kieliszka tańczy dnie
+      W dzień czekasz u starego parku wrót
+
+      Brzeg oceanu marzeń znaczy
+      Połamany płot
+      Jak kipiel morskich pian uliczka bzów
+      Lecz nagle pęka cisza
+      A kto wie ten pozna w lot
+      Pogrzebny dzwon no cóż nie przyjdzie znów
+    chords: |-
+      c B
+      Gis G
+      G
+      c B
+      Gis G
+      G c
+
+      f c
+      f
+      B c
+      f
+      c
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy przyszła brali stary wóz
+      Co długo służył już
+      Lecz ciągnął jeszcze stówę stary grat
+      Popękał lakier brzęczą drzwi
+      Rwie sprzęgło no to cóż
+      Pod krzywym dachem lepiej widać świat
+
+      Zjeździli mapę już na zachód wschód
+      Od dołu wzwyż
+      I każdy nowy szlak znajomy był
+      I tylko kiedy czerń chorągwi
+      Gdzieś poprzedzał krzyż
+      W przecznicę pierwszą z brzegu gnał co sił
+    chords: |-
+      c B
+      Gis G
+      G
+      c B
+      Gis G
+      G c
+
+      f c
+      f
+      B c
+      f
+      c
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      To tu spójrz bliżej jeszcze w korze
+      Ostry został ślad
+      I płacze las żywicy gorzką łzą
+      Brzmiał opon śpiew i gadał silnik
+      W oknach śmiał się wiatr
+      Gdy na dnie nocy on całował ją
+
+      Tu kres podróży znaczy w krwi rubinach
+      Brudny koc
+      Nie skrywam przedtem jednak wypił ćwierć
+      Przez chwilę widział szczęście w światłach
+      Uciekało w noc
+      No powiedz może znasz piękniejszą śmierć
+    chords: |-
+      c B
+      Gis G
+      G
+      c B
+      Gis G
+      G c
+
+      f c
+      f
+      B c
+      f
+      c
+      G
+    shift: false
+  - text: |-
+      A kiedyś się bała pogrzebów
+      I drżało jej serce gdy szły
+      Aż wreszcie ten pogrzeb
+      We dwoje jak dobrze
+      W tym srebrze i czerni się lśni
+    chords: |-
+      f c
+      G c
+      f
+      c
+      G
+    shift: true

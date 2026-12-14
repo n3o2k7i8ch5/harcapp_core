@@ -1,0 +1,115 @@
+id: o!_wiatr_chcial_zgasic
+title: Wiatr chciał zgasić
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UQwwLGpkN2k
+add_pers:
+  - person:
+      name: Bruno Broncel
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bruno.broncel@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Śpij, śpij, późna już pora
+    Niech Ci się słońce śni
+    Niech Cię ze snu nic nie zdoła
+    Wyrwać, kiedy śpisz
+  chords: |-
+    C d
+    G C
+    C d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Wiatr chciał zgasić pierwszą gwiazdkę
+      Na wieczornym niebie
+      Księżyc groźnie mrugnął okiem
+      Ta gwiazdka nie dla ciebie
+      Poszedł sobie wiatr hulaka
+      W inne świata strony
+      Nad Twym oknem zostawiając
+      Gwiazdkę zapaloną
+    chords: |-
+      C d
+      G C
+      C d
+      E a
+      C d
+      E C
+      C d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zamknij oczy, zamień się w sen
+      Możesz spać spokojnie
+      Niech do innych drzwi pukają
+      Tu nie marzą o wojnie
+      Niech do innych drzwi łomocą
+      Kolby karabinów
+      Tu spokoju nam potrzeba
+      Matce wiernych słów
+    chords: |-
+      C
+      G C
+      C d
+      E a
+      C d
+      E C
+      C d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nas wodzowie zapewniali
+      Wszystko jest na medal
+      Myśmy wcześniej koniec znali
+      Nam medali nie potrzeba
+      Jeszcze dzisiaj trochę mamy
+      Spokoju i przyjaźni
+      My w ten spokój się wsłuchamy
+      Co tak wielu drażni
+    chords: |-
+      C d
+      G C
+      C d
+      E a
+      C d
+      E C
+      C
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech sen zaśle świat jak z bajki
+      Piękny, malowany
+      Gdzie spragnieni otrzymują
+      Wody pełne dzbany
+      Niech nad wszystkim czuwa rycerz
+      Prawy i mocarny
+      Który prawdę zawsze ceni
+      Jak Zawisza Czarny
+    chords: |-
+      C d
+      G C
+      C d
+      E a
+      C d
+      E C
+      C d
+      E a
+    shift: false
+  - refren: 1

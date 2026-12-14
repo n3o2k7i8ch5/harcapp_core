@@ -1,0 +1,99 @@
+id: o!_na_plazach_zanzibaru@grzegorz_turnau
+title: Na plażach Zanzibaru
+hid_titles: []
+text_authors:
+  - Leszek Aleksander Moczulski
+composers:
+  - Jan Kanty Pawluśkiewicz
+performers:
+  - Grzegorz Turnau
+release_date: "2010-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "2efTA0-nNDM"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    Bo na plażach Zanzibaru
+    Kiedy nadmiar wód
+    Taki nadmiar wód obszaru
+    Dla chwil paru
+    Gdzie powietrza woń nektaru
+    A nie baru
+    Ach, na plażach być
+    Na plażach Zanzibaru
+  chords: |-
+    f7 G c G
+    f7 G c G
+    f7 G c G
+    f7 G As7+
+    f c f c
+    f G c f
+    f7 G
+    c G f7 G c
+  shift: true
+parts:
+  - text: |-
+      Europy wiemy jaki powab
+      Człowiek jeśli chce coś więcej
+      To jest Nomad
+      Bo tak mu się podoba własna dusza
+      Ale także, lecz z umiarem, własna soma
+      Trzeba uciec, albo to wybadać
+      Aby można opowiadać, sens ukazać
+      Lepiej tego wcale nie odkładać
+      Raczej biegu pomysłowi temu nadać
+    chords: |-
+      c d7
+      c d7 G4
+      G4
+      c d7
+      c d7 G4
+      c d7
+      c d7 G4
+      c d7
+      c d7 G4
+    shift: false
+  - refren: 1
+  - text: |-
+      Zakopane, czy też może Kraków
+      Świat jest pełen tajemniczych
+      Dziwnych znaków
+      Bardzo dużo cnego w nim przykładu
+      Dużo ładu i pouczeń, i dyktatu
+      Trzeba uciec, albo to wybadać
+      Aby potem opowiadać, szyku zadać
+      Europy wiemy jaki powab
+      Ale czemu nie ma dobry być i Nomad?
+    chords: |-
+      c d7
+      c d7 G4
+      G4
+      c d7
+      c d7 G4
+      c d7
+      c d7 G4
+      c d7
+      c d7 G4
+    shift: false
+  - refren: 2
+  - text: |-
+      Człowiek całe życie przeżyć może
+      Znać przestworza i bezdroża
+      Nie najgorzej
+      A przygoda wnosi, daje, stwarza
+      Wabi urok, magnetyczna woła plaża
+    chords: |-
+      c d7
+      c d7 G4
+      G4
+      c d7
+      c d7 G4
+    shift: false
+  - refren: 1

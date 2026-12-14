@@ -1,0 +1,63 @@
+id: o!_choc_biedy_dwie@harcerstwo_argentyna
+title: Choć Biedy Dwie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Harcerstwo Argentyna
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bHHNaHwwyI8
+add_pers:
+  - person:
+      name: Marcel Rychter
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: m.rychter1441@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    Bo do nas młodych włóczęgów
+    Cały należy szeroki świat
+    A każdy spotany łaźik, byle morowym zawsze nam brat
+    Więc bywaj zdrów, w świat ruszamy dziś znów
+    Spotkamy się, tam gdzie zachodzi nów
+  chords: |-
+    F C
+    F C
+    F C
+    G7 C
+  shift: true
+parts:
+  - text: |-
+      Choć biedy dwie, nasza wszak młodość jest
+      Weselmy się, bo to jest życia treść
+      Choć czasem źle, i choć pusty mam trzos
+      Nie wątpie, że wnet poprawi się los
+    chords: |-
+      C
+      G C
+
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy płyniesz ty, przez świat
+      Płynie gdzieś tuż stary żeglarz twój brat
+      I w sztormu czas nigdy nie będzie źle
+      A w słońca dni on ci swój uśmiech śle
+    chords: |-
+      C
+      G C
+
+      G C
+    shift: false

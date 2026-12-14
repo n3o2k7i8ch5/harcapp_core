@@ -1,0 +1,97 @@
+id: o!_hej_czy_nie_wiecie
+title: Hej czy nie wiecie
+hid_titles: []
+text_authors:
+  - Kazik Staszewski
+composers: []
+performers:
+  - Kult
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yia6Y_ST7IY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    Hej, czy nie wiecie
+    Nie macie władzy na świecie
+    Hej, czy nie wiecie
+    Nie macie władzy na świecie
+    Hej, czy nie wiecie
+    Nie macie władzy na świecie
+    Hej, czy nie wiecie
+    Nie macie władzy na świecie
+
+    Hej, czy nie wiecie
+    Nie, nie, nie macie władzy
+    Hej, czy nie wiecie
+    Nie wasza władza na świecie
+    Hej, czy nie wiecie
+    Nie macie władzy na świecie
+    Hej, czy nie wiecie
+    Na świecie
+  chords: |-
+    d
+    C
+    d
+    C
+    d
+    C
+    d
+    C
+
+    d
+    C
+    d
+    C
+    d
+    C
+    d C
+    d
+  shift: true
+parts:
+  - text: |-
+      Widziałem, wyrywali sobie ścierwo zębami
+      Widziałem, grozili sobie karabinami
+      Widziałem, podawali sobie z uśmiechem dłonie
+      Widziełem, siadali na tronie w koronie
+      Widziałem, chodzili po sobie butami
+      Widziałem, jeździli po sobie czołgami
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Widziałem, podawali sobie z uśmiechem dłonie
+      Widziałem, siadali na tronie w koronie
+      Widziałem, chodzili po sobie butami
+      Widziałem, jeździli po sobie czołgami
+      Widziałem, wyrywali sobie ścierwo zębami
+      Widziałem, grozili sobie karabinami
+    chords: |-
+      d C
+      d C
+      d C
+      d C
+      d C
+      d C
+    shift: false
+  - refren: 1

@@ -1,0 +1,64 @@
+id: o!_zapachnialo_jesienia
+title: Zapachniało jesienią
+hid_titles: []
+text_authors:
+  - Grzegorz Ciechowski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2Q0T0TSjQGg"
+add_pers:
+  - person:
+      name: Kamila Gajewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kgajewska1616@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Zapachniało powiewem jesieni
+      Z wiatrem zimnym uleciał słów sens
+      Tak być musi
+      Niczego nie mogą już zmienić
+      Brylanty na końcach twych rzęs
+
+      Tam, gdzie mieszkasz już biało od śniegu
+      Szklą się lodem jeziora i błota
+      Tak być musi
+      Już zmienić nie może niczego
+      Zaczajona w twych oczach tęsknota
+
+      Wróci wiosna, deszcz spłynie na drogi
+      Ciepłem słońca serca się ogrzeją
+      Tak być musi
+      Bo ciągle się tli w nas ogień
+      Wieczny ogień, który jest nadzieją
+    chords: |-
+      e a e B
+      e a e B
+      a D
+      a D
+      C a e
+
+      e a e B
+      e a e B
+      a D
+      a D
+      C a e
+
+      e a e B
+      e a e B
+      a D
+      a D
+      C a e
+    shift: false

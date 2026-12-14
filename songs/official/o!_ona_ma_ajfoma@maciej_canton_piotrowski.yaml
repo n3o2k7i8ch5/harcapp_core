@@ -1,0 +1,92 @@
+id: o!_ona_ma_ajfoma@maciej_canton_piotrowski
+title: Ona ma Ajfoma
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Maciej "Canton" Piotrowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: r4STWdQMbaU
+add_pers:
+  - person:
+      name: Robert Liszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: liszewskir25@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: robert.liszewski@zhp.net.pl
+  contribution_date: "2026-01-15T11:20:55.919"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+refren:
+  text: |-
+    Ona ma iPhone'a, a ja Samsunga i to właśnie w tym
+    Jest sęk
+    Czy iOS i Adnroid mogą z sobą się zestroić?
+    O tym opowiada piosnka i ten brzdęk
+  chords: |-
+    G D G
+    D
+    C D G e
+    C D G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Szczerze? Nie wiem kto do tego ją namówił
+      Wydać tyle na telefon nie jest łatwo
+      Trudno oprzeć się biblijnym skojarzeniom
+      Baba no i ugryzione jabłko
+    chords: |-
+      G e
+      C D
+      G H7 e C
+      D G D
+    shift: false
+  - text: |-
+      Wymieniamy spostrzeżenia lecz nie pliki
+      Często ją częstuję moim wściekłym wzrokiem
+      Gdy nie mogę jej nic wysłać przez Bluetooth'a
+      Ona także nic nie prześle mi Aridriopem
+      Bo
+    chords: |-
+      G e
+      C D
+      G h7 e C
+      D G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dawniej było jeszcze gorzej w kwesti złączym
+      IPhone zmienił się na lepsze od piętnastki
+      Apple wreszcie dał łaskawie USB C
+      Korzystamy w końcu z jednej ładowarki
+    chords: |-
+      G e
+      C D
+      G H7 e C
+      D G D
+    shift: false
+  - text: |-
+      Nasza miłość wystawiona jest na próbę
+      Przez smartfony i te nowe technologie
+      Jak się wnerwię to wyrzucę je za okno
+      I nam kupię tradycyjne stare Nokie
+      Lecz
+    chords: |-
+      G e
+      C D
+      G H7 e C
+      D G
+      D
+    shift: false
+  - refren: 1

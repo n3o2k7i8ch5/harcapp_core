@@ -1,0 +1,106 @@
+id: o!_rezerwaty@149_pdh_bzura
+title: Rezerwaty
+hid_titles: []
+text_authors:
+  - Michał Supiński
+composers:
+  - Alicja Tokarska
+  - Michał Supiński
+performers:
+  - "149 PDH „Bzura”"
+release_date: "2023-02-06T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Michał Supiński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.supinskii@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+refren:
+  text: |-
+    Rezerwaty
+    Co Cię czeka? Nogi z waty!
+    Co Cię czeka? Tarapaty!
+    A poza tym przygód nić! (przygód nić)
+    Czasem trudno, czasem łatwo
+    Czasem z buta, czasem tratwą
+    Ale na sto zawsze warto z nami być! (z nami być)
+  chords: |-
+    E G E
+    G E
+    G E
+    G D
+    C D
+    C D
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Gdy na szlak wyruszasz pośród jezior
+      A Twój plecak pełny krzyczy chodźmy!
+      Buty same wiążą się, bo wiedzą
+      Że chcesz leżeć już pod niebem nocnym!
+    chords: |-
+      A
+      D
+      F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      No to co, że nieraz ciężka droga
+      Na Jaworki trzeba przecież dotrzeć
+      Niby lato, z góry tylko woda
+      Co by nie było z Wami wszędzie dobrze!
+    chords: |-
+      A
+      D
+      F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ranem basen, płyniemy w szuwary
+      Sherlock, co Ty powiesz? Gwizdek, spocznij
+      Ktoś na pewno znajdzie okulary
+      Może Szymon, może zimorodki?
+    chords: |-
+      A
+      D
+      F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Raport kurde karny, dziewięć gwizdków
+      Jak tu na obozie ich nie dostać?
+      Siądźmy wszyscy razem przy ognisku
+      Zaśpiewajmy teraz jak najgłośniej!
+    chords: |-
+      A
+      D
+      F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Przychodzą też piękne, gwiezdne noce
+      Blask płomieni nam oświetla twarze
+      Czas w mundurze dzisiaj proszę doceń
+      Zapamiętaj nasze chwile razem!
+    chords: |-
+      A
+      D
+      F
+      C G
+    shift: false
+  - refren: 2

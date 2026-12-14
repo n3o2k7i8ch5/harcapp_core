@@ -1,0 +1,112 @@
+id: o!_wagnerowski_ton@budka_suflera
+title: Wagnerowski ton
+hid_titles: []
+text_authors:
+  - Adam Sikorski
+composers:
+  - Romuald Lipko
+  - Krzysztof Cugowski
+performers:
+  - Budka Suflera
+release_date: "1975-09-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: wT_ObQMSs3U
+add_pers:
+  - person:
+      name: Piotr Turowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.turowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    A po nocy przychodzi dzień
+    A po burzy spokój
+    Nagle ptaki budzą mnie
+    Tłukąc się do okien
+  chords: |-
+    e D
+    h e
+    e D
+    h e
+  shift: true
+parts:
+  - text: |-
+      Uderzył deszcz, wybuchła noc
+      Przy drodze pusty dwór
+      W katedrach drzew, w przyłbicach gór
+      Wagnerowski ton
+    chords: |-
+      e D
+      C H7
+      e D
+      C H7
+    shift: false
+  - text: |-
+      Za witraża dziwnym szkłem
+      Pustych komnat chłód
+      W szary pył rozbity czas
+      Martwy pusty dwór
+    chords: |-
+      e D
+      C H7
+      e D
+      C H7
+    shift: false
+  - text: |-
+      Dorzucam drew, bo ogień zgasł
+      Ciągle burza trwa
+      Nagle feria barw i mnóstwo świec
+      Ktoś na skrzypcach gra
+    chords: |-
+      e D
+      C H7
+      e D
+      C H7
+    shift: false
+  - text: |-
+      Gotyckie oddrzwia chylą się
+      I skrzypiąc suną w bok
+      I biała pani płynie z nich
+      W brylantowej mgle
+    chords: |-
+      e D
+      C H7
+      e D
+      C H7
+    shift: false
+  - text: |-
+      Zawirował z nami dwór
+      Rudych włosów płomień
+      Nad górami lecę, lecę z nią
+      Różę trzymam w dłoni
+    chords: |-
+      e D
+      C H7
+      e D
+      C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Znów szary, pusty dom
+      Gdzie schroniłem się
+      I najmilsza z wszystkich
+      Z wszystkich mi na witraża szkle
+    chords: ""
+    shift: false
+  - text: |-
+      Znowu w drogę, w drogę trzeba iść
+      W życie się zanurzyć
+      Chociaż w ręce jeszcze tkwi
+      Lekko zwiędła róża
+    chords: ""
+    shift: false
+  - refren: 1

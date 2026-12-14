@@ -1,0 +1,170 @@
+id: o!_jezeli_kochac@kabaret_starszych_panow
+title: Jeżeli kochać
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Wiesław Michnikowski
+release_date: "1962-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "8zBnVWEeuTA"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Żywe"
+  - "#Popularne"
+  - "#OMiłości"
+refren:
+  text: |-
+    I wespół w zespół, wespół w zespół
+    By żądz moc móc zmóc
+    I wespół w zespół, wespół w zespół
+    By żądz moc móc zmóc
+  chords: |-
+    b f
+    C7 f
+    b f
+    C7 f
+  shift: true
+parts:
+  - text: |-
+      Jeżeli kochać
+      Jeżeli kochać
+      Jeżeli kochać
+    chords: |-
+      C7
+      b
+      b7 C7
+    shift: false
+  - text: |-
+      Jeżeli kochać, to nie indywidualnie
+      Jak się zakochać, to tylko we dwóch
+      Czy platonicznie pragniesz jej
+      Czy już sypialnie
+      Niech w uczuciu wspiera wierny cię druh
+    chords: |-
+      f b
+      Dis Gis
+      f
+      G7
+      C7 f
+    shift: false
+  - text: |-
+      Bo pojedynczo się z dziewczyną nie upora
+      Ni dyplomata, ni mędrzec, ni wódz
+      Więc ty drugiego sobie
+      Dobierz amatora
+      I wespół w zespół, by żądz moc móc zmóc
+    chords: |-
+      f b
+      Dis Gis
+      f
+      G7
+      C7 f
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo kiedy sam w zmysłów trwasz zawierusze
+      To wszystek czas Ci pochłonie i zdrowie
+      Lecz gdy z oddanym kolegą to tuszę
+      Że tylko w połowie
+    chords: |-
+      f C7
+      f
+      F7 b
+      G C7
+    shift: false
+  - text: |-
+      Wniosek
+      Jeżeli kochać
+      Jeżeli kochać
+      Jeżeli kochać
+    chords: |-
+      C7
+      C7
+      b
+      b7 C7
+    shift: false
+  - text: |-
+      Jeżeli kochać, to dlaczego nie z kolegą?
+      Dziewczynę wespół uwielbiać jest lżej
+      Co niebezpieczne
+      Dla mężczyzny samotnego
+      To z kolegą niebezpiecznym jest mniej
+    chords: |-
+      f b
+      Dis Gis
+      f
+      G7
+      C7 f
+    shift: false
+  - text: |-
+      Jeżeli kochać, to nie indywidualnie
+      Jak się zakochać, to tylko we dwóch
+      Czy platonicznie pragniesz jej
+      Czy już sypialnie
+      Niech w uczuciu wspiera wierny cię druh
+    chords: |-
+      f b
+      Dis Gis
+      f
+      G7
+      C7 f
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy rzuci Cię w szczęścia południe
+      Kobieta z pięknym bezdusznym obliczem
+      Dla samotnego to cios - aż zadudni
+      Dla dwóch zaś to prztyczek
+    chords: |-
+      f C7
+      f
+      F7 b
+      G C7
+    shift: false
+  - text: |-
+      Wniosek
+      Jeżeli kochać
+      Jeżeli kochać
+      Jeżeli kochać
+    chords: |-
+      C7
+      C7
+      b
+      b7 C7
+    shift: false
+  - text: |-
+      Jeżeli kochać, to nie indywidualnie
+      Jak się zakochać, to tylko we dwóch
+      Czy platonicznie pragniesz jej
+      Czy już sypialnie
+      Niech w uczuciu wspiera wierny cię druh
+    chords: |-
+      f b
+      Dis Gis
+      f
+      G7
+      C7 f
+    shift: false
+  - text: |-
+      Bo pojedynczo się z dziewczyną nie upora
+      Ni dyplomata, ni mędrzec, ni wódz
+      Więc ty drugiego sobie
+      Dobierz amatora
+      I wespół w zespół, by żądz moc móc zmóc
+    chords: |-
+      f b
+      Dis Gis
+      f
+      G7
+      C7 f
+    shift: false
+  - refren: 1

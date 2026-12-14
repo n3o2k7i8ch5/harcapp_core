@@ -1,0 +1,172 @@
+id: o!_bogowie_imperium@bardbarian
+title: Bogowie Imperium
+hid_titles: []
+text_authors:
+  - Bardbarian
+composers:
+  - Bardbarian
+performers:
+  - Bardbarian
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bPeKfbVvX4k
+add_pers:
+  - person:
+      name: T. K. Bracha 6 DSH Andromeda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Religijne"
+  - "#Żywe"
+refren:
+  text: |-
+    Imperium bogowie wciąż dają nam zdrowie
+    Pilnują ludzkości by trzymać ją w czystości
+    Modlitwy ofiary zapewnią wam dary
+    Jedyne co ważne to dużo mieć wiary
+  chords: |-
+    d F G A
+    d F G A
+    d F G A
+    d F G A
+  shift: true
+parts:
+  - text: |-
+      Jest ich wielu lecz przedstawię tylko paru
+      Wyciągną cię nawet z najgorszych koszmarów
+      Łaski i dobroci rozdają swym wyznawcom
+      Każdy z nich ma władzę lecz nie każdy jest wybawcą
+    chords: |-
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+    shift: false
+  - text: |-
+      Sigmar - wojowniczy bóg siły
+      Obrońca imperium jego ciosy miażdżyły
+      Miał młot ghal maraz krasnoludzka robota
+      By padała pod butem chaosu hołota
+      Największy z największych zbawiciel ludzkości
+      Światło jego łaski rozjaśnia ciemności
+      Nie ważne nekromancja czy silne spaczenie
+      Na końcu i tak będzie wielkie oczyszczenie
+    chords: |-
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ulryk - wielki pan zimy
+      Potężny wojownik niestrudzony myśliwy
+      Odważny waleczny i w boju szalony
+      Pomódl się do niego gdy zostaniesz otoczony
+      Na plecach nosi futro ze srebrnego wilka
+      Jeden ruch topora ran zostaje kilka
+      Prowadzi twoje cięcie prosto w przeciwnika
+      Bo nie ma nic lepszego niż furia ulryka
+    chords: |-
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Morr - zarządca podziemnego świata
+      Bóg snów mistrz iluzji i arystokrata
+      Jego wizje niby złudne ale mają swe znaczenie
+      Gdy połączysz wszystko w całość dopadnie cię olśnienie
+      Nie jest przypadkiem że jemu składasz bliskich
+      Bo kiedyś tak czy siak przyjmie w swe objęcia wszystkich
+      Dusza strapiona złamana czy chora
+      Każdy w końcu trafi przecież w zimne bramy morra
+    chords: |-
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Tal - obrońca natury
+      Porusza drzewami i przesuwa góry
+      Włada zwierzętami plącze też korzenie
+      Przyjmuje ofiary jako dziękczynienie
+      Jest w nim dzikość lasu jest też świergot ptaków
+      Nie chcesz się z nim spotkać to trzymaj się szlaku
+      A jeśli znieważysz wieczne lasu drogi
+      Jakaś dzika bestia weźmie cię na rogi
+    chords: |-
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Manann ten co zsyła fale
+      Przypływy odpływy i wiatry w swej chwale
+      Wszystkie morskie wilki żeglarze rybacy
+      Chwalą jego spokój podczas swojej pracy
+      Więc gdy złość dosięgnie spiczastą koronę
+      Morza oceany zostaną wzburzone
+      A kto raz już przeżył sztormy na okręcie
+      Będzie czcić mannana i na kontynencie
+    chords: |-
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze Ranald nieco zapomniany
+      Chociaż w starym świecie nadal wyznawany
+      Złodzieje łajdacy i wszelakie łotry
+      Modlą się by los nie był tak przewrotny
+      On zawsze słucha choć nie zawsze pomaga
+      Ofiary z kradzieży najczęściej wymaga
+      Jest nieprzewidywalny jak karty czy kości
+      Szybko stracisz szczęście jeśli Ranald się zezłości
+    chords: |-
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+      d F G A
+    shift: false
+  - refren: 1

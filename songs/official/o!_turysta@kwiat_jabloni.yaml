@@ -1,0 +1,92 @@
+id: o!_turysta@kwiat_jabloni
+title: Turysta
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vpll6-wBrhE
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    A gdybyś tak umiał czuć tak jak ja
+    I chciałbyś sam się otworzyć na świat
+    Oglądasz choć jest tak mało światła
+    Przestań zwiedzać świat
+    A gdybyś tak umiał czuć tak jak ja
+    I chciałbyś sam się otworzyć na świat
+    Oglądasz choć jest tak mało światła
+    Przestań zwiedzać świat
+  chords: |-
+    a G
+    F E
+    a G
+    D E a
+    a G
+    F E
+    a G
+    D E a
+  shift: true
+parts:
+  - text: |-
+      Lubię mówić, lecz nie lubię słyszeć
+      Kiedy ktoś mówi i zakłóca moją cenną ciszę
+      Lubię przejąć się na małą chwilę
+      Nie lubię kiedy ktoś zakłóca moją ciszę
+    chords: |-
+      a G E
+      a G D
+      a G E
+      a G a
+    shift: false
+  - text: |-
+      Widzę, jak się dookoła topią
+      Widzę jak chodzą szukać swego wybawienia boso
+      Wciąga cały świat ich aż po szyję
+      A ja nie pomogę, no bo lubię moją ciszę
+    chords: |-
+      a G E
+      a G D
+      a G E
+      a G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Słyszę, jak mi strasznie bije serce
+      Ale nie widzę, że mam bardzo często brudne ręce
+      Chodzę w koło i wszystko oglądam
+      Jestem turystą, więc oglądam to, co spotkam
+    chords: |-
+      a G E
+      a G D
+      a G E
+      a G a
+    shift: false
+  - text: |-
+      I czasem coś tam do mnie ludzie mówią
+      Czasem rozumiem, czasem nie chcę, bo za bardzo trują
+      Pomyśl, mówią, jak ich życie szare
+      O czym tu myśleć, przecież głodu nie ma wcale
+    chords: |-
+      a G E
+      a G D
+      a G E
+      a G D
+    shift: false
+  - refren: 3
+  - text: |-
+      A ja lubię moją ciszę
+      A ja lubię moją ciszę
+      A ja lubię moją ciszę
+      A ja lubię moją ciszę
+    chords: ""
+    shift: false

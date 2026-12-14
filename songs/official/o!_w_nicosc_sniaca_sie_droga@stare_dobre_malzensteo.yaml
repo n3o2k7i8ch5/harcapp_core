@@ -1,0 +1,99 @@
+id: o!_w_nicosc_sniaca_sie_droga@stare_dobre_malzensteo
+title: W nicość śniąca się droga
+hid_titles: []
+text_authors:
+  - Bolesław Leśmian
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństeo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CIAQ4yeyX2Y
+add_pers:
+  - person:
+      name: Damian Szyszka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: damianoszyszka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    Usta twoje - daleko! Usta twoje - tak blisko!
+    Serce w żalu zatwardziałe do rąk białych weź i złam!
+    Czy pamiętasz ów ogród - płot wysoki - mgłę niską?
+    Mgła - to człowiek niepotrzebny
+    Snem mi równy - taki sam!
+  chords: |-
+    A D
+    G Fis
+    A D
+    G
+    Fis
+  shift: true
+parts:
+  - text: |-
+      Poistniały czerwienie na niebiosów uboczu
+      Poistniały dla nikogo, samym sobie raczej - wbrew
+      I nie umiem powiedzieć, skąd uległość mych oczu
+      Tym zarysom drzew na chmurze
+      Trzebaż oczom takich drzew?
+    chords: |-
+      h e A D
+      G Fis h A D
+      h e A D
+      G Fis
+      h Fis h
+    shift: false
+  - text: |-
+      Wiem, że muszę wypatrzeć w nicość śniącą się drogę
+      Odchodzimy gdzieś co chwila i co chwila brak nam lic
+      I nie mogę cię pieścić, i nie pieścić nie mogę
+      Tylko patrzę w zmierzch za tobą
+      I nie pragnę widzieć nic
+    chords: |-
+      h e A D
+      G Fis h A D
+      h e A D
+      G Fis
+      h Fis h
+    shift: false
+  - refren: 1
+  - text: |-
+      Coś tam o nas przez liście zaszeptało do cienia
+      Potoczyło się po drzewach - zrozumiało nas - i lśni
+      W ustach twoich - tkwi chłodna odrobina znużenia
+      Więc pójdziemy do ogrodu!
+      Poszukamy zmarłych dni!
+    chords: |-
+      h e A D
+      G Fis h A D
+      h e A D
+      G Fis
+      h Fis h
+    shift: false
+  - text: |-
+      Jest tam ścieżka znajoma - i jest drzewo za bramą
+      Czy pamiętasz, jak się idzie?
+      Trzeba minąć cały świat!
+      Wdziej tę suknię, co wtedy!
+      Włosy uczesz tak samo!
+      I pójdziemy do ogrodu
+      Ty idź - pierwsza... Pójdę w ślad
+    chords: |-
+      h e A D
+      G Fis
+      h A D
+      h e
+      A D
+      G Fis
+      h Fis h
+    shift: false
+  - refren: 1

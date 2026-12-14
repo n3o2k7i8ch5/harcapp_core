@@ -1,0 +1,81 @@
+id: o!_weselny_pyton@slawomir_zapala
+title: Weselny pyton
+hid_titles: []
+text_authors:
+  - Sławomir Zapała
+composers:
+  - Sławomir Zapała
+performers:
+  - Sławomir Zapała
+release_date: "2020-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Z1nVkqOp4go
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Weselny pyton, weselny pyton
+    Tańczy go Radom, tańczy go Bytom
+    Weselny pyton, weselny pyton
+    Z moją kobitą przez Ciebie odbitą
+    Weselny pyton, weselny pyton
+    Tańczy go Radom, tańczy go Bytom
+    Weselny pyton, weselny pyton
+  chords: |-
+    e
+    a
+    C
+    H
+    e
+    a
+    C D h e
+  shift: true
+parts:
+  - text: |-
+      Miłość tak łączy dłonie
+      Naszych nie złączył Bóg
+      Piękna jesteś w tym welonie
+      Ale w sercu moim żal
+      To co kochałem, odeszło w dal
+    chords: |-
+      a H e
+      a D G
+      C c
+      G D e
+      a Fis H
+    shift: false
+  - text: |-
+      Słowo mu dzisiaj dałaś
+      Serce on Twoje skradł
+      Zabrał nasze wspólne szczęście
+      Zabrał czułych nocy czas
+      Z tego kobierca niech niesie nas
+    chords: |-
+      a H e
+      a D G
+      C c
+      G D e
+      a Fis H
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz, gdy złudzeń nie ma
+      Szczęścia więc życzę Ci
+      Daj mi jeden dar na koniec
+      Zatańcz ten ostatni raz
+      I niech zazdroszczą, gdy niesie nas
+    chords: |-
+      a H e
+      a D G
+      C c
+      G D e
+      a Fis H
+    shift: false
+  - refren: 1

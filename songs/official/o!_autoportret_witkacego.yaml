@@ -1,0 +1,110 @@
+id: o!_autoportret_witkacego
+title: Autoportret Witkacego
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3t80Ueio9Kk"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Patrzę na świat z nawyku
+      Więc to nie od narkotyków
+      Mam czerwone oczy doświadczalnych królików
+      Wstałem właśnie od stołu
+      Więc to nie z mozołu
+      Mam zaciśnięte wargi zgłodniałych Mongołów
+    chords: |-
+      G D6
+      G D6
+      a e G D6
+      G D6
+      G D6
+      a e G D6
+    shift: false
+  - text: |-
+      Słucham nie słów lecz dźwięków
+      Więc nie z myśli fermentu
+      Mam odstające uszy naiwnych konfidentów
+      Wszędzie węszę bandytów
+      Więc nie dla kolorytu
+      Mam typowy cień nosa skrzywdzonych Semitów
+    chords: |-
+      G D6
+      G D6
+      a e G D6
+      G D6
+      G D6
+      a e G D6
+    shift: false
+  - text: |-
+      	Widzę kształt rzeczy w ich sensie istotnym
+      	I to mnie czyni wielkim oraz jednokrotnym
+      	W odróżnieniu od was którzy Państwo wybaczą
+      	Jesteście wierszem idioty odbitym na powielaczu
+    chords: |-
+      d a
+      d a
+      e a e9
+      e a
+    shift: false
+  - text: |-
+      Dosyć sztywną mam szyję
+      I dlatego wciąż żyję
+      Że polityka dla mnie to w krysztale pomyje
+      Umysł mam twardy jak łokcie
+      Więc mnie za to nie kopcie
+      Że rewolucja dla mnie to czerwone paznokcie
+    chords: |-
+      G D6
+      G D6
+      a e G D6
+      G D6
+      G D6
+      a e G D6
+    shift: false
+  - text: |-
+      Wrażliwym jest jak membrana
+      Zatem w wieczór i z rana
+      Trzęsę się jak śledziona z węgorza wyrwana
+      Zagłady świata się boję
+      Więc dla poprawy nastroju
+      Wrzeszczę jak dziecko w ciemnym zamknięte pokoju
+    chords: |-
+      G D6
+      G D6
+      a e G D6
+      G D6
+      G D6
+      a e G D6
+    shift: false
+  - text: |-
+      	Ja bardziej niż wy jeszcze krztuszę się i duszę
+      	Ja częściej niż wy jeszcze żyć nie chcę a muszę
+      	Ale tknąć się nikomu nie dam i dlatego
+      	Gdy trzeba będzie sam odbiorę światu Witkacego
+    chords: |-
+      d a
+      d a
+      e G F e
+      e G F e
+    shift: false

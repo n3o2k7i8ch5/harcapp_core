@@ -1,0 +1,122 @@
+id: o!_poprosze_wiecej_siebie@kwiat_jabloni
+title: Poproszę więcej siebie
+hid_titles: []
+text_authors:
+  - Kasia Sienkiewicz
+composers:
+  - Kasia Sienkiewicz
+  - Michał Bąk
+performers:
+  - Kwiat Jabłoni
+release_date: "2024-07-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: m.LlrU_W1NZo4
+add_pers:
+  - person:
+      name: Michał Cholewczyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.cholewczynski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Chcę wiecej siebie
+    Więcej siebie
+    Siebie
+    Poprosze więcej siebie
+  chords: |-
+    a C G D
+    a C G D
+    a C G D
+    a C G D
+  shift: true
+parts:
+  - text: |-
+      Jestem drobiazgiem wiszącym w próżni
+      Takim jak ty, a tyle nas różni
+      Jestem człowiekiem za naszej wspólnej ściany
+      Ale od lat się nadal nie znamy, nie znamy
+      Za moim oknem świata widoku
+      Za wielkiej płyty nie widzę obłoków
+      I jestem kołem włożonym w ogromne koło
+      Kręcimy się nieprzytomnie ze sobą
+
+      A ja coraz częściej czuję
+      Że wszystko w sobie lubię
+    chords: |-
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+
+      C G
+      e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli zapytasz, co daje mi szczęście
+      To ci odpowiem, że spokój
+      Przyklejam ciało do ziemi
+      Bo tam moje miejsce
+      Gdzie prawdę mam zawsze przy boku
+      A prawdy jest mało ukrywa się w tłumie
+      Gdy ty mów do mnie, uśmiecha się szczerze
+      Od fałszu odróżniać prawdy nie umiem
+      Więc ufam i zawsze zostaję frajerem
+
+      Lecz coraz częściej czuję
+      Że wszystko w sobie lubię
+    chords: |-
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+
+      C G
+      e D
+    shift: false
+  - refren: 2
+  - text: Siebie, siebie, siebie, siebie, siebie
+    chords: a C G D
+    shift: false
+  - text: |-
+      Siebie chcę tyle na jawie co we śnie
+      Siebie tak dużo jak nigdy wcześniej
+      Tyle co ciało moje uniesie
+      Siebie tak bardzo jak nigdy wcześniej
+    chords: |-
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+    shift: false
+  - refren: 2
+  - text: |-
+      Siebie chcę tyle na jawie co we śnie
+      Siebie tak dużo jak nigdy wcześniej
+      Tyle co ciało moje uniesie
+      Siebie tak bardzo jak nigdy wcześniej
+    chords: |-
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+    shift: false
+  - text: Siebie
+    chords: a C D G
+    shift: false

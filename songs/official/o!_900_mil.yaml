@@ -1,0 +1,95 @@
+id: o!_900_mil
+title: "900 mil"
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Timur i jego drużyna
+release_date: "2015-03-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: UC1AdUngLiQ
+add_pers:
+  - person:
+      name: pwd. Jadwiga Bilińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Gdyby pociąg szybciej biegł
+    Byłbym w domu jeszcze dziś
+    Jeszcze 900 mil tam gdzie mój dom
+  chords: |-
+    F C
+    d a
+    C E a
+  shift: true
+parts:
+  - text: |-
+      Tyle już minęło dni
+      Czas wysuszył z oczu łzy
+      Żaden list nie czeka na mnie tu
+    chords: |-
+      a C
+      d a
+      a F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Pociąg, który wiezie mnie
+      Ma wagonów chyba sto
+      Stukot kół już słychać na sto mil
+    chords: |-
+      a C
+      d a
+      a F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Oddam wszystko to co mam
+      Oddam Wam pierścionek swój
+      I walizkę swoją oddam też
+    chords: |-
+      a C
+      d a
+      a F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy dziewczyna powie nie
+      Nie zostawię więcej jej
+      Nie opuszczę swych rodzinnych stron
+    chords: |-
+      a C
+      d a
+      a F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Już z wagonu widać ją
+      Już z peronu widać ją
+      W ręku trzyma bukiet czerwonych róż
+    chords: |-
+      a C
+      d a
+      a F a
+    shift: false
+  - text: |-
+      Lecz nie dla mnie kwiaty te
+      Inny chłopak dostał je
+      Jeszcze 900 mil tam gdzie mój dom
+    chords: |-
+      F C
+      d a
+      C E a
+    shift: false

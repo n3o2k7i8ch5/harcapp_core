@@ -1,0 +1,83 @@
+id: o!_leluchow
+title: Leluchów
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dULGDdwBBVo
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    W Leluchowie - miła
+    Czereśnie dziko krwawią
+    Tam granicy pilnuje
+    Całkiem wesoły anioł
+    W Leluchowie - miła
+    Zaczyna się koniec świata
+    Tam anioł traci głowę
+    Z brzozami się brata
+  chords: |-
+    C
+    F C
+    F C
+    d G
+    C
+    F C
+    F C
+    d G C
+  shift: true
+parts:
+  - text: |-
+      Wyjedź ze mną dziś jeszcze
+      Przecież blisko jest dworzec
+      Wyjedź ze mną natychmiast
+      Tylko to nam pomoże
+    chords: |-
+      d F C
+      d F C
+      d F C
+      d F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wyjedź ze mną do lata
+      Przecież jeszcze nie koniec
+      Schowaj trochę uśmiechu
+      Na naszą wspólną drogę
+    chords: |-
+      d F C
+      d F C
+      d F C
+      d F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy będziesz już ze mną
+      To nikomu nie powiem
+      Że szczęśliwi byliśmy
+      Kiedyś w Leluchowie
+    chords: |-
+      d F C
+      d F C
+      d F C
+      d F G
+    shift: false
+  - refren: 1

@@ -1,0 +1,95 @@
+id: o!_za_mgla@ksu
+title: Za mgłą
+hid_titles: []
+text_authors:
+  - Eugeniusz Olejarczyk
+composers: []
+performers:
+  - KSU
+release_date: "1995-12-11T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_JVQCbAScXw"
+add_pers:
+  - person:
+      name: Szymon Brzeźny
+      rankHarc: null
+      rankInstr: null
+      druzyna: "1 ŚDH-y \"Pełnia\""
+      srodowisko:
+        hufiecSlug: polonia_minor_harcerzy
+      comment: null
+    email_ref: sznycel2011@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: sznycel2011@gmail.com
+  contribution_date: "2026-06-28T15:29:39.896"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+refren:
+  text: |-
+    Tam na dole zostało
+    Wszystko to co cię męczy
+    Patrząc z góry wokoło
+    Świat wydaje się lepszy
+
+    Tam na dole zostało
+    Wszystko to co cię męczy
+    Patrząc z góry wokoło
+    Świat wydaje się lepszy
+  chords: |-
+    h D
+    A fis
+    h D
+    A fis
+
+    h D
+    A fis
+    h D
+    A fis
+  shift: true
+parts:
+  - text: |-
+      Dosyć często rozważam
+      Co jest warte me życie
+      Setka zgranych kawałków
+      Miraż bycia na szczycie
+
+      W takich chwilach najczęściej
+      Ruszam gdzieś w Połoniny
+      Tam zmęczony wspinaczką
+      Człowiek staje się inny
+    chords: |-
+      fis E D
+      fis E D
+      fis E D
+      fis E D
+
+      fis E D
+      fis E D
+      fis E D
+      fis E D
+    shift: false
+  - refren: 1
+  - text: |-
+      Uczesane przez wiatry
+      Gołe szczyty Połonin
+      Proszą byś po nich poszedł
+      Biesom Czadom się skłonił
+
+      Z twarzą mokrą od deszczu
+      Przeziębnięty zmęczony
+      Od złych rzeczy na dole
+      Jesteś mgłą oddzielony
+    chords: |-
+      fis E D
+      fis E D
+      fis E D
+      fis E D
+
+      fis E D
+      fis E D
+      fis E D
+      fis E D
+    shift: false
+  - refren: 2

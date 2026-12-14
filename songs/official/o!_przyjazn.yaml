@@ -1,0 +1,65 @@
+id: o!_przyjazn
+title: Przyjaźń
+hid_titles: []
+text_authors:
+  - phm. Karolina Jabłońska
+composers:
+  - phm. Karolina Jabłońska
+performers:
+  - Hufiec ZHP Zielonka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TcnR1gKLAO4
+add_pers:
+  - person:
+      name: phm. Jadwiga Bilińska sam.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dla mnie przyjaźń to słoneczny blask
+    To bezpieczny port, w burzy czas
+    Przyjaźń dzieli Twój smutek na pół
+    Daje naszym strachom ludzką twarz
+  chords: |-
+    fis D A E
+    fis D E fis
+    fis D A E
+    fis D E fis
+  shift: true
+parts:
+  - text: |-
+      Powiedz mi, proszę, co naprawdę ważne jest
+      Czy słowo przyjaźń ma dla Ciebie jakąś treść
+    chords: |-
+      fis D A E
+      fis D E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz mi, proszę, czemu wciąż nie ufam Ci
+      I czemu myślę, że wciąż sobie ze mnie drwisz
+    chords: |-
+      fis D A E
+      fis D E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Może kiedyś przyjdzie czas, że się coś pojawi w nas
+      Że zaufam, że uwierzę w naszą przyjaźń i przymierze
+    chords: |-
+      fis D A E
+      fis D E fis
+    shift: false
+  - refren: 1

@@ -1,0 +1,119 @@
+id: o!_wladza@closterkeller
+title: Władza
+hid_titles: []
+text_authors:
+  - Anja Orthodox
+composers: []
+performers:
+  - Closterkeller
+release_date: "1996-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: syrX7NfB1L4
+add_pers:
+  - email_ref: juliamaciag8310@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: juliamaciag8310@gmail.com
+  contribution_date: "2026-05-19T13:45:33.609"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    Władza tak jak narkotyk
+    Władza to wielka siła
+    Rodzi miłość i lęk
+    Czasami też zabija
+
+    Obiecuję tak wiele
+    W słowa prawdę owija
+    Gdy uklękniesz dłoń poda
+    Lecz umie też zabijać!
+  chords: |-
+    e
+    C
+    a
+    D
+
+    e
+    C
+    a
+    D
+  shift: true
+parts:
+  - text: |-
+      Kłamstwo uderza od tyłu
+      Kłamstwo uderza z przodu
+      Za mną plakat przedmną wojna
+      Koszmar głodu
+
+      Uczą mnie nienawidzić
+      Kiedy patrzę w ten ekran
+      Kiedy oczy zamykam
+      Trafiam znów do piekła
+    chords: |-
+      e
+      C
+      a D
+      D
+
+      e
+      C
+      a
+      a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Spijali mu słowa z ust
+      Gdy nad nimi stał
+      Na transparentach
+      I w oczach mieli jego twarz
+
+      Ginęli jeden po drugim
+      Tylko, by jemu służyć
+      Piekło było na ziemi
+      On stał na górze!
+    chords: |-
+      e
+      C
+      a
+      a D
+
+      e
+      C
+      a
+      D
+    shift: false
+  - refren: 2
+  - text: |-
+      Obiecuję tak wiele
+      W słowa prawdę owija
+      Gdy uklękniesz dłoń poda
+      Lecz umie też zabijać!
+    chords: |-
+      e
+      C
+      a
+      D
+    shift: false
+  - text: |-
+      Uczę się nienawidzić
+      Kiedy patrzę w ten ekran
+      Kiedy oczy zamykam
+      Trafiam znów do piekła
+
+
+      Władza tak jak narkotyk (4x)
+    chords: |-
+      e
+      C
+      a
+      D
+
+
+      e
+      C
+      a
+      D
+    shift: false

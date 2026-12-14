@@ -1,0 +1,84 @@
+id: o!_moje_karkonosze@zespol_leniwiec
+title: Moje Karkonosze
+hid_titles: []
+text_authors:
+  - Zbyszek „Mucha” Muczyński
+composers:
+  - Paweł „Rusek” Wrocławski
+performers:
+  - Zespół Leniwiec
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UJgQIaQIKn8
+add_pers:
+  - person:
+      name: Wanda Koman
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+parts:
+  - text: |-
+      Potargana grań
+      Jak marynarza twarz
+      Jedyne miejsce, gdzie
+      Oriona chwycisz pas
+      Choć tutaj dzień po dniu
+      Przechodzą setki stóp
+      Grobowa cisza trwa
+      Jakby umarł sam bóg
+    chords: |-
+      G
+      A
+      D
+      A
+      b A
+      e b
+      G D
+      G D
+    shift: false
+  - text: |-
+      Jedyny tutaj strach
+      Że wrócić trzeba w dół
+      Tam, gdzie bezczelny czas
+      Podpisał wyrok mój
+      Osiem godzin snu
+      Potem osiem, samotnych
+      Zostaje osiem, więc
+      By życie z tobą nieść
+    chords: |-
+      G
+      A
+      D
+      A
+      b A
+      e b
+      G D
+      G D
+    shift: false
+  - text: |-
+      Tutaj pierwszy raz
+      Oddychał z nami las
+      Pod żyrandolem z gwiazd
+      Deszcz rozbudzał nas
+      Na własność nie mam nic
+      Prócz nocy oraz dnia
+      Lecz pragnę z tobą iść
+      W Karkonoszach
+    chords: |-
+      G
+      A
+      D
+      A
+      b A
+      e b
+      G D
+      G D
+    shift: false

@@ -1,0 +1,98 @@
+id: o!_wyznania_starego_harcownika@szymon_ostromecki_harcesz
+title: Wyznania starego harcownika
+hid_titles: []
+text_authors:
+  - Szymon Ostromecki "HarceSz"
+composers:
+  - Szymon Ostromecki "HarceSz"
+performers:
+  - Szymon Ostromecki "HarceSz"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: q2bfYjwYGDQ
+add_pers:
+  - person:
+      name: Szymon Jackiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymbro300@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Z nami krzycz, czuwaj!
+    Na warcie życia trwaj
+    Dobrym bądź, dobro daj
+    Na lepsze zmieniaj świat
+  chords: |-
+    C G
+    B F
+    C G
+    B F
+  shift: true
+parts:
+  - text: |-
+      Opowiem dzisiaj wam
+      Jaki jest mój świat
+      Zielony jest w nim las
+      Ogień obóz, druhów gwar
+      Oni ze mną są od lat
+      I każdy zna ten czas
+      Kiedy skutkom mówisz stop!
+      A harcom mówisz start!
+    chords: |-
+      C G
+      B F
+      C G
+      B F
+      C G
+      B F
+      C G
+      B F
+    shift: false
+  - refren: 1
+  - text: |-
+      Przekaże dzisiaj wam
+      Kilka dobrych rad
+      Pogodnym warto być
+      I w bratnim kręgu trwać
+      Bo gdzie braterski krąg
+      Tam stanie obóz nasz
+      Wokół siła jest i moc
+      Nie ważny jest już strach!
+    chords: |-
+      C G
+      B F
+      C G
+      B F
+      C G
+      B F
+      C G
+      B F
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pytaj więcej mnie
+      Co z życiem zrobić masz
+      Choć ciężki życia smak
+      Wędrujemy nim od lat
+      Przez trudy trzeba iść
+      Nie zalic się i łkać
+      Gdy czujesz że jest źle
+      Zaśpiewaj jeszcze raz!
+    chords: |-
+      C G
+      B F
+      C G
+      B F
+      C G
+      B F
+      C G
+      B F
+    shift: false
+  - refren: 1

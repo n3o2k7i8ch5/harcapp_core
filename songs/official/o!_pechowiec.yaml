@@ -1,0 +1,101 @@
+id: o!_pechowiec
+title: Pechowiec
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Ksawery Tworkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ksawery.tworkowski@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+refren:
+  text: |-
+    I ciągle mi, mi, mi się przytrafia
+    Taka przygoda w środku lata
+    Że włosy komendanta stają dęba w mig
+    I ciągle mi, mi, mi się przytrafia
+    Taka przygoda w środku lata
+    Jestem pechowcem i nie pomoże mi już nic
+  chords: |-
+    F G
+    C a
+    F G C C7
+    F G
+    C a
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Każdy człowiek remanentów
+      W swoim życiu dokonuje
+      Powspominać lubi trochę
+      Starych zdarzeń czas smakuje
+      A więc w imię remanentów
+      Pragnę śpiewać o obozie
+      Gdzie przeszedłem chrzest bojowy
+      Ujeżdżając wściekłą krowę
+    chords: |-
+      C
+      F
+      C
+      F
+      C
+      F
+      C
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Było drugie też zdarzenie
+      O czym nigdy nie zapomnę
+      Gdy przypiekłem swe siedzenie
+      Mrówek jadem, to okropne
+      Do obozu przyniesiono
+      Mnie na noszach z kijów sosny
+      Wyobraźcie sobie, mili
+      Jak komendant był radosny
+    chords: |-
+      C
+      F
+      C
+      F
+      C
+      F
+      C
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Było trzecie też zdarzenie
+      O czym zaraz tu nadmienię
+      Po spokojnej rzeki toni
+      Przesuwałem łódź powoli
+      Przywieziono mnie w karetce
+      Dwa dni po wyjęciu z wody
+      Komendanta nie widziałem
+      Ponoć włosy rwał ze swej głowy
+    chords: |-
+      C
+      F
+      C
+      F
+      C
+      F
+      C
+      F C
+    shift: false
+  - refren: 1

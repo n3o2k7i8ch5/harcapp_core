@@ -1,0 +1,103 @@
+id: o!_mona
+title: Mona
+hid_titles: []
+text_authors:
+  - Anna Peszkowska
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KNfh5Q79gCQ
+add_pers:
+  - person:
+      name: Marcin Sobkowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: m.sobkovicz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+refren:
+  text: |-
+    Był pięćdziesiąty dziewiąty rok
+    Pamiętam ten grudniowy dzień
+    Gdy ośmiu mężczyzn zabrał sztorm
+    Gdzieś w oceanu wieczny cień
+  chords: |-
+    a G a
+    a e
+    a e a
+    d e a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      W grudniowy płaszcz okryta śmierć
+      Spod czarnych nieba zeszła chmur
+      Przy brzegu konał smukły bryg
+      Na pomoc Mona poszła mu
+
+      Gdy nadszedł sygnał, każdy z nich
+      Wpół dojedzonej strawy dzban
+      Porzucił, by na przystań biec
+      By ruszyć w ten dziki z morzem tan
+    chords: |-
+      a G a
+      a e
+      a G a
+      d e a
+
+      a G a
+      a e
+      a G a
+      d e a
+    shift: false
+  - refren: 1
+  - text: |-
+      A fale wściekle biły w brzeg
+      Ryk morza tłumił chłopców krzyk
+      Mona do brygu dzielnie szła
+      Lecz brygu już nie widział nikt
+
+      Na brzegu kobiet niemy szloch
+      W ramiona ich nie wrócą już
+      Gdy oceanu twarda pięść
+      Uderzy w ratowniczą łódź
+    chords: |-
+      a G a
+      a e
+      a G a
+      d e a
+
+      a G a
+      a e
+      a G a
+      d e a
+    shift: false
+  - refren: 1
+  - text: |-
+      I tylko krwawy słońca dysk
+      Schyliło już po ciężkim dniu
+      Mrok okrył morze, niebo, brzeg
+      Wiecznego całun ścieląc snu
+
+      Wiem dobrze, że synowie ich
+      Też w morze pójdą, kiedy znów
+      Do oczu komuś zajrzy śmierć
+      I wezwie ratowniczą łódź
+    chords: |-
+      a G a
+      a e
+      a G a
+      d e a
+
+      a G a
+      a e
+      a G a
+      d e a
+    shift: false

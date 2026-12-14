@@ -1,0 +1,148 @@
+id: o!_dumka_na_dwa_serca
+title: Dumka na dwa serca
+hid_titles: []
+text_authors:
+  - Jacek Cygan
+composers: []
+performers:
+  - Edyta Gorniak, Mietek Szczesniak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wcXAKhwsl6o
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Mój sokole chmurnooki
+      Pytaj o mnie gór wysokich
+      Pytaj o mnie lasów mądrych
+      I uwolnij mnie
+    chords: |-
+      h e
+      D e
+      D e
+      h E e
+    shift: false
+  - text: |-
+      Mój sokole, mój przejrzysty
+      Pytaj o mnie nurtów bystrych
+      Pytaj o mnie kwiatów polnych
+      I uwolnij mnie, mój miły
+    chords: |-
+      h e
+      D e
+      D e
+      h E e
+    shift: false
+  - text: |-
+      	Jak mam pytać gwiazd w niebiosach
+      	Są zazdrosne o Twój posag
+      	O miłości cztery skrzynie
+      	I o dobroć Twą
+      Mój miły
+    chords: |-
+      D
+      e
+      h D
+      fis E
+    shift: false
+  - text: |-
+      	Jak mam pytać innych kobiet?
+      Serce me odkryją w Tobie
+      I choć wiedzą nie powiedzą
+      Nie odnajdę Cię
+    chords: |-
+      D
+      e
+      h D
+      fis E
+    shift: false
+  - text: |-
+      Mój sokole gromowładny
+      Pytaj o mnie stepów sławnych
+      Pytaj tych burzanów wonnych
+      I uwolnij mnie
+    chords: |-
+      d g
+      F g
+      F g
+      d G g
+    shift: false
+  - text: |-
+      	Przez kurhany spopielałe
+      	Przez chutory w ogniu całe
+      	Snu już nie znam, step odmierzam
+      	By odnaleźć Cię
+      Mój miły
+    chords: |-
+      d g
+      F g
+      F g
+      d G g
+    shift: false
+  - text: |-
+      	Jakże pytać mam księżyca?
+      	On się kocha w Twych źrenicach
+      	Słońce zgoni, step zasłoni
+      	Nie odnajdę Cię
+      Mój miły
+    chords: |-
+      F
+      g
+      d F
+      a G
+    shift: false
+  - text: |-
+      	Jakże pytać mam Kozaka?
+      Co na miłość chorą zapadł
+      	On by z żalu świat podpalił
+      	Gdyby stracił Cię
+
+      Mnie
+
+      	Gdybym stracił Cię
+    chords: |-
+      F
+      g
+      d F
+      a G
+
+      F g
+      d F
+      a G
+    shift: false
+  - text: |-
+      Jakże pytać mam księżyca?
+      	On się kocha w Twych źrenicach
+      Słońce zgoni, step zasłoni
+      Nie odnajdziesz mnie
+    chords: |-
+      F
+      g
+      d F
+      a G
+    shift: false
+  - text: |-
+      My wpatrzeni, zasłuchani
+      Tak współcześni, aż do granic
+      W ciemnym kinie, po kryjomu
+      Ocieramy łzę
+    chords: |-
+      d g
+      F g
+      F g
+      d G g
+    shift: false

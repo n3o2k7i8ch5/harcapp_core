@@ -1,0 +1,69 @@
+id: o!_zlota_rybka
+title: Złota Rybka
+hid_titles: []
+text_authors:
+  - Weronika Dziedzina
+composers:
+  - Weronika Dziedzina
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nCJ6LGhKwLU
+add_pers:
+  - email_ref: franciszek.wojdylo@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: franciszek.wojdylo@zhp.net.pl
+  contribution_date: "2025-09-03T18:43:59.742"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#DlaDzieci"
+refren:
+  text: |-
+    Plusk plusk, plasku plasku
+    Chlup chlup, chlap chlap
+  chords: |-
+    G D
+    C G
+  shift: true
+parts:
+  - text: |-
+      Pływa w szklanej kuli złota rybka
+      I słowa nie powie, czyżby jakaś chrypka?
+    chords: |-
+      G D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Rybko powiedz chociaż ze dwa słówka
+      Może się źle czujesz, czyżby boli główka?
+    chords: |-
+      G D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ale rybka milczy jak zaklęta
+      I nie działa na nią nic nasza zachęta
+    chords: |-
+      G D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Prosimy Cię porozmawiaj z nami
+      A ona się patrzy wielkimi oczami
+    chords: |-
+      G D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nagle przyszła Wera! Co wy wyprawiacie!
+      Rybka głosu nie ma, więc nie pogadacie
+    chords: |-
+      G D
+      C G
+    shift: false

@@ -1,0 +1,107 @@
+id: o!_biala_lokomotywa@stare_dobre_malzenstwo
+title: Biała lokomotywa
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare dobre małżeństwo
+release_date: "1995-12-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "27_4EqUpMfM"
+add_pers:
+  - person:
+      name: Jakub Strączyński 52. KDHS
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pancernuq@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    Biała lokomotywa
+    Biała lokomotywa
+  chords: |-
+    C D G
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Sunęła poprzez czarne łąki
+      Sunęła przez spalony las
+      Mijała bram zwęglone szczątki
+      Płynęła przez wspomnienia miast
+    chords: |-
+      G C
+      D C G
+      G C
+      D C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Skąd wzięła się w krainie śmierci
+      Ta żywa zjawa istny cud
+      Tu pośród pustych marnych wierszy
+      Tu gdzie już tylko czarny kurz
+    chords: |-
+      G C
+      D C G
+      G C
+      D C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ach czyj ach czyj to jest
+      Tak piękny hojny gest
+      Kto mi tu przysłał ją
+      Bym się wydostał stąd
+    chords: |-
+      G
+      G
+      G
+      G G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ach któż no któż to może być
+      Beze mnie kto nie umie żyć
+      I bym zmartwychwstał błaga mnie
+      By mnie obudził jasny zew
+    chords: |-
+      G C
+      D C G
+      G C
+      D C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Suniemy poprzez czarne łąki
+      Suniemy przez spalony las
+      Mijamy bram zwęglone szczątki
+      Płyniemy przez wspomnienia miast
+    chords: |-
+      G C
+      D C G
+      G C
+      D C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie brzęczą pszczoły pluszcze rzeka
+      Gdzie słońca blask i cienie drzew
+      Do tej co na mnie w życiu czeka
+      Do życia znowu nieś mnie nieś
+    chords: |-
+      G C
+      D C G
+      G C
+      D C G D
+    shift: false
+  - refren: 2

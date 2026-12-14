@@ -1,0 +1,139 @@
+id: o!_ballada_o_wilku@roman_roczen
+title: Ballada o wilku
+hid_titles: []
+text_authors:
+  - Roman Roczeń
+composers:
+  - Roman Roczeń
+performers:
+  - Roman Roczeń
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gTNuRdqk93c
+add_pers:
+  - person:
+      name: Jakub Bryła
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakubbryla05@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Każdy z nas
+    Pisany ma ten dzień
+    Kiedy kończy się już czas
+    Gdy trzeba odejść w cień
+    Trzeba iść przez życie twardo
+    Nie żałować łez sił
+    Śmierci w oczy spojrzeć hardo
+    Ze spokojem jak ten wilk
+  chords: |-
+    G A
+    D h
+    G A
+    D D7
+    G A
+    D h
+    G A
+    D
+  shift: true
+parts:
+  - text: |-
+      Tamtą zimę wciąż pamiętam
+      Już nie ważne który rok
+      Tak jak złapał mróz na święta
+      Trzymał aż po Wielką Noc
+      Śnieg zasypał okolicę
+      Wiatr przeszywał dom na wskroś
+      Głodnych wilków smętne wycie
+      Słychać było dzień i noc
+    chords: |-
+      D
+      G D
+      D
+      G A
+      G
+      A D h
+      G
+      A G A
+    shift: false
+  - text: |-
+      Wyjeżdżałem gdzieś o świcie
+      Zimny silnik ciągle gasł
+      Przeklinałem świat i życie
+      Żeby grata trafił szlag
+      A wtem z zaspy gdzieś wyskoczył
+      Prosto mi pod koła wpadł
+      Patrząc śmierci prosto w oczy
+      Wilk co dość już życia miał
+    chords: |-
+      D
+      G D
+      D
+      G A
+      G
+      A D h
+      G
+      A G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Stary Janek nas opuścił
+      Ciężko było kopać grób
+      Dom zostawił całkiem pusty
+      Nie dla niego taki mróz
+      Janek życie miał nielekkie
+      Przeżył wojny wszystkie trzy
+      Odszedł cicho i bez lęku
+      Odszedł z dumą jak ten wilk
+    chords: |-
+      D
+      G D
+      D
+      G A
+      G
+      A D h
+      G
+      A G A
+    shift: false
+  - text: |-
+      Tamtą zimę wciąż zapamiętam
+      Zasypało cały las
+      Głodne wilki wyły smętnie
+      Ktoś nie wracał raz po raz
+      Ale śni mi się po nocach
+      Jak przed maską dumnie stał
+      Patrząc śmierci prosto w oczy
+      Wilk co dość już życia miał
+    chords: |-
+      D
+      G D
+      D
+      G A
+      G
+      A D h
+      G
+      A G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Z głową dumnie podniesioną
+      Jednym krokiem przejść przez próg
+      Z drugiej strony za zasłoną
+      Czeka na nas Dobry Bóg
+    chords: |-
+      G A
+      D h
+      G A
+      D
+    shift: true
+  - refren: 1

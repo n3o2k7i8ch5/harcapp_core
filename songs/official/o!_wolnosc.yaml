@@ -1,0 +1,116 @@
+id: o!_wolnosc
+title: Wolność
+hid_titles: []
+text_authors:
+  - Marek Grechuta
+composers: []
+performers:
+  - Marek Grechuta
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uB4plr556K8
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+parts:
+  - text: |-
+      Gdy widzisz ptaka w locie jak wolny jest
+      Jak płynie sobie, aż po nieba kres
+      Wiedz - niebo bywa pełne wichrów i burz
+      A z lotu ptaka już nie widać róż
+    chords: |-
+      d B7
+      d B7
+      F A
+      F A g
+    shift: false
+  - text: |-
+      	Bo wolność - to nie cel lecz szansa by
+      	Spełnić najpiękniejsze sny, marzenia
+      	Wolność - to ta najjaśniejsza z gwiazd
+      	Promyk słońca w gęsty las, nadzieja
+    chords: |-
+      d A d g
+      F C F A
+      d A d g
+      F C F A
+    shift: false
+  - text: |-
+      Wolność to skrzypce z których dźwięku cud
+      Potrafi wyczarować mistrza trud
+      Lecz kiedy zagra na nich słaby gracz
+      To słychać będzie tylko pisk, zgrzyt, płacz
+    chords: |-
+      d B7
+      d B7
+      F A
+      F A g
+    shift: false
+  - text: |-
+      	Bo wolność - to wśród mądrych ludzi żyć
+      	Widzieć dobroć w oczach ich i szczęście
+      	Wolność - to wśród życia gór i chmur
+      	Poprzez każdy bór i mur znać przejście
+    chords: |-
+      d A d g
+      F C F A
+      d A d g
+      F C F A
+    shift: false
+  - text: |-
+      Wolność lśni wśród gałęzi wielkich drzew
+      Które pną się w słońce każda w swoją stronę
+      Wolność brzmi jak radosny ludzi śmiech
+      Którzy wolność swą zdobyli na obronę
+    chords: |-
+      d F
+      g F C
+      d F
+      g F C
+    shift: false
+  - text: |-
+      Zwycięstwa, mądrości, prawdy i miłość
+      Spokoju, szczęścia, zdrowia i godności
+      Wolność to diament do oszlifowania
+      A zabłyśnie blaskiem nie do opisania
+    chords: |-
+      d g d A d
+      B F g C F
+      d g d A d
+      B F g C F
+    shift: false
+  - text: |-
+      Wolność to także i odporność serc
+      By na złą drogę nie próbować zejść
+      Bo są i tacy, którzy w wolności cud
+      Potrafią wmieszać swoich sprawek bród
+    chords: |-
+      d B7
+      d B7
+      F A
+      F A g
+    shift: false
+  - text: |-
+      A wolność - to królestwo dobrych słów
+      Dobrych myśli, pięknych slów, to wiara w ludz
+      Wolność - ją wymyślił dla nas Bóg
+      Aby człowiek wreszcie mógł w niebie się zbudzić
+    chords: |-
+      d A d g
+      F C F A
+      d A d g
+      F C d
+    shift: false

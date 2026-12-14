@@ -1,0 +1,54 @@
+id: o!_to_zuchy
+title: To zuchy
+hid_titles: []
+text_authors:
+  - Andrzej Starzec
+composers: []
+performers:
+  - Andrzej Starzec
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Im2b8jr2qNo
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+refren:
+  text: |-
+    To zuchy, to zuchy
+    Co tu dalej kryć
+    To zuchy, to zuchy
+    Dobrze zuchem być
+  chords: |-
+    G
+    D
+    A7
+    D
+  shift: true
+parts:
+  - text: |-
+      Mundur, chusta, pas zuchowy, beret zdobi głowę
+      A na piersi dumnie błyszczy znaczek kolorowy
+    chords: |-
+      D A7 D
+      D A7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Biały orzeł to odwaga, słońce radość głosi
+      Zuch jak sama nazwa mówi ZHP być musi
+    chords: |-
+      D A7 D
+      D A7 D
+    shift: false
+  - refren: 1

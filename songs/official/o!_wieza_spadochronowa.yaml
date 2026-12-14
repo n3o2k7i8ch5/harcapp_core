@@ -1,0 +1,79 @@
+id: o!_wieza_spadochronowa
+title: Wieża spadochronowa
+hid_titles: []
+text_authors:
+  - Wojciech Dutkiewicz
+composers: []
+performers:
+  - Zespół Segars
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QCMFonm4Qmk
+add_pers: []
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+refren:
+  text: |-
+    Czy wy na zbiórkę idziecie chłopaki?
+    Szkoda, że młody nie jestem już
+    Bo moje zbiórki tak wyglądały
+    Granat, pistolet, na twarzy kurz
+  chords: |-
+    F C G
+    F C G
+    F E a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      W parku na ławce w zwyczajny dzień
+      Środa czy piątek nieważne to
+      Ważne że siedział tam pewien gość
+      Starszy pan który powiedział wprost
+    chords: |-
+      F C G
+      F C G
+      F E a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wam to zabawne się dzisiaj wydaje
+      Lecz nas prawdziwa ścinała śmierć
+      Jakże zazdroszczę Wam tej zabawy
+      I odszedł laskę dzierżąc jak miecz
+    chords: |-
+      F C G
+      F C G
+      F E a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wspomnienia tamtych dzielnych harcerzy
+      Ciągle są żywe, każdy je zna
+      Nie ma harcerza co nie zna Wieży
+      To symbol, który w pamięci trwa
+    chords: |-
+      F C G
+      F C G
+      F E a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wiem czy ktoś z Was zdolny dziś byłby
+      Na poświęcenie jak ludzie Ci
+      Więc niech choć będzie dobrym człowiekiem
+      Na świecie, który jest taki zły
+    chords: |-
+      F C G
+      F C G
+      F E a
+      F G a
+    shift: false
+  - refren: 1

@@ -1,0 +1,108 @@
+id: o!_jeszcze_nie_czas
+title: Jeszcze nie czas
+hid_titles: []
+text_authors:
+  - Dawid Wyszyński, Łukasz Szepielak
+composers: []
+performers:
+  - Dawid Wyszyński, Łukasz Szepielak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rAn4Z_xuhv0
+add_pers:
+  - person:
+      name: Łukasz Szepielak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    To jeszcze nie czas, żeby zdjąć mundur swój
+    Tyle przed nami dróg jeszcze jest
+    Jesteśmy tu, a w nas harcerski duch
+    Nie musimy zatrzymywać się
+  chords: |-
+    G e C D
+    G e C
+    G e C D
+    G e C
+  shift: true
+parts:
+  - text: |-
+      Hej, hej, wiem teraz to na pewno
+      W taką noc, mamy moc każdy w końcu czuje to
+      Hej, hej, wspomnicie razem ze mną
+      Pierwszy raz, pośród was I przeżyty wspólnie czas
+
+      Przysiadów trzysta, ciepło ogniska
+      Czyja to wtedy była walizka?
+      Który biszkopt zabrał ją?
+      (To moja!)
+    chords: |-
+      G
+      C
+      G
+      C
+
+      e C
+      G D
+      e C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Bez was świadomy jestem tego
+      Braknie coś, jakby ktoś, serce przebił mi na wskroś
+      Wiem, że spotkamy się na szlaku
+      Przecież to jakby dom przed tym zwykłym światem schron
+
+      Już spakowany plecak gotowy
+      Harcerska miłość uderza do głowy
+      Czemu ona w kadrze jest?
+    chords: |-
+      G
+      C
+      G
+      C
+
+      e C
+      G D
+      e C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kim bym był gdybym harcerzem nie był?
+      Tylko pić, jeść, spać tak życie swe “przeżył”
+      A teraz mam plany, ambitne cele
+      I każdego dnia mnie otaczają przyjaciele
+      Lubię zapomnieć co mam spakować
+      Grać przy ognisku i razem wędrować
+      Lubię gawędy, te z przed wielu lat
+      Pragnę zostawić ciut lepszym ten świat
+      Chciałbym dobrego coś od siebie dawać
+      Być twardy jak stal I nie dać się złamać
+      Więc jeśli zapytasz: "Czy warto tak żyć?"
+      Klasykiem odpowiem: “Nie żałuje dziś”
+      (Nie żałuję dziś!)
+    chords: |-
+      G e
+      C D
+      G e
+      C
+      G e
+      C D
+      G e
+      C
+      G e
+      C D
+      G e
+      C
+      C
+    shift: false
+  - refren: 1

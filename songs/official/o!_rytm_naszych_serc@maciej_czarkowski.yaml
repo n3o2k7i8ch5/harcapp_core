@@ -1,0 +1,80 @@
+id: o!_rytm_naszych_serc@maciej_czarkowski
+title: Rytm naszych serc
+hid_titles: []
+text_authors:
+  - Maciej Czarkowski
+composers:
+  - Maciej Czarkowski
+performers:
+  - Maciej Czarkowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Michał Czarnecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: "90KI"
+      srodowisko:
+        hufiecSlug: bialystok
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data:
+  email: michalczarnecki88@gmail.com
+  contribution_date: "2026-09-20T17:08:07.183"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+refren:
+  text: |-
+    W nas siła taka tkwi, że od ponad stu lat
+    Serc naszych jeden rytm - dbać o lepszy świat!
+    Na szlaku trudnych chwil wiesz, że nie jesteś sam
+    Bo obok - tak jak Ty - harcerska brać
+  chords: |-
+    G D G D
+    G D h A
+    G D H7 e
+    G D h A A7
+  shift: true
+parts:
+  - text: |-
+      Mundur już z plecaka wyjąć nadszedł czas
+      Dym ogniska jeszcze przypomina nas
+      Mocą dawnych wspomnień z siłą witasz brzask
+      Wracasz do tych chwil, które mówią Ci
+    chords: |-
+      D D7 H7 e
+      G D A A7
+      G D H7 e
+      G D h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Z szumem drzew w oddali, przemierzonych dróg
+      Bijesz się z myślami - Co Cię ciągnie tu?
+      Czy to te ogniska? Czy tych twarzy blask?
+      Pamięć tych, co odeszli, a wierzyli w nas?
+    chords: |-
+      D D7 H7 e
+      G D A A7
+      G D H7 e
+      G D h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Dokąd dziś wędrujesz? Jakie cele masz?
+      Gdy zamykasz oczy - jaki jest Twój świat?
+      O czym będziesz myśleć za tych kilka lat?
+      Co przekażesz innym wspominając Nas?
+    chords: |-
+      D D7 H7 e
+      G D A A7
+      G D H7 e
+      G D h A
+    shift: false
+  - refren: 1

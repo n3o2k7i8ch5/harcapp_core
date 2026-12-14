@@ -1,0 +1,74 @@
+id: o!_swietokrzyskie_jodly
+title: Świętokrzyskie jodły
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ya2i-i9ry0Q
+add_pers:
+  - person:
+      name: Adam Dawid
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: treaxy09@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Świętokrzyskie buki stare oraz jodły
+    Śpiewają dla nich ptaki a emeryk czyni modły
+    Na wzgórzach które tnie tylko leśna droga
+    Pokłony dla nich bo posadzone ręką Boga
+  chords: |-
+    F G C
+    F G a
+    F G a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      W każdych Górach jest takie miejsce
+      Gdzie chcesz zatrzymać się by zapamiętać wiece
+      W puszczy jodłowej za każdym drzewem
+      Kryje się magia i co jeszcze nie wiem
+    chords: |-
+      a G C
+      F C G
+      a G C
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      W każdych Górach jest taka siła
+      Która góry te kiedyś prenosiła
+      W puszczy jodłowej gdzie gołoborze
+      Słychać jak kiedyś szumiało tu może
+    chords: |-
+      a G C
+      F C G
+      a G C
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdych Górach jest taka wiara
+      Co może cofać wskazówki zegara
+      W puszczy jodłowej gdzie pradawny las
+      Czujesz się jakby zatrzymał się czas
+    chords: |-
+      a G C
+      F C G
+      a G C
+      F G a
+    shift: false
+  - refren: 1

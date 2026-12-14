@@ -1,0 +1,111 @@
+id: o!_chlopcy_do_rej@mordewind
+title: Chłopcy do rej
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Mordewind
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: s4XqAYXcHlI
+add_pers:
+  - person:
+      name: Mateusz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mati.matixos@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+refren:
+  text: |-
+    Hura hura gdy wiatr nas gna
+    Hura hurej coraz bliżej
+    Hura hura chłopcy na maszt
+    Hurej hurej chłopcy do rej
+    Hej chłopcy do rej
+  chords: |-
+    F g
+    F g
+    F g
+    F g
+    B b F g
+  shift: true
+parts:
+  - text: |-
+      A bosman dał nam cynk
+      Wiać będzie fordewind
+      Rozbuja białe żagle wyposzczone
+      Do lądu setki mil
+      W powietrzu ciągle sztil
+      Gdzie wiatr gdzie ten wiatr
+      Co bosman go obiecał
+    chords: |-
+      g F g
+      F g
+      B b g F g
+      g F g
+      F g
+      d
+      d
+    shift: true
+  - refren: 1
+  - text: |-
+      A pierwszy krzyknął hej
+      Chłopaki grzać do rej
+      Już buja białe żagle rozpuszczone
+      Po wodzie sunie szkwał
+      I szarpie szczyty fal
+      To raj to jest raj
+      Co bosman go obiecał
+    chords: |-
+      g F g
+      F g
+      B b g F g
+      g F g
+      F g
+      d
+      d
+    shift: false
+  - refren: 1
+  - text: |-
+      Wtem bosman krzyknął won
+      Na reje idzie sztorm
+      Rozpruje białe żagle wyposzczone
+      I znów na górę żwawo
+      Tam dmucha lewo prawo
+      Nie tak to nie tak
+      Bosman obiecywał
+    chords: |-
+      g F g
+      F g
+      B b g F g
+      g F g
+      F g
+      d
+      d
+    shift: false
+  - refren: 1
+  - text: |-
+      Ktoś w górze krzyknął w dal
+      Ech ten cholerny fach
+      I strach czy zobaczę jeszcze żonę
+      Ucichła pracy pieśń
+      Już pora na dół zejść
+      Czy spadł czy ktoś spadł
+      Na koniec swego życia
+    chords: |-
+      g F g
+      F g
+      B b g F g
+      g F g
+      F g
+      d
+      d
+    shift: false

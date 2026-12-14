@@ -1,0 +1,62 @@
+id: o!_jaworna
+title: Jaworna
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - "35 PDH imienia Pierwszej Polskiej Samodzielnej Kompanii Commando"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    A więc chodź, chodź, chodź z nami tam
+    Tam, gdzie słońce, tam, gdzie deszcz chodź z nami też
+    Rusz się dziś, plecak weź, nie będzie źle
+    Chociaż szczyty dzisiaj są we mgle
+  chords: |-
+    e G A e
+    e G A e
+    e G A e
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Tam, gdzie słońce za Jaworną się już skryło
+      Tam, gdzie potok krętą ścieżką płynie w dal
+      Wszędzie tam, gdzie Ciebie jeszcze nie było
+      Wszędzie tam, gdzie las pokrył ostrza skał
+    chords: |-
+      e H7 D G
+      A e H7 e
+      e H7 D G
+      A e H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy wejdziesz na najwyższą ze swych gór
+      To poczujesz pod stopami cały świat
+      Wtedy wiesz, że wygrałeś jedna ze swych ról
+      Wtedy serce oszalałe w piersi gra
+    chords: |-
+      e H7 D G
+      A e H7 e
+      e H7 D G
+      A e H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy wezwie Ciebie gęstych lasów szum
+      Kiedy wrócisz w ciemną zieleń, jagód bór
+      Wtedy wiesz, że na pewno powrócisz tu
+      Wtedy wrócisz do bieszczadzkich niskich gór
+    chords: |-
+      e H7 D G
+      A e H7 e
+      e H7 D G
+      A e H7 e
+    shift: false

@@ -1,0 +1,98 @@
+id: o!_caduceus
+title: Caduceus
+hid_titles: []
+text_authors:
+  - Michał Jerzy Cieśla
+composers:
+  - Michał Jerzy Cieśla
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CWJUtBG4TTc
+add_pers:
+  - person:
+      name: Tosia Banaszak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: banaszak.antosia13@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Że, Wszyscy ludzie mimo lat
+    Mają siły iść przez świat
+    Wierni słowom i ideom
+    Praw Harcerskich, są nadzieją
+    Że można żyć bez nienawiści
+    Płaczu, krzywd i zawiści
+    W zamian szczęście ludziom nieść
+    Ojczyźnie i Bogu
+    Oddać cześć
+  chords: |-
+    A2 fis
+    A2 E D2
+    A2 fis
+    A2 E D2
+    A2 fis
+    A2 E D2
+    A2 fis
+    A2 E D2
+    A2 fis A2 E D2
+  shift: true
+parts:
+  - text: |-
+      Zapada noc, gwiazd milionem
+      Rozbłysło niebo nad głowami
+      Księżyc panuje nad nieboskłonem
+      My w szum strumyka zasłuchani
+      Stoimy tu
+      Drużyną jak ze snów
+      Ognia skry
+      Urzeczywistniają nasze sny
+    chords: |-
+      A2 fis
+      A2 E D2
+      A2 fis
+      A2 E D2
+      A2 fis
+      A2 E
+      A2 E fis
+      D2 A2 E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wstaje dzień, słońca promienie
+      Ogarniają całą Ziemię
+      Padają na twarze, oświetlają ręce
+      Które niosąc pomoc Radują serce
+      Harcerski Krzyż- Caduceus naszych dni
+      Odbity Blask
+      Umacnia wiarę w nas
+    chords: |-
+      A2 fis E D2
+      E fis E D2
+      A2 fis E D2
+      E fis E D2
+      A2 fis E D2
+      E fis E D2
+      A2 fis E D2
+    shift: false
+  - refren: 1
+  - text: |-
+      Krzyża i Libii znak
+      Niech powiedzie nas przez świat
+      Aż do końca naszych dni
+      Na końcu - świetlany harcerski krzyż
+      Wszyscy ludzie mimo lat
+    chords: |-
+      A2 fis E D2
+      E fis E D2
+      A2 fis E D2
+      E fis E D2
+      A2 fis E D2
+    shift: false

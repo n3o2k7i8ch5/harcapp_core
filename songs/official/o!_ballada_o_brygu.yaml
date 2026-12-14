@@ -1,0 +1,93 @@
+id: o!_ballada_o_brygu
+title: Ballada o brygu
+hid_titles: []
+text_authors: []
+composers:
+  - Andrzej Korycki
+  - Dominika Żukowska
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: z4CaHCV2Ib4
+add_pers:
+  - person:
+      name: Anastasia Reshchenko
+      rankHarc: null
+      rankInstr: null
+      druzyna: "9RwDW"
+      srodowisko: null
+      comment: null
+    email_ref: reshchenkoanastasia@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: reshchenkoanastasia@gmail.com
+  contribution_date: "2026-07-07T12:19:55.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Spokojne"
+  - "#Szanty"
+parts:
+  - text: |-
+      Przypłynął statek do Bordeaux
+      I korców zboża przywiózł sto
+      Kapitan był tam chłop na schwał
+      Na dziobie brygu sobie stał
+      Oho aj hoo
+      Na dziobie brygu sobie stał
+    chords: |-
+      a e a
+      C D a
+      a G
+      C E
+      d
+      a e a
+    shift: false
+  - text: |-
+      Trzy mieszczki przyszły pytać go
+      Po ile sprzeda zboże to?
+      Pozwólcie, Panie, na mój bryg
+      A targu dobijemy w mig
+      Oho aj hoo
+      A targu dobijemy w mig
+    chords: |-
+      a e a
+      C D a
+      a G
+      C E
+      d
+      a e a
+    shift: false
+  - text: |-
+      Skoczyła więc najmłodsza z trzech
+      Wtem w żagle zadął wiatru wiew
+      I statek zaczął fale pruć
+      Żeglarzu, ach zatrzymaj, wróć!
+      Oho aj hoo
+      Żeglarzu, ach zatrzymaj, wróć!
+    chords: |-
+      a e a
+      C D a
+      a G
+      C E
+      d
+      a e a
+    shift: false
+  - text: |-
+
+      Zatrzymaj, wróć! błagała wciąż
+      Burmistrzem wszakże jest mój mąż!
+      A choćby nawet królem był
+      Całował będę Cię co sił
+      Oho aj hoo
+      Całował będę Cię co sił!
+    chords: |-
+
+      a e a
+      C D a
+      a G
+      C E
+      d
+      a e a
+    shift: false

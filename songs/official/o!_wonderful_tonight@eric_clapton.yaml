@@ -1,0 +1,100 @@
+id: o!_wonderful_tonight@eric_clapton
+title: Wonderful Tonight
+hid_titles: []
+text_authors:
+  - Eric Clapton
+composers:
+  - Eric Clapton
+performers:
+  - Eric Clapton
+release_date: "1978-03-10T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UprwkbzUX6g
+add_pers:
+  - person:
+      name: Sebastan Sobolewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: sebastian.sobolewski05@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+parts:
+  - text: |-
+
+      It's late in the evening
+      She's wondering what clothes to wear
+      She puts on her make up
+      And brushes her long blonde hair
+    chords: |-
+      G D C D
+      G D
+      C D
+      G D
+      C D
+    shift: false
+  - text: |-
+      And then she asks me, ''Do I look alright?''
+      And I say, ''Yes, you look wonderful tonight''
+    chords: |-
+      C D G e
+      C D G
+      D C D
+    shift: false
+  - text: |-
+      We go to a party
+      And everyone turns to see
+      This beautiful lady
+      That's walking around with me
+    chords: |-
+      G D
+      C D
+      G D
+      C D
+    shift: false
+  - text: |-
+      And then she asks me, ''Do you feel alright?''
+      And I say, Yes, ''I feel wonderful tonight''
+    chords: |-
+      C D G e
+      C D G
+    shift: false
+  - text: |-
+      I feel wonderful
+      Because I see the love light in your eyes
+      And the wonder of it all
+      Is that you just don't realize how much I love you
+    chords: |-
+      C D
+      G e
+      C D
+      C D G
+      D C D
+    shift: false
+  - text: |-
+      It's time to go home now
+      And I've got an aching head
+      So I give her the car keys
+      She helps me to bed
+    chords: |-
+      G D
+      C D
+      G D
+      C D
+    shift: false
+  - text: |-
+      And then I tell her, as I turn out the light
+      I say, ''My darling, you are wonderful tonight''
+      Oh my darling, you are wonderful tonight
+    chords: |-
+      C D G e
+      C D G
+      C D G
+      D C D G
+    shift: false

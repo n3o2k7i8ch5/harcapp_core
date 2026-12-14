@@ -1,0 +1,153 @@
+id: o!_od_nowa@kwiat_jabloni
+title: Od nowa
+hid_titles: []
+text_authors:
+  - Jacek Sienkiewicz
+composers:
+  - Jacek Sienkiewicz
+  - Kasia Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: "2023-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: HMIbm_l0nMg
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Czy mógłby ktoś tak wyzerować świat
+    Żeby się nic nie stało do wczoraj?
+    Bez słów co bolą, bez otwartych ran
+    Żebyśmy się poznali od nowa
+  chords: |-
+    a C G
+    D
+    a C G
+    D
+  shift: true
+parts:
+  - text: |-
+      Wyobraź sobie, że umiesz widzieć rzecz
+      Taką jaka ona jest
+      Że da się zdjąć okulary skojarzeń
+      Wymazać wspomnień obrazy
+
+      Patrząc na fotel, już nie widzę go
+      Widzę ciebie jak siedzisz i płaczesz
+      Patrząc na tęczę widzę podbite oko
+      Widzę przepaść głęboką
+    chords: |-
+      a F
+      D
+      a F
+      D
+
+      a F
+      D
+      a F
+      D
+    shift: false
+  - refren: 2
+  - text: |-
+
+      Żeby się nic nie stało do wczoraj
+
+      Żebyśmy się poznali od nowa
+    chords: |-
+      a C G
+      D
+      a C G
+      D
+    shift: false
+  - text: |-
+      Jakby to było, gdyby wszystko, to co jest
+      Miało tylko jeden dzień
+      Podalibyśmy sobie dłonie bez żalu
+      Bez powrotu koszmarów
+
+      Teraz, gdy patrzę dookoła, to
+      Wszystko wydaje mi się czarno-białe
+      Cały mój świat się przełamał w połowie
+      Możesz być świętym lub wrogiem
+    chords: |-
+      a F
+      D
+      a F
+      D
+
+      a F
+      D
+      a F
+      D
+    shift: false
+  - refren: 2
+  - text: |-
+
+      Żeby się nic nie stało do wczoraj
+
+      Żebyśmy się poznali od nowa
+
+      Żeby się nic nie stało do wczoraj
+
+      Uu-uu-uu uu-uu-uu uuu
+      U-u-u-uuu
+      Uu-uu-uu uu-uu-uu uuu
+      U-u-u-uuu
+      Uu-uu-uu uu-uu-uu uuu
+      U-u-u-uuu
+      Uu-uu-uu uu-uu-uu uuu
+      U-u-u-uuu
+    chords: |-
+      a C G
+      D
+      a C G
+      D
+      a C G
+      D
+
+      a C
+      G F
+      a C
+      G F
+      a C
+      G F
+      a C
+      G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak wyzerować świat, bez otwartych ran
+      Żeby się nic nie stało do wczoraj
+      Tak wyzerować świat, bez otwartych ran
+      Żeby się nic nie stało do wczoraj
+
+      Tak wyzerować świat, bez otwartych ran
+      Żeby się nic nie stało do wczoraj
+      Tak wyzerować świat, bez otwartych ran
+      Żeby się nic nie stało do wczoraj
+    chords: |-
+      a C G
+      D
+      a C G
+      D
+
+      a C G
+      D
+      a C G
+      D
+    shift: false

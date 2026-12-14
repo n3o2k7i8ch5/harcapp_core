@@ -1,0 +1,93 @@
+id: o!_piekna@happysad
+title: Piękna
+hid_titles: []
+text_authors:
+  - Kuba Kawalec "Quka"
+composers:
+  - happysad
+performers:
+  - happysad
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WAr3Mcdk250
+add_pers:
+  - person:
+      name: Marysia Pieczora
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mery_p871@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Jednym okiem przyglądała się
+    Jakie to wszystko brudne i złe
+    Tak jak i inni miała nadzieję
+    Że kiedyś wszystko
+    Poukłada się
+  chords: |-
+    e a G h
+    e a G h
+    e a
+    h
+    G e a h
+  shift: true
+parts:
+  - text: |-
+      Gdzie bywała najczęściej w jakie chodziła miejsca
+      Czarny płaszc nudna twarz chłopięca
+      Złośliwi mówili na nią piękna
+    chords: |-
+      a h G e
+      a h G e
+      a h e
+    shift: false
+  - text: |-
+      Czarne myśli miewała od samego poczęcia
+      Łaziła kanałami nie szukała szczęścia
+      Złośliwi mówili na nią naiwna
+    chords: |-
+      a h G e
+      a h G e
+      a h e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ilu chłopców już miała i czy była do wzięcia
+      Ilu kochała i trzymała w objęciach
+      Złośliwi mówili na nią niewinna
+    chords: |-
+      a h G e
+      a h G e
+      a h e
+    shift: false
+  - text: |-
+      Włosy na głowie rzadsze niż na rękach
+      Dziury sumienia wypalone w spodenkach
+      Złośliwi mówili na nią piękna
+    chords: |-
+      a h G e
+      a h G e
+      a h e
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz cieszy się
+      Że wszystko czego miała mnie nie jest potrzebne jej
+      Teraz cieszy się
+      Że wszystko czego bała się daleko od niej jest
+      Spij spokojnie piękna na na na na naj
+    chords: |-
+      a e
+      a e a e
+      a e
+      a e a e
+      a e
+    shift: false

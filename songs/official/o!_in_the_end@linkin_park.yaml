@@ -1,0 +1,138 @@
+id: o!_in_the_end@linkin_park
+title: In The End
+hid_titles: []
+text_authors:
+  - Linkin Park
+composers:
+  - Linkin Park
+performers:
+  - Linkin Park
+release_date: "2001-10-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eVTXPUF4Oz4
+add_pers:
+  - email_ref: damian.tatry@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: damian.tatry@gmail.com
+  contribution_date: "2026-03-12T00:00:00.000"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+refren:
+  text: |-
+    I tried so hard and got so far
+    But in the end, it doesn't even matter
+    I had to fall to lose it all
+    But in the end, it doesn't even matter
+  chords: |-
+    a C
+    G F
+    a C
+    G F
+  shift: true
+parts:
+  - text: |-
+      It starts with one
+      One thing, I don't know why
+      It doesn't even matter how hard you try
+      Keep that in mind, I designed this rhyme
+      To explain in due time
+      All I know time is a valuable thing
+      Watch it fly by as the pendulum swings
+      Watch it count down to the end of the day
+      The clock ticks life away
+      It's so unreal, didn't look out below
+      Watch the time go right out the window
+      Tryna hold on, d-didn't even know
+      I wasted it all just to watch you go
+      I kept everything inside
+      And even though I tried, it all fell apart
+      What it meant to me will eventually be
+      A memory of a time when
+    chords: |-
+      a
+      a
+      G
+      F
+      G
+      a
+      G
+      F
+      G
+      a
+      G
+      F
+      G
+      a
+      G
+      F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      One thing, I don't know why
+      It doesn't even matter how hard you try
+      Keep that in mind, I designed this rhyme
+      To remind myself how I tried so hard
+      In spite of the way you were mockin' me
+      Actin' like I was part of your property
+      Rememberin' all the times you fought with me
+      I'm surprised it got so far
+      Things aren't the way they were before
+      You wouldn't even recognize me anymore
+      Not that you knew me back then
+      But it all comes back to me in the end
+      You kept everything inside
+      And even though I tried, it all fell apart
+      What it meant to me will eventually be
+      A memory of a time when
+    chords: |-
+      a
+      G
+      F
+      G
+      a
+      G
+      F
+      G
+      a
+      G
+      F
+      G
+      a
+      G
+      F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      I've put my trust in you
+      Pushed as far as I can go
+      For all this
+      There's only one thing you should know
+      I've put my trust in you
+      Pushed as far as I can go
+      For all this
+      There's only one thing you should know
+    chords: |-
+      a G
+      F G
+      a
+      G F G
+      a C
+      G F
+      a
+      C G F
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      a G
+      a G
+      a G
+      a G
+      a
+    shift: false

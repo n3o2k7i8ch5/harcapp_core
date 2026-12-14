@@ -1,0 +1,137 @@
+id: o!_ballada_o_bieli@jacek_kaczmarski
+title: Ballada o bieli
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1987-09-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9LrEzTkZo2Y"
+add_pers:
+  - person:
+      name: Dh. Stanisław Jastrzembski 343 SDW "Wapiti"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stanislaw.jastrzembski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+parts:
+  - text: |-
+      Są narody, które znają
+      W dziejach swoich każdy kamyk
+      Tak, że mało o to dbają
+      A my mamy Białe Plamy
+    chords: |-
+      a
+      a
+      a
+      a
+    shift: false
+  - text: |-
+      Plam tych biel historię naszą
+      Skupia w sobie, niby w lustrze
+      Wizje czasów, które straszą
+      Wizje których się nie ustrzec
+    chords: |-
+      d
+      a
+      F
+      H E
+    shift: false
+  - text: |-
+      Po Syberii Białej Plamie
+      Idzie tłum zesłańców pieszo
+      I zapada w tłumną pamięć
+      Typ w papasze i z pepeszą
+    chords: |-
+      a
+      a
+      a
+      a
+    shift: false
+  - text: |-
+      W Białej Plamie słusznych jatek
+      Biało nowa gwiazda świeci
+      Nad rozpaczą białą matek
+      Którym odebrano dzieci
+    chords: |-
+      d
+      a
+      F
+      e
+    shift: false
+  - text: |-
+      W białym dole białym wapnem
+      Białe czaszki przysypali
+      Biało podpisane pakty
+      Biało się Warszawa pali
+    chords: |-
+      d
+      a
+      F
+      e
+    shift: false
+  - text: |-
+      W bieli plam jak w światła bieli
+      Tamten świat się nam ukazał
+      Nic dziwnego, że się wzięli
+      Żeby plamy te wymazać
+    chords: |-
+      a
+      a
+      a
+      a
+    shift: false
+  - text: |-
+      Wszystkie barwy krzywd w narodzie
+      Żyją w świetle Białych Plam
+      Cóż posłuży ku przestrodze
+      Kiedy je wymażą nam?
+    chords: |-
+      d
+      a
+      F
+      H E
+    shift: false
+  - text: |-
+      Wieczna przyjaźń, wieczna zgoda
+      Wieczne zadośćuczynienie
+      Wieczna wdzięczność dla naroda
+      Który przyznał nam cierpienie
+    chords: |-
+      d
+      a
+      F
+      e
+    shift: false
+  - text: |-
+      Tak się nam dziejowy dramat
+      Kończy scenką dopisaną
+      Miast pointą, co nam znana
+      Wymazaną białą plamą
+    chords: |-
+      a
+      a
+      a
+      a
+    shift: false
+  - text: |-
+      Tak się nam dziejowy dramat
+      Kończy scenką dopisaną
+      Miast pointą, co nam znana
+      Wymazaną białą plamą
+    chords: |-
+      d
+      a
+      F
+      H E a
+    shift: false

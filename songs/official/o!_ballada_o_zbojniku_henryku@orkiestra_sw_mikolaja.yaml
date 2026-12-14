@@ -1,0 +1,97 @@
+id: o!_ballada_o_zbojniku_henryku@orkiestra_sw_mikolaja
+title: Ballada o zbójniku Henryku
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Orkiestra św. Mikołaja
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4zhNgcbhElw"
+add_pers:
+  - person:
+      name: Tadeusz Konstanty Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Ludowe"
+  - "#PoezjaŚpiewana"
+parts:
+  - text: |-
+      W ciemnym lasku ptaszek siada
+      I usłyszał co kto gada
+      Raz usłyszał dwoje ludzi
+      Jak kawaler pannę budził
+    chords: |-
+      C G
+      f c
+      f c
+      G c C
+    shift: false
+  - text: |-
+      Budził, budził, by wstawała
+      Żeby jego pokochała
+      Czterej bracia siostre mieli
+      I za mąż ją wydać chcieli
+    chords: |-
+      C G
+      f c
+      f c
+      G c C
+    shift: false
+  - text: |-
+      Wydali ją za Henryka
+      Za wielkiego rozbójnika
+      On po górach, on po lasach
+      Ona sama w tych pałacach
+    chords: |-
+      C G
+      f c
+      f c
+      G c C
+    shift: false
+  - text: |-
+      On po górach, on po lesie
+      Co zabije, to przyniesie
+      Raz jej przyniós chustkę białą
+      Całą we krwi omazaną
+    chords: |-
+      C G
+      f c
+      f c
+      G c C
+    shift: false
+  - text: |-
+      Żono, żono, wypierz mi ją
+      Na słoneczku wysusz mi ją
+      Ona prała i płakała
+      Chustkę brata poznawała
+    chords: |-
+      C G
+      f c
+      f c
+      G c C
+    shift: false
+  - text: |-
+      To jest chustka brata mego
+      Wczoraj wieczór zabitego
+      Cicho żono, deszczyk padał
+      A nie słyszał kto to gadał
+      Cicho żono deszczyk rosił
+      Ja nie słyszał kto to prosił
+    chords: |-
+      C G
+      f c
+      f c
+      G c C
+      G c C
+      G c C
+    shift: false

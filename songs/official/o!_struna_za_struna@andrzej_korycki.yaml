@@ -1,0 +1,136 @@
+id: o!_struna_za_struna@andrzej_korycki
+title: Struna za struną
+hid_titles: []
+text_authors:
+  - Andrzej Korycki
+composers:
+  - Andrzej Korycki
+performers:
+  - Andrzej Korycki
+release_date: "2007-03-26T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: hPJW2iS53pM
+add_pers:
+  - person:
+      name: phm. Dominik Betka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dominik.betka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+refren:
+  text: |-
+    Struna za struną wciąż się rwie
+    Już pękła H, a wcześniej E
+    Pewnie klasyczna wada fabryczna
+    Albo korozja mi je żre!
+  chords: |-
+    F7 h
+    F7 h H7
+    e h
+    C7 F7 h
+  shift: true
+parts:
+  - text: |-
+      Nie kazała mi przysięgać
+      Na kolanach, że nie zdradzę
+      Dotąd zawsze tego chciała - teraz nie
+      Tylko tajemniczym szeptem
+      Rozkazała coś gitarze
+      I odchodząc rzekła No, to trzymaj się!
+    chords: |-
+      h
+      h
+      A D H7
+      e
+      h
+      C7 F h F h
+    shift: false
+  - refren: 1
+  - text: |-
+      Minął tydzień i już porcik
+      Bar i piwo słodko niańczy
+      Ech! Hiszpance jakiejś dałem porwać się
+      A wieczorem przy kolacji
+      Chłopcy śpiewać chcą, potańczyć
+      Ja gitarę biorę patrzę pękła struna G!
+    chords: |-
+      h
+      h
+      A D H7
+      e
+      h
+      C7 F h F h
+    shift: false
+  - refren: 1
+  - text: |-
+      A w Lizbonie prosi Zdzichu
+      Że turystkę poznał, Szwedkę
+      Ale ta ze sobą koleżankę ma
+      Trudno! Idę, przecież w biedzie
+      Żeglarz kumpla nie zawiedzie
+      Gdy wróciłem pękła cicho struna H
+    chords: |-
+      h
+      h
+      A D H7
+      e
+      h
+      C7 F h F h
+    shift: false
+  - refren: 1
+  - text: |-
+      No i wreszcie w Neapolu
+      Były tańce i dziewczyny
+      Tam żeglarzy lubią, tam się o nas dba
+      A gdy rano powróciłem
+      To nie mogłem dojść przyczyny
+      Czemu pękły obie E i D i A
+    chords: |-
+      h
+      h
+      A D H7
+      e
+      h
+      C7 F h F h
+    shift: false
+  - refren: 1
+  - text: |-
+      Cały czas w powrotnej drodze
+      Zakładałem nowe struny
+      Lecz pękały. Jakże dziwny to przypadek
+      A tak chciałem móc na powitanie
+      Zagrać i zaśpiewać
+      Mojej żonie, ulubioną jej Lambadę
+    chords: |-
+      h
+      h
+      A D H7
+      e
+      h
+      C7 F h F h
+    shift: false
+  - refren: 1
+  - text: |-
+      Staję w drzwiach. Zaczynam śpiewać
+      A to, co się później stało
+      Było gorsze niźli sztorm czy salmonella
+      Teraz drapiąc się po gipsie
+      Dam wam radę taką małą
+      Nie śpiewajcie nigdy żonom a cappella!
+    chords: |-
+      h
+      h
+      A D H7
+      e
+      h
+      C7 F h F h
+    shift: false
+  - refren: 1

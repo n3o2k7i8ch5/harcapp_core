@@ -1,0 +1,90 @@
+id: o!_ty_druha_we_mnie_masz
+title: Ty druha we mnie masz
+hid_titles: []
+text_authors:
+  - Randy Newman
+composers: []
+performers:
+  - Stanisław Soyka
+release_date: "1995-06-21T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: rXGQFDOGftw
+add_pers:
+  - person:
+      name: wyw. Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: filip.bergier@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jacek.pelczar@zhp.net.pl
+  contribution_date: "2025-09-07T18:26:28.643"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#ZBajek"
+parts:
+  - text: |-
+      Ty druha we mnie masz
+      Ty druha we mnie masz
+      Kiedy szukasz, gdzie Twój kąt
+      A przytulny dom jest wiele mil stąd
+      Nie zapomnij, bo popełnisz błąd, że
+      Ty druha we mnie masz
+      Tak, Ty druha we mnie masz
+    chords: |-
+      C G7 C
+      F C
+      F C E7 a
+      F C E7 a
+      F C E7 a
+      d7 G C
+      d7 G C
+    shift: false
+  - text: |-
+      Ty druha we mnie masz
+      Ty druha we mnie masz
+      Kiedy masz kłopot, diabeł z nim
+      Pomocy trzeba Ci, wal jak w dym
+      Razem trzymajmy się, przekonasz się, że
+      Ty druha we mnie masz
+      Ty druha we mnie masz
+    chords: |-
+      C G7 C
+      F C
+      F C E7 a
+      F C E7 a
+      F C E7 a
+      d7 G C
+      d7 G C
+    shift: false
+  - text: |-
+      Niektórym wydaje się, że są dużo lepsi
+      Silniejsi itede (może)
+      Lecz żaden z nich, na pewno nie ma pojęcia
+      Że ja kocham cię, wiesz
+      Z biegiem zim i lat ta przyjaźń bez przerwy trwa
+      Gdzie ja tam Ty, w złe i dobre dni
+    chords: |-
+      F H C
+      H C
+      H
+      e A7 d7 G7
+      C G C F C
+      F C E a
+    shift: false
+  - text: |-
+      Ty druha we mnie masz
+      Ty druha we mnie masz
+      Ty druha we mnie masz
+    chords: |-
+      D7 G C A
+      D7 G C A
+      D7 G C
+    shift: false

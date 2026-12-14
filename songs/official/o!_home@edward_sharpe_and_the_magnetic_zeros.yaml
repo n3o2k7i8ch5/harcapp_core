@@ -1,0 +1,96 @@
+id: o!_home@edward_sharpe_and_the_magnetic_zeros
+title: Home
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Edward Sharpe and the Magnetic Zeros
+release_date: "2009-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: DHEOF_rcND8
+add_pers:
+  - person:
+      name: ćw. Jan Jaworski 125 DH Aves im. Harcerzy Spod Znaku Rodła
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jaworskijan8@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Oh, home, let me come home
+    Home is wherever I'm with you
+    Oh, home, let me come home
+    Home is wherever I'm with you
+  chords: |-
+    a C
+    C F
+    a C
+    C F
+  shift: true
+parts:
+  - text: |-
+      Alabama, Arkansas
+      I do love my ma and pa
+      Not that way that I do love you
+      Well, holy moly, me oh my
+      You're the apple of my eye
+      Girl, I've never loved one like you
+      Man, oh man, you're my best friend
+      I scream it to the nothingness
+      There ain't nothing that I need
+      Well, hot and heavy, pumpkin pie
+      Chocolate candy, Jesus Christ
+      Ain't nothing please me more than you
+    chords: |-
+      a
+      C
+      C F
+      a
+      C
+      C F
+      a
+      C
+      C F
+      a
+      C
+      C F
+    shift: false
+  - refren: 1
+  - text: |-
+      I'll follow you into the park
+      Through the jungle, through the dark
+      Girl, I never loved one like you (hey)
+      Moats and boats and waterfalls
+      Alleyways and pay phone calls
+      I've been everywhere (hey) with you
+      That's true, laugh until we think we'll die
+      Barefoot on a summer night
+      Never could be sweeter than with you (hey)
+      And in the streets you run a-free
+      Like it's only you and me
+      Geez, you're something to see
+    chords: |-
+      a
+      C
+      C F
+      a
+      C
+      C F
+      a
+      C
+      C F
+      a
+      C
+      C F
+    shift: false
+  - refren: 1

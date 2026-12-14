@@ -1,0 +1,66 @@
+id: o!_hymn_polski_mazurek_dabrowskiego
+title: Hymn Polski (Mazurek Dąbrowskiego)
+hid_titles: []
+text_authors:
+  - Józef Wybicki
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: AJsWz9SlpfA
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Marsz, marsz Dąbrowski
+    Z ziemi włoskiej do Polski
+    Za twoim przewodem
+    Złączym się z narodem
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Jeszcze Polska nie zginęła
+      Kiedy my żyjemy
+      Co nam obca przemoc wzięła
+      Z czasem odbierzemy
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Przejdziem Wisłę, przejdziem Wartę
+      Będziem Polakami
+      Dał nam przykład Bonaparte
+      Jak zwyciężać mamy
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak Czarniecki do Poznania
+      Po szwedzkim zaborze
+      Dla ojczyzny ratowania
+      Rzucim się przez morze
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Mówił ojciec do swej Basi
+      Cały zapłakany
+      „Słuchaj jeno, pono nasi
+      Biją w tarabany”
+    chords: ""
+    shift: false
+  - refren: 1

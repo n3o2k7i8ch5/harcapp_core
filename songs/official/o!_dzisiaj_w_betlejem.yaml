@@ -1,0 +1,127 @@
+id: o!_dzisiaj_w_betlejem
+title: Dzisiaj w Betlejem
+hid_titles: []
+text_authors: []
+composers:
+  - Feliks Nowowiejski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LZP7zlWaUDs
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+refren:
+  text: |-
+    Chrystus się rodzi
+    Nas oswobodzi
+    Anieli grają
+    Króle witają
+    Pasterze śpiewają
+    Bydlęta klękają
+    Cuda, cuda ogłaszają
+  chords: |-
+    G
+    C
+    G
+    C
+    G
+    G
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Dzisiaj w Betlejem, dzisiaj w Betlejem
+      Wesoła nowina
+      Że Panna czysta, że Panna czysta
+      Porodziła Syna
+    chords: |-
+      C
+      G
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Maryja Panna, Maryja Panna
+      Dzieciątko piastuje
+      I Józef święty i Józef święty
+      On ją pielęgnuje
+    chords: |-
+      C
+      G
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Chociaż w stajence, chociaż w stajence
+      Panna Syna rodzi
+      Przecież on wkrótce, przecież on wkrótce
+      Ludzi oswobodzi
+    chords: |-
+      C
+      G
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      I Trzej królowie, i trzej królowie
+      Od wschodu przybyli
+      I dary Panu, i dary Panu
+      Kosztowne złożyli
+    chords: |-
+      C
+      G
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Pójdźmy też i my, pójdźmy też i my
+      Przywitać Jezusa
+      Króla nad króle, Króla nad króle
+      Uwielbić Chrystusa
+    chords: |-
+      C
+      G
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Bądźże pochwalon, bądźże pochwalon
+      Dziś, nasz wieczny Panie
+      Któryś złożony, któryś złożony
+      Na zielonym sianie
+    chords: |-
+      C
+      G
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Bądź pozdrowiony, bądź pozdrowiony
+      Boże nieskończony!
+      Sławimy Ciebie, sławimy Ciebie
+      Jezu niezmierzony
+    chords: |-
+      C
+      G
+      C
+      G
+    shift: false

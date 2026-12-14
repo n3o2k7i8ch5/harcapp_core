@@ -1,0 +1,94 @@
+id: o!_pozegnanie_z_bajka@zdzislawa_sosnicka
+title: Pożegnanie z bajką
+hid_titles: []
+text_authors:
+  - Krzysztof Gradowski
+composers:
+  - Andrzej Korzyński
+performers:
+  - Zdzisława Sośnicka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Ck8wFOP_BRw
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#ZBajek"
+refren:
+  text: |-
+    Dzisiaj, gdy przymkniesz oczy
+    Na szarym pamięci tle
+    Pośród wyblakłych przeźroczy
+    Zobaczysz właśnie mnie
+    Jestem twoją bajką
+    Jestem twoją bajką
+    Jestem bajką z twego snu
+  chords: |-
+    Dis
+    g
+    Dis
+    g
+    Gis
+    Dis
+    Gis B
+  shift: true
+parts:
+  - text: |-
+      Dzisiaj jestem tylko wspomnieniem
+      Echem dziecięcych lat
+      Kiedyś byłam twoim marzeniem
+      Do mnie należał świat
+      Świat twoich zabaw, myśli i słów
+      Pierwszych radości i pięknych snów
+    chords: |-
+      Dis c
+      g c
+      Dis c
+      g c
+      B g
+      B c g
+    shift: false
+  - refren: 1
+  - text: |-
+      Jestem twoją smutną księżniczką
+      Do mnie biegłeś przez las
+      Szeptałeś wyznam Ci wszystko
+      Zatrzymaj bajkowy czas
+      Czas naszych zabaw, myśli i słów
+      Pierwszych radości i pięknych snów
+    chords: |-
+      Dis c
+      g c
+      Dis c
+      g c
+      B g
+      B c g
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy pożegnasz już bajkę
+      Bajkę z dziecięcych lat
+      Zamkniesz za sobą furtkę
+      Zaczarowany świat
+      Świat twoich zabaw, myśli i słów
+      Pierwszych radości i pięknych snów
+    chords: |-
+      Dis c
+      g c
+      Dis c
+      g c
+      B g
+      B c g
+    shift: false
+  - refren: 1

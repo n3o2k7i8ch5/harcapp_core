@@ -1,0 +1,75 @@
+id: o!_zawirowal_swiat
+title: Zawirował świat
+hid_titles: []
+text_authors:
+  - Krzysztof Myszkowski
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XgKb_0lyAX4
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+refren:
+  text: |-
+    Uuu, zawirował świat
+    Jak płatki śniegu na dworze
+    Stare wspomnienia odżyły znów
+    Niewiele nam to jednak pomoże
+  chords: |-
+    C d
+    F C
+    C d
+    F C
+  shift: true
+parts:
+  - text: |-
+      Chmury skłebione niosą mrozy i śnieg
+      Wiatr gwiżdże w nieszczelnych futrynach
+      Kolejny raz pociąg spóźnia się
+      Znak że znowu zaczyna się zima
+    chords: |-
+      C d
+      F C
+      C d
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Królowa śniegu srebrnym welonem swym
+      Przykryła prawie świat cały
+      Wystawić nos poza domu próg
+      To wyczyn nie lada śmiały
+    chords: |-
+      C d
+      F C
+      C d
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Szare poranki i krótkie dni
+      Każde z nas ma dziś tylko dla siebie
+      Tysiąc listów strawił pieca żar
+      W tym dwieście pięćdziesiąt od ciebie
+    chords: |-
+      C d
+      F C
+      C d
+      F C
+    shift: false
+  - refren: 1

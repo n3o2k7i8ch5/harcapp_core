@@ -1,0 +1,81 @@
+id: o!_kapturek_62@kabaret_starszych_panow
+title: Kapturek 62
+hid_titles:
+  - Czerwony Kapturek 62
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Wiesław Gołas
+release_date: "1962-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ALNXrBZOFYo
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+refren:
+  text: |-
+    Uha, tra la la!
+    Kapturek '62!
+    Uha ha! Tra la la!
+    Kapturek '62!
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Ta pieśń to awanturka
+      O kogo? O Kapturka
+      Jakiego? Czerwonego
+      Zmodyfikowanego
+      Nie była to dziewczynka
+      Lecz chłopiec, jak malinka
+      Czapeczkę nosił z szykiem
+      Czerwoną z kutasikiem!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      U babki, co za lasem
+      Mieszkała w białym domku
+      Kapturek czynił czasem
+      Gomorkę ze sodomką
+      Ta babka, a kto ona?
+      Morskiego Wilka żona
+      Gdy mąż się szarpał w szkwałach
+      Kapturka zapraszała
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy Wilk powrócił z rejsu
+      Kapturek był na miejscu
+      Bo właśnie z żoną Wilka
+      Płynęła mu ta chwilka
+      Speszeni wszyscy troje
+      "Wróciłeś...?" "Siądź..." "Postoję..."
+      Czas tak zazwyczaj rączy
+      Zupełnie się nie kończy
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecz cóż to?
+      Zamiast natrzeć
+      Wilk na Kapturka patrzy
+      Na jego torsik boski
+      I przełom w Wilku Morskim!
+      Więc zamiast pogniewać się
+      Urządzić awanturkę
+      Zamieszkał w innej chacie
+      Szczęśliwy Wilk z Kapturkiem
+    chords: ""
+    shift: false
+  - refren: 1

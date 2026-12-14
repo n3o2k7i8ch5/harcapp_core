@@ -1,0 +1,61 @@
+id: o!_zuchowa_wiara
+title: Zuchowa wiara
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7v74qtCQoVo"
+add_pers:
+  - person:
+      name: Jadzia 8dh "Łowcy marzeń"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadzia.m.szewczyk@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+refren:
+  text: |-
+    Na na na na na
+    Na na na na i o i a
+    Na na na na na
+    Na na na na i o i a
+  chords: |-
+    D A
+    G A
+    D A
+    G A
+  shift: true
+parts:
+  - text: |-
+      Nie ma jak nasza zuchowa wiara
+      Każdy się stara najlepszym być
+      Czy słońce świeci czy deszczyk pada
+      Ty się uśmiechaj to nasza rada
+    chords: |-
+      D A
+      G A
+      D A
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Zuchowe prawo w paluszkach mamy
+      I zawsze wszystkim pomagamy
+      Więc gdy masz kłopot to do nas gnaj
+      Zuchowe życie prawdziwy raj
+    chords: |-
+      D A
+      D G
+      D A
+      D G
+    shift: false
+  - refren: 1

@@ -1,0 +1,131 @@
+id: o!_lewy_czerwcowy@kult
+title: Lewy Czerwcowy
+hid_titles:
+  - Panie Waldku
+text_authors:
+  - Kazik Staszewski
+composers: []
+performers:
+  - Kult
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JR47bjJLY2I
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Tak Panie Waldku, Pan się nie boi
+    Dwie trzecie sejmu za Panem stoi
+    Panie Waldku, Pan się nie boi
+    Cały naród murem za Panem stoi
+  chords: |-
+    C a
+    C a
+    G e
+    G e
+  shift: true
+parts:
+  - text: |-
+      Żona pogłaskała mnie po buzi rano
+      Umyłem się pod kranem
+      Pożegnałem uściskiem dziatki maleńkie
+      Szofer wiezie mnie z wdziękiem
+    chords: |-
+      G e
+      G e
+      G e
+      G e
+    shift: false
+  - text: |-
+      Czytałem będąc młodym chłopakiem
+      Jak Wojtek został strażakiem
+      Teraz jestem starszy i poważniejszy
+      I lektury mam trochę mądrzejsze
+    chords: |-
+      G e
+      G e
+      G e
+      G e
+    shift: false
+  - text: |-
+      Z kamienną twarzą siedzę przy stole
+      Przy nim ludzie których mniej trochę wolę
+      To stało się tak nagle jakby dziełem przypadku
+      Kto z nas? Może Pan, Panie Waldku?
+    chords: |-
+      G e
+      G e
+      G e
+      G e
+    shift: false
+  - refren: 1
+  - text: |-
+      Słońce pada oknem na nasze głowy
+      W ten poranek piękny czerwcowy
+      Za ścianą, słyszę, kłócą się frakcje
+      W tym roku chyba nici z wakacji
+    chords: |-
+      G e
+      G e
+      G e
+      G e
+    shift: false
+  - text: |-
+      Obserwuję paznokcie pod stołem
+      Nie daję poznać, że trochę się boję
+      Trzeba trzymać fason w każdej chwili
+      Nawet wtedy, kiedy wszystko się wali
+    chords: |-
+      G e
+      G e
+      G e
+      G e
+    shift: false
+  - text: |-
+      Tak Panie Waldku, Pan się nie boi
+      Dwie trzecie sejmu za Panem stoi
+      Panie Waldku, Pan się nie boi
+      Pan prezydent także za Panem stoi
+    chords: |-
+      C a
+      C a
+      G e
+      G e
+    shift: false
+  - text: |-
+      Trzeba szybko robić coś konkretnego
+      Bo inaczej wywloką stąd każdego
+      Już nie słucham co się dzieje obok na sali
+      Właściwie to się zdecydowałem!
+    chords: |-
+      G e
+      G e
+      G e
+      G e
+    shift: false
+  - text: |-
+      Tak Panie Waldku, Pan się nie boi
+      Dwie trzecie sejmu za Panem stoi
+      Panie Waldku, Pan się nie boi
+      Cały naród murem za nami stoi
+    chords: |-
+      C a
+      C a
+      G e
+      G e
+    shift: false
+  - refren: 1

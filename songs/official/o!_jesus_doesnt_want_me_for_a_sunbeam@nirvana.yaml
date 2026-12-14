@@ -1,0 +1,103 @@
+id: o!_jesus_doesnt_want_me_for_a_sunbeam@nirvana
+title: Jesus Doesn't Want Me for a Sunbeam
+hid_titles: []
+text_authors:
+  - Eugene Kelly
+  - Frances McKee
+composers:
+  - Eugene Kelly
+  - Frances McKee
+performers:
+  - Nirvana
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TxVOD5diZTQ
+add_pers:
+  - person:
+      name: dh. Angelika Moskal
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: moskalangelika762@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Don't expect me to cry
+    For all the reasons you had to die
+    Don't ever ask your love of me
+    Don't expect me to cry
+    Don't expect me to lie
+    Don't expect me to die for thee
+  chords: |-
+    E D
+    D A
+    E D A
+    E D
+    E D
+    E D A
+  shift: true
+parts:
+  - text: |-
+      Jesus, don't want me for a sunbeam
+      Sunbeams are never made like me
+    chords: |-
+      E D A
+      E D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jesus, don't want me for a sunbeam
+      Sunbeams are never made like me
+    chords: |-
+      E D A
+      E D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Don't expect me to cry
+      Don't expect me to lie
+      Don't expect me to die for thee
+    chords: |-
+      E D
+      E D
+      E D A
+    shift: false
+  - text: |-
+      Jesus, don't want me for a sunbeam
+      Sunbeams are never made like me
+      Don't expect me to cry
+      For all the reasons you had to die
+      Don't ever ask your love of me
+    chords: |-
+      E D A
+      E D A
+      E D
+      D A
+      E D A
+    shift: false
+  - text: |-
+      Don't expect me to cry
+      Don't expect me to lie
+      Don't expect me to die
+      Don't expect me to cry
+      Don't expect me to lie
+      Don't expect me to die for me
+    chords: |-
+      E D
+      E D
+      E D
+      E D
+      E D
+      E D A
+    shift: false

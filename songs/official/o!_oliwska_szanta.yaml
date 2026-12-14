@@ -1,0 +1,99 @@
+id: o!_oliwska_szanta
+title: Oliwska szanta
+hid_titles: []
+text_authors:
+  - Tomasz Piórski
+composers: []
+performers:
+  - Cztery refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "26HMo2KZj5w"
+add_pers:
+  - person:
+      name: Blanka Łubkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: blankalubkowska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Szanty"
+refren:
+  text: |-
+    Ma Anglia Nelsona i Francja Villeneuvea
+    Medina Sidonia w Hiszpanii żył
+    A kto dziś pamięta Arenda Dickmanna
+    To polski admirał co z Szwedem się bił
+  chords: |-
+    F B C
+    C7 F
+    F B C
+    F B C F
+  shift: true
+parts:
+  - text: |-
+      Był wiek XVII rok dwudziesty siódmy
+      Listopadowy wiatr zimny wiał
+      Była niedziela i słońce wstawało
+      Na Świętym Jerzym sygnałem był strzał
+    chords: |-
+      F B C
+      C7 F
+      F B C
+      F B C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Sześć szwedzkich okrętów na walkę ruszało
+      A każdy z nich większy od naszych dwóch
+      Choć siły nierówne bo dział było mało
+      To w polskich załogach bojowy był duch
+    chords: |-
+      F B C
+      C7 F
+      F B C
+      F B C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Huknęła salwa wiatr żagle złapały
+      Błysnęły armaty z burtowych furt
+      Dziewięć korabi do walki ruszało
+      Od strony półwyspu stał szwedzki wróg
+    chords: |-
+      F B C
+      C7 F
+      F B C
+      F B C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Błyskały armaty gwizdały kartacze
+      I z trzaskiem okręty zwarły się dwa
+      Wodnik przypuścił abordaż zuchwały
+      Pogrążył się szwedzki galeon wśród fal
+    chords: |-
+      F B C
+      C7 F
+      F B C
+      F B C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Tigern i Solen okręty rozbite
+      A reszta Szwedów uciekła gdzieś w dal
+      Admirał Dickmann legł w boju zabity
+      Lecz flota spod Orła zwycięstwo swe ma
+    chords: |-
+      F B C
+      C7 F
+      F B C
+      F B C F
+    shift: false
+  - refren: 2

@@ -1,0 +1,90 @@
+id: o!_zielona_milosc
+title: Zielona miłość
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RaQe0HhnD6A
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Śpiewać całą noc, całą noc do rana
+    Na polanie cichej rozrzucać śmiech
+    Dobre wróżby czytać w płomieni plamach
+    Nim konie rżeniem obudzą dzień
+
+    Śpiewać całą noc, całą noc do rana
+    Na polanie cichej rozrzucać śmiech
+    Dobre wróżby czytać w płomieni plamach
+    Chcę tylko z Tobą, z Tobą chcę
+  chords: |-
+    a7 h7 e
+    a7 h7 e
+    a7 h7 e
+    C H7 e
+
+    a7 h7 e
+    a7 h7 e
+    a7 h7 e
+    C H7 e
+  shift: true
+parts:
+  - text: |-
+      Zielony pociąg ruszył na zielonych przygód szlak
+      Zielony namiot czeka i zielony czeka las
+      Przy ognisku siedzę ja i przy ognisku siedzisz Ty
+      Już spełnione wszystkie sny
+      A w głowie zielona uparta myśl
+    chords: |-
+      a7 h7 e
+      a7 h7 e
+      a7 e
+      a
+      e a7 H
+    shift: false
+  - refren: 1
+  - text: |-
+      Zielone lato pachnie, jak zielonej łąki dno
+      Zielone serca marzą, a zielone ręce drżą
+      Na rozłąki długie dni węgielek ognia dajesz mi
+      W nim zaklęta wspomnień moc
+      A w głowie zielone pragnienie to
+    chords: |-
+      a7 h7 e
+      a7 h7 e
+      a7 e
+      a
+      e a7 H
+    shift: false
+  - refren: 1
+  - text: |-
+      Zielony plecak czeka na zielone lato znów
+      Zielone listy pełne są zielonych ciepłych słów
+      Mój węgielek w dłoniach grzej i już nam czekać będzie lżej
+      Gdy przeminą szare dni
+      Pod niebem zielonym zaśpiewam ci
+    chords: |-
+      a7 h7 e
+      a7 h7 e
+      a7 e
+      a
+      e a7 H
+    shift: false
+  - refren: 1

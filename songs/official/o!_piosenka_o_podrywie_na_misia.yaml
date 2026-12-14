@@ -1,0 +1,111 @@
+id: o!_piosenka_o_podrywie_na_misia
+title: Piosenka o podrywie na misia
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers:
+  - Artur Andrus
+performers:
+  - Artur Andrus
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: awieczorek24@st.swps.edu.pl
+  contribution_date: "2026-04-22T21:12:40.231"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+refren:
+  text: |-
+    Chodź tu do mnie, dziś, dziś
+    Bo nie trafia ci się co dzień
+    Taki biedny, smutny miś
+    Zaraz po rozwodzie
+  chords: |-
+    A h E7
+    A
+    Cis D h
+    E E7
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jeśli tylko będziesz chciała
+      Zdmuchnę troski i kłopoty
+      Wybuduję tobie, mała
+      Pałac z terakoty
+    chords: |-
+      A h
+      E A
+      Cis D
+      h E
+    shift: false
+  - refren: 1
+  - text: |-
+      Tutaj cztery szwy na łuku
+      Tu, na pleckach, mam znamiona
+      Takie mi zrobiła kuku
+      Moja była żona
+    chords: |-
+      A h
+      E A
+      Cis D
+      h E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ślady walki mam na pysiu
+      Cięć, uderzeń oraz wgnieceń
+      Strasznie dużo teraz Misiów
+      W każdej dyskotece
+    chords: |-
+      A h
+      E A
+      Cis D
+      h E
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech się pani misia nie boi
+      Niech się pani misia nie lęka
+      Do wesela się misio zagoi
+
+      I w związku z tym, że taka fajna piosenka, to jeszcze raz
+
+      Niech się pani misia nie boi
+      Niech się pani misia nie lęka
+      Do wesela się misio zagoi
+
+      I mimo że taka fajna piosenka, trzeba kończyć, kończę
+
+      Na-na, na-na-na-na-na
+      Na-na-na, na-a
+    chords: |-
+      A h
+      E A
+      Cis D
+
+      E
+
+      A h
+      E A
+      Cis D
+
+      E
+
+      E
+      E A
+    shift: false

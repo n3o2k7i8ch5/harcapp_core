@@ -1,0 +1,136 @@
+id: o!_bog_sie_rodzi
+title: Bóg się rodzi
+hid_titles: []
+text_authors:
+  - Franciszka Karpińskiego
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_pbFpVvg-qk"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+parts:
+  - text: |-
+      Bóg się rodzi, moc truchleje
+      Pan niebiosów obnażony
+      Ogień krzepnie, blask ciemnieje
+      Ma granice Nieskończony
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+    shift: false
+  - text: |-
+      Wzgardzony, okryty chwałą
+      Śmiertelny Król nad wiekami
+      A Słowo Ciałem się stało
+      I mieszkało między nami
+    chords: |-
+      F C
+      F C
+      F C
+      F G C
+    shift: true
+  - text: |-
+      Cóż masz niebo nad ziemiany?
+      Bóg porzucił szczęście swoje
+      Wszedł między lud ukochany
+      Dzieląc z nim trudy i znoje
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+    shift: false
+  - text: |-
+      Niemało cierpiał, niemało
+      Żeśmy byli winni sami
+      A Słowo Ciałem się stało
+      I mieszkało między nami
+    chords: |-
+      F C
+      F C
+      F C
+      F G C
+    shift: true
+  - text: |-
+      W nędznej szopie urodzony
+      Żłób Mu za kolebkę dano
+      Cóż jest czym był otoczony?
+      Bydło, pasterze i siano
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+    shift: false
+  - text: |-
+      Ubodzy, was to spotkało
+      Witać Go przed bogaczami
+      A Słowo Ciałem się stało
+      I mieszkało między nami
+    chords: |-
+      F C
+      F C
+      F C
+      F G C
+    shift: true
+  - text: |-
+      Potem królowie widziani
+      Cisną się między prostotą
+      Niosąc dary Panu w dani
+      Mirrę, kadzidło i złoto
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+    shift: false
+  - text: |-
+      Bóstwo to razem zmieszało
+      Z wieśniaczymi ofiarami
+      A Słowo Ciałem się stało
+      I mieszkało między nami
+    chords: |-
+      F C
+      F C
+      F C
+      F G C
+    shift: true
+  - text: |-
+      Podnieś rękę, Boże Dziecię
+      Błogosław Ojczyznę miłą
+      W dobrych radach, w dobrym bycie
+      Wspieraj jej siłę swą siłą
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+    shift: false
+  - text: |-
+      Dom nasz i majętność całą
+      I wszystkie wioski z miastami
+      A Słowo Ciałem się stało
+      I mieszkało między nami
+    chords: |-
+      F C
+      F C
+      F C
+      F G C
+    shift: true

@@ -1,0 +1,88 @@
+id: o!_zimy_zal@magda_umer
+title: Zimy żal
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Magda Umer
+  - Krzysztof Herdzin
+release_date: "2007-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: WgmGhxpdjSw
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+refren:
+  text: |-
+    Zima trudna, zima brudna
+    Zima nudna, żaden bal
+    Zima ziębi, zima gnębi
+    Ale zimy, zimy żal
+    Zima mrozi, zima grozi
+    Nie dowozi, w zaspach tkwi
+    Ale mimo zmartwień z zimą
+    Żal tej zimy, zimy mi
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Wiosna, wiosna już w powietrzu
+      Człowiek, ptak i kwiat ją przeczuł
+      Ile do niej jeszcze dób
+      Liczą usta, pąk i dziób
+      A ja wcale nie w zapale
+      I z zachwytu się nie palę
+      Bo im starsza jestem czym
+      Tym bardziej szkoda zim
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Mało co mnie bawi w zimie
+      Ani zamieć, ani wymieć
+      A w zakresie łyżew, nart
+      Mi nie dopisuje hart
+      Kiedy mróz na rtęć napiera
+      I wypiera niżej zera
+      Już cholera trzęsie mnie
+      A przecież myślę, że
+    chords: ""
+    shift: false
+  - text: |-
+      Zima trudna, zima brudna
+      Zima nudna, żaden bal
+      Zima ziębi, zima gnębi
+      Ale zimy, zimy żal
+    chords: ""
+    shift: false
+  - text: |-
+      Skąd po zimie moje żale
+      Nie szaleję w karnawale
+      Czemu żegnam w moll, nie w dur
+      Nienajlepszą z roku pór
+      Może to mnie właśnie smuci
+      Że ta sama już nie wróci
+      Że z szelestem zdartych dat
+      Odpłynął życia szmat
+    chords: ""
+    shift: false
+  - text: |-
+      Życie trudne, życie żmudne
+      Życie nudne, żaden bal
+      Życie ziębi, życie gnębi
+      Ale życia, życia żal
+      Życie mrozi, życie grozi
+      Nie dowozi, w zaspach tkwi
+      Lecz choć tycia radość z życia
+      Żal jest życia, życia mi
+      Żal jest życia, życia mi
+    chords: ""
+    shift: false

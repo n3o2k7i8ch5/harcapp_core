@@ -1,0 +1,105 @@
+id: o!_jurta
+title: Jurta
+hid_titles: []
+text_authors:
+  - hm. Marta Borkowska
+composers:
+  - hm. Marta Borkowska
+performers: []
+release_date: "2026-05-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Robert Liszewski
+      rankHarc: ZhpHOc
+      rankInstr: null
+      druzyna: "25. Środowiskowa Drużyna Harcerska „Echo” im. Tony'ego Halika"
+      srodowisko:
+        hufiecSlug: sochaczew
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: robert.liszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: robert.liszewski@zhp.net.pl
+  contribution_date: "2026-09-20T17:28:46.599"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PiosenkiŚrodowisk"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Każdy świt to początek nowych dróg
+    Każdy brzask to zapowiedź nowych miejsc
+    Cały świat jest w zasięgu Twoich nóg
+    Wyjdź za próg, jeśli chcesz
+  chords: |-
+    G D e
+    C D G
+    C D e
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Marzysz o tym, co zobaczysz za zakrętem
+      W każdej chwili tylko szansę widzieć chcesz
+      By wyruszyć nie potrzebna Ci zachęta
+      Nowe miejsca, nowe twarze
+      Kalejdoskop przyszłych zdarzeń
+      Chcesz to znaleźć, dotknąć, przeżyć, zapamiętać
+    chords: |-
+      C D G
+      C D e
+      C D G
+      C D
+      e
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wierzysz zawsze, że zza mgły się szczyt wyłoni
+      Że ze szczytu dojrzysz jasny, piękny świat
+      Że się nowa perspektywa znów odsłoni
+      Lecz gdy już na szczycie staniesz
+      Wiesz, że to tylko przystanek
+      Bo zew drogi przecież zawsze Cię dogoni
+    chords: |-
+      C D G
+      C D e
+      C D G
+      C D
+      e
+      C D G
+    shift: false
+  - text: |-
+      Każdy zmieszch to jest suma wszystkich tras
+      Każdy zmrok to bezpiecznej jurty cień
+      Każdy wieczór to ogniska ciepły blask
+      Wdzięczność za to, co dał dzień
+    chords: |-
+      G D e
+      C D G
+      C D e
+      C D G
+    shift: false
+  - text: |-
+      A wieczorem myślisz o tym, co przeżyłeś
+      Tu przy ogniu, wśród podobnych serc i rąk
+      Karmisz umysł, wszystkim, czego doświadczyłeś
+      Gdy przy ogniu pieśń ucicha
+      Słońce za horyzony czmycha
+      Ty już podróż swą na jutro wymarzyłeś
+    chords: |-
+      C D G
+      C D e
+      C D G
+      C D
+      e
+      C D G
+    shift: false
+  - refren: 1

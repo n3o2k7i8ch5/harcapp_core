@@ -1,0 +1,91 @@
+id: o!_o_tomku_co_cial_zerdki
+title: O Tomku co ciął żerdki
+hid_titles: []
+text_authors:
+  - zastęp Deorsum
+composers: []
+performers: []
+release_date: "2025-07-08T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Milena Dułak 14 BDH-ek "Róża wiatrów"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+parts:
+  - text: |-
+      Był sobie Tomek i był harcerzem
+      I żerdki ciął, żerdki ciął, żerdki ciął, ciął, ciął
+      I to był Tomek, taki harcerz
+      Co żerdki ciągle ciął
+    chords: |-
+      a
+      a A7
+      d a
+      E a
+    shift: false
+  - text: |-
+      I Tomek się zagapił
+      I wyciął las, wyciął las, wyciął las, las, las
+      A w lesie zostało tylko
+      Jedno drzewo właśnie tam
+    chords: |-
+      a
+      a A7
+      d a
+      E a
+    shift: false
+  - text: |-
+      Drużynowy przyszedł z kremusiem
+      I kusił Tomka, kusił Tomka, kusił T-o-omka
+      Ale Tomek mu się nie dał
+      I pobiegł drzewo ściąć
+    chords: |-
+      a
+      a A7
+      d a
+      E a
+    shift: false
+  - text: |-
+      I Tomek zasłonił oczy
+      I uciekł mu, uciekł mu, uciekł mu, mu, mu
+      Drużynowy się wywalił
+      I do toi'a nagle wpadł
+    chords: |-
+      a
+      a A7
+      d a
+      E a
+    shift: false
+  - text: |-
+      Drzewo spadło na ziemię
+      Bo Tomek je ściął, je ściął, je ściął, ściął, ściął
+      I w lesie już drzew nie było
+      A Tomek cieszył się
+    chords: |-
+      a
+      a A7
+      d a
+      E a
+    shift: false
+  - text: |-
+      I Tomek nagle słyszy
+      Tomek wstawaj, Tomek wstawaj, zesikałeś się
+      Się okazało, że to wszystko
+      Było tylko pięknym snem
+    chords: |-
+      a
+      a A7
+      d a
+      E a
+    shift: false

@@ -1,0 +1,95 @@
+id: o!_jestem_z_miasta@elektryczne_gitary
+title: Jestem z miasta
+hid_titles: []
+text_authors:
+  - Kuba Sienkiewicz
+composers:
+  - Kuba Sienkiewicz
+performers:
+  - Elektryczne Gitary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: a_I94dWg0p0
+add_pers:
+  - person:
+      name: Jan Kwiatkowski
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: Chabrowa 18 Toruńska Drużyna Harcerska "Las" im. Emilii Plater
+      srodowisko:
+        hufiecSlug: torun
+      comment: null
+    email_ref: j.kwiat06@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: j.kwiat06@gmail.com
+  contribution_date: "2026-09-27T22:28:23.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Jestem z miasta, to widać
+    Jestem z miasta, to słychać
+    Jestem z miasta, to widać, słychać i czuć
+  chords: |-
+    a G C E
+    a G C E
+    a G C E a
+  shift: true
+parts:
+  - text: |-
+      Jestem z miasta, to widać
+      Jestem z miasta, to słychać
+      Jestem z miasta, to widać, słychać i czuć
+      Jeszcze raz
+      Jestem z miasta, to widać
+      Jestem z miasta, to słychać
+      Jestem z miasta, to widać, słychać i czuć
+    chords: |-
+      a G C E
+      a G C E
+      a G C E a
+      E
+      a G C E
+      a G C E
+      a G C E a
+    shift: false
+  - text: |-
+      W cieniu sufitów, w świetle przewodów
+      W objęciach biurek, w krokach obchodów
+      Rodzą się rzeczy jasne i ciemne
+      Ja nie rozróżniam ich, nie ufam więc
+    chords: |-
+      a G a G
+      a G a G
+      d G
+      a E
+    shift: false
+  - refren: 1
+  - text: |-
+      W rytmie zachodów, w słowach kamieni
+      W spojrzeniu ptaków, w mowie przestrzeni
+      Rodzi się spokój, mówią po jednym roku
+      Leczą się myśli, mnie to nie bierze
+    chords: |-
+      a G a G
+      a G a G
+      d G
+      a E
+    shift: false
+  - refren: 1
+  - text: |-
+      W świetle przewodów, w cieniu sufitów
+      W wietrze oddechów, w błocie napisów
+      Rodzą się szajby małe i biedne
+      Karmię się nimi i karmić się będę
+    chords: |-
+      a G a G
+      a G a G
+      d G
+      a E
+    shift: false
+  - refren: 1

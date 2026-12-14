@@ -1,0 +1,67 @@
+id: o!_ona_jest_ze_snu
+title: Ona jest ze snu
+hid_titles: []
+text_authors:
+  - Marek Kościkiewicz
+composers: []
+performers:
+  - IRA
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: em6L15Pngn0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Ona jest ze snu, a ubrana w codzienność
+    Dla mnie zrzuca ją kiedy robi się ciemno
+    Ona jest ze snu, a ubrana w codzienność
+    Dla mnie zrzuca ją kiedy robi się ciemno
+  chords: |-
+    A E D
+    A E D
+    A E D
+    A E D
+  shift: true
+parts:
+  - text: |-
+      By nasze życie miało wreszcie jakiś smak
+      Wracam chętnie do chwili i pamiętam pierwszy raz
+      Pierwsze spotkanie jak podróż w nieznane
+      Siedzieliśmy wpatrzeni tak jak dzieci
+      Które jeszcze nic nie wiedzą
+    chords: |-
+      E fis D E
+      E fis D E
+      E fis E fis
+      E fis D
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      By w środku nocy tańczyć razem w świetle gwiazd
+      Zamykam oczy, tańczy cisza wokół nas
+      Bo całkiem inna jest jej niewinność
+      Każdy jej taniec jest wyłącznie dla mnie
+      Zawsze już zostanie
+    chords: |-
+      E fis D E
+      E fis D E
+      E fis E fis
+      E fis D
+      D
+    shift: false
+  - refren: 1

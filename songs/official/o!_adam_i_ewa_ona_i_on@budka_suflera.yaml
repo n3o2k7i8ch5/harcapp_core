@@ -1,0 +1,77 @@
+id: o!_adam_i_ewa_ona_i_on@budka_suflera
+title: Adam i Ewa (Ona i on)
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers: []
+performers:
+  - Budka Suflera
+  - Halina Jawor
+  - Krzysztof Cugowski
+release_date: "2000-09-30T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sw1QACt6OHs
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+refren:
+  text: |-
+    Od kiedy świat tylko trwa
+    Adam wciąż z Ewą gra
+    Ludziom na złość, piekłu wbrew
+    Bieguny dwa łączą się
+  chords: |-
+    a C G
+    e a
+    a C G
+    e a
+  shift: true
+parts:
+  - text: |-
+      Ona i on, niebo i grom, losów ciągła zmienność
+      Ona i on, morze i ląd, jedność i odmienność
+      Miłość sama przyjdzie nieproszona
+      Wtedy każde szybko, bardzo szybko się przekona
+    chords: |-
+      a d a d C G
+      a d a d C G
+      F C a G
+      F C d C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ona i on, miejsce i czas, i historia cała
+      Ona i on, Wenus i Mars, dwa krążące ciała
+      Miłość ich odnajdzie, choć nie szuka
+      Do każdego serca, chcesz czy nie chcesz, wnet zapuka
+    chords: |-
+      a d a d C G
+      a d a d C G
+      F C a G
+      F C d C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ona i on, niebo i grom, koniec i początek
+      Ona i on, morze i ląd, nieskończony wątek
+      Miłość sama przyjdzie nieproszona
+      Wtedy każde szybko, bardzo szybko się przekona
+    chords: |-
+      a d a d C G
+      a d a d C G
+      F C a G
+      F C d C G
+    shift: false
+  - refren: 1

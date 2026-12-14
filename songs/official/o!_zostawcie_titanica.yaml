@@ -1,0 +1,95 @@
+id: o!_zostawcie_titanica
+title: Zostawcie Titanica
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Lady Pank
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: at9rE1VbzAc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Zostawcie Titanica
+    Nie wyciągajcie go
+    Tam ciągle trwa muzyka
+    I oni tańczą wciąż
+  chords: |-
+    D A h G
+    D A h G
+    D A h G
+    D A h G
+  shift: true
+parts:
+  - text: |-
+      Ja wierzę oni tańczą wciąż
+      Oni żyją własnym życiem
+      I odpłyną tam gdzie chcą
+      I wierzę w ich podwodny świat
+      A orkiestra, która grała
+      Do tej chwili gra
+    chords: |-
+      D fis
+      G
+      A
+      D fis
+      G
+      A
+    shift: false
+  - text: |-
+      Piękna aktorka mierzy kolie swą
+      Kelner się potknął, wpada twarzą w tort
+    chords: |-
+      h G A
+      h G A
+    shift: false
+  - text: |-
+      Nieprawda, że już nie ma ich
+      Oni płyną tylko wolniej
+      Tak jak wolno płyną sny
+      I nie prawda nie znajdziecie ich
+      Tyle mil przepłynęli
+      Tyle przetańczyli dni
+    chords: |-
+      D fis
+      G
+      A
+      D fis
+      G
+      A
+    shift: false
+  - text: |-
+      Młody milioner dziś zakochał się
+      Bal już się zaczął, wszyscy tańczą więc
+      Nie przerywajcie tego
+    chords: |-
+      h G A
+      h G A
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Piękna aktorka mruży oko swe
+      Młody milioner puka do jej drzwi
+      Pozwólcie im śnić
+    chords: |-
+      h G A
+      h G A
+      A
+    shift: false
+  - refren: 1

@@ -1,0 +1,117 @@
+id: o!_hej_me_baltyckie_morze@ekt_gdynia
+title: Hej me bałtyckie morze
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_EMjLSeDexs"
+add_pers:
+  - person:
+      name: Martyna Wasilewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martynawas91@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Szanty"
+parts:
+  - text: |-
+      Hej me Bałtyckie Morze
+      Wdzięczny Ci jestem bardzo
+      Toś Ty mnie wychowało
+      Toś Ty mnie wychowało
+      Szkołeś mi dało twardą
+    chords: |-
+      d A d C
+      F C F
+      g C
+      F g
+      d A d
+    shift: false
+  - text: |-
+      Szkołeś mi dało twardą
+      Uczyłeś łodzią pływać
+      Żagle pięknie cerować
+      Żagle pięknie cerować
+      Codziennie pokład zmywać
+    chords: |-
+      d A d C
+      F C F
+      g C
+      F g
+      d A d
+    shift: false
+  - text: |-
+      Codziennie pokład zmywać
+      Od soli i od kurzy
+      Mosiądze wyglansować
+      Mosiądze wyglansować
+      W ciszy czy w czasie burzy
+    chords: |-
+      d A d C
+      F C F
+      g C
+      F g
+      d A d
+    shift: false
+  - text: |-
+      W ciszy czy w czasie burzy
+      Trzeba przy pracy śpiewać
+      Bo kiedy śpiewu nie ma
+      Bo kiedy śpiewu nie ma
+      Neptun się będzie gniewać
+    chords: |-
+      d A d C
+      F C F
+      g C
+      F g
+      d A d
+    shift: false
+  - text: |-
+      Neptun się będzie gniewać
+      I klątwę brzydką rzuci
+      Wpakuje na mieliznę
+      Wpakuje na mieliznę
+      Albo nam łódź wywróci
+    chords: |-
+      d A d C
+      F C F
+      g C
+      F g
+      d A d
+    shift: false
+  - text: |-
+      Albo nam łódź wywróci
+      I krzyknie Hej partacze
+      Nakarmię wami rybki
+      Nakarmię wami rybki
+      Nikt po was nie zapłacze
+    chords: |-
+      d A d C
+      F C F
+      g C
+      F g
+      d A d
+    shift: false
+  - text: |-
+      Nikt po nas nie zapłacze
+      Nikt nam nie dopomoże
+      Za wszystkie miłe rady
+      Za wszystkie miłe rady
+      Dziękuję Tobie Morze
+    chords: |-
+      d A d C
+      F C F
+      g C
+      F g
+      d A d
+    shift: false

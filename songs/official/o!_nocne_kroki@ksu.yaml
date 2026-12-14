@@ -1,0 +1,75 @@
+id: o!_nocne_kroki@ksu
+title: Nocne kroki
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - KSU
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9TOo6se01WM"
+add_pers:
+  - person:
+      name: Szymon Harazim
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.harazim@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Co to, kto to, czy to sen czy jawa
+    Czy to moja chora wyobraźnia
+  chords: |-
+    fis E A
+    fis E A
+  shift: true
+parts:
+  - text: |-
+      Obudziłem się o północy
+      Mimo strachu otworzyłem oczy
+      Mimo lęku podniosłem głowę
+      Chciałem uciec, ale nie mogłem
+      Na tle okna zobaczyłem postać
+      W prawej ręce coś ostrego niosła
+      Wokół głowy jasna aureola
+      Metalowy blask to chyba zbroja
+    chords: |-
+      fis E
+      fis A E
+      fis E
+      fis A E
+      fis E
+      fis A E
+      fis E
+      fis A E
+    shift: false
+  - refren: 2
+  - text: |-
+      Strach me serce ściskał oszalałe
+      W moim mózgu zapanował zamęt
+      Chciałem uciec, lecz bezwład mnie spętał
+      A tu zbliża się straszliwa ręka
+      Chciałem krzyczeć, coś ścisnęło krtań
+      Jak uwolnić się z tej matni mam
+      Nagle światło rozpędziło cienie
+      To nie horror to tylko sumienie
+    chords: |-
+      fis E
+      fis A E
+      fis E
+      fis A E
+      fis E
+      fis A E
+      fis E
+      fis A E
+    shift: false
+  - refren: 2

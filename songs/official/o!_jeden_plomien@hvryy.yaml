@@ -1,0 +1,84 @@
+id: o!_jeden_plomien@hvryy
+title: Jeden płomień
+hid_titles: []
+text_authors:
+  - HVRYY
+composers:
+  - HVRRY
+performers:
+  - HVRYY
+release_date: "2024-11-11T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0k9Rhi9c0DQ"
+add_pers:
+  - person:
+      name: Szymon Trzonkowski
+      rankHarc: ZhpOdkrywca
+      rankInstr: null
+      druzyna: XV GWDH ex. ,,AMMEDA" im. Tadeusza Zawadzkiego
+      srodowisko:
+        hufiecSlug: elk
+      comment: null
+    email_ref: szymontrzonkowski0@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: szymontrzonkowski0@gmail.com
+  contribution_date: "2026-07-20T14:51:28.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+refren:
+  text: |-
+    Ref. Połączył nas ogień, nigdy nie podzieli czas
+    Choćby za parę lat dalej będziemy tu stać
+    Z dala od problemów, dzisiaj mamy tylko nas
+    Lekko szumi las, a gitara gra na raz x2
+  chords: |-
+    d C
+    B
+    d C
+    B
+  shift: true
+parts:
+  - text: |-
+      Jesteśmy sumą przypadków i natury skarbów
+      Iloczynem blasków słońca i podmuchów wiatru
+      Głodni przygód, pełni pasji, nieprzetartych szlaków
+      Nieznanych historii, zapisanych na piasku znaków
+      Każda ścieżka prowadziła do jednego miejsca
+      Idź za głosem serca to dla ciebie lekcja
+      Nagle zamilkną ptaki w oddali usłyszysz śpiew
+      Zobaczysz jeden płomień i weźmiesz głęboki wdech
+    chords: |-
+      d C
+      B
+      d C
+      B
+      d C
+      B
+      d C
+      B
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej przyjaciele czy idziecie ze mną?
+      Nasza wędrówka ciągle trwa Chociaż nie jest lekko
+      Wypadły nam sznurówki, się podarł plecak
+      A bieszczadzkie anioły biorą nas za jeńca
+      Mazurski rejs wypływa, na pokładzie nasza czwórka
+      Wsiadamy w różnych miejscach, kontakt się nie urwał
+      Zakładamy mundur bo dalej czujemy ducha
+      Dorosłość strzela z łuku ale znowu skucha
+    chords: |-
+      d C
+      B
+      d C
+      B
+      d C
+      B
+      d C
+      B
+    shift: false
+  - refren: 1

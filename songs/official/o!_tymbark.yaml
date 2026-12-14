@@ -1,0 +1,87 @@
+id: o!_tymbark
+title: Tymbark
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WaZboVl3lWY
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Rynek w Tymbarku można przykryć dłonią
+    Wraz z kościołem i dzwonnicą
+    Kiedyś byłem tutaj razem z Tobą
+
+    Dziś sam dla siebie
+    Dziś sam dla siebie
+    Dziś sam dla siebie to odkrywam
+
+    Dziś sam dla siebie
+    Dziś sam dla siebie
+    Dziś sam dla siebie to odkrywam
+  chords: |-
+    G C G C
+    D C
+    G C G C
+
+    C D
+    C D
+    C D G
+    C G C
+    C D
+    C D
+    C D G
+    C G C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      A może tylko mi się zdaje
+      Bo wiosna idzie sobie parkiem
+      A z wiosną idą wszystkie drzewa
+      Między Limanową a Tymbarkiem
+    chords: |-
+      e h
+      a e
+      C G
+      C D G
+      C G C
+    shift: true
+  - text: |-
+      I żuk majowy jak ksiądz płynie
+      Przez swą zieloną parafię
+      I płynie wiecznie majowa procesja
+      Między Limanową a Tymbarkiem
+    chords: |-
+      e h
+      a e
+      C G
+      C D G
+      C G C
+    shift: true
+  - text: |-
+      A w górze anioł gra zielony
+      Na swej niebieskiej harfie
+      Aż drżą wszystkie kościelne dzwony
+      Między Limanowa a Tymbarkiem
+    chords: |-
+      e h
+      a e
+      C G
+      C D G
+      C G C
+    shift: true
+  - refren: 1

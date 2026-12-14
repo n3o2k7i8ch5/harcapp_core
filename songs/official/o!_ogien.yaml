@@ -1,0 +1,73 @@
+id: o!_ogien
+title: Ogień
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VPl7C-sup4U
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+refren:
+  text: |-
+    Dla spóźnionego wędrowca
+    Dla wszystkich spóźnionych w noc
+    Rozpalmy tu, rozpalmy tu
+    Ogień, ogień, ogień
+  chords: |-
+    C F
+    G C
+    C F
+    G C
+  shift: true
+parts:
+  - text: |-
+      Zwyczaj to stary jak świat
+      Ogień, ogień, ogień
+      Rozpalmy blisko nas
+      Ogień, ogień, ogień
+    chords: |-
+      C F
+      G C
+      C F
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Pierwsza gwiazdka już wzeszła
+      Czas, by ogień rozpalić
+      Lipy, sosny i buki
+      Chylą gałęzie w oddali
+    chords: |-
+      C F
+      G C
+      C F
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Najpiękniejsze ogniska
+      Z trzaskiem sypią się skry
+      Wokół samych przyjaciół masz
+      Śpiewaj z nami i ty
+    chords: |-
+      C F
+      G C
+      C F
+      G C
+    shift: false
+  - refren: 1

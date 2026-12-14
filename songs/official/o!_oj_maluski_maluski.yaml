@@ -1,0 +1,178 @@
+id: o!_oj_maluski_maluski
+title: Oj maluśki, maluśki
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Ats8WzR4HmU
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Śpiewojcies i grojcies Mu
+    Małemu, małemu
+  chords: |-
+    D
+    A D
+  shift: true
+parts:
+  - text: |-
+      Oj Maluśki, Maluśki, Maluśki
+      Kieby rękawicka
+      Alboli tyz jakoby, jakoby
+      Kawałecek smycka
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Cy nie lepiej Tobie by, Tobie by
+      Siedzieć było w niebie
+      Wsak Twój Tatuś kochany, kochany
+      Nie wyganiał Ciebie
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam wciurnasa wygoda, wygoda
+      A tu bieda wsędzie
+      Ta Ci teraz dokuca, dokuca
+      Ta i potem będzie
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam Ty miałeś pościółkę, pościółkę
+      I miękkie piernatki
+      Tu na to Twej nie stanie, nie stanie
+      Ubożuchnej Matki
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Am kukiełki jadałeś, jadałeś
+      Z czarnuszką i z miodem
+      Tu się tylko zasilać, zasilać
+      Musis samym głodem
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam pijałeś ceć jakie, ceć jakie
+      Słodkie małmazyje
+      Tu się Twoja gębusia, gębusia
+      Łez gorzkich napije
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam Ci zawsze służyły, służyły
+      Prześliczne janioły
+      A tu lezys Sam jeden, Sam jeden
+      Jako palec goły
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej, co się więc takiego, takiego
+      Tobie, Panie, stało
+      Żeć się na ten kiepski świat, kiepski świat
+      Przychodzić zechciało?
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Oj! gdybych ja jako Ty, jako Ty
+      Tam królował sobie
+      Nie chciałbym ja przenigdy, przenigdy
+      W tym spoczywać żłobie
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Chociażby za pańszczyznę, pańszczyznę
+      I chociażby pono
+      Talar jeden i drugi, i drugi
+      Na rękę kładziono
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Albo się więc mój Panie, mój Panie
+      Wróć do Twej dziedziny
+      Albo się zanieść pozwól, zanieść pozwól
+      Do mej chałupiny
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Będziesz się tam miał z pyszna, miał z pyszna
+      Jako miałeś w niebie
+      Mam ja mleka słodkiego, słodkiego
+      Garnuszek dla Ciebie
+    chords: |-
+      D
+      D A
+      A
+      E A D
+    shift: false
+  - refren: 1

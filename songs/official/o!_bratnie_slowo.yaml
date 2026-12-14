@@ -1,0 +1,67 @@
+id: o!_bratnie_slowo
+title: Bratnie słowo
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr Turkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.turkowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+parts:
+  - text: |-
+      Stańmy bracia wraz
+      Ilu jest tu nas
+      Zróbmy przyjacielskie koło
+      I zanućmy pieść wesoło
+      Póki mamy czas
+
+      Bratnie słowo sobie dajem
+      Że pomagać będziem wzajem
+      Druh druhowi, druhnie druh
+      Hasło znaj - Czuj duch!
+
+      W troskach, smutkach i zmartwieniach
+      W dni pogody i w dni cienia
+      W jasny dzień, czy w ciemną noc
+      Przyjaźń da nam moc
+
+      Bacz, by słowo raz już dane
+      Było zawsze dotrzymane
+      Druh druhowi, druhnie druh
+      Hasło znaj - Czuj duch!
+    chords: |-
+
+
+
+
+
+
+      D
+      A
+      D
+      A D
+
+      D
+      A
+      D
+      A D
+
+      D
+      A
+      D
+      A D
+    shift: false

@@ -1,0 +1,101 @@
+id: o!_buka
+title: Buka
+hid_titles: []
+text_authors:
+  - Kasia Sienkiewicz
+composers:
+  - Kasia Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yLcXLgKq37A
+add_pers:
+  - person:
+      name: Krzysztof Malikiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.malikiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+refren:
+  text: |-
+    Wiem że nie ma nic gorszego niż Buka
+    Mówi że wróci ale nie wiesz kiedy
+    I stanie pod domem bo siebie się nie da oszukać
+    Strach jest ten sam jak wtedy
+  chords: |-
+    D A E
+    D A E
+    D A fis E
+    D A E
+  shift: true
+parts:
+  - text: |-
+      W dolinie spokój
+      A w niej wreszcie mieszkam ja
+      Świat mam na oku
+      I taki już jest od lat
+
+      I pytasz czemu na trawie jest szron
+      I skąd nadchodzi czarny front
+      Chmur które idą do nas
+      Wiatr wieje ze wszystkich stron
+      Lepiej zamknę drzwi
+    chords: |-
+      D A E
+      D A fis E
+      D A E
+      D A fis E
+
+      D A fis E
+      D A fis E
+      D A
+      fis E
+      D A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wyglądam przez okno
+      Raczej nie przyszedł nikt
+      Ale podobno
+      Nie wszystko widać gdy
+
+      Na szybach i na trawie jest szron
+      Gdy nadchodzi czarny front
+      Chmur które idą do nas
+      Wiatr wieje ze wszystkich stron
+      Lepiej zamknę drzwi
+    chords: |-
+      D A E
+      D A fis E
+      D A E
+      D A fis E
+
+      D A fis E
+      D A fis E
+      D A
+      fis E
+      D A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Po tylu latach wiem już na pewno
+      Że kiedy przyjdzie jasne będzie jedno
+      Złe myśli nie były tego warte
+      Zostawię drzwi otwarte
+    chords: |-
+      D A G
+      D A G
+      D A fis E
+      D A E
+    shift: false
+  - refren: 1

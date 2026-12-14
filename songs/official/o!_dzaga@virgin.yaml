@@ -1,0 +1,144 @@
+id: o!_dzaga@virgin
+title: Dżaga
+hid_titles: []
+text_authors:
+  - Dorota Rabczewska
+composers:
+  - Tomasz Lubert
+performers:
+  - Virgin
+  - Dorota Rabczewska
+release_date: "2004-02-05T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    Chociaż świat ludzie źli
+    Nie pozwolą nam być tak
+    Ukradnę cię
+
+    Jest też coś ja to wiem
+    Że nie boję życia się
+    I dlatego mam to gdzieś
+  chords: |-
+    D A h
+    G D
+    A G
+
+    D A h
+    G D
+    A G
+  shift: true
+parts:
+  - text: |-
+      Mówią mi jesteś kimś
+      Możesz mieć każdego bo
+      Fajna dżaga z ciebie jest
+
+      Ale ja jedno chcę
+      I nikt nie zrozumie że
+      Dla mnie liczy się kochanie
+    chords: |-
+      D A h
+      G D
+      A G
+
+      D A h
+      G D
+      A G
+    shift: false
+  - text: |-
+      Aaa
+      Aaa
+      Aaa
+    chords: |-
+      D A
+      h G
+      D A G
+    shift: false
+  - text: |-
+      Mówią mi skała jest
+      Mówi 'kocham' myśli 'precz'
+      Chce wykończyć jego też
+
+      Ale to jest mój świat
+      I jak kocham to na bank
+      Mogę nienawidzić też
+    chords: |-
+      D A h
+      G D
+      A G
+
+      D A h
+      G D
+      A G
+    shift: false
+  - text: |-
+      Więc mogę męczyć
+      I cię zadręczyć lecz
+    chords: |-
+      A G
+      A G A
+    shift: true
+  - refren: 1
+  - text: |-
+      Mówią mi olej go
+      Obudź się i przestań śnić
+      Że wyleczy kiedyś się
+
+      Mówię wam tak ma być
+      Nie obudzisz mnie za nic
+      Bo ja też chcę chora być
+    chords: |-
+      D A h
+      G D
+      A G
+
+      D A h
+      G D
+      A G
+    shift: false
+  - text: |-
+      Chora na wrzaski
+      Chora na słowa
+      Chora aż mnie boli głowa
+      Jest za mała na ten jazz
+
+      Chora na zazdrość
+      Chora na chwile
+      To młodości są motyle
+      I dla bogów jasne jest
+    chords: |-
+      D A
+      h
+      G
+      D A G
+
+      D A
+      h
+      G
+      D A G
+    shift: false
+  - text: |-
+      Wiem że mnie męczysz
+      Wiem że mnie dręczysz lecz
+    chords: |-
+      A G
+      A G A
+    shift: true
+  - refren: 2

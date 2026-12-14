@@ -1,0 +1,122 @@
+id: o!_to_jest_tylko_rock_and_roll@lady_pank
+title: To jest tylko rock and roll
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers:
+  - Jan Borysewicz
+performers:
+  - Lady Pank
+release_date: "1984-05-21T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "-vjNHC0JuB8"
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Żywe"
+refren:
+  text: |-
+    To jest tylko rock'n'roll
+    Najprostszy rytm
+    Coś w dur i w mol
+    I więcej nic
+    I więcej, więcej nic
+  chords: |-
+    B C
+    B C
+    B C
+    B C
+    d
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      d F
+      d F
+      d F
+      d F
+    shift: false
+  - text: |-
+      Co ty masz w sobie
+      Co w sobie masz
+      Moja muzyko
+      Która mnie dobrze znasz
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - text: |-
+      Moja muzyko
+      Co o mnie wszystko wiesz
+      Mój narkotyku
+      Który mnie kiedyś zjesz
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+    shift: true
+  - text: ""
+    chords: |-
+      d F
+      d F
+      d F
+      d F
+    shift: true
+  - text: |-
+      Królowie gitar
+      Firmament zgasłych gwiazd
+      Wielki show business
+      I mnóstwo małych kłamstw
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+    shift: true
+  - text: |-
+      Listy przebojów
+      I paru mądrych w tle
+      Tłum redaktorów
+      Mruczących słodko, że
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Co ty masz w sobie
+      Co w sobie masz
+      Moja muzyko
+      Która mnie dobrze znasz
+      Moja muzyko
+      Co o mnie wszystko wiesz
+      Mój narkotyku
+      Który mnie kiedyś zjesz
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - refren: 1

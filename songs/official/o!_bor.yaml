@@ -1,0 +1,61 @@
+id: o!_bor
+title: Bór
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Marcelina Wilczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wilczakmarcelina@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+refren:
+  text: |-
+    Bór, bór, omszałe drzewa
+    Bór, bór, siła i moc
+    Bór, bór, piosenkę śpiewa
+    Bór tak w każdą noc
+  chords: |-
+    a E
+    G a
+    a E
+    E7 a
+  shift: true
+parts:
+  - text: |-
+      Dogasa już ogniska blask
+      Głos trąbki nieś w błękitną dal
+      Nad nami dziś roztoczy straż
+      Odwieczny bór
+    chords: |-
+      a
+      E
+      E7
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiatr niesie śpiew nad szczyty gór
+      Harcerski śpiew i wiatru szum
+      Rzeka i bór szemrzą do snu
+      Odwieczny chór
+    chords: |-
+      a
+      E
+      E7
+      E a
+    shift: false
+  - refren: 1

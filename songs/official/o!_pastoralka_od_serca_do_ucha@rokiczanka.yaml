@@ -1,0 +1,110 @@
+id: o!_pastoralka_od_serca_do_ucha@rokiczanka
+title: Pastorałka od serca do ucha
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Rokiczanka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wKAavHP12eY
+add_pers:
+  - person:
+      name: Kacper Mięsowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.miesowicz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+parts:
+  - text: |-
+      Zaśpiewajmy pastorałkę od serca do ucha
+      Gdy za oknem biała śniegu, poducha, poducha
+
+      Już Pan Jezus w żłobie leży
+      Na wyścigi każdy bieży
+      Zobaczyć Malucha, Malucha
+      Już Pan Jezus w żłobie leży
+      Na wyścigi każdy bieży
+      Zobaczyć Malucha, Malucha
+    chords: |-
+      a G C G
+      a G C G
+
+      F G
+      C d
+      a E a G C
+      F G
+      C d
+      a E a E a
+    shift: false
+  - text: |-
+      Powitajmy maleńkiego Jezusa z radością
+      A Maryję matkę Jego, z godnością, godnością
+
+      Niech mu wszystkie dzwony grają
+      Aniołowie zaśpiewają
+      Wesołą nowinę, nowinę
+      Niech mu wszystkie dzwony grają
+      Aniołowie zaśpiewają
+      Wesołą nowinę, nowinę
+    chords: |-
+      a G C G
+      a G C G
+
+      F G
+      C d
+      a E a C G
+      F G
+      C d
+      a E a E a
+    shift: false
+  - text: |-
+      Dzieciąteczko tam na sianie cicho śpi, cicho śpi
+      A Maryi z oczu płyną szczęścia łzy, szczęścia łzy
+
+      Okruszyno moja miła
+      W bólu Ciebie porodziłam
+      Witaj mi, witaj mi, witaj mi
+      Okruszyno moja miła
+      W bólu Ciebie porodziłam
+      Witaj mi, witaj mi, witaj mi
+    chords: |-
+      a G C G
+      a G C G
+
+      F G
+      C d
+      a E a G C
+      F G
+      C d
+      a E a E a
+    shift: false
+  - text: |-
+      My zagrajmy żwawą nutę na flecie, na flecie
+      I uczcijmy jak najlepiej to Dziecię, to Dziecię
+
+      Świeci gwiazda migotliwie
+      Narodził się Bóg prawdziwie
+      Na świecie, na świecie, na świecie
+      Świeci gwiazda migotliwie
+      Narodził się Bóg prawdziwie
+      Na świecie, na świecie, na świecie
+    chords: |-
+      a G C G
+      a G C G
+
+      F G
+      C d
+      a E a G C
+      F G
+      C d
+      a E a E a
+    shift: false

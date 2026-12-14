@@ -1,0 +1,174 @@
+id: o!_miliony_monet@mrozu
+title: Miliony monet
+hid_titles: []
+text_authors:
+  - Mariusz Szczebelski
+  - Mrozu
+composers:
+  - Mrozu
+performers:
+  - Mrozu
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NHTTdk58z7g
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+refren:
+  text: |-
+    Pozostaje tylko moment
+    Chwila zanim ściągniesz to
+    Świecisz się jak miliony monet
+    Spłoniesz nim odpale lont
+  chords: |-
+    Cis Dis f
+    Dis Cis
+    Cis Dis f
+    Dis Cis
+  shift: true
+parts:
+  - text: |-
+      W górze tyle rąk, w górze tyle rąk
+      Ale giną gdzieś tam w tle
+      Idę pod prąd, idę pod prąd
+      A Ty wciąż oddalasz się
+      I w Twojej to jest gestii
+      Czy ulegniesz mej sugestii
+      Zanim ściągniesz to
+      Spłoniesz nim odpale lont
+    chords: |-
+      a C
+      C Cis
+      a C
+      C Cis
+      Cis C
+      C Cis
+      Cis
+      f Dis Cis
+    shift: false
+  - refren: 2
+  - text: |-
+      Ja mam ten idealny plan
+      Ty masz ten idealny stan
+      Unosisz się i opadasz na dół
+      Muszę Cię mieć nim
+      Znikniesz bez śladu
+    chords: |-
+      f Cis
+      Dis f
+      f Dis
+      Cis
+      Dis
+    shift: true
+  - text: |-
+      Ja mam ten idealny plan
+      Ty masz ten idealny stan
+      Unosisz się i opadasz na dół
+      Muszę Cię mieć nim
+      Znikniesz bez śladu
+    chords: |-
+      f Cis
+      Dis f
+      f Dis
+      Cis
+      Dis
+    shift: true
+  - text: |-
+      Może to jest błąd, może to jest błąd
+      Że wchodzę dziś w tą grę
+      Nie wiadomo skąd, nie wiadomo skąd
+      Pojawił się Twój cień
+      Być z Tobą to jest prestiż
+      Ognie płoną, a Ty wierz mi
+      Zanim ściągniesz to
+      Spłoniesz nim odpale lont
+    chords: |-
+      a C
+      C Cis
+      a C
+      C Cis
+      Cis C
+      C Cis
+      Cis
+      f Dis Cis
+    shift: false
+  - text: |-
+      Twój wzrok za mną goni (goni)
+      Już wiem, że nie mogę się obronić (nie)
+      Nie będziemy się zwodzić (aha)
+      Już szampan się schłodził (na bank)
+    chords: |-
+      Cis
+      Dis
+      Cis
+      Dis
+    shift: false
+  - text: |-
+      Twój wzrok za mna goni (goni)
+      Już wiem, że nie mogę się obronić
+      (nie mogę się obronić)
+      Nie będziemy się zwodzić (aha)
+      Już szampan się schłodził
+    chords: |-
+      Cis
+      Dis
+
+      Cis
+      Dis Cis
+    shift: false
+  - refren: 2
+  - text: |-
+      Ja mam ten idealny plan
+      Ty masz ten idealny stan
+      Unosisz się i opadasz na dół
+      Muszę Cię mieć nim
+      Znikniesz bez śladu
+    chords: |-
+      f Cis
+      Dis f
+      f Dis
+      Cis
+      Dis
+    shift: true
+  - text: |-
+      Ja mam ten idealny plan
+      Ty masz ten idealny stan
+      Unosisz się i opadasz na dół
+      Muszę Cię mieć nim
+      Znikniesz bez śladu
+    chords: |-
+      f Cis
+      Dis f
+      f Dis
+      Cis
+      Dis
+    shift: true
+  - text: |-
+      To co mnie tutaj trzyma
+      Przeszywa mnie na wskroś
+      To magnetyczna siła
+      Wybucham tak jak proch
+      Jej szyje zdobi brylant
+      To co przyciaga wzrok
+      Ja robię pierwszy krok
+    chords: |-
+      Cis
+      Dis
+      Cis
+      Dis
+      Cis
+      Dis
+      Cis Dis
+    shift: false
+  - refren: 4

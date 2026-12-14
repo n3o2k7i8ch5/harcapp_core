@@ -1,0 +1,80 @@
+id: o!_grupa_krwii_tekst_zromanizowany@kino
+title: Grupa krwi (tekst zromanizowany)
+hid_titles: []
+text_authors:
+  - Viktor Tsoi
+composers:
+  - Viktor Tsoi
+performers:
+  - Kino
+release_date: "1988-01-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xtxjm7ciwmc
+add_pers:
+  - person:
+      name: Ćwik Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janberg7272@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+refren:
+  text: |-
+    Gruppa krovi na rukave
+    Moy poryadkoviy nomer na rukave
+    Pozhelay mne udachi v boyu, pozhelay mne
+    Ne ostatsya v etoy trave
+    Ne ostatsya v etoy trave
+    Pozhelay mne udachi, pozhelay mne udachi
+  chords: |-
+    a
+    e
+    d G
+    a
+    e
+    d G
+  shift: true
+parts:
+  - text: |-
+      Tyoploye mesto, no ulitsy zhdut
+      Otpechatkov nashikh nog
+      Zvyozdnaya pyl na sapogakh
+      Myagkoye kreslo, kletchatiy pled
+      Ne nazhatiy vovremya kurok
+      Solnechniy den v oslepitelnykh snakh
+    chords: |-
+      a
+      e
+      a G
+      a
+      e
+      a G
+    shift: false
+  - refren: 1
+  - text: |-
+      I yest chem platit, no ya ne khochu
+      Pobedy lyuboy tsenoy
+      Ya nikomu ne khochu stavit nogu na grud
+      Ya khotel by ostatsya s toboy
+      Prosto ostatsya s toboy
+      No vysokaya v nebe zvezda
+      Zovyot menya v put
+    chords: |-
+      a
+      e
+      a G
+      a
+      e
+      a G
+      D7
+    shift: false
+  - refren: 1

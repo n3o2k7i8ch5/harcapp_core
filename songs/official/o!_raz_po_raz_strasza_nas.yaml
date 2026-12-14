@@ -1,0 +1,142 @@
+id: o!_raz_po_raz_strasza_nas
+title: Raz po raz (Straszą nas)
+hid_titles: []
+text_authors:
+  - Bogdan Olewicz
+composers:
+  - Dariusz Kozakiewicz
+performers:
+  - Perfect
+release_date: "2010-11-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eZKErNyPHyg
+add_pers:
+  - person:
+      name: Kacper Wietrzykowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.wietrzykowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Refleksyjne"
+parts:
+  - text: |-
+      Każde z nas swoje ścieżki ma
+      Wydeptane i sprawdzone od lat
+      Czasem myśl mi nie daje spać
+      Kto chodzi bokiem
+      Kto chodzi bokiem
+    chords: |-
+      A E A D
+      A E fis D
+      A E A D
+      A
+      E
+    shift: false
+  - text: |-
+      Kiedy ja chce zielonym być
+      Dom grzać słońcem i deszczówkę z chmur pić
+      Wtedy mnie dopada myśl
+      Kto ma ochotę
+      O świat lepszy się bić
+    chords: |-
+      A E A D
+      A E fis D
+      A E A D
+      A
+      E
+    shift: false
+  - text: |-
+      Raz po raz straszą nas
+      Mówią wprost, że to finał
+      Rok może pięć, komet deszcz i szlus
+      Chyba że, tęgi łeb myli się
+      I kurtyna w dół zamiast spaść
+      W górę mknie
+    chords: |-
+      A fis
+      D E
+      A fis D E
+      A fis D
+      E A fis
+      E
+    shift: true
+  - text: |-
+      Może ja jadłem inny chleb
+      Może księgi czytywałem nie te
+      Patrzę w ekran i wciąż pytam się
+      Czy świat na głowie
+      To jedyny nasz wkład
+    chords: |-
+      A E A D
+      A E fis D
+      A E A D
+      A
+      E
+    shift: false
+  - text: |-
+      Raz po raz straszą nas
+      Że nasz ład właśnie mija
+      Bo całe zło krew i pot to my
+      Chyba mam lepszy wzrok niezły plan się rozwija
+      Znów łączy nas tęczy most
+    chords: |-
+      A fis
+      D E
+      A fis D E
+      A fis D E
+      A fis E
+    shift: true
+  - text: |-
+      Gdy o tym myślę w głowie zamęt mam
+      Śmiać się czy też włosy rwać
+      Muzykę słyszę, ciało rusza w tan
+      I tak mogę wieki trwać
+    chords: |-
+      D
+      fis
+      D
+      fis E
+    shift: false
+  - text: |-
+      Raz po raz straszą nas
+      Mówią wprost, że to finał
+      Rok może pięć, komet deszcz i szlus
+      Chyba że, tęgi łeb myli się
+      I kurtyna w dół zamiast spaść
+      W górę mknie do gwiazd
+    chords: |-
+      A fis
+      D E
+      A fis D E
+      A fis D
+      E A fis
+      D E
+    shift: true
+  - text: |-
+      Raz po raz straszą nas
+      Że nasz ład właśnie mija
+      Bo całe zło krew i pot to my
+      Chyba mam lepszy wzrok niezły plan się rozwija
+      Znów łączy nas tęczy most
+    chords: |-
+      A fis
+      D E
+      A fis D E
+      A fis D E
+      A fis E
+    shift: true
+  - text: |-
+      Każde z nas swoje ścieżki ma
+      Wydeptane i sprawdzone od lat
+    chords: |-
+      A E A D
+      A E fis D
+    shift: false

@@ -1,0 +1,43 @@
+id: o!_dotknij_panie_moich_oczu
+title: Dotknij Panie moich oczu
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: d8nJCJHwjEg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+parts:
+  - text: |-
+      Dotknij, Panie moich oczu
+      Abym przejrzał, abym przejrzał
+      Dotknij, Panie moich warg
+      Abym przemówił z uwielbieniem
+      Dotknij, Panie mego serca
+      I oczyść je
+      Niech Twój święty Duch
+      Dziś ogarnia mnie
+    chords: |-
+      D A
+      h G A
+      D A
+      h G A
+      D A
+      h G A
+      G
+      A
+    shift: false

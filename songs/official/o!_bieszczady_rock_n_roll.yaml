@@ -1,0 +1,78 @@
+id: o!_bieszczady_rock_n_roll
+title: Bieszczady rock'n'roll
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "68pRF7hzsHk"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+refren:
+  text: |-
+    Bieszczady rock'n'roll
+    W połoninach woogie-boogie
+    Gdy jesteś całkiem sam
+    Dzień się staje taki długi
+    Gdy jesteś z nami wraz
+    Bardzo szybko mija czas
+  chords: |-
+    C
+    C
+    F
+    C
+    C F
+    F C
+  shift: true
+parts:
+  - text: |-
+      Miały już Bieszczady swoje tango
+      Miały także taniec zwany sambą
+      Miały także Polkę prosto z pola
+      Lecz nie miały jeszcze rock'n'rolla
+    chords: |-
+      C
+      F C
+      C
+      G F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Na stanicy błoto po kolana
+      A deszcz pada od przedwczoraj rana
+      Przemoczone wszystko do nieteczki
+      Chciałbyś zmienić buty i majteczki
+    chords: |-
+      C
+      F C
+      C
+      G F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Na obozie morze, góry, las
+      Oboźny bez przerwy drze się na nas
+      Ciągle sprawdza nam nasze namioty
+      Chciałby wszystkim zrobić nam piloty
+    chords: |-
+      C
+      F C
+      C
+      G F C
+    shift: false
+  - refren: 1

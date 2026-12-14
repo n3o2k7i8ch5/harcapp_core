@@ -1,0 +1,104 @@
+id: o!_frau_kokoschke@gdanska_formacja_szantowa
+title: Frau Kokoschke
+hid_titles: []
+text_authors:
+  - Gdańska Formacja Szantowa
+composers: []
+performers:
+  - Gdańska Formacja Szantowa
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: d5yGGRJLVjs
+add_pers:
+  - email_ref: maciej.lados@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+refren:
+  text: |-
+    Mieć nadzieję i czekać
+    Z marzeniami zwlekać
+    Może wrócić dziś lub jutro
+    Za lat dziesięć, może już za rok
+    Przecież cuda się zdarzają wciąż
+    Przecież cuda się zdarzają wciąż
+    Cuda się zdarzają wciąż
+  chords: |-
+    e D C
+    e D C
+    a7
+    D G
+    C D e
+    C D e
+    C D G
+  shift: true
+parts:
+  - text: |-
+      Frau Kokoschke w oknie śpi
+      Po niemiecku liczy dni
+      Przecież jak dopłynie, zaraz miał dać znać
+      Wilhelm Gustloff - lieber Gott
+      To już sześćdziesiąt lat
+    chords: |-
+      h G
+      h G
+      a7 D G
+      e C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Sama z dziećmi dziesięć lat
+      Wtedy znaleziono wrak
+      Napisali zaginiony, a on taki młody
+      Tak potrzebny był
+      Ani żyje ani umarł, czasem brak już sił
+    chords: |-
+      h G
+      h G
+      a7 D G
+      e C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Katastrofa - kilka chwil
+      Dobrze wie - nie przeżył nikt
+      Ale wciąż nie może się pogodzić, wciąż nadzieję ma
+      To prasuje mu koszulę
+      To do morza wrzuci kwiat
+    chords: |-
+      h G
+      h G
+      a7 D G
+      e C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Frau Kokoschke w oknie śpi
+      Biała suknia jej się śni
+      Dolne Miasto w kwiatach, ukochany Hans
+    chords: |-
+      h G
+      h G
+      a7 D G
+    shift: false
+  - text: |-
+      Frau Kokoschke w oknie śpi
+      Biała suknia jej się śni
+      Dolne Miasto w kwiatach, ukochany Hans
+      Przecież cuda się zdarzają
+      Cuda ciągle się zdarzają
+      Cuda ciągle się zdarzają
+      Siwe włosy głaszcze znad Zatoki wiatr
+    chords: |-
+      h G
+      h G
+      a7 D G
+      e C
+      e D C
+      e D C
+      C D G
+    shift: false
