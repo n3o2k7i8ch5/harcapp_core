@@ -1,10 +1,10 @@
 import 'dart:convert';
 
 import 'package:drift/drift.dart';
-import 'package:drift_flutter/drift_flutter.dart';
 
 import 'song_book_asset.dart';
 import 'song_book_db.dart';
+import 'song_book_db_native.dart' if (dart.library.js_interop) 'song_book_db_web.dart';
 import 'song_repository.dart';
 import 'tmp_own_songs.dart';
 
@@ -13,7 +13,8 @@ export 'song_book_db.dart' show SongBookDb;
 export 'song_repository.dart';
 export 'tmp_own_songs.dart' show TmpOwnSongStore, TmpNoOwnSongStore;
 
-/// [SongRepository] na bazie drift (SQLite; na webie SQLite w WebAssembly).
+/// [SongRepository] na bazie drift (SQLite; na webie SQLite w WebAssembly,
+/// w pamięci).
 /// Śpiewnik siedzi w bazie — przy [open] wgrywany z [SongBookAsset], gdy
 /// zmieniła się jego wersja. W pamięci zostają tylko nagłówki.
 ///
@@ -37,15 +38,9 @@ class DriftSongRepository implements SongRepository{
   }): assert((db == null) == (book == null)),
       _db = db, _book = book, _own = TmpOwnSongs(ownStore);
 
-  /// Baza śpiewnika apki i strony. Na webie potrzebuje `sqlite3.wasm`
-  /// i `drift_worker.js` w katalogu `web/`.
-  static SongBookDb openDb() => SongBookDb(driftDatabase(
-    name: 'song_book',
-    web: DriftWebOptions(
-      sqlite3Wasm: Uri.parse('sqlite3.wasm'),
-      driftWorker: Uri.parse('drift_worker.js'),
-    ),
-  ));
+  /// Baza śpiewnika apki i strony: na urządzeniu w pliku, w przeglądarce
+  /// w pamięci (potrzebuje `sqlite3.wasm` w katalogu `web/`).
+  static SongBookDb openDb() => SongBookDb(openSongBookExecutor());
 
   List<SongHeader> _official = const [];
   List<SongHeader> _conf = const [];
