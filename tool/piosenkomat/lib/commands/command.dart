@@ -68,7 +68,7 @@ abstract class PiosenkomatCommand extends Command<int> {
   void addForceFlag(String help) => argParser.addFlag('force', negatable: false, help: help);
 
   /// Tylko komendy, które porównują ze śpiewnikiem.
-  void addSongsDbOption() => argParser.addOption('songs-db', help: 'Ścieżka do all_songs.hrcpsng');
+  void addSongsDbOption() => argParser.addOption('songs-db', help: 'Ścieżka do published_songs.hrcpsng');
 
   /// Bez `--push` komenda kończy na liście: mówi, co zrobiłoby `--push`.
   /// `true` = to był dry-run, dalej nie idziemy.
@@ -128,7 +128,7 @@ String interruptedMessage(RunPlan plan) => 'scan --push przebiegu ${plan.id} zos
 /// Ścieżka podana przez użytkownika. Narzędzie działa w `tool/piosenkomat/`,
 /// a względna liczy się od katalogu, w którym wpisał `./piosenkomat` — ten
 /// przychodzi w `PIOSENKOMAT_CWD` ([cwd] w testach). Bez niego — jak jest.
-/// Domyślne ścieżki (`secrets/`, szukanie `all_songs`) są względem narzędzia
+/// Domyślne ścieżki (`secrets/`, szukanie `published_songs`) są względem narzędzia
 /// i tędy nie idą.
 String userPath(String path, {String? cwd}) {
   final base = cwd ?? Platform.environment['PIOSENKOMAT_CWD'];

@@ -24,7 +24,7 @@ void main() {
   test(
     'domyślnie duplikaty wczytują się jako osobne piosenki, w kolejności index',
     () {
-      final (official, conf) = importHrcpsng(_withDuplicate());
+      final (official, hidden) = importHrcpsng(_withDuplicate());
       expect(
         [for (final s in official) s.title],
         ['Barka', 'Barka wklejona', 'Ognisko'],
@@ -34,12 +34,12 @@ void main() {
         [for (final s in official) s.id],
         ['o!_barka', 'o!_barka', 'o!_ognisko'],
       );
-      expect(conf, isEmpty);
+      expect(hidden, isEmpty);
       expect(hrcpsngDuplicateIds(_withDuplicate()), ['o!_barka']);
     },
   );
 
-  test('ściśle (all_songs): błąd z listą id i nic się nie wczytuje', () {
+  test('ściśle (published_songs): błąd z listą id i nic się nie wczytuje', () {
     expect(
       () => importHrcpsng(_withDuplicate(), allowDuplicateIds: false),
       throwsA(
@@ -103,13 +103,13 @@ void main() {
           'tajna': {'song': _song('Tajna'), 'index': 1},
         },
       });
-      final (official, conf) = importHrcpsng(content);
+      final (official, hidden) = importHrcpsng(content);
       expect(
         [for (final s in official) s.id],
         ['o!_ognisko', 'o!_kotek'],
         reason: 'o liście mówi przedrostek id, nie sekcja',
       );
-      expect([for (final s in conf) s.id], ['oc!_barka', 'oc!_tajna']);
+      expect([for (final s in hidden) s.id], ['oc!_barka', 'oc!_tajna']);
     },
   );
 

@@ -25,7 +25,7 @@ Widget app(Widget child) => OKToast(
 );
 
 /// Only the instrument is read; the rest of the settings are never touched.
-class _Settings extends SongBookSettTempl {
+class _Settings extends SongBookSettingsTemplate {
   @override
   InstrumentType chordsDrawType = InstrumentType.GUITAR;
 

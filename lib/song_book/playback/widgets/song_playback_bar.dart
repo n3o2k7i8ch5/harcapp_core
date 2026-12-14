@@ -151,7 +151,7 @@ class SongPlaybackBar extends StatefulWidget {
 
   final SongCore song;
   final PlaybackBarMode mode;
-  final SongBookSettTempl settings;
+  final SongBookSettingsTemplate settings;
 
   /// Nagranie skończyło się w trybie „następna” — strona śpiewnika ma
   /// przeskoczyć dalej. Tylko ona zna swój `PageController`.
@@ -176,10 +176,10 @@ class SongPlaybackBar extends StatefulWidget {
 
   /// Ile góry ekranu zasłania przyklejony pasek tej piosenki — zero, gdy nic
   /// się nie przykleja.
-  static double stickyExtent(SongCore song, double viewportWidth, SongBookSettTempl settings) =>
+  static double stickyExtent(SongCore song, double viewportWidth, SongBookSettingsTemplate settings) =>
       isSticky(song, settings) ? heightFor(song, viewportWidth) : 0;
 
-  static bool isSticky(SongCore song, SongBookSettTempl settings) =>
+  static bool isSticky(SongCore song, SongBookSettingsTemplate settings) =>
       settings.stickyPlaybackBar && _playback.isEngaged(song);
 
   @override

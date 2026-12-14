@@ -36,7 +36,7 @@ void main(){
   });
 
   test('piosenki ze śpiewnika wracają bez zmian', (){
-    final all = jsonDecode(File('assets/songs/all_songs.hrcpsng').readAsStringSync());
+    final all = jsonDecode(File('assets/songs/published_songs.hrcpsng').readAsStringSync());
     final songs = [for(final v in (all['official'] as Map).values) v['song'] as Map];
     for(int i = 0; i < songs.length; i += songs.length ~/ 25){
       final song = jsonDecode(jsonEncode(songs[i])) as Map;

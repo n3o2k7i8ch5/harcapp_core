@@ -16,11 +16,11 @@ SongBook loadBook(String path) {
     throw FileSystemException('Nie znaleziono śpiewnika', path);
   }
   try {
-    final (official, conf) = importHrcpsng(file.readAsStringSync(), allowDuplicateIds: false);
-    return SongBook([...official, ...conf]);
+    final (official, hidden) = importHrcpsng(file.readAsStringSync(), allowDuplicateIds: false);
+    return SongBook([...official, ...hidden]);
   } on HrcpsngDuplicateIdError catch (e) {
     throw FileSystemException(
-        'W all_songs są zdublowane id (${e.ids.join(', ')}) — napraw plik: pod każdym id ma być '
+        'W published_songs są zdublowane id (${e.ids.join(', ')}) — napraw plik: pod każdym id ma być '
         'jedna piosenka. Do tego czasu śpiewnik się nie wczyta',
         path);
   } on HrcpsngImportError catch (e) {
@@ -62,8 +62,8 @@ String encodeHrcpsng(List<SongRaw> songs, {bool withPiosenkomatData = false}) {
   (String, Map) entryOf(SongRaw song) =>
       (song.id, song.toApiJsonMap(withId: false, withPiosenkomatData: withPiosenkomatData));
   return encodeHrcpsngEntries(
-    official: [for (final song in sorted) if (!song.isConfid) entryOf(song)],
-    conf: [for (final song in sorted) if (song.isConfid) entryOf(song)],
+    official: [for (final song in sorted) if (!song.isHidden) entryOf(song)],
+    hidden: [for (final song in sorted) if (song.isHidden) entryOf(song)],
   );
 }
 
@@ -84,8 +84,8 @@ List<SongRaw> readHrcpsng(String path) {
   final file = File(path);
   if (!file.existsSync()) throw FileSystemException('Nie ma pliku piosenek', path);
   try {
-    final (official, conf) = importHrcpsng(file.readAsStringSync());
-    return [...official, ...conf];
+    final (official, hidden) = importHrcpsng(file.readAsStringSync());
+    return [...official, ...hidden];
   } on HrcpsngImportError catch (e) {
     throw FileSystemException(e.message, path);
   } on Error {
@@ -95,22 +95,22 @@ List<SongRaw> readHrcpsng(String path) {
   }
 }
 
-/// `assets/songs/all_songs.hrcpsng` szukane w górę. Inna ścieżka — `--songs-db`.
+/// `assets/songs/published_songs.hrcpsng` szukane w górę. Inna ścieżka — `--songs-db`.
 String defaultSongsDbPath() {
   var dir = Directory.current;
   for (var i = 0; i < 8; i++) {
-    final here = File(p.join(dir.path, 'assets', 'songs', 'all_songs.hrcpsng'));
+    final here = File(p.join(dir.path, 'assets', 'songs', 'published_songs.hrcpsng'));
     if (here.existsSync()) return here.path;
     dir = dir.parent;
   }
-  return p.join('assets', 'songs', 'all_songs.hrcpsng');
+  return p.join('assets', 'songs', 'published_songs.hrcpsng');
 }
 
-/// Poprawka do podmiany w `all_songs`: id w apce, tytuł po poprawce i czy cel
+/// Poprawka do podmiany w `published_songs`: id w apce, tytuł po poprawce i czy cel
 /// był zgadnięty — przy zgadniętym trzeba zerknąć, zanim podmienisz.
 typedef Replacement = ({String id, String title, bool guessed});
 
-/// Piosenki do wgrania w `all_songs`: kopie [songs] bez śladu piosenkomatu.
+/// Piosenki do wgrania w `published_songs`: kopie [songs] bez śladu piosenkomatu.
 /// Same [songs] zostają nietknięte, więc przegląd da się czytać i przed,
 /// i po. Przy poprawkach kopia dostaje **`id = correction_target`**: w apce
 /// piosenki są referencjonowane po `lclId` (ulubione, albumy, oceny), więc

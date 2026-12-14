@@ -24,8 +24,8 @@ void main() {
   });
 
   test('userPath: względna od katalogu, w którym odpalono ./piosenkomat', () {
-    expect(userPath('all_songs.hrcpsng', cwd: '/home/jan/harcapp'), '/home/jan/harcapp/all_songs.hrcpsng');
-    expect(userPath('/tmp/all_songs.hrcpsng', cwd: '/home/jan/harcapp'), '/tmp/all_songs.hrcpsng');
+    expect(userPath('published_songs.hrcpsng', cwd: '/home/jan/harcapp'), '/home/jan/harcapp/published_songs.hrcpsng');
+    expect(userPath('/tmp/published_songs.hrcpsng', cwd: '/home/jan/harcapp'), '/tmp/published_songs.hrcpsng');
   });
 
   group('withReadOnClose', () {

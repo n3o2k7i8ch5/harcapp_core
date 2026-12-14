@@ -99,7 +99,7 @@ void main() {
       );
       expect(got[1].level, MatchLevel.sameTitleDifferentText);
       expect(got[1].similarities.whereType<SameTitle>(), hasLength(1));
-      expect(got.every((m) => m.source == MatchSource.app), isTrue);
+      expect(got.every((m) => m.source == MatchSource.published), isTrue);
     });
 
     test('tytuł ukryty liczy się jak tytuł', () {
@@ -142,9 +142,9 @@ void main() {
     test('source jedzie na trafieniu i do detail', () {
       final got = app.matches(
         SongProfile(song('o!_morze', 'Morze', _morze, hidTitles: ['Żagle'])),
-        source: MatchSource.workspace,
+        source: MatchSource.workshop,
       );
-      expect(got.single.source, MatchSource.workspace);
+      expect(got.single.source, MatchSource.workshop);
       expect(
         got.single.detail,
         '„Morze” w warsztacie: to samo id, ten sam tytuł, ten sam tekst, te same chwyty',

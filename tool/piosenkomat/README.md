@@ -133,8 +133,8 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    `out/run/people.dart` doklejasz na koniec `lib/values/people/data.dart` →
    [Osoby dodające](#osoby-dodające), potem w korzeniu `harcapp_core`
    `dart run tool/published_songs.dart import out/run/final-*.hrcpsng` — piosenki
-   trafiają jako pliki YAML do `songs/official` (`oc!_…` do `songs/conf`),
-   a `assets/songs/all_songs.hrcpsng` generuje się od nowa. Poprawki
+   trafiają jako pliki YAML do `songs/official` (`oc!_…` do `songs/hidden`),
+   a `assets/songs/published_songs.hrcpsng` generuje się od nowa. Poprawki
    podmieniają plik o tym samym id — listę „podmień” wypisuje `review`.
    Commitujesz YAML-e razem z wygenerowanym plikiem.
    ####
@@ -143,7 +143,7 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    ####
    Sprawdza, że nic nie czeka na przegląd, przegląd jest aktualny (etykiety,
    `final-*` i szkice zgadzają się z eksportem), a piosenki z `final-*` **są**
-   w `all_songs` (inaczej STOP). Wtedy `ready-to-add` + `auto`
+   w `published_songs` (inaczej STOP). Wtedy `ready-to-add` + `auto`
    → `added`, przeczytane, a `out/run/` → `archive/<przebieg>/` z `summary.md`.
    Od tej chwili wolno kolejny `scan --push` → [Domknięcie i
    archiwum](#domknięcie-finalize-i-archiwum).
@@ -171,7 +171,7 @@ etykiety, szkice bez Twojego tekstu i `out/run/`. Mejle wracają do kolejki.
 
 Flagi:
 - `review --force` pomija bezpieczniki (pusty eksport, odrzucona ponad połowa);
-- `finalize --force` domyka mimo piosenek z `final-*`, których nie widać w `all_songs`;
+- `finalize --force` domyka mimo piosenek z `final-*`, których nie widać w `published_songs`;
 - `unlabel --all` bierze całą skrzynkę, nie tylko otwarty przebieg — także mejle
   z domkniętych; `unlabel --force` zdejmuje też z `added` i kasuje `out/run/`
   z eksportami z przeglądu;
@@ -179,7 +179,7 @@ Flagi:
   czekających na autora (`reopen`).
 
 Ścieżki: `--songs-db PLIK` (`scan`, `finalize`, `explain`; domyślnie
-`assets/songs/all_songs.hrcpsng` szukany w górę katalogów), `--credentials PLIK`
+`assets/songs/published_songs.hrcpsng` szukany w górę katalogów), `--credentials PLIK`
 i `--token PLIK` (komendy łączące się z Gmailem; domyślnie
 `secrets/credentials.json` i `secrets/gmail_token.json`). Ścieżka względna —
 tu i w `explain` — liczy się od katalogu, w którym odpalasz `./piosenkomat`,
@@ -200,7 +200,7 @@ tylko nasza wysłana wiadomość.
 
 Dwa przebiegi naraz to dwa komplety plików kandydatów i dwa przeglądy, które się
 nie widzą: duplikat z pierwszej paczki nie wyjdzie w drugiej, dopóki pierwsza nie
-jest w `all_songs`. Dlatego `scan --push` rusza tylko, gdy **nic** nie jest otwarte.
+jest w `published_songs`. Dlatego `scan --push` rusza tylko, gdy **nic** nie jest otwarte.
 
 **Otwarty** jest przebieg, gdy:
 - istnieje `out/run/`, albo
@@ -213,7 +213,7 @@ i `finalize` mówią, ile mejli czeka, zamiast odsyłać do `scan --push`. Domyk
 tam, gdzie jest, albo cofasz: `./piosenkomat unlabel --push` zdejmuje etykiety
 automatu z wątków z otwartym
 werdyktem, a domknięte sprawy zostawia. Te wątki wracają do kolejki, a piosenka
-wklejona już do `all_songs` wyjdzie przy kolejnym `scan` jako „już w apce” albo
+wklejona już do `published_songs` wyjdzie przy kolejnym `scan` jako „już w apce” albo
 z uwagą, że jest do niej podobna.
 
 **Przerwany `scan --push`** nie zostawia połowy przebiegu. Katalog powstaje obok
@@ -383,7 +383,7 @@ poprawki tej samej piosenki → `same-target-in-batch`, ten sam tytuł główny 
 `same-title-in-batch`, poza tym `similar-text-in-batch`. **W paczce „ten sam
 tytuł” to tytuł główny** —
 wspólny tytuł ukryty łapie dopiero tekst (z apką `hid_titles` liczą się jak tytuł). Duplikat
-z innego przebiegu wyjdzie dopiero, gdy pierwsza wersja będzie w `all_songs`.
+z innego przebiegu wyjdzie dopiero, gdy pierwsza wersja będzie w `published_songs`.
 
 ### Uwagi
 
@@ -467,13 +467,13 @@ Deklaracja liczy się tylko w poprawce (piosenka przerobiona z cudzej i wysłana
 jako nowa też pamięta pierwowzór — to nie deklaracja) i tylko wtedy, gdy wskazane
 id **jest** w śpiewniku; inaczej to brak celu (`no-target-in-app`), nie cel.
 
-Oba pola nigdy nie jadą do `all_songs.hrcpsng`: `toApiJsonMap` wypuszcza je tylko
+Oba pola nigdy nie jadą do `published_songs.hrcpsng`: `toApiJsonMap` wypuszcza je tylko
 na życzenie narzędzia, a `review --push` zdejmuje je w `final-*` — razem z pamięcią
 o pierwowzorze w samej piosence (`based_on_song_id`).
 
 **Pochodzenie** („Z bajki: Shrek”, „Przeróbka: …”; `origins` w JSON-ie piosenki)
 poprawka bez własnego bierze z piosenki, którą poprawia: apka sprzed tej zmiany
-wysyła piosenkę bez niego, a podmiana w `all_songs` by je skasowała. Dzieje się to
+wysyła piosenkę bez niego, a podmiana w `published_songs` by je skasowała. Dzieje się to
 w `scan`, przed porównaniem z apką — brak pochodzenia nie udaje zmiany. W przeglądzie
 pochodzenie widać, więc da się je jeszcze zmienić albo usunąć.
 
@@ -522,7 +522,7 @@ złym id kosztuje cudzą piosenkę.
 
 ## Domknięcie (`finalize`) i archiwum
 
-`finalize --push` kończy przebieg, kiedy piosenki są już w `all_songs`. Staje, gdy:
+`finalize --push` kończy przebieg, kiedy piosenki są już w `published_songs`. Staje, gdy:
 - coś czeka na przegląd (`needs-review` od automatu),
 - brakuje eksportu albo przegląd ma STOP; bezpieczników `review` (pusty
   eksport, odrzucona ponad połowa) `finalize` już nie sprawdza — przeszły albo
@@ -533,7 +533,7 @@ złym id kosztuje cudzą piosenkę.
   Szkic nieruszony w Gmailu, a z innym tekstem niż na stronie, zatrzymuje
   domknięcie: po archiwizacji nie przeliczyłby go już nikt, a `reply --push`
   wysłałby stary tekst. Szkic poprawiony w Gmailu jest Twój i nie przeszkadza,
-- piosenek z `final-*` nie ma w `all_songs` w tej samej postaci (brak id albo pod
+- piosenek z `final-*` nie ma w `published_songs` w tej samej postaci (brak id albo pod
   nim inna wersja) — `--force`, jeśli świadomie inaczej.
 
 Potem mejle z `ready-to-add` + `auto` dostają `added` i są przeczytane (Twoje

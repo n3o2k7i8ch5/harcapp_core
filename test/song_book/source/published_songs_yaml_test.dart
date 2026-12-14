@@ -15,7 +15,7 @@ void main(){
   });
 
   test('każda piosenka przeżywa zapis do YAML i odczyt', (){
-    for(final (id, song) in [...book.official, ...book.conf]){
+    for(final (id, song) in [...book.official, ...book.hidden]){
       final (readId, readSong) = songFromYaml(songToYaml(id, song));
       expect(readId, id);
       expect(jsonEncode(readSong), jsonEncode(song), reason: id);

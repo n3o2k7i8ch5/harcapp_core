@@ -29,7 +29,7 @@ class _BundledSongBookAsset implements PublishedSongsAsset{
   @override
   Future<String?> version() async {
     try {
-      return (await rootBundle.loadString('$_dir/all_songs.version', cache: false)).trim();
+      return (await rootBundle.loadString('$_dir/published_songs.version', cache: false)).trim();
     } on FlutterError {
       return null;
     }
@@ -39,7 +39,7 @@ class _BundledSongBookAsset implements PublishedSongsAsset{
   Future<PublishedSongRows> loadRows() async {
     // Bez pamięci podręcznej rootBundle — 5 MB śpiewnika nie ma po co
     // trzymać po wgraniu.
-    final String hrcpsng = await rootBundle.loadString('$_dir/all_songs.hrcpsng', cache: false);
+    final String hrcpsng = await rootBundle.loadString('$_dir/published_songs.hrcpsng', cache: false);
     // Na webie nie ma osobnego wątku: odczyt idzie kawałkami.
     return kIsWeb?
       PublishedSongRows.parseInSlices(hrcpsng):

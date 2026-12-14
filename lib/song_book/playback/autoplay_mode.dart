@@ -7,7 +7,7 @@ enum AutoplayMode {
   repeat(1),
 
   /// Następna piosenka z nagraniem (albo losowa, patrz
-  /// `SongBookSettTempl.autoplayRandom`).
+  /// `SongBookSettingsTemplate.autoplayRandom`).
   next(2);
 
   const AutoplayMode(this.code);

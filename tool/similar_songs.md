@@ -1,6 +1,6 @@
 # Podobne piosenki w śpiewniku
 
-Zestawy piosenek z `assets/songs/all_songs.hrcpsng`, które łączy treść: ta sama piosenka
+Zestawy piosenek z `assets/songs/published_songs.hrcpsng`, które łączy treść: ta sama piosenka
 pod kilkoma tytułami albo w kilku wersjach (do scalenia?), warianty i przeróbki.
 Liczone modułem `lib/song_book/similarity/` — tym samym, co piosenkomat i strona.
 Sam wspólny tytuł się nie liczy.

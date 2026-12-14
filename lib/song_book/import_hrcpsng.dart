@@ -71,7 +71,7 @@ List<String> _duplicatesOf(Iterable<String> ids){
   return {for(final id in ids) if(!seen.add(id)) id}.toList();
 }
 
-/// Piosenki z pliku `.hrcpsng`: `(oficjalne, niejawne)`, w kolejności `index`.
+/// Piosenki z pliku `.hrcpsng`: `(oficjalne, ukryte)`, w kolejności `index`.
 ///
 /// Którą jest piosenka, mówi przedrostek id (`o!_` albo `oc!_`), nie sekcja:
 /// id to tożsamość piosenki (ulubione, albumy, oceny), więc zostaje, jakie
@@ -80,7 +80,7 @@ List<String> _duplicatesOf(Iterable<String> ids){
 ///
 /// Zdublowane id domyślnie wczytują się jako osobne piosenki — warsztat na
 /// stronie pokaże je na czerwono i nie da zapisać pliku, dopóki ich nie
-/// usuniesz. [allowDuplicateIds] `false` (śpiewnik `all_songs`, który nigdy
+/// usuniesz. [allowDuplicateIds] `false` (śpiewnik `published_songs`, który nigdy
 /// nie może ich mieć) rzuca wtedy [HrcpsngDuplicateIdError] i nic nie wczytuje.
 (List<SongRaw>, List<SongRaw>) importHrcpsng(String content, {bool allowDuplicateIds = true}) {
   final Map<String, List<(String, Object?)>> entries;
@@ -96,7 +96,7 @@ List<String> _duplicatesOf(Iterable<String> ids){
       try {
         final songPackMap = entry as Map<String, dynamic>;
         final song = SongRaw.fromApiRespMap(fileName, songPackMap['song']);
-        if(!song.isOfficial && !song.isConfid) song.id = prefix + song.id;
+        if(!song.isOfficial && !song.isHidden) song.id = prefix + song.id;
         songs.add((songPackMap['index'] as int, i, song));
       } on HrcpsngExplainedError catch(e){
         throw HrcpsngImportError(e.message);
@@ -110,14 +110,14 @@ List<String> _duplicatesOf(Iterable<String> ids){
   }
 
   final songs = [...section('official', 'o!_'), ...section('conf', 'oc!_')];
-  final offSongs = [for(final s in songs) if(!s.isConfid) s];
-  final confSongs = [for(final s in songs) if(s.isConfid) s];
+  final offSongs = [for(final s in songs) if(!s.isHidden) s];
+  final hiddenSongs = [for(final s in songs) if(s.isHidden) s];
 
   if(!allowDuplicateIds){
-    final duplicates = _duplicatesOf([for(final s in [...offSongs, ...confSongs]) s.id]);
+    final duplicates = _duplicatesOf([for(final s in [...offSongs, ...hiddenSongs]) s.id]);
     if(duplicates.isNotEmpty) throw HrcpsngDuplicateIdError(duplicates);
   }
-  return (offSongs, confSongs);
+  return (offSongs, hiddenSongs);
 }
 
 /// Plik piosenek z gotowych wpisów (`id`, piosenka jako mapa), w podanej
@@ -127,11 +127,11 @@ List<String> _duplicatesOf(Iterable<String> ids){
 /// do naprawienia.
 String encodeHrcpsngEntries({
   required List<(String, Map)> official,
-  List<(String, Map)> conf = const [],
+  List<(String, Map)> hidden = const [],
   bool allowDuplicateIds = false,
 }){
   if(!allowDuplicateIds){
-    final duplicates = _duplicatesOf([for(final (id, _) in [...official, ...conf]) id]);
+    final duplicates = _duplicatesOf([for(final (id, _) in [...official, ...hidden]) id]);
     if(duplicates.isNotEmpty) throw HrcpsngDuplicateIdError(duplicates);
   }
   // Ręcznie, nie przez mapę: mapa zgubiłaby powtórzony klucz.
@@ -139,7 +139,7 @@ String encodeHrcpsngEntries({
     for(final (i, (id, song)) in entries.indexed)
       '${jsonEncode(id)}:${jsonEncode({'song': song, 'index': i})}',
   ].join(',')}}';
-  return '{"official":${section(official)},"conf":${section(conf)}}';
+  return '{"official":${section(official)},"conf":${section(hidden)}}';
 }
 
 /// Przechodzi po poprawnym JSON-ie i wypisuje pola obiektu **z powtórzeniami**

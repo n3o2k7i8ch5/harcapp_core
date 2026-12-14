@@ -41,7 +41,7 @@ String _ownCode(String title, String text) => jsonEncode({
 
 void main(){
 
-  final String file = File('assets/songs/all_songs.hrcpsng').readAsStringSync();
+  final String file = File('assets/songs/published_songs.hrcpsng').readAsStringSync();
   final Map json = jsonDecode(file);
 
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
@@ -54,7 +54,7 @@ void main(){
     test('wszystkie piosenki, bez błędów, w kolejności śpiewnika', (){
       expect(data.errors, isEmpty);
       expect(idsOf(SongPool.official).length, (json['official'] as Map).length);
-      expect(idsOf(SongPool.conf).length, (json['conf'] as Map).length);
+      expect(idsOf(SongPool.hidden).length, (json['conf'] as Map).length);
       final List<String> byIndex = ((json['official'] as Map).entries.toList()
           ..sort((a, b) => (a.value['index'] as int).compareTo(b.value['index'] as int)))
           .map((e) => e.key as String).toList();
@@ -112,7 +112,7 @@ void main(){
 
     test('pula z przedrostka id', (){
       expect(SongPool.ofId('o!_a'), SongPool.official);
-      expect(SongPool.ofId('oc!_a'), SongPool.conf);
+      expect(SongPool.ofId('oc!_a'), SongPool.hidden);
       expect(SongPool.ofId('3f2a-uuid'), SongPool.own);
     });
   });
@@ -172,12 +172,12 @@ void main(){
         expect(header.releaseDate, expected.releaseDate);
         expect(header.youtubeVideoId, expected.youtubeVideoId);
       }
-      expect(repo.headers(SongPool.conf).every((h) => h.isConfid), isTrue);
+      expect(repo.headers(SongPool.hidden).every((h) => h.isHidden), isTrue);
     });
 
     test('kody całej puli w kolejności śpiewnika', () async {
-      final codes = await repo.allCodes(SongPool.conf);
-      expect(codes.keys, repo.headers(SongPool.conf).map((h) => h.id));
+      final codes = await repo.allCodes(SongPool.hidden);
+      expect(codes.keys, repo.headers(SongPool.hidden).map((h) => h.id));
       expect(jsonDecode(codes.values.first), json['conf'][codes.keys.first]['song']);
       expect((await repo.allCodes(SongPool.own)).keys, ['own-1']);
     });

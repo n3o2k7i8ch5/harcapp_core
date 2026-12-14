@@ -63,12 +63,12 @@ class _Builder{
   _Builder(String hrcpsng): entries = _entriesOf(jsonDecode(hrcpsng));
 
   static List<_Entry> _entriesOf(Map json) => [
-    for(final (key, pool) in const [('official', SongPool.official), ('conf', SongPool.conf)])
+    for(final (key, pool) in const [('official', SongPool.official), ('conf', SongPool.hidden)])
       for(final MapEntry entry in ((json[key]??{}) as Map).entries)
         (pool, entry.key as String, entry.value),
   ];
 
-  final Map<SongPool, List<(int, SongsCompanion)>> _indexed = {SongPool.official: [], SongPool.conf: []};
+  final Map<SongPool, List<(int, SongsCompanion)>> _indexed = {SongPool.official: [], SongPool.hidden: []};
   final List<String> _errors = [];
 
   void add(_Entry entry){
@@ -94,7 +94,7 @@ class _Builder{
 
   PublishedSongRows build(){
     final List<SongsCompanion> rows = [];
-    for(final pool in [SongPool.official, SongPool.conf]){
+    for(final pool in [SongPool.official, SongPool.hidden]){
       final List<(int, SongsCompanion)> indexed = _indexed[pool]!;
       indexed.sort((a, b) => a.$1.compareTo(b.$1));
       for(int i=0; i<indexed.length; i++)

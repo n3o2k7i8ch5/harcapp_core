@@ -20,8 +20,8 @@ import 'profile.dart';
 /// podpis „w apce” / „w warsztacie”. Piosenkomat porównuje jeszcze
 /// zgłoszenia jednej paczki — „w paczce”.
 enum MatchSource {
-  app('w apce'),
-  workspace('w warsztacie'),
+  published('w apce'),
+  workshop('w warsztacie'),
   batch('w paczce');
 
   const MatchSource(this.inText);
@@ -41,7 +41,7 @@ class SongMatch<T extends SongCore> {
   SongMatch({
     required this.song,
     required this.similarities,
-    this.source = MatchSource.app,
+    this.source = MatchSource.published,
   });
 
   late final MatchLevel? level = levelOf(similarities);
@@ -284,7 +284,7 @@ class SimilarityIndex<T extends SongCore> implements SongIdLookup<T> {
   /// Tego używa piosenkomat, gdy apka powiedziała w zgłoszeniu, którą piosenkę
   /// autor poprawiał; id z rundy bez `@wykonawca` bierze najpierw z [lookupId],
   /// żeby wiedzieć, że to domysł. `null`, gdy takiego id nie ma.
-  SongMatch<T>? matchTo(String songId, SongProfile song, {MatchSource source = MatchSource.app}) {
+  SongMatch<T>? matchTo(String songId, SongProfile song, {MatchSource source = MatchSource.published}) {
     final i = ids._byId[songId]?.first;
     if (i == null) return null;
     return _match(i, song, source);
@@ -372,7 +372,7 @@ class SimilarityIndex<T extends SongCore> implements SongIdLookup<T> {
   /// siebie (ten sam obiekt w warsztacie) i pierwowzór poprawki, który UI
   /// pokazuje osobno.
   List<SongMatch<T>> matches(SongProfile song,
-      {MatchSource source = MatchSource.app, bool Function(T song)? exclude}) {
+      {MatchSource source = MatchSource.published, bool Function(T song)? exclude}) {
     final out = <SongMatch<T>>[];
     for (final i in _candidates(song)) {
       if (exclude != null && exclude(songs[i])) continue;

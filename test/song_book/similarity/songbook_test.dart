@@ -101,10 +101,10 @@ void main() {
   late final SimilarityIndex<SongRaw> index;
 
   setUpAll(() {
-    final (official, conf) = importHrcpsng(
-      File('assets/songs/all_songs.hrcpsng').readAsStringSync(),
+    final (official, hidden) = importHrcpsng(
+      File('assets/songs/published_songs.hrcpsng').readAsStringSync(),
     );
-    book = [...official, ...conf];
+    book = [...official, ...hidden];
     index = SimilarityIndex(book);
   });
 
@@ -115,13 +115,13 @@ void main() {
   test(
     'ponowny import: każda piosenka znajduje w śpiewniku siebie, bez różnic',
     () {
-      // Ten sam plik wczytany drugi raz — jak przy imporcie `all_songs` do
+      // Ten sam plik wczytany drugi raz — jak przy imporcie `published_songs` do
       // warsztatu na stronie: inne obiekty, ta sama treść.
-      final (official, conf) = importHrcpsng(
-        File('assets/songs/all_songs.hrcpsng').readAsStringSync(),
+      final (official, hidden) = importHrcpsng(
+        File('assets/songs/published_songs.hrcpsng').readAsStringSync(),
       );
       final notFound = [
-        for (final song in [...official, ...conf])
+        for (final song in [...official, ...hidden])
           if (index.matches(SongProfile(song)).firstOrNull case final best
               when best?.song.id != song.id ||
                   best?.level != MatchLevel.identical)

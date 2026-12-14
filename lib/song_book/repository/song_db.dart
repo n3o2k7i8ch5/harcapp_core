@@ -4,7 +4,7 @@ import '../song_pool.dart';
 
 part 'song_db.g.dart';
 
-/// Piosenki śpiewnika (oficjalne i niejawne), wgrane z pliku generowanego
+/// Piosenki śpiewnika (oficjalne i ukryte), wgrane z pliku generowanego
 /// z YAML-i. Treść nie siedzi w pamięci — w pamięci są tylko nagłówki.
 @DataClassName('SongRow')
 class Songs extends Table{

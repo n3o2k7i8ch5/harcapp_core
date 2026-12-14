@@ -1,7 +1,7 @@
 import 'package:harcapp_core/chords/model/instrument.dart';
 import 'package:harcapp_core/song_book/playback/autoplay_mode.dart';
 
-abstract class SongBookSettTempl{
+abstract class SongBookSettingsTemplate{
 
   bool get alwaysOnScreen;
   set alwaysOnScreen(bool value);

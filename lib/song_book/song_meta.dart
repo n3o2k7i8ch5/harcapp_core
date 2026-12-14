@@ -34,13 +34,13 @@ abstract class SongMeta{
     if (id == null || id.isEmpty) return null;
     return 'https://www.youtube.com/watch?v=$id';
   }
-  /// Pula piosenki — jedno źródło dla [isOwn], [isOfficial] i [isConfid].
+  /// Pula piosenki — jedno źródło dla [isOwn], [isOfficial] i [isHidden].
   /// Domyślnie z przedrostka id; repozytorium podaje ją wprost, bo wie,
   /// skąd piosenkę wzięło.
   SongPool get pool => SongPool.ofId(id);
   bool get isOwn => pool == SongPool.own;
   bool get isOfficial => pool == SongPool.official;
-  bool get isConfid => pool == SongPool.conf;
+  bool get isHidden => pool == SongPool.hidden;
 
   List<String> get tags;
   bool get hasChords;

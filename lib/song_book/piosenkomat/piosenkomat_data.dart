@@ -136,7 +136,7 @@ class PiosenkomatFormatError implements HrcpsngExplainedError{
 /// (osądy) do przeglądu.
 ///
 /// Jest `null` dla każdej normalnej piosenki — obecność tego pola znaczy
-/// „ta piosenka jest w trakcie przeglądu”. Do `all_songs.hrcpsng` nigdy nie
+/// „ta piosenka jest w trakcie przeglądu”. Do `published_songs.hrcpsng` nigdy nie
 /// jedzie: `SongRaw.toApiJsonMap` serializuje je tylko na wyraźne życzenie
 /// (`withPiosenkomatData`), a `review --push` piosenkomatu zdejmuje je
 /// w `final-*`.

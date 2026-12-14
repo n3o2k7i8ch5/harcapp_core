@@ -23,7 +23,7 @@ abstract class SongRepository{
   /// w spisie. Własne zostają jednak w źródle: nic ich nie nadpisze.
   List<String> get errors;
 
-  /// Nagłówki piosenek z puli w kolejności śpiewnika: oficjalne i niejawne
+  /// Nagłówki piosenek z puli w kolejności śpiewnika: oficjalne i ukryte
   /// alfabetycznie wg śpiewnika, własne — alfabetycznie po tytule.
   List<SongHeader> headers(SongPool pool);
 

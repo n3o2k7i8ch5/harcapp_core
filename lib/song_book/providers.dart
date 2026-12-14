@@ -12,7 +12,7 @@ import 'package:provider/provider.dart';
 class HarcAppSongBook extends StatelessWidget{
 
   final Widget child;
-  final SongBookSettTempl settings;
+  final SongBookSettingsTemplate settings;
 
   const HarcAppSongBook(this.child, this.settings);
 
@@ -41,7 +41,7 @@ class ShowChordsProvider extends ChangeNotifier{
 
   static ShowChordsProvider of(BuildContext context) => Provider.of<ShowChordsProvider>(context, listen: false);
 
-  SongBookSettTempl settings;
+  SongBookSettingsTemplate settings;
   ShowChordsProvider(this.settings);
 
   bool get showChords => settings.showChords;
@@ -55,7 +55,7 @@ class ChordsTrailingProvider extends ChangeNotifier{
 
   static ChordsTrailingProvider of(BuildContext context) => Provider.of<ChordsTrailingProvider>(context, listen: false);
 
-  SongBookSettTempl settings;
+  SongBookSettingsTemplate settings;
   ChordsTrailingProvider(this.settings);
 
   bool get chordsTrailing => settings.chordsTrailing;
@@ -73,7 +73,7 @@ class ChordsDrawTypeProvider extends ChangeNotifier{
   static ChordsDrawTypeProvider of(BuildContext context) => Provider.of<ChordsDrawTypeProvider>(context, listen: false);
   static void notify_(BuildContext context) => of(context).notify();
 
-  SongBookSettTempl settings;
+  SongBookSettingsTemplate settings;
   ChordsDrawTypeProvider(this.settings);
 
   InstrumentType get chordsDrawType => settings.chordsDrawType;
@@ -89,7 +89,7 @@ class ChordsDrawShowProvider extends ChangeNotifier{
 
   static ChordsDrawShowProvider of(BuildContext context) => Provider.of<ChordsDrawShowProvider>(context, listen: false);
 
-  SongBookSettTempl settings;
+  SongBookSettingsTemplate settings;
   ChordsDrawShowProvider(this.settings);
 
   bool get chordsDrawShow => settings.chordsDrawShow;
@@ -283,7 +283,7 @@ class AutoscrollProvider extends ChangeNotifier{
 
   bool _isScrolling;
   late bool restart;
-  late SongBookSettTempl settings;
+  late SongBookSettingsTemplate settings;
   double? scrollExtent;
   double? scrollviewHeight;
   double? textWidgetTopOffset;
@@ -294,7 +294,7 @@ class AutoscrollProvider extends ChangeNotifier{
   FutureOr<void> Function()? onAutoscrollEnd;
 
   AutoscrollProvider(
-      SongBookSettTempl settings,
+      SongBookSettingsTemplate settings,
       { this.beforeAutoscrollStart,
         this.onAutoscrollStart,
         this.onAutoscrollEnd

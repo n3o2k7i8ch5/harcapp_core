@@ -30,7 +30,7 @@ const _kasia = 'Kasia <kasia@example.com>';
 class _World {
   final String root = tempDir().path;
   final FakeMailbox mailbox;
-  late final String db = p.join(root, 'all_songs.hrcpsng');
+  late final String db = p.join(root, 'published_songs.hrcpsng');
 
   _World({List<SongRaw> app = const [], FakeMailbox? mailbox}) : mailbox = mailbox ?? FakeMailbox() {
     writeHrcpsng(db, app);
@@ -77,7 +77,7 @@ class _World {
     writeHrcpsng(run.reviewed(kind), songs, withPiosenkomatData: true);
   }
 
-  /// Wklejenie `final-*` do `all_songs` — tak, jak robisz to ręcznie.
+  /// Wklejenie `final-*` do `published_songs` — tak, jak robisz to ręcznie.
   void paste() {
     final byId = {for (final s in readHrcpsng(db)) s.id: s};
     for (final kind in run.kinds) {
@@ -422,7 +422,7 @@ void main() {
       expect(await w.cli(['finalize', '--push']), 1, reason: 'bez przeglądu nie ma czego domykać');
       w.export(_new);
       await w.cli(['review', '--push']);
-      expect(await w.cli(['finalize', '--push']), 1, reason: 'final-* nie jest jeszcze w all_songs');
+      expect(await w.cli(['finalize', '--push']), 1, reason: 'final-* nie jest jeszcze w published_songs');
 
       w.paste();
       final id = w.run.readRunPlan().id;
@@ -485,7 +485,7 @@ void main() {
       expect(await w.cli(['finalize', '--push']), 0);
     });
 
-    test('--force domyka mimo piosenek, których nie widać w all_songs', () async {
+    test('--force domyka mimo piosenek, których nie widać w published_songs', () async {
       final w = _World()..submit('a');
       await w.cli(['scan', '--push']);
       w.export(_new);

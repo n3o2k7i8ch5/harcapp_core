@@ -7,7 +7,7 @@ import 'package:harcapp_core/song_book/song_core.dart';
 import 'package:harcapp_core/song_book/song_origin.dart';
 
 /// Pola robocze piosenkomatu. `review --push` zdejmuje je w `final-*`, zanim
-/// trafią do `all_songs`, więc w bazie nie ma ich prawa być — niosą adresy nadawców,
+/// trafią do `published_songs`, więc w bazie nie ma ich prawa być — niosą adresy nadawców,
 /// rozmowy z autorami i id wątków ze skrzynki.
 const _workFields = {
   SongCore.PARAM_PIOSENKOMAT,
@@ -16,13 +16,13 @@ const _workFields = {
 
 void main() {
   test(
-    'all_songs nie ma zdublowanych id — każdy czytnik zgubiłby jedną z piosenek',
+    'published_songs nie ma zdublowanych id — każdy czytnik zgubiłby jedną z piosenek',
     () {
-      final content = File('assets/songs/all_songs.hrcpsng').readAsStringSync();
+      final content = File('assets/songs/published_songs.hrcpsng').readAsStringSync();
       expect(
         hrcpsngDuplicateIds(content),
         isEmpty,
-        reason: 'napraw all_songs: pod każdym id jedna piosenka',
+        reason: 'napraw published_songs: pod każdym id jedna piosenka',
       );
       expect(
         () => importHrcpsng(content, allowDuplicateIds: false),
@@ -31,9 +31,9 @@ void main() {
     },
   );
 
-  test('all_songs nie niesie pól roboczych piosenkomatu', () {
+  test('published_songs nie niesie pól roboczych piosenkomatu', () {
     final db = jsonDecode(
-      File('assets/songs/all_songs.hrcpsng').readAsStringSync(),
+      File('assets/songs/published_songs.hrcpsng').readAsStringSync(),
     );
 
     final found = <String>[];
@@ -54,7 +54,7 @@ void main() {
     expect(
       found,
       isEmpty,
-      reason: 'Wklejone do all_songs z reviewed-* zamiast z final-*?',
+      reason: 'Wklejone do published_songs z reviewed-* zamiast z final-*?',
     );
   });
 
@@ -62,7 +62,7 @@ void main() {
     'pochodzenie: każdy wpis da się pokazać, a rodzaj z tagiem ma swój tag',
     () {
       final db =
-          jsonDecode(File('assets/songs/all_songs.hrcpsng').readAsStringSync())
+          jsonDecode(File('assets/songs/published_songs.hrcpsng').readAsStringSync())
               as Map;
 
       final problems = <String>[];

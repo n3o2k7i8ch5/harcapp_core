@@ -1,6 +1,6 @@
-// Śpiewnik: pliki YAML (songs/official, songs/conf) → plik dla apki i strony.
+// Śpiewnik: pliki YAML (songs/official, songs/hidden) → plik dla apki i strony.
 //
-//   dart run tool/published_songs.dart build            YAML → assets/songs/all_songs.hrcpsng (+ .version)
+//   dart run tool/published_songs.dart build            YAML → assets/songs/published_songs.hrcpsng (+ .version)
 //   dart run tool/published_songs.dart import X.hrcpsng YAML z piosenek pliku (nowe i podmiany po id), potem build
 //   dart run tool/published_songs.dart check            czy plik dla apki zgadza się z YAML-ami
 //
@@ -42,7 +42,7 @@ class _Stop implements Exception{
 
 String _generated(){
   final PublishedSongsYaml book = PublishedSongsYaml.read('.');
-  stdout.writeln('Piosenki: ${book.official.length} oficjalnych, ${book.conf.length} niejawnych.');
+  stdout.writeln('Piosenki: ${book.official.length} oficjalnych, ${book.hidden.length} ukrytych.');
   return book.toHrcpsng();
 }
 
@@ -66,7 +66,7 @@ void _check(){
 void _import(String path){
   final Map json = jsonDecode(File(path).readAsStringSync());
   int added = 0, replaced = 0;
-  for(final (key, dir) in const [('official', PublishedSongsYaml.officialDir), ('conf', PublishedSongsYaml.confDir)]){
+  for(final (key, dir) in const [('official', PublishedSongsYaml.officialDir), ('conf', PublishedSongsYaml.hiddenDir)]){
     final Map pool = (json[key]??{}) as Map;
     if(pool.isEmpty) continue;
     Directory(dir).createSync(recursive: true);

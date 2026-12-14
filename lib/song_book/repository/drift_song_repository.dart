@@ -44,7 +44,7 @@ class DriftSongRepository implements SongRepository{
   static SongDb openDb() => SongDb(openSongDbConnection());
 
   List<SongHeader> _official = const [];
-  List<SongHeader> _conf = const [];
+  List<SongHeader> _hidden = const [];
   Map<String, SongHeader> _bookById = const {};
   List<String> _bookErrors = const [];
 
@@ -78,20 +78,20 @@ class DriftSongRepository implements SongRepository{
     final query = db.selectOnly(t)
       ..addColumns([t.id, t.pool, t.headerMap, t.hasChords])
       ..orderBy([OrderingTerm.asc(t.position)]);
-    final List<SongHeader> official = [], conf = [];
+    final List<SongHeader> official = [], hidden = [];
     final Map<String, SongHeader> byId = {};
     for(final row in await query.get()){
       final String id = row.read(t.id)!;
       final SongPool pool = t.pool.converter.fromSql(row.read(t.pool)!);
       final SongHeader header = SongHeader.fromSongMap(id, pool, jsonDecode(row.read(t.headerMap)!), hasChords: row.read(t.hasChords));
-      (pool == SongPool.conf? conf: official).add(header);
+      (pool == SongPool.hidden? hidden: official).add(header);
       byId[id] = header;
     }
     final List<String> errors = List<String>.from(jsonDecode(await db.readImportState(_infoErrors)??'[]'));
     // Podmiana na końcu, bez `await` po drodze — przy odświeżaniu nikt nie
     // zobaczy pustego spisu.
     _official = official;
-    _conf = conf;
+    _hidden = hidden;
     _bookById = byId;
     _bookErrors = errors;
   }
@@ -102,7 +102,7 @@ class DriftSongRepository implements SongRepository{
   @override
   List<SongHeader> headers(SongPool pool) => switch(pool){
     SongPool.official => List.unmodifiable(_official),
-    SongPool.conf => List.unmodifiable(_conf),
+    SongPool.hidden => List.unmodifiable(_hidden),
     SongPool.own => _own.headers,
   };
 

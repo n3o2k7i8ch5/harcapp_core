@@ -21,7 +21,7 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Only the instrument is read; the rest of the settings are never touched.
-class _Settings extends SongBookSettTempl {
+class _Settings extends SongBookSettingsTemplate {
   @override
   InstrumentType chordsDrawType = InstrumentType.GUITAR;
 

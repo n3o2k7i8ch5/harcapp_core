@@ -34,14 +34,14 @@ void main() {
         throwsA(isA<HrcpsngDuplicateIdError>().having((e) => e.ids, 'ids', [a.id])));
   });
 
-  test('all_songs ze zdublowanym id: błąd z listą id i śpiewnik się nie wczytuje', () {
-    final path = p.join(tempDir().path, 'all_songs.hrcpsng');
+  test('published_songs ze zdublowanym id: błąd z listą id i śpiewnik się nie wczytuje', () {
+    final path = p.join(tempDir().path, 'published_songs.hrcpsng');
     final song = jsonEncode({'song': sampleSong(title: 'Barka').toApiJsonMap(withId: false), 'index': 0});
     File(path).writeAsStringSync('{"official":{"o!_barka":$song,"o!_barka":$song},"conf":{}}');
     expect(
       () => loadBook(path),
       throwsA(isA<FileSystemException>().having((e) => e.message, 'message',
-          allOf(contains('W all_songs są zdublowane id (o!_barka)'), contains('napraw plik')))),
+          allOf(contains('W published_songs są zdublowane id (o!_barka)'), contains('napraw plik')))),
     );
   });
 
@@ -148,9 +148,9 @@ void main() {
     final content = encodeHrcpsng(stripped);
     expect((jsonDecode(content)['conf'] as Map).keys, ['oc!_stara'],
         reason: 'apka szuka piosenki oc!_… tylko w conf');
-    final (official, conf) = importHrcpsng(content);
+    final (official, hidden) = importHrcpsng(content);
     expect(official, isEmpty);
-    expect(conf.single.id, 'oc!_stara');
+    expect(hidden.single.id, 'oc!_stara');
   });
 
   test('nazwy plików przebiegu', () {

@@ -48,7 +48,7 @@ class SongController{
 
 class SongAutoScrollController extends StatelessWidget{
 
-  final SongBookSettTempl settings;
+  final SongBookSettingsTemplate settings;
   final FutureOr<void> Function(BuildContext context)? beforeAutoscrollStart;
   final FutureOr<void> Function(BuildContext context)? onAutoscrollStart;
   final FutureOr<void> Function(BuildContext context)? onAutoscrollEnd;
@@ -75,7 +75,7 @@ class SongWidgetTemplate<TSong extends SongCore> extends StatefulWidget{
   static IconData iconShareSong = MdiIcons.shareVariant;
 
   final TSong song;
-  final SongBookSettTempl settings;
+  final SongBookSettingsTemplate settings;
   final SongController? controller;
   final ScrollPhysics? physics;
   final bool cacheSizes;
@@ -206,7 +206,7 @@ class SongWidgetTemplate<TSong extends SongCore> extends StatefulWidget{
 class SongWidgetTemplateState<TSong extends SongCore> extends State<SongWidgetTemplate<TSong>>{
 
   TSong get song => widget.song;
-  SongBookSettTempl get settings => widget.settings;
+  SongBookSettingsTemplate get settings => widget.settings;
   SongController get controller => widget.controller??_controller!;
   ScrollPhysics? get physics => widget.physics;
   bool get cacheSizes => widget.cacheSizes;
@@ -547,7 +547,7 @@ class SongWidgetTemplateState<TSong extends SongCore> extends State<SongWidgetTe
       autoscrollProvider.textWidgetHeight = _textWidgetHeight;
     }
 
-    SongBookSettTempl settings = AutoscrollProvider.of(context).settings;
+    SongBookSettingsTemplate settings = AutoscrollProvider.of(context).settings;
 
     double bottomVisibleLineIdx = songScrollToVisibleBottomLineIdx(
       context,
@@ -1269,7 +1269,7 @@ class _ContentWidget<TSong extends SongCore> extends StatelessWidget{
   final GlobalKey scrollviewKey;
 
   TSong get song => parent.song;
-  SongBookSettTempl get settings => parent.settings;
+  SongBookSettingsTemplate get settings => parent.settings;
 
   String get text => song.text;
   String get chords => song.chords;

@@ -16,7 +16,7 @@ import 'review.dart';
 class FinalizeCommand extends PiosenkomatCommand {
   FinalizeCommand(super.connectMailbox, super.root) {
     addSongsDbOption();
-    addForceFlag('Domknij mimo piosenek z final-*, których nie widać w all_songs');
+    addForceFlag('Domknij mimo piosenek z final-*, których nie widać w published_songs');
     addGmailOptions();
     addPushFlag('Oznacz „${SongLabel.added.label}” i przenieś przebieg do archive/ '
         '(bez tej flagi tylko lista)');
@@ -29,7 +29,7 @@ class FinalizeCommand extends PiosenkomatCommand {
       'z „${SongLabel.readyToAdd.label}” → „${SongLabel.added.label}” + przeczytane, a out/run/ → '
       'archive/<przebieg>/ z summary.md. Staje, gdy coś czeka na przegląd, przegląd jest '
       'nieaktualny (etykiety, final-* albo szkice nie zgadzają się z eksportem) albo piosenek '
-      'z final-* nie ma w all_songs. Odpowiedzi do autorów czekają dalej w szkicach — nie blokują.';
+      'z final-* nie ma w published_songs. Odpowiedzi do autorów czekają dalej w szkicach — nie blokują.';
 
   @override
   Future<int> execute() async {

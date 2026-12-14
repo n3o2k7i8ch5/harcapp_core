@@ -105,7 +105,7 @@ class ReviewResult {
   /// Piosenki, które idą do `final-*` — jeszcze ze śladem piosenkomatu.
   List<SongRaw> get acceptedSongs => [for (final m in accepted) m.reviewed];
 
-  /// `final-*` z tego przeglądu: przyjęte piosenki w postaci do `all_songs`
+  /// `final-*` z tego przeglądu: przyjęte piosenki w postaci do `published_songs`
   /// ([stripPiosenkomat]), treść pliku i lista „co podmienić”. `review` go
   /// zapisuje, a `finalize` składa jeszcze raz i porównuje z tym, co leży
   /// na dysku — jedna definicja, więc porównanie nie rozjedzie się z zapisem.

@@ -143,8 +143,8 @@ List<SongRaw> roundTrip(List<SongRaw> songs) {
   final code = encodeHrcpsngEntries(official: [
     for (final s in sorted) (idOf(s), s.toApiJsonMap(withId: false, withPiosenkomatData: true)),
   ]);
-  final (official, conf) = importHrcpsng(code);
-  return [...official, ...conf];
+  final (official, hidden) = importHrcpsng(code);
+  return [...official, ...hidden];
 }
 
 /// Piosenki „już w apce” z podanych piosenek.

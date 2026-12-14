@@ -10,7 +10,7 @@ import '../../comm_classes/text_utils.dart';
 typedef YamlSong = (String id, Map<String, Object?> song);
 
 /// Śpiewnik w gicie: jeden plik YAML na piosenkę, w dwóch folderach —
-/// [officialDir] i [confDir] (niejawne). Kolejność śpiewnika nie jest nigdzie
+/// [officialDir] i [hiddenDir] (ukryte). Kolejność śpiewnika nie jest nigdzie
 /// zapisana: liczy się z tytułu ([compareSongTitles]).
 ///
 /// Z YAML-i powstaje [assetFile] — plik `.hrcpsng`, który apka i strona
@@ -21,9 +21,9 @@ typedef YamlSong = (String id, Map<String, Object?> song);
 class PublishedSongsYaml{
 
   static const String officialDir = 'songs/official';
-  static const String confDir = 'songs/conf';
-  static const String assetFile = 'assets/songs/all_songs.hrcpsng';
-  static const String versionFile = 'assets/songs/all_songs.version';
+  static const String hiddenDir = 'songs/hidden';
+  static const String assetFile = 'assets/songs/published_songs.hrcpsng';
+  static const String versionFile = 'assets/songs/published_songs.version';
 
   static const String yamlExtension = '.yaml';
 
@@ -45,15 +45,15 @@ class PublishedSongsYaml{
 
   /// Piosenki obu pul w kolejności śpiewnika.
   final List<YamlSong> official;
-  final List<YamlSong> conf;
+  final List<YamlSong> hidden;
 
-  const PublishedSongsYaml(this.official, this.conf);
+  const PublishedSongsYaml(this.official, this.hidden);
 
-  /// Czyta foldery [officialDir] i [confDir] w [root]. Rzuca [SongFileError]
+  /// Czyta foldery [officialDir] i [hiddenDir] w [root]. Rzuca [SongFileError]
   /// przy pierwszym złym pliku: śpiewnik z dziurą nie powinien wyjść do apki.
   static PublishedSongsYaml read(String root) => PublishedSongsYaml(
     _readDir(Directory('$root/$officialDir')),
-    _readDir(Directory('$root/$confDir')),
+    _readDir(Directory('$root/$hiddenDir')),
   );
 
   static List<YamlSong> _readDir(Directory dir){
@@ -103,7 +103,7 @@ class PublishedSongsYaml{
     }
     pool('official', official);
     out.write(',\n');
-    pool('conf', conf);
+    pool('conf', hidden);
     out.write('}\n');
     return out.toString();
   }

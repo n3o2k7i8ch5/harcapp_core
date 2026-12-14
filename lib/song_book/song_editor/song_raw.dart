@@ -39,7 +39,7 @@ class SongRaw extends SongCore{
 
   /// Id z tytułu (i wykonawcy), z przedrostkiem jak dotąd: `oc!_` albo `o!_`.
   String idFromTitle({required bool withPerformer}) =>
-      (isConfid? 'oc!_': 'o!_') + generateFileName(withPerformer: withPerformer);
+      (isHidden? 'oc!_': 'o!_') + generateFileName(withPerformer: withPerformer);
 
   List<String> tags;
 

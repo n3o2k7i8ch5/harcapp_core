@@ -32,7 +32,7 @@ class SongbookPlaybackController extends ChangeNotifier {
 
   /// Ustawienia gospodarza: tam mieszka wybór „co po nagraniu” — apka trzyma
   /// go w `ShaPref`, strona w pamięci. Gospodarz ustawia to przy starcie.
-  late SongBookSettTempl settings;
+  late SongBookSettingsTemplate settings;
 
   PlaybackSession _defaultSessionFactory(PlaybackSource source) => switch (source) {
         YoutubeSource() => YoutubePlaybackSession(source),
