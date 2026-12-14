@@ -2,7 +2,7 @@ import 'package:drift/drift.dart';
 
 import '../song_pool.dart';
 
-part 'song_db.g.dart';
+part 'published_songs_db.g.dart';
 
 /// Piosenki śpiewnika (oficjalne i niejawne). Plik bazy buduje generator
 /// z YAML-i (`tool/published_songs.dart`); apka i strona tylko z niego czytają.
@@ -25,9 +25,9 @@ class Songs extends Table{
   Set<Column> get primaryKey => {id};
 }
 
-/// Dane o pliku bazy: klucz → wartość (np. [SongDb.versionKey]).
-@DataClassName('BookInfoRow')
-class BookInfo extends Table{
+/// Dane o pliku bazy: klucz → wartość (np. [PublishedSongsDb.versionKey]).
+@DataClassName('PublishedSongsDbInfoRow')
+class PublishedSongsDbInfo extends Table{
   TextColumn get key => text()();
   TextColumn get value => text()();
 
@@ -35,26 +35,26 @@ class BookInfo extends Table{
   Set<Column> get primaryKey => {key};
 }
 
-@DriftDatabase(tables: [Songs, BookInfo])
-class SongDb extends _$SongDb{
+@DriftDatabase(tables: [Songs, PublishedSongsDbInfo])
+class PublishedSongsDb extends _$PublishedSongsDb{
 
-  /// Wersja śpiewnika w [BookInfo] — ta sama, co w pliku `.version` obok
+  /// Wersja śpiewnika w [PublishedSongsDbInfo] — ta sama, co w pliku `.version` obok
   /// bazy w assetach.
   static const String versionKey = 'version';
 
   /// Wersja schematu. Wchodzi do wersji śpiewnika: po zmianie schematu apka
   /// podmienia plik bazy, nawet gdy piosenki się nie zmieniły.
-  static const int schema = 1;
+  static const int schema = 2;
 
-  SongDb(super.executor);
+  PublishedSongsDb(super.executor);
 
   @override
   int get schemaVersion => schema;
 
   Future<String?> readInfo(String key) async =>
-      (await (select(bookInfo)..where((r) => r.key.equals(key))).getSingleOrNull())?.value;
+      (await (select(publishedSongsDbInfo)..where((r) => r.key.equals(key))).getSingleOrNull())?.value;
 
   Future<void> writeInfo(String key, String value) =>
-      into(bookInfo).insertOnConflictUpdate(BookInfoCompanion.insert(key: key, value: value));
+      into(publishedSongsDbInfo).insertOnConflictUpdate(PublishedSongsDbInfoCompanion.insert(key: key, value: value));
 
 }

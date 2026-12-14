@@ -3,13 +3,13 @@ import 'dart:io';
 import 'package:drift/native.dart';
 
 import '../source/published_songs_asset.dart';
-import 'song_db.dart';
+import 'published_songs_db.dart';
 
 /// Baza śpiewnika w apce: kopia pliku z assetów pod [path]. Kopiowana od
 /// nowa, gdy wersja w assetach jest inna niż przy ostatnim kopiowaniu
 /// (zapisana obok, w `[path].version`) — po aktualizacji apki w bazie nie
 /// zostaje stary śpiewnik.
-Future<SongDb> openPublishedSongsDb(PublishedSongsAsset asset, {String? path}) async {
+Future<PublishedSongsDb> openPublishedSongsDb(PublishedSongsAsset asset, {String? path}) async {
   if(path == null) throw ArgumentError.notNull('path');
   final File file = File(path);
   final File versionFile = File('$path.version');
@@ -24,5 +24,5 @@ Future<SongDb> openPublishedSongsDb(PublishedSongsAsset asset, {String? path}) a
     await tmp.rename(path);
     await versionFile.writeAsString(version, flush: true);
   }
-  return SongDb(NativeDatabase.createInBackground(file));
+  return PublishedSongsDb(NativeDatabase.createInBackground(file));
 }

@@ -47,9 +47,9 @@ class _Stop implements Exception{
 }
 
 PublishedSongsYaml _read(){
-  final PublishedSongsYaml book = PublishedSongsYaml.read('.');
-  stdout.writeln('Piosenki: ${book.official.length} oficjalnych, ${book.conf.length} niejawnych.');
-  return book;
+  final PublishedSongsYaml yaml = PublishedSongsYaml.read('.');
+  stdout.writeln('Piosenki: ${yaml.official.length} oficjalnych, ${yaml.conf.length} niejawnych.');
+  return yaml;
 }
 
 /// Czy plik bazy i plik wersji mają wersję [version].
@@ -62,20 +62,20 @@ bool _upToDate(String version){
 /// Bez zmian w piosenkach plik bazy zostaje nietknięty — każdy zapis to nowy
 /// obiekt w LFS.
 Future<void> _build() async {
-  final PublishedSongsYaml book = _read();
-  final String version = PublishedSongsDbFile.versionOf(book);
+  final PublishedSongsYaml yaml = _read();
+  final String version = PublishedSongsDbFile.versionOf(yaml);
   if(_upToDate(version)){
     stdout.writeln('Bez zmian.');
     return;
   }
-  await PublishedSongsDbFile.build(book, PublishedSongsYaml.dbFile);
+  await PublishedSongsDbFile.build(yaml, PublishedSongsYaml.dbFile);
   File(PublishedSongsYaml.versionFile).writeAsStringSync('$version\n');
   stdout.writeln('Zapisano ${PublishedSongsYaml.dbFile}.');
 }
 
 void _check(){
-  final PublishedSongsYaml book = _read();
-  if(!_upToDate(PublishedSongsDbFile.versionOf(book)))
+  final PublishedSongsYaml yaml = _read();
+  if(!_upToDate(PublishedSongsDbFile.versionOf(yaml)))
     throw const _Stop('Plik bazy nie zgadza się z YAML-ami — odpal: dart run tool/published_songs.dart build');
   stdout.writeln('Zgadza się.');
 }

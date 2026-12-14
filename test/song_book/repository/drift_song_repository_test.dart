@@ -7,7 +7,7 @@ import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:harcapp_core/song_book/repository/drift_song_repository.dart';
 import 'package:harcapp_core/song_book/repository/published_songs_db_native.dart';
-import 'package:harcapp_core/song_book/repository/published_song_rows.dart';
+import 'package:harcapp_core/song_book/repository/published_song_row.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/song_book/source/published_songs_db_file.dart';
@@ -89,8 +89,8 @@ void main(){
     });
 
     test('generator nie zbuduje bazy z piosenką, której nie da się odczytać', () async {
-      final book = PublishedSongsYaml([('o!_zla', {'title': 'Zła', 'parts': 5})], []);
-      await expectLater(PublishedSongsDbFile.build(book, newDbPath()), throwsFormatException);
+      final yaml = PublishedSongsYaml([('o!_zla', {'title': 'Zła', 'parts': 5})], []);
+      await expectLater(PublishedSongsDbFile.build(yaml, newDbPath()), throwsFormatException);
     });
 
     test('wersja w pliku bazy zgadza się z YAML-ami', (){
@@ -104,7 +104,7 @@ void main(){
       final String path = newDbPath();
 
       Future<int> count() async {
-        final SongDb db = await openPublishedSongsDb(asset, path: path);
+        final PublishedSongsDb db = await openPublishedSongsDb(asset, path: path);
         try {
           return (await db.select(db.songs).get()).length;
         } finally {
@@ -161,7 +161,7 @@ void main(){
       store = _FakeOwnStore({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
       final String path = newDbPath();
       repo = DriftSongRepository(
-        openBook: () => openPublishedSongsDb(_CountingAsset(dbBytes, 'v1'), path: path),
+        openPublishedSongsDb: () => openPublishedSongsDb(_CountingAsset(dbBytes, 'v1'), path: path),
         ownStore: store,
       );
       await repo.open();

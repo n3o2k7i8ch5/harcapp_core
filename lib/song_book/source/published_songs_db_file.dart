@@ -5,8 +5,8 @@ import 'package:crypto/crypto.dart';
 import 'package:drift/native.dart';
 import 'package:sqlite3/sqlite3.dart';
 
-import '../repository/published_song_rows.dart';
-import '../repository/song_db.dart';
+import '../repository/published_song_row.dart';
+import '../repository/published_songs_db.dart';
 import '../song_pool.dart';
 import 'published_songs_yaml.dart';
 
@@ -26,21 +26,21 @@ class PublishedSongsDbFile{
   /// Wersja śpiewnika: skrót piosenek obu pul i schematu bazy. Zmienia się
   /// z każdą zmianą piosenki albo schematu — po niej apka poznaje, że ma
   /// podmienić plik bazy.
-  static String versionOf(PublishedSongsYaml book) {
+  static String versionOf(PublishedSongsYaml yaml) {
     final String content = jsonEncode({
-      'schema': SongDb.schema,
-      'official': [for(final (id, song) in book.official) [id, song]],
-      'conf': [for(final (id, song) in book.conf) [id, song]],
+      'schema': PublishedSongsDb.schema,
+      'official': [for(final (id, song) in yaml.official) [id, song]],
+      'conf': [for(final (id, song) in yaml.conf) [id, song]],
     });
     return sha256.convert(utf8.encode(content)).toString().substring(0, 16);
   }
 
-  /// Buduje plik bazy [path] z [book] od zera, z wersją [versionOf].
+  /// Buduje plik bazy [path] z [yaml] od zera, z wersją [versionOf].
   /// Rzuca, gdy któraś piosenka nie daje się odczytać — śpiewnik z dziurą nie
   /// powinien wyjść do apki.
-  static Future<void> build(PublishedSongsYaml book, String path) async {
+  static Future<void> build(PublishedSongsYaml yaml, String path) async {
     final List<SongsCompanion> rows = [];
-    for(final (pool, songs) in [(SongPool.official, book.official), (SongPool.conf, book.conf)])
+    for(final (pool, songs) in [(SongPool.official, yaml.official), (SongPool.conf, yaml.conf)])
       for(final (i, (id, song)) in songs.indexed){
         try {
           rows.add(publishedSongRow(pool: pool, id: id, position: i, song: song));
@@ -52,10 +52,10 @@ class PublishedSongsDbFile{
     final File file = File(path);
     if(file.existsSync()) file.deleteSync();
     file.parent.createSync(recursive: true);
-    final SongDb db = SongDb(NativeDatabase(file));
+    final PublishedSongsDb db = PublishedSongsDb(NativeDatabase(file));
     try {
       await db.batch((b) => b.insertAll(db.songs, rows));
-      await db.writeInfo(SongDb.versionKey, versionOf(book));
+      await db.writeInfo(PublishedSongsDb.versionKey, versionOf(yaml));
       await db.customStatement('VACUUM');
     } finally {
       await db.close();
@@ -69,7 +69,7 @@ class PublishedSongsDbFile{
     try {
       final Database db = sqlite3.open(path, mode: OpenMode.readOnly);
       try {
-        final ResultSet rows = db.select('SELECT value FROM book_info WHERE key = ?', [SongDb.versionKey]);
+        final ResultSet rows = db.select('SELECT value FROM published_songs_db_info WHERE key = ?', [PublishedSongsDb.versionKey]);
         return rows.isEmpty? null: rows.first['value'] as String;
       } finally {
         db.dispose();
