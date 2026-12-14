@@ -52,4 +52,42 @@ void main(){
     expect(burza, [...burza]..sort());
   });
 
+  group('read pilnuje plików', (){
+    late Directory root;
+    setUp(() => root = Directory.systemTemp.createTempSync('published_songs_'));
+    tearDown(() => root.deleteSync(recursive: true));
+
+    void write(String dir, String id) {
+      Directory('${root.path}/$dir').createSync(recursive: true);
+      File('${root.path}/$dir/${PublishedSongsYaml.fileNameOf(id)}')
+          .writeAsStringSync(songToYaml(id, {'title': id}));
+    }
+
+    Matcher fileError(String fragment) =>
+        throwsA(isA<SongFileError>().having((e) => e.message, 'message', contains(fragment)));
+
+    test('poprawne foldery', (){
+      write(PublishedSongsYaml.officialDir, 'o!_a');
+      write(PublishedSongsYaml.hiddenDir, 'oc!_b');
+      final read = PublishedSongsYaml.read(root.path);
+      expect(read.official.single.$1, 'o!_a');
+      expect(read.conf.single.$1, 'oc!_b');
+    });
+
+    test('niejawna w folderze oficjalnych', (){
+      write(PublishedSongsYaml.officialDir, 'oc!_b');
+      expect(() => PublishedSongsYaml.read(root.path), fileError('nie pasuje do folderu'));
+    });
+
+    test('oficjalna w folderze niejawnych', (){
+      write(PublishedSongsYaml.hiddenDir, 'o!_a');
+      expect(() => PublishedSongsYaml.read(root.path), fileError('nie pasuje do folderu'));
+    });
+
+    test('id bez przedrostka', (){
+      write(PublishedSongsYaml.officialDir, 'moja');
+      expect(() => PublishedSongsYaml.read(root.path), fileError('nie pasuje do folderu'));
+    });
+  });
+
 }

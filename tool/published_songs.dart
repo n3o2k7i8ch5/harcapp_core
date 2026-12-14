@@ -1,4 +1,4 @@
-// Śpiewnik: pliki YAML (songs/official, songs/conf) → plik dla apki i strony.
+// Śpiewnik: pliki YAML (songs/official, songs/hidden) → plik dla apki i strony.
 //
 //   dart run tool/published_songs.dart build            YAML → assets/songs/all_songs.hrcpsng (+ .version)
 //   dart run tool/published_songs.dart import X.hrcpsng YAML z piosenek pliku (nowe i podmiany po id), potem build
@@ -9,6 +9,8 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:harcapp_core/song_book/hrcpsng_sections.dart';
+import 'package:harcapp_core/song_book/song_pool.dart';
 import 'package:harcapp_core/song_book/source/published_songs_yaml.dart';
 
 void main(List<String> args){
@@ -66,13 +68,19 @@ void _check(){
 void _import(String path){
   final Map json = jsonDecode(File(path).readAsStringSync());
   int added = 0, replaced = 0;
-  for(final (key, dir) in const [('official', PublishedSongsYaml.officialDir), ('conf', PublishedSongsYaml.confDir)]){
-    final Map pool = (json[key]??{}) as Map;
-    if(pool.isEmpty) continue;
-    Directory(dir).createSync(recursive: true);
+  // Folder wyznacza przedrostek id, nie sekcja pliku — tak jak przy imporcie
+  // piosenek w apce i na stronie.
+  for(final String section in kHrcpsngSections){
+    final Map pool = (json[section]??{}) as Map;
     for(final MapEntry entry in pool.entries){
       final String id = entry.key as String;
+      final String dir = switch(SongPool.ofId(id)){
+        SongPool.official => PublishedSongsYaml.officialDir,
+        SongPool.conf => PublishedSongsYaml.hiddenDir,
+        SongPool.own => throw _Stop('$path: id „$id” bez przedrostka „o!_” albo „oc!_”.'),
+      };
       final Map song = (entry.value as Map)['song'] as Map;
+      Directory(dir).createSync(recursive: true);
       final File file = File('$dir/${PublishedSongsYaml.fileNameOf(id)}');
       file.existsSync()? replaced++: added++;
       file.writeAsStringSync(songToYaml(id, song));

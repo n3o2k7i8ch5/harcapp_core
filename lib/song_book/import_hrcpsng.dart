@@ -2,6 +2,10 @@ import 'dart:convert';
 
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 
+import 'hrcpsng_sections.dart';
+
+export 'hrcpsng_sections.dart';
+
 class HrcpsngImportError implements Exception {
   final String message;
   HrcpsngImportError(this.message);
@@ -32,9 +36,6 @@ abstract interface class HrcpsngExplainedError implements Exception {
 
 /// Rozszerzenie pliku piosenek.
 const String kSongFileExtension = 'hrcpsng';
-
-/// Sekcje pliku piosenek.
-const List<String> kHrcpsngSections = ['official', 'conf'];
 
 /// Wpisy sekcji (`id`, wpis) w kolejności z pliku, **z powtórzeniami**.
 /// Rzuca [FormatException], gdy to nie JSON.
@@ -109,7 +110,7 @@ List<String> _duplicatesOf(Iterable<String> ids){
     return [for(final (_, _, song) in songs) song];
   }
 
-  final songs = [...section('official', 'o!_'), ...section('conf', 'oc!_')];
+  final songs = [...section(kHrcpsngOfficialSection, 'o!_'), ...section(kHrcpsngHiddenSection, 'oc!_')];
   final offSongs = [for(final s in songs) if(!s.isConfid) s];
   final confSongs = [for(final s in songs) if(s.isConfid) s];
 
@@ -139,7 +140,7 @@ String encodeHrcpsngEntries({
     for(final (i, (id, song)) in entries.indexed)
       '${jsonEncode(id)}:${jsonEncode({'song': song, 'index': i})}',
   ].join(',')}}';
-  return '{"official":${section(official)},"conf":${section(conf)}}';
+  return '{${jsonEncode(kHrcpsngOfficialSection)}:${section(official)},${jsonEncode(kHrcpsngHiddenSection)}:${section(conf)}}';
 }
 
 /// Przechodzi po poprawnym JSON-ie i wypisuje pola obiektu **z powtórzeniami**

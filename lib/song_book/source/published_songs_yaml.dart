@@ -5,12 +5,14 @@ import 'package:crypto/crypto.dart';
 import 'package:yaml/yaml.dart';
 
 import '../../comm_classes/text_utils.dart';
+import '../hrcpsng_sections.dart';
+import '../song_pool.dart';
 
 /// Piosenka z pliku YAML: id i mapa piosenki (jak w `.hrcpsng`, bez id).
 typedef YamlSong = (String id, Map<String, Object?> song);
 
 /// Śpiewnik w gicie: jeden plik YAML na piosenkę, w dwóch folderach —
-/// [officialDir] i [confDir] (niejawne). Kolejność śpiewnika nie jest nigdzie
+/// [officialDir] i [hiddenDir] (niejawne). Kolejność śpiewnika nie jest nigdzie
 /// zapisana: liczy się z tytułu ([compareSongTitles]).
 ///
 /// Z YAML-i powstaje [assetFile] — plik `.hrcpsng`, który apka i strona
@@ -21,7 +23,7 @@ typedef YamlSong = (String id, Map<String, Object?> song);
 class PublishedSongsYaml{
 
   static const String officialDir = 'songs/official';
-  static const String confDir = 'songs/conf';
+  static const String hiddenDir = 'songs/hidden';
   static const String assetFile = 'assets/songs/all_songs.hrcpsng';
   static const String versionFile = 'assets/songs/all_songs.version';
 
@@ -49,20 +51,24 @@ class PublishedSongsYaml{
 
   const PublishedSongsYaml(this.official, this.conf);
 
-  /// Czyta foldery [officialDir] i [confDir] w [root]. Rzuca [SongFileError]
+  /// Czyta foldery [officialDir] i [hiddenDir] w [root]. Rzuca [SongFileError]
   /// przy pierwszym złym pliku: śpiewnik z dziurą nie powinien wyjść do apki.
-  static PublishedSongsYaml read(String root) => PublishedSongsYaml(
-    _readDir(Directory('$root/$officialDir')),
-    _readDir(Directory('$root/$confDir')),
-  );
+  /// Pilnuje też tego, co inaczej wyszłoby dopiero przy wgrywaniu do bazy:
+  /// id z przedrostkiem innej puli niż folder i to samo id w obu folderach.
+  static PublishedSongsYaml read(String root){
+    final Map<String, String> pathById = {};
+    return PublishedSongsYaml(
+      _readDir(Directory('$root/$officialDir'), SongPool.official, pathById),
+      _readDir(Directory('$root/$hiddenDir'), SongPool.conf, pathById),
+    );
+  }
 
-  static List<YamlSong> _readDir(Directory dir){
+  static List<YamlSong> _readDir(Directory dir, SongPool pool, Map<String, String> pathById){
     if(!dir.existsSync()) return [];
     final List<File> files = dir.listSync()
         .whereType<File>()
         .where((f) => f.path.endsWith(PublishedSongsYaml.yamlExtension))
         .toList();
-    final Map<String, String> pathById = {};
     final List<YamlSong> songs = [];
     for(final File file in files){
       final String name = file.uri.pathSegments.last;
@@ -75,6 +81,8 @@ class PublishedSongsYaml{
       final (id, song) = entry;
       if(PublishedSongsYaml.fileNameOf(id) != name)
         throw SongFileError(file.path, 'nazwa pliku powinna być ${PublishedSongsYaml.fileNameOf(id)} (z id „$id”)');
+      if(SongPool.ofId(id) != pool)
+        throw SongFileError(file.path, 'id „$id” nie pasuje do folderu: ${_prefixHint(pool)}');
       if(song['title'] is! String)
         throw SongFileError(file.path, 'brak tytułu');
       final String? other = pathById[id];
@@ -86,6 +94,12 @@ class PublishedSongsYaml{
     songs.sort(PublishedSongsYaml.compareSongTitles);
     return songs;
   }
+
+  static String _prefixHint(SongPool pool) => switch(pool){
+    SongPool.official => 'w $officialDir id zaczyna się od „o!_”',
+    SongPool.conf => 'w $hiddenDir id zaczyna się od „oc!_”',
+    SongPool.own => throw ArgumentError.value(pool),
+  };
 
   /// Plik `.hrcpsng` dla apki i strony: `{"official": {id: {"song": …,
   /// "index": n}}, "conf": {…}}`, po jednej piosence na linię — czytelne
@@ -101,9 +115,9 @@ class PublishedSongsYaml{
       }
       out.write('\n}');
     }
-    pool('official', official);
+    pool(kHrcpsngOfficialSection, official);
     out.write(',\n');
-    pool('conf', conf);
+    pool(kHrcpsngHiddenSection, conf);
     out.write('}\n');
     return out.toString();
   }
