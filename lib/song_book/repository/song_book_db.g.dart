@@ -1,0 +1,1108 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'song_book_db.dart';
+
+// ignore_for_file: type=lint
+class $BookSongsTable extends BookSongs
+    with TableInfo<$BookSongsTable, BookSongRow> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $BookSongsTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _idMeta = const VerificationMeta('id');
+  @override
+  late final GeneratedColumn<String> id = GeneratedColumn<String>(
+    'id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  @override
+  late final GeneratedColumnWithTypeConverter<SongPool, String> pool =
+      GeneratedColumn<String>(
+        'pool',
+        aliasedName,
+        false,
+        type: DriftSqlType.string,
+        requiredDuringInsert: true,
+      ).withConverter<SongPool>($BookSongsTable.$converterpool);
+  static const VerificationMeta _positionMeta = const VerificationMeta(
+    'position',
+  );
+  @override
+  late final GeneratedColumn<int> position = GeneratedColumn<int>(
+    'position',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _metaMeta = const VerificationMeta('meta');
+  @override
+  late final GeneratedColumn<String> meta = GeneratedColumn<String>(
+    'meta',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _hasChordsMeta = const VerificationMeta(
+    'hasChords',
+  );
+  @override
+  late final GeneratedColumn<bool> hasChords = GeneratedColumn<bool>(
+    'has_chords',
+    aliasedName,
+    false,
+    type: DriftSqlType.bool,
+    requiredDuringInsert: true,
+    defaultConstraints: GeneratedColumn.constraintIsAlways(
+      'CHECK ("has_chords" IN (0, 1))',
+    ),
+  );
+  static const VerificationMeta _codeMeta = const VerificationMeta('code');
+  @override
+  late final GeneratedColumn<String> code = GeneratedColumn<String>(
+    'code',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _searchTextMeta = const VerificationMeta(
+    'searchText',
+  );
+  @override
+  late final GeneratedColumn<String> searchText = GeneratedColumn<String>(
+    'search_text',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [
+    id,
+    pool,
+    position,
+    meta,
+    hasChords,
+    code,
+    searchText,
+  ];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'book_songs';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<BookSongRow> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('id')) {
+      context.handle(_idMeta, id.isAcceptableOrUnknown(data['id']!, _idMeta));
+    } else if (isInserting) {
+      context.missing(_idMeta);
+    }
+    if (data.containsKey('position')) {
+      context.handle(
+        _positionMeta,
+        position.isAcceptableOrUnknown(data['position']!, _positionMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_positionMeta);
+    }
+    if (data.containsKey('meta')) {
+      context.handle(
+        _metaMeta,
+        meta.isAcceptableOrUnknown(data['meta']!, _metaMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_metaMeta);
+    }
+    if (data.containsKey('has_chords')) {
+      context.handle(
+        _hasChordsMeta,
+        hasChords.isAcceptableOrUnknown(data['has_chords']!, _hasChordsMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_hasChordsMeta);
+    }
+    if (data.containsKey('code')) {
+      context.handle(
+        _codeMeta,
+        code.isAcceptableOrUnknown(data['code']!, _codeMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_codeMeta);
+    }
+    if (data.containsKey('search_text')) {
+      context.handle(
+        _searchTextMeta,
+        searchText.isAcceptableOrUnknown(data['search_text']!, _searchTextMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_searchTextMeta);
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {id};
+  @override
+  BookSongRow map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return BookSongRow(
+      id:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}id'],
+          )!,
+      pool: $BookSongsTable.$converterpool.fromSql(
+        attachedDatabase.typeMapping.read(
+          DriftSqlType.string,
+          data['${effectivePrefix}pool'],
+        )!,
+      ),
+      position:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.int,
+            data['${effectivePrefix}position'],
+          )!,
+      meta:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}meta'],
+          )!,
+      hasChords:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.bool,
+            data['${effectivePrefix}has_chords'],
+          )!,
+      code:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}code'],
+          )!,
+      searchText:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}search_text'],
+          )!,
+    );
+  }
+
+  @override
+  $BookSongsTable createAlias(String alias) {
+    return $BookSongsTable(attachedDatabase, alias);
+  }
+
+  static JsonTypeConverter2<SongPool, String, String> $converterpool =
+      const EnumNameConverter<SongPool>(SongPool.values);
+}
+
+class BookSongRow extends DataClass implements Insertable<BookSongRow> {
+  final String id;
+  final SongPool pool;
+
+  /// Miejsce w puli — kolejność śpiewnika.
+  final int position;
+
+  /// Metadane: mapa piosenki bez części i refrenu (JSON) — z nich nagłówek.
+  final String meta;
+  final bool hasChords;
+
+  /// Cała mapa piosenki (JSON), jak w `.hrcpsng`.
+  final String code;
+
+  /// Słowa piosenki po `searchableString` — do szukania po tekście.
+  final String searchText;
+  const BookSongRow({
+    required this.id,
+    required this.pool,
+    required this.position,
+    required this.meta,
+    required this.hasChords,
+    required this.code,
+    required this.searchText,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['id'] = Variable<String>(id);
+    {
+      map['pool'] = Variable<String>(
+        $BookSongsTable.$converterpool.toSql(pool),
+      );
+    }
+    map['position'] = Variable<int>(position);
+    map['meta'] = Variable<String>(meta);
+    map['has_chords'] = Variable<bool>(hasChords);
+    map['code'] = Variable<String>(code);
+    map['search_text'] = Variable<String>(searchText);
+    return map;
+  }
+
+  BookSongsCompanion toCompanion(bool nullToAbsent) {
+    return BookSongsCompanion(
+      id: Value(id),
+      pool: Value(pool),
+      position: Value(position),
+      meta: Value(meta),
+      hasChords: Value(hasChords),
+      code: Value(code),
+      searchText: Value(searchText),
+    );
+  }
+
+  factory BookSongRow.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return BookSongRow(
+      id: serializer.fromJson<String>(json['id']),
+      pool: $BookSongsTable.$converterpool.fromJson(
+        serializer.fromJson<String>(json['pool']),
+      ),
+      position: serializer.fromJson<int>(json['position']),
+      meta: serializer.fromJson<String>(json['meta']),
+      hasChords: serializer.fromJson<bool>(json['hasChords']),
+      code: serializer.fromJson<String>(json['code']),
+      searchText: serializer.fromJson<String>(json['searchText']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'id': serializer.toJson<String>(id),
+      'pool': serializer.toJson<String>(
+        $BookSongsTable.$converterpool.toJson(pool),
+      ),
+      'position': serializer.toJson<int>(position),
+      'meta': serializer.toJson<String>(meta),
+      'hasChords': serializer.toJson<bool>(hasChords),
+      'code': serializer.toJson<String>(code),
+      'searchText': serializer.toJson<String>(searchText),
+    };
+  }
+
+  BookSongRow copyWith({
+    String? id,
+    SongPool? pool,
+    int? position,
+    String? meta,
+    bool? hasChords,
+    String? code,
+    String? searchText,
+  }) => BookSongRow(
+    id: id ?? this.id,
+    pool: pool ?? this.pool,
+    position: position ?? this.position,
+    meta: meta ?? this.meta,
+    hasChords: hasChords ?? this.hasChords,
+    code: code ?? this.code,
+    searchText: searchText ?? this.searchText,
+  );
+  BookSongRow copyWithCompanion(BookSongsCompanion data) {
+    return BookSongRow(
+      id: data.id.present ? data.id.value : this.id,
+      pool: data.pool.present ? data.pool.value : this.pool,
+      position: data.position.present ? data.position.value : this.position,
+      meta: data.meta.present ? data.meta.value : this.meta,
+      hasChords: data.hasChords.present ? data.hasChords.value : this.hasChords,
+      code: data.code.present ? data.code.value : this.code,
+      searchText:
+          data.searchText.present ? data.searchText.value : this.searchText,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('BookSongRow(')
+          ..write('id: $id, ')
+          ..write('pool: $pool, ')
+          ..write('position: $position, ')
+          ..write('meta: $meta, ')
+          ..write('hasChords: $hasChords, ')
+          ..write('code: $code, ')
+          ..write('searchText: $searchText')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode =>
+      Object.hash(id, pool, position, meta, hasChords, code, searchText);
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is BookSongRow &&
+          other.id == this.id &&
+          other.pool == this.pool &&
+          other.position == this.position &&
+          other.meta == this.meta &&
+          other.hasChords == this.hasChords &&
+          other.code == this.code &&
+          other.searchText == this.searchText);
+}
+
+class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
+  final Value<String> id;
+  final Value<SongPool> pool;
+  final Value<int> position;
+  final Value<String> meta;
+  final Value<bool> hasChords;
+  final Value<String> code;
+  final Value<String> searchText;
+  final Value<int> rowid;
+  const BookSongsCompanion({
+    this.id = const Value.absent(),
+    this.pool = const Value.absent(),
+    this.position = const Value.absent(),
+    this.meta = const Value.absent(),
+    this.hasChords = const Value.absent(),
+    this.code = const Value.absent(),
+    this.searchText = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  BookSongsCompanion.insert({
+    required String id,
+    required SongPool pool,
+    required int position,
+    required String meta,
+    required bool hasChords,
+    required String code,
+    required String searchText,
+    this.rowid = const Value.absent(),
+  }) : id = Value(id),
+       pool = Value(pool),
+       position = Value(position),
+       meta = Value(meta),
+       hasChords = Value(hasChords),
+       code = Value(code),
+       searchText = Value(searchText);
+  static Insertable<BookSongRow> custom({
+    Expression<String>? id,
+    Expression<String>? pool,
+    Expression<int>? position,
+    Expression<String>? meta,
+    Expression<bool>? hasChords,
+    Expression<String>? code,
+    Expression<String>? searchText,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (id != null) 'id': id,
+      if (pool != null) 'pool': pool,
+      if (position != null) 'position': position,
+      if (meta != null) 'meta': meta,
+      if (hasChords != null) 'has_chords': hasChords,
+      if (code != null) 'code': code,
+      if (searchText != null) 'search_text': searchText,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  BookSongsCompanion copyWith({
+    Value<String>? id,
+    Value<SongPool>? pool,
+    Value<int>? position,
+    Value<String>? meta,
+    Value<bool>? hasChords,
+    Value<String>? code,
+    Value<String>? searchText,
+    Value<int>? rowid,
+  }) {
+    return BookSongsCompanion(
+      id: id ?? this.id,
+      pool: pool ?? this.pool,
+      position: position ?? this.position,
+      meta: meta ?? this.meta,
+      hasChords: hasChords ?? this.hasChords,
+      code: code ?? this.code,
+      searchText: searchText ?? this.searchText,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (id.present) {
+      map['id'] = Variable<String>(id.value);
+    }
+    if (pool.present) {
+      map['pool'] = Variable<String>(
+        $BookSongsTable.$converterpool.toSql(pool.value),
+      );
+    }
+    if (position.present) {
+      map['position'] = Variable<int>(position.value);
+    }
+    if (meta.present) {
+      map['meta'] = Variable<String>(meta.value);
+    }
+    if (hasChords.present) {
+      map['has_chords'] = Variable<bool>(hasChords.value);
+    }
+    if (code.present) {
+      map['code'] = Variable<String>(code.value);
+    }
+    if (searchText.present) {
+      map['search_text'] = Variable<String>(searchText.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('BookSongsCompanion(')
+          ..write('id: $id, ')
+          ..write('pool: $pool, ')
+          ..write('position: $position, ')
+          ..write('meta: $meta, ')
+          ..write('hasChords: $hasChords, ')
+          ..write('code: $code, ')
+          ..write('searchText: $searchText, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
+class $BookInfoTable extends BookInfo
+    with TableInfo<$BookInfoTable, BookInfoRow> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $BookInfoTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _keyMeta = const VerificationMeta('key');
+  @override
+  late final GeneratedColumn<String> key = GeneratedColumn<String>(
+    'key',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _valueMeta = const VerificationMeta('value');
+  @override
+  late final GeneratedColumn<String> value = GeneratedColumn<String>(
+    'value',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [key, value];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'book_info';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<BookInfoRow> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('key')) {
+      context.handle(
+        _keyMeta,
+        key.isAcceptableOrUnknown(data['key']!, _keyMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_keyMeta);
+    }
+    if (data.containsKey('value')) {
+      context.handle(
+        _valueMeta,
+        value.isAcceptableOrUnknown(data['value']!, _valueMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_valueMeta);
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {key};
+  @override
+  BookInfoRow map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return BookInfoRow(
+      key:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}key'],
+          )!,
+      value:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}value'],
+          )!,
+    );
+  }
+
+  @override
+  $BookInfoTable createAlias(String alias) {
+    return $BookInfoTable(attachedDatabase, alias);
+  }
+}
+
+class BookInfoRow extends DataClass implements Insertable<BookInfoRow> {
+  final String key;
+  final String value;
+  const BookInfoRow({required this.key, required this.value});
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['key'] = Variable<String>(key);
+    map['value'] = Variable<String>(value);
+    return map;
+  }
+
+  BookInfoCompanion toCompanion(bool nullToAbsent) {
+    return BookInfoCompanion(key: Value(key), value: Value(value));
+  }
+
+  factory BookInfoRow.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return BookInfoRow(
+      key: serializer.fromJson<String>(json['key']),
+      value: serializer.fromJson<String>(json['value']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'key': serializer.toJson<String>(key),
+      'value': serializer.toJson<String>(value),
+    };
+  }
+
+  BookInfoRow copyWith({String? key, String? value}) =>
+      BookInfoRow(key: key ?? this.key, value: value ?? this.value);
+  BookInfoRow copyWithCompanion(BookInfoCompanion data) {
+    return BookInfoRow(
+      key: data.key.present ? data.key.value : this.key,
+      value: data.value.present ? data.value.value : this.value,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('BookInfoRow(')
+          ..write('key: $key, ')
+          ..write('value: $value')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode => Object.hash(key, value);
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is BookInfoRow &&
+          other.key == this.key &&
+          other.value == this.value);
+}
+
+class BookInfoCompanion extends UpdateCompanion<BookInfoRow> {
+  final Value<String> key;
+  final Value<String> value;
+  final Value<int> rowid;
+  const BookInfoCompanion({
+    this.key = const Value.absent(),
+    this.value = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  BookInfoCompanion.insert({
+    required String key,
+    required String value,
+    this.rowid = const Value.absent(),
+  }) : key = Value(key),
+       value = Value(value);
+  static Insertable<BookInfoRow> custom({
+    Expression<String>? key,
+    Expression<String>? value,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (key != null) 'key': key,
+      if (value != null) 'value': value,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  BookInfoCompanion copyWith({
+    Value<String>? key,
+    Value<String>? value,
+    Value<int>? rowid,
+  }) {
+    return BookInfoCompanion(
+      key: key ?? this.key,
+      value: value ?? this.value,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (key.present) {
+      map['key'] = Variable<String>(key.value);
+    }
+    if (value.present) {
+      map['value'] = Variable<String>(value.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('BookInfoCompanion(')
+          ..write('key: $key, ')
+          ..write('value: $value, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
+abstract class _$SongBookDb extends GeneratedDatabase {
+  _$SongBookDb(QueryExecutor e) : super(e);
+  $SongBookDbManager get managers => $SongBookDbManager(this);
+  late final $BookSongsTable bookSongs = $BookSongsTable(this);
+  late final $BookInfoTable bookInfo = $BookInfoTable(this);
+  @override
+  Iterable<TableInfo<Table, Object?>> get allTables =>
+      allSchemaEntities.whereType<TableInfo<Table, Object?>>();
+  @override
+  List<DatabaseSchemaEntity> get allSchemaEntities => [bookSongs, bookInfo];
+}
+
+typedef $$BookSongsTableCreateCompanionBuilder =
+    BookSongsCompanion Function({
+      required String id,
+      required SongPool pool,
+      required int position,
+      required String meta,
+      required bool hasChords,
+      required String code,
+      required String searchText,
+      Value<int> rowid,
+    });
+typedef $$BookSongsTableUpdateCompanionBuilder =
+    BookSongsCompanion Function({
+      Value<String> id,
+      Value<SongPool> pool,
+      Value<int> position,
+      Value<String> meta,
+      Value<bool> hasChords,
+      Value<String> code,
+      Value<String> searchText,
+      Value<int> rowid,
+    });
+
+class $$BookSongsTableFilterComposer
+    extends Composer<_$SongBookDb, $BookSongsTable> {
+  $$BookSongsTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<String> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnWithTypeConverterFilters<SongPool, SongPool, String> get pool =>
+      $composableBuilder(
+        column: $table.pool,
+        builder: (column) => ColumnWithTypeConverterFilters(column),
+      );
+
+  ColumnFilters<int> get position => $composableBuilder(
+    column: $table.position,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get meta => $composableBuilder(
+    column: $table.meta,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<bool> get hasChords => $composableBuilder(
+    column: $table.hasChords,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get code => $composableBuilder(
+    column: $table.code,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get searchText => $composableBuilder(
+    column: $table.searchText,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$BookSongsTableOrderingComposer
+    extends Composer<_$SongBookDb, $BookSongsTable> {
+  $$BookSongsTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<String> get id => $composableBuilder(
+    column: $table.id,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get pool => $composableBuilder(
+    column: $table.pool,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get position => $composableBuilder(
+    column: $table.position,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get meta => $composableBuilder(
+    column: $table.meta,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<bool> get hasChords => $composableBuilder(
+    column: $table.hasChords,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get code => $composableBuilder(
+    column: $table.code,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get searchText => $composableBuilder(
+    column: $table.searchText,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$BookSongsTableAnnotationComposer
+    extends Composer<_$SongBookDb, $BookSongsTable> {
+  $$BookSongsTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<String> get id =>
+      $composableBuilder(column: $table.id, builder: (column) => column);
+
+  GeneratedColumnWithTypeConverter<SongPool, String> get pool =>
+      $composableBuilder(column: $table.pool, builder: (column) => column);
+
+  GeneratedColumn<int> get position =>
+      $composableBuilder(column: $table.position, builder: (column) => column);
+
+  GeneratedColumn<String> get meta =>
+      $composableBuilder(column: $table.meta, builder: (column) => column);
+
+  GeneratedColumn<bool> get hasChords =>
+      $composableBuilder(column: $table.hasChords, builder: (column) => column);
+
+  GeneratedColumn<String> get code =>
+      $composableBuilder(column: $table.code, builder: (column) => column);
+
+  GeneratedColumn<String> get searchText => $composableBuilder(
+    column: $table.searchText,
+    builder: (column) => column,
+  );
+}
+
+class $$BookSongsTableTableManager
+    extends
+        RootTableManager<
+          _$SongBookDb,
+          $BookSongsTable,
+          BookSongRow,
+          $$BookSongsTableFilterComposer,
+          $$BookSongsTableOrderingComposer,
+          $$BookSongsTableAnnotationComposer,
+          $$BookSongsTableCreateCompanionBuilder,
+          $$BookSongsTableUpdateCompanionBuilder,
+          (
+            BookSongRow,
+            BaseReferences<_$SongBookDb, $BookSongsTable, BookSongRow>,
+          ),
+          BookSongRow,
+          PrefetchHooks Function()
+        > {
+  $$BookSongsTableTableManager(_$SongBookDb db, $BookSongsTable table)
+    : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer:
+              () => $$BookSongsTableFilterComposer($db: db, $table: table),
+          createOrderingComposer:
+              () => $$BookSongsTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer:
+              () => $$BookSongsTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<String> id = const Value.absent(),
+                Value<SongPool> pool = const Value.absent(),
+                Value<int> position = const Value.absent(),
+                Value<String> meta = const Value.absent(),
+                Value<bool> hasChords = const Value.absent(),
+                Value<String> code = const Value.absent(),
+                Value<String> searchText = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => BookSongsCompanion(
+                id: id,
+                pool: pool,
+                position: position,
+                meta: meta,
+                hasChords: hasChords,
+                code: code,
+                searchText: searchText,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                required String id,
+                required SongPool pool,
+                required int position,
+                required String meta,
+                required bool hasChords,
+                required String code,
+                required String searchText,
+                Value<int> rowid = const Value.absent(),
+              }) => BookSongsCompanion.insert(
+                id: id,
+                pool: pool,
+                position: position,
+                meta: meta,
+                hasChords: hasChords,
+                code: code,
+                searchText: searchText,
+                rowid: rowid,
+              ),
+          withReferenceMapper:
+              (p0) =>
+                  p0
+                      .map(
+                        (e) => (
+                          e.readTable<$BookSongsTable, BookSongRow>(table),
+                          BaseReferences<
+                            _$SongBookDb,
+                            $BookSongsTable,
+                            BookSongRow
+                          >(db, table, e),
+                        ),
+                      )
+                      .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$BookSongsTableProcessedTableManager =
+    ProcessedTableManager<
+      _$SongBookDb,
+      $BookSongsTable,
+      BookSongRow,
+      $$BookSongsTableFilterComposer,
+      $$BookSongsTableOrderingComposer,
+      $$BookSongsTableAnnotationComposer,
+      $$BookSongsTableCreateCompanionBuilder,
+      $$BookSongsTableUpdateCompanionBuilder,
+      (BookSongRow, BaseReferences<_$SongBookDb, $BookSongsTable, BookSongRow>),
+      BookSongRow,
+      PrefetchHooks Function()
+    >;
+typedef $$BookInfoTableCreateCompanionBuilder =
+    BookInfoCompanion Function({
+      required String key,
+      required String value,
+      Value<int> rowid,
+    });
+typedef $$BookInfoTableUpdateCompanionBuilder =
+    BookInfoCompanion Function({
+      Value<String> key,
+      Value<String> value,
+      Value<int> rowid,
+    });
+
+class $$BookInfoTableFilterComposer
+    extends Composer<_$SongBookDb, $BookInfoTable> {
+  $$BookInfoTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<String> get key => $composableBuilder(
+    column: $table.key,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get value => $composableBuilder(
+    column: $table.value,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$BookInfoTableOrderingComposer
+    extends Composer<_$SongBookDb, $BookInfoTable> {
+  $$BookInfoTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<String> get key => $composableBuilder(
+    column: $table.key,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get value => $composableBuilder(
+    column: $table.value,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$BookInfoTableAnnotationComposer
+    extends Composer<_$SongBookDb, $BookInfoTable> {
+  $$BookInfoTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<String> get key =>
+      $composableBuilder(column: $table.key, builder: (column) => column);
+
+  GeneratedColumn<String> get value =>
+      $composableBuilder(column: $table.value, builder: (column) => column);
+}
+
+class $$BookInfoTableTableManager
+    extends
+        RootTableManager<
+          _$SongBookDb,
+          $BookInfoTable,
+          BookInfoRow,
+          $$BookInfoTableFilterComposer,
+          $$BookInfoTableOrderingComposer,
+          $$BookInfoTableAnnotationComposer,
+          $$BookInfoTableCreateCompanionBuilder,
+          $$BookInfoTableUpdateCompanionBuilder,
+          (
+            BookInfoRow,
+            BaseReferences<_$SongBookDb, $BookInfoTable, BookInfoRow>,
+          ),
+          BookInfoRow,
+          PrefetchHooks Function()
+        > {
+  $$BookInfoTableTableManager(_$SongBookDb db, $BookInfoTable table)
+    : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer:
+              () => $$BookInfoTableFilterComposer($db: db, $table: table),
+          createOrderingComposer:
+              () => $$BookInfoTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer:
+              () => $$BookInfoTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<String> key = const Value.absent(),
+                Value<String> value = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => BookInfoCompanion(key: key, value: value, rowid: rowid),
+          createCompanionCallback:
+              ({
+                required String key,
+                required String value,
+                Value<int> rowid = const Value.absent(),
+              }) => BookInfoCompanion.insert(
+                key: key,
+                value: value,
+                rowid: rowid,
+              ),
+          withReferenceMapper:
+              (p0) =>
+                  p0
+                      .map(
+                        (e) => (
+                          e.readTable<$BookInfoTable, BookInfoRow>(table),
+                          BaseReferences<
+                            _$SongBookDb,
+                            $BookInfoTable,
+                            BookInfoRow
+                          >(db, table, e),
+                        ),
+                      )
+                      .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$BookInfoTableProcessedTableManager =
+    ProcessedTableManager<
+      _$SongBookDb,
+      $BookInfoTable,
+      BookInfoRow,
+      $$BookInfoTableFilterComposer,
+      $$BookInfoTableOrderingComposer,
+      $$BookInfoTableAnnotationComposer,
+      $$BookInfoTableCreateCompanionBuilder,
+      $$BookInfoTableUpdateCompanionBuilder,
+      (BookInfoRow, BaseReferences<_$SongBookDb, $BookInfoTable, BookInfoRow>),
+      BookInfoRow,
+      PrefetchHooks Function()
+    >;
+
+class $SongBookDbManager {
+  final _$SongBookDb _db;
+  $SongBookDbManager(this._db);
+  $$BookSongsTableTableManager get bookSongs =>
+      $$BookSongsTableTableManager(_db, _db.bookSongs);
+  $$BookInfoTableTableManager get bookInfo =>
+      $$BookInfoTableTableManager(_db, _db.bookInfo);
+}

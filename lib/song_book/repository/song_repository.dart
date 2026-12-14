@@ -16,6 +16,9 @@ abstract class SongRepository{
   /// Przygotowuje spis. Do czasu zakończenia pozostałe metody nie działają.
   Future<void> open();
 
+  /// Zamyka źródło (np. połączenie z bazą). Potem żadna metoda nie działa.
+  Future<void> close();
+
   /// Id piosenek, których nie dało się odczytać przy [open] — nie ma ich
   /// w spisie. Własne zostają jednak w źródle: nic ich nie nadpisze.
   List<String> get errors;
@@ -35,6 +38,11 @@ abstract class SongRepository{
   /// wymiany, potrzebny przy edycji, wysyłce i udostępnianiu. `null`, gdy
   /// piosenki nie ma.
   Future<String?> code(String id);
+
+  /// Kody wszystkich piosenek z puli w kolejności [headers]: id → kod.
+  /// Dla tych, którzy potrzebują całego śpiewnika naraz (porównania na
+  /// stronie) — szybciej niż [code] po kolei.
+  Future<Map<String, String>> codesOf(SongPool pool);
 
   /// Id piosenek, których słowa zawierają [searchablePhrase] (fraza już po
   /// `searchableString`). [pools] zawęża szukanie; `null` — wszystkie pule.

@@ -3,10 +3,12 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/repository/tmp_in_memory_song_repository.dart';
+import 'package:drift/drift.dart' show driftRuntimeOptions;
+import 'package:drift/native.dart';
+import 'package:harcapp_core/song_book/repository/drift_song_repository.dart';
+import 'package:harcapp_core/song_book/repository/song_book_import.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
-import 'package:harcapp_core/song_book/song_text.dart';
 
 class _FakeOwnStore implements TmpOwnSongStore{
   Map<String, String> codes;
@@ -16,6 +18,19 @@ class _FakeOwnStore implements TmpOwnSongStore{
   Future<Map<String, String>> readAll() async => Map.of(codes);
   @override
   Future<void> writeAll(Map<String, String> codes) async { this.codes = codes; writes++; }
+}
+
+/// Śpiewnik odczytany raz na cały plik testów; liczy wgrania do bazy.
+class _CountingAsset implements SongBookAsset{
+  final String hrcpsng;
+  String currentVersion;
+  int loads = 0;
+  late final SongBookImport _import = SongBookImport.parse(hrcpsng);
+  _CountingAsset(this.hrcpsng, this.currentVersion);
+  @override
+  Future<String?> version() async => currentVersion;
+  @override
+  Future<SongBookImport> load() async { loads++; return _import; }
 }
 
 String _ownCode(String title, String text) => jsonEncode({
@@ -29,39 +44,46 @@ void main(){
   final String file = File('assets/songs/all_songs.hrcpsng').readAsStringSync();
   final Map json = jsonDecode(file);
 
-  group('TmpSongBookData.parse na prawdziwym śpiewniku', (){
-    final TmpSongBookData data = TmpSongBookData.parse(file);
+  driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
+
+  group('SongBookImport.parse na prawdziwym śpiewniku', (){
+    final SongBookImport data = SongBookImport.parse(file);
+    List<String> idsOf(SongPool pool) =>
+        [for(final r in data.rows) if(r.pool.value == pool) r.id.value];
 
     test('wszystkie piosenki, bez błędów, w kolejności śpiewnika', (){
       expect(data.errors, isEmpty);
-      expect(data.official.length, (json['official'] as Map).length);
-      expect(data.conf.length, (json['conf'] as Map).length);
+      expect(idsOf(SongPool.official).length, (json['official'] as Map).length);
+      expect(idsOf(SongPool.conf).length, (json['conf'] as Map).length);
       final List<String> byIndex = ((json['official'] as Map).entries.toList()
           ..sort((a, b) => (a.value['index'] as int).compareTo(b.value['index'] as int)))
           .map((e) => e.key as String).toList();
-      expect(data.official.map((s) => s.id).toList(), byIndex);
+      expect(idsOf(SongPool.official), byIndex);
+      expect([for(final r in data.rows) if(r.pool.value == SongPool.official) r.position.value],
+          List.generate(byIndex.length, (i) => i));
     });
 
     test('parseInSlices daje to samo co parse', () async {
-      final TmpSongBookData sliced = await TmpSongBookData.parseInSlices(file, slice: Duration.zero);
-      expect(sliced.official.map((s) => s.id), data.official.map((s) => s.id));
-      expect(sliced.conf.map((s) => s.id), data.conf.map((s) => s.id));
-      expect(sliced.codes, data.codes);
-      expect(sliced.searchableTexts, data.searchableTexts);
+      final SongBookImport sliced = await SongBookImport.parseInSlices(file, slice: Duration.zero);
+      expect(sliced.rows.map((r) => r.toString()), data.rows.map((r) => r.toString()));
     });
 
-    test('słowa do szukania są dla każdej piosenki', (){
-      expect(data.searchableTexts.length, data.codes.length);
+    test('kod to mapa piosenki z pliku, metadane bez części', (){
+      final row = data.rows.first;
+      final Map song = json['official'][row.id.value]['song'];
+      expect(jsonDecode(row.code.value), song);
+      expect(jsonDecode(row.meta.value), SongBookImport.metaOf(song));
+      expect(jsonDecode(row.meta.value).containsKey('parts'), isFalse);
+      expect(row.searchText.value, searchableString(SongContent.fromSongMap(song).text));
     });
 
-    test('pule i id się zgadzają', (){
-      expect(data.official.every((s) => s.pool == SongPool.official && s.isOfficial), isTrue);
-      expect(data.conf.every((s) => s.pool == SongPool.conf && s.isConfid), isTrue);
-    });
-
-    test('kod to mapa piosenki z pliku', (){
-      final String id = data.official.first.id;
-      expect(jsonDecode(data.codes[id]!), json['official'][id]['song']);
+    test('zepsuta piosenka trafia do błędów', (){
+      final SongBookImport broken = SongBookImport.parse(jsonEncode({
+        'official': {'o!_bez': {'song': {'parts': []}, 'index': 0}},
+        'conf': {},
+      }));
+      expect(broken.errors, ['o!_bez']);
+      expect(broken.rows, isEmpty);
     });
   });
 
@@ -95,15 +117,72 @@ void main(){
     });
   });
 
-  group('TmpInMemorySongRepository', (){
+  group('DriftSongRepository', (){
 
+    final _CountingAsset asset = _CountingAsset(file, 'v1');
     late _FakeOwnStore store;
-    late TmpInMemorySongRepository repo;
+    late SongBookDb db;
+    late DriftSongRepository repo;
 
     setUp(() async {
+      asset.currentVersion = 'v1';
       store = _FakeOwnStore({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
-      repo = TmpInMemorySongRepository(loadBook: () async => TmpSongBookData.parse(file), ownStore: store);
+      db = SongBookDb(NativeDatabase.memory());
+      repo = DriftSongRepository(db: db, book: asset, ownStore: store);
       await repo.open();
+    });
+
+    tearDown(() => repo.close());
+
+    test('śpiewnik wgrywa się tylko przy nowej wersji', () async {
+      final int loads = asset.loads;
+      final first = repo.headers(SongPool.official);
+
+      final again = DriftSongRepository(db: db, book: asset, ownStore: store);
+      await again.open();
+      expect(asset.loads, loads);
+      expect(again.headers(SongPool.official).map((h) => h.id), first.map((h) => h.id));
+
+      asset.currentVersion = 'v2';
+      await again.open();
+      expect(asset.loads, loads + 1);
+      expect(again.headers(SongPool.official).length, first.length);
+    });
+
+    test('nagłówki z bazy jak z pliku', (){
+      final Map songs = json['official'];
+      for(final header in repo.headers(SongPool.official).take(200)){
+        final expected = SongHeader.fromSongMap(header.id, SongPool.official, songs[header.id]['song']);
+        expect(header.title, expected.title);
+        expect(header.authors, expected.authors);
+        expect(header.tags, expected.tags);
+        expect(header.hasChords, expected.hasChords);
+        expect(header.releaseDate, expected.releaseDate);
+        expect(header.youtubeVideoId, expected.youtubeVideoId);
+      }
+      expect(repo.headers(SongPool.conf).every((h) => h.isConfid), isTrue);
+    });
+
+    test('kody całej puli w kolejności śpiewnika', () async {
+      final codes = await repo.codesOf(SongPool.conf);
+      expect(codes.keys, repo.headers(SongPool.conf).map((h) => h.id));
+      expect(jsonDecode(codes.values.first), json['conf'][codes.keys.first]['song']);
+      expect((await repo.codesOf(SongPool.own)).keys, ['own-1']);
+    });
+
+    test('% i _ we frazie to zwykłe znaki', () async {
+      expect(await repo.idsWithText('%'), isEmpty);
+      expect(await repo.idsWithText('_'), isEmpty);
+    });
+
+    test('bez bazy — same własne piosenki', () async {
+      final own = DriftSongRepository(ownStore: store);
+      await own.open();
+      expect(own.headers(SongPool.official), isEmpty);
+      expect(own.header('own-1')!.title, 'Zielona piosenka');
+      expect(await own.code('o!_a_c_g_f@dh_natalia_gwizd'), isNull);
+      expect(await own.idsWithText(searchableString('Moja własna')), {'own-1'});
+      await own.close();
     });
 
     test('spis i opis po id ze wszystkich pul', (){
@@ -159,6 +238,7 @@ void main(){
       store.codes['zla'] = 'to nie json';
       store.codes['bez-tytulu'] = jsonEncode({'parts': []});
       await repo.open();
+      expect(repo.errors.length, 2);
       expect(repo.errors, containsAll(['zla', 'bez-tytulu']));
       expect(repo.headers(SongPool.own).length, 1);
     });
