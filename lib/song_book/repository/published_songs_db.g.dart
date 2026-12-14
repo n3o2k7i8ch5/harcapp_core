@@ -62,13 +62,13 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
       'CHECK ("has_chords" IN (0, 1))',
     ),
   );
-  static const VerificationMeta _codeMeta = const VerificationMeta('code');
+  static const VerificationMeta _bodyMeta = const VerificationMeta('body');
   @override
-  late final GeneratedColumn<String> code = GeneratedColumn<String>(
-    'code',
+  late final GeneratedColumn<Uint8List> body = GeneratedColumn<Uint8List>(
+    'body',
     aliasedName,
     false,
-    type: DriftSqlType.string,
+    type: DriftSqlType.blob,
     requiredDuringInsert: true,
   );
   static const VerificationMeta _searchTextMeta = const VerificationMeta(
@@ -89,7 +89,7 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     position,
     headerMap,
     hasChords,
-    code,
+    body,
     searchText,
   ];
   @override
@@ -133,13 +133,13 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     } else if (isInserting) {
       context.missing(_hasChordsMeta);
     }
-    if (data.containsKey('code')) {
+    if (data.containsKey('body')) {
       context.handle(
-        _codeMeta,
-        code.isAcceptableOrUnknown(data['code']!, _codeMeta),
+        _bodyMeta,
+        body.isAcceptableOrUnknown(data['body']!, _bodyMeta),
       );
     } else if (isInserting) {
-      context.missing(_codeMeta);
+      context.missing(_bodyMeta);
     }
     if (data.containsKey('search_text')) {
       context.handle(
@@ -184,10 +184,10 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
             DriftSqlType.bool,
             data['${effectivePrefix}has_chords'],
           )!,
-      code:
+      body:
           attachedDatabase.typeMapping.read(
-            DriftSqlType.string,
-            data['${effectivePrefix}code'],
+            DriftSqlType.blob,
+            data['${effectivePrefix}body'],
           )!,
       searchText:
           attachedDatabase.typeMapping.read(
@@ -217,8 +217,9 @@ class SongRow extends DataClass implements Insertable<SongRow> {
   final String headerMap;
   final bool hasChords;
 
-  /// Cała mapa piosenki (JSON), jak w `.hrcpsng`.
-  final String code;
+  /// Części i refren piosenki, spakowany JSON (`encodeSongBody`). Z nagłówkiem
+  /// daje całą mapę piosenki (`songMapOf`).
+  final Uint8List body;
 
   /// Słowa piosenki po `searchableString` — do szukania po tekście.
   final String searchText;
@@ -228,7 +229,7 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     required this.position,
     required this.headerMap,
     required this.hasChords,
-    required this.code,
+    required this.body,
     required this.searchText,
   });
   @override
@@ -241,7 +242,7 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     map['position'] = Variable<int>(position);
     map['header_map'] = Variable<String>(headerMap);
     map['has_chords'] = Variable<bool>(hasChords);
-    map['code'] = Variable<String>(code);
+    map['body'] = Variable<Uint8List>(body);
     map['search_text'] = Variable<String>(searchText);
     return map;
   }
@@ -253,7 +254,7 @@ class SongRow extends DataClass implements Insertable<SongRow> {
       position: Value(position),
       headerMap: Value(headerMap),
       hasChords: Value(hasChords),
-      code: Value(code),
+      body: Value(body),
       searchText: Value(searchText),
     );
   }
@@ -271,7 +272,7 @@ class SongRow extends DataClass implements Insertable<SongRow> {
       position: serializer.fromJson<int>(json['position']),
       headerMap: serializer.fromJson<String>(json['headerMap']),
       hasChords: serializer.fromJson<bool>(json['hasChords']),
-      code: serializer.fromJson<String>(json['code']),
+      body: serializer.fromJson<Uint8List>(json['body']),
       searchText: serializer.fromJson<String>(json['searchText']),
     );
   }
@@ -286,7 +287,7 @@ class SongRow extends DataClass implements Insertable<SongRow> {
       'position': serializer.toJson<int>(position),
       'headerMap': serializer.toJson<String>(headerMap),
       'hasChords': serializer.toJson<bool>(hasChords),
-      'code': serializer.toJson<String>(code),
+      'body': serializer.toJson<Uint8List>(body),
       'searchText': serializer.toJson<String>(searchText),
     };
   }
@@ -297,7 +298,7 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     int? position,
     String? headerMap,
     bool? hasChords,
-    String? code,
+    Uint8List? body,
     String? searchText,
   }) => SongRow(
     id: id ?? this.id,
@@ -305,7 +306,7 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     position: position ?? this.position,
     headerMap: headerMap ?? this.headerMap,
     hasChords: hasChords ?? this.hasChords,
-    code: code ?? this.code,
+    body: body ?? this.body,
     searchText: searchText ?? this.searchText,
   );
   SongRow copyWithCompanion(SongsCompanion data) {
@@ -315,7 +316,7 @@ class SongRow extends DataClass implements Insertable<SongRow> {
       position: data.position.present ? data.position.value : this.position,
       headerMap: data.headerMap.present ? data.headerMap.value : this.headerMap,
       hasChords: data.hasChords.present ? data.hasChords.value : this.hasChords,
-      code: data.code.present ? data.code.value : this.code,
+      body: data.body.present ? data.body.value : this.body,
       searchText:
           data.searchText.present ? data.searchText.value : this.searchText,
     );
@@ -329,15 +330,22 @@ class SongRow extends DataClass implements Insertable<SongRow> {
           ..write('position: $position, ')
           ..write('headerMap: $headerMap, ')
           ..write('hasChords: $hasChords, ')
-          ..write('code: $code, ')
+          ..write('body: $body, ')
           ..write('searchText: $searchText')
           ..write(')'))
         .toString();
   }
 
   @override
-  int get hashCode =>
-      Object.hash(id, pool, position, headerMap, hasChords, code, searchText);
+  int get hashCode => Object.hash(
+    id,
+    pool,
+    position,
+    headerMap,
+    hasChords,
+    $driftBlobEquality.hash(body),
+    searchText,
+  );
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
@@ -347,7 +355,7 @@ class SongRow extends DataClass implements Insertable<SongRow> {
           other.position == this.position &&
           other.headerMap == this.headerMap &&
           other.hasChords == this.hasChords &&
-          other.code == this.code &&
+          $driftBlobEquality.equals(other.body, this.body) &&
           other.searchText == this.searchText);
 }
 
@@ -357,7 +365,7 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
   final Value<int> position;
   final Value<String> headerMap;
   final Value<bool> hasChords;
-  final Value<String> code;
+  final Value<Uint8List> body;
   final Value<String> searchText;
   final Value<int> rowid;
   const SongsCompanion({
@@ -366,7 +374,7 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     this.position = const Value.absent(),
     this.headerMap = const Value.absent(),
     this.hasChords = const Value.absent(),
-    this.code = const Value.absent(),
+    this.body = const Value.absent(),
     this.searchText = const Value.absent(),
     this.rowid = const Value.absent(),
   });
@@ -376,7 +384,7 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     required int position,
     required String headerMap,
     required bool hasChords,
-    required String code,
+    required Uint8List body,
     required String searchText,
     this.rowid = const Value.absent(),
   }) : id = Value(id),
@@ -384,7 +392,7 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
        position = Value(position),
        headerMap = Value(headerMap),
        hasChords = Value(hasChords),
-       code = Value(code),
+       body = Value(body),
        searchText = Value(searchText);
   static Insertable<SongRow> custom({
     Expression<String>? id,
@@ -392,7 +400,7 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     Expression<int>? position,
     Expression<String>? headerMap,
     Expression<bool>? hasChords,
-    Expression<String>? code,
+    Expression<Uint8List>? body,
     Expression<String>? searchText,
     Expression<int>? rowid,
   }) {
@@ -402,7 +410,7 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
       if (position != null) 'position': position,
       if (headerMap != null) 'header_map': headerMap,
       if (hasChords != null) 'has_chords': hasChords,
-      if (code != null) 'code': code,
+      if (body != null) 'body': body,
       if (searchText != null) 'search_text': searchText,
       if (rowid != null) 'rowid': rowid,
     });
@@ -414,7 +422,7 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     Value<int>? position,
     Value<String>? headerMap,
     Value<bool>? hasChords,
-    Value<String>? code,
+    Value<Uint8List>? body,
     Value<String>? searchText,
     Value<int>? rowid,
   }) {
@@ -424,7 +432,7 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
       position: position ?? this.position,
       headerMap: headerMap ?? this.headerMap,
       hasChords: hasChords ?? this.hasChords,
-      code: code ?? this.code,
+      body: body ?? this.body,
       searchText: searchText ?? this.searchText,
       rowid: rowid ?? this.rowid,
     );
@@ -450,8 +458,8 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     if (hasChords.present) {
       map['has_chords'] = Variable<bool>(hasChords.value);
     }
-    if (code.present) {
-      map['code'] = Variable<String>(code.value);
+    if (body.present) {
+      map['body'] = Variable<Uint8List>(body.value);
     }
     if (searchText.present) {
       map['search_text'] = Variable<String>(searchText.value);
@@ -470,7 +478,7 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
           ..write('position: $position, ')
           ..write('headerMap: $headerMap, ')
           ..write('hasChords: $hasChords, ')
-          ..write('code: $code, ')
+          ..write('body: $body, ')
           ..write('searchText: $searchText, ')
           ..write('rowid: $rowid')
           ..write(')'))
@@ -718,7 +726,7 @@ typedef $$SongsTableCreateCompanionBuilder =
       required int position,
       required String headerMap,
       required bool hasChords,
-      required String code,
+      required Uint8List body,
       required String searchText,
       Value<int> rowid,
     });
@@ -729,7 +737,7 @@ typedef $$SongsTableUpdateCompanionBuilder =
       Value<int> position,
       Value<String> headerMap,
       Value<bool> hasChords,
-      Value<String> code,
+      Value<Uint8List> body,
       Value<String> searchText,
       Value<int> rowid,
     });
@@ -769,8 +777,8 @@ class $$SongsTableFilterComposer
     builder: (column) => ColumnFilters(column),
   );
 
-  ColumnFilters<String> get code => $composableBuilder(
-    column: $table.code,
+  ColumnFilters<Uint8List> get body => $composableBuilder(
+    column: $table.body,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -814,8 +822,8 @@ class $$SongsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
-  ColumnOrderings<String> get code => $composableBuilder(
-    column: $table.code,
+  ColumnOrderings<Uint8List> get body => $composableBuilder(
+    column: $table.body,
     builder: (column) => ColumnOrderings(column),
   );
 
@@ -849,8 +857,8 @@ class $$SongsTableAnnotationComposer
   GeneratedColumn<bool> get hasChords =>
       $composableBuilder(column: $table.hasChords, builder: (column) => column);
 
-  GeneratedColumn<String> get code =>
-      $composableBuilder(column: $table.code, builder: (column) => column);
+  GeneratedColumn<Uint8List> get body =>
+      $composableBuilder(column: $table.body, builder: (column) => column);
 
   GeneratedColumn<String> get searchText => $composableBuilder(
     column: $table.searchText,
@@ -891,7 +899,7 @@ class $$SongsTableTableManager
                 Value<int> position = const Value.absent(),
                 Value<String> headerMap = const Value.absent(),
                 Value<bool> hasChords = const Value.absent(),
-                Value<String> code = const Value.absent(),
+                Value<Uint8List> body = const Value.absent(),
                 Value<String> searchText = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => SongsCompanion(
@@ -900,7 +908,7 @@ class $$SongsTableTableManager
                 position: position,
                 headerMap: headerMap,
                 hasChords: hasChords,
-                code: code,
+                body: body,
                 searchText: searchText,
                 rowid: rowid,
               ),
@@ -911,7 +919,7 @@ class $$SongsTableTableManager
                 required int position,
                 required String headerMap,
                 required bool hasChords,
-                required String code,
+                required Uint8List body,
                 required String searchText,
                 Value<int> rowid = const Value.absent(),
               }) => SongsCompanion.insert(
@@ -920,7 +928,7 @@ class $$SongsTableTableManager
                 position: position,
                 headerMap: headerMap,
                 hasChords: hasChords,
-                code: code,
+                body: body,
                 searchText: searchText,
                 rowid: rowid,
               ),

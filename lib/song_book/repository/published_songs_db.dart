@@ -16,8 +16,9 @@ class Songs extends Table{
   /// Mapa piosenki bez części i refrenu (JSON) — z niej nagłówek.
   TextColumn get headerMap => text()();
   BoolColumn get hasChords => boolean()();
-  /// Cała mapa piosenki (JSON), jak w `.hrcpsng`.
-  TextColumn get code => text()();
+  /// Części i refren piosenki, spakowany JSON (`encodeSongBody`). Z nagłówkiem
+  /// daje całą mapę piosenki (`songMapOf`).
+  BlobColumn get body => blob()();
   /// Słowa piosenki po `searchableString` — do szukania po tekście.
   TextColumn get searchText => text()();
 
@@ -44,7 +45,7 @@ class PublishedSongsDb extends _$PublishedSongsDb{
 
   /// Wersja schematu. Wchodzi do wersji śpiewnika: po zmianie schematu apka
   /// podmienia plik bazy, nawet gdy piosenki się nie zmieniły.
-  static const int schema = 2;
+  static const int schema = 3;
 
   PublishedSongsDb(super.executor);
 

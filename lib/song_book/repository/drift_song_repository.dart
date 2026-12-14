@@ -4,6 +4,7 @@ import 'package:drift/drift.dart';
 
 import '../source/published_songs_asset.dart';
 import 'published_songs_db_native.dart' if (dart.library.js_interop) 'published_songs_db_web.dart';
+import 'published_song_row.dart';
 import 'published_songs_db.dart';
 import 'song_repository.dart';
 import 'tmp_own_songs.dart';
@@ -110,15 +111,24 @@ class DriftSongRepository implements SongRepository{
     final PublishedSongsDb? db = _db;
     if(db == null) return null;
     final t = db.songs;
-    final query = db.selectOnly(t)..addColumns([t.code])..where(t.id.equals(id));
-    return (await query.getSingleOrNull())?.read(t.code);
+    final query = db.selectOnly(t)..addColumns([t.headerMap, t.body])..where(t.id.equals(id));
+    final row = await query.getSingleOrNull();
+    if(row == null) return null;
+    return songCodeOf(row.read(t.headerMap)!, row.read(t.body)!);
   }
 
+  /// Do treści wystarczą części — nagłówka nie trzeba czytać.
   @override
   Future<SongContent?> content(String id) async {
-    final String? songCode = await code(id);
-    if(songCode == null) return null;
-    return SongContent.fromSongMap(jsonDecode(songCode));
+    final String? own = _own.code(id);
+    if(own != null) return SongContent.fromSongMap(jsonDecode(own));
+    final PublishedSongsDb? db = _db;
+    if(db == null) return null;
+    final t = db.songs;
+    final query = db.selectOnly(t)..addColumns([t.body])..where(t.id.equals(id));
+    final row = await query.getSingleOrNull();
+    if(row == null) return null;
+    return SongContent.fromSongMap(decodeSongBody(row.read(t.body)!));
   }
 
   @override
@@ -128,10 +138,13 @@ class DriftSongRepository implements SongRepository{
     if(db == null) return {};
     final t = db.songs;
     final query = db.selectOnly(t)
-      ..addColumns([t.id, t.code])
+      ..addColumns([t.id, t.headerMap, t.body])
       ..where(t.pool.equalsValue(pool))
       ..orderBy([OrderingTerm.asc(t.position)]);
-    return {for(final row in await query.get()) row.read(t.id)!: row.read(t.code)!};
+    return {
+      for(final row in await query.get())
+        row.read(t.id)!: songCodeOf(row.read(t.headerMap)!, row.read(t.body)!),
+    };
   }
 
   @override
