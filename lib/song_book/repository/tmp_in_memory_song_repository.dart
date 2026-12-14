@@ -64,6 +64,7 @@ class TmpInMemorySongRepository implements SongRepository{
     final Map<String, String> ownCodes = await _ownStore.readAll();
     for(final MapEntry(key: id, value: code) in ownCodes.entries){
       try {
+        _checkOwnId(id);
         _own.add(SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)));
         _ownCodes[id] = code;
       } on Object {
@@ -76,6 +77,13 @@ class TmpInMemorySongRepository implements SongRepository{
     _byId.clear();
     for(final header in [..._official, ..._conf, ..._own])
       _byId[header.id] = header;
+  }
+
+  /// Id własnej piosenki nie może mieć przedrostka śpiewnika — inaczej
+  /// zasłoniłaby piosenkę śpiewnika o tym samym id.
+  static void _checkOwnId(String id){
+    if(SongPool.ofId(id) != SongPool.own)
+      throw ArgumentError.value(id, 'id', 'Id własnej piosenki z przedrostkiem śpiewnika');
   }
 
   void _sortOwn() => _own.sort((a, b) => compareText(a.title, b.title));
@@ -140,7 +148,9 @@ class TmpInMemorySongRepository implements SongRepository{
 
   @override
   Future<List<SongHeader>> saveOwnAll(Map<String, String> codes) async {
-    // Najpierw wszystkie nagłówki — zły kod przerywa, zanim cokolwiek się zmieni.
+    // Najpierw wszystkie nagłówki — zły kod albo id przerywa, zanim cokolwiek
+    // się zmieni.
+    codes.keys.forEach(_checkOwnId);
     final List<SongHeader> saved = [
       for(final MapEntry(key: id, value: code) in codes.entries)
         SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)),

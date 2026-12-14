@@ -41,7 +41,8 @@ abstract class SongRepository{
   Future<Set<String>> idsWithText(String searchablePhrase, {Set<SongPool>? pools});
 
   /// Zapisuje własną piosenkę — nową albo zmienioną. Spis jest aktualny,
-  /// zanim zapis się skończy. Rzuca, gdy [code] nie jest piosenką.
+  /// zanim zapis się skończy. Rzuca, gdy [code] nie jest piosenką albo [id]
+  /// ma przedrostek piosenek śpiewnika (`o!_`, `oc!_`).
   Future<SongHeader> saveOwn(String id, String code);
 
   /// [saveOwn] dla wielu piosenek naraz, jednym zapisem (import, migracja):

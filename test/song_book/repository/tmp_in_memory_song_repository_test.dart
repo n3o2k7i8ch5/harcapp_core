@@ -195,5 +195,24 @@ void main(){
       expect(repo.header('own-4'), isNull);
       expect(store.writes, writes + 1);
     });
+
+    test('własna piosenka nie zasłoni piosenki śpiewnika', () async {
+      const String id = 'o!_a_c_g_f@dh_natalia_gwizd';
+      final String? bookCode = await repo.code(id);
+      final int writes = store.writes;
+
+      await expectLater(repo.saveOwn(id, _ownCode('Podróbka', 'tekst')), throwsArgumentError);
+      expect(store.writes, writes);
+
+      store.codes[id] = _ownCode('Podróbka', 'tekst');
+      await repo.open();
+      expect(repo.errors, contains(id));
+      expect(repo.header(id)!.isOfficial, isTrue);
+      expect(await repo.code(id), bookCode);
+
+      // Zostaje w pliku, jak każda zepsuta własna piosenka.
+      await repo.saveOwn('own-2', _ownCode('Ala ma kota', 'tekst'));
+      expect(store.codes[id], isNotNull);
+    });
   });
 }
