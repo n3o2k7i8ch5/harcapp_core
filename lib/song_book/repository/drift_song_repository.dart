@@ -1,21 +1,21 @@
 import 'dart:convert';
 
 import 'package:drift/drift.dart';
+import 'package:drift_flutter/drift_flutter.dart';
+import 'package:flutter/foundation.dart';
 
-import 'published_songs_asset.dart';
-import 'song_db.dart';
+import '../source/published_songs_asset.dart';
 import 'published_song_rows.dart';
-import 'song_db_native.dart' if (dart.library.js_interop) 'song_db_web.dart';
+import 'song_db.dart';
 import 'song_repository.dart';
 import 'tmp_own_songs.dart';
 
-export 'published_songs_asset.dart';
+export '../source/published_songs_asset.dart';
 export 'song_db.dart' show SongDb;
 export 'song_repository.dart';
 export 'tmp_own_songs.dart' show TmpOwnSongStore, TmpNoOwnSongStore;
 
-/// [SongRepository] na bazie drift (SQLite; na webie SQLite w WebAssembly,
-/// w pamięci).
+/// [SongRepository] na bazie drift (SQLite) — w apce.
 /// Śpiewnik siedzi w bazie — przy [open] wgrywany z [PublishedSongsAsset], gdy
 /// zmieniła się jego wersja. W pamięci zostają tylko nagłówki.
 ///
@@ -39,9 +39,11 @@ class DriftSongRepository implements SongRepository{
   }): assert((db == null) == (book == null)),
       _db = db, _book = book, _own = TmpOwnSongs(ownStore);
 
-  /// Baza śpiewnika apki i strony: na urządzeniu w pliku, w przeglądarce
-  /// w pamięci (potrzebuje `sqlite3.wasm` w katalogu `web/`).
-  static SongDb openDb() => SongDb(openSongDbConnection());
+  /// Baza śpiewnika apki w pliku na urządzeniu — zostaje między
+  /// uruchomieniami, a śpiewnik wgrywa się do niej od nowa tylko po zmianie
+  /// wersji. Strona bazy nie ma: trzyma cały śpiewnik w pamięci, więc czyta
+  /// plik wprost ([publishedSongEntriesOf]).
+  static SongDb openDb() => SongDb(driftDatabase(name: 'songs'));
 
   List<SongHeader> _official = const [];
   List<SongHeader> _conf = const [];
@@ -64,7 +66,8 @@ class DriftSongRepository implements SongRepository{
   Future<void> _importIfChanged(SongDb db, PublishedSongsAsset book) async {
     final String? version = await book.version();
     if(version == null || version == await db.readImportState(_infoVersion)) return;
-    final PublishedSongRows rows = await book.loadRows();
+    // W osobnym wątku: odczyt 5 MB śpiewnika zamroziłby apkę.
+    final PublishedSongRows rows = await compute(PublishedSongRows.parse, await book.load());
     await db.transaction(() async {
       await db.delete(db.songs).go();
       await db.batch((b) => b.insertAll(db.songs, rows.songs));

@@ -20,17 +20,16 @@ class _FakeOwnStore implements TmpOwnSongStore{
   Future<void> writeAll(Map<String, String> codes) async { this.codes = codes; writes++; }
 }
 
-/// Śpiewnik odczytany raz na cały plik testów; liczy wgrania do bazy.
+/// Śpiewnik z treści pliku; liczy wgrania do bazy.
 class _CountingAsset implements PublishedSongsAsset{
   final String hrcpsng;
   String currentVersion;
   int loads = 0;
-  late final PublishedSongRows _import = PublishedSongRows.parse(hrcpsng);
   _CountingAsset(this.hrcpsng, this.currentVersion);
   @override
   Future<String?> version() async => currentVersion;
   @override
-  Future<PublishedSongRows> loadRows() async { loads++; return _import; }
+  Future<String> load() async { loads++; return hrcpsng; }
 }
 
 String _ownCode(String title, String text) => jsonEncode({
@@ -63,10 +62,6 @@ void main(){
           List.generate(byIndex.length, (i) => i));
     });
 
-    test('parseInSlices daje to samo co parse', () async {
-      final PublishedSongRows sliced = await PublishedSongRows.parseInSlices(file, slice: Duration.zero);
-      expect(sliced.songs.map((r) => r.toString()), data.songs.map((r) => r.toString()));
-    });
 
     test('kod to mapa piosenki z pliku, metadane bez części', (){
       final row = data.songs.first;
@@ -84,6 +79,30 @@ void main(){
       }));
       expect(broken.errors, ['o!_bez']);
       expect(broken.songs, isEmpty);
+    });
+  });
+
+  group('publishedSongEntriesOf', (){
+    test('najpierw oficjalne, potem niejawne, w każdej puli po index', (){
+      final entries = publishedSongEntriesOf(jsonEncode({
+        'conf': {'oc!_b': {'song': {'title': 'B'}, 'index': 0}},
+        'official': {
+          'o!_z': {'song': {'title': 'Z'}, 'index': 1},
+          'o!_a': {'song': {'title': 'A'}, 'index': 0},
+        },
+      }));
+      expect([for(final e in entries) (e.pool, e.id)],
+          [(SongPool.official, 'o!_a'), (SongPool.official, 'o!_z'), (SongPool.conf, 'oc!_b')]);
+      expect(entries.first.song, {'title': 'A'});
+    });
+
+    test('wpis bez mapy — piosenka null, reszta zostaje', (){
+      final entries = publishedSongEntriesOf('{"official": {"o!_zly": 5, "o!_dobry": {"song": {}, "index": 0}}}');
+      expect({for(final e in entries) e.id: e.song}, {'o!_zly': null, 'o!_dobry': {}});
+    });
+
+    test('nie obiekt JSON — FormatException', (){
+      expect(() => publishedSongEntriesOf('[]'), throwsFormatException);
     });
   });
 
