@@ -12,8 +12,8 @@ class BookSongs extends Table{
   TextColumn get pool => textEnum<SongPool>()();
   /// Miejsce w puli — kolejność śpiewnika.
   IntColumn get position => integer()();
-  /// Metadane: mapa piosenki bez części i refrenu (JSON) — z nich nagłówek.
-  TextColumn get meta => text()();
+  /// Mapa piosenki bez części i refrenu (JSON) — z niej nagłówek.
+  TextColumn get headerMap => text()();
   BoolColumn get hasChords => boolean()();
   /// Cała mapa piosenki (JSON), jak w `.hrcpsng`.
   TextColumn get code => text()();
@@ -24,10 +24,10 @@ class BookSongs extends Table{
   Set<Column> get primaryKey => {id};
 }
 
-/// Stan bazy: wersja wgranego śpiewnika i piosenki, których nie dało się
+/// Stan wgrania śpiewnika: jego wersja i piosenki, których nie dało się
 /// wgrać.
-@DataClassName('BookInfoRow')
-class BookInfo extends Table{
+@DataClassName('ImportStateRow')
+class ImportState extends Table{
   TextColumn get key => text()();
   TextColumn get value => text()();
 
@@ -35,7 +35,7 @@ class BookInfo extends Table{
   Set<Column> get primaryKey => {key};
 }
 
-@DriftDatabase(tables: [BookSongs, BookInfo])
+@DriftDatabase(tables: [BookSongs, ImportState])
 class SongBookDb extends _$SongBookDb{
 
   SongBookDb(super.executor);
@@ -43,10 +43,10 @@ class SongBookDb extends _$SongBookDb{
   @override
   int get schemaVersion => 1;
 
-  Future<String?> info(String key) async =>
-      (await (select(bookInfo)..where((r) => r.key.equals(key))).getSingleOrNull())?.value;
+  Future<String?> readImportState(String key) async =>
+      (await (select(importState)..where((r) => r.key.equals(key))).getSingleOrNull())?.value;
 
-  Future<void> setInfo(String key, String value) =>
-      into(bookInfo).insertOnConflictUpdate(BookInfoCompanion.insert(key: key, value: value));
+  Future<void> writeImportState(String key, String value) =>
+      into(importState).insertOnConflictUpdate(ImportStateCompanion.insert(key: key, value: value));
 
 }

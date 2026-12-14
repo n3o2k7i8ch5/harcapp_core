@@ -41,7 +41,7 @@ class TmpOwnSongs{
     final List<String> errors = [];
     for(final MapEntry(key: id, value: code) in stored.entries){
       try {
-        checkId(id);
+        checkOwnId(id);
         headers.add(SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)));
         codes[id] = code;
       } on Object {
@@ -60,7 +60,7 @@ class TmpOwnSongs{
 
   /// Id własnej piosenki nie może mieć przedrostka śpiewnika — inaczej
   /// zasłoniłaby piosenkę śpiewnika o tym samym id.
-  static void checkId(String id){
+  static void checkOwnId(String id){
     if(SongPool.ofId(id) != SongPool.own)
       throw ArgumentError.value(id, 'id', 'Id własnej piosenki z przedrostkiem śpiewnika');
   }
@@ -76,7 +76,7 @@ class TmpOwnSongs{
   /// Kody w kolejności [headers].
   Map<String, String> get codes => {for(final h in _headers) h.id: _codes[h.id]!};
 
-  bool hasText(String id, String searchablePhrase){
+  bool textContains(String id, String searchablePhrase){
     final String? code = _codes[id];
     if(code == null) return false;
     final String text = _searchableText[id] ??= searchableString(SongContent.fromSongMap(jsonDecode(code)).text);
@@ -86,7 +86,7 @@ class TmpOwnSongs{
   Future<List<SongHeader>> saveAll(Map<String, String> codes) async {
     // Najpierw wszystkie nagłówki — zły kod albo id przerywa, zanim cokolwiek
     // się zmieni.
-    codes.keys.forEach(checkId);
+    codes.keys.forEach(checkOwnId);
     final List<SongHeader> saved = [
       for(final MapEntry(key: id, value: code) in codes.entries)
         SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)),

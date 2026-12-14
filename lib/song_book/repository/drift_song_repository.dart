@@ -4,6 +4,7 @@ import 'package:drift/drift.dart';
 
 import 'song_book_asset.dart';
 import 'song_book_db.dart';
+import 'song_book_rows.dart';
 import 'song_book_db_native.dart' if (dart.library.js_interop) 'song_book_db_web.dart';
 import 'song_repository.dart';
 import 'tmp_own_songs.dart';
@@ -40,7 +41,7 @@ class DriftSongRepository implements SongRepository{
 
   /// Baza śpiewnika apki i strony: na urządzeniu w pliku, w przeglądarce
   /// w pamięci (potrzebuje `sqlite3.wasm` w katalogu `web/`).
-  static SongBookDb openDb() => SongBookDb(openSongBookExecutor());
+  static SongBookDb openDb() => SongBookDb(openSongBookConnection());
 
   List<SongHeader> _official = const [];
   List<SongHeader> _conf = const [];
@@ -62,31 +63,31 @@ class DriftSongRepository implements SongRepository{
 
   Future<void> _importIfChanged(SongBookDb db, SongBookAsset book) async {
     final String? version = await book.version();
-    if(version == null || version == await db.info(_infoVersion)) return;
-    final import = await book.load();
+    if(version == null || version == await db.readImportState(_infoVersion)) return;
+    final SongBookRows rows = await book.loadRows();
     await db.transaction(() async {
       await db.delete(db.bookSongs).go();
-      await db.batch((b) => b.insertAll(db.bookSongs, import.rows));
-      await db.setInfo(_infoErrors, jsonEncode(import.errors));
-      await db.setInfo(_infoVersion, version);
+      await db.batch((b) => b.insertAll(db.bookSongs, rows.songs));
+      await db.writeImportState(_infoErrors, jsonEncode(rows.errors));
+      await db.writeImportState(_infoVersion, version);
     });
   }
 
   Future<void> _loadHeaders(SongBookDb db) async {
     final t = db.bookSongs;
     final query = db.selectOnly(t)
-      ..addColumns([t.id, t.pool, t.meta, t.hasChords])
+      ..addColumns([t.id, t.pool, t.headerMap, t.hasChords])
       ..orderBy([OrderingTerm.asc(t.position)]);
     final List<SongHeader> official = [], conf = [];
     final Map<String, SongHeader> byId = {};
     for(final row in await query.get()){
       final String id = row.read(t.id)!;
       final SongPool pool = t.pool.converter.fromSql(row.read(t.pool)!);
-      final SongHeader header = SongHeader.fromSongMap(id, pool, jsonDecode(row.read(t.meta)!), hasChords: row.read(t.hasChords));
+      final SongHeader header = SongHeader.fromSongMap(id, pool, jsonDecode(row.read(t.headerMap)!), hasChords: row.read(t.hasChords));
       (pool == SongPool.conf? conf: official).add(header);
       byId[id] = header;
     }
-    final List<String> errors = List<String>.from(jsonDecode(await db.info(_infoErrors)??'[]'));
+    final List<String> errors = List<String>.from(jsonDecode(await db.readImportState(_infoErrors)??'[]'));
     // Podmiana na końcu, bez `await` po drodze — przy odświeżaniu nikt nie
     // zobaczy pustego spisu.
     _official = official;
@@ -127,7 +128,7 @@ class DriftSongRepository implements SongRepository{
   }
 
   @override
-  Future<Map<String, String>> codesOf(SongPool pool) async {
+  Future<Map<String, String>> allCodes(SongPool pool) async {
     if(pool == SongPool.own) return _own.codes;
     final SongBookDb? db = _db;
     if(db == null) return {};
@@ -158,7 +159,7 @@ class DriftSongRepository implements SongRepository{
 
     if(searched.contains(SongPool.own))
       for(final header in _own.headers)
-        if(_own.hasText(header.id, searchablePhrase)) result.add(header.id);
+        if(_own.textContains(header.id, searchablePhrase)) result.add(header.id);
 
     return result;
   }

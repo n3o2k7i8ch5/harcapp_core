@@ -6,7 +6,7 @@ import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:harcapp_core/song_book/repository/drift_song_repository.dart';
-import 'package:harcapp_core/song_book/repository/song_book_import.dart';
+import 'package:harcapp_core/song_book/repository/song_book_rows.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 
@@ -25,12 +25,12 @@ class _CountingAsset implements SongBookAsset{
   final String hrcpsng;
   String currentVersion;
   int loads = 0;
-  late final SongBookImport _import = SongBookImport.parse(hrcpsng);
+  late final SongBookRows _import = SongBookRows.parse(hrcpsng);
   _CountingAsset(this.hrcpsng, this.currentVersion);
   @override
   Future<String?> version() async => currentVersion;
   @override
-  Future<SongBookImport> load() async { loads++; return _import; }
+  Future<SongBookRows> loadRows() async { loads++; return _import; }
 }
 
 String _ownCode(String title, String text) => jsonEncode({
@@ -46,10 +46,10 @@ void main(){
 
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
 
-  group('SongBookImport.parse na prawdziwym śpiewniku', (){
-    final SongBookImport data = SongBookImport.parse(file);
+  group('SongBookRows.parse na prawdziwym śpiewniku', (){
+    final SongBookRows data = SongBookRows.parse(file);
     List<String> idsOf(SongPool pool) =>
-        [for(final r in data.rows) if(r.pool.value == pool) r.id.value];
+        [for(final r in data.songs) if(r.pool.value == pool) r.id.value];
 
     test('wszystkie piosenki, bez błędów, w kolejności śpiewnika', (){
       expect(data.errors, isEmpty);
@@ -59,31 +59,31 @@ void main(){
           ..sort((a, b) => (a.value['index'] as int).compareTo(b.value['index'] as int)))
           .map((e) => e.key as String).toList();
       expect(idsOf(SongPool.official), byIndex);
-      expect([for(final r in data.rows) if(r.pool.value == SongPool.official) r.position.value],
+      expect([for(final r in data.songs) if(r.pool.value == SongPool.official) r.position.value],
           List.generate(byIndex.length, (i) => i));
     });
 
     test('parseInSlices daje to samo co parse', () async {
-      final SongBookImport sliced = await SongBookImport.parseInSlices(file, slice: Duration.zero);
-      expect(sliced.rows.map((r) => r.toString()), data.rows.map((r) => r.toString()));
+      final SongBookRows sliced = await SongBookRows.parseInSlices(file, slice: Duration.zero);
+      expect(sliced.songs.map((r) => r.toString()), data.songs.map((r) => r.toString()));
     });
 
     test('kod to mapa piosenki z pliku, metadane bez części', (){
-      final row = data.rows.first;
+      final row = data.songs.first;
       final Map song = json['official'][row.id.value]['song'];
       expect(jsonDecode(row.code.value), song);
-      expect(jsonDecode(row.meta.value), SongBookImport.metaOf(song));
-      expect(jsonDecode(row.meta.value).containsKey('parts'), isFalse);
+      expect(jsonDecode(row.headerMap.value), SongBookRows.headerMapOf(song));
+      expect(jsonDecode(row.headerMap.value).containsKey('parts'), isFalse);
       expect(row.searchText.value, searchableString(SongContent.fromSongMap(song).text));
     });
 
     test('zepsuta piosenka trafia do błędów', (){
-      final SongBookImport broken = SongBookImport.parse(jsonEncode({
+      final SongBookRows broken = SongBookRows.parse(jsonEncode({
         'official': {'o!_bez': {'song': {'parts': []}, 'index': 0}},
         'conf': {},
       }));
       expect(broken.errors, ['o!_bez']);
-      expect(broken.rows, isEmpty);
+      expect(broken.songs, isEmpty);
     });
   });
 
@@ -176,10 +176,10 @@ void main(){
     });
 
     test('kody całej puli w kolejności śpiewnika', () async {
-      final codes = await repo.codesOf(SongPool.conf);
+      final codes = await repo.allCodes(SongPool.conf);
       expect(codes.keys, repo.headers(SongPool.conf).map((h) => h.id));
       expect(jsonDecode(codes.values.first), json['conf'][codes.keys.first]['song']);
-      expect((await repo.codesOf(SongPool.own)).keys, ['own-1']);
+      expect((await repo.allCodes(SongPool.own)).keys, ['own-1']);
     });
 
     test('% i _ we frazie to zwykłe znaki', () async {

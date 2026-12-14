@@ -42,7 +42,7 @@ abstract class SongRepository{
   /// Kody wszystkich piosenek z puli w kolejności [headers]: id → kod.
   /// Dla tych, którzy potrzebują całego śpiewnika naraz (porównania na
   /// stronie) — szybciej niż [code] po kolei.
-  Future<Map<String, String>> codesOf(SongPool pool);
+  Future<Map<String, String>> allCodes(SongPool pool);
 
   /// Id piosenek, których słowa zawierają [searchablePhrase] (fraza już po
   /// `searchableString`). [pools] zawęża szukanie; `null` — wszystkie pule.

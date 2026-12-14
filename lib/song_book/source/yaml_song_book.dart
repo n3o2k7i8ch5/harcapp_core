@@ -6,7 +6,10 @@ import 'package:yaml/yaml.dart';
 
 import '../../comm_classes/text_utils.dart';
 
-/// Źródło śpiewnika w gicie: jeden plik YAML na piosenkę, w dwóch folderach —
+/// Piosenka z pliku YAML: id i mapa piosenki (jak w `.hrcpsng`, bez id).
+typedef YamlSong = (String id, Map<String, Object?> song);
+
+/// Śpiewnik w gicie: jeden plik YAML na piosenkę, w dwóch folderach —
 /// [officialDir] i [confDir] (niejawne). Kolejność śpiewnika nie jest nigdzie
 /// zapisana: liczy się z tytułu ([compareSongTitles]).
 ///
@@ -15,7 +18,7 @@ import '../../comm_classes/text_utils.dart';
 /// wgrać od nowa. Oba generowane, nie do ręcznej edycji.
 ///
 /// Bez Fluttera: korzysta z tego też narzędzie (`tool/song_book.dart`).
-class SongBookSource{
+class YamlSongBook{
 
   static const String officialDir = 'songs/official';
   static const String confDir = 'songs/conf';
@@ -35,51 +38,43 @@ class SongBookSource{
 
   /// Kolejność śpiewnika: po tytule ([compareText]: polskie litery, bez
   /// interpunkcji), przy tym samym tytule — po id.
-  static int compareSongTitles((String, Map) a, (String, Map) b){
+  static int compareSongTitles(YamlSong a, YamlSong b){
     final int byTitle = compareText(a.$2['title'] as String, b.$2['title'] as String);
     return byTitle != 0? byTitle: a.$1.compareTo(b.$1);
   }
 
-}
+  /// Piosenki obu pul w kolejności śpiewnika.
+  final List<YamlSong> official;
+  final List<YamlSong> conf;
 
-/// Piosenka z pliku YAML: id i mapa piosenki (jak w `.hrcpsng`, bez id).
-typedef SongEntry = (String id, Map<String, Object?> song);
+  const YamlSongBook(this.official, this.conf);
 
-/// Śpiewnik odczytany ze źródła: piosenki obu pul w kolejności śpiewnika.
-class SongBookFiles{
-
-  final List<SongEntry> official;
-  final List<SongEntry> conf;
-
-  const SongBookFiles(this.official, this.conf);
-
-  /// Czyta foldery [SongBookSource.officialDir] i [SongBookSource.confDir]
-  /// w [root]. Rzuca [SongFileError] przy pierwszym złym pliku: śpiewnik
-  /// z dziurą nie powinien wyjść do apki.
-  static SongBookFiles read(String root) => SongBookFiles(
-    _readDir(Directory('$root/${SongBookSource.officialDir}')),
-    _readDir(Directory('$root/${SongBookSource.confDir}')),
+  /// Czyta foldery [officialDir] i [confDir] w [root]. Rzuca [SongFileError]
+  /// przy pierwszym złym pliku: śpiewnik z dziurą nie powinien wyjść do apki.
+  static YamlSongBook read(String root) => YamlSongBook(
+    _readDir(Directory('$root/$officialDir')),
+    _readDir(Directory('$root/$confDir')),
   );
 
-  static List<SongEntry> _readDir(Directory dir){
+  static List<YamlSong> _readDir(Directory dir){
     if(!dir.existsSync()) return [];
     final List<File> files = dir.listSync()
         .whereType<File>()
-        .where((f) => f.path.endsWith(SongBookSource.yamlExtension))
+        .where((f) => f.path.endsWith(YamlSongBook.yamlExtension))
         .toList();
     final Map<String, String> pathById = {};
-    final List<SongEntry> songs = [];
+    final List<YamlSong> songs = [];
     for(final File file in files){
       final String name = file.uri.pathSegments.last;
-      final SongEntry entry;
+      final YamlSong entry;
       try {
         entry = songFromYaml(file.readAsStringSync());
       } on Object catch(e){
         throw SongFileError(file.path, '$e');
       }
       final (id, song) = entry;
-      if(SongBookSource.fileNameOf(id) != name)
-        throw SongFileError(file.path, 'nazwa pliku powinna być ${SongBookSource.fileNameOf(id)} (z id „$id”)');
+      if(YamlSongBook.fileNameOf(id) != name)
+        throw SongFileError(file.path, 'nazwa pliku powinna być ${YamlSongBook.fileNameOf(id)} (z id „$id”)');
       if(song['title'] is! String)
         throw SongFileError(file.path, 'brak tytułu');
       final String? other = pathById[id];
@@ -88,7 +83,7 @@ class SongBookFiles{
       pathById[id] = file.path;
       songs.add(entry);
     }
-    songs.sort(SongBookSource.compareSongTitles);
+    songs.sort(YamlSongBook.compareSongTitles);
     return songs;
   }
 
@@ -97,7 +92,7 @@ class SongBookFiles{
   /// różnice w gicie.
   String toHrcpsng(){
     final StringBuffer out = StringBuffer('{');
-    void pool(String key, List<SongEntry> songs){
+    void pool(String key, List<YamlSong> songs){
       out.write('${jsonEncode(key)}:{');
       for(int i=0; i<songs.length; i++){
         final (id, song) = songs[i];
@@ -129,11 +124,11 @@ class SongFileError implements Exception{
 }
 
 /// Piosenka z treści pliku YAML. Rzuca, gdy to nie mapa z napisem pod
-/// [SongBookSource.idKey].
-SongEntry songFromYaml(String yaml){
+/// [YamlSongBook.idKey].
+YamlSong songFromYaml(String yaml){
   final Object? doc = _plain(loadYaml(yaml));
   if(doc is! Map<String, Object?>) throw const FormatException('to nie mapa');
-  final Object? id = doc.remove(SongBookSource.idKey);
+  final Object? id = doc.remove(YamlSongBook.idKey);
   if(id is! String || id.isEmpty) throw const FormatException('brak id');
   return (id, doc);
 }
@@ -150,7 +145,7 @@ Object? _plain(Object? node) => switch(node){
 /// wielolinijkowe jako bloki `|` — czyta się je jak w śpiewniku.
 String songToYaml(String id, Map song){
   final StringBuffer out = StringBuffer();
-  _writeMapBody(out, {SongBookSource.idKey: id, ...song}, 0);
+  _writeMapBody(out, {YamlSongBook.idKey: id, ...song}, 0);
   return out.toString();
 }
 

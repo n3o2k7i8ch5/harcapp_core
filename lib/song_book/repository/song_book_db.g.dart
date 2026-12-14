@@ -38,10 +38,12 @@ class $BookSongsTable extends BookSongs
     type: DriftSqlType.int,
     requiredDuringInsert: true,
   );
-  static const VerificationMeta _metaMeta = const VerificationMeta('meta');
+  static const VerificationMeta _headerMapMeta = const VerificationMeta(
+    'headerMap',
+  );
   @override
-  late final GeneratedColumn<String> meta = GeneratedColumn<String>(
-    'meta',
+  late final GeneratedColumn<String> headerMap = GeneratedColumn<String>(
+    'header_map',
     aliasedName,
     false,
     type: DriftSqlType.string,
@@ -86,7 +88,7 @@ class $BookSongsTable extends BookSongs
     id,
     pool,
     position,
-    meta,
+    headerMap,
     hasChords,
     code,
     searchText,
@@ -116,13 +118,13 @@ class $BookSongsTable extends BookSongs
     } else if (isInserting) {
       context.missing(_positionMeta);
     }
-    if (data.containsKey('meta')) {
+    if (data.containsKey('header_map')) {
       context.handle(
-        _metaMeta,
-        meta.isAcceptableOrUnknown(data['meta']!, _metaMeta),
+        _headerMapMeta,
+        headerMap.isAcceptableOrUnknown(data['header_map']!, _headerMapMeta),
       );
     } else if (isInserting) {
-      context.missing(_metaMeta);
+      context.missing(_headerMapMeta);
     }
     if (data.containsKey('has_chords')) {
       context.handle(
@@ -173,10 +175,10 @@ class $BookSongsTable extends BookSongs
             DriftSqlType.int,
             data['${effectivePrefix}position'],
           )!,
-      meta:
+      headerMap:
           attachedDatabase.typeMapping.read(
             DriftSqlType.string,
-            data['${effectivePrefix}meta'],
+            data['${effectivePrefix}header_map'],
           )!,
       hasChords:
           attachedDatabase.typeMapping.read(
@@ -212,8 +214,8 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
   /// Miejsce w puli — kolejność śpiewnika.
   final int position;
 
-  /// Metadane: mapa piosenki bez części i refrenu (JSON) — z nich nagłówek.
-  final String meta;
+  /// Mapa piosenki bez części i refrenu (JSON) — z niej nagłówek.
+  final String headerMap;
   final bool hasChords;
 
   /// Cała mapa piosenki (JSON), jak w `.hrcpsng`.
@@ -225,7 +227,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
     required this.id,
     required this.pool,
     required this.position,
-    required this.meta,
+    required this.headerMap,
     required this.hasChords,
     required this.code,
     required this.searchText,
@@ -240,7 +242,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
       );
     }
     map['position'] = Variable<int>(position);
-    map['meta'] = Variable<String>(meta);
+    map['header_map'] = Variable<String>(headerMap);
     map['has_chords'] = Variable<bool>(hasChords);
     map['code'] = Variable<String>(code);
     map['search_text'] = Variable<String>(searchText);
@@ -252,7 +254,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
       id: Value(id),
       pool: Value(pool),
       position: Value(position),
-      meta: Value(meta),
+      headerMap: Value(headerMap),
       hasChords: Value(hasChords),
       code: Value(code),
       searchText: Value(searchText),
@@ -270,7 +272,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
         serializer.fromJson<String>(json['pool']),
       ),
       position: serializer.fromJson<int>(json['position']),
-      meta: serializer.fromJson<String>(json['meta']),
+      headerMap: serializer.fromJson<String>(json['headerMap']),
       hasChords: serializer.fromJson<bool>(json['hasChords']),
       code: serializer.fromJson<String>(json['code']),
       searchText: serializer.fromJson<String>(json['searchText']),
@@ -285,7 +287,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
         $BookSongsTable.$converterpool.toJson(pool),
       ),
       'position': serializer.toJson<int>(position),
-      'meta': serializer.toJson<String>(meta),
+      'headerMap': serializer.toJson<String>(headerMap),
       'hasChords': serializer.toJson<bool>(hasChords),
       'code': serializer.toJson<String>(code),
       'searchText': serializer.toJson<String>(searchText),
@@ -296,7 +298,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
     String? id,
     SongPool? pool,
     int? position,
-    String? meta,
+    String? headerMap,
     bool? hasChords,
     String? code,
     String? searchText,
@@ -304,7 +306,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
     id: id ?? this.id,
     pool: pool ?? this.pool,
     position: position ?? this.position,
-    meta: meta ?? this.meta,
+    headerMap: headerMap ?? this.headerMap,
     hasChords: hasChords ?? this.hasChords,
     code: code ?? this.code,
     searchText: searchText ?? this.searchText,
@@ -314,7 +316,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
       id: data.id.present ? data.id.value : this.id,
       pool: data.pool.present ? data.pool.value : this.pool,
       position: data.position.present ? data.position.value : this.position,
-      meta: data.meta.present ? data.meta.value : this.meta,
+      headerMap: data.headerMap.present ? data.headerMap.value : this.headerMap,
       hasChords: data.hasChords.present ? data.hasChords.value : this.hasChords,
       code: data.code.present ? data.code.value : this.code,
       searchText:
@@ -328,7 +330,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
           ..write('id: $id, ')
           ..write('pool: $pool, ')
           ..write('position: $position, ')
-          ..write('meta: $meta, ')
+          ..write('headerMap: $headerMap, ')
           ..write('hasChords: $hasChords, ')
           ..write('code: $code, ')
           ..write('searchText: $searchText')
@@ -338,7 +340,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
 
   @override
   int get hashCode =>
-      Object.hash(id, pool, position, meta, hasChords, code, searchText);
+      Object.hash(id, pool, position, headerMap, hasChords, code, searchText);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
@@ -346,7 +348,7 @@ class BookSongRow extends DataClass implements Insertable<BookSongRow> {
           other.id == this.id &&
           other.pool == this.pool &&
           other.position == this.position &&
-          other.meta == this.meta &&
+          other.headerMap == this.headerMap &&
           other.hasChords == this.hasChords &&
           other.code == this.code &&
           other.searchText == this.searchText);
@@ -356,7 +358,7 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
   final Value<String> id;
   final Value<SongPool> pool;
   final Value<int> position;
-  final Value<String> meta;
+  final Value<String> headerMap;
   final Value<bool> hasChords;
   final Value<String> code;
   final Value<String> searchText;
@@ -365,7 +367,7 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
     this.id = const Value.absent(),
     this.pool = const Value.absent(),
     this.position = const Value.absent(),
-    this.meta = const Value.absent(),
+    this.headerMap = const Value.absent(),
     this.hasChords = const Value.absent(),
     this.code = const Value.absent(),
     this.searchText = const Value.absent(),
@@ -375,7 +377,7 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
     required String id,
     required SongPool pool,
     required int position,
-    required String meta,
+    required String headerMap,
     required bool hasChords,
     required String code,
     required String searchText,
@@ -383,7 +385,7 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
   }) : id = Value(id),
        pool = Value(pool),
        position = Value(position),
-       meta = Value(meta),
+       headerMap = Value(headerMap),
        hasChords = Value(hasChords),
        code = Value(code),
        searchText = Value(searchText);
@@ -391,7 +393,7 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
     Expression<String>? id,
     Expression<String>? pool,
     Expression<int>? position,
-    Expression<String>? meta,
+    Expression<String>? headerMap,
     Expression<bool>? hasChords,
     Expression<String>? code,
     Expression<String>? searchText,
@@ -401,7 +403,7 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
       if (id != null) 'id': id,
       if (pool != null) 'pool': pool,
       if (position != null) 'position': position,
-      if (meta != null) 'meta': meta,
+      if (headerMap != null) 'header_map': headerMap,
       if (hasChords != null) 'has_chords': hasChords,
       if (code != null) 'code': code,
       if (searchText != null) 'search_text': searchText,
@@ -413,7 +415,7 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
     Value<String>? id,
     Value<SongPool>? pool,
     Value<int>? position,
-    Value<String>? meta,
+    Value<String>? headerMap,
     Value<bool>? hasChords,
     Value<String>? code,
     Value<String>? searchText,
@@ -423,7 +425,7 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
       id: id ?? this.id,
       pool: pool ?? this.pool,
       position: position ?? this.position,
-      meta: meta ?? this.meta,
+      headerMap: headerMap ?? this.headerMap,
       hasChords: hasChords ?? this.hasChords,
       code: code ?? this.code,
       searchText: searchText ?? this.searchText,
@@ -445,8 +447,8 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
     if (position.present) {
       map['position'] = Variable<int>(position.value);
     }
-    if (meta.present) {
-      map['meta'] = Variable<String>(meta.value);
+    if (headerMap.present) {
+      map['header_map'] = Variable<String>(headerMap.value);
     }
     if (hasChords.present) {
       map['has_chords'] = Variable<bool>(hasChords.value);
@@ -469,7 +471,7 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
           ..write('id: $id, ')
           ..write('pool: $pool, ')
           ..write('position: $position, ')
-          ..write('meta: $meta, ')
+          ..write('headerMap: $headerMap, ')
           ..write('hasChords: $hasChords, ')
           ..write('code: $code, ')
           ..write('searchText: $searchText, ')
@@ -479,12 +481,12 @@ class BookSongsCompanion extends UpdateCompanion<BookSongRow> {
   }
 }
 
-class $BookInfoTable extends BookInfo
-    with TableInfo<$BookInfoTable, BookInfoRow> {
+class $ImportStateTable extends ImportState
+    with TableInfo<$ImportStateTable, ImportStateRow> {
   @override
   final GeneratedDatabase attachedDatabase;
   final String? _alias;
-  $BookInfoTable(this.attachedDatabase, [this._alias]);
+  $ImportStateTable(this.attachedDatabase, [this._alias]);
   static const VerificationMeta _keyMeta = const VerificationMeta('key');
   @override
   late final GeneratedColumn<String> key = GeneratedColumn<String>(
@@ -509,10 +511,10 @@ class $BookInfoTable extends BookInfo
   String get aliasedName => _alias ?? actualTableName;
   @override
   String get actualTableName => $name;
-  static const String $name = 'book_info';
+  static const String $name = 'import_state';
   @override
   VerificationContext validateIntegrity(
-    Insertable<BookInfoRow> instance, {
+    Insertable<ImportStateRow> instance, {
     bool isInserting = false,
   }) {
     final context = VerificationContext();
@@ -539,9 +541,9 @@ class $BookInfoTable extends BookInfo
   @override
   Set<GeneratedColumn> get $primaryKey => {key};
   @override
-  BookInfoRow map(Map<String, dynamic> data, {String? tablePrefix}) {
+  ImportStateRow map(Map<String, dynamic> data, {String? tablePrefix}) {
     final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
-    return BookInfoRow(
+    return ImportStateRow(
       key:
           attachedDatabase.typeMapping.read(
             DriftSqlType.string,
@@ -556,15 +558,15 @@ class $BookInfoTable extends BookInfo
   }
 
   @override
-  $BookInfoTable createAlias(String alias) {
-    return $BookInfoTable(attachedDatabase, alias);
+  $ImportStateTable createAlias(String alias) {
+    return $ImportStateTable(attachedDatabase, alias);
   }
 }
 
-class BookInfoRow extends DataClass implements Insertable<BookInfoRow> {
+class ImportStateRow extends DataClass implements Insertable<ImportStateRow> {
   final String key;
   final String value;
-  const BookInfoRow({required this.key, required this.value});
+  const ImportStateRow({required this.key, required this.value});
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
     final map = <String, Expression>{};
@@ -573,16 +575,16 @@ class BookInfoRow extends DataClass implements Insertable<BookInfoRow> {
     return map;
   }
 
-  BookInfoCompanion toCompanion(bool nullToAbsent) {
-    return BookInfoCompanion(key: Value(key), value: Value(value));
+  ImportStateCompanion toCompanion(bool nullToAbsent) {
+    return ImportStateCompanion(key: Value(key), value: Value(value));
   }
 
-  factory BookInfoRow.fromJson(
+  factory ImportStateRow.fromJson(
     Map<String, dynamic> json, {
     ValueSerializer? serializer,
   }) {
     serializer ??= driftRuntimeOptions.defaultSerializer;
-    return BookInfoRow(
+    return ImportStateRow(
       key: serializer.fromJson<String>(json['key']),
       value: serializer.fromJson<String>(json['value']),
     );
@@ -596,10 +598,10 @@ class BookInfoRow extends DataClass implements Insertable<BookInfoRow> {
     };
   }
 
-  BookInfoRow copyWith({String? key, String? value}) =>
-      BookInfoRow(key: key ?? this.key, value: value ?? this.value);
-  BookInfoRow copyWithCompanion(BookInfoCompanion data) {
-    return BookInfoRow(
+  ImportStateRow copyWith({String? key, String? value}) =>
+      ImportStateRow(key: key ?? this.key, value: value ?? this.value);
+  ImportStateRow copyWithCompanion(ImportStateCompanion data) {
+    return ImportStateRow(
       key: data.key.present ? data.key.value : this.key,
       value: data.value.present ? data.value.value : this.value,
     );
@@ -607,7 +609,7 @@ class BookInfoRow extends DataClass implements Insertable<BookInfoRow> {
 
   @override
   String toString() {
-    return (StringBuffer('BookInfoRow(')
+    return (StringBuffer('ImportStateRow(')
           ..write('key: $key, ')
           ..write('value: $value')
           ..write(')'))
@@ -619,27 +621,27 @@ class BookInfoRow extends DataClass implements Insertable<BookInfoRow> {
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
-      (other is BookInfoRow &&
+      (other is ImportStateRow &&
           other.key == this.key &&
           other.value == this.value);
 }
 
-class BookInfoCompanion extends UpdateCompanion<BookInfoRow> {
+class ImportStateCompanion extends UpdateCompanion<ImportStateRow> {
   final Value<String> key;
   final Value<String> value;
   final Value<int> rowid;
-  const BookInfoCompanion({
+  const ImportStateCompanion({
     this.key = const Value.absent(),
     this.value = const Value.absent(),
     this.rowid = const Value.absent(),
   });
-  BookInfoCompanion.insert({
+  ImportStateCompanion.insert({
     required String key,
     required String value,
     this.rowid = const Value.absent(),
   }) : key = Value(key),
        value = Value(value);
-  static Insertable<BookInfoRow> custom({
+  static Insertable<ImportStateRow> custom({
     Expression<String>? key,
     Expression<String>? value,
     Expression<int>? rowid,
@@ -651,12 +653,12 @@ class BookInfoCompanion extends UpdateCompanion<BookInfoRow> {
     });
   }
 
-  BookInfoCompanion copyWith({
+  ImportStateCompanion copyWith({
     Value<String>? key,
     Value<String>? value,
     Value<int>? rowid,
   }) {
-    return BookInfoCompanion(
+    return ImportStateCompanion(
       key: key ?? this.key,
       value: value ?? this.value,
       rowid: rowid ?? this.rowid,
@@ -680,7 +682,7 @@ class BookInfoCompanion extends UpdateCompanion<BookInfoRow> {
 
   @override
   String toString() {
-    return (StringBuffer('BookInfoCompanion(')
+    return (StringBuffer('ImportStateCompanion(')
           ..write('key: $key, ')
           ..write('value: $value, ')
           ..write('rowid: $rowid')
@@ -693,12 +695,12 @@ abstract class _$SongBookDb extends GeneratedDatabase {
   _$SongBookDb(QueryExecutor e) : super(e);
   $SongBookDbManager get managers => $SongBookDbManager(this);
   late final $BookSongsTable bookSongs = $BookSongsTable(this);
-  late final $BookInfoTable bookInfo = $BookInfoTable(this);
+  late final $ImportStateTable importState = $ImportStateTable(this);
   @override
   Iterable<TableInfo<Table, Object?>> get allTables =>
       allSchemaEntities.whereType<TableInfo<Table, Object?>>();
   @override
-  List<DatabaseSchemaEntity> get allSchemaEntities => [bookSongs, bookInfo];
+  List<DatabaseSchemaEntity> get allSchemaEntities => [bookSongs, importState];
 }
 
 typedef $$BookSongsTableCreateCompanionBuilder =
@@ -706,7 +708,7 @@ typedef $$BookSongsTableCreateCompanionBuilder =
       required String id,
       required SongPool pool,
       required int position,
-      required String meta,
+      required String headerMap,
       required bool hasChords,
       required String code,
       required String searchText,
@@ -717,7 +719,7 @@ typedef $$BookSongsTableUpdateCompanionBuilder =
       Value<String> id,
       Value<SongPool> pool,
       Value<int> position,
-      Value<String> meta,
+      Value<String> headerMap,
       Value<bool> hasChords,
       Value<String> code,
       Value<String> searchText,
@@ -749,8 +751,8 @@ class $$BookSongsTableFilterComposer
     builder: (column) => ColumnFilters(column),
   );
 
-  ColumnFilters<String> get meta => $composableBuilder(
-    column: $table.meta,
+  ColumnFilters<String> get headerMap => $composableBuilder(
+    column: $table.headerMap,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -794,8 +796,8 @@ class $$BookSongsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
-  ColumnOrderings<String> get meta => $composableBuilder(
-    column: $table.meta,
+  ColumnOrderings<String> get headerMap => $composableBuilder(
+    column: $table.headerMap,
     builder: (column) => ColumnOrderings(column),
   );
 
@@ -833,8 +835,8 @@ class $$BookSongsTableAnnotationComposer
   GeneratedColumn<int> get position =>
       $composableBuilder(column: $table.position, builder: (column) => column);
 
-  GeneratedColumn<String> get meta =>
-      $composableBuilder(column: $table.meta, builder: (column) => column);
+  GeneratedColumn<String> get headerMap =>
+      $composableBuilder(column: $table.headerMap, builder: (column) => column);
 
   GeneratedColumn<bool> get hasChords =>
       $composableBuilder(column: $table.hasChords, builder: (column) => column);
@@ -882,7 +884,7 @@ class $$BookSongsTableTableManager
                 Value<String> id = const Value.absent(),
                 Value<SongPool> pool = const Value.absent(),
                 Value<int> position = const Value.absent(),
-                Value<String> meta = const Value.absent(),
+                Value<String> headerMap = const Value.absent(),
                 Value<bool> hasChords = const Value.absent(),
                 Value<String> code = const Value.absent(),
                 Value<String> searchText = const Value.absent(),
@@ -891,7 +893,7 @@ class $$BookSongsTableTableManager
                 id: id,
                 pool: pool,
                 position: position,
-                meta: meta,
+                headerMap: headerMap,
                 hasChords: hasChords,
                 code: code,
                 searchText: searchText,
@@ -902,7 +904,7 @@ class $$BookSongsTableTableManager
                 required String id,
                 required SongPool pool,
                 required int position,
-                required String meta,
+                required String headerMap,
                 required bool hasChords,
                 required String code,
                 required String searchText,
@@ -911,7 +913,7 @@ class $$BookSongsTableTableManager
                 id: id,
                 pool: pool,
                 position: position,
-                meta: meta,
+                headerMap: headerMap,
                 hasChords: hasChords,
                 code: code,
                 searchText: searchText,
@@ -950,22 +952,22 @@ typedef $$BookSongsTableProcessedTableManager =
       BookSongRow,
       PrefetchHooks Function()
     >;
-typedef $$BookInfoTableCreateCompanionBuilder =
-    BookInfoCompanion Function({
+typedef $$ImportStateTableCreateCompanionBuilder =
+    ImportStateCompanion Function({
       required String key,
       required String value,
       Value<int> rowid,
     });
-typedef $$BookInfoTableUpdateCompanionBuilder =
-    BookInfoCompanion Function({
+typedef $$ImportStateTableUpdateCompanionBuilder =
+    ImportStateCompanion Function({
       Value<String> key,
       Value<String> value,
       Value<int> rowid,
     });
 
-class $$BookInfoTableFilterComposer
-    extends Composer<_$SongBookDb, $BookInfoTable> {
-  $$BookInfoTableFilterComposer({
+class $$ImportStateTableFilterComposer
+    extends Composer<_$SongBookDb, $ImportStateTable> {
+  $$ImportStateTableFilterComposer({
     required super.$db,
     required super.$table,
     super.joinBuilder,
@@ -983,9 +985,9 @@ class $$BookInfoTableFilterComposer
   );
 }
 
-class $$BookInfoTableOrderingComposer
-    extends Composer<_$SongBookDb, $BookInfoTable> {
-  $$BookInfoTableOrderingComposer({
+class $$ImportStateTableOrderingComposer
+    extends Composer<_$SongBookDb, $ImportStateTable> {
+  $$ImportStateTableOrderingComposer({
     required super.$db,
     required super.$table,
     super.joinBuilder,
@@ -1003,9 +1005,9 @@ class $$BookInfoTableOrderingComposer
   );
 }
 
-class $$BookInfoTableAnnotationComposer
-    extends Composer<_$SongBookDb, $BookInfoTable> {
-  $$BookInfoTableAnnotationComposer({
+class $$ImportStateTableAnnotationComposer
+    extends Composer<_$SongBookDb, $ImportStateTable> {
+  $$ImportStateTableAnnotationComposer({
     required super.$db,
     required super.$table,
     super.joinBuilder,
@@ -1019,47 +1021,48 @@ class $$BookInfoTableAnnotationComposer
       $composableBuilder(column: $table.value, builder: (column) => column);
 }
 
-class $$BookInfoTableTableManager
+class $$ImportStateTableTableManager
     extends
         RootTableManager<
           _$SongBookDb,
-          $BookInfoTable,
-          BookInfoRow,
-          $$BookInfoTableFilterComposer,
-          $$BookInfoTableOrderingComposer,
-          $$BookInfoTableAnnotationComposer,
-          $$BookInfoTableCreateCompanionBuilder,
-          $$BookInfoTableUpdateCompanionBuilder,
+          $ImportStateTable,
+          ImportStateRow,
+          $$ImportStateTableFilterComposer,
+          $$ImportStateTableOrderingComposer,
+          $$ImportStateTableAnnotationComposer,
+          $$ImportStateTableCreateCompanionBuilder,
+          $$ImportStateTableUpdateCompanionBuilder,
           (
-            BookInfoRow,
-            BaseReferences<_$SongBookDb, $BookInfoTable, BookInfoRow>,
+            ImportStateRow,
+            BaseReferences<_$SongBookDb, $ImportStateTable, ImportStateRow>,
           ),
-          BookInfoRow,
+          ImportStateRow,
           PrefetchHooks Function()
         > {
-  $$BookInfoTableTableManager(_$SongBookDb db, $BookInfoTable table)
+  $$ImportStateTableTableManager(_$SongBookDb db, $ImportStateTable table)
     : super(
         TableManagerState(
           db: db,
           table: table,
           createFilteringComposer:
-              () => $$BookInfoTableFilterComposer($db: db, $table: table),
+              () => $$ImportStateTableFilterComposer($db: db, $table: table),
           createOrderingComposer:
-              () => $$BookInfoTableOrderingComposer($db: db, $table: table),
+              () => $$ImportStateTableOrderingComposer($db: db, $table: table),
           createComputedFieldComposer:
-              () => $$BookInfoTableAnnotationComposer($db: db, $table: table),
+              () =>
+                  $$ImportStateTableAnnotationComposer($db: db, $table: table),
           updateCompanionCallback:
               ({
                 Value<String> key = const Value.absent(),
                 Value<String> value = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
-              }) => BookInfoCompanion(key: key, value: value, rowid: rowid),
+              }) => ImportStateCompanion(key: key, value: value, rowid: rowid),
           createCompanionCallback:
               ({
                 required String key,
                 required String value,
                 Value<int> rowid = const Value.absent(),
-              }) => BookInfoCompanion.insert(
+              }) => ImportStateCompanion.insert(
                 key: key,
                 value: value,
                 rowid: rowid,
@@ -1069,11 +1072,11 @@ class $$BookInfoTableTableManager
                   p0
                       .map(
                         (e) => (
-                          e.readTable<$BookInfoTable, BookInfoRow>(table),
+                          e.readTable<$ImportStateTable, ImportStateRow>(table),
                           BaseReferences<
                             _$SongBookDb,
-                            $BookInfoTable,
-                            BookInfoRow
+                            $ImportStateTable,
+                            ImportStateRow
                           >(db, table, e),
                         ),
                       )
@@ -1083,18 +1086,21 @@ class $$BookInfoTableTableManager
       );
 }
 
-typedef $$BookInfoTableProcessedTableManager =
+typedef $$ImportStateTableProcessedTableManager =
     ProcessedTableManager<
       _$SongBookDb,
-      $BookInfoTable,
-      BookInfoRow,
-      $$BookInfoTableFilterComposer,
-      $$BookInfoTableOrderingComposer,
-      $$BookInfoTableAnnotationComposer,
-      $$BookInfoTableCreateCompanionBuilder,
-      $$BookInfoTableUpdateCompanionBuilder,
-      (BookInfoRow, BaseReferences<_$SongBookDb, $BookInfoTable, BookInfoRow>),
-      BookInfoRow,
+      $ImportStateTable,
+      ImportStateRow,
+      $$ImportStateTableFilterComposer,
+      $$ImportStateTableOrderingComposer,
+      $$ImportStateTableAnnotationComposer,
+      $$ImportStateTableCreateCompanionBuilder,
+      $$ImportStateTableUpdateCompanionBuilder,
+      (
+        ImportStateRow,
+        BaseReferences<_$SongBookDb, $ImportStateTable, ImportStateRow>,
+      ),
+      ImportStateRow,
       PrefetchHooks Function()
     >;
 
@@ -1103,6 +1109,6 @@ class $SongBookDbManager {
   $SongBookDbManager(this._db);
   $$BookSongsTableTableManager get bookSongs =>
       $$BookSongsTableTableManager(_db, _db.bookSongs);
-  $$BookInfoTableTableManager get bookInfo =>
-      $$BookInfoTableTableManager(_db, _db.bookInfo);
+  $$ImportStateTableTableManager get importState =>
+      $$ImportStateTableTableManager(_db, _db.importState);
 }

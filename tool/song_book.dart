@@ -9,7 +9,7 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:harcapp_core/song_book/source/song_book_source.dart';
+import 'package:harcapp_core/song_book/source/yaml_song_book.dart';
 
 void main(List<String> args){
   if(args.isEmpty){
@@ -41,24 +41,24 @@ class _Stop implements Exception{
 }
 
 String _generated(){
-  final SongBookFiles book = SongBookFiles.read('.');
+  final YamlSongBook book = YamlSongBook.read('.');
   stdout.writeln('Piosenki: ${book.official.length} oficjalnych, ${book.conf.length} niejawnych.');
   return book.toHrcpsng();
 }
 
 void _build(){
   final String hrcpsng = _generated();
-  File(SongBookSource.assetFile).writeAsStringSync(hrcpsng);
-  File(SongBookSource.versionFile).writeAsStringSync('${SongBookFiles.versionOf(hrcpsng)}\n');
-  stdout.writeln('Zapisano ${SongBookSource.assetFile}.');
+  File(YamlSongBook.assetFile).writeAsStringSync(hrcpsng);
+  File(YamlSongBook.versionFile).writeAsStringSync('${YamlSongBook.versionOf(hrcpsng)}\n');
+  stdout.writeln('Zapisano ${YamlSongBook.assetFile}.');
 }
 
 void _check(){
   final String hrcpsng = _generated();
-  final File asset = File(SongBookSource.assetFile);
-  final File version = File(SongBookSource.versionFile);
+  final File asset = File(YamlSongBook.assetFile);
+  final File version = File(YamlSongBook.versionFile);
   if(!asset.existsSync() || asset.readAsStringSync() != hrcpsng ||
-     !version.existsSync() || version.readAsStringSync().trim() != SongBookFiles.versionOf(hrcpsng))
+     !version.existsSync() || version.readAsStringSync().trim() != YamlSongBook.versionOf(hrcpsng))
     throw const _Stop('Plik dla apki nie zgadza się z YAML-ami — odpal: dart run tool/song_book.dart build');
   stdout.writeln('Zgadza się.');
 }
@@ -66,14 +66,14 @@ void _check(){
 void _import(String path){
   final Map json = jsonDecode(File(path).readAsStringSync());
   int added = 0, replaced = 0;
-  for(final (key, dir) in const [('official', SongBookSource.officialDir), ('conf', SongBookSource.confDir)]){
+  for(final (key, dir) in const [('official', YamlSongBook.officialDir), ('conf', YamlSongBook.confDir)]){
     final Map pool = (json[key]??{}) as Map;
     if(pool.isEmpty) continue;
     Directory(dir).createSync(recursive: true);
     for(final MapEntry entry in pool.entries){
       final String id = entry.key as String;
       final Map song = (entry.value as Map)['song'] as Map;
-      final File file = File('$dir/${SongBookSource.fileNameOf(id)}');
+      final File file = File('$dir/${YamlSongBook.fileNameOf(id)}');
       file.existsSync()? replaced++: added++;
       file.writeAsStringSync(songToYaml(id, song));
     }

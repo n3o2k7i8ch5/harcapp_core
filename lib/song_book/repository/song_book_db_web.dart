@@ -6,7 +6,7 @@ import 'package:sqlite3/wasm.dart';
 /// w pamięci. Powstaje przy każdym wejściu na stronę z aktualnego śpiewnika —
 /// strona i tak trzyma go całego u siebie, a stary śpiewnik nie ma gdzie
 /// przetrwać.
-QueryExecutor openSongBookExecutor() => LazyDatabase(() async {
+QueryExecutor openSongBookConnection() => LazyDatabase(() async {
   final WasmSqlite3 sqlite3 = await WasmSqlite3.loadFromUrl(Uri.parse('sqlite3.wasm'));
   sqlite3.registerVirtualFileSystem(InMemoryFileSystem(), makeDefault: true);
   return WasmDatabase.inMemory(sqlite3);

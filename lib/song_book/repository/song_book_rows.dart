@@ -11,16 +11,16 @@ import 'song_header.dart';
 /// Wiersze bazy z pliku `.hrcpsng` śpiewnika (`{"official": {id: {"song": …,
 /// "index": n}}, "conf": {…}}`). Same dane — można je policzyć w osobnym
 /// wątku ([parse]) i wgrać do bazy w jednej transakcji.
-class SongBookImport{
+class SongBookRows{
 
-  final List<BookSongsCompanion> rows;
+  final List<BookSongsCompanion> songs;
 
   /// Id piosenek, których nie dało się odczytać.
   final List<String> errors;
 
-  const SongBookImport(this.rows, this.errors);
+  const SongBookRows(this.songs, this.errors);
 
-  static SongBookImport parse(String hrcpsng){
+  static SongBookRows parse(String hrcpsng){
     final _Builder builder = _Builder(hrcpsng);
     for(final entry in builder.entries) builder.add(entry);
     return builder.build();
@@ -28,7 +28,7 @@ class SongBookImport{
 
   /// [parse], który co [slice] oddaje wątek — na webie nie ma osobnego
   /// wątku, a odczyt całego śpiewnika w jednym kawałku zamraża stronę.
-  static Future<SongBookImport> parseInSlices(String hrcpsng, {
+  static Future<SongBookRows> parseInSlices(String hrcpsng, {
     Duration slice = const Duration(milliseconds: 12),
   }) async {
     await Future<void>.delayed(Duration.zero);
@@ -47,7 +47,7 @@ class SongBookImport{
   }
 
   /// Mapa piosenki bez części i refrenu — z niej [SongHeader.fromSongMap].
-  static Map metaOf(Map songMap) => {
+  static Map headerMapOf(Map songMap) => {
     for(final MapEntry e in songMap.entries)
       if(e.key != SongCore.PARAM_PARTS && e.key != SongCore.PARAM_REFREN) e.key: e.value,
   };
@@ -82,7 +82,7 @@ class _Builder{
         id: id,
         pool: pool,
         position: 0,
-        meta: jsonEncode(SongBookImport.metaOf(songMap)),
+        headerMap: jsonEncode(SongBookRows.headerMapOf(songMap)),
         hasChords: content.hasChords,
         code: jsonEncode(songMap),
         searchText: searchableString(content.text),
@@ -92,7 +92,7 @@ class _Builder{
     }
   }
 
-  SongBookImport build(){
+  SongBookRows build(){
     final List<BookSongsCompanion> rows = [];
     for(final pool in [SongPool.official, SongPool.conf]){
       final List<(int, BookSongsCompanion)> indexed = _indexed[pool]!;
@@ -100,7 +100,7 @@ class _Builder{
       for(int i=0; i<indexed.length; i++)
         rows.add(indexed[i].$2.copyWith(position: Value(i)));
     }
-    return SongBookImport(rows, _errors);
+    return SongBookRows(rows, _errors);
   }
 
 }

@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
-import '../source/song_book_source.dart';
-import 'song_book_import.dart';
+import '../source/yaml_song_book.dart';
+import 'song_book_rows.dart';
 
 /// Skąd wgrać śpiewnik do bazy: plik generowany z YAML-i i jego wersja.
 abstract class SongBookAsset{
@@ -12,7 +12,7 @@ abstract class SongBookAsset{
   Future<String?> version();
 
   /// Wiersze bazy z pliku.
-  Future<SongBookImport> load();
+  Future<SongBookRows> loadRows();
 
   /// Plik z assetów `harcapp_core` — ten sam w apce i na stronie.
   factory SongBookAsset.bundled() = _BundledSongBookAsset;
@@ -36,14 +36,14 @@ class _BundledSongBookAsset implements SongBookAsset{
   }
 
   @override
-  Future<SongBookImport> load() async {
+  Future<SongBookRows> loadRows() async {
     // Bez pamięci podręcznej rootBundle — 5 MB śpiewnika nie ma po co
     // trzymać po wgraniu.
     final String hrcpsng = await rootBundle.loadString('$_dir/all_songs.hrcpsng', cache: false);
     // Na webie nie ma osobnego wątku: odczyt idzie kawałkami.
     return kIsWeb?
-      SongBookImport.parseInSlices(hrcpsng):
-      compute(SongBookImport.parse, hrcpsng);
+      SongBookRows.parseInSlices(hrcpsng):
+      compute(SongBookRows.parse, hrcpsng);
   }
 
 }
@@ -52,7 +52,7 @@ class _StringSongBookAsset implements SongBookAsset{
   final String hrcpsng;
   _StringSongBookAsset(this.hrcpsng);
   @override
-  Future<String?> version() async => SongBookFiles.versionOf(hrcpsng);
+  Future<String?> version() async => YamlSongBook.versionOf(hrcpsng);
   @override
-  Future<SongBookImport> load() async => SongBookImport.parse(hrcpsng);
+  Future<SongBookRows> loadRows() async => SongBookRows.parse(hrcpsng);
 }
