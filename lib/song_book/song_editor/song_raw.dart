@@ -7,7 +7,7 @@ import 'package:uuid/uuid.dart';
 import '../song_core.dart';
 import '../song_element.dart';
 import '../song_origin.dart';
-import '../repository/song_summary.dart';
+import '../repository/song_header.dart';
 import '../song_share_code/song_share_code.dart';
 import '../youtube_video_id.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
@@ -155,7 +155,7 @@ class SongRaw extends SongCore{
 
     // Metadane czytane tak samo jak w spisie piosenek — jedna reguła, co
     // jest piosenką, a co nie.
-    final SongSummary meta = SongSummary.fromSongMap(id, SongPool.ofId(id), respMap);
+    final SongHeader meta = SongHeader.fromSongMap(id, SongPool.ofId(id), respMap);
     PiosenkomatData? piosenkomatData = respMap[SongCore.PARAM_PIOSENKOMAT]==null?null:
     PiosenkomatData.fromJsonMap(respMap[SongCore.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
     String? basedOnSongId = respMap[SongCore.PARAM_BASED_ON_SONG_ID] as String?;

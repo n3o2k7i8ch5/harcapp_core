@@ -22,10 +22,10 @@ enum SongPool{
       own;
 }
 
-/// Lekki opis piosenki: metadane bez tekstu i chwytów. Spis tych opisów
+/// Nagłówek piosenki: metadane bez tekstu i chwytów. Nagłówki całego śpiewnika
 /// [SongRepository] trzyma w pamięci — wystarcza do listy, sortowania,
 /// filtrów i szukania po tytule czy autorach. Treść czyta się osobno.
-class SongSummary extends SongMeta{
+class SongHeader extends SongMeta{
 
   @override final String id;
   final SongPool pool;
@@ -44,7 +44,7 @@ class SongSummary extends SongMeta{
   @override final List<String> tags;
   @override final bool hasChords;
 
-  SongSummary({
+  SongHeader({
     required this.id,
     required this.pool,
     required this.title,
@@ -74,7 +74,7 @@ class SongSummary extends SongMeta{
   ///
   /// [hasChords] — gdy wołający już zna treść ([songContentOf]); inaczej
   /// liczone tutaj.
-  static SongSummary fromSongMap(String id, SongPool pool, Map map, {bool? hasChords}) => SongSummary(
+  static SongHeader fromSongMap(String id, SongPool pool, Map map, {bool? hasChords}) => SongHeader(
     id: id,
     pool: pool,
     title: map[SongCore.PARAM_TITLE] as String,

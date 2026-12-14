@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
 import '../song_text.dart';
-import 'song_summary.dart';
+import 'song_header.dart';
 
 /// Piosenki śpiewnika odczytane z pliku `.hrcpsng`: opisy w kolejności
 /// śpiewnika, kody i (opcjonalnie) słowa do szukania. Same dane — można je
@@ -12,8 +12,8 @@ import 'song_summary.dart';
 /// Tymczasowe — zniknie po przejściu śpiewnika na bazę.
 class TmpSongBookData{
 
-  final List<SongSummary> official;
-  final List<SongSummary> conf;
+  final List<SongHeader> official;
+  final List<SongHeader> conf;
   final Map<String, String> codes;
 
   /// Słowa piosenek po [searchableString], policzone z góry (zwykle w osobnym
@@ -73,7 +73,7 @@ class _Builder{
         (pool, entry.key as String, entry.value),
   ];
 
-  final Map<SongPool, List<(int, SongSummary)>> _indexed = {SongPool.official: [], SongPool.conf: []};
+  final Map<SongPool, List<(int, SongHeader)>> _indexed = {SongPool.official: [], SongPool.conf: []};
   final Map<String, String> _codes = {};
   final Map<String, String> _searchableTexts = {};
   final List<String> _errors = [];
@@ -83,7 +83,7 @@ class _Builder{
     try {
       final Map songMap = value['song'];
       final SongContent content = songContentOf(songMap);
-      _indexed[pool]!.add((value['index'] as int? ?? 0, SongSummary.fromSongMap(id, pool, songMap, hasChords: content.hasChords)));
+      _indexed[pool]!.add((value['index'] as int? ?? 0, SongHeader.fromSongMap(id, pool, songMap, hasChords: content.hasChords)));
       _codes[id] = jsonEncode(songMap);
       if(withSearchableTexts) _searchableTexts[id] = searchableString(content.text);
     } on Object {
@@ -91,10 +91,10 @@ class _Builder{
     }
   }
 
-  List<SongSummary> _sorted(SongPool pool){
-    final List<(int, SongSummary)> indexed = _indexed[pool]!;
+  List<SongHeader> _sorted(SongPool pool){
+    final List<(int, SongHeader)> indexed = _indexed[pool]!;
     indexed.sort((a, b) => a.$1.compareTo(b.$1));
-    return [for(final (_, summary) in indexed) summary];
+    return [for(final (_, header) in indexed) header];
   }
 
   TmpSongBookData build() => TmpSongBookData(

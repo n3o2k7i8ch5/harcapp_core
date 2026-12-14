@@ -29,10 +29,10 @@ class TmpInMemorySongRepository implements SongRepository{
   factory TmpInMemorySongRepository.fromData(TmpSongBookData data, {TmpOwnSongStore ownStore = const TmpNoOwnSongStore()}) =>
       TmpInMemorySongRepository(loadBook: () async => data, ownStore: ownStore);
 
-  List<SongSummary> _official = [];
-  List<SongSummary> _conf = [];
-  List<SongSummary> _own = [];
-  final Map<String, SongSummary> _byId = {};
+  List<SongHeader> _official = [];
+  List<SongHeader> _conf = [];
+  List<SongHeader> _own = [];
+  final Map<String, SongHeader> _byId = {};
   final Map<String, String> _bookCodes = {};
   final Map<String, String> _ownCodes = {};
 
@@ -64,7 +64,7 @@ class TmpInMemorySongRepository implements SongRepository{
     final Map<String, String> ownCodes = await _ownStore.readAll();
     for(final MapEntry(key: id, value: code) in ownCodes.entries){
       try {
-        _own.add(SongSummary.fromSongMap(id, SongPool.own, jsonDecode(code)));
+        _own.add(SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)));
         _ownCodes[id] = code;
       } on Object {
         _brokenOwnCodes[id] = code;
@@ -74,21 +74,21 @@ class TmpInMemorySongRepository implements SongRepository{
     _sortOwn();
 
     _byId.clear();
-    for(final summary in [..._official, ..._conf, ..._own])
-      _byId[summary.id] = summary;
+    for(final header in [..._official, ..._conf, ..._own])
+      _byId[header.id] = header;
   }
 
   void _sortOwn() => _own.sort((a, b) => compareText(a.title, b.title));
 
   @override
-  List<SongSummary> summaries(SongPool pool) => switch(pool){
+  List<SongHeader> headers(SongPool pool) => switch(pool){
     SongPool.official => List.unmodifiable(_official),
     SongPool.conf => List.unmodifiable(_conf),
     SongPool.own => List.unmodifiable(_own),
   };
 
   @override
-  SongSummary? summary(String id) => _byId[id];
+  SongHeader? header(String id) => _byId[id];
 
   String? _codeNow(String id) => _bookCodes[id]??_ownCodes[id];
 
@@ -117,15 +117,15 @@ class TmpInMemorySongRepository implements SongRepository{
 
   @override
   Future<Set<String>> idsWithText(String searchablePhrase, {Set<SongPool>? pools}) async {
-    final List<SongSummary> songs = [
-      for(final pool in pools??SongPool.values) ...summaries(pool),
+    final List<SongHeader> songs = [
+      for(final pool in pools??SongPool.values) ...headers(pool),
     ];
     final Set<String> result = {};
     final Stopwatch sw = Stopwatch()..start();
     // Płaska pętla z klamrami — patrz [TmpSongBookData.parseInSlices].
-    for(final SongSummary summary in songs){
-      if(_searchableTextOf(summary.id)?.contains(searchablePhrase)??false)
-        result.add(summary.id);
+    for(final SongHeader header in songs){
+      if(_searchableTextOf(header.id)?.contains(searchablePhrase)??false)
+        result.add(header.id);
       if(sw.elapsed >= searchSlice){
         await Future<void>.delayed(Duration.zero);
         sw.reset();
@@ -135,24 +135,24 @@ class TmpInMemorySongRepository implements SongRepository{
   }
 
   @override
-  Future<SongSummary> saveOwn(String id, String code) async =>
+  Future<SongHeader> saveOwn(String id, String code) async =>
       (await saveOwnAll({id: code})).single;
 
   @override
-  Future<List<SongSummary>> saveOwnAll(Map<String, String> codes) async {
+  Future<List<SongHeader>> saveOwnAll(Map<String, String> codes) async {
     // Najpierw wszystkie opisy — zły kod przerywa, zanim cokolwiek się zmieni.
-    final List<SongSummary> saved = [
+    final List<SongHeader> saved = [
       for(final MapEntry(key: id, value: code) in codes.entries)
-        SongSummary.fromSongMap(id, SongPool.own, jsonDecode(code)),
+        SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)),
     ];
 
-    for(final summary in saved){
-      _ownCodes[summary.id] = codes[summary.id]!;
-      _brokenOwnCodes.remove(summary.id);
-      _own.removeWhere((s) => s.id == summary.id);
-      _own.add(summary);
-      _byId[summary.id] = summary;
-      _searchableText.remove(summary.id);
+    for(final header in saved){
+      _ownCodes[header.id] = codes[header.id]!;
+      _brokenOwnCodes.remove(header.id);
+      _own.removeWhere((s) => s.id == header.id);
+      _own.add(header);
+      _byId[header.id] = header;
+      _searchableText.remove(header.id);
     }
     _sortOwn();
     await _writeOwn();
