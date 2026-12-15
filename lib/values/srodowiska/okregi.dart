@@ -1,4 +1,4 @@
-import 'package:harcapp_core/values/org.dart';
+import 'package:harcapp_core/values/org_base.dart';
 import 'package:harcapp_core/values/srodowiska/models.dart';
 
 // ===== Pseudo-okręgi (dummy) =====

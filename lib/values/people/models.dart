@@ -1,4 +1,4 @@
-import 'package:harcapp_core/values/org.dart';
+import 'package:harcapp_core/values/org_base.dart';
 import 'package:harcapp_core/values/rank_harc.dart';
 import 'package:harcapp_core/values/rank_instr.dart';
 import 'package:harcapp_core/values/srodowiska/models.dart';
