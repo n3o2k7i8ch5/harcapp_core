@@ -6,6 +6,7 @@
 
 import 'package:harcapp_core/song_book/contrib_reply.dart';
 import 'package:harcapp_core/song_book/mail_quotes.dart';
+import 'package:harcapp_core/song_book/song_pool.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 
 /// Charakterystyczny nagłówek z najstarszej wersji apki. Klienty pocztowe
@@ -131,7 +132,7 @@ OldAppFormatDetection detectOldAppFormat(Map<String, dynamic> songMap, String co
   if(songMap.length == 1){
     final onlyKey = songMap.keys.first;
     final inner = songMap[onlyKey];
-    if(onlyKey.startsWith('o!_')
+    if(onlyKey.startsWith(SongPool.official.idPrefix)
         && inner is Map<String, dynamic>
         && inner[SongKeys.PARAM_TITLE] is String){
       return OldAppFormatDetection(inner, true);

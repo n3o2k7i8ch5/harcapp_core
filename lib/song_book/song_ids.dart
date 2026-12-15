@@ -1,4 +1,5 @@
-// Bez Fluttera.
+// Bez Fluttera. Id piosenki to przedrostek puli ([SongPool.idPrefix]) i nazwa
+// pliku — tu nazwa pliku z tytułu.
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
 import 'song_pool.dart';

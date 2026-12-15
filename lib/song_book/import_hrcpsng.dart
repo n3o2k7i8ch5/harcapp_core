@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 
 import 'hrcpsng_sections.dart';
+import 'song_pool.dart';
 
 export 'hrcpsng_sections.dart';
 
@@ -91,13 +92,13 @@ List<String> _duplicatesOf(Iterable<String> ids){
     throw HrcpsngImportError('Błąd odczytu pliku (błąd dekodowania JSON)');
   }
 
-  List<SongRaw> section(String name, String prefix){
+  List<SongRaw> section(String name, SongPool pool){
     final songs = <(int, int, SongRaw)>[];
     for(final (i, (fileName, entry)) in entries[name]!.indexed){
       try {
         final songPackMap = entry as Map<String, dynamic>;
         final song = SongRaw.fromApiRespMap(fileName, songPackMap['song']);
-        if(!song.isOfficial && !song.isHidden) song.id = prefix + song.id;
+        if(!song.isOfficial && !song.isHidden) song.id = pool.idPrefix + song.id;
         songs.add((songPackMap['index'] as int, i, song));
       } on HrcpsngExplainedError catch(e){
         throw HrcpsngImportError(e.message);
@@ -110,7 +111,7 @@ List<String> _duplicatesOf(Iterable<String> ids){
     return [for(final (_, _, song) in songs) song];
   }
 
-  final songs = [...section(kHrcpsngOfficialSection, 'o!_'), ...section(kHrcpsngHiddenSection, 'oc!_')];
+  final songs = [...section(kHrcpsngOfficialSection, SongPool.official), ...section(kHrcpsngHiddenSection, SongPool.hidden)];
   final offSongs = [for(final s in songs) if(!s.isHidden) s];
   final hiddenSongs = [for(final s in songs) if(s.isHidden) s];
 
