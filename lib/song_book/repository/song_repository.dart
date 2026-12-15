@@ -45,10 +45,6 @@ abstract class SongRepository{
   /// stronie) — szybciej niż [code] po kolei.
   Future<Map<String, String>> allCodes(SongPool pool);
 
-  /// Id piosenek, których słowa zawierają [searchablePhrase] (fraza już po
-  /// `searchableString`). [pools] zawęża szukanie; `null` — wszystkie pule.
-  Future<Set<String>> idsWithText(String searchablePhrase, {Set<SongPool>? pools});
-
   /// Piosenki pasujące do [phrase] (surowej, jak ją wpisano): id → jak
   /// pasuje ([SongSearchMatch]; reguły — [SongSearchFields.match]). Kolejność
   /// wyników ustala wołający. [pools] zawęża szukanie; `null` — wszystkie

@@ -56,7 +56,9 @@ class FileOwnSongsStore extends OwnSongsStore{
     for(final MapEntry(key: id, value: code) in stored.entries){
       try {
         checkOwnId(id);
-        headers.add(SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)));
+        final Map map = jsonDecode(code);
+        SongContent.fromSongMap(map); // piosenka zepsuta w treści też odpada
+        headers.add(SongHeader.fromSongMap(id, SongPool.own, map));
         codes[id] = code;
       } on Object {
         broken[id] = code;
@@ -105,17 +107,6 @@ class FileOwnSongsStore extends OwnSongsStore{
     for(final h in _headers) h.id: _codes[h.id]!,
   };
 
-  @override
-  Future<Set<String>> idsWithText(String searchablePhrase) async {
-    final Set<String> result = {};
-    for(final h in _headers){
-      final String? raw = _codes[h.id];
-      if(raw == null) continue;
-      if(_searchFieldsOf(h.id, raw).text.contains(searchablePhrase)) result.add(h.id);
-    }
-    return result;
-  }
-
   SongSearchFields _searchFieldsOf(String id, String code) =>
       _searchFields[id] ??= SongSearchFields.fromSongMap(jsonDecode(code));
 
@@ -144,10 +135,12 @@ class FileOwnSongsStore extends OwnSongsStore{
     // Najpierw wszystkie nagłówki — zły kod albo id przerywa, zanim cokolwiek
     // się zmieni.
     codes.keys.forEach(checkOwnId);
-    final List<SongHeader> saved = [
-      for(final MapEntry(key: id, value: code) in codes.entries)
-        SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)),
-    ];
+    final List<SongHeader> saved = [];
+    for(final MapEntry(key: id, value: code) in codes.entries){
+      final Map map = jsonDecode(code);
+      SongContent.fromSongMap(map);
+      saved.add(SongHeader.fromSongMap(id, SongPool.own, map));
+    }
 
     for(final header in saved){
       _codes[header.id] = codes[header.id]!;

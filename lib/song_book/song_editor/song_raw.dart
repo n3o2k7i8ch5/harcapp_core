@@ -5,7 +5,11 @@ import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 
 import '../song_content.dart';
-import '../song_core.dart';
+import '../contributor_data.dart';
+import '../song_header_fields.dart';
+import '../song_ids.dart';
+import '../song_map_keys.dart';
+import '../song_pool.dart';
 import '../song_element.dart';
 import '../song_origin.dart';
 import '../song_header.dart';
@@ -18,7 +22,7 @@ import 'providers.dart';
 import 'widgets/song_part_editor_template/errors.dart';
 
 
-class SongRaw extends SongCore{
+class SongRaw{
 
   String id;
   String title;
@@ -34,8 +38,21 @@ class SongRaw extends SongCore{
   bool showRelDateDay;
   List<ContributorRef> contribRefs;
   ContributorData? contributorData;
-  // `youtubeUrl` dziedziczone z `SongCore` — jedno miejsce na ten napis.
   String? youtubeVideoId;
+
+  /// Pula z przedrostka id.
+  SongPool get pool => SongPool.ofId(id);
+  bool get isOwn => pool == SongPool.own;
+  bool get isOfficial => pool == SongPool.official;
+  bool get isHidden => pool == SongPool.hidden;
+
+  String? get youtubeUrl => youtubeUrlOf(youtubeVideoId);
+  String get authorsStr => authors.join(', ');
+  String get performersStr => performers.join(', ');
+  String get composersStr => composers.join(', ');
+
+  String generateFileName({required bool withPerformer}) =>
+      songFileName(title, performers, withPerformer: withPerformer);
 
 
 
@@ -154,9 +171,10 @@ class SongRaw extends SongCore{
   static SongRaw fromApiRespMap(String id, Map respMap){
     bool hasRefren = false;
 
-    // Metadane czytane tak samo jak w spisie piosenek — jedna reguła, co
-    // jest piosenką, a co nie.
-    final SongHeader meta = SongHeader.fromSongMap(id, SongPool.ofId(id), respMap);
+    // Metadane czytane tak samo jak w spisie i przy otwarciu piosenki —
+    // jedna reguła, co jest piosenką, a co nie.
+    final SongHeaderFields meta = songHeaderFieldsOf(respMap);
+    final SongContent metaContent = SongContent.fromSongMap(respMap);
     PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
     PiosenkomatData.fromJsonMap(respMap[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
     String? basedOnSongId = respMap[SongKeys.PARAM_BASED_ON_SONG_ID] as String?;
@@ -183,18 +201,18 @@ class SongRaw extends SongCore{
     return SongRaw(
       id: id,
       title: meta.title,
-      hidTitles: meta.hidTitles,
-      origins: meta.origins,
-      authors: meta.authors,
-      composers: meta.composers,
+      hidTitles: metaContent.hidTitles,
+      origins: metaContent.origins,
+      authors: metaContent.authors,
+      composers: metaContent.composers,
       performers: meta.performers,
-      releaseDate: meta.releaseDate,
-      showRelDateMonth: meta.showRelDateMonth,
-      showRelDateDay: meta.showRelDateDay,
+      releaseDate: metaContent.releaseDate,
+      showRelDateMonth: metaContent.showRelDateMonth,
+      showRelDateDay: metaContent.showRelDateDay,
 
-      contribRefs: meta.contribRefs,
-      contributorData: meta.contributorData,
-      youtubeVideoId: meta.youtubeVideoId,
+      contribRefs: metaContent.contribRefs,
+      contributorData: metaContent.contributorData,
+      youtubeVideoId: meta.ytVideoId??youtubeVideoIdFromLink(respMap[SongKeys.PARAM_YT_LINK]),
 
       tags: meta.tags,
       piosenkomatData: piosenkomatData,
@@ -309,16 +327,7 @@ class SongRaw extends SongCore{
     id: id,
     pool: pool,
     title: title,
-    hidTitles: hidTitles,
-    origins: origins,
-    authors: authors,
-    composers: composers,
     performers: performers,
-    releaseDate: releaseDate,
-    showRelDateMonth: showRelDateMonth,
-    showRelDateDay: showRelDateDay,
-    contribRefs: contribRefs,
-    contributorData: contributorData,
     youtubeVideoId: youtubeVideoId,
     tags: tags,
     hasChords: hasChords,
@@ -425,9 +434,6 @@ class SongRaw extends SongCore{
   }
 
   String get code => jsonEncode(toApiJsonMap(withId: false));
-
-  @override
-  SongRate? get rate => null;
 
   static String correctPartText(String text){
 

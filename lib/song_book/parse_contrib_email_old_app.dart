@@ -6,7 +6,7 @@
 
 import 'package:harcapp_core/song_book/contrib_reply.dart';
 import 'package:harcapp_core/song_book/mail_quotes.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 
 /// Charakterystyczny nagłówek z najstarszej wersji apki. Klienty pocztowe
 /// łamią długie linie, więc dopuszczamy dowolny odstęp między słowami —

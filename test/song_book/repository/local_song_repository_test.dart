@@ -109,7 +109,7 @@ void main(){
       expect(row.hasChords.value, header.hasChords);
       final search = SongSearchFields.fromSongMap(song);
       expect(row.searchTitles.value, search.titlesColumn);
-      expect(row.searchTitles.value.split('\n').length, 1 + 1 + header.hidTitles.length);
+      expect(row.searchTitles.value.split('\n').length, 1 + 1 + SongContent.fromSongMap(song).hidTitles.length);
       expect(row.searchMeta.value, search.metaColumn);
       expect(row.searchText.value, searchableString(SongText.fromSongMap(song).text));
       expect(row.searchContributors.value, search.contributorsColumn);
@@ -174,7 +174,6 @@ void main(){
         expect(raw.composers, content.composers);
         expect(raw.releaseDate, content.releaseDate);
         expect(raw.contribRefs.length, content.contribRefs.length);
-        expect(header.authors, content.authors);
         expect(header.hasChords, content.hasChords);
       }
     });
@@ -242,7 +241,6 @@ void main(){
           expect(header.tags, expected.tags);
           expect(header.hasChords, expected.hasChords);
           expect(header.youtubeVideoId, expected.youtubeVideoId);
-          expect(header.authors, isEmpty);
         }
       expect(repo.headers(SongPool.hidden).every((h) => h.isHidden), isTrue);
     });
@@ -254,18 +252,12 @@ void main(){
       expect((await repo.allCodes(SongPool.own)).keys, ['own-1']);
     });
 
-    test('% i _ we frazie to zwykłe znaki', () async {
-      expect(await repo.idsWithText('%'), isEmpty);
-      expect(await repo.idsWithText('_'), isEmpty);
-    });
-
     test('bez bazy — same własne piosenki', () async {
       final own = LocalSongRepository(own: FileOwnSongsStore(store));
       await own.open();
       expect(own.headers(SongPool.official), isEmpty);
       expect(own.header('own-1')!.title, 'Zielona piosenka');
       expect(await own.code('o!_a_c_g_f@dh_natalia_gwizd'), isNull);
-      expect(await own.idsWithText(searchableString('Moja własna')), {'own-1'});
       await own.close();
     });
 
@@ -292,25 +284,9 @@ void main(){
       expect(await repo.content('nie-ma'), isNull);
     });
 
-    test('szukanie po słowach', () async {
-      final ids = await repo.idsWithText(searchableString('Moja własna zwrotka'));
-      expect(ids, {'own-1'});
-      final official = await repo.idsWithText(searchableString('Spadając poprzez przestrzeń'), pools: {SongPool.official});
-      expect(official, contains('o!_a_c_g_f@dh_natalia_gwizd'));
-    });
-
-    test('SongSearchEntry z metadanych i dopasowania słów', () async {
-      final phrase = searchableString('poprzez przestrzeń czasu');
-      final textIds = await repo.idsWithText(phrase);
-      final header = repo.header('o!_a_c_g_f@dh_natalia_gwizd')!;
-      expect(SongSearchEntry(header, textMatches: (_) => textIds.contains(header.id)).match(phrase), SongSearchMatch.text);
-      expect(SongSearchEntry(header, textMatches: (_) => false).match(searchableString('a C G')), SongSearchMatch.titleStart);
-    });
-
-    test('szukanie: śpiewnik i własne, jak idsWithText po słowach', () async {
+    test('szukanie: śpiewnik i własne', () async {
       final hits = await repo.search('poprzez przestrzeń czasu');
       expect(hits['o!_a_c_g_f@dh_natalia_gwizd'], SongSearchMatch.text);
-      expect(hits.keys.toSet(), await repo.idsWithText(searchableString('poprzez przestrzeń czasu')));
       expect(await repo.search('Moja własna zwrotka'), {'own-1': SongSearchMatch.text});
       expect(await repo.search(''), isEmpty);
     });

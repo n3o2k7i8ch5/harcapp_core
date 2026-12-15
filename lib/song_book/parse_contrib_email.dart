@@ -3,7 +3,8 @@ import 'dart:math';
 
 import 'package:harcapp_core/comm_classes/regexp_email.dart';
 import 'package:harcapp_core/song_book/mail_quotes.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_ids.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email_old_app.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';

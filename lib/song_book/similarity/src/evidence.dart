@@ -5,7 +5,7 @@ library;
 import 'dart:math';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 
 import 'chords.dart';
 import 'lines.dart';

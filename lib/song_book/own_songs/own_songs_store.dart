@@ -26,9 +26,6 @@ abstract class OwnSongsStore{
   /// Kody wszystkich własnych piosenek w kolejności [headers]: id → kod.
   Future<Map<String, String>> allCodes();
 
-  /// Id własnych piosenek, których słowa zawierają [searchablePhrase].
-  Future<Set<String>> idsWithText(String searchablePhrase);
-
   /// Własne piosenki pasujące do [searchablePhrase] (niepustej, po
   /// `searchableString`): id → jak pasuje ([SongSearchFields.match]).
   Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<String> registeredEmails});
@@ -59,7 +56,6 @@ class EmptyOwnSongsStore extends OwnSongsStore{
   @override Future<String?> code(String id) async => null;
   @override Future<SongContent?> content(String id) async => null;
   @override Future<Map<String, String>> allCodes() async => const {};
-  @override Future<Set<String>> idsWithText(String searchablePhrase) async => const {};
   @override Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<String> registeredEmails}) async => const {};
   @override Future<Map<String, List<ContributorRef>>> contributorRefs() async => const {};
   @override Future<List<SongHeader>> saveAll(Map<String, String> codes) async => const [];

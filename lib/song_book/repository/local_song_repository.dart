@@ -65,18 +65,6 @@ class LocalSongRepository implements SongRepository{
   };
 
   @override
-  Future<Set<String>> idsWithText(String searchablePhrase, {Set<SongPool>? pools}) async {
-    final Set<SongPool> searched = pools ?? SongPool.values.toSet();
-    final Set<String> result = {};
-    final PublishedSongsStore? published = _published;
-    if(published != null)
-      result.addAll(await published.idsWithText(searchablePhrase, pools: searched));
-    if(searched.contains(SongPool.own))
-      result.addAll(await _own.idsWithText(searchablePhrase));
-    return result;
-  }
-
-  @override
   Future<Map<String, SongSearchMatch>> search(String phrase, {Set<SongPool>? pools}) async {
     final String searchablePhrase = searchableString(phrase);
     if(searchablePhrase.isEmpty) return {};

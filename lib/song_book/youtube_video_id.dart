@@ -17,3 +17,9 @@ String? youtubeVideoIdFromLink(String? ytLink){
 
   return YoutubePlayerController.convertUrlToId(ytLink);
 }
+
+/// Pełny link do filmu, ze schematem. `null`, gdy filmu nie ma. Jedno
+/// miejsce na ten napis — apka miała wersję bez `https://`, edytor z, i
+/// obie znaczyły to samo.
+String? youtubeUrlOf(String? videoId) =>
+    videoId == null || videoId.isEmpty? null: 'https://www.youtube.com/watch?v=$videoId';

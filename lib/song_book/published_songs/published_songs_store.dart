@@ -37,9 +37,6 @@ abstract class PublishedSongsStore{
   /// Kody wszystkich piosenek z puli w kolejności [headers]: id → kod.
   Future<Map<String, String>> allCodes(SongPool pool);
 
-  /// Id piosenek z wybranych pul, których słowa zawierają [searchablePhrase].
-  Future<Set<String>> idsWithText(String searchablePhrase, {required Set<SongPool> pools});
-
   /// Piosenki z wybranych pul pasujące do [searchablePhrase] (niepustej, po
   /// `searchableString`): id → jak pasuje — jak [SongSearchFields.match].
   /// [registeredEmails] — adresy osób z rejestru, których imię pasuje do
@@ -174,20 +171,6 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
       for(final row in await query.get())
         row.read(t.id)!: songCodeOf(row.read(t.metaMap)!, row.read(t.body)!),
     };
-  }
-
-  @override
-  Future<Set<String>> idsWithText(String searchablePhrase, {required Set<SongPool> pools}) async {
-    final PublishedSongsDb? db = _db;
-    final List<SongPool> bookPools = pools.where((p) => p != SongPool.own).toList();
-    if(db == null || bookPools.isEmpty) return {};
-    final t = db.songs;
-    // `instr`, nie LIKE: `%` i `_` we frazie to zwykłe znaki.
-    final Expression<int> found = FunctionCallExpression<int>('instr', [t.searchText, Variable.withString(searchablePhrase)]);
-    final query = db.selectOnly(t)
-      ..addColumns([t.id])
-      ..where(t.pool.isIn([for(final p in bookPools) p.name]) & found.isBiggerThanValue(0));
-    return {for(final row in await query.get()) row.read(t.id)!};
   }
 
   @override

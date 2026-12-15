@@ -12,7 +12,6 @@ import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_d
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
 import 'package:harcapp_core/song_book/song_content.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_pool.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/values/people/utils.dart';
@@ -110,20 +109,6 @@ void main(){
       for(final f in fields.values)
         for(final value in [...f.titles, ...f.meta, ...f.contributorNames, f.text])
           expect(value, isNot(contains('\n')));
-    });
-
-    test('tak samo jak dotąd (SongSearchEntry na SongRaw)', (){
-      final List<String> diffs = [];
-      for(final phrase in phrases.map(searchableString)){
-        final Set<String> registered = registeredEmailsMatching(phrase);
-        for(final e in entries){
-          final SongRaw raw = SongRaw.fromApiRespMap(e.id, e.song);
-          final old = SongSearchEntry.withText(raw).match(phrase);
-          final now = fields[e.id]!.match(phrase, registeredEmails: registered);
-          if(old != now) diffs.add('${e.id} „$phrase”: $old → $now');
-        }
-      }
-      expect(diffs, isEmpty);
     });
 
     test('osoba z rejestru po adresie, imię z piosenki po imieniu', (){

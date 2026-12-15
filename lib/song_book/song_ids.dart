@@ -13,3 +13,12 @@ String filenameFromTitle(String title) => remPolChars(title).trim()
 /// Id oficjalnej piosenki o tym tytule — dla piosenki, która przyszła
 /// bez id.
 String officialIdFromTitle(String title) => 'o!_${filenameFromTitle(title)}';
+
+/// Nazwa pliku piosenki: tytuł, z wykonawcami po `@` — gdy [withPerformer]
+/// i są (niepuści).
+String songFileName(String title, List<String> performers, {required bool withPerformer}){
+  final String name = filenameFromTitle(title);
+  if(!withPerformer || performers.isEmpty || performers[0].isEmpty)
+    return name;
+  return name + '@' + performers.map((performer) => simplifyString(performer)).join('&');
+}
