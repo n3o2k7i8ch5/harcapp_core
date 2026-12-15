@@ -163,14 +163,17 @@ void main(){
       expect(f.match('kraina'), isNull);
     });
 
-    test('searchSongs z fieldsOf: grupy wg trafienia, w grupie kolejność listy', (){
+    test('orderByMatch: grupy wg trafienia, w grupie kolejność listy', (){
       final List<String> titles = ['Zakopane', 'Wiatr', 'O wietrze', 'Wiatraki'];
       final List<SongSearchFields> items = [
         for(final t in titles) _fieldsOf({'title': t, 'parts': []}),
       ];
-      expect(searchSongs<SongSearchFields>(items, 'wiatr', fieldsOf: (f) => f), [1, 3]);
-      expect(searchSongs<SongSearchFields>(items, 'e', fieldsOf: (f) => f), [0, 2]);
-      expect(searchSongs<SongSearchFields>(items, '', fieldsOf: (f) => f), [0, 1, 2, 3]);
+      List<int> order(String phrase) => [
+        for(final f in orderByMatch(items, (f) => f.match(phrase))) items.indexOf(f),
+      ];
+      expect(order('wiatr'), [1, 3]);
+      expect(order('e'), [0, 2]);
+      expect(order(''), [0, 1, 2, 3]);
     });
   });
 
