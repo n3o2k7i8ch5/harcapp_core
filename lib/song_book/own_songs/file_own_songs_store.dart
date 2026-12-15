@@ -1,7 +1,6 @@
 import 'dart:convert';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import '../parse_song.dart';
 import '../song_search_fields.dart';
@@ -119,13 +118,6 @@ class FileOwnSongsStore extends OwnSongsStore{
     }
     return result;
   }
-
-  @override
-  Future<Map<String, List<ContributorRef>>> contributorRefs() async => {
-    for(final h in _headers)
-      if(SongContent.fromSongMap(jsonDecode(_codes[h.id]!)).contribRefs case final refs when refs.isNotEmpty)
-        h.id: refs,
-  };
 
   @override
   Future<List<SongHeader>> saveAll(Map<String, String> codes) async {

@@ -80,10 +80,8 @@ class LocalSongRepository implements SongRepository{
   }
 
   @override
-  Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool) async => switch(pool){
-    SongPool.own => await _own.contributorRefs(),
-    SongPool.official || SongPool.hidden => await _published?.contributorRefs(pool) ?? {},
-  };
+  Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool) async =>
+      await _published?.contributorRefs(pool) ?? {};
 
   @override
   Future<SongHeader> saveOwn(String id, String code) => _own.save(id, code);

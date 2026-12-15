@@ -51,8 +51,9 @@ abstract class SongRepository{
   /// pule. Pusta fraza — pusty wynik.
   Future<Map<String, SongSearchMatch>> search(String phrase, {Set<SongPool>? pools});
 
-  /// Osoby dodające piosenki z puli, w kolejności [headers]: id → osoby.
-  /// Tylko piosenki, które je mają.
+  /// Osoby dodające piosenki śpiewnika z puli (oficjalne albo ukryte; dla
+  /// własnych — pusto), w kolejności [headers]: id → osoby. Tylko piosenki,
+  /// które je mają. Dla rankingu osób dodających.
   Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool);
 
   /// Zapisuje własną piosenkę — nową albo zmienioną. Spis jest aktualny,

@@ -274,12 +274,6 @@ void main(){
       expect(await own.search('zielona', registeredEmails: const {}), {'own-3': SongSearchMatch.titleStart});
     });
 
-    test('osoby dodające własnych piosenek', () async {
-      final refs = await own.contributorRefs();
-      expect(refs.keys, ['own-2']);
-      expect(refs['own-2']!.single.person!.name, 'Ala Kot');
-    });
-
     test('repozytorium łączy śpiewnik i własne, fraza surowa', () async {
       final tmp = Directory.systemTemp.createTempSync('song_search_repo_');
       final repo = LocalSongRepository(
@@ -300,7 +294,7 @@ void main(){
         expect(bookOnly.containsKey('own-1'), isFalse);
         expect(bookOnly, inMemory(searchableString('Zielona'), pools: {SongPool.official}));
         expect(await repo.search(' :- '), isEmpty);
-        expect((await repo.contributorRefs(SongPool.own)).keys, ['own-2']);
+        expect(await repo.contributorRefs(SongPool.own), isEmpty);
         expect(await repo.contributorRefs(SongPool.official), isNotEmpty);
       } finally {
         await repo.close();
