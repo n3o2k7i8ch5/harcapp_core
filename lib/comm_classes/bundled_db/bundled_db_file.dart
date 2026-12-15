@@ -5,9 +5,10 @@ import 'package:crypto/crypto.dart';
 import 'package:sqlite3/sqlite3.dart';
 
 /// Plik gotowej bazy SQLite na dysku — po stronie generatorów (śpiewnik,
-/// sprawności). Wersja bazy to skrót jej zawartości: struktury tabel
-/// i wszystkich wierszy. Zmienia się przy każdej zmianie, która trafia do
-/// pliku — danych, schematu, sposobu importu — i tylko wtedy.
+/// sprawności). Wersja bazy to skrót jej zawartości: numeru schematu
+/// (`user_version`), struktury tabel i wszystkich wierszy (poza samą wersją).
+/// Zmienia się przy każdej zmianie, która trafia do pliku — danych, schematu,
+/// sposobu importu — i tylko wtedy.
 ///
 /// Wersja siedzi w pliku bazy (tabela [infoTable], klucz [versionKey]) i w
 /// pliku obok ([versionPath]), z którego apka czyta ją bez otwierania bazy.
@@ -24,12 +25,14 @@ class BundledDbFile{
   const BundledDbFile({required this.dbPath, required this.versionPath, required this.infoTable});
 
   /// Buduje bazę przez [build] (do pliku obok) i podmienia [dbPath] tylko,
-  /// gdy zawartość się zmieniła albo [force] — każdy zapis to nowy obiekt
-  /// w LFS. Zwraca, czy podmienił.
-  Future<bool> update(Future<void> Function(String path) build, {bool force = false}) async {
-    final String tmpPath = '$dbPath.tmp';
+  /// gdy zawartość się zmieniła — każdy zapis to nowy obiekt w LFS. Zwraca,
+  /// czy podmienił.
+  Future<bool> update(Future<void> Function(String path) build) async {
+    // Osobny plik na każdy proces: generator może chodzić równolegle
+    // z testami albo hookiem.
+    final String tmpPath = '$dbPath.$pid.tmp';
     final String version = await _buildWithVersion(build, tmpPath);
-    if(!force && isAt(version)){
+    if(isAt(version)){
       File(tmpPath).deleteSync();
       return false;
     }
@@ -39,13 +42,13 @@ class BundledDbFile{
   }
 
   /// Czy [dbPath] i [versionPath] zgadzają się z tym, co zbudowałby [build].
+  /// Buduje w osobnym katalogu tymczasowym — nie rusza assetów.
   Future<bool> isUpToDate(Future<void> Function(String path) build) async {
-    final String tmpPath = '$dbPath.tmp';
+    final Directory tmp = Directory.systemTemp.createTempSync('bundled_db_');
     try {
-      return isAt(await _buildWithVersion(build, tmpPath));
+      return isAt(await _buildWithVersion(build, '${tmp.path}/db'));
     } finally {
-      final File tmp = File(tmpPath);
-      if(tmp.existsSync()) tmp.deleteSync();
+      tmp.deleteSync(recursive: true);
     }
   }
 
@@ -76,11 +79,13 @@ class BundledDbFile{
     }
   }
 
-  /// Skrót zawartości bazy: struktury i wierszy wszystkich tabel poza
-  /// [infoTable] (w której siedzi sama wersja).
+  /// Skrót zawartości bazy: numeru schematu, struktury i wierszy wszystkich
+  /// tabel — bez samej wersji w [infoTable].
   static String contentVersionOf(Database db, {required String infoTable}){
     final StringBuffer content = StringBuffer();
     void add(Object? value) => content.writeln(jsonEncode(value));
+
+    add(db.select('PRAGMA user_version').first.values.first);
 
     final ResultSet entities = db.select(
       "SELECT type, name, sql FROM sqlite_master WHERE name NOT LIKE 'sqlite_%' ORDER BY type, name"
@@ -89,8 +94,9 @@ class BundledDbFile{
       add([entity['type'], entity['name'], entity['sql']]);
     for(final Row entity in entities){
       final String name = entity['name'] as String;
-      if(entity['type'] != 'table' || name == infoTable) continue;
-      for(final Row row in db.select('SELECT * FROM "$name" ORDER BY rowid'))
+      if(entity['type'] != 'table') continue;
+      final String where = name == infoTable? ' WHERE key != \'$versionKey\'': '';
+      for(final Row row in db.select('SELECT * FROM "$name"$where ORDER BY rowid'))
         add([for(final Object? value in row.values) value is List<int>? base64Encode(value): value]);
     }
     return sha256.convert(utf8.encode(content.toString())).toString().substring(0, 16);

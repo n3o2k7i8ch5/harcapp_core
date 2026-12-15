@@ -62,9 +62,10 @@ void main(){
       infoTable: 'info',
     ));
 
-    Future<void> Function(String) buildWith(List<String> values, {String column = 'v'}) => (String path) async {
+    Future<void> Function(String) buildWith(List<String> values, {String column = 'v', int schema = 1}) => (String path) async {
       final Database db = sqlite3.open(path);
       try {
+        db.execute('PRAGMA user_version = $schema');
         db.execute('CREATE TABLE info (key TEXT PRIMARY KEY, value TEXT NOT NULL)');
         db.execute('CREATE TABLE t ($column TEXT)');
         for(final String value in values) db.execute('INSERT INTO t VALUES (?)', [value]);
@@ -83,6 +84,7 @@ void main(){
 
       expect(await file.isUpToDate(buildWith(['a', 'c'])), isFalse);
       expect(await file.isUpToDate(buildWith(['a', 'b'], column: 'w')), isFalse);
+      expect(await file.isUpToDate(buildWith(['a', 'b'], schema: 2)), isFalse);
       expect(file.versionIn(), version);
 
       expect(await file.update(buildWith(['a', 'c'])), isTrue);

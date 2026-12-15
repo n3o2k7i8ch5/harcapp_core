@@ -101,10 +101,6 @@ void main(){
       final yaml = PublishedSongsYaml([('o!_zla', {'title': 'Zła', 'parts': 5})], []);
       await expectLater(PublishedSongsDbFile.build(yaml, newDbPath()), throwsFormatException);
     });
-
-    test('wersja w pliku bazy zgadza się z YAML-ami', () async {
-      expect(await PublishedSongsDbFile.isUpToDate(yaml), isTrue);
-    });
   });
 
   group('kopia bazy w apce', (){

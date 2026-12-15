@@ -32,8 +32,8 @@ class PublishedSongsDbFile{
 
   /// Buduje plik bazy z [yaml] i podmienia go w assetach, gdy zawartość się
   /// zmieniła ([BundledDbFile.update]). Zwraca, czy podmienił.
-  static Future<bool> update(PublishedSongsYaml yaml, {bool force = false}) =>
-      bundled.update((path) => build(yaml, path), force: force);
+  static Future<bool> update(PublishedSongsYaml yaml) =>
+      bundled.update((path) => build(yaml, path));
 
   /// Czy plik bazy w assetach zgadza się z [yaml].
   static Future<bool> isUpToDate(PublishedSongsYaml yaml) =>
