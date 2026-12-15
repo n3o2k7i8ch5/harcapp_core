@@ -60,9 +60,9 @@ class SongContent extends SongText{
   String get composersStr => composers.join(', ');
 
   /// Numer każdej linii [text]; pusta linia ma numer poprzedniej.
-  late final List<int> lineNumList = songLineNumList(text);
+  late final List<int> lineNumList = _lineNumListOf(text);
   /// Numery linii jako tekst do kolumny obok słów; puste linie bez numeru.
-  late final String lineNumStr = songLineNumStr(lineNumList);
+  late final String lineNumStr = _lineNumStrOf(lineNumList);
   late final int lineCount = lineNumList.length;
 
   // Ostatnio przesunięte chwyty — strona piosenki czyta je wiele razy.
@@ -91,8 +91,8 @@ List<ContributorRef> songContribRefs(Object? list) => [
 
 bool _isEmptyLine(String line) => line.replaceAll(RegExp(r"\s+\b|\b\s"), '').isEmpty;
 
-/// Numery linii tekstu piosenki — jak [SongContent.lineNumList].
-List<int> songLineNumList(String text){
+/// Numery linii tekstu piosenki ([SongContent.lineNumList]).
+List<int> _lineNumListOf(String text){
   final List<int> result = [];
   int count = 0;
   for(final String line in text.split('\n'))
@@ -100,9 +100,9 @@ List<int> songLineNumList(String text){
   return result;
 }
 
-/// [songLineNumList] jako tekst — jak [SongContent.lineNumStr]. Pusta linia
+/// [_lineNumListOf] jako tekst ([SongContent.lineNumStr]). Pusta linia
 /// to ta, której numer się nie zmienił.
-String songLineNumStr(List<int> lineNumList) => [
+String _lineNumStrOf(List<int> lineNumList) => [
   for(int i=0; i<lineNumList.length; i++)
     lineNumList[i] == (i == 0? 0: lineNumList[i-1])? '': '${lineNumList[i]}',
 ].join('\n');
