@@ -1,11 +1,12 @@
 import 'dart:convert';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
+import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import '../song_content.dart';
 import '../song_header.dart';
 import '../song_pool.dart';
-import '../song_text.dart';
+import '../song_search_fields.dart';
 import 'own_songs_store.dart';
 
 /// Gdzie leżą własne piosenki użytkownika w wersji plikowej. Dostarcza je
@@ -35,7 +36,9 @@ class FileOwnSongsStore extends OwnSongsStore{
   /// zapis innej piosenki skasowałby je na zawsze.
   final Map<String, String> _brokenCodes = {};
 
-  final Map<String, String> _searchableText = {};
+  /// Pola do szukania, liczone przy pierwszym szukaniu; nieaktualne
+  /// wypadają przy zapisie, usunięciu i ponownym [open].
+  final Map<String, SongSearchFields> _searchFields = {};
 
   List<String> _errors = const [];
 
@@ -65,7 +68,7 @@ class FileOwnSongsStore extends OwnSongsStore{
     _byId..clear()..addEntries(headers.map((h) => MapEntry(h.id, h)));
     _codes..clear()..addAll(codes);
     _brokenCodes..clear()..addAll(broken);
-    _searchableText.clear();
+    _searchFields.clear();
     _errors = errors;
   }
 
@@ -108,11 +111,33 @@ class FileOwnSongsStore extends OwnSongsStore{
     for(final h in _headers){
       final String? raw = _codes[h.id];
       if(raw == null) continue;
-      final String text = _searchableText[h.id] ??= searchableString(SongText.fromSongMap(jsonDecode(raw)).text);
-      if(text.contains(searchablePhrase)) result.add(h.id);
+      if(_searchFieldsOf(h.id, raw).text.contains(searchablePhrase)) result.add(h.id);
     }
     return result;
   }
+
+  SongSearchFields _searchFieldsOf(String id, String code) =>
+      _searchFields[id] ??= SongSearchFields.fromSongMap(jsonDecode(code));
+
+  @override
+  Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<String> registeredEmails}) async {
+    if(searchablePhrase.isEmpty) return {};
+    final Map<String, SongSearchMatch> result = {};
+    for(final h in _headers){
+      final String? raw = _codes[h.id];
+      if(raw == null) continue;
+      final SongSearchMatch? match = _searchFieldsOf(h.id, raw).match(searchablePhrase, registeredEmails: registeredEmails);
+      if(match != null) result[h.id] = match;
+    }
+    return result;
+  }
+
+  @override
+  Future<Map<String, List<ContributorRef>>> contributorRefs() async => {
+    for(final h in _headers)
+      if(SongContent.fromSongMap(jsonDecode(_codes[h.id]!)).contribRefs case final refs when refs.isNotEmpty)
+        h.id: refs,
+  };
 
   @override
   Future<List<SongHeader>> saveAll(Map<String, String> codes) async {
@@ -130,7 +155,7 @@ class FileOwnSongsStore extends OwnSongsStore{
       _headers.removeWhere((s) => s.id == header.id);
       _headers.add(header);
       _byId[header.id] = header;
-      _searchableText.remove(header.id);
+      _searchFields.remove(header.id);
     }
     _sort();
     await _write();
@@ -142,7 +167,7 @@ class FileOwnSongsStore extends OwnSongsStore{
     if(_codes.remove(id) == null) return false;
     _headers.removeWhere((s) => s.id == id);
     _byId.remove(id);
-    _searchableText.remove(id);
+    _searchFields.remove(id);
     await _write();
     return true;
   }

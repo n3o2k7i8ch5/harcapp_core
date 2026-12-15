@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:yaml/yaml.dart';
 
 import '../../../comm_classes/text_utils.dart';
+import '../../song_map_keys.dart';
 import '../../song_pool.dart';
 
 /// Piosenka z pliku YAML: id i mapa piosenki (jak w `.hrcpsng`, bez id).
@@ -84,6 +85,10 @@ class PublishedSongsYaml{
         throw SongFileError(file.path, 'id „$id” nie pasuje do folderu: ${_prefixHint(pool)}');
       if(song['title'] is! String)
         throw SongFileError(file.path, 'brak tytułu');
+      // Generator nie zamieni linku na id (to robi Flutter) — w bazie
+      // zostałby film, którego spis nie zna.
+      if(song.containsKey(SongKeys.PARAM_YT_LINK))
+        throw SongFileError(file.path, '${SongKeys.PARAM_YT_LINK} zamiast ${SongKeys.PARAM_YT_VIDEO_ID}');
       final String? other = pathById[id];
       if(other != null)
         throw SongFileError(file.path, 'to samo id co w $other');

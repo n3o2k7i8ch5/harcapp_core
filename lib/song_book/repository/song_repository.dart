@@ -1,14 +1,17 @@
+import 'package:harcapp_core/values/people/contributor_ref.dart';
+
 import '../song_content.dart';
 import '../song_header.dart';
 import '../song_pool.dart';
+import '../song_search_fields.dart';
 
 /// Dostęp do piosenek śpiewnika — jedyna droga, którą apka czyta piosenki.
 /// Nie zakłada technologii: za interfejsem może stać plik w pamięci, baza
 /// na telefonie albo baza przeglądarki.
 ///
 /// W pamięci siedzą tylko nagłówki piosenek ([SongHeader]); treść
-/// piosenki ([content], [code]) i szukanie po słowach ([idsWithText]) idą
-/// do źródła i są asynchroniczne.
+/// piosenki ([content], [code]), szukanie ([search]) i osoby dodające
+/// ([contributorRefs]) idą do źródła i są asynchroniczne.
 abstract class SongRepository{
 
   /// Przygotowuje spis. Do czasu zakończenia pozostałe metody nie działają.
@@ -45,6 +48,16 @@ abstract class SongRepository{
   /// Id piosenek, których słowa zawierają [searchablePhrase] (fraza już po
   /// `searchableString`). [pools] zawęża szukanie; `null` — wszystkie pule.
   Future<Set<String>> idsWithText(String searchablePhrase, {Set<SongPool>? pools});
+
+  /// Piosenki pasujące do [phrase] (surowej, jak ją wpisano): id → jak
+  /// pasuje ([SongSearchMatch]; reguły — [SongSearchFields.match]). Kolejność
+  /// wyników ustala wołający. [pools] zawęża szukanie; `null` — wszystkie
+  /// pule. Pusta fraza — pusty wynik.
+  Future<Map<String, SongSearchMatch>> search(String phrase, {Set<SongPool>? pools});
+
+  /// Osoby dodające piosenki z puli, w kolejności [headers]: id → osoby.
+  /// Tylko piosenki, które je mają.
+  Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool);
 
   /// Zapisuje własną piosenkę — nową albo zmienioną. Spis jest aktualny,
   /// zanim zapis się skończy. Rzuca, gdy [code] nie jest piosenką albo [id]

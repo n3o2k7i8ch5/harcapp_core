@@ -2,6 +2,7 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import 'song_content.dart';
 import 'song_core.dart';
+import 'song_header_fields.dart';
 import 'song_map_keys.dart';
 import 'song_origin.dart';
 import 'song_pool.dart';
@@ -58,23 +59,24 @@ class SongHeader extends SongMeta{
   /// [hasChords] — gdy wołający już zna treść; inaczej liczone tutaj.
   static SongHeader fromSongMap(String id, SongPool pool, Map map, {bool? hasChords}){
     final SongContent content = SongContent.fromSongMap(map);
+    final SongHeaderFields fields = songHeaderFieldsOf(map, hasChords: hasChords??content.hasChords);
     return SongHeader(
       id: id,
       pool: pool,
-      title: map[SongKeys.PARAM_TITLE] as String,
+      title: fields.title,
       hidTitles: content.hidTitles,
       origins: content.origins,
       authors: content.authors,
       composers: content.composers,
-      performers: songStrings(map[SongKeys.PARAM_PERFORMERS]),
+      performers: fields.performers,
       releaseDate: content.releaseDate,
       showRelDateMonth: content.showRelDateMonth,
       showRelDateDay: content.showRelDateDay,
       contribRefs: content.contribRefs,
       contributorData: content.contributorData,
-      youtubeVideoId: map[SongKeys.PARAM_YT_VIDEO_ID]??youtubeVideoIdFromLink(map[SongKeys.PARAM_YT_LINK]),
-      tags: songStrings(map[SongKeys.PARAM_TAGS])..removeWhere((tag) => tag.isEmpty),
-      hasChords: hasChords??content.hasChords,
+      youtubeVideoId: fields.ytVideoId??youtubeVideoIdFromLink(map[SongKeys.PARAM_YT_LINK]),
+      tags: fields.tags,
+      hasChords: fields.hasChords,
     );
   }
 

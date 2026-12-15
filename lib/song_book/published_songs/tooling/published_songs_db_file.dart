@@ -77,8 +77,8 @@ class PublishedSongsDbFile{
     try {
       return [
         for(final pool in const [SongPool.official, SongPool.hidden])
-          for(final row in db.select('SELECT id, header_map, body FROM songs WHERE pool = ? ORDER BY position', [pool.name]))
-            (pool: pool, id: row['id'] as String, song: songMapOf(row['header_map'] as String, row['body'] as Uint8List)),
+          for(final row in db.select('SELECT id, meta_map, body FROM songs WHERE pool = ? ORDER BY position', [pool.name]))
+            (pool: pool, id: row['id'] as String, song: songMapOf(row['meta_map'] as String, row['body'] as Uint8List)),
       ];
     } finally {
       db.close();

@@ -74,11 +74,12 @@ void main(){
 
     // Generator nie zna Fluttera — tu sprawdzamy, że apka i strona przeczytają
     // każdą piosenkę.
-    test('każda piosenka czyta się jako nagłówek i SongRaw', (){
+    test('każda piosenka czyta się jako nagłówek, treść i SongRaw', (){
       final List<String> broken = [];
       for(final (:pool, :id, :song) in entries){
         try {
           SongHeader.fromSongMap(id, pool, song);
+          SongContent.fromSongMap(song);
           SongRaw.fromApiRespMap(id, song);
         } on Object catch(e){
           broken.add('$id: $e');
@@ -87,15 +88,38 @@ void main(){
       expect(broken, isEmpty);
     });
 
-    test('wiersz: nagłówek i części bez powtórzeń, razem cała piosenka', (){
+    test('wiersz: reszta mapy i części bez powtórzeń, razem cała piosenka', (){
       final (id, song) = yaml.official.first;
       final row = publishedSongRow(pool: SongPool.official, id: id, position: 0, song: song);
-      expect(songMapOf(row.headerMap.value, row.body.value), equals(song));
+      expect(songMapOf(row.metaMap.value, row.body.value), equals(song));
       expect(decodeSongBody(row.body.value).keys, everyElement(isIn(['parts', 'refren'])));
-      expect(jsonDecode(songCodeOf(row.headerMap.value, row.body.value)), equals(song));
-      expect(jsonDecode(row.headerMap.value), headerMapOf(song));
-      expect(jsonDecode(row.headerMap.value).containsKey('parts'), isFalse);
+      expect(jsonDecode(songCodeOf(row.metaMap.value, row.body.value)), equals(song));
+      expect(jsonDecode(row.metaMap.value), metaMapOf(song));
+      expect(jsonDecode(row.metaMap.value).containsKey('parts'), isFalse);
+    });
+
+    test('wiersz: kolumny nagłówka i do szukania jak w apce', (){
+      final (id, song) = yaml.official.firstWhere((s) => (s.$2['hid_titles'] as List?)?.isNotEmpty??false);
+      final row = publishedSongRow(pool: SongPool.official, id: id, position: 0, song: song);
+      final header = SongHeader.fromSongMap(id, SongPool.official, song);
+      expect(row.title.value, header.title);
+      expect(jsonDecode(row.performers.value), header.performers);
+      expect(jsonDecode(row.tags.value), header.tags);
+      expect(row.ytVideoId.value, header.youtubeVideoId);
+      expect(row.hasChords.value, header.hasChords);
+      final search = SongSearchFields.fromSongMap(song);
+      expect(row.searchTitles.value, search.titlesColumn);
+      expect(row.searchTitles.value.split('\n').length, 1 + 1 + header.hidTitles.length);
+      expect(row.searchMeta.value, search.metaColumn);
       expect(row.searchText.value, searchableString(SongText.fromSongMap(song).text));
+      expect(row.searchContributors.value, search.contributorsColumn);
+      expect(row.contribEmails.value, search.emailsColumn);
+    });
+
+    test('YAML ze starym yt_link — błąd, generator nie zamieni go na id', (){
+      final dir = Directory('${tmp.path}/yaml_${files++}/${PublishedSongsYaml.officialDir}')..createSync(recursive: true);
+      File('${dir.path}/o!_stara.yaml').writeAsStringSync(songToYaml('o!_stara', {'title': 'Stara', 'yt_link': 'https://youtu.be/dQw4w9WgXcQ'}));
+      expect(() => PublishedSongsYaml.read(dir.parent.parent.path), throwsA(isA<SongFileError>()));
     });
 
     test('generator nie zbuduje bazy z piosenką, której nie da się odczytać', () async {
@@ -133,6 +157,26 @@ void main(){
       final Map map = {'parts': []};
       expect(() => SongHeader.fromSongMap('o!_x', SongPool.official, map), throwsA(anything));
       expect(() => SongRaw.fromApiRespMap('o!_x', map), throwsA(anything));
+    });
+
+    test('metadane treści: nagłówek, treść i SongRaw zgodne', (){
+      for(final (:pool, :id, :song) in PublishedSongsDbFile.read(PublishedSongsYaml.dbFile).take(300)){
+        final header = SongHeader.fromSongMap(id, pool, song);
+        final content = SongContent.fromSongMap(song);
+        final raw = SongRaw.fromApiRespMap(id, song);
+        expect(raw.title, header.title);
+        expect(raw.performers, header.performers);
+        expect(raw.tags, header.tags);
+        expect(raw.youtubeVideoId, header.youtubeVideoId);
+        expect(raw.hidTitles, content.hidTitles);
+        expect(raw.origins, content.origins);
+        expect(raw.authors, content.authors);
+        expect(raw.composers, content.composers);
+        expect(raw.releaseDate, content.releaseDate);
+        expect(raw.contribRefs.length, content.contribRefs.length);
+        expect(header.authors, content.authors);
+        expect(header.hasChords, content.hasChords);
+      }
     });
 
     test('stary link do YouTube i śmieci w listach', (){
@@ -187,16 +231,19 @@ void main(){
       expect(repo.header(id), isNotNull);
     });
 
+    // Z kolumn bazy — tylko pola nagłówka; metadane treści daje content.
     test('nagłówki z bazy jak z YAML-i', (){
-      for(final header in repo.headers(SongPool.official).take(200)){
-        final expected = SongHeader.fromSongMap(header.id, SongPool.official, yamlSongs[header.id]!);
-        expect(header.title, expected.title);
-        expect(header.authors, expected.authors);
-        expect(header.tags, expected.tags);
-        expect(header.hasChords, expected.hasChords);
-        expect(header.releaseDate, expected.releaseDate);
-        expect(header.youtubeVideoId, expected.youtubeVideoId);
-      }
+      for(final pool in [SongPool.official, SongPool.hidden])
+        for(final header in repo.headers(pool)){
+          final expected = SongHeader.fromSongMap(header.id, pool, yamlSongs[header.id]!);
+          expect(header.pool, pool);
+          expect(header.title, expected.title);
+          expect(header.performers, expected.performers);
+          expect(header.tags, expected.tags);
+          expect(header.hasChords, expected.hasChords);
+          expect(header.youtubeVideoId, expected.youtubeVideoId);
+          expect(header.authors, isEmpty);
+        }
       expect(repo.headers(SongPool.hidden).every((h) => h.isHidden), isTrue);
     });
 
@@ -237,6 +284,10 @@ void main(){
       expect(content!.text, SongContent.fromSongMap(jsonDecode(code!)).text);
       expect(content.text, isNotEmpty);
       expect(content.parts, isNotEmpty);
+      final expected = SongContent.fromSongMap(yamlSongs[id]!);
+      expect(content.authors, expected.authors);
+      expect(content.releaseDate, expected.releaseDate);
+      expect(content.contribRefs.length, expected.contribRefs.length);
       expect(await repo.code('nie-ma'), isNull);
       expect(await repo.content('nie-ma'), isNull);
     });
@@ -252,8 +303,16 @@ void main(){
       final phrase = searchableString('poprzez przestrzeń czasu');
       final textIds = await repo.idsWithText(phrase);
       final header = repo.header('o!_a_c_g_f@dh_natalia_gwizd')!;
-      expect(SongSearchEntry(header, textMatches: (_) => textIds.contains(header.id)).match(phrase), SongMatch.text);
-      expect(SongSearchEntry(header, textMatches: (_) => false).match(searchableString('a C G')), SongMatch.titleStart);
+      expect(SongSearchEntry(header, textMatches: (_) => textIds.contains(header.id)).match(phrase), SongSearchMatch.text);
+      expect(SongSearchEntry(header, textMatches: (_) => false).match(searchableString('a C G')), SongSearchMatch.titleStart);
+    });
+
+    test('szukanie: śpiewnik i własne, jak idsWithText po słowach', () async {
+      final hits = await repo.search('poprzez przestrzeń czasu');
+      expect(hits['o!_a_c_g_f@dh_natalia_gwizd'], SongSearchMatch.text);
+      expect(hits.keys.toSet(), await repo.idsWithText(searchableString('poprzez przestrzeń czasu')));
+      expect(await repo.search('Moja własna zwrotka'), {'own-1': SongSearchMatch.text});
+      expect(await repo.search(''), isEmpty);
     });
 
     test('zapis i usunięcie własnej piosenki', () async {

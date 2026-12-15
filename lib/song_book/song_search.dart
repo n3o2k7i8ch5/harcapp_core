@@ -3,25 +3,13 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 
 import 'song_core.dart';
+import 'song_search_fields.dart';
 
-/// Jak mocno piosenka pasuje do szukanej frazy. Wyniki układa się w tej
-/// kolejności: najpierw tytuły zaczynające się od frazy, na końcu trafienia
-/// tylko po osobie dodającej.
-enum SongMatch{
-  /// Tytuł (albo tytuł ukryty) zaczyna się od frazy.
-  titleStart,
-  /// Fraza jest gdzieś w tytule (albo tytule ukrytym).
-  title,
-  /// Autor słów, kompozytor, wykonawca albo pochodzenie
-  /// („Shrek” znajduje „All Star”, „Kraina lodu” — „Mam tę moc”).
-  meta,
-  /// Słowa piosenki.
-  text,
-  /// Osoba, która piosenkę dodała.
-  contributor,
-}
+export 'song_search_fields.dart';
 
-/// Pola piosenki sprowadzone do postaci do szukania ([searchableString]).
+/// Pola piosenki sprowadzone do postaci do szukania ([searchableString]),
+/// z metadanych [SongMeta]. tmp: zastępuje je [SongSearchFields] — liczone
+/// z mapy piosenki, tak samo w pamięci i w bazie.
 /// Liczone leniwie, raz — kto szuka wiele razy w tych samych piosenkach
 /// (strona), trzyma wpisy; kto raz (apka, po każdej zmianie frazy), tworzy
 /// je na bieżąco i płaci tylko za to, czego szukanie faktycznie dotknęło.
@@ -65,12 +53,12 @@ class SongSearchEntry{
   ];
 
   /// [phrase] już po [searchableString]. `null` — nie pasuje wcale.
-  SongMatch? match(String phrase){
-    if(_titles.any((title) => title.startsWith(phrase))) return SongMatch.titleStart;
-    if(_titles.any((title) => title.contains(phrase))) return SongMatch.title;
-    if(_meta.any((meta) => meta.contains(phrase))) return SongMatch.meta;
-    if(textMatches(phrase)) return SongMatch.text;
-    if(_contributors.any((name) => name.contains(phrase))) return SongMatch.contributor;
+  SongSearchMatch? match(String phrase){
+    if(_titles.any((title) => title.startsWith(phrase))) return SongSearchMatch.titleStart;
+    if(_titles.any((title) => title.contains(phrase))) return SongSearchMatch.title;
+    if(_meta.any((meta) => meta.contains(phrase))) return SongSearchMatch.meta;
+    if(textMatches(phrase)) return SongSearchMatch.text;
+    if(_contributors.any((name) => name.contains(phrase))) return SongSearchMatch.contributor;
     return null;
   }
 
@@ -80,26 +68,36 @@ class SongSearchEntry{
 bool songHasTags(SongMeta song, List<String> checkedTags) =>
     checkedTags.every(song.tags.contains);
 
-/// Pozycje pasujących elementów [items], ułożone wg [SongMatch], a w obrębie
-/// grupy — w kolejności [items]. Pusta fraza pasuje do wszystkiego.
-/// [stillValid] pozwala przerwać szukanie, gdy fraza się już zmieniła —
-/// wtedy wynik `null`.
+/// Pozycje pasujących elementów [items], ułożone wg [SongSearchMatch],
+/// a w obrębie grupy — w kolejności [items]. Pusta fraza pasuje do
+/// wszystkiego. [stillValid] pozwala przerwać szukanie, gdy fraza się już
+/// zmieniła — wtedy wynik `null`.
+///
+/// Pola piosenki daje [fieldsOf] (osoby z rejestru szukane po adresach,
+/// [registeredEmailsMatching] liczone raz na szukanie) albo — tmp, po
+/// staremu — [entryOf]. Dokładnie jedno z nich.
 List<int>? searchSongs<T>(
     List<T> items,
     String phrase,
-    { required SongSearchEntry Function(T item) entryOf,
+    { SongSearchFields Function(T item)? fieldsOf,
+      SongSearchEntry Function(T item)? entryOf,
       bool Function(T item)? filter,
       bool Function()? stillValid,
     }){
 
+  assert((fieldsOf == null) != (entryOf == null), 'Podaj fieldsOf albo entryOf');
+
   final String searchablePhrase = searchableString(phrase);
-  final List<List<int>> groups = [for(final _ in SongMatch.values) []];
+  Set<String>? registeredEmails;
+  final List<List<int>> groups = [for(final _ in SongSearchMatch.values) []];
 
   for(int i=0; i<items.length; i++){
     if(stillValid != null && !stillValid()) return null;
     final T item = items[i];
     if(filter != null && !filter(item)) continue;
-    final SongMatch? match = entryOf(item).match(searchablePhrase);
+    final SongSearchMatch? match = fieldsOf != null?
+      fieldsOf(item).match(searchablePhrase, registeredEmails: registeredEmails ??= registeredEmailsMatching(searchablePhrase)):
+      entryOf!(item).match(searchablePhrase);
     if(match != null) groups[match.index].add(i);
   }
 
