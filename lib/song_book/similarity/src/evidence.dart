@@ -171,15 +171,15 @@ class SameRecording extends Similarity {
 /// Pole metadanych porównywane dosłownie: [key] jak w JSON-ie piosenki
 /// (jedzie do plików przeglądu i raportów), [label] — po polsku, do pokazania.
 enum MetadataField {
-  title(SongCore.PARAM_TITLE, 'tytuł'),
-  hidTitles(SongCore.PARAM_HID_TITLES, 'tytuły ukryte'),
-  origins(SongCore.PARAM_ORIGINS, 'pochodzenie'),
-  authors(SongCore.PARAM_TEXT_AUTHORS, 'autorzy'),
-  composers(SongCore.PARAM_COMPOSERS, 'kompozytorzy'),
-  performers(SongCore.PARAM_PERFORMERS, 'wykonawcy'),
-  releaseDate(SongCore.PARAM_REL_DATE, 'data wydania'),
-  youtube(SongCore.PARAM_YT_VIDEO_ID, 'YouTube'),
-  tags(SongCore.PARAM_TAGS, 'tagi');
+  title(SongKeys.PARAM_TITLE, 'tytuł'),
+  hidTitles(SongKeys.PARAM_HID_TITLES, 'tytuły ukryte'),
+  origins(SongKeys.PARAM_ORIGINS, 'pochodzenie'),
+  authors(SongKeys.PARAM_TEXT_AUTHORS, 'autorzy'),
+  composers(SongKeys.PARAM_COMPOSERS, 'kompozytorzy'),
+  performers(SongKeys.PARAM_PERFORMERS, 'wykonawcy'),
+  releaseDate(SongKeys.PARAM_REL_DATE, 'data wydania'),
+  youtube(SongKeys.PARAM_YT_VIDEO_ID, 'YouTube'),
+  tags(SongKeys.PARAM_TAGS, 'tagi');
 
   const MetadataField(this.key, this.label);
   final String key;

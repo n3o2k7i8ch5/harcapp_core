@@ -3,11 +3,13 @@ import 'dart:async';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
 
-import 'song_map_keys.dart';
+import 'song_ids.dart';
 import 'song_meta.dart';
 import 'song_origin.dart';
 
 export 'contributor_data.dart';
+export 'song_ids.dart';
+export 'song_map_keys.dart' show SongKeys, kSongTabChar;
 export 'song_meta.dart';
 
 SongRate? songRateFromInt(int value){
@@ -38,36 +40,6 @@ enum SongRate{
 
 /// Pełna piosenka: metadane ([SongMeta]) i treść — tekst, chwyty, kod.
 abstract class SongCore extends SongMeta{
-
-  static const String TAB_CHAR = kSongTabChar;
-
-  static const String PARAM_TITLE = 'title';
-  static const String PARAM_HID_TITLES = 'hid_titles';
-  /// Pochodzenie ([SongOrigin]): z bajki, z filmu, przeróbka… Bez klucza,
-  /// gdy go nie ma — tak jest u prawie każdej piosenki.
-  static const String PARAM_ORIGINS = 'origins';
-  static const String PARAM_TEXT_AUTHORS = 'text_authors';
-  static const String PARAM_PERFORMERS = 'performers';
-  static const String PARAM_COMPOSERS = 'composers';
-  static const String PARAM_REL_DATE = 'release_date';
-  static const String PARAM_SHOW_REL_DATE_MONTH = 'show_rel_date_month';
-  static const String PARAM_SHOW_REL_DATE_DAY = 'show_rel_date_day';
-  static const String PARAM_YT_VIDEO_ID = 'yt_video_id';
-  // tmp - old yt_video_id
-  static const String PARAM_YT_LINK = 'yt_link';
-  static const String PARAM_CONTRIB_REFS = 'add_pers';
-  static const String PARAM_CONTRIBUTOR_DATA = 'contributor_data';
-  static const String PARAM_TAGS = 'tags';
-  /// Ślad piosenkomatu: uwagi do przeglądu. Tylko w plikach roboczych
-  /// narzędzia — do bazy piosenek to pole nie trafia.
-  static const String PARAM_PIOSENKOMAT = 'piosenkomat';
-  /// `lclId` piosenki, z której ta powstała przez edycję. Pamięć o pierwowzorze
-  /// w piosence własnej: edytor startuje od kopii bez id, więc bez tego pola
-  /// link do źródła ginie w pierwszym kroku. Do bazy piosenek nie trafia —
-  /// zdejmuje je `review --push` piosenkomatu, składając `final-*`.
-  static const String PARAM_BASED_ON_SONG_ID = 'based_on_song_id';
-  static const String PARAM_REFREN = kSongRefrenKey;
-  static const String PARAM_PARTS = kSongPartsKey;
 
   String get text;
   String get chords;
@@ -132,18 +104,6 @@ abstract class SongCore extends SongMeta{
   }
 
   int get lineCount => _lineNumList.length;
-
-  static String filenameFromTitle(String title) => remPolChars(title).trim()
-        .replaceAll(":", "_")
-        .replaceAll('-', '_')
-        .replaceAll('/', '_')
-        .replaceAll(' ', '_')
-        .replaceAll(RegExp(r"_+"), "_")
-        .replaceAll(RegExp(r"[^\p{L}\p{N}_]", unicode: true), '');
-
-  /// Id oficjalnej piosenki o tym tytule — dla piosenki, która przyszła
-  /// bez id.
-  static String officialIdFromTitle(String title) => 'o!_${filenameFromTitle(title)}';
 
   String generateFileName({required bool withPerformer}){
 

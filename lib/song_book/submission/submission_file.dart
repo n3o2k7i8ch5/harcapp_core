@@ -163,11 +163,11 @@ class SongSubmission{
 
   static SongRaw _songOf(Object? raw){
     if(raw is! Map) _corrupted('Zgłoszenie bez piosenki.');
-    final title = raw[SongCore.PARAM_TITLE];
+    final title = raw[SongKeys.PARAM_TITLE];
     if(title is! String) _corrupted('Piosenka bez tytułu.');
     try {
       return SongRaw.fromApiRespMap(
-        raw[PARAM_SONG_ID] as String? ?? SongCore.officialIdFromTitle(title),
+        raw[PARAM_SONG_ID] as String? ?? officialIdFromTitle(title),
         raw,
       );
     } catch(e){

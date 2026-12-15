@@ -155,20 +155,20 @@ class SongRaw extends SongCore{
     // Metadane czytane tak samo jak w spisie piosenek — jedna reguła, co
     // jest piosenką, a co nie.
     final SongHeader meta = SongHeader.fromSongMap(id, SongPool.ofId(id), respMap);
-    PiosenkomatData? piosenkomatData = respMap[SongCore.PARAM_PIOSENKOMAT]==null?null:
-    PiosenkomatData.fromJsonMap(respMap[SongCore.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
-    String? basedOnSongId = respMap[SongCore.PARAM_BASED_ON_SONG_ID] as String?;
+    PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
+    PiosenkomatData.fromJsonMap(respMap[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
+    String? basedOnSongId = respMap[SongKeys.PARAM_BASED_ON_SONG_ID] as String?;
     SongPart refrenPart;
-    if (respMap.containsKey(SongCore.PARAM_REFREN)) {
+    if (respMap.containsKey(SongKeys.PARAM_REFREN)) {
       hasRefren = true;
-      Map refrenMap = respMap[SongCore.PARAM_REFREN];
+      Map refrenMap = respMap[SongKeys.PARAM_REFREN];
       refrenPart = SongPart.from(SongElement(refrenMap['text'], refrenMap['chords'], true));
     }else{
       refrenPart = SongPart.empty(isRefrenTemplate: true);
     }
 
     List<SongPart> songParts = [];
-    List<dynamic> partsList = respMap[SongCore.PARAM_PARTS]??[];
+    List<dynamic> partsList = respMap[SongKeys.PARAM_PARTS]??[];
     for (Map partMap in partsList) {
       if (partMap.containsKey('refren'))
         for (int i = 0; i < partMap['refren']; i++)
@@ -285,38 +285,38 @@ class SongRaw extends SongCore{
   Map toApiJsonMap({bool withId = true, bool withPiosenkomatData = false}){
 
     Map map = {};
-    map[SongCore.PARAM_TITLE] = title.trim();
-    map[SongCore.PARAM_HID_TITLES] = hidTitles.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
+    map[SongKeys.PARAM_TITLE] = title.trim();
+    map[SongKeys.PARAM_HID_TITLES] = hidTitles.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
     final origins = [for(final origin in this.origins) if(origin.value.trim().isNotEmpty) origin.toJsonMap()];
     if(origins.isNotEmpty)
-      map[SongCore.PARAM_ORIGINS] = origins;
-    map[SongCore.PARAM_TEXT_AUTHORS] = authors.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
-    map[SongCore.PARAM_COMPOSERS] = composers.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
-    map[SongCore.PARAM_PERFORMERS] = performers.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
-    map[SongCore.PARAM_REL_DATE] = releaseDate?.toIso8601String();
-    map[SongCore.PARAM_SHOW_REL_DATE_MONTH] = showRelDateMonth;
-    map[SongCore.PARAM_SHOW_REL_DATE_DAY] = showRelDateDay;
-    map[SongCore.PARAM_YT_VIDEO_ID] = youtubeVideoId;
-    map[SongCore.PARAM_CONTRIB_REFS] = contribRefs.where((contribRefs) => contribRefs.isNotEmpty)
+      map[SongKeys.PARAM_ORIGINS] = origins;
+    map[SongKeys.PARAM_TEXT_AUTHORS] = authors.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
+    map[SongKeys.PARAM_COMPOSERS] = composers.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
+    map[SongKeys.PARAM_PERFORMERS] = performers.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
+    map[SongKeys.PARAM_REL_DATE] = releaseDate?.toIso8601String();
+    map[SongKeys.PARAM_SHOW_REL_DATE_MONTH] = showRelDateMonth;
+    map[SongKeys.PARAM_SHOW_REL_DATE_DAY] = showRelDateDay;
+    map[SongKeys.PARAM_YT_VIDEO_ID] = youtubeVideoId;
+    map[SongKeys.PARAM_CONTRIB_REFS] = contribRefs.where((contribRefs) => contribRefs.isNotEmpty)
         .map((contribRefs) => contribRefs.toApiJsonMap()).toList();
-    map[SongCore.PARAM_CONTRIBUTOR_DATA] = contributorData?.toJsonMap();
+    map[SongKeys.PARAM_CONTRIBUTOR_DATA] = contributorData?.toJsonMap();
 
-    map[SongCore.PARAM_TAGS] = tags;
+    map[SongKeys.PARAM_TAGS] = tags;
 
     if(withPiosenkomatData && piosenkomatData != null)
-      map[SongCore.PARAM_PIOSENKOMAT] = piosenkomatData!.toJsonMap();
+      map[SongKeys.PARAM_PIOSENKOMAT] = piosenkomatData!.toJsonMap();
 
     // Bez klucza, gdy piosenka nie powstała z poprawiania — żeby nie zaśmiecać
     // piosenek pisanych od zera.
     if(basedOnSongId != null)
-      map[SongCore.PARAM_BASED_ON_SONG_ID] = basedOnSongId;
+      map[SongKeys.PARAM_BASED_ON_SONG_ID] = basedOnSongId;
 
     // Lokalnie — serializacja nie może zmieniać piosenki (pusty refren nie
     // wyłącza `this.hasRefren`, tylko znika z wyniku).
     final bool hasRefren = this.hasRefren && !refrenPart.isEmpty;
 
     if(hasRefren)
-      map[SongCore.PARAM_REFREN] = {
+      map[SongKeys.PARAM_REFREN] = {
         'text': correctPartText(refrenPart.getText()),
         'chords': correctPartChords(refrenPart.chords),
         'shift': true
@@ -347,7 +347,7 @@ class SongRaw extends SongCore{
     if(hasRefren && refCount>0)
       parts.add({'refren': refCount});
 
-    map[SongCore.PARAM_PARTS] = parts;
+    map[SongKeys.PARAM_PARTS] = parts;
 
     if(withId) return {id : map};
     else return map;

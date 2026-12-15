@@ -48,10 +48,10 @@ void main() {
         final json = _json(song);
         final keys = json.keys.toList();
         expect(
-          keys.indexOf(SongCore.PARAM_ORIGINS),
-          keys.indexOf(SongCore.PARAM_HID_TITLES) + 1,
+          keys.indexOf(SongKeys.PARAM_ORIGINS),
+          keys.indexOf(SongKeys.PARAM_HID_TITLES) + 1,
         );
-        expect(json[SongCore.PARAM_ORIGINS], [
+        expect(json[SongKeys.PARAM_ORIGINS], [
           {'type': 'animation', 'value': 'Shrek'},
           {'type': 'rewrite', 'value': 'Pieśń wielorybników'},
         ]);
@@ -68,7 +68,7 @@ void main() {
         expect(
           _json(
             _song('o!_x', 'X', 'Tekst'),
-          ).containsKey(SongCore.PARAM_ORIGINS),
+          ).containsKey(SongKeys.PARAM_ORIGINS),
           isFalse,
         );
       },
@@ -81,7 +81,7 @@ void main() {
         'Tekst',
         origins: [const SongOrigin(SongOriginType.film, '  ')],
       );
-      expect(_json(song).containsKey(SongCore.PARAM_ORIGINS), isFalse);
+      expect(_json(song).containsKey(SongKeys.PARAM_ORIGINS), isFalse);
       expect(
         song.isEmpty,
         isFalse,
@@ -92,7 +92,7 @@ void main() {
 
     test('nieznany rodzaj i śmieci wypadają, reszta piosenki się wczytuje', () {
       final json = _json(_song('o!_x', 'X', 'Tekst'))
-        ..[SongCore.PARAM_ORIGINS] = [
+        ..[SongKeys.PARAM_ORIGINS] = [
           {'type': 'game', 'value': 'Wiedźmin 3'}, // rodzaj z nowszej apki
           {'type': 'animation', 'value': ''},
           {'type': 'animation'},

@@ -60,22 +60,22 @@ class SongHeader extends SongMeta{
   static SongHeader fromSongMap(String id, SongPool pool, Map map, {bool? hasChords}) => SongHeader(
     id: id,
     pool: pool,
-    title: map[SongCore.PARAM_TITLE] as String,
-    hidTitles: _strings(map[SongCore.PARAM_HID_TITLES]),
-    origins: SongOrigin.listFromJson(map[SongCore.PARAM_ORIGINS]),
-    authors: _strings(map[SongCore.PARAM_TEXT_AUTHORS]),
-    composers: _strings(map[SongCore.PARAM_COMPOSERS]),
-    performers: _strings(map[SongCore.PARAM_PERFORMERS]),
-    releaseDate: DateTime.tryParse(map[SongCore.PARAM_REL_DATE]??''),
-    showRelDateMonth: map[SongCore.PARAM_SHOW_REL_DATE_MONTH]??true,
-    showRelDateDay: map[SongCore.PARAM_SHOW_REL_DATE_DAY]??true,
-    contribRefs: ((map[SongCore.PARAM_CONTRIB_REFS]??[]) as List)
+    title: map[SongKeys.PARAM_TITLE] as String,
+    hidTitles: _strings(map[SongKeys.PARAM_HID_TITLES]),
+    origins: SongOrigin.listFromJson(map[SongKeys.PARAM_ORIGINS]),
+    authors: _strings(map[SongKeys.PARAM_TEXT_AUTHORS]),
+    composers: _strings(map[SongKeys.PARAM_COMPOSERS]),
+    performers: _strings(map[SongKeys.PARAM_PERFORMERS]),
+    releaseDate: DateTime.tryParse(map[SongKeys.PARAM_REL_DATE]??''),
+    showRelDateMonth: map[SongKeys.PARAM_SHOW_REL_DATE_MONTH]??true,
+    showRelDateDay: map[SongKeys.PARAM_SHOW_REL_DATE_DAY]??true,
+    contribRefs: ((map[SongKeys.PARAM_CONTRIB_REFS]??[]) as List)
         .map<ContributorRef>((ref) => ContributorRef.fromApiRespMap(ref)).toList(),
-    contributorData: map[SongCore.PARAM_CONTRIBUTOR_DATA]==null?
+    contributorData: map[SongKeys.PARAM_CONTRIBUTOR_DATA]==null?
       null:
-      ContributorData.fromJsonMap(map[SongCore.PARAM_CONTRIBUTOR_DATA]),
-    youtubeVideoId: map[SongCore.PARAM_YT_VIDEO_ID]??youtubeVideoIdFromLink(map[SongCore.PARAM_YT_LINK]),
-    tags: _strings(map[SongCore.PARAM_TAGS])..removeWhere((tag) => tag.isEmpty),
+      ContributorData.fromJsonMap(map[SongKeys.PARAM_CONTRIBUTOR_DATA]),
+    youtubeVideoId: map[SongKeys.PARAM_YT_VIDEO_ID]??youtubeVideoIdFromLink(map[SongKeys.PARAM_YT_LINK]),
+    tags: _strings(map[SongKeys.PARAM_TAGS])..removeWhere((tag) => tag.isEmpty),
     hasChords: hasChords??SongContent.fromSongMap(map).hasChords,
   );
 
