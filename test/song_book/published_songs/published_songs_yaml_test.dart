@@ -9,10 +9,8 @@ void main(){
 
   final PublishedSongsYaml yaml = PublishedSongsYaml.read('.');
 
-  test('plik bazy zgadza się z YAML-ami (inaczej: dart run tool/published_songs.dart build)', (){
-    final String version = PublishedSongsDbFile.versionOf(yaml);
-    expect(PublishedSongsDbFile.versionIn(PublishedSongsYaml.dbFile), version);
-    expect(File(PublishedSongsYaml.versionFile).readAsStringSync().trim(), version);
+  test('plik bazy zgadza się z YAML-ami (inaczej: dart run tool/published_songs.dart build)', () async {
+    expect(await PublishedSongsDbFile.isUpToDate(yaml), isTrue);
   });
 
   test('każda piosenka przeżywa zapis do YAML i odczyt', (){

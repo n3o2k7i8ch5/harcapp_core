@@ -31,7 +31,7 @@ class _FakeOwnStore implements OwnSongsFileStorage{
 }
 
 /// Plik bazy z assetów; liczy kopiowania.
-class _CountingAsset implements PublishedSongsAsset{
+class _CountingAsset implements BundledDbAsset{
   final Uint8List bytes;
   String currentVersion;
   int loads = 0;
@@ -100,10 +100,6 @@ void main(){
     test('generator nie zbuduje bazy z piosenką, której nie da się odczytać', () async {
       final yaml = PublishedSongsYaml([('o!_zla', {'title': 'Zła', 'parts': 5})], []);
       await expectLater(PublishedSongsDbFile.build(yaml, newDbPath()), throwsFormatException);
-    });
-
-    test('wersja w pliku bazy zgadza się z YAML-ami', (){
-      expect(PublishedSongsDbFile.versionIn(PublishedSongsYaml.dbFile), PublishedSongsDbFile.versionOf(yaml));
     });
   });
 

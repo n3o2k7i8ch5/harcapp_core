@@ -8,7 +8,7 @@ import 'published_songs_db.dart';
 /// Baza śpiewnika w przeglądarce: plik z assetów otwarty w pamięci przez
 /// SQLite w WebAssembly (`web/sqlite3.wasm`). Przy każdym wejściu na stronę
 /// aktualny — strona nie trzyma kopii.
-Future<PublishedSongsDb> openPublishedSongsDb(PublishedSongsAsset asset, {String? path}) async {
+Future<PublishedSongsDb> openPublishedSongsDb(BundledDbAsset asset, {String? path}) async {
   const String file = '/published_songs.db';
   final WasmSqlite3 sqlite3 = await WasmSqlite3.loadFromUrl(Uri.parse('sqlite3.wasm'));
   final InMemoryFileSystem fs = InMemoryFileSystem();

@@ -26,7 +26,7 @@ class Songs extends Table{
   Set<Column> get primaryKey => {id};
 }
 
-/// Dane o pliku bazy: klucz → wartość (np. [PublishedSongsDb.versionKey]).
+/// Dane o pliku bazy: klucz → wartość (np. wersja, [BundledDbFile.versionKey]).
 @DataClassName('PublishedSongsDbInfoRow')
 class PublishedSongsDbInfo extends Table{
   TextColumn get key => text()();
@@ -39,23 +39,15 @@ class PublishedSongsDbInfo extends Table{
 @DriftDatabase(tables: [Songs, PublishedSongsDbInfo])
 class PublishedSongsDb extends _$PublishedSongsDb{
 
-  /// Wersja śpiewnika w [PublishedSongsDbInfo] — ta sama, co w pliku `.version` obok
-  /// bazy w assetach.
-  static const String versionKey = 'version';
+  /// Tabela z wersją śpiewnika ([BundledDbFile]) — tą samą, co w pliku
+  /// `.version` obok bazy w assetach.
+  static const String infoTable = 'published_songs_db_info';
 
-  /// Wersja schematu. Wchodzi do wersji śpiewnika: po zmianie schematu apka
-  /// podmienia plik bazy, nawet gdy piosenki się nie zmieniły.
   static const int schema = 3;
 
   PublishedSongsDb(super.executor);
 
   @override
   int get schemaVersion => schema;
-
-  Future<String?> readInfo(String key) async =>
-      (await (select(publishedSongsDbInfo)..where((r) => r.key.equals(key))).getSingleOrNull())?.value;
-
-  Future<void> writeInfo(String key, String value) =>
-      into(publishedSongsDbInfo).insertOnConflictUpdate(PublishedSongsDbInfoCompanion.insert(key: key, value: value));
 
 }

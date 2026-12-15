@@ -1,11 +1,10 @@
-import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:crypto/crypto.dart';
 import 'package:drift/native.dart';
 import 'package:sqlite3/sqlite3.dart';
 
+import '../../../comm_classes/bundled_db/bundled_db_file.dart';
 import '../../song_pool.dart';
 import '../db/published_songs_db.dart';
 import '../published_songs_codec.dart';
@@ -24,20 +23,24 @@ class PublishedSongsDbFile{
 
   PublishedSongsDbFile._();
 
-  /// Wersja śpiewnika: skrót piosenek obu pul i schematu bazy. Zmienia się
-  /// z każdą zmianą piosenki albo schematu — po niej apka poznaje, że ma
-  /// podmienić plik bazy.
-  static String versionOf(PublishedSongsYaml yaml) {
-    final String content = jsonEncode({
-      'schema': PublishedSongsDb.schema,
-      'official': [for(final (id, song) in yaml.official) [id, song]],
-      'hidden': [for(final (id, song) in yaml.hidden) [id, song]],
-    });
-    return sha256.convert(utf8.encode(content)).toString().substring(0, 16);
-  }
+  /// Plik bazy w assetach `harcapp_core` i jego wersja ([BundledDbFile]).
+  static const BundledDbFile bundled = BundledDbFile(
+    dbPath: PublishedSongsYaml.dbFile,
+    versionPath: PublishedSongsYaml.versionFile,
+    infoTable: PublishedSongsDb.infoTable,
+  );
 
-  /// Buduje plik bazy [path] z [yaml] od zera, z wersją [versionOf].
-  /// Rzuca, gdy któraś piosenka nie daje się odczytać — śpiewnik z dziurą nie
+  /// Buduje plik bazy z [yaml] i podmienia go w assetach, gdy zawartość się
+  /// zmieniła ([BundledDbFile.update]). Zwraca, czy podmienił.
+  static Future<bool> update(PublishedSongsYaml yaml) =>
+      bundled.update((path) => build(yaml, path));
+
+  /// Czy plik bazy w assetach zgadza się z [yaml].
+  static Future<bool> isUpToDate(PublishedSongsYaml yaml) =>
+      bundled.isUpToDate((path) => build(yaml, path));
+
+  /// Buduje plik bazy [path] z [yaml] od zera, bez wersji — tę wpisuje
+  /// [BundledDbFile]. Rzuca, gdy któraś piosenka nie daje się odczytać — śpiewnik z dziurą nie
   /// powinien wyjść do apki.
   static Future<void> build(PublishedSongsYaml yaml, String path) async {
     final List<SongsCompanion> rows = [];
@@ -56,8 +59,6 @@ class PublishedSongsDbFile{
     final PublishedSongsDb db = PublishedSongsDb(NativeDatabase(file));
     try {
       await db.batch((b) => b.insertAll(db.songs, rows));
-      await db.writeInfo(PublishedSongsDb.versionKey, versionOf(yaml));
-      await db.customStatement('VACUUM');
     } finally {
       await db.close();
     }
@@ -65,20 +66,8 @@ class PublishedSongsDbFile{
 
   /// Wersja zapisana w pliku bazy [path]. `null`, gdy pliku nie ma albo to
   /// nie baza śpiewnika (np. wskaźnik LFS bez pobranego pliku).
-  static String? versionIn(String path) {
-    if(!File(path).existsSync()) return null;
-    try {
-      final Database db = sqlite3.open(path, mode: OpenMode.readOnly);
-      try {
-        final ResultSet rows = db.select('SELECT value FROM published_songs_db_info WHERE key = ?', [PublishedSongsDb.versionKey]);
-        return rows.isEmpty? null: rows.first['value'] as String;
-      } finally {
-        db.dispose();
-      }
-    } on SqliteException {
-      return null;
-    }
-  }
+  static String? versionIn(String path) =>
+      BundledDbFile.readVersion(path, infoTable: PublishedSongsDb.infoTable);
 
   /// Piosenki z pliku bazy [path] w kolejności śpiewnika: najpierw oficjalne,
   /// potem ukryte.
@@ -92,7 +81,7 @@ class PublishedSongsDbFile{
             (pool: pool, id: row['id'] as String, song: songMapOf(row['header_map'] as String, row['body'] as Uint8List)),
       ];
     } finally {
-      db.dispose();
+      db.close();
     }
   }
 
