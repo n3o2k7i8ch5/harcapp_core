@@ -17,6 +17,7 @@ import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_header.dart';
 import 'package:harcapp_core/song_book/song_pool.dart';
+import 'package:harcapp_core/song_book/song_content.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 
@@ -94,7 +95,7 @@ void main(){
       expect(jsonDecode(songCodeOf(row.headerMap.value, row.body.value)), equals(song));
       expect(jsonDecode(row.headerMap.value), headerMapOf(song));
       expect(jsonDecode(row.headerMap.value).containsKey('parts'), isFalse);
-      expect(row.searchText.value, searchableString(SongContent.fromSongMap(song).text));
+      expect(row.searchText.value, searchableString(SongText.fromSongMap(song).text));
     });
 
     test('generator nie zbuduje bazy z piosenką, której nie da się odczytać', () async {

@@ -1,8 +1,8 @@
 import '../own_songs/own_songs_store.dart';
 import '../published_songs/published_songs_store.dart';
+import '../song_content.dart';
 import '../song_header.dart';
 import '../song_pool.dart';
-import '../song_text.dart';
 import 'song_repository.dart';
 
 /// [SongRepository] składające dwa niezależne źródła: opublikowany śpiewnik

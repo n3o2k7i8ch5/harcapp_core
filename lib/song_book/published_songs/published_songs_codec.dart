@@ -21,15 +21,15 @@ SongsCompanion publishedSongRow({
   required int position,
   required Map song,
 }){
-  final SongContent content = SongContent.fromSongMap(song);
+  final SongText text = SongText.fromSongMap(song);
   return SongsCompanion.insert(
     id: id,
     pool: pool,
     position: position,
     headerMap: jsonEncode(headerMapOf(song)),
-    hasChords: content.hasChords,
+    hasChords: text.hasChords,
     body: encodeSongBody(song),
-    searchText: searchableString(content.text),
+    searchText: searchableString(text.text),
   );
 }
 

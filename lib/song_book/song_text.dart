@@ -55,9 +55,10 @@ List<(String, String, bool)> songPartsOf(Map songMap) {
   return result;
 }
 
-/// Treść piosenki: części i całość tak, jak pokazuje ją apka — części
+/// Tekst piosenki: części i całość tak, jak pokazuje ją apka — części
 /// rozdzielone pustą linią, chwyty linia w linię z tekstem (bez transpozycji).
-class SongContent{
+/// Sam tekst, bez metadanych — pełna treść to `SongContent`.
+class SongText{
 
   /// Części w kolejności śpiewania — jak [songPartsOf].
   final List<(String, String, bool)> parts;
@@ -65,12 +66,12 @@ class SongContent{
   final String chords;
   final bool hasChords;
 
-  const SongContent({required this.parts, required this.text, required this.chords, required this.hasChords});
+  const SongText({required this.parts, required this.text, required this.chords, required this.hasChords});
 
-  static const SongContent empty = SongContent(parts: [], text: '', chords: '', hasChords: false);
+  static const SongText empty = SongText(parts: [], text: '', chords: '', hasChords: false);
 
-  /// Treść z mapy piosenki (jak w `.hrcpsng`).
-  factory SongContent.fromSongMap(Map songMap){
+  /// Tekst z mapy piosenki (jak w `.hrcpsng`).
+  factory SongText.fromSongMap(Map songMap){
     final List<(String, String, bool)> parts = songPartsOf(songMap);
     String text = '';
     String chords = '';
@@ -88,7 +89,7 @@ class SongContent{
     if(chords.isNotEmpty)
       chords = chords.substring(0, chords.length - 2);
 
-    return SongContent(parts: parts, text: text, chords: chords, hasChords: hasChords);
+    return SongText(parts: parts, text: text, chords: chords, hasChords: hasChords);
   }
 
 }

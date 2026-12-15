@@ -2,9 +2,9 @@ import 'dart:convert';
 
 import 'package:drift/drift.dart';
 
+import '../song_content.dart';
 import '../song_header.dart';
 import '../song_pool.dart';
-import '../song_text.dart';
 import 'db/open_native.dart' if (dart.library.js_interop) 'db/open_web.dart';
 import 'db/published_songs_db.dart';
 import 'published_songs_asset.dart';
@@ -130,16 +130,15 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
     return songCodeOf(row.read(t.headerMap)!, row.read(t.body)!);
   }
 
-  /// Do treści wystarczą części — nagłówka nie trzeba czytać.
   @override
   Future<SongContent?> content(String id) async {
     final PublishedSongsDb? db = _db;
     if(db == null) return null;
     final t = db.songs;
-    final query = db.selectOnly(t)..addColumns([t.body])..where(t.id.equals(id));
+    final query = db.selectOnly(t)..addColumns([t.headerMap, t.body])..where(t.id.equals(id));
     final row = await query.getSingleOrNull();
     if(row == null) return null;
-    return SongContent.fromSongMap(decodeSongBody(row.read(t.body)!));
+    return SongContent.fromSongMap(songMapOf(row.read(t.headerMap)!, row.read(t.body)!));
   }
 
   @override

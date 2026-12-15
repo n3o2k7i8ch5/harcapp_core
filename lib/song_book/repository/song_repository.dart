@@ -1,6 +1,6 @@
+import '../song_content.dart';
 import '../song_header.dart';
 import '../song_pool.dart';
-import '../song_text.dart';
 
 /// Dostęp do piosenek śpiewnika — jedyna droga, którą apka czyta piosenki.
 /// Nie zakłada technologii: za interfejsem może stać plik w pamięci, baza
@@ -28,8 +28,8 @@ abstract class SongRepository{
   /// Nagłówek piosenki o tym id z dowolnej puli. `null`, gdy nie ma.
   SongHeader? header(String id);
 
-  /// Tekst, chwyty i części piosenki — do pokazania i wydruku. `null`, gdy
-  /// piosenki nie ma.
+  /// Treść piosenki: tekst, chwyty, części i metadane otwartej piosenki —
+  /// do pokazania i wydruku. `null`, gdy piosenki nie ma.
   Future<SongContent?> content(String id);
 
   /// Kod piosenki — mapa JSON zapisana jak w `.hrcpsng` (bez id): format

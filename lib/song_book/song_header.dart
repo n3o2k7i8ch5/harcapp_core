@@ -1,9 +1,10 @@
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 
+import 'song_content.dart';
 import 'song_core.dart';
+import 'song_map_keys.dart';
 import 'song_origin.dart';
 import 'song_pool.dart';
-import 'song_text.dart';
 import 'youtube_video_id.dart';
 
 /// Nagłówek piosenki: metadane bez tekstu i chwytów. Nagłówki całego śpiewnika
@@ -49,42 +50,32 @@ class SongHeader extends SongMeta{
     this.hasChords = false,
   });
 
-  /// Nagłówek z mapy piosenki w formacie `.hrcpsng`. Jedyne miejsce, które
-  /// czyta metadane piosenki — korzysta z niego też edytor
-  /// (`SongRaw.fromApiRespMap`), więc spis i edytor zgadzają się, co jest
-  /// piosenką. Bez tytułu — błąd; reszta pól ma wartości domyślne, a śmieci
-  /// w listach napisów (np. `null`) wypadają.
+  /// Nagłówek z mapy piosenki w formacie `.hrcpsng`. Bez tytułu — błąd;
+  /// reszta pól ma wartości domyślne, a śmieci w listach napisów (np. `null`)
+  /// wypadają. Metadane treści czyta [SongContent.fromSongMap] — ta sama
+  /// reguła, co dla otwartej piosenki i edytora (`SongRaw.fromApiRespMap`).
   ///
-  /// [hasChords] — gdy wołający już zna treść ([SongContent.fromSongMap]); inaczej
-  /// liczone tutaj.
-  static SongHeader fromSongMap(String id, SongPool pool, Map map, {bool? hasChords}) => SongHeader(
-    id: id,
-    pool: pool,
-    title: map[SongKeys.PARAM_TITLE] as String,
-    hidTitles: _strings(map[SongKeys.PARAM_HID_TITLES]),
-    origins: SongOrigin.listFromJson(map[SongKeys.PARAM_ORIGINS]),
-    authors: _strings(map[SongKeys.PARAM_TEXT_AUTHORS]),
-    composers: _strings(map[SongKeys.PARAM_COMPOSERS]),
-    performers: _strings(map[SongKeys.PARAM_PERFORMERS]),
-    releaseDate: DateTime.tryParse(map[SongKeys.PARAM_REL_DATE]??''),
-    showRelDateMonth: map[SongKeys.PARAM_SHOW_REL_DATE_MONTH]??true,
-    showRelDateDay: map[SongKeys.PARAM_SHOW_REL_DATE_DAY]??true,
-    contribRefs: ((map[SongKeys.PARAM_CONTRIB_REFS]??[]) as List)
-        .map<ContributorRef>((ref) => ContributorRef.fromApiRespMap(ref)).toList(),
-    contributorData: map[SongKeys.PARAM_CONTRIBUTOR_DATA]==null?
-      null:
-      ContributorData.fromJsonMap(map[SongKeys.PARAM_CONTRIBUTOR_DATA]),
-    youtubeVideoId: map[SongKeys.PARAM_YT_VIDEO_ID]??youtubeVideoIdFromLink(map[SongKeys.PARAM_YT_LINK]),
-    tags: _strings(map[SongKeys.PARAM_TAGS])..removeWhere((tag) => tag.isEmpty),
-    hasChords: hasChords??SongContent.fromSongMap(map).hasChords,
-  );
-
-  /// Lista napisów odporna na śmieci w danych: `null` i wpisy innego typu
-  /// wypadają (`performers: [null]` przychodzi z najstarszej wersji apki).
-  static List<String> _strings(Object? list) => [
-    if(list is List)
-      for(final item in list)
-        if(item is String) item
-  ];
+  /// [hasChords] — gdy wołający już zna treść; inaczej liczone tutaj.
+  static SongHeader fromSongMap(String id, SongPool pool, Map map, {bool? hasChords}){
+    final SongContent content = SongContent.fromSongMap(map);
+    return SongHeader(
+      id: id,
+      pool: pool,
+      title: map[SongKeys.PARAM_TITLE] as String,
+      hidTitles: content.hidTitles,
+      origins: content.origins,
+      authors: content.authors,
+      composers: content.composers,
+      performers: songStrings(map[SongKeys.PARAM_PERFORMERS]),
+      releaseDate: content.releaseDate,
+      showRelDateMonth: content.showRelDateMonth,
+      showRelDateDay: content.showRelDateDay,
+      contribRefs: content.contribRefs,
+      contributorData: content.contributorData,
+      youtubeVideoId: map[SongKeys.PARAM_YT_VIDEO_ID]??youtubeVideoIdFromLink(map[SongKeys.PARAM_YT_LINK]),
+      tags: songStrings(map[SongKeys.PARAM_TAGS])..removeWhere((tag) => tag.isEmpty),
+      hasChords: hasChords??content.hasChords,
+    );
+  }
 
 }

@@ -1,5 +1,5 @@
+import '../song_content.dart';
 import '../song_header.dart';
-import '../song_text.dart';
 
 /// Źródło własnych piosenek użytkownika (odczyt i zapis).
 abstract class OwnSongsStore{

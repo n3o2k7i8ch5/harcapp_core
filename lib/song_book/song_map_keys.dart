@@ -42,3 +42,12 @@ abstract final class SongKeys{
   static const String PARAM_PARTS = kSongPartsKey;
 
 }
+
+/// Lista napisów z mapy piosenki, odporna na śmieci w danych: `null` i wpisy
+/// innego typu wypadają (`performers: [null]` przychodzi z najstarszej wersji
+/// apki).
+List<String> songStrings(Object? list) => [
+  if(list is List)
+    for(final item in list)
+      if(item is String) item
+];

@@ -4,10 +4,12 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 
+import '../song_content.dart';
 import '../song_core.dart';
 import '../song_element.dart';
 import '../song_origin.dart';
 import '../song_header.dart';
+import '../song_reading.dart';
 import '../song_share_code/song_share_code.dart';
 import '../youtube_video_id.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
@@ -277,6 +279,75 @@ class SongRaw extends SongCore{
 
     return chords;
   }
+
+  /// Części z bieżących [songParts], jak `songPartsOf`: `(tekst, chwyty,
+  /// czy refren)`, tekst i chwyty dopełnione do tej samej liczby linii.
+  /// Razem dają dokładnie [text] i [chords].
+  List<(String, String, bool)> get _parts{
+    final List<(String, String, bool)> result = [];
+    for(final SongPart part in songParts){
+      final bool isRefren = part.element == refrenPart.element;
+      if(!hasRefren && isRefren)
+        continue;
+
+      String text = part.getText(withTabs: part.shift);
+      String chords = part.chords;
+      final int textLines = text.split('\n').length;
+      final int chordsLines = chords.split('\n').length;
+      for(int j=0; j<chordsLines-textLines; j++)
+        text += '\n';
+      for(int j=0; j<textLines-chordsLines; j++)
+        chords += '\n';
+
+      result.add((text, chords, isRefren));
+    }
+    return result;
+  }
+
+  /// Nagłówek z bieżących pól — tak tę piosenkę pokazałby spis.
+  SongHeader get header => SongHeader(
+    id: id,
+    pool: pool,
+    title: title,
+    hidTitles: hidTitles,
+    origins: origins,
+    authors: authors,
+    composers: composers,
+    performers: performers,
+    releaseDate: releaseDate,
+    showRelDateMonth: showRelDateMonth,
+    showRelDateDay: showRelDateDay,
+    contribRefs: contribRefs,
+    contributorData: contributorData,
+    youtubeVideoId: youtubeVideoId,
+    tags: tags,
+    hasChords: hasChords,
+  );
+
+  /// Treść z bieżących części — liczona przy każdym odczycie, bo edytor
+  /// zmienia piosenkę w miejscu (podgląd na żywo).
+  SongContent get content{
+    final List<(String, String, bool)> parts = _parts;
+    final String chords = parts.map((p) => p.$2).join('\n\n');
+    return SongContent(
+      parts: parts,
+      text: parts.map((p) => p.$1).join('\n\n'),
+      chords: chords,
+      hasChords: chords.replaceAll('\n', '').replaceAll(' ', '').isNotEmpty,
+      hidTitles: hidTitles,
+      origins: origins,
+      authors: authors,
+      composers: composers,
+      releaseDate: releaseDate,
+      showRelDateMonth: showRelDateMonth,
+      showRelDateDay: showRelDateDay,
+      contribRefs: contribRefs,
+      contributorData: contributorData,
+    );
+  }
+
+  /// Piosenka do pokazania (podgląd), bez oceny i transpozycji.
+  SongReading get reading => SongReading(header, content);
 
   /// [withPiosenkomatData] wypuszcza ślad piosenkomatu do pliku. Domyślnie
   /// wyłączone, żeby ślad przeglądu nigdy nie wyciekł do bazy piosenek —

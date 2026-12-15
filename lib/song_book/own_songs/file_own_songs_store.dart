@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
+import '../song_content.dart';
 import '../song_header.dart';
 import '../song_pool.dart';
 import '../song_text.dart';
@@ -107,7 +108,7 @@ class FileOwnSongsStore extends OwnSongsStore{
     for(final h in _headers){
       final String? raw = _codes[h.id];
       if(raw == null) continue;
-      final String text = _searchableText[h.id] ??= searchableString(SongContent.fromSongMap(jsonDecode(raw)).text);
+      final String text = _searchableText[h.id] ??= searchableString(SongText.fromSongMap(jsonDecode(raw)).text);
       if(text.contains(searchablePhrase)) result.add(h.id);
     }
     return result;
