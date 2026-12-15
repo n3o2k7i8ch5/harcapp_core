@@ -27,7 +27,7 @@ import 'package:provider/provider.dart';
 import '../providers.dart';
 import '../settings.dart';
 import '../song_reading.dart';
-import '../song_rate.dart';
+import '../song_rate_widgets.dart';
 
 class SongController{
 

@@ -1,34 +1,28 @@
+// Bez Fluttera: pochodzenie czyta też generator śpiewnika. Ikony rodzajów
+// są przy widżetach (`SongOriginTypeIcon`).
+
 /// Pochodzenie piosenki: z jakiej bajki, filmu, serialu, musicalu albo czego
 /// to przeróbka. Pod tytułem każde to osobna linia — „Z bajki: Shrek”.
 library;
-
-import 'package:flutter/widgets.dart';
-import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
-import 'package:harcapp_core/comm_widgets/app_dropdown.dart';
 
 import 'song_tags.dart';
 
 /// Rodzaj pochodzenia. [id] jedzie do JSON-a piosenki, [label] — na ekran.
 /// Nowy rodzaj to nowa pozycja tutaj.
-enum SongOriginType implements IconTextEnum{
-  animation('animation', 'Z bajki', MdiIcons.castle, tag: SongTag.TAG_Z_BAJEK),
-  film('film', 'Z filmu', MdiIcons.movieOpenOutline),
-  series('series', 'Z serialu', MdiIcons.televisionClassic),
-  musical('musical', 'Z musicalu', MdiIcons.dramaMasks),
-  rewrite('rewrite', 'Przeróbka', MdiIcons.textBoxEditOutline, tag: SongTag.TAG_PRZEROBKI);
+enum SongOriginType{
+  animation('animation', 'Z bajki', tag: SongTag.TAG_Z_BAJEK),
+  film('film', 'Z filmu'),
+  series('series', 'Z serialu'),
+  musical('musical', 'Z musicalu'),
+  rewrite('rewrite', 'Przeróbka', tag: SongTag.TAG_PRZEROBKI);
 
-  const SongOriginType(this.id, this.label, this.icon, {this.tag});
+  const SongOriginType(this.id, this.label, {this.tag});
 
   final String id;
   final String label;
-  @override
-  final IconData icon;
   /// Tag, który piosenka z takim pochodzeniem musi mieć — filtr w apce działa
   /// po tagach. `null`, gdy dla tego rodzaju tagu nie ma.
   final String? tag;
-
-  @override
-  String get text => label;
 
   /// Nieznane id (piosenka z nowszej apki) to `null`, nie błąd — taki wpis
   /// po prostu się nie pokaże.
