@@ -31,14 +31,8 @@ class SongReading{
 
   SongReading(this.header, this.content, [this.state = SongReaderState.none]);
 
-  String get text => content.text;
-
   /// Chwyty po transpozycji [SongReaderState.chordShift]
   /// ([SongContent.chordsShiftedBy]).
   String get chords => content.chordsShiftedBy(state.chordShift);
-
-  bool get hasChords => content.hasChords;
-  String get lineNumStr => content.lineNumStr;
-  int get lineCount => content.lineCount;
 
 }

@@ -104,7 +104,7 @@ void main(){
       expect(raw.content.parts.length, 1);
       expect(raw.content.text, raw.text);
       expect(raw.header.title, 'Tytuł');
-      expect(raw.reading.text, raw.text);
+      expect(raw.reading.content.text, raw.text);
       expect(raw.reading.state.chordShift, 0);
     });
 
@@ -153,13 +153,5 @@ void main(){
       expect(SongReading(header, otherContent, state).chords, other);
     });
 
-    test('tekst, chwyty i numeracja z treści', (){
-      final content = _content('');
-      final reading = SongReading(header, content);
-      expect(reading.text, content.text);
-      expect(reading.hasChords, isFalse);
-      expect(reading.lineNumStr, '1\n2');
-      expect(reading.lineCount, 2);
-    });
   });
 }

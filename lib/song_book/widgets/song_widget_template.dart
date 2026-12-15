@@ -76,7 +76,7 @@ class SongWidgetTemplate extends StatefulWidget{
 
   /// Czytać zawsze z widżetu, nie trzymać w stanie — podgląd w edytorze
   /// podaje nową przy każdej przebudowie.
-  final SongReading song;
+  final SongReading reading;
   final SongBookSettingsTemplate settings;
   final SongController? controller;
   final ScrollPhysics? physics;
@@ -139,7 +139,7 @@ class SongWidgetTemplate extends StatefulWidget{
   final Color? accentColor;
 
   const SongWidgetTemplate(
-      this.song,
+      this.reading,
       this.settings,
       { this.controller,
         this.physics,
@@ -207,7 +207,7 @@ class SongWidgetTemplate extends StatefulWidget{
 
 class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
-  SongReading get song => widget.song;
+  SongReading get reading => widget.reading;
   SongBookSettingsTemplate get settings => widget.settings;
   SongController get controller => widget.controller??_controller!;
   ScrollPhysics? get physics => widget.physics;
@@ -266,7 +266,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   ScrollController get scrollController => widget.scrollController;
   Color? get accentColor => widget.accentColor;
 
-  bool get showChords => settings.showChords && song.hasChords;
+  bool get showChords => settings.showChords && reading.content.hasChords;
 
   SongController? _controller;
 
@@ -316,7 +316,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
             SliverList(
               delegate: SliverChildListDelegate([
 
-                if(song.header.isOwn)
+                if(reading.header.isOwn)
                   Padding(
                     padding: const EdgeInsets.all(Dimen.defMarg),
                     child: Text(
@@ -332,7 +332,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
                 if(header!=null) header!.call(context, scrollController),
 
                 _TitleCard(
-                  song: song,
+                  reading: reading,
                   index: index,
                   onTitleTap: (){
                     final textTop = contentWidgetTopPos(contentCardsKey);
@@ -352,20 +352,20 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
             // Pasek odtwarzania tylko, gdy piosenka ma czym grać — pusty
             // sliver i tak nic by nie pokazał, a zajmowałby miejsce w drzewie.
-            if(playbackBar.isShown && playbackSourcesOf(song.header).isNotEmpty)
+            if(playbackBar.isShown && playbackSourcesOf(reading.header).isNotEmpty)
               SongPlaybackBar(
-                song.header,
+                reading.header,
                 settings: settings,
                 mode: playbackBar,
                 onContinue: onPlaybackContinue,
               ),
 
             Consumer3<ShowChordsProvider, ChordsDrawShowProvider, ChordsDrawTypeProvider>(
-              builder: (context, prov1, chordsDrawShowProv, prov3, child) => settings.isDrawChordsBarVisible&&song.hasChords?SliverPersistentHeader(
+              builder: (context, prov1, chordsDrawShowProv, prov3, child) => settings.isDrawChordsBarVisible&&reading.content.hasChords?SliverPersistentHeader(
                 delegate: _SliverPersistentHeaderDelegate(
                     child: Consumer<ChordShiftProvider>(
                       builder: (context, prov, child) => ChordDrawBar(
-                        song.chords,
+                        reading.chords,
                         onTap: onChordsTypeTap,
                         onLongPress: onChordsTypeLongPress,
                         elevation: 0,
@@ -389,7 +389,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
                 _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, key: contentCardsKey),
 
-                if(song.content.releaseDate != null)
+                if(reading.content.releaseDate != null)
                   Padding(
                     padding: const EdgeInsets.only(top: 2*Dimen.defMarg, bottom: 2*Dimen.defMarg, right: Dimen.defMarg),
                     child: Row(
@@ -398,7 +398,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
                         Icon(MdiIcons.draw, color: hintEnab_(context), size: Dimen.textSizeNormal + 2),
                         SizedBox(width: 6.0),
                         Text(
-                            dateToString(song.content.releaseDate!, showMonth: song.content.showRelDateMonth, showDay: song.content.showRelDateMonth && song.content.showRelDateDay, yearAbbr: 'A.D.'),
+                            dateToString(reading.content.releaseDate!, showMonth: reading.content.showRelDateMonth, showDay: reading.content.showRelDateMonth && reading.content.showRelDateDay, yearAbbr: 'A.D.'),
                             style: AppTextStyle(color: hintEnab_(context), fontWeight: weightHalfBold)
                         ),
                       ],
@@ -407,24 +407,24 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
                 if(contentFooter!=null) contentFooter!.call(context, scrollController),
 
-                if(song.content.contribRefs.isNotEmpty)
+                if(reading.content.contribRefs.isNotEmpty)
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       const SizedBox(width: Dimen.defMarg),
                       Icon(MdiIcons.accountEdit, size: Dimen.textSizeNormal + 2, color: hintEnab_(context)),
                       const SizedBox(width: Dimen.defMarg),
-                      Expanded(child: Text(song.content.contribRefs.length <=1 ? 'Osoba dodająca' : 'Osoby dodające', style: AppTextStyle(fontSize: Dimen.textSizeNormal, color: hintEnab_(context))))
+                      Expanded(child: Text(reading.content.contribRefs.length <=1 ? 'Osoba dodająca' : 'Osoby dodające', style: AppTextStyle(fontSize: Dimen.textSizeNormal, color: hintEnab_(context))))
                     ],
                   ),
 
-                if(song.content.contribRefs.isNotEmpty)
+                if(reading.content.contribRefs.isNotEmpty)
                   Padding(
                       padding: const EdgeInsets.only(top: Dimen.defMarg, bottom: Dimen.defMarg, left: 2*Dimen.defMarg + Dimen.textSizeNormal + 2),
                       child: SeparatedColumn(
                         separator: SizedBox(height: Dimen.defMarg),
                         crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: song.content.contribRefs.map((contribRefs) {
+                        children: reading.content.contribRefs.map((contribRefs) {
                           final person = contribRefs.resolve();
                           if(person == null) return const SizedBox.shrink();
                           return PersonCard(person);
@@ -509,7 +509,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   static void _startAutoscroll(
       BuildContext context,
-      SongReading song,
+      SongReading reading,
       ScrollController scrollController,
       { bool restart = false,
         GlobalKey? scrollviewKey,
@@ -549,13 +549,13 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
     double bottomVisibleLineIdx = songScrollToVisibleBottomLineIdx(
       context,
-      song.lineCount,
+      reading.content.lineCount,
       autoscrollProvider.textWidgetHeight! + floatingButtonScrollHeight,
       autoscrollProvider.textWidgetTopOffset!,
       scrollController,
     );
 
-    double linesLeftCount = song.lineCount - bottomVisibleLineIdx - 1;
+    double linesLeftCount = reading.content.lineCount - bottomVisibleLineIdx - 1;
 
     double millisecondsLeft = 1000*linesLeftCount/settings.autoscrollTextSpeed;
 
@@ -591,7 +591,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   void _notify(){
     textSizeProvider.reinit(
-        song,
+        reading,
         chordsVisible: ShowChordsProvider.of(context).showChords
     );
   }
@@ -600,7 +600,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
 class _TitleCard extends StatelessWidget{
 
-  final SongReading song;
+  final SongReading reading;
   final int index;
   final void Function()? onTitleTap;
   final void Function(String)? onAuthorTap;
@@ -611,7 +611,7 @@ class _TitleCard extends StatelessWidget{
   final ValueNotifier? pageNotifier;
 
   const _TitleCard({
-    required this.song,
+    required this.reading,
     required this.index,
     required this.onTitleTap,
     required this.onAuthorTap,
@@ -628,7 +628,7 @@ class _TitleCard extends StatelessWidget{
     Widget widgetTitle = SimpleButton(
       radius: AppCard.bigRadius,
       child: AutoSizeText(
-        song.header.title,
+        reading.header.title,
         style: AppTextStyle(fontSize: 24.0, color: textEnab_(context), fontWeight: weightBold),
         maxLines: 1,
         textAlign: TextAlign.center,
@@ -643,7 +643,7 @@ class _TitleCard extends StatelessWidget{
       padding: const EdgeInsets.only(bottom: Dimen.defMarg),
       child: Column(
         children: [
-          for(final origin in song.content.origins)
+          for(final origin in reading.content.origins)
             Text.rich(
               TextSpan(children: [
                 TextSpan(
@@ -675,13 +675,13 @@ class _TitleCard extends StatelessWidget{
             ),
             textAlign: TextAlign.left,
           ),
-          if(song.content.authors.isNotEmpty)
+          if(reading.content.authors.isNotEmpty)
             Expanded(
               child: SingleChildScrollView(
                   physics: BouncingScrollPhysics(),
                   scrollDirection: Axis.horizontal,
                   child: Row(
-                    children: song.content.authors.map((author) => _ContribPersonWidget(
+                    children: reading.content.authors.map((author) => _ContribPersonWidget(
                       author,
                       onTap: () => onAuthorTap?.call(author),
                     )).toList(),
@@ -706,13 +706,13 @@ class _TitleCard extends StatelessWidget{
             textAlign: TextAlign.left,
           ),
 
-          if(song.content.composers.isNotEmpty)
+          if(reading.content.composers.isNotEmpty)
             Expanded(
               child: SingleChildScrollView(
                   physics: BouncingScrollPhysics(),
                   scrollDirection: Axis.horizontal,
                   child: Row(
-                    children: song.content.composers.map((composer) => _ContribPersonWidget(
+                    children: reading.content.composers.map((composer) => _ContribPersonWidget(
                       composer,
                       onTap: () => onComposerTap?.call(composer),
                     )).toList(),
@@ -737,13 +737,13 @@ class _TitleCard extends StatelessWidget{
             textAlign: TextAlign.left,
           ),
 
-          if(song.header.performers.isNotEmpty)
+          if(reading.header.performers.isNotEmpty)
             Expanded(
               child: SingleChildScrollView(
                   physics: BouncingScrollPhysics(),
                   scrollDirection: Axis.horizontal,
                   child: Row(
-                    children: song.header.performers.map((performer) => _ContribPersonWidget(
+                    children: reading.header.performers.map((performer) => _ContribPersonWidget(
                       performer,
                       onTap: () => onPerformerTap?.call(performer),
                     )).toList(),
@@ -759,15 +759,15 @@ class _TitleCard extends StatelessWidget{
           physics: BouncingScrollPhysics(),
           scrollDirection: Axis.horizontal,
           shrinkWrap: true,
-          itemCount: song.header.tags.length,
+          itemCount: reading.header.tags.length,
           itemBuilder: (BuildContext context, int index) => SimpleButton(
             padding: const EdgeInsets.all(Dimen.defMarg),
             radius: AppCard.bigRadius,
             child: Text(
-              song.header.tags[index],
+              reading.header.tags[index],
               style: AppTextStyle(fontSize: Dimen.textSizeSmall, color: textEnab_(context), fontWeight: weightHalfBold),
             ),
-            onTap: () => onTagTap?.call(song.header.tags[index]),
+            onTap: () => onTagTap?.call(reading.header.tags[index]),
           ),
         )
     );
@@ -791,7 +791,7 @@ class _TitleCard extends StatelessWidget{
 
                   widgetTitle,
 
-                  if(song.content.origins.isNotEmpty)
+                  if(reading.content.origins.isNotEmpty)
                     widgetOrigins,
 
                   widgetAuthor,
@@ -936,7 +936,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
     _ButtonData(
       name: 'Ocena',
-      iconWidget: (_, songWidget, _) => SongRateIcon(songWidget.song.state.rate),
+      iconWidget: (_, songWidget, _) => SongRateIcon(songWidget.reading.state.rate),
       onPressed: (_, songWidget, _){
         if(songWidget.onRateTap == null) return;
 
@@ -987,14 +987,14 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
         name: 'Wyślij do HarcAppa',
         iconData: SongWidgetTemplate.iconSendSong,
         onPressed: (_, songWidget, _) => songWidget.onSendSongTap?.call(),
-        show: (_, songWidget, _) => songWidget.song.header.isOwn
+        show: (_, songWidget, _) => songWidget.reading.header.isOwn
     ),
 
     _ButtonData(
         name: 'Udostępnij',
         iconData: SongWidgetTemplate.iconShareSong,
         onPressed: (_, songWidget, _) => songWidget.onShareTap?.call(),
-        show: (_, songWidget, _) => songWidget.song.header.isOwn
+        show: (_, songWidget, _) => songWidget.reading.header.isOwn
     ),
 
     _ButtonData(
@@ -1002,7 +1002,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
         iconData: MdiIcons.trashCanOutline,
         onPressed: (_, songWidget, _) => songWidget.onDeleteTap?.call(),
         onLongPress: (_, songWidget, _) => songWidget.onDeleteLongPress,
-        show: (_, songWidget, _) => songWidget.song.header.isOwn
+        show: (_, songWidget, _) => songWidget.reading.header.isOwn
     ),
 
   ];
@@ -1174,9 +1174,9 @@ class _TextResizeWidget extends StatelessWidget{
               double scaleFactor = TextSizeProvider.fits(
                   prov.maxWidth,
                   textScaler,
-                  fragmentState.song.text,
-                  fragmentState.showChords?fragmentState.song.chords:null,
-                  fragmentState.song.lineNumStr,
+                  fragmentState.reading.content.text,
+                  fragmentState.showChords?fragmentState.reading.chords:null,
+                  fragmentState.reading.content.lineNumStr,
                   prov.value + 0.5);
 
               bool changedSize = true;
@@ -1266,12 +1266,12 @@ class _ContentWidget extends StatelessWidget{
   final GlobalKey contentCardsKey;
   final GlobalKey scrollviewKey;
 
-  SongReading get song => parent.song;
+  SongReading get reading => parent.reading;
   SongBookSettingsTemplate get settings => parent.settings;
 
-  String get text => song.text;
-  String get chords => song.chords;
-  String get lineNum => song.lineNumStr;
+  String get text => reading.content.text;
+  String get chords => reading.chords;
+  String get lineNum => reading.content.lineNumStr;
 
   const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {Key? key}):super(key: key);
 
@@ -1288,7 +1288,7 @@ class _ContentWidget extends StatelessWidget{
                 builder: (context, textSizeProv, showChordsProv, chordsTrailProv, _){
 
                   textSizeProv.tryInit(
-                      song, constraints.maxWidth,
+                      reading, constraints.maxWidth,
                       chordsVisible: showChordsProv.showChords
                   );
 
@@ -1395,7 +1395,7 @@ class _ContentWidget extends StatelessWidget{
                             },
                             onLongPress: () => SongWidgetTemplateState._startAutoscroll(
                                 context,
-                                song,
+                                reading,
                                 scrollController,
                                 contentCardsKey: contentCardsKey,
                                 scrollviewKey: scrollviewKey
@@ -1416,13 +1416,13 @@ class _ContentWidget extends StatelessWidget{
 class AutoScrollSpeedWidget extends StatelessWidget{
 
   /// Piosenka otwarta w chwili zmiany prędkości.
-  final SongReading Function() songBuilder;
+  final SongReading Function() readingBuilder;
   final ScrollController Function() scrollControllerBuilder;
   final Color? accentColor;
   final Color? accentIconColor;
 
   const AutoScrollSpeedWidget({
-    required this.songBuilder,
+    required this.readingBuilder,
     required this.scrollControllerBuilder,
     this.accentColor,
     this.accentIconColor,
@@ -1454,7 +1454,7 @@ class AutoScrollSpeedWidget extends StatelessWidget{
                     prov.speed = value;
                     SongWidgetTemplateState._startAutoscroll(
                         context,
-                        songBuilder(),
+                        readingBuilder(),
                         scrollControllerBuilder(),
                         restart: true
                     );

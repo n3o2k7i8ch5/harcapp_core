@@ -142,15 +142,15 @@ class TextSizeProvider extends ChangeNotifier{
     _textScaler = textScaler;
   }
 
-  void tryInit(SongReading song, double maxWidth, {required bool chordsVisible, bool force = false}){
+  void tryInit(SongReading reading, double maxWidth, {required bool chordsVisible, bool force = false}){
     _maxWidth = maxWidth;
     if(!force && _cacheSizes && _value.containsKey(_maxWidth)) return;
-    _value[_maxWidth] = calculate(maxWidth, _textScaler, song, chordsVisible: chordsVisible);
+    _value[_maxWidth] = calculate(maxWidth, _textScaler, reading, chordsVisible: chordsVisible);
     _wantedValue[_maxWidth] = _value[_maxWidth]!;
   }
 
-  void reinit(SongReading song, {required bool chordsVisible, double? screenWidth}){
-    tryInit(song, screenWidth??_maxWidth, chordsVisible: chordsVisible, force: true);
+  void reinit(SongReading reading, {required bool chordsVisible, double? screenWidth}){
+    tryInit(reading, screenWidth??_maxWidth, chordsVisible: chordsVisible, force: true);
     notifyListeners();
   }
 
@@ -188,16 +188,16 @@ class TextSizeProvider extends ChangeNotifier{
     return changedSize;
   }
 
-  double calculate(double maxWidth, TextScaler textScaler, SongReading song, {required bool chordsVisible, double initSize=defFontSize}){
-    double scale = fits(maxWidth, textScaler, song.text, chordsVisible?song.chords:null, song.lineNumStr, initSize);
+  double calculate(double maxWidth, TextScaler textScaler, SongReading reading, {required bool chordsVisible, double initSize=defFontSize}){
+    double scale = fits(maxWidth, textScaler, reading.content.text, chordsVisible?reading.chords:null, reading.content.lineNumStr, initSize);
     return scale*initSize;
   }
 
   /// Liczy od szerokości kolumny z [tryInit], nie od szerokości ekranu.
-  double? recalculate(SongReading song, {required bool chordsVisible, double? fontSize, TextScaler? textScaler}){
+  double? recalculate(SongReading reading, {required bool chordsVisible, double? fontSize, TextScaler? textScaler}){
     final scaler = textScaler ?? _textScaler;
     _textScaler = scaler;
-    _value[_maxWidth] = calculate(_maxWidth, scaler, song, chordsVisible: chordsVisible, initSize: fontSize??_wantedValue[_maxWidth]!);
+    _value[_maxWidth] = calculate(_maxWidth, scaler, reading, chordsVisible: chordsVisible, initSize: fontSize??_wantedValue[_maxWidth]!);
     notifyListeners();
     return _value[_maxWidth];
   }

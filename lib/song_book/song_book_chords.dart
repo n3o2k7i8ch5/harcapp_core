@@ -10,12 +10,12 @@ import 'widgets/song_text_and_chords_widget.dart';
 
 /// The chord player with the song book's settings: the instrument chosen
 /// there, which a switch in the player changes for the whole song book, and
-/// with a [song], its words and chords under the player on demand.
+/// with [reading], the song's words and chords under the player on demand.
 Future<void> showSongBookChordPlayer(
   BuildContext context,
   List<String> names, {
   String? selected,
-  SongReading? song,
+  SongReading? reading,
 }) {
   final instrument = ChordsDrawTypeProvider.of(context);
   return showChordPlayer(
@@ -24,7 +24,7 @@ Future<void> showSongBookChordPlayer(
     selected: selected,
     instrument: instrument.chordsDrawType,
     onInstrumentChanged: (value) => instrument.chordsDrawType = value,
-    footer: song == null ? null : _SongText(song),
+    footer: reading == null ? null : _SongText(reading),
   );
 }
 
@@ -45,9 +45,9 @@ class SongBookInstrumentButton extends StatelessWidget {
 /// The song's words and chords, or the button that shows them. It takes the
 /// room it is given and scrolls in it.
 class _SongText extends StatefulWidget {
-  final SongReading song;
+  final SongReading reading;
 
-  const _SongText(this.song);
+  const _SongText(this.reading);
 
   @override
   State<_SongText> createState() => _SongTextState();
@@ -62,8 +62,8 @@ class _SongTextState extends State<_SongText> {
     child:
         _showing
             ? SongTextAndChordsWidget(
-              text: widget.song.text,
-              chords: widget.song.chords,
+              text: widget.reading.content.text,
+              chords: widget.reading.chords,
               chordsTrailing:
                   Provider.of<ChordsTrailingProvider>(context).chordsTrailing,
               onHide: () => setState(() => _showing = false),
