@@ -3,9 +3,7 @@ import 'dart:convert';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 
-import '../song_content.dart';
-import '../song_header.dart';
-import '../song_pool.dart';
+import '../parse_song.dart';
 import '../song_search_fields.dart';
 import 'own_songs_store.dart';
 
@@ -56,10 +54,8 @@ class FileOwnSongsStore extends OwnSongsStore{
     for(final MapEntry(key: id, value: code) in stored.entries){
       try {
         checkOwnId(id);
-        final Map map = jsonDecode(code);
         // Piosenka zepsuta w treści też odpada.
-        final SongContent content = SongContent.fromSongMap(map);
-        headers.add(SongHeader.fromSongMap(id, SongPool.own, map, hasChords: content.hasChords));
+        headers.add(parseSong(id, SongPool.own, jsonDecode(code)).header);
         codes[id] = code;
       } on Object {
         broken[id] = code;
@@ -108,8 +104,8 @@ class FileOwnSongsStore extends OwnSongsStore{
     for(final h in _headers) h.id: _codes[h.id]!,
   };
 
-  SongSearchFields _searchFieldsOf(String id, String code) =>
-      _searchFields[id] ??= SongSearchFields.fromSongMap(jsonDecode(code));
+  SongSearchFields _searchFieldsOf(SongHeader header, String code) =>
+      _searchFields[header.id] ??= SongSearchFields.of(header, SongContent.fromSongMap(jsonDecode(code)));
 
   @override
   Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<String> registeredEmails}) async {
@@ -118,7 +114,7 @@ class FileOwnSongsStore extends OwnSongsStore{
     for(final h in _headers){
       final String? raw = _codes[h.id];
       if(raw == null) continue;
-      final SongSearchMatch? match = _searchFieldsOf(h.id, raw).match(searchablePhrase, registeredEmails: registeredEmails);
+      final SongSearchMatch? match = _searchFieldsOf(h, raw).match(searchablePhrase, registeredEmails: registeredEmails);
       if(match != null) result[h.id] = match;
     }
     return result;
@@ -137,11 +133,8 @@ class FileOwnSongsStore extends OwnSongsStore{
     // się zmieni.
     codes.keys.forEach(checkOwnId);
     final List<SongHeader> saved = [];
-    for(final MapEntry(key: id, value: code) in codes.entries){
-      final Map map = jsonDecode(code);
-      final SongContent content = SongContent.fromSongMap(map);
-      saved.add(SongHeader.fromSongMap(id, SongPool.own, map, hasChords: content.hasChords));
-    }
+    for(final MapEntry(key: id, value: code) in codes.entries)
+      saved.add(parseSong(id, SongPool.own, jsonDecode(code)).header);
 
     for(final header in saved){
       _codes[header.id] = codes[header.id]!;

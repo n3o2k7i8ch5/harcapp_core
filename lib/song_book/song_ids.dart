@@ -1,6 +1,8 @@
 // Bez Fluttera.
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
+import 'song_pool.dart';
+
 /// Nazwa pliku z tytułu piosenki.
 String filenameFromTitle(String title) => remPolChars(title).trim()
       .replaceAll(":", "_")
@@ -12,7 +14,7 @@ String filenameFromTitle(String title) => remPolChars(title).trim()
 
 /// Id oficjalnej piosenki o tym tytule — dla piosenki, która przyszła
 /// bez id.
-String officialIdFromTitle(String title) => 'o!_${filenameFromTitle(title)}';
+String officialIdFromTitle(String title) => SongPool.official.idPrefix + filenameFromTitle(title);
 
 /// Nazwa pliku piosenki: tytuł, z wykonawcami po `@` — gdy [withPerformer]
 /// i są (niepuści).

@@ -15,9 +15,7 @@ import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_d
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
-import 'package:harcapp_core/song_book/song_header.dart';
-import 'package:harcapp_core/song_book/song_pool.dart';
-import 'package:harcapp_core/song_book/song_content.dart';
+import 'package:harcapp_core/song_book/parse_song.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 
@@ -72,14 +70,12 @@ void main(){
         expect(e.song, equals(yamlSongs[e.id]), reason: e.id);
     });
 
-    // Generator nie zna Fluttera — tu sprawdzamy, że apka i strona przeczytają
-    // każdą piosenkę.
+    // Generator czyta piosenki przez `parseSong` — tu także edytor.
     test('każda piosenka czyta się jako nagłówek, treść i SongRaw', (){
       final List<String> broken = [];
       for(final (:pool, :id, :song) in entries){
         try {
-          SongHeader.fromSongMap(id, pool, song);
-          SongContent.fromSongMap(song);
+          parseSong(id, pool, song);
           SongRaw.fromApiRespMap(id, song);
         } on Object catch(e){
           broken.add('$id: $e');
@@ -101,15 +97,15 @@ void main(){
     test('wiersz: kolumny nagłówka i do szukania jak w apce', (){
       final (id, song) = yaml.official.firstWhere((s) => (s.$2['hid_titles'] as List?)?.isNotEmpty??false);
       final row = publishedSongRow(pool: SongPool.official, id: id, position: 0, song: song);
-      final header = SongHeader.fromSongMap(id, SongPool.official, song);
+      final (:header, :content) = parseSong(id, SongPool.official, song);
       expect(row.title.value, header.title);
       expect(jsonDecode(row.performers.value), header.performers);
       expect(jsonDecode(row.tags.value), header.tags);
       expect(row.ytVideoId.value, header.youtubeVideoId);
       expect(row.hasChords.value, header.hasChords);
-      final search = SongSearchFields.fromSongMap(song);
+      final search = SongSearchFields.of(header, content);
       expect(row.searchTitles.value, search.titlesColumn);
-      expect(row.searchTitles.value.split('\n').length, 1 + 1 + SongContent.fromSongMap(song).hidTitles.length);
+      expect(row.searchTitles.value.split('\n').length, 1 + 1 + content.hidTitles.length);
       expect(row.searchMeta.value, search.metaColumn);
       expect(row.searchText.value, searchableString(SongText.fromSongMap(song).text));
       expect(row.searchContributors.value, search.contributorsColumn);
@@ -155,14 +151,13 @@ void main(){
   group('SongHeader i SongRaw czytają metadane tak samo', (){
     test('bez tytułu — błąd w obu', (){
       final Map map = {'parts': []};
-      expect(() => SongHeader.fromSongMap('o!_x', SongPool.official, map), throwsA(anything));
+      expect(() => parseSong('o!_x', SongPool.official, map), throwsA(anything));
       expect(() => SongRaw.fromApiRespMap('o!_x', map), throwsA(anything));
     });
 
     test('metadane treści: nagłówek, treść i SongRaw zgodne', (){
       for(final (:pool, :id, :song) in PublishedSongsDbFile.read(PublishedSongsYaml.dbFile).take(300)){
-        final header = SongHeader.fromSongMap(id, pool, song);
-        final content = SongContent.fromSongMap(song);
+        final (:header, :content) = parseSong(id, pool, song);
         final raw = SongRaw.fromApiRespMap(id, song);
         expect(raw.title, header.title);
         expect(raw.performers, header.performers);
@@ -185,7 +180,7 @@ void main(){
         'performers': [null, 'Ktoś'],
         'tags': ['', 'Harcerskie'],
       };
-      final header = SongHeader.fromSongMap('o!_stara', SongPool.official, map);
+      final header = parseSong('o!_stara', SongPool.official, map).header;
       final raw = SongRaw.fromApiRespMap('o!_stara', map);
       expect(header.youtubeVideoId, 'dQw4w9WgXcQ');
       expect(raw.youtubeVideoId, header.youtubeVideoId);
@@ -234,7 +229,7 @@ void main(){
     test('nagłówki z bazy jak z YAML-i', (){
       for(final pool in [SongPool.official, SongPool.hidden])
         for(final header in repo.headers(pool)){
-          final expected = SongHeader.fromSongMap(header.id, pool, yamlSongs[header.id]!);
+          final expected = parseSong(header.id, pool, yamlSongs[header.id]!).header;
           expect(header.pool, pool);
           expect(header.title, expected.title);
           expect(header.performers, expected.performers);

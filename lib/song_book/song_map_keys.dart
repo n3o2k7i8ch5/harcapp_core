@@ -4,12 +4,6 @@
 /// Wcięcie linii przesuniętej części (`shift`).
 const String kSongTabChar = '   ';
 
-/// Pole mapy piosenki z refrenem.
-const String kSongRefrenKey = 'refren';
-
-/// Pole mapy piosenki z częściami.
-const String kSongPartsKey = 'parts';
-
 /// Klucze mapy piosenki (JSON/YAML).
 abstract final class SongKeys{
 
@@ -25,7 +19,8 @@ abstract final class SongKeys{
   static const String PARAM_SHOW_REL_DATE_MONTH = 'show_rel_date_month';
   static const String PARAM_SHOW_REL_DATE_DAY = 'show_rel_date_day';
   static const String PARAM_YT_VIDEO_ID = 'yt_video_id';
-  // tmp - old yt_video_id
+  /// Cały link do filmu w miejscu [PARAM_YT_VIDEO_ID] — bywa w piosenkach
+  /// zapisanych starą apką. Czyta go tylko `parseSong`, gdy id brak.
   static const String PARAM_YT_LINK = 'yt_link';
   static const String PARAM_CONTRIB_REFS = 'add_pers';
   static const String PARAM_CONTRIBUTOR_DATA = 'contributor_data';
@@ -38,8 +33,11 @@ abstract final class SongKeys{
   /// link do źródła ginie w pierwszym kroku. Do bazy piosenek nie trafia —
   /// zdejmuje je `review --push` piosenkomatu, składając `final-*`.
   static const String PARAM_BASED_ON_SONG_ID = 'based_on_song_id';
-  static const String PARAM_REFREN = kSongRefrenKey;
-  static const String PARAM_PARTS = kSongPartsKey;
+  /// Refren: `text`, `chords`, `shift`.
+  static const String PARAM_REFREN = 'refren';
+  /// Części w kolejności śpiewania: `text`, `chords`, `shift` albo
+  /// `refren` — ile razy refren.
+  static const String PARAM_PARTS = 'parts';
 
 }
 

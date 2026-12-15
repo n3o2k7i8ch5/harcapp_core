@@ -11,8 +11,8 @@ import 'package:harcapp_core/song_book/published_songs/published_songs_store.dar
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
-import 'package:harcapp_core/song_book/song_content.dart';
-import 'package:harcapp_core/song_book/song_pool.dart';
+import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/published_songs/published_songs_codec.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 
@@ -41,13 +41,18 @@ String _ownCode(String title, {String text = 'tekst', List<Map> contribs = const
   'parts': [{'text': text, 'chords': 'a C', 'shift': false}],
 });
 
+SongSearchFields _fieldsOf(Map song, {String id = 'o!_x'}){
+  final (:header, :content) = parseSong(id, SongPool.ofId(id), song);
+  return SongSearchFields.of(header, content);
+}
+
 void main(){
 
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
 
   final List<PublishedSongEntry> entries = PublishedSongsDbFile.read(PublishedSongsYaml.dbFile);
   final Map<String, SongSearchFields> fields = {
-    for(final e in entries) e.id: SongSearchFields.fromSongMap(e.song),
+    for(final e in entries) e.id: _fieldsOf(e.song, id: e.id),
   };
 
   /// Wyniki szukania w pamięci — wzorzec dla bazy.
@@ -112,7 +117,7 @@ void main(){
     });
 
     test('osoba z rejestru po adresie, imię z piosenki po imieniu', (){
-      final f = SongSearchFields.fromSongMap({
+      final f = _fieldsOf({
         'title': 'X',
         'add_pers': [
           {'person': {'name': 'Ala Kot'}, 'email_ref': null},
@@ -129,7 +134,7 @@ void main(){
     });
 
     test('kolejność trafień', (){
-      final f = SongSearchFields.fromSongMap({
+      final f = _fieldsOf({
         'title': 'Wiatr wieje',
         'hid_titles': ['Inny wiatr'],
         'text_authors': ['Morski'],
@@ -143,10 +148,25 @@ void main(){
       expect(f.titlesColumn, '\nwiatrwieje\ninnywiatr');
     });
 
+    test('pochodzenie szukane tak, jak widać je na ekranie', (){
+      final f = _fieldsOf({
+        'title': 'X',
+        'origins': [
+          {'type': 'animation', 'value': ' Shrek '},
+          {'type': 'nieznany', 'value': 'Kraina lodu'},
+          {'type': 'film', 'value': '  '},
+        ],
+        'parts': [],
+      });
+      expect(f.meta, ['shrek']);
+      expect(f.match('shrek'), SongSearchMatch.meta);
+      expect(f.match('kraina'), isNull);
+    });
+
     test('searchSongs z fieldsOf: grupy wg trafienia, w grupie kolejność listy', (){
       final List<String> titles = ['Zakopane', 'Wiatr', 'O wietrze', 'Wiatraki'];
       final List<SongSearchFields> items = [
-        for(final t in titles) SongSearchFields.fromSongMap({'title': t, 'parts': []}),
+        for(final t in titles) _fieldsOf({'title': t, 'parts': []}),
       ];
       expect(searchSongs<SongSearchFields>(items, 'wiatr', fieldsOf: (f) => f), [1, 3]);
       expect(searchSongs<SongSearchFields>(items, 'e', fieldsOf: (f) => f), [0, 2]);

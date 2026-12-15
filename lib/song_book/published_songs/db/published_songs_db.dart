@@ -14,7 +14,7 @@ class Songs extends Table{
   /// Miejsce w puli — kolejność śpiewnika.
   IntColumn get position => integer()();
 
-  // Nagłówek (`songHeaderFieldsOf`).
+  // Nagłówek (`publishedSongHeaderOf`).
   TextColumn get title => text()();
   /// Lista napisów (JSON).
   TextColumn get performers => text()();
@@ -29,7 +29,7 @@ class Songs extends Table{
   /// daje całą mapę piosenki (`songMapOf`).
   BlobColumn get body => blob()();
 
-  // Do szukania (`SongSearchFields`), wszystko po `searchableString`.
+  // Do szukania (`SongSearchColumns`), wszystko po `searchableString`.
   /// Tytuł i tytuły ukryte, każdy poprzedzony `\n`.
   TextColumn get searchTitles => text()();
   /// Autorzy, kompozytorzy, wykonawcy, pochodzenie — rozdzielone `\n`.

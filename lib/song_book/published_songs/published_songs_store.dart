@@ -38,7 +38,8 @@ abstract class PublishedSongsStore{
   Future<Map<String, String>> allCodes(SongPool pool);
 
   /// Piosenki z wybranych pul pasujące do [searchablePhrase] (niepustej, po
-  /// `searchableString`): id → jak pasuje — jak [SongSearchFields.match].
+  /// `searchableString`): id → jak pasuje — jak [SongSearchFields.match]
+  /// (`publishedSongMatchSql`).
   /// [registeredEmails] — adresy osób z rejestru, których imię pasuje do
   /// frazy (`registeredEmailsMatching`).
   Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<SongPool> pools, required Set<String> registeredEmails});
@@ -86,7 +87,7 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
   Future<void> _loadHeaders(PublishedSongsDb db) async {
     final t = db.songs;
     final query = db.selectOnly(t)
-      ..addColumns([t.id, t.pool, t.title, t.performers, t.tags, t.ytVideoId, t.hasChords])
+      ..addColumns(publishedSongHeaderColumns(t))
       ..orderBy([OrderingTerm.asc(t.position)]);
     final List<SongHeader> official = [], hidden = [];
     final Map<String, SongHeader> byId = {};
@@ -94,18 +95,8 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
     for(final row in await query.get()){
       final String id = row.read(t.id)!;
       try {
-        final SongPool pool = t.pool.converter.fromSql(row.read(t.pool)!);
-        // Tylko pola nagłówka — metadane treści daje [content].
-        final SongHeader header = SongHeader(
-          id: id,
-          pool: pool,
-          title: row.read(t.title)!,
-          performers: _strings(row.read(t.performers)!),
-          tags: _strings(row.read(t.tags)!),
-          youtubeVideoId: row.read(t.ytVideoId),
-          hasChords: row.read(t.hasChords)!,
-        );
-        (pool == SongPool.hidden? hidden: official).add(header);
+        final SongHeader header = publishedSongHeaderOf(row, t);
+        (header.isHidden? hidden: official).add(header);
         byId[id] = header;
       } on Object {
         errors.add(id);
@@ -178,18 +169,9 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
     final PublishedSongsDb? db = _db;
     final List<SongPool> bookPools = pools.where((p) => p != SongPool.own).toList();
     if(db == null || bookPools.isEmpty || searchablePhrase.isEmpty) return {};
-    // Te same progi co [SongSearchFields.match]. `instr`, nie LIKE: `%` i `_`
-    // we frazie to zwykłe znaki. Adresy z rejestru jako lista JSON.
     final rows = await db.customSelect(
       'SELECT id, lvl FROM ('
-        'SELECT id, pool, CASE'
-        ' WHEN instr(search_titles, char(10) || ?1) > 0 THEN 0'
-        ' WHEN instr(search_titles, ?1) > 0 THEN 1'
-        ' WHEN instr(search_meta, ?1) > 0 THEN 2'
-        ' WHEN instr(search_text, ?1) > 0 THEN 3'
-        ' WHEN instr(search_contributors, ?1) > 0'
-        '  OR EXISTS (SELECT 1 FROM json_each(?2) e WHERE instr(songs.contrib_emails, char(10) || e.value || char(10)) > 0) THEN 4'
-        ' END AS lvl FROM songs'
+        'SELECT id, pool, $publishedSongMatchSql AS lvl FROM songs'
       ') WHERE lvl IS NOT NULL AND pool IN (${[for(int i=0; i<bookPools.length; i++) '?${i + 3}'].join(', ')})',
       variables: [
         Variable.withString(searchablePhrase),
@@ -218,13 +200,8 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
     ).get();
     return {
       for(final row in rows)
-        row.read<String>('id'): [
-          for(final ref in jsonDecode(row.read<String>('refs')) as List)
-            ContributorRef.fromApiRespMap(ref),
-        ],
+        row.read<String>('id'): songContribRefs(jsonDecode(row.read<String>('refs'))),
     };
   }
-
-  static List<String> _strings(String json) => List<String>.from(jsonDecode(json) as List);
 
 }

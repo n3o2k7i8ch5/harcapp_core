@@ -1,10 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_widgets/chord_shifter.dart';
-import 'package:harcapp_core/song_book/song_content.dart';
+import 'package:harcapp_core/song_book/parse_song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
-import 'package:harcapp_core/song_book/song_header.dart';
-import 'package:harcapp_core/song_book/song_pool.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_rate.dart';
 import 'package:harcapp_core/song_book/song_reading.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
@@ -19,8 +18,7 @@ class _State implements SongReaderState{
   _State(this.chordShift);
 }
 
-SongContent _content(String chords) =>
-    SongContent(parts: const [], text: 'a\nb', chords: chords, hasChords: chords.isNotEmpty);
+SongContent _content(String chords) => SongContent([('a\nb', chords, false)]);
 
 void main(){
 
@@ -51,8 +49,29 @@ void main(){
       expect(content.contribRefs.single.emailRef, 'ala@x.pl');
     });
 
+    test('chwyty z samych odstępów to brak chwytów — wszędzie tak samo', (){
+      final Map map = {
+        'title': 'X',
+        'parts': [{'text': 'Raz\ndwa', 'chords': '  \n \t', 'shift': false}],
+      };
+      final (:header, :content) = parseSong('o!_x', SongPool.official, map);
+      expect(content.hasChords, isFalse);
+      expect(header.hasChords, isFalse);
+      expect(SongRaw.fromApiRespMap('o!_x', map).hasChords, isFalse);
+      expect(SongRaw.fromApiRespMap('o!_x', map).content.hasChords, isFalse);
+      expect(SongText.fromParts([('a', ' C', false)]).hasChords, isTrue);
+    });
+
+    test('części: tekst i chwyty dopełnione do tej samej liczby linii', (){
+      expect(paddedSongPart('a\nb\nc', 'C', false), ('a\nb\nc', 'C\n\n', false));
+      expect(paddedSongPart('a', 'C\nG', true), ('a\n', 'C\nG', true));
+      final text = SongText.fromParts([('a', 'C', false), ('\tb', 'G', true)]);
+      expect(text.text, 'a\n\n${kSongTabChar}b');
+      expect(text.chords, 'C\n\nG');
+    });
+
     test('numeracja linii: puste linie bez numeru', (){
-      final content = SongContent(parts: const [], text: 'Raz\n\n  dwa\n\ntrzy', chords: '', hasChords: false);
+      final content = SongContent([('Raz\n\n  dwa\n\ntrzy', '', false)]);
       expect(content.lineNumList, [1, 1, 2, 2, 3]);
       expect(content.lineNumStr, '1\n\n2\n\n3');
       expect(content.lineCount, 5);
