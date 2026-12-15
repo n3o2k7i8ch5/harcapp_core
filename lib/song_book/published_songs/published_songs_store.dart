@@ -52,10 +52,10 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
   /// podmieniana, gdy w assetach jest nowsza wersja; na stronie w pamięci
   /// ([path] niepotrzebne; potrzebny `sqlite3.wasm` w katalogu `web/`).
   factory DriftPublishedSongsStore.bundled({String? path}) =>
-      DriftPublishedSongsStore(() => openPublishedSongsDb(PublishedSongsAsset.bundled(), path: path));
+      DriftPublishedSongsStore(() => openPublishedSongsDb(publishedSongsAsset(), path: path));
 
   /// Śpiewnik z podanego [asset] (np. z bajtów w testach).
-  factory DriftPublishedSongsStore.fromAsset(PublishedSongsAsset asset, {String? path}) =>
+  factory DriftPublishedSongsStore.fromAsset(BundledDbAsset asset, {String? path}) =>
       DriftPublishedSongsStore(() => openPublishedSongsDb(asset, path: path));
 
   List<SongHeader> _official = const [];

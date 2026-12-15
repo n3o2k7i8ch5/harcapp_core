@@ -22,7 +22,7 @@ Future<void> main(List<String> args) async {
   try {
     switch(args.first){
       case 'build': await _build();
-      case 'check': _check();
+      case 'check': await _check();
       case 'import':
         if(args.length < 2) throw const _Stop('Podaj plik(i) .hrcpsng.');
         for(final path in args.skip(1)) _import(path);
@@ -52,30 +52,18 @@ PublishedSongsYaml _read(){
   return yaml;
 }
 
-/// Czy plik bazy i plik wersji mają wersję [version].
-bool _upToDate(String version){
-  final File versionFile = File(PublishedSongsYaml.versionFile);
-  return PublishedSongsDbFile.versionIn(PublishedSongsYaml.dbFile) == version &&
-      versionFile.existsSync() && versionFile.readAsStringSync().trim() == version;
-}
-
-/// Bez zmian w piosenkach plik bazy zostaje nietknięty — każdy zapis to nowy
+/// Bez zmian w zawartości bazy plik zostaje nietknięty — każdy zapis to nowy
 /// obiekt w LFS.
 Future<void> _build() async {
-  final PublishedSongsYaml yaml = _read();
-  final String version = PublishedSongsDbFile.versionOf(yaml);
-  if(_upToDate(version)){
+  if(!await PublishedSongsDbFile.update(_read())){
     stdout.writeln('Bez zmian.');
     return;
   }
-  await PublishedSongsDbFile.build(yaml, PublishedSongsYaml.dbFile);
-  File(PublishedSongsYaml.versionFile).writeAsStringSync('$version\n');
   stdout.writeln('Zapisano ${PublishedSongsYaml.dbFile}.');
 }
 
-void _check(){
-  final PublishedSongsYaml yaml = _read();
-  if(!_upToDate(PublishedSongsDbFile.versionOf(yaml)))
+Future<void> _check() async {
+  if(!await PublishedSongsDbFile.isUpToDate(_read()))
     throw const _Stop('Plik bazy nie zgadza się z YAML-ami — odpal: dart run tool/published_songs.dart build');
   stdout.writeln('Zgadza się.');
 }
