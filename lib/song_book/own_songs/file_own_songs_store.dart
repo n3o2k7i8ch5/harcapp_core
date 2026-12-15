@@ -57,8 +57,9 @@ class FileOwnSongsStore extends OwnSongsStore{
       try {
         checkOwnId(id);
         final Map map = jsonDecode(code);
-        SongContent.fromSongMap(map); // piosenka zepsuta w treści też odpada
-        headers.add(SongHeader.fromSongMap(id, SongPool.own, map));
+        // Piosenka zepsuta w treści też odpada.
+        final SongContent content = SongContent.fromSongMap(map);
+        headers.add(SongHeader.fromSongMap(id, SongPool.own, map, hasChords: content.hasChords));
         codes[id] = code;
       } on Object {
         broken[id] = code;
@@ -138,8 +139,8 @@ class FileOwnSongsStore extends OwnSongsStore{
     final List<SongHeader> saved = [];
     for(final MapEntry(key: id, value: code) in codes.entries){
       final Map map = jsonDecode(code);
-      SongContent.fromSongMap(map);
-      saved.add(SongHeader.fromSongMap(id, SongPool.own, map));
+      final SongContent content = SongContent.fromSongMap(map);
+      saved.add(SongHeader.fromSongMap(id, SongPool.own, map, hasChords: content.hasChords));
     }
 
     for(final header in saved){

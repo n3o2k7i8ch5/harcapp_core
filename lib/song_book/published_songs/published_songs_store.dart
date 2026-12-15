@@ -225,6 +225,6 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
     };
   }
 
-  static List<String> _strings(String json) => (jsonDecode(json) as List).cast<String>();
+  static List<String> _strings(String json) => List<String>.from(jsonDecode(json) as List);
 
 }

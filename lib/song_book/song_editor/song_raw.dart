@@ -326,8 +326,8 @@ class SongRaw{
   SongHeader get header => SongHeader(
     id: id,
     pool: pool,
-    title: title,
-    performers: performers,
+    title: title.trim(),
+    performers: _filled(performers),
     youtubeVideoId: youtubeVideoId,
     tags: tags,
     hasChords: hasChords,
@@ -343,17 +343,22 @@ class SongRaw{
       text: parts.map((p) => p.$1).join('\n\n'),
       chords: chords,
       hasChords: chords.replaceAll('\n', '').replaceAll(' ', '').isNotEmpty,
-      hidTitles: hidTitles,
-      origins: origins,
-      authors: authors,
-      composers: composers,
+      hidTitles: _filled(hidTitles),
+      origins: [for(final origin in origins) if(origin.value.trim().isNotEmpty) origin],
+      authors: _filled(authors),
+      composers: _filled(composers),
       releaseDate: releaseDate,
       showRelDateMonth: showRelDateMonth,
       showRelDateDay: showRelDateDay,
-      contribRefs: contribRefs,
+      contribRefs: contribRefs.where((ref) => ref.isNotEmpty).toList(),
       contributorData: contributorData,
     );
   }
+
+  /// Pola edytora bez pustych wpisów — jak w [toApiJsonMap], żeby podgląd
+  /// nie pokazywał pustych etykiet dla niewypełnionych pól.
+  static List<String> _filled(List<String> texts) =>
+      texts.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
 
   /// Piosenka do pokazania (podgląd), bez oceny i transpozycji.
   SongReading get reading => SongReading(header, content);

@@ -88,6 +88,21 @@ void main(){
       expect(raw.reading.text, raw.text);
       expect(raw.reading.state.chordShift, 0);
     });
+
+    // Pola edytora startują od pustego wpisu — podgląd nie pokazuje dla nich etykiet.
+    test('SongRaw.header i content: bez pustych wpisów, jak w zapisie', (){
+      final raw = SongRaw.empty(id: 'x')
+        ..title = ' Tytuł '
+        ..authors = ['', ' Autor ']
+        ..composers = ['  ']
+        ..performers = ['']
+        ..hidTitles = [''];
+      expect(raw.header.title, 'Tytuł');
+      expect(raw.header.performers, isEmpty);
+      expect(raw.content.authors, ['Autor']);
+      expect(raw.content.composers, isEmpty);
+      expect(raw.content.hidTitles, isEmpty);
+    });
   });
 
   group('SongReading', (){
