@@ -6,7 +6,7 @@ import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
 
-import '../song_core.dart';
+import '../song_header.dart';
 
 /// Kafelek spisu treści śpiewnika — wspólny dla apki i strony.
 class BaseSongTile extends StatelessWidget{
@@ -42,14 +42,14 @@ class BaseSongTile extends StatelessWidget{
 }
 
 /// Piosenka w spisie treści: tytuł, wykonawcy, tagi.
-class SongTile<TSong extends SongCore> extends StatelessWidget{
+class SongTile extends StatelessWidget{
 
   static const double linesSep = 6.0;
 
   static const double contentHeight = Dimen.textSizeNormal + 2*linesSep + 2*Dimen.textSizeTiny;
   static const double height = 2*Dimen.iconMarg + contentHeight;
 
-  static String tagsAsString(SongCore song){
+  static String tagsAsString(SongHeader song){
     String text = '';
     for(String tag in song.tags)
       text += '$tag    ';
@@ -57,11 +57,11 @@ class SongTile<TSong extends SongCore> extends StatelessWidget{
     return text;
   }
 
-  final TSong song;
+  final SongHeader song;
   final Widget? leading;
   final Widget? trailing;
   final Color? background;
-  final Function(TSong)? onTap;
+  final VoidCallback? onTap;
 
   const SongTile(this.song, {this.leading, this.trailing, this.background, this.onTap, super.key});
 
@@ -70,7 +70,7 @@ class SongTile<TSong extends SongCore> extends StatelessWidget{
     leading: leading,
     trailing: trailing,
     background: background,
-    onTap: onTap == null?null:() => onTap!(song),
+    onTap: onTap,
     child: Padding(
       padding: EdgeInsets.all(Dimen.iconMarg),
       child: Column(

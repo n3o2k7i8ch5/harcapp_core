@@ -4,6 +4,7 @@ import 'package:harcapp_core/comm_classes/text_utils.dart';
 
 
 import 'song_content.dart';
+import 'song_header.dart';
 import 'song_ids.dart';
 import 'song_meta.dart';
 import 'song_rate.dart';
@@ -16,6 +17,9 @@ export 'song_rate.dart' show SongRate, songRateFromInt, songRateToInt;
 
 /// Pełna piosenka: metadane ([SongMeta]) i treść — tekst, chwyty, kod.
 abstract class SongCore extends SongMeta{
+
+  /// tmp: widżety wspólne biorą już nagłówek; zniknie razem z [SongCore].
+  SongHeader get header;
 
   String get text;
   String get chords;

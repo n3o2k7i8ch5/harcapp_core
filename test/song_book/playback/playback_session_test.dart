@@ -3,7 +3,8 @@ import 'dart:async';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/playback/playback_session.dart';
 import 'package:harcapp_core/song_book/playback/playback_source.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_header.dart';
+import 'package:harcapp_core/song_book/song_pool.dart';
 
 /// Sesja bez playera: zapisuje, co by mu powiedziała, i pozwala testowi
 /// udawać jego odpowiedzi.
@@ -47,9 +48,7 @@ class FakeSession extends PlaybackSession {
 }
 
 FakeSession session() {
-  final s = SongRaw.empty(id: 'o!_x');
-  s.title = 'X';
-  s.youtubeVideoId = 'abc';
+  final s = SongHeader(id: 'o!_x', pool: SongPool.official, title: 'X', youtubeVideoId: 'abc');
   return FakeSession(PlaybackSource.youtube(s));
 }
 

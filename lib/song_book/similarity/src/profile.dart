@@ -2,7 +2,7 @@
 library;
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 
 import 'chords.dart';
 import 'evidence.dart' show MetadataField;
@@ -66,10 +66,10 @@ int _syllables(String line) {
   return n;
 }
 
-/// Piosenka sprowadzona do tego, co potrzebne do porównań. Nad [SongCore],
-/// nie `SongRaw`: apka liczy odcisk ze swojego `Song`.
+/// Piosenka sprowadzona do tego, co potrzebne do porównań. Porównuje się
+/// tylko [SongRaw]: warsztat na stronie, jej śpiewnik i piosenkomat.
 ///
-/// Pola czyta się z piosenki **w konstruktorze** — `SongRaw` jest mutowalny,
+/// Pola czyta się z piosenki **w konstruktorze** — [SongRaw] jest mutowalny,
 /// a odcisk ma opisywać piosenkę z chwili, w której go policzono. Słowa
 /// liczą się od razu (potrzebuje ich indeks), wersy, chwyty i metrum dopiero
 /// przy pierwszym porównaniu: indeks śpiewnika porównuje z pojedynczymi
@@ -96,7 +96,7 @@ class SongProfile {
       : _ordered = [for (final w in orderedWords) w.join(' ')],
         words = {for (final w in orderedWords) ...w};
 
-  factory SongProfile(SongCore s) {
+  factory SongProfile(SongRaw s) {
     final text = s.text;
     final titleKey = searchableString(s.title);
     return SongProfile._(

@@ -8,7 +8,6 @@ import 'dart:math';
 import 'dart:typed_data';
 
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 
 import 'evidence.dart';
@@ -33,7 +32,7 @@ enum MatchSource {
 /// Jedno trafienie: pełna piosenka (nie tylko id i tytuł), skąd jest,
 /// i dowody. Poziom to reguła nad dowodami — liczona raz, przy pierwszym
 /// odczycie, bo sortowanie i filtrowanie pytają o niego wielokrotnie.
-class SongMatch<T extends SongCore> {
+class SongMatch<T extends SongRaw> {
   final T song;
   final MatchSource source;
   final List<Similarity> similarities;
@@ -76,7 +75,7 @@ enum IdLookup {
 }
 
 /// Wynik [SimilarityIndex.lookupId]: piosenki i to, **jak** je znaleziono.
-class IdHit<T extends SongCore> {
+class IdHit<T extends SongRaw> {
   final IdLookup how;
   /// [IdLookup.exact] i [IdLookup.withoutPerformer]: wszystkie pod znalezionym
   /// id (w warsztacie id potrafi się powtarzać). [IdLookup.ambiguous]:
@@ -91,7 +90,7 @@ class IdHit<T extends SongCore> {
 /// Wyszukiwanie po id — wspólne dla pełnego indeksu ([SimilarityIndex]) i samego
 /// indeksu id ([SongIdIndex]), żeby [correctionTargetLookupOf] działało
 /// z każdym z nich tak samo.
-abstract interface class SongIdLookup<T extends SongCore> {
+abstract interface class SongIdLookup<T extends SongRaw> {
   IdHit<T>? lookupId(String id);
 }
 
@@ -101,7 +100,7 @@ abstract interface class SongIdLookup<T extends SongCore> {
 ///
 /// [SimilarityIndex] trzyma taki indeks w środku — reguły wyszukiwania po id są
 /// jedne, niezależnie od tego, którego indeksu używasz.
-class SongIdIndex<T extends SongCore> implements SongIdLookup<T> {
+class SongIdIndex<T extends SongRaw> implements SongIdLookup<T> {
   final List<T> songs;
   /// Id z chwili dodania — po nim grupujemy, nawet gdy piosenka zmieni id
   /// później (indeks odzwierciedla jeden stan, a nie pół na pół).
@@ -184,7 +183,7 @@ class SongIdIndex<T extends SongCore> implements SongIdLookup<T> {
 /// każdego porównujemy dokładnie ([compare]). Przy 2,5 tys. piosenek
 /// i przeliczaniu z każdym znakiem w edytorze to jest różnica między
 /// „nie widać” a „zacina się”.
-class SimilarityIndex<T extends SongCore> implements SongIdLookup<T> {
+class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
   /// Tylu najbliższych po słowach porównujemy dokładnie, choćby byli daleko.
   static const int _nearest = 10;
   /// …a ponad nich każdego, kto jest przynajmniej tak blisko (Jaccard słów
@@ -226,7 +225,7 @@ class SimilarityIndex<T extends SongCore> implements SongIdLookup<T> {
   /// osobnego wątku, a odciski 2,5 tys. piosenek, odwrócony indeks słów
   /// i ich wagi liczone jednym ciągiem zamroziłyby stronę na start; tak strona
   /// żyje, a indeks dochodzi w tle.
-  static Future<SimilarityIndex<T>> inSlices<T extends SongCore>(List<T> songs,
+  static Future<SimilarityIndex<T>> inSlices<T extends SongRaw>(List<T> songs,
       {Duration slice = const Duration(milliseconds: 12)}) async {
     final index = SimilarityIndex<T>._empty(songs);
     final sw = Stopwatch()..start();
@@ -393,17 +392,17 @@ class SimilarityIndex<T extends SongCore> implements SongIdLookup<T> {
 /// pamięta, z czego powstała). Sama kolizja id deklaracją **nie jest** — nowa
 /// piosenka o zajętym id to konflikt, nie poprawka; o nim mówi dowód
 /// [SameId] w [SimilarityIndex.matches].
-T? correctionTargetOf<T extends SongCore>(SongCore song, SongIdLookup<T> index) =>
+T? correctionTargetOf<T extends SongRaw>(SongRaw song, SongIdLookup<T> index) =>
     correctionTargetLookupOf(song, index)?.song;
 
 /// To samo, co [correctionTargetOf], plus **czy to domysł**: pierwowzór
 /// znaleziony dopiero bez członu `@wykonawca` ([IdLookup.withoutPerformer])
 /// albo cel, który piosenkomat sam zgadł (`correction_target_guessed`).
 /// Przy kilku pasujących bez wykonawcy nic nie wybieramy — `null`.
-({T song, bool guessed})? correctionTargetLookupOf<T extends SongCore>(
-    SongCore song, SongIdLookup<T> index) {
-  final data = song is SongRaw ? song.piosenkomatData : null;
-  final basedOnSongId = song is SongRaw ? song.basedOnSongId : null;
+({T song, bool guessed})? correctionTargetLookupOf<T extends SongRaw>(
+    SongRaw song, SongIdLookup<T> index) {
+  final data = song.piosenkomatData;
+  final basedOnSongId = song.basedOnSongId;
 
   // Ślad piosenkomatu jest rozstrzygający: piosenka zgłoszona jako „nowa”
   // nie jest poprawką, choćby niosła `basedOnSongId` — przerobiona z cudzej

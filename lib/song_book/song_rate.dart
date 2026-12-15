@@ -9,7 +9,6 @@ import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 
-import 'song_core.dart';
 
 SongRate? songRateFromInt(int value){
   switch(value){
@@ -229,16 +228,17 @@ class RateStatisticsClipper extends CustomClipper<Path>{
 
 }
 
-class RateCard<T extends SongCore> extends StatelessWidget{
+class RateCard extends StatelessWidget{
 
   static const double HEIGHT = RateButton.HEIGHT;
 
-  final T song;
+  /// Ocena wybrana teraz; `null` — żadna.
+  final SongRate? selected;
   final Function(SongRate rate, bool selected)? onTap;
   final List<double>? backgroundBars;
   final Widget? bottom;
 
-  const RateCard(this.song, {this.onTap, this.backgroundBars, this.bottom})
+  const RateCard(this.selected, {this.onTap, this.backgroundBars, this.bottom})
       :assert(backgroundBars == null || backgroundBars.length == 5);
 
   @override
@@ -269,19 +269,19 @@ class RateCard<T extends SongCore> extends StatelessWidget{
                   Row(
                     children: <Widget>[
                       Expanded(
-                        child: RateButton.from(song, SongRate.rate1, onTap: onTap),
+                        child: RateButton.from(selected, SongRate.rate1, onTap: onTap),
                       ),
                       Expanded(
-                          child: RateButton.from(song, SongRate.rate2, onTap: onTap)
+                          child: RateButton.from(selected, SongRate.rate2, onTap: onTap)
                       ),
                       Expanded(
-                          child: RateButton.from(song, SongRate.rate3, onTap: onTap)
+                          child: RateButton.from(selected, SongRate.rate3, onTap: onTap)
                       ),
                       Expanded(
-                          child: RateButton.from(song, SongRate.rate4, onTap: onTap)
+                          child: RateButton.from(selected, SongRate.rate4, onTap: onTap)
                       ),
                       Expanded(
-                          child: RateButton.from(song, SongRate.rate5, onTap: onTap)
+                          child: RateButton.from(selected, SongRate.rate5, onTap: onTap)
                       ),
 
                     ],
@@ -508,12 +508,12 @@ class RateButton extends StatelessWidget{
 
   const RateButton(this.rate, this.selected, {this.highlightSelectedBackground = false, this.onTap});
 
-  static RateButton from<T extends SongCore>(
-      T song,
+  static RateButton from(
+      SongRate? current,
       SongRate rate,
       { bool highlightSelectedBackground = false,
         Function(SongRate rate, bool clicked)? onTap
-      }) => RateButton(rate, song.rate == rate, highlightSelectedBackground: highlightSelectedBackground, onTap: onTap);
+      }) => RateButton(rate, current == rate, highlightSelectedBackground: highlightSelectedBackground, onTap: onTap);
 
 
   @override

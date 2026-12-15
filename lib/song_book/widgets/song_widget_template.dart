@@ -354,9 +354,9 @@ class SongWidgetTemplateState<TSong extends SongCore> extends State<SongWidgetTe
 
             // Pasek odtwarzania tylko, gdy piosenka ma czym grać — pusty
             // sliver i tak nic by nie pokazał, a zajmowałby miejsce w drzewie.
-            if(playbackBar.isShown && playbackSourcesOf(song).isNotEmpty)
+            if(playbackBar.isShown && playbackSourcesOf(song.header).isNotEmpty)
               SongPlaybackBar(
-                song,
+                song.header,
                 settings: settings,
                 mode: playbackBar,
                 onContinue: onPlaybackContinue,

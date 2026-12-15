@@ -3,6 +3,7 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 
 import 'song_core.dart';
+import 'song_header.dart';
 import 'song_search_fields.dart';
 
 export 'song_search_fields.dart';
@@ -65,7 +66,7 @@ class SongSearchEntry{
 }
 
 /// Czy piosenka ma wszystkie zaznaczone tagi.
-bool songHasTags(SongMeta song, List<String> checkedTags) =>
+bool songHasTags(SongHeader song, List<String> checkedTags) =>
     checkedTags.every(song.tags.contains);
 
 /// Pozycje pasujących elementów [items], ułożone wg [SongSearchMatch],
