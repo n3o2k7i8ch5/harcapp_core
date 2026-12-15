@@ -5,7 +5,7 @@ import 'package:harcapp_core/comm_widgets/smooth_size.dart';
 import 'package:provider/provider.dart';
 
 import 'providers.dart';
-import 'song_core.dart';
+import 'song_reading.dart';
 import 'widgets/song_text_and_chords_widget.dart';
 
 /// The chord player with the song book's settings: the instrument chosen
@@ -15,7 +15,7 @@ Future<void> showSongBookChordPlayer(
   BuildContext context,
   List<String> names, {
   String? selected,
-  SongCore? song,
+  SongReading? song,
 }) {
   final instrument = ChordsDrawTypeProvider.of(context);
   return showChordPlayer(
@@ -45,7 +45,7 @@ class SongBookInstrumentButton extends StatelessWidget {
 /// The song's words and chords, or the button that shows them. It takes the
 /// room it is given and scrolls in it.
 class _SongText extends StatefulWidget {
-  final SongCore song;
+  final SongReading song;
 
   const _SongText(this.song);
 

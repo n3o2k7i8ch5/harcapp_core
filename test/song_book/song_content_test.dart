@@ -95,7 +95,9 @@ void main(){
 
     test('chwyty przesunięte o transpozycję czytelnika', (){
       final content = _content('a C\nG');
-      expect(SongReading(header, content).chords, ChordShifter.run('a C\nG', 0));
+      expect(SongReading(header, content).chords, 'a C\nG');
+      // Bez transpozycji — jak zapisano, bez upraszczania akordów.
+      expect(SongReading(header, _content('Dadd11 a')).chords, 'Dadd11 a');
       expect(SongReading(header, content, _State(2)).chords, ChordShifter.run('a C\nG', 2));
       expect(SongReading(header, content, _State(2)).chords, 'h D\nA');
     });

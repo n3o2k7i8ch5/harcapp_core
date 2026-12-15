@@ -1,13 +1,12 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
 import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
 
 // Line index counts both lines with text and the divider lines.
 double songScrollToVisibleBottomLineIdx(
   BuildContext context,
-  SongCore song,
+  int lineCount,
   double textWidgetHeight,
   double textTopOffset,
   ScrollController innerController,
@@ -16,7 +15,7 @@ double songScrollToVisibleBottomLineIdx(
   double screenTopPadding = MediaQuery.of(rootContext).padding.top;
   double screenBottomPadding = MediaQuery.of(rootContext).padding.bottom;
 
-  double lineHeight = textWidgetHeight / song.lineCount;
+  double lineHeight = textWidgetHeight / lineCount;
 
   // distance between the screen top and the screen bottom available for the song book module.
   double songBookAvailHeight = MediaQuery
@@ -39,7 +38,7 @@ double songScrollToVisibleBottomLineIdx(
 // Line num skips the divider lines when counting.
 (int, int) songScrollToVisibleLineNums(
     BuildContext context,
-    SongCore song,
+    List<int> lineNumList,
     double textWidgetHeight,
     double textTopOffset,
     double chordBarHeight,
@@ -49,7 +48,7 @@ double songScrollToVisibleBottomLineIdx(
   double screenTopPadding = SongWidgetTemplateState.screenTopPadding(context);
   double screenBottomPadding = SongWidgetTemplateState.screenBottomPadding(context);
 
-  double lineHeight = textWidgetHeight / song.lineCount;
+  double lineHeight = textWidgetHeight / lineNumList.length;
 
   double appBarHeight = kToolbarHeight - outerController.offset;
 
@@ -88,7 +87,7 @@ double songScrollToVisibleBottomLineIdx(
   int bottomVisibleIdx;
   // This 'if' mechanism solves machine epsilon issues with selecting the last index;
   if(textBottomVisY < screenTopPadding + songBookAvailHeight)
-    bottomVisibleIdx = song.lineNumList.length-1;
+    bottomVisibleIdx = lineNumList.length-1;
   else
     bottomVisibleIdx = max(0, ((textBottomVisY - textTopY) / lineHeight).floor() - 1);
 
@@ -97,8 +96,8 @@ double songScrollToVisibleBottomLineIdx(
       (textHiddenAboveHeight / lineHeight).ceil()
   );
 
-  int topVisibleLine = song.lineNumList[topVisibleIdx];
-  int bottomVisibleLine = song.lineNumList[bottomVisibleIdx];
+  int topVisibleLine = lineNumList[topVisibleIdx];
+  int bottomVisibleLine = lineNumList[bottomVisibleIdx];
 
   return (topVisibleLine, bottomVisibleLine);
 }

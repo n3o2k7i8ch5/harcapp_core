@@ -39,9 +39,12 @@ class SongReading{
 
   String get text => content.text;
 
-  /// Chwyty po transpozycji [SongReaderState.chordShift].
+  /// Chwyty po transpozycji [SongReaderState.chordShift]. Bez transpozycji —
+  /// tak, jak je zapisano: [ChordShifter] upraszcza nieobsługiwane akordy
+  /// (`Dadd11` → `D`), a podgląd w edytorze ma pokazać to, co wpisano.
   String get chords{
     final int shift = state.chordShift;
+    if(shift == 0) return content.chords;
     final (int, String)? cached = _shiftedChords[content];
     if(cached != null && cached.$1 == shift) return cached.$2;
     final String shifted = ChordShifter.run(content.chords, shift);
