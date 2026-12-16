@@ -19,9 +19,6 @@ abstract final class SongKeys{
   static const String PARAM_SHOW_REL_DATE_MONTH = 'show_rel_date_month';
   static const String PARAM_SHOW_REL_DATE_DAY = 'show_rel_date_day';
   static const String PARAM_YT_VIDEO_ID = 'yt_video_id';
-  /// Cały link do filmu w miejscu [PARAM_YT_VIDEO_ID] — bywa w piosenkach
-  /// zapisanych starą apką. Czyta go tylko `parseSong`, gdy id brak.
-  static const String PARAM_YT_LINK = 'yt_link';
   static const String PARAM_CONTRIB_REFS = 'add_pers';
   static const String PARAM_CONTRIBUTOR_DATA = 'contributor_data';
   static const String PARAM_TAGS = 'tags';

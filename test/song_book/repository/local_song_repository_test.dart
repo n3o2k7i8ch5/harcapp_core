@@ -15,7 +15,9 @@ import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_d
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/legacy_song_map.dart';
 import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 
@@ -112,10 +114,11 @@ void main(){
       expect(row.contribEmails.value, search.emailsColumn);
     });
 
-    test('YAML ze starym yt_link — błąd, generator nie zamieni go na id', (){
+    test('YAML ze starym yt_link — generator zamienia link na id', (){
       final dir = Directory('${tmp.path}/yaml_${files++}/${PublishedSongsYaml.officialDir}')..createSync(recursive: true);
       File('${dir.path}/o!_stara.yaml').writeAsStringSync(songToYaml('o!_stara', {'title': 'Stara', 'yt_link': 'https://youtu.be/dQw4w9WgXcQ'}));
-      expect(() => PublishedSongsYaml.read(dir.parent.parent.path), throwsA(isA<SongFileError>()));
+      final (_, song) = PublishedSongsYaml.read(dir.parent.parent.path).official.single;
+      expect(song, {'title': 'Stara', SongKeys.PARAM_YT_VIDEO_ID: 'dQw4w9WgXcQ'});
     });
 
     test('generator nie zbuduje bazy z piosenką, której nie da się odczytać', () async {
@@ -180,7 +183,7 @@ void main(){
         'performers': [null, 'Ktoś'],
         'tags': ['', 'Harcerskie'],
       };
-      final header = parseSong('o!_stara', SongPool.official, map).header;
+      final header = parseSong('o!_stara', SongPool.official, upgradeLegacySongMap(map)).header;
       final raw = SongRaw.fromApiRespMap('o!_stara', map);
       expect(header.youtubeVideoId, 'dQw4w9WgXcQ');
       expect(raw.youtubeVideoId, header.youtubeVideoId);
@@ -245,6 +248,18 @@ void main(){
       expect(codes.keys, repo.headers(SongPool.hidden).map((h) => h.id));
       expect(jsonDecode(codes.values.first), yamlSongs[codes.keys.first]);
       expect((await repo.allCodes(SongPool.own)).keys, ['own-1']);
+    });
+
+    test('własna piosenka ze starym yt_link — w pliku i przy zapisie dostaje id', () async {
+      final Map oldSong = {...jsonDecode(_ownCode('Stara', 'tekst')) as Map, 'yt_link': 'https://youtu.be/dQw4w9WgXcQ'};
+      store.codes['own-old'] = jsonEncode(oldSong);
+      await repo.open();
+      expect(repo.header('own-old')!.youtubeVideoId, 'dQw4w9WgXcQ');
+      expect(jsonDecode((await repo.code('own-old'))!), isNot(contains('yt_link')));
+
+      final saved = await repo.saveOwn('own-saved', jsonEncode(oldSong));
+      expect(saved.youtubeVideoId, 'dQw4w9WgXcQ');
+      expect(jsonDecode(store.codes['own-saved']!)[SongKeys.PARAM_YT_VIDEO_ID], 'dQw4w9WgXcQ');
     });
 
     test('bez bazy — same własne piosenki', () async {

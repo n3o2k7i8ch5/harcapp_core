@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 
 import '../contributor_data.dart';
+import '../legacy_song_map.dart';
 import '../parse_song.dart';
 import '../song_ids.dart';
 import '../song_map_keys.dart';
@@ -161,6 +162,7 @@ class SongRaw{
   static String? ytLinkToVideoId(String? ytLink) => youtubeVideoIdFromLink(ytLink);
 
   static SongRaw fromApiRespMap(String id, Map respMap){
+    respMap = upgradeLegacySongMap(respMap);
     bool hasRefren = false;
 
     // Metadane czytane tak samo jak w spisie i przy otwarciu piosenki —

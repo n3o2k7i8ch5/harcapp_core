@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
+import '../legacy_song_map.dart';
 import '../parse_song.dart';
 import '../song_search_fields.dart';
 import 'own_songs_store.dart';
@@ -50,14 +51,15 @@ class TmpFileOwnSongsStore extends OwnSongsStore{
     final List<SongHeader> headers = [];
     final Map<String, String> codes = {}, broken = {};
     final List<String> errors = [];
-    for(final MapEntry(key: id, value: code) in stored.entries){
+    for(final MapEntry(key: id, value: original) in stored.entries){
       try {
         checkOwnId(id);
+        final String code = upgradeLegacySongCode(original);
         // Piosenka zepsuta w treści też odpada.
         headers.add(parseSong(id, SongPool.own, jsonDecode(code)).header);
         codes[id] = code;
       } on Object {
-        broken[id] = code;
+        broken[id] = original;
         errors.add(id);
       }
     }
@@ -124,6 +126,7 @@ class TmpFileOwnSongsStore extends OwnSongsStore{
     // Najpierw wszystkie nagłówki — zły kod albo id przerywa, zanim cokolwiek
     // się zmieni.
     codes.keys.forEach(checkOwnId);
+    codes = codes.map((id, code) => MapEntry(id, upgradeLegacySongCode(code)));
     final List<SongHeader> saved = [];
     for(final MapEntry(key: id, value: code) in codes.entries)
       saved.add(parseSong(id, SongPool.own, jsonDecode(code)).header);
