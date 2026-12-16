@@ -296,6 +296,49 @@ void main(){
     });
   });
 
+  group('litery spoza polskiego', (){
+    test('składane do ASCII w indeksie i we frazie — jak w pamięci', () async {
+      final List<(String, Map<String, Object?>)> songs = [
+        ('o!_skal', _song('Skål')),
+        ('o!_cechomor', {..._song('Mezi horami'), 'performers': ['Čechomor']}),
+        ('o!_rainbow', {..._song('Over the Rainbow'), 'performers': ['Israel Kamakawiwoʻole']}),
+        ('o!_bjorn', {..._song('Ærø Straße'), 'text_authors': ['Bjørn Þórsson'], 'composers': ['Ōtsuka Jalapeño Žižek']}),
+        ('o!_polskie', _song('Zażółć gęślą jaźń', parts: [_verse('', text: 'ĄĆĘŁŃÓŚŹŻ')])),
+      ];
+      final store = await storeOf(songs);
+      final Map<String, SongSearchFields> fields = {
+        for(final (id, song) in songs)
+          id: switch(parseSong(id, song)){ (:final header, :final content) => SongSearchFields.of(header, content) },
+      };
+      Future<Map<String, SongSearchMatch>> search(String phrase) async {
+        final got = await store.search(phrase, pools: {SongPool.official}, registeredEmails: const {});
+        expect(got, {for(final MapEntry(:key, :value) in fields.entries) if(value.match(searchableWords(phrase)) case final m?) key: m}, reason: phrase);
+        return got;
+      }
+      for(final phrase in ['skal', 'Skål', 'SKÅL', 'skÅ']){
+        expect(await search(phrase), {'o!_skal': SongSearchMatch.titleStart}, reason: phrase);
+      }
+      for(final phrase in ['cechomor', 'Čechomor', 'ČECHOMOR']){
+        expect(await search(phrase), {'o!_cechomor': SongSearchMatch.creators}, reason: phrase);
+      }
+      for(final phrase in ['kamakawiwoole', 'Kamakawiwoʻole', "Kamakawiwo'ole", 'israel kamakawiwo']){
+        expect(await search(phrase), {'o!_rainbow': SongSearchMatch.creators}, reason: phrase);
+      }
+      for(final phrase in ['aero strasse', 'Ærø Straße', 'AERO']){
+        expect(await search(phrase), {'o!_bjorn': SongSearchMatch.titleStart}, reason: phrase);
+      }
+      for(final phrase in ['bjorn thorsson', 'otsuka jalapeno zizek', 'Žižek']){
+        expect(await search(phrase), {'o!_bjorn': SongSearchMatch.creators}, reason: phrase);
+      }
+      for(final phrase in ['zazolc gesla jazn', 'ZAŻÓŁĆ GĘŚLĄ JAŹŃ', 'zażółć']){
+        expect(await search(phrase), {'o!_polskie': SongSearchMatch.titleStart}, reason: phrase);
+      }
+      for(final phrase in ['acelnoszz', 'ąćęłńóśźż', 'ĄĆĘŁŃÓŚŹŻ']){
+        expect(await search(phrase), {'o!_polskie': SongSearchMatch.text}, reason: phrase);
+      }
+    });
+  });
+
   group('„czy ma chwyty” liczone w Dart', (){
     test('w spisie jak SongText.hasChords: odstępy to brak chwytów, refren tylko śpiewany', () async {
       final Map<String, (Map<String, Object?>, bool)> cases = {

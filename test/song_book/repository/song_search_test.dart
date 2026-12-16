@@ -13,6 +13,7 @@ import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
 import 'package:harcapp_core/song_book/parse_song.dart';
 import 'package:harcapp_core/song_book/published_songs/song_search_index.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
+import 'package:harcapp_core/values/people/data.all.g.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 
 import '../published_songs_fixture.dart';
@@ -109,6 +110,7 @@ Future<void> main() async {
     hiddenTitle, hiddenTitle.substring(1), origin, author, acrossLines,
     unregisteredName, registeredName, '%', '_', 'x_y', '"', 'a"b', 'ogni*', 'a OR b', 'NEAR', '^', '-x',
     'żółw', 'zolw', 'łzy', 'lzy', 'źródło', 'ŻÓŁTY', 'ćma', 'gęś', 'pieśń', 'ąę', 'ść', "don't", 'dont', "rock'n'roll",
+    'Skål', 'skal', 'Čechomor', 'cechomor', 'Kamakawiwoʻole', 'kamakawiwoole', 'å', 'č', 'ö', 'ß', 'Æ',
     for(final (i, e) in entries.indexed)
       if(i % 8 == 0) ...[
         if(e.song['title'] case final String title) ...[title, if(title.length > 4) title.substring(0, title.length ~/ 2)],
@@ -133,12 +135,31 @@ Future<void> main() async {
       // Ogonek zapisany osobnym znakiem łączącym.
       expect(searchableWords('z\u0307o\u0301lw'), 'zolw');
       expect(searchableWords(' \n :- \u00a0'), '');
+      // Litery spoza polskiego — wielkie i małe — w ASCII, ʻokina nie dzieli słowa.
+      expect(searchableWords('Skål ČECHOMOR Kamakawiwoʻole'), 'skal cechomor kamakawiwoole');
+      expect(searchableWords('Ærø Straße ẞ Bjørn Þór Œuvre Đorđe Ħal ŁÓDŹ İstanbul ﬁn ı'),
+          'aero strasse ss bjorn thor oeuvre dorde hal lodz istanbul fin i');
+      expect(searchableWords('åäâāçôõÔÕķčÉÁÍÓÚñöüýřěžš'), 'aaaacooookceaiounouyrezs');
+      expect(searchableWords('Lili⁸ x²'), 'lili8 x2');
+      // Cyrylica zostaje (bez transliteracji), małymi literami.
+      expect(searchableWords('Катюша, ВОЙНА'), 'катюша война');
       // Słowa z liter i cyfr, rozdzielone jedną spacją — tak samo dzieli je
       // tokenizer `ascii` w bazie.
       final RegExp words = RegExp(r'^([\p{L}\p{N}]+( [\p{L}\p{N}]+)*)?$', unicode: true);
       for(final f in fields.values)
         for(final value in [...f.titles, ...f.creators, ...f.origins, ...f.contributorNames, f.text])
           expect(words.hasMatch(value), isTrue, reason: value);
+      // Cały śpiewnik i rejestr osób: po ujednoliceniu same litery ASCII
+      // i cyrylica (celowo bez transliteracji). Litera spoza tabeli
+      // składania wyjdzie tu, zanim ktoś jej nie znajdzie.
+      final RegExp unfolded = RegExp(r'[^a-z0-9 \u0400-\u04FF]');
+      expect({
+        for(final f in fields.values)
+          for(final value in [...f.titles, ...f.creators, ...f.origins, ...f.contributorNames, f.text])
+            for(final m in unfolded.allMatches(value)) m[0],
+        for(final entry in allRegisteredPeople)
+          for(final m in unfolded.allMatches(searchableWords(entry.person.name))) m[0],
+      }, isEmpty);
     });
 
     test('słowa jedno po drugim, ostatnie od początku', (){
@@ -271,6 +292,20 @@ Future<void> main() async {
       expect(await best(acrossLines), isNotNull);
       expect(await best(unregisteredName), isNotNull);
       expect(await best(registeredName), isNotNull);
+    });
+
+    test('litery spoza polskiego: fraza w ASCII znajduje zapis z literą', () async {
+      // Piosenki z danych: ta, w której pole ma dokładnie taki zapis.
+      List<String> idsWith(String spelling) => [
+        for(final e in entries)
+          if(jsonEncode([e.song['title'], e.song['performers'], e.song['text_authors'], e.song['composers']]).contains(spelling)) e.id,
+      ];
+      for(final (spelling, ascii) in [('Skål', 'skal'), ('Čechomor', 'cechomor'), ('Kamakawiwoʻole', 'kamakawiwoole')]){
+        final List<String> ids = idsWith(spelling);
+        expect(ids, isNotEmpty, reason: spelling);
+        final got = await store.search(ascii, pools: {SongPool.official, SongPool.hidden}, registeredEmails: const {});
+        expect(got.keys, containsAll(ids), reason: ascii);
+      }
     });
 
     test('tylko wybrane pule; pusta fraza niczego nie znajduje', () async {
