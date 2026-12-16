@@ -18,7 +18,7 @@ class _State implements SongReaderState{
   _State(this.chordShift);
 }
 
-SongContent _content(String chords) => SongContent([('a\nb', chords, false)]);
+SongContent _content(String chords) => SongContent(SongBody(parts: [SongVerse('a', chords)]));
 
 void main(){
 
@@ -59,19 +59,19 @@ void main(){
       expect(header.hasChords, isFalse);
       expect(SongRaw.fromApiRespMap('o!_x', map).hasChords, isFalse);
       expect(SongRaw.fromApiRespMap('o!_x', map).content.hasChords, isFalse);
-      expect(SongText.fromParts([('a', ' C', false)]).hasChords, isTrue);
+      expect(SongText(SongBody(parts: [SongVerse('a', ' C')])).hasChords, isTrue);
     });
 
     test('części: tekst i chwyty dopełnione do tej samej liczby linii', (){
       expect(paddedSongPart('a\nb\nc', 'C', false), ('a\nb\nc', 'C\n\n', false));
       expect(paddedSongPart('a', 'C\nG', true), ('a\n', 'C\nG', true));
-      final text = SongText.fromParts([('a', 'C', false), ('\tb', 'G', true)]);
-      expect(text.text, 'a\n\n${kSongTabChar}b');
+      final text = SongText(SongBody(refren: SongVerse('\tb', 'G'), parts: [SongVerse('a', 'C'), SongRefrenRepeat(1)]));
+      expect(text.text, 'a\n\n$kSongTabChar${kSongTabChar}b');
       expect(text.chords, 'C\n\nG');
     });
 
     test('numeracja linii: puste linie bez numeru', (){
-      final content = SongContent([('Raz\n\n  dwa\n\ntrzy', '', false)]);
+      final content = SongContent(SongBody(parts: [SongVerse('Raz\n\n  dwa\n\ntrzy', '')]));
       expect(content.lineNumList, [1, 1, 2, 2, 3]);
       expect(content.lineNumStr, '1\n\n2\n\n3');
       expect(content.lineCount, 5);
@@ -96,6 +96,14 @@ void main(){
       raw.songParts = [SongPart.from(SongElement('Raz\ndwa', 'a', false)), raw.refrenPart];
       expect(raw.content.parts, [('Raz\ndwa', 'a\n', false), ('   Ref', 'C', true)]);
       expect(raw.content.text, raw.text);
+      // Tekst tak, jak go zapisano: kolejne refreny to jedno powtórzenie.
+      raw.songParts.add(raw.refrenPart);
+      expect(raw.content.body, SongBody(
+        refren: SongVerse('Ref', 'C', shift: true),
+        parts: [SongVerse('Raz\ndwa', 'a'), SongRefrenRepeat(2)],
+      ));
+      expect(raw.content.parts.length, 3);
+      raw.songParts.removeLast();
 
       raw.songParts.first.setText('Trzy');
       expect(raw.content.text, startsWith('Trzy'));

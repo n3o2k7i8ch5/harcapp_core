@@ -36,6 +36,13 @@ abstract final class SongKeys{
   /// `refren` — ile razy refren.
   static const String PARAM_PARTS = 'parts';
 
+  // Klucze części i refrenu.
+  static const String PARAM_PART_TEXT = 'text';
+  static const String PARAM_PART_CHORDS = 'chords';
+  static const String PARAM_PART_SHIFT = 'shift';
+  /// W części: ile razy w tym miejscu śpiewa się refren.
+  static const String PARAM_PART_REFREN = 'refren';
+
 }
 
 /// Lista napisów z mapy piosenki, odporna na śmieci w danych: `null` i wpisy
