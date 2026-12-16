@@ -401,21 +401,33 @@ void main(){
           'contribution_date': '2026-06-28T13:49:33.562',
           'accepted_contribution_rules_version': 'v05.10.2025',
         },
-        'add_pers': [{'person': {'name': 'Ala', 'srodowisko': {'custom': 'Gdzieś', 'hideOrg': false}}, 'email_ref': 'Ala@X.pl'}],
+        'add_pers': [{'person': {'name': 'Ala', 'srodowisko': {'custom': 'Gdzieś', 'hideOrg': false}}, 'email_ref': 'ala@x.pl'}],
         'parts': [_verse('a')],
       });
     });
 
     test('osoba dodająca: adres i osoba bez poprawek', () async {
       final store = await storeOf([('o!_x', _song('X', contribs: [
-        {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': ' Ala@X.pl ', 'user_key_ref': 'k'},
+        {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': 'ala@x.pl', 'user_key_ref': 'k'},
         {'email_ref': 'jan@x.pl', 'user_key_ref': null},
       ]))]);
       final code = jsonDecode((await store.code('o!_x'))!) as Map;
       expect(code['add_pers'], [
-        {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'rankInstr': null, 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': ' Ala@X.pl ', 'user_key_ref': 'k'},
+        {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'rankInstr': null, 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': 'ala@x.pl', 'user_key_ref': 'k'},
         {'email_ref': 'jan@x.pl', 'user_key_ref': null},
       ]);
+    });
+
+    test('adres osoby dodającej nie w postaci normalizedEmail — błąd', () async {
+      Future<void> withEmail(String? email) => build(_song('X', contribs: [
+        {'email_ref': 'jan@x.pl'},
+        {'person': {'name': 'Ala'}, 'email_ref': email},
+      ]));
+      for(final email in [' ala@x.pl', 'ala@x.pl ', 'Ala@x.pl', 'ala@X.PL', 'ala@x.pl\u00a0', 'Ąla@x.pl', '', ' '])
+        await expectLater(withEmail(email), rejects('add_pers[1].email_ref'), reason: email);
+      await withEmail('ala@x.pl');
+      await withEmail('ąla@x.pl');
+      await withEmail(null);
     });
   });
 

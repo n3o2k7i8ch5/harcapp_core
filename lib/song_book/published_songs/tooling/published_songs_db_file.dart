@@ -5,6 +5,8 @@ import 'package:drift/native.dart';
 import 'package:sqlite3/sqlite3.dart';
 
 import '../../../comm_classes/bundled_db/bundled_db_file.dart';
+import '../../../values/people/contributor_ref.dart';
+import '../../../values/people/email.dart';
 import '../../parse_song.dart';
 import '../../song_map_keys.dart';
 import '../db/published_songs_db.dart';
@@ -41,7 +43,8 @@ class PublishedSongsDbFile{
   /// [BundledDbFile]. Śpiewnik z dziurą nie powinien wyjść do apki, więc
   /// rzuca, gdy:
   /// - piosenki nie da się odczytać ([FormatException]);
-  /// - baza zgubiłaby albo zmieniła coś z pliku piosenki ([SongFileError]);
+  /// - baza zgubiłaby albo zmieniła coś z pliku piosenki albo adres osoby
+  ///   dodającej nie jest w postaci [normalizedEmail] ([SongFileError]);
   /// - piosenka odczytana z gotowej bazy nie jest tą z YAML-a ([StateError]).
   static Future<void> build(PublishedSongsYaml yaml, String path) async {
     final List<ParsedSong> songs = [];
@@ -56,6 +59,8 @@ class PublishedSongsDbFile{
         }
         if(songMapLoss(song, songToMap(parsed)) case final loss?)
           throw SongFileError(PublishedSongsYaml.pathOf(id), loss);
+        if(contributorEmailError(parsed.content.contribRefs) case final error?)
+          throw SongFileError(PublishedSongsYaml.pathOf(id), error);
         songs.add(parsed);
         rows.add(publishedSongRows(parsed, position: i));
       }
@@ -130,6 +135,20 @@ class PublishedSongsDbFile{
     }
   }
 
+}
+
+/// Co jest nie tak z adresami osób dodających [refs]; `null` — nic. Adres
+/// musi być w postaci [normalizedEmail] i niepusty: baza porównuje go wprost
+/// z adresami z rejestru (`searchPublishedSongs`). Poprawić trzeba plik
+/// piosenki — baza zapisuje adres tak, jak w nim stoi.
+String? contributorEmailError(List<ContributorRef> refs){
+  for(final (i, ref) in refs.indexed)
+    if(ref.emailRef case final email? when email.isEmpty || email != normalizedEmail(email))
+      return 'pole „${SongKeys.PARAM_CONTRIB_REFS}[$i].${ContributorRef.PARAM_EMAIL_REF}”: ${switch(normalizedEmail(email)){
+        '' => 'pusty adres — zamiast niego null',
+        final normalized => 'adres ${jsonEncode(email)} powinien być zapisany jako ${jsonEncode(normalized)}',
+      }}';
+  return null;
 }
 
 /// Klucze, które trzyma baza — te, które zapisuje [songToMap].
