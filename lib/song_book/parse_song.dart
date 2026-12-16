@@ -7,12 +7,16 @@ import 'song_map_keys.dart';
 export 'song_content.dart';
 export 'song_header.dart';
 
+/// Piosenka jako niezmienna para: nagłówek i treść — z parsera ([parseSong])
+/// albo z bieżącego stanu edytora (`SongRaw.parsed`).
+typedef ParsedSong = ({SongHeader header, SongContent content});
+
 /// Piosenka z mapy (jak w `.hrcpsng`): nagłówek i treść, tekst liczony raz.
 /// Jedyne wejście „mapa → piosenka” — spis, strona, edytor i generator bazy
 /// zgadzają się, co jest piosenką. Bez tytułu albo z zepsutą treścią — błąd;
 /// śmieci w listach napisów (np. `null`) wypadają, puste tagi też. Stare
 /// klucze zamienia wcześniej `upgradeLegacySongMap` — tu ich nie ma.
-({SongHeader header, SongContent content}) parseSong(String id, SongPool pool, Map map){
+ParsedSong parseSong(String id, SongPool pool, Map map){
   final SongContent content = SongContent.fromSongMap(map);
   final SongHeader header = SongHeader(
     id: id,

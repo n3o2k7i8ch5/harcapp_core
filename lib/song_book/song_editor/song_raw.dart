@@ -252,7 +252,16 @@ class SongRaw{
   ];
 
   /// Nagłówek z bieżących pól — tak tę piosenkę pokazałby spis.
-  SongHeader get header => SongHeader(
+  SongHeader get header => _headerWith(hasChords: hasChords);
+
+  /// Nagłówek i treść z bieżących pól, treść liczona raz — [header] sam
+  /// liczy ją dla `hasChords`, więc kto potrzebuje obu, bierze je stąd.
+  ParsedSong get parsed {
+    final SongContent content = this.content;
+    return (header: _headerWith(hasChords: content.hasChords), content: content);
+  }
+
+  SongHeader _headerWith({required bool hasChords}) => SongHeader(
     id: id,
     pool: pool,
     title: title.trim(),
@@ -283,7 +292,10 @@ class SongRaw{
       texts.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
 
   /// Piosenka do pokazania (podgląd), bez oceny i transpozycji.
-  SongReading get reading => SongReading(header, content);
+  SongReading get reading {
+    final (:header, :content) = parsed;
+    return SongReading(header, content);
+  }
 
   /// [withPiosenkomatData] wypuszcza ślad piosenkomatu do pliku. Domyślnie
   /// wyłączone, żeby ślad przeglądu nigdy nie wyciekł do bazy piosenek —
