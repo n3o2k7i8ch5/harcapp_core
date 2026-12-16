@@ -18,13 +18,13 @@ void main() {
   test('złamane linie JSON-a: sklejenie spacją ratuje mejl', () async {
     final raw = hardWrap(await completeEmail());
     expect(raw, contains('\r\n'));
-    final got = classify(msgFrom(raw), book: SongBook.empty);
+    final got = classify(msgFrom(raw), book: SongbookIndex.empty);
     expect(got.isClean, isTrue);
     expect(got.song!.title, 'Piosenka testowa XYZ');
   });
 
   test('załącznik .hrcpsng wygrywa nad uszkodzoną treścią', () async {
-    final good = classify(msgFrom(await completeEmail()), book: SongBook.empty);
+    final good = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty);
     final song = good.song!;
     final attachment = encodeHrcpsng([song]);
 
@@ -35,7 +35,7 @@ void main() {
       id: eml.id, body: eml.body, subject: eml.subject, from: eml.from,
       date: eml.date, songAttachment: attachment,
     );
-    final got = classify(withAtt, book: SongBook.empty);
+    final got = classify(withAtt, book: SongbookIndex.empty);
     expect(got.isClean, isTrue);
     expect(got.song!.title, 'Piosenka testowa XYZ');
     expect(got.song!.contributorData!.acceptedRulesVersion, 'v05.10.2025');
@@ -44,7 +44,7 @@ void main() {
   test('zbłąkana spacja w email_ref jest usuwana', () async {
     final raw = (await completeEmail()).replaceFirst('"add_pers":[]',
         '"add_pers":[{"person":null,"email_ref":"\r\njan.testowy@example.com","user_key_ref":null}]');
-    final got = classify(msgFrom(raw), book: SongBook.empty);
+    final got = classify(msgFrom(raw), book: SongbookIndex.empty);
     expect(got.isClean, isTrue);
     final refs = got.song!.contribRefs;
     expect(refs.where((c) => c.emailRef == 'jan.testowy@example.com'), hasLength(1));
@@ -55,9 +55,9 @@ void _correction() {
   test('pusty blok „Propozycja poprawki” to nie poprawka', () async {
     final raw = (await completeEmail()).replaceFirst('### Kod piosenki:',
         '### Propozycja poprawki:\n\n```text\n\n```\n\n### Kod piosenki:');
-    expect(classify(msgFrom(raw), book: SongBook.empty).submission.isCorrection, isFalse);
+    expect(classify(msgFrom(raw), book: SongbookIndex.empty).submission.isCorrection, isFalse);
     final withText = raw.replaceFirst('```text\n\n```', '```text\nzła tonacja\n```');
-    final got = classify(msgFrom(withText), book: SongBook.empty);
+    final got = classify(msgFrom(withText), book: SongbookIndex.empty);
     expect(got.submission.isCorrection, isTrue);
     expect(got.submission.correctionMessage, 'zła tonacja');
     expect(got.destination, Destination.candidate);
@@ -66,7 +66,7 @@ void _correction() {
 
 void _oldApp() {
   test('najstarsza apka: goły JSON połamany, załącznik ratuje', () async {
-    final good = classify(msgFrom(await completeEmail()), book: SongBook.empty);
+    final good = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty);
     final song = good.song!;
     // Stara apka nie znała zgody na regulamin, więc i piosenka jej nie niesie.
     final songMap = song.toApiJsonMap(withId: false)..remove('contributor_data');
@@ -78,7 +78,7 @@ void _oldApp() {
         '### Kod piosenki:\n\n$wrapped\n';
     final m = ContribMessage(id: 'old', body: body, subject: 'Piosenka "Piosenka testowa XYZ"',
         from: 'Jan <jan.testowy@example.com>', songAttachment: attachment);
-    final got = classify(m, book: SongBook.empty);
+    final got = classify(m, book: SongbookIndex.empty);
     // Stara apka wchodzi jak każda: jedyny zarzut to brak zgody, a jej temat
     // („Piosenka …”) nie jest tematem spoza szablonów.
     expect(issuesOf(got), [SongIssue.noConsent]);
@@ -90,7 +90,7 @@ void _oldApp() {
   });
 
   test('nowsza apka bez fence\'a: załącznik nie robi z mejla starego formatu', () async {
-    final good = classify(msgFrom(await completeEmail()), book: SongBook.empty);
+    final good = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty);
     final song = good.song!;
     final attachment = encodeHrcpsng([song]);
     // Format pośredni: zgoda i temat jak dziś, ale JSON goły, bez ```.
@@ -100,7 +100,7 @@ void _oldApp() {
     final eml = msgFrom(hardWrap(raw));
     final m = ContribMessage(id: 'mid', body: eml.body, subject: eml.subject,
         from: eml.from, date: eml.date, songAttachment: attachment);
-    final got = classify(m, book: SongBook.empty);
+    final got = classify(m, book: SongbookIndex.empty);
     expect(got.isClean, isTrue);
     expect(got.oldApp, isFalse);
     expect(got.submission.shape, ContribEmailShape.legacy);

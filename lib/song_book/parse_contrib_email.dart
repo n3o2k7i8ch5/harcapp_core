@@ -3,7 +3,8 @@ import 'dart:math';
 
 import 'package:harcapp_core/comm_classes/regexp_email.dart';
 import 'package:harcapp_core/song_book/mail_quotes.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_ids.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email_old_app.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
@@ -170,8 +171,8 @@ _AttachedSong? _attachedSong(String attachment){
       final song = entry is Map? entry['song']: null;
       if(song is Map) return (id: id, map: song.cast<String, dynamic>());
     }
-    if(map[SongCore.PARAM_TITLE] case final String title)
-      return (id: SongCore.officialIdFromTitle(title), map: map);
+    if(map[SongKeys.PARAM_TITLE] case final String title)
+      return (id: officialIdFromTitle(title), map: map);
   } catch(_){}
   return null;
 }
@@ -210,11 +211,11 @@ Map<String, dynamic> _decodeSongMap(String json){
 /// Piosenka z mapy JSON-a; bez tytułu nie ma zgłoszenia. Po sklejeniu linii
 /// w `email_ref` bywa zbłąkana spacja — adres jej mieć nie może, więc won.
 SongRaw _songFromMap(Map<String, dynamic> songMap){
-  String? title = songMap[SongCore.PARAM_TITLE] as String?;
+  String? title = songMap[SongKeys.PARAM_TITLE] as String?;
   if(title == null || title.isEmpty)
     throw ContribEmailParseError('Brak tytułu piosenki w JSON-ie.');
 
-  SongRaw song = SongRaw.fromApiRespMap(SongCore.officialIdFromTitle(title), songMap);
+  SongRaw song = SongRaw.fromApiRespMap(officialIdFromTitle(title), songMap);
   song.contribRefs = [
     for(final c in song.contribRefs)
       ContributorRef(

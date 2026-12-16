@@ -1,8 +1,8 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:harcapp_core/song_book/parse_song.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 
 import '../published_songs_fixture.dart';
 
@@ -21,9 +21,13 @@ void main() {
             ? 'ustaw WRITE_SIMILAR_SONGS=1, żeby przepisać raport'
             : false,
     () {
-      final book = publishedSongRaws();
-      final index = SimilarityIndex<SongRaw>(book);
-      final at = {for (var i = 0; i < book.length; i++) book[i]: i};
+      final index = SimilarityIndex([
+        for (final song in publishedParsedSongs())
+          (song: song, profile: SongSimilarityProfile.ofParsed(song)),
+      ]);
+      final book = [for (final song in index.songs) song.header];
+      final at = Map<ParsedSong, int>.identity()
+        ..addAll({for (var i = 0; i < index.length; i++) index.songs[i]: i});
 
       // Pary połączone treścią (tytuł i id same nie wystarczą).
       // Dowody zawsze od piosenki o mniejszym numerze, żeby para miała jeden opis.
@@ -31,7 +35,7 @@ void main() {
       for (var i = 0; i < book.length; i++) {
         for (final m in index.matches(
           index.profiles[i],
-          exclude: (s) => identical(s, book[i]),
+          exclude: (s) => identical(s, index.songs[i]),
         )) {
           if (!(m.level?.byContent ?? false)) continue;
           final j = at[m.song]!;
@@ -70,7 +74,7 @@ void main() {
                 : book[a.first].title.compareTo(book[b.first].title);
           });
 
-      String who(SongRaw s) =>
+      String who(SongHeader s) =>
           '„${s.title}”${s.performers.isEmpty ? '' : ' (${s.performers.join(', ')})'} `${s.id}`';
 
       final out =

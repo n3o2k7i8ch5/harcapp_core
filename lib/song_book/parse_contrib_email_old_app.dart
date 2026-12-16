@@ -6,7 +6,8 @@
 
 import 'package:harcapp_core/song_book/contrib_reply.dart';
 import 'package:harcapp_core/song_book/mail_quotes.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_pool.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 
 /// Charakterystyczny nagłówek z najstarszej wersji apki. Klienty pocztowe
 /// łamią długie linie, więc dopuszczamy dowolny odstęp między słowami —
@@ -89,7 +90,7 @@ const String oldAppReplyMessage =
 /// Ruszamy wyłącznie mejle rozpoznane jako najstarszy format — nowsze
 /// przechodzą bez zmian.
 Map<String, dynamic> normalizeOldAppSongMap(Map<String, dynamic> songMap){
-  final raw = songMap[SongCore.PARAM_CONTRIB_REFS];
+  final raw = songMap[SongKeys.PARAM_CONTRIB_REFS];
   if(raw == null) return songMap;
 
   final list = raw is List ? raw : [raw];
@@ -101,7 +102,7 @@ Map<String, dynamic> normalizeOldAppSongMap(Map<String, dynamic> songMap){
     } else if(entry is Map)
       refs.add(_contribRefFromOldApp(Map<String, dynamic>.from(entry)));
   }
-  songMap[SongCore.PARAM_CONTRIB_REFS] = refs;
+  songMap[SongKeys.PARAM_CONTRIB_REFS] = refs;
   return songMap;
 }
 
@@ -131,9 +132,9 @@ OldAppFormatDetection detectOldAppFormat(Map<String, dynamic> songMap, String co
   if(songMap.length == 1){
     final onlyKey = songMap.keys.first;
     final inner = songMap[onlyKey];
-    if(onlyKey.startsWith('o!_')
+    if(onlyKey.startsWith(SongPool.official.idPrefix)
         && inner is Map<String, dynamic>
-        && inner[SongCore.PARAM_TITLE] is String){
+        && inner[SongKeys.PARAM_TITLE] is String){
       return OldAppFormatDetection(inner, true);
     }
   }

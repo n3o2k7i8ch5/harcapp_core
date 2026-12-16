@@ -443,7 +443,7 @@ class Submission {
   /// `null` = nie sparsowało się.
   final SongRaw? song;
   /// Odcisk [song] do porównań — liczony raz, w `buildSubmission`.
-  final SongProfile? profile;
+  final SongSimilarityProfile? profile;
   final RegisteredContributor? registered;
   /// Tytuł piosenki jeśli się sparsował, inaczej temat mejla.
   final String title;

@@ -97,7 +97,7 @@ void main() {
       () async {
     final nowy = await completeEmail(withConsent: false);
     final zCytatem = '$nowy\n\n> ${oldAppBody(json: _songJson).split('\n').join('\n> ')}';
-    final got = classify(msgFrom(zCytatem), book: SongBook.empty);
+    final got = classify(msgFrom(zCytatem), book: SongbookIndex.empty);
     expect(got.submission.isOldApp, isFalse);
     expect(issuesOf(got), contains(SongIssue.noConsent),
         reason: 'brak zgody nie może przejść dzięki cudzemu cytatowi');
@@ -109,7 +109,7 @@ void main() {
   });
 
   test('klasyfikacja wiesza kolejkę odpowiedzi do starej apki', () {
-    final c = classify(_wiadomosc(oldAppBody(json: _songJson)), book: SongBook.empty);
+    final c = classify(_wiadomosc(oldAppBody(json: _songJson)), book: SongbookIndex.empty);
     expect(c.submission.isOldApp, isTrue);
     expect(c.submission.shape, ContribEmailShape.oldApp,
         reason: 'po rozkładzie kształtów poznasz, kiedy wolno skasować czytnik');
@@ -120,7 +120,7 @@ void main() {
     // Wątek cofnięty przez `reopen`: etykiety zeszły, ale nasza odpowiedź
     // z blokiem w wątku została — `scan` dociąga ją z wysłanych.
     final c = classifyBatch([_wiadomosc(oldAppBody(json: _songJson)), _nasza(composeContribReply(oldApp: true)!)],
-        book: SongBook.empty).single;
+        book: SongbookIndex.empty).single;
     expect(c.submission.isOldApp, isTrue);
     expect(c.submission.oldAppBlockSent, isTrue);
     expect(c.labels, isNot(contains(SongLabel.replyOldApp.label)));
@@ -130,7 +130,7 @@ void main() {
     // Np. odpisane ręcznie z Gmaila: pod mejlem ze starej apki info
     // o aktualizacji ma być i tak.
     final c = classifyBatch([_wiadomosc(oldAppBody(json: _songJson)), _nasza('Dzięki, dodam!')],
-        book: SongBook.empty).single;
+        book: SongbookIndex.empty).single;
     expect(c.submission.oldAppBlockSent, isFalse);
     expect(c.labels, contains(SongLabel.replyOldApp.label));
   });

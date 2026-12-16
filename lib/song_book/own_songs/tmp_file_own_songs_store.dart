@@ -2,14 +2,14 @@ import 'dart:convert';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 
-import '../song_header.dart';
-import '../song_pool.dart';
-import '../song_text.dart';
+import '../legacy_song_map.dart';
+import '../parse_song.dart';
+import '../song_search_fields.dart';
 import 'own_songs_store.dart';
 
 /// Gdzie leżą własne piosenki użytkownika w wersji plikowej. Dostarcza je
 /// apka — rdzeń nie wie, czy to plik, czy coś innego.
-abstract class OwnSongsFileStorage{
+abstract class TmpOwnSongsFileStorage{
   /// Kody własnych piosenek: id → kod (jak `SongRepository.code`). Także
   /// tych, których nie da się odczytać — store odkłada je na bok.
   Future<Map<String, String>> readAll();
@@ -18,23 +18,25 @@ abstract class OwnSongsFileStorage{
 }
 
 /// Własne piosenki użytkownika w pamięci, czytane i zapisywane w całości
-/// przez [OwnSongsFileStorage]. W MR3 zastąpi go store na osobnej bazie SQLite.
-class FileOwnSongsStore extends OwnSongsStore{
+/// przez [TmpOwnSongsFileStorage]. W MR3 zastąpi go store na osobnej bazie SQLite.
+class TmpFileOwnSongsStore extends OwnSongsStore{
 
-  final OwnSongsFileStorage _storage;
+  final TmpOwnSongsFileStorage _storage;
 
-  FileOwnSongsStore(this._storage);
+  TmpFileOwnSongsStore(this._storage);
 
   List<SongHeader> _headers = [];
   final Map<String, SongHeader> _byId = {};
   final Map<String, String> _codes = {};
 
   /// Piosenki, których nie dało się odczytać. Nie ma ich w spisie, ale
-  /// wracają do [OwnSongsFileStorage] przy każdym zapisie — inaczej pierwszy
+  /// wracają do [TmpOwnSongsFileStorage] przy każdym zapisie — inaczej pierwszy
   /// zapis innej piosenki skasowałby je na zawsze.
   final Map<String, String> _brokenCodes = {};
 
-  final Map<String, String> _searchableText = {};
+  /// Pola do szukania, liczone przy pierwszym szukaniu; nieaktualne
+  /// wypadają przy zapisie, usunięciu i ponownym [open].
+  final Map<String, SongSearchFields> _searchFields = {};
 
   List<String> _errors = const [];
 
@@ -49,13 +51,15 @@ class FileOwnSongsStore extends OwnSongsStore{
     final List<SongHeader> headers = [];
     final Map<String, String> codes = {}, broken = {};
     final List<String> errors = [];
-    for(final MapEntry(key: id, value: code) in stored.entries){
+    for(final MapEntry(key: id, value: original) in stored.entries){
       try {
         checkOwnId(id);
-        headers.add(SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)));
+        final String code = upgradeLegacySongCode(original);
+        // Piosenka zepsuta w treści też odpada.
+        headers.add(parseSong(id, SongPool.own, jsonDecode(code)).header);
         codes[id] = code;
       } on Object {
-        broken[id] = code;
+        broken[id] = original;
         errors.add(id);
       }
     }
@@ -64,7 +68,7 @@ class FileOwnSongsStore extends OwnSongsStore{
     _byId..clear()..addEntries(headers.map((h) => MapEntry(h.id, h)));
     _codes..clear()..addAll(codes);
     _brokenCodes..clear()..addAll(broken);
-    _searchableText.clear();
+    _searchFields.clear();
     _errors = errors;
   }
 
@@ -101,14 +105,18 @@ class FileOwnSongsStore extends OwnSongsStore{
     for(final h in _headers) h.id: _codes[h.id]!,
   };
 
+  SongSearchFields _searchFieldsOf(SongHeader header, String code) =>
+      _searchFields[header.id] ??= SongSearchFields.of(header, SongContent.fromSongMap(jsonDecode(code)));
+
   @override
-  Future<Set<String>> idsWithText(String searchablePhrase) async {
-    final Set<String> result = {};
+  Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<String> registeredEmails}) async {
+    if(searchablePhrase.isEmpty) return {};
+    final Map<String, SongSearchMatch> result = {};
     for(final h in _headers){
       final String? raw = _codes[h.id];
       if(raw == null) continue;
-      final String text = _searchableText[h.id] ??= searchableString(SongContent.fromSongMap(jsonDecode(raw)).text);
-      if(text.contains(searchablePhrase)) result.add(h.id);
+      final SongSearchMatch? match = _searchFieldsOf(h, raw).match(searchablePhrase, registeredEmails: registeredEmails);
+      if(match != null) result[h.id] = match;
     }
     return result;
   }
@@ -118,10 +126,10 @@ class FileOwnSongsStore extends OwnSongsStore{
     // Najpierw wszystkie nagłówki — zły kod albo id przerywa, zanim cokolwiek
     // się zmieni.
     codes.keys.forEach(checkOwnId);
-    final List<SongHeader> saved = [
-      for(final MapEntry(key: id, value: code) in codes.entries)
-        SongHeader.fromSongMap(id, SongPool.own, jsonDecode(code)),
-    ];
+    codes = codes.map((id, code) => MapEntry(id, upgradeLegacySongCode(code)));
+    final List<SongHeader> saved = [];
+    for(final MapEntry(key: id, value: code) in codes.entries)
+      saved.add(parseSong(id, SongPool.own, jsonDecode(code)).header);
 
     for(final header in saved){
       _codes[header.id] = codes[header.id]!;
@@ -129,7 +137,7 @@ class FileOwnSongsStore extends OwnSongsStore{
       _headers.removeWhere((s) => s.id == header.id);
       _headers.add(header);
       _byId[header.id] = header;
-      _searchableText.remove(header.id);
+      _searchFields.remove(header.id);
     }
     _sort();
     await _write();
@@ -141,7 +149,7 @@ class FileOwnSongsStore extends OwnSongsStore{
     if(_codes.remove(id) == null) return false;
     _headers.removeWhere((s) => s.id == id);
     _byId.remove(id);
-    _searchableText.remove(id);
+    _searchFields.remove(id);
     await _write();
     return true;
   }

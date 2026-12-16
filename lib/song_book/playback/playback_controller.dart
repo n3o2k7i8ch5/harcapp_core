@@ -5,7 +5,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:harcapp_core/song_book/settings.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_header.dart';
 
 import 'autoplay_mode.dart';
 import 'playback_session.dart';
@@ -58,7 +58,7 @@ class SongbookPlaybackController extends ChangeNotifier {
   /// Czy w tej piosence ktoś w ogóle wcisnął ▶. Pauza tego nie cofa; dopiero
   /// [stop] albo start innego źródła. Od tego zależy, czy pasek przykleja się
   /// do góry i czy zmiana strony ma go uciszać.
-  bool isEngaged(SongCore song) => _session?.source.song.id == song.id;
+  bool isEngaged(SongHeader song) => _session?.source.song.id == song.id;
 
   /// Graj z tego źródła. Jeśli już gra — nic; jeśli stoi na pauzie — rusza;
   /// jeśli grało co innego — to pierwsze schodzi ze sceny. Po błędzie — od zera.
@@ -98,11 +98,11 @@ class SongbookPlaybackController extends ChangeNotifier {
     notifyListeners();
   }
 
-  final StreamController<SongCore> _continueCtrl = StreamController<SongCore>.broadcast();
+  final StreamController<SongHeader> _continueCtrl = StreamController<SongHeader>.broadcast();
 
   /// Nagranie tej piosenki skończyło się w trybie „następna” — strona
   /// śpiewnika ma przeskoczyć dalej. Tylko ona zna swój `PageController`.
-  Stream<SongCore> get continueRequests => _continueCtrl.stream;
+  Stream<SongHeader> get continueRequests => _continueCtrl.stream;
 
   void _onEnded(PlaybackSession session) {
     if (session != _session) return;

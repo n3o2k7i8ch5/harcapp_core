@@ -16,7 +16,7 @@ import 'helpers.dart';
 
 void main() {
   test('plik .hrcpsng wczytuje się z powrotem ze zgodą', () async {
-    final c = classify(msgFrom(await completeEmail()), book: SongBook.empty);
+    final c = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty);
     final song = c.song!;
 
     final decoded = importHrcpsng(encodeHrcpsng([song])).$1;
@@ -27,16 +27,16 @@ void main() {
   });
 
   test('pliku ze zdublowanym id nie zapisujemy — ani nie zmieniamy id po cichu', () async {
-    final a = classify(msgFrom(await completeEmail()), book: SongBook.empty).song!;
-    final b = classify(msgFrom(await completeEmail()), book: SongBook.empty).song!;
+    final a = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty).song!;
+    final b = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty).song!;
     expect(a.id, b.id);
     expect(() => encodeHrcpsng([a, b]),
         throwsA(isA<HrcpsngDuplicateIdError>().having((e) => e.ids, 'ids', [a.id])));
   });
 
   test('assignUniqueIds: sufiks w piosence, nie tylko w pliku', () async {
-    final a = classify(msgFrom(await completeEmail()), book: SongBook.empty).song!;
-    final b = classify(msgFrom(await completeEmail()), book: SongBook.empty).song!;
+    final a = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty).song!;
+    final b = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty).song!;
     assignUniqueIds([a, b]);
     expect(b.id, '${a.id}~2');
     expect(importHrcpsng(encodeHrcpsng([a, b])).$1.map((s) => s.id).toSet(), {a.id, b.id});
@@ -44,7 +44,7 @@ void main() {
 
   test('ślad piosenkomatu jedzie do pliku tylko na życzenie i wraca w całości', () async {
     final c = classifyBatch([msgFrom(await completeEmail(song: sampleSong(yt: null), userMessage: 'hej'))],
-        book: SongBook.empty, run: 'run-x').single;
+        book: SongbookIndex.empty, run: 'run-x').single;
     final song = c.song!;
     expect(importHrcpsng(encodeHrcpsng([song])).$1.single.piosenkomatData, isNull,
         reason: 'domyślnie pole nie wychodzi — inaczej wyciekłoby do bazy piosenek');
@@ -61,7 +61,7 @@ void main() {
   });
 
   test('eksport ze strony w innej wersji → STOP, nie cichy przegląd bez werdyktów', () async {
-    final c = classifyBatch([msgFrom(await completeEmail())], book: SongBook.empty, run: 'run-x').single;
+    final c = classifyBatch([msgFrom(await completeEmail())], book: SongbookIndex.empty, run: 'run-x').single;
     // Dokładnie to, co oddaje starsza strona: ten sam plik bez wersji śladu —
     // jej „nie wchodzi” i odpowiedź do autora siedzą pod nazwami, których
     // ta wersja nie zna, więc przegląd przepadłby bez słowa.

@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_origin.dart';
 
 import '../published_songs_fixture.dart';
@@ -8,8 +8,8 @@ import '../published_songs_fixture.dart';
 /// trafią do śpiewnika, więc w bazie nie ma ich prawa być — niosą adresy nadawców,
 /// rozmowy z autorami i id wątków ze skrzynki.
 const _workFields = {
-  SongCore.PARAM_PIOSENKOMAT,
-  SongCore.PARAM_BASED_ON_SONG_ID,
+  SongKeys.PARAM_PIOSENKOMAT,
+  SongKeys.PARAM_BASED_ON_SONG_ID,
 };
 
 void main() {
@@ -43,7 +43,7 @@ void main() {
     () {
       final problems = <String>[];
       for (final (pool: _, :id, :song) in publishedSongEntries()) {
-        final raw = song[SongCore.PARAM_ORIGINS];
+        final raw = song[SongKeys.PARAM_ORIGINS];
         if (raw == null) continue;
         final origins = SongOrigin.listFromJson(raw);
         if (raw is! List || raw.isEmpty || origins.length != raw.length) {
@@ -52,7 +52,7 @@ void main() {
           );
         }
         // Filtr w apce działa po tagach — piosenka z bajki bez #ZBajek by z niego wypadła.
-        final tags = song[SongCore.PARAM_TAGS] as List? ?? const [];
+        final tags = song[SongKeys.PARAM_TAGS] as List? ?? const [];
         for (final origin in origins) {
           if (origin.type.tag case final tag? when !tags.contains(tag))
             problems.add('$id: „${origin.text}” bez $tag');

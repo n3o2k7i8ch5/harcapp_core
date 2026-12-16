@@ -100,7 +100,7 @@ List<String> takeThreads(
 /// w piosence.
 List<Classified> classifyBatch(
   List<ContribMessage> messages, {
-  required SongBook book,
+  required SongbookIndex book,
   String? run,
 }) {
   final byThread = <String, List<ContribMessage>>{};
@@ -131,7 +131,7 @@ List<Classified> classifyBatch(
 /// Pozostałe wiadomości dostarczają tylko dopisków.
 Submission buildSubmission(
   List<ContribMessage> thread, {
-  required SongBook book,
+  required SongbookIndex book,
 }) {
   final ordered = [...thread]..sort((a, b) => _dateOf(a).compareTo(_dateOf(b)));
   // Nasze odpowiedzi są tylko w rozmowie — zgłoszeniem jest to, co przysłał autor.
@@ -192,7 +192,7 @@ Submission buildSubmission(
     song.id = song.idFromTitle(withPerformer: true);
   }
 
-  var profile = song == null ? null : SongProfile(song);
+  var profile = song == null ? null : draftProfileOf(song);
   // Apka mówi, którą piosenkę autor poprawiał: porównujemy z NIĄ, a nie
   // z najbliższą tytułem. Bez tej deklaracji zostaje zgadywanie.
   //
@@ -208,17 +208,17 @@ Submission buildSubmission(
   AppMatch? appMatch;
   var alsoInApp = <AppMatch>[];
   final declaredHit = declared == null ? null : book.lookupId(declared);
-  void matchWithApp(SongProfile profile) {
+  void matchWithApp(SongSimilarityProfile profile) {
     final found = book.matches(profile);
     // Ten sam `lookupId`, co w edytorze: trafienie bez `@wykonawca` to
     // domysł, a kilka pasujących bez wykonawcy — brak celu, nie pierwszy
     // z brzegu.
     appMatch = null;
     if (declaredHit case IdHit(how: IdLookup.exact || IdLookup.withoutPerformer, :final songs)) {
-      appMatch = book.matchTo(songs.first.id, profile);
+      appMatch = book.matchTo(songs.first.header.id, profile);
     }
     appMatch ??= found.firstOrNull;
-    alsoInApp = [for (final m in found) if (m.song.id != appMatch?.song.id) m].take(2).toList();
+    alsoInApp = [for (final m in found) if (m.id != appMatch?.id) m].take(2).toList();
   }
   if (profile != null) {
     matchWithApp(profile);
@@ -230,9 +230,9 @@ Submission buildSubmission(
     final target = isCorrection
         ? pickCorrectionTargetFrom(declared: declared, declaredLookup: declaredHit?.how, appMatch: appMatch)
         : null;
-    if (target != null && song!.origins.isEmpty && appMatch!.song.origins.isNotEmpty) {
-      song.origins = appMatch!.song.origins;
-      profile = SongProfile(song);
+    if (target != null && song!.origins.isEmpty && appMatch!.song.content.origins.isNotEmpty) {
+      song.origins = appMatch!.song.content.origins;
+      profile = draftProfileOf(song);
       matchWithApp(profile);
     }
   }
@@ -266,7 +266,7 @@ Submission buildSubmission(
     declaredTargetLookup: declaredHit?.how,
     declaredTargetCandidates: [
       if (declaredHit case IdHit(how: IdLookup.ambiguous, :final songs))
-        for (final s in songs) s.id,
+        for (final s in songs) s.header.id,
     ],
   );
 }
@@ -308,7 +308,7 @@ Map<String, BatchMatch> matchWithinBatch(List<Submission> subs) {
   // Mejl z kilkoma piosenkami nie idzie do pliku, więc nie może być też
   // punktem odniesienia — żadna pastylka nie wskaże piosenki, której nie ma.
   final live = [for (final s in subs) if (s.song != null && !s.hasMultipleSongs) s];
-  final profiles = {for (final s in live) s.threadId: s.profile ?? SongProfile(s.song!)};
+  final profiles = {for (final s in live) s.threadId: s.profile ?? draftProfileOf(s.song!)};
 
   // Każdą parę liczymy raz: grupy, zlewanie i wybór partnera pytają o te same.
   final evidence = <(String, String), List<Similarity>>{};
@@ -467,5 +467,5 @@ String? _senderWithBodyFallback(ContribMessage m, ParsedContribEmail parsed) {
 
 
 /// Jedna wiadomość → jedno zgłoszenie z decyzją. Wygoda do testów i `explain`.
-Classified classify(ContribMessage m, {required SongBook book}) =>
+Classified classify(ContribMessage m, {required SongbookIndex book}) =>
     classifyBatch([m], book: book).single;

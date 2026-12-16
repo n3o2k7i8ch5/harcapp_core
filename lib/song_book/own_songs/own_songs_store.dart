@@ -1,5 +1,6 @@
+import '../song_content.dart';
 import '../song_header.dart';
-import '../song_text.dart';
+import '../song_search_fields.dart';
 
 /// Źródło własnych piosenek użytkownika (odczyt i zapis).
 abstract class OwnSongsStore{
@@ -23,8 +24,9 @@ abstract class OwnSongsStore{
   /// Kody wszystkich własnych piosenek w kolejności [headers]: id → kod.
   Future<Map<String, String>> allCodes();
 
-  /// Id własnych piosenek, których słowa zawierają [searchablePhrase].
-  Future<Set<String>> idsWithText(String searchablePhrase);
+  /// Własne piosenki pasujące do [searchablePhrase] (niepustej, po
+  /// `searchableString`): id → jak pasuje ([SongSearchFields.match]).
+  Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<String> registeredEmails});
 
   Future<SongHeader> save(String id, String code) async =>
       (await saveAll({id: code})).single;
@@ -48,7 +50,7 @@ class EmptyOwnSongsStore extends OwnSongsStore{
   @override Future<String?> code(String id) async => null;
   @override Future<SongContent?> content(String id) async => null;
   @override Future<Map<String, String>> allCodes() async => const {};
-  @override Future<Set<String>> idsWithText(String searchablePhrase) async => const {};
+  @override Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<String> registeredEmails}) async => const {};
   @override Future<List<SongHeader>> saveAll(Map<String, String> codes) async => const [];
   @override Future<bool> delete(String id) async => false;
 

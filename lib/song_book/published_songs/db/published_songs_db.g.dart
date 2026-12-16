@@ -37,16 +37,45 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     type: DriftSqlType.int,
     requiredDuringInsert: true,
   );
-  static const VerificationMeta _headerMapMeta = const VerificationMeta(
-    'headerMap',
-  );
+  static const VerificationMeta _titleMeta = const VerificationMeta('title');
   @override
-  late final GeneratedColumn<String> headerMap = GeneratedColumn<String>(
-    'header_map',
+  late final GeneratedColumn<String> title = GeneratedColumn<String>(
+    'title',
     aliasedName,
     false,
     type: DriftSqlType.string,
     requiredDuringInsert: true,
+  );
+  static const VerificationMeta _performersMeta = const VerificationMeta(
+    'performers',
+  );
+  @override
+  late final GeneratedColumn<String> performers = GeneratedColumn<String>(
+    'performers',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _tagsMeta = const VerificationMeta('tags');
+  @override
+  late final GeneratedColumn<String> tags = GeneratedColumn<String>(
+    'tags',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _ytVideoIdMeta = const VerificationMeta(
+    'ytVideoId',
+  );
+  @override
+  late final GeneratedColumn<String> ytVideoId = GeneratedColumn<String>(
+    'yt_video_id',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
   );
   static const VerificationMeta _hasChordsMeta = const VerificationMeta(
     'hasChords',
@@ -62,6 +91,17 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
       'CHECK ("has_chords" IN (0, 1))',
     ),
   );
+  static const VerificationMeta _metaMapMeta = const VerificationMeta(
+    'metaMap',
+  );
+  @override
+  late final GeneratedColumn<String> metaMap = GeneratedColumn<String>(
+    'meta_map',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
   static const VerificationMeta _bodyMeta = const VerificationMeta('body');
   @override
   late final GeneratedColumn<Uint8List> body = GeneratedColumn<Uint8List>(
@@ -69,6 +109,39 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     aliasedName,
     false,
     type: DriftSqlType.blob,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _searchTitlesMeta = const VerificationMeta(
+    'searchTitles',
+  );
+  @override
+  late final GeneratedColumn<String> searchTitles = GeneratedColumn<String>(
+    'search_titles',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _searchCreatorsMeta = const VerificationMeta(
+    'searchCreators',
+  );
+  @override
+  late final GeneratedColumn<String> searchCreators = GeneratedColumn<String>(
+    'search_creators',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _searchOriginsMeta = const VerificationMeta(
+    'searchOrigins',
+  );
+  @override
+  late final GeneratedColumn<String> searchOrigins = GeneratedColumn<String>(
+    'search_origins',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
     requiredDuringInsert: true,
   );
   static const VerificationMeta _searchTextMeta = const VerificationMeta(
@@ -82,15 +155,46 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     type: DriftSqlType.string,
     requiredDuringInsert: true,
   );
+  static const VerificationMeta _searchContributorsMeta =
+      const VerificationMeta('searchContributors');
+  @override
+  late final GeneratedColumn<String> searchContributors =
+      GeneratedColumn<String>(
+        'search_contributors',
+        aliasedName,
+        false,
+        type: DriftSqlType.string,
+        requiredDuringInsert: true,
+      );
+  static const VerificationMeta _contribEmailsMeta = const VerificationMeta(
+    'contribEmails',
+  );
+  @override
+  late final GeneratedColumn<String> contribEmails = GeneratedColumn<String>(
+    'contrib_emails',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
   @override
   List<GeneratedColumn> get $columns => [
     id,
     pool,
     position,
-    headerMap,
+    title,
+    performers,
+    tags,
+    ytVideoId,
     hasChords,
+    metaMap,
     body,
+    searchTitles,
+    searchCreators,
+    searchOrigins,
     searchText,
+    searchContributors,
+    contribEmails,
   ];
   @override
   String get aliasedName => _alias ?? actualTableName;
@@ -117,13 +221,35 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     } else if (isInserting) {
       context.missing(_positionMeta);
     }
-    if (data.containsKey('header_map')) {
+    if (data.containsKey('title')) {
       context.handle(
-        _headerMapMeta,
-        headerMap.isAcceptableOrUnknown(data['header_map']!, _headerMapMeta),
+        _titleMeta,
+        title.isAcceptableOrUnknown(data['title']!, _titleMeta),
       );
     } else if (isInserting) {
-      context.missing(_headerMapMeta);
+      context.missing(_titleMeta);
+    }
+    if (data.containsKey('performers')) {
+      context.handle(
+        _performersMeta,
+        performers.isAcceptableOrUnknown(data['performers']!, _performersMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_performersMeta);
+    }
+    if (data.containsKey('tags')) {
+      context.handle(
+        _tagsMeta,
+        tags.isAcceptableOrUnknown(data['tags']!, _tagsMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_tagsMeta);
+    }
+    if (data.containsKey('yt_video_id')) {
+      context.handle(
+        _ytVideoIdMeta,
+        ytVideoId.isAcceptableOrUnknown(data['yt_video_id']!, _ytVideoIdMeta),
+      );
     }
     if (data.containsKey('has_chords')) {
       context.handle(
@@ -133,6 +259,14 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     } else if (isInserting) {
       context.missing(_hasChordsMeta);
     }
+    if (data.containsKey('meta_map')) {
+      context.handle(
+        _metaMapMeta,
+        metaMap.isAcceptableOrUnknown(data['meta_map']!, _metaMapMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_metaMapMeta);
+    }
     if (data.containsKey('body')) {
       context.handle(
         _bodyMeta,
@@ -141,6 +275,39 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     } else if (isInserting) {
       context.missing(_bodyMeta);
     }
+    if (data.containsKey('search_titles')) {
+      context.handle(
+        _searchTitlesMeta,
+        searchTitles.isAcceptableOrUnknown(
+          data['search_titles']!,
+          _searchTitlesMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_searchTitlesMeta);
+    }
+    if (data.containsKey('search_creators')) {
+      context.handle(
+        _searchCreatorsMeta,
+        searchCreators.isAcceptableOrUnknown(
+          data['search_creators']!,
+          _searchCreatorsMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_searchCreatorsMeta);
+    }
+    if (data.containsKey('search_origins')) {
+      context.handle(
+        _searchOriginsMeta,
+        searchOrigins.isAcceptableOrUnknown(
+          data['search_origins']!,
+          _searchOriginsMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_searchOriginsMeta);
+    }
     if (data.containsKey('search_text')) {
       context.handle(
         _searchTextMeta,
@@ -148,6 +315,28 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
       );
     } else if (isInserting) {
       context.missing(_searchTextMeta);
+    }
+    if (data.containsKey('search_contributors')) {
+      context.handle(
+        _searchContributorsMeta,
+        searchContributors.isAcceptableOrUnknown(
+          data['search_contributors']!,
+          _searchContributorsMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_searchContributorsMeta);
+    }
+    if (data.containsKey('contrib_emails')) {
+      context.handle(
+        _contribEmailsMeta,
+        contribEmails.isAcceptableOrUnknown(
+          data['contrib_emails']!,
+          _contribEmailsMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_contribEmailsMeta);
     }
     return context;
   }
@@ -174,25 +363,69 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
             DriftSqlType.int,
             data['${effectivePrefix}position'],
           )!,
-      headerMap:
+      title:
           attachedDatabase.typeMapping.read(
             DriftSqlType.string,
-            data['${effectivePrefix}header_map'],
+            data['${effectivePrefix}title'],
           )!,
+      performers:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}performers'],
+          )!,
+      tags:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}tags'],
+          )!,
+      ytVideoId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}yt_video_id'],
+      ),
       hasChords:
           attachedDatabase.typeMapping.read(
             DriftSqlType.bool,
             data['${effectivePrefix}has_chords'],
+          )!,
+      metaMap:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}meta_map'],
           )!,
       body:
           attachedDatabase.typeMapping.read(
             DriftSqlType.blob,
             data['${effectivePrefix}body'],
           )!,
+      searchTitles:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}search_titles'],
+          )!,
+      searchCreators:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}search_creators'],
+          )!,
+      searchOrigins:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}search_origins'],
+          )!,
       searchText:
           attachedDatabase.typeMapping.read(
             DriftSqlType.string,
             data['${effectivePrefix}search_text'],
+          )!,
+      searchContributors:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}search_contributors'],
+          )!,
+      contribEmails:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}contrib_emails'],
           )!,
     );
   }
@@ -212,25 +445,58 @@ class SongRow extends DataClass implements Insertable<SongRow> {
 
   /// Miejsce w puli — kolejność śpiewnika.
   final int position;
+  final String title;
 
-  /// Mapa piosenki bez części i refrenu (JSON) — z niej nagłówek.
-  final String headerMap;
+  /// Lista napisów (JSON).
+  final String performers;
+
+  /// Lista napisów (JSON).
+  final String tags;
+  final String? ytVideoId;
   final bool hasChords;
 
-  /// Części i refren piosenki, spakowany JSON (`encodeSongBody`). Z nagłówkiem
+  /// Mapa piosenki bez części i refrenu (JSON) — z nią i [body] cała mapa.
+  final String metaMap;
+
+  /// Części i refren piosenki, spakowany JSON (`encodeSongBody`). Z [metaMap]
   /// daje całą mapę piosenki (`songMapOf`).
   final Uint8List body;
 
-  /// Słowa piosenki po `searchableString` — do szukania po tekście.
+  /// Tytuł i tytuły ukryte, każdy poprzedzony `\n`.
+  final String searchTitles;
+
+  /// Autorzy, kompozytorzy, wykonawcy — rozdzielone `\n`.
+  final String searchCreators;
+
+  /// Nazwy z pochodzenia — rozdzielone `\n`.
+  final String searchOrigins;
+
+  /// Słowa piosenki.
   final String searchText;
+
+  /// Imiona osób dodających zapisane w piosence — rozdzielone `\n`.
+  final String searchContributors;
+
+  /// Adresy osób dodających, każdy między `\n` (puste, gdy brak). Osoby
+  /// z rejestru szuka się po adresach — imion z rejestru w bazie nie ma.
+  final String contribEmails;
   const SongRow({
     required this.id,
     required this.pool,
     required this.position,
-    required this.headerMap,
+    required this.title,
+    required this.performers,
+    required this.tags,
+    this.ytVideoId,
     required this.hasChords,
+    required this.metaMap,
     required this.body,
+    required this.searchTitles,
+    required this.searchCreators,
+    required this.searchOrigins,
     required this.searchText,
+    required this.searchContributors,
+    required this.contribEmails,
   });
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
@@ -240,10 +506,21 @@ class SongRow extends DataClass implements Insertable<SongRow> {
       map['pool'] = Variable<String>($SongsTable.$converterpool.toSql(pool));
     }
     map['position'] = Variable<int>(position);
-    map['header_map'] = Variable<String>(headerMap);
+    map['title'] = Variable<String>(title);
+    map['performers'] = Variable<String>(performers);
+    map['tags'] = Variable<String>(tags);
+    if (!nullToAbsent || ytVideoId != null) {
+      map['yt_video_id'] = Variable<String>(ytVideoId);
+    }
     map['has_chords'] = Variable<bool>(hasChords);
+    map['meta_map'] = Variable<String>(metaMap);
     map['body'] = Variable<Uint8List>(body);
+    map['search_titles'] = Variable<String>(searchTitles);
+    map['search_creators'] = Variable<String>(searchCreators);
+    map['search_origins'] = Variable<String>(searchOrigins);
     map['search_text'] = Variable<String>(searchText);
+    map['search_contributors'] = Variable<String>(searchContributors);
+    map['contrib_emails'] = Variable<String>(contribEmails);
     return map;
   }
 
@@ -252,10 +529,22 @@ class SongRow extends DataClass implements Insertable<SongRow> {
       id: Value(id),
       pool: Value(pool),
       position: Value(position),
-      headerMap: Value(headerMap),
+      title: Value(title),
+      performers: Value(performers),
+      tags: Value(tags),
+      ytVideoId:
+          ytVideoId == null && nullToAbsent
+              ? const Value.absent()
+              : Value(ytVideoId),
       hasChords: Value(hasChords),
+      metaMap: Value(metaMap),
       body: Value(body),
+      searchTitles: Value(searchTitles),
+      searchCreators: Value(searchCreators),
+      searchOrigins: Value(searchOrigins),
       searchText: Value(searchText),
+      searchContributors: Value(searchContributors),
+      contribEmails: Value(contribEmails),
     );
   }
 
@@ -270,10 +559,21 @@ class SongRow extends DataClass implements Insertable<SongRow> {
         serializer.fromJson<String>(json['pool']),
       ),
       position: serializer.fromJson<int>(json['position']),
-      headerMap: serializer.fromJson<String>(json['headerMap']),
+      title: serializer.fromJson<String>(json['title']),
+      performers: serializer.fromJson<String>(json['performers']),
+      tags: serializer.fromJson<String>(json['tags']),
+      ytVideoId: serializer.fromJson<String?>(json['ytVideoId']),
       hasChords: serializer.fromJson<bool>(json['hasChords']),
+      metaMap: serializer.fromJson<String>(json['metaMap']),
       body: serializer.fromJson<Uint8List>(json['body']),
+      searchTitles: serializer.fromJson<String>(json['searchTitles']),
+      searchCreators: serializer.fromJson<String>(json['searchCreators']),
+      searchOrigins: serializer.fromJson<String>(json['searchOrigins']),
       searchText: serializer.fromJson<String>(json['searchText']),
+      searchContributors: serializer.fromJson<String>(
+        json['searchContributors'],
+      ),
+      contribEmails: serializer.fromJson<String>(json['contribEmails']),
     );
   }
   @override
@@ -285,10 +585,19 @@ class SongRow extends DataClass implements Insertable<SongRow> {
         $SongsTable.$converterpool.toJson(pool),
       ),
       'position': serializer.toJson<int>(position),
-      'headerMap': serializer.toJson<String>(headerMap),
+      'title': serializer.toJson<String>(title),
+      'performers': serializer.toJson<String>(performers),
+      'tags': serializer.toJson<String>(tags),
+      'ytVideoId': serializer.toJson<String?>(ytVideoId),
       'hasChords': serializer.toJson<bool>(hasChords),
+      'metaMap': serializer.toJson<String>(metaMap),
       'body': serializer.toJson<Uint8List>(body),
+      'searchTitles': serializer.toJson<String>(searchTitles),
+      'searchCreators': serializer.toJson<String>(searchCreators),
+      'searchOrigins': serializer.toJson<String>(searchOrigins),
       'searchText': serializer.toJson<String>(searchText),
+      'searchContributors': serializer.toJson<String>(searchContributors),
+      'contribEmails': serializer.toJson<String>(contribEmails),
     };
   }
 
@@ -296,29 +605,72 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     String? id,
     SongPool? pool,
     int? position,
-    String? headerMap,
+    String? title,
+    String? performers,
+    String? tags,
+    Value<String?> ytVideoId = const Value.absent(),
     bool? hasChords,
+    String? metaMap,
     Uint8List? body,
+    String? searchTitles,
+    String? searchCreators,
+    String? searchOrigins,
     String? searchText,
+    String? searchContributors,
+    String? contribEmails,
   }) => SongRow(
     id: id ?? this.id,
     pool: pool ?? this.pool,
     position: position ?? this.position,
-    headerMap: headerMap ?? this.headerMap,
+    title: title ?? this.title,
+    performers: performers ?? this.performers,
+    tags: tags ?? this.tags,
+    ytVideoId: ytVideoId.present ? ytVideoId.value : this.ytVideoId,
     hasChords: hasChords ?? this.hasChords,
+    metaMap: metaMap ?? this.metaMap,
     body: body ?? this.body,
+    searchTitles: searchTitles ?? this.searchTitles,
+    searchCreators: searchCreators ?? this.searchCreators,
+    searchOrigins: searchOrigins ?? this.searchOrigins,
     searchText: searchText ?? this.searchText,
+    searchContributors: searchContributors ?? this.searchContributors,
+    contribEmails: contribEmails ?? this.contribEmails,
   );
   SongRow copyWithCompanion(SongsCompanion data) {
     return SongRow(
       id: data.id.present ? data.id.value : this.id,
       pool: data.pool.present ? data.pool.value : this.pool,
       position: data.position.present ? data.position.value : this.position,
-      headerMap: data.headerMap.present ? data.headerMap.value : this.headerMap,
+      title: data.title.present ? data.title.value : this.title,
+      performers:
+          data.performers.present ? data.performers.value : this.performers,
+      tags: data.tags.present ? data.tags.value : this.tags,
+      ytVideoId: data.ytVideoId.present ? data.ytVideoId.value : this.ytVideoId,
       hasChords: data.hasChords.present ? data.hasChords.value : this.hasChords,
+      metaMap: data.metaMap.present ? data.metaMap.value : this.metaMap,
       body: data.body.present ? data.body.value : this.body,
+      searchTitles:
+          data.searchTitles.present
+              ? data.searchTitles.value
+              : this.searchTitles,
+      searchCreators:
+          data.searchCreators.present
+              ? data.searchCreators.value
+              : this.searchCreators,
+      searchOrigins:
+          data.searchOrigins.present
+              ? data.searchOrigins.value
+              : this.searchOrigins,
       searchText:
           data.searchText.present ? data.searchText.value : this.searchText,
+      searchContributors:
+          data.searchContributors.present
+              ? data.searchContributors.value
+              : this.searchContributors,
+      contribEmails:
+          data.contribEmails.present
+              ? data.contribEmails.value
+              : this.contribEmails,
     );
   }
 
@@ -328,10 +680,19 @@ class SongRow extends DataClass implements Insertable<SongRow> {
           ..write('id: $id, ')
           ..write('pool: $pool, ')
           ..write('position: $position, ')
-          ..write('headerMap: $headerMap, ')
+          ..write('title: $title, ')
+          ..write('performers: $performers, ')
+          ..write('tags: $tags, ')
+          ..write('ytVideoId: $ytVideoId, ')
           ..write('hasChords: $hasChords, ')
+          ..write('metaMap: $metaMap, ')
           ..write('body: $body, ')
-          ..write('searchText: $searchText')
+          ..write('searchTitles: $searchTitles, ')
+          ..write('searchCreators: $searchCreators, ')
+          ..write('searchOrigins: $searchOrigins, ')
+          ..write('searchText: $searchText, ')
+          ..write('searchContributors: $searchContributors, ')
+          ..write('contribEmails: $contribEmails')
           ..write(')'))
         .toString();
   }
@@ -341,10 +702,19 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     id,
     pool,
     position,
-    headerMap,
+    title,
+    performers,
+    tags,
+    ytVideoId,
     hasChords,
+    metaMap,
     $driftBlobEquality.hash(body),
+    searchTitles,
+    searchCreators,
+    searchOrigins,
     searchText,
+    searchContributors,
+    contribEmails,
   );
   @override
   bool operator ==(Object other) =>
@@ -353,65 +723,127 @@ class SongRow extends DataClass implements Insertable<SongRow> {
           other.id == this.id &&
           other.pool == this.pool &&
           other.position == this.position &&
-          other.headerMap == this.headerMap &&
+          other.title == this.title &&
+          other.performers == this.performers &&
+          other.tags == this.tags &&
+          other.ytVideoId == this.ytVideoId &&
           other.hasChords == this.hasChords &&
+          other.metaMap == this.metaMap &&
           $driftBlobEquality.equals(other.body, this.body) &&
-          other.searchText == this.searchText);
+          other.searchTitles == this.searchTitles &&
+          other.searchCreators == this.searchCreators &&
+          other.searchOrigins == this.searchOrigins &&
+          other.searchText == this.searchText &&
+          other.searchContributors == this.searchContributors &&
+          other.contribEmails == this.contribEmails);
 }
 
 class SongsCompanion extends UpdateCompanion<SongRow> {
   final Value<String> id;
   final Value<SongPool> pool;
   final Value<int> position;
-  final Value<String> headerMap;
+  final Value<String> title;
+  final Value<String> performers;
+  final Value<String> tags;
+  final Value<String?> ytVideoId;
   final Value<bool> hasChords;
+  final Value<String> metaMap;
   final Value<Uint8List> body;
+  final Value<String> searchTitles;
+  final Value<String> searchCreators;
+  final Value<String> searchOrigins;
   final Value<String> searchText;
+  final Value<String> searchContributors;
+  final Value<String> contribEmails;
   final Value<int> rowid;
   const SongsCompanion({
     this.id = const Value.absent(),
     this.pool = const Value.absent(),
     this.position = const Value.absent(),
-    this.headerMap = const Value.absent(),
+    this.title = const Value.absent(),
+    this.performers = const Value.absent(),
+    this.tags = const Value.absent(),
+    this.ytVideoId = const Value.absent(),
     this.hasChords = const Value.absent(),
+    this.metaMap = const Value.absent(),
     this.body = const Value.absent(),
+    this.searchTitles = const Value.absent(),
+    this.searchCreators = const Value.absent(),
+    this.searchOrigins = const Value.absent(),
     this.searchText = const Value.absent(),
+    this.searchContributors = const Value.absent(),
+    this.contribEmails = const Value.absent(),
     this.rowid = const Value.absent(),
   });
   SongsCompanion.insert({
     required String id,
     required SongPool pool,
     required int position,
-    required String headerMap,
+    required String title,
+    required String performers,
+    required String tags,
+    this.ytVideoId = const Value.absent(),
     required bool hasChords,
+    required String metaMap,
     required Uint8List body,
+    required String searchTitles,
+    required String searchCreators,
+    required String searchOrigins,
     required String searchText,
+    required String searchContributors,
+    required String contribEmails,
     this.rowid = const Value.absent(),
   }) : id = Value(id),
        pool = Value(pool),
        position = Value(position),
-       headerMap = Value(headerMap),
+       title = Value(title),
+       performers = Value(performers),
+       tags = Value(tags),
        hasChords = Value(hasChords),
+       metaMap = Value(metaMap),
        body = Value(body),
-       searchText = Value(searchText);
+       searchTitles = Value(searchTitles),
+       searchCreators = Value(searchCreators),
+       searchOrigins = Value(searchOrigins),
+       searchText = Value(searchText),
+       searchContributors = Value(searchContributors),
+       contribEmails = Value(contribEmails);
   static Insertable<SongRow> custom({
     Expression<String>? id,
     Expression<String>? pool,
     Expression<int>? position,
-    Expression<String>? headerMap,
+    Expression<String>? title,
+    Expression<String>? performers,
+    Expression<String>? tags,
+    Expression<String>? ytVideoId,
     Expression<bool>? hasChords,
+    Expression<String>? metaMap,
     Expression<Uint8List>? body,
+    Expression<String>? searchTitles,
+    Expression<String>? searchCreators,
+    Expression<String>? searchOrigins,
     Expression<String>? searchText,
+    Expression<String>? searchContributors,
+    Expression<String>? contribEmails,
     Expression<int>? rowid,
   }) {
     return RawValuesInsertable({
       if (id != null) 'id': id,
       if (pool != null) 'pool': pool,
       if (position != null) 'position': position,
-      if (headerMap != null) 'header_map': headerMap,
+      if (title != null) 'title': title,
+      if (performers != null) 'performers': performers,
+      if (tags != null) 'tags': tags,
+      if (ytVideoId != null) 'yt_video_id': ytVideoId,
       if (hasChords != null) 'has_chords': hasChords,
+      if (metaMap != null) 'meta_map': metaMap,
       if (body != null) 'body': body,
+      if (searchTitles != null) 'search_titles': searchTitles,
+      if (searchCreators != null) 'search_creators': searchCreators,
+      if (searchOrigins != null) 'search_origins': searchOrigins,
       if (searchText != null) 'search_text': searchText,
+      if (searchContributors != null) 'search_contributors': searchContributors,
+      if (contribEmails != null) 'contrib_emails': contribEmails,
       if (rowid != null) 'rowid': rowid,
     });
   }
@@ -420,20 +852,38 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     Value<String>? id,
     Value<SongPool>? pool,
     Value<int>? position,
-    Value<String>? headerMap,
+    Value<String>? title,
+    Value<String>? performers,
+    Value<String>? tags,
+    Value<String?>? ytVideoId,
     Value<bool>? hasChords,
+    Value<String>? metaMap,
     Value<Uint8List>? body,
+    Value<String>? searchTitles,
+    Value<String>? searchCreators,
+    Value<String>? searchOrigins,
     Value<String>? searchText,
+    Value<String>? searchContributors,
+    Value<String>? contribEmails,
     Value<int>? rowid,
   }) {
     return SongsCompanion(
       id: id ?? this.id,
       pool: pool ?? this.pool,
       position: position ?? this.position,
-      headerMap: headerMap ?? this.headerMap,
+      title: title ?? this.title,
+      performers: performers ?? this.performers,
+      tags: tags ?? this.tags,
+      ytVideoId: ytVideoId ?? this.ytVideoId,
       hasChords: hasChords ?? this.hasChords,
+      metaMap: metaMap ?? this.metaMap,
       body: body ?? this.body,
+      searchTitles: searchTitles ?? this.searchTitles,
+      searchCreators: searchCreators ?? this.searchCreators,
+      searchOrigins: searchOrigins ?? this.searchOrigins,
       searchText: searchText ?? this.searchText,
+      searchContributors: searchContributors ?? this.searchContributors,
+      contribEmails: contribEmails ?? this.contribEmails,
       rowid: rowid ?? this.rowid,
     );
   }
@@ -452,17 +902,44 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     if (position.present) {
       map['position'] = Variable<int>(position.value);
     }
-    if (headerMap.present) {
-      map['header_map'] = Variable<String>(headerMap.value);
+    if (title.present) {
+      map['title'] = Variable<String>(title.value);
+    }
+    if (performers.present) {
+      map['performers'] = Variable<String>(performers.value);
+    }
+    if (tags.present) {
+      map['tags'] = Variable<String>(tags.value);
+    }
+    if (ytVideoId.present) {
+      map['yt_video_id'] = Variable<String>(ytVideoId.value);
     }
     if (hasChords.present) {
       map['has_chords'] = Variable<bool>(hasChords.value);
     }
+    if (metaMap.present) {
+      map['meta_map'] = Variable<String>(metaMap.value);
+    }
     if (body.present) {
       map['body'] = Variable<Uint8List>(body.value);
     }
+    if (searchTitles.present) {
+      map['search_titles'] = Variable<String>(searchTitles.value);
+    }
+    if (searchCreators.present) {
+      map['search_creators'] = Variable<String>(searchCreators.value);
+    }
+    if (searchOrigins.present) {
+      map['search_origins'] = Variable<String>(searchOrigins.value);
+    }
     if (searchText.present) {
       map['search_text'] = Variable<String>(searchText.value);
+    }
+    if (searchContributors.present) {
+      map['search_contributors'] = Variable<String>(searchContributors.value);
+    }
+    if (contribEmails.present) {
+      map['contrib_emails'] = Variable<String>(contribEmails.value);
     }
     if (rowid.present) {
       map['rowid'] = Variable<int>(rowid.value);
@@ -476,10 +953,19 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
           ..write('id: $id, ')
           ..write('pool: $pool, ')
           ..write('position: $position, ')
-          ..write('headerMap: $headerMap, ')
+          ..write('title: $title, ')
+          ..write('performers: $performers, ')
+          ..write('tags: $tags, ')
+          ..write('ytVideoId: $ytVideoId, ')
           ..write('hasChords: $hasChords, ')
+          ..write('metaMap: $metaMap, ')
           ..write('body: $body, ')
+          ..write('searchTitles: $searchTitles, ')
+          ..write('searchCreators: $searchCreators, ')
+          ..write('searchOrigins: $searchOrigins, ')
           ..write('searchText: $searchText, ')
+          ..write('searchContributors: $searchContributors, ')
+          ..write('contribEmails: $contribEmails, ')
           ..write('rowid: $rowid')
           ..write(')'))
         .toString();
@@ -724,10 +1210,19 @@ typedef $$SongsTableCreateCompanionBuilder =
       required String id,
       required SongPool pool,
       required int position,
-      required String headerMap,
+      required String title,
+      required String performers,
+      required String tags,
+      Value<String?> ytVideoId,
       required bool hasChords,
+      required String metaMap,
       required Uint8List body,
+      required String searchTitles,
+      required String searchCreators,
+      required String searchOrigins,
       required String searchText,
+      required String searchContributors,
+      required String contribEmails,
       Value<int> rowid,
     });
 typedef $$SongsTableUpdateCompanionBuilder =
@@ -735,10 +1230,19 @@ typedef $$SongsTableUpdateCompanionBuilder =
       Value<String> id,
       Value<SongPool> pool,
       Value<int> position,
-      Value<String> headerMap,
+      Value<String> title,
+      Value<String> performers,
+      Value<String> tags,
+      Value<String?> ytVideoId,
       Value<bool> hasChords,
+      Value<String> metaMap,
       Value<Uint8List> body,
+      Value<String> searchTitles,
+      Value<String> searchCreators,
+      Value<String> searchOrigins,
       Value<String> searchText,
+      Value<String> searchContributors,
+      Value<String> contribEmails,
       Value<int> rowid,
     });
 
@@ -767,8 +1271,23 @@ class $$SongsTableFilterComposer
     builder: (column) => ColumnFilters(column),
   );
 
-  ColumnFilters<String> get headerMap => $composableBuilder(
-    column: $table.headerMap,
+  ColumnFilters<String> get title => $composableBuilder(
+    column: $table.title,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get performers => $composableBuilder(
+    column: $table.performers,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get tags => $composableBuilder(
+    column: $table.tags,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get ytVideoId => $composableBuilder(
+    column: $table.ytVideoId,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -777,13 +1296,43 @@ class $$SongsTableFilterComposer
     builder: (column) => ColumnFilters(column),
   );
 
+  ColumnFilters<String> get metaMap => $composableBuilder(
+    column: $table.metaMap,
+    builder: (column) => ColumnFilters(column),
+  );
+
   ColumnFilters<Uint8List> get body => $composableBuilder(
     column: $table.body,
     builder: (column) => ColumnFilters(column),
   );
 
+  ColumnFilters<String> get searchTitles => $composableBuilder(
+    column: $table.searchTitles,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get searchCreators => $composableBuilder(
+    column: $table.searchCreators,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get searchOrigins => $composableBuilder(
+    column: $table.searchOrigins,
+    builder: (column) => ColumnFilters(column),
+  );
+
   ColumnFilters<String> get searchText => $composableBuilder(
     column: $table.searchText,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get searchContributors => $composableBuilder(
+    column: $table.searchContributors,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get contribEmails => $composableBuilder(
+    column: $table.contribEmails,
     builder: (column) => ColumnFilters(column),
   );
 }
@@ -812,8 +1361,23 @@ class $$SongsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
-  ColumnOrderings<String> get headerMap => $composableBuilder(
-    column: $table.headerMap,
+  ColumnOrderings<String> get title => $composableBuilder(
+    column: $table.title,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get performers => $composableBuilder(
+    column: $table.performers,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get tags => $composableBuilder(
+    column: $table.tags,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get ytVideoId => $composableBuilder(
+    column: $table.ytVideoId,
     builder: (column) => ColumnOrderings(column),
   );
 
@@ -822,13 +1386,43 @@ class $$SongsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<String> get metaMap => $composableBuilder(
+    column: $table.metaMap,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<Uint8List> get body => $composableBuilder(
     column: $table.body,
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<String> get searchTitles => $composableBuilder(
+    column: $table.searchTitles,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get searchCreators => $composableBuilder(
+    column: $table.searchCreators,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get searchOrigins => $composableBuilder(
+    column: $table.searchOrigins,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<String> get searchText => $composableBuilder(
     column: $table.searchText,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get searchContributors => $composableBuilder(
+    column: $table.searchContributors,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get contribEmails => $composableBuilder(
+    column: $table.contribEmails,
     builder: (column) => ColumnOrderings(column),
   );
 }
@@ -851,17 +1445,56 @@ class $$SongsTableAnnotationComposer
   GeneratedColumn<int> get position =>
       $composableBuilder(column: $table.position, builder: (column) => column);
 
-  GeneratedColumn<String> get headerMap =>
-      $composableBuilder(column: $table.headerMap, builder: (column) => column);
+  GeneratedColumn<String> get title =>
+      $composableBuilder(column: $table.title, builder: (column) => column);
+
+  GeneratedColumn<String> get performers => $composableBuilder(
+    column: $table.performers,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get tags =>
+      $composableBuilder(column: $table.tags, builder: (column) => column);
+
+  GeneratedColumn<String> get ytVideoId =>
+      $composableBuilder(column: $table.ytVideoId, builder: (column) => column);
 
   GeneratedColumn<bool> get hasChords =>
       $composableBuilder(column: $table.hasChords, builder: (column) => column);
 
+  GeneratedColumn<String> get metaMap =>
+      $composableBuilder(column: $table.metaMap, builder: (column) => column);
+
   GeneratedColumn<Uint8List> get body =>
       $composableBuilder(column: $table.body, builder: (column) => column);
 
+  GeneratedColumn<String> get searchTitles => $composableBuilder(
+    column: $table.searchTitles,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get searchCreators => $composableBuilder(
+    column: $table.searchCreators,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get searchOrigins => $composableBuilder(
+    column: $table.searchOrigins,
+    builder: (column) => column,
+  );
+
   GeneratedColumn<String> get searchText => $composableBuilder(
     column: $table.searchText,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get searchContributors => $composableBuilder(
+    column: $table.searchContributors,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get contribEmails => $composableBuilder(
+    column: $table.contribEmails,
     builder: (column) => column,
   );
 }
@@ -897,19 +1530,37 @@ class $$SongsTableTableManager
                 Value<String> id = const Value.absent(),
                 Value<SongPool> pool = const Value.absent(),
                 Value<int> position = const Value.absent(),
-                Value<String> headerMap = const Value.absent(),
+                Value<String> title = const Value.absent(),
+                Value<String> performers = const Value.absent(),
+                Value<String> tags = const Value.absent(),
+                Value<String?> ytVideoId = const Value.absent(),
                 Value<bool> hasChords = const Value.absent(),
+                Value<String> metaMap = const Value.absent(),
                 Value<Uint8List> body = const Value.absent(),
+                Value<String> searchTitles = const Value.absent(),
+                Value<String> searchCreators = const Value.absent(),
+                Value<String> searchOrigins = const Value.absent(),
                 Value<String> searchText = const Value.absent(),
+                Value<String> searchContributors = const Value.absent(),
+                Value<String> contribEmails = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => SongsCompanion(
                 id: id,
                 pool: pool,
                 position: position,
-                headerMap: headerMap,
+                title: title,
+                performers: performers,
+                tags: tags,
+                ytVideoId: ytVideoId,
                 hasChords: hasChords,
+                metaMap: metaMap,
                 body: body,
+                searchTitles: searchTitles,
+                searchCreators: searchCreators,
+                searchOrigins: searchOrigins,
                 searchText: searchText,
+                searchContributors: searchContributors,
+                contribEmails: contribEmails,
                 rowid: rowid,
               ),
           createCompanionCallback:
@@ -917,19 +1568,37 @@ class $$SongsTableTableManager
                 required String id,
                 required SongPool pool,
                 required int position,
-                required String headerMap,
+                required String title,
+                required String performers,
+                required String tags,
+                Value<String?> ytVideoId = const Value.absent(),
                 required bool hasChords,
+                required String metaMap,
                 required Uint8List body,
+                required String searchTitles,
+                required String searchCreators,
+                required String searchOrigins,
                 required String searchText,
+                required String searchContributors,
+                required String contribEmails,
                 Value<int> rowid = const Value.absent(),
               }) => SongsCompanion.insert(
                 id: id,
                 pool: pool,
                 position: position,
-                headerMap: headerMap,
+                title: title,
+                performers: performers,
+                tags: tags,
+                ytVideoId: ytVideoId,
                 hasChords: hasChords,
+                metaMap: metaMap,
                 body: body,
+                searchTitles: searchTitles,
+                searchCreators: searchCreators,
+                searchOrigins: searchOrigins,
                 searchText: searchText,
+                searchContributors: searchContributors,
+                contribEmails: contribEmails,
                 rowid: rowid,
               ),
           withReferenceMapper:

@@ -25,7 +25,7 @@ class SongShareCode{
 
   static const String prefix = 'H1';
 
-  // Nazwy pól wpisane wprost (nie z SongCore): to część zamrożonego formatu.
+  // Nazwy pól wpisane wprost (nie z SongKeys): to część zamrożonego formatu.
   static const List<String> _keyOrder = [
     'title',
     'hid_titles',

@@ -1,8 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
+import 'package:harcapp_core/song_book/song_editor/correction_target.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
+
+import 'drafts.dart';
 
 const _ognisko =
     'Płonie ognisko i szumią knieje\nDrużynowy jest wśród nas\nOpowiada starodawne dzieje\nBohaterski wskrzesza czas';
@@ -28,7 +31,7 @@ SongRaw song(
 }
 
 void main() {
-  final app = SimilarityIndex<SongRaw>([
+  final app = draftIndex([
     song('o!_ognisko@zespol', 'Płonie ognisko', _ognisko),
     song('o!_morze', 'Morze', _morze, hidTitles: ['Żagle']),
     song('o!_gory', 'Góry', _gory),
@@ -41,25 +44,38 @@ void main() {
       song('o!_gory', 'Góry', _gory),
     ];
     // Porcja zero: oddaje wątek po każdej piosence i każdym słowie.
-    final sliced = await SimilarityIndex.inSlices(songs, slice: Duration.zero);
+    final sliced = await SimilarityIndex.inSlices([for (final s in songs) entryOf(s)], slice: Duration.zero);
     for (final probe in [
       song('x', 'Inaczej', _ognisko),
       song('x', 'Morze', 'nic'),
       song('x', 'Żagle', '$_gory\nDopisana zwrotka'),
     ]) {
-      String key(SongMatch m) => '${m.song.id} ${m.level} ${m.score}';
+      String key(SongMatch m) => '${m.id} ${m.level} ${m.score}';
       expect(
-        sliced.matches(SongProfile(probe)).map(key),
-        app.matches(SongProfile(probe)).map(key),
+        sliced.matches(profileOf(probe)).map(key),
+        app.matches(profileOf(probe)).map(key),
       );
     }
+  });
+
+  test('indeks trzyma piosenki dowolnego typu — id i tytuł niesie trafienie', () {
+    // Jak śpiewnik na stronie: same nagłówki, tu — same numery.
+    final index = SimilarityIndex<int>([
+      (song: 1, profile: profileOf(song('o!_ognisko@zespol', 'Płonie ognisko', _ognisko))),
+      (song: 2, profile: profileOf(song('o!_gory', 'Góry', _gory))),
+    ]);
+    final got = index.matches(profileOf(song('x', 'Inaczej', _ognisko))).single;
+    expect(got.song, 1);
+    expect(got.id, 'o!_ognisko@zespol');
+    expect(got.title, 'Płonie ognisko');
+    expect(index.byId('o!_gory'), 2);
   });
 
   group('SimilarityIndex.byId / allById:', () {
     test(
       'allById daje wszystkie pod jednym id — w warsztacie id się powtarza',
       () {
-        final index = SimilarityIndex<SongRaw>([
+        final index = draftIndex([
           song('x', 'Pierwsza', _ognisko),
           song('y', 'Inna', _morze),
           song('x', 'Druga', _gory),
@@ -86,7 +102,7 @@ void main() {
   group('SimilarityIndex.matches:', () {
     test('wszystkie trafienia, od najsilniejszego — tekst przed tytułem', () {
       // Ten sam tytuł co „Morze”, tekst z „Ogniska” i jeden wers więcej.
-      final probe = SongProfile(
+      final probe = profileOf(
         song('o!_probe', 'Morze', '$_ognisko\nDodatkowa linijka tekstu'),
       );
       final got = app.matches(probe);
@@ -104,14 +120,14 @@ void main() {
 
     test('tytuł ukryty liczy się jak tytuł', () {
       final got = app.matches(
-        SongProfile(song('x', 'Żagle', 'coś zupełnie innego')),
+        profileOf(song('x', 'Żagle', 'coś zupełnie innego')),
       );
       expect(got.single.song.id, 'o!_morze');
       expect(got.single.level, MatchLevel.sameTitleDifferentText);
     });
 
     test('w obrębie poziomu i między poziomami — bliższy tekst wyżej', () {
-      final index = SimilarityIndex<SongRaw>([
+      final index = draftIndex([
         song(
           'b',
           'Ognisko B',
@@ -119,7 +135,7 @@ void main() {
         ),
         song('a', 'Ognisko A', _ognisko),
       ]);
-      final got = index.matches(SongProfile(song('p', 'Inny tytuł', _ognisko)));
+      final got = index.matches(profileOf(song('p', 'Inny tytuł', _ognisko)));
       expect(got.map((m) => m.song.id), ['a', 'b']);
       expect(got[0].level, MatchLevel.sameSong);
       expect(
@@ -131,9 +147,9 @@ void main() {
 
     test('exclude wyłącza wskazane piosenki, np. samą siebie', () {
       final self = song('o!_gory', 'Góry', _gory);
-      final index = SimilarityIndex<SongRaw>([self, song('o!_gory2', 'Góry', _gory)]);
+      final index = draftIndex([self, song('o!_gory2', 'Góry', _gory)]);
       final got = index.matches(
-        SongProfile(self),
+        profileOf(self),
         exclude: (s) => identical(s, self),
       );
       expect(got.map((m) => m.song.id), ['o!_gory2']);
@@ -141,7 +157,7 @@ void main() {
 
     test('source jedzie na trafieniu i do detail', () {
       final got = app.matches(
-        SongProfile(song('o!_morze', 'Morze', _morze, hidTitles: ['Żagle'])),
+        profileOf(song('o!_morze', 'Morze', _morze, hidTitles: ['Żagle'])),
         source: MatchSource.workshop,
       );
       expect(got.single.source, MatchSource.workshop);
@@ -154,7 +170,7 @@ void main() {
 
     test('samo wspólne id daje sameIdDifferentSong, za treścią', () {
       final got = app.matches(
-        SongProfile(song('o!_gory', 'Zupełnie co innego', _morze)),
+        profileOf(song('o!_gory', 'Zupełnie co innego', _morze)),
       );
       // „Morze” po tekście przed „Góry” po id.
       expect(got.map((m) => m.song.id), ['o!_morze', 'o!_gory']);
@@ -168,13 +184,13 @@ void main() {
     });
 
     test('kandydaci z indeksu dają to samo, co pełne przejście', () {
-      final probe = SongProfile(
+      final probe = profileOf(
         song('p', 'Morze', '$_ognisko\nŻagle na wietrze i sól na wargach'),
       );
       final fast = app.matches(probe).map((m) => m.song.id).toList();
       final naive = [
         for (final s in app.songs)
-          if (levelOf(compare(probe, SongProfile(s))) != null) s.id,
+          if (levelOf(compare(probe, profileOf(s))) != null) s.id,
       ];
       expect(fast.toSet(), naive.toSet());
     });
@@ -184,8 +200,8 @@ void main() {
       () {
         final a = song('a', '', '♪ ♪ ♪');
         final b = song('b', '', '♪ ♪ ♪');
-        expect(SongProfile(a).words, isEmpty);
-        final got = SimilarityIndex<SongRaw>([a]).matches(SongProfile(b));
+        expect(profileOf(a).words, isEmpty);
+        final got = draftIndex([a]).matches(profileOf(b));
         expect(got.single.level, MatchLevel.identical);
       },
     );
@@ -193,7 +209,7 @@ void main() {
     test('ten sam film YouTube łączy, choćby tekst spisano inaczej', () {
       final a = song('a', 'Pierwsza', _ognisko)..youtubeVideoId = 'abcdefghijk';
       final b = song('b', 'Druga', _gory)..youtubeVideoId = 'abcdefghijk';
-      final got = SimilarityIndex<SongRaw>([a]).matches(SongProfile(b));
+      final got = draftIndex([a]).matches(profileOf(b));
       expect(got.single.level, MatchLevel.related);
       expect(got.single.similarities.whereType<SameRecording>(), hasLength(1));
     });
@@ -201,7 +217,7 @@ void main() {
     test('nic podobnego → pusto', () {
       expect(
         app.matches(
-          SongProfile(
+          profileOf(
             song('x', 'Nowa', 'Tekst bez żadnego wspólnego słowa z resztą'),
           ),
         ),
@@ -213,7 +229,7 @@ void main() {
       // Wpisany w edytorze pierwszy wers „jest w całości” w piosence — ale
       // tak samo byłby w każdej innej, która go ma.
       final got = app.matches(
-        SongProfile(song('x', 'Nowa', 'Opowiada starodawne dzieje')),
+        profileOf(song('x', 'Nowa', 'Opowiada starodawne dzieje')),
       );
       expect(got, isEmpty);
     });
@@ -222,7 +238,7 @@ void main() {
   group('SimilarityIndex.matches / matchTo:', () {
     test('matches: najsilniejsze po treści, tytuł dopiero bez treści', () {
       String? first(String title, String text) =>
-          app.matches(SongProfile(song('x', title, text))).firstOrNull?.song.id;
+          app.matches(profileOf(song('x', title, text))).firstOrNull?.song.id;
       expect(first('Morze', 'nic'), 'o!_morze');
       expect(first('Inaczej', _gory), 'o!_gory');
       expect(
@@ -234,11 +250,11 @@ void main() {
     });
 
     test('matchTo: ze wskazaną, nie najbliższą', () {
-      final m = app.matchTo('o!_gory', SongProfile(song('x', 'Morze', _morze)));
+      final m = app.matchTo('o!_gory', profileOf(song('x', 'Morze', _morze)));
       expect(m?.song.id, 'o!_gory');
       expect(m?.level, isNull);
       expect(
-        app.matchTo('o!_brak', SongProfile(song('x', 'Morze', _morze))),
+        app.matchTo('o!_brak', profileOf(song('x', 'Morze', _morze))),
         isNull,
       );
     });
@@ -258,7 +274,7 @@ void main() {
       final s = song('o!_morze', 'Morze poprawione', _morze);
       expect(correctionTargetOf(s, app), isNull);
       expect(
-        app.matches(SongProfile(s)).first.similarities.whereType<SameId>(),
+        app.matches(profileOf(s)).first.similarities.whereType<SameId>(),
         hasLength(1),
       );
     });
@@ -276,7 +292,7 @@ void main() {
 
     test('sama siebie nie jest własnym pierwowzorem', () {
       final self = song('o!_x', 'X', _gory)..basedOnSongId = 'o!_x';
-      expect(correctionTargetOf(self, SimilarityIndex<SongRaw>([self])), isNull);
+      expect(correctionTargetOf(self, draftIndex([self])), isNull);
     });
 
     test(
@@ -287,16 +303,16 @@ void main() {
         // w niego, niezależnie od tego, kto jest pierwszy na liście.
         final a = song('o!_x', 'X', _gory);
         final b = song('o!_x', 'X poprawione', _gory)..basedOnSongId = 'o!_x';
-        expect(correctionTargetOf(b, SimilarityIndex<SongRaw>([a, b])), same(a));
-        expect(correctionTargetOf(b, SimilarityIndex<SongRaw>([b, a])), same(a));
-        expect(correctionTargetOf(b, SimilarityIndex<SongRaw>([b])), isNull);
+        expect(correctionTargetOf(b, draftIndex([a, b])), same(a));
+        expect(correctionTargetOf(b, draftIndex([b, a])), same(a));
+        expect(correctionTargetOf(b, draftIndex([b])), isNull);
       },
     );
 
     test('puste basedOnSongId nie wskazuje piosenek bez id', () {
       final blank = song('', 'Bez id', _gory);
       final s = song('o!_y', 'Y', _morze)..basedOnSongId = '';
-      expect(correctionTargetOf(s, SimilarityIndex<SongRaw>([blank])), isNull);
+      expect(correctionTargetOf(s, draftIndex([blank])), isNull);
     });
 
     test('nic nie pasuje → null', () {

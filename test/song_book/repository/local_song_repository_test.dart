@@ -5,7 +5,7 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
-import 'package:harcapp_core/song_book/own_songs/file_own_songs_store.dart';
+import 'package:harcapp_core/song_book/own_songs/tmp_file_own_songs_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/open_native.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
@@ -15,15 +15,16 @@ import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_d
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
-import 'package:harcapp_core/song_book/song_header.dart';
-import 'package:harcapp_core/song_book/song_pool.dart';
+import 'package:harcapp_core/song_book/legacy_song_map.dart';
+import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 
-class _FakeOwnStore implements OwnSongsFileStorage{
+class _FakeTmpOwnSongsFile implements TmpOwnSongsFileStorage{
   Map<String, String> codes;
   int writes = 0;
-  _FakeOwnStore(this.codes);
+  _FakeTmpOwnSongsFile(this.codes);
   @override
   Future<Map<String, String>> readAll() async => Map.of(codes);
   @override
@@ -71,13 +72,12 @@ void main(){
         expect(e.song, equals(yamlSongs[e.id]), reason: e.id);
     });
 
-    // Generator nie zna Fluttera — tu sprawdzamy, że apka i strona przeczytają
-    // każdą piosenkę.
-    test('każda piosenka czyta się jako nagłówek i SongRaw', (){
+    // Generator czyta piosenki przez `parseSong` — tu także edytor.
+    test('każda piosenka czyta się jako nagłówek, treść i SongRaw', (){
       final List<String> broken = [];
       for(final (:pool, :id, :song) in entries){
         try {
-          SongHeader.fromSongMap(id, pool, song);
+          parseSong(id, pool, song);
           SongRaw.fromApiRespMap(id, song);
         } on Object catch(e){
           broken.add('$id: $e');
@@ -86,15 +86,40 @@ void main(){
       expect(broken, isEmpty);
     });
 
-    test('wiersz: nagłówek i części bez powtórzeń, razem cała piosenka', (){
+    test('wiersz: reszta mapy i części bez powtórzeń, razem cała piosenka', (){
       final (id, song) = yaml.official.first;
       final row = publishedSongRow(pool: SongPool.official, id: id, position: 0, song: song);
-      expect(songMapOf(row.headerMap.value, row.body.value), equals(song));
+      expect(songMapOf(row.metaMap.value, row.body.value), equals(song));
       expect(decodeSongBody(row.body.value).keys, everyElement(isIn(['parts', 'refren'])));
-      expect(jsonDecode(songCodeOf(row.headerMap.value, row.body.value)), equals(song));
-      expect(jsonDecode(row.headerMap.value), headerMapOf(song));
-      expect(jsonDecode(row.headerMap.value).containsKey('parts'), isFalse);
-      expect(row.searchText.value, searchableString(SongContent.fromSongMap(song).text));
+      expect(jsonDecode(songCodeOf(row.metaMap.value, row.body.value)), equals(song));
+      expect(jsonDecode(row.metaMap.value), metaMapOf(song));
+      expect(jsonDecode(row.metaMap.value).containsKey('parts'), isFalse);
+    });
+
+    test('wiersz: kolumny nagłówka i do szukania jak w apce', (){
+      final (id, song) = yaml.official.firstWhere((s) => (s.$2['hid_titles'] as List?)?.isNotEmpty??false);
+      final row = publishedSongRow(pool: SongPool.official, id: id, position: 0, song: song);
+      final (:header, :content) = parseSong(id, SongPool.official, song);
+      expect(row.title.value, header.title);
+      expect(jsonDecode(row.performers.value), header.performers);
+      expect(jsonDecode(row.tags.value), header.tags);
+      expect(row.ytVideoId.value, header.youtubeVideoId);
+      expect(row.hasChords.value, header.hasChords);
+      final search = SongSearchFields.of(header, content);
+      expect(row.searchTitles.value, search.titlesColumn);
+      expect(row.searchTitles.value.split('\n').length, 1 + 1 + content.hidTitles.length);
+      expect(row.searchCreators.value, search.creatorsColumn);
+      expect(row.searchOrigins.value, search.originsColumn);
+      expect(row.searchText.value, searchableString(SongText.fromSongMap(song).text));
+      expect(row.searchContributors.value, search.contributorsColumn);
+      expect(row.contribEmails.value, search.emailsColumn);
+    });
+
+    test('YAML ze starym yt_link — generator zamienia link na id', (){
+      final dir = Directory('${tmp.path}/yaml_${files++}/${PublishedSongsYaml.officialDir}')..createSync(recursive: true);
+      File('${dir.path}/o!_stara.yaml').writeAsStringSync(songToYaml('o!_stara', {'title': 'Stara', 'yt_link': 'https://youtu.be/dQw4w9WgXcQ'}));
+      final (_, song) = PublishedSongsYaml.read(dir.parent.parent.path).official.single;
+      expect(song, {'title': 'Stara', SongKeys.PARAM_YT_VIDEO_ID: 'dQw4w9WgXcQ'});
     });
 
     test('generator nie zbuduje bazy z piosenką, której nie da się odczytać', () async {
@@ -130,8 +155,26 @@ void main(){
   group('SongHeader i SongRaw czytają metadane tak samo', (){
     test('bez tytułu — błąd w obu', (){
       final Map map = {'parts': []};
-      expect(() => SongHeader.fromSongMap('o!_x', SongPool.official, map), throwsA(anything));
+      expect(() => parseSong('o!_x', SongPool.official, map), throwsA(anything));
       expect(() => SongRaw.fromApiRespMap('o!_x', map), throwsA(anything));
+    });
+
+    test('metadane treści: nagłówek, treść i SongRaw zgodne', (){
+      for(final (:pool, :id, :song) in PublishedSongsDbFile.read(PublishedSongsYaml.dbFile).take(300)){
+        final (:header, :content) = parseSong(id, pool, song);
+        final raw = SongRaw.fromApiRespMap(id, song);
+        expect(raw.title, header.title);
+        expect(raw.performers, header.performers);
+        expect(raw.tags, header.tags);
+        expect(raw.youtubeVideoId, header.youtubeVideoId);
+        expect(raw.hidTitles, content.hidTitles);
+        expect(raw.origins, content.origins);
+        expect(raw.authors, content.authors);
+        expect(raw.composers, content.composers);
+        expect(raw.releaseDate, content.releaseDate);
+        expect(raw.contribRefs.length, content.contribRefs.length);
+        expect(header.hasChords, content.hasChords);
+      }
     });
 
     test('stary link do YouTube i śmieci w listach', (){
@@ -141,7 +184,7 @@ void main(){
         'performers': [null, 'Ktoś'],
         'tags': ['', 'Harcerskie'],
       };
-      final header = SongHeader.fromSongMap('o!_stara', SongPool.official, map);
+      final header = parseSong('o!_stara', SongPool.official, upgradeLegacySongMap(map)).header;
       final raw = SongRaw.fromApiRespMap('o!_stara', map);
       expect(header.youtubeVideoId, 'dQw4w9WgXcQ');
       expect(raw.youtubeVideoId, header.youtubeVideoId);
@@ -159,15 +202,15 @@ void main(){
 
   group('LocalSongRepository', (){
 
-    late _FakeOwnStore store;
+    late _FakeTmpOwnSongsFile store;
     late LocalSongRepository repo;
 
     setUp(() async {
-      store = _FakeOwnStore({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
+      store = _FakeTmpOwnSongsFile({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
       final String path = newDbPath();
       repo = LocalSongRepository(
         published: DriftPublishedSongsStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: path),
-        own: FileOwnSongsStore(store),
+        own: TmpFileOwnSongsStore(store),
       );
       await repo.open();
     });
@@ -186,16 +229,18 @@ void main(){
       expect(repo.header(id), isNotNull);
     });
 
+    // Z kolumn bazy — tylko pola nagłówka; metadane treści daje content.
     test('nagłówki z bazy jak z YAML-i', (){
-      for(final header in repo.headers(SongPool.official).take(200)){
-        final expected = SongHeader.fromSongMap(header.id, SongPool.official, yamlSongs[header.id]!);
-        expect(header.title, expected.title);
-        expect(header.authors, expected.authors);
-        expect(header.tags, expected.tags);
-        expect(header.hasChords, expected.hasChords);
-        expect(header.releaseDate, expected.releaseDate);
-        expect(header.youtubeVideoId, expected.youtubeVideoId);
-      }
+      for(final pool in [SongPool.official, SongPool.hidden])
+        for(final header in repo.headers(pool)){
+          final expected = parseSong(header.id, pool, yamlSongs[header.id]!).header;
+          expect(header.pool, pool);
+          expect(header.title, expected.title);
+          expect(header.performers, expected.performers);
+          expect(header.tags, expected.tags);
+          expect(header.hasChords, expected.hasChords);
+          expect(header.youtubeVideoId, expected.youtubeVideoId);
+        }
       expect(repo.headers(SongPool.hidden).every((h) => h.isHidden), isTrue);
     });
 
@@ -206,18 +251,24 @@ void main(){
       expect((await repo.allCodes(SongPool.own)).keys, ['own-1']);
     });
 
-    test('% i _ we frazie to zwykłe znaki', () async {
-      expect(await repo.idsWithText('%'), isEmpty);
-      expect(await repo.idsWithText('_'), isEmpty);
+    test('własna piosenka ze starym yt_link — w pliku i przy zapisie dostaje id', () async {
+      final Map oldSong = {...jsonDecode(_ownCode('Stara', 'tekst')) as Map, 'yt_link': 'https://youtu.be/dQw4w9WgXcQ'};
+      store.codes['own-old'] = jsonEncode(oldSong);
+      await repo.open();
+      expect(repo.header('own-old')!.youtubeVideoId, 'dQw4w9WgXcQ');
+      expect(jsonDecode((await repo.code('own-old'))!), isNot(contains('yt_link')));
+
+      final saved = await repo.saveOwn('own-saved', jsonEncode(oldSong));
+      expect(saved.youtubeVideoId, 'dQw4w9WgXcQ');
+      expect(jsonDecode(store.codes['own-saved']!)[SongKeys.PARAM_YT_VIDEO_ID], 'dQw4w9WgXcQ');
     });
 
     test('bez bazy — same własne piosenki', () async {
-      final own = LocalSongRepository(own: FileOwnSongsStore(store));
+      final own = LocalSongRepository(own: TmpFileOwnSongsStore(store));
       await own.open();
       expect(own.headers(SongPool.official), isEmpty);
       expect(own.header('own-1')!.title, 'Zielona piosenka');
       expect(await own.code('o!_a_c_g_f@dh_natalia_gwizd'), isNull);
-      expect(await own.idsWithText(searchableString('Moja własna')), {'own-1'});
       await own.close();
     });
 
@@ -236,23 +287,19 @@ void main(){
       expect(content!.text, SongContent.fromSongMap(jsonDecode(code!)).text);
       expect(content.text, isNotEmpty);
       expect(content.parts, isNotEmpty);
+      final expected = SongContent.fromSongMap(yamlSongs[id]!);
+      expect(content.authors, expected.authors);
+      expect(content.releaseDate, expected.releaseDate);
+      expect(content.contribRefs.length, expected.contribRefs.length);
       expect(await repo.code('nie-ma'), isNull);
       expect(await repo.content('nie-ma'), isNull);
     });
 
-    test('szukanie po słowach', () async {
-      final ids = await repo.idsWithText(searchableString('Moja własna zwrotka'));
-      expect(ids, {'own-1'});
-      final official = await repo.idsWithText(searchableString('Spadając poprzez przestrzeń'), pools: {SongPool.official});
-      expect(official, contains('o!_a_c_g_f@dh_natalia_gwizd'));
-    });
-
-    test('SongSearchEntry z metadanych i dopasowania słów', () async {
-      final phrase = searchableString('poprzez przestrzeń czasu');
-      final textIds = await repo.idsWithText(phrase);
-      final header = repo.header('o!_a_c_g_f@dh_natalia_gwizd')!;
-      expect(SongSearchEntry(header, textMatches: (_) => textIds.contains(header.id)).match(phrase), SongMatch.text);
-      expect(SongSearchEntry(header, textMatches: (_) => false).match(searchableString('a C G')), SongMatch.titleStart);
+    test('szukanie: śpiewnik i własne', () async {
+      final hits = await repo.search('poprzez przestrzeń czasu');
+      expect(hits['o!_a_c_g_f@dh_natalia_gwizd'], SongSearchMatch.text);
+      expect(await repo.search('Moja własna zwrotka'), {'own-1': SongSearchMatch.text});
+      expect(await repo.search(''), isEmpty);
     });
 
     test('zapis i usunięcie własnej piosenki', () async {

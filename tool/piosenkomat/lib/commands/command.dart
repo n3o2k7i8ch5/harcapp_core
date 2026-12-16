@@ -87,7 +87,7 @@ abstract class PiosenkomatCommand extends Command<int> {
     return limit;
   }
 
-  SongBook loadSongBook() {
+  SongbookIndex loadSongBook() {
     final path = switch (args['songs-db'] as String?) {
       final db? => userPath(db),
       null => defaultSongsDbPath(),

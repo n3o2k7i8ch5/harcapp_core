@@ -1,7 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/playback/playback_source.dart';
 import 'package:harcapp_core/song_book/playback/song_audio.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_header.dart';
+import 'package:harcapp_core/song_book/song_pool.dart';
 
 // Wycinek prawdziwego `audio_meta.json`.
 const _json = '''
@@ -19,12 +20,8 @@ const _json = '''
 }
 ''';
 
-SongRaw song(String id, {String? yt}) {
-  final s = SongRaw.empty(id: id);
-  s.title = id;
-  s.youtubeVideoId = yt;
-  return s;
-}
+SongHeader song(String id, {String? yt}) =>
+    SongHeader(id: id, pool: SongPool.ofId(id), title: id, youtubeVideoId: yt);
 
 void main() {
   tearDown(AudioMeta.reset);
@@ -100,7 +97,7 @@ void main() {
     });
   });
 
-  test('SongCore.youtubeUrl: pełny link albo null', () {
+  test('SongHeader.youtubeUrl: pełny link albo null', () {
     expect(
       song('x', yt: 'abc').youtubeUrl,
       'https://www.youtube.com/watch?v=abc',

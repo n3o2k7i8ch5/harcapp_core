@@ -2,7 +2,8 @@ import 'dart:convert';
 
 import 'package:crypto/crypto.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_ids.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/values/people/models.dart';
 
@@ -163,11 +164,11 @@ class SongSubmission{
 
   static SongRaw _songOf(Object? raw){
     if(raw is! Map) _corrupted('Zgłoszenie bez piosenki.');
-    final title = raw[SongCore.PARAM_TITLE];
+    final title = raw[SongKeys.PARAM_TITLE];
     if(title is! String) _corrupted('Piosenka bez tytułu.');
     try {
       return SongRaw.fromApiRespMap(
-        raw[PARAM_SONG_ID] as String? ?? SongCore.officialIdFromTitle(title),
+        raw[PARAM_SONG_ID] as String? ?? officialIdFromTitle(title),
         raw,
       );
     } catch(e){

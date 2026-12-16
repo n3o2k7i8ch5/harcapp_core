@@ -4,10 +4,15 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 
-import '../song_core.dart';
+import '../contributor_data.dart';
+import '../legacy_song_map.dart';
+import '../parse_song.dart';
+import '../song_ids.dart';
+import '../song_map_keys.dart';
 import '../song_element.dart';
 import '../song_origin.dart';
-import '../song_header.dart';
+import '../song_reading.dart';
+import '../song_text.dart';
 import '../song_share_code/song_share_code.dart';
 import '../youtube_video_id.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
@@ -16,7 +21,7 @@ import 'providers.dart';
 import 'widgets/song_part_editor_template/errors.dart';
 
 
-class SongRaw extends SongCore{
+class SongRaw{
 
   String id;
   String title;
@@ -32,14 +37,21 @@ class SongRaw extends SongCore{
   bool showRelDateDay;
   List<ContributorRef> contribRefs;
   ContributorData? contributorData;
-  // `youtubeUrl` dziedziczone z `SongCore` — jedno miejsce na ten napis.
   String? youtubeVideoId;
 
+  /// Pula z przedrostka id.
+  SongPool get pool => SongPool.ofId(id);
+  bool get isOwn => pool.isOwn;
+  bool get isOfficial => pool.isOfficial;
+  bool get isHidden => pool.isHidden;
 
+  String? get youtubeUrl => youtubeUrlOf(youtubeVideoId);
 
-  /// Id z tytułu (i wykonawcy), z przedrostkiem jak dotąd: `oc!_` albo `o!_`.
+  /// Id z tytułu (i wykonawcy), z przedrostkiem jak dotąd: ukrytej albo
+  /// oficjalnej piosenki.
   String idFromTitle({required bool withPerformer}) =>
-      (isHidden? 'oc!_': 'o!_') + generateFileName(withPerformer: withPerformer);
+      (isHidden? SongPool.hidden: SongPool.official).idPrefix +
+      songFileName(title, performers, withPerformer: withPerformer);
 
   List<String> tags;
 
@@ -55,7 +67,7 @@ class SongRaw extends SongCore{
 
   List<SongPart> songParts;
 
-  bool get hasChords => chords.replaceAll('\n', '').replaceAll(' ', '').length!=0;
+  bool get hasChords => content.hasChords;
 
   void set(SongRaw song){
     this.id = song.id;
@@ -150,25 +162,26 @@ class SongRaw extends SongCore{
   static String? ytLinkToVideoId(String? ytLink) => youtubeVideoIdFromLink(ytLink);
 
   static SongRaw fromApiRespMap(String id, Map respMap){
+    respMap = upgradeLegacySongMap(respMap);
     bool hasRefren = false;
 
-    // Metadane czytane tak samo jak w spisie piosenek — jedna reguła, co
-    // jest piosenką, a co nie.
-    final SongHeader meta = SongHeader.fromSongMap(id, SongPool.ofId(id), respMap);
-    PiosenkomatData? piosenkomatData = respMap[SongCore.PARAM_PIOSENKOMAT]==null?null:
-    PiosenkomatData.fromJsonMap(respMap[SongCore.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
-    String? basedOnSongId = respMap[SongCore.PARAM_BASED_ON_SONG_ID] as String?;
+    // Metadane czytane tak samo jak w spisie i przy otwarciu piosenki —
+    // jedna reguła, co jest piosenką, a co nie.
+    final (:header, :content) = parseSong(id, SongPool.ofId(id), respMap);
+    PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
+    PiosenkomatData.fromJsonMap(respMap[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
+    String? basedOnSongId = respMap[SongKeys.PARAM_BASED_ON_SONG_ID] as String?;
     SongPart refrenPart;
-    if (respMap.containsKey(SongCore.PARAM_REFREN)) {
+    if (respMap.containsKey(SongKeys.PARAM_REFREN)) {
       hasRefren = true;
-      Map refrenMap = respMap[SongCore.PARAM_REFREN];
+      Map refrenMap = respMap[SongKeys.PARAM_REFREN];
       refrenPart = SongPart.from(SongElement(refrenMap['text'], refrenMap['chords'], true));
     }else{
       refrenPart = SongPart.empty(isRefrenTemplate: true);
     }
 
     List<SongPart> songParts = [];
-    List<dynamic> partsList = respMap[SongCore.PARAM_PARTS]??[];
+    List<dynamic> partsList = respMap[SongKeys.PARAM_PARTS]??[];
     for (Map partMap in partsList) {
       if (partMap.containsKey('refren'))
         for (int i = 0; i < partMap['refren']; i++)
@@ -180,21 +193,21 @@ class SongRaw extends SongCore{
 
     return SongRaw(
       id: id,
-      title: meta.title,
-      hidTitles: meta.hidTitles,
-      origins: meta.origins,
-      authors: meta.authors,
-      composers: meta.composers,
-      performers: meta.performers,
-      releaseDate: meta.releaseDate,
-      showRelDateMonth: meta.showRelDateMonth,
-      showRelDateDay: meta.showRelDateDay,
+      title: header.title,
+      hidTitles: content.hidTitles,
+      origins: content.origins,
+      authors: content.authors,
+      composers: content.composers,
+      performers: header.performers,
+      releaseDate: content.releaseDate,
+      showRelDateMonth: content.showRelDateMonth,
+      showRelDateDay: content.showRelDateDay,
 
-      contribRefs: meta.contribRefs,
-      contributorData: meta.contributorData,
-      youtubeVideoId: meta.youtubeVideoId,
+      contribRefs: content.contribRefs,
+      contributorData: content.contributorData,
+      youtubeVideoId: header.youtubeVideoId,
 
-      tags: meta.tags,
+      tags: header.tags,
       piosenkomatData: piosenkomatData,
       basedOnSongId: basedOnSongId,
 
@@ -228,54 +241,60 @@ class SongRaw extends SongCore{
     songParts: songParts,
   );
 
-  String get text{
+  String get text => content.text;
+  String get chords => content.chords;
 
-    String text = '';
+  /// Części z bieżących [songParts], jak `songPartsOf` ([paddedSongPart]).
+  List<(String, String, bool)> get _parts => [
+    for(final SongPart part in songParts)
+      if(hasRefren || part.element != refrenPart.element)
+        paddedSongPart(part.getText(withTabs: part.shift), part.chords, part.element == refrenPart.element),
+  ];
 
-    for (SongPart part in songParts) {
+  /// Nagłówek z bieżących pól — tak tę piosenkę pokazałby spis.
+  SongHeader get header => _headerWith(hasChords: hasChords);
 
-      if(!hasRefren && part.element == refrenPart.element)
-        continue;
-
-      text += part.getText(withTabs: part.shift);
-
-      int textLines =  part.getText(withTabs: part.shift).split("\n").length;
-      int chodsLines = part.chords.split("\n").length;
-
-      for(int j=0; j<chodsLines-textLines; j++)
-        text += '\n';
-
-      text += '\n\n';
-    }
-
-    if(text.length>0) text = text.substring(0, text.length-2);
-
-    return text;
+  /// Nagłówek i treść z bieżących pól, treść liczona raz — [header] sam
+  /// liczy ją dla `hasChords`, więc kto potrzebuje obu, bierze je stąd.
+  ParsedSong get parsed {
+    final SongContent content = this.content;
+    return (header: _headerWith(hasChords: content.hasChords), content: content);
   }
 
-  String get chords{
+  SongHeader _headerWith({required bool hasChords}) => SongHeader(
+    id: id,
+    pool: pool,
+    title: title.trim(),
+    performers: _filled(performers),
+    youtubeVideoId: youtubeVideoId,
+    tags: tags,
+    hasChords: hasChords,
+  );
 
-    String chords = '';
+  /// Treść z bieżących części — liczona przy każdym odczycie, bo edytor
+  /// zmienia piosenkę w miejscu (podgląd na żywo).
+  SongContent get content => SongContent(
+    _parts,
+    hidTitles: _filled(hidTitles),
+    origins: [for(final origin in origins) if(origin.value.trim().isNotEmpty) origin],
+    authors: _filled(authors),
+    composers: _filled(composers),
+    releaseDate: releaseDate,
+    showRelDateMonth: showRelDateMonth,
+    showRelDateDay: showRelDateDay,
+    contribRefs: contribRefs.where((ref) => ref.isNotEmpty).toList(),
+    contributorData: contributorData,
+  );
 
-    for (SongPart part in songParts) {
+  /// Pola edytora bez pustych wpisów — jak w [toApiJsonMap], żeby podgląd
+  /// nie pokazywał pustych etykiet dla niewypełnionych pól.
+  static List<String> _filled(List<String> texts) =>
+      texts.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
 
-      if(!hasRefren && part.element == refrenPart.element)
-        continue;
-
-      chords += part.chords;
-
-      int textLines =  part.getText(withTabs: part.shift).split("\n").length;
-      int chodsLines = part.chords.split("\n").length;
-
-      for(int j=0; j<textLines-chodsLines; j++)
-        chords += '\n';
-
-      chords += '\n\n';
-    }
-
-    if(chords.length>0) chords = chords.substring(0, chords.length-2);
-
-    return chords;
+  /// Piosenka do pokazania (podgląd), bez oceny i transpozycji.
+  SongReading get reading {
+    final (:header, :content) = parsed;
+    return SongReading(header, content);
   }
 
   /// [withPiosenkomatData] wypuszcza ślad piosenkomatu do pliku. Domyślnie
@@ -285,38 +304,38 @@ class SongRaw extends SongCore{
   Map toApiJsonMap({bool withId = true, bool withPiosenkomatData = false}){
 
     Map map = {};
-    map[SongCore.PARAM_TITLE] = title.trim();
-    map[SongCore.PARAM_HID_TITLES] = hidTitles.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
+    map[SongKeys.PARAM_TITLE] = title.trim();
+    map[SongKeys.PARAM_HID_TITLES] = _filled(hidTitles);
     final origins = [for(final origin in this.origins) if(origin.value.trim().isNotEmpty) origin.toJsonMap()];
     if(origins.isNotEmpty)
-      map[SongCore.PARAM_ORIGINS] = origins;
-    map[SongCore.PARAM_TEXT_AUTHORS] = authors.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
-    map[SongCore.PARAM_COMPOSERS] = composers.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
-    map[SongCore.PARAM_PERFORMERS] = performers.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
-    map[SongCore.PARAM_REL_DATE] = releaseDate?.toIso8601String();
-    map[SongCore.PARAM_SHOW_REL_DATE_MONTH] = showRelDateMonth;
-    map[SongCore.PARAM_SHOW_REL_DATE_DAY] = showRelDateDay;
-    map[SongCore.PARAM_YT_VIDEO_ID] = youtubeVideoId;
-    map[SongCore.PARAM_CONTRIB_REFS] = contribRefs.where((contribRefs) => contribRefs.isNotEmpty)
+      map[SongKeys.PARAM_ORIGINS] = origins;
+    map[SongKeys.PARAM_TEXT_AUTHORS] = _filled(authors);
+    map[SongKeys.PARAM_COMPOSERS] = _filled(composers);
+    map[SongKeys.PARAM_PERFORMERS] = _filled(performers);
+    map[SongKeys.PARAM_REL_DATE] = releaseDate?.toIso8601String();
+    map[SongKeys.PARAM_SHOW_REL_DATE_MONTH] = showRelDateMonth;
+    map[SongKeys.PARAM_SHOW_REL_DATE_DAY] = showRelDateDay;
+    map[SongKeys.PARAM_YT_VIDEO_ID] = youtubeVideoId;
+    map[SongKeys.PARAM_CONTRIB_REFS] = contribRefs.where((contribRefs) => contribRefs.isNotEmpty)
         .map((contribRefs) => contribRefs.toApiJsonMap()).toList();
-    map[SongCore.PARAM_CONTRIBUTOR_DATA] = contributorData?.toJsonMap();
+    map[SongKeys.PARAM_CONTRIBUTOR_DATA] = contributorData?.toJsonMap();
 
-    map[SongCore.PARAM_TAGS] = tags;
+    map[SongKeys.PARAM_TAGS] = tags;
 
     if(withPiosenkomatData && piosenkomatData != null)
-      map[SongCore.PARAM_PIOSENKOMAT] = piosenkomatData!.toJsonMap();
+      map[SongKeys.PARAM_PIOSENKOMAT] = piosenkomatData!.toJsonMap();
 
     // Bez klucza, gdy piosenka nie powstała z poprawiania — żeby nie zaśmiecać
     // piosenek pisanych od zera.
     if(basedOnSongId != null)
-      map[SongCore.PARAM_BASED_ON_SONG_ID] = basedOnSongId;
+      map[SongKeys.PARAM_BASED_ON_SONG_ID] = basedOnSongId;
 
     // Lokalnie — serializacja nie może zmieniać piosenki (pusty refren nie
     // wyłącza `this.hasRefren`, tylko znika z wyniku).
     final bool hasRefren = this.hasRefren && !refrenPart.isEmpty;
 
     if(hasRefren)
-      map[SongCore.PARAM_REFREN] = {
+      map[SongKeys.PARAM_REFREN] = {
         'text': correctPartText(refrenPart.getText()),
         'chords': correctPartChords(refrenPart.chords),
         'shift': true
@@ -347,16 +366,13 @@ class SongRaw extends SongCore{
     if(hasRefren && refCount>0)
       parts.add({'refren': refCount});
 
-    map[SongCore.PARAM_PARTS] = parts;
+    map[SongKeys.PARAM_PARTS] = parts;
 
     if(withId) return {id : map};
     else return map;
   }
 
   String get code => jsonEncode(toApiJsonMap(withId: false));
-
-  @override
-  SongRate? get rate => null;
 
   static String correctPartText(String text){
 

@@ -1,7 +1,7 @@
 /// Skąd ma lecieć dźwięk: konkretne nagranie mp3 albo film piosenki.
 library;
 
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_header.dart';
 
 import 'song_audio.dart';
 
@@ -9,12 +9,12 @@ import 'song_audio.dart';
 /// a nagranie ma tylko [Mp3Source], bez `audio!`.
 sealed class PlaybackSource {
 
-  final SongCore song;
+  final SongHeader song;
 
   const PlaybackSource(this.song);
 
-  const factory PlaybackSource.mp3(SongCore song, SongAudio audio) = Mp3Source;
-  const factory PlaybackSource.youtube(SongCore song) = YoutubeSource;
+  const factory PlaybackSource.mp3(SongHeader song, SongAudio audio) = Mp3Source;
+  const factory PlaybackSource.youtube(SongHeader song) = YoutubeSource;
 
   /// Nagranie — `null` przy filmie. Zostaje dla gospodarzy (apka buduje z niego
   /// powiadomienie); w rdzeniu rozróżniamy typem.
@@ -61,11 +61,11 @@ final class YoutubeSource extends PlaybackSource {
 }
 
 /// Wszystkie źródła piosenki, w kolejności kafelków: nagrania, potem film.
-List<PlaybackSource> playbackSourcesOf(SongCore song) => [
+List<PlaybackSource> playbackSourcesOf(SongHeader song) => [
   for (final SongAudio audio in AudioMeta.audiosOf(song.id)) PlaybackSource.mp3(song, audio),
   if (song.youtubeVideoId?.isNotEmpty ?? false) PlaybackSource.youtube(song),
 ];
 
 /// Co odpalić, gdy nikt nie wybrał: mp3 ma pierwszeństwo — lepszy dźwięk
 /// i nie wymaga WebView. `null`, gdy piosenka nie ma czym grać.
-PlaybackSource? preferredPlaybackSourceOf(SongCore song) => playbackSourcesOf(song).firstOrNull;
+PlaybackSource? preferredPlaybackSourceOf(SongHeader song) => playbackSourcesOf(song).firstOrNull;

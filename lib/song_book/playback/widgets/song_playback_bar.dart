@@ -21,7 +21,7 @@ import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/comm_widgets/app_text.dart';
 import 'package:harcapp_core/comm_widgets/app_toast.dart';
 import 'package:harcapp_core/song_book/settings.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_header.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:harcapp_core/values/strings.dart';
 import 'package:youtube_player_iframe/youtube_player_iframe.dart' as yt;
@@ -149,7 +149,7 @@ class SongPlaybackBar extends StatefulWidget {
   /// Wysokość całego paska: rzędy najwyższego kafelka plus margines.
   static double _barHeight(bool anyWraps) => rowsHeight(anyWraps) + padding.vertical;
 
-  final SongCore song;
+  final SongHeader song;
   final PlaybackBarMode mode;
   final SongBookSettingsTemplate settings;
 
@@ -167,7 +167,7 @@ class SongPlaybackBar extends StatefulWidget {
 
   /// Wysokość paska dla tej piosenki przy tej szerokości: najwyższy z kafelków,
   /// żeby pasek nie skakał przy przewijaniu między nimi.
-  static double heightFor(SongCore song, double viewportWidth) {
+  static double heightFor(SongHeader song, double viewportWidth) {
     final double maxWidth = viewportWidth - padding.horizontal;
     final bool anyWraps = playbackSourcesOf(song)
         .any((s) => _tileWraps(s, maxWidth, PlaybackBarMode.interactive));
@@ -176,10 +176,10 @@ class SongPlaybackBar extends StatefulWidget {
 
   /// Ile góry ekranu zasłania przyklejony pasek tej piosenki — zero, gdy nic
   /// się nie przykleja.
-  static double stickyExtent(SongCore song, double viewportWidth, SongBookSettingsTemplate settings) =>
+  static double stickyExtent(SongHeader song, double viewportWidth, SongBookSettingsTemplate settings) =>
       isSticky(song, settings) ? heightFor(song, viewportWidth) : 0;
 
-  static bool isSticky(SongCore song, SongBookSettingsTemplate settings) =>
+  static bool isSticky(SongHeader song, SongBookSettingsTemplate settings) =>
       settings.stickyPlaybackBar && _playback.isEngaged(song);
 
   @override
@@ -189,7 +189,7 @@ class SongPlaybackBar extends StatefulWidget {
 
 class _SongPlaybackBarState extends State<SongPlaybackBar> {
 
-  SongCore get song => widget.song;
+  SongHeader get song => widget.song;
   PlaybackBarMode get mode => widget.mode;
 
   late List<PlaybackSource> _sources = playbackSourcesOf(song);
@@ -201,7 +201,7 @@ class _SongPlaybackBarState extends State<SongPlaybackBar> {
   /// z pozycją `PageView` i WebView YouTube'a, w środku grania.
   final GlobalKey _bodyKey = GlobalKey();
 
-  StreamSubscription<SongCore>? _continueSub;
+  StreamSubscription<SongHeader>? _continueSub;
 
   /// `PageView` woła `onPageChanged` także bez przewinięcia — a pasek zmienia
   /// wysokość w trakcie odtwarzania. Bez tego start nagrania sam siebie uciszał.
@@ -906,7 +906,7 @@ enum _YoutubeAction {
   final String text;
 }
 
-Future<void> _showYoutubeOptions(BuildContext context, SongCore song, Offset globalPosition) async {
+Future<void> _showYoutubeOptions(BuildContext context, SongHeader song, Offset globalPosition) async {
 
   final String? link = song.youtubeUrl;
   if (link == null) return;

@@ -63,7 +63,7 @@ void main() {
   test('nowa osoba: stała jak w data.dart, nadawca pierwszy w emails', () async {
     final items = classifyBatch([
       msgFrom(await completeEmail(registered: _jan), id: 'a'),
-    ], book: SongBook.empty);
+    ], book: SongbookIndex.empty);
     final report = peopleOf(items);
     expect(report.newContributors, hasLength(1));
     final n = report.newContributors.single;
@@ -84,7 +84,7 @@ void main() {
     final items = classifyBatch([
       msgFrom(await completeEmail(registered: _jan), id: 'a'),
       msgFrom(await completeEmail(registered: _jan, song: sampleSong(title: 'Druga', lyrics: 'Zupełnie inny tekst o morzu i żaglach')), id: 'b'),
-    ], book: SongBook.empty);
+    ], book: SongbookIndex.empty);
     final report = peopleOf(items);
     expect(report.newContributors, hasLength(1));
     expect(report.newContributors.single.songTitles, hasLength(2));
@@ -95,7 +95,7 @@ void main() {
     final email = known.emails.first;
     final items = classifyBatch([
       msgFrom(await completeEmail(from: 'Ktoś <$email>', registered: known), id: 'a'),
-    ], book: SongBook.empty);
+    ], book: SongbookIndex.empty);
     final report = peopleOf(items);
     expect(report.newContributors, isEmpty);
     expect(report.knownByEmail.keys, [email.toLowerCase()]);
@@ -152,7 +152,7 @@ void main() {
   test('bez bloku osoby → tylko adnotacja', () async {
     final items = classifyBatch([
       msgFrom(await completeEmail(), id: 'a'),
-    ], book: SongBook.empty);
+    ], book: SongbookIndex.empty);
     final report = peopleOf(items);
     expect(report.newContributors, isEmpty);
     expect(report.anonymousByEmail.keys, ['jan.testowy@example.com']);
@@ -166,7 +166,7 @@ void main() {
     );
     final items = classifyBatch([
       msgFrom(await completeEmail(from: 'X <nowy.adres.xyz@example.com>', registered: clash), id: 'a'),
-    ], book: SongBook.empty);
+    ], book: SongbookIndex.empty);
     final dart = emitPeopleDart(peopleOf(items));
     expect(dart, contains('const RegisteredContributor ${dartConstName(existing)}_2 = '));
     expect(dart, contains('// UWAGA: w data.dart jest już ${dartConstName(existing)}.'));
@@ -186,7 +186,7 @@ void main() {
         ),
         id: 'b',
       ),
-    ], book: SongBook.empty);
+    ], book: SongbookIndex.empty);
     final plan = RunPlan.fromClassified(items, id: 'test');
 
     // Tak jak strona: piosenki przez plik i z powrotem, jednej brak.

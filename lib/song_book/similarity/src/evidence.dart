@@ -5,7 +5,7 @@ library;
 import 'dart:math';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 
 import 'chords.dart';
 import 'lines.dart';
@@ -33,7 +33,7 @@ class SameId extends Similarity {
 
 /// Tytuł główny jednej to tytuł (główny albo ukryty) drugiej, po
 /// normalizacji jak w wyszukiwarce. Sam wspólny tytuł ukryty się nie liczy —
-/// patrz [SongProfile.sharesTitleWith].
+/// patrz [SongSimilarityProfile.sharesTitleWith].
 class SameTitle extends Similarity {
   const SameTitle();
   @override
@@ -66,7 +66,7 @@ class SharedLines extends Similarity {
   /// każde pokrycie jest przypadkiem.
   final double total, otherTotal;
 
-  SharedLines._(this.best, this.otherBest, SongProfile a, SongProfile b)
+  SharedLines._(this.best, this.otherBest, SongSimilarityProfile a, SongSimilarityProfile b)
       : _lines = a.lines,
         _otherLines = b.lines,
         total = a.totalWeight,
@@ -171,15 +171,15 @@ class SameRecording extends Similarity {
 /// Pole metadanych porównywane dosłownie: [key] jak w JSON-ie piosenki
 /// (jedzie do plików przeglądu i raportów), [label] — po polsku, do pokazania.
 enum MetadataField {
-  title(SongCore.PARAM_TITLE, 'tytuł'),
-  hidTitles(SongCore.PARAM_HID_TITLES, 'tytuły ukryte'),
-  origins(SongCore.PARAM_ORIGINS, 'pochodzenie'),
-  authors(SongCore.PARAM_TEXT_AUTHORS, 'autorzy'),
-  composers(SongCore.PARAM_COMPOSERS, 'kompozytorzy'),
-  performers(SongCore.PARAM_PERFORMERS, 'wykonawcy'),
-  releaseDate(SongCore.PARAM_REL_DATE, 'data wydania'),
-  youtube(SongCore.PARAM_YT_VIDEO_ID, 'YouTube'),
-  tags(SongCore.PARAM_TAGS, 'tagi');
+  title(SongKeys.PARAM_TITLE, 'tytuł'),
+  hidTitles(SongKeys.PARAM_HID_TITLES, 'tytuły ukryte'),
+  origins(SongKeys.PARAM_ORIGINS, 'pochodzenie'),
+  authors(SongKeys.PARAM_TEXT_AUTHORS, 'autorzy'),
+  composers(SongKeys.PARAM_COMPOSERS, 'kompozytorzy'),
+  performers(SongKeys.PARAM_PERFORMERS, 'wykonawcy'),
+  releaseDate(SongKeys.PARAM_REL_DATE, 'data wydania'),
+  youtube(SongKeys.PARAM_YT_VIDEO_ID, 'YouTube'),
+  tags(SongKeys.PARAM_TAGS, 'tagi');
 
   const MetadataField(this.key, this.label);
   final String key;
@@ -207,7 +207,7 @@ class MetadataDiff extends Similarity {
 }
 
 /// Wszystkie dowody, jakie da się zebrać między [a] („ta”) i [b] („tamta”).
-List<Similarity> compare(SongProfile a, SongProfile b) {
+List<Similarity> compare(SongSimilarityProfile a, SongSimilarityProfile b) {
   final out = <Similarity>[];
   if (a.id.isNotEmpty && a.id == b.id) out.add(const SameId());
   if (a.sharesTitleWith(b)) out.add(const SameTitle());

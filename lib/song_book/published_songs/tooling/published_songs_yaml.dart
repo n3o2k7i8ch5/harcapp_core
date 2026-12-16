@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:yaml/yaml.dart';
 
 import '../../../comm_classes/text_utils.dart';
+import '../../legacy_song_map.dart';
 import '../../song_pool.dart';
 
 /// Piosenka z pliku YAML: id i mapa piosenki (jak w `.hrcpsng`, bez id).
@@ -71,13 +72,14 @@ class PublishedSongsYaml{
     final List<YamlSong> songs = [];
     for(final File file in files){
       final String name = file.uri.pathSegments.last;
-      final YamlSong entry;
+      final YamlSong read;
       try {
-        entry = songFromYaml(file.readAsStringSync());
+        read = songFromYaml(file.readAsStringSync());
       } on Object catch(e){
         throw SongFileError(file.path, '$e');
       }
-      final (id, song) = entry;
+      final String id = read.$1;
+      final Map<String, Object?> song = Map<String, Object?>.from(upgradeLegacySongMap(read.$2));
       if(PublishedSongsYaml.fileNameOf(id) != name)
         throw SongFileError(file.path, 'nazwa pliku powinna być ${PublishedSongsYaml.fileNameOf(id)} (z id „$id”)');
       if(SongPool.ofId(id) != pool)
@@ -88,7 +90,7 @@ class PublishedSongsYaml{
       if(other != null)
         throw SongFileError(file.path, 'to samo id co w $other');
       pathById[id] = file.path;
-      songs.add(entry);
+      songs.add((id, song));
     }
     songs.sort(PublishedSongsYaml.compareSongTitles);
     return songs;

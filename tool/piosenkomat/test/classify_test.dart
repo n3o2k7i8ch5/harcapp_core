@@ -21,7 +21,7 @@ void main() {
   _threads();
 
   test('kompletna nowa piosenka → kandydat bez zarzutu, ze zgodą, datą i nadawcą', () async {
-    final got = classify(msgFrom(await completeEmail()), book: SongBook.empty);
+    final got = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty);
     final song = got.song!;
     expect(got.destination, Destination.candidate);
     expect(got.issues, isEmpty);
@@ -44,7 +44,7 @@ void main() {
     test('karta bez adresu + nadawca → jedna osoba, nie karta i goły mejl', () async {
       // Tak wysyła apka: karta w `add_pers` bez adresu, adres osobno.
       final song = sampleSong()..contribRefs = [ContributorRef(person: card('Patrycja Dudzinska'))];
-      final got = classify(msgFrom(await completeEmail(song: song)), book: SongBook.empty);
+      final got = classify(msgFrom(await completeEmail(song: song)), book: SongbookIndex.empty);
       final refs = got.song!.contribRefs;
       expect(refs, hasLength(1), reason: 'druga pozycja z samym mejlem to bug, który irytował przy przeglądzie');
       expect(refs.single.person?.name, 'Patrycja Dudzinska');
@@ -59,7 +59,7 @@ void main() {
       final mail = submissionEmail(submissions: [
         SongSubmission(kind: SubmissionKind.newSong, song: song, senderIsContributor: true),
       ]);
-      final got = classify(msgFrom(mail.eml), book: SongBook.empty);
+      final got = classify(msgFrom(mail.eml), book: SongbookIndex.empty);
       expect(got.song!.contribRefs.single.emailRef, 'jan.testowy@example.com');
       expect(issuesOf(got), isNot(contains(SongIssue.guessedContributor)));
     });
@@ -70,7 +70,7 @@ void main() {
         ContributorRef(person: card('Jedna')),
         ContributorRef(person: card('Druga')),
       ];
-      final got = classify(msgFrom(await completeEmail(song: song)), book: SongBook.empty);
+      final got = classify(msgFrom(await completeEmail(song: song)), book: SongbookIndex.empty);
       expect(issuesOf(got), contains(SongIssue.severalContributors));
       expect(got.labels, contains(SongLabel.severalContributors.label));
       final refs = got.song!.contribRefs;
@@ -83,14 +83,14 @@ void main() {
       final song = sampleSong()..contribRefs = [
         ContributorRef(person: card('Jan'), emailRef: 'jan.testowy@example.com'),
       ];
-      final got = classify(msgFrom(await completeEmail(song: song)), book: SongBook.empty);
+      final got = classify(msgFrom(await completeEmail(song: song)), book: SongbookIndex.empty);
       expect(got.song!.contribRefs, hasLength(1));
     });
   });
 
   group('cechy → uwagi:', () {
-    Future<Classified> run(String raw, {SongBook? book}) async =>
-        classify(msgFrom(raw), book: book ?? SongBook.empty);
+    Future<Classified> run(String raw, {SongbookIndex? book}) async =>
+        classify(msgFrom(raw), book: book ?? SongbookIndex.empty);
 
     test('własna wiadomość', () async {
       final got = await run(await completeEmail(userMessage: 'Czy możecie dodać transpozycję?'));
@@ -122,7 +122,7 @@ void main() {
     test('nie da się sparsować → rejected/unparsable, rzuć okiem', () {
       final got = classify(
         ContribMessage(id: 'x', body: 'Cześć, mam pytanie', subject: 'Cześć'),
-        book: SongBook.empty,
+        book: SongbookIndex.empty,
       );
       expect(got.destination, Destination.rejectUnparsable);
       expect(got.song, isNull);
@@ -176,7 +176,7 @@ void main() {
 
     group('pochodzenie:', () {
       const shrek = SongOrigin(SongOriginType.animation, 'Shrek');
-      SongBook bookWithShrek() => bookWith([sampleSong()..origins = [shrek]]);
+      SongbookIndex bookWithShrek() => bookWith([sampleSong()..origins = [shrek]]);
 
       test('poprawka bez pochodzenia (stara apka) bierze je z poprawianej piosenki', () async {
         final got = classify(msgFrom(await completeEmail(isNew: false, song: sampleSong())),
@@ -227,7 +227,7 @@ void main() {
     });
 
     test('bez deklaracji i bez czego zgadnąć → no-target-in-app', () async {
-      final got = classify(msgFrom(await completeEmail(isNew: false)), book: SongBook.empty);
+      final got = classify(msgFrom(await completeEmail(isNew: false)), book: SongbookIndex.empty);
       expect(issuesOf(got), [SongIssue.noTargetInApp]);
       expect(pickCorrectionTarget(got.submission)?.id, isNull);
     });
@@ -246,7 +246,7 @@ void main() {
       expect(pickCorrectionTarget(got.submission)?.id, 'o!_wskazana');
       expect(pickCorrectionTarget(got.submission)?.guessed ?? false, isFalse);
       expect(issuesOf(got), isNot(contains(SongIssue.guessedCorrectionTarget)));
-      expect(got.submission.appMatch?.song.id, 'o!_wskazana',
+      expect(got.submission.appMatch?.id, 'o!_wskazana',
           reason: 'porównujemy z pierwowzorem wskazanym przez apkę');
       expect(issuesOf(got), isNot(contains(SongIssue.noTargetInApp)));
     });
@@ -264,7 +264,7 @@ void main() {
     });
     test('nowa piosenka nie niesie deklaracji celu', () async {
       final got = classify(msgFrom(await completeEmail(basedOnSongId: 'o!_cokolwiek')),
-          book: SongBook.empty);
+          book: SongbookIndex.empty);
       expect(got.submission.declaredCorrectionTarget, isNull);
       expect(pickCorrectionTarget(got.submission)?.id, isNull);
     });
@@ -279,7 +279,7 @@ void main() {
       final got = classify(msgFrom(await completeEmail(song: song)),
           book: bookWith([pierwowzor, wApce]));
       expect(got.submission.declaredCorrectionTarget, isNull);
-      expect(got.submission.appMatch?.song.id, 'o!_juz_jest');
+      expect(got.submission.appMatch?.id, 'o!_juz_jest');
       expect(got.destination, Destination.rejectAlreadyInApp);
     });
     test('identyczna poprawka bez słowa komentarza → odrzut, nie do pliku', () async {
@@ -325,7 +325,7 @@ void main() {
   ),
   emails: ["jan.testowy@example.com"],
 );''';
-    final got = classify(msgFrom(await legacyEmail(song: sampleSong(), personCode: jan)), book: SongBook.empty);
+    final got = classify(msgFrom(await legacyEmail(song: sampleSong(), personCode: jan)), book: SongbookIndex.empty);
     expect(got.submission.shape, ContribEmailShape.legacy);
     expect(got.isClean, isTrue);
     expect(got.song!.title, sampleSong().title);
@@ -347,7 +347,7 @@ void main() {
           '### Kod piosenki:\n\n'
           '${jsonEncode({'o!_x': sampleSong().toApiJsonMap(withId: false)})}\n',
     );
-    final got = classify(oldApp, book: SongBook.empty);
+    final got = classify(oldApp, book: SongbookIndex.empty);
     expect(got.submission.isOldApp, isTrue);
     expect(got.song!.piosenkomatData!.isOldApp, isTrue);
     // Zgoda to osobny fakt od formatu: stara apka o nią nie pytała, więc jej nie ma.
@@ -397,7 +397,7 @@ void _threads() {
         subject: 'Re: Nowa piosenka', from: original.from,
         date: DateTime.parse('2026-09-07T10:00:00+02:00'),
       );
-      final out = classifyBatch([original, reply], book: SongBook.empty);
+      final out = classifyBatch([original, reply], book: SongbookIndex.empty);
       expect(out, hasLength(1));
       final c = out.single;
       expect(c.message.id, 'm1', reason: 'cytat nie jest własnym kodem');
@@ -414,7 +414,7 @@ void _threads() {
         subject: 'Re: Nowa piosenka', from: original.from,
         date: DateTime.parse('2026-09-07T10:00:00+02:00'),
       );
-      final out = classifyBatch([original, fixed], book: SongBook.empty);
+      final out = classifyBatch([original, fixed], book: SongbookIndex.empty);
       expect(out.single.message.id, 'm2');
       expect(out.single.issues, isEmpty, reason: 'najnowsza z własnym kodem ma YouTube');
       expect(out.single.submission.sentAt, fixed.date);
@@ -427,7 +427,7 @@ void _threads() {
         subject: 'Re: Nowa piosenka', from: 'HarcApp <harcapp@gmail.com>',
         date: DateTime.parse('2026-09-07T10:00:00+02:00'),
       );
-      final out = classifyBatch([original, mine], book: SongBook.empty);
+      final out = classifyBatch([original, mine], book: SongbookIndex.empty);
       expect(out.single.message.id, 'm1');
       expect(out.single.sender, 'jan.testowy@example.com');
     });
@@ -436,7 +436,7 @@ void _threads() {
       final original = msgFrom(await completeEmail(), id: 'm1');
       final reply = ContribMessage(
           id: 'm2', threadId: 'm1', body: 'ok', subject: 'Re', from: original.from);
-      final items = classifyBatch([original, reply], book: SongBook.empty);
+      final items = classifyBatch([original, reply], book: SongbookIndex.empty);
       expect(items.single.submission.messages, hasLength(2));
     });
   });

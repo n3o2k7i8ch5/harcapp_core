@@ -17,7 +17,7 @@ Future<(RunPlan, List<SongRaw>)> _scan() async {
   final items = classifyBatch([
     msgFrom(await completeEmail(song: sampleSong(title: 'Czysta', lyrics: 'Zupelnie inne slowa tutaj')), id: 'ok'),
     msgFrom(await completeEmail(song: sampleSong(title: 'Bez YT', yt: null, lyrics: 'Wlazl kotek na plotek')), id: 'yt'),
-  ], book: SongBook.empty);
+  ], book: SongbookIndex.empty);
   expect(items.first.isClean, isTrue);
   expect(items.last.labels, contains(SongLabel.needsReview.label));
   return (RunPlan.fromClassified(items, id: 'test'), [for (final c in items) c.song!]);

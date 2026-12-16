@@ -17,8 +17,8 @@ import 'package:test/test.dart';
 
 import 'helpers.dart';
 
-Classified _classify(String eml, {SongBook? book, String id = 'm1'}) =>
-    classify(msgFrom(eml, id: id), book: book ?? SongBook.empty);
+Classified _classify(String eml, {SongbookIndex? book, String id = 'm1'}) =>
+    classify(msgFrom(eml, id: id), book: book ?? SongbookIndex.empty);
 
 void main() {
   test('.eml z załącznikiem przechodzi cały przebieg', () {
@@ -28,7 +28,7 @@ void main() {
     expect(m.submissionAttachment, isNotNull);
     expect(m.subject, contains('[hrcpsng/app]'));
 
-    final c = classify(m, book: SongBook.empty);
+    final c = classify(m, book: SongbookIndex.empty);
     expect(c.destination, Destination.candidate);
     expect(c.submission.shape, ContribEmailShape.file);
     expect(c.submission.appVersion, '2.4.1');
@@ -151,7 +151,7 @@ void main() {
     final single = submissionEmail(song: sampleSong(title: 'Barka'));
     final out = classifyBatch(
         [msgFrom(multi.eml, id: 'multi'), msgFrom(single.eml, id: 'single')],
-        book: SongBook.empty);
+        book: SongbookIndex.empty);
     final byId = {for (final c in out) c.message.id: c};
     expect(byId['multi']!.destination, Destination.multipleSongs);
     expect(byId['single']!.isClean, isTrue,
@@ -255,7 +255,7 @@ void main() {
     expect(m.songAttachment, isNotNull, reason: 'stary załącznik też ma być widziany');
     expect(m.submissionAttachment, isNotNull);
 
-    final c = classify(m, book: SongBook.empty);
+    final c = classify(m, book: SongbookIndex.empty);
     expect(c.title, 'Nowa');
     expect(c.submission.shape, ContribEmailShape.file);
 
@@ -263,7 +263,7 @@ void main() {
     // wolno po cichu z niej skorzystać: dane mogą się różnić.
     final broken = classify(
       msgFrom(emlWith(mail.fileContent.replaceFirst('Nowa', 'Nowaa')), id: 'm2'),
-      book: SongBook.empty,
+      book: SongbookIndex.empty,
     );
     expect(broken.destination, Destination.rejectCorruptedFile);
     expect(issuesOf(broken), isEmpty);
@@ -316,7 +316,7 @@ void main() {
     expect(m.body, isNot(contains('<div>')), reason: 'treść bierzemy z text/plain');
     expect(m.submissionAttachment, file);
 
-    final c = classify(m, book: SongBook.empty);
+    final c = classify(m, book: SongbookIndex.empty);
     expect(c.destination, Destination.candidate);
     expect(c.submission.userMessage, 'Zapomniałem dodać: refren dwa razy.');
   });
