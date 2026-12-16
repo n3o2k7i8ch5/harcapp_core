@@ -11,7 +11,7 @@ import 'package:harcapp_core/song_book/published_songs/published_songs_store.dar
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
 import 'package:harcapp_core/song_book/parse_song.dart';
-import 'package:harcapp_core/song_book/published_songs/published_songs_codec.dart';
+import 'package:harcapp_core/song_book/published_songs/song_search_index.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 

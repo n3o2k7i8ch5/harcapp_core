@@ -7,7 +7,8 @@ import '../song_search_fields.dart';
 import 'db/open_native.dart' if (dart.library.js_interop) 'db/open_web.dart';
 import 'db/published_songs_db.dart';
 import 'published_songs_asset.dart';
-import 'published_songs_codec.dart';
+import 'song_rows.dart';
+import 'song_search_index.dart';
 
 /// Źródło opublikowanych piosenek śpiewnika (oficjalnych i ukrytych, tylko do odczytu).
 abstract class PublishedSongsStore{

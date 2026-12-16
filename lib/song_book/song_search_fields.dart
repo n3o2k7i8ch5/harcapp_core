@@ -27,7 +27,7 @@ enum SongSearchMatch{
 
 /// Pola piosenki do szukania, już po [searchableWords]. Liczone z nagłówka
 /// i treści — tak samo w pamięci ([match]) i w indeksie FTS5 bazy śpiewnika
-/// (`published_songs_codec.dart`), więc szukanie w bazie i w pamięci daje
+/// (`song_search_index.dart`), więc szukanie w bazie i w pamięci daje
 /// to samo.
 ///
 /// Osoby z rejestru piosenka wskazuje adresem — ich imion tu nie ma.

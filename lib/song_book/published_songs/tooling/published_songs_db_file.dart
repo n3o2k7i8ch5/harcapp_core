@@ -8,7 +8,7 @@ import '../../../comm_classes/bundled_db/bundled_db_file.dart';
 import '../../parse_song.dart';
 import '../../song_map_keys.dart';
 import '../db/published_songs_db.dart';
-import '../published_songs_codec.dart';
+import '../song_rows.dart';
 import 'published_songs_yaml.dart';
 
 /// Plik bazy śpiewnika na dysku: budowanie z YAML-i (generator) i odczyt
