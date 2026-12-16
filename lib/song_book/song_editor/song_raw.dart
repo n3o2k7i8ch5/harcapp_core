@@ -248,13 +248,13 @@ class SongRaw{
   /// [toApiJsonMap], ale bez poprawek, żeby podgląd pokazywał to, co wpisano.
   /// Kolejne wystąpienia refrenu to jedno [SongRefrenRepeat].
   SongBody get _body {
-    final SongVerse? refren = hasRefren?
-      SongVerse(refrenPart.getText(), refrenPart.chords, shift: refrenPart.shift):
+    final SongStanza? refren = hasRefren?
+      SongStanza(refrenPart.getText(), refrenPart.chords, shift: refrenPart.shift):
       null;
     final List<SongBodyPart> parts = [];
     for(final SongPart part in songParts){
       if(part.element != refrenPart.element)
-        parts.add(SongVerse(part.getText(), part.chords, shift: part.shift));
+        parts.add(SongStanza(part.getText(), part.chords, shift: part.shift));
       else if(refren == null)
         continue;
       else if(parts.lastOrNull case SongRefrenRepeat(:final times))

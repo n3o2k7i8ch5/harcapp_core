@@ -61,10 +61,10 @@ PublishedSongRows publishedSongRows(ParsedSong song, {required int position}){
       for(final (i, (kind, part)) in [
         if(body.refren case final refren?) (SongPartKind.refren, refren),
         for(final part in body.parts)
-          (part is SongVerse? SongPartKind.verse: SongPartKind.refrenRepeat, part),
+          (part is SongStanza? SongPartKind.verse: SongPartKind.refrenRepeat, part),
       ].indexed)
         switch(part){
-          SongVerse(:final text, :final chords, :final shift) => SongPartsCompanion.insert(
+          SongStanza(:final text, :final chords, :final shift) => SongPartsCompanion.insert(
             songId: id, position: i, kind: kind,
             partText: Value(text), chords: Value(chords), shift: Value(shift),
           ),
@@ -270,16 +270,16 @@ ParsedSong _songOf(SongRow song, List<SongPartRow> parts, List<SongContributorRo
 /// refrenu bez refrenu odrzuca dopiero `songPartsOf` — jedna reguła dla
 /// bazy i mapy piosenki.
 SongBody _bodyOf(List<SongPartRow> rows){
-  SongVerse? refren;
+  SongStanza? refren;
   final List<SongBodyPart> parts = [];
   for(final row in rows){
     switch(row){
       case SongPartRow(kind: SongPartKind.refrenRepeat, :final times?, partText: null, chords: null, shift: null):
         parts.add(SongRefrenRepeat(times));
       case SongPartRow(kind: SongPartKind.refren || SongPartKind.verse, :final partText?, :final chords?, :final shift?, times: null):
-        final SongVerse verse = SongVerse(partText, chords, shift: shift);
-        if(row.kind == SongPartKind.verse) parts.add(verse);
-        else if(refren == null) refren = verse;
+        final SongStanza stanza = SongStanza(partText, chords, shift: shift);
+        if(row.kind == SongPartKind.verse) parts.add(stanza);
+        else if(refren == null) refren = stanza;
         else throw FormatException('drugi refren (część ${row.position})');
       default:
         throw FormatException('część ${row.position}: kolumny niezgodne z rodzajem „${row.kind.name}”');

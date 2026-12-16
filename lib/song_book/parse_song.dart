@@ -57,21 +57,21 @@ Map<String, Object?> songToMap(ParsedSong song){
     SongKeys.PARAM_CONTRIBUTOR_DATA: content.contributorData?.toJsonMap(),
     SongKeys.PARAM_TAGS: header.tags,
     if(body.refren case final refren?)
-      SongKeys.PARAM_REFREN: _verseMap(refren),
+      SongKeys.PARAM_REFREN: _stanzaMap(refren),
     SongKeys.PARAM_PARTS: [
       for(final SongBodyPart part in body.parts)
         switch(part){
-          SongVerse() => _verseMap(part),
+          SongStanza() => _stanzaMap(part),
           SongRefrenRepeat(:final times) => {SongKeys.PARAM_PART_REFREN: times},
         },
     ],
   };
 }
 
-Map<String, Object?> _verseMap(SongVerse verse) => {
-  SongKeys.PARAM_PART_TEXT: verse.text,
-  SongKeys.PARAM_PART_CHORDS: verse.chords,
-  SongKeys.PARAM_PART_SHIFT: verse.shift,
+Map<String, Object?> _stanzaMap(SongStanza stanza) => {
+  SongKeys.PARAM_PART_TEXT: stanza.text,
+  SongKeys.PARAM_PART_CHORDS: stanza.chords,
+  SongKeys.PARAM_PART_SHIFT: stanza.shift,
 };
 
 /// Osoba dodająca tak, jak ją zapisano — bez [ContributorRef.toApiJsonMap],

@@ -5,22 +5,22 @@ import 'dart:math';
 import 'song_map_keys.dart';
 
 /// Część piosenki tak, jak ją zapisano ([SongKeys.PARAM_PARTS]): zwrotka
-/// ([SongVerse]) albo refren ([SongRefrenRepeat]).
+/// ([SongStanza]) albo powtórzenie refrenu ([SongRefrenRepeat]).
 sealed class SongBodyPart{}
 
-/// Zwrotka albo refren tak, jak je zapisano: tekst, chwyty i czy przesunięta.
-/// Wcięcie i dopełnienie liniami dokłada dopiero [songPartsOf].
-final class SongVerse implements SongBodyPart{
+/// Strofa — zwrotka albo refren — tak, jak ją zapisano: tekst, chwyty i czy
+/// przesunięta. Wcięcie i dopełnienie liniami dokłada dopiero [songPartsOf].
+final class SongStanza implements SongBodyPart{
 
   final String text;
   final String chords;
   final bool shift;
 
-  const SongVerse(this.text, this.chords, {this.shift = false});
+  const SongStanza(this.text, this.chords, {this.shift = false});
 
   @override
   bool operator ==(Object other) =>
-      other is SongVerse && other.text == text && other.chords == chords && other.shift == shift;
+      other is SongStanza && other.text == text && other.chords == chords && other.shift == shift;
 
   @override
   int get hashCode => Object.hash(text, chords, shift);
@@ -47,9 +47,9 @@ final class SongRefrenRepeat implements SongBodyPart{
 /// edytor i udostępnianie dostają piosenkę w tej postaci, w jakiej ją wpisano.
 final class SongBody{
 
-  /// `null` — piosenka bez refrenu. Refren jest zawsze wcięty; jego [SongVerse.shift]
+  /// `null` — piosenka bez refrenu. Refren jest zawsze wcięty; jego [SongStanza.shift]
   /// tylko przechodzi przez zapis.
-  final SongVerse? refren;
+  final SongStanza? refren;
   final List<SongBodyPart> parts;
 
   const SongBody({this.refren, this.parts = const []});
@@ -60,7 +60,7 @@ final class SongBody{
   factory SongBody.fromSongMap(Map songMap) => SongBody(
     refren: switch(songMap[SongKeys.PARAM_REFREN]){
       null => null,
-      final Map refren => _verseOf(refren),
+      final Map refren => _stanzaOf(refren),
       final other => throw FormatException('refren to nie mapa: $other'),
     },
     parts: [
@@ -68,11 +68,11 @@ final class SongBody{
         if(part.containsKey(SongKeys.PARAM_PART_REFREN))
           SongRefrenRepeat(part[SongKeys.PARAM_PART_REFREN] as int)
         else
-          _verseOf(part),
+          _stanzaOf(part),
     ],
   );
 
-  static SongVerse _verseOf(Map map) => SongVerse(
+  static SongStanza _stanzaOf(Map map) => SongStanza(
     map[SongKeys.PARAM_PART_TEXT] as String,
     map[SongKeys.PARAM_PART_CHORDS] as String,
     shift: map[SongKeys.PARAM_PART_SHIFT] == true,
@@ -123,7 +123,7 @@ List<(String, String, bool)> songPartsOf(SongBody body) => [
         ],
         null => throw const FormatException('powtórzenie refrenu bez refrenu'),
       },
-      SongVerse(:final text, :final chords, :final shift) => [
+      SongStanza(:final text, :final chords, :final shift) => [
         paddedSongPart(shift? _tabbed(text): text, chords, false),
       ],
     },

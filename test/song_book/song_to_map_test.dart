@@ -50,8 +50,8 @@ void main(){
       };
       final ParsedSong song = parseSong('o!_x', map);
       expect(song.content.body, SongBody(
-        refren: SongVerse('Ref', 'C', shift: true),
-        parts: [SongVerse('Raz', 'a', shift: true), SongRefrenRepeat(2), SongVerse('Dwa', ''), SongRefrenRepeat(0)],
+        refren: SongStanza('Ref', 'C', shift: true),
+        parts: [SongStanza('Raz', 'a', shift: true), SongRefrenRepeat(2), SongStanza('Dwa', ''), SongRefrenRepeat(0)],
       ));
       expect(song.content.parts.map((p) => p.$3), [false, true, true, false]);
       expect(songToMap(song), map);
