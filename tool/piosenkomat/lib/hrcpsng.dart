@@ -2,7 +2,6 @@ import 'dart:io';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/import_hrcpsng.dart';
-import 'package:harcapp_core/song_book/legacy_song_map.dart';
 import 'package:harcapp_core/song_book/parse_song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
@@ -11,30 +10,24 @@ import 'package:path/path.dart' as p;
 
 import 'similarity.dart';
 
-/// Piosenki już w apce, do porównań — z pliku bazy śpiewnika, tym samym
-/// parserem, co strona i apka: refren z osobnego pola wchodzi do tekstu tak
-/// samo, jak w zgłoszeniu.
+/// Piosenki już w apce, do porównań — z pliku bazy śpiewnika, tak jak czyta
+/// je apka: refren z osobnego pola wchodzi do tekstu tak samo, jak
+/// w zgłoszeniu.
 SongbookIndex loadBook(String path) {
   if (!File(path).existsSync()) {
     throw FileSystemException('Nie znaleziono śpiewnika', path);
   }
-  final List<PublishedSongEntry> entries;
+  final List<ParsedSong> songs;
   try {
-    entries = PublishedSongsDbFile.read(path);
+    songs = PublishedSongsDbFile.read(path);
   } on Object catch (e) {
     throw FileSystemException(
         'To nie plik bazy śpiewnika (pobrany z LFS? `git lfs pull`): $e', path);
   }
-  final songs = <SimilarityEntry<ParsedSong>>[];
-  for (final (:id, :song, pool: _) in entries) {
-    try {
-      final parsed = parseSong(id, upgradeLegacySongMap(song));
-      songs.add((song: parsed, profile: SongSimilarityProfile.ofParsed(parsed)));
-    } on Object catch (e) {
-      throw FileSystemException('Śpiewnik: nie da się odczytać piosenki $id ($e)', path);
-    }
-  }
-  return SongbookIndex(songs);
+  return SongbookIndex([
+    for (final song in songs)
+      (song: song, profile: SongSimilarityProfile.ofParsed(song)),
+  ]);
 }
 
 /// Nadaje zdublowanym id sufiks `~2`, `~3`… **w piosenkach**, zanim cokolwiek

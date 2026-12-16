@@ -8,13 +8,14 @@ import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/own_songs/tmp_file_own_songs_store.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_store.dart';
-import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
 import 'package:harcapp_core/song_book/parse_song.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_codec.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/values/people/utils.dart';
+
+import '../published_songs_fixture.dart';
 
 class _Asset implements BundledDbAsset{
   final Uint8List bytes;
@@ -50,7 +51,7 @@ void main(){
 
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
 
-  final List<PublishedSongEntry> entries = PublishedSongsDbFile.read(PublishedSongsYaml.dbFile);
+  final List<PublishedSongEntry> entries = publishedSongEntries();
   final Map<String, SongSearchFields> fields = {
     for(final e in entries) e.id: _fieldsOf(e.song, id: e.id),
   };
@@ -60,7 +61,7 @@ void main(){
     final Set<String> registered = registeredEmailsMatching(searchablePhrase);
     return {
       for(final e in entries)
-        if(pools == null || pools.contains(e.pool))
+        if(pools == null || pools.contains(SongPool.ofId(e.id)))
           if(fields[e.id]!.match(searchablePhrase, registeredEmails: registered) case final match?)
             e.id: match,
     };
@@ -242,7 +243,7 @@ void main(){
         final refs = await store.contributorRefs(pool);
         final expected = {
           for(final e in entries)
-            if(e.pool == pool)
+            if(SongPool.ofId(e.id) == pool)
               if(SongContent.fromSongMap(e.song).contribRefs case final r when r.isNotEmpty) e.id: r,
         };
         expect(refs.keys.toList(), expected.keys.toList());

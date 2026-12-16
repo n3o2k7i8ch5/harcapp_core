@@ -1,18 +1,15 @@
+import 'dart:convert';
 import 'dart:io';
-import 'dart:typed_data';
 
 import 'package:drift/native.dart';
 import 'package:sqlite3/sqlite3.dart';
 
 import '../../../comm_classes/bundled_db/bundled_db_file.dart';
-import '../../song_pool.dart';
+import '../../parse_song.dart';
+import '../../song_map_keys.dart';
 import '../db/published_songs_db.dart';
 import '../published_songs_codec.dart';
 import 'published_songs_yaml.dart';
-
-/// Piosenka z pliku bazy śpiewnika: pula, id i mapa piosenki (jak w YAML-u,
-/// bez id).
-typedef PublishedSongEntry = ({SongPool pool, String id, Map song});
 
 /// Plik bazy śpiewnika na dysku: budowanie z YAML-i (generator) i odczyt
 /// (narzędzia, testy). Apka i strona otwierają ten sam plik z assetów przez
@@ -40,17 +37,26 @@ class PublishedSongsDbFile{
       bundled.isUpToDate((path) => build(yaml, path));
 
   /// Buduje plik bazy [path] z [yaml] od zera, bez wersji — tę wpisuje
-  /// [BundledDbFile]. Rzuca, gdy któraś piosenka nie daje się odczytać — śpiewnik z dziurą nie
-  /// powinien wyjść do apki.
+  /// [BundledDbFile]. Śpiewnik z dziurą nie powinien wyjść do apki, więc
+  /// rzuca, gdy:
+  /// - piosenki nie da się odczytać ([FormatException]);
+  /// - baza zgubiłaby albo zmieniła coś z pliku piosenki ([SongFileError]);
+  /// - piosenka odczytana z gotowej bazy nie jest tą z YAML-a ([StateError]).
   static Future<void> build(PublishedSongsYaml yaml, String path) async {
-    final List<SongsCompanion> rows = [];
-    for(final (pool, songs) in [(SongPool.official, yaml.official), (SongPool.hidden, yaml.hidden)])
-      for(final (i, (id, song)) in songs.indexed){
+    final List<ParsedSong> songs = [];
+    final List<PublishedSongRows> rows = [];
+    for(final pool in [yaml.official, yaml.hidden])
+      for(final (i, (id, song)) in pool.indexed){
+        final ParsedSong parsed;
         try {
-          rows.add(publishedSongRow(pool: pool, id: id, position: i, song: song));
+          parsed = parseSong(id, song);
         } on Object catch(e){
           throw FormatException('$id: nie da się odczytać piosenki ($e)');
         }
+        if(songMapLoss(song, songToMap(parsed)) case final loss?)
+          throw SongFileError(PublishedSongsYaml.pathOf(id), loss);
+        songs.add(parsed);
+        rows.add(publishedSongRows(parsed, position: i));
       }
 
     final File file = File(path);
@@ -58,11 +64,43 @@ class PublishedSongsDbFile{
     file.parent.createSync(recursive: true);
     final PublishedSongsDb db = PublishedSongsDb(NativeDatabase(file));
     try {
-      await db.batch((b) => b.insertAll(db.songs, rows));
+      await db.batch((b){
+        b.insertAll(db.songs, [for(final r in rows) r.song]);
+        b.insertAll(db.songParts, [for(final r in rows) ...r.parts]);
+        b.insertAll(db.songContributors, [for(final r in rows) ...r.contributors]);
+      });
     } finally {
       await db.close();
     }
+    _verify(path, songs);
   }
+
+  /// Każda piosenka z bazy — cała i sam nagłówek ze spisu — taka, jak
+  /// z YAML-a. Porównuje zapisy piosenek ([songToMap]): oddają wszystko, co
+  /// wie parser, więc różne piosenki mają różne zapisy.
+  static void _verify(String path, List<ParsedSong> expected){
+    final List<ParsedSong> stored = read(path);
+    final Map<String, SongHeader> headers = {for(final header in readHeaders(path)) header.id: header};
+    if(stored.length != expected.length || headers.length != expected.length)
+      throw StateError('Baza ma ${stored.length} piosenek, a YAML-e ${expected.length}');
+    for(final (i, song) in expected.indexed){
+      final String id = song.header.id;
+      if(stored[i].header.id != id)
+        throw StateError('$id: w bazie na innym miejscu (${stored[i].header.id})');
+      if(jsonEncode(songToMap(stored[i])) != jsonEncode(songToMap(song)))
+        throw StateError('$id: baza oddaje piosenkę inaczej niż YAML');
+      final SongHeader? header = headers[id];
+      if(header == null || !_sameHeader(header, song.header))
+        throw StateError('$id: nagłówek z bazy inny niż z YAML-a');
+    }
+  }
+
+  static bool _sameHeader(SongHeader a, SongHeader b) =>
+      a.id == b.id && a.title == b.title &&
+      jsonEncode(a.performers) == jsonEncode(b.performers) &&
+      jsonEncode(a.tags) == jsonEncode(b.tags) &&
+      a.youtubeVideoId == b.youtubeVideoId &&
+      a.hasChords == b.hasChords;
 
   /// Wersja zapisana w pliku bazy [path]. `null`, gdy pliku nie ma albo to
   /// nie baza śpiewnika (np. wskaźnik LFS bez pobranego pliku).
@@ -70,19 +108,100 @@ class PublishedSongsDbFile{
       BundledDbFile.readVersion(path, infoTable: PublishedSongsDb.infoTable);
 
   /// Piosenki z pliku bazy [path] w kolejności śpiewnika: najpierw oficjalne,
-  /// potem ukryte.
-  static List<PublishedSongEntry> read(String path) {
+  /// potem ukryte — tak, jak czyta je apka ([publishedSongsOf]).
+  static List<ParsedSong> read(String path) => _withDb(path, (db) => [
+    for(final pool in const [SongPool.official, SongPool.hidden])
+      ..._readPool(db, pool),
+  ]);
+
+  static List<ParsedSong> _readPool(Database db, SongPool pool){
+    final sql = publishedSongsSql(publishedSongPoolSql(pool));
+    return publishedSongsOf(db.select(sql.songs), db.select(sql.parts), db.select(sql.contributors));
+  }
+
+  /// Nagłówki z pliku bazy [path] tak, jak czyta je spis w apce
+  /// ([publishedSongHeadersSql]).
+  static List<SongHeader> readHeaders(String path) =>
+      _withDb(path, (db) => [for(final row in db.select(publishedSongHeadersSql)) publishedSongHeaderOf(row)]);
+
+  static T _withDb<T>(String path, T Function(Database db) read){
     if(!File(path).existsSync()) throw FileSystemException('Nie ma pliku bazy śpiewnika', path);
     final Database db = sqlite3.open(path, mode: OpenMode.readOnly);
     try {
-      return [
-        for(final pool in const [SongPool.official, SongPool.hidden])
-          for(final row in db.select('SELECT id, meta_map, body FROM songs WHERE pool = ? ORDER BY position', [pool.name]))
-            (pool: pool, id: row['id'] as String, song: songMapOf(row['meta_map'] as String, row['body'] as Uint8List)),
-      ];
+      return read(db);
     } finally {
       db.close();
     }
   }
 
+}
+
+/// Klucze, które trzyma baza — te, które zapisuje [songToMap].
+const Set<String> _storedKeys = {
+  SongKeys.PARAM_TITLE,
+  SongKeys.PARAM_HID_TITLES,
+  SongKeys.PARAM_ORIGINS,
+  SongKeys.PARAM_TEXT_AUTHORS,
+  SongKeys.PARAM_COMPOSERS,
+  SongKeys.PARAM_PERFORMERS,
+  SongKeys.PARAM_REL_DATE,
+  SongKeys.PARAM_SHOW_REL_DATE_MONTH,
+  SongKeys.PARAM_SHOW_REL_DATE_DAY,
+  SongKeys.PARAM_YT_VIDEO_ID,
+  SongKeys.PARAM_CONTRIB_REFS,
+  SongKeys.PARAM_CONTRIBUTOR_DATA,
+  SongKeys.PARAM_TAGS,
+  SongKeys.PARAM_REFREN,
+  SongKeys.PARAM_PARTS,
+};
+
+/// Co z mapy piosenki [song] (z YAML-a) zginęłoby albo zmieniło się w bazie,
+/// której zapis piosenki to [stored] (`songToMap`). `null` — nic. Baza trzyma
+/// tylko to, co zna parser, więc bez tego nowe pole (albo literówka w kluczu)
+/// po cichu znikałoby ze śpiewnika.
+///
+/// Klucz spoza [_storedKeys] to zawsze błąd. Głębiej brak klucza w [stored]
+/// jest w porządku, gdy w [song] nie było pod nim nic (`null`, `false`, pusta
+/// lista albo mapa) — tak zapis pomija wartości domyślne.
+String? songMapLoss(Map song, Map stored){
+  for(final key in song.keys)
+    if(!_storedKeys.contains(key)) return 'klucz „$key” nie trafiłby do bazy (nieznany)';
+  return _loss(song, stored, '');
+}
+
+String? _loss(Object? value, Object? stored, String path){
+  switch(value){
+    case Map():
+      if(stored is! Map) return '„$path” zmieniłoby się w bazie: ${_json(value)} → ${_json(stored)}';
+      for(final MapEntry e in value.entries){
+        final String key = path.isEmpty? '${e.key}': '$path.${e.key}';
+        if(!stored.containsKey(e.key)){
+          if(_isEmpty(e.value)) continue;
+          return 'pole „$key” nie trafiłoby do bazy: ${_json(e.value)}';
+        }
+        if(_loss(e.value, stored[e.key], key) case final loss?) return loss;
+      }
+      return null;
+    case List():
+      if(stored is! List || stored.length != value.length)
+        return '„$path” zmieniłoby się w bazie: ${_json(value)} → ${_json(stored)}';
+      for(int i=0; i<value.length; i++)
+        if(_loss(value[i], stored[i], '$path[$i]') case final loss?) return loss;
+      return null;
+    case null:
+      return null;
+    default:
+      return value == stored? null: '„$path” zmieniłoby się w bazie: ${_json(value)} → ${_json(stored)}';
+  }
+}
+
+bool _isEmpty(Object? value) =>
+    value == null || value == false || (value is List && value.isEmpty) || (value is Map && value.isEmpty);
+
+String _json(Object? value){
+  try {
+    return jsonEncode(value);
+  } on Object {
+    return '$value';
+  }
 }

@@ -38,6 +38,14 @@ class PublishedSongsYaml{
   static String fileNameOf(String id) =>
       '${id.replaceAll(RegExp(r'[^A-Za-z0-9_@!.\-]'), '_')}$yamlExtension';
 
+  /// Ścieżka pliku piosenki (względem korzenia): folder puli z przedrostka id
+  /// i [fileNameOf].
+  static String pathOf(String id) => switch(SongPool.ofId(id)){
+    SongPool.official => '$officialDir/${fileNameOf(id)}',
+    SongPool.hidden => '$hiddenDir/${fileNameOf(id)}',
+    SongPool.own => throw ArgumentError.value(id, 'id', 'bez przedrostka „o!_” albo „oc!_”'),
+  };
+
   /// Kolejność śpiewnika: po tytule ([compareText]: polskie litery, bez
   /// interpunkcji), przy tym samym tytule — po id.
   static int compareSongTitles(YamlSong a, YamlSong b){

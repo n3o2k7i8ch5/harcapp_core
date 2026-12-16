@@ -4,10 +4,7 @@ import 'package:drift/drift.dart';
 
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 
-import '../song_content.dart';
-import '../song_header.dart';
-import '../song_map_keys.dart';
-import '../song_pool.dart';
+import '../parse_song.dart';
 import '../song_search_fields.dart';
 import 'db/open_native.dart' if (dart.library.js_interop) 'db/open_web.dart';
 import 'db/published_songs_db.dart';
@@ -85,17 +82,14 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
   }
 
   Future<void> _loadHeaders(PublishedSongsDb db) async {
-    final t = db.songs;
-    final query = db.selectOnly(t)
-      ..addColumns(publishedSongHeaderColumns(t))
-      ..orderBy([OrderingTerm.asc(t.position)]);
+    final rows = await db.customSelect(publishedSongHeadersSql, readsFrom: {db.songs, db.songParts}).get();
     final List<SongHeader> official = [], hidden = [];
     final Map<String, SongHeader> byId = {};
     final List<String> errors = [];
-    for(final row in await query.get()){
-      final String id = row.read(t.id)!;
+    for(final row in rows){
+      final String id = row.read<String>('id');
       try {
-        final SongHeader header = publishedSongHeaderOf(row, t);
+        final SongHeader header = publishedSongHeaderOf(row.data);
         (header.isHidden? hidden: official).add(header);
         byId[id] = header;
       } on Object {
@@ -127,40 +121,42 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
   @override
   SongHeader? header(String id) => _byId[id];
 
-  @override
-  Future<String?> code(String id) async {
+  /// Całe piosenki spełniające [where] ([publishedSongsSql]) w kolejności
+  /// śpiewnika — złożone z kolumn i wierszy części, bez żadnej kopii mapy.
+  Future<List<ParsedSong>> _songs(PublishedSongsDb db, String where, [List<Variable> variables = const []]) async {
+    final sql = publishedSongsSql(where);
+    Future<List<Map<String, Object?>>> rows(String query, Set<ResultSetImplementation> tables) async => [
+      for(final row in await db.customSelect(query, variables: variables, readsFrom: tables).get()) row.data,
+    ];
+    return publishedSongsOf(
+      await rows(sql.songs, {db.songs}),
+      await rows(sql.parts, {db.songs, db.songParts}),
+      await rows(sql.contributors, {db.songs, db.songContributors}),
+    );
+  }
+
+  Future<ParsedSong?> _song(String id) async {
     final PublishedSongsDb? db = _db;
     if(db == null) return null;
-    final t = db.songs;
-    final query = db.selectOnly(t)..addColumns([t.metaMap, t.body])..where(t.id.equals(id));
-    final row = await query.getSingleOrNull();
-    if(row == null) return null;
-    return songCodeOf(row.read(t.metaMap)!, row.read(t.body)!);
+    return (await _songs(db, 'songs.id = ?1', [Variable.withString(id)])).firstOrNull;
   }
 
   @override
-  Future<SongContent?> content(String id) async {
-    final PublishedSongsDb? db = _db;
-    if(db == null) return null;
-    final t = db.songs;
-    final query = db.selectOnly(t)..addColumns([t.metaMap, t.body])..where(t.id.equals(id));
-    final row = await query.getSingleOrNull();
-    if(row == null) return null;
-    return SongContent.fromSongMap(songMapOf(row.read(t.metaMap)!, row.read(t.body)!));
+  Future<String?> code(String id) async {
+    final ParsedSong? song = await _song(id);
+    return song == null? null: jsonEncode(songToMap(song));
   }
+
+  @override
+  Future<SongContent?> content(String id) async => (await _song(id))?.content;
 
   @override
   Future<Map<String, String>> allCodes(SongPool pool) async {
     final PublishedSongsDb? db = _db;
     if(db == null || pool == SongPool.own) return {};
-    final t = db.songs;
-    final query = db.selectOnly(t)
-      ..addColumns([t.id, t.metaMap, t.body])
-      ..where(t.pool.equalsValue(pool))
-      ..orderBy([OrderingTerm.asc(t.position)]);
     return {
-      for(final row in await query.get())
-        row.read(t.id)!: songCodeOf(row.read(t.metaMap)!, row.read(t.body)!),
+      for(final song in await _songs(db, publishedSongPoolSql(pool)))
+        song.header.id: jsonEncode(songToMap(song)),
     };
   }
 
@@ -171,12 +167,12 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
     if(db == null || bookPools.isEmpty || searchablePhrase.isEmpty) return {};
     final rows = await db.customSelect(
       'SELECT id, lvl FROM ('
-        'SELECT id, pool, $publishedSongMatchSql AS lvl FROM songs'
-      ') WHERE lvl IS NOT NULL AND pool IN (${[for(int i=0; i<bookPools.length; i++) '?${i + 3}'].join(', ')})',
+        'SELECT id, $publishedSongMatchSql AS lvl FROM songs'
+        ' WHERE ${bookPools.map(publishedSongPoolSql).join(' OR ')}'
+      ') WHERE lvl IS NOT NULL',
       variables: [
         Variable.withString(searchablePhrase),
         Variable.withString(jsonEncode(registeredEmails.toList())),
-        for(final p in bookPools) Variable.withString(p.name),
       ],
       readsFrom: {db.songs},
     ).get();
@@ -190,18 +186,15 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
   Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool) async {
     final PublishedSongsDb? db = _db;
     if(db == null || pool == SongPool.own) return {};
-    // Z bazy tylko sama lista — bez parsowania całej reszty mapy.
     final rows = await db.customSelect(
-      "SELECT id, json_extract(meta_map, '\$.${SongKeys.PARAM_CONTRIB_REFS}') AS refs FROM songs"
-      " WHERE pool = ?1 AND json_array_length(meta_map, '\$.${SongKeys.PARAM_CONTRIB_REFS}') > 0"
-      ' ORDER BY position',
-      variables: [Variable.withString(pool.name)],
-      readsFrom: {db.songs},
+      'SELECT c.* FROM song_contributors c JOIN songs ON songs.id = c.song_id'
+      ' WHERE ${publishedSongPoolSql(pool)} ORDER BY songs.position, c.position',
+      readsFrom: {db.songs, db.songContributors},
     ).get();
-    return {
-      for(final row in rows)
-        row.read<String>('id'): songContribRefs(jsonDecode(row.read<String>('refs'))),
-    };
+    final Map<String, List<ContributorRef>> refs = {};
+    for(final row in rows)
+      (refs[row.read<String>('song_id')] ??= []).add(publishedContributorRefOf(row.data));
+    return refs;
   }
 
 }

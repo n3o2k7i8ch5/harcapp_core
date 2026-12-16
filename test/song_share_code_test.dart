@@ -39,7 +39,7 @@ void main(){
   });
 
   test('piosenki ze śpiewnika wracają bez zmian', (){
-    final songs = [for(final e in publishedSongEntries()) if(e.pool == SongPool.official) e.song];
+    final songs = [for(final e in publishedSongEntries()) if(SongPool.ofId(e.id) == SongPool.official) e.song];
     for(int i = 0; i < songs.length; i += songs.length ~/ 25){
       final song = jsonDecode(jsonEncode(songs[i])) as Map;
       final code = SongShareCode.encode(song);

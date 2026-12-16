@@ -8,7 +8,7 @@ Jedno polecenie „dodaj piosenki: …” znaczy cały poniższy przebieg. Odpow
 4. **Odpowiedź:** co dodane, co niepotwierdzone, co pominięte jako duplikat. Źródła tylko, gdy pytam.
 5. **Do śpiewnika — dopiero na prośbę użytkownika:** `dart run tool/published_songs.dart import new_songs.hrcpsng` w korzeniu `harcapp_core`. Piosenki trafiają jako pliki YAML do `songs/official/` (`oc!_…` do `songs/hidden/`), a plik bazy `published_songs.db` generuje się od nowa.
 
-**Źródło śpiewnika to pliki `songs/official/*.yaml` i `songs/hidden/*.yaml`** (jeden plik na piosenkę, id w polu `id`, kolejność liczona z tytułu). Plik bazy `published_songs.db` (w git LFS) i `published_songs.version` są z nich generowane — nigdy nie edytuj ich ręcznie. Po ręcznej zmianie YAML-a: `dart run tool/published_songs.dart build`.
+**Źródło śpiewnika to pliki `songs/official/*.yaml` i `songs/hidden/*.yaml`** (jeden plik na piosenkę, id w polu `id`, kolejność liczona z tytułu). Plik bazy `published_songs.db` (w git LFS) i `published_songs.version` są z nich generowane — nigdy nie edytuj ich ręcznie. Po ręcznej zmianie YAML-a: `dart run tool/published_songs.dart build`. Generator odrzuca piosenkę z polem, którego baza nie trzyma (np. `piosenkomat`, `based_on_song_id`, literówka w kluczu) — błąd wskazuje plik i pole.
 
 ## Format
 

@@ -1,12 +1,14 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_origin.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 
 import '../published_songs_fixture.dart';
 
 /// Pola robocze piosenkomatu. `review --push` zdejmuje je w `final-*`, zanim
-/// trafią do śpiewnika, więc w bazie nie ma ich prawa być — niosą adresy nadawców,
-/// rozmowy z autorami i id wątków ze skrzynki.
+/// trafią do śpiewnika, więc w YAML-ach nie ma ich prawa być — niosą adresy
+/// nadawców, rozmowy z autorami i id wątków ze skrzynki. Generator i tak by ich
+/// nie przyjął (`songMapLoss`), ale tu widać, skąd się wzięły.
 const _workFields = {
   SongKeys.PARAM_PIOSENKOMAT,
   SongKeys.PARAM_BASED_ON_SONG_ID,
@@ -14,7 +16,8 @@ const _workFields = {
 
 void main() {
   test('śpiewnik nie niesie pól roboczych piosenkomatu', () {
-    final db = {for (final e in publishedSongEntries()) e.id: e.song};
+    final yaml = PublishedSongsYaml.read('.');
+    final db = {for (final (id, song) in [...yaml.official, ...yaml.hidden]) id: song};
 
     final found = <String>[];
     void walk(Object? node, String path) {
@@ -42,7 +45,7 @@ void main() {
     'pochodzenie: każdy wpis da się pokazać, a rodzaj z tagiem ma swój tag',
     () {
       final problems = <String>[];
-      for (final (pool: _, :id, :song) in publishedSongEntries()) {
+      for (final (:id, :song) in publishedSongEntries()) {
         final raw = song[SongKeys.PARAM_ORIGINS];
         if (raw == null) continue;
         final origins = SongOrigin.listFromJson(raw);
