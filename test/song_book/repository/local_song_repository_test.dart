@@ -92,7 +92,7 @@ void main(){
 
     test('wiersze: kolumna na pole, części i osoby osobno', (){
       final (id, song) = yaml.official.firstWhere((s) => s.$2['refren'] != null && (s.$2['add_pers'] as List).isNotEmpty);
-      final rows = publishedSongRows(parseSong(id, song), position: 0);
+      final rows = publishedSongRows(parseSong(id, song), position: 0, key: 1);
       expect(rows.song.title.value, song['title']);
       expect(jsonDecode(rows.song.authors.value), song['text_authors']);
       expect(rows.parts.first.kind.value, SongPartKind.refren);
@@ -101,26 +101,25 @@ void main(){
       expect(rows.contributors.length, (song['add_pers'] as List).length);
     });
 
-    test('wiersz: kolumny nagłówka, a w indeksie do szukania i „czy ma chwyty” jak w apce', (){
+    test('wiersz: kolumny nagłówka, a w indeksie klucz, „czy ma chwyty” jak w apce i słowa do szukania', (){
       final (id, song) = yaml.official.firstWhere((s) => (s.$2['hid_titles'] as List?)?.isNotEmpty??false);
       final (:header, :content) = parseSong(id, song);
-      final rows = publishedSongRows((header: header, content: content), position: 3);
+      final rows = publishedSongRows((header: header, content: content), position: 3, key: 5);
       final row = rows.song;
       expect(row.title.value, header.title);
       expect(jsonDecode(row.performers.value), header.performers);
       expect(jsonDecode(row.tags.value), header.tags);
       expect(row.ytVideoId.value, header.youtubeVideoId);
       final index = rows.index;
+      expect(index.songKey.value, 5);
       expect(index.songId.value, id);
       expect(index.position.value, 3);
       expect(index.hasChords.value, content.hasChords);
       final search = SongSearchFields.of(header, content);
-      expect(index.searchTitles.value, search.titlesColumn);
-      expect(index.searchTitles.value.split('\n').length, 1 + 1 + content.hidTitles.length);
-      expect(index.searchCreators.value, search.creatorsColumn);
-      expect(index.searchOrigins.value, search.originsColumn);
-      expect(index.searchText.value, searchableString(SongText.fromSongMap(song).text));
-      expect(index.searchContributors.value, search.contributorsColumn);
+      expect(rows.search, songSearchRows(5, search));
+      expect(rows.search.take(1 + content.hidTitles.length).map((r) => r.words),
+          [header.title, ...content.hidTitles].map(searchableWords).where((w) => w.isNotEmpty));
+      expect(rows.search.map((r) => r.words), contains(searchableWords(SongText.fromSongMap(song).text)));
       expect(index.contribEmails.value, search.emailsColumn);
     });
 

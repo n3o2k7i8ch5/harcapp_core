@@ -33,7 +33,7 @@ abstract class PublishedSongsStore{
   Future<Map<String, String>> allCodes(SongPool pool);
 
   /// Piosenki z wybranych pul pasujące do [searchablePhrase] (niepustej, po
-  /// `searchableString`): id → jak pasuje — jak [SongSearchFields.match]
+  /// `searchableWords`): id → jak pasuje — jak [SongSearchFields.match]
   /// (`searchPublishedSongs`).
   /// [registeredEmails] — adresy osób z rejestru, których imię pasuje do
   /// frazy (`registeredEmailsMatching`).

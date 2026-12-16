@@ -56,7 +56,7 @@ class PublishedSongsDbFile{
         if(songMapLoss(song, songToMap(parsed)) case final loss?)
           throw SongFileError(PublishedSongsYaml.pathOf(id), loss);
         songs.add(parsed);
-        rows.add(publishedSongRows(parsed, position: i));
+        rows.add(publishedSongRows(parsed, position: i, key: rows.length + 1));
       }
 
     final File file = File(path);
@@ -69,7 +69,13 @@ class PublishedSongsDbFile{
         b.insertAll(db.songIndex, [for(final r in rows) r.index]);
         b.insertAll(db.songParts, [for(final r in rows) ...r.parts]);
         b.insertAll(db.songContributors, [for(final r in rows) ...r.contributors]);
+        for(final r in rows)
+          for(final (:rowId, :words) in r.search)
+            b.customStatement('INSERT INTO ${PublishedSongsDb.searchTable} (rowid, words) VALUES (?, ?)', [rowId, words]);
       });
+      // Indeks w jednym kawałku: mniejszy plik i szybsze szukanie, a baza
+      // śpiewnika i tak się nie zmienia.
+      await db.customStatement("INSERT INTO ${PublishedSongsDb.searchTable} (${PublishedSongsDb.searchTable}) VALUES ('optimize')");
     } finally {
       await db.close();
     }

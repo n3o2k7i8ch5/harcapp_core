@@ -46,39 +46,27 @@ class Songs extends Table{
 }
 
 /// Co generator wylicza z piosenki ([Songs] i jej części) — nie dane piosenki,
-/// tylko indeks: kolejność śpiewnika, „czy ma chwyty” i kolumny do szukania.
-/// Wiersz na piosenkę.
+/// tylko indeks: kolejność śpiewnika, „czy ma chwyty”, klucz wierszy
+/// [PublishedSongsDb.searchTable] i adresy osób dodających. Wiersz na piosenkę.
 @DataClassName('SongIndexRow')
 class SongIndex extends Table{
-  TextColumn get songId => text().references(Songs, #id, onDelete: KeyAction.cascade)();
-  // Małe kolumny przed tekstem do szukania — spis czyta je bez stron
-  // przepełnienia.
+  /// Liczbowy klucz piosenki: z niego rowid jej wierszy w
+  /// [PublishedSongsDb.searchTable] (`songSearchRowId`). Własny rowid tabeli
+  /// (INTEGER PRIMARY KEY) — VACUUM w generatorze nie przenumeruje go jak
+  /// ukrytego rowid.
+  IntColumn get songKey => integer()();
+  TextColumn get songId => text().unique().references(Songs, #id, onDelete: KeyAction.cascade)();
   /// Miejsce w puli — kolejność śpiewnika (z tytułów).
   IntColumn get position => integer()();
   /// `SongText.hasChords` — liczone w Dart, ta sama reguła w apce i w bazie.
   BoolColumn get hasChords => boolean()();
-
-  // Kolumny do szukania (`SongSearchColumns`): to, co liczy
-  // `SongSearchFields`, wszystko po `searchableString`. Szukanie w bazie daje
-  // dzięki temu to samo, co `SongSearchFields.match` w pamięci.
-  /// Tytuł i tytuły ukryte, każdy poprzedzony `\n`.
-  TextColumn get searchTitles => text()();
-  /// Autorzy, kompozytorzy, wykonawcy — rozdzielone `\n`.
-  TextColumn get searchCreators => text()();
-  /// Nazwy z pochodzenia — rozdzielone `\n`.
-  TextColumn get searchOrigins => text()();
-  /// Słowa piosenki.
-  TextColumn get searchText => text()();
-  /// Imiona osób dodających zapisane w piosence — rozdzielone `\n`.
-  TextColumn get searchContributors => text()();
-  /// Adresy osób dodających, każdy między `\n` (puste, gdy brak). Osoby
-  /// z rejestru szuka się po adresach — imion z rejestru w bazie nie ma.
+  /// Adresy osób dodających (`SongSearchColumns.emailsColumn`), każdy między
+  /// `\n` (puste, gdy brak). Osoby z rejestru szuka się po adresach — imion
+  /// z rejestru w bazie nie ma — i tylko całym adresem, więc poza FTS5.
   TextColumn get contribEmails => text()();
 
-  // Z rowid, nie WITHOUT ROWID: wiersze z całym tekstem są duże, a tabela
-  // bez rowid trzyma je w drzewie klucza z dużą stratą miejsca.
   @override
-  Set<Column> get primaryKey => {songId};
+  Set<Column> get primaryKey => {songKey};
 }
 
 /// Rodzaj wiersza [SongParts].
@@ -144,9 +132,9 @@ class SongContributors extends Table{
 }
 
 /// Nagłówek piosenki do spisu (`SongHeader`): kolumny nagłówka z [Songs],
-/// „czy ma chwyty” i kolejność z [SongIndex] — bez treści i tekstu do
-/// szukania. Widok, bo Drift czyta go jak tabelę, jednym wierszem; złączenie
-/// czytane kolumna po kolumnie (`TypedResult.read`) wczytywało spis 3× dłużej.
+/// „czy ma chwyty” i kolejność z [SongIndex] — bez treści. Widok, bo Drift
+/// czyta go jak tabelę, jednym wierszem; złączenie czytane kolumna po kolumnie
+/// (`TypedResult.read`) wczytywało spis 3× dłużej.
 @DataClassName('SongHeaderRow')
 abstract class SongHeaders extends View{
   Songs get songs;
@@ -176,18 +164,39 @@ class PublishedSongsDb extends _$PublishedSongsDb{
   /// `.version` obok bazy w assetach.
   static const String infoTable = 'published_songs_db_info';
 
-  static const int schema = 7;
+  /// Indeks pełnotekstowy (FTS5) do szukania: wiersz na wartość pola
+  /// piosenki (tytuł, tytuł ukryty, twórca…), słowa po `searchableWords`.
+  /// Rowid niesie piosenkę i rodzaj pola (`songSearchRowId`), zapytanie
+  /// jest w `searchPublishedSongs`.
+  static const String searchTable = 'song_search';
+
+  // Drift nie opisze tabeli FTS5 w Dart, więc SQL wprost.
+  // - Bez kopii tekstu (`content=''`): tekst leży już w `songs`
+  //   i `song_parts`.
+  // - `contentless_delete=1`: wiersze da się usuwać i podmieniać — własne
+  //   piosenki (ten sam schemat) zmieniają się w apce.
+  // - Tokenizer `ascii`: tekst już ujednolicony w Dart, a ten dzieli tylko
+  //   na znakach ASCII spoza liter i cyfr — słowa w bazie to te same, co
+  //   w `SongSearchFields.match`.
+  static const String createSearchTable =
+      "CREATE VIRTUAL TABLE $searchTable USING fts5(words, content='', contentless_delete=1, tokenize='ascii')";
+
+  static const int schema = 8;
 
   PublishedSongsDb(super.executor);
 
   @override
   int get schemaVersion => schema;
 
-  // SQLite domyślnie nie pilnuje kluczy obcych — bez tego kaskada i
-  // `REFERENCES` nic nie znaczą. Pragma działa na połączenie, więc przy
-  // każdym otwarciu (w apce, na stronie i w generatorze).
   @override
   MigrationStrategy get migration => MigrationStrategy(
+    onCreate: (m) async {
+      await m.createAll();
+      await customStatement(createSearchTable);
+    },
+    // SQLite domyślnie nie pilnuje kluczy obcych — bez tego kaskada i
+    // `REFERENCES` nic nie znaczą. Pragma działa na połączenie, więc przy
+    // każdym otwarciu (w apce, na stronie i w generatorze).
     beforeOpen: (details) => customStatement('PRAGMA foreign_keys = ON'),
   );
 

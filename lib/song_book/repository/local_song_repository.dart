@@ -66,7 +66,7 @@ class LocalSongRepository implements SongRepository{
 
   @override
   Future<Map<String, SongSearchMatch>> search(String phrase, {Set<SongPool>? pools}) async {
-    final String searchablePhrase = searchableString(phrase);
+    final String searchablePhrase = searchableWords(phrase);
     if(searchablePhrase.isEmpty) return {};
     final Set<SongPool> searched = pools ?? SongPool.values.toSet();
     final Set<String> registeredEmails = registeredEmailsMatching(searchablePhrase);

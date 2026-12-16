@@ -84,7 +84,7 @@ Future<void> main() async {
     for(final e in entries)
       for(final ref in (e.song['add_pers'] as List?) ?? [])
         if(ref case {'person': {'name': final String name}, 'email_ref': null})
-          if(registeredEmailsMatching(searchableString(name)).isEmpty) name,
+          if(registeredEmailsMatching(searchableWords(name)).isEmpty) name,
   ]);
   // Osoba z rejestru, którą piosenka wskazuje samym adresem — jej imienia
   // w piosence nie ma.
@@ -101,20 +101,54 @@ Future<void> main() async {
         '${a.split(' ').last}\n${b.split(' ').first}',
   ]);
 
+  // Frazy z całego śpiewnika: tytuły i ich początki, słowa i ich początki,
+  // kilka słów z ostatnim uciętym, środki słów, twórcy, pochodzenie, osoby —
+  // do tego polskie znaki i znaki składni FTS5.
   final List<String> phrases = [
-    'a', 'a C G', 'ala', 'shrek', 'kraina lodu', 'baden', 'harcerz', 'wiatr',
+    'a', 'z', 'a C G', 'ala', 'shrek', 'kraina lodu', 'baden', 'harcerz', 'wiatr',
     hiddenTitle, hiddenTitle.substring(1), origin, author, acrossLines,
-    unregisteredName, registeredName, '%', '_', 'x_y',
+    unregisteredName, registeredName, '%', '_', 'x_y', '"', 'a"b', 'ogni*', 'a OR b', 'NEAR', '^', '-x',
+    'żółw', 'zolw', 'łzy', 'lzy', 'źródło', 'ŻÓŁTY', 'ćma', 'gęś', 'pieśń', 'ąę', 'ść', "don't", 'dont', "rock'n'roll",
+    for(final (i, e) in entries.indexed)
+      if(i % 8 == 0) ...[
+        if(e.song['title'] case final String title) ...[title, if(title.length > 4) title.substring(0, title.length ~/ 2)],
+        for(final t in (e.song['hid_titles'] as List?) ?? const []) '$t',
+        for(final a in (e.song['performers'] as List?) ?? const []) '$a',
+        if(SongContent.fromSongMap(e.song).text.split(RegExp(r'\s+')) case final words when words.length > 12) ...[
+          words[3],
+          '${words[5]} ${words[6]} ${words[7].substring(0, (words[7].length + 1) ~/ 2)}',
+          words[9].substring(0, (words[9].length + 1) ~/ 2),
+          words[11].substring(1),
+        ],
+      ],
   ];
 
   group('SongSearchFields', (){
 
-    test('searchableString nigdy nie zostawia końca linii', (){
-      for(final s in ['a\nb', 'a\r\nb', '\n', 'a\tb c', ' \n '])
-        expect(searchableString(s), isNot(contains('\n')), reason: jsonEncode(s));
+    test('searchableWords: małe litery bez polskich znaków, słowa rozdzielone spacją', (){
+      expect(searchableWords('Żółw, ŁZY i ŹRÓDŁO — Gęśla; Ćma, Koń, Pieśń.'), 'zolw lzy i zrodlo gesla cma kon piesn');
+      expect(searchableWords('ąćęłńóśźż ĄĆĘŁŃÓŚŹŻ'), 'acelnoszz acelnoszz');
+      expect(searchableWords("  Don't\tstop\n\nrock'n'roll  "), 'dont stop rocknroll');
+      expect(searchableWords('Biało-czerwona/x_y (1944) "a"*'), 'bialo czerwona x y 1944 a');
+      // Ogonek zapisany osobnym znakiem łączącym.
+      expect(searchableWords('z\u0307o\u0301lw'), 'zolw');
+      expect(searchableWords(' \n :- \u00a0'), '');
+      // Słowa z liter i cyfr, rozdzielone jedną spacją — tak samo dzieli je
+      // tokenizer `ascii` w bazie.
+      final RegExp words = RegExp(r'^([\p{L}\p{N}]+( [\p{L}\p{N}]+)*)?$', unicode: true);
       for(final f in fields.values)
         for(final value in [...f.titles, ...f.creators, ...f.origins, ...f.contributorNames, f.text])
-          expect(value, isNot(contains('\n')));
+          expect(words.hasMatch(value), isTrue, reason: value);
+    });
+
+    test('słowa jedno po drugim, ostatnie od początku', (){
+      expect(containsSearchPhrase('plonie ognisko w lesie', 'ogni'), isTrue);
+      expect(containsSearchPhrase('plonie ognisko w lesie', 'plonie ognisko w le'), isTrue);
+      expect(containsSearchPhrase('plonie ognisko w lesie', 'plonie'), isTrue);
+      expect(containsSearchPhrase('plonie ognisko w lesie', 'nisko'), isFalse);
+      expect(containsSearchPhrase('plonie ognisko w lesie', 'plonie w'), isFalse);
+      expect(containsSearchPhrase('plonie ognisko w lesie', 'plonie ogni w'), isFalse);
+      expect(containsSearchPhrase('plonie ognisko', 'plonieognisko'), isFalse);
     });
 
     test('osoba z rejestru po adresie, imię z piosenki po imieniu', (){
@@ -128,7 +162,9 @@ Future<void> main() async {
       });
       expect(f.contributorEmails, {'jan@x.pl'});
       expect(f.emailsColumn, '\njan@x.pl\n');
-      expect(f.match('alakot'), SongSearchMatch.contributor);
+      expect(f.match('ala kot'), SongSearchMatch.contributor);
+      expect(f.match('kot'), SongSearchMatch.contributor);
+      expect(f.match('alakot'), isNull);
       expect(f.match('jan'), isNull);
       expect(f.match('jan', registeredEmails: {'jan@x.pl'}), SongSearchMatch.contributor);
       expect(f.match('jan', registeredEmails: {'an@x.pl'}), isNull);
@@ -145,8 +181,12 @@ Future<void> main() async {
       expect(f.match('inny'), SongSearchMatch.titleStart);
       expect(f.match('wieje'), SongSearchMatch.title);
       expect(f.match('morski'), SongSearchMatch.creators);
-      expect(f.match('falemorskie'), SongSearchMatch.text);
-      expect(f.titlesColumn, '\nwiatrwieje\ninnywiatr');
+      expect(f.match('fale morskie'), SongSearchMatch.text);
+      expect(f.match('wiatr wie'), SongSearchMatch.titleStart);
+      expect(f.match('wie'), SongSearchMatch.title);
+      expect(f.match('morsk'), SongSearchMatch.creators);
+      expect(f.match('falemorskie'), isNull);
+      expect(f.match('iatr'), isNull);
     });
 
     test('twórcy przed pochodzeniem', (){
@@ -183,7 +223,8 @@ Future<void> main() async {
         for(final f in orderByMatch(items, (f) => f.match(phrase))) items.indexOf(f),
       ];
       expect(order('wiatr'), [1, 3]);
-      expect(order('e'), [0, 2]);
+      expect(order('w'), [1, 3, 2]);
+      expect(order('e'), isEmpty);
       expect(order(''), [0, 1, 2, 3]);
     });
   });
@@ -205,19 +246,20 @@ Future<void> main() async {
       tmp.deleteSync(recursive: true);
     });
 
-    test('to samo co w pamięci, z poziomem trafienia', () async {
-      for(final phrase in phrases.map(searchableString).where((p) => p.isNotEmpty)){
+    test('to samo co w pamięci, z poziomem trafienia — frazy z całego śpiewnika', () async {
+      expect(phrases.length, greaterThan(1000));
+      for(final phrase in phrases.map(searchableWords).toSet().where((p) => p.isNotEmpty)){
         final got = await store.search(phrase,
           pools: {SongPool.official, SongPool.hidden},
           registeredEmails: registeredEmailsMatching(phrase),
         );
         expect(got, inMemory(phrase), reason: phrase);
       }
-    });
+    }, timeout: const Timeout(Duration(minutes: 2)));
 
     test('frazy z danych coś znajdują, każda na swoim poziomie', () async {
       Future<SongSearchMatch?> best(String phrase) async {
-        final p = searchableString(phrase);
+        final p = searchableWords(phrase);
         final got = await store.search(p, pools: {SongPool.official, SongPool.hidden}, registeredEmails: registeredEmailsMatching(p));
         return got.values.fold<SongSearchMatch?>(null, (a, b) => a == null || b.index < a.index? b: a);
       }
@@ -229,12 +271,11 @@ Future<void> main() async {
       expect(await best(registeredName), isNotNull);
     });
 
-    test('tylko wybrane pule; pusta fraza i % _ niczego nie znajdują', () async {
+    test('tylko wybrane pule; pusta fraza niczego nie znajduje', () async {
       final hidden = await store.search('a', pools: {SongPool.hidden}, registeredEmails: const {});
       expect(hidden.keys.every((id) => SongPool.ofId(id) == SongPool.hidden), isTrue);
       expect(hidden, inMemory('a', pools: {SongPool.hidden}));
       expect(await store.search('', pools: {SongPool.official}, registeredEmails: const {}), isEmpty);
-      expect(await store.search('%', pools: {SongPool.official}, registeredEmails: const {}), isEmpty);
       expect(await store.search('a', pools: {SongPool.own}, registeredEmails: const {}), isEmpty);
     });
 
@@ -269,8 +310,10 @@ Future<void> main() async {
 
     test('trafienia i odświeżenie po zapisie i usunięciu', () async {
       expect(await own.search('zielona', registeredEmails: const {}), {'own-1': SongSearchMatch.titleStart});
-      expect(await own.search('mojawlasna', registeredEmails: const {}), {'own-1': SongSearchMatch.text});
-      expect(await own.search('alakot', registeredEmails: const {}), {'own-2': SongSearchMatch.contributor});
+      expect(await own.search('moja wlasna', registeredEmails: const {}), {'own-1': SongSearchMatch.text});
+      expect(await own.search('wlas', registeredEmails: const {}), {'own-1': SongSearchMatch.text});
+      expect(await own.search('ala kot', registeredEmails: const {}), {'own-2': SongSearchMatch.contributor});
+      expect(await own.search('mojawlasna', registeredEmails: const {}), isEmpty);
       expect(await own.search('', registeredEmails: const {}), isEmpty);
 
       await own.save('own-1', _ownCode('Czerwona piosenka'));
@@ -303,7 +346,7 @@ Future<void> main() async {
         expect(ownOnly, {'own-1': SongSearchMatch.titleStart});
         final bookOnly = await repo.search('Zielona', pools: {SongPool.official});
         expect(bookOnly.containsKey('own-1'), isFalse);
-        expect(bookOnly, inMemory(searchableString('Zielona'), pools: {SongPool.official}));
+        expect(bookOnly, inMemory(searchableWords('Zielona'), pools: {SongPool.official}));
         expect(await repo.search(' :- '), isEmpty);
         expect(await repo.contributorRefs(SongPool.own), isEmpty);
         expect(await repo.contributorRefs(SongPool.official), isNotEmpty);

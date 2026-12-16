@@ -227,6 +227,26 @@ String simplifyString(String string, {SpaceStrategy spaceStrategy = SpaceStrateg
 
 String searchableString(String string) => simplifyString(string, spaceStrategy: SpaceStrategy.remove);
 
+/// Tekst do szukania po słowach (śpiewnik, FTS5): małymi literami, bez
+/// znaków diakrytycznych (także „ł” → „l”), słowa z liter i cyfr rozdzielone
+/// pojedynczą spacją. Jedna funkcja dla indeksu i frazy — inaczej „żółw”
+/// we frazie nie trafiłby w „zolw” w indeksie. Apostrof nie dzieli słowa
+/// („don't” → „dont”), znak łączący (ogonek zapisany osobno) znika.
+String searchableWords(String string) => remPolChars(string)
+    .replaceAll(_wordInnerChars, '')
+    .split(_nonWordChars)
+    .where((word) => word.isNotEmpty)
+    .join(' ');
+
+final RegExp _wordInnerChars = RegExp("['’ʼ`\\p{M}]", unicode: true);
+final RegExp _nonWordChars = RegExp(r'[^\p{L}\p{N}]+', unicode: true);
+
+/// Czy [searchableText] ma słowa [searchablePhrase] jedno po drugim, ostatnie
+/// jako początek słowa („ogni” znajduje „ogniska”, „niska” — nie). Oba po
+/// [searchableWords]. Tak samo pasuje fraza FTS5 `"…"*`.
+bool containsSearchPhrase(String searchableText, String searchablePhrase) =>
+    searchableText.startsWith(searchablePhrase) || searchableText.contains(' $searchablePhrase');
+
 /// Liczebnik po polsku: `1 mejl`, `2 mejle`, `5 mejli`, `12 mejli`, `22 mejle`.
 String plural(int n, String one, String few, String many) {
   if (n == 1) return '$n $one';
