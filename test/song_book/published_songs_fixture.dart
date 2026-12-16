@@ -10,7 +10,7 @@ List<PublishedSongEntry> publishedSongEntries() => PublishedSongsDbFile.read(Pub
 /// [publishedSongEntries] jako pary z parsera — tak śpiewnik do porównań
 /// trzymają piosenkomat i strona.
 List<ParsedSong> publishedParsedSongs() => [
-  for(final (:pool, :id, :song) in publishedSongEntries()) parseSong(id, pool, upgradeLegacySongMap(song)),
+  for(final (:id, :song, pool: _) in publishedSongEntries()) parseSong(id, upgradeLegacySongMap(song)),
 ];
 
 /// [publishedSongEntries] jako [SongRaw] — jak szkice po imporcie śpiewnika

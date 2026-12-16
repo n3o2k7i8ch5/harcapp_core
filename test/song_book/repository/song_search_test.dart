@@ -42,7 +42,7 @@ String _ownCode(String title, {String text = 'tekst', List<Map> contribs = const
 });
 
 SongSearchFields _fieldsOf(Map song, {String id = 'o!_x'}){
-  final (:header, :content) = parseSong(id, SongPool.ofId(id), song);
+  final (:header, :content) = parseSong(id, song);
   return SongSearchFields.of(header, content);
 }
 

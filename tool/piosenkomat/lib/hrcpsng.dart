@@ -26,9 +26,9 @@ SongbookIndex loadBook(String path) {
         'To nie plik bazy śpiewnika (pobrany z LFS? `git lfs pull`): $e', path);
   }
   final songs = <SimilarityEntry<ParsedSong>>[];
-  for (final (:pool, :id, :song) in entries) {
+  for (final (:id, :song, pool: _) in entries) {
     try {
-      final parsed = parseSong(id, pool, upgradeLegacySongMap(song));
+      final parsed = parseSong(id, upgradeLegacySongMap(song));
       songs.add((song: parsed, profile: SongSimilarityProfile.ofParsed(parsed)));
     } on Object catch (e) {
       throw FileSystemException('Śpiewnik: nie da się odczytać piosenki $id ($e)', path);

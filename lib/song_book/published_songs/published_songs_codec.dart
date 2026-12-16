@@ -24,7 +24,7 @@ SongsCompanion publishedSongRow({
   required int position,
   required Map song,
 }){
-  final (:header, :content) = parseSong(id, pool, song);
+  final (:header, :content) = parseSong(id, song);
   final SongSearchFields search = SongSearchFields.of(header, content);
   return SongsCompanion.insert(
     id: id,
@@ -54,7 +54,6 @@ List<Expression> publishedSongHeaderColumns($SongsTable t) =>
 /// mapy piosenki.
 SongHeader publishedSongHeaderOf(TypedResult row, $SongsTable t) => SongHeader(
   id: row.read(t.id)!,
-  pool: t.pool.converter.fromSql(row.read(t.pool)!),
   title: row.read(t.title)!,
   performers: _strings(row.read(t.performers)!),
   tags: _strings(row.read(t.tags)!),

@@ -2,7 +2,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/playback/playback_source.dart';
 import 'package:harcapp_core/song_book/playback/song_audio.dart';
 import 'package:harcapp_core/song_book/song_header.dart';
-import 'package:harcapp_core/song_book/song_pool.dart';
 
 // Wycinek prawdziwego `audio_meta.json`.
 const _json = '''
@@ -21,7 +20,7 @@ const _json = '''
 ''';
 
 SongHeader song(String id, {String? yt}) =>
-    SongHeader(id: id, pool: SongPool.ofId(id), title: id, youtubeVideoId: yt);
+    SongHeader(id: id, title: id, youtubeVideoId: yt);
 
 void main() {
   tearDown(AudioMeta.reset);

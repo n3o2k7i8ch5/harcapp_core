@@ -54,7 +54,7 @@ void main(){
         'title': 'X',
         'parts': [{'text': 'Raz\ndwa', 'chords': '  \n \t', 'shift': false}],
       };
-      final (:header, :content) = parseSong('o!_x', SongPool.official, map);
+      final (:header, :content) = parseSong('o!_x', map);
       expect(content.hasChords, isFalse);
       expect(header.hasChords, isFalse);
       expect(SongRaw.fromApiRespMap('o!_x', map).hasChords, isFalse);
@@ -125,7 +125,7 @@ void main(){
   });
 
   group('SongReading', (){
-    final header = SongHeader(id: 'o!_x', pool: SongPool.official, title: 'X');
+    final header = SongHeader(id: 'o!_x', title: 'X');
 
     test('chwyty przesunięte o transpozycję czytelnika', (){
       final content = _content('a C\nG');

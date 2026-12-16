@@ -167,7 +167,7 @@ class SongRaw{
 
     // Metadane czytane tak samo jak w spisie i przy otwarciu piosenki —
     // jedna reguła, co jest piosenką, a co nie.
-    final (:header, :content) = parseSong(id, SongPool.ofId(id), respMap);
+    final (:header, :content) = parseSong(id, respMap);
     PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
     PiosenkomatData.fromJsonMap(respMap[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
     String? basedOnSongId = respMap[SongKeys.PARAM_BASED_ON_SONG_ID] as String?;
@@ -263,7 +263,6 @@ class SongRaw{
 
   SongHeader _headerWith({required bool hasChords}) => SongHeader(
     id: id,
-    pool: pool,
     title: title.trim(),
     performers: _filled(performers),
     youtubeVideoId: youtubeVideoId,

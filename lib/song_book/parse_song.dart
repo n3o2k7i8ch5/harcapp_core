@@ -15,12 +15,12 @@ typedef ParsedSong = ({SongHeader header, SongContent content});
 /// Jedyne wejście „mapa → piosenka” — spis, strona, edytor i generator bazy
 /// zgadzają się, co jest piosenką. Bez tytułu albo z zepsutą treścią — błąd;
 /// śmieci w listach napisów (np. `null`) wypadają, puste tagi też. Stare
-/// klucze zamienia wcześniej `upgradeLegacySongMap` — tu ich nie ma.
-ParsedSong parseSong(String id, SongPool pool, Map map){
+/// klucze zamienia wcześniej `upgradeLegacySongMap` — tu ich nie ma. Pula
+/// wynika z [id].
+ParsedSong parseSong(String id, Map map){
   final SongContent content = SongContent.fromSongMap(map);
   final SongHeader header = SongHeader(
     id: id,
-    pool: pool,
     title: map[SongKeys.PARAM_TITLE] as String,
     performers: songStrings(map[SongKeys.PARAM_PERFORMERS]),
     tags: songStrings(map[SongKeys.PARAM_TAGS])..removeWhere((tag) => tag.isEmpty),
