@@ -48,8 +48,8 @@ class SongOriginsWidget extends StatelessWidget{
           child: TitleShortcutRowWidget(
             title: 'Pochodzenie',
             textAlign: TextAlign.left,
-            trailing: AppDropdown<_OriginTypeItem>(
-              items: [for(final type in SongOriginType.values) _OriginTypeItem(type)],
+            trailing: AppDropdown<_SongOriginTypeItem>(
+              items: [for(final type in SongOriginType.values) _SongOriginTypeItem(type)],
               onSelected: (item){
                 final SongOriginType type = item.type;
                 prov.addOrigin(type);
@@ -142,9 +142,9 @@ extension SongOriginTypeIcon on SongOriginType{
 }
 
 /// Rodzaj pochodzenia jako pozycja [AppDropdown].
-class _OriginTypeItem implements IconTextEnum{
+class _SongOriginTypeItem implements IconTextEnum{
   final SongOriginType type;
-  const _OriginTypeItem(this.type);
+  const _SongOriginTypeItem(this.type);
   @override IconData get icon => type.icon;
   @override String get text => type.label;
 }
