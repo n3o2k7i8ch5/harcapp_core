@@ -11,6 +11,7 @@ class _GatedStore extends InMemorySharedPreferencesStore{
 
   Completer<void> gate = Completer<void>();
   int removes = 0;
+  int clears = 0;
 
   @override
   Future<bool> setValue(String valueType, String key, Object value) async {
@@ -23,6 +24,13 @@ class _GatedStore extends InMemorySharedPreferencesStore{
     removes++;
     await gate.future;
     return super.remove(key);
+  }
+
+  @override
+  Future<bool> clear() async {
+    clears++;
+    await gate.future;
+    return super.clear();
   }
 }
 
@@ -83,6 +91,25 @@ void main(){
         expect(await _completesBeforeGate(ShaPref.set('k', 'v'), store), isFalse));
     test('remove', () async =>
         expect(await _completesBeforeGate(ShaPref.remove('k'), store), isFalse));
+    test('set z null usuwa', () async {
+      expect(await _completesBeforeGate(ShaPref.set('k', null), store), isFalse);
+      expect(store.removes, 1);
+    });
+    test('setDateTime z null usuwa', () async {
+      expect(await _completesBeforeGate(ShaPref.setDateTime('k', null), store), isFalse);
+      expect(store.removes, 1);
+    });
+    test('clear', () async {
+      expect(await _completesBeforeGate(ShaPref.clear(), store), isFalse);
+      expect(store.clears, 1);
+    });
+  });
+
+  test('set z null usuwa zapisaną wartość', () async {
+    store.gate.complete();
+    await ShaPref.setString('k', 'v');
+    await ShaPref.set('k', null);
+    expect(ShaPref.exists('k'), isFalse);
   });
 
   test('remove z własnymi metodami nie sięga do pamięci ustawień', () async {
@@ -93,6 +120,35 @@ void main(){
 
     expect(shaPrefMap, isEmpty);
     expect(store.removes, 0);
+  });
+
+  test('clear z własnymi metodami nie sięga do pamięci ustawień', () async {
+    final Map shaPrefMap = {'k': 1};
+    ShaPref.setCustomMethodsWithMap(shaPrefMap);
+
+    await ShaPref.clear();
+
+    expect(shaPrefMap, isEmpty);
+    expect(store.clears, 0);
+  });
+
+  test('clear czeka na asynchroniczne własne czyszczenie', () async {
+    ShaPref.setCustomMethodsWithMap({});
+    final Completer<void> customGate = Completer<void>();
+    bool cleared = false;
+    ShaPref.customClear = () async {
+      await customGate.future;
+      cleared = true;
+    };
+
+    bool done = false;
+    final Future<void> tracked = ShaPref.clear().then((_) => done = true);
+    await pumpEventQueue();
+    expect(done, isFalse);
+
+    customGate.complete();
+    await tracked;
+    expect(cleared, isTrue);
   });
 
 }

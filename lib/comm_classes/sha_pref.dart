@@ -47,7 +47,7 @@ class ShaPref{
 
     required bool Function(String key)? customExists,
     required FutureOr<void> Function(String key)? customRemove,
-    required void Function()? customClear,
+    required FutureOr<void> Function()? customClear,
 
   }){
     ShaPref.customGetBoolOrNull = customGetBoolOrNull;
@@ -309,9 +309,9 @@ class ShaPref{
     await _preferences.remove(key);
   }
 
-  static void Function()? customClear;
+  static FutureOr<void> Function()? customClear;
   static Future<void> clear() async {
-    if(customClear != null) return customClear!();
+    if(customClear != null) return await customClear!();
     await _preferences.clear();
   }
 
