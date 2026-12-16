@@ -20,7 +20,7 @@ Future<(RunPlan, List<SongRaw>)> _run() async {
   final items = classifyBatch([
     msgFrom(await completeEmail(song: sampleSong(title: 'Pierwsza', lyrics: 'Ala ma kota\nA kot ma Ale')), id: 'm1'),
     msgFrom(await completeEmail(song: sampleSong(title: 'Druga', lyrics: 'Wlazl kotek na plotek\nI mruga')), id: 'm2'),
-  ], book: SongBook.empty, run: 'test');
+  ], book: SongbookIndex.empty, run: 'test');
   expect(items.every((c) => c.isClean), isTrue);
   final songs = [for (final c in items) c.song!];
   return (RunPlan.fromClassified(items, id: 'test'), songs);
@@ -159,7 +159,7 @@ void main() {
     final items = classifyBatch([
       msgFrom(await completeEmail(song: sampleSong(title: 'Nowa', lyrics: 'Ala ma kota')), id: 'n'),
       msgFrom(await completeEmail(isNew: false, song: sampleSong(title: 'Popr', lyrics: 'Wlazl kotek')), id: 'c'),
-    ], book: SongBook.empty);
+    ], book: SongbookIndex.empty);
     final plan = RunPlan.fromClassified(items, id: 'test');
     final songs = [for (final c in items) c.song!];
     expect(collectCandidates(plan, songs, _new).map((p) => p.threadId), ['n']);

@@ -50,7 +50,7 @@ void main() {
           from: _author, date: DateTime.utc(2026, 6, 28, 19, 27),
           songAttachment: last.songAttachment, submissionAttachment: last.submissionAttachment,
         ),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
 
       expect(sub.conversation.map((m) => m.text), [
         'Prośba o edycję piosenki „Poezja”.',
@@ -82,7 +82,7 @@ void main() {
             'Znam i akceptuję zasady dodawania piosenek do aplikacji HarcApp (v05.10.2025).',
             from: _author,
             at: DateTime.utc(2026, 6, 2)),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
 
       expect(sub.conversation.map((m) => m.text), contains('Dopisuję autorów.'));
       expect(sub.conversation.map((m) => m.text).join(), isNot(contains('Znam i akceptuję')));
@@ -103,7 +103,7 @@ void main() {
         reply('m2', composeContribReply(reviewNote: 'Brakuje chwytów.', oldApp: true)!,
             from: 'Harc App <$kHarcappEmail>', at: DateTime.utc(2026, 9, 2)),
         inThread(v2, DateTime.utc(2026, 9, 3)),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       final c = out.single;
 
       expect(c.submission.message.id, 'm3', reason: 'reprezentantem jest nowsza wersja autora');
@@ -125,7 +125,7 @@ void main() {
         ),
         reply('m2', 'Hej, dorzuć proszę chwyty.\n\nW dniu 1 czerwca Filip napisał:\n> Zgłoszenie',
             from: 'Harc App <$kHarcappEmail>', at: DateTime.utc(2026, 6, 2)),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       expect(sub.conversation.where((m) => m.isOurs).single.text, 'Hej, dorzuć proszę chwyty.');
     });
 
@@ -139,7 +139,7 @@ void main() {
             'W dniu pt., 12 wrz 2026 o 10:15 HarcApp <$kHarcappEmail> napisał(a):\n'
             '> Dorzuć chwyty.',
             from: _author, at: DateTime.utc(2026, 6, 2)),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       expect(sub.conversation.map((m) => m.text), contains('Chwyty: a d e'));
       expect(sub.userMessage, isNot(contains('napisał')));
     });
@@ -147,7 +147,7 @@ void main() {
     test('ślad w piosence niesie rozmowę, nie zlepek', () async {
       final got = classify(
         msgFrom(await completeEmail(userMessage: 'hej')),
-        book: SongBook.empty,
+        book: SongbookIndex.empty,
       );
       final data = got.piosenkomatData();
       expect(data.conversation.map((m) => m.text), ['hej']);

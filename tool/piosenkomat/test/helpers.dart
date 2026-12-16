@@ -148,8 +148,11 @@ List<SongRaw> roundTrip(List<SongRaw> songs) {
   return [...official, ...hidden];
 }
 
-/// Piosenki „już w apce” z podanych piosenek.
-SongBook bookWith(List<SongRaw> songs) => SongBook(songs);
+/// Piosenki „już w apce” z podanych piosenek — jako pary, jak z bazy.
+SongbookIndex bookWith(List<SongRaw> songs) => SongbookIndex([
+      for (final parsed in songs.map((s) => s.parsed))
+        (song: parsed, profile: SongSimilarityProfile.ofParsed(parsed)),
+    ]);
 
 /// Sam zestaw uwag, bez mejla — do testów etykiet.
 Classified classifiedWith(

@@ -102,8 +102,8 @@ class FinalizeCommand extends PiosenkomatCommand {
 /// Piosenki z `final-*`, których nie ma w śpiewniku w tej postaci: brak id
 /// albo pod nim inna wersja. Poprawka ma już id poprawianej piosenki, więc
 /// liczy się dopiero jej nowa treść.
-List<String> _notInAllSongs(SongBook book, List<SongRaw> songs) => [
+List<String> _notInAllSongs(SongbookIndex book, List<SongRaw> songs) => [
       for (final s in songs)
-        if (book.matchTo(s.id, SongProfile(s)) case final m when m?.level != MatchLevel.identical)
+        if (book.matchTo(s.id, draftProfileOf(s)) case final m when m?.level != MatchLevel.identical)
           m == null ? '${s.id}  „${s.title}” — nie ma tego id' : '${s.id}  „${s.title}” — pod tym id inna wersja',
     ];

@@ -34,7 +34,7 @@ class ReviewCandidate {
     this.song,
   });
 
-  late final SongProfile? profile = switch (song) { final s? => SongProfile(s), null => null };
+  late final SongSimilarityProfile? profile = switch (song) { final s? => draftProfileOf(s), null => null };
 
   String get songId => planned.songId;
   String get title => planned.title;
@@ -253,11 +253,11 @@ Matched? _match(SongRaw song, List<ReviewCandidate> candidates) {
   // Po przeglądzie tekst mógł się zmienić (poprawiona literówka, dopisana
   // zwrotka), ale to ma być dalej ta sama piosenka — ta sama definicja, co
   // przy wykrywaniu duplikatów, i ta sama kolejność trafień, co wszędzie.
-  final profile = SongProfile(song);
+  final profile = draftProfileOf(song);
   (ReviewCandidate, SongMatch<SongRaw>)? best;
   for (final c in byTitle.isEmpty ? candidates : byTitle) {
     if (c.song case final other?) {
-      final m = SongMatch(song: other, similarities: compare(profile, c.profile!), source: MatchSource.batch);
+      final m = SongMatch.of(profile, other, c.profile!, source: MatchSource.batch);
       if (!(m.level?.isSameSong ?? false)) continue;
       // Przy remisie wygrywa późniejszy kandydat.
       if (best == null || compareSongMatches(m, best.$2) <= 0) best = (c, m);

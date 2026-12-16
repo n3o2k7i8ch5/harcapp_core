@@ -41,8 +41,10 @@ SongRaw _sent({
 
 const _fromLyrics = '\u0000z tekstu';
 
-AppMatch _match(SongRaw sent, SongRaw app) =>
-    SongMatch(song: app, similarities: compare(SongProfile(sent), SongProfile(app)));
+AppMatch _match(SongRaw sent, SongRaw app) {
+  final parsed = app.parsed;
+  return SongMatch.of(draftProfileOf(sent), parsed, SongSimilarityProfile.ofParsed(parsed));
+}
 
 /// Zgłoszenie z samych faktów. Domyślnie: nowa piosenka od znanego nadawcy,
 /// ze zgodą, bez dopisku i bez niczego podobnego w apce.
@@ -71,7 +73,7 @@ Submission _facts({
     kind: kind,
     title: s?.title ?? 'Nowa piosenka',
     song: s,
-    profile: s == null ? null : SongProfile(s),
+    profile: s == null ? null : draftProfileOf(s),
     appMatch: s == null || app == null ? null : _match(s, app),
     declaredCorrectionTarget: declared,
     declaredTargetLookup: lookup,
@@ -95,7 +97,7 @@ BatchMatch _partner(Submission s, {bool newest = true, bool sameMainTitle = true
     song: other,
     threadId: 'inne',
     title: other.title,
-    similarities: compare(s.profile!, SongProfile(other)),
+    similarities: compare(s.profile!, draftProfileOf(other)),
     isNewestInBatch: newest,
     correctionTarget: correctionTarget,
     sameMainTitle: sameMainTitle,
