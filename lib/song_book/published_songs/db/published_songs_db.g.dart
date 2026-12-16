@@ -122,12 +122,23 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     type: DriftSqlType.string,
     requiredDuringInsert: true,
   );
-  static const VerificationMeta _searchMetaMeta = const VerificationMeta(
-    'searchMeta',
+  static const VerificationMeta _searchCreatorsMeta = const VerificationMeta(
+    'searchCreators',
   );
   @override
-  late final GeneratedColumn<String> searchMeta = GeneratedColumn<String>(
-    'search_meta',
+  late final GeneratedColumn<String> searchCreators = GeneratedColumn<String>(
+    'search_creators',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _searchOriginsMeta = const VerificationMeta(
+    'searchOrigins',
+  );
+  @override
+  late final GeneratedColumn<String> searchOrigins = GeneratedColumn<String>(
+    'search_origins',
     aliasedName,
     false,
     type: DriftSqlType.string,
@@ -179,7 +190,8 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     metaMap,
     body,
     searchTitles,
-    searchMeta,
+    searchCreators,
+    searchOrigins,
     searchText,
     searchContributors,
     contribEmails,
@@ -274,13 +286,27 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
     } else if (isInserting) {
       context.missing(_searchTitlesMeta);
     }
-    if (data.containsKey('search_meta')) {
+    if (data.containsKey('search_creators')) {
       context.handle(
-        _searchMetaMeta,
-        searchMeta.isAcceptableOrUnknown(data['search_meta']!, _searchMetaMeta),
+        _searchCreatorsMeta,
+        searchCreators.isAcceptableOrUnknown(
+          data['search_creators']!,
+          _searchCreatorsMeta,
+        ),
       );
     } else if (isInserting) {
-      context.missing(_searchMetaMeta);
+      context.missing(_searchCreatorsMeta);
+    }
+    if (data.containsKey('search_origins')) {
+      context.handle(
+        _searchOriginsMeta,
+        searchOrigins.isAcceptableOrUnknown(
+          data['search_origins']!,
+          _searchOriginsMeta,
+        ),
+      );
+    } else if (isInserting) {
+      context.missing(_searchOriginsMeta);
     }
     if (data.containsKey('search_text')) {
       context.handle(
@@ -376,10 +402,15 @@ class $SongsTable extends Songs with TableInfo<$SongsTable, SongRow> {
             DriftSqlType.string,
             data['${effectivePrefix}search_titles'],
           )!,
-      searchMeta:
+      searchCreators:
           attachedDatabase.typeMapping.read(
             DriftSqlType.string,
-            data['${effectivePrefix}search_meta'],
+            data['${effectivePrefix}search_creators'],
+          )!,
+      searchOrigins:
+          attachedDatabase.typeMapping.read(
+            DriftSqlType.string,
+            data['${effectivePrefix}search_origins'],
           )!,
       searchText:
           attachedDatabase.typeMapping.read(
@@ -434,8 +465,11 @@ class SongRow extends DataClass implements Insertable<SongRow> {
   /// Tytuł i tytuły ukryte, każdy poprzedzony `\n`.
   final String searchTitles;
 
-  /// Autorzy, kompozytorzy, wykonawcy, pochodzenie — rozdzielone `\n`.
-  final String searchMeta;
+  /// Autorzy, kompozytorzy, wykonawcy — rozdzielone `\n`.
+  final String searchCreators;
+
+  /// Nazwy z pochodzenia — rozdzielone `\n`.
+  final String searchOrigins;
 
   /// Słowa piosenki.
   final String searchText;
@@ -458,7 +492,8 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     required this.metaMap,
     required this.body,
     required this.searchTitles,
-    required this.searchMeta,
+    required this.searchCreators,
+    required this.searchOrigins,
     required this.searchText,
     required this.searchContributors,
     required this.contribEmails,
@@ -481,7 +516,8 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     map['meta_map'] = Variable<String>(metaMap);
     map['body'] = Variable<Uint8List>(body);
     map['search_titles'] = Variable<String>(searchTitles);
-    map['search_meta'] = Variable<String>(searchMeta);
+    map['search_creators'] = Variable<String>(searchCreators);
+    map['search_origins'] = Variable<String>(searchOrigins);
     map['search_text'] = Variable<String>(searchText);
     map['search_contributors'] = Variable<String>(searchContributors);
     map['contrib_emails'] = Variable<String>(contribEmails);
@@ -504,7 +540,8 @@ class SongRow extends DataClass implements Insertable<SongRow> {
       metaMap: Value(metaMap),
       body: Value(body),
       searchTitles: Value(searchTitles),
-      searchMeta: Value(searchMeta),
+      searchCreators: Value(searchCreators),
+      searchOrigins: Value(searchOrigins),
       searchText: Value(searchText),
       searchContributors: Value(searchContributors),
       contribEmails: Value(contribEmails),
@@ -530,7 +567,8 @@ class SongRow extends DataClass implements Insertable<SongRow> {
       metaMap: serializer.fromJson<String>(json['metaMap']),
       body: serializer.fromJson<Uint8List>(json['body']),
       searchTitles: serializer.fromJson<String>(json['searchTitles']),
-      searchMeta: serializer.fromJson<String>(json['searchMeta']),
+      searchCreators: serializer.fromJson<String>(json['searchCreators']),
+      searchOrigins: serializer.fromJson<String>(json['searchOrigins']),
       searchText: serializer.fromJson<String>(json['searchText']),
       searchContributors: serializer.fromJson<String>(
         json['searchContributors'],
@@ -555,7 +593,8 @@ class SongRow extends DataClass implements Insertable<SongRow> {
       'metaMap': serializer.toJson<String>(metaMap),
       'body': serializer.toJson<Uint8List>(body),
       'searchTitles': serializer.toJson<String>(searchTitles),
-      'searchMeta': serializer.toJson<String>(searchMeta),
+      'searchCreators': serializer.toJson<String>(searchCreators),
+      'searchOrigins': serializer.toJson<String>(searchOrigins),
       'searchText': serializer.toJson<String>(searchText),
       'searchContributors': serializer.toJson<String>(searchContributors),
       'contribEmails': serializer.toJson<String>(contribEmails),
@@ -574,7 +613,8 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     String? metaMap,
     Uint8List? body,
     String? searchTitles,
-    String? searchMeta,
+    String? searchCreators,
+    String? searchOrigins,
     String? searchText,
     String? searchContributors,
     String? contribEmails,
@@ -590,7 +630,8 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     metaMap: metaMap ?? this.metaMap,
     body: body ?? this.body,
     searchTitles: searchTitles ?? this.searchTitles,
-    searchMeta: searchMeta ?? this.searchMeta,
+    searchCreators: searchCreators ?? this.searchCreators,
+    searchOrigins: searchOrigins ?? this.searchOrigins,
     searchText: searchText ?? this.searchText,
     searchContributors: searchContributors ?? this.searchContributors,
     contribEmails: contribEmails ?? this.contribEmails,
@@ -612,8 +653,14 @@ class SongRow extends DataClass implements Insertable<SongRow> {
           data.searchTitles.present
               ? data.searchTitles.value
               : this.searchTitles,
-      searchMeta:
-          data.searchMeta.present ? data.searchMeta.value : this.searchMeta,
+      searchCreators:
+          data.searchCreators.present
+              ? data.searchCreators.value
+              : this.searchCreators,
+      searchOrigins:
+          data.searchOrigins.present
+              ? data.searchOrigins.value
+              : this.searchOrigins,
       searchText:
           data.searchText.present ? data.searchText.value : this.searchText,
       searchContributors:
@@ -641,7 +688,8 @@ class SongRow extends DataClass implements Insertable<SongRow> {
           ..write('metaMap: $metaMap, ')
           ..write('body: $body, ')
           ..write('searchTitles: $searchTitles, ')
-          ..write('searchMeta: $searchMeta, ')
+          ..write('searchCreators: $searchCreators, ')
+          ..write('searchOrigins: $searchOrigins, ')
           ..write('searchText: $searchText, ')
           ..write('searchContributors: $searchContributors, ')
           ..write('contribEmails: $contribEmails')
@@ -662,7 +710,8 @@ class SongRow extends DataClass implements Insertable<SongRow> {
     metaMap,
     $driftBlobEquality.hash(body),
     searchTitles,
-    searchMeta,
+    searchCreators,
+    searchOrigins,
     searchText,
     searchContributors,
     contribEmails,
@@ -682,7 +731,8 @@ class SongRow extends DataClass implements Insertable<SongRow> {
           other.metaMap == this.metaMap &&
           $driftBlobEquality.equals(other.body, this.body) &&
           other.searchTitles == this.searchTitles &&
-          other.searchMeta == this.searchMeta &&
+          other.searchCreators == this.searchCreators &&
+          other.searchOrigins == this.searchOrigins &&
           other.searchText == this.searchText &&
           other.searchContributors == this.searchContributors &&
           other.contribEmails == this.contribEmails);
@@ -700,7 +750,8 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
   final Value<String> metaMap;
   final Value<Uint8List> body;
   final Value<String> searchTitles;
-  final Value<String> searchMeta;
+  final Value<String> searchCreators;
+  final Value<String> searchOrigins;
   final Value<String> searchText;
   final Value<String> searchContributors;
   final Value<String> contribEmails;
@@ -717,7 +768,8 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     this.metaMap = const Value.absent(),
     this.body = const Value.absent(),
     this.searchTitles = const Value.absent(),
-    this.searchMeta = const Value.absent(),
+    this.searchCreators = const Value.absent(),
+    this.searchOrigins = const Value.absent(),
     this.searchText = const Value.absent(),
     this.searchContributors = const Value.absent(),
     this.contribEmails = const Value.absent(),
@@ -735,7 +787,8 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     required String metaMap,
     required Uint8List body,
     required String searchTitles,
-    required String searchMeta,
+    required String searchCreators,
+    required String searchOrigins,
     required String searchText,
     required String searchContributors,
     required String contribEmails,
@@ -750,7 +803,8 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
        metaMap = Value(metaMap),
        body = Value(body),
        searchTitles = Value(searchTitles),
-       searchMeta = Value(searchMeta),
+       searchCreators = Value(searchCreators),
+       searchOrigins = Value(searchOrigins),
        searchText = Value(searchText),
        searchContributors = Value(searchContributors),
        contribEmails = Value(contribEmails);
@@ -766,7 +820,8 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     Expression<String>? metaMap,
     Expression<Uint8List>? body,
     Expression<String>? searchTitles,
-    Expression<String>? searchMeta,
+    Expression<String>? searchCreators,
+    Expression<String>? searchOrigins,
     Expression<String>? searchText,
     Expression<String>? searchContributors,
     Expression<String>? contribEmails,
@@ -784,7 +839,8 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
       if (metaMap != null) 'meta_map': metaMap,
       if (body != null) 'body': body,
       if (searchTitles != null) 'search_titles': searchTitles,
-      if (searchMeta != null) 'search_meta': searchMeta,
+      if (searchCreators != null) 'search_creators': searchCreators,
+      if (searchOrigins != null) 'search_origins': searchOrigins,
       if (searchText != null) 'search_text': searchText,
       if (searchContributors != null) 'search_contributors': searchContributors,
       if (contribEmails != null) 'contrib_emails': contribEmails,
@@ -804,7 +860,8 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     Value<String>? metaMap,
     Value<Uint8List>? body,
     Value<String>? searchTitles,
-    Value<String>? searchMeta,
+    Value<String>? searchCreators,
+    Value<String>? searchOrigins,
     Value<String>? searchText,
     Value<String>? searchContributors,
     Value<String>? contribEmails,
@@ -822,7 +879,8 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
       metaMap: metaMap ?? this.metaMap,
       body: body ?? this.body,
       searchTitles: searchTitles ?? this.searchTitles,
-      searchMeta: searchMeta ?? this.searchMeta,
+      searchCreators: searchCreators ?? this.searchCreators,
+      searchOrigins: searchOrigins ?? this.searchOrigins,
       searchText: searchText ?? this.searchText,
       searchContributors: searchContributors ?? this.searchContributors,
       contribEmails: contribEmails ?? this.contribEmails,
@@ -868,8 +926,11 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
     if (searchTitles.present) {
       map['search_titles'] = Variable<String>(searchTitles.value);
     }
-    if (searchMeta.present) {
-      map['search_meta'] = Variable<String>(searchMeta.value);
+    if (searchCreators.present) {
+      map['search_creators'] = Variable<String>(searchCreators.value);
+    }
+    if (searchOrigins.present) {
+      map['search_origins'] = Variable<String>(searchOrigins.value);
     }
     if (searchText.present) {
       map['search_text'] = Variable<String>(searchText.value);
@@ -900,7 +961,8 @@ class SongsCompanion extends UpdateCompanion<SongRow> {
           ..write('metaMap: $metaMap, ')
           ..write('body: $body, ')
           ..write('searchTitles: $searchTitles, ')
-          ..write('searchMeta: $searchMeta, ')
+          ..write('searchCreators: $searchCreators, ')
+          ..write('searchOrigins: $searchOrigins, ')
           ..write('searchText: $searchText, ')
           ..write('searchContributors: $searchContributors, ')
           ..write('contribEmails: $contribEmails, ')
@@ -1156,7 +1218,8 @@ typedef $$SongsTableCreateCompanionBuilder =
       required String metaMap,
       required Uint8List body,
       required String searchTitles,
-      required String searchMeta,
+      required String searchCreators,
+      required String searchOrigins,
       required String searchText,
       required String searchContributors,
       required String contribEmails,
@@ -1175,7 +1238,8 @@ typedef $$SongsTableUpdateCompanionBuilder =
       Value<String> metaMap,
       Value<Uint8List> body,
       Value<String> searchTitles,
-      Value<String> searchMeta,
+      Value<String> searchCreators,
+      Value<String> searchOrigins,
       Value<String> searchText,
       Value<String> searchContributors,
       Value<String> contribEmails,
@@ -1247,8 +1311,13 @@ class $$SongsTableFilterComposer
     builder: (column) => ColumnFilters(column),
   );
 
-  ColumnFilters<String> get searchMeta => $composableBuilder(
-    column: $table.searchMeta,
+  ColumnFilters<String> get searchCreators => $composableBuilder(
+    column: $table.searchCreators,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get searchOrigins => $composableBuilder(
+    column: $table.searchOrigins,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -1332,8 +1401,13 @@ class $$SongsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
-  ColumnOrderings<String> get searchMeta => $composableBuilder(
-    column: $table.searchMeta,
+  ColumnOrderings<String> get searchCreators => $composableBuilder(
+    column: $table.searchCreators,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get searchOrigins => $composableBuilder(
+    column: $table.searchOrigins,
     builder: (column) => ColumnOrderings(column),
   );
 
@@ -1399,8 +1473,13 @@ class $$SongsTableAnnotationComposer
     builder: (column) => column,
   );
 
-  GeneratedColumn<String> get searchMeta => $composableBuilder(
-    column: $table.searchMeta,
+  GeneratedColumn<String> get searchCreators => $composableBuilder(
+    column: $table.searchCreators,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get searchOrigins => $composableBuilder(
+    column: $table.searchOrigins,
     builder: (column) => column,
   );
 
@@ -1459,7 +1538,8 @@ class $$SongsTableTableManager
                 Value<String> metaMap = const Value.absent(),
                 Value<Uint8List> body = const Value.absent(),
                 Value<String> searchTitles = const Value.absent(),
-                Value<String> searchMeta = const Value.absent(),
+                Value<String> searchCreators = const Value.absent(),
+                Value<String> searchOrigins = const Value.absent(),
                 Value<String> searchText = const Value.absent(),
                 Value<String> searchContributors = const Value.absent(),
                 Value<String> contribEmails = const Value.absent(),
@@ -1476,7 +1556,8 @@ class $$SongsTableTableManager
                 metaMap: metaMap,
                 body: body,
                 searchTitles: searchTitles,
-                searchMeta: searchMeta,
+                searchCreators: searchCreators,
+                searchOrigins: searchOrigins,
                 searchText: searchText,
                 searchContributors: searchContributors,
                 contribEmails: contribEmails,
@@ -1495,7 +1576,8 @@ class $$SongsTableTableManager
                 required String metaMap,
                 required Uint8List body,
                 required String searchTitles,
-                required String searchMeta,
+                required String searchCreators,
+                required String searchOrigins,
                 required String searchText,
                 required String searchContributors,
                 required String contribEmails,
@@ -1512,7 +1594,8 @@ class $$SongsTableTableManager
                 metaMap: metaMap,
                 body: body,
                 searchTitles: searchTitles,
-                searchMeta: searchMeta,
+                searchCreators: searchCreators,
+                searchOrigins: searchOrigins,
                 searchText: searchText,
                 searchContributors: searchContributors,
                 contribEmails: contribEmails,

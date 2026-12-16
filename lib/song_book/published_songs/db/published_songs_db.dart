@@ -32,8 +32,10 @@ class Songs extends Table{
   // Do szukania (`SongSearchColumns`), wszystko po `searchableString`.
   /// Tytuł i tytuły ukryte, każdy poprzedzony `\n`.
   TextColumn get searchTitles => text()();
-  /// Autorzy, kompozytorzy, wykonawcy, pochodzenie — rozdzielone `\n`.
-  TextColumn get searchMeta => text()();
+  /// Autorzy, kompozytorzy, wykonawcy — rozdzielone `\n`.
+  TextColumn get searchCreators => text()();
+  /// Nazwy z pochodzenia — rozdzielone `\n`.
+  TextColumn get searchOrigins => text()();
   /// Słowa piosenki.
   TextColumn get searchText => text()();
   /// Imiona osób dodających zapisane w piosence — rozdzielone `\n`.
@@ -63,7 +65,7 @@ class PublishedSongsDb extends _$PublishedSongsDb{
   /// `.version` obok bazy w assetach.
   static const String infoTable = 'published_songs_db_info';
 
-  static const int schema = 4;
+  static const int schema = 5;
 
   PublishedSongsDb(super.executor);
 

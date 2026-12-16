@@ -14,9 +14,10 @@ enum SongSearchMatch{
   titleStart,
   /// Fraza jest gdzieś w tytule (albo tytule ukrytym).
   title,
-  /// Autor słów, kompozytor, wykonawca albo pochodzenie
-  /// („Shrek” znajduje „All Star”, „Kraina lodu” — „Mam tę moc”).
-  meta,
+  /// Autor słów, kompozytor albo wykonawca.
+  creators,
+  /// Pochodzenie („Shrek” znajduje „All Star”, „Kraina lodu” — „Mam tę moc”).
+  origin,
   /// Słowa piosenki.
   text,
   /// Osoba, która piosenkę dodała.
@@ -34,8 +35,10 @@ class SongSearchFields{
 
   /// Tytuł i tytuły ukryte.
   final List<String> titles;
-  /// Autorzy słów, kompozytorzy, wykonawcy, pochodzenie.
-  final List<String> meta;
+  /// Autorzy słów, kompozytorzy, wykonawcy.
+  final List<String> creators;
+  /// Nazwy z pochodzenia (bajka, film, serial, musical, pierwowzór przeróbki).
+  final List<String> origins;
   /// Słowa piosenki, sklejone (fraza może przejść przez koniec linii).
   final String text;
   /// Imiona osób dodających zapisane w piosence.
@@ -45,7 +48,8 @@ class SongSearchFields{
 
   const SongSearchFields({
     required this.titles,
-    required this.meta,
+    required this.creators,
+    required this.origins,
     required this.text,
     required this.contributorNames,
     required this.contributorEmails,
@@ -58,10 +62,12 @@ class SongSearchFields{
       searchableString(header.title),
       for(final hidTitle in content.hidTitles) searchableString(hidTitle),
     ],
-    meta: [
+    creators: [
       for(final author in content.authors) searchableString(author),
       for(final composer in content.composers) searchableString(composer),
       for(final performer in header.performers) searchableString(performer),
+    ],
+    origins: [
       for(final origin in content.origins) searchableString(origin.value),
     ],
     text: searchableString(content.text),
@@ -82,7 +88,8 @@ class SongSearchFields{
   SongSearchMatch? match(String searchablePhrase, {Set<String> registeredEmails = const {}}){
     if(titles.any((title) => title.startsWith(searchablePhrase))) return SongSearchMatch.titleStart;
     if(titles.any((title) => title.contains(searchablePhrase))) return SongSearchMatch.title;
-    if(meta.any((meta) => meta.contains(searchablePhrase))) return SongSearchMatch.meta;
+    if(creators.any((creator) => creator.contains(searchablePhrase))) return SongSearchMatch.creators;
+    if(origins.any((origin) => origin.contains(searchablePhrase))) return SongSearchMatch.origin;
     if(text.contains(searchablePhrase)) return SongSearchMatch.text;
     if(contributorNames.any((name) => name.contains(searchablePhrase))) return SongSearchMatch.contributor;
     if(contributorEmails.any(registeredEmails.contains)) return SongSearchMatch.contributor;

@@ -108,7 +108,8 @@ void main(){
       final search = SongSearchFields.of(header, content);
       expect(row.searchTitles.value, search.titlesColumn);
       expect(row.searchTitles.value.split('\n').length, 1 + 1 + content.hidTitles.length);
-      expect(row.searchMeta.value, search.metaColumn);
+      expect(row.searchCreators.value, search.creatorsColumn);
+      expect(row.searchOrigins.value, search.originsColumn);
       expect(row.searchText.value, searchableString(SongText.fromSongMap(song).text));
       expect(row.searchContributors.value, search.contributorsColumn);
       expect(row.contribEmails.value, search.emailsColumn);

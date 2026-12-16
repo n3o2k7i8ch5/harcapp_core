@@ -112,7 +112,7 @@ void main(){
       for(final s in ['a\nb', 'a\r\nb', '\n', 'a\tb c', ' \n '])
         expect(searchableString(s), isNot(contains('\n')), reason: jsonEncode(s));
       for(final f in fields.values)
-        for(final value in [...f.titles, ...f.meta, ...f.contributorNames, f.text])
+        for(final value in [...f.titles, ...f.creators, ...f.origins, ...f.contributorNames, f.text])
           expect(value, isNot(contains('\n')));
     });
 
@@ -143,9 +143,19 @@ void main(){
       expect(f.match('wiatr'), SongSearchMatch.titleStart);
       expect(f.match('inny'), SongSearchMatch.titleStart);
       expect(f.match('wieje'), SongSearchMatch.title);
-      expect(f.match('morski'), SongSearchMatch.meta);
+      expect(f.match('morski'), SongSearchMatch.creators);
       expect(f.match('falemorskie'), SongSearchMatch.text);
       expect(f.titlesColumn, '\nwiatrwieje\ninnywiatr');
+    });
+
+    test('twórcy przed pochodzeniem', (){
+      final f = _fieldsOf({
+        'title': 'X',
+        'performers': ['Shrek Band'],
+        'origins': [{'type': 'animation', 'value': 'Shrek'}],
+        'parts': [],
+      });
+      expect(f.match('shrek'), SongSearchMatch.creators);
     });
 
     test('pochodzenie szukane tak, jak widać je na ekranie', (){
@@ -158,8 +168,8 @@ void main(){
         ],
         'parts': [],
       });
-      expect(f.meta, ['shrek']);
-      expect(f.match('shrek'), SongSearchMatch.meta);
+      expect(f.origins, ['shrek']);
+      expect(f.match('shrek'), SongSearchMatch.origin);
       expect(f.match('kraina'), isNull);
     });
 

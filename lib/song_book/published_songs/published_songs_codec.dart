@@ -38,7 +38,8 @@ SongsCompanion publishedSongRow({
     metaMap: jsonEncode(metaMapOf(song)),
     body: encodeSongBody(song),
     searchTitles: search.titlesColumn,
-    searchMeta: search.metaColumn,
+    searchCreators: search.creatorsColumn,
+    searchOrigins: search.originsColumn,
     searchText: search.text,
     searchContributors: search.contributorsColumn,
     contribEmails: search.emailsColumn,
@@ -69,7 +70,8 @@ List<String> _strings(String json) => List<String>.from(jsonDecode(json) as List
 extension SongSearchColumns on SongSearchFields{
   /// Każdy tytuł poprzedzony `\n`: „zaczyna się od” to `instr(kolumna, '\n' || fraza)`.
   String get titlesColumn => titles.map((title) => '\n$title').join();
-  String get metaColumn => meta.join('\n');
+  String get creatorsColumn => creators.join('\n');
+  String get originsColumn => origins.join('\n');
   String get contributorsColumn => contributorNames.join('\n');
   /// Każdy adres między `\n` — pasuje tylko cały adres.
   String get emailsColumn => contributorEmails.isEmpty? '': '\n${contributorEmails.join('\n')}\n';
@@ -82,7 +84,8 @@ extension SongSearchColumns on SongSearchFields{
 final String publishedSongMatchSql = 'CASE'
   ' WHEN instr(search_titles, char(10) || ?1) > 0 THEN ${SongSearchMatch.titleStart.index}'
   ' WHEN instr(search_titles, ?1) > 0 THEN ${SongSearchMatch.title.index}'
-  ' WHEN instr(search_meta, ?1) > 0 THEN ${SongSearchMatch.meta.index}'
+  ' WHEN instr(search_creators, ?1) > 0 THEN ${SongSearchMatch.creators.index}'
+  ' WHEN instr(search_origins, ?1) > 0 THEN ${SongSearchMatch.origin.index}'
   ' WHEN instr(search_text, ?1) > 0 THEN ${SongSearchMatch.text.index}'
   ' WHEN instr(search_contributors, ?1) > 0'
   '  OR EXISTS (SELECT 1 FROM json_each(?2) e WHERE instr(songs.contrib_emails, char(10) || e.value || char(10)) > 0)'
