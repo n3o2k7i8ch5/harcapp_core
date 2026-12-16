@@ -2,7 +2,6 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import '../song_content.dart';
 import '../song_header.dart';
-import '../song_pool.dart';
 import '../song_search_fields.dart';
 
 /// Dostęp do piosenek śpiewnika — jedyna droga, którą apka czyta piosenki.
