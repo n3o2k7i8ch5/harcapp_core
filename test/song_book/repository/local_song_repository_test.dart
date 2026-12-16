@@ -120,7 +120,6 @@ void main(){
       expect(rows.search.take(1 + content.hidTitles.length).map((r) => r.words),
           [header.title, ...content.hidTitles].map(searchableWords).where((w) => w.isNotEmpty));
       expect(rows.search.map((r) => r.words), contains(searchableWords(SongText.fromSongMap(song).text)));
-      expect(index.contribEmails.value, search.emailsColumn);
     });
 
     test('YAML ze starym yt_link — generator zamienia link na id', (){

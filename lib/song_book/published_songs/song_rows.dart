@@ -30,7 +30,6 @@ typedef PublishedSongRows = ({
 PublishedSongRows publishedSongRows(ParsedSong song, {required int position}){
   final (:header, :content) = song;
   final String id = header.id;
-  final SongSearchFields search = SongSearchFields.of(header, content);
   final ContributorData? contributorData = content.contributorData;
   final SongBody body = content.body;
   return (
@@ -55,7 +54,6 @@ PublishedSongRows publishedSongRows(ParsedSong song, {required int position}){
       songId: id,
       position: position,
       hasChords: content.hasChords,
-      contribEmails: search.emailsColumn,
     ),
     parts: [
       for(final (i, (kind, part)) in [
@@ -88,7 +86,7 @@ PublishedSongRows publishedSongRows(ParsedSong song, {required int position}){
           }),
         ),
     ],
-    search: songSearchRows(id, search),
+    search: songSearchRows(id, SongSearchFields.of(header, content)),
   );
 }
 

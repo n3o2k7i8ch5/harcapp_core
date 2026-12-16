@@ -57,12 +57,6 @@ Future<void> optimizeSongSearchIndex(PublishedSongsDb db) => db.customStatement(
   "INSERT INTO ${PublishedSongsDb.searchTable} (${PublishedSongsDb.searchTable}) VALUES ('optimize')",
 );
 
-/// Adresy osób dodających ([SongIndex.contribEmails]): każdy między `\n` —
-/// pasuje tylko cały adres.
-extension SongSearchColumns on SongSearchFields{
-  String get emailsColumn => contributorEmails.isEmpty? '': '\n${contributorEmails.join('\n')}\n';
-}
-
 // Siła trafienia z kodu rodzaju: kolejność [SongSearchMatch], tylko na czas
 // zapytania — z kilku trafień piosenki zostaje najmocniejsze (`MIN`).
 final String _strengthOfKind = 'CASE kind${[
@@ -92,10 +86,11 @@ Future<Map<String, SongSearchMatch>> searchPublishedSongs(PublishedSongsDb db, S
   final String titleCode = songSearchKindCodes[SongSearchMatch.title]!;
   // Osoby z rejestru po adresie — tylko w piosenkach bez innego trafienia:
   // przy krótkiej frazie adresów jest wiele, a pasuje prawie cały śpiewnik.
+  // `email_ref` już w postaci `normalizedEmail`, więc porównanie wprost.
   final String byEmail = registeredEmails.isEmpty? '': ' UNION ALL'
-      ' SELECT song_id, ${SongSearchMatch.contributor.index} FROM song_index'
-      ' WHERE song_id NOT IN (SELECT song_id FROM hits)'
-      ' AND EXISTS (SELECT 1 FROM json_each(?3) e WHERE instr(contrib_emails, char(10) || e.value || char(10)) > 0)';
+      ' SELECT DISTINCT song_id, ${SongSearchMatch.contributor.index} FROM song_contributors'
+      ' WHERE email_ref IN (SELECT value FROM json_each(?3))'
+      ' AND song_id NOT IN (SELECT song_id FROM hits)';
   final List<QueryRow> rows = await db.customSelect(
     'WITH hits(song_id, strength) AS MATERIALIZED ('
       "SELECT song_id, ${SongSearchMatch.titleStart.index} FROM $search WHERE $search MATCH ?1 AND kind = '$titleCode'"
@@ -108,7 +103,7 @@ Future<Map<String, SongSearchMatch>> searchPublishedSongs(PublishedSongsDb db, S
       Variable.withString(match),
       if(registeredEmails.isNotEmpty) Variable.withString(jsonEncode(registeredEmails.toList())),
     ],
-    readsFrom: {db.songIndex},
+    readsFrom: {db.songContributors},
   ).get();
   return {
     for(final row in rows)

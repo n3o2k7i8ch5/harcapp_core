@@ -69,7 +69,7 @@ void main(){
         contains('meta_map'), contains('body'), contains('pool'), contains('has_chords'), contains('position'),
         contains('search_text'), contains('contrib_emails'),
       )));
-      expect(columns('song_index'), ['song_id', 'position', 'has_chords', 'contrib_emails']);
+      expect(columns('song_index'), ['song_id', 'position', 'has_chords']);
       // Indeks FTS5 bez kopii tekstu: w `_content` tylko id piosenki i rodzaj
       // pola, słowa — tylko w indeksie.
       expect([for(final row in db.select("SELECT name FROM sqlite_master WHERE name LIKE 'song_search%' ORDER BY name")) row['name']],
@@ -242,6 +242,22 @@ void main(){
       expect(await search('tylko tekst'), {'o!_zolw': SongSearchMatch.text});
       expect(await search('morze'), {'o!_morze': SongSearchMatch.titleStart});
       expect(await search('morzem'), {'o!_morze': SongSearchMatch.text});
+    });
+
+    test('osoba z rejestru: cały adres, tylko w piosenkach bez innego trafienia', () async {
+      final store = await storeOf([
+        ('o!_jan', _song('Jan', contribs: [{'email_ref': 'jan@x.pl'}])),
+        ('o!_inna', _song('Inna', contribs: [{'email_ref': 'jan@x.pl'}, {'email_ref': 'ola@x.pl'}])),
+        ('o!_ola', _song('Ola', contribs: [{'email_ref': 'ola@x.pl'}])),
+      ], [('oc!_jan', _song('Ukryta', contribs: [{'email_ref': 'jan@x.pl'}]))]);
+      Future<Map<String, SongSearchMatch>> byEmail(Set<String> emails, [Set<SongPool> pools = const {SongPool.official, SongPool.hidden}]) =>
+          store.search('jan', pools: pools, registeredEmails: emails);
+      const SongSearchMatch contributor = SongSearchMatch.contributor;
+      expect(await byEmail({'jan@x.pl'}), {'o!_jan': SongSearchMatch.titleStart, 'o!_inna': contributor, 'oc!_jan': contributor});
+      expect(await byEmail({'jan@x.pl', 'ola@x.pl'}),
+          {'o!_jan': SongSearchMatch.titleStart, 'o!_inna': contributor, 'o!_ola': contributor, 'oc!_jan': contributor});
+      expect(await byEmail({'an@x.pl', 'jan@x', 'JAN@X.PL', ''}), {'o!_jan': SongSearchMatch.titleStart});
+      expect(await byEmail({'jan@x.pl'}, {SongPool.hidden}), {'oc!_jan': contributor});
     });
 
     test('wiersze indeksu: wartość na wiersz, z id piosenki i rodzajem pola', (){

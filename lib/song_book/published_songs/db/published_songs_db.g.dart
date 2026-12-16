@@ -975,24 +975,8 @@ class $SongIndexTable extends SongIndex
       'CHECK ("has_chords" IN (0, 1))',
     ),
   );
-  static const VerificationMeta _contribEmailsMeta = const VerificationMeta(
-    'contribEmails',
-  );
   @override
-  late final GeneratedColumn<String> contribEmails = GeneratedColumn<String>(
-    'contrib_emails',
-    aliasedName,
-    false,
-    type: DriftSqlType.string,
-    requiredDuringInsert: true,
-  );
-  @override
-  List<GeneratedColumn> get $columns => [
-    songId,
-    position,
-    hasChords,
-    contribEmails,
-  ];
+  List<GeneratedColumn> get $columns => [songId, position, hasChords];
   @override
   String get aliasedName => _alias ?? actualTableName;
   @override
@@ -1029,17 +1013,6 @@ class $SongIndexTable extends SongIndex
     } else if (isInserting) {
       context.missing(_hasChordsMeta);
     }
-    if (data.containsKey('contrib_emails')) {
-      context.handle(
-        _contribEmailsMeta,
-        contribEmails.isAcceptableOrUnknown(
-          data['contrib_emails']!,
-          _contribEmailsMeta,
-        ),
-      );
-    } else if (isInserting) {
-      context.missing(_contribEmailsMeta);
-    }
     return context;
   }
 
@@ -1064,11 +1037,6 @@ class $SongIndexTable extends SongIndex
             DriftSqlType.bool,
             data['${effectivePrefix}has_chords'],
           )!,
-      contribEmails:
-          attachedDatabase.typeMapping.read(
-            DriftSqlType.string,
-            data['${effectivePrefix}contrib_emails'],
-          )!,
     );
   }
 
@@ -1089,16 +1057,10 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
 
   /// `SongText.hasChords` — liczone w Dart, ta sama reguła w apce i w bazie.
   final bool hasChords;
-
-  /// Adresy osób dodających (`SongSearchColumns.emailsColumn`), każdy między
-  /// `\n` (puste, gdy brak). Osoby z rejestru szuka się po adresach — imion
-  /// z rejestru w bazie nie ma — i tylko całym adresem, więc poza FTS5.
-  final String contribEmails;
   const SongIndexRow({
     required this.songId,
     required this.position,
     required this.hasChords,
-    required this.contribEmails,
   });
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
@@ -1106,7 +1068,6 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
     map['song_id'] = Variable<String>(songId);
     map['position'] = Variable<int>(position);
     map['has_chords'] = Variable<bool>(hasChords);
-    map['contrib_emails'] = Variable<String>(contribEmails);
     return map;
   }
 
@@ -1115,7 +1076,6 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
       songId: Value(songId),
       position: Value(position),
       hasChords: Value(hasChords),
-      contribEmails: Value(contribEmails),
     );
   }
 
@@ -1128,7 +1088,6 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
       songId: serializer.fromJson<String>(json['songId']),
       position: serializer.fromJson<int>(json['position']),
       hasChords: serializer.fromJson<bool>(json['hasChords']),
-      contribEmails: serializer.fromJson<String>(json['contribEmails']),
     );
   }
   @override
@@ -1138,30 +1097,20 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
       'songId': serializer.toJson<String>(songId),
       'position': serializer.toJson<int>(position),
       'hasChords': serializer.toJson<bool>(hasChords),
-      'contribEmails': serializer.toJson<String>(contribEmails),
     };
   }
 
-  SongIndexRow copyWith({
-    String? songId,
-    int? position,
-    bool? hasChords,
-    String? contribEmails,
-  }) => SongIndexRow(
-    songId: songId ?? this.songId,
-    position: position ?? this.position,
-    hasChords: hasChords ?? this.hasChords,
-    contribEmails: contribEmails ?? this.contribEmails,
-  );
+  SongIndexRow copyWith({String? songId, int? position, bool? hasChords}) =>
+      SongIndexRow(
+        songId: songId ?? this.songId,
+        position: position ?? this.position,
+        hasChords: hasChords ?? this.hasChords,
+      );
   SongIndexRow copyWithCompanion(SongIndexCompanion data) {
     return SongIndexRow(
       songId: data.songId.present ? data.songId.value : this.songId,
       position: data.position.present ? data.position.value : this.position,
       hasChords: data.hasChords.present ? data.hasChords.value : this.hasChords,
-      contribEmails:
-          data.contribEmails.present
-              ? data.contribEmails.value
-              : this.contribEmails,
     );
   }
 
@@ -1170,55 +1119,47 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
     return (StringBuffer('SongIndexRow(')
           ..write('songId: $songId, ')
           ..write('position: $position, ')
-          ..write('hasChords: $hasChords, ')
-          ..write('contribEmails: $contribEmails')
+          ..write('hasChords: $hasChords')
           ..write(')'))
         .toString();
   }
 
   @override
-  int get hashCode => Object.hash(songId, position, hasChords, contribEmails);
+  int get hashCode => Object.hash(songId, position, hasChords);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
       (other is SongIndexRow &&
           other.songId == this.songId &&
           other.position == this.position &&
-          other.hasChords == this.hasChords &&
-          other.contribEmails == this.contribEmails);
+          other.hasChords == this.hasChords);
 }
 
 class SongIndexCompanion extends UpdateCompanion<SongIndexRow> {
   final Value<String> songId;
   final Value<int> position;
   final Value<bool> hasChords;
-  final Value<String> contribEmails;
   const SongIndexCompanion({
     this.songId = const Value.absent(),
     this.position = const Value.absent(),
     this.hasChords = const Value.absent(),
-    this.contribEmails = const Value.absent(),
   });
   SongIndexCompanion.insert({
     required String songId,
     required int position,
     required bool hasChords,
-    required String contribEmails,
   }) : songId = Value(songId),
        position = Value(position),
-       hasChords = Value(hasChords),
-       contribEmails = Value(contribEmails);
+       hasChords = Value(hasChords);
   static Insertable<SongIndexRow> custom({
     Expression<String>? songId,
     Expression<int>? position,
     Expression<bool>? hasChords,
-    Expression<String>? contribEmails,
   }) {
     return RawValuesInsertable({
       if (songId != null) 'song_id': songId,
       if (position != null) 'position': position,
       if (hasChords != null) 'has_chords': hasChords,
-      if (contribEmails != null) 'contrib_emails': contribEmails,
     });
   }
 
@@ -1226,13 +1167,11 @@ class SongIndexCompanion extends UpdateCompanion<SongIndexRow> {
     Value<String>? songId,
     Value<int>? position,
     Value<bool>? hasChords,
-    Value<String>? contribEmails,
   }) {
     return SongIndexCompanion(
       songId: songId ?? this.songId,
       position: position ?? this.position,
       hasChords: hasChords ?? this.hasChords,
-      contribEmails: contribEmails ?? this.contribEmails,
     );
   }
 
@@ -1248,9 +1187,6 @@ class SongIndexCompanion extends UpdateCompanion<SongIndexRow> {
     if (hasChords.present) {
       map['has_chords'] = Variable<bool>(hasChords.value);
     }
-    if (contribEmails.present) {
-      map['contrib_emails'] = Variable<String>(contribEmails.value);
-    }
     return map;
   }
 
@@ -1259,8 +1195,7 @@ class SongIndexCompanion extends UpdateCompanion<SongIndexRow> {
     return (StringBuffer('SongIndexCompanion(')
           ..write('songId: $songId, ')
           ..write('position: $position, ')
-          ..write('hasChords: $hasChords, ')
-          ..write('contribEmails: $contribEmails')
+          ..write('hasChords: $hasChords')
           ..write(')'))
         .toString();
   }
@@ -1894,6 +1829,9 @@ class SongContributorRow extends DataClass
     implements Insertable<SongContributorRow> {
   final String songId;
   final int position;
+
+  /// Adres w postaci `normalizedEmail` — inny odrzuca generator. Osoby
+  /// z rejestru szuka się po nim wprost (`searchPublishedSongs`).
   final String? emailRef;
   final String? userKeyRef;
 
@@ -3306,14 +3244,12 @@ typedef $$SongIndexTableCreateCompanionBuilder =
       required String songId,
       required int position,
       required bool hasChords,
-      required String contribEmails,
     });
 typedef $$SongIndexTableUpdateCompanionBuilder =
     SongIndexCompanion Function({
       Value<String> songId,
       Value<int> position,
       Value<bool> hasChords,
-      Value<String> contribEmails,
     });
 
 final class $$SongIndexTableReferences
@@ -3354,11 +3290,6 @@ class $$SongIndexTableFilterComposer
 
   ColumnFilters<bool> get hasChords => $composableBuilder(
     column: $table.hasChords,
-    builder: (column) => ColumnFilters(column),
-  );
-
-  ColumnFilters<String> get contribEmails => $composableBuilder(
-    column: $table.contribEmails,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -3405,11 +3336,6 @@ class $$SongIndexTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
-  ColumnOrderings<String> get contribEmails => $composableBuilder(
-    column: $table.contribEmails,
-    builder: (column) => ColumnOrderings(column),
-  );
-
   $$SongsTableOrderingComposer get songId {
     final $$SongsTableOrderingComposer composer = $composerBuilder(
       composer: this,
@@ -3448,11 +3374,6 @@ class $$SongIndexTableAnnotationComposer
 
   GeneratedColumn<bool> get hasChords =>
       $composableBuilder(column: $table.hasChords, builder: (column) => column);
-
-  GeneratedColumn<String> get contribEmails => $composableBuilder(
-    column: $table.contribEmails,
-    builder: (column) => column,
-  );
 
   $$SongsTableAnnotationComposer get songId {
     final $$SongsTableAnnotationComposer composer = $composerBuilder(
@@ -3509,24 +3430,20 @@ class $$SongIndexTableTableManager
                 Value<String> songId = const Value.absent(),
                 Value<int> position = const Value.absent(),
                 Value<bool> hasChords = const Value.absent(),
-                Value<String> contribEmails = const Value.absent(),
               }) => SongIndexCompanion(
                 songId: songId,
                 position: position,
                 hasChords: hasChords,
-                contribEmails: contribEmails,
               ),
           createCompanionCallback:
               ({
                 required String songId,
                 required int position,
                 required bool hasChords,
-                required String contribEmails,
               }) => SongIndexCompanion.insert(
                 songId: songId,
                 position: position,
                 hasChords: hasChords,
-                contribEmails: contribEmails,
               ),
           withReferenceMapper:
               (p0) =>

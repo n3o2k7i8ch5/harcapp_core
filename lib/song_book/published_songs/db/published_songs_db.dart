@@ -46,8 +46,7 @@ class Songs extends Table{
 }
 
 /// Co generator wylicza z piosenki ([Songs] i jej części) — nie dane piosenki,
-/// tylko indeks: kolejność śpiewnika, „czy ma chwyty” i adresy osób
-/// dodających. Wiersz na piosenkę.
+/// tylko indeks: kolejność śpiewnika i „czy ma chwyty”. Wiersz na piosenkę.
 @DataClassName('SongIndexRow')
 class SongIndex extends Table{
   TextColumn get songId => text().references(Songs, #id, onDelete: KeyAction.cascade)();
@@ -55,10 +54,6 @@ class SongIndex extends Table{
   IntColumn get position => integer()();
   /// `SongText.hasChords` — liczone w Dart, ta sama reguła w apce i w bazie.
   BoolColumn get hasChords => boolean()();
-  /// Adresy osób dodających (`SongSearchColumns.emailsColumn`), każdy między
-  /// `\n` (puste, gdy brak). Osoby z rejestru szuka się po adresach — imion
-  /// z rejestru w bazie nie ma — i tylko całym adresem, więc poza FTS5.
-  TextColumn get contribEmails => text()();
 
   @override
   Set<Column> get primaryKey => {songId};
@@ -118,6 +113,8 @@ class SongParts extends Table{
 class SongContributors extends Table{
   TextColumn get songId => text().references(Songs, #id, onDelete: KeyAction.cascade)();
   IntColumn get position => integer()();
+  /// Adres w postaci `normalizedEmail` — inny odrzuca generator. Osoby
+  /// z rejestru szuka się po nim wprost (`searchPublishedSongs`).
   TextColumn get emailRef => text().nullable()();
   TextColumn get userKeyRef => text().nullable()();
   /// Osoba (`Person.toApiJsonMap`, JSON) tak, jak w mapie piosenki — migawka,
@@ -195,7 +192,7 @@ class PublishedSongsDb extends _$PublishedSongsDb{
       'CREATE TRIGGER song_search_cleanup AFTER DELETE ON songs'
       ' BEGIN DELETE FROM $searchTable WHERE song_id = OLD.id; END';
 
-  static const int schema = 9;
+  static const int schema = 10;
 
   PublishedSongsDb(super.executor);
 
