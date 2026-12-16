@@ -9,6 +9,7 @@ import '../../parse_song.dart';
 import '../../song_map_keys.dart';
 import '../db/published_songs_db.dart';
 import '../song_rows.dart';
+import '../song_search_index.dart';
 import 'published_songs_yaml.dart';
 
 /// Plik bazy śpiewnika na dysku: budowanie z YAML-i (generator) i odczyt
@@ -56,7 +57,7 @@ class PublishedSongsDbFile{
         if(songMapLoss(song, songToMap(parsed)) case final loss?)
           throw SongFileError(PublishedSongsYaml.pathOf(id), loss);
         songs.add(parsed);
-        rows.add(publishedSongRows(parsed, position: i, key: rows.length + 1));
+        rows.add(publishedSongRows(parsed, position: i));
       }
 
     final File file = File(path);
@@ -64,18 +65,8 @@ class PublishedSongsDbFile{
     file.parent.createSync(recursive: true);
     final PublishedSongsDb db = PublishedSongsDb(NativeDatabase(file));
     try {
-      await db.batch((b){
-        b.insertAll(db.songs, [for(final r in rows) r.song]);
-        b.insertAll(db.songIndex, [for(final r in rows) r.index]);
-        b.insertAll(db.songParts, [for(final r in rows) ...r.parts]);
-        b.insertAll(db.songContributors, [for(final r in rows) ...r.contributors]);
-        for(final r in rows)
-          for(final (:rowId, :words) in r.search)
-            b.customStatement('INSERT INTO ${PublishedSongsDb.searchTable} (rowid, words) VALUES (?, ?)', [rowId, words]);
-      });
-      // Indeks w jednym kawałku: mniejszy plik i szybsze szukanie, a baza
-      // śpiewnika i tak się nie zmienia.
-      await db.customStatement("INSERT INTO ${PublishedSongsDb.searchTable} (${PublishedSongsDb.searchTable}) VALUES ('optimize')");
+      await db.batch((b) => insertPublishedSongRows(b, db, rows));
+      await optimizeSongSearchIndex(db);
     } finally {
       await db.close();
     }

@@ -69,10 +69,14 @@ void main(){
         contains('meta_map'), contains('body'), contains('pool'), contains('has_chords'), contains('position'),
         contains('search_text'), contains('contrib_emails'),
       )));
-      expect(columns('song_index'), ['song_key', 'song_id', 'position', 'has_chords', 'contrib_emails']);
-      // Indeks FTS5 bez kopii tekstu: same tabele indeksu, bez `_content`.
+      expect(columns('song_index'), ['song_id', 'position', 'has_chords', 'contrib_emails']);
+      // Indeks FTS5 bez kopii tekstu: w `_content` tylko id piosenki i rodzaj
+      // pola, słowa — tylko w indeksie.
       expect([for(final row in db.select("SELECT name FROM sqlite_master WHERE name LIKE 'song_search%' ORDER BY name")) row['name']],
-          ['song_search', 'song_search_config', 'song_search_data', 'song_search_docsize', 'song_search_idx']);
+          ['song_search', 'song_search_cleanup', 'song_search_config', 'song_search_content', 'song_search_data', 'song_search_docsize', 'song_search_idx']);
+      expect(columns('song_search_content'), ['id', 'c1', 'c2']);
+      expect(db.select('SELECT count(*) AS n FROM song_search WHERE words IS NOT NULL').first['n'], 0);
+      expect({for(final row in db.select('SELECT DISTINCT kind FROM song_search')) row['kind']}, songSearchKindCodes.values.toSet());
       expect(columns('song_contributors'), ['song_id', 'position', 'email_ref', 'user_key_ref', 'person']);
       for(final table in ['songs', 'song_index', 'song_parts', 'song_contributors'])
         expect(db.select('PRAGMA table_info($table)').where((row) => row['type'] == 'BLOB'), isEmpty, reason: table);
@@ -91,7 +95,7 @@ void main(){
       addTearDown(db.close);
       await db.batch((b){
         for(final (i, id) in ids.indexed){
-          final rows = publishedSongRows(parseSong(id, _song('Piosenka $i')), position: i, key: i + 1);
+          final rows = publishedSongRows(parseSong(id, _song('Piosenka $i')), position: i);
           b.insert(db.songs, rows.song);
           b.insert(db.songIndex, rows.index);
         }
@@ -101,9 +105,10 @@ void main(){
 
     test('dokładnie id z przedrostkiem puli — jak SongPool.ofId', () async {
       final db = await dbOf(ids);
-      for(final pool in [SongPool.official, SongPool.hidden])
+      for(final pool in [SongPool.official, SongPool.hidden]){
         expect([for(final song in await readPublishedSongs(db, pool)) song.header.id],
             [for(final id in ids) if(SongPool.ofId(id) == pool) id], reason: pool.name);
+      }
       expect(() => publishedSongIdRange(SongPool.own), throwsArgumentError);
     });
 
@@ -180,39 +185,50 @@ void main(){
     }
 
     test('polskie znaki nie mają znaczenia — ani w indeksie, ani we frazie', () async {
-      for(final phrase in ['zolw', 'żółw', 'ŻÓŁW', 'zółw'])
+      for(final phrase in ['zolw', 'żółw', 'ŻÓŁW', 'zółw']){
         expect(await search(phrase), {'o!_zolw': SongSearchMatch.titleStart, 'o!_wiatr': SongSearchMatch.creators}, reason: phrase);
-      for(final phrase in ['lzy', 'łzy', 'gesla', 'Gęśla', 'kon rzy', 'koń rży', 'spiewa'])
+      }
+      for(final phrase in ['lzy', 'łzy', 'gesla', 'Gęśla', 'kon rzy', 'koń rży', 'spiewa']){
         expect(await search(phrase), {'o!_wiatr': SongSearchMatch.text}, reason: phrase);
-      for(final phrase in ['cma', 'ćma', 'laka', 'Łąka'])
+      }
+      for(final phrase in ['cma', 'ćma', 'laka', 'Łąka']){
         expect(await search(phrase), {'o!_wiatr': SongSearchMatch.creators}, reason: phrase);
-      for(final phrase in ['zrodlo', 'źródło'])
+      }
+      for(final phrase in ['zrodlo', 'źródło']){
         expect(await search(phrase), {'o!_wiatr': SongSearchMatch.origin}, reason: phrase);
-      for(final phrase in ['nina slek', 'Ńina Ślęk', 'slek'])
+      }
+      for(final phrase in ['nina slek', 'Ńina Ślęk', 'slek']){
         expect(await search(phrase), {'o!_wiatr': SongSearchMatch.contributor}, reason: phrase);
+      }
     });
 
     test('słowo od początku, nie ze środka', () async {
-      for(final phrase in ['ogni', 'ognisk', 'Ognisk'])
+      for(final phrase in ['ogni', 'ognisk', 'Ognisk']){
         expect(await search(phrase), {'o!_wiatr': SongSearchMatch.text, 'o!_morze': SongSearchMatch.text}, reason: phrase);
-      for(final phrase in ['nisko', 'iatr', 'olw', 'orze'])
+      }
+      for(final phrase in ['nisko', 'iatr', 'olw', 'orze']){
         expect(await search(phrase), isEmpty, reason: phrase);
+      }
     });
 
     test('kilka słów: jedno po drugim, ostatnie od początku', () async {
-      for(final phrase in ['płonie ognisko w', 'plonie ogn', 'Płonie, ognisko!', 'lesie żółw'])
+      for(final phrase in ['płonie ognisko w', 'plonie ogn', 'Płonie, ognisko!', 'lesie żółw']){
         expect(await search(phrase), {'o!_wiatr': SongSearchMatch.text}, reason: phrase);
+      }
       // Nie po kolei, bez spacji, z jednej wartości w drugą (tytuł → tytuł
       // ukryty, twórca → twórca).
-      for(final phrase in ['ognisko lesie', 'plonieognisko', 'mamtemoc', 'wieje inny', 'zolwinski anna'])
+      for(final phrase in ['ognisko lesie', 'plonieognisko', 'mamtemoc', 'wieje inny', 'zolwinski anna']){
         expect(await search(phrase), isEmpty, reason: phrase);
+      }
     });
 
     test('początek tytułu — także każdego tytułu ukrytego', () async {
-      for(final phrase in ['wiatr wieje', 'inny w', 'hej so', 'Hej, sokoły!'])
+      for(final phrase in ['wiatr wieje', 'inny w', 'hej so', 'Hej, sokoły!']){
         expect((await search(phrase))['o!_wiatr'], SongSearchMatch.titleStart, reason: phrase);
-      for(final phrase in ['wieje', 'sokoly'])
+      }
+      for(final phrase in ['wieje', 'sokoly']){
         expect((await search(phrase))['o!_wiatr'], SongSearchMatch.title, reason: phrase);
+      }
       expect((await search('wiatr inny')).containsKey('o!_wiatr'), isFalse);
     });
 
@@ -228,20 +244,55 @@ void main(){
       expect(await search('morzem'), {'o!_morze': SongSearchMatch.text});
     });
 
-    test('wiersze indeksu: wartość na wiersz, rowid z klucza, rodzaju i numeru', (){
-      final rows = songSearchRows(7, fields['o!_wiatr']!);
-      expect(rows.map((r) => r.words), [
-        'wiatr wieje', 'inny wiatr', 'hej sokoly',
-        'jan zolwinski', 'anna laka', 'zespol cma',
-        'zrodlo mocy',
-        'plonie ognisko w lesie zolw lzy roni gesla spiewa kon rzy',
-        'nina slek',
+    test('wiersze indeksu: wartość na wiersz, z id piosenki i rodzajem pola', (){
+      final rows = songSearchRows('o!_wiatr', fields['o!_wiatr']!);
+      expect([for(final (:songId, :kind, :words) in rows) (songId, kind, words)], [
+        ('o!_wiatr', SongSearchMatch.title, 'wiatr wieje'),
+        ('o!_wiatr', SongSearchMatch.title, 'inny wiatr'),
+        ('o!_wiatr', SongSearchMatch.title, 'hej sokoly'),
+        ('o!_wiatr', SongSearchMatch.creators, 'jan zolwinski'),
+        ('o!_wiatr', SongSearchMatch.creators, 'anna laka'),
+        ('o!_wiatr', SongSearchMatch.creators, 'zespol cma'),
+        ('o!_wiatr', SongSearchMatch.origin, 'zrodlo mocy'),
+        ('o!_wiatr', SongSearchMatch.text, 'plonie ognisko w lesie zolw lzy roni gesla spiewa kon rzy'),
+        ('o!_wiatr', SongSearchMatch.contributor, 'nina slek'),
       ]);
-      expect(rows.map((r) => r.rowId).toSet().length, rows.length);
-      expect(rows.first.rowId, songSearchRowId(7, SongSearchMatch.title, 0));
-      expect(songSearchRowId(8, SongSearchMatch.title, 0), greaterThan(songSearchRowId(7, SongSearchMatch.contributor, 127)));
-      final many = SongSearchFields(titles: List.filled(129, 'x'), creators: [], origins: [], text: '', contributorNames: [], contributorEmails: {});
-      expect(() => songSearchRows(1, many), throwsFormatException);
+      // Kody w pliku bazy stałe — zmiana wymaga nowego schematu.
+      expect(songSearchKindCodes, {
+        SongSearchMatch.title: 'title',
+        SongSearchMatch.creators: 'creator',
+        SongSearchMatch.origin: 'origin',
+        SongSearchMatch.text: 'text',
+        SongSearchMatch.contributor: 'contributor',
+      });
+    });
+
+    test('fraza prosto z klawiatury: składnia FTS5 nie przejdzie', () async {
+      final String path = newDbPath();
+      await PublishedSongsDbFile.build(PublishedSongsYaml(official, hidden), path);
+      final db = await openPublishedSongsDb(_Asset(File(path).readAsBytesSync()), path: newDbPath());
+      addTearDown(db.close);
+      Future<Map<String, SongSearchMatch>> raw(String phrase) =>
+          searchPublishedSongs(db, phrase, pools: {SongPool.official, SongPool.hidden}, registeredEmails: const {});
+      Map<String, SongSearchMatch> inMemory(String phrase) => {
+        for(final MapEntry(:key, :value) in fields.entries)
+          if(value.match(searchableWords(phrase)) case final m?) key: m,
+      };
+      for(final phrase in [
+        '"', '""', 'a"b', '"wiatr', 'wiatr"', '*', 'ogni*', '**', '^', '^wiatr', '-', '-wiatr', 'wiatr -wieje',
+        'OR', 'wiatr OR morze', 'AND', 'wiatr AND wieje', 'NOT', 'wiatr NOT morze', 'NEAR', 'NEAR(wiatr morze)',
+        'words:wiatr', 'song_id:o', 'kind:title', '{words}: wiatr', '(wiatr)', 'wiatr + wieje', ':', "'", r'\',
+        'a' * 10000, List.filled(2000, 'wiatr').join(' '), '${'ż' * 3000} ${'"' * 3000}',
+      ]){
+        expect(await raw(phrase), inMemory(phrase), reason: phrase.length > 40? '${phrase.substring(0, 40)}…': phrase);
+      }
+      expect(await raw('wiatr OR morze'), isEmpty);
+      expect(await raw('ogni*'), {'o!_wiatr': SongSearchMatch.text, 'o!_morze': SongSearchMatch.text});
+      expect(await raw('words:wiatr'), isEmpty);
+      expect(await raw('^wiatr'), await raw('wiatr'));
+      for(final phrase in ['', ' ', '"', '*', '^', '-', ':', ' \n\t ']){
+        expect(await raw(phrase), isEmpty, reason: phrase);
+      }
     });
   });
 
@@ -254,7 +305,6 @@ void main(){
         'o!_puste_i_chwyty': (_song('D', parts: [_verse(''), _verse(' G ')]), true),
         'o!_bez_czesci': (_song('E'), false),
         'o!_refren_nie_spiewany': (_song('F', refren: _verse('C'), parts: [_verse('')]), false),
-        'o!_refren_zero_razy': (_song('G', refren: _verse('C'), parts: [_verse(''), {'refren': 0}]), false),
         'o!_refren_spiewany': (_song('H', refren: _verse('C'), parts: [_verse(''), {'refren': 1}]), true),
         'o!_refren_bez_chwytow': (_song('I', refren: _verse(' '), parts: [{'refren': 2}]), false),
       };
@@ -264,6 +314,12 @@ void main(){
         expect(parseSong(id, song).header.hasChords, expected, reason: id);
         expect((await store.content(id))!.hasChords, expected, reason: id);
       }
+      // Refren zero razy: w Dart bez chwytów, a do bazy nie wejdzie (CHECK
+      // `times >= 1` — w śpiewniku najmniej 1).
+      final zeroTimes = _song('G', refren: _verse('C'), parts: [_verse(''), {'refren': 0}]);
+      expect(parseSong('o!_refren_zero_razy', zeroTimes).header.hasChords, isFalse);
+      await expectLater(PublishedSongsDbFile.build(PublishedSongsYaml([('o!_refren_zero_razy', zeroTimes)], const []), newDbPath()),
+          throwsA(isA<SqliteException>()));
     });
   });
 
@@ -321,25 +377,30 @@ void main(){
   });
 
   group('spójność bazy', (){
+    /// Wiersze piosenki [id] (refren, zwrotka, osoba dodająca).
+    PublishedSongRows songRows(String id, String title) => publishedSongRows(parseSong(id, _song(title,
+      refren: _verse('C'), parts: [_verse('a'), {'refren': 1}],
+      contribs: [{'person': {'name': 'Ala'}, 'email_ref': null, 'user_key_ref': null}],
+    )), position: 0);
+
+    /// FTS5 sprawdza swój indeks; zepsuty — wyjątek.
+    Future<void> integrityCheck(PublishedSongsDb db) => db.customStatement(
+      "INSERT INTO song_search (song_search, rank) VALUES ('integrity-check', 0)",
+    );
+
     /// Baza z jedną piosenką `o!_x` (refren, zwrotka, osoba dodająca).
     Future<PublishedSongsDb> dbWithSong() async {
       final db = PublishedSongsDb(NativeDatabase.memory());
       addTearDown(db.close);
-      final rows = publishedSongRows(parseSong('o!_x', _song('X',
-        refren: _verse('C'), parts: [_verse('a'), {'refren': 1}],
-        contribs: [{'person': {'name': 'Ala'}, 'email_ref': null, 'user_key_ref': null}],
-      )), position: 0, key: 1);
-      await db.batch((b){
-        b.insert(db.songs, rows.song);
-        b.insert(db.songIndex, rows.index);
-        b.insertAll(db.songParts, rows.parts);
-        b.insertAll(db.songContributors, rows.contributors);
-      });
+      await db.batch((b) => insertPublishedSongRows(b, db, [songRows('o!_x', 'X')]));
       return db;
     }
 
     Future<int> count(PublishedSongsDb db, String table) async =>
         (await db.customSelect('SELECT count(*) AS n FROM $table').getSingle()).read<int>('n');
+
+    Future<int> searchRowsOf(PublishedSongsDb db, String songId) async =>
+        (await db.customSelect('SELECT count(*) AS n FROM song_search WHERE song_id = ?', variables: [Variable(songId)]).getSingle()).read<int>('n');
 
     test('klucze obce włączone przy każdym otwarciu — także kopii w apce', () async {
       final db = PublishedSongsDb(NativeDatabase.memory());
@@ -353,11 +414,44 @@ void main(){
 
     test('usunięcie piosenki usuwa jej części, osoby i indeks', () async {
       final db = await dbWithSong();
-      for(final table in ['song_index', 'song_parts', 'song_contributors'])
+      for(final table in ['song_index', 'song_parts', 'song_contributors', 'song_search']){
         expect(await count(db, table), greaterThan(0), reason: table);
+      }
       await db.delete(db.songs).go();
-      for(final table in ['song_index', 'song_parts', 'song_contributors'])
+      for(final table in ['song_index', 'song_parts', 'song_contributors', 'song_search']){
         expect(await count(db, table), 0, reason: table);
+      }
+      await integrityCheck(db);
+    });
+
+    test('usunięcie i podmiana piosenki sprzątają jej wiersze szukania', () async {
+      final db = await dbWithSong();
+      await db.batch((b) => insertPublishedSongRows(b, db, [songRows('o!_y', 'Y')]));
+      expect(await searchRowsOf(db, 'o!_x'), greaterThan(0));
+      final int yRows = await searchRowsOf(db, 'o!_y');
+
+      // Wprost w SQL, bez Drifta.
+      await db.customStatement("DELETE FROM songs WHERE id = 'o!_x'");
+      expect(await searchRowsOf(db, 'o!_x'), 0);
+      expect(await searchRowsOf(db, 'o!_y'), yRows);
+      await integrityCheck(db);
+
+      // INSERT OR REPLACE: stara piosenka usunięta razem z wierszami
+      // (kaskada i wyzwalacz), nowe wiersze wstawia piszący.
+      final PublishedSongRows y2 = songRows('o!_y', 'Nowy tytuł');
+      await db.batch((b){
+        b.insert(db.songs, y2.song, mode: InsertMode.insertOrReplace);
+        b.insert(db.songIndex, y2.index);
+        b.insertAll(db.songParts, y2.parts);
+        b.insertAll(db.songContributors, y2.contributors);
+        insertSongSearchRows(b, y2.search);
+      });
+      expect(await searchRowsOf(db, 'o!_y'), yRows);
+      await integrityCheck(db);
+      final hits = await searchPublishedSongs(db, 'y', pools: {SongPool.official}, registeredEmails: const {});
+      expect(hits, isEmpty);
+      expect(await searchPublishedSongs(db, 'nowy', pools: {SongPool.official}, registeredEmails: const {}),
+          {'o!_y': SongSearchMatch.titleStart});
     });
 
     test('wiersz bez piosenki — błąd', () async {
@@ -393,7 +487,18 @@ void main(){
       await expectLater(insert(SongPartKind.verse, text: 'x', chords: 'a'), fails);
       await expectLater(insert(SongPartKind.verse, chords: 'a', shift: false), fails);
       await expectLater(insert(SongPartKind.refren, text: 'x', chords: 'a', shift: false, times: 2), fails);
+      await expectLater(insert(SongPartKind.refrenRepeat, times: 0), fails);
+      await expectLater(insert(SongPartKind.refrenRepeat, times: -1), fails);
       await insert(SongPartKind.verse, text: 'x', chords: 'a', shift: false);
+      await db.customStatement("DELETE FROM song_parts WHERE song_id = 'o!_x' AND position = 10");
+      await insert(SongPartKind.refrenRepeat, times: 1);
+      // Rodzaj spoza `SongPartKind` — CASE bez ELSE dałby NULL i przepuścił.
+      await expectLater(db.customStatement(
+        "INSERT INTO song_parts (song_id, position, kind, times) VALUES ('o!_x', 11, 'chorus', 1)",
+      ), fails);
+      await expectLater(db.customStatement(
+        "INSERT INTO song_parts (song_id, position, kind, text, chords, shift) VALUES ('o!_x', 11, 'bridge', 'x', 'a', 0)",
+      ), fails);
     });
   });
 
@@ -444,7 +549,7 @@ void main(){
 
     test('w apce: nagłówek do spisu, a treść — czytelny błąd', () async {
       final db = PublishedSongsDb(NativeDatabase.memory());
-      final rows = publishedSongRows(parseSong('o!_a', _song('A', parts: [_verse('a')])), position: 0, key: 1);
+      final rows = publishedSongRows(parseSong('o!_a', _song('A', parts: [_verse('a')])), position: 0);
       await db.batch((b){
         b.insert(db.songs, rows.song);
         b.insert(db.songIndex, rows.index);
@@ -463,7 +568,7 @@ void main(){
       final db = PublishedSongsDb(NativeDatabase.memory());
       await db.batch((b){
         for(final (i, id) in ['o!_a', 'o!_b'].indexed){
-          final rows = publishedSongRows(parseSong(id, _song(id)), position: i, key: i + 1);
+          final rows = publishedSongRows(parseSong(id, _song(id)), position: i);
           b.insert(db.songs, rows.song);
           b.insert(db.songIndex, rows.index);
         }

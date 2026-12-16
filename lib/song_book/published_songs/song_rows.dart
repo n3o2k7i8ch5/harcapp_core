@@ -26,9 +26,8 @@ typedef PublishedSongRows = ({
 
 /// Wiersze bazy z piosenki: kolumna na pole, części i osoby dodające osobno,
 /// do tego to, co z niej wyliczone ([SongIndex], [songSearchRows]). Czyta je
-/// z powrotem [readPublishedSongs]. [key] — `SongIndex.songKey`, inny dla
-/// każdej piosenki.
-PublishedSongRows publishedSongRows(ParsedSong song, {required int position, required int key}){
+/// z powrotem [readPublishedSongs]. [position] — miejsce w puli.
+PublishedSongRows publishedSongRows(ParsedSong song, {required int position}){
   final (:header, :content) = song;
   final String id = header.id;
   final SongSearchFields search = SongSearchFields.of(header, content);
@@ -53,7 +52,6 @@ PublishedSongRows publishedSongRows(ParsedSong song, {required int position, req
       contributionRulesVersion: Value(contributorData?.acceptedRulesVersion),
     ),
     index: SongIndexCompanion.insert(
-      songKey: Value(key),
       songId: id,
       position: position,
       hasChords: content.hasChords,
@@ -90,8 +88,18 @@ PublishedSongRows publishedSongRows(ParsedSong song, {required int position, req
           }),
         ),
     ],
-    search: songSearchRows(key, search),
+    search: songSearchRows(id, search),
   );
+}
+
+/// Wstawia [rows] w [batch]: piosenki, ich indeks, części, osoby i wiersze
+/// szukania.
+void insertPublishedSongRows(Batch batch, PublishedSongsDb db, Iterable<PublishedSongRows> rows){
+  batch.insertAll(db.songs, [for(final r in rows) r.song]);
+  batch.insertAll(db.songIndex, [for(final r in rows) r.index]);
+  batch.insertAll(db.songParts, [for(final r in rows) ...r.parts]);
+  batch.insertAll(db.songContributors, [for(final r in rows) ...r.contributors]);
+  insertSongSearchRows(batch, [for(final r in rows) ...r.search]);
 }
 
 /// Warunek „id piosenki z puli [pool]” jako przedział: przedrostek ≤ id <

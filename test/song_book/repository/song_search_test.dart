@@ -187,6 +187,8 @@ Future<void> main() async {
       expect(f.match('morsk'), SongSearchMatch.creators);
       expect(f.match('falemorskie'), isNull);
       expect(f.match('iatr'), isNull);
+      // Pusta fraza nic nie znajduje — jak w bazie.
+      expect(f.match(''), isNull);
     });
 
     test('twórcy przed pochodzeniem', (){
@@ -225,7 +227,7 @@ Future<void> main() async {
       expect(order('wiatr'), [1, 3]);
       expect(order('w'), [1, 3, 2]);
       expect(order('e'), isEmpty);
-      expect(order(''), [0, 1, 2, 3]);
+      expect(order(''), isEmpty);
     });
   });
 

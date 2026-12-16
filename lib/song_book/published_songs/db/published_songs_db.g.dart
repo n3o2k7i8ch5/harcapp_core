@@ -938,17 +938,6 @@ class $SongIndexTable extends SongIndex
   final GeneratedDatabase attachedDatabase;
   final String? _alias;
   $SongIndexTable(this.attachedDatabase, [this._alias]);
-  static const VerificationMeta _songKeyMeta = const VerificationMeta(
-    'songKey',
-  );
-  @override
-  late final GeneratedColumn<int> songKey = GeneratedColumn<int>(
-    'song_key',
-    aliasedName,
-    false,
-    type: DriftSqlType.int,
-    requiredDuringInsert: false,
-  );
   static const VerificationMeta _songIdMeta = const VerificationMeta('songId');
   @override
   late final GeneratedColumn<String> songId = GeneratedColumn<String>(
@@ -958,7 +947,7 @@ class $SongIndexTable extends SongIndex
     type: DriftSqlType.string,
     requiredDuringInsert: true,
     defaultConstraints: GeneratedColumn.constraintIsAlways(
-      'UNIQUE REFERENCES songs (id) ON DELETE CASCADE',
+      'REFERENCES songs (id) ON DELETE CASCADE',
     ),
   );
   static const VerificationMeta _positionMeta = const VerificationMeta(
@@ -999,7 +988,6 @@ class $SongIndexTable extends SongIndex
   );
   @override
   List<GeneratedColumn> get $columns => [
-    songKey,
     songId,
     position,
     hasChords,
@@ -1017,12 +1005,6 @@ class $SongIndexTable extends SongIndex
   }) {
     final context = VerificationContext();
     final data = instance.toColumns(true);
-    if (data.containsKey('song_key')) {
-      context.handle(
-        _songKeyMeta,
-        songKey.isAcceptableOrUnknown(data['song_key']!, _songKeyMeta),
-      );
-    }
     if (data.containsKey('song_id')) {
       context.handle(
         _songIdMeta,
@@ -1062,16 +1044,11 @@ class $SongIndexTable extends SongIndex
   }
 
   @override
-  Set<GeneratedColumn> get $primaryKey => {songKey};
+  Set<GeneratedColumn> get $primaryKey => {songId};
   @override
   SongIndexRow map(Map<String, dynamic> data, {String? tablePrefix}) {
     final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
     return SongIndexRow(
-      songKey:
-          attachedDatabase.typeMapping.read(
-            DriftSqlType.int,
-            data['${effectivePrefix}song_key'],
-          )!,
       songId:
           attachedDatabase.typeMapping.read(
             DriftSqlType.string,
@@ -1099,14 +1076,12 @@ class $SongIndexTable extends SongIndex
   $SongIndexTable createAlias(String alias) {
     return $SongIndexTable(attachedDatabase, alias);
   }
+
+  @override
+  bool get withoutRowId => true;
 }
 
 class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
-  /// Liczbowy klucz piosenki: z niego rowid jej wierszy w
-  /// [PublishedSongsDb.searchTable] (`songSearchRowId`). Własny rowid tabeli
-  /// (INTEGER PRIMARY KEY) — VACUUM w generatorze nie przenumeruje go jak
-  /// ukrytego rowid.
-  final int songKey;
   final String songId;
 
   /// Miejsce w puli — kolejność śpiewnika (z tytułów).
@@ -1120,7 +1095,6 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
   /// z rejestru w bazie nie ma — i tylko całym adresem, więc poza FTS5.
   final String contribEmails;
   const SongIndexRow({
-    required this.songKey,
     required this.songId,
     required this.position,
     required this.hasChords,
@@ -1129,7 +1103,6 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
     final map = <String, Expression>{};
-    map['song_key'] = Variable<int>(songKey);
     map['song_id'] = Variable<String>(songId);
     map['position'] = Variable<int>(position);
     map['has_chords'] = Variable<bool>(hasChords);
@@ -1139,7 +1112,6 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
 
   SongIndexCompanion toCompanion(bool nullToAbsent) {
     return SongIndexCompanion(
-      songKey: Value(songKey),
       songId: Value(songId),
       position: Value(position),
       hasChords: Value(hasChords),
@@ -1153,7 +1125,6 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
   }) {
     serializer ??= driftRuntimeOptions.defaultSerializer;
     return SongIndexRow(
-      songKey: serializer.fromJson<int>(json['songKey']),
       songId: serializer.fromJson<String>(json['songId']),
       position: serializer.fromJson<int>(json['position']),
       hasChords: serializer.fromJson<bool>(json['hasChords']),
@@ -1164,7 +1135,6 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
   Map<String, dynamic> toJson({ValueSerializer? serializer}) {
     serializer ??= driftRuntimeOptions.defaultSerializer;
     return <String, dynamic>{
-      'songKey': serializer.toJson<int>(songKey),
       'songId': serializer.toJson<String>(songId),
       'position': serializer.toJson<int>(position),
       'hasChords': serializer.toJson<bool>(hasChords),
@@ -1173,13 +1143,11 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
   }
 
   SongIndexRow copyWith({
-    int? songKey,
     String? songId,
     int? position,
     bool? hasChords,
     String? contribEmails,
   }) => SongIndexRow(
-    songKey: songKey ?? this.songKey,
     songId: songId ?? this.songId,
     position: position ?? this.position,
     hasChords: hasChords ?? this.hasChords,
@@ -1187,7 +1155,6 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
   );
   SongIndexRow copyWithCompanion(SongIndexCompanion data) {
     return SongIndexRow(
-      songKey: data.songKey.present ? data.songKey.value : this.songKey,
       songId: data.songId.present ? data.songId.value : this.songId,
       position: data.position.present ? data.position.value : this.position,
       hasChords: data.hasChords.present ? data.hasChords.value : this.hasChords,
@@ -1201,7 +1168,6 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
   @override
   String toString() {
     return (StringBuffer('SongIndexRow(')
-          ..write('songKey: $songKey, ')
           ..write('songId: $songId, ')
           ..write('position: $position, ')
           ..write('hasChords: $hasChords, ')
@@ -1211,13 +1177,11 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
   }
 
   @override
-  int get hashCode =>
-      Object.hash(songKey, songId, position, hasChords, contribEmails);
+  int get hashCode => Object.hash(songId, position, hasChords, contribEmails);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
       (other is SongIndexRow &&
-          other.songKey == this.songKey &&
           other.songId == this.songId &&
           other.position == this.position &&
           other.hasChords == this.hasChords &&
@@ -1225,20 +1189,17 @@ class SongIndexRow extends DataClass implements Insertable<SongIndexRow> {
 }
 
 class SongIndexCompanion extends UpdateCompanion<SongIndexRow> {
-  final Value<int> songKey;
   final Value<String> songId;
   final Value<int> position;
   final Value<bool> hasChords;
   final Value<String> contribEmails;
   const SongIndexCompanion({
-    this.songKey = const Value.absent(),
     this.songId = const Value.absent(),
     this.position = const Value.absent(),
     this.hasChords = const Value.absent(),
     this.contribEmails = const Value.absent(),
   });
   SongIndexCompanion.insert({
-    this.songKey = const Value.absent(),
     required String songId,
     required int position,
     required bool hasChords,
@@ -1248,14 +1209,12 @@ class SongIndexCompanion extends UpdateCompanion<SongIndexRow> {
        hasChords = Value(hasChords),
        contribEmails = Value(contribEmails);
   static Insertable<SongIndexRow> custom({
-    Expression<int>? songKey,
     Expression<String>? songId,
     Expression<int>? position,
     Expression<bool>? hasChords,
     Expression<String>? contribEmails,
   }) {
     return RawValuesInsertable({
-      if (songKey != null) 'song_key': songKey,
       if (songId != null) 'song_id': songId,
       if (position != null) 'position': position,
       if (hasChords != null) 'has_chords': hasChords,
@@ -1264,14 +1223,12 @@ class SongIndexCompanion extends UpdateCompanion<SongIndexRow> {
   }
 
   SongIndexCompanion copyWith({
-    Value<int>? songKey,
     Value<String>? songId,
     Value<int>? position,
     Value<bool>? hasChords,
     Value<String>? contribEmails,
   }) {
     return SongIndexCompanion(
-      songKey: songKey ?? this.songKey,
       songId: songId ?? this.songId,
       position: position ?? this.position,
       hasChords: hasChords ?? this.hasChords,
@@ -1282,9 +1239,6 @@ class SongIndexCompanion extends UpdateCompanion<SongIndexRow> {
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
     final map = <String, Expression>{};
-    if (songKey.present) {
-      map['song_key'] = Variable<int>(songKey.value);
-    }
     if (songId.present) {
       map['song_id'] = Variable<String>(songId.value);
     }
@@ -1303,7 +1257,6 @@ class SongIndexCompanion extends UpdateCompanion<SongIndexRow> {
   @override
   String toString() {
     return (StringBuffer('SongIndexCompanion(')
-          ..write('songKey: $songKey, ')
           ..write('songId: $songId, ')
           ..write('position: $position, ')
           ..write('hasChords: $hasChords, ')
@@ -3350,7 +3303,6 @@ typedef $$SongsTableProcessedTableManager =
     >;
 typedef $$SongIndexTableCreateCompanionBuilder =
     SongIndexCompanion Function({
-      Value<int> songKey,
       required String songId,
       required int position,
       required bool hasChords,
@@ -3358,7 +3310,6 @@ typedef $$SongIndexTableCreateCompanionBuilder =
     });
 typedef $$SongIndexTableUpdateCompanionBuilder =
     SongIndexCompanion Function({
-      Value<int> songKey,
       Value<String> songId,
       Value<int> position,
       Value<bool> hasChords,
@@ -3396,11 +3347,6 @@ class $$SongIndexTableFilterComposer
     super.$addJoinBuilderToRootComposer,
     super.$removeJoinBuilderFromRootComposer,
   });
-  ColumnFilters<int> get songKey => $composableBuilder(
-    column: $table.songKey,
-    builder: (column) => ColumnFilters(column),
-  );
-
   ColumnFilters<int> get position => $composableBuilder(
     column: $table.position,
     builder: (column) => ColumnFilters(column),
@@ -3449,11 +3395,6 @@ class $$SongIndexTableOrderingComposer
     super.$addJoinBuilderToRootComposer,
     super.$removeJoinBuilderFromRootComposer,
   });
-  ColumnOrderings<int> get songKey => $composableBuilder(
-    column: $table.songKey,
-    builder: (column) => ColumnOrderings(column),
-  );
-
   ColumnOrderings<int> get position => $composableBuilder(
     column: $table.position,
     builder: (column) => ColumnOrderings(column),
@@ -3502,9 +3443,6 @@ class $$SongIndexTableAnnotationComposer
     super.$addJoinBuilderToRootComposer,
     super.$removeJoinBuilderFromRootComposer,
   });
-  GeneratedColumn<int> get songKey =>
-      $composableBuilder(column: $table.songKey, builder: (column) => column);
-
   GeneratedColumn<int> get position =>
       $composableBuilder(column: $table.position, builder: (column) => column);
 
@@ -3568,13 +3506,11 @@ class $$SongIndexTableTableManager
               () => $$SongIndexTableAnnotationComposer($db: db, $table: table),
           updateCompanionCallback:
               ({
-                Value<int> songKey = const Value.absent(),
                 Value<String> songId = const Value.absent(),
                 Value<int> position = const Value.absent(),
                 Value<bool> hasChords = const Value.absent(),
                 Value<String> contribEmails = const Value.absent(),
               }) => SongIndexCompanion(
-                songKey: songKey,
                 songId: songId,
                 position: position,
                 hasChords: hasChords,
@@ -3582,13 +3518,11 @@ class $$SongIndexTableTableManager
               ),
           createCompanionCallback:
               ({
-                Value<int> songKey = const Value.absent(),
                 required String songId,
                 required int position,
                 required bool hasChords,
                 required String contribEmails,
               }) => SongIndexCompanion.insert(
-                songKey: songKey,
                 songId: songId,
                 position: position,
                 hasChords: hasChords,

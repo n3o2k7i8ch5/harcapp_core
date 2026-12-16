@@ -33,12 +33,11 @@ abstract class PublishedSongsStore{
   /// Kody wszystkich piosenek z puli w kolejności [headers]: id → kod.
   Future<Map<String, String>> allCodes(SongPool pool);
 
-  /// Piosenki z wybranych pul pasujące do [searchablePhrase] (niepustej, po
-  /// `searchableWords`): id → jak pasuje — jak [SongSearchFields.match]
-  /// (`searchPublishedSongs`).
+  /// Piosenki z wybranych pul pasujące do [phrase] (dowolnej — ujednolica ją
+  /// `searchPublishedSongs`): id → jak pasuje — jak [SongSearchFields.match].
   /// [registeredEmails] — adresy osób z rejestru, których imię pasuje do
   /// frazy (`registeredEmailsMatching`).
-  Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<SongPool> pools, required Set<String> registeredEmails});
+  Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools, required Set<String> registeredEmails});
 
   /// Osoby dodające piosenki z puli, w kolejności [headers]: id → osoby.
   /// Tylko piosenki, które je mają.
@@ -135,10 +134,10 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
   }
 
   @override
-  Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<SongPool> pools, required Set<String> registeredEmails}) async {
+  Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools, required Set<String> registeredEmails}) async {
     final PublishedSongsDb? db = _db;
     if(db == null) return {};
-    return searchPublishedSongs(db, searchablePhrase, pools: pools, registeredEmails: registeredEmails);
+    return searchPublishedSongs(db, phrase, pools: pools, registeredEmails: registeredEmails);
   }
 
   @override

@@ -83,10 +83,11 @@ class SongSearchFields{
     },
   );
 
-  /// [searchablePhrase] (niepusta) już po [searchableWords];
+  /// [searchablePhrase] już po [searchableWords];
   /// [registeredEmails] — adresy osób z rejestru, których imię pasuje do
-  /// frazy. `null` — nie pasuje wcale.
+  /// frazy. `null` — nie pasuje wcale; pusta fraza też (jak w bazie).
   SongSearchMatch? match(String searchablePhrase, {Set<String> registeredEmails = const {}}){
+    if(searchablePhrase.isEmpty) return null;
     bool has(String value) => containsSearchPhrase(value, searchablePhrase);
     if(titles.any((title) => title.startsWith(searchablePhrase))) return SongSearchMatch.titleStart;
     if(titles.any(has)) return SongSearchMatch.title;
