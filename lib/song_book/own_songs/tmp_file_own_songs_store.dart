@@ -56,7 +56,7 @@ class TmpFileOwnSongsStore extends OwnSongsStore{
         checkOwnId(id);
         final String code = upgradeLegacySongCode(original);
         // Piosenka zepsuta w treści też odpada.
-        headers.add(parseSong(id, SongPool.own, jsonDecode(code)).header);
+        headers.add(parseSong(id, jsonDecode(code)).header);
         codes[id] = code;
       } on Object {
         broken[id] = original;
@@ -129,7 +129,7 @@ class TmpFileOwnSongsStore extends OwnSongsStore{
     codes = codes.map((id, code) => MapEntry(id, upgradeLegacySongCode(code)));
     final List<SongHeader> saved = [];
     for(final MapEntry(key: id, value: code) in codes.entries)
-      saved.add(parseSong(id, SongPool.own, jsonDecode(code)).header);
+      saved.add(parseSong(id, jsonDecode(code)).header);
 
     for(final header in saved){
       _codes[header.id] = codes[header.id]!;

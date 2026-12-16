@@ -12,7 +12,6 @@ export 'song_pool.dart';
 class SongHeader{
 
   final String id;
-  final SongPool pool;
   final String title;
   final List<String> performers;
   final List<String> tags;
@@ -21,13 +20,15 @@ class SongHeader{
 
   SongHeader({
     required this.id,
-    required this.pool,
     required this.title,
     this.performers = const [],
     this.tags = const [],
     this.youtubeVideoId,
     this.hasChords = false,
   });
+
+  /// Pula z przedrostka id — nigdzie nie zapisana osobno.
+  SongPool get pool => SongPool.ofId(id);
 
   bool get isOwn => pool.isOwn;
   bool get isOfficial => pool.isOfficial;

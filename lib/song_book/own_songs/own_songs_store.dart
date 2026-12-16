@@ -25,7 +25,7 @@ abstract class OwnSongsStore{
   Future<Map<String, String>> allCodes();
 
   /// Własne piosenki pasujące do [searchablePhrase] (niepustej, po
-  /// `searchableString`): id → jak pasuje ([SongSearchFields.match]).
+  /// `searchableWords`): id → jak pasuje ([SongSearchFields.match]).
   Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<String> registeredEmails});
 
   Future<SongHeader> save(String id, String code) async =>

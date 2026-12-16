@@ -1,4 +1,4 @@
-// Bez Fluttera: z tego liczy kolumny do szukania także generator śpiewnika.
+// Bez Fluttera: z tego liczy indeks do szukania także generator śpiewnika.
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/values/people/email.dart';
@@ -8,7 +8,8 @@ import 'song_header.dart';
 
 /// Jak mocno piosenka pasuje do szukanej frazy. Wyniki układa się w tej
 /// kolejności: najpierw tytuły zaczynające się od frazy, na końcu trafienia
-/// tylko po osobie dodającej.
+/// tylko po osobie dodającej. „Pasuje” — słowa frazy jedno po drugim,
+/// ostatnie jako początek słowa ([containsSearchPhrase]).
 enum SongSearchMatch{
   /// Tytuł (albo tytuł ukryty) zaczyna się od frazy.
   titleStart,
@@ -24,9 +25,9 @@ enum SongSearchMatch{
   contributor,
 }
 
-/// Pola piosenki do szukania, już po [searchableString]. Liczone z nagłówka
-/// i treści — tak samo w pamięci ([match]) i w kolumnach bazy śpiewnika
-/// (`published_songs_codec.dart`), więc szukanie w bazie i w pamięci daje
+/// Pola piosenki do szukania, już po [searchableWords]. Liczone z nagłówka
+/// i treści — tak samo w pamięci ([match]) i w indeksie FTS5 bazy śpiewnika
+/// (`song_search_index.dart`), więc szukanie w bazie i w pamięci daje
 /// to samo.
 ///
 /// Osoby z rejestru piosenka wskazuje adresem — ich imion tu nie ma.
@@ -39,7 +40,7 @@ class SongSearchFields{
   final List<String> creators;
   /// Nazwy z pochodzenia (bajka, film, serial, musical, pierwowzór przeróbki).
   final List<String> origins;
-  /// Słowa piosenki, sklejone (fraza może przejść przez koniec linii).
+  /// Słowa piosenki, razem (fraza może przejść przez koniec linii).
   final String text;
   /// Imiona osób dodających zapisane w piosence.
   final List<String> contributorNames;
@@ -59,21 +60,21 @@ class SongSearchFields{
   /// co widać na ekranie.
   factory SongSearchFields.of(SongHeader header, SongContent content) => SongSearchFields(
     titles: [
-      searchableString(header.title),
-      for(final hidTitle in content.hidTitles) searchableString(hidTitle),
+      searchableWords(header.title),
+      for(final hidTitle in content.hidTitles) searchableWords(hidTitle),
     ],
     creators: [
-      for(final author in content.authors) searchableString(author),
-      for(final composer in content.composers) searchableString(composer),
-      for(final performer in header.performers) searchableString(performer),
+      for(final author in content.authors) searchableWords(author),
+      for(final composer in content.composers) searchableWords(composer),
+      for(final performer in header.performers) searchableWords(performer),
     ],
     origins: [
-      for(final origin in content.origins) searchableString(origin.value),
+      for(final origin in content.origins) searchableWords(origin.value),
     ],
-    text: searchableString(content.text),
+    text: searchableWords(content.text),
     contributorNames: [
       for(final ref in content.contribRefs)
-        if(ref.person case final person?) searchableString(person.name),
+        if(ref.person case final person?) searchableWords(person.name),
     ],
     contributorEmails: {
       for(final ref in content.contribRefs)
@@ -82,16 +83,18 @@ class SongSearchFields{
     },
   );
 
-  /// [searchablePhrase] już po [searchableString]; [registeredEmails] —
-  /// adresy osób z rejestru, których imię pasuje do frazy. `null` — nie
-  /// pasuje wcale.
+  /// [searchablePhrase] już po [searchableWords];
+  /// [registeredEmails] — adresy osób z rejestru, których imię pasuje do
+  /// frazy. `null` — nie pasuje wcale; pusta fraza też (jak w bazie).
   SongSearchMatch? match(String searchablePhrase, {Set<String> registeredEmails = const {}}){
+    if(searchablePhrase.isEmpty) return null;
+    bool has(String value) => containsSearchPhrase(value, searchablePhrase);
     if(titles.any((title) => title.startsWith(searchablePhrase))) return SongSearchMatch.titleStart;
-    if(titles.any((title) => title.contains(searchablePhrase))) return SongSearchMatch.title;
-    if(creators.any((creator) => creator.contains(searchablePhrase))) return SongSearchMatch.creators;
-    if(origins.any((origin) => origin.contains(searchablePhrase))) return SongSearchMatch.origin;
-    if(text.contains(searchablePhrase)) return SongSearchMatch.text;
-    if(contributorNames.any((name) => name.contains(searchablePhrase))) return SongSearchMatch.contributor;
+    if(titles.any(has)) return SongSearchMatch.title;
+    if(creators.any(has)) return SongSearchMatch.creators;
+    if(origins.any(has)) return SongSearchMatch.origin;
+    if(has(text)) return SongSearchMatch.text;
+    if(contributorNames.any(has)) return SongSearchMatch.contributor;
     if(contributorEmails.any(registeredEmails.contains)) return SongSearchMatch.contributor;
     return null;
   }

@@ -136,6 +136,9 @@ String removeNonWordChars(String value, {bool keepSpaces = false}) => value.repl
 
 /// Litera ze znakiem diakrytycznym → ta sama bez niego. Same małe: i
 /// [remPolChars], i porównywanie tekstów najpierw zmniejszają litery.
+/// Celowo krótka: z [remPolChars] powstają id piosenek i porównanie
+/// podobieństwa, więc nowa litera zmieniłaby ich wynik. Szukanie składa
+/// litery pełniej ([searchableWords]).
 const Map<String, String> _diacriticFolds = {
   'ą': 'a', 'á': 'a', 'ć': 'c', 'ę': 'e', 'é': 'e', 'ě': 'e', 'í': 'i', 'ł': 'l', 'ń': 'n', 'ó': 'o',
   'ö': 'o', 'ő': 'o', 'ř': 'r', 'ś': 's', 'š': 's', 'ú': 'u', 'ü': 'u', 'ű': 'u', 'ý': 'y', 'ź': 'z',
@@ -226,6 +229,60 @@ String simplifyString(String string, {SpaceStrategy spaceStrategy = SpaceStrateg
 }
 
 String searchableString(String string) => simplifyString(string, spaceStrategy: SpaceStrategy.remove);
+
+/// Mała litera łacińska → litery ASCII: rozkład Unicode (NFKD) bez znaków
+/// łączących, a gdzie rozkładu nie ma — zwyczajowy odpowiednik (ł, ø, đ, ħ,
+/// ß, æ, œ, þ, ı…). Bloki Latin-1, Latin Extended-A, -B i Additional,
+/// ligatury (ﬁ) i cyfry w indeksie górnym i dolnym (⁸, ₂). Bez odpowiednika
+/// zostają tylko litery bez łacińskiej podstawy (np. ezh, yogh, kliki); inne
+/// pisma (cyrylica) — bez zmian. Wielkich nie ma: [searchableWords] najpierw
+/// zmniejsza. Wygenerowane z danych Unicode (Python `unicodedata`).
+const Map<String, String> _asciiFolds = {
+  'a': 'ªàáâãäåāăąǎǟǡǻȁȃȧḁẚạảấầẩẫậắằẳẵặₐ', 'b': 'ƀƃḃḅḇ', 'c': 'çćĉċčƈȼḉ', 'd': 'ðďđƌȡḋḍḏḑḓ',
+  'e': 'èéêëēĕėęěȅȇȩɇḕḗḙḛḝẹẻẽếềểễệₑ', 'f': 'ƒḟ', 'g': 'ĝğġģǥǧǵḡ', 'h': 'ĥħȟḣḥḧḩḫẖₕ',
+  'i': 'ìíîïĩīĭįıǐȉȋḭḯỉịⁱ', 'j': 'ĵǰȷɉ', 'k': 'ķĸƙǩḱḳḵₖ', 'l': 'ĺļľŀłƚȴḷḹḻḽₗ', 'm': 'ḿṁṃₘ',
+  'n': 'ñńņňŉŋƞǹȵṅṇṉṋⁿₙ', 'o': 'ºòóôõöøōŏőơǒǫǭǿȍȏȫȭȯȱṍṏṑṓọỏốồổỗộớờởỡợₒ', 'p': 'ƥṕṗₚ', 'q': 'ɋ',
+  'r': 'ŕŗřȑȓɍṙṛṝṟ', 's': 'śŝşšſșȿṡṣṥṧṩẛẜẝₛ', 't': 'ţťŧƫƭțȶṫṭṯṱẗₜ',
+  'u': 'ùúûüũūŭůűųưǔǖǘǚǜȕȗṳṵṷṹṻụủứừửữự', 'v': 'ṽṿỽ', 'w': 'ŵẁẃẅẇẉẘ', 'x': 'ẋẍₓ',
+  'y': 'ýÿŷƴȳɏẏẙỳỵỷỹỿ', 'z': 'źżžƶȥɀẑẓẕ', 'ae': 'æǣǽ', 'db': 'ȸ', 'dz': 'ǆǳ', 'ff': 'ﬀ',
+  'ffi': 'ﬃ', 'ffl': 'ﬄ', 'fi': 'ﬁ', 'fl': 'ﬂ', 'hv': 'ƕ', 'ij': 'ĳ', 'lj': 'ǉ', 'll': 'ỻ',
+  'nj': 'ǌ', 'oe': 'œ', 'oi': 'ƣ', 'ou': 'ȣ', 'qp': 'ȹ', 'ss': 'ß', 'st': 'ﬅﬆ', 'th': 'þ',
+  '0': '⁰₀', '1': '¹₁', '2': '²₂', '3': '³₃', '4': '⁴₄', '5': '⁵₅', '6': '⁶₆', '7': '⁷₇',
+  '8': '⁸₈', '9': '⁹₉',
+};
+final Map<int, String> _asciiFoldCodes = {
+  for(final MapEntry(key: ascii, value: letters) in _asciiFolds.entries)
+    for(final int code in letters.codeUnits) code: ascii,
+};
+
+/// Tekst do szukania po słowach (śpiewnik, FTS5): małymi literami, litery
+/// łacińskie w ASCII ([_asciiFolds]: „ł” → „l”, „å” → „a”, „ß” → „ss”),
+/// słowa z liter i cyfr rozdzielone pojedynczą spacją. Jedna funkcja dla
+/// indeksu i frazy — inaczej „żółw” we frazie nie trafiłby w „zolw”
+/// w indeksie. Apostrof i ʻokina nie dzielą słowa („don't” → „dont”), znak
+/// łączący (ogonek zapisany osobno) znika.
+String searchableWords(String string){
+  final List<int> folded = [];
+  for(final int code in string.toLowerCase().codeUnits)
+    switch(code < 0x80? null: _asciiFoldCodes[code]){
+      case final String ascii: folded.addAll(ascii.codeUnits);
+      case null: folded.add(code);
+    }
+  return String.fromCharCodes(folded)
+      .replaceAll(_wordInnerChars, '')
+      .split(_nonWordChars)
+      .where((word) => word.isNotEmpty)
+      .join(' ');
+}
+
+final RegExp _wordInnerChars = RegExp("['’ʼʻ`\\p{M}]", unicode: true);
+final RegExp _nonWordChars = RegExp(r'[^\p{L}\p{N}]+', unicode: true);
+
+/// Czy [searchableText] ma słowa [searchablePhrase] jedno po drugim, ostatnie
+/// jako początek słowa („ogni” znajduje „ogniska”, „niska” — nie). Oba po
+/// [searchableWords]. Tak samo pasuje fraza FTS5 `"…"*`.
+bool containsSearchPhrase(String searchableText, String searchablePhrase) =>
+    searchableText.startsWith(searchablePhrase) || searchableText.contains(' $searchablePhrase');
 
 /// Liczebnik po polsku: `1 mejl`, `2 mejle`, `5 mejli`, `12 mejli`, `22 mejle`.
 String plural(int n, String one, String few, String many) {

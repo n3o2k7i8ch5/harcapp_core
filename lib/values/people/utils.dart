@@ -27,21 +27,22 @@ RegisteredContributor? registeredPersonByEmail(String? email) =>
 
 final Map<String, RegisteredContributor> allRegisteredPeopleByEmailMap = _buildAllRegisteredPeopleByEmailMap();
 
-/// Imię i nazwisko każdej zarejestrowanej osoby po [searchableString], z jej
+/// Imię i nazwisko każdej zarejestrowanej osoby po [searchableWords], z jej
 /// adresami ([normalizedEmail]).
 final List<(String, List<String>)> _registeredSearchable = [
   for(final entry in allRegisteredPeople)
-    (searchableString(entry.person.name), [
+    (searchableWords(entry.person.name), [
       for(final email in entry.emails)
         if(normalizedEmail(email) case final e when e.isNotEmpty) e,
     ]),
 ];
 
-/// Adresy zarejestrowanych osób, których imię i nazwisko zawiera
-/// [searchablePhrase] (już po [searchableString]). Piosenka wskazuje taką
+/// Adresy zarejestrowanych osób, których imię i nazwisko pasuje do
+/// [searchablePhrase] (już po [searchableWords]) jak w szukaniu piosenek
+/// ([containsSearchPhrase]). Piosenka wskazuje taką
 /// osobę samym adresem (`email_ref`), więc szukanie po osobie dodającej
 /// porównuje adresy — imiona z rejestru nie siedzą w danych piosenki.
 Set<String> registeredEmailsMatching(String searchablePhrase) => {
   for(final (name, emails) in _registeredSearchable)
-    if(name.contains(searchablePhrase)) ...emails,
+    if(containsSearchPhrase(name, searchablePhrase)) ...emails,
 };

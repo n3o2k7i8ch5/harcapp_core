@@ -18,7 +18,7 @@ class _State implements SongReaderState{
   _State(this.chordShift);
 }
 
-SongContent _content(String chords) => SongContent([('a\nb', chords, false)]);
+SongContent _content(String chords) => SongContent(SongBody(parts: [SongStanza('a', chords)]));
 
 void main(){
 
@@ -54,24 +54,29 @@ void main(){
         'title': 'X',
         'parts': [{'text': 'Raz\ndwa', 'chords': '  \n \t', 'shift': false}],
       };
-      final (:header, :content) = parseSong('o!_x', SongPool.official, map);
+      final (:header, :content) = parseSong('o!_x', map);
       expect(content.hasChords, isFalse);
       expect(header.hasChords, isFalse);
       expect(SongRaw.fromApiRespMap('o!_x', map).hasChords, isFalse);
       expect(SongRaw.fromApiRespMap('o!_x', map).content.hasChords, isFalse);
-      expect(SongText.fromParts([('a', ' C', false)]).hasChords, isTrue);
+      expect(SongText(SongBody(parts: [SongStanza('a', ' C')])).hasChords, isTrue);
     });
 
     test('części: tekst i chwyty dopełnione do tej samej liczby linii', (){
       expect(paddedSongPart('a\nb\nc', 'C', false), ('a\nb\nc', 'C\n\n', false));
       expect(paddedSongPart('a', 'C\nG', true), ('a\n', 'C\nG', true));
-      final text = SongText.fromParts([('a', 'C', false), ('\tb', 'G', true)]);
-      expect(text.text, 'a\n\n${kSongTabChar}b');
+      final text = SongText(SongBody(refren: SongStanza('\tb', 'G'), parts: [SongStanza('a', 'C'), SongRefrenRepeat(1)]));
+      expect(text.text, 'a\n\n$kSongTabChar${kSongTabChar}b');
       expect(text.chords, 'C\n\nG');
     });
 
+    test('powtórzenie refrenu bez refrenu — FormatException, nie wysypanie', (){
+      expect(() => songPartsOf(const SongBody(parts: [SongRefrenRepeat(1)])), throwsFormatException);
+      expect(() => parseSong('o!_x', {'title': 'X', 'parts': [{'refren': 1}]}), throwsFormatException);
+    });
+
     test('numeracja linii: puste linie bez numeru', (){
-      final content = SongContent([('Raz\n\n  dwa\n\ntrzy', '', false)]);
+      final content = SongContent(SongBody(parts: [SongStanza('Raz\n\n  dwa\n\ntrzy', '')]));
       expect(content.lineNumList, [1, 1, 2, 2, 3]);
       expect(content.lineNumStr, '1\n\n2\n\n3');
       expect(content.lineCount, 5);
@@ -79,8 +84,8 @@ void main(){
     });
 
     // Podgląd w edytorze pokazuje to samo, co dotąd SongRaw.text i chords.
-    test('SongRaw.content: tekst i chwyty jak SongRaw.text i chords', (){
-      for(final raw in publishedSongRaws()){
+    test('SongRaw.content: tekst i chwyty jak SongRaw.text i chords', () async {
+      for(final raw in await publishedSongRaws()){
         final content = raw.content;
         expect(content.text, raw.text, reason: raw.id);
         expect(content.chords, raw.chords, reason: raw.id);
@@ -96,6 +101,14 @@ void main(){
       raw.songParts = [SongPart.from(SongElement('Raz\ndwa', 'a', false)), raw.refrenPart];
       expect(raw.content.parts, [('Raz\ndwa', 'a\n', false), ('   Ref', 'C', true)]);
       expect(raw.content.text, raw.text);
+      // Tekst tak, jak go zapisano: kolejne refreny to jedno powtórzenie.
+      raw.songParts.add(raw.refrenPart);
+      expect(raw.content.body, SongBody(
+        refren: SongStanza('Ref', 'C', shift: true),
+        parts: [SongStanza('Raz\ndwa', 'a'), SongRefrenRepeat(2)],
+      ));
+      expect(raw.content.parts.length, 3);
+      raw.songParts.removeLast();
 
       raw.songParts.first.setText('Trzy');
       expect(raw.content.text, startsWith('Trzy'));
@@ -125,7 +138,7 @@ void main(){
   });
 
   group('SongReading', (){
-    final header = SongHeader(id: 'o!_x', pool: SongPool.official, title: 'X');
+    final header = SongHeader(id: 'o!_x', title: 'X');
 
     test('chwyty przesunięte o transpozycję czytelnika', (){
       final content = _content('a C\nG');

@@ -96,7 +96,10 @@ class BundledDbFile{
       final String name = entity['name'] as String;
       if(entity['type'] != 'table') continue;
       final String where = name == infoTable? ' WHERE key != \'$versionKey\'': '';
-      for(final Row row in db.select('SELECT * FROM "$name"$where ORDER BY rowid'))
+      // Tabela bez rowid czyta się w kolejności klucza głównego.
+      final bool withoutRowId = (entity['sql'] as String).toUpperCase().contains('WITHOUT ROWID');
+      final String order = withoutRowId? '': ' ORDER BY rowid';
+      for(final Row row in db.select('SELECT * FROM "$name"$where$order'))
         add([for(final Object? value in row.values) value is List<int>? base64Encode(value): value]);
     }
     return sha256.convert(utf8.encode(content.toString())).toString().substring(0, 16);

@@ -38,8 +38,8 @@ void main(){
     expect(SongShareCode.decode(_songCodeH1), _song);
   });
 
-  test('piosenki ze śpiewnika wracają bez zmian', (){
-    final songs = [for(final e in publishedSongEntries()) if(e.pool == SongPool.official) e.song];
+  test('piosenki ze śpiewnika wracają bez zmian', () async {
+    final songs = [for(final e in await publishedSongEntries()) if(SongPool.ofId(e.id) == SongPool.official) e.song];
     for(int i = 0; i < songs.length; i += songs.length ~/ 25){
       final song = jsonDecode(jsonEncode(songs[i])) as Map;
       final code = SongShareCode.encode(song);

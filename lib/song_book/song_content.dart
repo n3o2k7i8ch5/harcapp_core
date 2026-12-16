@@ -23,7 +23,7 @@ class SongContent extends SongText{
   final List<ContributorRef> contribRefs;
   final ContributorData? contributorData;
 
-  SongContent(super.parts, {
+  SongContent(super.body, {
     this.hidTitles = const [],
     this.origins = const [],
     this.authors = const [],
@@ -33,16 +33,16 @@ class SongContent extends SongText{
     this.showRelDateDay = true,
     this.contribRefs = const [],
     this.contributorData,
-  }): super.fromParts();
+  });
 
   /// Nie `const` — numeracja linii liczy się leniwie ([lineNumList]).
-  static final SongContent empty = SongContent(const []);
+  static final SongContent empty = SongContent(SongBody.empty);
 
   /// Treść z mapy piosenki (jak w `.hrcpsng`). Śmieci w listach napisów
   /// (np. `null`) wypadają; zła osoba dodająca to błąd. Nagłówek razem
   /// z treścią daje `parseSong`.
   factory SongContent.fromSongMap(Map map) => SongContent(
-    songPartsOf(map),
+    SongBody.fromSongMap(map),
     hidTitles: songStrings(map[SongKeys.PARAM_HID_TITLES]),
     origins: SongOrigin.listFromJson(map[SongKeys.PARAM_ORIGINS]),
     authors: songStrings(map[SongKeys.PARAM_TEXT_AUTHORS]),

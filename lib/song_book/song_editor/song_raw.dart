@@ -167,7 +167,7 @@ class SongRaw{
 
     // Metadane czytane tak samo jak w spisie i przy otwarciu piosenki —
     // jedna reguła, co jest piosenką, a co nie.
-    final (:header, :content) = parseSong(id, SongPool.ofId(id), respMap);
+    final (:header, :content) = parseSong(id, respMap);
     PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
     PiosenkomatData.fromJsonMap(respMap[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
     String? basedOnSongId = respMap[SongKeys.PARAM_BASED_ON_SONG_ID] as String?;
@@ -244,12 +244,26 @@ class SongRaw{
   String get text => content.text;
   String get chords => content.chords;
 
-  /// Części z bieżących [songParts], jak `songPartsOf` ([paddedSongPart]).
-  List<(String, String, bool)> get _parts => [
-    for(final SongPart part in songParts)
-      if(hasRefren || part.element != refrenPart.element)
-        paddedSongPart(part.getText(withTabs: part.shift), part.chords, part.element == refrenPart.element),
-  ];
+  /// Tekst z bieżących [songParts] tak, jak go zapisano — jak w
+  /// [toApiJsonMap], ale bez poprawek, żeby podgląd pokazywał to, co wpisano.
+  /// Kolejne wystąpienia refrenu to jedno [SongRefrenRepeat].
+  SongBody get _body {
+    final SongStanza? refren = hasRefren?
+      SongStanza(refrenPart.getText(), refrenPart.chords, shift: refrenPart.shift):
+      null;
+    final List<SongBodyPart> parts = [];
+    for(final SongPart part in songParts){
+      if(part.element != refrenPart.element)
+        parts.add(SongStanza(part.getText(), part.chords, shift: part.shift));
+      else if(refren == null)
+        continue;
+      else if(parts.lastOrNull case SongRefrenRepeat(:final times))
+        parts.last = SongRefrenRepeat(times + 1);
+      else
+        parts.add(const SongRefrenRepeat(1));
+    }
+    return SongBody(refren: refren, parts: parts);
+  }
 
   /// Nagłówek z bieżących pól — tak tę piosenkę pokazałby spis.
   SongHeader get header => _headerWith(hasChords: hasChords);
@@ -263,7 +277,6 @@ class SongRaw{
 
   SongHeader _headerWith({required bool hasChords}) => SongHeader(
     id: id,
-    pool: pool,
     title: title.trim(),
     performers: _filled(performers),
     youtubeVideoId: youtubeVideoId,
@@ -274,7 +287,7 @@ class SongRaw{
   /// Treść z bieżących części — liczona przy każdym odczycie, bo edytor
   /// zmienia piosenkę w miejscu (podgląd na żywo).
   SongContent get content => SongContent(
-    _parts,
+    _body,
     hidTitles: _filled(hidTitles),
     origins: [for(final origin in origins) if(origin.value.trim().isNotEmpty) origin],
     authors: _filled(authors),

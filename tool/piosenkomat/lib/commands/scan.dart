@@ -46,7 +46,7 @@ class ScanCommand extends PiosenkomatCommand {
     }
 
     final limit = this.limit();
-    final book = loadSongBook();
+    final book = await loadSongBook();
     final mailbox = await connect();
     final current = await mailbox.songLabelsByMessage();
     // Przebieg otwarty gdzie indziej — inny komputer albo skasowany katalog.
