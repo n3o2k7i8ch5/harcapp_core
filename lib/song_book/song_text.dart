@@ -112,14 +112,17 @@ String _tabbed(String text) => kSongTabChar + text.replaceAll('\n', '\n$kSongTab
 
 /// Części piosenki w kolejności śpiewania ([paddedSongPart]). Refren wcięty
 /// i wstawiony tyle razy, ile razy go śpiewa się w danym miejscu; odwołanie
-/// do refrenu, którego nie ma — błąd.
+/// do refrenu, którego nie ma — [FormatException].
 List<(String, String, bool)> songPartsOf(SongBody body) => [
   for(final SongBodyPart part in body.parts)
     ...switch(part){
-      SongRefrenRepeat(:final times) => [
-        for(int i=0; i<times; i++)
-          paddedSongPart(_tabbed(body.refren!.text), body.refren!.chords, true),
-      ],
+      SongRefrenRepeat(:final times) => switch(body.refren){
+        final refren? => [
+          for(int i=0; i<times; i++)
+            paddedSongPart(_tabbed(refren.text), refren.chords, true),
+        ],
+        null => throw const FormatException('powtórzenie refrenu bez refrenu'),
+      },
       SongVerse(:final text, :final chords, :final shift) => [
         paddedSongPart(shift? _tabbed(text): text, chords, false),
       ],

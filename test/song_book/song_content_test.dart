@@ -70,6 +70,11 @@ void main(){
       expect(text.chords, 'C\n\nG');
     });
 
+    test('powtórzenie refrenu bez refrenu — FormatException, nie wysypanie', (){
+      expect(() => songPartsOf(const SongBody(parts: [SongRefrenRepeat(1)])), throwsFormatException);
+      expect(() => parseSong('o!_x', {'title': 'X', 'parts': [{'refren': 1}]}), throwsFormatException);
+    });
+
     test('numeracja linii: puste linie bez numeru', (){
       final content = SongContent(SongBody(parts: [SongVerse('Raz\n\n  dwa\n\ntrzy', '')]));
       expect(content.lineNumList, [1, 1, 2, 2, 3]);
