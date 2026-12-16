@@ -5,7 +5,7 @@ import 'dart:typed_data';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/own_songs/file_own_songs_store.dart';
+import 'package:harcapp_core/song_book/own_songs/tmp_file_own_songs_store.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_store.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
@@ -25,9 +25,9 @@ class _Asset implements BundledDbAsset{
   Future<Uint8List> load() async => bytes;
 }
 
-class _FakeOwnStore implements OwnSongsFileStorage{
+class _FakeTmpOwnSongsFile implements TmpOwnSongsFileStorage{
   Map<String, String> codes;
-  _FakeOwnStore(this.codes);
+  _FakeTmpOwnSongsFile(this.codes);
   @override
   Future<Map<String, String>> readAll() async => Map.of(codes);
   @override
@@ -244,15 +244,15 @@ void main(){
   });
 
   group('szukanie we własnych i w repozytorium', (){
-    late _FakeOwnStore storage;
-    late FileOwnSongsStore own;
+    late _FakeTmpOwnSongsFile storage;
+    late TmpFileOwnSongsStore own;
 
     setUp(() async {
-      storage = _FakeOwnStore({
+      storage = _FakeTmpOwnSongsFile({
         'own-1': _ownCode('Zielona piosenka', text: 'Moja własna zwrotka'),
         'own-2': _ownCode('Inna', contribs: [{'person': {'name': 'Ala Kot'}}]),
       });
-      own = FileOwnSongsStore(storage);
+      own = TmpFileOwnSongsStore(storage);
       await own.open();
     });
 
@@ -281,7 +281,7 @@ void main(){
           _Asset(File(PublishedSongsYaml.dbFile).readAsBytesSync()),
           path: '${tmp.path}/songs.db',
         ),
-        own: FileOwnSongsStore(storage),
+        own: TmpFileOwnSongsStore(storage),
       );
       await repo.open();
       try {

@@ -5,7 +5,7 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
-import 'package:harcapp_core/song_book/own_songs/file_own_songs_store.dart';
+import 'package:harcapp_core/song_book/own_songs/tmp_file_own_songs_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/open_native.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
@@ -19,10 +19,10 @@ import 'package:harcapp_core/song_book/parse_song.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 
-class _FakeOwnStore implements OwnSongsFileStorage{
+class _FakeTmpOwnSongsFile implements TmpOwnSongsFileStorage{
   Map<String, String> codes;
   int writes = 0;
-  _FakeOwnStore(this.codes);
+  _FakeTmpOwnSongsFile(this.codes);
   @override
   Future<Map<String, String>> readAll() async => Map.of(codes);
   @override
@@ -198,15 +198,15 @@ void main(){
 
   group('LocalSongRepository', (){
 
-    late _FakeOwnStore store;
+    late _FakeTmpOwnSongsFile store;
     late LocalSongRepository repo;
 
     setUp(() async {
-      store = _FakeOwnStore({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
+      store = _FakeTmpOwnSongsFile({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
       final String path = newDbPath();
       repo = LocalSongRepository(
         published: DriftPublishedSongsStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: path),
-        own: FileOwnSongsStore(store),
+        own: TmpFileOwnSongsStore(store),
       );
       await repo.open();
     });
@@ -248,7 +248,7 @@ void main(){
     });
 
     test('bez bazy — same własne piosenki', () async {
-      final own = LocalSongRepository(own: FileOwnSongsStore(store));
+      final own = LocalSongRepository(own: TmpFileOwnSongsStore(store));
       await own.open();
       expect(own.headers(SongPool.official), isEmpty);
       expect(own.header('own-1')!.title, 'Zielona piosenka');

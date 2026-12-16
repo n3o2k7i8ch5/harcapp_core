@@ -8,7 +8,7 @@ import 'own_songs_store.dart';
 
 /// Gdzie leżą własne piosenki użytkownika w wersji plikowej. Dostarcza je
 /// apka — rdzeń nie wie, czy to plik, czy coś innego.
-abstract class OwnSongsFileStorage{
+abstract class TmpOwnSongsFileStorage{
   /// Kody własnych piosenek: id → kod (jak `SongRepository.code`). Także
   /// tych, których nie da się odczytać — store odkłada je na bok.
   Future<Map<String, String>> readAll();
@@ -17,19 +17,19 @@ abstract class OwnSongsFileStorage{
 }
 
 /// Własne piosenki użytkownika w pamięci, czytane i zapisywane w całości
-/// przez [OwnSongsFileStorage]. W MR3 zastąpi go store na osobnej bazie SQLite.
-class FileOwnSongsStore extends OwnSongsStore{
+/// przez [TmpOwnSongsFileStorage]. W MR3 zastąpi go store na osobnej bazie SQLite.
+class TmpFileOwnSongsStore extends OwnSongsStore{
 
-  final OwnSongsFileStorage _storage;
+  final TmpOwnSongsFileStorage _storage;
 
-  FileOwnSongsStore(this._storage);
+  TmpFileOwnSongsStore(this._storage);
 
   List<SongHeader> _headers = [];
   final Map<String, SongHeader> _byId = {};
   final Map<String, String> _codes = {};
 
   /// Piosenki, których nie dało się odczytać. Nie ma ich w spisie, ale
-  /// wracają do [OwnSongsFileStorage] przy każdym zapisie — inaczej pierwszy
+  /// wracają do [TmpOwnSongsFileStorage] przy każdym zapisie — inaczej pierwszy
   /// zapis innej piosenki skasowałby je na zawsze.
   final Map<String, String> _brokenCodes = {};
 
