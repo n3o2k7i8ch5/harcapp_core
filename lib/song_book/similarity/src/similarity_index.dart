@@ -7,12 +7,11 @@ library;
 import 'dart:math';
 import 'dart:typed_data';
 
-import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
-
 import 'evidence.dart';
 import 'level.dart';
 import 'profile.dart';
+
+part 'id_index.dart';
 
 /// Skąd jest piosenka, do której coś jest podobne. Na trafieniu, nie na
 /// indeksie: UI pokazuje jedną listę z dwóch indeksów, a przy każdej pozycji
@@ -29,19 +28,36 @@ enum MatchSource {
   final String inText;
 }
 
-/// Jedno trafienie: pełna piosenka (nie tylko id i tytuł), skąd jest,
-/// i dowody. Poziom to reguła nad dowodami — liczona raz, przy pierwszym
+/// Jedno trafienie: piosenka (w typie, jaki trzyma indeks), jej id i tytuł,
+/// skąd jest, i dowody. Id i tytuł są tu osobno, żeby lista trafień
+/// z różnych indeksów dała się pokazać i posortować bez znajomości typu
+/// piosenki. Poziom to reguła nad dowodami — liczona raz, przy pierwszym
 /// odczycie, bo sortowanie i filtrowanie pytają o niego wielokrotnie.
-class SongMatch<T extends SongRaw> {
+class SongMatch<T> {
   final T song;
+  final String id;
+  final String title;
   final MatchSource source;
   final List<Similarity> similarities;
 
   SongMatch({
     required this.song,
+    required this.id,
+    required this.title,
     required this.similarities,
     this.source = MatchSource.published,
   });
+
+  /// [probe] porównany z [song], której odcisk to [profile].
+  SongMatch.of(SongSimilarityProfile probe, T song, SongSimilarityProfile profile,
+      {MatchSource source = MatchSource.published})
+      : this(
+          song: song,
+          id: profile.id,
+          title: profile.title,
+          similarities: compare(probe, profile),
+          source: source,
+        );
 
   late final MatchLevel? level = levelOf(similarities);
 
@@ -50,7 +66,7 @@ class SongMatch<T extends SongRaw> {
 
   /// Gotowe zdanie do pastylki i raportu:
   /// `„Barka” w apce: ten sam tytuł, 12 wspólnych wersów, 4 nowe`.
-  String get detail => '„${song.title}” ${source.inText}: ${similaritiesText(similarities)}';
+  String get detail => '„$title” ${source.inText}: ${similaritiesText(similarities)}';
 }
 
 /// Od najsilniejszego: poziom, potem bliskość tekstów. Jedna reguła dla
@@ -62,119 +78,10 @@ int compareSongMatches(SongMatch a, SongMatch b) {
   return b.score.compareTo(a.score);
 }
 
-/// Jak [SimilarityIndex.lookupId] trafiło. Id ma postać `o!_tytuł@wykonawca`,
-/// a zmiana wykonawcy w apce zmienia id — zgłoszenie bywa sprzed niej.
-enum IdLookup {
-  /// Dokładnie to id — fakt.
-  exact,
-  /// Tylko bez członu `@wykonawca`, i tylko jedna piosenka — **domysł**.
-  /// Wołający ma go oznaczyć, nie podawać jak trafienia.
-  withoutPerformer,
-  /// Bez `@wykonawca` pasuje kilka różnych piosenek — nic nie wybieramy.
-  ambiguous,
-}
-
-/// Wynik [SimilarityIndex.lookupId]: piosenki i to, **jak** je znaleziono.
-class IdHit<T extends SongRaw> {
-  final IdLookup how;
-  /// [IdLookup.exact] i [IdLookup.withoutPerformer]: wszystkie pod znalezionym
-  /// id (w warsztacie id potrafi się powtarzać). [IdLookup.ambiguous]:
-  /// kandydaci, po jednym na każde id.
-  final List<T> songs;
-
-  const IdHit(this.how, this.songs);
-
-  bool get isGuessed => how != IdLookup.exact;
-}
-
-/// Wyszukiwanie po id — wspólne dla pełnego indeksu ([SimilarityIndex]) i samego
-/// indeksu id ([SongIdIndex]), żeby [correctionTargetLookupOf] działało
-/// z każdym z nich tak samo.
-abstract interface class SongIdLookup<T extends SongRaw> {
-  IdHit<T>? lookupId(String id);
-}
-
-/// Same id → piosenki, bez odcisków treści. Dla tego, kto pyta wyłącznie
-/// o id (kolizje przy imporcie): zbudowanie go to kilka wpisów do map na
-/// piosenkę, a nie odcisk całego tekstu.
-///
-/// [SimilarityIndex] trzyma taki indeks w środku — reguły wyszukiwania po id są
-/// jedne, niezależnie od tego, którego indeksu używasz.
-class SongIdIndex<T extends SongRaw> implements SongIdLookup<T> {
-  final List<T> songs;
-  /// Id z chwili dodania — po nim grupujemy, nawet gdy piosenka zmieni id
-  /// później (indeks odzwierciedla jeden stan, a nie pół na pół).
-  final List<String> _ids = [];
-  final Map<String, List<int>> _byId = {};
-  /// Id bez członu `@wykonawca` → numery. Do drugiej rundy [lookupId] bez
-  /// skanowania i bez `split` na każdej piosence.
-  final Map<String, List<int>> _byBareId = {};
-
-  SongIdIndex(this.songs) {
-    for (var i = 0; i < songs.length; i++) {
-      _add(i, songs[i].id);
-    }
-  }
-
-  SongIdIndex._empty(this.songs);
-
-  void _add(int i, String id) {
-    _ids.add(id);
-    if (id.isEmpty) return;
-    _byId.putIfAbsent(id, () => []).add(i);
-    _byBareId.putIfAbsent(_bare(id), () => []).add(i);
-  }
-
-  static String _bare(String id) => id.split('@').first;
-
-  /// Kandydaci po id: dokładnie, a w braku — bez `@wykonawca`. Kandydaci,
-  /// nie wniosek: tu także niejednoznaczne.
-  Iterable<int> _candidates(String id) =>
-      id.isEmpty ? const [] : (_byId[id] ?? _byBareId[_bare(id)] ?? const []);
-
-  /// Jedno wyszukiwanie po id dla wszystkich — edytora i piosenkomatu —
-  /// żeby ta sama poprawka nie miała w jednym miejscu celu, a w drugim nie.
-  /// Dokładnie, a przy chybieniu bez członu `@wykonawca` (zgłoszenie bywa
-  /// sprzed zmiany wykonawcy w apce); to drugie jest domysłem i wynik to mówi
-  /// ([IdHit.how]). Kilka różnych piosenek bez `@wykonawca` → [IdLookup.ambiguous],
-  /// nie pierwsza z brzegu. Puste id to nie id: `null`.
-  @override
-  IdHit<T>? lookupId(String id) {
-    if (id.isEmpty) return null;
-    if (_byId[id] case final exact?) {
-      return IdHit(IdLookup.exact, [for (final i in exact) songs[i]]);
-    }
-    final bare = _byBareId[_bare(id)];
-    if (bare == null) return null;
-    final byFullId = <String, List<int>>{};
-    for (final i in bare) {
-      byFullId.putIfAbsent(_ids[i], () => []).add(i);
-    }
-    if (byFullId.length > 1) {
-      return IdHit(IdLookup.ambiguous, [for (final ids in byFullId.values) songs[ids.first]]);
-    }
-    return IdHit(IdLookup.withoutPerformer, [for (final i in byFullId.values.single) songs[i]]);
-  }
-
-  /// **Wszystkie** piosenki pod dokładnie tym id — bez rundy bez
-  /// `@wykonawca`. To jest kolizja id; dopasowanie po samym tytule-z-id
-  /// kolizją nie jest.
-  List<T> allByExactId(String id) => switch (lookupId(id)) {
-        IdHit(how: IdLookup.exact, :final songs) => songs,
-        _ => const [],
-      };
-
-  /// Piosenka po `lclId` ([lookupId]) — przy powtórzonym id pierwsza z listy,
-  /// przy niejednoznacznym `null`. Czy to domysł, mówi dopiero [lookupId].
-  T? byId(String id) => allById(id).firstOrNull;
-
-  /// **Wszystkie** piosenki pod tym id ([lookupId]) — w warsztacie id potrafi
-  /// się powtarzać, a wtedy „ta jedna” to za mało. Niejednoznaczne → pusto.
-  List<T> allById(String id) => switch (lookupId(id)) {
-        IdHit(how: IdLookup.exact || IdLookup.withoutPerformer, :final songs) => songs,
-        _ => const [],
-      };
-}
+/// Piosenka i jej odcisk — wejście [SimilarityIndex]. Odcisk liczy ten, kto
+/// buduje indeks: on wie, z czego (szkic, para z bazy) i czy ma go już
+/// z poprzedniego razu.
+typedef SimilarityEntry<T> = ({T song, SongSimilarityProfile profile});
 
 /// Piosenki, z którymi porównujemy.
 ///
@@ -183,7 +90,7 @@ class SongIdIndex<T extends SongRaw> implements SongIdLookup<T> {
 /// każdego porównujemy dokładnie ([compare]). Przy 2,5 tys. piosenek
 /// i przeliczaniu z każdym znakiem w edytorze to jest różnica między
 /// „nie widać” a „zacina się”.
-class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
+class SimilarityIndex<T> implements SongIdLookup<T> {
   /// Tylu najbliższych po słowach porównujemy dokładnie, choćby byli daleko.
   static const int _nearest = 10;
   /// …a ponad nich każdego, kto jest przynajmniej tak blisko (Jaccard słów
@@ -192,7 +99,7 @@ class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
   static const double _nearEnough = 0.2;
 
   final List<T> songs;
-  final List<SongProfile> profiles;
+  final List<SongSimilarityProfile> profiles;
   /// Wyszukiwanie po id — te same reguły, co w samodzielnym [SongIdIndex].
   final SongIdIndex<T> ids;
   final Map<String, List<int>> _byTitleKey = {};
@@ -204,30 +111,27 @@ class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
   /// Słowo → numery piosenek, w których występuje.
   final Map<String, List<int>> _byWord = {};
 
-  /// [profileOf] daje odcisk piosenki — domyślnie liczy go od nowa. To on
-  /// jest prawie całym kosztem budowy (mapy to ułamek), więc kto trzyma
-  /// odciski z poprzedniego razu, podaje je tu i odbudowa po zmianie jednej
-  /// piosenki kosztuje tyle, co odcisk tej jednej.
-  SimilarityIndex(this.songs, {SongProfile Function(T song)? profileOf})
+  /// Indeks z [entries] jednym ciągiem. Odcisk jest prawie całym kosztem
+  /// budowy (mapy to ułamek), więc kto trzyma odciski z poprzedniego razu,
+  /// podaje je w [entries] i odbudowa po zmianie jednej piosenki kosztuje
+  /// tyle, co odcisk tej jednej.
+  SimilarityIndex(Iterable<SimilarityEntry<T>> entries) : this._(<T>[], entries);
+
+  SimilarityIndex._(this.songs, Iterable<SimilarityEntry<T>> entries)
       : profiles = [],
         ids = SongIdIndex._empty(songs) {
-    final of = profileOf ?? SongProfile.new;
-    for (var i = 0; i < songs.length; i++) {
-      _add(i, of(songs[i]));
+    for (final e in entries) {
+      _add(e);
     }
   }
 
-  SimilarityIndex._empty(this.songs)
-      : profiles = [],
-        ids = SongIdIndex._empty(songs);
-
   /// Jak konstruktor, ale co [slice] oddaje wątek. Na webie `compute` nie ma
-  /// osobnego wątku, a odciski 2,5 tys. piosenek, odwrócony indeks słów
-  /// i ich wagi liczone jednym ciągiem zamroziłyby stronę na start; tak strona
-  /// żyje, a indeks dochodzi w tle.
-  static Future<SimilarityIndex<T>> inSlices<T extends SongRaw>(List<T> songs,
+  /// osobnego wątku, a odwrócony indeks słów 2,5 tys. piosenek i jego wagi
+  /// liczone jednym ciągiem zamroziłyby stronę na start; tak strona żyje,
+  /// a indeks dochodzi w tle. Odciski liczy wołający — też po kawałku.
+  static Future<SimilarityIndex<T>> inSlices<T>(Iterable<SimilarityEntry<T>> entries,
       {Duration slice = const Duration(milliseconds: 12)}) async {
-    final index = SimilarityIndex<T>._empty(songs);
+    final index = SimilarityIndex<T>._(<T>[], const []);
     final sw = Stopwatch()..start();
     Future<void> yieldIfDue() async {
       if (sw.elapsed < slice) return;
@@ -235,11 +139,11 @@ class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
       sw.reset();
     }
 
-    for (var i = 0; i < songs.length; i++) {
-      index._add(i, SongProfile(songs[i]));
+    for (final e in entries) {
+      index._add(e);
       await yieldIfDue();
     }
-    final sums = Float64List(songs.length);
+    final sums = Float64List(index.length);
     for (final posting in index._byWord.values) {
       index._addIdf(posting, sums);
       await yieldIfDue();
@@ -248,7 +152,10 @@ class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
     return index;
   }
 
-  void _add(int i, SongProfile p) {
+  void _add(SimilarityEntry<T> e) {
+    final i = songs.length;
+    final p = e.profile;
+    songs.add(e.song);
     profiles.add(p);
     ids._add(i, p.id);
     for (final k in p.titleKeys) {
@@ -273,17 +180,14 @@ class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
   /// Patrz [SongIdIndex.allById].
   List<T> allById(String id) => ids.allById(id);
 
-  SongMatch<T> _match(int i, SongProfile song, MatchSource source) => SongMatch(
-        song: songs[i],
-        source: source,
-        similarities: compare(song, profiles[i]),
-      );
+  SongMatch<T> _match(int i, SongSimilarityProfile song, MatchSource source) =>
+      SongMatch.of(song, songs[i], profiles[i], source: source);
 
   /// Porównanie ze **wskazaną** piosenką, nie z najbliższą — dokładnie po id.
   /// Tego używa piosenkomat, gdy apka powiedziała w zgłoszeniu, którą piosenkę
   /// autor poprawiał; id z rundy bez `@wykonawca` bierze najpierw z [lookupId],
   /// żeby wiedzieć, że to domysł. `null`, gdy takiego id nie ma.
-  SongMatch<T>? matchTo(String songId, SongProfile song, {MatchSource source = MatchSource.published}) {
+  SongMatch<T>? matchTo(String songId, SongSimilarityProfile song, {MatchSource source = MatchSource.published}) {
     final i = ids._byId[songId]?.first;
     if (i == null) return null;
     return _match(i, song, source);
@@ -316,7 +220,7 @@ class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
   /// liczony z odwróconego indeksu — gęsty licznik, a nie 2,5 tys. przecięć
   /// zbiorów. Częste słowa („i”, „się”, „nie”) ważą mało, więc nie ciągną
   /// wszystkiego do wszystkiego.
-  Iterable<int> _nearestByWords(SongProfile song) {
+  Iterable<int> _nearestByWords(SongSimilarityProfile song) {
     final shared = Float64List(profiles.length);
     final touched = <int>[];
     var own = 0.0;
@@ -354,7 +258,7 @@ class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
 
   /// Kto w ogóle może mieć poziom: wspólny tytuł, id, nagranie, dosłowny
   /// tekst bez słów albo bliskość po słowach. Reszty nie trzeba porównywać.
-  Set<int> _candidates(SongProfile song) => {
+  Set<int> _candidates(SongSimilarityProfile song) => {
         for (final k in song.titleKeys) ...?_byTitleKey[k],
         ...ids._candidates(song.id),
         if (song.youtubeId.isNotEmpty) ...?_byYoutube[song.youtubeId],
@@ -370,7 +274,7 @@ class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
   /// [exclude] wyłącza piosenki, których nie ma sensu porównywać: samą
   /// siebie (ten sam obiekt w warsztacie) i pierwowzór poprawki, który UI
   /// pokazuje osobno.
-  List<SongMatch<T>> matches(SongProfile song,
+  List<SongMatch<T>> matches(SongSimilarityProfile song,
       {MatchSource source = MatchSource.published, bool Function(T song)? exclude}) {
     final out = <SongMatch<T>>[];
     for (final i in _candidates(song)) {
@@ -381,51 +285,4 @@ class SimilarityIndex<T extends SongRaw> implements SongIdLookup<T> {
     out.sort(compareSongMatches);
     return out;
   }
-}
-
-/// Którą piosenkę z [index] [song] **deklaruje**, że poprawia — albo `null`,
-/// gdy nic nie deklaruje albo pierwowzoru nie ma w indeksie.
-///
-/// Szukamy **po id, nie po tytule**: poprawka wolno zmienia tytuł, a dalej
-/// dotyczy tej samej piosenki. Dwa źródła deklaracji: `correctionTarget` ze
-/// śladu piosenkomatu i `basedOnSongId` z JSON-a piosenki (piosenka własna
-/// pamięta, z czego powstała). Sama kolizja id deklaracją **nie jest** — nowa
-/// piosenka o zajętym id to konflikt, nie poprawka; o nim mówi dowód
-/// [SameId] w [SimilarityIndex.matches].
-T? correctionTargetOf<T extends SongRaw>(SongRaw song, SongIdLookup<T> index) =>
-    correctionTargetLookupOf(song, index)?.song;
-
-/// To samo, co [correctionTargetOf], plus **czy to domysł**: pierwowzór
-/// znaleziony dopiero bez członu `@wykonawca` ([IdLookup.withoutPerformer])
-/// albo cel, który piosenkomat sam zgadł (`correction_target_guessed`).
-/// Przy kilku pasujących bez wykonawcy nic nie wybieramy — `null`.
-({T song, bool guessed})? correctionTargetLookupOf<T extends SongRaw>(
-    SongRaw song, SongIdLookup<T> index) {
-  final data = song.piosenkomatData;
-  final basedOnSongId = song.basedOnSongId;
-
-  // Ślad piosenkomatu jest rozstrzygający: piosenka zgłoszona jako „nowa”
-  // nie jest poprawką, choćby niosła `basedOnSongId` — przerobiona z cudzej
-  // i wysłana jako nowa też je ma, a to żadna deklaracja.
-  if (data != null && data.kind != SubmissionKind.correction) return null;
-
-  // Po wszystkich pod tym id, nie po pierwszym: w warsztacie id się
-  // powtarza, a sąsiad pod tym samym id to kolizja, nie pierwowzór — tak
-  // samo jak sama piosenka.
-  ({T song, bool guessed})? declared(String? id) {
-    if (id == null || id.isEmpty) return null;
-    final hit = index.lookupId(id);
-    if (hit == null || hit.how == IdLookup.ambiguous) return null;
-    for (final found in hit.songs) {
-      if (!identical(found, song)) return (song: found, guessed: hit.isGuessed);
-    }
-    return null;
-  }
-
-  // Piosenkomat zapisuje id już rozwiązane, więc lookup trafia po nim
-  // dokładnie — o tym, że cel zgadł, mówi dopiero jego znacznik.
-  if (declared(data?.correctionTarget) case final hit?) {
-    return (song: hit.song, guessed: hit.guessed || data!.correctionTargetGuessed);
-  }
-  return declared(basedOnSongId);
 }

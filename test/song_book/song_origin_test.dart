@@ -11,6 +11,8 @@ import 'package:harcapp_core/song_book/song_origin.dart';
 import 'package:harcapp_core/song_book/song_tags.dart';
 import 'package:provider/provider.dart';
 
+import 'similarity/drafts.dart';
+
 const _shrek = SongOrigin(SongOriginType.animation, 'Shrek');
 
 SongRaw _song(
@@ -107,7 +109,7 @@ void main() {
 
   group('porównywarka:', () {
     test('wspólna bajka to nie wspólny tytuł', () {
-      final a = SongProfile(
+      final a = profileOf(
         _song(
           'o!_all_star',
           'All Star',
@@ -115,7 +117,7 @@ void main() {
           origins: [_shrek],
         ),
       );
-      final b = SongProfile(
+      final b = profileOf(
         _song(
           'o!_hallelujah',
           'Hallelujah',
@@ -130,8 +132,8 @@ void main() {
       'poprawka samego pochodzenia to różnica w opisie, nie „bez różnic”',
       () {
         const text = 'Somebody once told me\nThe world is gonna roll me';
-        final app = SongProfile(_song('o!_all_star', 'All Star', text));
-        final fixed = SongProfile(
+        final app = profileOf(_song('o!_all_star', 'All Star', text));
+        final fixed = profileOf(
           _song('o!_all_star', 'All Star', text, origins: [_shrek]),
         );
 

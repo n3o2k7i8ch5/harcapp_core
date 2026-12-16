@@ -7,6 +7,8 @@ import 'package:harcapp_core/song_book/similarity/src/normalize.dart'
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
 
+import 'drafts.dart';
+
 const _v1 = 'Płonie ognisko i szumią knieje\nDrużynowy jest wśród nas';
 const _v2 = 'Opowiada starodawne dzieje\nBohaterski wskrzesza czas';
 const _v3 = 'O rycerzach i o wojnach\nO harcerskich dawnych dniach';
@@ -34,7 +36,7 @@ SongRaw song(
 }
 
 List<Similarity> cmp(SongRaw a, SongRaw b) =>
-    compare(SongProfile(a), SongProfile(b));
+    compare(profileOf(a), profileOf(b));
 MatchLevel? level(SongRaw a, SongRaw b) => levelOf(cmp(a, b));
 
 void main() {

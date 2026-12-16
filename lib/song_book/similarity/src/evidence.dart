@@ -33,7 +33,7 @@ class SameId extends Similarity {
 
 /// Tytuł główny jednej to tytuł (główny albo ukryty) drugiej, po
 /// normalizacji jak w wyszukiwarce. Sam wspólny tytuł ukryty się nie liczy —
-/// patrz [SongProfile.sharesTitleWith].
+/// patrz [SongSimilarityProfile.sharesTitleWith].
 class SameTitle extends Similarity {
   const SameTitle();
   @override
@@ -66,7 +66,7 @@ class SharedLines extends Similarity {
   /// każde pokrycie jest przypadkiem.
   final double total, otherTotal;
 
-  SharedLines._(this.best, this.otherBest, SongProfile a, SongProfile b)
+  SharedLines._(this.best, this.otherBest, SongSimilarityProfile a, SongSimilarityProfile b)
       : _lines = a.lines,
         _otherLines = b.lines,
         total = a.totalWeight,
@@ -207,7 +207,7 @@ class MetadataDiff extends Similarity {
 }
 
 /// Wszystkie dowody, jakie da się zebrać między [a] („ta”) i [b] („tamta”).
-List<Similarity> compare(SongProfile a, SongProfile b) {
+List<Similarity> compare(SongSimilarityProfile a, SongSimilarityProfile b) {
   final out = <Similarity>[];
   if (a.id.isNotEmpty && a.id == b.id) out.add(const SameId());
   if (a.sharesTitleWith(b)) out.add(const SameTitle());

@@ -42,7 +42,7 @@ double _dice(List<int> a, List<int> b) {
 }
 
 /// Najlepsze podobieństwo każdego wersu [a] do wersu [b] i odwrotnie.
-({List<double> a, List<double> b}) alignLines(SongProfile a, SongProfile b) {
+({List<double> a, List<double> b}) alignLines(SongSimilarityProfile a, SongSimilarityProfile b) {
   final la = a.lines, lb = b.lines;
   final bestA = List<double>.filled(la.length, 0);
   final bestB = List<double>.filled(lb.length, 0);
@@ -60,7 +60,7 @@ double _dice(List<int> a, List<int> b) {
     }
   }
 
-  void windows(SongProfile p, List<double> bestP, SongProfile q, List<double> bestQ) {
+  void windows(SongSimilarityProfile p, List<double> bestP, SongSimilarityProfile q, List<double> bestQ) {
     for (var i = 0; i < p.lines.length; i++) {
       if (bestP[i] < _windowFrom || bestP[i] >= _windowBelow) continue;
       for (final w in q.windows) {
