@@ -87,12 +87,12 @@ abstract class PiosenkomatCommand extends Command<int> {
     return limit;
   }
 
-  SongbookIndex loadSongBook() {
+  Future<SongbookIndex> loadSongBook() async {
     final path = switch (args['songs-db'] as String?) {
       final db? => userPath(db),
       null => defaultSongsDbPath(),
     };
-    final book = loadBook(path);
+    final book = await loadBook(path);
     stdout.writeln('Śpiewnik: $path (${plural(book.songs.length, 'tytuł', 'tytuły', 'tytułów')})');
     return book;
   }

@@ -7,13 +7,11 @@ part 'published_songs_db.g.dart';
 /// Każde pole piosenki leży w jednym miejscu: tu kolumna na pole, części
 /// w [SongParts], osoby dodające w [SongContributors]. Mapę piosenki (kod do
 /// edycji i udostępniania) składa z nich `songToMap`. Pula wynika z przedrostka
-/// id (`SongPool.ofId`), „czy ma chwyty” — z [SongParts].
-/// W pamięci apki są tylko nagłówki — z kolumn nagłówka, bez treści.
+/// id (`SongPool.ofId`). To, co generator z piosenki wylicza, leży osobno
+/// w [SongIndex] — tu są tylko dane źródłowe.
 @DataClassName('SongRow')
 class Songs extends Table{
   TextColumn get id => text()();
-  /// Miejsce w puli — kolejność śpiewnika.
-  IntColumn get position => integer()();
 
   TextColumn get title => text()();
   // Listy napisów (JSON).
@@ -30,17 +28,39 @@ class Songs extends Table{
   BoolColumn get showRelDateDay => boolean()();
   TextColumn get ytVideoId => text().nullable()();
 
-  // Kto dodał piosenkę i na jakich zasadach (`ContributorData`) — wszystkie
-  // trzy albo żadna.
+  // Kto dodał piosenkę i na jakich zasadach (`ContributorData`).
   TextColumn get contributorEmail => text().nullable()();
   /// ISO 8601.
   TextColumn get contributionDate => text().nullable()();
   TextColumn get contributionRulesVersion => text().nullable()();
 
-  // Indeks do szukania (`SongSearchColumns`): nie dane piosenki, tylko to, co
-  // generator z nich wylicza (`SongSearchFields`), wszystko po
-  // `searchableString`. Szukanie w bazie daje dzięki temu to samo, co
-  // `SongSearchFields.match` w pamięci.
+  @override
+  Set<Column> get primaryKey => {id};
+
+  @override
+  List<String> get customConstraints => [
+    // `ContributorData`: wszystkie trzy albo żadne.
+    'CHECK ((contributor_email IS NULL) = (contribution_date IS NULL)'
+    ' AND (contributor_email IS NULL) = (contribution_rules_version IS NULL))',
+  ];
+}
+
+/// Co generator wylicza z piosenki ([Songs] i jej części) — nie dane piosenki,
+/// tylko indeks: kolejność śpiewnika, „czy ma chwyty” i kolumny do szukania.
+/// Wiersz na piosenkę.
+@DataClassName('SongIndexRow')
+class SongIndex extends Table{
+  TextColumn get songId => text().references(Songs, #id, onDelete: KeyAction.cascade)();
+  // Małe kolumny przed tekstem do szukania — spis czyta je bez stron
+  // przepełnienia.
+  /// Miejsce w puli — kolejność śpiewnika (z tytułów).
+  IntColumn get position => integer()();
+  /// `SongText.hasChords` — liczone w Dart, ta sama reguła w apce i w bazie.
+  BoolColumn get hasChords => boolean()();
+
+  // Kolumny do szukania (`SongSearchColumns`): to, co liczy
+  // `SongSearchFields`, wszystko po `searchableString`. Szukanie w bazie daje
+  // dzięki temu to samo, co `SongSearchFields.match` w pamięci.
   /// Tytuł i tytuły ukryte, każdy poprzedzony `\n`.
   TextColumn get searchTitles => text()();
   /// Autorzy, kompozytorzy, wykonawcy — rozdzielone `\n`.
@@ -55,8 +75,10 @@ class Songs extends Table{
   /// z rejestru szuka się po adresach — imion z rejestru w bazie nie ma.
   TextColumn get contribEmails => text()();
 
+  // Z rowid, nie WITHOUT ROWID: wiersze z całym tekstem są duże, a tabela
+  // bez rowid trzyma je w drzewie klucza z dużą stratą miejsca.
   @override
-  Set<Column> get primaryKey => {id};
+  Set<Column> get primaryKey => {songId};
 }
 
 /// Rodzaj wiersza [SongParts].
@@ -73,7 +95,7 @@ enum SongPartKind{
 /// refren, zwrotkę albo powtórzenie refrenu.
 @DataClassName('SongPartRow')
 class SongParts extends Table{
-  TextColumn get songId => text().references(Songs, #id)();
+  TextColumn get songId => text().references(Songs, #id, onDelete: KeyAction.cascade)();
   /// Kolejność w piosence.
   IntColumn get position => integer()();
   TextColumn get kind => textEnum<SongPartKind>()();
@@ -90,31 +112,51 @@ class SongParts extends Table{
   // Wiersze leżą w kolejności klucza — bez osobnego indeksu na klucz.
   @override
   bool get withoutRowId => true;
+
+  @override
+  List<String> get customConstraints => [
+    // Kolumny zgodne z rodzajem (`SongPartKind`): powtórzenie refrenu ma
+    // tylko liczbę razy, refren i zwrotka — tylko tekst, chwyty i przesunięcie.
+    "CHECK (CASE kind"
+    " WHEN 'refrenRepeat' THEN times IS NOT NULL AND text IS NULL AND chords IS NULL AND shift IS NULL"
+    " WHEN 'refren' THEN times IS NULL AND text IS NOT NULL AND chords IS NOT NULL AND shift IS NOT NULL"
+    " WHEN 'verse' THEN times IS NULL AND text IS NOT NULL AND chords IS NOT NULL AND shift IS NOT NULL"
+    ' END)',
+  ];
 }
 
 /// Osoby dodające piosenkę (`ContributorRef`), w kolejności z piosenki.
 @DataClassName('SongContributorRow')
 class SongContributors extends Table{
-  TextColumn get songId => text().references(Songs, #id)();
+  TextColumn get songId => text().references(Songs, #id, onDelete: KeyAction.cascade)();
   IntColumn get position => integer()();
   TextColumn get emailRef => text().nullable()();
   TextColumn get userKeyRef => text().nullable()();
-  // Osoba (`Person`) — `NULL` w [personName], gdy wpis jej nie ma.
-  TextColumn get personName => text().nullable()();
-  /// `RankHarc.apiParam`.
-  TextColumn get personRankHarc => text().nullable()();
-  /// `RankInstr.apiParam`.
-  TextColumn get personRankInstr => text().nullable()();
-  TextColumn get personDruzyna => text().nullable()();
-  /// `Srodowisko.toJsonMap` (JSON).
-  TextColumn get personSrodowisko => text().nullable()();
-  TextColumn get personComment => text().nullable()();
+  /// Osoba (`Person.toApiJsonMap`, JSON) tak, jak w mapie piosenki — migawka,
+  /// po której nic się nie filtruje. `NULL`, gdy wpis jej nie ma.
+  TextColumn get person => text().nullable()();
 
   @override
   Set<Column> get primaryKey => {songId, position};
 
   @override
   bool get withoutRowId => true;
+}
+
+/// Nagłówek piosenki do spisu (`SongHeader`): kolumny nagłówka z [Songs],
+/// „czy ma chwyty” i kolejność z [SongIndex] — bez treści i tekstu do
+/// szukania. Widok, bo Drift czyta go jak tabelę, jednym wierszem; złączenie
+/// czytane kolumna po kolumnie (`TypedResult.read`) wczytywało spis 3× dłużej.
+@DataClassName('SongHeaderRow')
+abstract class SongHeaders extends View{
+  Songs get songs;
+  SongIndex get songIndex;
+
+  @override
+  Query as() => select([
+    songs.id, songs.title, songs.performers, songs.tags, songs.ytVideoId,
+    songIndex.hasChords, songIndex.position,
+  ]).from(songs).join([innerJoin(songIndex, songIndex.songId.equalsExp(songs.id))]);
 }
 
 /// Dane o pliku bazy: klucz → wartość (np. wersja, [BundledDbFile.versionKey]).
@@ -127,18 +169,26 @@ class PublishedSongsDbInfo extends Table{
   Set<Column> get primaryKey => {key};
 }
 
-@DriftDatabase(tables: [Songs, SongParts, SongContributors, PublishedSongsDbInfo])
+@DriftDatabase(tables: [Songs, SongIndex, SongParts, SongContributors, PublishedSongsDbInfo], views: [SongHeaders])
 class PublishedSongsDb extends _$PublishedSongsDb{
 
   /// Tabela z wersją śpiewnika ([BundledDbFile]) — tą samą, co w pliku
   /// `.version` obok bazy w assetach.
   static const String infoTable = 'published_songs_db_info';
 
-  static const int schema = 6;
+  static const int schema = 7;
 
   PublishedSongsDb(super.executor);
 
   @override
   int get schemaVersion => schema;
+
+  // SQLite domyślnie nie pilnuje kluczy obcych — bez tego kaskada i
+  // `REFERENCES` nic nie znaczą. Pragma działa na połączenie, więc przy
+  // każdym otwarciu (w apce, na stronie i w generatorze).
+  @override
+  MigrationStrategy get migration => MigrationStrategy(
+    beforeOpen: (details) => customStatement('PRAGMA foreign_keys = ON'),
+  );
 
 }

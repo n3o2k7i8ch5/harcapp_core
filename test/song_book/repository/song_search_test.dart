@@ -47,11 +47,11 @@ SongSearchFields _fieldsOf(Map song, {String id = 'o!_x'}){
   return SongSearchFields.of(header, content);
 }
 
-void main(){
+Future<void> main() async {
 
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
 
-  final List<PublishedSongEntry> entries = publishedSongEntries();
+  final List<PublishedSongEntry> entries = await publishedSongEntries();
   final Map<String, SongSearchFields> fields = {
     for(final e in entries) e.id: _fieldsOf(e.song, id: e.id),
   };

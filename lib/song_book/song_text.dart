@@ -150,8 +150,8 @@ class SongText{
   /// Tekst z mapy piosenki (jak w `.hrcpsng`).
   SongText.fromSongMap(Map songMap): this(SongBody.fromSongMap(songMap));
 
-  /// Chwyty bez samych odstępów i pustych linii. Ta sama reguła liczy
-  /// „czy ma chwyty” w bazie śpiewnika (`publishedSongHasChordsSql`).
+  /// Chwyty bez samych odstępów i pustych linii. Z tego generator zapisuje
+  /// „czy ma chwyty” w bazie śpiewnika (`SongIndex.hasChords`).
   late final bool hasChords = chords.trim().isNotEmpty;
 
 }

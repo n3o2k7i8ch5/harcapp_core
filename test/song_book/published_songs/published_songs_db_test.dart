@@ -1,10 +1,11 @@
 import 'dart:convert';
 import 'dart:io';
-import 'dart:typed_data';
 
-import 'package:drift/drift.dart' show driftRuntimeOptions;
+import 'package:drift/drift.dart';
+import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/published_songs/db/open_native.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_codec.dart';
@@ -58,31 +59,64 @@ void main(){
   }
 
   group('baza bez kopii', (){
-    test('kolumna na pole, bez JSON-a całej piosenki, puli i „czy ma chwyty”', (){
+    test('songs to dane źródłowe, wyliczone w song_index, osoba jako JSON', (){
       final Database db = sqlite3.open(PublishedSongsYaml.dbFile, mode: OpenMode.readOnly);
       addTearDown(db.close);
-      final List<String> columns = [
-        for(final table in ['songs', 'song_parts', 'song_contributors'])
-          for(final row in db.select('PRAGMA table_info($table)')) '$table.${row['name']}:${row['type']}',
-      ];
-      for(final gone in ['songs.meta_map', 'songs.body', 'songs.pool', 'songs.has_chords'])
-        expect(columns.where((c) => c.startsWith('$gone:')), isEmpty, reason: gone);
-      expect(columns.where((c) => c.endsWith(':BLOB')), isEmpty);
+      List<String> columns(String table) => [for(final row in db.select('PRAGMA table_info($table)')) row['name'] as String];
+      expect(columns('songs'), isNot(anyOf(
+        contains('meta_map'), contains('body'), contains('pool'), contains('has_chords'), contains('position'),
+        contains('search_text'), contains('contrib_emails'),
+      )));
+      expect(columns('song_index'), ['song_id', 'position', 'has_chords', 'search_titles', 'search_creators',
+        'search_origins', 'search_text', 'search_contributors', 'contrib_emails']);
+      expect(columns('song_contributors'), ['song_id', 'position', 'email_ref', 'user_key_ref', 'person']);
+      for(final table in ['songs', 'song_index', 'song_parts', 'song_contributors'])
+        expect(db.select('PRAGMA table_info($table)').where((row) => row['type'] == 'BLOB'), isEmpty, reason: table);
+      expect(db.select('SELECT count(*) AS n FROM songs').first['n'], db.select('SELECT count(*) AS n FROM song_index').first['n']);
     });
   });
 
-  group('pula z przedrostka id', (){
-    test('warunek SQL: przedrostek dosłownie, `_` to nie dowolny znak', (){
-      final Database db = sqlite3.openInMemory();
+  group('pula z przedziału id', (){
+    final List<String> ids = [
+      'o!_a', 'oc!_b', 'o!xa', 'o!', 'Xo!_a', 'oc!xb', 'o!_oc!_c', 'o!_', 'oc!_',
+      'o!`', 'o!^z', 'oc!`', 'oc!^', 'o!_ż', 'o!_\u{10FFFF}', 'oc!_\u{FFFF}', 'o', 'oc',
+    ];
+
+    Future<PublishedSongsDb> dbOf(List<String> ids) async {
+      final db = PublishedSongsDb(NativeDatabase.memory());
       addTearDown(db.close);
-      db.execute('CREATE TABLE songs (id TEXT)');
-      for(final id in ['o!_a', 'oc!_b', 'o!xa', 'o!', 'Xo!_a', 'oc!xb', 'o!_oc!_c'])
-        db.execute('INSERT INTO songs VALUES (?)', [id]);
-      List<String> ids(SongPool pool) =>
-          [for(final row in db.select('SELECT id FROM songs WHERE ${publishedSongPoolSql(pool)} ORDER BY id')) row['id'] as String];
-      expect(ids(SongPool.official), ['o!_a', 'o!_oc!_c']);
-      expect(ids(SongPool.hidden), ['oc!_b']);
-      expect(() => publishedSongPoolSql(SongPool.own), throwsArgumentError);
+      await db.batch((b){
+        for(final (i, id) in ids.indexed){
+          final rows = publishedSongRows(parseSong(id, _song('Piosenka $i')), position: i);
+          b.insert(db.songs, rows.song);
+          b.insert(db.songIndex, rows.index);
+        }
+      });
+      return db;
+    }
+
+    test('dokładnie id z przedrostkiem puli — jak SongPool.ofId', () async {
+      final db = await dbOf(ids);
+      for(final pool in [SongPool.official, SongPool.hidden])
+        expect([for(final song in await readPublishedSongs(db, pool)) song.header.id],
+            [for(final id in ids) if(SongPool.ofId(id) == pool) id], reason: pool.name);
+      expect(() => publishedSongIdRange(SongPool.own), throwsArgumentError);
+    });
+
+    test('zapytanie czyta przedział z indeksu klucza, bez przeglądania tabeli', () async {
+      final db = await dbOf(ids);
+      Future<String> plan(Query query) async {
+        final ctx = query.constructQuery();
+        final rows = await db.customSelect('EXPLAIN QUERY PLAN ${ctx.sql}',
+            variables: [for(final v in ctx.boundVariables) Variable(v)]).get();
+        return rows.map((row) => row.read<String>('detail')).join('\n');
+      }
+      for(final pool in [SongPool.official, SongPool.hidden]){
+        final songs = db.select(db.songs)..where((s) => publishedSongInPool(s.id, pool));
+        expect(await plan(songs), contains('USING INDEX sqlite_autoindex_songs_1 (id>? AND id<?)'));
+        final parts = db.select(db.songParts)..where((p) => publishedSongInPool(p.songId, pool));
+        expect(await plan(parts), contains('USING PRIMARY KEY (song_id>? AND song_id<?)'));
+      }
     });
 
     test('nagłówki, kody, osoby i szukanie każdej puli osobno', () async {
@@ -106,8 +140,8 @@ void main(){
     });
   });
 
-  group('„czy ma chwyty” z części', (){
-    test('jak SongText.hasChords: odstępy to brak chwytów, refren tylko śpiewany', () async {
+  group('„czy ma chwyty” liczone w Dart', (){
+    test('w spisie jak SongText.hasChords: odstępy to brak chwytów, refren tylko śpiewany', () async {
       final Map<String, (Map<String, Object?>, bool)> cases = {
         'o!_chwyty': (_song('A', parts: [_verse('a C')]), true),
         'o!_odstepy': (_song('B', parts: [_verse('  \n\t \r\n')]), false),
@@ -125,29 +159,6 @@ void main(){
         expect(parseSong(id, song).header.hasChords, expected, reason: id);
         expect((await store.content(id))!.hasChords, expected, reason: id);
       }
-    });
-
-    test('odstęp w SQL to dokładnie odstęp dla String.trim (cały BMP)', (){
-      final Database db = sqlite3.openInMemory();
-      addTearDown(db.close);
-      db.execute('CREATE TABLE songs (id INTEGER)');
-      db.execute('CREATE TABLE song_parts (song_id INTEGER PRIMARY KEY, kind TEXT, chords TEXT, times INTEGER)');
-      final insertSong = db.prepare('INSERT INTO songs VALUES (?)');
-      final insertPart = db.prepare("INSERT INTO song_parts VALUES (?, '${SongPartKind.verse.name}', ?, NULL)");
-      db.execute('BEGIN');
-      for(int c=1; c<=0xFFFF; c++){
-        if(c >= 0xD800 && c <= 0xDFFF) continue;
-        insertSong.execute([c]);
-        insertPart.execute([c, String.fromCharCode(c)]);
-      }
-      db.execute('COMMIT');
-      insertSong.close();
-      insertPart.close();
-      final List<int> differ = [
-        for(final row in db.select('SELECT id, $publishedSongHasChordsSql AS has_chords FROM songs'))
-          if((row['has_chords'] == 1) != String.fromCharCode(row['id'] as int).trim().isNotEmpty) row['id'] as int,
-      ];
-      expect(differ, isEmpty);
     });
   });
 
@@ -201,6 +212,163 @@ void main(){
         {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'rankInstr': null, 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': ' Ala@X.pl ', 'user_key_ref': 'k'},
         {'email_ref': 'jan@x.pl', 'user_key_ref': null},
       ]);
+    });
+  });
+
+  group('spójność bazy', (){
+    /// Baza z jedną piosenką `o!_x` (refren, zwrotka, osoba dodająca).
+    Future<PublishedSongsDb> dbWithSong() async {
+      final db = PublishedSongsDb(NativeDatabase.memory());
+      addTearDown(db.close);
+      final rows = publishedSongRows(parseSong('o!_x', _song('X',
+        refren: _verse('C'), parts: [_verse('a'), {'refren': 1}],
+        contribs: [{'person': {'name': 'Ala'}, 'email_ref': null, 'user_key_ref': null}],
+      )), position: 0);
+      await db.batch((b){
+        b.insert(db.songs, rows.song);
+        b.insert(db.songIndex, rows.index);
+        b.insertAll(db.songParts, rows.parts);
+        b.insertAll(db.songContributors, rows.contributors);
+      });
+      return db;
+    }
+
+    Future<int> count(PublishedSongsDb db, String table) async =>
+        (await db.customSelect('SELECT count(*) AS n FROM $table').getSingle()).read<int>('n');
+
+    test('klucze obce włączone przy każdym otwarciu — także kopii w apce', () async {
+      final db = PublishedSongsDb(NativeDatabase.memory());
+      addTearDown(db.close);
+      expect((await db.customSelect('PRAGMA foreign_keys').getSingle()).data.values.single, 1);
+
+      final appDb = await openPublishedSongsDb(_Asset(File(PublishedSongsYaml.dbFile).readAsBytesSync()), path: newDbPath());
+      addTearDown(appDb.close);
+      expect((await appDb.customSelect('PRAGMA foreign_keys').getSingle()).data.values.single, 1);
+    });
+
+    test('usunięcie piosenki usuwa jej części, osoby i indeks', () async {
+      final db = await dbWithSong();
+      for(final table in ['song_index', 'song_parts', 'song_contributors'])
+        expect(await count(db, table), greaterThan(0), reason: table);
+      await db.delete(db.songs).go();
+      for(final table in ['song_index', 'song_parts', 'song_contributors'])
+        expect(await count(db, table), 0, reason: table);
+    });
+
+    test('wiersz bez piosenki — błąd', () async {
+      final db = await dbWithSong();
+      await expectLater(db.into(db.songParts).insert(SongPartsCompanion.insert(
+        songId: 'o!_nie_ma', position: 0, kind: SongPartKind.refrenRepeat, times: const Value(1),
+      )), throwsA(isA<SqliteException>()));
+    });
+
+    test('osoba dodająca: wszystkie trzy pola albo żadne', () async {
+      final db = await dbWithSong();
+      Future<void> update(SongsCompanion values) => (db.update(db.songs)..where((s) => s.id.equals('o!_x'))).write(values);
+      await expectLater(update(const SongsCompanion(contributorEmail: Value('ala@x.pl'))), throwsA(isA<SqliteException>()));
+      await expectLater(update(const SongsCompanion(
+        contributorEmail: Value('ala@x.pl'), contributionDate: Value('2026-06-28T13:49:33.562'),
+      )), throwsA(isA<SqliteException>()));
+      await update(const SongsCompanion(
+        contributorEmail: Value('ala@x.pl'), contributionDate: Value('2026-06-28T13:49:33.562'),
+        contributionRulesVersion: Value('v05.10.2025'),
+      ));
+    });
+
+    test('kolumny części zgodne z rodzajem', () async {
+      final db = await dbWithSong();
+      Future<void> insert(SongPartKind kind, {String? text, String? chords, bool? shift, int? times}) =>
+          db.into(db.songParts).insert(SongPartsCompanion.insert(
+            songId: 'o!_x', position: 10, kind: kind,
+            partText: Value(text), chords: Value(chords), shift: Value(shift), times: Value(times),
+          ));
+      final Matcher fails = throwsA(isA<SqliteException>());
+      await expectLater(insert(SongPartKind.refrenRepeat, times: 1, text: 'x'), fails);
+      await expectLater(insert(SongPartKind.refrenRepeat), fails);
+      await expectLater(insert(SongPartKind.verse, text: 'x', chords: 'a'), fails);
+      await expectLater(insert(SongPartKind.verse, chords: 'a', shift: false), fails);
+      await expectLater(insert(SongPartKind.refren, text: 'x', chords: 'a', shift: false, times: 2), fails);
+      await insert(SongPartKind.verse, text: 'x', chords: 'a', shift: false);
+    });
+  });
+
+  group('zepsuta piosenka w bazie — FormatException z id', (){
+    SongRow song(String id, {String performers = '[]', String? contributorEmail}) => SongRow(
+      id: id, title: 'X', hidTitles: '[]', authors: '[]', composers: '[]', performers: performers,
+      tags: '[]', origins: '[]', showRelDateMonth: true, showRelDateDay: true, contributorEmail: contributorEmail,
+    );
+    SongPartRow verse(String id, int position, {SongPartKind kind = SongPartKind.verse, String? text = 'x', int? times}) =>
+        SongPartRow(songId: id, position: position, kind: kind, partText: text, chords: text == null? null: 'a', shift: text == null? null: false, times: times);
+    SongPartRow repeat(String id, int position) =>
+        SongPartRow(songId: id, position: position, kind: SongPartKind.refrenRepeat, times: 1);
+
+    Matcher brokenSong(String id, String message) => throwsA(isA<FormatException>()
+        .having((e) => e.message, 'message', allOf(startsWith('$id: '), contains(message))));
+
+    test('powtórzenie refrenu bez refrenu', (){
+      expect(() => publishedSongsOf([song('o!_a')], [verse('o!_a', 0), repeat('o!_a', 1)], const []),
+          brokenSong('o!_a', 'powtórzenie refrenu bez refrenu'));
+    });
+
+    test('drugi refren', (){
+      expect(() => publishedSongsOf([song('o!_a')], [
+        verse('o!_a', 0, kind: SongPartKind.refren), verse('o!_a', 1, kind: SongPartKind.refren), repeat('o!_a', 2),
+      ], const []), brokenSong('o!_a', 'drugi refren'));
+    });
+
+    test('brak kolumny wymaganej przez rodzaj części', (){
+      expect(() => publishedSongsOf([song('o!_a')], [verse('o!_a', 0, text: null)], const []),
+          brokenSong('o!_a', 'niezgodne z rodzajem „verse”'));
+      expect(() => publishedSongsOf([song('o!_a')], [verse('o!_a', 0, times: 2)], const []),
+          brokenSong('o!_a', 'niezgodne z rodzajem „verse”'));
+      expect(() => publishedSongsOf([song('o!_a')], [
+        const SongPartRow(songId: 'o!_a', position: 0, kind: SongPartKind.refrenRepeat),
+      ], const []), brokenSong('o!_a', 'niezgodne z rodzajem „refrenRepeat”'));
+    });
+
+    test('zła lista napisów, niepełna osoba dodająca, osoba nie jako mapa', (){
+      expect(() => publishedSongsOf([song('o!_a', performers: '{"a": 1}')], const [], const []), brokenSong('o!_a', 'lista napisów'));
+      expect(() => publishedSongsOf([song('o!_a', performers: '[1]')], const [], const []), brokenSong('o!_a', 'lista napisów'));
+      expect(() => publishedSongsOf([song('o!_a', performers: 'nie json')], const [], const []), throwsA(isA<FormatException>()
+          .having((e) => e.message, 'message', startsWith('o!_a: '))));
+      expect(() => publishedSongsOf([song('o!_a', contributorEmail: 'ala@x.pl')], const [], const []), brokenSong('o!_a', 'niepełne'));
+      expect(() => publishedSongsOf([song('o!_a')], const [], [
+        const SongContributorRow(songId: 'o!_a', position: 0, person: '[1]'),
+      ]), brokenSong('o!_a', 'to nie mapa'));
+    });
+
+    test('w apce: nagłówek do spisu, a treść — czytelny błąd', () async {
+      final db = PublishedSongsDb(NativeDatabase.memory());
+      final rows = publishedSongRows(parseSong('o!_a', _song('A', parts: [_verse('a')])), position: 0);
+      await db.batch((b){
+        b.insert(db.songs, rows.song);
+        b.insert(db.songIndex, rows.index);
+        b.insert(db.songParts, SongPartsCompanion.insert(songId: 'o!_a', position: 0, kind: SongPartKind.refrenRepeat, times: const Value(1)));
+      });
+      final store = DriftPublishedSongsStore(() async => db);
+      await store.open();
+      addTearDown(store.close);
+      expect(store.header('o!_a')!.title, 'A');
+      expect(store.errors, isEmpty);
+      await expectLater(store.content('o!_a'), throwsA(isA<FormatException>()
+          .having((e) => e.message, 'message', 'o!_a: powtórzenie refrenu bez refrenu')));
+    });
+
+    test('nagłówek nie do odczytania — w errors, reszta spisu jest', () async {
+      final db = PublishedSongsDb(NativeDatabase.memory());
+      await db.batch((b){
+        for(final (i, id) in ['o!_a', 'o!_b'].indexed){
+          final rows = publishedSongRows(parseSong(id, _song(id)), position: i);
+          b.insert(db.songs, rows.song);
+          b.insert(db.songIndex, rows.index);
+        }
+      });
+      await (db.update(db.songs)..where((s) => s.id.equals('o!_a'))).write(const SongsCompanion(tags: Value('zepsute')));
+      final store = DriftPublishedSongsStore(() async => db);
+      await store.open();
+      addTearDown(store.close);
+      expect(store.errors, ['o!_a']);
+      expect(store.headers(SongPool.official).map((h) => h.id), ['o!_b']);
     });
   });
 }

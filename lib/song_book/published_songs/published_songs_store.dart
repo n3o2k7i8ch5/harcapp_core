@@ -1,7 +1,5 @@
 import 'dart:convert';
 
-import 'package:drift/drift.dart';
-
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import '../parse_song.dart';
@@ -36,7 +34,7 @@ abstract class PublishedSongsStore{
 
   /// Piosenki z wybranych pul pasujące do [searchablePhrase] (niepustej, po
   /// `searchableString`): id → jak pasuje — jak [SongSearchFields.match]
-  /// (`publishedSongMatchSql`).
+  /// (`searchPublishedSongs`).
   /// [registeredEmails] — adresy osób z rejestru, których imię pasuje do
   /// frazy (`registeredEmailsMatching`).
   Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<SongPool> pools, required Set<String> registeredEmails});
@@ -82,25 +80,15 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
   }
 
   Future<void> _loadHeaders(PublishedSongsDb db) async {
-    final rows = await db.customSelect(publishedSongHeadersSql, readsFrom: {db.songs, db.songParts}).get();
+    final (:headers, :errors) = await readPublishedSongHeaders(db);
     final List<SongHeader> official = [], hidden = [];
-    final Map<String, SongHeader> byId = {};
-    final List<String> errors = [];
-    for(final row in rows){
-      final String id = row.read<String>('id');
-      try {
-        final SongHeader header = publishedSongHeaderOf(row.data);
-        (header.isHidden? hidden: official).add(header);
-        byId[id] = header;
-      } on Object {
-        errors.add(id);
-      }
-    }
+    for(final header in headers)
+      (header.isHidden? hidden: official).add(header);
     // Podmiana na końcu, bez `await` po drodze — przy odświeżaniu nikt nie
     // zobaczy pustego spisu.
     _official = official;
     _hidden = hidden;
-    _byId = byId;
+    _byId = {for(final header in headers) header.id: header};
     _errors = errors;
   }
 
@@ -121,24 +109,9 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
   @override
   SongHeader? header(String id) => _byId[id];
 
-  /// Całe piosenki spełniające [where] ([publishedSongsSql]) w kolejności
-  /// śpiewnika — złożone z kolumn i wierszy części, bez żadnej kopii mapy.
-  Future<List<ParsedSong>> _songs(PublishedSongsDb db, String where, [List<Variable> variables = const []]) async {
-    final sql = publishedSongsSql(where);
-    Future<List<Map<String, Object?>>> rows(String query, Set<ResultSetImplementation> tables) async => [
-      for(final row in await db.customSelect(query, variables: variables, readsFrom: tables).get()) row.data,
-    ];
-    return publishedSongsOf(
-      await rows(sql.songs, {db.songs}),
-      await rows(sql.parts, {db.songs, db.songParts}),
-      await rows(sql.contributors, {db.songs, db.songContributors}),
-    );
-  }
-
   Future<ParsedSong?> _song(String id) async {
     final PublishedSongsDb? db = _db;
-    if(db == null) return null;
-    return (await _songs(db, 'songs.id = ?1', [Variable.withString(id)])).firstOrNull;
+    return db == null? null: readPublishedSong(db, id);
   }
 
   @override
@@ -153,9 +126,9 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
   @override
   Future<Map<String, String>> allCodes(SongPool pool) async {
     final PublishedSongsDb? db = _db;
-    if(db == null || pool == SongPool.own) return {};
+    if(db == null || pool.isOwn) return {};
     return {
-      for(final song in await _songs(db, publishedSongPoolSql(pool)))
+      for(final song in await readPublishedSongs(db, pool))
         song.header.id: jsonEncode(songToMap(song)),
     };
   }
@@ -163,38 +136,15 @@ class DriftPublishedSongsStore implements PublishedSongsStore{
   @override
   Future<Map<String, SongSearchMatch>> search(String searchablePhrase, {required Set<SongPool> pools, required Set<String> registeredEmails}) async {
     final PublishedSongsDb? db = _db;
-    final List<SongPool> bookPools = pools.where((p) => p != SongPool.own).toList();
-    if(db == null || bookPools.isEmpty || searchablePhrase.isEmpty) return {};
-    final rows = await db.customSelect(
-      'SELECT id, lvl FROM ('
-        'SELECT id, $publishedSongMatchSql AS lvl FROM songs'
-        ' WHERE ${bookPools.map(publishedSongPoolSql).join(' OR ')}'
-      ') WHERE lvl IS NOT NULL',
-      variables: [
-        Variable.withString(searchablePhrase),
-        Variable.withString(jsonEncode(registeredEmails.toList())),
-      ],
-      readsFrom: {db.songs},
-    ).get();
-    return {
-      for(final row in rows)
-        row.read<String>('id'): SongSearchMatch.values[row.read<int>('lvl')],
-    };
+    if(db == null) return {};
+    return searchPublishedSongs(db, searchablePhrase, pools: pools, registeredEmails: registeredEmails);
   }
 
   @override
   Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool) async {
     final PublishedSongsDb? db = _db;
-    if(db == null || pool == SongPool.own) return {};
-    final rows = await db.customSelect(
-      'SELECT c.* FROM song_contributors c JOIN songs ON songs.id = c.song_id'
-      ' WHERE ${publishedSongPoolSql(pool)} ORDER BY songs.position, c.position',
-      readsFrom: {db.songs, db.songContributors},
-    ).get();
-    final Map<String, List<ContributorRef>> refs = {};
-    for(final row in rows)
-      (refs[row.read<String>('song_id')] ??= []).add(publishedContributorRefOf(row.data));
-    return refs;
+    if(db == null || pool.isOwn) return {};
+    return readPublishedContributorRefs(db, pool);
   }
 
 }

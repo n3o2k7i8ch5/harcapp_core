@@ -43,9 +43,9 @@ void main() {
 
   test(
     'pochodzenie: każdy wpis da się pokazać, a rodzaj z tagiem ma swój tag',
-    () {
+    () async {
       final problems = <String>[];
-      for (final (:id, :song) in publishedSongEntries()) {
+      for (final (:id, :song) in await publishedSongEntries()) {
         final raw = song[SongKeys.PARAM_ORIGINS];
         if (raw == null) continue;
         final origins = SongOrigin.listFromJson(raw);

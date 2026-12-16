@@ -8,15 +8,15 @@ typedef PublishedSongEntry = ({String id, Map song});
 
 /// Piosenki z pliku bazy śpiewnika (`assets/songs`), w kolejności śpiewnika
 /// — tak, jak czyta je apka.
-List<ParsedSong> publishedParsedSongs() => PublishedSongsDbFile.read(PublishedSongsYaml.dbFile);
+Future<List<ParsedSong>> publishedParsedSongs() => PublishedSongsDbFile.read(PublishedSongsYaml.dbFile);
 
 /// [publishedParsedSongs] jako mapy piosenek — jak kody piosenek z apki.
-List<PublishedSongEntry> publishedSongEntries() => [
-  for(final song in publishedParsedSongs()) (id: song.header.id, song: songToMap(song)),
+Future<List<PublishedSongEntry>> publishedSongEntries() async => [
+  for(final song in await publishedParsedSongs()) (id: song.header.id, song: songToMap(song)),
 ];
 
 /// [publishedSongEntries] jako [SongRaw] — jak szkice po imporcie śpiewnika
 /// do warsztatu.
-List<SongRaw> publishedSongRaws() => [
-  for(final (:id, :song) in publishedSongEntries()) SongRaw.fromApiRespMap(id, song),
+Future<List<SongRaw>> publishedSongRaws() async => [
+  for(final (:id, :song) in await publishedSongEntries()) SongRaw.fromApiRespMap(id, song),
 ];

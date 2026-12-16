@@ -84,8 +84,8 @@ void main(){
     });
 
     // Podgląd w edytorze pokazuje to samo, co dotąd SongRaw.text i chords.
-    test('SongRaw.content: tekst i chwyty jak SongRaw.text i chords', (){
-      for(final raw in publishedSongRaws()){
+    test('SongRaw.content: tekst i chwyty jak SongRaw.text i chords', () async {
+      for(final raw in await publishedSongRaws()){
         final content = raw.content;
         expect(content.text, raw.text, reason: raw.id);
         expect(content.chords, raw.chords, reason: raw.id);

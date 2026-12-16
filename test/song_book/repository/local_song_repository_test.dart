@@ -66,7 +66,8 @@ void main(){
   String newDbPath() => '${tmp.path}/songs_${files++}.db';
 
   group('plik bazy śpiewnika', (){
-    final List<PublishedSongEntry> entries = publishedSongEntries();
+    late final List<PublishedSongEntry> entries;
+    setUpAll(() async => entries = await publishedSongEntries());
 
     // Zapis piosenki z bazy (`songToMap`) to dokładnie plik YAML.
     test('wszystkie piosenki z YAML-i, w kolejności śpiewnika', (){
@@ -100,22 +101,27 @@ void main(){
       expect(rows.contributors.length, (song['add_pers'] as List).length);
     });
 
-    test('wiersz: kolumny nagłówka i do szukania jak w apce', (){
+    test('wiersz: kolumny nagłówka, a w indeksie do szukania i „czy ma chwyty” jak w apce', (){
       final (id, song) = yaml.official.firstWhere((s) => (s.$2['hid_titles'] as List?)?.isNotEmpty??false);
       final (:header, :content) = parseSong(id, song);
-      final row = publishedSongRows((header: header, content: content), position: 0).song;
+      final rows = publishedSongRows((header: header, content: content), position: 3);
+      final row = rows.song;
       expect(row.title.value, header.title);
       expect(jsonDecode(row.performers.value), header.performers);
       expect(jsonDecode(row.tags.value), header.tags);
       expect(row.ytVideoId.value, header.youtubeVideoId);
+      final index = rows.index;
+      expect(index.songId.value, id);
+      expect(index.position.value, 3);
+      expect(index.hasChords.value, content.hasChords);
       final search = SongSearchFields.of(header, content);
-      expect(row.searchTitles.value, search.titlesColumn);
-      expect(row.searchTitles.value.split('\n').length, 1 + 1 + content.hidTitles.length);
-      expect(row.searchCreators.value, search.creatorsColumn);
-      expect(row.searchOrigins.value, search.originsColumn);
-      expect(row.searchText.value, searchableString(SongText.fromSongMap(song).text));
-      expect(row.searchContributors.value, search.contributorsColumn);
-      expect(row.contribEmails.value, search.emailsColumn);
+      expect(index.searchTitles.value, search.titlesColumn);
+      expect(index.searchTitles.value.split('\n').length, 1 + 1 + content.hidTitles.length);
+      expect(index.searchCreators.value, search.creatorsColumn);
+      expect(index.searchOrigins.value, search.originsColumn);
+      expect(index.searchText.value, searchableString(SongText.fromSongMap(song).text));
+      expect(index.searchContributors.value, search.contributorsColumn);
+      expect(index.contribEmails.value, search.emailsColumn);
     });
 
     test('YAML ze starym yt_link — generator zamienia link na id', (){
@@ -162,8 +168,8 @@ void main(){
       expect(() => SongRaw.fromApiRespMap('o!_x', map), throwsA(anything));
     });
 
-    test('metadane treści: nagłówek, treść i SongRaw zgodne', (){
-      for(final (:id, :song) in publishedSongEntries().take(300)){
+    test('metadane treści: nagłówek, treść i SongRaw zgodne', () async {
+      for(final (:id, :song) in (await publishedSongEntries()).take(300)){
         final (:header, :content) = parseSong(id, song);
         final raw = SongRaw.fromApiRespMap(id, song);
         expect(raw.title, header.title);

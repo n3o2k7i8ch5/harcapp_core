@@ -20,9 +20,9 @@ void main() {
         Platform.environment['WRITE_SIMILAR_SONGS'] == null
             ? 'ustaw WRITE_SIMILAR_SONGS=1, żeby przepisać raport'
             : false,
-    () {
+    () async {
       final index = SimilarityIndex([
-        for (final song in publishedParsedSongs())
+        for (final song in await publishedParsedSongs())
           (song: song, profile: SongSimilarityProfile.ofParsed(song)),
       ]);
       final book = [for (final song in index.songs) song.header];

@@ -64,7 +64,7 @@ class FinalizeCommand extends PiosenkomatCommand {
       finalizedAt: DateTime.now(),
     );
     final finals = [for (final result in results) ...result.finalFile().songs];
-    final missing = _notInAllSongs(loadSongBook(), finals);
+    final missing = _notInAllSongs(await loadSongBook(), finals);
     for (final m in missing) {
       stderr.writeln('  NIE MA W ALL_SONGS  $m');
     }

@@ -104,10 +104,10 @@ void main() {
   late final List<SongRaw> book;
   late final SimilarityIndex<ParsedSong> index;
 
-  setUpAll(() {
-    book = publishedSongRaws();
+  setUpAll(() async {
+    book = await publishedSongRaws();
     index = SimilarityIndex([
-      for (final song in publishedParsedSongs())
+      for (final song in await publishedParsedSongs())
         (song: song, profile: SongSimilarityProfile.ofParsed(song)),
     ]);
   });
@@ -121,11 +121,11 @@ void main() {
 
   test(
     'ponowny import: każda piosenka znajduje w śpiewniku siebie, bez różnic',
-    () {
+    () async {
       // Śpiewnik wczytany drugi raz — jak przy imporcie śpiewnika do
       // warsztatu na stronie: inne obiekty, ta sama treść.
       final notFound = [
-        for (final song in publishedSongRaws())
+        for (final song in await publishedSongRaws())
           if (index.matches(profileOf(song)).firstOrNull case final best
               when best?.id != song.id ||
                   best?.level != MatchLevel.identical)

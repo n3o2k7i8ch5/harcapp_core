@@ -66,22 +66,27 @@ class PublishedSongsDbFile{
     try {
       await db.batch((b){
         b.insertAll(db.songs, [for(final r in rows) r.song]);
+        b.insertAll(db.songIndex, [for(final r in rows) r.index]);
         b.insertAll(db.songParts, [for(final r in rows) ...r.parts]);
         b.insertAll(db.songContributors, [for(final r in rows) ...r.contributors]);
       });
     } finally {
       await db.close();
     }
-    _verify(path, songs);
+    await _verify(path, songs);
   }
 
   /// Każda piosenka z bazy — cała i sam nagłówek ze spisu — taka, jak
-  /// z YAML-a. Porównuje zapisy piosenek ([songToMap]): oddają wszystko, co
-  /// wie parser, więc różne piosenki mają różne zapisy.
-  static void _verify(String path, List<ParsedSong> expected){
-    final List<ParsedSong> stored = read(path);
-    final Map<String, SongHeader> headers = {for(final header in readHeaders(path)) header.id: header};
-    if(stored.length != expected.length || headers.length != expected.length)
+  /// z YAML-a, odczytana tym samym kodem, co w apce. Porównuje zapisy
+  /// piosenek ([songToMap]): oddają wszystko, co wie parser, więc różne
+  /// piosenki mają różne zapisy.
+  static Future<void> _verify(String path, List<ParsedSong> expected) => _withDb(path, (db) async {
+    final List<ParsedSong> stored = await _readAll(db);
+    final (:headers, :errors) = await readPublishedSongHeaders(db);
+    if(errors.isNotEmpty)
+      throw StateError('Nagłówki nie do odczytania: ${errors.join(', ')}');
+    final Map<String, SongHeader> headersById = {for(final header in headers) header.id: header};
+    if(stored.length != expected.length || headersById.length != expected.length)
       throw StateError('Baza ma ${stored.length} piosenek, a YAML-e ${expected.length}');
     for(final (i, song) in expected.indexed){
       final String id = song.header.id;
@@ -89,11 +94,11 @@ class PublishedSongsDbFile{
         throw StateError('$id: w bazie na innym miejscu (${stored[i].header.id})');
       if(jsonEncode(songToMap(stored[i])) != jsonEncode(songToMap(song)))
         throw StateError('$id: baza oddaje piosenkę inaczej niż YAML');
-      final SongHeader? header = headers[id];
+      final SongHeader? header = headersById[id];
       if(header == null || !_sameHeader(header, song.header))
         throw StateError('$id: nagłówek z bazy inny niż z YAML-a');
     }
-  }
+  });
 
   static bool _sameHeader(SongHeader a, SongHeader b) =>
       a.id == b.id && a.title == b.title &&
@@ -108,29 +113,23 @@ class PublishedSongsDbFile{
       BundledDbFile.readVersion(path, infoTable: PublishedSongsDb.infoTable);
 
   /// Piosenki z pliku bazy [path] w kolejności śpiewnika: najpierw oficjalne,
-  /// potem ukryte — tak, jak czyta je apka ([publishedSongsOf]).
-  static List<ParsedSong> read(String path) => _withDb(path, (db) => [
+  /// potem ukryte — tak, jak czyta je apka ([readPublishedSongs]).
+  static Future<List<ParsedSong>> read(String path) => _withDb(path, _readAll);
+
+  static Future<List<ParsedSong>> _readAll(PublishedSongsDb db) async => [
     for(final pool in const [SongPool.official, SongPool.hidden])
-      ..._readPool(db, pool),
-  ]);
+      ...await readPublishedSongs(db, pool),
+  ];
 
-  static List<ParsedSong> _readPool(Database db, SongPool pool){
-    final sql = publishedSongsSql(publishedSongPoolSql(pool));
-    return publishedSongsOf(db.select(sql.songs), db.select(sql.parts), db.select(sql.contributors));
-  }
-
-  /// Nagłówki z pliku bazy [path] tak, jak czyta je spis w apce
-  /// ([publishedSongHeadersSql]).
-  static List<SongHeader> readHeaders(String path) =>
-      _withDb(path, (db) => [for(final row in db.select(publishedSongHeadersSql)) publishedSongHeaderOf(row)]);
-
-  static T _withDb<T>(String path, T Function(Database db) read){
+  /// [read] na bazie z pliku [path], otwartej tylko do odczytu — przez
+  /// [PublishedSongsDb], jak w apce.
+  static Future<T> _withDb<T>(String path, Future<T> Function(PublishedSongsDb db) read) async {
     if(!File(path).existsSync()) throw FileSystemException('Nie ma pliku bazy śpiewnika', path);
-    final Database db = sqlite3.open(path, mode: OpenMode.readOnly);
+    final PublishedSongsDb db = PublishedSongsDb(NativeDatabase.opened(sqlite3.open(path, mode: OpenMode.readOnly)));
     try {
-      return read(db);
+      return await read(db);
     } finally {
-      db.close();
+      await db.close();
     }
   }
 

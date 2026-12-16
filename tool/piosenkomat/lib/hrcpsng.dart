@@ -13,13 +13,13 @@ import 'similarity.dart';
 /// Piosenki już w apce, do porównań — z pliku bazy śpiewnika, tak jak czyta
 /// je apka: refren z osobnego pola wchodzi do tekstu tak samo, jak
 /// w zgłoszeniu.
-SongbookIndex loadBook(String path) {
+Future<SongbookIndex> loadBook(String path) async {
   if (!File(path).existsSync()) {
     throw FileSystemException('Nie znaleziono śpiewnika', path);
   }
   final List<ParsedSong> songs;
   try {
-    songs = PublishedSongsDbFile.read(path);
+    songs = await PublishedSongsDbFile.read(path);
   } on Object catch (e) {
     throw FileSystemException(
         'To nie plik bazy śpiewnika (pobrany z LFS? `git lfs pull`): $e', path);
