@@ -41,10 +41,13 @@ class SongBook{
     }
   }
 
-  /// Zamyka wszystkie źródła. Potem żadna metoda nie działa.
+  /// Zamyka wszystkie źródła — każde, także gdy wcześniejsze rzuci. Potem
+  /// żadna metoda nie działa.
   Future<void> close() async {
-    for(final store in _stores){
-      await store.close();
+    try {
+      await _published?.close();
+    } finally {
+      await own?.close();
     }
   }
 
@@ -74,11 +77,12 @@ class SongBook{
     final String words = searchableWords(phrase);
     if(words.isEmpty) return {};
     final Set<SongPool> searched = pools ?? SongPool.values.toSet();
-    final Set<String> registeredEmails = registeredEmailsMatching(words);
     final Set<SongStore> stores = {
       for(final pool in searched)
         if(_storeOf(pool) case final store?) store,
     };
+    if(stores.isEmpty) return {};
+    final Set<String> registeredEmails = registeredEmailsMatching(words);
     final List<Map<String, SongSearchMatch>> results = await Future.wait([
       for(final store in stores)
         store.search(words, pools: searched, registeredEmails: registeredEmails),

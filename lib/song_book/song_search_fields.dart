@@ -3,8 +3,7 @@
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/values/people/email.dart';
 
-import 'song_content.dart';
-import 'song_header.dart';
+import 'song.dart';
 
 /// Jak mocno piosenka pasuje do szukanej frazy. Wyniki układa się w tej
 /// kolejności: najpierw tytuły zaczynające się od frazy, na końcu trafienia
@@ -56,9 +55,11 @@ class SongSearchFields{
     required this.contributorEmails,
   });
 
-  /// Pola z nagłówka i treści piosenki (`Song`) — szukane jest to,
-  /// co widać na ekranie.
-  factory SongSearchFields.of(SongHeader header, SongContent content) => SongSearchFields(
+  /// Pola z nagłówka i treści piosenki — szukane jest to, co widać na
+  /// ekranie.
+  factory SongSearchFields.of(Song song) => _of(song.header, song.content);
+
+  static SongSearchFields _of(SongHeader header, SongContent content) => SongSearchFields(
     titles: [
       searchableWords(header.title),
       for(final hidTitle in content.hidTitles) searchableWords(hidTitle),

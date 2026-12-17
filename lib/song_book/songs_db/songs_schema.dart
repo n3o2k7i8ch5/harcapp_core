@@ -13,11 +13,19 @@ export 'songs_schema.drift.dart';
 // dlatego jeden kod zapisu, odczytu i szukania (`song_rows.dart`,
 // `song_search_index.dart`) działa na każdej bazie przez [SongTables].
 //
-// Każde pole piosenki leży w jednym miejscu: kolumna na pole w [Songs],
-// części w [SongParts], osoby dodające w [SongContributors]. Mapę piosenki
-// (kod do edycji i udostępniania) składa z nich `Song.toMap`. Pula wynika
+// Pole piosenki leży w jednym miejscu: kolumna na pole w [Songs], części
+// w [SongParts], osoby dodające w [SongContributors]. Pula wynika
 // z przedrostka id (`SongPool.ofId`). To, co z piosenki wyliczone, leży
 // osobno: w [SongIndex] i w indeksie szukania ([SongTables.searchTable]).
+//
+// Tabele NIE oddają piosenki bez strat — wystarczają śpiewnikowi, nie
+// piosenkom własnym:
+// - nie ma pierwowzoru (`SongContent.basedOnSongId`; śpiewnik go nie ma,
+//   kolumna podbiłaby schemat bazy w apce),
+// - adres osoby dodającej jest ujednolicony (`songRows`).
+// Baza z piosenkami własnymi bierze więc z tych tabel tylko nagłówki,
+// indeks i szukanie, a pełną piosenkę czyta ze swojego źródła prawdy (kodu
+// piosenki, np. tabeli kodów własnych), nie z `readSong`/`readSongs`.
 
 @DataClassName('SongRow')
 class Songs extends Table{

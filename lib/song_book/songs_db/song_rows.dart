@@ -32,6 +32,10 @@ typedef SongRows = ({
 ///
 /// Adres osoby dodającej ujednolicony ([normalizedEmail]) — po nim szuka się
 /// osób z rejestru ([searchSongs]). Pusty adres to brak adresu.
+///
+/// Ze stratą: pierwowzór ([SongContent.basedOnSongId]) nie trafia do bazy,
+/// a adres zmienia się przy ujednoliceniu — [readSongs] nie odda piosenki
+/// własnej takiej, jaką zapisano (`songs_schema.dart`).
 SongRows songRows(Song song, {required int position}){
   final Song(:header, :content) = song;
   final String id = header.id;
@@ -94,7 +98,7 @@ SongRows songRows(Song song, {required int position}){
           }),
         ),
     ],
-    search: songSearchRows(id, SongSearchFields.of(header, content)),
+    search: songSearchRows(id, SongSearchFields.of(song)),
   );
 }
 
@@ -164,10 +168,14 @@ Future<({List<SongHeader> headers, List<String> errors})> readSongHeaders(SongTa
 /// Piosenki z puli [pool] w kolejności [SongIndex.position] — złożone
 /// z kolumn i wierszy części, bez żadnej kopii mapy. Zepsuta piosenka —
 /// [FormatException] z jej id.
+///
+/// Tylko to, co niosą tabele ([songRows]): bez pierwowzoru, z ujednoliconym
+/// adresem osoby dodającej. Dla śpiewnika to cała piosenka; piosenkę własną
+/// czyta się z jej kodu, nie stąd.
 Future<List<Song>> readSongs(SongTables db, SongPool pool) =>
     _readSongs(db, (id) => songInPool(id, pool));
 
-/// Piosenka [id] ([readSongs]); `null`, gdy jej nie ma.
+/// Piosenka [id] ([readSongs] — te same straty); `null`, gdy jej nie ma.
 Future<Song?> readSong(SongTables db, String id) async =>
     (await _readSongs(db, (songId) => songId.equals(id))).firstOrNull;
 

@@ -147,6 +147,8 @@ void main(){
           unorderedEquals(['o!_a', 'o!_b', 'oc!_c']));
       expect(await store.search('ala kot', pools: {SongPool.official}, registeredEmails: const {}),
           {'o!_a': SongSearchMatch.contributor});
+      expect(await store.search('ala', pools: {SongPool.own}, registeredEmails: const {}), isEmpty);
+      expect(await store.search('ala', pools: const {}, registeredEmails: const {}), isEmpty);
     });
   });
 
@@ -171,7 +173,7 @@ void main(){
     ];
     final Map<String, SongSearchFields> fields = {
       for(final (id, song) in [...official, ...hidden])
-        id: switch(Song.fromMap(id, song)){ Song(:final header, :final content) => SongSearchFields.of(header, content) },
+        id: SongSearchFields.of(Song.fromMap(id, song)),
     };
 
     late PublishedSongStore store;
@@ -325,7 +327,7 @@ void main(){
       final store = await storeOf(songs);
       final Map<String, SongSearchFields> fields = {
         for(final (id, song) in songs)
-          id: switch(Song.fromMap(id, song)){ Song(:final header, :final content) => SongSearchFields.of(header, content) },
+          id: SongSearchFields.of(Song.fromMap(id, song)),
       };
       Future<Map<String, SongSearchMatch>> search(String phrase) async {
         final got = await store.search(phrase, pools: {SongPool.official}, registeredEmails: const {});

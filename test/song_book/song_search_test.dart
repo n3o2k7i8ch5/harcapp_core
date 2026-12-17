@@ -47,8 +47,7 @@ String _ownCode(String title, {String text = 'tekst', List<Map> contribs = const
 });
 
 SongSearchFields _fieldsOf(Map song, {String id = 'o!_x'}){
-  final Song(:header, :content) = Song.fromMap(id, song);
-  return SongSearchFields.of(header, content);
+  return SongSearchFields.of(Song.fromMap(id, song));
 }
 
 Future<void> main() async {
@@ -355,7 +354,7 @@ Future<void> main() async {
               ],
             }),
       ];
-      ownFields = {for(final song in songs) song.id: SongSearchFields.of(song.header, song.content)};
+      ownFields = {for(final song in songs) song.id: SongSearchFields.of(song)};
       db = PublishedSongsDb(NativeDatabase.memory());
       await db.batch((b) => insertSongRows(b, db.songTables, [
         for(final (i, song) in songs.indexed) songRows(song, position: i),

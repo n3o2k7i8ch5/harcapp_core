@@ -89,7 +89,7 @@ class PublishedSongStore implements SongStore{
     required Set<String> registeredEmails,
   }) async {
     final PublishedSongsDb? db = _db;
-    if(db == null) return {};
+    if(db == null || words.isEmpty || pools.every((pool) => pool.isOwn)) return {};
     return searchSongs(db.songTables, words, pools: pools, registeredEmails: registeredEmails);
   }
 

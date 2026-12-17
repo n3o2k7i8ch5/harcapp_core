@@ -161,36 +161,37 @@ class SongRaw{
   static String? ytLinkToVideoId(String? ytLink) => youtubeVideoIdFromLink(ytLink);
 
   static SongRaw fromApiRespMap(String id, Map respMap){
-    bool hasRefren = false;
-
-    // Metadane czytane tak samo jak w spisie i przy otwarciu piosenki —
-    // jedna reguła, co jest piosenką, a co nie (stary format też zamienia
-    // kodek).
-    final Song(:header, :content) = Song.fromMap(id, respMap);
-    PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
+    // Metadane i tekst czytane tak samo jak w spisie i przy otwarciu
+    // piosenki — jedna reguła, co jest piosenką, a co nie (stary format też
+    // zamienia kodek).
+    final PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
     PiosenkomatData.fromJsonMap(respMap[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
-    SongPart refrenPart;
-    if (respMap.containsKey(SongKeys.PARAM_REFREN)) {
-      hasRefren = true;
-      Map refrenMap = respMap[SongKeys.PARAM_REFREN];
-      refrenPart = SongPart.from(SongElement(refrenMap['text'], refrenMap['chords'], true));
-    }else{
-      refrenPart = SongPart.empty(isRefrenTemplate: true);
-    }
+    return SongRaw.fromSong(Song.fromMap(id, respMap), piosenkomatData: piosenkomatData);
+  }
 
-    List<SongPart> songParts = [];
-    List<dynamic> partsList = respMap[SongKeys.PARAM_PARTS]??[];
-    for (Map partMap in partsList) {
-      if (partMap.containsKey('refren'))
-        for (int i = 0; i < partMap['refren']; i++)
-          songParts.add(SongPart.from(refrenPart.element));
-      else
-        songParts.add(SongPart.from(SongElement(partMap['text'], partMap['chords'], partMap['shift'])));
-
-    }
+  /// Piosenka do edycji z gotowej [Song] — bez przejścia przez mapę.
+  factory SongRaw.fromSong(Song song, {PiosenkomatData? piosenkomatData}){
+    final Song(:header, :content) = song;
+    final SongBody body = content.body;
+    final SongPart refrenPart = switch(body.refren){
+      // Refren zawsze wcięty.
+      final refren? => SongPart.from(SongElement(refren.text, refren.chords, true)),
+      null => SongPart.empty(isRefrenTemplate: true),
+    };
+    final List<SongPart> songParts = [
+      for(final SongBodyPart part in body.parts)
+        ...switch(part){
+          SongRefrenRepeat(:final times) => [
+            for(int i = 0; i < times; i++) SongPart.from(refrenPart.element),
+          ],
+          SongStanza(:final text, :final chords, :final shift) => [
+            SongPart.from(SongElement(text, chords, shift)),
+          ],
+        },
+    ];
 
     return SongRaw(
-      id: id,
+      id: header.id,
       title: header.title,
       hidTitles: content.hidTitles,
       origins: content.origins,
@@ -209,7 +210,7 @@ class SongRaw{
       piosenkomatData: piosenkomatData,
       basedOnSongId: content.basedOnSongId,
 
-      hasRefren: hasRefren,
+      hasRefren: body.refren != null,
       refrenPart: refrenPart,
 
       songParts: songParts,

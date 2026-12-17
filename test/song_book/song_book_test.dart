@@ -30,7 +30,12 @@ class _FakeTmpOwnSongsFile implements TmpOwnSongsFileStorage{
   @override
   Future<Map<String, String>> readAll() async => Map.of(codes);
   @override
-  Future<void> writeAll(Map<String, String> codes) async { this.codes = codes; writes++; }
+  Future<void> writeAll(Map<String, String> codes) async {
+    if(failWrites) throw const FileSystemException('zapis nieudany');
+    this.codes = codes;
+    writes++;
+  }
+  bool failWrites = false;
 }
 
 /// Plik bazy z assetów; liczy kopiowania.
@@ -126,7 +131,7 @@ void main(){
       expect(index.songId.value, id);
       expect(index.position.value, 3);
       expect(index.hasChords.value, content.hasChords);
-      final search = SongSearchFields.of(header, content);
+      final search = SongSearchFields.of(Song(header, content));
       expect(rows.search, songSearchRows(id, search));
       expect(rows.search.take(1 + content.hidTitles.length).map((r) => r.words),
           [header.title, ...content.hidTitles].map(searchableWords).where((w) => w.isNotEmpty));
@@ -424,6 +429,51 @@ void main(){
       ]), throwsArgumentError);
       expect(book.header('own-4'), isNull);
       expect(file.writes, writes + 1);
+    });
+
+    test('pusty zapis wielu naraz nic nie robi', () async {
+      final List<Set<String>> changes = [];
+      final subscription = own.changes.listen(changes.add);
+      final int writes = file.writes;
+      await own.saveAll([]);
+      await pumpEventQueue();
+      expect(file.writes, writes);
+      expect(changes, isEmpty);
+      await subscription.cancel();
+    });
+
+    test('nieudany zapis pliku nie zmienia niczego w pamięci', () async {
+      file.codes['zla'] = 'to nie json';
+      await book.load();
+      final List<Set<String>> changes = [];
+      final subscription = own.changes.listen(changes.add);
+      final Map<String, String> before = Map.of(file.codes);
+      file.failWrites = true;
+
+      await expectLater(own.save(ownSong('own-2', 'Ala ma kota', 'tekst')), throwsA(isA<FileSystemException>()));
+      expect(book.header('own-2'), isNull);
+      await expectLater(own.save(ownSong('zla', 'Naprawiona', 'tekst')), throwsA(isA<FileSystemException>()));
+      expect(book.errors, ['zla']);
+      expect(book.header('zla'), isNull);
+      await expectLater(own.save(ownSong('own-1', 'Zmieniona', 'tekst')), throwsA(isA<FileSystemException>()));
+      expect(book.header('own-1')!.title, 'Zielona piosenka');
+      expect(await book.search('Zmieniona', pools: const {SongPool.own}), isEmpty);
+      await expectLater(own.delete('own-1'), throwsA(isA<FileSystemException>()));
+      expect(book.header('own-1'), isNotNull);
+      expect((await book.song('own-1'))!.header.title, 'Zielona piosenka');
+
+      // Po naprawie zapis bierze stan sprzed nieudanych prób.
+      file.failWrites = false;
+      await own.save(ownSong('own-3', 'Trzecia', 'tekst'));
+      expect(file.codes, {...before, 'own-3': file.codes['own-3']});
+      await pumpEventQueue();
+      expect(changes, [{'own-3'}]);
+      await subscription.cancel();
+    });
+
+    test('szukanie w pustym zbiorze pul — pusto', () async {
+      expect(await book.search('Zielona', pools: const {}), isEmpty);
+      expect(await book.search('Zielona', pools: const {SongPool.own}), isNotEmpty);
     });
 
     test('własna piosenka nie zasłoni piosenki śpiewnika', () async {

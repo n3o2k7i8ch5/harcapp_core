@@ -181,5 +181,32 @@ void main(){
       ])
         expect(Song.fromMap(id, {...map, key: value}).sameAs(song), isFalse, reason: key);
     });
+
+    test('pominięte wartości domyślne to te same co podane wprost', (){
+      final (minimalId, minimal) = _goldenSongs['minimal']!;
+      final Song bare = Song.fromMap(minimalId, {'title': 'X'});
+      expect(bare.sameAs(Song.fromMap(minimalId, minimal)), isTrue);
+      expect(bare.sameAs(Song.fromMap(minimalId, {
+        ...minimal, 'refren': null, 'origins': <Object>[], 'based_on_song_id': null,
+      })), isTrue);
+      expect(Song.fromMap('x', {'title': 'X', 'parts': [{'text': 't', 'chords': 'a'}]})
+          .sameAs(Song.fromMap('x', {'title': 'X', 'parts': [{'text': 't', 'chords': 'a', 'shift': false}]})), isTrue);
+      expect(Song.fromMap(id, {...map, 'release_date': '2001-02-03'}).sameAs(song), isTrue);
+    });
+
+    test('zmiana w głębi też się liczy', (){
+      final List<Map<String, dynamic>> addPers = [for(final ref in map['add_pers'] as List) jsonDecode(jsonEncode(ref)) as Map<String, dynamic>];
+      for(final (reason, changed) in [
+        ('add_pers[0].person.name', {...map, 'add_pers': [
+          <String, dynamic>{...addPers[0], 'person': <String, dynamic>{...addPers[0]['person'] as Map<String, dynamic>, 'name': 'Ola'}}, addPers[1],
+        ]}),
+        ('add_pers[0].email_ref', {...map, 'add_pers': [<String, dynamic>{...addPers[0], 'email_ref': 'ola@x.pl'}, addPers[1]]}),
+        ('refren.shift', {...map, 'refren': {...map['refren'] as Map, 'shift': false}}),
+        ('parts[1].refren', {...map, 'parts': [(map['parts'] as List)[0], {'refren': 3}]}),
+      ])
+        expect(Song.fromMap(id, changed).sameAs(song), isFalse, reason: reason);
+    });
+
+    test('ta sama piosenka', () => expect(song.sameAs(song), isTrue));
   });
 }

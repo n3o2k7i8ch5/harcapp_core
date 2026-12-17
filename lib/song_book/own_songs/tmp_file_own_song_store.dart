@@ -104,7 +104,7 @@ class TmpFileOwnSongStore implements OwnSongStore{
     final Map<String, SongSearchMatch> result = {};
     for(final header in _headers){
       final SongSearchFields fields = _searchFields[header.id] ??=
-          SongSearchFields.of(header, _songs[header.id]!.content);
+          SongSearchFields.of(_songs[header.id]!);
       if(fields.match(words, registeredEmails: registeredEmails) case final match?)
         result[header.id] = match;
     }
@@ -116,31 +116,40 @@ class TmpFileOwnSongStore implements OwnSongStore{
 
   @override
   Future<void> saveAll(Iterable<Song> songs) async {
-    // Złe id przerywa, zanim cokolwiek się zmieni.
     final List<Song> saved = songs.toList();
+    if(saved.isEmpty) return;
+    // Złe id przerywa, zanim cokolwiek się zmieni.
     for(final song in saved) checkOwnSongId(song.id);
+    final Map<String, String> codes = {
+      ..._codes,
+      for(final song in saved) song.id: jsonEncode(song.toMap()),
+    };
+    final Map<String, String> broken = {..._brokenCodes}
+      ..removeWhere((id, _) => codes.containsKey(id));
+    // Najpierw plik: nieudany zapis nie zmienia niczego w pamięci.
+    await _storage.writeAll({...broken, ...codes});
     for(final song in saved){
       _songs[song.id] = song;
-      _codes[song.id] = jsonEncode(song.toMap());
-      _brokenCodes.remove(song.id);
       _searchFields.remove(song.id);
     }
+    _codes = codes;
+    _brokenCodes = broken;
     _sortHeaders();
-    await _write();
     _changes.add({for(final song in saved) song.id});
   }
 
   @override
   Future<bool> delete(String id) async {
-    if(_songs.remove(id) == null) return false;
-    _codes.remove(id);
+    if(!_songs.containsKey(id)) return false;
+    final Map<String, String> codes = {..._codes}..remove(id);
+    // Najpierw plik: nieudany zapis nie zmienia niczego w pamięci.
+    await _storage.writeAll({..._brokenCodes, ...codes});
+    _songs.remove(id);
+    _codes = codes;
     _searchFields.remove(id);
     _sortHeaders();
-    await _write();
     _changes.add({id});
     return true;
   }
-
-  Future<void> _write() => _storage.writeAll({..._brokenCodes, ..._codes});
 
 }

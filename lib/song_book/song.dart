@@ -87,7 +87,7 @@ class Song{
   /// Ta sama treść, co [other]: wszystko, co niesie zapis piosenki ([toMap]).
   /// Id nie porównuje. Dla synchronizacji i sprawdzania zapisów — porównanie
   /// kodów jako napisów myli się na kolejności kluczy i starych formatach.
-  bool sameAs(Song other) => jsonEncode(toMap()) == jsonEncode(other.toMap());
+  bool sameAs(Song other) => identical(this, other) || jsonEncode(toMap()) == jsonEncode(other.toMap());
 
 }
 
