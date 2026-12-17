@@ -3,22 +3,22 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:drift/drift.dart' show driftRuntimeOptions;
-import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/own_songs/tmp_file_own_song_store.dart';
-import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
+import 'package:harcapp_core/song_book/own_songs/db/own_songs_db.dart';
+import 'package:harcapp_core/song_book/own_songs/own_song_code.dart';
+import 'package:harcapp_core/song_book/own_songs/own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
 import 'package:harcapp_core/song_book/published_songs/published_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
 import 'package:harcapp_core/song_book/song.dart';
-import 'package:harcapp_core/song_book/songs_db/song_rows.dart';
 import 'package:harcapp_core/song_book/songs_db/song_search_index.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/values/people/data.all.g.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 
+import 'own_songs_fixture.dart';
 import 'published_songs_fixture.dart';
 
 class _Asset implements BundledDbAsset{
@@ -28,15 +28,6 @@ class _Asset implements BundledDbAsset{
   Future<String?> version() async => 'v1';
   @override
   Future<Uint8List> load() async => bytes;
-}
-
-class _FakeTmpOwnSongsFile implements TmpOwnSongsFileStorage{
-  Map<String, String> codes;
-  _FakeTmpOwnSongsFile(this.codes);
-  @override
-  Future<Map<String, String>> readAll() async => Map.of(codes);
-  @override
-  Future<void> writeAll(Map<String, String> codes) async => this.codes = codes;
 }
 
 String _ownCode(String title, {String text = 'tekst', List<Map> contribs = const []}) => jsonEncode({
@@ -333,11 +324,10 @@ Future<void> main() async {
     });
   });
 
-  // Wspólny schemat piosenek: to samo szukanie w każdej bazie, która go ma —
-  // także z samymi piosenkami własnymi (id bez przedrostka), z adresami osób
-  // zapisanymi byle jak.
+  // Wspólny schemat piosenek: to samo szukanie w bazie piosenek własnych
+  // (id bez przedrostka), z adresami osób zapisanymi byle jak.
   group('szukanie w bazie własnych piosenek', (){
-    late PublishedSongsDb db;
+    late OwnSongsDb db;
     late Map<String, SongSearchFields> ownFields;
 
     setUpAll(() async {
@@ -355,10 +345,7 @@ Future<void> main() async {
             }),
       ];
       ownFields = {for(final song in songs) song.id: SongSearchFields.of(song)};
-      db = PublishedSongsDb(NativeDatabase.memory());
-      await db.batch((b) => insertSongRows(b, db.songTables, [
-        for(final (i, song) in songs.indexed) songRows(song, position: i),
-      ]));
+      db = await ownSongsDbInMemory({for(final song in songs) song.id: ownSongCode(song)});
     });
     tearDownAll(() => db.close());
 
@@ -380,17 +367,18 @@ Future<void> main() async {
   });
 
   group('szukanie we własnych i w całym śpiewniku', (){
-    late _FakeTmpOwnSongsFile storage;
-    late TmpFileOwnSongStore own;
+    late OwnSongsDb db;
+    late OwnSongStore own;
 
     setUp(() async {
-      storage = _FakeTmpOwnSongsFile({
+      db = await ownSongsDbInMemory({
         'own-1': _ownCode('Zielona piosenka', text: 'Moja własna zwrotka'),
         'own-2': _ownCode('Inna', contribs: [{'person': {'name': 'Ala Kot'}}]),
       });
-      own = TmpFileOwnSongStore(storage);
+      own = OwnSongStore(() async => db);
       await own.load();
     });
+    tearDown(() => own.close());
 
     test('trafienia i odświeżenie po zapisie i usunięciu', () async {
       expect(await own.search('zielona', pools: const {SongPool.own}, registeredEmails: const {}), {'own-1': SongSearchMatch.titleStart});
@@ -407,7 +395,7 @@ Future<void> main() async {
       await own.delete('own-1');
       expect(await own.search('czerwona', pools: const {SongPool.own}, registeredEmails: const {}), isEmpty);
 
-      storage.codes = {'own-3': _ownCode('Zielona trzecia')};
+      await db.writeCodes({'own-3': _ownCode('Zielona trzecia')});
       await own.load();
       expect(await own.search('zielona', pools: const {SongPool.own}, registeredEmails: const {}), {'own-3': SongSearchMatch.titleStart});
     });
@@ -419,7 +407,7 @@ Future<void> main() async {
           _Asset(File(PublishedSongsYaml.dbFile).readAsBytesSync()),
           path: '${tmp.path}/songs.db',
         ),
-        own: TmpFileOwnSongStore(storage),
+        own: OwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka')})),
       );
       await book.load();
       try {

@@ -24,10 +24,10 @@ enum SongSearchMatch{
   contributor,
 }
 
-/// Pola piosenki do szukania, już po [searchableWords]. Liczone z nagłówka
-/// i treści — tak samo w pamięci ([match]) i w indeksie FTS5 bazy śpiewnika
-/// (`song_search_index.dart`), więc szukanie w bazie i w pamięci daje
-/// to samo.
+/// Pola piosenki do szukania, już po [searchableWords]. Z nich powstaje
+/// indeks FTS5 każdej bazy piosenek (`song_search_index.dart`), a [match]
+/// to ta sama reguła szukania w pamięci — wzorzec, z którym testy
+/// porównują bazę. Apka i strona szukają tylko w bazie.
 ///
 /// Osoby z rejestru piosenka wskazuje adresem — ich imion tu nie ma.
 /// Dopasowuje je [match] po adresach: `registeredEmailsMatching` z frazy.

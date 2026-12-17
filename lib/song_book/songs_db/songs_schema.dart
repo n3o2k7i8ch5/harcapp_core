@@ -7,8 +7,8 @@ import 'songs_schema.drift.dart';
 
 export 'songs_schema.drift.dart';
 
-// Wspólny schemat piosenek: te same tabele w każdej bazie piosenek (dziś
-// śpiewnik, `PublishedSongsDb`). Kod Drift generowany modułowo (`build.yaml`):
+// Wspólny schemat piosenek: te same tabele w każdej bazie piosenek
+// (śpiewnik — `PublishedSongsDb`, piosenki własne — `OwnSongsDb`). Kod Drift generowany modułowo (`build.yaml`):
 // klasy tabel i wierszy powstają raz, tutaj, a nie osobno w każdej bazie —
 // dlatego jeden kod zapisu, odczytu i szukania (`song_rows.dart`,
 // `song_search_index.dart`) działa na każdej bazie przez [SongTables].
@@ -23,9 +23,9 @@ export 'songs_schema.drift.dart';
 // - nie ma pierwowzoru (`SongContent.basedOnSongId`; śpiewnik go nie ma,
 //   kolumna podbiłaby schemat bazy w apce),
 // - adres osoby dodającej jest ujednolicony (`songRows`).
-// Baza z piosenkami własnymi bierze więc z tych tabel tylko nagłówki,
-// indeks i szukanie, a pełną piosenkę czyta ze swojego źródła prawdy (kodu
-// piosenki, np. tabeli kodów własnych), nie z `readSong`/`readSongs`.
+// Baza piosenek własnych (`OwnSongsDb`) bierze więc z tych tabel tylko
+// nagłówki, indeks i szukanie, a pełną piosenkę czyta ze swojego źródła
+// prawdy — kodu piosenki — nie z `readSong`/`readSongs`.
 
 @DataClassName('SongRow')
 class Songs extends Table{
@@ -207,6 +207,16 @@ class SongTables extends DatabaseAccessor<GeneratedDatabase> with $SongTablesMix
   Future<void> createSearchIndex() async {
     await customStatement(_createSearchTable);
     await customStatement(_createSearchCleanup);
+  }
+
+  /// Usuwa indeks szukania i wyzwalacz, który go sprząta — do przebudowy
+  /// indeksu ([createSearchIndex]). FTS5 (SQLite 3.54) przy
+  /// `contentless_unindexed=1` nie usuwa swojej tabeli z kolumnami bez
+  /// indeksu (`…_content`), więc usuwana jest osobno.
+  Future<void> dropSearchIndex() async {
+    await customStatement('DROP TRIGGER IF EXISTS song_search_cleanup');
+    await customStatement('DROP TABLE IF EXISTS $searchTable');
+    await customStatement('DROP TABLE IF EXISTS ${searchTable}_content');
   }
 
   /// Pragmy, bez których schemat nie działa. SQLite domyślnie nie pilnuje
