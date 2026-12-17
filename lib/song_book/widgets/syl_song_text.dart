@@ -27,6 +27,11 @@ class SylSongLayout{
   /// Rozmiar chwytów (w ułamku rozmiaru czcionki tekstu).
   static const double chordScale = 0.78;
 
+  /// Przesunięcie chwytu w prawo (w ułamku rozmiaru czcionki tekstu):
+  /// mniejsza litera chwytu ma mniejszy odstęp od lewej krawędzi niż litera
+  /// tekstu, więc bez przesunięcia stoi nieco przed sylabą.
+  static const double chordNudge = 0.04;
+
   /// Znak pauzy na ekranie (w zapisie [kSylPauseMark]).
   static const String pauseGlyph = '•';
 
@@ -73,6 +78,7 @@ class SylSongLayout{
     final TextStyle chordStyle = chordStyleOf(textStyle);
     final double fontSize = textStyle.fontSize ?? TextSizeProvider.defFontSize;
     final double gap = chordGap*fontSize;
+    final double nudge = chordNudge*fontSize;
     final double dotWidth = _width(TextSpan(text: pauseGlyph, style: pauseStyleOf(textStyle)), textScaler) + 2*pausePad*fontSize;
     final double tabWidth = _width(TextSpan(text: kSongTabChar, style: textStyle), textScaler);
 
@@ -100,7 +106,7 @@ class SylSongLayout{
         nameIdx += n;
         final List<double> chordWidths = [
           for(final SylCell cell in cells)
-            cell.chord == null? 0: _width(TextSpan(text: cell.chord, style: chordStyle), textScaler),
+            cell.chord == null? 0: _width(TextSpan(text: cell.chord, style: chordStyle), textScaler) + (isPause(cell)? 0: nudge),
         ];
         // Kropka pauzy na środku pod chwytem.
         final List<double> pauseWidths = [
@@ -246,12 +252,15 @@ class SylSongText extends StatelessWidget{
                     onLongPress: onChordsLongPress,
                     child: SizedBox(
                       width: pause? pauseWidth: row.widths[i],
-                      child: Text(
-                        cell.chord ?? '',
-                        style: shade(layout.chordStyle, row.lighter[i]),
-                        textAlign: pause? TextAlign.center: TextAlign.start,
-                        softWrap: false,
-                        overflow: TextOverflow.visible,
+                      child: Padding(
+                        padding: EdgeInsets.only(left: pause? 0: SylSongLayout.chordNudge*(layout.textStyle.fontSize ?? TextSizeProvider.defFontSize)),
+                        child: Text(
+                          cell.chord ?? '',
+                          style: shade(layout.chordStyle, row.lighter[i]),
+                          textAlign: pause? TextAlign.center: TextAlign.start,
+                          softWrap: false,
+                          overflow: TextOverflow.visible,
+                        ),
                       ),
                     ),
                   ),

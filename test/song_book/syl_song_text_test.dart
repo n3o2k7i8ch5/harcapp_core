@@ -95,7 +95,7 @@ void main(){
     double? lastTop;
     for(final Element cell in cells){
       final Column column = (cell.widget as SizedBox).child as Column;
-      final Text chord = ((column.children[0] as GestureDetector).child as SizedBox).child as Text;
+      final Text chord = (((column.children[0] as GestureDetector).child as SizedBox).child as Padding).child as Text;
       // Pauza: kropka na środku pod chwytem, potem tekst.
       final Widget below = column.children[1];
       final Text text = below is Row? ((below.children[0] as SizedBox).child as Transform).child as Text: below as Text;
@@ -105,7 +105,7 @@ void main(){
       final Rect chordRect = tester.getRect(chordFinder);
       final Rect textRect = tester.getRect(textFinder);
       if(pause) expect(chordRect.center.dx, moreOrLessEquals(textRect.center.dx), reason: '„${chord.data}” nad kropką');
-      else expect(chordRect.left, textRect.left, reason: '„${chord.data}” nad „${text.data}”');
+      else expect(chordRect.left - textRect.left, inInclusiveRange(0, 1), reason: '„${chord.data}” nad „${text.data}”');
       expect(chordRect.bottom, lessThanOrEqualTo(textRect.top + 0.01), reason: '„${chord.data}” nad „${text.data}”');
       if(chord.data!.isEmpty) continue;
       final RenderParagraph paragraph = tester.renderObject<RenderParagraph>(find.descendant(of: chordFinder, matching: find.byType(RichText)));
