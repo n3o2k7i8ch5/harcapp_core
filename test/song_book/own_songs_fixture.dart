@@ -29,8 +29,8 @@ Future<void> expectIndexed(OwnSongsDb db, Set<String> ids, {String? reason}) asy
   }, ids, reason: reason);
 }
 
-/// Od teraz każdy zapis kodu w [db] (wstawienie i usunięcie) się nie udaje
-/// — do [allowOwnSongWrites].
+/// Każdy kolejny zapis kodu w [db] (wstawienie, usunięcie) kończy się błędem,
+/// aż do [allowOwnSongWrites].
 Future<void> failOwnSongWrites(OwnSongsDb db) async {
   for(final event in ['INSERT', 'DELETE'])
     await db.customStatement(

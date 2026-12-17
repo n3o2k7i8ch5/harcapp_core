@@ -14,7 +14,6 @@ import '../song_text.dart';
 import 'song_search_index.dart';
 import 'songs_schema.dart';
 
-/// Wiersze bazy jednej piosenki ([songRows]).
 typedef SongRows = ({
   SongsCompanion song,
   SongIndexCompanion index,
@@ -23,16 +22,11 @@ typedef SongRows = ({
   List<SongSearchRow> search,
 });
 
-/// Wiersze bazy z piosenki: kolumna na pole, części i osoby dodające osobno,
-/// do tego to, co z niej wyliczone ([SongIndex], [songSearchRows]). Czyta je
-/// z powrotem `songsFromRows`. [position] — miejsce w puli.
-///
-/// Adres osoby dodającej ujednolicony ([normalizedEmail]) — po nim szuka się
-/// osób z rejestru (`searchSongs`). Pusty adres to brak adresu.
-///
-/// Ze stratą: pierwowzór ([SongContent.basedOnSongId]) nie trafia do bazy,
-/// a adres zmienia się przy ujednoliceniu — `songsFromRows`
-/// nie odda piosenki własnej takiej, jaką zapisano (`songs_schema.dart`).
+/// Wiersze bazy z piosenki: kolumna na pole, części i osoby osobno, plus
+/// wartości wyliczone ([SongIndex], [songSearchRows]); czyta je
+/// `songsFromRows`. [position] — miejsce w puli. Adres osoby dodającej jest
+/// ujednolicony ([normalizedEmail]; pusty = brak) — po nim szuka się osób
+/// z rejestru (`searchSongs`). Ze stratą — zob. `songs_schema.dart`.
 SongRows songRows(Song song, {required int position}){
   final Song(:header, :content) = song;
   final String id = header.id;
@@ -99,8 +93,7 @@ SongRows songRows(Song song, {required int position}){
   );
 }
 
-/// Wstawia [rows] w [batch]: piosenki, ich indeks, części, osoby i wiersze
-/// szukania.
+/// Wstawia [rows] w [batch] (wszystkie tabele piosenki).
 void insertSongRows(Batch batch, SongTables tables, Iterable<SongRows> rows){
   batch.insertAll(tables.songs, [for(final r in rows) r.song]);
   batch.insertAll(tables.songIndex, [for(final r in rows) r.index]);

@@ -1,10 +1,8 @@
 // Bez Fluttera: składanie piosenek z wierszy bazy — odwrotność
 // `db/song_rows.dart` (wiersze → [Song]), bez zapytań.
 //
-// Ze stratą, bo tabele nie oddają piosenki w całości: nie ma pierwowzoru
-// (`SongContent.basedOnSongId`) i adres osoby dodającej jest ujednolicony.
-// Dlatego tylko dla bazy śpiewnika ([PublishedSongsDb]): prawdą piosenek
-// własnych jest ich zapisany kod (`songs_schema.dart`), nie te wiersze.
+// Ze stratą (zob. `songs_schema.dart`), więc tylko dla bazy śpiewnika
+// ([PublishedSongsDb]); prawdą piosenek własnych jest ich kod.
 
 import 'dart:convert';
 

@@ -3,14 +3,11 @@
 import 'song.dart';
 import 'song_user_state.dart';
 
-/// Piosenka do pokazania: pełna piosenka ([song]) i to, co użytkownik przy
-/// niej ustawił ([state]). Stan czytany na bieżąco z magazynu — zmiana
-/// transpozycji widać od razu, bez ponownego otwierania piosenki.
-///
-/// Zawsze z pełnej piosenki — nie da się pokazać niewczytanej. Piosenki
-/// śpiewnika daje `SongBook.open` (ze stanem użytkownika i pamięcią
-/// otwartych); kto ma piosenkę spoza śpiewnika (edytor, porównanie), tworzy
-/// ją sam, zwykle bez magazynu stanu — wtedy bez oceny i transpozycji.
+/// Piosenka do pokazania: pełna piosenka ([song]) i ustawienia użytkownika
+/// ([state]). Stan jest czytany na bieżąco z magazynu, więc zmiana
+/// transpozycji widać bez ponownego otwierania. Piosenki śpiewnika daje
+/// `SongBook.open`; kto ma piosenkę spoza śpiewnika (edytor, porównanie),
+/// tworzy ją sam, zwykle bez magazynu stanu — wtedy bez oceny i transpozycji.
 final class DisplayedSong{
 
   final Song song;

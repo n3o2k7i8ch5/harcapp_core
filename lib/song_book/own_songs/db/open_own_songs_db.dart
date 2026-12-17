@@ -12,20 +12,19 @@ import 'own_songs_db.dart';
 Future<OwnSongsDb> openOwnSongsDb(String path) async =>
     OwnSongsDb(NativeDatabase.createInBackground(File(path), setup: _setUpWriter));
 
-/// Baza piosenek własnych w pliku [path] tylko do odczytu — dla innego
-/// wątku (synchronizacja), gdy główny wątek może akurat pisać. Pliku nie
-/// zakłada ani nie migruje: założył go i podniósł do bieżącego schematu
-/// główny wątek ([openOwnSongsDb]); gdy pliku nie ma — błąd. Połączenie
-/// działa w wołającym wątku, bez kolejnego w tle.
+/// Baza w pliku [path] tylko do odczytu — dla innego wątku (synchronizacja),
+/// gdy główny wątek może pisać. Nie zakłada ani nie migruje pliku (robi to
+/// [openOwnSongsDb] w głównym wątku); gdy pliku nie ma — błąd. Działa
+/// w wołającym wątku.
 Future<OwnSongsDb> openOwnSongsDbReadOnly(String path) async => OwnSongsDb(NativeDatabase.opened(
   sqlite3.open(path, mode: OpenMode.readOnly),
   setup: _setUpReader,
   enableMigrations: false,
 ));
 
-// Czekanie na blokadę drugiego połączenia najpierw: od tej chwili żadne
-// zapytanie tego połączenia — także zmiana trybu dziennika — nie padnie
-// od razu na zajętej bazie.
+// Ustawiane jako pierwsze: od tej chwili żadne zapytanie tego połączenia
+// (także zmiana trybu dziennika) nie kończy się od razu błędem na zajętej
+// bazie, tylko czeka na drugie połączenie do 5 s.
 const String _busyTimeout = 'PRAGMA busy_timeout = 5000';
 
 /// Dziennik WAL: czytający z innego wątku nie czeka na piszącego i na

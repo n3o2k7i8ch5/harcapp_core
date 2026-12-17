@@ -49,24 +49,20 @@ class PublishedSongsDb extends $PublishedSongsDb{
       await m.createAll();
       await songTables.createSearchIndex();
     },
-    // W apce, na stronie i w generatorze.
+    // Pragmy przy każdym otwarciu, w każdym środowisku (apka, strona, generator).
     beforeOpen: (details) => songTables.applyPragmas(),
   );
 
   /// Nagłówki wszystkich piosenek w kolejności śpiewnika ([readSongHeaders]).
   Future<({List<SongHeader> headers, List<String> errors})> readHeaders() => readSongHeaders(songTables);
 
-  /// Piosenka [id] cała, z tabel ([readSongs] — te same straty); `null`, gdy
-  /// jej nie ma.
+  /// Piosenka [id] z tabel; `null`, gdy jej nie ma.
   Future<Song?> readSong(String id) async =>
       (await _readSongsWhere((songId) => songId.equals(id))).firstOrNull;
 
-  /// Piosenki z puli [pool] (oficjalnej albo ukrytej) w kolejności
-  /// [SongIndex.position] — złożone z kolumn i wierszy części, bez żadnej
-  /// kopii mapy. Zepsuta piosenka — [FormatException] z jej id.
-  ///
-  /// Tylko to, co niosą tabele ([songRows]): bez pierwowzoru, z ujednoliconym
-  /// adresem osoby dodającej. Dla śpiewnika to cała piosenka.
+  /// Piosenki puli [pool] w kolejności [SongIndex.position], składane
+  /// z kolumn i części. Zepsuta piosenka — [FormatException] z jej id. Dla
+  /// śpiewnika to cała piosenka (zob. `songs_schema.dart` o stratach).
   Future<List<Song>> readSongs(SongPool pool) => _readSongsWhere((id) => songInPool(id, pool));
 
   /// Piosenki, których id spełnia [where], w kolejności śpiewnika. Części

@@ -4,14 +4,12 @@ import 'dart:isolate';
 import 'package:harcapp_core/logger.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Ustawienia apki nad [SharedPreferences]. Zapisy i usunięcia kończą się
-/// dopiero, gdy wartość trafi do pamięci ustawień; w wątkach bez niej
-/// (synchronizacja) działają metody podstawione przez [setCustomMethods].
-///
-/// Odczyty widzą nową wartość od razu po wywołaniu zapisu, jeszcze przed
-/// końcem jego `Future` — [SharedPreferences] i [setCustomMethodsWithMap]
-/// trzymają wartości w pamięci. Polegają na tym magazyny, które zapis i jego
-/// skutki (np. stan synchronizacji) robią w jednej synchronicznej turze.
+/// Ustawienia apki nad [SharedPreferences]. Zapis/usunięcie kończy się po
+/// trafieniu wartości do pamięci ustawień (w wątkach bez niej — metody
+/// z [setCustomMethods]). Odczyt widzi nową wartość od razu po wywołaniu
+/// zapisu, przed końcem `Future` — polegają na tym magazyny, które zapis
+/// i jego skutki (np. stan synchronizacji) robią w jednej synchronicznej
+/// turze.
 class ShaPref{
 
   static late SharedPreferences _preferences;

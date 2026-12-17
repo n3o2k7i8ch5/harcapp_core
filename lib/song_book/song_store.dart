@@ -17,9 +17,8 @@ abstract interface class SongStore{
   /// Pule, których piosenki trzyma to źródło. Stałe.
   Set<SongPool> get pools;
 
-  /// Wczytuje spis; pierwsze wołanie otwiera źródło. Kolejne wołanie
-  /// wczytuje spis od nowa, a do końca zostaje poprzedni — nikt nie zobaczy
-  /// pustego.
+  /// Wczytuje spis; pierwsze wołanie otwiera źródło. Kolejne wczytuje od nowa,
+  /// a do końca zostaje poprzedni spis.
   Future<void> load();
 
   /// Zamyka źródło (np. połączenie z bazą). Ponowne wołanie nic nie robi.

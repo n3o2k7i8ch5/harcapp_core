@@ -5,11 +5,10 @@ import 'package:drift/drift.dart';
 
 import '../../song_pool.dart';
 
-/// Warunek „id piosenki z puli [pool]” — oficjalnej albo ukrytej (baza
-/// śpiewnika nie ma własnych). To przedział: przedrostek ≤ id < przedrostek
-/// z ostatnim znakiem o jeden dalej. SQLite porównuje napisy bajtami
-/// (BINARY), więc przedział to dokładnie id z tym przedrostkiem, a czyta go
-/// z indeksu klucza — bez przeglądania całej tabeli.
+/// Warunek „id z puli [pool]” (oficjalnej lub ukrytej; baza śpiewnika nie ma
+/// własnych): przedział przedrostek ≤ id < przedrostek z ostatnim znakiem
+/// o 1 dalej. SQLite porównuje napisy bajtami (BINARY), więc to dokładnie id
+/// z przedrostkiem, czytane z indeksu klucza bez przeglądania tabeli.
 Expression<bool> songInPool(Expression<String> id, SongPool pool){
   final (String from, String to) = songIdRange(pool);
   return id.isBiggerOrEqualValue(from) & id.isSmallerThanValue(to);

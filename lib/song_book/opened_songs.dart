@@ -29,8 +29,9 @@ class OpenedSongs{
   Future<DisplayedSong?> open(String id){
     if(opened(id) case final displayed?) return Future.value(displayed);
     if(_opening[id] case final opening?) return opening;
-    // Wpis przed odczytem: `_openNew` biegnie synchronicznie do pierwszego
-    // `await` — wyjątek rzucony od razu przez `_read` też musi go zdjąć.
+    // Wpis dodajemy przed odczytem, bo `_openNew` działa synchronicznie do
+    // pierwszego `await`: wyjątek rzucony od razu przez `_read` też musi
+    // usunąć ten wpis.
     final Completer<DisplayedSong?> completer = Completer();
     final Future<DisplayedSong?> reading = completer.future;
     _opening[id] = reading;
@@ -38,7 +39,6 @@ class OpenedSongs{
     return reading;
   }
 
-  /// [current] — czy ten odczyt nadal jest trwającym odczytem [id].
   Future<DisplayedSong?> _openNew(String id, bool Function() current) async {
     try {
       final DisplayedSong? displayed = await _read(id);

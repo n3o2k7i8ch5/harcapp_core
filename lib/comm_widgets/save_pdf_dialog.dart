@@ -14,8 +14,8 @@ import 'package:flutter_material_design_icons/flutter_material_design_icons.dart
 
 typedef SavePdfDataBuilder = Future<({Uint8List bytes, String filename})> Function();
 
-/// Błąd z [SavePdfDialogContent.generatePdf] z komunikatem dla użytkownika —
-/// pokazywanym zamiast ogólnego „Wystąpił błąd”.
+/// Błąd z [SavePdfDialogContent.generatePdf]; [message] jest pokazywany
+/// użytkownikowi zamiast ogólnego „Wystąpił błąd”.
 class SavePdfError implements Exception{
 
   final String message;

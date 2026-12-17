@@ -20,7 +20,6 @@ void main(){
     final Future<DisplayedSong?> b = opened.open('b');
     expect(reads.keys, ['a', 'b']);
 
-    // Oba odczyty trwają.
     opened.forget({'b'});
     reads['a']!.complete(_song('a'));
     reads['b']!.complete(_song('b'));

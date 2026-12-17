@@ -13,7 +13,6 @@ final class SongUserState{
 
   final SongRate? rate;
 
-  /// O ile półtonów przesunąć chwyty.
   final int chordShift;
 
   @override
@@ -40,11 +39,8 @@ int normalizedChordShift(int chordShift) => chordShift % 12;
 /// w apce zmiany użytkownika idą też na serwer. Otwarta piosenka
 /// (`DisplayedSong`) czyta z niego swój stan na bieżąco.
 ///
-/// Nowy stan jest w [of] od razu po wywołaniu zapisu (przed końcem jego
-/// `Future`); `Future` kończy się, gdy stan jest zapisany na trwałe.
-///
-/// Metody zapisu to zmiany użytkownika. Gdzie stan jest synchronizowany,
-/// oznacza je do wysłania opakowanie magazynu.
+/// Zapis jest widoczny w [of] od razu po wywołaniu; `Future` kończy się po
+/// trwałym zapisie. Synchronizację oznacza opakowanie magazynu.
 abstract interface class SongUserStateStore{
 
   /// Stan piosenki [songId]; [SongUserState.none], gdy nic nie ustawiono.

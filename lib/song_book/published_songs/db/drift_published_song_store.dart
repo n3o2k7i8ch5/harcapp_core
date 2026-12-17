@@ -67,8 +67,7 @@ class DriftPublishedSongStore implements PublishedSongStore{
     for(final header in headers){
       (header.isHidden? hidden: official).add(header);
     }
-    // Podmiana na końcu, bez `await` po drodze — przy odświeżaniu nikt nie
-    // zobaczy pustego spisu.
+    // Podmiana na końcu, bez `await` po drodze (kontrakt: `SongStore.load`).
     _index = (
       official: List.unmodifiable(official),
       hidden: List.unmodifiable(hidden),

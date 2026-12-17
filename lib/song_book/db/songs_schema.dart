@@ -7,26 +7,22 @@ import 'songs_schema.drift.dart';
 
 export 'songs_schema.drift.dart';
 
-// Wspólny schemat piosenek: te same tabele w każdej bazie piosenek
-// (śpiewnik — `PublishedSongsDb`, piosenki własne — `OwnSongsDb`). Kod Drift generowany modułowo (`build.yaml`):
-// klasy tabel i wierszy powstają raz, tutaj, a nie osobno w każdej bazie —
-// dlatego jeden kod zapisu, odczytu nagłówków i szukania (`song_rows.dart`,
-// `song_headers.dart`, `song_search_index.dart`) działa na każdej bazie przez
-// [SongTables].
+// Wspólny schemat piosenek: te same tabele w każdej bazie (śpiewnik —
+// `PublishedSongsDb`, własne — `OwnSongsDb`). Drift generuje kod modułowo
+// (`build.yaml`) — klasy tabel i wierszy powstają raz, więc jeden kod zapisu,
+// nagłówków i szukania działa na każdej bazie przez [SongTables].
 //
-// Pole piosenki leży w jednym miejscu: kolumna na pole w [Songs], części
-// w [SongParts], osoby dodające w [SongContributors]. Pula wynika
-// z przedrostka id (`SongPool.ofId`). To, co z piosenki wyliczone, leży
-// osobno: w [SongIndex] i w indeksie szukania ([SongTables.searchTable]).
+// Pole piosenki leży w jednym miejscu: kolumny w [Songs], części w
+// [SongParts], osoby w [SongContributors]; pulę wyznacza przedrostek id
+// (`SongPool.ofId`); wartości wyliczone — [SongIndex] i indeks szukania.
 //
-// Tabele NIE oddają piosenki bez strat — wystarczają śpiewnikowi, nie
-// piosenkom własnym:
+// Tabele NIE oddają piosenki bez strat (opis tylko tu; inne pliki odsyłają):
 // - nie ma pierwowzoru (`SongContent.basedOnSongId`; śpiewnik go nie ma,
 //   kolumna podbiłaby schemat bazy w apce),
 // - adres osoby dodającej jest ujednolicony (`songRows`).
-// Baza piosenek własnych (`OwnSongsDb`) bierze więc z tych tabel tylko
-// nagłówki, indeks i szukanie, a pełną piosenkę czyta ze swojego źródła
-// prawdy — kodu piosenki — nie z `PublishedSongsDb.readSong`/`readSongs` (`songsFromRows`).
+// Dlatego `OwnSongsDb` bierze z nich tylko nagłówki, indeks i szukanie,
+// a pełną piosenkę czyta z kodu; `PublishedSongsDb.readSong`/`readSongs`
+// (`songsFromRows`) wystarczają śpiewnikowi.
 
 @DataClassName('SongRow')
 class Songs extends Table{
@@ -85,7 +81,6 @@ class SongIndex extends Table{
 enum SongPartKind{
   /// Refren: raz na piosenkę, przed częściami.
   refren,
-  /// Zwrotka.
   verse,
   /// Refren śpiewany w tym miejscu [SongParts.times] razy.
   refrenRepeat,
@@ -96,14 +91,12 @@ enum SongPartKind{
 @DataClassName('SongPartRow')
 class SongParts extends Table{
   TextColumn get songId => text().references(Songs, #id, onDelete: KeyAction.cascade)();
-  /// Kolejność w piosence.
   IntColumn get position => integer()();
   TextColumn get kind => textEnum<SongPartKind>()();
   // Refren i zwrotka; przy powtórzeniu refrenu `NULL`.
   TextColumn get partText => text().named('text').nullable()();
   TextColumn get chords => text().nullable()();
   BoolColumn get shift => boolean().nullable()();
-  /// Tylko przy powtórzeniu refrenu.
   IntColumn get times => integer().nullable()();
 
   @override
@@ -117,8 +110,8 @@ class SongParts extends Table{
   List<String> get customConstraints => [
     // Kolumny zgodne z rodzajem (`SongPartKind`): powtórzenie refrenu ma
     // tylko liczbę razy (co najmniej raz), refren i zwrotka — tylko tekst,
-    // chwyty i przesunięcie. NULL w CHECK przechodzi, więc nigdzie go nie
-    // ma: nieznany rodzaj — `ELSE 0`, brak liczby razy — `IS NOT NULL`.
+    // chwyty i przesunięcie. CHECK przepuszcza NULL, dlatego każda gałąź
+    // sprawdza wprost: brak `times` — `IS NOT NULL`, nieznany rodzaj — `ELSE 0`.
     "CHECK (CASE kind"
     " WHEN 'refrenRepeat' THEN times IS NOT NULL AND times >= 1 AND text IS NULL AND chords IS NULL AND shift IS NULL"
     " WHEN 'refren' THEN times IS NULL AND text IS NOT NULL AND chords IS NOT NULL AND shift IS NOT NULL"
@@ -189,16 +182,14 @@ class SongTables extends DatabaseAccessor<GeneratedDatabase> with $SongTablesMix
   //   na znakach ASCII spoza liter i cyfr — słowa w bazie to te same, co
   //   w `SongSearchFields.match`.
   //
-  // Kaskada kluczy obcych do tabeli wirtualnej nie sięga, więc wiersze
-  // usuniętej piosenki sprząta wyzwalacz [_createSearchCleanup]. Działa przy
-  // DELETE i przy INSERT OR REPLACE piosenki (z `recursive_triggers`, jak
-  // kaskada) — nowe wiersze indeksu wstawia ten, kto wstawia piosenkę.
-  // UPDATE (także upsert) indeksu nie rusza.
+  // Wiersze usuniętej piosenki sprząta wyzwalacz [_createSearchCleanup]
+  // (kaskada FK nie sięga tabeli wirtualnej); działa przy DELETE i INSERT OR
+  // REPLACE (z `recursive_triggers`). UPDATE (także upsert) indeksu nie rusza —
+  // nowe wiersze wstawia ten, kto wstawia piosenkę.
   static const String _createSearchTable =
       'CREATE VIRTUAL TABLE $searchTable USING fts5(words, song_id UNINDEXED, kind UNINDEXED,'
       " content='', contentless_delete=1, contentless_unindexed=1, tokenize='ascii')";
 
-  /// Wyzwalacz: usunięta piosenka znika z [searchTable] ([_createSearchTable]).
   static const String _createSearchCleanup =
       'CREATE TRIGGER song_search_cleanup AFTER DELETE ON songs'
       ' BEGIN DELETE FROM $searchTable WHERE song_id = OLD.id; END';
@@ -220,11 +211,11 @@ class SongTables extends DatabaseAccessor<GeneratedDatabase> with $SongTablesMix
     await customStatement('DROP TABLE IF EXISTS ${searchTable}_content');
   }
 
-  /// Pragmy, bez których schemat nie działa. SQLite domyślnie nie pilnuje
-  /// kluczy obcych — bez tego kaskada i `REFERENCES` nic nie znaczą.
-  /// `recursive_triggers`: INSERT OR REPLACE piosenki uruchamia wyzwalacz
-  /// sprzątający indeks szukania tak, jak kaskadę. Pragmy działają na
-  /// połączenie, więc przy każdym otwarciu bazy (`beforeOpen`).
+  /// Pragmy wymagane przez schemat, ustawiane przy każdym otwarciu bazy
+  /// (`beforeOpen`; działają na połączenie). `foreign_keys` — SQLite domyślnie
+  /// ich nie pilnuje, bez tego kaskada i `REFERENCES` nic nie znaczą.
+  /// `recursive_triggers` — INSERT OR REPLACE piosenki uruchamia wyzwalacz
+  /// sprzątający indeks szukania jak kaskadę.
   Future<void> applyPragmas() async {
     await customStatement('PRAGMA foreign_keys = ON');
     await customStatement('PRAGMA recursive_triggers = ON');

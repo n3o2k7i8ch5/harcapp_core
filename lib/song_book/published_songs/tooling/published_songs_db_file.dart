@@ -78,10 +78,9 @@ class PublishedSongsDbFile{
     await _verify(path, songs);
   }
 
-  /// Każda piosenka z bazy — cała i sam nagłówek ze spisu — taka, jak
-  /// z YAML-a, odczytana tym samym kodem, co w apce. Porównuje treść
-  /// ([Song.sameAs]): zapis oddaje wszystko, co wie parser, więc różne
-  /// piosenki mają różne zapisy.
+  /// Każda piosenka z bazy (cała i sam nagłówek ze spisu), czytana tym samym
+  /// kodem co w apce, równa się tej z YAML-a; porównanie po treści
+  /// ([Song.sameAs]) — zapis oddaje wszystko, co wie parser.
   static Future<void> _verify(String path, List<Song> expected) => _withDb(path, (db) async {
     final List<Song> stored = await _readAll(db);
     final (:headers, :errors) = await db.readHeaders();
