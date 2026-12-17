@@ -1254,10 +1254,7 @@ class _TextResizeWidget extends StatelessWidget{
         SizedBox(
           width: 1.5*Dimen.iconFootprint,
           child: Consumer<TextSizeProvider>(
-            builder: (context, prov, _) => _SizeLabel(
-              prov.value,
-              label: _sizeLabel(prov.value),
-            ),
+            builder: (context, prov, _) => _SizeLabel(prov.value, label: _sizeLabel),
           ),
         ),
 
@@ -1278,58 +1275,55 @@ class _TextResizeWidget extends StatelessWidget{
 
 }
 
-/// Rozmiar tekstu; przy zmianie nowa liczba wjeżdża od dołu (większy) albo
-/// od góry (mniejszy), a stara wyjeżdża w przeciwną stronę.
-class _SizeLabel extends StatefulWidget{
+/// Rozmiar tekstu jako przewijany bęben liczb co 0,5: większe leżą niżej,
+/// mniejsze wyżej. Przy zmianie bęben dojeżdża do nowej wartości, więc przy
+/// szybkim szczypaniu przelatują po drodze wszystkie liczby; im dalej od
+/// środka, tym bledsza liczba.
+class _SizeLabel extends StatelessWidget{
+
+  static const double step = 0.5;
 
   final double value;
-  final String label;
+  final String Function(double) label;
 
   const _SizeLabel(this.value, {required this.label});
 
   @override
-  State<_SizeLabel> createState() => _SizeLabelState();
+  Widget build(BuildContext context) {
+    TextStyle style = AppTextStyle(
+      fontSize: Dimen.textSizeBig,
+      fontWeight: weightHalfBold,
+      color: textEnab_(context),
+    );
+    double lineHeight = 1.1*Dimen.textSizeBig;
 
-}
-
-class _SizeLabelState extends State<_SizeLabel>{
-
-  bool growing = true;
-
-  @override
-  void didUpdateWidget(_SizeLabel oldWidget) {
-    super.didUpdateWidget(oldWidget);
-    if(widget.value != oldWidget.value) growing = widget.value > oldWidget.value;
-  }
-
-  @override
-  Widget build(BuildContext context) => AnimatedSwitcher(
-      duration: const Duration(milliseconds: 200),
-      switchInCurve: Curves.easeOut,
-      switchOutCurve: Curves.easeIn,
-      transitionBuilder: (child, animation){
-        bool incoming = child.key == ValueKey(widget.value);
-        double from = (incoming == growing)? 1: -1;
-        return SlideTransition(
-          position: Tween<Offset>(begin: Offset(0, from*0.7), end: Offset.zero).animate(animation),
-          // Znika w pierwszej połowie drogi, więc nie trzeba przycinać.
-          child: FadeTransition(
-            opacity: CurvedAnimation(parent: animation, curve: const Interval(0.5, 1)),
-            child: child,
-          ),
+    return TweenAnimationBuilder<double>(
+      tween: Tween<double>(end: value),
+      duration: const Duration(milliseconds: 250),
+      curve: Curves.easeOut,
+      builder: (context, shown, _){
+        // Siatka zaczepiona o docelową wartość, bo rozmiar dopasowany do
+        // ekranu nie musi być wielokrotnością kroku.
+        double dist(int k) => (value + k*step - shown)/step;
+        int first = dist(0).floor() - 1;
+        int last = dist(0).ceil() + 1;
+        return Stack(
+          alignment: Alignment.center,
+          children: [
+            for(int k = -last; k <= -first; k++)
+              if(dist(k).abs() < 1)
+                Transform.translate(
+                  offset: Offset(0, dist(k)*lineHeight),
+                  child: Opacity(
+                    opacity: 1 - dist(k).abs(),
+                    child: Text(label(value + k*step), textAlign: TextAlign.center, style: style),
+                  ),
+                ),
+          ],
         );
       },
-      child: Text(
-        widget.label,
-        key: ValueKey(widget.value),
-        textAlign: TextAlign.center,
-        style: AppTextStyle(
-          fontSize: Dimen.textSizeBig,
-          fontWeight: weightHalfBold,
-          color: textEnab_(context),
-        ),
-      ),
-  );
+    );
+  }
 
 }
 
