@@ -25,6 +25,10 @@ abstract interface class SongStore{
   /// Nagłówki piosenek z puli w kolejności śpiewnika: oficjalne i ukryte
   /// tak, jak je ułożył generator, własne — alfabetycznie po tytule. Pula,
   /// której źródło nie trzyma — pusto.
+  ///
+  /// Lista niezmienna, bez kopiowania: ta sama, póki spis puli się nie
+  /// zmieni, a po zmianie nowa — wołający poznaje zmianę po tożsamości
+  /// listy.
   List<SongHeader> headers(SongPool pool);
 
   /// Nagłówek piosenki o tym id. `null`, gdy jej nie ma.

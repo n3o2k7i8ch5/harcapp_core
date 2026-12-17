@@ -5,12 +5,12 @@ import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 
 import '../contributor_data.dart';
+import '../displayed_song.dart';
 import '../song.dart';
 import '../song_ids.dart';
 import '../song_map_keys.dart';
 import '../song_element.dart';
 import '../song_origin.dart';
-import '../song_reading.dart';
 import '../song_text.dart';
 import '../song_share_code/song_share_code.dart';
 import '../youtube_video_id.dart';
@@ -307,10 +307,7 @@ class SongRaw{
       texts.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
 
   /// Piosenka do pokazania (podgląd), bez oceny i transpozycji.
-  SongReading get reading {
-    final Song(:header, :content) = toSong();
-    return SongReading(header, content);
-  }
+  DisplayedSong get preview => DisplayedSong(toSong());
 
   /// [withPiosenkomatData] wypuszcza ślad piosenkomatu do pliku. Domyślnie
   /// wyłączone, żeby ślad przeglądu nigdy nie wyciekł do bazy piosenek —
