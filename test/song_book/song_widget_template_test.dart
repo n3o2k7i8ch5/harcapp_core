@@ -230,6 +230,37 @@ void main(){
     expect(sizeBar(), findsNothing);
   });
 
+  testWidgets('pasek rozmiaru: −/+ odracza znikanie o pełne 5 s', (tester) async {
+    phoneView(tester);
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){});
+    await tester.pumpAndSettle();
+
+    await pinch(tester, 1);
+    await tester.pump(const Duration(seconds: 4));
+    await tester.tap(find.byIcon(MdiIcons.minus));
+    await tester.pump(const Duration(seconds: 4));
+    expect(sizeBar(), findsOneWidget);
+    await tester.tap(find.byIcon(MdiIcons.plus));
+    await tester.pump(const Duration(seconds: 4));
+    expect(sizeBar(), findsOneWidget);
+    await tester.pump(const Duration(seconds: 1));
+    await tester.pumpAndSettle();
+    expect(sizeBar(), findsNothing);
+  });
+
+  testWidgets('usunięcie z drzewa po szczypaniu, przed zniknięciem paska — bez błędów', (tester) async {
+    phoneView(tester);
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){});
+    await tester.pumpAndSettle();
+
+    await pinch(tester, 1.2);
+    await tester.pump(const Duration(seconds: 1));
+    expect(sizeBar(), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 5));
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('na komputerze bez szczypania: przycisk „Aa” otwiera pasek rozmiaru', (tester) async {
     phoneView(tester);
     int changes = 0;

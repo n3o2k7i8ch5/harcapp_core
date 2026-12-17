@@ -139,6 +139,24 @@ void main() {
       expect(prov.value, current);
     });
 
+    test('rozmiar ze szczypania przeżywa przeliczenie (np. po transpozycji)', () {
+      final DisplayedSong short = song('Krótki');
+      final prov = init(short);
+      prov.setSize(20, short, chordsVisible: true);
+      expect(prov.recalculate(short, chordsVisible: true), 20);
+      expect(prov.value, 20);
+    });
+
+    test('currentValue: null przed tryInit i po forgetSizes', () {
+      final DisplayedSong short = song('Krótki');
+      final prov = TextSizeProvider(TextScaler.noScaling);
+      expect(prov.currentValue, isNull);
+      prov.tryInit(short, 900, chordsVisible: true);
+      expect(prov.currentValue, prov.value);
+      prov.forgetSizes();
+      expect(prov.currentValue, isNull);
+    });
+
     test('bez zmiany — bez powiadomienia; przed tryInit — nic', () {
       final DisplayedSong short = song('Krótki');
       expect(TextSizeProvider(TextScaler.noScaling).setSize(20, short, chordsVisible: true), isFalse);

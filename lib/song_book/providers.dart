@@ -129,6 +129,9 @@ class TextSizeProvider extends ChangeNotifier{
   late TextScaler _textScaler;
 
   double get value => _value[_maxWidth]!;
+  /// [value] albo `null`, gdy rozmiaru jeszcze nie policzono (przed [tryInit],
+  /// po [forgetSizes]).
+  double? get currentValue => _value.isEmpty? null: _value[_maxWidth];
   /// Rozmiar wybrany ręcznie — od niego startuje [recalculate].
   set value(double val){
     _value[_maxWidth] = val;
@@ -191,14 +194,27 @@ class TextSizeProvider extends ChangeNotifier{
   /// szerokość (wtedy największy mieszczący się, ale nie mniejszy od obecnego).
   /// Zapamiętany jak z przycisków. Zwraca, czy rozmiar się zmienił.
   bool setSize(double size, DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
-    final double? current = _value.isEmpty? null: _value[_maxWidth];
+    final double? current = currentValue;
     if(current == null) return false;
     double target = _snap(size).clamp(Dimen.textSizeLimit, maxFontSize);
     if(target == current) return false;
     if(target > current){
-      final double scale = fits(_maxWidth, textScaler ?? _textScaler, song.content.text, chordsVisible? song.chords: null, song.content.lineNumStr, target);
-      target = max(current, _snap(scale*target));
-      if(target == current) return false;
+      // W górę od obecnego, krok po kroku: przy szczypaniu ponad to, co się
+      // mieści, to jeden pomiar na ruch palców zamiast całego zakresu.
+      final TextScaler scaler = textScaler ?? _textScaler;
+      bool wrapsAt(double fontSize) => _lyricsWrap(
+        maxWidth: _maxWidth,
+        textScaler: scaler,
+        text: song.content.text,
+        chords: chordsVisible? song.chords: null,
+        nums: song.content.lineNumStr,
+        fontSize: fontSize,
+      );
+      double fitted = current;
+      for(double s = (current/fontSizeStep).floor()*fontSizeStep + fontSizeStep; s <= target && !wrapsAt(s); s += fontSizeStep)
+        fitted = s;
+      if(fitted == current) return false;
+      target = fitted;
     }
     _value[_maxWidth] = target;
     _wantedValue[_maxWidth] = target;

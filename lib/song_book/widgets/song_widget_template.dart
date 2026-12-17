@@ -306,7 +306,11 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   /// Szczypanie: na telefonie, gdy rozmiar da się zmieniać (są `−`/`+`).
   bool get _pinchEnabled => SongWidgetTemplate.pinchToZoom && (onMinusTap != null || onPlusTap != null);
 
-  void _onPinchStart() => setState(() => _pinchStartSize = textSizeProvider.value);
+  /// Przed policzeniem rozmiaru (`null`) szczypanie nic nie robi.
+  void _onPinchStart(){
+    final double? size = _textSizeProvider?.currentValue;
+    if(size != null) setState(() => _pinchStartSize = size);
+  }
 
   void _onPinchUpdate(double scale){
     final double? start = _pinchStartSize;
@@ -322,7 +326,8 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   void _onPinchEnd(){
     final double? start = _pinchStartSize;
     setState(() => _pinchStartSize = null);
-    if(start != null && textSizeProvider.value != start) onTextSizeChanged?.call(context);
+    final double? end = _textSizeProvider?.currentValue;
+    if(start != null && end != null && end != start) onTextSizeChanged?.call(context);
   }
 
   @override
@@ -1196,8 +1201,8 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
         child: AnimatedChildSlider(
           direction: Axis.horizontal,
           duration: Duration(milliseconds: 300),
-          // Krzywe przenikania rzędów (przesuw ma własne).
-          switchInCurve: Curves.easeOutCubic,
+          // Krzywa wygaszania rzędu, który odjeżdża (przesuw ma własną;
+          // wjeżdżający pojawia się od razu w pełni).
           switchOutCurve: Curves.easeInCubic,
           withOpacity: true,
           alignment: Alignment.centerRight,
