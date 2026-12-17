@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math';
 
 import 'package:auto_size_text/auto_size_text.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
@@ -70,6 +71,11 @@ class SongAutoScrollController extends StatelessWidget{
 }
 
 class SongWidgetTemplate extends StatefulWidget{
+
+  /// Czy rozmiar tekstu zmienia się szczypaniem. Na komputerze (także
+  /// w przeglądarce) nie — tam przycisk „Aa”.
+  static bool get pinchToZoom => !const {TargetPlatform.macOS, TargetPlatform.windows, TargetPlatform.linux}.contains(defaultTargetPlatform);
+
 
   static IconData iconSendSong = MdiIcons.sendCircleOutline;
   static IconData iconShareSong = MdiIcons.shareVariant;
@@ -278,6 +284,49 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   late bool tapScrolling;
 
+  final GlobalKey<_ButtonsWidgetState> _buttonsKey = GlobalKey();
+
+  /// Palce na ekranie (do szczypania): wskaźnik → pozycja.
+  final Map<int, Offset> _pointers = {};
+  /// Początek szczypania: odległość palców i rozmiar tekstu; `null` — nie
+  /// szczypie.
+  ({double distance, double size})? _pinchStart;
+
+  double _pointersDistance() => (_pointers.values.first - _pointers.values.elementAt(1)).distance;
+
+  void _onPointerDown(PointerDownEvent event){
+    _pointers[event.pointer] = event.position;
+    if(_pointers.length != 2) return;
+    // Przy szczypaniu tekst się nie przewija.
+    setState(() => _pinchStart = (distance: _pointersDistance(), size: textSizeProvider.value));
+    _buttonsKey.currentState?.showChangeSize();
+  }
+
+  void _onPointerMove(PointerMoveEvent event){
+    if(!_pointers.containsKey(event.pointer)) return;
+    _pointers[event.pointer] = event.position;
+    final start = _pinchStart;
+    if(start == null || _pointers.length < 2 || start.distance == 0) return;
+    textSizeProvider.pinchTo(
+      start.size*_pointersDistance()/start.distance,
+      song,
+      chordsVisible: showChords,
+      textScaler: MediaQuery.textScalerOf(context),
+    );
+    _buttonsKey.currentState?.scheduleAutoHide();
+  }
+
+  void _onPointerUp(PointerEvent event){
+    _pointers.remove(event.pointer);
+    final start = _pinchStart;
+    if(start == null || _pointers.length >= 2) return;
+    setState(() => _pinchStart = null);
+    // Gospodarz dowiaduje się o zmianie jak po przycisku.
+    final double size = textSizeProvider.value;
+    if(size > start.size) onPlusTap?.call(context, true);
+    else if(size < start.size) onMinusTap?.call(context, true);
+  }
+
   @override
   void initState() {
     if(widget.controller == null) _controller = SongController();
@@ -314,11 +363,18 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
         }),
         ChangeNotifierProvider(create: (context) => ChordShiftProvider()),
       ],
-      builder: (context, child) => NotificationListener<ScrollNotification>(
+      builder: (context, child) => Listener(
+        // Szczypanie zmienia rozmiar tekstu. Surowe zdarzenia, nie gest —
+        // żeby nie konkurować z przewijaniem.
+        onPointerDown: _onPointerDown,
+        onPointerMove: _onPointerMove,
+        onPointerUp: _onPointerUp,
+        onPointerCancel: _onPointerUp,
+        child: NotificationListener<ScrollNotification>(
         child: CustomScrollView(
           key: scrollviewKey,
           shrinkWrap: true,
-          physics: physics??BouncingScrollPhysics(),
+          physics: _pinchStart != null? const NeverScrollableScrollPhysics(): physics??BouncingScrollPhysics(),
           cacheExtent: 999999999999999,
           slivers: [
 
@@ -394,7 +450,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
             SliverList(
               delegate: SliverChildListDelegate([
 
-                _ButtonsWidget(this, contentCardsKey),
+                _ButtonsWidget(this, contentCardsKey, key: _buttonsKey),
 
                 _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, key: contentCardsKey),
 
@@ -465,6 +521,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
           onScroll?.call(scrollInfo, _textHeight, _textTopOffset, tapScrolling);
           return true;
         },
+        ),
       ),
     );
 
@@ -931,7 +988,7 @@ class _ButtonsWidget extends StatefulWidget{
   final SongWidgetTemplateState fragmentState;
   final GlobalKey contentCardsKey;
 
-  const _ButtonsWidget(this.fragmentState, this.contentCardsKey);
+  const _ButtonsWidget(this.fragmentState, this.contentCardsKey, {super.key});
 
   @override
   State<StatefulWidget> createState() => _ButtonsWidgetState();
@@ -956,11 +1013,12 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
       show: (_, songWidget, _) => songWidget.onRateTap != null,
     ),
 
+    // Bez dotyku (komputer) nie ma szczypania — rozmiar z przycisku.
     _ButtonData(
         name: 'Rozmiar czcionki',
         iconWidget: (_, _, _) => TextSizeIcon(),
         onPressed: (_, _, buttonsWidget) => buttonsWidget.showChangeSize(),
-        show: (_, _, _) => true
+        show: (_, _, _) => !SongWidgetTemplate.pinchToZoom,
     ),
 
     _ButtonData(
@@ -1047,10 +1105,6 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     scheduleAutoHide();
   }
 
-  void hideChangeSize(){
-    setState(() => changeSizeVisible = false);
-    scheduleId++;
-  }
 
   @override
   Widget build(BuildContext context){
@@ -1128,7 +1182,6 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
             _TextResizeWidget(
                 fragmentState,
-                onCloseTap: hideChangeSize,
                 onResizeTap: scheduleAutoHide
             )
 
@@ -1141,31 +1194,49 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
 
 
+/// Zmiana rozmiaru tekstu: `−`, obecny rozmiar, `+`. Pokazywana zamiast
+/// przycisków przy szczypaniu; znika sama ([onResizeTap] odracza).
 class _TextResizeWidget extends StatelessWidget{
 
   final SongWidgetTemplateState fragmentState;
-  final void Function()? onCloseTap;
   final void Function()? onResizeTap;
 
-  const _TextResizeWidget(this.fragmentState, {this.onCloseTap, this.onResizeTap});
+  const _TextResizeWidget(this.fragmentState, {this.onResizeTap});
+
+  /// Rozmiar do pokazania: „18” albo „18,5”.
+  static String _sizeLabel(double size) => size == size.roundToDouble()?
+    size.round().toString():
+    size.toStringAsFixed(1).replaceAll('.', ',');
 
   @override
   Widget build(BuildContext context) => Row(
       mainAxisSize: MainAxisSize.max,
+      mainAxisAlignment: MainAxisAlignment.end,
       children: [
 
-        Padding(
-            padding: EdgeInsets.all(Dimen.iconMarg),
-            child: TextSizeIcon(color: iconDisab_(context))
-        ),
-
-        AppButton(icon: Icon(MdiIcons.formatFontSizeDecrease, color: iconEnab_(context)),
+        AppButton(icon: Icon(MdiIcons.minus, color: iconEnab_(context)),
             onTap: fragmentState.onMinusTap==null?null:(){
               bool changedSize = TextSizeProvider.of(context).down();
               fragmentState.onMinusTap!(context, changedSize);
               onResizeTap?.call();
             }),
-        AppButton(icon: Icon(MdiIcons.formatFontSizeIncrease, color: iconEnab_(context)),
+
+        SizedBox(
+          width: 2*Dimen.iconFootprint,
+          child: Consumer<TextSizeProvider>(
+            builder: (context, prov, _) => Text(
+              _sizeLabel(prov.value),
+              textAlign: TextAlign.center,
+              style: AppTextStyle(
+                fontSize: Dimen.textSizeAppBar,
+                fontWeight: weightHalfBold,
+                color: textEnab_(context),
+              ),
+            ),
+          ),
+        ),
+
+        AppButton(icon: Icon(MdiIcons.plus, color: iconEnab_(context)),
             onTap: fragmentState.onPlusTap==null?null:(){
               bool changedSize = TextSizeProvider.of(context).up(
                   fragmentState.song,
@@ -1177,67 +1248,7 @@ class _TextResizeWidget extends StatelessWidget{
             }
         ),
 
-        Expanded(child: Container()),
-
-        AppButton(
-          icon: Icon(MdiIcons.close),
-          onTap: onCloseTap,
-        ),
-
       ]
-  );
-
-}
-
-class TextSizeIcon extends StatelessWidget{
-
-  final Color? color;
-  const TextSizeIcon({this.color});
-
-  @override
-  Widget build(BuildContext context) => Center(
-    child: SizedBox(
-        width: Dimen.iconSize,
-        height: Dimen.iconSize,
-        child: Padding(
-          padding: EdgeInsets.only(bottom: 1.9),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.end,
-            children: [
-
-              Align(
-                alignment: Alignment.bottomCenter,
-                child: Text(
-                    'A',
-                    style: TextStyle(
-                      height: 1,
-                      fontSize: 20.0,
-                      color: color??iconEnab_(context),
-                      fontFamily: 'packages/harcapp_core/RobotoFlex',
-                      fontVariations: [
-                        FontVariation('wght', 500),
-                      ],
-                    )
-                ),
-              ),
-
-              Align(
-                alignment: Alignment.bottomCenter,
-                child: Text('A', style: TextStyle(
-                  height: 1.17,
-                  fontSize: 14.0,
-                  color: color??iconEnab_(context),
-                  fontFamily: 'packages/harcapp_core/RobotoFlex',
-                  fontVariations: [
-                    FontVariation('wght', 740),
-                  ],
-                )),
-              ),
-
-            ],
-          ),
-        )
-    ),
   );
 
 }
@@ -1515,5 +1526,58 @@ class _AlwaysAliveNodeState extends State<_AlwaysAliveNode> with AutomaticKeepAl
 
   @override
   bool get wantKeepAlive => true;
+
+}
+
+class TextSizeIcon extends StatelessWidget{
+
+  final Color? color;
+  const TextSizeIcon({this.color});
+
+  @override
+  Widget build(BuildContext context) => Center(
+    child: SizedBox(
+        width: Dimen.iconSize,
+        height: Dimen.iconSize,
+        child: Padding(
+          padding: EdgeInsets.only(bottom: 1.9),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.end,
+            children: [
+
+              Align(
+                alignment: Alignment.bottomCenter,
+                child: Text(
+                    'A',
+                    style: TextStyle(
+                      height: 1,
+                      fontSize: 20.0,
+                      color: color??iconEnab_(context),
+                      fontFamily: 'packages/harcapp_core/RobotoFlex',
+                      fontVariations: [
+                        FontVariation('wght', 500),
+                      ],
+                    )
+                ),
+              ),
+
+              Align(
+                alignment: Alignment.bottomCenter,
+                child: Text('A', style: TextStyle(
+                  height: 1.17,
+                  fontSize: 14.0,
+                  color: color??iconEnab_(context),
+                  fontFamily: 'packages/harcapp_core/RobotoFlex',
+                  fontVariations: [
+                    FontVariation('wght', 740),
+                  ],
+                )),
+              ),
+
+            ],
+          ),
+        )
+    ),
+  );
 
 }

@@ -185,6 +185,20 @@ class TextSizeProvider extends ChangeNotifier{
     return changedSize;
   }
 
+  /// Rozmiar z gestu szczypania: [size] zaokrąglony do [fontSizeStep],
+  /// w granicach od [Dimen.textSizeLimit] do 24 i nie większy, niż mieści
+  /// się na szerokość. Jak przyciski — zapamiętany jako wybrany.
+  void pinchTo(double size, DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
+    final double current = _value[_maxWidth]!;
+    double target = ((size/fontSizeStep).round()*fontSizeStep).clamp(Dimen.textSizeLimit, 24.0);
+    while(target > current && fits(_maxWidth, textScaler ?? _textScaler, song.content.text, chordsVisible? song.chords: null, song.content.lineNumStr, target) < 1)
+      target -= fontSizeStep;
+    if(target == current) return;
+    _value[_maxWidth] = target;
+    _wantedValue[_maxWidth] = target;
+    notifyListeners();
+  }
+
   /// Przycisk `-`. Jak [up].
   bool down(){
 
