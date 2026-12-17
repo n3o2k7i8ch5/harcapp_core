@@ -302,6 +302,10 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   /// szczypie.
   ({double distance, double size})? _pinchStart;
 
+  /// Czułość szczypania: rozmiar zmienia się jak (zmiana odległości palców)
+  /// do tej potęgi; mniej niż 1 — łagodniej niż palce.
+  static const double _pinchSensitivity = 0.5;
+
   double _pointersDistance() => (_pointers.values.first - _pointers.values.elementAt(1)).distance;
 
   void _onPointerDown(PointerDownEvent event){
@@ -320,7 +324,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     final start = _pinchStart;
     if(start == null || _pointers.length < 2 || start.distance == 0) return;
     textSizeProvider.pinchTo(
-      start.size*_pointersDistance()/start.distance,
+      start.size*pow(_pointersDistance()/start.distance, _pinchSensitivity),
       song,
       chordsVisible: showChords,
       textScaler: MediaQuery.textScalerOf(context),
