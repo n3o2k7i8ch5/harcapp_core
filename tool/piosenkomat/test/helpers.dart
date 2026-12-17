@@ -9,7 +9,7 @@ import 'package:piosenkomat/model.dart';
 import 'package:piosenkomat/similarity.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/import_hrcpsng.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
@@ -32,7 +32,7 @@ String _ytFor(String lyrics) => lyrics == _defaultLyrics
     ? 'dQw4w9WgXcQ'
     : 'yt${lyrics.hashCode.toRadixString(36)}000000000'.substring(0, 11);
 
-SongRaw sampleSong({
+SongDraft sampleSong({
   String id = 'tmp',
   String title = 'Piosenka testowa XYZ',
   String? yt = _ytFromLyrics,
@@ -40,7 +40,7 @@ SongRaw sampleSong({
   String lyrics = _defaultLyrics,
   String chordsText = 'a d e\na d e',
 }) {
-  final song = SongRaw.empty(id: id);
+  final song = SongDraft.empty(id: id);
   song.title = title;
   song.youtubeVideoId = yt == _ytFromLyrics ? _ytFor(lyrics) : yt;
   song.authors = ['Autor Testowy'];
@@ -54,7 +54,7 @@ SongRaw sampleSong({
 
 /// Pełny mejl (nagłówki + treść) taki, jaki wysyła strona.
 Future<String> completeEmail({
-  SongRaw? song,
+  SongDraft? song,
   String from = 'Jan Testowy <jan.testowy@example.com>',
   bool isNew = true,
   String? userMessage,
@@ -71,7 +71,7 @@ Future<String> completeEmail({
   String? date,
 }) async {
   song ??= sampleSong();
-  if (basedOnSongId != null) song = SongRaw.empty()..set(song)..basedOnSongId = basedOnSongId;
+  if (basedOnSongId != null) song = SongDraft.empty()..set(song)..basedOnSongId = basedOnSongId;
   final subject = _fencedEmailSubject(
     song: song,
     isNewSong: isNew,
@@ -131,9 +131,9 @@ String hardWrap(String text, {int width = 76}) {
 /// i piosenki po przeglądzie są wtedy osobnymi obiektami, więc dopasowanie musi iść po id.
 /// Kopie jednej piosenki (rozbita na stronie na dwie) dostają `~2` — strona
 /// pliku ze zdublowanym id nie zapisze, trzeba je rozróżnić.
-List<SongRaw> roundTrip(List<SongRaw> songs) {
+List<SongDraft> roundTrip(List<SongDraft> songs) {
   final taken = <String>{};
-  String idOf(SongRaw s) {
+  String idOf(SongDraft s) {
     final id = uniqueName(s.id, taken.contains);
     taken.add(id);
     return id;
@@ -142,15 +142,15 @@ List<SongRaw> roundTrip(List<SongRaw> songs) {
   // W kolejności, w jakiej zapisuje `encodeHrcpsng`: po tytule.
   final sorted = [...songs]..sort((a, b) => compareText(a.title, b.title));
   final code = encodeHrcpsngEntries(official: [
-    for (final s in sorted) (idOf(s), s.toApiJsonMap(withId: false, withPiosenkomatData: true)),
+    for (final s in sorted) (idOf(s), s.toMap(withPiosenkomatData: true)),
   ]);
   final (official, hidden) = importHrcpsng(code);
   return [...official, ...hidden];
 }
 
 /// Piosenki „już w apce” z podanych piosenek — jako pary, jak z bazy.
-SongbookIndex bookWith(List<SongRaw> songs) => SongbookIndex([
-      for (final song in songs.map((s) => s.toSong()))
+SongbookIndex bookWith(List<SongDraft> songs) => SongbookIndex([
+      for (final song in songs.map((s) => s.asTyped()))
         (song: song, profile: SongSimilarityProfile.of(song)),
     ]);
 
@@ -168,7 +168,7 @@ Classified classifiedWith(
       messages: const [m],
       kind: kind,
       title: 'x',
-      song: SongRaw.empty(id: 'x'),
+      song: SongDraft.empty(id: 'x'),
       conversation: userMessage ? const [PiosenkomatMessage('hej')] : const [],
     ),
     Decision(destination, issues: [for (final i in issues) PiosenkomatIssue(i)]),
@@ -190,10 +190,10 @@ extension ClassifiedTest on Classified {
 
 /// Plik bazy śpiewnika z [songs] — tym samym generatorem, co prawdziwy
 /// śpiewnik.
-Future<void> writeBookDb(String path, List<SongRaw> songs) => PublishedSongsDbFile.build(
+Future<void> writeBookDb(String path, List<SongDraft> songs) => PublishedSongsDbFile.build(
       PublishedSongsYaml(
-        [for (final s in songs) if (!s.isHidden) (s.id, s.toApiJsonMap(withId: false).cast<String, Object?>())],
-        [for (final s in songs) if (s.isHidden) (s.id, s.toApiJsonMap(withId: false).cast<String, Object?>())],
+        [for (final s in songs) if (!s.isHidden) (s.id, s.toMap())],
+        [for (final s in songs) if (s.isHidden) (s.id, s.toMap())],
       ),
       path,
     );
@@ -248,7 +248,7 @@ String mimeEmail({
 /// Zgłoszenie w nowym formacie: mejl plus załącznik, tak jak składa je apka.
 ({String eml, String file}) submissionEmail({
   List<SongSubmission>? submissions,
-  SongRaw? song,
+  SongDraft? song,
   SubmissionOrigin origin = SubmissionOrigin.appAndroid,
   String? acceptedRulesVersion = 'v05.10.2025',
   String? appVersion = '2.4.1',
@@ -340,7 +340,7 @@ bool _isFirstSong(RegisteredContributor? registered) =>
     (registered?.emails ?? const []).every((e) => registeredPersonByEmail(e) == null);
 
 String _fencedEmailSubject({
-  required SongRaw song,
+  required SongDraft song,
   required bool isNewSong,
   RegisteredContributor? registered,
 }){
@@ -376,7 +376,7 @@ String _fencedEmailBase(
     }";
 
 Future<String> _fencedEmailBody({
-  required SongRaw song,
+  required SongDraft song,
   String? acceptedRulesVersion,
   RegisteredContributor? registered,
   required bool isNewSong,
@@ -416,7 +416,7 @@ Future<String> _fencedEmailBody({
 /// wstawiały ją wtedy apka i strona: kod Darta, adresy w cudzysłowach — nie
 /// w kształcie dzisiejszego `data.dart`.
 Future<String> legacyEmail({
-  required SongRaw song,
+  required SongDraft song,
   required String personCode,
   String from = 'Jan Testowy <jan.testowy@example.com>',
 }) async {

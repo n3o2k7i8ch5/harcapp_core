@@ -16,11 +16,16 @@ import '../song_share_code/song_share_code.dart';
 import '../youtube_video_id.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
+import 'package:harcapp_core/values/people/email.dart';
 import 'providers.dart';
 import 'widgets/song_part_editor_template/errors.dart';
 
 
-class SongRaw{
+/// Zmienny szkic piosenki w edytorze: pola tak, jak je wpisano, części jako
+/// [SongPart] i ślad piosenkomatu. Piosenką ([Song]) staje się dopiero po
+/// sprawdzeniu ([validate]); zapis i odczyt idą przez kodek piosenki
+/// ([toMap] to [Song.toMap], [SongDraft.fromMap] to [Song.fromMap]).
+class SongDraft{
 
   String id;
   String title;
@@ -68,7 +73,7 @@ class SongRaw{
 
   bool get hasChords => content.hasChords;
 
-  void set(SongRaw song){
+  void set(SongDraft song){
     this.id = song.id;
     this.title = song.title;
     this.hidTitles = song.hidTitles;
@@ -95,13 +100,13 @@ class SongRaw{
   /// Piosenka ze śpiewnika wzięta do poprawienia: kopia bez id (bo to będzie
   /// osobna, własna piosenka), ale z zapamiętanym pierwowzorem. Dzięki temu
   /// zgłoszenie poprawki niesie źródło, zamiast kazać je komuś zgadywać.
-  SongRaw copyAsCorrection() {
+  SongDraft copyAsCorrection() {
     final copied = copy(withId: false);
     copied.basedOnSongId = basedOnSongId ?? id;
     return copied;
   }
 
-  SongRaw({
+  SongDraft({
     required this.id,
     required this.title,
     required this.hidTitles,
@@ -130,7 +135,7 @@ class SongRaw{
 
   static String get newId => const Uuid().v4();
 
-  static SongRaw empty({String? id}) => SongRaw(
+  static SongDraft empty({String? id}) => SongDraft(
     id: id??newId,
     title: '',
     hidTitles: [],
@@ -150,26 +155,22 @@ class SongRaw{
     songParts: [],
   );
 
-  static SongRaw parse(String id, String code) =>
-      fromApiRespMap(id, jsonDecode(code)[id]);
-
-  /// Piosenka z kodu QR ([SongShareCode]); dekodowanie poza wątkiem UI. Rzuca
-  /// [FormatException], gdy to nie jest kod piosenki.
-  static Future<SongRaw> fromShareCode(String code) async =>
-      fromApiRespMap(newId, await compute(SongShareCode.decode, code));
-
-  static String? ytLinkToVideoId(String? ytLink) => youtubeVideoIdFromLink(ytLink);
-
-  static SongRaw fromApiRespMap(String id, Map respMap){
-    // Jak w spisie i przy otwarciu: czyta kodek [Song.fromMap] (jedna reguła,
-    // co jest piosenką; stary format też zamienia kodek).
-    final PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
-    PiosenkomatData.fromJsonMap(respMap[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
-    return SongRaw.fromSong(Song.fromMap(id, respMap), piosenkomatData: piosenkomatData);
+  /// Szkic z mapy piosenki (jak w `.hrcpsng`): piosenkę czyta kodek
+  /// ([Song.fromMap] — jedna reguła, co jest piosenką; stare formaty też
+  /// zamienia on), szkic dokłada tylko ślad piosenkomatu.
+  factory SongDraft.fromMap(String id, Map map){
+    final PiosenkomatData? piosenkomatData = map[SongKeys.PARAM_PIOSENKOMAT]==null?null:
+    PiosenkomatData.fromJsonMap(map[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
+    return SongDraft.fromSong(Song.fromMap(id, map), piosenkomatData: piosenkomatData);
   }
 
-  /// Piosenka do edycji z gotowej [Song] — bez przejścia przez mapę.
-  factory SongRaw.fromSong(Song song, {PiosenkomatData? piosenkomatData}){
+  /// Szkic z kodu QR ([SongShareCode]); dekodowanie poza wątkiem UI. Rzuca
+  /// [FormatException], gdy to nie jest kod piosenki.
+  static Future<SongDraft> fromShareCode(String code) async =>
+      SongDraft.fromMap(newId, await compute(SongShareCode.decode, code));
+
+  /// Szkic do edycji istniejącej piosenki — bez przejścia przez mapę.
+  factory SongDraft.fromSong(Song song, {PiosenkomatData? piosenkomatData}){
     final Song(:header, :content) = song;
     final SongBody body = content.body;
     final SongPart refrenPart = switch(body.refren){
@@ -189,10 +190,10 @@ class SongRaw{
         },
     ];
 
-    return SongRaw(
+    return SongDraft(
       id: header.id,
       title: header.title,
-      // Kopie: SongRaw zmienia listy w miejscu, a listy Song bywają stałe
+      // Kopie: szkic zmienia listy w miejscu, a listy Song bywają stałe
       // albo należą do piosenki w pamięci śpiewnika.
       hidTitles: List.of(content.hidTitles),
       origins: List.of(content.origins),
@@ -220,7 +221,7 @@ class SongRaw{
 
   /// Kopia bez śladu piosenkomatu — ten opisuje zgłoszenie, nie piosenkę.
   /// [withContributorData] — razem z `contributor_data` (domyślnie bez).
-  SongRaw copy({bool withId = true, bool withContributorData = false}) => SongRaw(
+  SongDraft copy({bool withId = true, bool withContributorData = false}) => SongDraft(
     id: withId?id:newId,
     title: title,
     hidTitles: hidTitles,
@@ -244,17 +245,25 @@ class SongRaw{
   String get text => content.text;
   String get chords => content.chords;
 
-  /// Tekst z bieżących [songParts] tak, jak go zapisano — jak w
-  /// [toApiJsonMap], ale bez poprawek, żeby podgląd pokazywał to, co wpisano.
-  /// Kolejne wystąpienia refrenu to jedno [SongRefrenRepeat].
-  SongBody get _body {
-    final SongStanza? refren = hasRefren?
-      SongStanza(refrenPart.getText(), refrenPart.chords, shift: refrenPart.shift):
-      null;
+  /// Tekst z bieżących [songParts]. Kolejne wystąpienia refrenu to jedno
+  /// [SongRefrenRepeat]. [corrected] — w postaci do zapisu ([toSong]): części
+  /// poprawione ([correctPartText], [correctPartChords]), refren wcięty,
+  /// pusty refren pominięty razem z powtórzeniami. Bez tego — tak, jak
+  /// wpisano (podgląd ma pokazać to, co wpisano).
+  SongBody _bodyOf({required bool corrected}){
+    SongStanza stanzaOf(SongPart part, {bool? shift}) => corrected?
+      SongStanza(correctPartText(part.getText()), correctPartChords(part.chords), shift: shift ?? part.shift):
+      SongStanza(part.getText(), part.chords, shift: shift ?? part.shift);
+
+    // Lokalnie — zapis nie zmienia szkicu (pusty refren nie wyłącza
+    // `this.hasRefren`, tylko znika z zapisu).
+    final bool hasRefren = this.hasRefren && !(corrected && refrenPart.isEmpty);
+    final SongStanza? refren = !hasRefren? null:
+      stanzaOf(refrenPart, shift: corrected? true: null);
     final List<SongBodyPart> parts = [];
     for(final SongPart part in songParts){
       if(part.element != refrenPart.element)
-        parts.add(SongStanza(part.getText(), part.chords, shift: part.shift));
+        parts.add(stanzaOf(part));
       else if(refren == null)
         continue;
       else if(parts.lastOrNull case SongRefrenRepeat(:final times))
@@ -266,12 +275,22 @@ class SongRaw{
   }
 
   /// Nagłówek z bieżących pól — tak tę piosenkę pokazałby spis.
-  SongHeader get header => toSong().header;
+  SongHeader get header => asTyped().header;
 
-  /// Piosenka z bieżących pól; treść liczona przy każdym wołaniu, więc kto
-  /// potrzebuje nagłówka i treści, bierze je z jednej piosenki.
-  Song toSong() => Song(
-    id: id,
+  /// Piosenka z bieżących pól tak, jak je wpisano — do podglądu i porównań
+  /// (podobieństwo). Bez poprawek i bez sprawdzania; treść liczona przy
+  /// każdym wołaniu, więc kto potrzebuje nagłówka i treści, bierze je
+  /// z jednej piosenki. Do zapisu — [toSong] albo [validate].
+  Song asTyped() => _songOf(content);
+
+  /// Piosenka ze szkicu w postaci do zapisu: części poprawione, pusty refren
+  /// pominięty ([_bodyOf]), adresy osób dodających znormalizowane
+  /// ([_normalizedRef]). Bez sprawdzania — to robi [validate]. [id] — inne
+  /// niż szkicu.
+  Song toSong({String? id}) => _songOf(_contentOf(_bodyOf(corrected: true), normalizedRefs: true), id: id);
+
+  Song _songOf(SongContent content, {String? id}) => Song(
+    id: id ?? this.id,
     title: title.trim(),
     performers: _filled(performers),
     youtubeVideoId: youtubeVideoId,
@@ -279,10 +298,12 @@ class SongRaw{
     content: content,
   );
 
-  /// Treść z bieżących części — liczona przy każdym odczycie, bo edytor
-  /// zmienia piosenkę w miejscu (podgląd na żywo).
-  SongContent get content => SongContent(
-    _body,
+  /// Treść z bieżących części tak, jak je wpisano — liczona przy każdym
+  /// odczycie, bo edytor zmienia szkic w miejscu (podgląd na żywo).
+  SongContent get content => _contentOf(_bodyOf(corrected: false), normalizedRefs: false);
+
+  SongContent _contentOf(SongBody body, {required bool normalizedRefs}) => SongContent(
+    body,
     hidTitles: _filled(hidTitles),
     origins: [for(final origin in origins) if(origin.value.trim().isNotEmpty) origin],
     authors: _filled(authors),
@@ -290,95 +311,65 @@ class SongRaw{
     releaseDate: releaseDate,
     showRelDateMonth: showRelDateMonth,
     showRelDateDay: showRelDateDay,
-    contribRefs: contribRefs.where((ref) => ref.isNotEmpty).toList(),
+    contribRefs: [
+      for(final ref in contribRefs)
+        if(ref.isNotEmpty) normalizedRefs? _normalizedRef(ref): ref,
+    ],
     contributorData: contributorData,
     basedOnSongId: basedOnSongId,
   );
 
-  /// Pola edytora bez pustych wpisów — jak w [toApiJsonMap], żeby podgląd
-  /// nie pokazywał pustych etykiet dla niewypełnionych pól.
+  /// Pola edytora bez pustych wpisów — ani w podglądzie, ani w zapisie.
   static List<String> _filled(List<String> texts) =>
       texts.map((text) => text.trim()).where((text) => text.isNotEmpty).toList();
 
+  /// Osoba dodająca do zapisu: adres i klucz przycięte, adres małymi
+  /// literami, puste — `null` (jak [ContributorRef.toApiJsonMap]).
+  static ContributorRef _normalizedRef(ContributorRef ref) => ContributorRef(
+    person: ref.person,
+    emailRef: ref.emailRef==null || ref.emailRef!.trim().isEmpty? null: normalizedEmail(ref.emailRef!),
+    userKeyRef: ref.userKeyRef==null || ref.userKeyRef!.trim().isEmpty? null: ref.userKeyRef!.trim(),
+  );
+
   /// Piosenka do pokazania (podgląd), bez oceny i transpozycji.
-  DisplayedSong get preview => DisplayedSong(toSong());
+  DisplayedSong get preview => DisplayedSong(asTyped());
 
-  /// [withPiosenkomatData] wypuszcza ślad piosenkomatu do pliku. Domyślnie
-  /// wyłączone, żeby ślad przeglądu nigdy nie wyciekł do bazy piosenek —
-  /// włączają je tylko pliki przebiegu: narzędzie przy kandydatach i strona
-  /// przy eksporcie po przeglądzie.
-  Map toApiJsonMap({bool withId = true, bool withPiosenkomatData = false}){
-
-    Map map = {};
-    map[SongKeys.PARAM_TITLE] = title.trim();
-    map[SongKeys.PARAM_HID_TITLES] = _filled(hidTitles);
-    final origins = [for(final origin in this.origins) if(origin.value.trim().isNotEmpty) origin.toJsonMap()];
-    if(origins.isNotEmpty)
-      map[SongKeys.PARAM_ORIGINS] = origins;
-    map[SongKeys.PARAM_TEXT_AUTHORS] = _filled(authors);
-    map[SongKeys.PARAM_COMPOSERS] = _filled(composers);
-    map[SongKeys.PARAM_PERFORMERS] = _filled(performers);
-    map[SongKeys.PARAM_REL_DATE] = releaseDate?.toIso8601String();
-    map[SongKeys.PARAM_SHOW_REL_DATE_MONTH] = showRelDateMonth;
-    map[SongKeys.PARAM_SHOW_REL_DATE_DAY] = showRelDateDay;
-    map[SongKeys.PARAM_YT_VIDEO_ID] = youtubeVideoId;
-    map[SongKeys.PARAM_CONTRIB_REFS] = contribRefs.where((contribRefs) => contribRefs.isNotEmpty)
-        .map((contribRefs) => contribRefs.toApiJsonMap()).toList();
-    map[SongKeys.PARAM_CONTRIBUTOR_DATA] = contributorData?.toJsonMap();
-
-    map[SongKeys.PARAM_TAGS] = tags;
-
-    if(withPiosenkomatData && piosenkomatData != null)
-      map[SongKeys.PARAM_PIOSENKOMAT] = piosenkomatData!.toJsonMap();
-
-    // Bez klucza, gdy piosenka nie powstała z poprawiania — żeby nie zaśmiecać
-    // piosenek pisanych od zera.
-    if(basedOnSongId != null)
-      map[SongKeys.PARAM_BASED_ON_SONG_ID] = basedOnSongId;
-
-    // Lokalnie — serializacja nie może zmieniać piosenki (pusty refren nie
-    // wyłącza `this.hasRefren`, tylko znika z wyniku).
-    final bool hasRefren = this.hasRefren && !refrenPart.isEmpty;
-
-    if(hasRefren)
-      map[SongKeys.PARAM_REFREN] = {
-        'text': correctPartText(refrenPart.getText()),
-        'chords': correctPartChords(refrenPart.chords),
-        'shift': true
-      };
-
-    List<Map> parts = [];
-
-    int refCount = 0;
-    for (SongPart part in songParts) {
-
-      if(part.element == refrenPart.element) {
-        refCount++;
-      } else {
-
-        if (hasRefren && refCount > 0) {
-          parts.add({'refren': refCount});
-          refCount = 0;
-        }
-
-        parts.add({
-          'text': correctPartText(part.getText()),
-          'chords': correctPartChords(part.chords),
-          'shift': part.shift
-        });
-      }
+  /// Piosenka ze szkicu, sprawdzona: z tytułem i czytana z powrotem kodekiem
+  /// ([Song.fromMap] na [code]) — dokładnie taka, jaką zapisze i odczyta
+  /// apka. [id] — inne niż szkicu (np. nowa piosenka własna).
+  SongDraftValidation validate({String? id}){
+    final List<SongDraftError> errors = [
+      if(title.trim().isEmpty) SongDraftError.missingTitle,
+    ];
+    Song? song;
+    try{
+      song = Song.fromMap(id ?? this.id, jsonDecode(code) as Map);
+    } on Object{
+      errors.add(SongDraftError.unreadable);
     }
-
-    if(hasRefren && refCount>0)
-      parts.add({'refren': refCount});
-
-    map[SongKeys.PARAM_PARTS] = parts;
-
-    if(withId) return {id : map};
-    else return map;
+    return SongDraftValidation._(errors.isEmpty? song: null, List.unmodifiable(errors));
   }
 
-  String get code => jsonEncode(toApiJsonMap(withId: false));
+  /// Zapis szkicu (jak w `.hrcpsng`, bez id): [toSong] przez kodek
+  /// ([Song.toMap]). [withPiosenkomatData] dokłada ślad piosenkomatu.
+  /// Domyślnie wyłączone, żeby ślad przeglądu nigdy nie wyciekł do bazy
+  /// piosenek — włączają je tylko pliki przebiegu: narzędzie przy kandydatach
+  /// i strona przy eksporcie po przeglądzie.
+  Map<String, Object?> toMap({bool withPiosenkomatData = false}){
+    final Map<String, Object?> map = toSong().toMap();
+    final PiosenkomatData? piosenkomatData = this.piosenkomatData;
+    if(!withPiosenkomatData || piosenkomatData == null) return map;
+    // Zaraz po tagach — tam, gdzie zawsze stał w plikach.
+    return {
+      for(final MapEntry(:key, :value) in map.entries) ...{
+        key: value,
+        if(key == SongKeys.PARAM_TAGS) SongKeys.PARAM_PIOSENKOMAT: piosenkomatData.toJsonMap(),
+      },
+    };
+  }
+
+  /// [toMap] w JSON — kod piosenki.
+  String get code => jsonEncode(toMap());
 
   static String correctPartText(String text){
 
@@ -463,12 +454,27 @@ class SongRaw{
 
   }
 
-/*
-  static Future<SongRaw> read({@required String id}) async {
-    String code = await getSongCode(id);
-    return SongRaw.parse(id, code);
-  }
-  */
+}
+
+/// Czemu szkic nie jest jeszcze piosenką ([SongDraft.validate]).
+enum SongDraftError{
+  /// Pusty tytuł.
+  missingTitle,
+  /// Zapis szkicu nie czyta się z powrotem kodekiem ([Song.fromMap]).
+  unreadable,
+}
+
+/// Wynik [SongDraft.validate]: piosenka albo błędy, nigdy oba.
+final class SongDraftValidation{
+
+  /// `null`, gdy są błędy.
+  final Song? song;
+  final List<SongDraftError> errors;
+
+  const SongDraftValidation._(this.song, this.errors);
+
+  bool get isValid => song != null;
+
 }
 
 class SongPart{

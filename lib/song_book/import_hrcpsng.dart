@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 import 'hrcpsng_sections.dart';
 import 'song_pool.dart';
@@ -84,7 +84,7 @@ List<String> _duplicatesOf(Iterable<String> ids){
 /// stronie pokaże je na czerwono i nie da zapisać pliku, dopóki ich nie
 /// usuniesz. [allowDuplicateIds] `false` (śpiewnik `published_songs`, który nigdy
 /// nie może ich mieć) rzuca wtedy [HrcpsngDuplicateIdError] i nic nie wczytuje.
-(List<SongRaw>, List<SongRaw>) importHrcpsng(String content, {bool allowDuplicateIds = true}) {
+(List<SongDraft>, List<SongDraft>) importHrcpsng(String content, {bool allowDuplicateIds = true}) {
   final Map<String, List<(String, Object?)>> entries;
   try{
     entries = hrcpsngEntries(content);
@@ -92,12 +92,12 @@ List<String> _duplicatesOf(Iterable<String> ids){
     throw HrcpsngImportError('Błąd odczytu pliku (błąd dekodowania JSON)');
   }
 
-  List<SongRaw> section(String name, SongPool pool){
-    final songs = <(int, int, SongRaw)>[];
+  List<SongDraft> section(String name, SongPool pool){
+    final songs = <(int, int, SongDraft)>[];
     for(final (i, (fileName, entry)) in entries[name]!.indexed){
       try {
         final songPackMap = entry as Map<String, dynamic>;
-        final song = SongRaw.fromApiRespMap(fileName, songPackMap['song']);
+        final song = SongDraft.fromMap(fileName, songPackMap['song']);
         if(!song.isOfficial && !song.isHidden) song.id = pool.idPrefix + song.id;
         songs.add((songPackMap['index'] as int, i, song));
       } on HrcpsngExplainedError catch(e){

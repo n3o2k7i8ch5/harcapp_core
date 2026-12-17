@@ -1,4 +1,4 @@
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/values/people/data.all.g.dart';
 import 'package:harcapp_core/values/people/models.dart';
 import 'package:harcapp_core/values/people/registered_contributor_code.dart';
@@ -104,7 +104,7 @@ class ContributorSource {
 /// po przeglądzie. Wcześniej nie ma sensu: kogo wywalisz na stronie, tego nie
 /// ma po co dopisywać do `data.dart`.
 List<ContributorSource> contributorSourcesOf(
-  List<SongRaw> songs, {
+  List<SongDraft> songs, {
   Map<String, List<String>> otherEmailsBySender = const {},
 }) {
   final out = <ContributorSource>[];
@@ -127,7 +127,7 @@ List<ContributorSource> contributorSourcesOf(
 /// Karta osoby dopięta do adresu nadawcy. Zwykle `_enrich` wstawił adres
 /// wprost w jej `emailRef`; jeśli przy przeglądzie adres z niej zniknął,
 /// a karta jest w piosence jedna — to ona.
-Person? _personOf(SongRaw song, String sender) {
+Person? _personOf(SongDraft song, String sender) {
   for (final c in song.contribRefs) {
     if (c.person != null &&
         normalizedEmail(c.emailRef ?? '') == sender) return c.person;

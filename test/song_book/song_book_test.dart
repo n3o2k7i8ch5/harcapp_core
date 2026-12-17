@@ -22,7 +22,7 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_rate.dart';
@@ -175,12 +175,12 @@ void main(){
     });
 
     // Generator czyta piosenki przez `Song.fromMap` — tu także edytor.
-    test('każda piosenka czyta się jako nagłówek, treść i SongRaw', (){
+    test('każda piosenka czyta się jako nagłówek, treść i SongDraft', (){
       final List<String> broken = [];
       for(final (:id, :song) in entries){
         try {
           Song.fromMap(id, song);
-          SongRaw.fromApiRespMap(id, song);
+          SongDraft.fromMap(id, song);
         } on Object catch(e){
           broken.add('$id: $e');
         }
@@ -269,17 +269,17 @@ void main(){
     });
   });
 
-  group('SongHeader i SongRaw czytają metadane tak samo', (){
+  group('SongHeader i SongDraft czytają metadane tak samo', (){
     test('bez tytułu — błąd w obu', (){
       final Map map = {'parts': []};
       expect(() => Song.fromMap('o!_x', map), throwsA(anything));
-      expect(() => SongRaw.fromApiRespMap('o!_x', map), throwsA(anything));
+      expect(() => SongDraft.fromMap('o!_x', map), throwsA(anything));
     });
 
-    test('metadane treści: nagłówek, treść i SongRaw zgodne', () async {
+    test('metadane treści: nagłówek, treść i SongDraft zgodne', () async {
       for(final (:id, :song) in (await publishedSongEntries()).take(300)){
         final Song(:header, :content) = Song.fromMap(id, song);
-        final raw = SongRaw.fromApiRespMap(id, song);
+        final raw = SongDraft.fromMap(id, song);
         expect(raw.title, header.title);
         expect(raw.performers, header.performers);
         expect(raw.tags, header.tags);
@@ -302,7 +302,7 @@ void main(){
         'tags': ['', 'Harcerskie'],
       };
       final header = Song.fromMap('o!_stara', map).header;
-      final raw = SongRaw.fromApiRespMap('o!_stara', map);
+      final raw = SongDraft.fromMap('o!_stara', map);
       expect(header.youtubeVideoId, 'dQw4w9WgXcQ');
       expect(raw.youtubeVideoId, header.youtubeVideoId);
       expect(raw.performers, header.performers);

@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:path/path.dart' as p;
 
 import '../hrcpsng.dart';
@@ -221,7 +221,7 @@ void _printStop(ReviewResult result, SubmissionKind kind) {
 void _printFinal(
   RunDir run,
   ReviewResult result,
-  List<SongRaw> songs,
+  List<SongDraft> songs,
   List<Replacement> replacements,
 ) {
   stdout.writeln('${result.kind.groupName}: '

@@ -8,7 +8,7 @@ import 'package:flutter_material_design_icons/flutter_material_design_icons.dart
 import 'package:provider/provider.dart';
 
 import '../providers.dart';
-import '../song_raw.dart';
+import '../song_draft.dart';
 
 class AddButtonsWidget extends StatelessWidget{
 

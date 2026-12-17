@@ -6,7 +6,7 @@ library;
 
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 export 'package:harcapp_core/song_book/similarity/similarity.dart';
 
@@ -15,12 +15,12 @@ typedef AppMatch = SongMatch<Song>;
 
 /// Odcisk zgłoszenia — szkicu, który może się jeszcze zmienić (np. przejąć
 /// pochodzenie z poprawianej piosenki), więc liczony z jego bieżącego stanu.
-SongSimilarityProfile draftProfileOf(SongRaw song) => SongSimilarityProfile.of(song.toSong());
+SongSimilarityProfile draftProfileOf(SongDraft song) => SongSimilarityProfile.of(song.asTyped());
 
 /// Najbliższe **inne zgłoszenie (inny wątek)** w tej paczce: trafienie jak
 /// z indeksu — [song] tamtego zgłoszenia, dowody, poziom — plus fakty
 /// o paczce.
-class BatchMatch extends SongMatch<SongRaw> {
+class BatchMatch extends SongMatch<SongDraft> {
   /// Wątek drugiego zgłoszenia — do [detail]. Zgłoszenie to wątek, więc
   /// i tu, jak w planie i podsumowaniu, stoi id wątku.
   final String threadId;

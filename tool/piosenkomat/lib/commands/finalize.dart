@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:path/path.dart' as p;
 
 import '../hrcpsng.dart';
@@ -102,7 +102,7 @@ class FinalizeCommand extends PiosenkomatCommand {
 /// Piosenki z `final-*`, których nie ma w śpiewniku w tej postaci: brak id
 /// albo pod nim inna wersja. Poprawka ma już id poprawianej piosenki, więc
 /// liczy się dopiero jej nowa treść.
-List<String> _notInAllSongs(SongbookIndex book, List<SongRaw> songs) => [
+List<String> _notInAllSongs(SongbookIndex book, List<SongDraft> songs) => [
       for (final s in songs)
         if (book.matchTo(s.id, draftProfileOf(s)) case final m when m?.level != MatchLevel.identical)
           m == null ? '${s.id}  „${s.title}” — nie ma tego id' : '${s.id}  „${s.title}” — pod tym id inna wersja',

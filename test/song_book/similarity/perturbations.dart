@@ -7,19 +7,19 @@ library;
 import 'dart:convert';
 import 'dart:math';
 
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 typedef SongJson = Map<String, dynamic>;
 
 /// Zmiana piosenki; `null`, gdy do tej piosenki nie pasuje (np. przesunięcie
 /// refrenu w piosence bez refrenu).
 typedef Perturbation =
-    SongJson? Function(SongJson song, Random r, List<SongRaw> book);
+    SongJson? Function(SongJson song, Random r, List<SongDraft> book);
 
-SongJson songJson(SongRaw s) =>
-    jsonDecode(jsonEncode(s.toApiJsonMap(withId: false))) as SongJson;
+SongJson songJson(SongDraft s) =>
+    jsonDecode(jsonEncode(s.toMap())) as SongJson;
 
-SongRaw fromJson(String id, SongJson m) => SongRaw.fromApiRespMap(id, m);
+SongDraft fromJson(String id, SongJson m) => SongDraft.fromMap(id, m);
 
 List<SongJson> _parts(SongJson m) => (m['parts'] as List).cast<SongJson>();
 bool _hasRefrain(SongJson m) => m.containsKey('refren');
@@ -124,21 +124,21 @@ void _mapChords(SongJson m, String Function(String) f) {
 }
 
 List<String>? _vocabulary;
-List<String> _vocab(List<SongRaw> book) =>
+List<String> _vocab(List<SongDraft> book) =>
     _vocabulary ??= [
       for (final s in book) ..._word.allMatches(s.text).map((e) => e[0]!),
     ];
 
 // ---------------------------------------------------------------------------
 
-SongJson? metadataOnly(SongJson m, Random r, List<SongRaw> book) =>
+SongJson? metadataOnly(SongJson m, Random r, List<SongDraft> book) =>
     m
       ..['performers'] = ['Ktoś Inny']
       ..['tags'] = ['#Inny']
       ..['yt_video_id'] = 'abcdefghijk';
 
 /// Refren wpisany jak zwykłe zwrotki, w tych samych miejscach.
-SongJson? refrainNotMarked(SongJson m, Random r, List<SongRaw> book) {
+SongJson? refrainNotMarked(SongJson m, Random r, List<SongDraft> book) {
   if (!_hasRefrain(m)) return null;
   final ref = m.remove('refren') as SongJson;
   m['parts'] = [
@@ -152,7 +152,7 @@ SongJson? refrainNotMarked(SongJson m, Random r, List<SongRaw> book) {
   return m;
 }
 
-SongJson? refrainOnce(SongJson m, Random r, List<SongRaw> book) {
+SongJson? refrainOnce(SongJson m, Random r, List<SongDraft> book) {
   if (!_hasRefrain(m)) return null;
   final count = _parts(m)
       .where((p) => p.containsKey('refren'))
@@ -167,7 +167,7 @@ SongJson? refrainOnce(SongJson m, Random r, List<SongRaw> book) {
   return m;
 }
 
-SongJson? refrainFirst(SongJson m, Random r, List<SongRaw> book) {
+SongJson? refrainFirst(SongJson m, Random r, List<SongDraft> book) {
   final vs = _verses(m);
   if (!_hasRefrain(m) || vs.isEmpty) return null;
   m['parts'] = [
@@ -177,7 +177,7 @@ SongJson? refrainFirst(SongJson m, Random r, List<SongRaw> book) {
   return m;
 }
 
-SongJson? reorderVerses(SongJson m, Random r, List<SongRaw> book) {
+SongJson? reorderVerses(SongJson m, Random r, List<SongDraft> book) {
   final parts = _parts(m);
   if (parts.length < 3) return null;
   final before = jsonEncode(parts);
@@ -212,7 +212,7 @@ Perturbation addVerses(int k) => (m, r, book) {
 };
 
 /// Sama pierwsza zwrotka (i refren, jeśli jest).
-SongJson? firstVerseOnly(SongJson m, Random r, List<SongRaw> book) {
+SongJson? firstVerseOnly(SongJson m, Random r, List<SongDraft> book) {
   final vs = _verses(m);
   if (vs.length < 3) return null;
   return m
@@ -239,7 +239,7 @@ Perturbation parody(double share) => (m, r, book) {
 };
 
 /// Co dwa wersy sklejone w jeden — w tekście i w chwytach.
-SongJson? joinLines(SongJson m, Random r, List<SongRaw> book) {
+SongJson? joinLines(SongJson m, Random r, List<SongDraft> book) {
   String Function(String) join(String glue) => (s) {
     final ls = s.split('\n');
     return [
@@ -280,7 +280,7 @@ const _pitch = {
 };
 final _chordToken = RegExp(r'^([A-Ha-h])(is)?(.*)$');
 
-SongJson? transposeUp2(SongJson m, Random r, List<SongRaw> book) {
+SongJson? transposeUp2(SongJson m, Random r, List<SongDraft> book) {
   String token(String t) {
     final x = _chordToken.firstMatch(t);
     if (x == null) return t;
@@ -302,7 +302,7 @@ SongJson? transposeUp2(SongJson m, Random r, List<SongRaw> book) {
 }
 
 /// Wszystko naraz: literówki, refren gdzie indziej, dopisana zwrotka, transpozycja.
-SongJson? everything(SongJson m, Random r, List<SongRaw> book) {
+SongJson? everything(SongJson m, Random r, List<SongDraft> book) {
   var x = typos(0.05)(m, r, book)!;
   x = refrainOnce(x, r, book) ?? x;
   x = addVerses(1)(x, r, book)!;

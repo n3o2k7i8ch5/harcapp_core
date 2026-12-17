@@ -2,10 +2,10 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/import_hrcpsng.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 Map _song(String title) =>
-    (SongRaw.empty(id: 'x')..title = title).toApiJsonMap(withId: false);
+    (SongDraft.empty(id: 'x')..title = title).toMap();
 
 /// Plik z dopisanym ręcznie drugim wpisem pod tym samym kluczem — mapa tego
 /// nie wyrazi, JSON owszem.

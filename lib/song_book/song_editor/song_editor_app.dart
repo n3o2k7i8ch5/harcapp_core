@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:harcapp_core/song_book/song_editor/providers.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:provider/provider.dart';
 
 class SongEditorApp extends StatelessWidget{
@@ -14,7 +14,7 @@ class SongEditorApp extends StatelessWidget{
   @override
   Widget build(BuildContext context) => MultiProvider(
     providers: [
-      ChangeNotifierProvider(create: (context) => CurrentItemProvider(song: SongRaw.empty())),
+      ChangeNotifierProvider(create: (context) => CurrentItemProvider(song: SongDraft.empty())),
       ChangeNotifierProvider(create: (context) => RefrenEnabProvider(true)),
       ChangeNotifierProvider(create: (context) => RefrenPartProvider()),
       ChangeNotifierProvider(create: (context) => TagsProvider([])),

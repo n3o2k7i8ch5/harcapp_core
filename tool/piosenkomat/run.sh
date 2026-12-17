@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Parser piosenek ciągnie Fluttera (SongRaw), więc `dart run` nie działa.
+# Parser piosenek ciągnie Fluttera (SongDraft), więc `dart run` nie działa.
 # Odpalamy przez `flutter test`; argumenty idą zmienną środowiskową,
 # rozdzielone znakiem \x1f (bezpieczne dla spacji i cudzysłowów).
 set -euo pipefail

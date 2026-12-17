@@ -137,7 +137,7 @@ class PiosenkomatFormatError implements HrcpsngExplainedError{
 ///
 /// Jest `null` dla każdej normalnej piosenki — obecność tego pola znaczy
 /// „ta piosenka jest w trakcie przeglądu”. Do śpiewnika nigdy nie
-/// jedzie: `SongRaw.toApiJsonMap` serializuje je tylko na wyraźne życzenie
+/// jedzie: `SongDraft.toMap` zapisuje je tylko na wyraźne życzenie
 /// (`withPiosenkomatData`), a `review --push` piosenkomatu zdejmuje je
 /// w `final-*`.
 class PiosenkomatData{

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/submission/submission_contributor.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'package:harcapp_core/values/people/models.dart';
@@ -10,7 +10,7 @@ ParsedContribEmail _parsed(
   String? rules = 'v05.10.2025',
 }) => ParsedContribEmail(
   song:
-      SongRaw.empty(id: 'o!_x')
+      SongDraft.empty(id: 'o!_x')
         ..title = 'X'
         ..contribRefs = refs,
   senderEmail: null,

@@ -4,7 +4,7 @@ import 'package:provider/provider.dart';
 
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 import '../song_origin.dart';
-import 'song_raw.dart';
+import 'song_draft.dart';
 
 
 class CurrentItemProvider extends ChangeNotifier{
@@ -12,7 +12,7 @@ class CurrentItemProvider extends ChangeNotifier{
   static CurrentItemProvider of(BuildContext context) => Provider.of<CurrentItemProvider>(context, listen: false);
   static void notify_(BuildContext context) => of(context).notify();
 
-  late SongRaw _song;
+  late SongDraft _song;
 
   late TextEditingController titleController;
   late MultiTextFieldController hiddenTitlesController;
@@ -27,7 +27,7 @@ class CurrentItemProvider extends ChangeNotifier{
   /// zachowuje swój tekst.
   late List<TextEditingController> originControllers;
 
-  void _updateControllers(SongRaw song){
+  void _updateControllers(SongDraft song){
     titleController.text = song.title;
     hiddenTitlesController.texts = song.hidTitles;
     authorsController.texts = song.authors;
@@ -39,13 +39,13 @@ class CurrentItemProvider extends ChangeNotifier{
     originControllers = [for(final origin in song.origins) TextEditingController(text: origin.value)];
   }
 
-  void set({required SongRaw song, bool notify = true}) {
+  void set({required SongDraft song, bool notify = true}) {
     _song = song;
     _updateControllers(song);
     if(notify) notifyListeners();
   }
 
-  CurrentItemProvider({required SongRaw song}){
+  CurrentItemProvider({required SongDraft song}){
     titleController = TextEditingController();
     hiddenTitlesController = MultiTextFieldController(minCount: 0);
     authorsController = MultiTextFieldController();
@@ -58,10 +58,10 @@ class CurrentItemProvider extends ChangeNotifier{
     _updateControllers(_song);
   }
 
-  SongRaw get song => _song;
-  set song(SongRaw value) => setSong(value);
+  SongDraft get song => _song;
+  set song(SongDraft value) => setSong(value);
 
-  void setSong(SongRaw song, {bool notify = true}){
+  void setSong(SongDraft song, {bool notify = true}){
     _song = song;
     _updateControllers(_song);
     if(notify) notifyListeners();

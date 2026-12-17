@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:harcapp_core/song_book/contrib_reply.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
 import 'package:harcapp_core/values/strings.dart';
 import 'package:path/path.dart' as p;
@@ -33,9 +33,9 @@ class _World {
   late final String db = p.join(root, 'published_songs.db');
 
   /// Śpiewnik apki; do pliku bazy [db] trafia przed każdym poleceniem.
-  final List<SongRaw> book;
+  final List<SongDraft> book;
 
-  _World({List<SongRaw> app = const [], FakeMailbox? mailbox})
+  _World({List<SongDraft> app = const [], FakeMailbox? mailbox})
       : mailbox = mailbox ?? FakeMailbox(),
         book = [...app];
 
@@ -77,7 +77,7 @@ class _World {
 
   /// Eksport ze strony: kandydaci po przejściu przez format pliku, z tym, co
   /// [edit] zmieni na piosenkach.
-  void export(SubmissionKind kind, [void Function(SongRaw song)? edit]) {
+  void export(SubmissionKind kind, [void Function(SongDraft song)? edit]) {
     final songs = roundTrip(readHrcpsng(run.candidates(kind)));
     for (final s in songs) {
       edit?.call(s);
@@ -122,7 +122,7 @@ class _TaggedMeanwhile extends FakeMailbox {
   }
 }
 
-void Function(SongRaw) _verdict({bool accepted = true, String? note}) => (song) => song.piosenkomatData =
+void Function(SongDraft) _verdict({bool accepted = true, String? note}) => (song) => song.piosenkomatData =
     song.piosenkomatData!.copyWith(rejected: !accepted, reviewNote: () => note);
 
 void main() {
@@ -379,7 +379,7 @@ void main() {
   });
 
   group('reviewDiff: kilka piosenek z jednego zgłoszenia', () {
-    Future<(List<ReviewCandidate>, List<SongRaw>)> scanned() async {
+    Future<(List<ReviewCandidate>, List<SongDraft>)> scanned() async {
       final w = _World()..submit('a');
       await w.cli(['scan', '--push']);
       final songs = readHrcpsng(w.run.candidates(_new));

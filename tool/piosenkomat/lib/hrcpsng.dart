@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/import_hrcpsng.dart';
 import 'package:harcapp_core/song_book/song.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:path/path.dart' as p;
@@ -34,7 +34,7 @@ Future<SongbookIndex> loadBook(String path) async {
 /// trafi do planu i do pliku: pliku ze zdublowanym id `encodeHrcpsng` nie
 /// zapisze, a dwie piosenki o tym samym tytule i wykonawcy muszą się dać
 /// rozróżnić po przeglądzie.
-void assignUniqueIds(List<SongRaw> songs) {
+void assignUniqueIds(List<SongDraft> songs) {
   final taken = <String>{};
   for (final song in songs) {
     song.id = uniqueName(song.id, taken.contains);
@@ -59,17 +59,17 @@ String uniqueName(String base, bool Function(String) taken, {String separator = 
 ///
 /// Sekcję wyznacza przedrostek id, jak na stronie: apka szuka piosenki `oc!_…`
 /// tylko w `conf`, więc poprawka takiej piosenki w `final-*` też tam leży.
-String encodeHrcpsng(List<SongRaw> songs, {bool withPiosenkomatData = false}) {
+String encodeHrcpsng(List<SongDraft> songs, {bool withPiosenkomatData = false}) {
   final sorted = [...songs]..sort((a, b) => compareText(a.title, b.title));
-  (String, Map) entryOf(SongRaw song) =>
-      (song.id, song.toApiJsonMap(withId: false, withPiosenkomatData: withPiosenkomatData));
+  (String, Map) entryOf(SongDraft song) =>
+      (song.id, song.toMap(withPiosenkomatData: withPiosenkomatData));
   return encodeHrcpsngEntries(
     official: [for (final song in sorted) if (!song.isHidden) entryOf(song)],
     hidden: [for (final song in sorted) if (song.isHidden) entryOf(song)],
   );
 }
 
-void writeHrcpsng(String path, List<SongRaw> songs,
+void writeHrcpsng(String path, List<SongDraft> songs,
         {bool withPiosenkomatData = false}) =>
     writeText(path,
         encodeHrcpsng(songs, withPiosenkomatData: withPiosenkomatData));
@@ -82,7 +82,7 @@ void writeText(String path, String text) {
 }
 
 /// Piosenki z pliku `.hrcpsng`, tym samym parserem, co strona.
-List<SongRaw> readHrcpsng(String path) {
+List<SongDraft> readHrcpsng(String path) {
   final file = File(path);
   if (!file.existsSync()) throw FileSystemException('Nie ma pliku piosenek', path);
   try {
@@ -118,8 +118,8 @@ typedef Replacement = ({String id, String title, bool guessed});
 /// i po. Przy poprawkach kopia dostaje **`id = correction_target`**: w apce
 /// piosenki są referencjonowane po `lclId` (ulubione, albumy, oceny), więc
 /// poprawiony tytuł nie może zmienić id. Obok lista „co podmienić”.
-({List<SongRaw> songs, List<Replacement> replacements}) stripPiosenkomat(List<SongRaw> songs) {
-  final stripped = <SongRaw>[];
+({List<SongDraft> songs, List<Replacement> replacements}) stripPiosenkomat(List<SongDraft> songs) {
+  final stripped = <SongDraft>[];
   final replacements = <Replacement>[];
   for (final s in songs) {
     final copy = s.copy(withContributorData: true);
