@@ -1299,7 +1299,7 @@ class _SizeLabel extends StatelessWidget{
 
     return TweenAnimationBuilder<double>(
       tween: Tween<double>(end: value),
-      duration: const Duration(milliseconds: 250),
+      duration: const Duration(milliseconds: 120),
       curve: Curves.easeOut,
       builder: (context, shown, _){
         // Siatka zaczepiona o docelową wartość, bo rozmiar dopasowany do
