@@ -1,7 +1,6 @@
 // Bez Fluttera: z tego liczy błędy części szkic ([SongPart.isError])
 // i edytor części (`errors.dart`).
 
-const int MAX_CHORDS_IN_LINE = 8;
 const int MAX_TEXT_LINE_LENGTH = 52;
 
 bool isChordMissing(String text, String? chords) => text.length>0 && (chords == null || chords.length==0);

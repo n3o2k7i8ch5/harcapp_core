@@ -56,8 +56,6 @@ class ChordsMissingError extends SongEditError{
     return errProv.length;
   }
 
-  static bool hasError(String text, String chords) => hasMissingChords(text, chords);
-
 }
 
 class TextTooLongError extends SongEditError{
@@ -86,8 +84,6 @@ class TextTooLongError extends SongEditError{
     return errProv.length;
 
   }
-
-  static bool hasError(String text, String chords) => hasTooLongLine(text);
 }
 
 class AnyError extends StatelessWidget{

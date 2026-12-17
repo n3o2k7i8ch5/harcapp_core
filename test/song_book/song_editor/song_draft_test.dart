@@ -8,7 +8,6 @@ import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_origin.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
-import 'package:harcapp_core/values/people/models.dart';
 
 SongDraft _song({required bool hasRefren, String refrenText = '', String refrenChords = ''}) {
   final song = SongDraft.empty(id: 'test_id')
@@ -17,7 +16,7 @@ SongDraft _song({required bool hasRefren, String refrenText = '', String refrenC
   song.refrenPart = SongPart(refrenText, refrenChords, true);
   song.songParts = [
     SongPart('Zwrotka', 'a d', false),
-    song.refrenPart,
+    SongPart.repeat(song.refrenPart),
   ];
   return song;
 }
@@ -159,9 +158,9 @@ void main() {
       expect(song.content.body.parts.single, const SongStanza('Ala ma kota', 'a d'));
       expect(song.content.contribRefs.single.emailRef, 'ala@ma.pl');
 
-      final Song typed = draft.asEntered();
-      expect(typed.content.body.parts.single, const SongStanza('ala  ma kota,', ' a d '));
-      expect(typed.content.contribRefs.single.emailRef, ' Ala@Ma.PL ');
+      final Song entered = draft.asEntered();
+      expect(entered.content.body.parts.single, const SongStanza('ala  ma kota,', ' a d '));
+      expect(entered.content.contribRefs.single.emailRef, ' Ala@Ma.PL ');
     });
 
     test('toSong with another id; the draft keeps its own', () {
@@ -175,6 +174,7 @@ void main() {
     SongDraft filled() => SongDraft.fromSong(Song.fromMap('o!_x', {
       'title': 'Tytuł',
       'hid_titles': ['Ukryty'],
+      'origins': [SongOrigin(SongOriginType.film, 'Film').toJsonMap()],
       'text_authors': ['Autor'],
       'composers': ['Kompozytor'],
       'performers': ['Wykonawca'],
@@ -190,14 +190,14 @@ void main() {
     /// Zmienia w miejscu wszystko, co edytor zmienia w miejscu.
     void edit(SongDraft draft){
       draft.hidTitles.add('x');
+      draft.origins.add(const SongOrigin(SongOriginType.series, 'x'));
       draft.authors.add('x');
       draft.composers.add('x');
       draft.performers.add('x');
       draft.tags.add('x');
       draft.contribRefs.add(const ContributorRef(emailRef: 'x@x.pl'));
-      draft.refrenPart.setText('Zmieniony refren');
-      draft.songParts.first.setText('Zmieniona zwrotka');
-      draft.songParts.first.isError = true;
+      draft.refrenPart.text = 'Zmieniony refren';
+      draft.songParts.first.text = 'Zmieniona zwrotka';
       draft.songParts.add(SongPart('Nowa', 'd', false));
     }
 
@@ -213,20 +213,41 @@ void main() {
         final copied = copyOf(original);
         edit(copied);
         expect(original.code, code);
-        expect(original.songParts.first.isError, isFalse);
 
         final again = copyOf(original);
         edit(original);
         expect(jsonEncode(again.toMap()['parts']), jsonEncode(filled().toMap()['parts']));
-        expect(again.refrenPart.getText(), 'Refren');
+        expect(again.refrenPart.text, 'Refren');
       });
 
       test('$name: refrain repeats follow the refrain of the copy', () {
         final copied = copyOf(filled());
         expect([for(final part in copied.songParts) copied.isRefren(part)], [false, true, true]);
-        copied.refrenPart.setText('Nowy refren');
-        expect(copied.songParts[1].getText(), 'Nowy refren');
+        copied.refrenPart.text = 'Nowy refren';
+        expect(copied.songParts[1].text, 'Nowy refren');
         expect(copied.toSong().content.body.parts.last, const SongRefrenRepeat(2));
+      });
+
+      test('$name: the refrain itself among the parts is the refrain of the copy', () {
+        final original = filled();
+        original.songParts[1] = original.refrenPart;
+        final copied = copyOf(original);
+        expect(identical(copied.songParts[1], copied.refrenPart), isTrue);
+        expect(copied.toSong().content.body, original.toSong().content.body);
+      });
+
+      test('$name: a repeat of another refrain gets its own content', () {
+        final original = filled();
+        final SongPart other = SongPart('Inny refren', 'G', true);
+        original.songParts.add(SongPart.repeat(other));
+        original.refrenPart = SongPart.repeat(other);
+        final String code = original.code;
+
+        final copied = copyOf(original);
+        copied.songParts.last.text = 'x';
+        copied.refrenPart.text = 'y';
+        expect(other.text, 'Inny refren');
+        expect(original.code, code);
       });
     }
   });
@@ -244,21 +265,31 @@ void main() {
 
       repeat.chords = 'G';
       expect(draft.refrenPart.chords, 'G');
-      expect((repeat.getText(), repeat.shift), ('Ref', true));
+      expect((repeat.text, repeat.shift), ('Ref', true));
     });
 
     test('copy is a separate part with the same content', () {
       final refren = SongPart('Ref', 'C', true);
       final copied = SongPart.repeat(refren).copy();
       expect(copied.repeatedRefren, isNull);
-      copied.setText('Inny');
-      expect(refren.getText(), 'Ref');
+      copied.text = 'Inny';
+      expect(refren.text, 'Ref');
     });
 
     test('isError from the content', () {
       expect(SongPart('Tekst', '', false).isError, isTrue);
       expect(SongPart('Tekst', 'a', false).isError, isFalse);
       expect(SongPart('x' * 53, 'a', false).isError, isTrue);
+    });
+
+    test('isError of a repeat follows its refrain', () {
+      final refren = SongPart('Ref', 'C', true);
+      final repeat = SongPart.repeat(refren);
+      expect(repeat.isError, isFalse);
+      refren.chords = '';
+      expect((refren.isError, repeat.isError), (true, true));
+      repeat.chords = 'C';
+      expect((refren.isError, repeat.isError), (false, false));
     });
   });
 
@@ -286,16 +317,19 @@ void main() {
       }
     });
 
-    test('a draft the codec cannot read back: unreadable', () {
-      // Osoba dodająca, której kodek nie przeczyta z powrotem.
+    test('the song is what the codec reads back: origins trimmed, no empty tags', () {
       final draft = SongDraft.empty(id: 'own-1')
         ..title = 'Tytuł'
-        ..contribRefs = [const ContributorRef(person: _BrokenPerson())];
+        ..origins = [const SongOrigin(SongOriginType.film, ' Shrek '), const SongOrigin(SongOriginType.series, '  ')]
+        ..tags = ['', '#Ognisko'];
 
-      final result = draft.validate();
+      final Song song = draft.validate().song!;
+      final Song back = Song.fromMap(song.id, song.toMap());
 
-      expect(result.song, isNull);
-      expect(result.errors, [SongDraftError.unreadable]);
+      expect(song.content.origins, [const SongOrigin(SongOriginType.film, 'Shrek')]);
+      expect(song.content.origins, back.content.origins);
+      expect(song.header.tags, ['#Ognisko']);
+      expect(song.header.tags, back.header.tags);
     });
   });
 
@@ -324,11 +358,4 @@ void main() {
       expect(song.content.body.parts, hasLength(1));
     });
   });
-}
-
-/// Osoba, której zapis nie jest osobą (imię to liczba).
-class _BrokenPerson extends Person{
-  const _BrokenPerson(): super(name: 'X');
-  @override
-  Map toApiJsonMap() => {'name': 5};
 }
