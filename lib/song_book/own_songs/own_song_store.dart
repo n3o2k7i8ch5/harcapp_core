@@ -31,12 +31,15 @@ class OwnSongStore implements SongStore{
   Map<String, SongHeader> _byId = const {};
   List<String> _errors = const [];
 
-  final StreamController<Set<String>> _changes = StreamController.broadcast();
+  // Synchronicznie: słuchacze (`SongBook` zapomina zmienione otwarte
+  // piosenki) dostają zmianę, zanim zapis się skończy.
+  final StreamController<Set<String>> _changes = StreamController.broadcast(sync: true);
 
   OwnSongsDb get _openedDb => _db ?? (throw StateError('Piosenki własne jeszcze nie wczytane.'));
 
   /// Id piosenek zmienionych albo usuniętych przez [save], [saveAll]
-  /// i [delete] — po zapisie, ze spisem już aktualnym.
+  /// i [delete] — po zapisie, ze spisem już aktualnym, jeszcze zanim zapis
+  /// się skończy.
   Stream<Set<String>> get changes => _changes.stream;
 
   /// Piosenki, których kodu nie da się odczytać, i te, których nagłówka

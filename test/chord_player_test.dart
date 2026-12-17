@@ -98,7 +98,7 @@ void main() {
                                   context,
                                   ['C', 'G', 'a', 'F'],
                                   selected: 'G',
-                                  reading: song.reading,
+                                  song: song.preview,
                                 )
                                 : showChordPlayer(
                                   context,

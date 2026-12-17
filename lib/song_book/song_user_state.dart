@@ -1,22 +1,19 @@
 import 'song_rate.dart';
-import 'song_reading.dart';
 
 /// To, co użytkownik ustawił przy piosence: ocena i transpozycja chwytów.
 /// Wartość — nie zmienia się; nowy stan czyta się z [SongUserStateStore].
 ///
 /// Wspomnień tu nie ma: są tylko w apce (pliki, osobna synchronizacja).
-final class SongUserState implements SongReaderState{
+final class SongUserState{
 
   const SongUserState({this.rate, this.chordShift = 0});
 
   /// Bez oceny i bez transpozycji.
   static const SongUserState none = SongUserState();
 
-  @override
   final SongRate? rate;
 
   /// O ile półtonów przesunąć chwyty.
-  @override
   final int chordShift;
 
   @override

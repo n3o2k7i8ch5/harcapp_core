@@ -6,7 +6,7 @@ import 'package:harcapp_core/chords/model/instrument.dart';
 import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:harcapp_core/song_book/settings.dart';
-import 'package:harcapp_core/song_book/song_reading.dart';
+import 'package:harcapp_core/song_book/displayed_song.dart';
 import 'package:provider/provider.dart';
 
 class HarcAppSongBook extends StatelessWidget{
@@ -142,15 +142,15 @@ class TextSizeProvider extends ChangeNotifier{
     _textScaler = textScaler;
   }
 
-  void tryInit(SongReading reading, double maxWidth, {required bool chordsVisible, bool force = false}){
+  void tryInit(DisplayedSong song, double maxWidth, {required bool chordsVisible, bool force = false}){
     _maxWidth = maxWidth;
     if(!force && _cacheSizes && _value.containsKey(_maxWidth)) return;
-    _value[_maxWidth] = calculate(maxWidth, _textScaler, reading, chordsVisible: chordsVisible);
+    _value[_maxWidth] = calculate(maxWidth, _textScaler, song, chordsVisible: chordsVisible);
     _wantedValue[_maxWidth] = _value[_maxWidth]!;
   }
 
-  void reinit(SongReading reading, {required bool chordsVisible, double? screenWidth}){
-    tryInit(reading, screenWidth??_maxWidth, chordsVisible: chordsVisible, force: true);
+  void reinit(DisplayedSong song, {required bool chordsVisible, double? screenWidth}){
+    tryInit(song, screenWidth??_maxWidth, chordsVisible: chordsVisible, force: true);
     notifyListeners();
   }
 
@@ -188,16 +188,16 @@ class TextSizeProvider extends ChangeNotifier{
     return changedSize;
   }
 
-  double calculate(double maxWidth, TextScaler textScaler, SongReading reading, {required bool chordsVisible, double initSize=defFontSize}){
-    double scale = fits(maxWidth, textScaler, reading.content.text, chordsVisible?reading.chords:null, reading.content.lineNumStr, initSize);
+  double calculate(double maxWidth, TextScaler textScaler, DisplayedSong song, {required bool chordsVisible, double initSize=defFontSize}){
+    double scale = fits(maxWidth, textScaler, song.content.text, chordsVisible?song.chords:null, song.content.lineNumStr, initSize);
     return scale*initSize;
   }
 
   /// Liczy od szerokości kolumny z [tryInit], nie od szerokości ekranu.
-  double? recalculate(SongReading reading, {required bool chordsVisible, double? fontSize, TextScaler? textScaler}){
+  double? recalculate(DisplayedSong song, {required bool chordsVisible, double? fontSize, TextScaler? textScaler}){
     final scaler = textScaler ?? _textScaler;
     _textScaler = scaler;
-    _value[_maxWidth] = calculate(_maxWidth, scaler, reading, chordsVisible: chordsVisible, initSize: fontSize??_wantedValue[_maxWidth]!);
+    _value[_maxWidth] = calculate(_maxWidth, scaler, song, chordsVisible: chordsVisible, initSize: fontSize??_wantedValue[_maxWidth]!);
     notifyListeners();
     return _value[_maxWidth];
   }

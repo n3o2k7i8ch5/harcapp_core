@@ -19,8 +19,10 @@ import 'package:harcapp_core/song_book/song_book.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
+import 'package:harcapp_core/song_book/song_rate.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
+import 'package:harcapp_core/song_book/song_user_state.dart';
 
 import 'own_songs_fixture.dart';
 import 'published_songs_fixture.dart';
@@ -35,6 +37,21 @@ class _CountingAsset implements BundledDbAsset{
   Future<String?> version() async => currentVersion;
   @override
   Future<Uint8List> load() async { loads++; return bytes; }
+}
+
+/// Stan użytkownika w pamięci.
+class _UserStates implements SongUserStateStore{
+  final Map<String, SongUserState> states = {};
+  @override
+  SongUserState of(String songId) => states[songId] ?? SongUserState.none;
+  @override
+  Future<void> setRate(String songId, SongRate? rate) async =>
+      states[songId] = SongUserState(rate: rate, chordShift: of(songId).chordShift);
+  @override
+  Future<void> setChordShift(String songId, int chordShift) async =>
+      states[songId] = SongUserState(rate: of(songId).rate, chordShift: chordShift);
+  @override
+  Stream<String> get changes => const Stream.empty();
 }
 
 String _ownCode(String title, String text) => jsonEncode({
@@ -554,6 +571,107 @@ void main(){
       await own.save(ownSong('own-2', 'Ala ma kota', 'tekst'));
       expect((await allOwnSongCodes(db))[id], isNotNull);
       expect(await own.search('Podróbka', pools: const {SongPool.own}, registeredEmails: const {}), isEmpty);
+    });
+  });
+
+  group('SongBook.open', (){
+
+    const String published = 'o!_a_c_g_f@dh_natalia_gwizd';
+
+    late OwnSongStore own;
+    late _UserStates userStates;
+    late SongBook book;
+
+    Song ownSong(String id, String title, String text) => Song.fromMap(id, jsonDecode(_ownCode(title, text)));
+
+    setUp(() async {
+      own = OwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'Pierwsza zwrotka')}));
+      userStates = _UserStates();
+      book = SongBook(
+        published: PublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()),
+        own: own,
+        userStates: userStates,
+        openedCapacity: 2,
+      );
+      await book.load();
+    });
+
+    tearDown(() => book.close());
+
+    test('pełna piosenka ze stanem użytkownika czytanym na bieżąco', () async {
+      final DisplayedSong displayed = (await book.open(published))!;
+      expect(displayed.song.sameAs((await book.song(published))!), isTrue);
+      expect(displayed.state, SongUserState.none);
+
+      await userStates.setChordShift(published, 2);
+      expect(displayed.state.chordShift, 2);
+      expect(displayed.chords, displayed.content.chordsShiftedBy(2));
+
+      expect(await book.open('o!_nie_ma'), isNull);
+      expect(await book.open('own-nie-ma'), isNull);
+    });
+
+    test('otwarta czeka w pamięci: to samo otwarcie, także bez czekania', () async {
+      expect(book.opened(published), isNull);
+      final Future<DisplayedSong?> first = book.open(published);
+      // Drugie otwarcie w trakcie odczytu czeka na ten sam.
+      expect(await book.open(published), same(await first));
+      expect(book.opened(published), same(await first));
+    });
+
+    test('pamięć: najwyżej openedCapacity, zapomina najdawniej otwieraną', () async {
+      final List<String> ids = [for(final header in book.headers(SongPool.official).take(3)) header.id];
+      await book.open(ids[0]);
+      await book.open(ids[1]);
+      book.opened(ids[0]); // Otwarta znowu — teraz najdawniej ids[1].
+      await book.open(ids[2]);
+      expect(book.opened(ids[1]), isNull);
+      expect(book.opened(ids[0]), isNotNull);
+      expect(book.opened(ids[2]), isNotNull);
+    });
+
+    test('prefetch otwiera z wyprzedzeniem, błędy pomija', () async {
+      book.prefetch([published, 'own-1', 'o!_nie_ma']);
+      await pumpEventQueue();
+      expect(book.opened(published), isNotNull);
+      expect(book.opened('own-1'), isNotNull);
+      expect(book.opened('o!_nie_ma'), isNull);
+    });
+
+    test('zmiana własnej: zapomniana jeszcze przed końcem zapisu, ogłoszona w changes', () async {
+      final List<Set<String>> changes = [];
+      final subscription = book.changes.listen(changes.add);
+      final DisplayedSong before = (await book.open('own-1'))!;
+      await book.open(published);
+
+      await own.save(ownSong('own-1', 'Zielona piosenka', 'Nowa zwrotka'));
+      expect(book.opened('own-1'), isNull);
+      expect(book.opened(published), isNotNull);
+      final DisplayedSong after = (await book.open('own-1'))!;
+      expect(after.content.text, startsWith('Nowa zwrotka'));
+      expect(before.content.text, startsWith('Pierwsza zwrotka'));
+
+      await own.delete('own-1');
+      expect(book.opened('own-1'), isNull);
+      expect(await book.open('own-1'), isNull);
+
+      await pumpEventQueue();
+      expect(changes, [{'own-1'}, {'own-1'}]);
+      await subscription.cancel();
+    });
+
+    test('odczyt zaczęty przed zmianą nie trafia do pamięci', () async {
+      final Future<DisplayedSong?> reading = book.open('own-1');
+      await own.save(ownSong('own-1', 'Zielona piosenka', 'Nowa zwrotka'));
+      await reading;
+      expect(book.opened('own-1'), isNull);
+      expect((await book.open('own-1'))!.content.text, startsWith('Nowa zwrotka'));
+    });
+
+    test('ponowne load zapomina otwarte', () async {
+      await book.open(published);
+      await book.load();
+      expect(book.opened(published), isNull);
     });
   });
 }
