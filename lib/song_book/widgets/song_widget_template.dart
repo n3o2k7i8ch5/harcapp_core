@@ -293,7 +293,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     super.didUpdateWidget(oldWidget);
     // Nowa wersja piosenki (edycja, synchronizacja): rozmiar tekstu liczony
     // od nowa, przy najbliższym rysowaniu.
-    if(!identical(oldWidget.song.song, widget.song.song)) _textSizeProvider?.forgetSizes();
+    if(!identical(oldWidget.song.content, widget.song.content)) _textSizeProvider?.forgetSizes();
   }
 
   @override
