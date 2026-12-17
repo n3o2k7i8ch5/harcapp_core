@@ -39,6 +39,19 @@ class _CountingAsset implements BundledDbAsset{
   Future<Uint8List> load() async { loads++; return bytes; }
 }
 
+/// Własne piosenki, których odczyt pełnej piosenki rzuca, dopóki [failing].
+class _FlakyOwnSongStore extends OwnSongStore{
+  bool failing = true;
+  int reads = 0;
+  _FlakyOwnSongStore(super.openDb);
+  @override
+  Future<Song?> song(String id){
+    reads++;
+    if(failing) throw StateError('odczyt się nie udał');
+    return super.song(id);
+  }
+}
+
 /// Stan użytkownika w pamięci.
 class _UserStates implements SongUserStateStore{
   final Map<String, SongUserState> states = {};
@@ -636,6 +649,29 @@ void main(){
       expect(book.opened(published), isNotNull);
       expect(book.opened('own-1'), isNotNull);
       expect(book.opened('o!_nie_ma'), isNull);
+    });
+
+    test('błąd odczytu: prefetch go pomija, open go zgłasza, potem odczyt można ponowić', () async {
+      final _FlakyOwnSongStore flaky = _FlakyOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'Pierwsza zwrotka')}));
+      final SongBook flakyBook = SongBook(own: flaky, userStates: userStates);
+      await flakyBook.load();
+      try {
+        // Błąd z prefetch nie wychodzi na zewnątrz (ani jako nieobsłużony).
+        flakyBook.prefetch(['own-1']);
+        await pumpEventQueue();
+        expect(flaky.reads, 1);
+        expect(flakyBook.opened('own-1'), isNull);
+
+        // Nieudane otwarcie nie zostaje w pamięci jako trwający odczyt.
+        await expectLater(flakyBook.open('own-1'), throwsStateError);
+        expect(flaky.reads, 2);
+
+        flaky.failing = false;
+        expect((await flakyBook.open('own-1'))!.header.title, 'Zielona piosenka');
+        expect(flakyBook.opened('own-1'), isNotNull);
+      } finally {
+        await flakyBook.close();
+      }
     });
 
     test('zmiana własnej: zapomniana jeszcze przed końcem zapisu, ogłoszona w changes', () async {
