@@ -21,7 +21,9 @@ final class SongBookInstance{
   Future<SongBook> open(SongBook Function() newSongBook) async {
     final SongBook? existing = _book;
     if(existing != null) return existing;
-    final Future<SongBook> opening = _opening ??= _open(newSongBook);
+    // `opening` przypisane, zanim `_open` dojdzie do sprawdzenia.
+    late final Future<SongBook> opening;
+    opening = _opening ??= _open(newSongBook, isCurrent: () => identical(_opening, opening));
     try {
       return await opening;
     } finally {
@@ -29,18 +31,28 @@ final class SongBookInstance{
     }
   }
 
-  Future<SongBook> _open(SongBook Function() newSongBook) async {
+  /// [isCurrent] — czy to otwarcie nadal jest [_opening]; porzucone (przez
+  /// [bookForTest]) zamyka swój śpiewnik zamiast go zapisać.
+  Future<SongBook> _open(SongBook Function() newSongBook, {required bool Function() isCurrent}) async {
     final SongBook book = newSongBook();
     try {
       await book.load();
     } on Object {
-      // Błąd zamykania nie przesłoni błędu wczytania.
-      try {
-        await book.close();
-      } on Object catch(_) {}
+      await _closeQuietly(book);
       rethrow;
     }
+    if(!isCurrent()){
+      await _closeQuietly(book);
+      throw StateError('SongBookInstance._open: otwarcie przerwane przez bookForTest');
+    }
     return _book = book;
+  }
+
+  /// Zamyka [book]; błąd zamykania nie przesłoni właściwego błędu.
+  static Future<void> _closeQuietly(SongBook book) async {
+    try {
+      await book.close();
+    } on Object catch(_) {}
   }
 
   /// Podstawia śpiewnik — tylko dla testów.

@@ -240,7 +240,6 @@ void main() {
         final original = filled();
         final SongPart other = SongPart('Inny refren', 'G', true);
         original.songParts.add(SongPart.repeat(other));
-        original.refrenPart = SongPart.repeat(other);
         final String code = original.code;
 
         final copied = copyOf(original);
@@ -253,6 +252,15 @@ void main() {
   });
 
   group('SongPart', () {
+    test('refrenPart set to a repeat keeps the refrain it repeats', () {
+      final SongPart other = SongPart('Ref', 'C', true);
+      final draft = SongDraft.empty()..refrenPart = SongPart.repeat(other);
+      final repeat = SongPart.repeat(draft.refrenPart);
+
+      expect(identical(draft.refrenPart, other), isTrue);
+      expect(draft.isRefren(repeat), isTrue);
+    });
+
     test('a repeat reads and edits the refrain it repeats', () {
       final draft = SongDraft.empty()..refrenPart = SongPart('Ref', 'C', true);
       final repeat = SongPart.repeat(draft.refrenPart);

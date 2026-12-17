@@ -121,6 +121,17 @@ void main(){
     expect(await joined, same(created.last));
   });
 
+  test('otwarcie przerwane podstawieniem i zakończone sukcesem: śpiewnik zamknięty, podstawiony zostaje', () async {
+    final Future<SongBook> stale = instance.open(newSongBook);
+    final SongBook substituted = _FakeSongBook();
+    instance.bookForTest = substituted;
+
+    created.single.loading.complete();
+    await expectLater(stale, throwsStateError);
+    expect(created.single.closed, 1);
+    expect(instance.bookOrNull, same(substituted));
+  });
+
   test('bookForTest podstawia śpiewnik', () async {
     final SongBook book = _FakeSongBook();
     instance.bookForTest = book;

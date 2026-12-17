@@ -63,7 +63,12 @@ class SongDraft{
   String? basedOnSongId;
 
   bool hasRefren;
-  late SongPart refrenPart;
+
+  /// Refren szkicu; nigdy powtórzenie — przypisane powtórzenie
+  /// ([SongPart.repeat]) zostaje rozwinięte do refrenu, który powtarza.
+  SongPart get refrenPart => _refrenPart;
+  set refrenPart(SongPart part) => _refrenPart = part.repeatedRefren ?? part;
+  late SongPart _refrenPart;
 
   /// Zwrotki i powtórzenia refrenu ([SongPart.repeat]) w kolejności piosenki.
   List<SongPart> songParts;
