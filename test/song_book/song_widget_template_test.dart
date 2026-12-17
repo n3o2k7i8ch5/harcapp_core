@@ -36,14 +36,17 @@ void main(){
   Future<void> pump(WidgetTester tester, DisplayedSong song, {
     void Function(BuildContext, bool)? onMinusTap,
     void Function(BuildContext, bool)? onPlusTap,
+    List<bool>? pinches,
   }) => tester.pumpWidget(HarcAppSongBook(
-    Builder(builder: (context) => MaterialApp(theme: const ColorPackSimple().themeData(context), home: Material(child: SongWidgetTemplate(
+    Builder(builder: (context) => MaterialApp(theme: const ColorPackSimple().themeData(context), home: Material(child: NotificationListener<SongPinchNotification>(
+      onNotification: (n){ pinches?.add(n.pinching); return true; },
+      child: SongWidgetTemplate(
       song,
       settings,
       scrollController: ScrollController(),
       onMinusTap: onMinusTap,
       onPlusTap: onPlusTap,
-    )))),
+    ))))),
     settings,
   ));
 
@@ -196,6 +199,31 @@ void main(){
     await pump(tester, _song('Wers'));
     await tester.pumpAndSettle();
     expect(find.byType(TextSizeIcon), findsNothing);
+  });
+
+  testWidgets('szczypanie: sygnał początku i końca dla gospodarza; × zamyka pasek rozmiaru', (tester) async {
+    tester.view.physicalSize = const Size(400, 1600);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final onError = FlutterError.onError;
+    FlutterError.onError = (details){
+      if(!details.exceptionAsString().contains('overflowed')) onError?.call(details);
+    };
+
+    final List<bool> pinches = [];
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){}, pinches: pinches);
+    await tester.pumpAndSettle();
+
+    await pinch(tester, 1.2);
+    expect(pinches, [true, false]);
+    expect(find.byIcon(MdiIcons.plus), findsOneWidget);
+
+    await tester.tap(find.byIcon(MdiIcons.close));
+    await tester.pumpAndSettle();
+    expect(find.byIcon(MdiIcons.plus), findsNothing);
+
+    await tester.pump(const Duration(seconds: 6));
+    FlutterError.onError = onError;
   });
 
 }

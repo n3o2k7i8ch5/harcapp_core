@@ -70,6 +70,16 @@ class SongAutoScrollController extends StatelessWidget{
 
 }
 
+/// Początek ([pinching]) i koniec szczypania tekstu piosenki — do
+/// zablokowania przewijania wokół (np. strony z piosenkami na boki).
+class SongPinchNotification extends Notification{
+
+  final bool pinching;
+
+  const SongPinchNotification(this.pinching);
+
+}
+
 class SongWidgetTemplate extends StatefulWidget{
 
   /// Czy rozmiar tekstu zmienia się szczypaniem. Na komputerze (także
@@ -297,8 +307,10 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   void _onPointerDown(PointerDownEvent event){
     _pointers[event.pointer] = event.position;
     if(_pointers.length != 2) return;
-    // Przy szczypaniu tekst się nie przewija.
+    // Przy szczypaniu tekst się nie przewija; gospodarz blokuje swoje
+    // przewijanie (np. strony na boki) — [SongPinchNotification].
     setState(() => _pinchStart = (distance: _pointersDistance(), size: textSizeProvider.value));
+    const SongPinchNotification(true).dispatch(context);
     _buttonsKey.currentState?.showChangeSize();
   }
 
@@ -321,6 +333,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     final start = _pinchStart;
     if(start == null || _pointers.length >= 2) return;
     setState(() => _pinchStart = null);
+    const SongPinchNotification(false).dispatch(context);
     // Gospodarz dowiaduje się o zmianie jak po przycisku.
     final double size = textSizeProvider.value;
     if(size > start.size) onPlusTap?.call(context, true);
@@ -1105,6 +1118,11 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     scheduleAutoHide();
   }
 
+  void hideChangeSize(){
+    setState(() => changeSizeVisible = false);
+    scheduleId++;
+  }
+
 
   @override
   Widget build(BuildContext context){
@@ -1182,6 +1200,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
             _TextResizeWidget(
                 fragmentState,
+                onCloseTap: hideChangeSize,
                 onResizeTap: scheduleAutoHide
             )
 
@@ -1194,14 +1213,16 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
 
 
-/// Zmiana rozmiaru tekstu: `−`, obecny rozmiar, `+`. Pokazywana zamiast
-/// przycisków przy szczypaniu; znika sama ([onResizeTap] odracza).
+/// Zmiana rozmiaru tekstu: `−`, obecny rozmiar, `+`, z `×` do zamknięcia.
+/// Pokazywana zamiast przycisków przy szczypaniu; znika sama ([onResizeTap]
+/// odracza) albo po [onCloseTap].
 class _TextResizeWidget extends StatelessWidget{
 
   final SongWidgetTemplateState fragmentState;
+  final void Function()? onCloseTap;
   final void Function()? onResizeTap;
 
-  const _TextResizeWidget(this.fragmentState, {this.onResizeTap});
+  const _TextResizeWidget(this.fragmentState, {this.onCloseTap, this.onResizeTap});
 
   /// Rozmiar do pokazania: „18” albo „18,5”.
   static String _sizeLabel(double size) => size == size.roundToDouble()?
@@ -1211,8 +1232,14 @@ class _TextResizeWidget extends StatelessWidget{
   @override
   Widget build(BuildContext context) => Row(
       mainAxisSize: MainAxisSize.max,
-      mainAxisAlignment: MainAxisAlignment.end,
       children: [
+
+        AppButton(
+          icon: Icon(MdiIcons.close, color: iconEnab_(context)),
+          onTap: onCloseTap,
+        ),
+
+        Expanded(child: Container()),
 
         AppButton(icon: Icon(MdiIcons.minus, color: iconEnab_(context)),
             onTap: fragmentState.onMinusTap==null?null:(){
