@@ -44,8 +44,20 @@ class OwnSongStore implements SongStore{
   @override
   List<String> get errors => List.unmodifiable(_errors);
 
+  /// Koniec ostatniej operacji. [load], [saveAll], [delete] i [close] idą
+  /// po kolei: transakcje bazy porządkują zapisy w bazie, ale nie stan
+  /// w pamięci (spis, błędy, otwarta baza) między kolejnymi `await`. Każda
+  /// operacja bierze stan po poprzedniej; błąd jednej nie blokuje następnych.
+  Future<void> _queue = Future.value();
+
+  Future<T> _serialized<T>(Future<T> Function() action){
+    final Future<T> next = _queue.then((_) => action());
+    _queue = next.then((_){}, onError: (_, _){});
+    return next;
+  }
+
   @override
-  Future<void> load() async {
+  Future<void> load() => _serialized(() async {
     final OwnSongsDb db = _db ??= await _openDb();
     final (:headers, :errors) = await readSongHeaders(db.songTables);
     final List<String> broken = await db.brokenIds();
@@ -53,7 +65,7 @@ class OwnSongStore implements SongStore{
     // zobaczy pustego spisu.
     _setHeaders(headers);
     _errors = [...broken, ...errors];
-  }
+  });
 
   void _setHeaders(Iterable<SongHeader> headers){
     _headers = headers.toList()..sort((a, b) => compareText(a.title, b.title));
@@ -61,7 +73,7 @@ class OwnSongStore implements SongStore{
   }
 
   @override
-  Future<void> close() async {
+  Future<void> close() => _serialized(() async {
     final OwnSongsDb? db = _db;
     _db = null;
     try {
@@ -69,7 +81,7 @@ class OwnSongStore implements SongStore{
     } finally {
       await _changes.close();
     }
-  }
+  });
 
   @override
   List<SongHeader> headers(SongPool pool) => pool.isOwn? List.unmodifiable(_headers): const [];
@@ -120,25 +132,27 @@ class OwnSongStore implements SongStore{
     if(saved.isEmpty) return;
     // Złe id przerywa, zanim cokolwiek się zmieni.
     saved.keys.forEach(checkOwnSongId);
-    await _openedDb.writeCodes({
-      for(final song in saved.values) song.id: ownSongCode(song),
+    return _serialized(() async {
+      await _openedDb.writeCodes({
+        for(final song in saved.values) song.id: ownSongCode(song),
+      });
+      _setHeaders([
+        for(final header in _headers) if(!saved.containsKey(header.id)) header,
+        for(final song in saved.values) song.header,
+      ]);
+      _errors = [for(final id in _errors) if(!saved.containsKey(id)) id];
+      _changes.add(saved.keys.toSet());
     });
-    _setHeaders([
-      for(final header in _headers) if(!saved.containsKey(header.id)) header,
-      for(final song in saved.values) song.header,
-    ]);
-    _errors = [for(final id in _errors) if(!saved.containsKey(id)) id];
-    _changes.add(saved.keys.toSet());
   }
 
   /// Usuwa piosenkę. `false`, gdy jej nie ma w spisie. Nieudany zapis rzuca
   /// i nie zmienia niczego.
-  Future<bool> delete(String id) async {
+  Future<bool> delete(String id) => _serialized(() async {
     if(!_byId.containsKey(id)) return false;
-    await _openedDb.deleteCode(id);
+    final bool deleted = await _openedDb.deleteCode(id);
     _setHeaders([for(final header in _headers) if(header.id != id) header]);
-    _changes.add({id});
-    return true;
-  }
+    if(deleted) _changes.add({id});
+    return deleted;
+  });
 
 }

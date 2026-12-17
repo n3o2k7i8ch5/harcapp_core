@@ -13,6 +13,7 @@ import 'package:harcapp_core/song_book/own_songs/own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
+import 'package:harcapp_core/song_book/songs_db/song_rows.dart';
 import 'package:harcapp_core/song_book/songs_db/song_search_index.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/values/people/utils.dart';
@@ -75,6 +76,31 @@ void main(){
       expect(schema, golden.readAsStringSync().trimRight(),
         reason: 'Zmienił się schemat bazy własnych: podbij OwnSongsDb.schema (indeks przebuduje się z kodów) i zaktualizuj ${golden.path}.');
     });
+  });
+
+  // Zmiana tego, co z piosenki liczy indeks (kolumny, `hasChords`,
+  // ujednolicenie adresów, słowa do szukania), bez podbicia
+  // `OwnSongsDb.schema` zostawiłaby u użytkowników stary indeks. Aktualizacja:
+  // `flutter test --update-goldens`.
+  test('wiersze indeksu bogatej piosenki zgodne z zapisanymi', () async {
+    final Map map = jsonDecode(File('test/song_book/goldens/song_to_map/own_full.json').readAsStringSync());
+    map['hid_titles'] = ['Żółta Łódź, ach!'];
+    (map['add_pers'] as List).first['email_ref'] = ' Ala@X.PL ';
+    final Song song = Song.fromMap('own-full', map);
+    final OwnSongsDb db = await ownSongsDbInMemory({'own-full': ownSongCode(song)});
+    final List<String> lines = ['version ${OwnSongsDb.schema}'];
+    for(final table in ['songs', 'song_index', 'song_parts', 'song_contributors', 'song_headers'])
+      for(final row in await db.customSelect('SELECT * FROM $table').get())
+        lines.add('$table: ${row.data}');
+    for(final row in songRows(song, position: 0).search)
+      lines.add('${SongTables.searchTable}: ${songSearchKindCodes[row.kind]} ${row.words}');
+    await db.close();
+
+    final File golden = File('test/song_book/goldens/own_songs_db_rows.txt');
+    final String rows = lines.join('\n');
+    if(autoUpdateGoldenFiles) golden.writeAsStringSync('$rows\n');
+    expect(rows, golden.readAsStringSync().trimRight(),
+      reason: 'Zmieniło się to, co z piosenki liczy indeks bazy własnych: podbij OwnSongsDb.schema (indeks przebuduje się z kodów) i zaktualizuj ${golden.path}.');
   });
 
   group('zapis', (){
@@ -202,6 +228,14 @@ void main(){
     await old.customStatement("UPDATE own_song_codes SET broken = 1 WHERE id = 'own-2'");
     await old.customStatement("DELETE FROM songs WHERE id = 'own-2'");
     await old.customStatement("INSERT INTO ${SongTables.searchTable} (words, song_id, kind) VALUES ('smieci', 'nie-ma', 'title')");
+    // Obiekty, których nowy schemat już nie ma (np. po zmianie nazwy):
+    // przebudowa ich nie zostawia. Wyzwalacz na tabeli kodów zostaje.
+    await old.customStatement('CREATE TABLE stara_tabela (song_id TEXT REFERENCES songs (id))');
+    await old.customStatement('CREATE INDEX stary_indeks ON stara_tabela (song_id)');
+    await old.customStatement('CREATE VIEW stary_widok AS SELECT id FROM songs');
+    await old.customStatement('CREATE TRIGGER stary_wyzwalacz AFTER DELETE ON songs BEGIN DELETE FROM stara_tabela WHERE song_id = OLD.id; END');
+    await old.customStatement('CREATE VIRTUAL TABLE stare_szukanie USING fts5(words)');
+    await old.customStatement('CREATE TRIGGER kody_wyzwalacz AFTER DELETE ON own_song_codes BEGIN SELECT 1; END');
     await old.close();
 
     final OwnSongsDb upgraded = _UpgradedOwnSongsDb(NativeDatabase(File(path)));
@@ -210,8 +244,15 @@ void main(){
     await expectIndexed(upgraded, {'own-1', 'own-2'});
     expect(await searchSongs(upgraded.songTables, 'druga', pools: const {SongPool.own}, registeredEmails: const {}),
       {'own-2': SongSearchMatch.titleStart});
-    expect(await _schema(upgraded), await _schema(OwnSongsDb(NativeDatabase.memory())));
-    await upgraded.close();
+    final OwnSongsDb fresh = OwnSongsDb(NativeDatabase.memory());
+    try {
+      expect(await _schema(upgraded), {...await _schema(fresh),
+        'kody_wyzwalacz': 'CREATE TRIGGER kody_wyzwalacz AFTER DELETE ON own_song_codes BEGIN SELECT 1; END'});
+      expect((await upgraded.customSelect("SELECT name FROM sqlite_master WHERE name GLOB 'stare_szukanie*'").get()), isEmpty);
+    } finally {
+      await fresh.close();
+      await upgraded.close();
+    }
   });
 
   group('plik na telefonie', (){

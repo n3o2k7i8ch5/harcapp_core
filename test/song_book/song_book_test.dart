@@ -276,6 +276,18 @@ void main(){
       expect(jsonDecode((await own.code('own-saved'))!)[SongKeys.PARAM_YT_VIDEO_ID], 'dQw4w9WgXcQ');
     });
 
+    test('nakładające się pierwsze load otwierają bazę raz', () async {
+      int opened = 0;
+      final OwnSongStore store = OwnSongStore(() async {
+        opened++;
+        return ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')});
+      });
+      await Future.wait([store.load(), store.load(), store.load()]);
+      expect(opened, 1);
+      expect(store.header('own-1'), isNotNull);
+      await store.close();
+    });
+
     test('bez bazy — same własne piosenki', () async {
       final onlyOwn = SongBook(own: OwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')})));
       await onlyOwn.load();
@@ -485,6 +497,37 @@ void main(){
       await Future.wait([own.save(ownSong('own-5', 'Pięć', 'tekst')), own.load()]);
       expect((await allOwnSongCodes(db)).keys, unorderedEquals(['own-3', 'own-4', 'own-5']));
       expect(book.headers(SongPool.own).map((s) => s.id), ['own-3', 'own-4', 'own-5']);
+    });
+
+    test('load przed zapisem w kolejce nie gubi zapisanej piosenki', () async {
+      await Future.wait([own.load(), own.save(ownSong('own-2', 'Druga', 'tekst'))]);
+      expect(book.headers(SongPool.own).map((s) => s.id), ['own-2', 'own-1']);
+      expect(own.header('own-2'), isNotNull);
+      expect(await own.delete('own-2'), isTrue);
+      expect(own.header('own-2'), isNull);
+    });
+
+    test('dwa nakładające się usunięcia: usuwa jedno, zmiana raz', () async {
+      final List<Set<String>> changes = [];
+      final subscription = own.changes.listen(changes.add);
+      expect(await Future.wait([own.delete('own-1'), own.delete('own-1')]), [true, false]);
+      await pumpEventQueue();
+      expect(changes, [{'own-1'}]);
+      expect(own.headers(SongPool.own), isEmpty);
+      await subscription.cancel();
+    });
+
+    test('nieudany zapis nie blokuje następnego w kolejce', () async {
+      await db.customStatement(
+        "CREATE TRIGGER fail_own_2 BEFORE INSERT ON own_song_codes WHEN NEW.id = 'own-2'"
+        " BEGIN SELECT RAISE(ABORT, 'zapis nieudany'); END",
+      );
+      final Future<void> failed = own.save(ownSong('own-2', 'Druga', 'tekst'));
+      final Future<void> next = own.save(ownSong('own-3', 'Trzecia', 'tekst'));
+      await expectLater(failed, throwsA(anything));
+      await next;
+      expect(book.headers(SongPool.own).map((s) => s.id), ['own-3', 'own-1']);
+      await expectIndexed(db, {'own-1', 'own-3'});
     });
 
     test('szukanie w pustym zbiorze pul — pusto', () async {

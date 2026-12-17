@@ -90,18 +90,20 @@ class OwnSongsDb extends $OwnSongsDb{
 
   /// [writeCodes] tylko dla id, których w bazie jeszcze nie ma — kod
   /// w bazie wygrywa. Zwraca id dopisanych.
-  Future<Set<String>> addMissingCodes(Map<String, String> codes) => transaction(() async {
-    final Set<String> existing = {
-      for(final row in await (selectOnly(ownSongCodes)
-        ..addColumns([ownSongCodes.id])
-        ..where(ownSongCodes.id.isIn(codes.keys))
-      ).get())
-        row.read(ownSongCodes.id)!,
-    };
-    final Map<String, String> missing = {...codes}..removeWhere((id, _) => existing.contains(id));
-    await batch((b) => _replace(b, missing));
-    return missing.keys.toSet();
-  });
+  Future<Set<String>> addMissingCodes(Map<String, String> codes) async {
+    if(codes.isEmpty) return const {};
+    return transaction(() async {
+      // Wszystkie id, a nie `IN (…)` z id [codes]: bez limitu parametrów
+      // zapytania, a przy przenoszeniu całego pliku i tak to prawie wszystko.
+      final Set<String> existing = {
+        for(final row in await (selectOnly(ownSongCodes)..addColumns([ownSongCodes.id])).get())
+          row.read(ownSongCodes.id)!,
+      };
+      final Map<String, String> missing = {...codes}..removeWhere((id, _) => existing.contains(id));
+      await batch((b) => _replace(b, missing));
+      return missing.keys.toSet();
+    });
+  }
 
   /// Usuwa piosenkę [id] — kod i indeks. `false`, gdy jej nie było.
   Future<bool> deleteCode(String id) => transaction(() async {
@@ -136,16 +138,15 @@ class OwnSongsDb extends $OwnSongsDb{
     }
   }
 
-  /// Indeks od nowa z kodów: tabele piosenek i indeks szukania usunięte
-  /// i założone w nowym schemacie, kody przeczytane jeszcze raz — także
-  /// zepsute, bo nowa apka mogła nauczyć się je czytać.
+  /// Indeks od nowa z kodów: wszystko poza tabelą kodów — tabele piosenek,
+  /// widoki, wyzwalacze, indeks szukania, także te, których nowy schemat już
+  /// nie ma — usunięte i założone w nowym schemacie; kody przeczytane jeszcze
+  /// raz, także zepsute, bo nowa apka mogła nauczyć się je czytać.
   Future<void> _rebuildIndex(Migrator m) => transaction(() async {
-    final List<DatabaseSchemaEntity> index = [
-      songTables.songHeaders, songTables.songContributors, songTables.songParts, songTables.songIndex, songTables.songs,
-    ];
     await songTables.dropSearchIndex();
-    for(final entity in index) await m.drop(entity);
-    for(final entity in index.reversed) await m.create(entity);
+    await _dropAllBut(ownSongCodes.actualTableName);
+    for(final entity in allSchemaEntities)
+      if(entity != ownSongCodes) await m.create(entity);
     await songTables.createSearchIndex();
 
     final Map<String, String> codes = {
@@ -153,5 +154,27 @@ class OwnSongsDb extends $OwnSongsDb{
     };
     await batch((b) => _replace(b, codes));
   });
+
+  /// Usuwa z bazy wszystko poza tabelą [keep] (z jej indeksami
+  /// i wyzwalaczami) i obiektami wewnętrznymi SQLite — z listy
+  /// w `sqlite_master`, nie ze schematu, więc znika też to, co zostało po
+  /// starszym schemacie. Najpierw wyzwalacze i widoki, potem tabele
+  /// wirtualne (z nimi ich tabele wewnętrzne), na koniec zwykłe tabele —
+  /// od ostatnio założonej, więc tabela z kluczem obcym przed tą, do której
+  /// on prowadzi.
+  Future<void> _dropAllBut(String keep) async {
+    Future<List<(String, String)>> objects() async => [
+      for(final row in await customSelect(
+        "SELECT CASE WHEN type = 'table' AND sql LIKE 'CREATE VIRTUAL%' THEN 'virtual' ELSE type END AS kind, name"
+        " FROM sqlite_master WHERE type IN ('trigger', 'view', 'table')"
+        " AND name NOT GLOB 'sqlite_*' AND name != ?1 AND tbl_name != ?1 ORDER BY rowid DESC",
+        variables: [Variable.withString(keep)],
+      ).get())
+        (row.read<String>('kind'), row.read<String>('name')),
+    ];
+    for(final (kind, statement) in const [('trigger', 'TRIGGER'), ('view', 'VIEW'), ('virtual', 'TABLE'), ('table', 'TABLE')])
+      for(final (k, name) in await objects())
+        if(k == kind) await customStatement('DROP $statement IF EXISTS "${name.replaceAll('"', '""')}"');
+  }
 
 }
