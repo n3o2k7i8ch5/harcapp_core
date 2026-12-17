@@ -228,6 +228,11 @@ String simplifyString(String string, {SpaceStrategy spaceStrategy = SpaceStrateg
 
 }
 
+/// Klucz bez spacji i z krótką tabelą ogonków ([_diacriticFolds]) — tylko dla
+/// starszych filtrów list i porównania podobieństwa piosenek
+/// (`SongSimilarityProfile`), gdzie zmiana tabeli zmieniłaby wynik. Nowe
+/// szukanie: [searchableWords] + [containsSearchPhrase] (pełne składanie liter,
+/// dopasowanie po początku słowa — tak jak w śpiewniku).
 String searchableString(String string) => simplifyString(string, spaceStrategy: SpaceStrategy.remove);
 
 /// Mała litera łacińska → litery ASCII: rozkład Unicode (NFKD) bez znaków
@@ -274,13 +279,6 @@ String searchableWords(String string){
       .where((word) => word.isNotEmpty)
       .join(' ');
 }
-
-/// To samo co [searchableWords], tylko bez spacji („Żółw Łódź” → „zolwlodz”)
-/// — do szukania podciągu w tytułach, nazwach i hasłach poza śpiewnikiem
-/// (filtry list), żeby tak samo jak w bazie „zolw” znajdowało „Żółw”.
-/// Nie zastępuje [searchableString] tam, gdzie klucz trafia do id czy do
-/// porównania podobieństwa.
-String searchableCompact(String string) => searchableWords(string).replaceAll(' ', '');
 
 final RegExp _wordInnerChars = RegExp("['’ʼʻ`\\p{M}]", unicode: true);
 final RegExp _nonWordChars = RegExp(r'[^\p{L}\p{N}]+', unicode: true);
