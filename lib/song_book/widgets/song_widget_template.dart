@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
@@ -304,7 +305,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   /// Czułość szczypania: rozmiar zmienia się jak (zmiana odległości palców)
   /// do tej potęgi; mniej niż 1 — łagodniej niż palce.
-  static const double _pinchSensitivity = 0.5;
+  static const double _pinchSensitivity = 0.7;
 
   double _pointersDistance() => (_pointers.values.first - _pointers.values.elementAt(1)).distance;
 
@@ -387,6 +388,13 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
         onPointerMove: _onPointerMove,
         onPointerUp: _onPointerUp,
         onPointerCancel: _onPointerUp,
+        child: RawGestureDetector(
+        gestures: {
+          _TwoFingerClaimRecognizer: GestureRecognizerFactoryWithHandlers<_TwoFingerClaimRecognizer>(
+            () => _TwoFingerClaimRecognizer(debugOwner: this),
+            (_){},
+          ),
+        },
         child: NotificationListener<ScrollNotification>(
         child: CustomScrollView(
           key: scrollviewKey,
@@ -538,6 +546,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
           onScroll?.call(scrollInfo, _textHeight, _textTopOffset, tapScrolling);
           return true;
         },
+        ),
         ),
       ),
     );
@@ -1219,6 +1228,44 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 }
 
 
+
+/// Drugi palec na ekranie zabiera oba palce innym gestom: przy szczypaniu
+/// nie odpala się przytrzymanie ani dotknięcie pod palcem, który stoi.
+/// Z jednym palcem nie bierze udziału.
+class _TwoFingerClaimRecognizer extends OneSequenceGestureRecognizer{
+
+  _TwoFingerClaimRecognizer({super.debugOwner});
+
+  int _pointerCount = 0;
+
+  @override
+  void addAllowedPointer(PointerDownEvent event){
+    startTrackingPointer(event.pointer, event.transform);
+    _pointerCount++;
+    if(_pointerCount >= 2) resolve(GestureDisposition.accepted);
+  }
+
+  @override
+  void handleEvent(PointerEvent event){
+    if(event is! PointerUpEvent && event is! PointerCancelEvent) return;
+    // Jeden palec puszczony przed drugim — nie było szczypania.
+    if(_pointerCount < 2) resolve(GestureDisposition.rejected);
+    stopTrackingPointer(event.pointer);
+  }
+
+  @override
+  void didStopTrackingLastPointer(int pointer) => _pointerCount = 0;
+
+  @override
+  void acceptGesture(int pointer){}
+
+  @override
+  void rejectGesture(int pointer){}
+
+  @override
+  String get debugDescription => '_TwoFingerClaimRecognizer';
+
+}
 
 /// Zmiana rozmiaru tekstu: `−`, obecny rozmiar, `+`, z `×` do zamknięcia.
 /// Pokazywana zamiast przycisków przy szczypaniu; znika sama ([onResizeTap]

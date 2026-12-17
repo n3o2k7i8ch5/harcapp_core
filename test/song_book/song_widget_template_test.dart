@@ -37,6 +37,8 @@ void main(){
     void Function(BuildContext, bool)? onMinusTap,
     void Function(BuildContext, bool)? onPlusTap,
     List<bool>? pinches,
+    void Function(TextSizeProvider)? onChordsTap,
+    void Function(TextSizeProvider)? onChordsLongPress,
   }) => tester.pumpWidget(HarcAppSongBook(
     Builder(builder: (context) => MaterialApp(theme: const ColorPackSimple().themeData(context), home: Material(child: NotificationListener<SongPinchNotification>(
       onNotification: (n){ pinches?.add(n.pinching); return true; },
@@ -46,6 +48,8 @@ void main(){
       scrollController: ScrollController(),
       onMinusTap: onMinusTap,
       onPlusTap: onPlusTap,
+      onChordsTap: onChordsTap,
+      onChordsLongPress: onChordsLongPress,
     ))))),
     settings,
   ));
@@ -221,6 +225,49 @@ void main(){
     await tester.tap(find.byIcon(MdiIcons.close));
     await tester.pumpAndSettle();
     expect(find.byIcon(MdiIcons.plus), findsNothing);
+
+    await tester.pump(const Duration(seconds: 6));
+    FlutterError.onError = onError;
+  });
+
+
+  testWidgets('drugi palec blokuje przytrzymanie i dotknięcie pod palcem, który stoi', (tester) async {
+    tester.view.physicalSize = const Size(400, 1600);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final onError = FlutterError.onError;
+    FlutterError.onError = (details){
+      if(!details.exceptionAsString().contains('overflowed')) onError?.call(details);
+    };
+
+    int taps = 0;
+    int longPresses = 0;
+    await pump(tester, _song('Wers'),
+      onMinusTap: (_, _){}, onPlusTap: (_, _){},
+      onChordsTap: (_) => taps++,
+      onChordsLongPress: (_) => longPresses++,
+    );
+    await tester.pumpAndSettle();
+    final Offset chords = tester.getCenter(find.text('a'));
+
+    // Jeden palec: dotknięcie i przytrzymanie działają.
+    await tester.tapAt(chords);
+    await tester.longPressAt(chords);
+    await tester.pumpAndSettle();
+    expect((taps, longPresses), (1, 1));
+
+    // Dwa palce, rusza się tylko drugi: ani przytrzymania, ani dotknięcia.
+    final TestGesture still = await tester.startGesture(chords, pointer: 11);
+    final TestGesture moving = await tester.startGesture(chords + const Offset(0, 100), pointer: 12);
+    await tester.pump();
+    for(int i = 1; i <= 5; i++){
+      await moving.moveBy(const Offset(0, 20));
+      await tester.pump(const Duration(milliseconds: 200));
+    }
+    await moving.up();
+    await still.up();
+    await tester.pumpAndSettle();
+    expect((taps, longPresses), (1, 1));
 
     await tester.pump(const Duration(seconds: 6));
     FlutterError.onError = onError;
