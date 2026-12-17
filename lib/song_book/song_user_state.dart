@@ -36,15 +36,15 @@ int normalizedChordShift(int chordShift) => chordShift % 12;
 /// Magazyn stanu użytkownika ([SongUserState]) po id piosenki: odczyt i
 /// zapis zmian użytkownika (ocena, transpozycja chwytów).
 ///
-/// Implementują go apka (pamięć telefonu synchronizowana z kontem) i strona
-/// (pamięć przeglądarki, bez synchronizacji). Otwarta piosenka
+/// Apka i strona trzymają go w ShaPref (`ShaPrefSongUserStateStore`);
+/// w apce zmiany użytkownika idą też na serwer. Otwarta piosenka
 /// (`DisplayedSong`) czyta z niego swój stan na bieżąco.
 ///
 /// Nowy stan jest w [of] od razu po wywołaniu zapisu (przed końcem jego
 /// `Future`); `Future` kończy się, gdy stan jest zapisany na trwałe.
 ///
-/// Metody zapisu to zmiany użytkownika. Magazyn, który synchronizuje stan,
-/// sam oznacza je do wysłania.
+/// Metody zapisu to zmiany użytkownika. Gdzie stan jest synchronizowany,
+/// oznacza je do wysłania opakowanie magazynu.
 abstract interface class SongUserStateStore{
 
   /// Stan piosenki [songId]; [SongUserState.none], gdy nic nie ustawiono.
