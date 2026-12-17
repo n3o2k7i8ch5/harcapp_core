@@ -161,9 +161,8 @@ class SongRaw{
   static String? ytLinkToVideoId(String? ytLink) => youtubeVideoIdFromLink(ytLink);
 
   static SongRaw fromApiRespMap(String id, Map respMap){
-    // Metadane i tekst czytane tak samo jak w spisie i przy otwarciu
-    // piosenki — jedna reguła, co jest piosenką, a co nie (stary format też
-    // zamienia kodek).
+    // Jak w spisie i przy otwarciu: czyta kodek [Song.fromMap] (jedna reguła,
+    // co jest piosenką; stary format też zamienia kodek).
     final PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
     PiosenkomatData.fromJsonMap(respMap[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
     return SongRaw.fromSong(Song.fromMap(id, respMap), piosenkomatData: piosenkomatData);
@@ -174,7 +173,7 @@ class SongRaw{
     final Song(:header, :content) = song;
     final SongBody body = content.body;
     final SongPart refrenPart = switch(body.refren){
-      // Refren zawsze wcięty.
+      // Refren zawsze z wcięciem (`shift = true`).
       final refren? => SongPart.from(SongElement(refren.text, refren.chords, true)),
       null => SongPart.empty(isRefrenTemplate: true),
     };

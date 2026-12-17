@@ -151,8 +151,7 @@ class TextSizeProvider extends ChangeNotifier{
     _wantedValue[_maxWidth] = _value[_maxWidth]!;
   }
 
-  /// Zapomina policzone rozmiary — następne [tryInit] liczy od nowa (np. po
-  /// zmianie treści piosenki).
+  /// Następne [tryInit] liczy rozmiary od nowa (np. po zmianie treści piosenki).
   void forgetSizes(){
     _value.clear();
     _wantedValue.clear();

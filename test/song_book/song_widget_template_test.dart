@@ -108,7 +108,7 @@ void main(){
     state.textSizeProvider.recalculate(song, chordsVisible: true);
     expect(fontSize(tester), initial - TextSizeProvider.fontSizeStep);
 
-    // Auto-chowanie paska zmiany rozmiaru.
+    // Po 6 s pasek rozmiaru chowa się sam.
     await tester.pump(const Duration(seconds: 6));
     FlutterError.onError = onError;
   });

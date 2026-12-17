@@ -2,13 +2,11 @@ import '../comm_classes/sha_pref.dart';
 import 'song_rate.dart';
 import 'song_user_state.dart';
 
-/// [SongUserStateStore] w ShaPref (pamięć telefonu, w przeglądarce
-/// localStorage): ocena i transpozycja pod kluczami po id piosenki. Apka
-/// i strona mają własne klucze ([rateKey], [chordShiftKey]) — te same co
-/// zawsze, więc zapisany stan zostaje.
-///
-/// Synchronizacji nie zna: zapisy do wysłania na serwer oznacza ten, kto
-/// go opakowuje (w apce `SyncedSongUserStateStore`).
+/// [SongUserStateStore] w ShaPref (telefon / localStorage): ocena
+/// i transpozycja pod kluczami po id piosenki, tymi samymi co zawsze
+/// ([rateKey], [chordShiftKey]) — zapisany stan zostaje. Synchronizacji nie
+/// zna; zmiany do wysłania oznacza opakowanie (w apce
+/// `SyncedSongUserStateStore`).
 final class ShaPrefSongUserStateStore implements SongUserStateStore{
 
   const ShaPrefSongUserStateStore({
@@ -23,9 +21,9 @@ final class ShaPrefSongUserStateStore implements SongUserStateStore{
   /// Klucz ShaPref transpozycji piosenki [songId].
   final String Function(String songId) chordShiftKey;
 
-  /// Skasowaną ocenę i zerową transpozycję zapisuje jako 0 zamiast usuwać
-  /// klucz — gdy trzeba odróżnić skasowane od nigdy nieustawionych
-  /// ([hasRate], [hasChordShift]). W apce: skasowanie też idzie na serwer.
+  /// Skasowaną ocenę i zerową transpozycję zapisuje jako 0 (nie usuwa klucza),
+  /// by odróżnić skasowane od nieustawionych ([hasRate], [hasChordShift]);
+  /// w apce skasowanie też idzie na serwer.
   final bool keepCleared;
 
   @override

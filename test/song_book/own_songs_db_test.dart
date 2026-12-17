@@ -63,8 +63,6 @@ void main(){
       await published.close();
     });
 
-    // Zmiana schematu bez podbicia `OwnSongsDb.schema` zostawiłaby
-    // u użytkowników stary indeks.
     test('schemat zapisany we wzorcu — po zmianie podbij OwnSongsDb.schema', () async {
       final OwnSongsDb db = OwnSongsDb(NativeDatabase.memory());
       final String schema = [
@@ -78,10 +76,9 @@ void main(){
     });
   });
 
-  // Zmiana tego, co z piosenki liczy indeks (kolumny, `hasChords`,
-  // ujednolicenie adresów, słowa do szukania), bez podbicia
-  // `OwnSongsDb.schema` zostawiłaby u użytkowników stary indeks. Aktualizacja:
-  // `flutter test --update-goldens`.
+  // Zmiana tego, co z piosenki liczy indeks (kolumny, `hasChords`, adresy,
+  // słowa), wymaga podbicia `OwnSongsDb.schema`, inaczej użytkownicy zostaną
+  // ze starym indeksem. Aktualizacja: `flutter test --update-goldens`.
   test('wiersze indeksu bogatej piosenki zgodne z zapisanymi', () async {
     final Map map = jsonDecode(File('test/song_book/goldens/song_to_map/own_full.json').readAsStringSync());
     map['hid_titles'] = ['Żółta Łódź, ach!'];

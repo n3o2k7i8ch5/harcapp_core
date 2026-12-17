@@ -13,19 +13,14 @@ import 'song_user_state.dart';
 
 export 'displayed_song.dart';
 
-/// Śpiewnik: jedyne wejście apki i strony do piosenek. Składa źródła —
-/// śpiewnik ([PublishedSongStore], oficjalne i ukryte) i piosenki własne
-/// ([OwnSongStore]) — i kieruje każde pytanie do źródła tej puli
-/// ([SongStore.pools]): z przedrostka id ([SongPool.ofId]) albo podanej
+/// Śpiewnik: jedyne wejście apki i strony do piosenek. Składa źródła
+/// ([PublishedSongStore], [OwnSongStore]) i kieruje pytanie do źródła tej puli
+/// ([SongStore.pools]) — z przedrostka id ([SongPool.ofId]) albo podanej
 /// wprost. Brak źródła (np. strona bez własnych) to brak jego piosenek.
-/// Zna tylko interfejsy źródeł, nie technologię za nimi.
-///
-/// Piosenkę do pokazania daje [open]: z pełną piosenką i stanem użytkownika
-/// z [userStates]. Ostatnio otwierane trzyma w pamięci
-/// ([OpenedSongs]), a zmiana własnej piosenki je stamtąd usuwa i ogłasza
-/// w [changes].
-///
-/// Sam tylko czyta; zapisuje się w [own] (piosenki własne) i [userStates].
+/// [open] daje piosenkę ze stanem użytkownika z [userStates]; ostatnio
+/// otwierane trzyma [OpenedSongs], zmiana własnej piosenki usuwa ją stamtąd
+/// i trafia do [changes]. Sam tylko czyta — zapis idzie przez [own]
+/// i [userStates].
 class SongBook{
 
   final PublishedSongStore? _published;
@@ -83,7 +78,6 @@ class SongBook{
   /// otwiera ją od nowa ([open]).
   Stream<Set<String>> get changes => _changes.stream;
 
-  /// Czy spis już raz się wczytał ([load]).
   bool _loaded = false;
 
   /// Czy już zamknięty ([close]) — także w trakcie [load].
@@ -104,7 +98,6 @@ class SongBook{
     }
   }
 
-  /// Ostatnie trwające [load].
   Future<void>? _loading;
 
   // Nie `SerialQueue`: ta zaczyna dopiero w następnej mikrotasce, a [load]
@@ -168,7 +161,6 @@ class SongBook{
     }
   }
 
-  /// Id piosenek, których nie dało się odczytać przy [load].
   List<String> get errors => List.unmodifiable([
     for(final store in _stores) ...store.errors,
   ]);
@@ -176,15 +168,15 @@ class SongBook{
   /// Nagłówki piosenek z puli w kolejności śpiewnika ([SongStore.headers]).
   List<SongHeader> headers(SongPool pool) => _storeOfPool[pool]?.headers(pool) ?? const [];
 
-  /// Nagłówek piosenki o tym id z dowolnej puli. `null`, gdy jej nie ma.
+  /// Jak [SongStore.header], z dowolnej puli.
   SongHeader? header(String id) => _storeOfPool[SongPool.ofId(id)]?.header(id);
 
-  /// Pełna piosenka o tym id z dowolnej puli. `null`, gdy jej nie ma.
+  /// Jak [SongStore.song], z dowolnej puli.
   Future<Song?> song(String id) async => _storeOfPool[SongPool.ofId(id)]?.song(id);
 
-  /// Piosenka o tym id do pokazania, ze stanem użytkownika. `null`, gdy jej
-  /// nie ma. Ostatnio otwierane (najwyżej [openedCapacity]) czeka
-  /// w pamięci; zmieniona własna wypada z niej ([changes]).
+  /// Piosenka do pokazania, ze stanem użytkownika; `null`, gdy jej nie ma.
+  /// Ostatnio otwierane (najwyżej [openedCapacity]) czekają w pamięci;
+  /// zmieniona własna z niej wypada ([changes]).
   Future<DisplayedSong?> open(String id) => _opened.open(id);
 
   Future<DisplayedSong?> _read(String id) async => switch(await song(id)){
@@ -225,7 +217,7 @@ class SongBook{
 
   /// Osoby dodające piosenki śpiewnika z puli (oficjalne albo ukryte; dla
   /// własnych — pusto), w kolejności [headers]: id → osoby. Tylko piosenki,
-  /// które je mają. Dla rankingu osób dodających.
+  /// które je mają (zob. [PublishedSongStore.contributorRefs]).
   Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool) async {
     final PublishedSongStore? published = _published;
     if(published == null || !published.pools.contains(pool)) return {};

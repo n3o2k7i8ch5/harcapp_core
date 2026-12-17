@@ -98,7 +98,6 @@ class SongSimilarityProfile {
       : _ordered = [for (final w in orderedWords) w.join(' ')],
         words = {for (final w in orderedWords) ...w};
 
-  /// Odcisk piosenki: ze śpiewnika albo ze szkicu (`SongRaw.toSong`).
   factory SongSimilarityProfile.of(Song song) {
     final Song(:header, :content) = song;
     final text = content.text;

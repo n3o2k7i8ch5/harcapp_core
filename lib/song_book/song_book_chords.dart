@@ -8,9 +8,9 @@ import 'providers.dart';
 import 'displayed_song.dart';
 import 'widgets/song_text_and_chords_widget.dart';
 
-/// The chord player with the song book's settings: the instrument chosen
-/// there, which a switch in the player changes for the whole song book, and
-/// with [song], the song's words and chords under the player on demand.
+/// Odtwarzacz chwytów z ustawieniami śpiewnika: instrument jest wspólny dla
+/// całego śpiewnika (zmiana przełącznikiem w odtwarzaczu obowiązuje wszędzie).
+/// Z [song] pod odtwarzaczem można pokazać słowa i chwyty piosenki.
 Future<void> showSongBookChordPlayer(
   BuildContext context,
   List<String> names, {

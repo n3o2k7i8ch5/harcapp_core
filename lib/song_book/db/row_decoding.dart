@@ -1,5 +1,4 @@
-// Bez Fluttera: wspólne odczytywanie wartości z wierszy tabel piosenek —
-// dla nagłówków ([readSongHeaders]) i dla pełnych piosenek.
+// Bez Fluttera: wspólne czytanie wartości z wierszy (nagłówki i pełne piosenki).
 
 import 'dart:convert';
 
@@ -11,11 +10,10 @@ T decodingSong<T>(String id, T Function() decode){
   } on FormatException catch(e){
     throw FormatException('$id: ${e.message}');
   } on TypeError catch(e){
-    throw FormatException('$id: zepsute dane w bazie ($e)');
+    throw FormatException('decodingSong: $id: zepsute dane w bazie ($e)');
   }
 }
 
-/// Lista napisów z kolumny JSON.
 List<String> jsonStrings(String json) => switch(jsonDecode(json)){
   final List list when list.every((e) => e is String) => List<String>.from(list),
   final other => throw FormatException('jsonStrings: to nie lista napisów: $other'),

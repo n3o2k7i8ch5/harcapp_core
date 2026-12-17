@@ -8,10 +8,8 @@ import 'youtube_video_id.dart';
 const String _legacyYtLinkKey = 'yt_link';
 
 /// Mapa piosenki w obecnym formacie: stare klucze zamienione na nowe. Woła to
-/// kodek piosenki (`Song.fromMap`) — każda piosenka z zewnątrz (plik, kod QR,
-/// synchronizacja, edytor) przez niego przechodzi — i odczyt YAML-i
-/// śpiewnika. Dalej nikt starych kluczy nie obsługuje. Zwraca tę samą mapę,
-/// gdy nie ma czego zmieniać.
+/// kodek (`Song.fromMap`) i odczyt YAML-i śpiewnika; dalej nikt starych kluczy
+/// nie obsługuje. Gdy nie ma czego zmieniać, zwraca tę samą mapę.
 Map upgradeLegacySongMap(Map map){
   if(!map.containsKey(_legacyYtLinkKey)) return map;
   final Map upgraded = Map.of(map);

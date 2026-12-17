@@ -26,19 +26,13 @@ class OwnSongCodes extends Table{
   Set<Column> get primaryKey => {id};
 }
 
-/// Piosenki własne użytkownika w osobnym pliku na telefonie — plik
-/// śpiewnika podmienia każda aktualizacja apki.
-///
-/// Źródłem prawdy są kody piosenek ([OwnSongCodes]). Tabele wspólnego
-/// schematu piosenek ([SongTables]) i indeks szukania to tylko indeks
-/// z kodów: daje spis, nagłówki i szukanie tym samym kodem, co w bazie
-/// śpiewnika. Pełną piosenkę czyta się z kodu — tabele piosenek oddają ją
-/// ze stratą (`songs_schema.dart`).
-///
-/// Indeks pisze wyłącznie [writeCodes], [addMissingCodes] i [deleteCode]:
-/// kod i indeks zmieniają się w jednej transakcji, a piosenka w indeksie
-/// jest zawsze usuwana i wstawiana od nowa — indeksu szukania nie poprawia
-/// UPDATE (`SongTables`).
+/// Piosenki własne w osobnym pliku (plik śpiewnika podmienia każda
+/// aktualizacja apki). Źródłem prawdy są kody ([OwnSongCodes]); tabele
+/// wspólnego schematu ([SongTables]) i indeks szukania to tylko indeks z kodów
+/// (spis, nagłówki, szukanie). Pełną piosenkę czyta się z kodu (tabele oddają
+/// ją ze stratą — `songs_schema.dart`). Indeks piszą tylko [writeCodes],
+/// [addMissingCodes] i [deleteCode], w jednej transakcji z kodem; piosenka
+/// w indeksie jest zawsze usuwana i wstawiana od nowa.
 @DriftDatabase(
   tables: [Songs, SongIndex, SongParts, SongContributors, OwnSongCodes],
   views: [SongHeaders],
@@ -46,12 +40,11 @@ class OwnSongCodes extends Table{
 )
 class OwnSongsDb extends $OwnSongsDb{
 
-  /// Wersja schematu. Podbić przy każdej zmianie wspólnego schematu
-  /// piosenek (`songs_schema.dart`) albo tego, co z piosenki liczy indeks
-  /// (`songRows`, `songSearchRows`): nowa wersja przebudowuje indeks
-  /// z kodów ([_rebuildIndex]). Kodów nic nie migruje — ich format zmienia
-  /// tylko kodek piosenki (`Song.fromMap`). Zmiana samej tabeli kodów
-  /// wymagałaby osobnego kroku w [migration].
+  /// Wersja schematu. Podbić przy zmianie wspólnego schematu
+  /// (`songs_schema.dart`) albo tego, co z piosenki liczy indeks (`songRows`,
+  /// `songSearchRows`) — indeks przebuduje się z kodów ([_rebuildIndex]).
+  /// Format kodów zmienia tylko kodek (`Song.fromMap`); zmiana tabeli kodów
+  /// wymaga osobnego kroku w [migration].
   static const int schema = 1;
 
   OwnSongsDb(super.executor);
@@ -87,8 +80,7 @@ class OwnSongsDb extends $OwnSongsDb{
   ];
 
   /// Nagłówki z indeksu, w kolejności indeksu ([readSongHeaders]).
-  /// Pełnej piosenki z tabel nie ma celowo — oddają ją ze stratą, czyta się
-  /// ją z kodu ([code]).
+  /// Bez pełnej piosenki z tabel (strata) — czytaj z [code].
   Future<({List<SongHeader> headers, List<String> errors})> readHeaders() => readSongHeaders(songTables);
 
   /// Szukanie w indeksie piosenek z [pools] ([searchSongs]).
@@ -150,10 +142,10 @@ class OwnSongsDb extends $OwnSongsDb{
     }
   }
 
-  /// Indeks od nowa z kodów: wszystko poza tabelą kodów — tabele piosenek,
-  /// widoki, wyzwalacze, indeks szukania, także te, których nowy schemat już
-  /// nie ma — usunięte i założone w nowym schemacie; kody przeczytane jeszcze
-  /// raz, także zepsute, bo nowa apka mogła nauczyć się je czytać.
+  /// Odbudowuje indeks z kodów: usuwa wszystko poza tabelą kodów (tabele
+  /// piosenek, widoki, wyzwalacze, indeks szukania — także obiekty, których
+  /// nowy schemat już nie ma), zakłada je w nowym schemacie i czyta kody
+  /// jeszcze raz, także zepsute (nowsza apka mogła nauczyć się je czytać).
   Future<void> _rebuildIndex(Migrator m) => transaction(() async {
     await songTables.dropSearchIndex();
     await _dropAllBut(ownSongCodes.actualTableName);
@@ -167,13 +159,11 @@ class OwnSongsDb extends $OwnSongsDb{
     await batch((b) => _replace(b, codes));
   });
 
-  /// Usuwa z bazy wszystko poza tabelą [keep] (z jej indeksami
-  /// i wyzwalaczami) i obiektami wewnętrznymi SQLite — z listy
-  /// w `sqlite_master`, nie ze schematu, więc znika też to, co zostało po
-  /// starszym schemacie. Najpierw wyzwalacze i widoki, potem tabele
-  /// wirtualne (z nimi ich tabele wewnętrzne), na koniec zwykłe tabele —
-  /// od ostatnio założonej, więc tabela z kluczem obcym przed tą, do której
-  /// on prowadzi.
+  /// Usuwa wszystko poza tabelą [keep] (z jej indeksami i wyzwalaczami)
+  /// i obiektami wewnętrznymi SQLite; lista z `sqlite_master`, więc znika też
+  /// pozostałość po starszym schemacie. Kolejność: wyzwalacze i widoki, tabele
+  /// wirtualne (z ich tabelami wewnętrznymi), zwykłe tabele od ostatnio
+  /// założonej (tabela z kluczem obcym przed tą, do której prowadzi).
   Future<void> _dropAllBut(String keep) async {
     Future<List<(String, String)>> objects() async => [
       for(final row in await customSelect(

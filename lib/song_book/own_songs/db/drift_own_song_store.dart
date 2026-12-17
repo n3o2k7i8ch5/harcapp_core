@@ -70,7 +70,6 @@ class DriftOwnSongStore implements OwnSongStore{
     final OwnSongsDb db = _db ??= await _openDb();
     final (:headers, :errors) = await db.readHeaders();
     final List<String> broken = await db.brokenIds();
-    // Podmiana na końcu — przy odświeżaniu nikt nie zobaczy pustego spisu.
     _index = _indexOf(headers, [...broken, ...errors]);
   });
 

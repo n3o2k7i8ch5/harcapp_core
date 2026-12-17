@@ -16,7 +16,7 @@ Song ownSongFromCode(String id, String code){
   checkOwnSongId(id);
   return switch(jsonDecode(code)){
     final Map map => Song.fromMap(id, map),
-    final other => throw FormatException('Kod piosenki to nie mapa: ${other.runtimeType}'),
+    final other => throw FormatException('ownSongFromCode: kod to nie mapa: ${other.runtimeType}'),
   };
 }
 
@@ -24,5 +24,5 @@ Song ownSongFromCode(String id, String code){
 /// zasłoniłaby piosenkę śpiewnika o tym samym id.
 void checkOwnSongId(String id){
   if(SongPool.ofId(id) != SongPool.own)
-    throw ArgumentError.value(id, 'id', 'Id własnej piosenki z przedrostkiem śpiewnika');
+    throw ArgumentError.value(id, 'id', 'checkOwnSongId: id własnej piosenki z przedrostkiem śpiewnika');
 }

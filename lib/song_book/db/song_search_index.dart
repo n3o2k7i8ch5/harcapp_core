@@ -65,20 +65,16 @@ final String _strengthOfKind = 'CASE kind${[
   for(final MapEntry(key: match, value: code) in songSearchKindCodes.entries) " WHEN '$code' THEN ${match.index}",
 ].join()} END';
 
-/// Piosenki z pul [pools] w bazie [tables] pasujące do [phrase]: id → jak
-/// pasuje. To samo co [SongSearchFields.match]: fraza FTS5 `"…"*` to słowa
-/// jedno po drugim, ostatnie jako początek słowa; z `^` — od początku
-/// wartości, czyli tytułu. Osoby z rejestru, których imię pasuje do frazy
-/// ([registeredEmailsMatching]), szuka po adresie.
-///
-/// [phrase] surowa, jak ją wpisano: ujednolica ją tu [searchableWords] —
-/// jedyne takie miejsce. W słowach zostają same litery i cyfry, więc
-/// cudzysłów, `*`, `^`, `NEAR`, `kolumna:` ani inna składnia FTS5 do
-/// zapytania się nie dostanie. Pusta — nic.
-///
-/// Szuka w całej bazie, pule odsiewa po id ([SongPool.ofId]) — trafień mało.
-/// Jedyne zapytanie pisane ręcznie: FTS5 i `json_each` Drift w Dart nie
-/// opisze.
+/// Piosenki z pul [pools] w bazie [tables] pasujące do [phrase] (surowej —
+/// [searchableWords] ujednolica ją tu, jedyne takie miejsce): id → jak pasuje.
+/// Pusta fraza — pusty wynik. Reguły jak w [SongSearchFields.match]: fraza
+/// FTS5 `"…"*` to słowa po kolei, ostatnie jako początek słowa; z `^` — od
+/// początku wartości (tytułu). W słowach zostają tylko litery i cyfry, więc
+/// składnia FTS5 (`"`, `*`, `^`, `NEAR`, `kolumna:`) nie trafi do zapytania.
+/// Osoby z rejestru, których imię pasuje, szuka po adresie
+/// ([registeredEmailsMatching]). Szuka w całej bazie i pule odsiewa po id
+/// ([SongPool.ofId]) — trafień mało. Ręczne zapytanie, bo Drift nie opisze
+/// FTS5 ani `json_each`.
 Future<Map<String, SongSearchMatch>> searchSongs(SongTables tables, String phrase, {
   required Set<SongPool> pools,
 }) async {

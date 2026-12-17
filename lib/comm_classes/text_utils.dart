@@ -228,11 +228,10 @@ String simplifyString(String string, {SpaceStrategy spaceStrategy = SpaceStrateg
 
 }
 
-/// Klucz bez spacji i z krótką tabelą ogonków ([_diacriticFolds]) — tylko dla
-/// starszych filtrów list i porównania podobieństwa piosenek
-/// (`SongSimilarityProfile`), gdzie zmiana tabeli zmieniłaby wynik. Nowe
-/// szukanie: [searchableWords] + [containsSearchPhrase] (pełne składanie liter,
-/// dopasowanie po początku słowa — tak jak w śpiewniku).
+/// Klucz bez spacji, z krótką tabelą ogonków ([_diacriticFolds]) — tylko dla
+/// starszych filtrów list i podobieństwa piosenek (`SongSimilarityProfile`),
+/// gdzie zmiana tabeli zmieniłaby wynik. Do nowego szukania:
+/// [searchableWords] + [containsSearchPhrase].
 String searchableString(String string) => simplifyString(string, spaceStrategy: SpaceStrategy.remove);
 
 /// Mała litera łacińska → litery ASCII: rozkład Unicode (NFKD) bez znaków

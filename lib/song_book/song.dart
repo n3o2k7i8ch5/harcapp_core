@@ -115,7 +115,7 @@ Map<String, Object?> _stanzaMap(SongStanza stanza) => {
 /// Osoba dodająca tak, jak ją zapisano — bez [ContributorRef.toApiJsonMap],
 /// który poprawia adres: zapis ma oddać piosenkę bez zmian.
 Map<String, Object?> _contribRefMap(ContributorRef ref) => {
-  // `Map<String, …>`, bo tylko taką osobę czyta `ContributorRef.fromApiRespMap`.
+  // Typowana mapa, bo `ContributorRef.fromApiRespMap` czyta tylko takie osoby.
   if(ref.person case final person?)
     ContributorRef.PARAM_PERSON: Map<String, Object?>.from(person.toApiJsonMap()),
   ContributorRef.PARAM_EMAIL_REF: ref.emailRef,

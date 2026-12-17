@@ -1,12 +1,9 @@
 import '../song.dart';
 import '../song_store.dart';
 
-/// Piosenki własne użytkownika: [SongStore] z zapisem, pula tylko
-/// [SongPool.own]. Zapis idzie wprost tutaj (`SongBook.own`), a nie przez
-/// `SongBook`, który tylko czyta. Implementacja na bazie SQLite —
-/// `DriftOwnSongStore`.
-///
-/// [changes] działa też przed [load] — `SongBook` słucha go od początku.
+/// Piosenki własne: [SongStore] z zapisem, pula tylko [SongPool.own]. Zapis
+/// idzie tu (`SongBook.own`), nie przez `SongBook`. Implementacja:
+/// `DriftOwnSongStore`. [changes] działa też przed [load].
 abstract interface class OwnSongStore implements SongStore{
 
   /// Id piosenek zmienionych albo usuniętych przez [save], [saveAll]
@@ -19,14 +16,13 @@ abstract interface class OwnSongStore implements SongStore{
   /// jej kodu nie da się odczytać.
   Future<String?> code(String id);
 
-  /// Zapisuje piosenkę — nową albo zmienioną. Gdy zapis się skończy, spis
-  /// jest aktualny; nieudany zapis rzuca i nie zmienia niczego. Rzuca też,
-  /// gdy id ma przedrostek śpiewnika (`checkOwnSongId`).
+  /// Zapisuje piosenkę (nową lub zmienioną); po zapisie spis jest aktualny.
+  /// Nieudany zapis rzuca i nic nie zmienia; rzuca też przy id z przedrostkiem
+  /// śpiewnika (`checkOwnSongId`).
   Future<void> save(Song song);
 
-  /// [save] dla wielu piosenek naraz, wszystkie albo żadna (import). Gdy
-  /// któraś ma złe id, nic nie jest zapisane. Pusta lista — nic się nie
-  /// dzieje.
+  /// [save] dla wielu piosenek, wszystkie albo żadna (import); przy złym id
+  /// żadna nie jest zapisana.
   Future<void> saveAll(Iterable<Song> songs);
 
   /// Usuwa piosenkę, także taką, której kodu nie da się odczytać (jest

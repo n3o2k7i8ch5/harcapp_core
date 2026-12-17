@@ -8,7 +8,7 @@ import '../song_store.dart';
 abstract interface class PublishedSongStore implements SongStore{
 
   /// Osoby dodające piosenki z puli ([SongPool.official] albo
-  /// [SongPool.hidden]), w kolejności [headers]: id → osoby. Tylko piosenki,
+  /// [SongPool.hidden]), w kolejności [headers]: id → osoby; tylko piosenki,
   /// które je mają. Dla rankingu osób dodających.
   Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool);
 

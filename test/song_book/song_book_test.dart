@@ -880,7 +880,7 @@ void main(){
       await closing;
       await expectUnusable(store);
       await expectLater(store.load(), throwsStateError);
-      // Baza zamknięta — nie wycieka.
+      // Baza została zamknięta: odczyt rzuca.
       await expectLater(db.readHeaders(), throwsA(anything));
     });
 

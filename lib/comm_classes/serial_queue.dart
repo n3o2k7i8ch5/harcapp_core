@@ -4,7 +4,6 @@
 /// trafia do jej wołającego i nie blokuje następnych.
 class SerialQueue{
 
-  /// Koniec ostatniej operacji.
   Future<void> _last = Future.value();
 
   /// Wykonuje [action] po końcu wszystkich wcześniej dodanych.

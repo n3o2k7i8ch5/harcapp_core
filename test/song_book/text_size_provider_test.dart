@@ -87,7 +87,7 @@ void main() {
       prov.tryInit(song('Krótki'), 300, chordsVisible: true);
       final double short = prov.value;
       prov.tryInit(song(text), 300, chordsVisible: true);
-      expect(prov.value, short); // z pamięci
+      expect(prov.value, short); // z pamięci podręcznej (rozmiar nie przeliczony)
       prov.forgetSizes();
       prov.tryInit(song(text), 300, chordsVisible: true);
       expect(prov.value, lessThan(short));

@@ -29,8 +29,8 @@ enum SongSearchMatch{
 /// to ta sama reguła szukania w pamięci — wzorzec, z którym testy
 /// porównują bazę. Apka i strona szukają tylko w bazie.
 ///
-/// Osoby z rejestru piosenka wskazuje adresem — ich imion tu nie ma.
-/// Dopasowuje je [match] po adresach: `registeredEmailsMatching` z frazy.
+/// Osoby z rejestru piosenka wskazuje tylko adresem, bez imion; [match]
+/// dopasowuje je po adresach wybranych z frazy (`registeredEmailsMatching`).
 class SongSearchFields{
 
   /// Tytuł i tytuły ukryte.
@@ -55,8 +55,7 @@ class SongSearchFields{
     required this.contributorEmails,
   });
 
-  /// Pola z nagłówka i treści piosenki — szukane jest to, co widać na
-  /// ekranie.
+  /// Szukane jest to, co widać na ekranie.
   factory SongSearchFields.of(Song song) => _of(song.header, song.content);
 
   static SongSearchFields _of(SongHeader header, SongContent content) => SongSearchFields(

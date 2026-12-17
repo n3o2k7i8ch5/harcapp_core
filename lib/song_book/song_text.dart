@@ -47,8 +47,8 @@ final class SongRefrenRepeat implements SongBodyPart{
 /// edytor i udostępnianie dostają piosenkę w tej postaci, w jakiej ją wpisano.
 final class SongBody{
 
-  /// `null` — piosenka bez refrenu. Refren jest zawsze wcięty; jego [SongStanza.shift]
-  /// tylko przechodzi przez zapis.
+  /// `null` — piosenka bez refrenu. Refren jest zawsze wcięty (`shift == true`); jego
+  /// [SongStanza.shift] jest tylko przenoszony przy zapisie.
   final SongStanza? refren;
   final List<SongBodyPart> parts;
 

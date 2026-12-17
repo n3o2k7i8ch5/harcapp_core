@@ -85,7 +85,6 @@ void main(){
         final Map<String, Object?> written = song.toMap();
         expect(written, equals(map), reason: id);
         expect(_fingerprint(Song.fromMap(id, written)), equals(_fingerprint(song)), reason: id);
-        // Kod piosenki to JSON.
         final Map decoded = jsonDecode(jsonEncode(written)) as Map;
         expect(_fingerprint(Song.fromMap(id, decoded)), equals(_fingerprint(song)), reason: id);
       }
