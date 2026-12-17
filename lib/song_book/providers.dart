@@ -24,6 +24,7 @@ class HarcAppSongBook extends StatelessWidget{
       ChangeNotifierProvider(create: (context) => ChordsTrailingProvider(settings)),
       ChangeNotifierProvider(create: (context) => ChordsDrawTypeProvider(settings)),
       ChangeNotifierProvider(create: (context) => ChordsDrawShowProvider(settings)),
+      ChangeNotifierProvider(create: (context) => SylViewProvider(settings)),
     ],
     builder: (context, _) => this.child,
   );
@@ -100,6 +101,22 @@ class ChordsDrawShowProvider extends ChangeNotifier{
   }
 }
 
+/// [SongBookSettingsTemplate.sylView]: chwyty nad sylabami w piosenkach
+/// w formacie `syl`.
+class SylViewProvider extends ChangeNotifier{
+
+  static SylViewProvider of(BuildContext context) => Provider.of<SylViewProvider>(context, listen: false);
+
+  SongBookSettingsTemplate settings;
+  SylViewProvider(this.settings);
+
+  bool get sylView => settings.sylView;
+  set sylView(bool value){
+    settings.sylView = value;
+    notifyListeners();
+  }
+}
+
 class TextSizeProvider extends ChangeNotifier{
 
   static TextSizeProvider of(BuildContext context) => Provider.of<TextSizeProvider>(context, listen: false);
@@ -138,6 +155,10 @@ class TextSizeProvider extends ChangeNotifier{
 
   double get maxWidth => _maxWidth;
 
+  /// Czy piosenki `syl` są pokazane z chwytami nad sylabami
+  /// ([SylViewProvider]) — od tego zależy, co ma się zmieścić.
+  bool sylView = true;
+
   TextSizeProvider(TextScaler textScaler, {bool cacheSizes = true}){
     _value = {};
     _wantedValue = {};
@@ -171,7 +192,8 @@ class TextSizeProvider extends ChangeNotifier{
         textScaler ?? _textScaler,
         song,
         _value[_maxWidth]! + fontSizeStep,
-        chordsVisible: chordsVisible);
+        chordsVisible: chordsVisible,
+        sylView: sylView);
 
     bool changedSize = true;
     if(scaleFactor == 1){
@@ -200,15 +222,15 @@ class TextSizeProvider extends ChangeNotifier{
   }
 
   double calculate(double maxWidth, TextScaler textScaler, DisplayedSong song, {required bool chordsVisible, double initSize=defFontSize}){
-    double scale = fitsSong(maxWidth, textScaler, song, initSize, chordsVisible: chordsVisible);
+    double scale = fitsSong(maxWidth, textScaler, song, initSize, chordsVisible: chordsVisible, sylView: sylView);
     return scale*initSize;
   }
 
-  /// [fits] dla piosenki [song]. W formacie `syl` z chwytami chwyty stoją
-  /// nad tekstem ([SylSongLayout]), więc mieści się najszersza linia razem
-  /// z chwytami, a nie tekst obok kolumny chwytów.
-  static double fitsSong(double maxWidth, TextScaler textScaler, DisplayedSong song, double fontSize, {required bool chordsVisible}){
-    if(!chordsVisible || song.content.sylParts == null)
+  /// [fits] dla piosenki [song]. W formacie `syl` z chwytami nad tekstem
+  /// ([sylView]) chwyty stoją nad sylabami ([SylSongLayout]), więc mieści
+  /// się najszersza linia razem z chwytami, a nie tekst obok kolumny chwytów.
+  static double fitsSong(double maxWidth, TextScaler textScaler, DisplayedSong song, double fontSize, {required bool chordsVisible, bool sylView = true}){
+    if(!chordsVisible || !sylView || song.content.sylParts == null)
       return fits(maxWidth, textScaler, song.content.text, chordsVisible?song.chords:null, song.content.lineNumStr, fontSize);
 
     bool wrapsAt(double size){

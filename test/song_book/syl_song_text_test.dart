@@ -4,6 +4,7 @@ import 'dart:ui' as ui;
 
 // MaterialApp i motyw — jak w song_widget_template_test.dart.
 // ignore: deprecated_member_use
+import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
@@ -186,6 +187,35 @@ void main(){
     expect(find.byType(SylSongText), findsNothing);
     expect(find.text(lines.content.text), findsOneWidget);
     expect(find.text(lines.content.chords), findsOneWidget);
+  });
+
+  testWidgets('przycisk „Widok akordów”: chwyty w kolumnie obok i z powrotem nad sylabami', (tester) async {
+    phone(tester);
+    settings.showChords = true;
+    final Song syl = _pastempomat();
+    await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(syl), settings, scrollController: ScrollController())));
+    await tester.pumpAndSettle();
+    expect(find.byType(SylSongText), findsOneWidget);
+
+    await tester.tap(find.byIcon(MdiIcons.formatSuperscript));
+    await tester.pumpAndSettle();
+    expect(settings.sylView, isFalse);
+    expect(find.byType(SylSongText), findsNothing);
+    expect(find.text(syl.content.text), findsOneWidget);
+    expect(find.text(syl.content.chords), findsOneWidget);
+
+    await tester.tap(find.byIcon(MdiIcons.viewColumnOutline));
+    await tester.pumpAndSettle();
+    expect(settings.sylView, isTrue);
+    expect(find.byType(SylSongText), findsOneWidget);
+  });
+
+  testWidgets('przycisk „Widok akordów” tylko przy piosence w formacie syl', (tester) async {
+    phone(tester);
+    await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(_pastempomat().inLines), settings, scrollController: ScrollController())));
+    await tester.pumpAndSettle();
+    expect(find.byIcon(MdiIcons.formatSuperscript), findsNothing);
+    expect(find.byIcon(MdiIcons.viewColumnOutline), findsNothing);
   });
 
   testWidgets('wąski ekran: czcionka zmniejszona, aż najszersza linia z chwytami się mieści', (tester) async {

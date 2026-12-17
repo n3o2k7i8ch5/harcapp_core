@@ -965,6 +965,21 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     ),
 
     _ButtonData(
+        name: 'Widok akordów',
+        iconWidget: (_, _, _) => Consumer<SylViewProvider>(
+          builder: (_, prov, _) => Icon(
+            prov.sylView? MdiIcons.formatSuperscript: MdiIcons.viewColumnOutline,
+            size: Dimen.iconSize,
+          ),
+        ),
+        onPressed: (context, _, _){
+          final SylViewProvider prov = SylViewProvider.of(context);
+          prov.sylView = !prov.sylView;
+        },
+        show: (_, songWidget, _) => songWidget.song.content.sylParts != null,
+    ),
+
+    _ButtonData(
         name: 'Albumy',
         iconData: MdiIcons.bookmarkOutline,
         onPressed: (_, songWidget, _) => songWidget.onAlbumsTap?.call(),
@@ -1274,14 +1289,21 @@ class _ContentWidget extends StatelessWidget{
             return Consumer3<TextSizeProvider, ShowChordsProvider, ChordsTrailingProvider>(
                 builder: (context, textSizeProv, showChordsProv, chordsTrailProv, _){
 
+                  // Inny widok — inna szerokość do zmieszczenia.
+                  final bool sylView = Provider.of<SylViewProvider>(context).sylView;
+                  if(textSizeProv.sylView != sylView){
+                    textSizeProv.sylView = sylView;
+                    textSizeProv.forgetSizes();
+                  }
+
                   textSizeProv.tryInit(
                       song, constraints.maxWidth,
                       chordsVisible: showChordsProv.showChords
                   );
 
                   // Format `syl` z chwytami: chwyty nad sylabami, w tekście,
-                  // bez osobnej kolumny.
-                  final bool sylChords = showChordsProv.showChords && song.content.sylParts != null;
+                  // bez osobnej kolumny (chyba że wybrany widok z kolumną).
+                  final bool sylChords = showChordsProv.showChords && sylView && song.content.sylParts != null;
 
                   Widget chordsWidget = Builder(
                       builder: (context){

@@ -33,6 +33,14 @@ abstract class SongBookSettingsTemplate{
   bool get stickyPlaybackBar => true;
   set stickyPlaybackBar(bool value) {}
 
+  /// Czy piosenki w formacie `syl` pokazywać z chwytami nad sylabami
+  /// (inaczej — jak w starym formacie, chwyty w kolumnie obok). Domyślnie
+  /// tak, pamiętane do końca sesji; gospodarz, który chce je zapisać,
+  /// nadpisuje oba.
+  bool get sylView => _sylView;
+  set sylView(bool value) => _sylView = value;
+  bool _sylView = true;
+
   /// Co po skończonym nagraniu.
   AutoplayMode get autoplayMode;
   set autoplayMode(AutoplayMode value);
