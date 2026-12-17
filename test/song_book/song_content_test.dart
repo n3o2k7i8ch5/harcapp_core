@@ -111,11 +111,11 @@ void main(){
     test('SongDraft.content z bieżących części; refren pominięty, gdy wyłączony', (){
       final raw = SongDraft.empty(id: 'x')..title = 'Tytuł';
       raw.refrenPart = SongPart('Ref', 'C', true);
-      raw.songParts = [SongPart('Raz\ndwa', 'a', false), raw.refrenPart];
+      raw.songParts = [SongPart('Raz\ndwa', 'a', false), SongPart.repeat(raw.refrenPart)];
       expect(raw.content.parts, [('Raz\ndwa', 'a\n', false), ('   Ref', 'C', true)]);
       expect(raw.content.text, raw.text);
       // Tekst tak, jak go zapisano: kolejne refreny to jedno powtórzenie.
-      raw.songParts.add(raw.refrenPart);
+      raw.songParts.add(SongPart.repeat(raw.refrenPart));
       expect(raw.content.body, SongBody(
         refren: SongStanza('Ref', 'C', shift: true),
         parts: [SongStanza('Raz\ndwa', 'a'), SongRefrenRepeat(2)],
@@ -123,7 +123,7 @@ void main(){
       expect(raw.content.parts.length, 3);
       raw.songParts.removeLast();
 
-      raw.songParts.first.setText('Trzy');
+      raw.songParts.first.text = 'Trzy';
       expect(raw.content.text, startsWith('Trzy'));
 
       raw.hasRefren = false;

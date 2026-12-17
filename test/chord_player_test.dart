@@ -37,7 +37,7 @@ SongDraft _song() {
   song.hasRefren = false;
   song.songParts.add(
     SongPart.empty()
-      ..setText('Pierwsza linijka\nDruga linijka')
+      ..text = 'Pierwsza linijka\nDruga linijka'
       ..chords = 'C G\na F',
   );
   return song;
@@ -170,7 +170,7 @@ void main() {
     for (int i = 0; i < 6; i++)
       song.songParts.add(
         SongPart.empty()
-          ..setText(List.filled(12, 'linijka').join('\n'))
+          ..text = List.filled(12, 'linijka').join('\n')
           ..chords = List.filled(12, 'C').join('\n'),
       );
     const screen = Size(800, 1000);

@@ -50,7 +50,7 @@ List<String> _distributeChords(List<String> chordChunks, int textCount){
   return result;
 }
 
-List<String> _textChunks(SongPart part) => _splitParagraphs(part.getText())
+List<String> _textChunks(SongPart part) => _splitParagraphs(part.text)
     .where((c) => c.isNotEmpty)
     .toList();
 
