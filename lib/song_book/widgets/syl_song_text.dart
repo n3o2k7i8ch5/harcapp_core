@@ -38,13 +38,13 @@ class SylSongLayout{
   static const double chordDrop = 0.08;
 
   /// Znak pauzy na ekranie (w zapisie [kSylPauseMark]): mała nutka.
-  static const IconData pauseIcon = MdiIcons.musicNote;
+  static const IconData pauseIcon = MdiIcons.musicNoteEighth;
 
   /// Rozmiar nutki pauzy (w ułamku rozmiaru czcionki).
-  static const double pauseIconScale = 0.85;
+  static const double pauseIconScale = 0.7;
 
   /// Odstęp z każdej strony nutki pauzy (w ułamku rozmiaru czcionki).
-  static const double pausePad = 0.2;
+  static const double pausePad = 0.25;
 
   /// Obniżenie nutki pauzy (w ułamku rozmiaru czcionki) — na środek
   /// małych liter.
