@@ -78,24 +78,41 @@ class SongBook{
   StreamSubscription<Set<String>>? _ownChanges;
   final StreamController<Set<String>> _changes = StreamController.broadcast();
 
-  /// Id piosenek własnych, które się zmieniły albo zniknęły — po zapisie,
-  /// ze spisem już aktualnym. Kto pokazuje którąś z nich, otwiera ją od
-  /// nowa ([open]).
+  /// Id piosenek, które się zmieniły albo zniknęły: własnych — po zapisie,
+  /// ze spisem już aktualnym; po ponownym [load] — wszystkich sprzed
+  /// i po nim (cały spis mógł się zmienić). Kto pokazuje którąś z nich,
+  /// otwiera ją od nowa ([open]).
   Stream<Set<String>> get changes => _changes.stream;
 
+  /// Czy spis już raz się wczytał ([load]).
+  bool _loaded = false;
+
   /// Wczytuje spis wszystkich źródeł ([SongStore.load]); kolejne wołanie
-  /// wczytuje go od nowa i zapomina otwarte piosenki ([open]).
+  /// wczytuje go od nowa, zapomina otwarte piosenki ([open]) i ogłasza
+  /// to w [changes].
   Future<void> load() async {
+    final bool reload = _loaded;
+    final Set<String> before = reload? _allIds(): const {};
     try {
       // Pętla z klamrami: DDC (strona w trybie debug) kończy `for-in` bez
       // klamer z `await` w środku po pierwszym obrocie.
       for(final store in _stores){
         await store.load();
       }
+      _loaded = true;
     } finally {
       _opened.forget();
+      if(reload){
+        final Set<String> changed = {...before, ..._allIds()};
+        if(changed.isNotEmpty) _changes.add(changed);
+      }
     }
   }
+
+  Set<String> _allIds() => {
+    for(final pool in SongPool.values)
+      for(final header in headers(pool)) header.id,
+  };
 
   /// Zamyka wszystkie źródła — każde, także gdy wcześniejsze rzuci. Potem
   /// żadna metoda nie działa.
