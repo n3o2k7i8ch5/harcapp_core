@@ -8,9 +8,10 @@ import '../song_map_keys.dart';
 import '../song_text.dart';
 
 /// Wiersz tekstu piosenki w formacie `syl` do pokazania: kawałki linii
-/// ([SylCell]) z szerokościami i odcieniem (`lighter` — co drugi chwyt
-/// jaśniej) albo pusta linia między częściami.
-typedef SylRow = ({List<SylCell> cells, List<double> widths, List<bool> lighter, double indent, String lineNum, bool hasChords});
+/// ([SylCell]) z szerokościami, odcieniem (`lighter` — co drugi chwyt
+/// jaśniej) i szerokością miejsca na kropkę pauzy (`pauseWidths`, 0 — kawałek
+/// bez pauzy) albo pusta linia między częściami.
+typedef SylRow = ({List<SylCell> cells, List<double> widths, List<bool> lighter, List<double> pauseWidths, double indent, String lineNum, bool hasChords});
 
 /// Układ piosenki w formacie `syl` z chwytami nad sylabami: dla każdej linii
 /// kawałki tekstu, każdy z chwytem, który wchodzi na jego początku, i ich
@@ -29,6 +30,9 @@ class SylSongLayout{
   /// Znak pauzy na ekranie (w zapisie [kSylPauseMark]).
   static const String pauseGlyph = '•';
 
+  /// Odstęp z każdej strony kropki pauzy (w ułamku rozmiaru czcionki).
+  static const double pausePad = 0.3;
+
   final List<SylRow> rows;
   final TextStyle textStyle;
   final TextStyle chordStyle;
@@ -42,24 +46,19 @@ class SylSongLayout{
     height: 1,
   );
 
-  /// Styl znaku pauzy: gruby, w kolorze [color].
-  static TextStyle pauseStyleOf(TextStyle textStyle, [Color? color]) => textStyle.copyWith(
-    fontWeight: FontWeight.w900,
-    color: color,
-  );
+  /// Styl znaku pauzy: gruby, w kolorze tekstu.
+  static TextStyle pauseStyleOf(TextStyle textStyle) => textStyle.copyWith(fontWeight: FontWeight.w900);
 
-  /// Kawałek tekstu do pokazania i mierzenia: pauzy jako [pauseGlyph]
-  /// w stylu [pauseStyle].
-  static TextSpan cellSpan(String text, TextStyle style, TextStyle pauseStyle){
-    if(!text.contains(kSylPauseMark)) return TextSpan(text: text, style: style);
-    final List<String> pieces = text.split(kSylPauseMark);
-    return TextSpan(style: style, children: [
-      for(final (i, piece) in pieces.indexed) ...[
-        if(i > 0) TextSpan(text: pauseGlyph, style: pauseStyle),
-        if(piece.isNotEmpty) TextSpan(text: piece),
-      ],
-    ]);
+  /// Tekst kawałka [cell] za kropką pauzy (bez spacji — odstęp daje
+  /// miejsce na kropkę) albo cały tekst, gdy kawałek nie jest pauzą.
+  static String textAfterPause(SylCell cell){
+    if(!isPause(cell)) return cell.text;
+    final String rest = cell.text.substring(kSylPauseMark.length);
+    return rest.startsWith(' ')? rest.substring(1): rest;
   }
+
+  /// Czy kawałek [cell] zaczyna się pauzą (kropka pod chwytem).
+  static bool isPause(SylCell cell) => cell.chord != null && cell.text.startsWith(kSylPauseMark);
 
   /// Układ treści [content] (w formacie `syl`, inaczej — [StateError])
   /// z chwytami [chords] (po transpozycji, jak `DisplayedSong.chords`;
@@ -68,8 +67,9 @@ class SylSongLayout{
     final List<SylSongPart> parts = content.sylParts ??
         (throw StateError('SylSongLayout.of: piosenka nie jest w formacie syl'));
     final TextStyle chordStyle = chordStyleOf(textStyle);
-    final TextStyle pauseStyle = pauseStyleOf(textStyle);
-    final double gap = chordGap*(textStyle.fontSize ?? TextSizeProvider.defFontSize);
+    final double fontSize = textStyle.fontSize ?? TextSizeProvider.defFontSize;
+    final double gap = chordGap*fontSize;
+    final double dotWidth = _width(TextSpan(text: pauseGlyph, style: pauseStyleOf(textStyle)), textScaler) + 2*pausePad*fontSize;
     final double tabWidth = _width(TextSpan(text: kSongTabChar, style: textStyle), textScaler);
 
     // Transpozycja zmienia nazwy chwytów, nie ich liczbę ani kolejność. Gdy
@@ -87,22 +87,32 @@ class SylSongLayout{
     final List<SylRow> rows = [];
     for(final (partIdx, part) in parts.indexed){
       if(partIdx > 0){
-        rows.add((cells: const [], widths: const [], lighter: const [], indent: 0, lineNum: '', hasChords: false));
+        rows.add((cells: const [], widths: const [], lighter: const [], pauseWidths: const [], indent: 0, lineNum: '', hasChords: false));
         lineIdx++;
       }
       for(final SylLine line in part.syl.lines){
         final int n = line.chordNames.length;
         final List<SylCell> cells = sylCells(line, shifted? names.sublist(nameIdx, nameIdx + n): null);
         nameIdx += n;
+        final List<double> chordWidths = [
+          for(final SylCell cell in cells)
+            cell.chord == null? 0: _width(TextSpan(text: cell.chord, style: chordStyle), textScaler),
+        ];
+        // Kropka pauzy na środku pod chwytem.
+        final List<double> pauseWidths = [
+          for(final (i, cell) in cells.indexed)
+            isPause(cell)? max(dotWidth, chordWidths[i] + gap): 0,
+        ];
         rows.add((
           cells: cells,
           widths: [
             for(final (i, cell) in cells.indexed)
               max(
-                _width(cellSpan(cell.text, textStyle, pauseStyle), textScaler),
-                cell.chord == null? 0: _width(TextSpan(text: cell.chord, style: chordStyle), textScaler) + (i < cells.length - 1? gap: 0),
+                pauseWidths[i] + _width(TextSpan(text: textAfterPause(cell), style: textStyle), textScaler),
+                cell.chord == null? 0: chordWidths[i] + (i < cells.length - 1 && pauseWidths[i] == 0? gap: 0),
               ),
           ],
+          pauseWidths: pauseWidths,
           lighter: [
             for(final SylCell cell in cells)
               cell.chord == null? lighter: (lighter = !lighter),
@@ -137,10 +147,10 @@ class SylSongLayout{
 }
 
 /// Tekst piosenki w formacie `syl`: mniejsze chwyty tuż nad sylabami, na
-/// których wchodzą, przedłużenie głoski jako `_`, pauza jako gruba kropka
-/// w kolorze [hintColor]. Tekst i chwyty na zmianę w kolorze tekstu
-/// i [lighterColor] — zmiana odcienia pokazuje, gdzie wchodzi następny
-/// chwyt. Linia bez chwytów — sam tekst. Numer linii po prawej, jak
+/// których wchodzą, przedłużenie głoski jako `_`, pauza jako gruba kropka.
+/// Tekst, kropki i chwyty na zmianę w kolorze tekstu i [lighterColor] —
+/// zmiana odcienia pokazuje, gdzie wchodzi następny chwyt. Linia bez
+/// chwytów — sam tekst. Numer linii po prawej, jak
 /// w starym formacie. Dotknięcie chwytów — [onChordsTap] (transpozycja),
 /// jak kolumna chwytów w starym formacie.
 class SylSongText extends StatelessWidget{
@@ -156,8 +166,6 @@ class SylSongText extends StatelessWidget{
   final TextStyle numStyle;
   /// Kolor co drugiego chwytu i jego tekstu.
   final Color lighterColor;
-  /// Kolor kropek pauzy.
-  final Color hintColor;
   final void Function()? onChordsTap;
   final void Function()? onChordsLongPress;
 
@@ -165,7 +173,6 @@ class SylSongText extends StatelessWidget{
     required this.textStyle,
     required this.numStyle,
     required this.lighterColor,
-    required this.hintColor,
     this.onChordsTap,
     this.onChordsLongPress,
     super.key,
@@ -207,47 +214,65 @@ class SylSongText extends StatelessWidget{
 
   Widget _line(SylRow row, SylSongLayout layout){
     if(row.cells.isEmpty) return Text('', style: layout.textStyle);
-    final TextStyle pauseStyle = SylSongLayout.pauseStyleOf(layout.textStyle, hintColor);
     TextStyle shade(TextStyle style, bool lighter) => lighter? style.copyWith(color: lighterColor): style;
-    TextSpan textSpan(int i) => SylSongLayout.cellSpan(row.cells[i].text, shade(layout.textStyle, row.lighter[i]), pauseStyle);
 
     if(!row.hasChords)
-      return Text.rich(textSpan(0), softWrap: false);
+      return Text(row.cells.map((c) => c.text).join(), style: shade(layout.textStyle, row.lighter.first), softWrap: false);
+
+    // Bez interlinii nad tekstem — chwyt tuż nad sylabą.
+    const TextHeightBehavior tight = TextHeightBehavior(applyHeightToFirstAscent: false);
     return Row(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         for(final (i, cell) in row.cells.indexed)
-          SizedBox(
-            width: row.widths[i],
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                GestureDetector(
-                  behavior: HitTestBehavior.opaque,
-                  onTap: onChordsTap,
-                  onLongPress: onChordsLongPress,
-                  child: SizedBox(
-                    width: row.widths[i],
-                    child: Text(
-                      cell.chord ?? '',
-                      style: shade(layout.chordStyle, row.lighter[i]),
-                      softWrap: false,
-                      overflow: TextOverflow.visible,
+          Builder(builder: (context){
+            final TextStyle textStyle = shade(layout.textStyle, row.lighter[i]);
+            final double pauseWidth = row.pauseWidths[i];
+            final bool pause = pauseWidth > 0;
+            return SizedBox(
+              width: row.widths[i],
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: onChordsTap,
+                    onLongPress: onChordsLongPress,
+                    child: SizedBox(
+                      width: pause? pauseWidth: row.widths[i],
+                      child: Text(
+                        cell.chord ?? '',
+                        style: shade(layout.chordStyle, row.lighter[i]),
+                        textAlign: pause? TextAlign.center: TextAlign.start,
+                        softWrap: false,
+                        overflow: TextOverflow.visible,
+                      ),
                     ),
                   ),
-                ),
-                // Bez interlinii nad tekstem — chwyt tuż nad sylabą.
-                Text.rich(
-                  textSpan(i),
-                  softWrap: false,
-                  overflow: TextOverflow.visible,
-                  textHeightBehavior: const TextHeightBehavior(applyHeightToFirstAscent: false),
-                ),
-              ],
-            ),
-          ),
+                  if(pause)
+                    Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        SizedBox(
+                          width: pauseWidth,
+                          child: Text(
+                            SylSongLayout.pauseGlyph,
+                            style: SylSongLayout.pauseStyleOf(textStyle),
+                            textAlign: TextAlign.center,
+                            textHeightBehavior: tight,
+                          ),
+                        ),
+                        Text(SylSongLayout.textAfterPause(cell), style: textStyle, softWrap: false, overflow: TextOverflow.visible, textHeightBehavior: tight),
+                      ],
+                    )
+                  else
+                    Text(cell.text, style: textStyle, softWrap: false, overflow: TextOverflow.visible, textHeightBehavior: tight),
+                ],
+              ),
+            );
+          }),
       ],
     );
   }

@@ -96,18 +96,24 @@ void main(){
     for(final Element cell in cells){
       final Column column = (cell.widget as SizedBox).child as Column;
       final Text chord = ((column.children[0] as GestureDetector).child as SizedBox).child as Text;
-      final Text text = column.children[1] as Text;
+      // Pauza: kropka na środku pod chwytem, potem tekst.
+      final Widget below = column.children[1];
+      final Text text = below is Row? (below.children[0] as SizedBox).child as Text: below as Text;
+      final bool pause = below is Row;
       final Finder chordFinder = find.descendant(of: find.byWidget(cell.widget), matching: find.byWidget(chord));
       final Finder textFinder = find.descendant(of: find.byWidget(cell.widget), matching: find.byWidget(text));
       final Rect chordRect = tester.getRect(chordFinder);
       final Rect textRect = tester.getRect(textFinder);
-      expect(chordRect.left, textRect.left, reason: '„${chord.data}” nad „${text.data}”');
+      if(pause) expect(chordRect.center.dx, moreOrLessEquals(textRect.center.dx), reason: '„${chord.data}” nad kropką');
+      else expect(chordRect.left, textRect.left, reason: '„${chord.data}” nad „${text.data}”');
       expect(chordRect.bottom, lessThanOrEqualTo(textRect.top + 0.01), reason: '„${chord.data}” nad „${text.data}”');
       if(chord.data!.isEmpty) continue;
       final RenderParagraph paragraph = tester.renderObject<RenderParagraph>(find.descendant(of: chordFinder, matching: find.byType(RichText)));
-      final double chordRight = chordRect.left + paragraph.getMaxIntrinsicWidth(double.infinity);
+      final double chordWidth = paragraph.getMaxIntrinsicWidth(double.infinity);
+      final double chordLeft = pause? chordRect.center.dx - chordWidth/2: chordRect.left;
+      final double chordRight = chordLeft + chordWidth;
       if(lastTop == chordRect.top && lastChordRight != null)
-        expect(chordRect.left, greaterThan(lastChordRight), reason: '„${chord.data}” nachodzi na poprzedni');
+        expect(chordLeft, greaterThan(lastChordRight), reason: '„${chord.data}” nachodzi na poprzedni');
       lastChordRight = chordRight;
       lastTop = chordRect.top;
     }
@@ -122,7 +128,6 @@ void main(){
       textStyle: TextSizeProvider.songTextStyle(16),
       numStyle: TextSizeProvider.songTextStyle(12),
       lighterColor: const Color(0xFF888888),
-      hintColor: const Color(0xFFBBBBBB),
     ))));
     expectChordsOverSyllables(tester);
 
@@ -130,7 +135,7 @@ void main(){
     Rect rectOf(String text) => tester.getRect(find.text(text).first);
     expect(rectOf('re').left, rectOf('_js ').left - (rectOf('_js ').left - rectOf('re').left));
     expect(find.text('_js '), findsOneWidget);
-    expect(find.text('${SylSongLayout.pauseGlyph} '), findsWidgets);
+    expect(find.text(SylSongLayout.pauseGlyph), findsWidgets);
     expect(find.text('_st'), findsNWidgets(3), reason: 'refren trzy razy');
     // Przejście bez tekstu: same pauzy.
     expect(find.text('B'), findsWidgets);
@@ -146,7 +151,6 @@ void main(){
       textStyle: TextSizeProvider.songTextStyle(16),
       numStyle: TextSizeProvider.songTextStyle(12),
       lighterColor: const Color(0xFF888888),
-      hintColor: const Color(0xFFBBBBBB),
     ))));
     expectChordsOverSyllables(tester);
     // „Wpatrzony w [B]białe snopy światła [F]” → C i G.
