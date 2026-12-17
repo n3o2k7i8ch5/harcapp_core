@@ -33,52 +33,46 @@ final Song _song = Song.fromMap('o!_ognisko', {
   'parts': [{'text': 'Płonie ognisko i szumią knieje', 'chords': 'a C', 'shift': false}],
 });
 
-/// Woła [shiftSongChords] w drzewie z ustawieniami śpiewnika.
-Future<int?> _shift(WidgetTester tester, DisplayedSong song, SongUserStateStore? states, TextSizeProvider prov, {required bool up}) async {
-  int? result;
-  await tester.pumpWidget(HarcAppSongBook(
-    Builder(builder: (context){
-      result = shiftSongChords(context, song, states, prov, up: up);
-      return const SizedBox.shrink();
-    }),
-    TestSettings(),
-  ));
-  return result;
+/// Szerokość kolumny, w której `a C` mieści się czcionką 18, a szersze
+/// `b Cis` dopiero 17 — przeliczenie musi zobaczyć nowe chwyty.
+const double _maxWidth = 640;
+
+/// Kontekst z ustawieniami śpiewnika; [shiftSongChords] wołane już po
+/// zbudowaniu, nie w trakcie.
+Future<BuildContext> _context(WidgetTester tester) async {
+  await tester.pumpWidget(HarcAppSongBook(const SizedBox.shrink(), TestSettings()));
+  return tester.element(find.byType(SizedBox));
 }
 
 void main(){
 
   late _States states;
+  late DisplayedSong song;
   late TextSizeProvider prov;
   late int notified;
 
   setUp((){
     states = _States();
+    song = DisplayedSong(_song, states);
     prov = TextSizeProvider(TextScaler.noScaling)
-      ..tryInit(DisplayedSong(_song), 400, chordsVisible: true);
+      ..tryInit(song, _maxWidth, chordsVisible: true);
     notified = 0;
     prov.addListener(() => notified++);
   });
 
-  testWidgets('w górę: zapis od razu, rozmiar tekstu przeliczony, nowa transpozycja', (tester) async {
-    final DisplayedSong song = DisplayedSong(_song, states);
-    expect(await _shift(tester, song, states, prov, up: true), 1);
+  testWidgets('w górę: zapis od razu, rozmiar tekstu przeliczony z nowymi chwytami, nowa transpozycja', (tester) async {
+    expect(prov.value, 18);
+    expect(shiftSongChords(await _context(tester), song, states, prov, up: true), 1);
     expect(states.chordShifts['o!_ognisko'], 1);
     expect(song.chords, 'b Cis');
     expect(notified, 1);
+    expect(prov.value, 17);
   });
 
   testWidgets('w dół od zera: modulo 12', (tester) async {
-    final DisplayedSong song = DisplayedSong(_song, states);
-    expect(await _shift(tester, song, states, prov, up: false), 11);
+    expect(shiftSongChords(await _context(tester), song, states, prov, up: false), 11);
     expect(states.chordShifts['o!_ognisko'], 11);
-  });
-
-  testWidgets('bez magazynu: null, nic się nie zmienia', (tester) async {
-    final DisplayedSong song = DisplayedSong(_song);
-    expect(await _shift(tester, song, null, prov, up: true), isNull);
-    expect(song.chords, 'a C');
-    expect(notified, 0);
+    expect(song.chords, 'gis H');
   });
 
 }

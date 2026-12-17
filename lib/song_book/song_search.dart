@@ -49,21 +49,25 @@ final class LatestSongSearch{
 
   /// Szuka [phrase] i podaje trafienia [onHits] — chyba że w międzyczasie
   /// zaczęło się nowe szukanie albo [cancel]. Fraza bez słów
-  /// ([searchableWords]) — bez szukania, trafienia `null`. [stillValid] —
-  /// czy to szukanie wciąż najnowsze (dla dalszej obróbki).
+  /// ([searchableWords]) — bez szukania, trafienia `null`. Błąd [search]
+  /// przepada razem z wynikiem nieaktualnego szukania; aktualnego — leci dalej.
   Future<void> run(
     String phrase,
-    void Function(Map<String, SongSearchMatch>? hits, bool Function() stillValid) onHits,
+    void Function(Map<String, SongSearchMatch>? hits) onHits,
   ) async {
     final int runId = ++_lastRunId;
     bool stillValid() => runId == _lastRunId;
 
-    final Map<String, SongSearchMatch>? hits = searchableWords(phrase).isEmpty?
-      null:
-      await search(phrase);
+    final Map<String, SongSearchMatch>? hits;
+    try {
+      hits = searchableWords(phrase).isEmpty? null: await search(phrase);
+    } on Object {
+      if(!stillValid()) return;
+      rethrow;
+    }
     if(!stillValid()) return;
 
-    onHits(hits, stillValid);
+    onHits(hits);
   }
 
   /// Porzuca trwające szukanie — jego wynik nie trafi do `onHits` ([run]).

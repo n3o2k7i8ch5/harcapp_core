@@ -100,18 +100,22 @@ void main(){
     expect(find.text('nie ma'), findsOneWidget);
   });
 
-  testWidgets('błąd — failedBuilder; ponowienie otwiera od nowa', (tester) async {
+  testWidgets('błąd — failedBuilder; ponowienie od razu wczytuje i otwiera od nowa', (tester) async {
     book.failing.add('o!_a');
     await _pump(tester, book, 'o!_a');
     await tester.pump();
     expect(find.text('błąd'), findsOneWidget);
 
     book.failing.clear();
+    final Completer<void> reading = book.pending['o!_a'] = Completer();
     await tester.tap(find.text('błąd'));
     await tester.pump();
-    await tester.pump();
-    expect(find.text('piosenka A'), findsOneWidget);
+    expect(find.text('wczytuje'), findsOneWidget);
     expect(book.opens, 2);
+
+    reading.complete();
+    await tester.pumpAndSettle();
+    expect(find.text('piosenka A'), findsOneWidget);
   });
 
   testWidgets('zmiana songId: bez poprzedniej piosenki, potem nowa', (tester) async {
@@ -138,6 +142,50 @@ void main(){
     expect(find.text('piosenka B'), findsOneWidget);
   });
 
+  testWidgets('błąd starszego otwarcia przepada', (tester) async {
+    final Completer<void> readingA = book.pending['o!_a'] = Completer();
+    book.failing.add('o!_a');
+    final Completer<void> readingB = book.pending['o!_b'] = Completer();
+    await _pump(tester, book, 'o!_a');
+    await _pump(tester, book, 'o!_b');
+    readingA.complete();
+    await tester.pump();
+    expect(find.text('wczytuje'), findsOneWidget);
+
+    readingB.complete();
+    await tester.pumpAndSettle();
+    expect(find.text('piosenka B'), findsOneWidget);
+  });
+
+  testWidgets('trwające otwarcie przerwane niedawno otwartą: jej wynik przepada', (tester) async {
+    await book.open('o!_b');
+    final Completer<void> readingA = book.pending['o!_a'] = Completer();
+    await _pump(tester, book, 'o!_a');
+    expect(find.text('wczytuje'), findsOneWidget);
+
+    await _pump(tester, book, 'o!_b');
+    expect(find.text('piosenka B'), findsOneWidget);
+    readingA.complete();
+    await tester.pumpAndSettle();
+    expect(find.text('piosenka B'), findsOneWidget);
+    expect(book.opens, 2);
+  });
+
+  for(final bool fails in [false, true]){
+    testWidgets('dispose w trakcie otwierania: ${fails? 'błąd': 'wynik'} przepada, bez słuchania zmian', (tester) async {
+      final Completer<void> reading = book.pending['o!_a'] = Completer();
+      if(fails) book.failing.add('o!_a');
+      await _pump(tester, book, 'o!_a');
+      expect(book.changed.hasListener, isTrue);
+
+      await tester.pumpWidget(const SizedBox.shrink());
+      expect(book.changed.hasListener, isFalse);
+      reading.complete();
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+    });
+  }
+
   testWidgets('zmiana w SongBook.changes: otwiera od nowa, do tego czasu poprzednia wersja', (tester) async {
     await _pump(tester, book, 'o!_a');
     await tester.pump();
@@ -154,6 +202,19 @@ void main(){
     reading.complete();
     await tester.pumpAndSettle();
     expect(find.text('piosenka A2'), findsOneWidget);
+  });
+
+  testWidgets('nieudane ponowne otwarcie po zmianie — zostaje poprzednia wersja', (tester) async {
+    await _pump(tester, book, 'o!_a');
+    await tester.pump();
+    book.forget('o!_a');
+    book.failing.add('o!_a');
+    book.changed.add({'o!_a'});
+    await tester.pump();
+    await tester.pump();
+    expect(book.opens, 2);
+    expect(find.text('piosenka A'), findsOneWidget);
+    expect(find.text('błąd'), findsNothing);
   });
 
   testWidgets('zmiana innej piosenki — bez otwierania', (tester) async {

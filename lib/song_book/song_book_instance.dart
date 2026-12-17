@@ -34,13 +34,19 @@ final class SongBookInstance{
     try {
       await book.load();
     } on Object {
-      await book.close();
+      // Błąd zamykania nie przesłoni błędu wczytania.
+      try {
+        await book.close();
+      } on Object catch(_) {}
       rethrow;
     }
     return _book = book;
   }
 
-  /// Podstawia śpiewnik — tylko dla testów (w apce `songBookForTest`).
-  set bookForTest(SongBook? book) => _book = book;
+  /// Podstawia śpiewnik — tylko dla testów.
+  set bookForTest(SongBook? book){
+    _book = book;
+    _opening = null;
+  }
 
 }

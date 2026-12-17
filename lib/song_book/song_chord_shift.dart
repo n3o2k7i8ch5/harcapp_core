@@ -11,16 +11,15 @@ import 'song_user_state.dart';
 /// chwytów), wspólna dla apki i strony. Bez czekania na zapis: nowa wartość
 /// jest w [userStates] od razu, a szablon zaraz rysuje chwyty od nowa. Inne
 /// chwyty bywają szersze — tekst [textSizeProv] przemierza na nowo.
-/// Zwraca nową transpozycję; `null` — bez magazynu ([userStates]), nic się
-/// nie zmienia.
-int? shiftSongChords(
+/// [song] musi czytać stan z tego samego [userStates]. Zwraca nową
+/// transpozycję.
+int shiftSongChords(
   BuildContext context,
   DisplayedSong song,
-  SongUserStateStore? userStates,
+  SongUserStateStore userStates,
   TextSizeProvider textSizeProv, {
   required bool up,
 }){
-  if(userStates == null) return null;
   final int chordShift = song.state.chordShift;
   unawaited(userStates.setChordShift(
     song.id,

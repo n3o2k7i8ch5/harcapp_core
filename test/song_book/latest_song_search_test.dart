@@ -58,7 +58,7 @@ void main(){
     late List<String> searched;
     late Map<String, Completer<Map<String, SongSearchMatch>>> pending;
     late LatestSongSearch search;
-    late List<(Map<String, SongSearchMatch>?, bool Function())> reported;
+    late List<Map<String, SongSearchMatch>?> reported;
 
     setUp((){
       searched = [];
@@ -70,13 +70,12 @@ void main(){
       });
     });
 
-    void onHits(Map<String, SongSearchMatch>? hits, bool Function() stillValid) => reported.add((hits, stillValid));
+    void onHits(Map<String, SongSearchMatch>? hits) => reported.add(hits);
 
     test('fraza bez słów: bez szukania, trafienia null', () async {
       await search.run(' :- ', onHits);
       expect(searched, isEmpty);
-      expect(reported.single.$1, isNull);
-      expect(reported.single.$2(), isTrue);
+      expect(reported, [null]);
     });
 
     test('trafienia frazy trafiają do onHits', () async {
@@ -84,7 +83,7 @@ void main(){
       pending['ogni']!.complete({'o!_a': SongSearchMatch.titleStart});
       await run;
       expect(searched, ['ogni']);
-      expect(reported.single.$1, {'o!_a': SongSearchMatch.titleStart});
+      expect(reported, [{'o!_a': SongSearchMatch.titleStart}]);
     });
 
     test('starsze szukanie, zastąpione nowym, przepada — także gdy kończy później', () async {
@@ -94,21 +93,42 @@ void main(){
       await second;
       pending['ogni']!.complete({'o!_a': SongSearchMatch.titleStart});
       await first;
-      expect(reported.single.$1, {'o!_b': SongSearchMatch.title});
+      expect(reported, [{'o!_b': SongSearchMatch.title}]);
     });
 
-    test('cancel: trwające szukanie przepada, stillValid gaśnie', () async {
+    test('szukanie zastąpione pustą frazą przepada', () async {
+      final Future<void> run = search.run('ogni', onHits);
+      await search.run('', onHits);
+      pending['ogni']!.complete({'o!_a': SongSearchMatch.titleStart});
+      await run;
+      expect(reported, [null]);
+    });
+
+    test('cancel: trwające szukanie przepada', () async {
       final Future<void> run = search.run('ogni', onHits);
       search.cancel();
       pending['ogni']!.complete({});
       await run;
       expect(reported, isEmpty);
+    });
 
-      await search.run('', onHits);
-      final bool Function() stillValid = reported.single.$2;
-      expect(stillValid(), isTrue);
+    test('błąd aktualnego szukania leci dalej', () async {
+      final Future<void> run = search.run('ogni', onHits);
+      pending['ogni']!.completeError(StateError('zamknięta baza'));
+      await expectLater(run, throwsStateError);
+      expect(reported, isEmpty);
+    });
+
+    test('błąd zastąpionego albo porzuconego szukania przepada', () async {
+      final Future<void> replaced = search.run('ogni', onHits);
+      final Future<void> latest = search.run('rzeka', onHits);
+      pending['ogni']!.completeError(StateError('zamknięta baza'));
+      await replaced;
+
       search.cancel();
-      expect(stillValid(), isFalse);
+      pending['rzeka']!.completeError(StateError('zamknięta baza'));
+      await latest;
+      expect(reported, isEmpty);
     });
 
   });

@@ -9,10 +9,11 @@ import '../song_book.dart';
 /// wspólne dla apki i strony. Niedawno otwierana ([SongBook.opened]) jest
 /// od razu; inaczej do czasu otwarcia — [loadingBuilder]. Brak piosenki —
 /// [missingBuilder], nieudane otwarcie — [failedBuilder] (z ponowieniem).
-/// Zmiana [songId] — od nowa, bez poprzedniej piosenki. Gdy piosenka się
-/// zmieni ([SongBook.changes], np. edycja własnej), otwiera ją od nowa,
-/// a do tego czasu pokazuje poprzednią wersję. Otwarta piosenka niesie całą
-/// treść, więc nic nie zniknie spod widżetu ani spod stron otwartych nad nim.
+/// Zmiana [songId] albo [book] — od nowa, bez poprzedniej piosenki. Gdy
+/// piosenka się zmieni ([SongBook.changes], np. edycja własnej), otwiera ją
+/// od nowa, a do tego czasu (także gdy to się nie uda) pokazuje poprzednią
+/// wersję. Otwarta piosenka niesie całą treść, więc nic nie zniknie spod
+/// widżetu ani spod stron otwartych nad nim.
 class DisplayedSongLoader extends StatefulWidget{
 
   final SongBook book;
@@ -43,12 +44,15 @@ class DisplayedSongLoader extends StatefulWidget{
 
 }
 
+/// Co pokazać, póki nie ma piosenki.
 enum _Status{opening, missing, failed}
 
 class _DisplayedSongLoaderState extends State<DisplayedSongLoader>{
 
   /// Ostatnio otwarta wersja; zostaje do końca ponownego otwarcia po zmianie.
   DisplayedSong? _song;
+
+  /// Znaczy tylko bez [_song].
   _Status _status = _Status.opening;
   StreamSubscription<Set<String>>? _changes;
 
@@ -63,12 +67,13 @@ class _DisplayedSongLoaderState extends State<DisplayedSongLoader>{
         if(!mounted || run != _openRun) return;
         setState((){
           _song = song;
-          _status = song == null? _Status.missing: _Status.opening;
+          if(song == null) _status = _Status.missing;
         });
       },
       onError: (Object e){
         logger.e('DisplayedSongLoader: cannot open "$songId".\n$e');
-        if(!mounted || run != _openRun) return;
+        // Z piosenką na ekranie (nieudane ponowne otwarcie) — zostaje ona.
+        if(!mounted || run != _openRun || _song != null) return;
         setState(() => _status = _Status.failed);
       },
     );
