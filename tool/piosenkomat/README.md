@@ -278,7 +278,7 @@ song/
   wątku**, i bez zgłoszeń ze strony (`[hrcpsng/web]` w temacie) — te odpadają
   już w query, więc nie zajmują miejsc w `-n`. Innych mejli narzędzie nie czyta
   i nie etykietuje.
-- **Zgłoszenie = wątek.** Reprezentantem jest najnowsza wiadomość z własnym kodem
+- **Zgłoszenie = wątek.** Reprezentantem jest najnowsza wiadomość z własnym JSON-em
   piosenki (nie z cytatu) od nadawcy ≠ skrzynka HarcApp; gdy takiej nie ma poza
   pierwszą — pierwsza. Pozostałe wiadomości to dopiski. Etykiety idą na cały wątek.
 - `song/auto` zawsze towarzyszy jednej etykiecie stanu. Twoje decyzje to te bez `auto`.
@@ -515,7 +515,7 @@ Nowa piosenka rozbita na stronie na dwie wchodzi cała. **Bezpieczniki**
 (`--force` przechodzi): eksport bez żadnej piosenki, odrzucona ponad połowa.
 
 **`final-*`** to `reviewed-*` bez pola `piosenkomat`. Przy poprawkach `review`
-ustawia `id = correction_target` — apka referencjonuje piosenki po `lclId`
+ustawia `id = correction_target` — apka referencjonuje piosenki po `id`
 (ulubione, albumy, oceny), więc poprawiony tytuł nie może zmienić id — i wypisuje
 listę „co podmienić”. Cel zgadnięty dostaje w tej liście dopisek, bo podmiana po
 złym id kosztuje cudzą piosenkę.

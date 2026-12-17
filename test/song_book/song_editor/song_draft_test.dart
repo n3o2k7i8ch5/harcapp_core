@@ -208,11 +208,11 @@ void main() {
     ]){
       test('$name: editing the copy leaves the original alone and back', () {
         final original = filled();
-        final String code = original.songJson;
+        final String songJson = original.songJson;
 
         final copied = copyOf(original);
         edit(copied);
-        expect(original.songJson, code);
+        expect(original.songJson, songJson);
 
         final again = copyOf(original);
         edit(original);
@@ -240,13 +240,13 @@ void main() {
         final original = filled();
         final SongPart other = SongPart('Inny refren', 'G', true);
         original.songParts.add(SongPart.repeat(other));
-        final String code = original.songJson;
+        final String songJson = original.songJson;
 
         final copied = copyOf(original);
         copied.songParts.last.text = 'x';
         copied.refrenPart.text = 'y';
         expect(other.text, 'Inny refren');
-        expect(original.songJson, code);
+        expect(original.songJson, songJson);
       });
     }
   });

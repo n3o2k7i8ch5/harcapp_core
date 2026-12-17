@@ -2,7 +2,7 @@
 // `db/song_rows.dart` (wiersze → [Song]), bez zapytań.
 //
 // Ze stratą (zob. `songs_schema.dart`), więc tylko dla bazy śpiewnika
-// ([PublishedSongsDb]); prawdą piosenek własnych jest ich kod.
+// ([PublishedSongsDb]); prawdą piosenek własnych jest ich JSON.
 
 import 'dart:convert';
 

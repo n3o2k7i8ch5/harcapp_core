@@ -7,12 +7,9 @@ import 'providers.dart';
 
 export '../../song_part_errors.dart';
 
-int handleAllErrors(BuildContext context){
-  int errCount = 0;
-  errCount += TextTooLongError.handleNotifyErrorsFrom(context);
-  errCount += ChordsMissingError.handleNotifyErrorsFrom(context);
-  
-  return errCount;
+void handleAllErrors(BuildContext context){
+  TextTooLongError.handleNotifyErrorsFrom(context);
+  ChordsMissingError.handleNotifyErrorsFrom(context);
 }
 
 abstract class SongEditError{

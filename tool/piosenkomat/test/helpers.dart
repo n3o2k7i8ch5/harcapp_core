@@ -140,10 +140,10 @@ List<SongDraft> roundTrip(List<SongDraft> songs) {
 
   // W kolejności, w jakiej zapisuje `encodeHrcpsng`: po tytule.
   final sorted = [...songs]..sort((a, b) => compareText(a.title, b.title));
-  final code = encodeHrcpsngEntries(official: [
+  final hrcpsng = encodeHrcpsngEntries(official: [
     for (final s in sorted) (idOf(s), s.toMap(withPiosenkomatData: true)),
   ]);
-  final (official, hidden) = importHrcpsng(code);
+  final (official, hidden) = importHrcpsng(hrcpsng);
   return [...official, ...hidden];
 }
 

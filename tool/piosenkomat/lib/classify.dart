@@ -125,7 +125,7 @@ List<Classified> classifyBatch(
 }
 
 /// Jeden wątek → jedno zgłoszenie. Reprezentant: najnowsza wiadomość
-/// z własnym kodem piosenki od nadawcy ≠ skrzynka HarcApp; gdy poza pierwszą
+/// z własnym JSON-em piosenki od nadawcy ≠ skrzynka HarcApp; gdy poza pierwszą
 /// takiej nie ma — pierwsza. Dzięki temu autor, który poprawił piosenkę
 /// i odesłał przez „Odpowiedz”, dostaje ten sam wynik, co nowym mejlem.
 /// Pozostałe wiadomości dostarczają tylko dopisków.
@@ -406,11 +406,11 @@ DateTime _dateOf(ContribMessage m) => m.date ?? DateTime(0);
 int _cmpDate(DateTime? a, DateTime? b) => (a ?? DateTime(0)).compareTo(b ?? DateTime(0));
 
 /// Dopisek z wiadomości wątku, która nie jest reprezentantem. Gdy niesie
-/// własny kod piosenki (starsza wersja), bierzemy pole na wiadomość z jej
+/// własny JSON piosenki (starsza wersja), bierzemy pole na wiadomość z jej
 /// szablonu; gdy to zwykła odpowiedź — cały jej własny tekst, bez cytatu
 /// i bez linii „Dnia … napisał(a):”.
 String? _userMessageOf(ContribMessage m) {
-  // Nowy format: w treści nie ma kodu piosenki, jest sam dopisek.
+  // Nowy format: w treści nie ma JSON-a piosenki, jest sam dopisek.
   if (m.submissionAttachment != null) return extractSubmissionUserMessage(m.body);
   if (m.hasUnquotedSong) {
     try {
@@ -420,7 +420,7 @@ String? _userMessageOf(ContribMessage m) {
     }
   }
   final own = ownReplyText(m.body);
-  // Cytat bez `>` (klient pocztowy bywa kreatywny) wciągnąłby tu cały kod
+  // Cytat bez `>` (klient pocztowy bywa kreatywny) wciągnąłby tu cały JSON
   // piosenki — stąd jeszcze cięcie po znacznikach szablonu.
   return stripSubmissionTemplate(own);
 }
@@ -434,7 +434,7 @@ String? _conversationTextOf(ContribMessage m) {
   return note.isEmpty ? null : note;
 }
 
-/// Nasza odpowiedź w wątku: ze skrzynki HarcAppa i bez kodu piosenki.
+/// Nasza odpowiedź w wątku: ze skrzynki HarcAppa i bez JSON-a piosenki.
 /// Zgłoszenie wysłane z samej skrzynki (test, przekazanie) dalej jest
 /// zgłoszeniem — niesie piosenkę.
 bool _isOurReply(ContribMessage m) => _isOurs(m) && !m.hasUnquotedSong;

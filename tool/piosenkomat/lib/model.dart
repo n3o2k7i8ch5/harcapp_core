@@ -405,7 +405,7 @@ class ContribMessage {
 /// a porównanie z resztą paczki — `matchWithinBatch`, bo to fakt o paczce,
 /// nie o zgłoszeniu.
 class Submission {
-  /// Reprezentant wątku: najnowsza wiadomość z własnym kodem piosenki od
+  /// Reprezentant wątku: najnowsza wiadomość z własnym JSON-em piosenki od
   /// nadawcy ≠ skrzynka HarcApp; gdy takiej nie ma poza pierwszą — pierwsza.
   final ContribMessage message;
   /// Wszystkie wiadomości wątku, od najstarszej.

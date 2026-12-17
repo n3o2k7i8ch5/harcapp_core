@@ -72,7 +72,7 @@ void main(){
       await db.close();
       final File golden = File('test/song_book/goldens/own_songs_db_schema.txt');
       expect(schema, golden.readAsStringSync().trimRight(),
-        reason: 'Zmienił się schemat bazy własnych: podbij OwnSongsDb.schema (indeks przebuduje się z kodów) i zaktualizuj ${golden.path}.');
+        reason: 'Zmienił się schemat bazy własnych: podbij OwnSongsDb.schema (indeks przebuduje się z JSON-ów) i zaktualizuj ${golden.path}.');
     });
   });
 
@@ -97,11 +97,11 @@ void main(){
     final String rows = lines.join('\n');
     if(autoUpdateGoldenFiles) golden.writeAsStringSync('$rows\n');
     expect(rows, golden.readAsStringSync().trimRight(),
-      reason: 'Zmieniło się to, co z piosenki liczy indeks bazy własnych: podbij OwnSongsDb.schema (indeks przebuduje się z kodów) i zaktualizuj ${golden.path}.');
+      reason: 'Zmieniło się to, co z piosenki liczy indeks bazy własnych: podbij OwnSongsDb.schema (indeks przebuduje się z JSON-ów) i zaktualizuj ${golden.path}.');
   });
 
   group('zapis', (){
-    test('kod, indeks i szukanie zmieniają się razem; zepsuty kod zostaje poza indeksem', () async {
+    test('JSON, indeks i szukanie zmieniają się razem; zepsuty JSON zostaje poza indeksem', () async {
       final OwnSongsDb db = await ownSongsDbInMemory({'own-1': _songJson('Pierwsza'), 'zla': 'to nie json'});
       expect(await db.songJsons(), {'own-1': _songJson('Pierwsza')});
       expect(await db.brokenIds(), ['zla']);
@@ -121,7 +121,7 @@ void main(){
       await db.close();
     });
 
-    test('dopisanie brakujących: kod w bazie wygrywa', () async {
+    test('dopisanie brakujących: JSON w bazie wygrywa', () async {
       final OwnSongsDb db = await ownSongsDbInMemory({'own-1': _songJson('W bazie')});
       final Set<String> added = await db.addMissingSongJsons({'own-1': _songJson('Z pliku'), 'own-2': _songJson('Nowa'), 'zla': '[]'});
       expect(added, {'own-2', 'zla'});
@@ -133,9 +133,9 @@ void main(){
     });
   });
 
-  // Losowe zapisy i usunięcia przez store: indeks zawsze zgodny z kodami,
+  // Losowe zapisy i usunięcia przez store: indeks zawsze zgodny z JSON-ami,
   // a szukanie w bazie — z regułą w pamięci (`SongSearchFields.match`).
-  test('własność: po losowych zapisach i usunięciach indeks i szukanie zgodne z kodami', () async {
+  test('własność: po losowych zapisach i usunięciach indeks i szukanie zgodne z JSON-ami', () async {
     final List<Map> sources = [
       for(final (i, e) in (await publishedSongEntries()).indexed)
         if(i % 25 == 0) e.song,
@@ -216,17 +216,17 @@ void main(){
     await store.close();
   }, timeout: const Timeout(Duration(minutes: 3)));
 
-  test('nowa wersja schematu przebudowuje indeks z kodów', () async {
+  test('nowa wersja schematu przebudowuje indeks z JSON-ów', () async {
     final String path = '${tmp.path}/own.db';
     final OwnSongsDb old = OwnSongsDb(NativeDatabase(File(path)));
     await old.writeSongJsons({'own-1': _songJson('Pierwsza'), 'own-2': _songJson('Druga'), 'zla': 'to nie json'});
-    // Indeks rozjechany z kodami: kod uznany za zepsuty, choć nowa apka go
+    // Indeks rozjechany z JSON-ami: JSON uznany za zepsuty, choć nowa apka go
     // czyta, i śmieci w indeksie szukania.
     await old.customStatement("UPDATE own_song_codes SET broken = 1 WHERE id = 'own-2'");
     await old.customStatement("DELETE FROM songs WHERE id = 'own-2'");
     await old.customStatement("INSERT INTO ${SongTables.searchTable} (words, song_id, kind) VALUES ('smieci', 'nie-ma', 'title')");
     // Obiekty, których nowy schemat już nie ma (np. po zmianie nazwy):
-    // przebudowa ich nie zostawia. Wyzwalacz na tabeli kodów zostaje.
+    // przebudowa ich nie zostawia. Wyzwalacz na tabeli JSON-ów zostaje.
     await old.customStatement('CREATE TABLE stara_tabela (song_id TEXT REFERENCES songs (id))');
     await old.customStatement('CREATE INDEX stary_indeks ON stara_tabela (song_id)');
     await old.customStatement('CREATE VIEW stary_widok AS SELECT id FROM songs');
@@ -286,7 +286,7 @@ void main(){
     });
   });
 
-  test('kod piosenki: zapis i odczyt, zepsuty i z przedrostkiem śpiewnika rzucają', (){
+  test('JSON piosenki: zapis i odczyt, zepsuty i z przedrostkiem śpiewnika rzucają', (){
     final Song song = Song.fromMap('own-1', jsonDecode(_songJson('Pierwsza')));
     expect(ownSongFromJson('own-1', songToJson(song)).sameAs(song), isTrue);
     expect(() => ownSongFromJson('own-1', 'to nie json'), throwsFormatException);

@@ -313,9 +313,9 @@ ParsedContribEmail _parseLegacy(String content, {_AttachedSong? attached}){
   // Znacznik „nie edytuj" liczy się tylko przed sekcją `### Kod piosenki:`.
   // Odpowiedź z nowej apki cytuje stary mejl pod spodem — gdyby ten cytat
   // robił z niej zgłoszenie ze starej apki, przeszłaby bez sprawdzenia zgody.
-  final String textBeforeCode = songJsonHeaderIdx == -1 ? content : content.substring(0, songJsonHeaderIdx);
+  final String textBeforeSongJson = songJsonHeaderIdx == -1 ? content : content.substring(0, songJsonHeaderIdx);
   ({SongDraft song, bool isOldAppFormat}) songOf(Map<String, dynamic> songMap){
-    final oldAppDetection = detectOldAppFormat(songMap, textBeforeCode);
+    final oldAppDetection = detectOldAppFormat(songMap, textBeforeSongJson);
     songMap = oldAppDetection.songMap;
     // Najstarsza apka bywa niechlujna w `add_pers` — patrz
     // `normalizeOldAppSongMap`. Nowszych formatów to nie dotyka.
