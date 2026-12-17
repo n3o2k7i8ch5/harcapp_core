@@ -1,6 +1,6 @@
 // Bez Fluttera: wiersze bazy liczy generator śpiewnika
-// (`tool/published_songs.dart`) i baza piosenek własnych. Czyta je
-// `read_published_songs.dart`.
+// (`tool/published_songs.dart`) i baza piosenek własnych. Czyta je z powrotem
+// `song_from_rows.dart` (tylko dla bazy śpiewnika).
 
 import 'dart:convert';
 
@@ -25,13 +25,13 @@ typedef SongRows = ({
 
 /// Wiersze bazy z piosenki: kolumna na pole, części i osoby dodające osobno,
 /// do tego to, co z niej wyliczone ([SongIndex], [songSearchRows]). Czyta je
-/// z powrotem `PublishedSongsDb.readSongs`. [position] — miejsce w puli.
+/// z powrotem `songsFromRows`. [position] — miejsce w puli.
 ///
 /// Adres osoby dodającej ujednolicony ([normalizedEmail]) — po nim szuka się
 /// osób z rejestru (`searchSongs`). Pusty adres to brak adresu.
 ///
 /// Ze stratą: pierwowzór ([SongContent.basedOnSongId]) nie trafia do bazy,
-/// a adres zmienia się przy ujednoliceniu — `PublishedSongsDb.readSongs`
+/// a adres zmienia się przy ujednoliceniu — `songsFromRows`
 /// nie odda piosenki własnej takiej, jaką zapisano (`songs_schema.dart`).
 SongRows songRows(Song song, {required int position}){
   final Song(:header, :content) = song;

@@ -10,8 +10,8 @@ import 'package:harcapp_core/song_book/published_songs/db/open_native.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
 import 'package:harcapp_core/song_book/published_songs/db/drift_published_song_store.dart';
-import 'package:harcapp_core/song_book/published_songs/db/read_published_songs.dart';
-import 'package:harcapp_core/song_book/published_songs/db/song_pool_sql.dart';
+import 'package:harcapp_core/song_book/published_songs/db/song_from_rows.dart';
+import 'package:harcapp_core/song_book/published_songs/db/song_pool_filter.dart';
 import 'package:harcapp_core/song_book/songs_db/song_rows.dart';
 import 'package:harcapp_core/song_book/songs_db/song_search_index.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
@@ -109,11 +109,12 @@ void main(){
 
     test('dokładnie id z przedrostkiem puli — jak SongPool.ofId', () async {
       final db = await dbOf(ids);
-      for(final pool in SongPool.values){
+      for(final pool in [SongPool.official, SongPool.hidden]){
         expect([for(final song in await db.readSongs(pool)) song.header.id],
             [for(final id in ids) if(SongPool.ofId(id) == pool) id], reason: pool.name);
       }
       expect(() => songIdRange(SongPool.own), throwsArgumentError);
+      expect(() => songInPool(db.songs.id, SongPool.own), throwsArgumentError);
     });
 
     test('zapytanie czyta przedział z indeksu klucza, bez przeglądania tabeli', () async {
@@ -593,33 +594,33 @@ void main(){
         .having((e) => e.message, 'message', allOf(startsWith('$id: '), contains(message))));
 
     test('powtórzenie refrenu bez refrenu', (){
-      expect(() => songsOf([song('o!_a')], [verse('o!_a', 0), repeat('o!_a', 1)], const []),
+      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0), repeat('o!_a', 1)], const []),
           brokenSong('o!_a', 'powtórzenie refrenu bez refrenu'));
     });
 
     test('drugi refren', (){
-      expect(() => songsOf([song('o!_a')], [
+      expect(() => songsFromRows([song('o!_a')], [
         verse('o!_a', 0, kind: SongPartKind.refren), verse('o!_a', 1, kind: SongPartKind.refren), repeat('o!_a', 2),
       ], const []), brokenSong('o!_a', 'drugi refren'));
     });
 
     test('brak kolumny wymaganej przez rodzaj części', (){
-      expect(() => songsOf([song('o!_a')], [verse('o!_a', 0, text: null)], const []),
+      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0, text: null)], const []),
           brokenSong('o!_a', 'niezgodne z rodzajem „verse”'));
-      expect(() => songsOf([song('o!_a')], [verse('o!_a', 0, times: 2)], const []),
+      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0, times: 2)], const []),
           brokenSong('o!_a', 'niezgodne z rodzajem „verse”'));
-      expect(() => songsOf([song('o!_a')], [
+      expect(() => songsFromRows([song('o!_a')], [
         const SongPartRow(songId: 'o!_a', position: 0, kind: SongPartKind.refrenRepeat),
       ], const []), brokenSong('o!_a', 'niezgodne z rodzajem „refrenRepeat”'));
     });
 
     test('zła lista napisów, niepełna osoba dodająca, osoba nie jako mapa', (){
-      expect(() => songsOf([song('o!_a', performers: '{"a": 1}')], const [], const []), brokenSong('o!_a', 'lista napisów'));
-      expect(() => songsOf([song('o!_a', performers: '[1]')], const [], const []), brokenSong('o!_a', 'lista napisów'));
-      expect(() => songsOf([song('o!_a', performers: 'nie json')], const [], const []), throwsA(isA<FormatException>()
+      expect(() => songsFromRows([song('o!_a', performers: '{"a": 1}')], const [], const []), brokenSong('o!_a', 'lista napisów'));
+      expect(() => songsFromRows([song('o!_a', performers: '[1]')], const [], const []), brokenSong('o!_a', 'lista napisów'));
+      expect(() => songsFromRows([song('o!_a', performers: 'nie json')], const [], const []), throwsA(isA<FormatException>()
           .having((e) => e.message, 'message', startsWith('o!_a: '))));
-      expect(() => songsOf([song('o!_a', contributorEmail: 'ala@x.pl')], const [], const []), brokenSong('o!_a', 'niepełne'));
-      expect(() => songsOf([song('o!_a')], const [], [
+      expect(() => songsFromRows([song('o!_a', contributorEmail: 'ala@x.pl')], const [], const []), brokenSong('o!_a', 'niepełne'));
+      expect(() => songsFromRows([song('o!_a')], const [], [
         const SongContributorRow(songId: 'o!_a', position: 0, person: '[1]'),
       ]), brokenSong('o!_a', 'to nie mapa'));
     });

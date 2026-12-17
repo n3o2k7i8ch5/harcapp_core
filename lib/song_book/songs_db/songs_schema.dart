@@ -26,7 +26,7 @@ export 'songs_schema.drift.dart';
 // - adres osoby dodającej jest ujednolicony (`songRows`).
 // Baza piosenek własnych (`OwnSongsDb`) bierze więc z tych tabel tylko
 // nagłówki, indeks i szukanie, a pełną piosenkę czyta ze swojego źródła
-// prawdy — kodu piosenki — nie z `PublishedSongsDb.readSong`/`readSongs` (`read_published_songs.dart`).
+// prawdy — kodu piosenki — nie z `PublishedSongsDb.readSong`/`readSongs` (`songsFromRows`).
 
 @DataClassName('SongRow')
 class Songs extends Table{
