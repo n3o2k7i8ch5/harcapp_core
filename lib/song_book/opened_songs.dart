@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:collection';
 
 import 'displayed_song.dart';
@@ -28,9 +29,13 @@ class OpenedSongs{
   Future<DisplayedSong?> open(String id){
     if(opened(id) case final displayed?) return Future.value(displayed);
     if(_opening[id] case final opening?) return opening;
-    late final Future<DisplayedSong?> reading;
-    reading = _openNew(id, () => identical(_opening[id], reading));
-    return _opening[id] = reading;
+    // Wpis przed odczytem: `_openNew` biegnie synchronicznie do pierwszego
+    // `await` — wyjątek rzucony od razu przez `_read` też musi go zdjąć.
+    final Completer<DisplayedSong?> completer = Completer();
+    final Future<DisplayedSong?> reading = completer.future;
+    _opening[id] = reading;
+    completer.complete(_openNew(id, () => identical(_opening[id], reading)));
+    return reading;
   }
 
   /// [current] — czy ten odczyt nadal jest trwającym odczytem [id].

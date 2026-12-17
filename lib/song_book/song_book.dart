@@ -87,6 +87,9 @@ class SongBook{
   /// Czy spis już raz się wczytał ([load]).
   bool _loaded = false;
 
+  /// Czy już zamknięty ([close]) — także w trakcie [load].
+  bool _closed = false;
+
   /// Wczytuje spis wszystkich źródeł ([SongStore.load]); kolejne wołanie
   /// wczytuje go od nowa, zapomina otwarte piosenki ([open]) i ogłasza
   /// to w [changes].
@@ -102,7 +105,8 @@ class SongBook{
       _loaded = true;
     } finally {
       _opened.forget();
-      if(reload){
+      // Zamknięty w trakcie: spisu już nie ma, `changes` zamknięte.
+      if(reload && !_closed){
         final Set<String> changed = {...before, ..._allIds()};
         if(changed.isNotEmpty) _changes.add(changed);
       }
@@ -117,6 +121,7 @@ class SongBook{
   /// Zamyka wszystkie źródła — każde, także gdy wcześniejsze rzuci. Potem
   /// żadna metoda nie działa.
   Future<void> close() async {
+    _closed = true;
     await _ownChanges?.cancel();
     _opened.forget();
     try {
