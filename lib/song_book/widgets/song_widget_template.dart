@@ -34,7 +34,6 @@ part 'song_widget_template/title_card.dart';
 part 'song_widget_template/buttons.dart';
 part 'song_widget_template/text_resize.dart';
 part 'song_widget_template/content.dart';
-part 'song_widget_template/scroll_helpers.dart';
 
 class SongController{
 
@@ -586,6 +585,37 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     textSizeProvider.reinit(
         song,
         chordsVisible: ShowChordsProvider.of(context).showChords
+    );
+  }
+
+}
+
+class _SliverPersistentHeaderDelegate extends SliverPersistentHeaderDelegate{
+
+  final Widget? child;
+  final height;
+
+  const _SliverPersistentHeaderDelegate({this.child, this.height});
+
+  @override
+  double get maxExtent => height;// + Dimen.defMarg.toInt();
+
+  @override
+  double get minExtent => height;// + Dimen.defMarg.toInt();
+
+  @override
+  bool shouldRebuild(covariant SliverPersistentHeaderDelegate oldDelegate) => true;
+
+  @override
+  Widget build(BuildContext context, double shrinkOffset, bool overlapsContent) {
+
+    bool overlaps = shrinkOffset!=0 || overlapsContent;
+
+    return Material(
+      animationDuration: Duration.zero,
+      color: overlaps?background_(context):Colors.transparent,
+      child: child,
+      elevation: overlaps?AppCard.bigElevation:0,
     );
   }
 
