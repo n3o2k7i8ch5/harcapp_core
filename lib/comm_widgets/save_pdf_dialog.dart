@@ -14,6 +14,19 @@ import 'package:flutter_material_design_icons/flutter_material_design_icons.dart
 
 typedef SavePdfDataBuilder = Future<({Uint8List bytes, String filename})> Function();
 
+/// Błąd z [SavePdfDialogContent.generatePdf] z komunikatem dla użytkownika —
+/// pokazywanym zamiast ogólnego „Wystąpił błąd”.
+class SavePdfError implements Exception{
+
+  final String message;
+
+  const SavePdfError(this.message);
+
+  @override
+  String toString() => 'SavePdfError: $message';
+
+}
+
 class SavePdfDialogContent extends StatefulWidget {
 
   final SavePdfDataBuilder generatePdf;
@@ -51,10 +64,10 @@ class _SavePdfDialogContentState extends State<SavePdfDialogContent> {
     ({Uint8List bytes, String filename}) data;
     try {
       data = await widget.generatePdf();
-    } catch (_) {
+    } catch (e) {
       if(!_stillMounted) return;
       setState(() => _busy = false);
-      showAppToast(context, text: 'Wystąpił błąd');
+      showAppToast(context, text: e is SavePdfError? e.message: 'Wystąpił błąd');
       await popPage(context);
       return;
     }

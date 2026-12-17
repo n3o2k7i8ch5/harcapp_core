@@ -116,7 +116,7 @@ class SongWidgetTemplate extends StatefulWidget{
 
   final void Function()? onReportTap;
 
-  final void Function(TextSizeProvider)? onEditTap;
+  final void Function()? onEditTap;
 
   final void Function()? onSendSongTap;
 
@@ -244,7 +244,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   void Function()? get onReportTap => widget.onReportTap;
 
-  void Function(TextSizeProvider)? get onEditTap => widget.onEditTap;
+  void Function()? get onEditTap => widget.onEditTap;
 
   void Function()? get onSendSongTap => widget.onSendSongTap;
 
@@ -980,7 +980,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     _ButtonData(
         name: 'Modyfikuj',
         iconData: MdiIcons.pencilOutline,
-        onPressed: (context, parent, _) => parent.onEditTap?.call(TextSizeProvider.of(context)),
+        onPressed: (context, parent, _) => parent.onEditTap?.call(),
         show: (_, songWidget, _) => songWidget.onEditTap != null
     ),
 
@@ -1161,40 +1161,17 @@ class _TextResizeWidget extends StatelessWidget{
 
         AppButton(icon: Icon(MdiIcons.formatFontSizeDecrease, color: iconEnab_(context)),
             onTap: fragmentState.onMinusTap==null?null:(){
-
-              TextSizeProvider prov = TextSizeProvider.of(context);
-
-              bool changedSize = true;
-              if(prov.value-0.5 >= Dimen.textSizeLimit)
-                prov.value -= 0.5;
-              else
-                changedSize = false;
-
+              bool changedSize = TextSizeProvider.of(context).down();
               fragmentState.onMinusTap!(context, changedSize);
               onResizeTap?.call();
-
             }),
         AppButton(icon: Icon(MdiIcons.formatFontSizeIncrease, color: iconEnab_(context)),
             onTap: fragmentState.onPlusTap==null?null:(){
-
-              TextSizeProvider prov = TextSizeProvider.of(context);
-              TextScaler textScaler = MediaQuery.textScalerOf(context);
-
-              double scaleFactor = TextSizeProvider.fits(
-                  prov.maxWidth,
-                  textScaler,
-                  fragmentState.song.content.text,
-                  fragmentState.showChords?fragmentState.song.chords:null,
-                  fragmentState.song.content.lineNumStr,
-                  prov.value + 0.5);
-
-              bool changedSize = true;
-              if(scaleFactor == 1){
-                if(prov.value >= 24) changedSize = false;
-                else prov.value += 0.5;
-              }else
-                changedSize = false;
-
+              bool changedSize = TextSizeProvider.of(context).up(
+                  fragmentState.song,
+                  chordsVisible: fragmentState.showChords,
+                  textScaler: MediaQuery.textScalerOf(context)
+              );
               fragmentState.onPlusTap!(context, changedSize);
               onResizeTap?.call();
             }
