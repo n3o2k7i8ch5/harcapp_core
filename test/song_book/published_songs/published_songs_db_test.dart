@@ -12,8 +12,8 @@ import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dar
 import 'package:harcapp_core/song_book/published_songs/db/drift_published_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/song_from_rows.dart';
 import 'package:harcapp_core/song_book/published_songs/db/song_pool_filter.dart';
-import 'package:harcapp_core/song_book/songs_db/song_rows.dart';
-import 'package:harcapp_core/song_book/songs_db/song_search_index.dart';
+import 'package:harcapp_core/song_book/db/song_rows.dart';
+import 'package:harcapp_core/song_book/db/song_search_index.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song_search.dart';

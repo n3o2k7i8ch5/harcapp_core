@@ -9,8 +9,8 @@ import '../../../values/people/contributor_ref.dart';
 import '../../../values/people/email.dart';
 import '../../song.dart';
 import '../../song_map_keys.dart';
-import '../../songs_db/song_rows.dart';
-import '../../songs_db/song_search_index.dart';
+import '../../db/song_rows.dart';
+import '../../db/song_search_index.dart';
 import '../db/published_songs_db.dart';
 import 'published_songs_yaml.dart';
 

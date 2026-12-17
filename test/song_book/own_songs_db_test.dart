@@ -13,8 +13,8 @@ import 'package:harcapp_core/song_book/own_songs/db/drift_own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
-import 'package:harcapp_core/song_book/songs_db/song_rows.dart';
-import 'package:harcapp_core/song_book/songs_db/song_search_index.dart';
+import 'package:harcapp_core/song_book/db/song_rows.dart';
+import 'package:harcapp_core/song_book/db/song_search_index.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 

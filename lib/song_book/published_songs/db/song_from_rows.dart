@@ -1,5 +1,5 @@
 // Bez Fluttera: składanie piosenek z wierszy bazy — odwrotność
-// `songs_db/song_rows.dart` (wiersze → [Song]), bez zapytań.
+// `db/song_rows.dart` (wiersze → [Song]), bez zapytań.
 //
 // Ze stratą, bo tabele nie oddają piosenki w całości: nie ma pierwowzoru
 // (`SongContent.basedOnSongId`) i adres osoby dodającej jest ujednolicony.
@@ -14,8 +14,8 @@ import '../../contributor_data.dart';
 import '../../song.dart';
 import '../../song_origin.dart';
 import '../../song_text.dart';
-import '../../songs_db/row_decoding.dart';
-import '../../songs_db/songs_schema.dart';
+import '../../db/row_decoding.dart';
+import '../../db/songs_schema.dart';
 
 /// Osoby dodające z wierszy `song_contributors`, w kolejności [contributors]:
 /// id piosenki → osoby. Zepsuta osoba — [FormatException] z id piosenki.

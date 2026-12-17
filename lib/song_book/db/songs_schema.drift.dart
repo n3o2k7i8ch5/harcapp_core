@@ -1,10 +1,10 @@
 // dart format width=80
 // ignore_for_file: type=lint
 import 'package:drift/drift.dart' as i0;
-import 'package:harcapp_core/song_book/songs_db/songs_schema.drift.dart' as i1;
+import 'package:harcapp_core/song_book/db/songs_schema.drift.dart' as i1;
 import 'package:drift/internal/modular.dart' as i2;
 import 'package:drift/src/runtime/query_builder/query_builder.dart' as i3;
-import 'package:harcapp_core/song_book/songs_db/songs_schema.dart' as i4;
+import 'package:harcapp_core/song_book/db/songs_schema.dart' as i4;
 import 'package:drift/src/runtime/api/runtime_api.dart' as i5;
 
 typedef $$SongsTableCreateCompanionBuilder =

@@ -3,14 +3,14 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import '../../song.dart';
 import '../../song_search_fields.dart';
-import '../../songs_db/song_headers.dart';
-import '../../songs_db/song_search_index.dart';
-import '../../songs_db/songs_schema.dart';
+import '../../db/song_headers.dart';
+import '../../db/song_search_index.dart';
+import '../../db/songs_schema.dart';
 import 'song_from_rows.dart';
 import 'song_pool_filter.dart';
 import 'published_songs_db.drift.dart';
 
-export '../../songs_db/songs_schema.dart';
+export '../../db/songs_schema.dart';
 
 /// Dane o pliku bazy: klucz → wartość (np. wersja, [BundledDbFile.versionKey]).
 @DataClassName('PublishedSongsDbInfoRow')

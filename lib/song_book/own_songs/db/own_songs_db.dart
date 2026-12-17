@@ -2,14 +2,14 @@ import 'package:drift/drift.dart';
 
 import '../../song.dart';
 import '../../song_search_fields.dart';
-import '../../songs_db/song_headers.dart';
-import '../../songs_db/song_search_index.dart';
-import '../../songs_db/song_rows.dart';
-import '../../songs_db/songs_schema.dart';
+import '../../db/song_headers.dart';
+import '../../db/song_search_index.dart';
+import '../../db/song_rows.dart';
+import '../../db/songs_schema.dart';
 import '../own_song_code.dart';
 import 'own_songs_db.drift.dart';
 
-export '../../songs_db/songs_schema.dart';
+export '../../db/songs_schema.dart';
 
 /// Kody piosenek własnych — źródło prawdy bazy [OwnSongsDb]. Kod to mapa
 /// piosenki w JSON (format wymiany, `own_song_code.dart`); wiersz na
