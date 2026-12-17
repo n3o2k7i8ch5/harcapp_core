@@ -1,22 +1,24 @@
 // Bez Fluttera: wiersze bazy liczy generator śpiewnika
 // (`tool/published_songs.dart`), a czyta je ten sam kod w apce, na stronie
-// i w narzędziach.
+// i w narzędziach — na każdej bazie ze wspólnym schematem piosenek
+// ([SongTables]).
 
 import 'dart:convert';
 
 import 'package:drift/drift.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
+import 'package:harcapp_core/values/people/email.dart';
 
 import '../contributor_data.dart';
-import '../parse_song.dart';
+import '../song.dart';
 import '../song_origin.dart';
 import '../song_search_fields.dart';
 import '../song_text.dart';
-import 'db/published_songs_db.dart';
 import 'song_search_index.dart';
+import 'songs_schema.dart';
 
-/// Wiersze bazy jednej piosenki ([publishedSongRows]).
-typedef PublishedSongRows = ({
+/// Wiersze bazy jednej piosenki ([songRows]).
+typedef SongRows = ({
   SongsCompanion song,
   SongIndexCompanion index,
   List<SongPartsCompanion> parts,
@@ -26,9 +28,12 @@ typedef PublishedSongRows = ({
 
 /// Wiersze bazy z piosenki: kolumna na pole, części i osoby dodające osobno,
 /// do tego to, co z niej wyliczone ([SongIndex], [songSearchRows]). Czyta je
-/// z powrotem [readPublishedSongs]. [position] — miejsce w puli.
-PublishedSongRows publishedSongRows(ParsedSong song, {required int position}){
-  final (:header, :content) = song;
+/// z powrotem [readSongs]. [position] — miejsce w puli.
+///
+/// Adres osoby dodającej ujednolicony ([normalizedEmail]) — po nim szuka się
+/// osób z rejestru ([searchSongs]). Pusty adres to brak adresu.
+SongRows songRows(Song song, {required int position}){
+  final Song(:header, :content) = song;
   final String id = header.id;
   final ContributorData? contributorData = content.contributorData;
   final SongBody body = content.body;
@@ -76,7 +81,10 @@ PublishedSongRows publishedSongRows(ParsedSong song, {required int position}){
         SongContributorsCompanion.insert(
           songId: id,
           position: i,
-          emailRef: Value(ref.emailRef),
+          emailRef: Value(switch(ref.emailRef){
+            final email? when normalizedEmail(email).isNotEmpty => normalizedEmail(email),
+            _ => null,
+          }),
           userKeyRef: Value(ref.userKeyRef),
           // Osoba tak, jak w mapie piosenki — czyta ją z powrotem ten sam
           // parser (`ContributorRef.fromApiRespMap`).
@@ -92,26 +100,34 @@ PublishedSongRows publishedSongRows(ParsedSong song, {required int position}){
 
 /// Wstawia [rows] w [batch]: piosenki, ich indeks, części, osoby i wiersze
 /// szukania.
-void insertPublishedSongRows(Batch batch, PublishedSongsDb db, Iterable<PublishedSongRows> rows){
-  batch.insertAll(db.songs, [for(final r in rows) r.song]);
-  batch.insertAll(db.songIndex, [for(final r in rows) r.index]);
-  batch.insertAll(db.songParts, [for(final r in rows) ...r.parts]);
-  batch.insertAll(db.songContributors, [for(final r in rows) ...r.contributors]);
+void insertSongRows(Batch batch, SongTables tables, Iterable<SongRows> rows){
+  batch.insertAll(tables.songs, [for(final r in rows) r.song]);
+  batch.insertAll(tables.songIndex, [for(final r in rows) r.index]);
+  batch.insertAll(tables.songParts, [for(final r in rows) ...r.parts]);
+  batch.insertAll(tables.songContributors, [for(final r in rows) ...r.contributors]);
   insertSongSearchRows(batch, [for(final r in rows) ...r.search]);
 }
 
-/// Warunek „id piosenki z puli [pool]” jako przedział: przedrostek ≤ id <
-/// przedrostek z ostatnim znakiem o jeden dalej. SQLite porównuje napisy
-/// bajtami (BINARY), więc przedział to dokładnie id z tym przedrostkiem,
-/// a czyta go z indeksu klucza — bez przeglądania całej tabeli.
-Expression<bool> publishedSongInPool(Expression<String> id, SongPool pool){
-  final (String from, String to) = publishedSongIdRange(pool);
-  return id.isBiggerOrEqualValue(from) & id.isSmallerThanValue(to);
+/// Warunek „id piosenki z puli [pool]”. Oficjalne i ukryte to przedział:
+/// przedrostek ≤ id < przedrostek z ostatnim znakiem o jeden dalej. SQLite
+/// porównuje napisy bajtami (BINARY), więc przedział to dokładnie id z tym
+/// przedrostkiem, a czyta go z indeksu klucza — bez przeglądania całej
+/// tabeli. Własne — id spoza obu przedziałów.
+Expression<bool> songInPool(Expression<String> id, SongPool pool){
+  Expression<bool> inRange(SongPool pool){
+    final (String from, String to) = songIdRange(pool);
+    return id.isBiggerOrEqualValue(from) & id.isSmallerThanValue(to);
+  }
+  return switch(pool){
+    SongPool.official || SongPool.hidden => inRange(pool),
+    SongPool.own => inRange(SongPool.official).not() & inRange(SongPool.hidden).not(),
+  };
 }
 
-/// Przedział id puli [pool] ([publishedSongInPool]): `[od, do)`.
-(String, String) publishedSongIdRange(SongPool pool){
-  if(pool.isOwn) throw ArgumentError.value(pool, 'pool', 'w bazie śpiewnika nie ma własnych piosenek');
+/// Przedział id puli z przedrostkiem ([songInPool]): `[od, do)`. Własne
+/// przedrostka nie mają — dla nich błąd.
+(String, String) songIdRange(SongPool pool){
+  if(pool.isOwn) throw ArgumentError.value(pool, 'pool', 'własne piosenki nie mają przedrostka id');
   final String prefix = pool.idPrefix;
   final int last = prefix.codeUnitAt(prefix.length - 1);
   // Kolejny znak ASCII to kolejny bajt UTF-8.
@@ -119,10 +135,10 @@ Expression<bool> publishedSongInPool(Expression<String> id, SongPool pool){
   return (prefix, prefix.substring(0, prefix.length - 1) + String.fromCharCode(last + 1));
 }
 
-/// Nagłówki całego śpiewnika w kolejności śpiewnika (pule przemieszane —
-/// każda ma własną kolejność), z widoku [SongHeaders]. [errors] — id
-/// piosenek, których nagłówka nie dało się odczytać.
-Future<({List<SongHeader> headers, List<String> errors})> readPublishedSongHeaders(PublishedSongsDb db) async {
+/// Nagłówki wszystkich piosenek w bazie w kolejności [SongIndex.position]
+/// (pule przemieszane — każda ma własną kolejność), z widoku [SongHeaders].
+/// [errors] — id piosenek, których nagłówka nie dało się odczytać.
+Future<({List<SongHeader> headers, List<String> errors})> readSongHeaders(SongTables db) async {
   final List<SongHeaderRow> rows = await (db.select(db.songHeaders)
     ..orderBy([(h) => OrderingTerm.asc(h.position)])
   ).get();
@@ -145,29 +161,30 @@ Future<({List<SongHeader> headers, List<String> errors})> readPublishedSongHeade
   return (headers: headers, errors: errors);
 }
 
-/// Piosenki z puli [pool] w kolejności śpiewnika — złożone z kolumn i wierszy
-/// części, bez żadnej kopii mapy. Zepsuta piosenka — [FormatException] z jej id.
-Future<List<ParsedSong>> readPublishedSongs(PublishedSongsDb db, SongPool pool) =>
-    _readSongs(db, (id) => publishedSongInPool(id, pool));
+/// Piosenki z puli [pool] w kolejności [SongIndex.position] — złożone
+/// z kolumn i wierszy części, bez żadnej kopii mapy. Zepsuta piosenka —
+/// [FormatException] z jej id.
+Future<List<Song>> readSongs(SongTables db, SongPool pool) =>
+    _readSongs(db, (id) => songInPool(id, pool));
 
-/// Piosenka [id] ([readPublishedSongs]); `null`, gdy jej nie ma.
-Future<ParsedSong?> readPublishedSong(PublishedSongsDb db, String id) async =>
+/// Piosenka [id] ([readSongs]); `null`, gdy jej nie ma.
+Future<Song?> readSong(SongTables db, String id) async =>
     (await _readSongs(db, (songId) => songId.equals(id))).firstOrNull;
 
 /// Piosenki, których id spełnia [where], w kolejności śpiewnika. Części
 /// i osoby czytane po tym samym warunku na swoim `song_id` — po kluczu,
 /// bez złączenia.
-Future<List<ParsedSong>> _readSongs(PublishedSongsDb db, Expression<bool> Function(Expression<String> id) where) async {
-  final $SongsTable songs = db.songs;
+Future<List<Song>> _readSongs(SongTables db, Expression<bool> Function(Expression<String> id) where) async {
+  final $SongsTable table = db.songs;
   final $SongIndexTable index = db.songIndex;
-  final List<SongRow> songRows = [
-    for(final row in await (db.select(songs).join([
-      innerJoin(index, index.songId.equalsExp(songs.id), useColumns: false),
+  final List<SongRow> songs = [
+    for(final row in await (db.select(table).join([
+      innerJoin(index, index.songId.equalsExp(table.id), useColumns: false),
     ])
-      ..where(where(songs.id))
+      ..where(where(table.id))
       ..orderBy([OrderingTerm.asc(index.position)])
     ).get())
-      row.readTable(songs),
+      row.readTable(table),
   ];
   final List<SongPartRow> parts = await (db.select(db.songParts)
     ..where((p) => where(p.songId))
@@ -177,18 +194,18 @@ Future<List<ParsedSong>> _readSongs(PublishedSongsDb db, Expression<bool> Functi
     ..where((c) => where(c.songId))
     ..orderBy([(c) => OrderingTerm.asc(c.songId), (c) => OrderingTerm.asc(c.position)])
   ).get();
-  return publishedSongsOf(songRows, parts, contributors);
+  return songsOf(songs, parts, contributors);
 }
 
-/// Osoby dodające piosenki z puli [pool], w kolejności śpiewnika: id → osoby.
-/// Tylko piosenki, które je mają.
-Future<Map<String, List<ContributorRef>>> readPublishedContributorRefs(PublishedSongsDb db, SongPool pool) async {
+/// Osoby dodające piosenki z puli [pool], w kolejności [SongIndex.position]:
+/// id → osoby. Tylko piosenki, które je mają.
+Future<Map<String, List<ContributorRef>>> readContributorRefs(SongTables db, SongPool pool) async {
   final $SongContributorsTable contributors = db.songContributors;
   final $SongIndexTable index = db.songIndex;
   final List<TypedResult> rows = await (db.select(contributors).join([
     innerJoin(index, index.songId.equalsExp(contributors.songId), useColumns: false),
   ])
-    ..where(publishedSongInPool(contributors.songId, pool))
+    ..where(songInPool(contributors.songId, pool))
     ..orderBy([OrderingTerm.asc(index.position), OrderingTerm.asc(contributors.position)])
   ).get();
   final Map<String, List<ContributorRef>> refs = {};
@@ -202,7 +219,7 @@ Future<Map<String, List<ContributorRef>>> readPublishedContributorRefs(Published
 /// Piosenki z wierszy bazy, w kolejności [songs]; części i osoby dodające
 /// po `position`. Zepsuta piosenka (np. powtórzenie refrenu bez refrenu,
 /// kolumny niezgodne z rodzajem części) — [FormatException] z jej id.
-List<ParsedSong> publishedSongsOf(
+List<Song> songsOf(
   Iterable<SongRow> songs,
   Iterable<SongPartRow> parts,
   Iterable<SongContributorRow> contributors,
@@ -229,7 +246,7 @@ T _decoding<T>(String id, T Function() decode){
   }
 }
 
-ParsedSong _songOf(SongRow song, List<SongPartRow> parts, List<SongContributorRow> contributors){
+Song _songOf(SongRow song, List<SongPartRow> parts, List<SongContributorRow> contributors){
   final SongContent content = SongContent(
     _bodyOf(parts),
     hidTitles: _strings(song.hidTitles),
@@ -261,7 +278,7 @@ ParsedSong _songOf(SongRow song, List<SongPartRow> parts, List<SongContributorRo
     youtubeVideoId: song.ytVideoId,
     hasChords: content.hasChords,
   );
-  return (header: header, content: content);
+  return Song(header, content);
 }
 
 /// Tekst piosenki z wierszy `song_parts` (po `position`). Powtórzenie

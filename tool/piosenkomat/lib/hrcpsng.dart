@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/import_hrcpsng.dart';
-import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
@@ -17,7 +17,7 @@ Future<SongbookIndex> loadBook(String path) async {
   if (!File(path).existsSync()) {
     throw FileSystemException('Nie znaleziono śpiewnika', path);
   }
-  final List<ParsedSong> songs;
+  final List<Song> songs;
   try {
     songs = await PublishedSongsDbFile.read(path);
   } on Object catch (e) {
@@ -26,7 +26,7 @@ Future<SongbookIndex> loadBook(String path) async {
   }
   return SongbookIndex([
     for (final song in songs)
-      (song: song, profile: SongSimilarityProfile.ofParsed(song)),
+      (song: song, profile: SongSimilarityProfile.of(song)),
   ]);
 }
 

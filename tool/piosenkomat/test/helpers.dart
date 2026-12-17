@@ -150,8 +150,8 @@ List<SongRaw> roundTrip(List<SongRaw> songs) {
 
 /// Piosenki „już w apce” z podanych piosenek — jako pary, jak z bazy.
 SongbookIndex bookWith(List<SongRaw> songs) => SongbookIndex([
-      for (final parsed in songs.map((s) => s.parsed))
-        (song: parsed, profile: SongSimilarityProfile.ofParsed(parsed)),
+      for (final song in songs.map((s) => s.toSong()))
+        (song: song, profile: SongSimilarityProfile.of(song)),
     ]);
 
 /// Sam zestaw uwag, bez mejla — do testów etykiet.

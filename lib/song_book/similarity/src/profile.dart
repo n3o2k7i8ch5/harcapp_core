@@ -2,7 +2,7 @@
 library;
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/song.dart';
 
 import 'chords.dart';
 import 'evidence.dart' show MetadataField;
@@ -98,7 +98,9 @@ class SongSimilarityProfile {
       : _ordered = [for (final w in orderedWords) w.join(' ')],
         words = {for (final w in orderedWords) ...w};
 
-  factory SongSimilarityProfile.of(SongHeader header, SongContent content) {
+  /// Odcisk piosenki: ze śpiewnika albo ze szkicu (`SongRaw.toSong`).
+  factory SongSimilarityProfile.of(Song song) {
+    final Song(:header, :content) = song;
     final text = content.text;
     final titleKey = searchableString(header.title);
     return SongSimilarityProfile._(
@@ -130,9 +132,6 @@ class SongSimilarityProfile {
       ],
     );
   }
-
-  /// [SongSimilarityProfile.of] z pary z parsera albo ze szkicu (`SongRaw.parsed`).
-  factory SongSimilarityProfile.ofParsed(ParsedSong song) => SongSimilarityProfile.of(song.header, song.content);
 
   /// Normalizacja tylko techniczna: `null == []`, przycięte brzegi.
   ///

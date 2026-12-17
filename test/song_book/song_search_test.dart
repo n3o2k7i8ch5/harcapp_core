@@ -3,19 +3,23 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:drift/drift.dart' show driftRuntimeOptions;
+import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/own_songs/tmp_file_own_songs_store.dart';
+import 'package:harcapp_core/song_book/own_songs/tmp_file_own_song_store.dart';
+import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
-import 'package:harcapp_core/song_book/published_songs/published_songs_store.dart';
+import 'package:harcapp_core/song_book/published_songs/published_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
-import 'package:harcapp_core/song_book/repository/local_song_repository.dart';
-import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/song_book.dart';
+import 'package:harcapp_core/song_book/song.dart';
+import 'package:harcapp_core/song_book/songs_db/song_rows.dart';
+import 'package:harcapp_core/song_book/songs_db/song_search_index.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/values/people/data.all.g.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 
-import '../published_songs_fixture.dart';
+import 'published_songs_fixture.dart';
 
 class _Asset implements BundledDbAsset{
   final Uint8List bytes;
@@ -43,7 +47,7 @@ String _ownCode(String title, {String text = 'tekst', List<Map> contribs = const
 });
 
 SongSearchFields _fieldsOf(Map song, {String id = 'o!_x'}){
-  final (:header, :content) = parseSong(id, song);
+  final Song(:header, :content) = Song.fromMap(id, song);
   return SongSearchFields.of(header, content);
 }
 
@@ -252,15 +256,15 @@ Future<void> main() async {
 
   group('szukanie w bazie', (){
     late Directory tmp;
-    late DriftPublishedSongsStore store;
+    late PublishedSongStore store;
 
     setUpAll(() async {
       tmp = Directory.systemTemp.createTempSync('song_search_');
-      store = DriftPublishedSongsStore.fromAsset(
+      store = PublishedSongStore.fromAsset(
         _Asset(File(PublishedSongsYaml.dbFile).readAsBytesSync()),
         path: '${tmp.path}/songs.db',
       );
-      await store.open();
+      await store.load();
     });
     tearDownAll(() async {
       await store.close();
@@ -330,63 +334,109 @@ Future<void> main() async {
     });
   });
 
-  group('szukanie we własnych i w repozytorium', (){
+  // Wspólny schemat piosenek: to samo szukanie w każdej bazie, która go ma —
+  // także z samymi piosenkami własnymi (id bez przedrostka), z adresami osób
+  // zapisanymi byle jak.
+  group('szukanie w bazie własnych piosenek', (){
+    late PublishedSongsDb db;
+    late Map<String, SongSearchFields> ownFields;
+
+    setUpAll(() async {
+      final List<Song> songs = [
+        for(final (i, e) in entries.indexed)
+          if(i % 10 == 0)
+            Song.fromMap('own-${SongPool.ofId(e.id).withoutIdPrefix(e.id)}', {
+              ...e.song,
+              // Adres osoby z rejestru tak, jak bywa w piosence własnej.
+              'add_pers': [
+                for(final ref in (e.song['add_pers'] as List?) ?? const [])
+                  if(ref case {'email_ref': final String email}) <String, dynamic>{...ref, 'email_ref': ' ${email.toUpperCase()} '}
+                  else ref,
+              ],
+            }),
+      ];
+      ownFields = {for(final song in songs) song.id: SongSearchFields.of(song.header, song.content)};
+      db = PublishedSongsDb(NativeDatabase.memory());
+      await db.batch((b) => insertSongRows(b, db.songTables, [
+        for(final (i, song) in songs.indexed) songRows(song, position: i),
+      ]));
+    });
+    tearDownAll(() => db.close());
+
+    test('to samo co w pamięci, także po adresach z rejestru', () async {
+      int byEmail = 0;
+      for(final phrase in phrases.map(searchableWords).toSet().where((p) => p.isNotEmpty).take(400)){
+        final Set<String> registered = registeredEmailsMatching(phrase);
+        final expected = {
+          for(final MapEntry(key: id, value: fields) in ownFields.entries)
+            if(fields.match(phrase, registeredEmails: registered) case final match?) id: match,
+        };
+        final got = await searchSongs(db.songTables, phrase, pools: const {SongPool.own}, registeredEmails: registered);
+        expect(got, expected, reason: phrase);
+        if(got.values.contains(SongSearchMatch.contributor)) byEmail++;
+      }
+      expect(byEmail, greaterThan(0));
+      expect(await searchSongs(db.songTables, registeredName, pools: const {SongPool.official}, registeredEmails: const {}), isEmpty);
+    });
+  });
+
+  group('szukanie we własnych i w całym śpiewniku', (){
     late _FakeTmpOwnSongsFile storage;
-    late TmpFileOwnSongsStore own;
+    late TmpFileOwnSongStore own;
 
     setUp(() async {
       storage = _FakeTmpOwnSongsFile({
         'own-1': _ownCode('Zielona piosenka', text: 'Moja własna zwrotka'),
         'own-2': _ownCode('Inna', contribs: [{'person': {'name': 'Ala Kot'}}]),
       });
-      own = TmpFileOwnSongsStore(storage);
-      await own.open();
+      own = TmpFileOwnSongStore(storage);
+      await own.load();
     });
 
     test('trafienia i odświeżenie po zapisie i usunięciu', () async {
-      expect(await own.search('zielona', registeredEmails: const {}), {'own-1': SongSearchMatch.titleStart});
-      expect(await own.search('moja wlasna', registeredEmails: const {}), {'own-1': SongSearchMatch.text});
-      expect(await own.search('wlas', registeredEmails: const {}), {'own-1': SongSearchMatch.text});
-      expect(await own.search('ala kot', registeredEmails: const {}), {'own-2': SongSearchMatch.contributor});
-      expect(await own.search('mojawlasna', registeredEmails: const {}), isEmpty);
-      expect(await own.search('', registeredEmails: const {}), isEmpty);
+      expect(await own.search('zielona', pools: const {SongPool.own}, registeredEmails: const {}), {'own-1': SongSearchMatch.titleStart});
+      expect(await own.search('moja wlasna', pools: const {SongPool.own}, registeredEmails: const {}), {'own-1': SongSearchMatch.text});
+      expect(await own.search('wlas', pools: const {SongPool.own}, registeredEmails: const {}), {'own-1': SongSearchMatch.text});
+      expect(await own.search('ala kot', pools: const {SongPool.own}, registeredEmails: const {}), {'own-2': SongSearchMatch.contributor});
+      expect(await own.search('mojawlasna', pools: const {SongPool.own}, registeredEmails: const {}), isEmpty);
+      expect(await own.search('', pools: const {SongPool.own}, registeredEmails: const {}), isEmpty);
 
-      await own.save('own-1', _ownCode('Czerwona piosenka'));
-      expect(await own.search('zielona', registeredEmails: const {}), isEmpty);
-      expect(await own.search('czerwona', registeredEmails: const {}), {'own-1': SongSearchMatch.titleStart});
+      await own.save(Song.fromMap('own-1', jsonDecode(_ownCode('Czerwona piosenka'))));
+      expect(await own.search('zielona', pools: const {SongPool.own}, registeredEmails: const {}), isEmpty);
+      expect(await own.search('czerwona', pools: const {SongPool.own}, registeredEmails: const {}), {'own-1': SongSearchMatch.titleStart});
 
       await own.delete('own-1');
-      expect(await own.search('czerwona', registeredEmails: const {}), isEmpty);
+      expect(await own.search('czerwona', pools: const {SongPool.own}, registeredEmails: const {}), isEmpty);
 
       storage.codes = {'own-3': _ownCode('Zielona trzecia')};
-      await own.open();
-      expect(await own.search('zielona', registeredEmails: const {}), {'own-3': SongSearchMatch.titleStart});
+      await own.load();
+      expect(await own.search('zielona', pools: const {SongPool.own}, registeredEmails: const {}), {'own-3': SongSearchMatch.titleStart});
     });
 
-    test('repozytorium łączy śpiewnik i własne, fraza surowa', () async {
-      final tmp = Directory.systemTemp.createTempSync('song_search_repo_');
-      final repo = LocalSongRepository(
-        published: DriftPublishedSongsStore.fromAsset(
+    test('śpiewnik łączy bazę i własne, fraza surowa', () async {
+      final tmp = Directory.systemTemp.createTempSync('song_search_book_');
+      final book = SongBook(
+        published: PublishedSongStore.fromAsset(
           _Asset(File(PublishedSongsYaml.dbFile).readAsBytesSync()),
           path: '${tmp.path}/songs.db',
         ),
-        own: TmpFileOwnSongsStore(storage),
+        own: TmpFileOwnSongStore(storage),
       );
-      await repo.open();
+      await book.load();
       try {
-        final all = await repo.search('Zielona');
+        final all = await book.search('Zielona');
         expect(all['own-1'], SongSearchMatch.titleStart);
         expect(all.length, greaterThan(1));
-        final ownOnly = await repo.search('Zielona', pools: {SongPool.own});
+        final ownOnly = await book.search('Zielona', pools: {SongPool.own});
         expect(ownOnly, {'own-1': SongSearchMatch.titleStart});
-        final bookOnly = await repo.search('Zielona', pools: {SongPool.official});
+        final bookOnly = await book.search('Zielona', pools: {SongPool.official});
         expect(bookOnly.containsKey('own-1'), isFalse);
         expect(bookOnly, inMemory(searchableWords('Zielona'), pools: {SongPool.official}));
-        expect(await repo.search(' :- '), isEmpty);
-        expect(await repo.contributorRefs(SongPool.own), isEmpty);
-        expect(await repo.contributorRefs(SongPool.official), isNotEmpty);
+        expect(await book.search(' :- '), isEmpty);
+        expect(await book.contributorRefs(SongPool.own), isEmpty);
+        expect(await book.contributorRefs(SongPool.official), isNotEmpty);
       } finally {
-        await repo.close();
+        await book.close();
         tmp.deleteSync(recursive: true);
       }
     });

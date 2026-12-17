@@ -6,9 +6,9 @@ import 'youtube_video_id.dart';
 export 'song_pool.dart';
 
 /// Nagłówek piosenki: to, co pokazuje spis, bez tekstu i chwytów. Nagłówki
-/// całego śpiewnika [SongRepository] trzyma w pamięci — wystarcza do listy,
+/// całego śpiewnika `SongBook` trzyma w pamięci — wystarcza do listy,
 /// sortowania, filtrów i odtwarzania. Resztę (autorzy, pochodzenie, słowa…)
-/// niesie `SongContent`, czytana osobno. Z mapy piosenki — `parseSong`.
+/// niesie `SongContent`, czytana osobno. Z mapy piosenki — `Song.fromMap`.
 class SongHeader{
 
   final String id;

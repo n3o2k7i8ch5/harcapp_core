@@ -13,3 +13,16 @@ targets:
       harcapp_core|personBuilder:
         generate_for:
           - lib/values/people/data.dart
+      # Drift modułowo: każdy plik z tabelami dostaje własny `.drift.dart`, więc
+      # wspólny schemat piosenek (`songs_schema.dart`) generuje się raz, a nie
+      # osobno w każdej bazie, która go używa.
+      drift_dev:
+        enabled: false
+      drift_dev:analyzer:
+        enabled: true
+        generate_for: &drift_files
+          - lib/song_book/songs_db/**
+          - lib/song_book/published_songs/db/**
+      drift_dev:modular:
+        enabled: true
+        generate_for: *drift_files

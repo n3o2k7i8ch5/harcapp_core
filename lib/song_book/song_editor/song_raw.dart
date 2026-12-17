@@ -5,8 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 
 import '../contributor_data.dart';
-import '../legacy_song_map.dart';
-import '../parse_song.dart';
+import '../song.dart';
 import '../song_ids.dart';
 import '../song_map_keys.dart';
 import '../song_element.dart';
@@ -162,15 +161,14 @@ class SongRaw{
   static String? ytLinkToVideoId(String? ytLink) => youtubeVideoIdFromLink(ytLink);
 
   static SongRaw fromApiRespMap(String id, Map respMap){
-    respMap = upgradeLegacySongMap(respMap);
     bool hasRefren = false;
 
     // Metadane czytane tak samo jak w spisie i przy otwarciu piosenki —
-    // jedna reguła, co jest piosenką, a co nie.
-    final (:header, :content) = parseSong(id, respMap);
+    // jedna reguła, co jest piosenką, a co nie (stary format też zamienia
+    // kodek).
+    final Song(:header, :content) = Song.fromMap(id, respMap);
     PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
     PiosenkomatData.fromJsonMap(respMap[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
-    String? basedOnSongId = respMap[SongKeys.PARAM_BASED_ON_SONG_ID] as String?;
     SongPart refrenPart;
     if (respMap.containsKey(SongKeys.PARAM_REFREN)) {
       hasRefren = true;
@@ -209,7 +207,7 @@ class SongRaw{
 
       tags: header.tags,
       piosenkomatData: piosenkomatData,
-      basedOnSongId: basedOnSongId,
+      basedOnSongId: content.basedOnSongId,
 
       hasRefren: hasRefren,
       refrenPart: refrenPart,
@@ -268,11 +266,11 @@ class SongRaw{
   /// Nagłówek z bieżących pól — tak tę piosenkę pokazałby spis.
   SongHeader get header => _headerWith(hasChords: hasChords);
 
-  /// Nagłówek i treść z bieżących pól, treść liczona raz — [header] sam
-  /// liczy ją dla `hasChords`, więc kto potrzebuje obu, bierze je stąd.
-  ParsedSong get parsed {
+  /// Piosenka z bieżących pól, treść liczona raz — [header] sam liczy ją dla
+  /// `hasChords`, więc kto potrzebuje obu, bierze je stąd.
+  Song toSong(){
     final SongContent content = this.content;
-    return (header: _headerWith(hasChords: content.hasChords), content: content);
+    return Song(_headerWith(hasChords: content.hasChords), content);
   }
 
   SongHeader _headerWith({required bool hasChords}) => SongHeader(
@@ -297,6 +295,7 @@ class SongRaw{
     showRelDateDay: showRelDateDay,
     contribRefs: contribRefs.where((ref) => ref.isNotEmpty).toList(),
     contributorData: contributorData,
+    basedOnSongId: basedOnSongId,
   );
 
   /// Pola edytora bez pustych wpisów — jak w [toApiJsonMap], żeby podgląd
@@ -306,7 +305,7 @@ class SongRaw{
 
   /// Piosenka do pokazania (podgląd), bez oceny i transpozycji.
   SongReading get reading {
-    final (:header, :content) = parsed;
+    final Song(:header, :content) = toSong();
     return SongReading(header, content);
   }
 

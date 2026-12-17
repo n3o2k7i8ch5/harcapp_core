@@ -10,7 +10,8 @@ import 'song_origin.dart';
 import 'song_text.dart';
 
 /// Treść piosenki: tekst ([SongText]) i metadane, których nie potrzeba do
-/// spisu — tylko otwartej piosence. Czytana na żądanie (`SongRepository.content`).
+/// spisu — tylko otwartej piosence. Razem z nagłówkiem daje `Song`; czytana
+/// na żądanie (`SongBook.song`).
 class SongContent extends SongText{
 
   final List<String> hidTitles;
@@ -22,6 +23,10 @@ class SongContent extends SongText{
   final bool showRelDateDay;
   final List<ContributorRef> contribRefs;
   final ContributorData? contributorData;
+  /// Id piosenki, z której ta powstała przez edycję ([SongKeys.PARAM_BASED_ON_SONG_ID]).
+  /// Tylko w piosenkach własnych — zgłoszenie poprawki niesie dzięki temu
+  /// pierwowzór.
+  final String? basedOnSongId;
 
   SongContent(super.body, {
     this.hidTitles = const [],
@@ -33,6 +38,7 @@ class SongContent extends SongText{
     this.showRelDateDay = true,
     this.contribRefs = const [],
     this.contributorData,
+    this.basedOnSongId,
   });
 
   /// Nie `const` — numeracja linii liczy się leniwie ([lineNumList]).
@@ -40,7 +46,7 @@ class SongContent extends SongText{
 
   /// Treść z mapy piosenki (jak w `.hrcpsng`). Śmieci w listach napisów
   /// (np. `null`) wypadają; zła osoba dodająca to błąd. Nagłówek razem
-  /// z treścią daje `parseSong`.
+  /// z treścią daje `Song.fromMap`.
   factory SongContent.fromSongMap(Map map) => SongContent(
     SongBody.fromSongMap(map),
     hidTitles: songStrings(map[SongKeys.PARAM_HID_TITLES]),
@@ -54,6 +60,7 @@ class SongContent extends SongText{
     contributorData: map[SongKeys.PARAM_CONTRIBUTOR_DATA]==null?
       null:
       ContributorData.fromJsonMap(map[SongKeys.PARAM_CONTRIBUTOR_DATA]),
+    basedOnSongId: map[SongKeys.PARAM_BASED_ON_SONG_ID] as String?,
   );
 
   String get authorsStr => authors.join(', ');

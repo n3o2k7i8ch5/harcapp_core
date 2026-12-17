@@ -56,7 +56,7 @@ class SongSearchFields{
     required this.contributorEmails,
   });
 
-  /// Pola z nagłówka i treści piosenki (`parseSong`) — szukane jest to,
+  /// Pola z nagłówka i treści piosenki (`Song`) — szukane jest to,
   /// co widać na ekranie.
   factory SongSearchFields.of(SongHeader header, SongContent content) => SongSearchFields(
     titles: [

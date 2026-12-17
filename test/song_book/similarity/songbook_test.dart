@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 
@@ -102,20 +102,20 @@ void main() {
   // zgłoszenia i szkice — [SongRaw]. [book] to te same piosenki jako szkice,
   // pod tymi samymi numerami — z nich robimy zmienione zgłoszenia.
   late final List<SongRaw> book;
-  late final SimilarityIndex<ParsedSong> index;
+  late final SimilarityIndex<Song> index;
 
   setUpAll(() async {
     book = await publishedSongRaws();
     index = SimilarityIndex([
-      for (final song in await publishedParsedSongs())
-        (song: song, profile: SongSimilarityProfile.ofParsed(song)),
+      for (final song in await publishedSongs())
+        (song: song, profile: SongSimilarityProfile.of(song)),
     ]);
   });
 
   MatchLevel? between(String a, String b) => levelOf(
     compare(
-      SongSimilarityProfile.ofParsed(index.byId(a)!),
-      SongSimilarityProfile.ofParsed(index.byId(b)!),
+      SongSimilarityProfile.of(index.byId(a)!),
+      SongSimilarityProfile.of(index.byId(b)!),
     ),
   );
 
