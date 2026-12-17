@@ -1349,6 +1349,8 @@ class _ContentWidget extends StatelessWidget{
                                   color: textEnab_(context),
                                 ),
                                 numStyle: numStyle,
+                                lighterColor: Color.lerp(textEnab_(context), hintEnab_(context), .55)!,
+                                hintColor: hintEnab_(context),
                                 onChordsTap: parent.onChordsTap==null?null:(){
                                   parent.onChordsTap!(textSizeProv);
                                   ChordShiftProvider.of(context).notify();

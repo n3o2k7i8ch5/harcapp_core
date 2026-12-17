@@ -121,6 +121,8 @@ void main(){
       song.content.chords,
       textStyle: TextSizeProvider.songTextStyle(16),
       numStyle: TextSizeProvider.songTextStyle(12),
+      lighterColor: const Color(0xFF888888),
+      hintColor: const Color(0xFFBBBBBB),
     ))));
     expectChordsOverSyllables(tester);
 
@@ -128,7 +130,7 @@ void main(){
     Rect rectOf(String text) => tester.getRect(find.text(text).first);
     expect(rectOf('re').left, rectOf('_js ').left - (rectOf('_js ').left - rectOf('re').left));
     expect(find.text('_js '), findsOneWidget);
-    expect(find.text('· '), findsWidgets);
+    expect(find.text('${SylSongLayout.pauseGlyph} '), findsWidgets);
     expect(find.text('_st'), findsNWidgets(3), reason: 'refren trzy razy');
     // Przejście bez tekstu: same pauzy.
     expect(find.text('B'), findsWidgets);
@@ -143,6 +145,8 @@ void main(){
       shifted,
       textStyle: TextSizeProvider.songTextStyle(16),
       numStyle: TextSizeProvider.songTextStyle(12),
+      lighterColor: const Color(0xFF888888),
+      hintColor: const Color(0xFFBBBBBB),
     ))));
     expectChordsOverSyllables(tester);
     // „Wpatrzony w [B]białe snopy światła [F]” → C i G.
