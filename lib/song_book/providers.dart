@@ -128,8 +128,10 @@ class TextSizeProvider extends ChangeNotifier{
   late TextScaler _textScaler;
 
   double get value => _value[_maxWidth]!;
+  /// Rozmiar wybrany ręcznie — od niego startuje [recalculate].
   set value(double val){
     _value[_maxWidth] = val;
+    _wantedValue[_maxWidth] = val;
     notifyListeners();
   }
 
@@ -161,13 +163,15 @@ class TextSizeProvider extends ChangeNotifier{
     notifyListeners();
   }
 
-  bool up(double screenWidth, String text, String chords, String lineNum){
+  /// Przycisk `+`. Wybrany rozmiar zapamiętuje, żeby [recalculate] (np. po
+  /// transpozycji) od niego startował.
+  bool up(DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
     double scaleFactor = TextSizeProvider.fits(
-        screenWidth,
-        _textScaler,
-        text,
-        chords,
-        lineNum,
+        _maxWidth,
+        textScaler ?? _textScaler,
+        song.content.text,
+        chordsVisible?song.chords:null,
+        song.content.lineNumStr,
         _value[_maxWidth]! + fontSizeStep);
 
     bool changedSize = true;
@@ -182,6 +186,7 @@ class TextSizeProvider extends ChangeNotifier{
     return changedSize;
   }
 
+  /// Przycisk `-`. Jak [up].
   bool down(){
 
     bool changedSize = true;

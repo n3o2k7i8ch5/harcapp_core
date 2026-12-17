@@ -71,7 +71,7 @@ void main() {
       final DisplayedSong short = song('Krótki');
       prov.tryInit(short, 300, chordsVisible: true);
       expect(prov.value, TextSizeProvider.defFontSize);
-      prov.up(300, 'Krótki', 'a', nums);
+      prov.up(short, chordsVisible: true);
       final double wanted = prov.value;
       expect(wanted, greaterThan(TextSizeProvider.defFontSize));
 
