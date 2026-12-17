@@ -98,7 +98,7 @@ void main(){
       final Text chord = ((column.children[0] as GestureDetector).child as SizedBox).child as Text;
       // Pauza: kropka na środku pod chwytem, potem tekst.
       final Widget below = column.children[1];
-      final Text text = below is Row? (below.children[0] as SizedBox).child as Text: below as Text;
+      final Text text = below is Row? ((below.children[0] as SizedBox).child as Transform).child as Text: below as Text;
       final bool pause = below is Row;
       final Finder chordFinder = find.descendant(of: find.byWidget(cell.widget), matching: find.byWidget(chord));
       final Finder textFinder = find.descendant(of: find.byWidget(cell.widget), matching: find.byWidget(text));

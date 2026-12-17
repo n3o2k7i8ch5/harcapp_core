@@ -33,6 +33,10 @@ class SylSongLayout{
   /// Odstęp z każdej strony kropki pauzy (w ułamku rozmiaru czcionki).
   static const double pausePad = 0.3;
 
+  /// Obniżenie kropki pauzy (w ułamku rozmiaru czcionki): `•` stoi nieco
+  /// nad środkiem małych liter, po obniżeniu — w ich środku.
+  static const double pauseDrop = 0.1;
+
   final List<SylRow> rows;
   final TextStyle textStyle;
   final TextStyle chordStyle;
@@ -257,11 +261,14 @@ class SylSongText extends StatelessWidget{
                       children: [
                         SizedBox(
                           width: pauseWidth,
-                          child: Text(
-                            SylSongLayout.pauseGlyph,
-                            style: SylSongLayout.pauseStyleOf(textStyle),
-                            textAlign: TextAlign.center,
-                            textHeightBehavior: tight,
+                          child: Transform.translate(
+                            offset: Offset(0, SylSongLayout.pauseDrop*(layout.textStyle.fontSize ?? TextSizeProvider.defFontSize)),
+                            child: Text(
+                              SylSongLayout.pauseGlyph,
+                              style: SylSongLayout.pauseStyleOf(textStyle),
+                              textAlign: TextAlign.center,
+                              textHeightBehavior: tight,
+                            ),
                           ),
                         ),
                         Text(SylSongLayout.textAfterPause(cell), style: textStyle, softWrap: false, overflow: TextOverflow.visible, textHeightBehavior: tight),
