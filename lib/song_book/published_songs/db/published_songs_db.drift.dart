@@ -2,28 +2,30 @@
 // ignore_for_file: type=lint
 import 'package:drift/drift.dart' as i0;
 import 'package:harcapp_core/song_book/db/songs_schema.drift.dart' as i1;
-import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.drift.dart'
+import 'package:harcapp_core/song_book/published_songs/db/song_formats.drift.dart'
     as i2;
-import 'package:harcapp_core/song_book/db/songs_schema.dart' as i3;
-import 'package:drift/src/runtime/api/runtime_api.dart' as i4;
+import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.drift.dart'
+    as i3;
+import 'package:harcapp_core/song_book/db/songs_schema.dart' as i4;
+import 'package:drift/src/runtime/api/runtime_api.dart' as i5;
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart'
-    as i5;
+    as i6;
 
 typedef $$PublishedSongsDbInfoTableCreateCompanionBuilder =
-    i2.PublishedSongsDbInfoCompanion Function({
+    i3.PublishedSongsDbInfoCompanion Function({
       required String key,
       required String value,
       i0.Value<int> rowid,
     });
 typedef $$PublishedSongsDbInfoTableUpdateCompanionBuilder =
-    i2.PublishedSongsDbInfoCompanion Function({
+    i3.PublishedSongsDbInfoCompanion Function({
       i0.Value<String> key,
       i0.Value<String> value,
       i0.Value<int> rowid,
     });
 
 class $$PublishedSongsDbInfoTableFilterComposer
-    extends i0.Composer<i0.GeneratedDatabase, i2.$PublishedSongsDbInfoTable> {
+    extends i0.Composer<i0.GeneratedDatabase, i3.$PublishedSongsDbInfoTable> {
   $$PublishedSongsDbInfoTableFilterComposer({
     required super.$db,
     required super.$table,
@@ -43,7 +45,7 @@ class $$PublishedSongsDbInfoTableFilterComposer
 }
 
 class $$PublishedSongsDbInfoTableOrderingComposer
-    extends i0.Composer<i0.GeneratedDatabase, i2.$PublishedSongsDbInfoTable> {
+    extends i0.Composer<i0.GeneratedDatabase, i3.$PublishedSongsDbInfoTable> {
   $$PublishedSongsDbInfoTableOrderingComposer({
     required super.$db,
     required super.$table,
@@ -63,7 +65,7 @@ class $$PublishedSongsDbInfoTableOrderingComposer
 }
 
 class $$PublishedSongsDbInfoTableAnnotationComposer
-    extends i0.Composer<i0.GeneratedDatabase, i2.$PublishedSongsDbInfoTable> {
+    extends i0.Composer<i0.GeneratedDatabase, i3.$PublishedSongsDbInfoTable> {
   $$PublishedSongsDbInfoTableAnnotationComposer({
     required super.$db,
     required super.$table,
@@ -82,43 +84,43 @@ class $$PublishedSongsDbInfoTableTableManager
     extends
         i0.RootTableManager<
           i0.GeneratedDatabase,
-          i2.$PublishedSongsDbInfoTable,
-          i2.PublishedSongsDbInfoRow,
-          i2.$$PublishedSongsDbInfoTableFilterComposer,
-          i2.$$PublishedSongsDbInfoTableOrderingComposer,
-          i2.$$PublishedSongsDbInfoTableAnnotationComposer,
+          i3.$PublishedSongsDbInfoTable,
+          i3.PublishedSongsDbInfoRow,
+          i3.$$PublishedSongsDbInfoTableFilterComposer,
+          i3.$$PublishedSongsDbInfoTableOrderingComposer,
+          i3.$$PublishedSongsDbInfoTableAnnotationComposer,
           $$PublishedSongsDbInfoTableCreateCompanionBuilder,
           $$PublishedSongsDbInfoTableUpdateCompanionBuilder,
           (
-            i2.PublishedSongsDbInfoRow,
+            i3.PublishedSongsDbInfoRow,
             i0.BaseReferences<
               i0.GeneratedDatabase,
-              i2.$PublishedSongsDbInfoTable,
-              i2.PublishedSongsDbInfoRow
+              i3.$PublishedSongsDbInfoTable,
+              i3.PublishedSongsDbInfoRow
             >,
           ),
-          i2.PublishedSongsDbInfoRow,
+          i3.PublishedSongsDbInfoRow,
           i0.PrefetchHooks Function()
         > {
   $$PublishedSongsDbInfoTableTableManager(
     i0.GeneratedDatabase db,
-    i2.$PublishedSongsDbInfoTable table,
+    i3.$PublishedSongsDbInfoTable table,
   ) : super(
         i0.TableManagerState(
           db: db,
           table: table,
           createFilteringComposer:
-              () => i2.$$PublishedSongsDbInfoTableFilterComposer(
+              () => i3.$$PublishedSongsDbInfoTableFilterComposer(
                 $db: db,
                 $table: table,
               ),
           createOrderingComposer:
-              () => i2.$$PublishedSongsDbInfoTableOrderingComposer(
+              () => i3.$$PublishedSongsDbInfoTableOrderingComposer(
                 $db: db,
                 $table: table,
               ),
           createComputedFieldComposer:
-              () => i2.$$PublishedSongsDbInfoTableAnnotationComposer(
+              () => i3.$$PublishedSongsDbInfoTableAnnotationComposer(
                 $db: db,
                 $table: table,
               ),
@@ -127,7 +129,7 @@ class $$PublishedSongsDbInfoTableTableManager
                 i0.Value<String> key = const i0.Value.absent(),
                 i0.Value<String> value = const i0.Value.absent(),
                 i0.Value<int> rowid = const i0.Value.absent(),
-              }) => i2.PublishedSongsDbInfoCompanion(
+              }) => i3.PublishedSongsDbInfoCompanion(
                 key: key,
                 value: value,
                 rowid: rowid,
@@ -137,7 +139,7 @@ class $$PublishedSongsDbInfoTableTableManager
                 required String key,
                 required String value,
                 i0.Value<int> rowid = const i0.Value.absent(),
-              }) => i2.PublishedSongsDbInfoCompanion.insert(
+              }) => i3.PublishedSongsDbInfoCompanion.insert(
                 key: key,
                 value: value,
                 rowid: rowid,
@@ -148,13 +150,13 @@ class $$PublishedSongsDbInfoTableTableManager
                       .map(
                         (e) => (
                           e.readTable<
-                            i2.$PublishedSongsDbInfoTable,
-                            i2.PublishedSongsDbInfoRow
+                            i3.$PublishedSongsDbInfoTable,
+                            i3.PublishedSongsDbInfoRow
                           >(table),
                           i0.BaseReferences<
                             i0.GeneratedDatabase,
-                            i2.$PublishedSongsDbInfoTable,
-                            i2.PublishedSongsDbInfoRow
+                            i3.$PublishedSongsDbInfoTable,
+                            i3.PublishedSongsDbInfoRow
                           >(db, table, e),
                         ),
                       )
@@ -167,22 +169,22 @@ class $$PublishedSongsDbInfoTableTableManager
 typedef $$PublishedSongsDbInfoTableProcessedTableManager =
     i0.ProcessedTableManager<
       i0.GeneratedDatabase,
-      i2.$PublishedSongsDbInfoTable,
-      i2.PublishedSongsDbInfoRow,
-      i2.$$PublishedSongsDbInfoTableFilterComposer,
-      i2.$$PublishedSongsDbInfoTableOrderingComposer,
-      i2.$$PublishedSongsDbInfoTableAnnotationComposer,
+      i3.$PublishedSongsDbInfoTable,
+      i3.PublishedSongsDbInfoRow,
+      i3.$$PublishedSongsDbInfoTableFilterComposer,
+      i3.$$PublishedSongsDbInfoTableOrderingComposer,
+      i3.$$PublishedSongsDbInfoTableAnnotationComposer,
       $$PublishedSongsDbInfoTableCreateCompanionBuilder,
       $$PublishedSongsDbInfoTableUpdateCompanionBuilder,
       (
-        i2.PublishedSongsDbInfoRow,
+        i3.PublishedSongsDbInfoRow,
         i0.BaseReferences<
           i0.GeneratedDatabase,
-          i2.$PublishedSongsDbInfoTable,
-          i2.PublishedSongsDbInfoRow
+          i3.$PublishedSongsDbInfoTable,
+          i3.PublishedSongsDbInfoRow
         >,
       ),
-      i2.PublishedSongsDbInfoRow,
+      i3.PublishedSongsDbInfoRow,
       i0.PrefetchHooks Function()
     >;
 
@@ -194,11 +196,12 @@ abstract class $PublishedSongsDb extends i0.GeneratedDatabase {
   late final i1.$SongPartsTable songParts = i1.$SongPartsTable(this);
   late final i1.$SongContributorsTable songContributors = i1
       .$SongContributorsTable(this);
-  late final i2.$PublishedSongsDbInfoTable publishedSongsDbInfo = i2
+  late final i2.$SongFormatsTable songFormats = i2.$SongFormatsTable(this);
+  late final i3.$PublishedSongsDbInfoTable publishedSongsDbInfo = i3
       .$PublishedSongsDbInfoTable(this);
   late final i1.$SongHeadersView songHeaders = i1.$SongHeadersView(this);
-  late final i3.SongTables songTables = i3.SongTables(
-    this as i4.GeneratedDatabase,
+  late final i4.SongTables songTables = i4.SongTables(
+    this as i5.GeneratedDatabase,
   );
   @override
   Iterable<i0.TableInfo<i0.Table, Object?>> get allTables =>
@@ -209,6 +212,7 @@ abstract class $PublishedSongsDb extends i0.GeneratedDatabase {
     songIndex,
     songParts,
     songContributors,
+    songFormats,
     publishedSongsDbInfo,
     songHeaders,
   ];
@@ -238,6 +242,13 @@ abstract class $PublishedSongsDb extends i0.GeneratedDatabase {
             i0.TableUpdate('song_contributors', kind: i0.UpdateKind.delete),
           ],
         ),
+        i0.WritePropagation(
+          on: i0.TableUpdateQuery.onTableName(
+            'songs',
+            limitUpdateKind: i0.UpdateKind.delete,
+          ),
+          result: [i0.TableUpdate('song_formats', kind: i0.UpdateKind.delete)],
+        ),
       ]);
 }
 
@@ -252,12 +263,14 @@ class $PublishedSongsDbManager {
       i1.$$SongPartsTableTableManager(_db, _db.songParts);
   i1.$$SongContributorsTableTableManager get songContributors =>
       i1.$$SongContributorsTableTableManager(_db, _db.songContributors);
-  i2.$$PublishedSongsDbInfoTableTableManager get publishedSongsDbInfo =>
-      i2.$$PublishedSongsDbInfoTableTableManager(_db, _db.publishedSongsDbInfo);
+  i2.$$SongFormatsTableTableManager get songFormats =>
+      i2.$$SongFormatsTableTableManager(_db, _db.songFormats);
+  i3.$$PublishedSongsDbInfoTableTableManager get publishedSongsDbInfo =>
+      i3.$$PublishedSongsDbInfoTableTableManager(_db, _db.publishedSongsDbInfo);
 }
 
-class $PublishedSongsDbInfoTable extends i5.PublishedSongsDbInfo
-    with i0.TableInfo<$PublishedSongsDbInfoTable, i2.PublishedSongsDbInfoRow> {
+class $PublishedSongsDbInfoTable extends i6.PublishedSongsDbInfo
+    with i0.TableInfo<$PublishedSongsDbInfoTable, i3.PublishedSongsDbInfoRow> {
   @override
   final i0.GeneratedDatabase attachedDatabase;
   final String? _alias;
@@ -291,7 +304,7 @@ class $PublishedSongsDbInfoTable extends i5.PublishedSongsDbInfo
   static const String $name = 'published_songs_db_info';
   @override
   i0.VerificationContext validateIntegrity(
-    i0.Insertable<i2.PublishedSongsDbInfoRow> instance, {
+    i0.Insertable<i3.PublishedSongsDbInfoRow> instance, {
     bool isInserting = false,
   }) {
     final context = i0.VerificationContext();
@@ -318,12 +331,12 @@ class $PublishedSongsDbInfoTable extends i5.PublishedSongsDbInfo
   @override
   Set<i0.GeneratedColumn> get $primaryKey => {key};
   @override
-  i2.PublishedSongsDbInfoRow map(
+  i3.PublishedSongsDbInfoRow map(
     Map<String, dynamic> data, {
     String? tablePrefix,
   }) {
     final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
-    return i2.PublishedSongsDbInfoRow(
+    return i3.PublishedSongsDbInfoRow(
       key:
           attachedDatabase.typeMapping.read(
             i0.DriftSqlType.string,
@@ -344,7 +357,7 @@ class $PublishedSongsDbInfoTable extends i5.PublishedSongsDbInfo
 }
 
 class PublishedSongsDbInfoRow extends i0.DataClass
-    implements i0.Insertable<i2.PublishedSongsDbInfoRow> {
+    implements i0.Insertable<i3.PublishedSongsDbInfoRow> {
   final String key;
   final String value;
   const PublishedSongsDbInfoRow({required this.key, required this.value});
@@ -356,8 +369,8 @@ class PublishedSongsDbInfoRow extends i0.DataClass
     return map;
   }
 
-  i2.PublishedSongsDbInfoCompanion toCompanion(bool nullToAbsent) {
-    return i2.PublishedSongsDbInfoCompanion(
+  i3.PublishedSongsDbInfoCompanion toCompanion(bool nullToAbsent) {
+    return i3.PublishedSongsDbInfoCompanion(
       key: i0.Value(key),
       value: i0.Value(value),
     );
@@ -382,13 +395,13 @@ class PublishedSongsDbInfoRow extends i0.DataClass
     };
   }
 
-  i2.PublishedSongsDbInfoRow copyWith({String? key, String? value}) =>
-      i2.PublishedSongsDbInfoRow(
+  i3.PublishedSongsDbInfoRow copyWith({String? key, String? value}) =>
+      i3.PublishedSongsDbInfoRow(
         key: key ?? this.key,
         value: value ?? this.value,
       );
   PublishedSongsDbInfoRow copyWithCompanion(
-    i2.PublishedSongsDbInfoCompanion data,
+    i3.PublishedSongsDbInfoCompanion data,
   ) {
     return PublishedSongsDbInfoRow(
       key: data.key.present ? data.key.value : this.key,
@@ -410,13 +423,13 @@ class PublishedSongsDbInfoRow extends i0.DataClass
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
-      (other is i2.PublishedSongsDbInfoRow &&
+      (other is i3.PublishedSongsDbInfoRow &&
           other.key == this.key &&
           other.value == this.value);
 }
 
 class PublishedSongsDbInfoCompanion
-    extends i0.UpdateCompanion<i2.PublishedSongsDbInfoRow> {
+    extends i0.UpdateCompanion<i3.PublishedSongsDbInfoRow> {
   final i0.Value<String> key;
   final i0.Value<String> value;
   final i0.Value<int> rowid;
@@ -431,7 +444,7 @@ class PublishedSongsDbInfoCompanion
     this.rowid = const i0.Value.absent(),
   }) : key = i0.Value(key),
        value = i0.Value(value);
-  static i0.Insertable<i2.PublishedSongsDbInfoRow> custom({
+  static i0.Insertable<i3.PublishedSongsDbInfoRow> custom({
     i0.Expression<String>? key,
     i0.Expression<String>? value,
     i0.Expression<int>? rowid,
@@ -443,12 +456,12 @@ class PublishedSongsDbInfoCompanion
     });
   }
 
-  i2.PublishedSongsDbInfoCompanion copyWith({
+  i3.PublishedSongsDbInfoCompanion copyWith({
     i0.Value<String>? key,
     i0.Value<String>? value,
     i0.Value<int>? rowid,
   }) {
-    return i2.PublishedSongsDbInfoCompanion(
+    return i3.PublishedSongsDbInfoCompanion(
       key: key ?? this.key,
       value: value ?? this.value,
       rowid: rowid ?? this.rowid,

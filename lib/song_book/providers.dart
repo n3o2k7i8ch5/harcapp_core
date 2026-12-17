@@ -7,6 +7,7 @@ import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:harcapp_core/song_book/settings.dart';
 import 'package:harcapp_core/song_book/displayed_song.dart';
+import 'package:harcapp_core/song_book/widgets/syl_song_text.dart';
 import 'package:provider/provider.dart';
 
 class HarcAppSongBook extends StatelessWidget{
@@ -165,13 +166,12 @@ class TextSizeProvider extends ChangeNotifier{
   /// Przycisk `+`. Wybrany rozmiar zapamiętuje, żeby [recalculate] (np. po
   /// transpozycji) od niego startował.
   bool up(DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
-    double scaleFactor = TextSizeProvider.fits(
+    double scaleFactor = fitsSong(
         _maxWidth,
         textScaler ?? _textScaler,
-        song.content.text,
-        chordsVisible?song.chords:null,
-        song.content.lineNumStr,
-        _value[_maxWidth]! + fontSizeStep);
+        song,
+        _value[_maxWidth]! + fontSizeStep,
+        chordsVisible: chordsVisible);
 
     bool changedSize = true;
     if(scaleFactor == 1){
@@ -200,8 +200,31 @@ class TextSizeProvider extends ChangeNotifier{
   }
 
   double calculate(double maxWidth, TextScaler textScaler, DisplayedSong song, {required bool chordsVisible, double initSize=defFontSize}){
-    double scale = fits(maxWidth, textScaler, song.content.text, chordsVisible?song.chords:null, song.content.lineNumStr, initSize);
+    double scale = fitsSong(maxWidth, textScaler, song, initSize, chordsVisible: chordsVisible);
     return scale*initSize;
+  }
+
+  /// [fits] dla piosenki [song]. W formacie `syl` z chwytami chwyty stoją
+  /// nad tekstem ([SylSongLayout]), więc mieści się najszersza linia razem
+  /// z chwytami, a nie tekst obok kolumny chwytów.
+  static double fitsSong(double maxWidth, TextScaler textScaler, DisplayedSong song, double fontSize, {required bool chordsVisible}){
+    if(!chordsVisible || song.content.sylParts == null)
+      return fits(maxWidth, textScaler, song.content.text, chordsVisible?song.chords:null, song.content.lineNumStr, fontSize);
+
+    bool wrapsAt(double size){
+      final double numsWidth = _unconstrainedWidth(
+        song.content.lineNumStr,
+        songTextStyle(min(size, Dimen.textSizeTiny)),
+        textScaler,
+      );
+      final double width = SylSongLayout.of(song.content, song.chords, songTextStyle(size), textScaler).width;
+      // 1 px: zaokrąglenie TextPainter vs Text.
+      return width > maxWidth - _buttonHPad(true) - numsWidth - 1;
+    }
+    if(!wrapsAt(fontSize)) return 1;
+    double size = fontSize;
+    while(size - fontSizeStep >= Dimen.textSizeLimit && wrapsAt(size)) size -= fontSizeStep;
+    return size / fontSize;
   }
 
   /// Liczy od szerokości kolumny z [tryInit], nie od szerokości ekranu.

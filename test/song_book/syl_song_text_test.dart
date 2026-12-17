@@ -1,0 +1,223 @@
+import 'dart:convert';
+import 'dart:io';
+import 'dart:ui' as ui;
+
+// MaterialApp i motyw — jak w song_widget_template_test.dart.
+// ignore: deprecated_member_use
+import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:harcapp_core/chords/model/instrument.dart';
+import 'package:harcapp_core/comm_classes/color_pack.dart';
+import 'package:harcapp_core/song_book/playback/autoplay_mode.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
+import 'package:harcapp_core/song_book/providers.dart';
+import 'package:harcapp_core/song_book/settings.dart';
+import 'package:harcapp_core/song_book/song.dart';
+import 'package:harcapp_core/song_book/song_book.dart';
+import 'package:harcapp_core/song_book/song_user_state.dart';
+import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
+import 'package:harcapp_core/song_book/widgets/syl_song_text.dart';
+
+class _Settings extends SongBookSettingsTemplate{
+  @override bool alwaysOnScreen = false;
+  @override bool scrollText = false;
+  @override double autoscrollTextSpeed = 0.1;
+  @override bool showChords = true;
+  @override bool chordsTrailing = false;
+  @override bool chordsDrawShow = false;
+  @override InstrumentType chordsDrawType = InstrumentType.GUITAR;
+  @override AutoplayMode autoplayMode = AutoplayMode.one;
+  @override bool autoplayRandom = false;
+}
+
+class _Shift implements SongUserStateStore{
+  final int shift;
+  _Shift(this.shift);
+  @override
+  SongUserState of(String id) => SongUserState(chordShift: shift);
+  @override
+  dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
+}
+
+/// Czcionki projektu zamiast testowej (kwadraty): wszystkie z FontManifest
+/// (Ubuntu, ikony MDI…), a tekst piosenki — Roboto (RobotoFlex z projektu;
+/// na telefonie Roboto jest systemowe).
+Future<void> _loadFonts() async {
+  final List manifest = jsonDecode(await rootBundle.loadString('FontManifest.json')) as List;
+  for(final Map family in manifest.cast<Map>()){
+    final String name = family['family'] as String;
+    // W apce czcionki rdzenia mają przedrostek pakietu (np. ikona „Aa”).
+    for(final String alias in [name, if(!name.startsWith('packages/')) 'packages/harcapp_core/$name']){
+      final FontLoader loader = FontLoader(alias);
+      for(final Map font in (family['fonts'] as List).cast<Map>())
+        loader.addFont(rootBundle.load(font['asset'] as String));
+      await loader.load();
+    }
+  }
+  await (FontLoader(TextSizeProvider.songFontFamily)..addFont(rootBundle.load('fonts/RobotoFlex.ttf'))).load();
+}
+
+Song _pastempomat(){
+  final (id, map) = songFromYaml(File('songs/official/o!_pastempomat.yaml').readAsStringSync());
+  return Song.fromMap(id, map);
+}
+
+void main(){
+
+  setUpAll(_loadFonts);
+
+  final _Settings settings = _Settings();
+
+  Widget app(Widget child) => HarcAppSongBook(
+    Builder(builder: (context) => MaterialApp(
+      debugShowCheckedModeBanner: false,
+      theme: const ColorPackSimple().themeData(context),
+      home: Material(child: child),
+    )),
+    settings,
+  );
+
+  void phone(WidgetTester tester, {double height = 2000}){
+    tester.view.physicalSize = Size(420, height);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+  }
+
+  /// Chwyty nad tekstem: każdy chwyt zaczyna się tam, gdzie kawałek tekstu,
+  /// na który wchodzi, i stoi nad nim; chwyty w linii nie nachodzą na siebie.
+  void expectChordsOverSyllables(WidgetTester tester){
+    final Iterable<Element> cells = find.descendant(of: find.byType(SylSongText), matching: find.byType(SizedBox))
+        .evaluate().where((e) => e.widget is SizedBox && (e.widget as SizedBox).child is Column);
+    expect(cells, isNotEmpty);
+    double? lastChordRight;
+    double? lastTop;
+    for(final Element cell in cells){
+      final Column column = (cell.widget as SizedBox).child as Column;
+      final Text chord = ((column.children[0] as GestureDetector).child as SizedBox).child as Text;
+      final Text text = column.children[1] as Text;
+      final Finder chordFinder = find.descendant(of: find.byWidget(cell.widget), matching: find.byWidget(chord));
+      final Finder textFinder = find.descendant(of: find.byWidget(cell.widget), matching: find.byWidget(text));
+      final Rect chordRect = tester.getRect(chordFinder);
+      final Rect textRect = tester.getRect(textFinder);
+      expect(chordRect.left, textRect.left, reason: '„${chord.data}” nad „${text.data}”');
+      expect(chordRect.bottom, lessThanOrEqualTo(textRect.top + 0.01), reason: '„${chord.data}” nad „${text.data}”');
+      if(chord.data!.isEmpty) continue;
+      final RenderParagraph paragraph = tester.renderObject<RenderParagraph>(find.descendant(of: chordFinder, matching: find.byType(RichText)));
+      final double chordRight = chordRect.left + paragraph.getMaxIntrinsicWidth(double.infinity);
+      if(lastTop == chordRect.top && lastChordRight != null)
+        expect(chordRect.left, greaterThan(lastChordRight), reason: '„${chord.data}” nachodzi na poprzedni');
+      lastChordRight = chordRight;
+      lastTop = chordRect.top;
+    }
+  }
+
+  testWidgets('Pastempomat: chwyty nad sylabami, na których wchodzą', (tester) async {
+    phone(tester);
+    final Song song = _pastempomat();
+    await tester.pumpWidget(app(SingleChildScrollView(child: SylSongText(
+      song.content,
+      song.content.chords,
+      textStyle: TextSizeProvider.songTextStyle(16),
+      numStyle: TextSizeProvider.songTextStyle(12),
+    ))));
+    expectChordsOverSyllables(tester);
+
+    // „[B]re[F]_js [a d]”: B nad „re”, F nad przedłużeniem, a i d nad pauzami.
+    Rect rectOf(String text) => tester.getRect(find.text(text).first);
+    expect(rectOf('re').left, rectOf('_js ').left - (rectOf('_js ').left - rectOf('re').left));
+    expect(find.text('_js '), findsOneWidget);
+    expect(find.text('· '), findsWidgets);
+    expect(find.text('_st'), findsNWidgets(3), reason: 'refren trzy razy');
+    // Przejście bez tekstu: same pauzy.
+    expect(find.text('B'), findsWidgets);
+  });
+
+  testWidgets('transpozycja: nazwy nad tymi samymi sylabami', (tester) async {
+    phone(tester);
+    final Song song = _pastempomat();
+    final String shifted = DisplayedSong(song, _Shift(2)).chords;
+    await tester.pumpWidget(app(SingleChildScrollView(child: SylSongText(
+      song.content,
+      shifted,
+      textStyle: TextSizeProvider.songTextStyle(16),
+      numStyle: TextSizeProvider.songTextStyle(12),
+    ))));
+    expectChordsOverSyllables(tester);
+    // „Wpatrzony w [B]białe snopy światła [F]” → C i G.
+    final SylSongLayout layout = SylSongLayout.of(song.content, shifted, TextSizeProvider.songTextStyle(16), TextScaler.noScaling);
+    expect(layout.rows.first.cells, [
+      (chord: null, text: 'Wpatrzony w '),
+      (chord: 'C', text: 'białe snopy światła '),
+      (chord: 'G', text: '·'),
+    ]);
+  });
+
+  testWidgets('w stronie piosenki: syl z chwytami nad tekstem, bez chwytów — sam tekst, stary format bez zmian', (tester) async {
+    phone(tester);
+    final Song syl = _pastempomat();
+    Future<void> pump(Song song) async {
+      await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(song), settings, scrollController: ScrollController())));
+      await tester.pumpAndSettle();
+    }
+
+    settings.showChords = true;
+    await pump(syl);
+    expect(find.byType(SylSongText), findsOneWidget);
+    expectChordsOverSyllables(tester);
+
+    settings.showChords = false;
+    await pump(syl);
+    expect(find.byType(SylSongText), findsNothing);
+    expect(find.text(syl.content.text), findsOneWidget);
+
+    settings.showChords = true;
+    final Song lines = syl.inLines;
+    await pump(lines);
+    expect(find.byType(SylSongText), findsNothing);
+    expect(find.text(lines.content.text), findsOneWidget);
+    expect(find.text(lines.content.chords), findsOneWidget);
+  });
+
+  testWidgets('wąski ekran: czcionka zmniejszona, aż najszersza linia z chwytami się mieści', (tester) async {
+    tester.view.physicalSize = const Size(260, 2000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    settings.showChords = true;
+    await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(_pastempomat()), settings, scrollController: ScrollController())));
+    await tester.pumpAndSettle();
+    final double size = tester.state<SongWidgetTemplateState>(find.byType(SongWidgetTemplate)).textSizeProvider.value;
+    expect(size, lessThan(TextSizeProvider.defFontSize));
+    final Rect content = tester.getRect(find.byType(SylSongText));
+    for(final Element row in find.descendant(of: find.byType(SylSongText), matching: find.byType(FittedBox)).evaluate()){
+      final RenderBox box = row.renderObject as RenderBox;
+      final RenderBox child = (box as RenderProxyBox).child!;
+      expect(child.size.width, lessThanOrEqualTo(box.size.width + 0.5), reason: 'linia zmniejszona przez FittedBox');
+    }
+    expect(content.width, lessThanOrEqualTo(260));
+  });
+
+  // Zrzut ekranu Pastempomatu: SYL_SCREENSHOT=ścieżka.png flutter test …
+  final String? screenshot = Platform.environment['SYL_SCREENSHOT'];
+  testWidgets('zrzut: Pastempomat w formacie syl', (tester) async {
+    tester.view.physicalSize = const Size(840, 3320);
+    tester.view.devicePixelRatio = 2;
+    addTearDown(tester.view.reset);
+    settings.showChords = true;
+    final GlobalKey key = GlobalKey();
+    await tester.pumpWidget(RepaintBoundary(key: key, child: app(SongWidgetTemplate(
+      DisplayedSong(_pastempomat()),
+      settings,
+      scrollController: ScrollController(),
+    ))));
+    await tester.pumpAndSettle();
+    await tester.runAsync(() async {
+      final RenderRepaintBoundary boundary = key.currentContext!.findRenderObject() as RenderRepaintBoundary;
+      final ui.Image image = await boundary.toImage(pixelRatio: 2);
+      final ByteData? png = await image.toByteData(format: ui.ImageByteFormat.png);
+      File(screenshot!)..createSync(recursive: true)..writeAsBytesSync(png!.buffer.asUint8List());
+    });
+  }, skip: screenshot == null);
+
+}

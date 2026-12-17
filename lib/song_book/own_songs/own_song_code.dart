@@ -6,8 +6,10 @@ import '../song.dart';
 // wymiany, jak w `.hrcpsng`, w kodzie QR i w synchronizacji. Tak leży
 // w bazie własnych (`OwnSongsDb`) i tak idzie na serwer.
 
-/// Kod piosenki [song] ([Song.toMap] w JSON).
-String ownSongCode(Song song) => jsonEncode(song.toMap());
+/// Kod piosenki [song] ([Song.toMap] w JSON). Zawsze w starym formacie
+/// ([Song.inLines]): piosenki własne synchronizują się ze starszymi apkami,
+/// które formatu `syl` nie znają.
+String ownSongCode(Song song) => jsonEncode(song.inLines.toMap());
 
 /// Piosenka własna [id] z kodu. Stare formaty podnosi kodek
 /// ([Song.fromMap]). Rzuca, gdy kod nie jest piosenką (zły JSON, nie mapa,

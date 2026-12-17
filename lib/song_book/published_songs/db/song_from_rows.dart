@@ -14,6 +14,7 @@ import '../../song_origin.dart';
 import '../../song_text.dart';
 import '../../db/row_decoding.dart';
 import '../../db/songs_schema.dart';
+import 'song_formats.dart';
 
 /// Osoby dodające z wierszy `song_contributors`, w kolejności [contributors]:
 /// id piosenki → osoby. Zepsuta osoba — [FormatException] z id piosenki.
@@ -25,26 +26,37 @@ Map<String, List<ContributorRef>> contributorRefsFromRows(Iterable<SongContribut
 }
 
 /// Piosenki z wierszy bazy, w kolejności [songs]; części i osoby dodające
-/// po `position`. Zepsuta piosenka (np. powtórzenie refrenu bez refrenu,
-/// kolumny niezgodne z rodzajem części) — [FormatException] z jej id.
+/// po `position`, format z [formats] (bez wiersza — stary). Zepsuta piosenka
+/// (np. powtórzenie refrenu bez refrenu, kolumny niezgodne z rodzajem części,
+/// nieznany format, zły zapis `syl`) — [FormatException] z jej id.
 List<Song> songsFromRows(
   Iterable<SongRow> songs,
   Iterable<SongPartRow> parts,
-  Iterable<SongContributorRow> contributors,
-){
+  Iterable<SongContributorRow> contributors, {
+  Iterable<SongFormatRow> formats = const [],
+}){
   final Map<String, List<SongPartRow>> partsBySong = {};
   for(final part in parts) (partsBySong[part.songId] ??= []).add(part);
   final Map<String, List<SongContributorRow>> contributorsBySong = {};
   for(final contributor in contributors) (contributorsBySong[contributor.songId] ??= []).add(contributor);
+  final Map<String, SongFormatRow> formatBySong = {for(final format in formats) format.songId: format};
   return [
     for(final song in songs)
-      decodingSong(song.id, () => _songFromRow(song, partsBySong[song.id] ?? const [], contributorsBySong[song.id] ?? const [])),
+      decodingSong(song.id, () => _songFromRow(
+        song,
+        partsBySong[song.id] ?? const [],
+        contributorsBySong[song.id] ?? const [],
+        switch(formatBySong[song.id]){
+          final row? => songFormatOfRow(row),
+          null => SongFormat.lines,
+        },
+      )),
   ];
 }
 
-Song _songFromRow(SongRow song, List<SongPartRow> parts, List<SongContributorRow> contributors){
+Song _songFromRow(SongRow song, List<SongPartRow> parts, List<SongContributorRow> contributors, SongFormat format){
   final SongContent content = SongContent(
-    _bodyFromRows(parts),
+    _bodyFromRows(parts, format),
     hidTitles: jsonStrings(song.hidTitles),
     origins: SongOrigin.listFromJson(jsonDecode(song.origins)),
     authors: jsonStrings(song.authors),
@@ -76,10 +88,11 @@ Song _songFromRow(SongRow song, List<SongPartRow> parts, List<SongContributorRow
   );
 }
 
-/// Tekst piosenki z wierszy `song_parts` (po `position`). Powtórzenie
-/// refrenu bez refrenu odrzuca dopiero `songPartsOf` — jedna reguła dla
-/// bazy i mapy piosenki.
-SongBody _bodyFromRows(List<SongPartRow> rows){
+/// Tekst piosenki w formacie [format] z wierszy `song_parts` (po
+/// `position`). W formacie `syl` kolumna `text` niesie zapis `syl`, a `chords`
+/// są puste (`songRows`). Powtórzenie refrenu bez refrenu odrzuca dopiero
+/// `songPartsOf` — jedna reguła dla bazy i mapy piosenki.
+SongBody _bodyFromRows(List<SongPartRow> rows, SongFormat format){
   SongStanza? refren;
   final List<SongBodyPart> parts = [];
   for(final row in rows){
@@ -87,7 +100,11 @@ SongBody _bodyFromRows(List<SongPartRow> rows){
       case SongPartRow(kind: SongPartKind.refrenRepeat, :final times?, partText: null, chords: null, shift: null):
         parts.add(SongRefrenRepeat(times));
       case SongPartRow(kind: SongPartKind.refren || SongPartKind.verse, :final partText?, :final chords?, :final shift?, times: null):
-        final SongStanza stanza = SongStanza(partText, chords, shift: shift);
+        final SongStanza stanza = switch(format){
+          SongFormat.lines => SongStanza(partText, chords, shift: shift),
+          SongFormat.syl when chords.isEmpty => SongStanza.syl(SylText.parse(partText), shift: shift),
+          SongFormat.syl => throw FormatException('SongPartRow ${row.position}: chwyty w części piosenki w formacie syl'),
+        };
         if(row.kind == SongPartKind.verse) parts.add(stanza);
         else if(refren == null) refren = stanza;
         else throw FormatException('SongPartRow: drugi refren (część ${row.position})');
@@ -95,7 +112,7 @@ SongBody _bodyFromRows(List<SongPartRow> rows){
         throw FormatException('SongPartRow ${row.position}: kolumny niezgodne z rodzajem „${row.kind.name}”');
     }
   }
-  return SongBody(refren: refren, parts: parts);
+  return SongBody(format: format, refren: refren, parts: parts);
 }
 
 /// Osoba dodająca z wiersza `song_contributors`.

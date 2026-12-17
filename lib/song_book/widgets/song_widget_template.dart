@@ -28,6 +28,7 @@ import '../providers.dart';
 import '../settings.dart';
 import '../displayed_song.dart';
 import '../song_rate_widgets.dart';
+import 'syl_song_text.dart';
 
 class SongController{
 
@@ -1278,10 +1279,14 @@ class _ContentWidget extends StatelessWidget{
                       chordsVisible: showChordsProv.showChords
                   );
 
+                  // Format `syl` z chwytami: chwyty nad sylabami, w tekście,
+                  // bez osobnej kolumny.
+                  final bool sylChords = showChordsProv.showChords && song.content.sylParts != null;
+
                   Widget chordsWidget = Builder(
                       builder: (context){
 
-                        if(!showChordsProv.showChords)
+                        if(!showChordsProv.showChords || sylChords)
                           return Container();
 
                         return SimpleButton(
@@ -1307,16 +1312,18 @@ class _ContentWidget extends StatelessWidget{
                       }
                   );
 
+                  final TextStyle numStyle = TextSizeProvider.songTextStyle(
+                    min(textSizeProv.value, Dimen.textSizeTiny),
+                    color: hintEnab_(context),
+                    height: textSizeProv.value<Dimen.textSizeTiny?
+                      TextSizeProvider.songLineHeight:
+                      TextSizeProvider.songLineHeight*(textSizeProv.value / Dimen.textSizeTiny),
+                  );
+
                   Widget numWidget = Text(
                     lineNum,
                     textAlign: TextAlign.end,
-                    style: TextSizeProvider.songTextStyle(
-                      min(textSizeProv.value, Dimen.textSizeTiny),
-                      color: hintEnab_(context),
-                      height: textSizeProv.value<Dimen.textSizeTiny?
-                        TextSizeProvider.songLineHeight:
-                        TextSizeProvider.songLineHeight*(textSizeProv.value / Dimen.textSizeTiny),
-                    ),
+                    style: numStyle,
                   );
 
                   bool chordsTrailing = settings.chordsTrailing;
@@ -1332,7 +1339,27 @@ class _ContentWidget extends StatelessWidget{
                         child: SimpleButton(
                             margin: EdgeInsets.all(SimpleButton.defMargVal),
                             padding: EdgeInsets.all(SimpleButton.defPaddVal),
-                            child: Row(
+                            child: sylChords?
+                            Consumer<ChordShiftProvider>(
+                              builder: (context, _, __) => SylSongText(
+                                song.content,
+                                chords,
+                                textStyle: TextSizeProvider.songTextStyle(
+                                  textSizeProv.value,
+                                  color: textEnab_(context),
+                                ),
+                                numStyle: numStyle,
+                                onChordsTap: parent.onChordsTap==null?null:(){
+                                  parent.onChordsTap!(textSizeProv);
+                                  ChordShiftProvider.of(context).notify();
+                                },
+                                onChordsLongPress: parent.onChordsLongPress==null?null:(){
+                                  parent.onChordsLongPress!(textSizeProv);
+                                  ChordShiftProvider.of(context).notify();
+                                },
+                              ),
+                            ):
+                            Row(
                               mainAxisSize: MainAxisSize.max,
                               children: <Widget>[
                                 Expanded(

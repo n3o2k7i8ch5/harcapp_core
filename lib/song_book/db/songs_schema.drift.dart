@@ -3475,15 +3475,11 @@ class $SongPartsTable extends i4.SongParts
 class SongPartRow extends i0.DataClass
     implements i0.Insertable<i1.SongPartRow> {
   final String songId;
-
-  /// Kolejność w piosence.
   final int position;
   final i4.SongPartKind kind;
   final String? partText;
   final String? chords;
   final bool? shift;
-
-  /// Tylko przy powtórzeniu refrenu.
   final int? times;
   const SongPartRow({
     required this.songId,

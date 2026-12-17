@@ -70,7 +70,10 @@ class PublishedSongsDbFile{
     file.parent.createSync(recursive: true);
     final PublishedSongsDb db = PublishedSongsDb(NativeDatabase(file));
     try {
-      await db.batch((b) => insertSongRows(b, db.songTables, rows));
+      await db.batch((b){
+        insertSongRows(b, db.songTables, rows);
+        b.insertAll(db.songFormats, songs.map(songFormatRow).nonNulls);
+      });
       await optimizeSongSearchIndex(db.songTables);
     } finally {
       await db.close();
@@ -166,6 +169,8 @@ const Set<String> _storedKeys = {
   SongKeys.PARAM_CONTRIB_REFS,
   SongKeys.PARAM_CONTRIBUTOR_DATA,
   SongKeys.PARAM_TAGS,
+  // W bazie: `SongFormats`.
+  SongKeys.PARAM_FORMAT,
   SongKeys.PARAM_REFREN,
   SongKeys.PARAM_PARTS,
 };

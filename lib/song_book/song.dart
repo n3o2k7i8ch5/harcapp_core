@@ -66,8 +66,9 @@ class Song{
   /// `Song.fromMap(id, song.toMap())` to ta sama piosenka ([sameAs]). Jedyny
   /// zapis piosenki do formatu wymiany: kod piosenki ze śpiewnika składa się
   /// z tego, a nie z kopii w bazie. Kolejność kluczy jak w YAML-ach
-  /// śpiewnika; klucze, których nie trzeba (pochodzenie, refren, pierwowzór),
-  /// tylko gdy są.
+  /// śpiewnika; klucze, których nie trzeba (pochodzenie, refren, pierwowzór,
+  /// format), tylko gdy są. Piosenka w formacie `syl` zapisana w nim —
+  /// starsze apki go nie znają, więc do nich idzie [inLines].
   Map<String, Object?> toMap(){
     final SongBody body = content.body;
     return {
@@ -87,6 +88,8 @@ class Song{
       SongKeys.PARAM_TAGS: header.tags,
       if(content.basedOnSongId case final basedOnSongId?)
         SongKeys.PARAM_BASED_ON_SONG_ID: basedOnSongId,
+      if(body.format.toMap() case final format?)
+        SongKeys.PARAM_FORMAT: format,
       if(body.refren case final refren?)
         SongKeys.PARAM_REFREN: _stanzaMap(refren),
       SongKeys.PARAM_PARTS: [
@@ -99,6 +102,18 @@ class Song{
     };
   }
 
+  /// Ta piosenka w starym formacie ([SongBody.inLines]) — dla tych, którzy
+  /// innego nie znają: starsze apki (kod QR, plik, mejl), edytor, piosenki
+  /// własne. W starym formacie — ta sama piosenka.
+  Song get inLines => content.body.format == SongFormat.lines? this: Song(
+    id: header.id,
+    title: header.title,
+    performers: header.performers,
+    tags: header.tags,
+    youtubeVideoId: header.youtubeVideoId,
+    content: content.withBody(content.body.inLines),
+  );
+
   /// Ta sama treść, co [other]: wszystko, co niesie zapis piosenki ([toMap]).
   /// Id nie porównuje. Dla synchronizacji i sprawdzania zapisów — porównanie
   /// kodów jako napisów myli się na kolejności kluczy i starych formatach.
@@ -107,8 +122,12 @@ class Song{
 }
 
 Map<String, Object?> _stanzaMap(SongStanza stanza) => {
-  SongKeys.PARAM_PART_TEXT: stanza.text,
-  SongKeys.PARAM_PART_CHORDS: stanza.chords,
+  if(stanza.syl case final syl?)
+    SongKeys.PARAM_PART_SYL: syl.toSyl()
+  else ...{
+    SongKeys.PARAM_PART_TEXT: stanza.text,
+    SongKeys.PARAM_PART_CHORDS: stanza.chords,
+  },
   SongKeys.PARAM_PART_SHIFT: stanza.shift,
 };
 
