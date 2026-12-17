@@ -1,3 +1,4 @@
+import 'package:harcapp_core/comm_classes/serial_queue.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import '../../song.dart';
@@ -39,7 +40,7 @@ class DriftPublishedSongStore implements PublishedSongStore{
   factory DriftPublishedSongStore.fromAsset(BundledDbAsset asset, {String? path}) =>
       DriftPublishedSongStore(() => openPublishedSongsDb(asset, path: path));
 
-  _Index get _loaded => _index ?? (throw StateError('Śpiewnik niewczytany albo zamknięty.'));
+  _Index get _loaded => _index ?? (throw StateError('DriftPublishedSongStore: niewczytany albo zamknięty.'));
 
   PublishedSongsDb get _loadedDb{
     _loaded;
@@ -52,13 +53,16 @@ class DriftPublishedSongStore implements PublishedSongStore{
   @override
   List<String> get errors => _loaded.errors;
 
+  /// [load] i [close] idą po kolei: [close] w trakcie [load] zamyka też
+  /// bazę, którą ten dopiero otwiera, a nakładające się pierwsze [load]
+  /// otwierają ją raz.
+  final SerialQueue _queue = SerialQueue();
+
   @override
-  Future<void> load() async {
-    if(_closed) throw StateError('Śpiewnik zamknięty.');
+  Future<void> load() => _queue.run(() async {
+    if(_closed) throw StateError('DriftPublishedSongStore: zamknięty.');
     final PublishedSongsDb db = _db ??= await _openDb();
     final (:headers, :errors) = await db.readHeaders();
-    // Zamknięty w trakcie odczytu.
-    if(_db != db) return;
     final List<SongHeader> official = [], hidden = [];
     for(final header in headers){
       (header.isHidden? hidden: official).add(header);
@@ -71,20 +75,21 @@ class DriftPublishedSongStore implements PublishedSongStore{
       byId: {for(final header in headers) header.id: header},
       errors: List.unmodifiable(errors),
     );
-  }
+  });
 
   @override
-  Future<void> close() async {
+  Future<void> close() => _queue.run(() async {
+    if(_closed) return;
     _closed = true;
     _index = null;
     final PublishedSongsDb? db = _db;
     _db = null;
     await db?.close();
-  }
+  });
 
   @override
   List<SongHeader> headers(SongPool pool){
-    assert(pools.contains(pool), 'Pula spoza śpiewnika: $pool');
+    assert(pools.contains(pool), 'DriftPublishedSongStore: pula spoza pools: $pool');
     final _Index index = _loaded;
     return switch(pool){
       SongPool.official => index.official,
@@ -101,19 +106,19 @@ class DriftPublishedSongStore implements PublishedSongStore{
 
   @override
   Future<List<Song>> songs(SongPool pool) async {
-    assert(pools.contains(pool), 'Pula spoza śpiewnika: $pool');
+    assert(pools.contains(pool), 'DriftPublishedSongStore: pula spoza pools: $pool');
     return _loadedDb.readSongs(pool);
   }
 
   @override
   Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) async {
-    assert(pools.every(this.pools.contains), 'Pule spoza śpiewnika: $pools');
+    assert(pools.every(this.pools.contains), 'DriftPublishedSongStore: pule spoza pools: $pools');
     return _loadedDb.search(phrase, pools: pools);
   }
 
   @override
   Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool) async {
-    assert(pools.contains(pool), 'Pula spoza śpiewnika: $pool');
+    assert(pools.contains(pool), 'DriftPublishedSongStore: pula spoza pools: $pool');
     return _loadedDb.readContributorRefs(pool);
   }
 

@@ -50,5 +50,5 @@ T decodingSong<T>(String id, T Function() decode){
 /// Lista napisów z kolumny JSON (też dla odczytu pełnych piosenek).
 List<String> jsonStrings(String json) => switch(jsonDecode(json)){
   final List list when list.every((e) => e is String) => List<String>.from(list),
-  final other => throw FormatException('to nie lista napisów: $other'),
+  final other => throw FormatException('jsonStrings: to nie lista napisów: $other'),
 };

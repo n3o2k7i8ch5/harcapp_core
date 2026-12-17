@@ -24,7 +24,7 @@ Expression<bool> songInPool(Expression<String> id, SongPool pool){
 /// Przedział id puli z przedrostkiem ([songInPool]): `[od, do)`. Własne
 /// przedrostka nie mają — dla nich błąd.
 (String, String) songIdRange(SongPool pool){
-  if(pool.isOwn) throw ArgumentError.value(pool, 'pool', 'własne piosenki nie mają przedrostka id');
+  if(pool.isOwn) throw ArgumentError.value(pool, 'pool', 'songIdRange: własne piosenki nie mają przedrostka id');
   final String prefix = pool.idPrefix;
   final int last = prefix.codeUnitAt(prefix.length - 1);
   // Kolejny znak ASCII to kolejny bajt UTF-8.

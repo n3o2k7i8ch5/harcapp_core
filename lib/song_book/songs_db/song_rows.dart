@@ -25,14 +25,14 @@ typedef SongRows = ({
 
 /// Wiersze bazy z piosenki: kolumna na pole, części i osoby dodające osobno,
 /// do tego to, co z niej wyliczone ([SongIndex], [songSearchRows]). Czyta je
-/// z powrotem `readSongs`. [position] — miejsce w puli.
+/// z powrotem `PublishedSongsDb.readSongs`. [position] — miejsce w puli.
 ///
 /// Adres osoby dodającej ujednolicony ([normalizedEmail]) — po nim szuka się
 /// osób z rejestru (`searchSongs`). Pusty adres to brak adresu.
 ///
 /// Ze stratą: pierwowzór ([SongContent.basedOnSongId]) nie trafia do bazy,
-/// a adres zmienia się przy ujednoliceniu — `readSongs` nie odda piosenki
-/// własnej takiej, jaką zapisano (`songs_schema.dart`).
+/// a adres zmienia się przy ujednoliceniu — `PublishedSongsDb.readSongs`
+/// nie odda piosenki własnej takiej, jaką zapisano (`songs_schema.dart`).
 SongRows songRows(Song song, {required int position}){
   final Song(:header, :content) = song;
   final String id = header.id;

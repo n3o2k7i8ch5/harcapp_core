@@ -63,7 +63,7 @@ class SongBook{
     final Map<SongPool, SongStore> byPool = {};
     for(final store in stores){
       for(final pool in store.pools){
-        if(byPool.containsKey(pool)) throw ArgumentError('Dwa źródła piosenek z puli $pool.');
+        if(byPool.containsKey(pool)) throw ArgumentError('SongBook: dwa SongStore z puli $pool.');
         byPool[pool] = store;
       }
     }
@@ -92,17 +92,21 @@ class SongBook{
 
   /// Wczytuje spis wszystkich źródeł ([SongStore.load]); kolejne wołanie
   /// wczytuje go od nowa, zapomina otwarte piosenki ([open]) i ogłasza
-  /// to w [changes].
+  /// to w [changes]. Zamknięcie ([close]) w trakcie przerywa wczytywanie
+  /// bez błędu; po nim [load] rzuca.
   Future<void> load() async {
+    if(_closed) throw StateError('SongBook: zamknięty.');
     final bool reload = _loaded;
     final Set<String> before = reload? _allIds(): const {};
     try {
       // Pętla z klamrami: DDC (strona w trybie debug) kończy `for-in` bez
       // klamer z `await` w środku po pierwszym obrocie.
       for(final store in _stores){
+        // Zamknięty w trakcie: kolejne źródła już zamknięte.
+        if(_closed) return;
         await store.load();
       }
-      _loaded = true;
+      if(!_closed) _loaded = true;
     } finally {
       _opened.forget();
       // Zamknięty w trakcie: spisu już nie ma, `changes` zamknięte.

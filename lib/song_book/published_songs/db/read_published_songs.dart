@@ -115,7 +115,7 @@ Song _songOf(SongRow song, List<SongPartRow> parts, List<SongContributorRow> con
         contributionDate: DateTime.parse(date),
         acceptedRulesVersion: rulesVersion,
       ),
-      _ => throw const FormatException('dane osoby dodającej niepełne'),
+      _ => throw const FormatException('ContributorData: dane osoby dodającej niepełne'),
     },
   );
   return Song(
@@ -142,9 +142,9 @@ SongBody _bodyOf(List<SongPartRow> rows){
         final SongStanza stanza = SongStanza(partText, chords, shift: shift);
         if(row.kind == SongPartKind.verse) parts.add(stanza);
         else if(refren == null) refren = stanza;
-        else throw FormatException('drugi refren (część ${row.position})');
+        else throw FormatException('SongPartRow: drugi refren (część ${row.position})');
       default:
-        throw FormatException('część ${row.position}: kolumny niezgodne z rodzajem „${row.kind.name}”');
+        throw FormatException('SongPartRow ${row.position}: kolumny niezgodne z rodzajem „${row.kind.name}”');
     }
   }
   return SongBody(refren: refren, parts: parts);
@@ -155,7 +155,7 @@ ContributorRef _contributorRefOf(SongContributorRow row) => ContributorRef.fromA
   if(row.person case final person?)
     ContributorRef.PARAM_PERSON: switch(jsonDecode(person)){
       final Map<String, dynamic> map => map,
-      final other => throw FormatException('osoba dodająca to nie mapa: $other'),
+      final other => throw FormatException('ContributorRef: osoba dodająca to nie mapa: $other'),
     },
   ContributorRef.PARAM_EMAIL_REF: row.emailRef,
   ContributorRef.PARAM_USER_KEY_REF: row.userKeyRef,

@@ -31,6 +31,33 @@ void main(){
     expect(opened.opened('b'), isNull);
   });
 
+  test('open → forget → open: starszy odczyt kończy się po starcie nowszego i go nie rusza', () async {
+    final List<Completer<DisplayedSong?>> reads = [];
+    final OpenedSongs opened = OpenedSongs(capacity: 10, read: (id){
+      reads.add(Completer());
+      return reads.last.future;
+    });
+
+    final Future<DisplayedSong?> older = opened.open('a');
+    opened.forget({'a'});
+    final Future<DisplayedSong?> newer = opened.open('a');
+    expect(reads, hasLength(2));
+
+    // Starsza wersja kończy się pierwsza: nie trafia do pamięci…
+    final DisplayedSong stale = _song('a');
+    reads[0].complete(stale);
+    expect(await older, same(stale));
+    expect(opened.opened('a'), isNull);
+    // …i nie zdejmuje nowszego odczytu: kolejne otwarcie czeka na niego.
+    expect(opened.open('a'), same(newer));
+    expect(reads, hasLength(2));
+
+    final DisplayedSong fresh = _song('a');
+    reads[1].complete(fresh);
+    expect(await newer, same(fresh));
+    expect(opened.opened('a'), same(fresh));
+  });
+
   test('wyjątek rzucony od razu przez odczyt: ten wyjątek, następne otwarcie czyta znowu', () async {
     int calls = 0;
     final OpenedSongs opened = OpenedSongs(capacity: 10, read: (id){

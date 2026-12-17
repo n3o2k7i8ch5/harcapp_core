@@ -55,13 +55,13 @@ class PublishedSongsDb extends $PublishedSongsDb{
   /// Nagłówki wszystkich piosenek w kolejności śpiewnika ([readSongHeaders]).
   Future<({List<SongHeader> headers, List<String> errors})> readHeaders() => readSongHeaders(songTables);
 
-  /// Piosenka [id] cała, z tabel ([readSong]); `null`, gdy jej nie ma.
+  /// Piosenka [id] cała, z tabel ([readPublishedSong]); `null`, gdy jej nie ma.
   Future<Song?> readSong(String id) => readPublishedSong(songTables, id);
 
-  /// Piosenki z puli [pool] całe, z tabel ([readSongs]).
+  /// Piosenki z puli [pool] całe, z tabel ([readPublishedSongs]).
   Future<List<Song>> readSongs(SongPool pool) => readPublishedSongs(songTables, pool);
 
-  /// Osoby dodające piosenki z puli [pool] ([readContributorRefs]).
+  /// Osoby dodające piosenki z puli [pool] ([readPublishedContributorRefs]).
   Future<Map<String, List<ContributorRef>>> readContributorRefs(SongPool pool) =>
       readPublishedContributorRefs(songTables, pool);
 

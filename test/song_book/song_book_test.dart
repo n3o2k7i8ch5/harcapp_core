@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
@@ -5,6 +6,7 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
+import 'package:drift/native.dart';
 import 'package:harcapp_core/song_book/own_songs/db/own_songs_db.dart';
 import 'package:harcapp_core/song_book/own_songs/db/drift_own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/open_native.dart';
@@ -94,6 +96,23 @@ class _OfficialOnlyStore implements PublishedSongStore{
     assert(pools.contains(pool));
     return {'o!_a': const [ContributorRef(emailRef: 'a@b.pl')]};
   }
+}
+
+/// [_OfficialOnlyStore], którego [load] kończy się, gdy test dokończy [loading].
+class _SlowOfficialStore extends _OfficialOnlyStore{
+  final Completer<void> loading = Completer();
+  int loads = 0;
+  @override
+  Future<void> load(){
+    loads++;
+    return loading.future;
+  }
+}
+
+/// [_OfficialOnlyStore] z pulą, którą ma też źródło własnych.
+class _OwnPoolStore extends _OfficialOnlyStore{
+  @override
+  Set<SongPool> get pools => const {SongPool.official, SongPool.own};
 }
 
 /// Stan użytkownika w pamięci.
@@ -821,6 +840,59 @@ void main(){
       await store.close();
       await expectUnusable(store);
       await expectLater(store.load(), throwsStateError);
+    });
+
+    test('śpiewnik: nakładające się pierwsze load otwierają bazę raz', () async {
+      int opened = 0;
+      final store = DriftPublishedSongStore(() async {
+        opened++;
+        return PublishedSongsDb(NativeDatabase.memory());
+      });
+      await Future.wait([store.load(), store.load(), store.load()]);
+      expect(opened, 1);
+      expect(store.headers(SongPool.official), isEmpty);
+      await store.close();
+    });
+
+    test('śpiewnik: close w trakcie otwierania bazy zamyka ją, store zostaje zamknięty', () async {
+      final Completer<PublishedSongsDb> opening = Completer();
+      final store = DriftPublishedSongStore(() => opening.future);
+      final Future<void> loading = store.load();
+      final Future<void> closing = store.close();
+      await pumpEventQueue();
+
+      final PublishedSongsDb db = PublishedSongsDb(NativeDatabase.memory());
+      opening.complete(db);
+      await loading;
+      await closing;
+      await expectUnusable(store);
+      await expectLater(store.load(), throwsStateError);
+      // Baza zamknięta — nie wycieka.
+      await expectLater(db.readHeaders(), throwsA(anything));
+    });
+
+    test('SongBook: close w trakcie load — load kończy się bez błędu i nie wczytuje kolejnych źródeł', () async {
+      final slow = _SlowOfficialStore();
+      int ownOpened = 0;
+      final book = SongBook(published: slow, own: DriftOwnSongStore(() {
+        ownOpened++;
+        return ownSongsDbInMemory(const {});
+      }));
+      final Future<void> loading = book.load();
+      await book.close();
+      slow.loading.complete();
+      await loading;
+      expect(slow.loads, 1);
+      // `own.load` po zamknięciu rzuciłby StateError.
+      expect(ownOpened, 0);
+      await expectLater(book.load(), throwsStateError);
+    });
+
+    test('SongBook: dwa źródła tej samej puli — ArgumentError', (){
+      expect(() => SongBook(
+        published: _OwnPoolStore(),
+        own: DriftOwnSongStore(() => ownSongsDbInMemory(const {})),
+      ), throwsArgumentError);
     });
 
     test('własne: przed load i po close każda metoda rzuca', () async {
