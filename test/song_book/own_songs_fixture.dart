@@ -15,9 +15,14 @@ Future<Map<String, String>> allOwnSongCodes(OwnSongsDb db) async => {
 };
 
 /// Indeks [db] zgodny z kodami: piosenki [ids] — i tylko one — są w tabeli
-/// piosenek i w indeksie szukania.
+/// piosenek, w indeksie i w indeksie szukania, a części i osoby są tylko ich
+/// (kaskada kluczy obcych działa).
 Future<void> expectIndexed(OwnSongsDb db, Set<String> ids, {String? reason}) async {
-  expect({for(final row in await db.select(db.songTables.songs).get()) row.id}, ids, reason: reason);
+  final SongTables t = db.songTables;
+  expect({for(final row in await db.select(t.songs).get()) row.id}, ids, reason: reason);
+  expect({for(final row in await db.select(t.songIndex).get()) row.songId}, ids, reason: reason);
+  expect({for(final row in await db.select(t.songParts).get()) row.songId}.difference(ids), isEmpty, reason: reason);
+  expect({for(final row in await db.select(t.songContributors).get()) row.songId}.difference(ids), isEmpty, reason: reason);
   expect({
     for(final row in await db.customSelect('SELECT DISTINCT song_id FROM ${SongTables.searchTable}').get())
       row.read<String>('song_id'),

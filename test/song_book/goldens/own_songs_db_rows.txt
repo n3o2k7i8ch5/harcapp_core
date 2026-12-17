@@ -1,0 +1,17 @@
+version 1
+songs: {id: own-full, title: Wszystko, hid_titles: ["Żółta Łódź, ach!"], authors: ["Autor"], composers: ["Kompozytor"], performers: ["Wykonawca"], tags: ["Harcerskie"], origins: [{"type":"animation","value":"Shrek"}], release_date: 2001-02-03T00:00:00.000, show_rel_date_month: 1, show_rel_date_day: 0, yt_video_id: dQw4w9WgXcQ, contributor_email: ala@x.pl, contribution_date: 2026-12-01T10:00:00.000, contribution_rules_version: 1}
+song_index: {song_id: own-full, position: 0, has_chords: 1}
+song_parts: {song_id: own-full, position: 0, kind: refren, text: Ref, chords: C, shift: 1, times: null}
+song_parts: {song_id: own-full, position: 1, kind: verse, text: Raz, chords: a, shift: 0, times: null}
+song_parts: {song_id: own-full, position: 2, kind: refrenRepeat, text: null, chords: null, shift: null, times: 2}
+song_contributors: {song_id: own-full, position: 0, email_ref: ala@x.pl, user_key_ref: null, person: {"name":"Ala","rankHarc":null,"rankInstr":null,"druzyna":null,"srodowisko":null,"comment":null}}
+song_contributors: {song_id: own-full, position: 1, email_ref: null, user_key_ref: klucz, person: null}
+song_headers: {id: own-full, title: Wszystko, performers: ["Wykonawca"], tags: ["Harcerskie"], yt_video_id: dQw4w9WgXcQ, has_chords: 1, position: 0}
+song_search: title wszystko
+song_search: title zolta lodz ach
+song_search: creator autor
+song_search: creator kompozytor
+song_search: creator wykonawca
+song_search: origin shrek
+song_search: text raz ref ref
+song_search: contributor ala
