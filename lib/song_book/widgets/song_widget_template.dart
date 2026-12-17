@@ -1303,8 +1303,7 @@ class _SizeLabelState extends State<_SizeLabel>{
   }
 
   @override
-  Widget build(BuildContext context) => ClipRect(
-    child: AnimatedSwitcher(
+  Widget build(BuildContext context) => AnimatedSwitcher(
       duration: const Duration(milliseconds: 200),
       switchInCurve: Curves.easeOut,
       switchOutCurve: Curves.easeIn,
@@ -1313,7 +1312,11 @@ class _SizeLabelState extends State<_SizeLabel>{
         double from = (incoming == growing)? 1: -1;
         return SlideTransition(
           position: Tween<Offset>(begin: Offset(0, from*0.7), end: Offset.zero).animate(animation),
-          child: FadeTransition(opacity: animation, child: child),
+          // Znika w pierwszej połowie drogi, więc nie trzeba przycinać.
+          child: FadeTransition(
+            opacity: CurvedAnimation(parent: animation, curve: const Interval(0.5, 1)),
+            child: child,
+          ),
         );
       },
       child: Text(
@@ -1326,7 +1329,6 @@ class _SizeLabelState extends State<_SizeLabel>{
           color: textEnab_(context),
         ),
       ),
-    ),
   );
 
 }
