@@ -31,11 +31,17 @@ class _FakeTmpOwnSongsFile implements TmpOwnSongsFileStorage{
   Future<Map<String, String>> readAll() async => Map.of(codes);
   @override
   Future<void> writeAll(Map<String, String> codes) async {
+    if(failNextWrites > 0){
+      failNextWrites--;
+      throw const FileSystemException('zapis nieudany');
+    }
     if(failWrites) throw const FileSystemException('zapis nieudany');
     this.codes = codes;
     writes++;
   }
   bool failWrites = false;
+  /// Ile najbliższych zapisów ma się nie udać.
+  int failNextWrites = 0;
 }
 
 /// Plik bazy z assetów; liczy kopiowania.
@@ -469,6 +475,39 @@ void main(){
       await pumpEventQueue();
       expect(changes, [{'own-3'}]);
       await subscription.cancel();
+    });
+
+    test('nakładające się zapisy i usunięcia nie gubią się', () async {
+      await Future.wait([
+        own.save(ownSong('own-2', 'Ala ma kota', 'tekst')),
+        own.save(ownSong('own-3', 'Bajka', 'tekst')),
+      ]);
+      expect(file.codes.keys, unorderedEquals(['own-1', 'own-2', 'own-3']));
+      expect(book.headers(SongPool.own).map((s) => s.id), ['own-2', 'own-3', 'own-1']);
+
+      await Future.wait([
+        own.delete('own-2'),
+        own.save(ownSong('own-4', 'Cztery', 'tekst')),
+        own.delete('own-1'),
+      ]);
+      expect(file.codes.keys, unorderedEquals(['own-3', 'own-4']));
+      expect(book.headers(SongPool.own).map((s) => s.id), ['own-3', 'own-4']);
+
+      // Load w trakcie zapisu widzi zapisany plik.
+      await Future.wait([own.save(ownSong('own-5', 'Pięć', 'tekst')), own.load()]);
+      expect(file.codes.keys, unorderedEquals(['own-3', 'own-4', 'own-5']));
+      expect(book.headers(SongPool.own).map((s) => s.id), ['own-3', 'own-4', 'own-5']);
+
+      // Nieudany zapis nie blokuje następnych.
+      file.failNextWrites = 1;
+      final List<Object?> results = await Future.wait([
+        own.save(ownSong('own-6', 'Sześć', 'tekst')).then((_) => null, onError: (Object e) => e),
+        own.save(ownSong('own-7', 'Siedem', 'tekst')).then((_) => null, onError: (Object e) => e),
+      ]);
+      expect(results, [isA<FileSystemException>(), isNull]);
+      expect(file.codes.keys, unorderedEquals(['own-3', 'own-4', 'own-5', 'own-7']));
+      expect(book.header('own-6'), isNull);
+      expect(book.header('own-7'), isNotNull);
     });
 
     test('szukanie w pustym zbiorze pul — pusto', () async {

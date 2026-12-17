@@ -46,6 +46,17 @@ class TmpFileOwnSongStore implements OwnSongStore{
 
   final StreamController<Set<String>> _changes = StreamController.broadcast();
 
+  /// Koniec ostatniej operacji na pliku. [load], [saveAll] i [delete] idą
+  /// po kolei: każda bierze stan po poprzedniej, więc nakładające się wywołania
+  /// nie gubią zapisów. Błąd jednej nie blokuje następnych.
+  Future<void> _queue = Future.value();
+
+  Future<T> _serialized<T>(Future<T> Function() action){
+    final Future<T> next = _queue.then((_) => action());
+    _queue = next.then((_){}, onError: (_, _){});
+    return next;
+  }
+
   @override
   Stream<Set<String>> get changes => _changes.stream;
 
@@ -53,7 +64,7 @@ class TmpFileOwnSongStore implements OwnSongStore{
   List<String> get errors => List.unmodifiable(_brokenCodes.keys);
 
   @override
-  Future<void> load() async {
+  Future<void> load() => _serialized(() async {
     final Map<String, String> stored = await _storage.readAll();
     final Map<String, Song> songs = {};
     final Map<String, String> codes = {}, broken = {};
@@ -72,7 +83,7 @@ class TmpFileOwnSongStore implements OwnSongStore{
     _brokenCodes = broken;
     _searchFields.clear();
     _sortHeaders();
-  }
+  });
 
   void _sortHeaders() => _headers = [for(final song in _songs.values) song.header]
     ..sort((a, b) => compareText(a.title, b.title));
@@ -120,6 +131,10 @@ class TmpFileOwnSongStore implements OwnSongStore{
     if(saved.isEmpty) return;
     // Złe id przerywa, zanim cokolwiek się zmieni.
     for(final song in saved) checkOwnSongId(song.id);
+    return _serialized(() => _saveAll(saved));
+  }
+
+  Future<void> _saveAll(List<Song> saved) async {
     final Map<String, String> codes = {
       ..._codes,
       for(final song in saved) song.id: jsonEncode(song.toMap()),
@@ -139,7 +154,7 @@ class TmpFileOwnSongStore implements OwnSongStore{
   }
 
   @override
-  Future<bool> delete(String id) async {
+  Future<bool> delete(String id) => _serialized(() async {
     if(!_songs.containsKey(id)) return false;
     final Map<String, String> codes = {..._codes}..remove(id);
     // Najpierw plik: nieudany zapis nie zmienia niczego w pamięci.
@@ -150,6 +165,6 @@ class TmpFileOwnSongStore implements OwnSongStore{
     _sortHeaders();
     _changes.add({id});
     return true;
-  }
+  });
 
 }
