@@ -98,15 +98,15 @@ void main(){
       final Text chord = ((((column.children[0] as Transform).child as GestureDetector).child as SizedBox).child as Padding).child as Text;
       // Pauza: kropka na środku pod chwytem, potem tekst.
       final Widget below = column.children[1];
-      final Text text = below is Row? ((below.children[0] as SizedBox).child as Transform).child as Text: below as Text;
       final bool pause = below is Row;
+      final Widget text = pause? below.children[0]: below;
       final Finder chordFinder = find.descendant(of: find.byWidget(cell.widget), matching: find.byWidget(chord));
       final Finder textFinder = find.descendant(of: find.byWidget(cell.widget), matching: find.byWidget(text));
       final Rect chordRect = tester.getRect(chordFinder);
       final Rect textRect = tester.getRect(textFinder);
       if(pause) expect(chordRect.center.dx, moreOrLessEquals(textRect.center.dx), reason: '„${chord.data}” nad kropką');
-      else expect(chordRect.left - textRect.left, inInclusiveRange(0, 1), reason: '„${chord.data}” nad „${text.data}”');
-      expect(chordRect.bottom, lessThanOrEqualTo(textRect.top + SylSongLayout.chordDrop*textRect.height), reason: '„${chord.data}” nad „${text.data}”');
+      else expect(chordRect.left - textRect.left, inInclusiveRange(0, 1), reason: '„${chord.data}” nad sylabą');
+      expect(chordRect.bottom, lessThanOrEqualTo(textRect.top + SylSongLayout.chordDrop*textRect.height), reason: '„${chord.data}” nad sylabą');
       if(chord.data!.isEmpty) continue;
       final RenderParagraph paragraph = tester.renderObject<RenderParagraph>(find.descendant(of: chordFinder, matching: find.byType(RichText)));
       final double chordWidth = paragraph.getMaxIntrinsicWidth(double.infinity);
@@ -135,7 +135,7 @@ void main(){
     Rect rectOf(String text) => tester.getRect(find.text(text).first);
     expect(rectOf('re').left, rectOf('_js ').left - (rectOf('_js ').left - rectOf('re').left));
     expect(find.text('_js '), findsOneWidget);
-    expect(find.text(SylSongLayout.pauseGlyph), findsWidgets);
+    expect(find.byIcon(SylSongLayout.pauseIcon), findsWidgets);
     expect(find.text('_st'), findsNWidgets(3), reason: 'refren trzy razy');
     // Przejście bez tekstu: same pauzy.
     expect(find.text('B'), findsWidgets);

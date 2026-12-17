@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/widgets.dart';
+import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 
 import '../providers.dart';
 import '../song_content.dart';
@@ -36,15 +37,18 @@ class SylSongLayout{
   /// w miejsce nad małymi literami, które zostawia wysokość czcionki.
   static const double chordDrop = 0.08;
 
-  /// Znak pauzy na ekranie (w zapisie [kSylPauseMark]).
-  static const String pauseGlyph = '•';
+  /// Znak pauzy na ekranie (w zapisie [kSylPauseMark]): mała nutka.
+  static const IconData pauseIcon = MdiIcons.musicNote;
 
-  /// Odstęp z każdej strony kropki pauzy (w ułamku rozmiaru czcionki).
-  static const double pausePad = 0.3;
+  /// Rozmiar nutki pauzy (w ułamku rozmiaru czcionki).
+  static const double pauseIconScale = 0.85;
 
-  /// Obniżenie kropki pauzy (w ułamku rozmiaru czcionki): `•` stoi nieco
-  /// nad środkiem małych liter, po obniżeniu — w ich środku.
-  static const double pauseDrop = 0.1;
+  /// Odstęp z każdej strony nutki pauzy (w ułamku rozmiaru czcionki).
+  static const double pausePad = 0.2;
+
+  /// Obniżenie nutki pauzy (w ułamku rozmiaru czcionki) — na środek
+  /// małych liter.
+  static const double pauseDrop = 0.05;
 
   final List<SylRow> rows;
   final TextStyle textStyle;
@@ -59,8 +63,6 @@ class SylSongLayout{
     height: 1,
   );
 
-  /// Styl znaku pauzy: gruby, w kolorze tekstu.
-  static TextStyle pauseStyleOf(TextStyle textStyle) => textStyle.copyWith(fontWeight: FontWeight.w900);
 
   /// Tekst kawałka [cell] za kropką pauzy (bez spacji — odstęp daje
   /// miejsce na kropkę) albo cały tekst, gdy kawałek nie jest pauzą.
@@ -83,7 +85,7 @@ class SylSongLayout{
     final double fontSize = textStyle.fontSize ?? TextSizeProvider.defFontSize;
     final double gap = chordGap*fontSize;
     final double nudge = chordNudge*fontSize;
-    final double dotWidth = _width(TextSpan(text: pauseGlyph, style: pauseStyleOf(textStyle)), textScaler) + 2*pausePad*fontSize;
+    final double dotWidth = (pauseIconScale + 2*pausePad)*fontSize;
     final double tabWidth = _width(TextSpan(text: kSongTabChar, style: textStyle), textScaler);
 
     // Transpozycja zmienia nazwy chwytów, nie ich liczbę ani kolejność. Gdy
@@ -277,16 +279,18 @@ class SylSongText extends StatelessWidget{
                     Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
+                        // Wysokość linii z pustego tekstu, nutka na środku.
                         SizedBox(
                           width: pauseWidth,
-                          child: Transform.translate(
-                            offset: Offset(0, SylSongLayout.pauseDrop*fontSize),
-                            child: Text(
-                              SylSongLayout.pauseGlyph,
-                              style: SylSongLayout.pauseStyleOf(textStyle),
-                              textAlign: TextAlign.center,
-                              textHeightBehavior: tight,
-                            ),
+                          child: Stack(
+                            alignment: Alignment.center,
+                            children: [
+                              Text(' ', style: textStyle, textHeightBehavior: tight),
+                              Transform.translate(
+                                offset: Offset(0, SylSongLayout.pauseDrop*fontSize),
+                                child: Icon(SylSongLayout.pauseIcon, size: SylSongLayout.pauseIconScale*fontSize, color: textStyle.color),
+                              ),
+                            ],
                           ),
                         ),
                         Text(SylSongLayout.textAfterPause(cell), style: textStyle, softWrap: false, overflow: TextOverflow.visible, textHeightBehavior: tight),
