@@ -275,6 +275,13 @@ String searchableWords(String string){
       .join(' ');
 }
 
+/// To samo co [searchableWords], tylko bez spacji („Żółw Łódź” → „zolwlodz”)
+/// — do szukania podciągu w tytułach, nazwach i hasłach poza śpiewnikiem
+/// (filtry list), żeby tak samo jak w bazie „zolw” znajdowało „Żółw”.
+/// Nie zastępuje [searchableString] tam, gdzie klucz trafia do id czy do
+/// porównania podobieństwa.
+String searchableCompact(String string) => searchableWords(string).replaceAll(' ', '');
+
 final RegExp _wordInnerChars = RegExp("['’ʼʻ`\\p{M}]", unicode: true);
 final RegExp _nonWordChars = RegExp(r'[^\p{L}\p{N}]+', unicode: true);
 
