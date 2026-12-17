@@ -270,7 +270,9 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   SongController? _controller;
 
-  late TextSizeProvider textSizeProvider;
+  /// Tworzony przy pierwszym odczycie z drzewa (`ChangeNotifierProvider`).
+  TextSizeProvider? _textSizeProvider;
+  TextSizeProvider get textSizeProvider => _textSizeProvider!;
   late GlobalKey scrollviewKey;
   late GlobalKey contentCardsKey;
 
@@ -287,6 +289,14 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   }
 
   @override
+  void didUpdateWidget(covariant SongWidgetTemplate oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    // Nowa wersja piosenki (edycja, synchronizacja): rozmiar tekstu liczony
+    // od nowa, przy najbliższym rysowaniu.
+    if(!identical(oldWidget.song.song, widget.song.song)) _textSizeProvider?.forgetSizes();
+  }
+
+  @override
   void dispose() {
     controller.removeListener(_notify);
     super.dispose();
@@ -300,8 +310,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     return MultiProvider(
       providers: [
         ChangeNotifierProvider(create: (context){
-          textSizeProvider = TextSizeProvider(textScaler, cacheSizes: cacheSizes);
-          return textSizeProvider;
+          return _textSizeProvider = TextSizeProvider(textScaler, cacheSizes: cacheSizes);
         }),
         ChangeNotifierProvider(create: (context) => ChordShiftProvider()),
       ],

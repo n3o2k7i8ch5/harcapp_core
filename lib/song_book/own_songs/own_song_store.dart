@@ -26,7 +26,8 @@ class OwnSongStore implements SongStore{
   /// `openOwnSongsDb`).
   OwnSongStore(this._openDb);
 
-  /// Nagłówki alfabetycznie po tytule.
+  /// Nagłówki alfabetycznie po tytule; lista niezmienna, podmieniana przy
+  /// każdej zmianie spisu — [headers] oddaje ją bez kopiowania.
   List<SongHeader> _headers = const [];
   Map<String, SongHeader> _byId = const {};
   List<String> _errors = const [];
@@ -71,7 +72,7 @@ class OwnSongStore implements SongStore{
   });
 
   void _setHeaders(Iterable<SongHeader> headers){
-    _headers = headers.toList()..sort((a, b) => compareText(a.title, b.title));
+    _headers = List.unmodifiable(headers.toList()..sort((a, b) => compareText(a.title, b.title)));
     _byId = {for(final header in _headers) header.id: header};
   }
 
@@ -87,7 +88,7 @@ class OwnSongStore implements SongStore{
   });
 
   @override
-  List<SongHeader> headers(SongPool pool) => pool.isOwn? List.unmodifiable(_headers): const [];
+  List<SongHeader> headers(SongPool pool) => pool.isOwn? _headers: const [];
 
   @override
   SongHeader? header(String id) => _byId[id];

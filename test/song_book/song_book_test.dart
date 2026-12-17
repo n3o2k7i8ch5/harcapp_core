@@ -704,10 +704,16 @@ void main(){
       expect((await book.open('own-1'))!.content.text, startsWith('Nowa zwrotka'));
     });
 
-    test('ponowne load zapomina otwarte', () async {
+    test('ponowne load zapomina otwarte i ogłasza w changes wszystkie piosenki', () async {
+      final List<Set<String>> changes = [];
+      final subscription = book.changes.listen(changes.add);
       await book.open(published);
       await book.load();
       expect(book.opened(published), isNull);
+      await pumpEventQueue();
+      expect(changes, hasLength(1));
+      expect(changes.single, containsAll([published, 'own-1']));
+      await subscription.cancel();
     });
   });
 }

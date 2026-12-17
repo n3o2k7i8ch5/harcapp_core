@@ -30,6 +30,8 @@ class PublishedSongStore implements SongStore{
   factory PublishedSongStore.fromAsset(BundledDbAsset asset, {String? path}) =>
       PublishedSongStore(() => openPublishedSongsDb(asset, path: path));
 
+  /// Listy niezmienne, podmieniane przy [load] — [headers] oddaje je bez
+  /// kopiowania.
   List<SongHeader> _official = const [];
   List<SongHeader> _hidden = const [];
   Map<String, SongHeader> _byId = const {};
@@ -47,8 +49,8 @@ class PublishedSongStore implements SongStore{
       (header.isHidden? hidden: official).add(header);
     // Podmiana na końcu, bez `await` po drodze — przy odświeżaniu nikt nie
     // zobaczy pustego spisu.
-    _official = official;
-    _hidden = hidden;
+    _official = List.unmodifiable(official);
+    _hidden = List.unmodifiable(hidden);
     _byId = {for(final header in headers) header.id: header};
     _errors = errors;
   }
@@ -62,8 +64,8 @@ class PublishedSongStore implements SongStore{
 
   @override
   List<SongHeader> headers(SongPool pool) => switch(pool){
-    SongPool.official => List.unmodifiable(_official),
-    SongPool.hidden => List.unmodifiable(_hidden),
+    SongPool.official => _official,
+    SongPool.hidden => _hidden,
     SongPool.own => const [],
   };
 

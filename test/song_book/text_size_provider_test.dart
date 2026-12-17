@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/providers.dart';
 import 'package:harcapp_core/values/dimen.dart';
+import 'package:harcapp_core/song_book/displayed_song.dart';
+import 'package:harcapp_core/song_book/song.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -56,5 +58,39 @@ void main() {
       scale * fontSize,
     );
     expect(atFitted, 1);
+  });
+
+  group('rozmiar wybrany przyciskami', () {
+    DisplayedSong song(String text, {String chords = 'a'}) => DisplayedSong(Song.fromMap('own_1', {
+      'title': 'Piosenka',
+      'parts': [{'text': text, 'chords': chords, 'shift': false}],
+    }));
+
+    test('przelicza od wybranego, nie od przeliczonego po drodze', () {
+      final prov = TextSizeProvider(TextScaler.noScaling);
+      final DisplayedSong short = song('Krótki');
+      prov.tryInit(short, 300, chordsVisible: true);
+      expect(prov.value, TextSizeProvider.defFontSize);
+      prov.up(300, 'Krótki', 'a', nums);
+      final double wanted = prov.value;
+      expect(wanted, greaterThan(TextSizeProvider.defFontSize));
+
+      // Szersze chwyty zmniejszają czcionkę, ale wybrany rozmiar zostaje.
+      prov.recalculate(song('Krótki', chords: chords), chordsVisible: true);
+      expect(prov.value, lessThan(wanted));
+      prov.recalculate(short, chordsVisible: true);
+      expect(prov.value, wanted);
+    });
+
+    test('forgetSizes: następne tryInit liczy od nowa', () {
+      final prov = TextSizeProvider(TextScaler.noScaling);
+      prov.tryInit(song('Krótki'), 300, chordsVisible: true);
+      final double short = prov.value;
+      prov.tryInit(song(text), 300, chordsVisible: true);
+      expect(prov.value, short); // z pamięci
+      prov.forgetSizes();
+      prov.tryInit(song(text), 300, chordsVisible: true);
+      expect(prov.value, lessThan(short));
+    });
   });
 }

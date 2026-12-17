@@ -149,6 +149,13 @@ class TextSizeProvider extends ChangeNotifier{
     _wantedValue[_maxWidth] = _value[_maxWidth]!;
   }
 
+  /// Zapomina policzone rozmiary — następne [tryInit] liczy od nowa (np. po
+  /// zmianie treści piosenki).
+  void forgetSizes(){
+    _value.clear();
+    _wantedValue.clear();
+  }
+
   void reinit(DisplayedSong song, {required bool chordsVisible, double? screenWidth}){
     tryInit(song, screenWidth??_maxWidth, chordsVisible: chordsVisible, force: true);
     notifyListeners();
@@ -170,7 +177,7 @@ class TextSizeProvider extends ChangeNotifier{
     }else
       changedSize = false;
 
-    _wantedValue = _value;
+    _wantedValue[_maxWidth] = _value[_maxWidth]!;
     notifyListeners();
     return changedSize;
   }
@@ -183,7 +190,7 @@ class TextSizeProvider extends ChangeNotifier{
     else
       changedSize = false;
 
-    _wantedValue = _value;
+    _wantedValue[_maxWidth] = _value[_maxWidth]!;
     notifyListeners();
     return changedSize;
   }
