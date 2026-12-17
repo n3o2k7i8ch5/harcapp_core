@@ -384,7 +384,7 @@ Future<String> _fencedEmailBody({
 
   final firstSong = _isFirstSong(registered);
 
-  String encodedSong = await song.code;
+  String encodedSong = await song.songJson;
 
   return "${_fencedEmailBase(acceptedRulesVersion, firstSong, registered, song.contribRefs)}"
       "${
@@ -398,7 +398,7 @@ Future<String> _fencedEmailBody({
           ''
       }"
       "\n"
-      "\n$kSongCodeMarker"
+      "\n$kSongJsonMarker"
       "\n"
       "\n```json"
       "\n$encodedSong"
@@ -428,8 +428,8 @@ Future<String> legacyEmail({
       '\n### Źródło piosenki: harcapp.web.app\n'
       '\n### Osoba dodająca ( + świeżak + ):\n'
       '\n$personCode\n'
-      '\n$kSongCodeMarker\n'
-      '\n${await song.code}';
+      '\n$kSongJsonMarker\n'
+      '\n${await song.songJson}';
   return 'From: $from\n'
       'To: $kHarcappEmail\n'
       'Subject: Nowa piosenka "${song.title}" ( + świeżak + )\n'

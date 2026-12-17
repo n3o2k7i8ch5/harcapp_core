@@ -5,14 +5,14 @@ import 'package:harcapp_core/comm_classes/text_utils.dart';
 
 import '../../song.dart';
 import '../../song_search_fields.dart';
-import '../own_song_code.dart';
+import '../own_song_json.dart';
 import '../own_song_store.dart';
 import 'own_songs_db.dart';
 
 typedef _Index = ({List<SongHeader> headers, Map<String, SongHeader> byId, List<String> errors});
 
 /// [OwnSongStore] z bazy [OwnSongsDb]. W pamięci tylko nagłówki,
-/// alfabetycznie po tytule. Piosenki czytane z kodów, szukanie — w indeksie
+/// alfabetycznie po tytule. Piosenki czytane z JSON-ów, szukanie — w indeksie
 /// bazy, tym samym kodem, co w śpiewniku ([OwnSongsDb.search]).
 class DriftOwnSongStore implements OwnSongStore{
 
@@ -54,8 +54,8 @@ class DriftOwnSongStore implements OwnSongStore{
   @override
   Stream<Set<String>> get changes => _changes.stream;
 
-  /// Piosenki, których kodu nie da się odczytać, i te, których nagłówka
-  /// nie da się odczytać z indeksu. Kody tych pierwszych zostają w bazie.
+  /// Piosenki, których JSON-a nie da się odczytać, i te, których nagłówka
+  /// nie da się odczytać z indeksu. JSON-y tych pierwszych zostają w bazie.
   @override
   List<String> get errors => _loaded.errors;
 
@@ -97,21 +97,21 @@ class DriftOwnSongStore implements OwnSongStore{
   SongHeader? header(String id) => _loaded.byId[id];
 
   @override
-  Future<Song?> song(String id) async => switch(await code(id)){
-    final code? => ownSongFromCode(id, code),
+  Future<Song?> song(String id) async => switch(await songJson(id)){
+    final json? => ownSongFromJson(id, json),
     null => null,
   };
 
   @override
-  Future<String?> code(String id) async => _loadedDb.code(id);
+  Future<String?> songJson(String id) async => _loadedDb.songJson(id);
 
   @override
   Future<List<Song>> songs(SongPool pool) async {
     assert(pool.isOwn, 'DriftOwnSongStore: pula spoza SongPool.own: $pool');
-    final Map<String, String> codes = await _loadedDb.codes();
+    final Map<String, String> songJsons = await _loadedDb.songJsons();
     return [
       for(final header in _loaded.headers)
-        if(codes[header.id] case final code?) ownSongFromCode(header.id, code),
+        if(songJsons[header.id] case final json?) ownSongFromJson(header.id, json),
     ];
   }
 
@@ -132,8 +132,8 @@ class DriftOwnSongStore implements OwnSongStore{
     return _queue.run(() async {
       final _Index index = _loaded;
       if(saved.isEmpty) return;
-      await _loadedDb.writeCodes({
-        for(final song in saved.values) song.id: ownSongCode(song),
+      await _loadedDb.writeSongJsons({
+        for(final song in saved.values) song.id: songToJson(song),
       });
       _index = _indexOf([
         for(final header in index.headers) if(!saved.containsKey(header.id)) header,
@@ -148,7 +148,7 @@ class DriftOwnSongStore implements OwnSongStore{
   @override
   Future<bool> delete(String id) => _queue.run(() async {
     final _Index index = _loaded;
-    if(!await _loadedDb.deleteCode(id)) return false;
+    if(!await _loadedDb.deleteSong(id)) return false;
     _index = _indexOf(
       [for(final header in index.headers) if(header.id != id) header],
       [for(final error in index.errors) if(error != id) error],

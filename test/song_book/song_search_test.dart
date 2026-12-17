@@ -6,7 +6,7 @@ import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/own_songs/db/own_songs_db.dart';
-import 'package:harcapp_core/song_book/own_songs/own_song_code.dart';
+import 'package:harcapp_core/song_book/own_songs/own_song_json.dart';
 import 'package:harcapp_core/song_book/own_songs/db/drift_own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
 import 'package:harcapp_core/song_book/published_songs/db/drift_published_song_store.dart';
@@ -30,7 +30,7 @@ class _Asset implements BundledDbAsset{
   Future<Uint8List> load() async => bytes;
 }
 
-String _ownCode(String title, {String text = 'tekst', List<Map> contribs = const []}) => jsonEncode({
+String _ownSongJson(String title, {String text = 'tekst', List<Map> contribs = const []}) => jsonEncode({
   'title': title,
   'text_authors': ['Ja'],
   'add_pers': contribs,
@@ -342,7 +342,7 @@ Future<void> main() async {
             }),
       ];
       ownFields = {for(final song in songs) song.id: SongSearchFields.of(song)};
-      db = await ownSongsDbInMemory({for(final song in songs) song.id: ownSongCode(song)});
+      db = await ownSongsDbInMemory({for(final song in songs) song.id: songToJson(song)});
     });
     tearDownAll(() => db.close());
 
@@ -369,8 +369,8 @@ Future<void> main() async {
 
     setUp(() async {
       db = await ownSongsDbInMemory({
-        'own-1': _ownCode('Zielona piosenka', text: 'Moja własna zwrotka'),
-        'own-2': _ownCode('Inna', contribs: [{'person': {'name': 'Ala Kot'}}]),
+        'own-1': _ownSongJson('Zielona piosenka', text: 'Moja własna zwrotka'),
+        'own-2': _ownSongJson('Inna', contribs: [{'person': {'name': 'Ala Kot'}}]),
       });
       own = DriftOwnSongStore(() async => db);
       await own.load();
@@ -385,14 +385,14 @@ Future<void> main() async {
       expect(await own.search('mojawlasna', pools: const {SongPool.own}), isEmpty);
       expect(await own.search('', pools: const {SongPool.own}), isEmpty);
 
-      await own.save(Song.fromMap('own-1', jsonDecode(_ownCode('Czerwona piosenka'))));
+      await own.save(Song.fromMap('own-1', jsonDecode(_ownSongJson('Czerwona piosenka'))));
       expect(await own.search('zielona', pools: const {SongPool.own}), isEmpty);
       expect(await own.search('czerwona', pools: const {SongPool.own}), {'own-1': SongSearchMatch.titleStart});
 
       await own.delete('own-1');
       expect(await own.search('czerwona', pools: const {SongPool.own}), isEmpty);
 
-      await db.writeCodes({'own-3': _ownCode('Zielona trzecia')});
+      await db.writeSongJsons({'own-3': _ownSongJson('Zielona trzecia')});
       await own.load();
       expect(await own.search('zielona', pools: const {SongPool.own}), {'own-3': SongSearchMatch.titleStart});
     });
@@ -404,7 +404,7 @@ Future<void> main() async {
           _Asset(File(PublishedSongsYaml.dbFile).readAsBytesSync()),
           path: '${tmp.path}/songs.db',
         ),
-        own: DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka')})),
+        own: DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka')})),
       );
       await book.load();
       try {

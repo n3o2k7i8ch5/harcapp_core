@@ -117,7 +117,7 @@ void main() {
       expect([for (final s in hiddenSongs) s.id], ['oc!_barka', 'oc!_tajna']);
       expect(
         [for (final s in [...officialSongs, ...hiddenSongs]) jsonEncode(s.toMap())],
-        [for (final s in [...official, ...hidden]) s.code],
+        [for (final s in [...official, ...hidden]) s.songJson],
       );
     },
   );

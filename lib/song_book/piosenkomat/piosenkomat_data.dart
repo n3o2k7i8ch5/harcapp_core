@@ -180,7 +180,7 @@ class PiosenkomatData{
   final List<PiosenkomatMessage> conversation;
   /// Co autor napisał w bloku „Propozycja poprawki”. Przy poprawce oczekiwane.
   final String? correctionMessage;
-  /// Którą piosenkę w apce poprawia (`lclId`); `null` = nie znaleziono.
+  /// Którą piosenkę w apce poprawia (id); `null` = nie znaleziono.
   /// Skąd się wziął, mówi [correctionTargetGuessed].
   final String? correctionTarget;
   /// Czy [correctionTarget] to **domysł** narzędzia (najbliższa piosenka po

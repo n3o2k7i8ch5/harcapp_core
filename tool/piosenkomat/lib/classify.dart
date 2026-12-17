@@ -139,7 +139,7 @@ Submission buildSubmission(
   if (theirs.isEmpty) return _onlyOurs(ordered);
   final own = [
     for (final m in theirs.skip(1))
-      if (m.hasOwnSongCode && _senderFromHeader(m) != null) m,
+      if (m.hasUnquotedSong && _senderFromHeader(m) != null) m,
   ];
   final rep = own.isNotEmpty ? own.last : theirs.first;
 
@@ -412,7 +412,7 @@ int _cmpDate(DateTime? a, DateTime? b) => (a ?? DateTime(0)).compareTo(b ?? Date
 String? _userMessageOf(ContribMessage m) {
   // Nowy format: w treści nie ma kodu piosenki, jest sam dopisek.
   if (m.submissionAttachment != null) return extractSubmissionUserMessage(m.body);
-  if (m.hasOwnSongCode) {
+  if (m.hasUnquotedSong) {
     try {
       return parseEmailBody(m).userMessage;
     } catch (_) {
@@ -437,7 +437,7 @@ String? _conversationTextOf(ContribMessage m) {
 /// Nasza odpowiedź w wątku: ze skrzynki HarcAppa i bez kodu piosenki.
 /// Zgłoszenie wysłane z samej skrzynki (test, przekazanie) dalej jest
 /// zgłoszeniem — niesie piosenkę.
-bool _isOurReply(ContribMessage m) => _isOurs(m) && !m.hasOwnSongCode;
+bool _isOurReply(ContribMessage m) => _isOurs(m) && !m.hasUnquotedSong;
 
 /// Czy wiadomość wyszła ze skrzynki HarcAppa, czyli od Ciebie.
 bool _isOurs(ContribMessage m) => emailFromHeader(m.from) == kHarcappEmail;

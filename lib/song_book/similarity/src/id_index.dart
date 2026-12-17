@@ -1,4 +1,4 @@
-// Szukanie piosenki po id (`lclId`) — jedne reguły dla pełnego indeksu
+// Szukanie piosenki po id — jedne reguły dla pełnego indeksu
 // podobnych i dla samego indeksu id. Część biblioteki indeksu, bo ten
 // dopisuje id do środka indeksu id.
 part of 'similarity_index.dart';
@@ -107,7 +107,7 @@ class SongIdIndex<T> implements SongIdLookup<T> {
         _ => const [],
       };
 
-  /// Piosenka po `lclId` ([lookupId]) — przy powtórzonym id pierwsza z listy,
+  /// Piosenka po id ([lookupId]) — przy powtórzonym id pierwsza z listy,
   /// przy niejednoznacznym `null`. Czy to domysł, mówi dopiero [lookupId].
   T? byId(String id) => allById(id).firstOrNull;
 

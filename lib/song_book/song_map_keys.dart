@@ -25,7 +25,7 @@ abstract final class SongKeys{
   /// Ślad piosenkomatu: uwagi do przeglądu. Tylko w plikach roboczych
   /// narzędzia — do bazy piosenek to pole nie trafia.
   static const String PARAM_PIOSENKOMAT = 'piosenkomat';
-  /// `lclId` piosenki, z której ta powstała przez edycję. Pamięć o pierwowzorze
+  /// Id piosenki, z której ta powstała przez edycję. Pamięć o pierwowzorze
   /// w piosence własnej: edytor startuje od kopii bez id, więc bez tego pola
   /// link do źródła ginie w pierwszym kroku. Do bazy piosenek nie trafia —
   /// zdejmuje je `review --push` piosenkomatu, składając `final-*`.

@@ -58,7 +58,7 @@ class SongDraft{
   /// Ślad piosenkomatu: uwagi z przeglądu zgłoszeń. `null` dla każdej
   /// normalnej piosenki — niepuste znaczy „jeszcze nie wchodzi do apki”.
   PiosenkomatData? piosenkomatData;
-  /// `lclId` piosenki, którą ta poprawia — pamięć o pierwowzorze, żeby nie
+  /// Id piosenki, którą ta poprawia — pamięć o pierwowzorze, żeby nie
   /// trzeba go było zgadywać po tytule i tekście. Ustawia je [copyAsCorrection].
   String? basedOnSongId;
 
@@ -388,8 +388,8 @@ class SongDraft{
     };
   }
 
-  /// [toMap] w JSON — kod piosenki.
-  String get code => jsonEncode(toMap());
+  /// [toMap] w JSON — JSON piosenki (jak `songJson` piosenki własnej).
+  String get songJson => jsonEncode(toMap());
 
   static String correctPartText(String text){
 

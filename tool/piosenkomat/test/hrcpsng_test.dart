@@ -110,7 +110,7 @@ void main() {
     expect(stripped.every((s) => s.piosenkomatData == null), isTrue);
     expect(stripped.every((s) => s.basedOnSongId == null), isTrue,
         reason: 'do bazy jedzie sama piosenka, bez pamięci o poprawianiu');
-    expect(stripped[1].id, 'tmp', reason: 'apka referencjonuje piosenki po lclId');
+    expect(stripped[1].id, 'tmp', reason: 'apka referencjonuje piosenki po id');
     expect(replacements.single.id, 'tmp');
     expect(replacements.single.title, 'Stara (popr.)');
     expect(replacements.single.guessed, isFalse, reason: 'cel podany przez apkę');
