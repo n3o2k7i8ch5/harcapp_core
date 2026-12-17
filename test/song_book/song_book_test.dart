@@ -464,6 +464,29 @@ void main(){
       await subscription.cancel();
     });
 
+    test('nakładające się zapisy i usunięcia nie gubią się', () async {
+      await Future.wait([
+        own.save(ownSong('own-2', 'Ala ma kota', 'tekst')),
+        own.save(ownSong('own-3', 'Bajka', 'tekst')),
+      ]);
+      expect((await allOwnSongCodes(db)).keys, unorderedEquals(['own-1', 'own-2', 'own-3']));
+      expect(book.headers(SongPool.own).map((s) => s.id), ['own-2', 'own-3', 'own-1']);
+
+      await Future.wait([
+        own.delete('own-2'),
+        own.save(ownSong('own-4', 'Cztery', 'tekst')),
+        own.delete('own-1'),
+      ]);
+      expect((await allOwnSongCodes(db)).keys, unorderedEquals(['own-3', 'own-4']));
+      expect(book.headers(SongPool.own).map((s) => s.id), ['own-3', 'own-4']);
+      await expectIndexed(db, {'own-3', 'own-4'});
+
+      // Load w trakcie zapisu widzi zapisaną bazę.
+      await Future.wait([own.save(ownSong('own-5', 'Pięć', 'tekst')), own.load()]);
+      expect((await allOwnSongCodes(db)).keys, unorderedEquals(['own-3', 'own-4', 'own-5']));
+      expect(book.headers(SongPool.own).map((s) => s.id), ['own-3', 'own-4', 'own-5']);
+    });
+
     test('szukanie w pustym zbiorze pul — pusto', () async {
       expect(await book.search('Zielona', pools: const {}), isEmpty);
       expect(await book.search('Zielona', pools: const {SongPool.own}), isNotEmpty);

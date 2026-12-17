@@ -193,20 +193,22 @@ class SongRaw{
     return SongRaw(
       id: header.id,
       title: header.title,
-      hidTitles: content.hidTitles,
-      origins: content.origins,
-      authors: content.authors,
-      composers: content.composers,
-      performers: header.performers,
+      // Kopie: SongRaw zmienia listy w miejscu, a listy Song bywają stałe
+      // albo należą do piosenki w pamięci śpiewnika.
+      hidTitles: List.of(content.hidTitles),
+      origins: List.of(content.origins),
+      authors: List.of(content.authors),
+      composers: List.of(content.composers),
+      performers: List.of(header.performers),
       releaseDate: content.releaseDate,
       showRelDateMonth: content.showRelDateMonth,
       showRelDateDay: content.showRelDateDay,
 
-      contribRefs: content.contribRefs,
+      contribRefs: List.of(content.contribRefs),
       contributorData: content.contributorData,
       youtubeVideoId: header.youtubeVideoId,
 
-      tags: header.tags,
+      tags: List.of(header.tags),
       piosenkomatData: piosenkomatData,
       basedOnSongId: content.basedOnSongId,
 

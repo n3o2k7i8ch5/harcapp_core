@@ -15,8 +15,8 @@ Future<List<PublishedSongEntry>> publishedSongEntries() async => [
   for(final song in await publishedSongs()) (id: song.id, song: song.toMap()),
 ];
 
-/// [publishedSongEntries] jako [SongRaw] — jak szkice po imporcie śpiewnika
+/// [publishedSongs] jako [SongRaw] — jak szkice po imporcie śpiewnika
 /// do warsztatu.
 Future<List<SongRaw>> publishedSongRaws() async => [
-  for(final (:id, :song) in await publishedSongEntries()) SongRaw.fromApiRespMap(id, song),
+  for(final song in await publishedSongs()) SongRaw.fromSong(song),
 ];
