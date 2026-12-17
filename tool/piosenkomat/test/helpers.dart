@@ -13,7 +13,6 @@ import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/import_hrcpsng.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
-import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:piosenkomat/hrcpsng.dart';
 import 'package:harcapp_core/song_book/submission/submission_email.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
@@ -47,7 +46,7 @@ SongDraft sampleSong({
   song.performers = ['Zespol Testowy'];
   song.hasRefren = false;
   song.songParts = [
-    SongPart.from(SongElement(lyrics, chords ? chordsText : '', false)),
+    SongPart(lyrics, chords ? chordsText : '', false),
   ];
   return song;
 }
@@ -150,7 +149,7 @@ List<SongDraft> roundTrip(List<SongDraft> songs) {
 
 /// Piosenki „już w apce” z podanych piosenek — jako pary, jak z bazy.
 SongbookIndex bookWith(List<SongDraft> songs) => SongbookIndex([
-      for (final song in songs.map((s) => s.asTyped()))
+      for (final song in songs.map((s) => s.asEntered()))
         (song: song, profile: SongSimilarityProfile.of(song)),
     ]);
 
@@ -259,7 +258,7 @@ String mimeEmail({
 }) {
   final mail = composeSongSubmissionEmail(
     submissions: submissions ??
-        [SongSubmission(kind: SubmissionKind.newSong, song: song ?? sampleSong())],
+        [SongSubmission(kind: SubmissionKind.newSong, song: (song ?? sampleSong()).toSong())],
     origin: origin,
     appVersion: appVersion,
     acceptedRulesVersion: acceptedRulesVersion,

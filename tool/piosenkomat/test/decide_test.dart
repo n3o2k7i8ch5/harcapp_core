@@ -42,7 +42,7 @@ SongDraft _sent({
 const _fromLyrics = '\u0000z tekstu';
 
 AppMatch _match(SongDraft sent, SongDraft app) {
-  final song = app.asTyped();
+  final song = app.asEntered();
   return SongMatch.of(draftProfileOf(sent), song, SongSimilarityProfile.of(song));
 }
 

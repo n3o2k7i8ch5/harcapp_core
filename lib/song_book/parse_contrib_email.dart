@@ -96,7 +96,7 @@ class ParsedContribEmail{
   }){
     final submission = file.submissions.first;
     return ParsedContribEmail(
-      song: submission.song,
+      song: SongDraft.fromSong(submission.song),
       senderEmail: senderEmail,
       acceptedRulesVersion: file.acceptedRulesVersion,
       registered: submission.registered,

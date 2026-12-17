@@ -6,7 +6,6 @@ import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_editor/providers.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_editor/widgets/song_origins_widget.dart';
-import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:harcapp_core/song_book/song_origin.dart';
 import 'package:harcapp_core/song_book/song_tags.dart';
 import 'package:provider/provider.dart';
@@ -26,7 +25,7 @@ SongDraft _song(
         ..title = title
         ..hasRefren = false
         ..origins = origins;
-  s.songParts = [SongPart.from(SongElement(text, 'a d e\na d e', false))];
+  s.songParts = [SongPart(text, 'a d e\na d e', false)];
   return s;
 }
 

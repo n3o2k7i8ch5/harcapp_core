@@ -61,7 +61,7 @@ class _World {
       String? target}) {
     final song = youtube ? sampleSong(title: title, lyrics: lyrics) : sampleSong(title: title, lyrics: lyrics, yt: null);
     mailbox.add(FakeMail(id, id,
-        raw: submissionEmail(submissions: [SongSubmission(kind: kind, correctionTarget: target, song: song)]).eml));
+        raw: submissionEmail(submissions: [SongSubmission(kind: kind, correctionTarget: target, song: song.toSong())]).eml));
   }
 
   /// Zgłoszenie z najstarszej apki — każde z własnym filmem.

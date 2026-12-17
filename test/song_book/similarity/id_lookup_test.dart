@@ -3,7 +3,6 @@ import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/song_editor/correction_target.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
-import 'package:harcapp_core/song_book/song_element.dart';
 
 import 'drafts.dart';
 
@@ -12,7 +11,7 @@ SongDraft _song(String id, {String title = 'Barka'}) {
   s.title = title;
   s.hasRefren = false;
   s.songParts = [
-    SongPart.from(SongElement('Pan kiedyś stanął nad brzegiem', 'a d', false)),
+    SongPart('Pan kiedyś stanął nad brzegiem', 'a d', false),
   ];
   return s;
 }

@@ -5,7 +5,6 @@ import 'package:harcapp_core/song_book/similarity/src/chords.dart';
 import 'package:harcapp_core/song_book/similarity/src/normalize.dart'
     show lineWords;
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
-import 'package:harcapp_core/song_book/song_element.dart';
 
 import 'drafts.dart';
 
@@ -25,12 +24,12 @@ SongDraft song(
   final s = SongDraft.empty(id: id);
   s.title = title;
   s.hasRefren = parts.contains(null);
-  s.refrenPart = SongPart.from(SongElement(_ref, refChords, true));
+  s.refrenPart = SongPart(_ref, refChords, true);
   s.songParts = [
     for (final p in parts)
       p == null
-          ? SongPart.from(s.refrenPart.element)
-          : SongPart.from(SongElement(p, chords, false)),
+          ? SongPart.repeat(s.refrenPart)
+          : SongPart(p, chords, false),
   ];
   return s;
 }
@@ -368,7 +367,7 @@ void main() {
       s.authors = ['Autor Testowy'];
       s.performers = ['Zespol Testowy'];
       s.hasRefren = false;
-      s.songParts = [SongPart.from(SongElement(lyrics, chords, false))];
+      s.songParts = [SongPart(lyrics, chords, false)];
       return s;
     }
 

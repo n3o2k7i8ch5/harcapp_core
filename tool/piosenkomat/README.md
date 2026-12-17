@@ -680,9 +680,10 @@ W komentarzach na końcu pliku:
 
 ## Dev
 
-Parser ciągnie `SongDraft`, a ten Fluttera, więc `dart run` nie działa. `./piosenkomat`
-odpala pod spodem `flutter test test/cli_harness.dart`, stąd prefiks `Shell:`
-w wyjściu. Testy: `flutter test` w `tool/piosenkomat`.
+Narzędzie to czysty Dart: `./piosenkomat` odpala pod spodem `dart run
+bin/piosenkomat.dart` (Dart z Fluttera — `harcapp_core` zależy od Fluttera,
+choć to, czego używa narzędzie, go nie importuje). Testy: `dart test`
+w `tool/piosenkomat`.
 
 Komendy łączą się ze skrzynką przez `Mailbox` (`mailbox.dart`); `GmailMailbox`
 to prawdziwy Gmail, a testy podstawiają `FakeMailbox` (`test/fake_mailbox.dart`)

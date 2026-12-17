@@ -3,7 +3,6 @@ import 'package:harcapp_core/comm_widgets/chord_shifter.dart';
 import 'package:harcapp_core/song_book/displayed_song.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
-import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_rate.dart';
 import 'package:harcapp_core/song_book/song_user_state.dart';
@@ -111,8 +110,8 @@ void main(){
 
     test('SongDraft.content z bieżących części; refren pominięty, gdy wyłączony', (){
       final raw = SongDraft.empty(id: 'x')..title = 'Tytuł';
-      raw.refrenPart = SongPart.from(SongElement('Ref', 'C', true));
-      raw.songParts = [SongPart.from(SongElement('Raz\ndwa', 'a', false)), raw.refrenPart];
+      raw.refrenPart = SongPart('Ref', 'C', true);
+      raw.songParts = [SongPart('Raz\ndwa', 'a', false), raw.refrenPart];
       expect(raw.content.parts, [('Raz\ndwa', 'a\n', false), ('   Ref', 'C', true)]);
       expect(raw.content.text, raw.text);
       // Tekst tak, jak go zapisano: kolejne refreny to jedno powtórzenie.

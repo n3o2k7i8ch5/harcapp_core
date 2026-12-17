@@ -57,7 +57,7 @@ void main() {
     test('plik z sender_is_contributor: karta dostaje adres bez domysłu', () {
       final song = sampleSong()..contribRefs = [ContributorRef(person: card('Patrycja Dudzinska'))];
       final mail = submissionEmail(submissions: [
-        SongSubmission(kind: SubmissionKind.newSong, song: song, senderIsContributor: true),
+        SongSubmission(kind: SubmissionKind.newSong, song: song.toSong(), senderIsContributor: true),
       ]);
       final got = classify(msgFrom(mail.eml), book: SongbookIndex.empty);
       expect(got.song!.contribRefs.single.emailRef, 'jan.testowy@example.com');

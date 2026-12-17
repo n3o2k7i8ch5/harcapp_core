@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 import 'hrcpsng_sections.dart';
-import 'song_pool.dart';
+import 'song.dart';
 
 export 'hrcpsng_sections.dart';
 
@@ -84,7 +84,20 @@ List<String> _duplicatesOf(Iterable<String> ids){
 /// stronie pokaże je na czerwono i nie da zapisać pliku, dopóki ich nie
 /// usuniesz. [allowDuplicateIds] `false` (śpiewnik `published_songs`, który nigdy
 /// nie może ich mieć) rzuca wtedy [HrcpsngDuplicateIdError] i nic nie wczytuje.
-(List<SongDraft>, List<SongDraft>) importHrcpsng(String content, {bool allowDuplicateIds = true}) {
+(List<Song>, List<Song>) importHrcpsngSongs(String content, {bool allowDuplicateIds = true}) =>
+    _importHrcpsng(content, Song.fromMap, idOf: (song) => song.id, allowDuplicateIds: allowDuplicateIds);
+
+/// [importHrcpsngSongs] jako szkice ([SongDraft.fromMap]) — z śladem
+/// piosenkomatu, gdy plik go ma (warsztat na stronie, piosenkomat).
+(List<SongDraft>, List<SongDraft>) importHrcpsng(String content, {bool allowDuplicateIds = true}) =>
+    _importHrcpsng(content, SongDraft.fromMap, idOf: (song) => song.id, allowDuplicateIds: allowDuplicateIds);
+
+(List<T>, List<T>) _importHrcpsng<T>(
+  String content,
+  T Function(String id, Map map) read, {
+  required String Function(T song) idOf,
+  required bool allowDuplicateIds,
+}) {
   final Map<String, List<(String, Object?)>> entries;
   try{
     entries = hrcpsngEntries(content);
@@ -92,13 +105,14 @@ List<String> _duplicatesOf(Iterable<String> ids){
     throw HrcpsngImportError('Błąd odczytu pliku (błąd dekodowania JSON)');
   }
 
-  List<SongDraft> section(String name, SongPool pool){
-    final songs = <(int, int, SongDraft)>[];
+  List<T> section(String name, SongPool pool){
+    final songs = <(int, int, T)>[];
     for(final (i, (fileName, entry)) in entries[name]!.indexed){
       try {
         final songPackMap = entry as Map<String, dynamic>;
-        final song = SongDraft.fromMap(fileName, songPackMap['song']);
-        if(!song.isOfficial && !song.isHidden) song.id = pool.idPrefix + song.id;
+        final SongPool filePool = SongPool.ofId(fileName);
+        final String id = filePool.isOfficial || filePool.isHidden? fileName: pool.idPrefix + fileName;
+        final song = read(id, songPackMap['song']);
         songs.add((songPackMap['index'] as int, i, song));
       } on HrcpsngExplainedError catch(e){
         throw HrcpsngImportError(e.message);
@@ -112,11 +126,11 @@ List<String> _duplicatesOf(Iterable<String> ids){
   }
 
   final songs = [...section(kHrcpsngOfficialSection, SongPool.official), ...section(kHrcpsngHiddenSection, SongPool.hidden)];
-  final offSongs = [for(final s in songs) if(!s.isHidden) s];
-  final hiddenSongs = [for(final s in songs) if(s.isHidden) s];
+  final offSongs = [for(final s in songs) if(!SongPool.ofId(idOf(s)).isHidden) s];
+  final hiddenSongs = [for(final s in songs) if(SongPool.ofId(idOf(s)).isHidden) s];
 
   if(!allowDuplicateIds){
-    final duplicates = _duplicatesOf([for(final s in [...offSongs, ...hiddenSongs]) s.id]);
+    final duplicates = _duplicatesOf([for(final s in [...offSongs, ...hiddenSongs]) idOf(s)]);
     if(duplicates.isNotEmpty) throw HrcpsngDuplicateIdError(duplicates);
   }
   return (offSongs, hiddenSongs);

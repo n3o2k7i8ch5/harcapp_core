@@ -2,7 +2,6 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/providers.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
@@ -15,9 +14,9 @@ SongDraft _song({required bool hasRefren, String refrenText = '', String refrenC
   final song = SongDraft.empty(id: 'test_id')
     ..title = 'Tytuł'
     ..hasRefren = hasRefren;
-  song.refrenPart = SongPart.from(SongElement(refrenText, refrenChords, true));
+  song.refrenPart = SongPart(refrenText, refrenChords, true);
   song.songParts = [
-    SongPart.from(SongElement('Zwrotka', 'a d', false)),
+    SongPart('Zwrotka', 'a d', false),
     song.refrenPart,
   ];
   return song;
@@ -149,18 +148,18 @@ void main() {
       expect(draft.code, jsonEncode(full.toMap()));
     });
 
-    test('toSong corrects the parts and contributor addresses; asTyped keeps them as typed', () {
+    test('toSong corrects the parts and contributor addresses; asEntered keeps them as typed', () {
       final draft = SongDraft.empty(id: 'o!_x')
         ..title = '  Tytuł '
         ..contribRefs = [const ContributorRef(emailRef: ' Ala@Ma.PL '), const ContributorRef()];
-      draft.songParts = [SongPart.from(SongElement('ala  ma kota,', ' a d ', false))];
+      draft.songParts = [SongPart('ala  ma kota,', ' a d ', false)];
 
       final Song song = draft.toSong();
       expect(song.header.title, 'Tytuł');
       expect(song.content.body.parts.single, const SongStanza('Ala ma kota', 'a d'));
       expect(song.content.contribRefs.single.emailRef, 'ala@ma.pl');
 
-      final Song typed = draft.asTyped();
+      final Song typed = draft.asEntered();
       expect(typed.content.body.parts.single, const SongStanza('ala  ma kota,', ' a d '));
       expect(typed.content.contribRefs.single.emailRef, ' Ala@Ma.PL ');
     });
@@ -172,10 +171,101 @@ void main() {
     });
   });
 
+  group('SongDraft copies', () {
+    SongDraft filled() => SongDraft.fromSong(Song.fromMap('o!_x', {
+      'title': 'Tytuł',
+      'hid_titles': ['Ukryty'],
+      'text_authors': ['Autor'],
+      'composers': ['Kompozytor'],
+      'performers': ['Wykonawca'],
+      'tags': ['Turystyczne'],
+      'add_pers': [{'email_ref': 'ala@ma.pl'}],
+      'refren': {'text': 'Refren', 'chords': 'C', 'shift': true},
+      'parts': [
+        {'text': 'Zwrotka', 'chords': 'a', 'shift': false},
+        {'refren': 2},
+      ],
+    }));
+
+    /// Zmienia w miejscu wszystko, co edytor zmienia w miejscu.
+    void edit(SongDraft draft){
+      draft.hidTitles.add('x');
+      draft.authors.add('x');
+      draft.composers.add('x');
+      draft.performers.add('x');
+      draft.tags.add('x');
+      draft.contribRefs.add(const ContributorRef(emailRef: 'x@x.pl'));
+      draft.refrenPart.setText('Zmieniony refren');
+      draft.songParts.first.setText('Zmieniona zwrotka');
+      draft.songParts.first.isError = true;
+      draft.songParts.add(SongPart('Nowa', 'd', false));
+    }
+
+    for(final (name, copyOf) in <(String, SongDraft Function(SongDraft))>[
+      ('copy', (d) => d.copy()),
+      ('copyAsCorrection', (d) => d.copyAsCorrection()),
+      ('set', (d) => SongDraft.empty()..set(d)),
+    ]){
+      test('$name: editing the copy leaves the original alone and back', () {
+        final original = filled();
+        final String code = original.code;
+
+        final copied = copyOf(original);
+        edit(copied);
+        expect(original.code, code);
+        expect(original.songParts.first.isError, isFalse);
+
+        final again = copyOf(original);
+        edit(original);
+        expect(jsonEncode(again.toMap()['parts']), jsonEncode(filled().toMap()['parts']));
+        expect(again.refrenPart.getText(), 'Refren');
+      });
+
+      test('$name: refrain repeats follow the refrain of the copy', () {
+        final copied = copyOf(filled());
+        expect([for(final part in copied.songParts) copied.isRefren(part)], [false, true, true]);
+        copied.refrenPart.setText('Nowy refren');
+        expect(copied.songParts[1].getText(), 'Nowy refren');
+        expect(copied.toSong().content.body.parts.last, const SongRefrenRepeat(2));
+      });
+    }
+  });
+
+  group('SongPart', () {
+    test('a repeat reads and edits the refrain it repeats', () {
+      final draft = SongDraft.empty()..refrenPart = SongPart('Ref', 'C', true);
+      final repeat = SongPart.repeat(draft.refrenPart);
+      draft.songParts = [SongPart('Zwrotka', 'a', false), repeat];
+
+      expect(draft.isRefren(repeat), isTrue);
+      expect(draft.isRefren(draft.refrenPart), isTrue);
+      expect(draft.isRefren(draft.songParts.first), isFalse);
+      expect(identical(SongPart.repeat(repeat).repeatedRefren, draft.refrenPart), isTrue);
+
+      repeat.chords = 'G';
+      expect(draft.refrenPart.chords, 'G');
+      expect((repeat.getText(), repeat.shift), ('Ref', true));
+    });
+
+    test('copy is a separate part with the same content', () {
+      final refren = SongPart('Ref', 'C', true);
+      final copied = SongPart.repeat(refren).copy();
+      expect(copied.repeatedRefren, isNull);
+      copied.setText('Inny');
+      expect(refren.getText(), 'Ref');
+    });
+
+    test('isError from the content', () {
+      expect(SongPart('Tekst', '', false).isError, isTrue);
+      expect(SongPart('Tekst', 'a', false).isError, isFalse);
+      expect(SongPart('x' * 53, 'a', false).isError, isTrue);
+    });
+  });
+
   group('SongDraft.validate', () {
     test('valid draft: the song as the codec reads it back', () {
       final draft = SongDraft.empty(id: 'own-1')..title = 'Tytuł';
-      draft.songParts = [SongPart.from(SongElement('Zwrotka', 'a', false))];
+      draft.songParts = [SongPart('Zwrotka', 'a', false)];
 
       final result = draft.validate();
 
@@ -218,7 +308,7 @@ void main() {
       final prov = CurrentItemProvider(song: SongDraft.fromSong(song));
 
       prov.setTitle('Nowy tytuł');
-      prov.song.songParts = [...prov.song.songParts, SongPart.from(SongElement('Druga  zwrotka.', 'C', false))];
+      prov.song.songParts = [...prov.song.songParts, SongPart('Druga  zwrotka.', 'C', false)];
       prov.setPerformers(['Wykonawca', ' ']);
 
       expect(prov.titleController.text, 'Stary tytuł');

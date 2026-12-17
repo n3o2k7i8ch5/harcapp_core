@@ -4,7 +4,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
-import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:harcapp_core/song_book/submission/submission_email.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
 import 'package:harcapp_core/values/people/models.dart';
@@ -14,13 +13,10 @@ SongDraft _song({String title = 'Piosenka testowa XYZ'}) {
   s.title = title;
   s.hasRefren = false;
   s.songParts = [
-    SongPart.from(
-      SongElement(
+    SongPart(
         'Ala ma kota a kot ma ale\nW lesie gra muzyka',
         'a d e\na d e',
-        false,
-      ),
-    ),
+        false),
   ];
   return s;
 }
@@ -42,7 +38,7 @@ void main() {
             person: Person(name: 'Jan Kowalski'),
             emails: ['jan.kowalski@example.com'],
           ),
-          song: song,
+          song: song.toSong(),
         ),
       ],
     );
@@ -59,15 +55,15 @@ void main() {
     expect(s.senderIsContributor, isFalse);
     expect(s.registered?.person.name, 'Jan Kowalski');
     expect(s.registered?.emails, ['jan.kowalski@example.com']);
-    expect(s.song.title, 'Barka');
-    expect(s.song.text, song.text);
-    expect(s.song.chords, song.chords);
+    expect(s.song.header.title, 'Barka');
+    expect(s.song.content.text, song.text);
+    expect(s.song.content.chords, song.chords);
   });
 
   test('suma liczy się z postaci kanonicznej, nie z formatowania', () {
     final file = SongSubmissionFile(
       submissions: [
-        SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+        SongSubmission(kind: SubmissionKind.newSong, song: _song().toSong()),
       ],
     );
     final map = file.toJsonMap();
@@ -86,7 +82,7 @@ void main() {
           submissions: [
             SongSubmission(
               kind: SubmissionKind.newSong,
-              song: _song(title: 'Barka'),
+              song: _song(title: 'Barka').toSong(),
             ),
           ],
         ).encode();
@@ -107,7 +103,7 @@ void main() {
     final raw =
         SongSubmissionFile(
           submissions: [
-            SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+            SongSubmission(kind: SubmissionKind.newSong, song: _song().toSong()),
           ],
         ).encode();
     expect(
@@ -126,7 +122,7 @@ void main() {
     final map =
         SongSubmissionFile(
             submissions: [
-              SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+              SongSubmission(kind: SubmissionKind.newSong, song: _song().toSong()),
             ],
           ).toJsonMap()
           ..[SongSubmissionFile.PARAM_FORMAT] = kSubmissionFormat + 1;
@@ -150,7 +146,7 @@ void main() {
       final map =
           SongSubmissionFile(
             submissions: [
-              SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+              SongSubmission(kind: SubmissionKind.newSong, song: _song().toSong()),
             ],
           ).toJsonMap();
       edit(map);
@@ -206,7 +202,7 @@ void main() {
   test('treść ma dwie belki i nic maszynowego', () {
     final mail = composeSongSubmissionEmail(
       submissions: [
-        SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+        SongSubmission(kind: SubmissionKind.newSong, song: _song().toSong()),
       ],
       origin: SubmissionOrigin.appAndroid,
       acceptedRulesVersion: 'v05.10.2025',
@@ -236,7 +232,7 @@ void main() {
   test('dopisek autora to wszystko nad zamrożoną belką', () {
     final mail = composeSongSubmissionEmail(
       submissions: [
-        SongSubmission(kind: SubmissionKind.newSong, song: _song()),
+        SongSubmission(kind: SubmissionKind.newSong, song: _song().toSong()),
       ],
       origin: SubmissionOrigin.appAndroid,
       acceptedRulesVersion: 'v05.10.2025',
