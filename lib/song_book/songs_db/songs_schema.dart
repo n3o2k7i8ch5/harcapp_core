@@ -11,7 +11,8 @@ export 'songs_schema.drift.dart';
 // (śpiewnik — `PublishedSongsDb`, piosenki własne — `OwnSongsDb`). Kod Drift generowany modułowo (`build.yaml`):
 // klasy tabel i wierszy powstają raz, tutaj, a nie osobno w każdej bazie —
 // dlatego jeden kod zapisu, odczytu i szukania (`song_rows.dart`,
-// `song_search_index.dart`) działa na każdej bazie przez [SongTables].
+// `read_songs.dart`, `song_search_index.dart`) działa na każdej bazie przez
+// [SongTables].
 //
 // Pole piosenki leży w jednym miejscu: kolumna na pole w [Songs], części
 // w [SongParts], osoby dodające w [SongContributors]. Pula wynika

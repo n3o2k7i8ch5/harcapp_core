@@ -14,7 +14,8 @@ export 'song_content.dart';
 export 'song_header.dart';
 
 /// Pełna, niezmienna piosenka: nagłówek ([SongHeader], to, co pokazuje spis)
-/// i treść ([SongContent]). Pula wynika z [id].
+/// i treść ([SongContent]). Pula wynika z [id]. Nagłówek składa konstruktor,
+/// więc zawsze zgadza się z treścią (np. [SongHeader.hasChords]).
 ///
 /// Format wymiany (plik `.hrcpsng`, kod QR, synchronizacja, mejl) ma jeden
 /// kodek: [Song.fromMap] i [toMap]. Spis, strona, edytor i generator bazy
@@ -24,7 +25,21 @@ class Song{
   final SongHeader header;
   final SongContent content;
 
-  Song(this.header, this.content);
+  Song({
+    required String id,
+    required String title,
+    List<String> performers = const [],
+    List<String> tags = const [],
+    String? youtubeVideoId,
+    required this.content,
+  }): header = SongHeader(
+    id: id,
+    title: title,
+    performers: performers,
+    tags: tags,
+    youtubeVideoId: youtubeVideoId,
+    hasChords: content.hasChords,
+  );
 
   String get id => header.id;
   SongPool get pool => header.pool;
@@ -35,16 +50,16 @@ class Song{
   /// `null`) wypadają, puste tagi też. Tekst liczony raz.
   factory Song.fromMap(String id, Map map){
     map = upgradeLegacySongMap(map);
+    // Najpierw treść: zepsuta zgłasza się przed brakiem tytułu.
     final SongContent content = SongContent.fromSongMap(map);
-    final SongHeader header = SongHeader(
+    return Song(
       id: id,
       title: map[SongKeys.PARAM_TITLE] as String,
       performers: songStrings(map[SongKeys.PARAM_PERFORMERS]),
       tags: songStrings(map[SongKeys.PARAM_TAGS])..removeWhere((tag) => tag.isEmpty),
       youtubeVideoId: map[SongKeys.PARAM_YT_VIDEO_ID] as String?,
-      hasChords: content.hasChords,
+      content: content,
     );
-    return Song(header, content);
   }
 
   /// Mapa piosenki (jak w `.hrcpsng`, bez id) — odwrotność [Song.fromMap]:

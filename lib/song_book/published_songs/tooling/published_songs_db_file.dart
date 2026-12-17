@@ -9,6 +9,7 @@ import '../../../values/people/contributor_ref.dart';
 import '../../../values/people/email.dart';
 import '../../song.dart';
 import '../../song_map_keys.dart';
+import '../../songs_db/read_songs.dart';
 import '../../songs_db/song_rows.dart';
 import '../../songs_db/song_search_index.dart';
 import '../db/published_songs_db.dart';
@@ -16,7 +17,7 @@ import 'published_songs_yaml.dart';
 
 /// Plik bazy śpiewnika na dysku: budowanie z YAML-i (generator) i odczyt
 /// (narzędzia, testy). Apka i strona otwierają ten sam plik z assetów przez
-/// `PublishedSongStore`.
+/// `DriftPublishedSongStore`.
 ///
 /// Bez Fluttera, ale z `dart:io` — nie na webie.
 class PublishedSongsDbFile{

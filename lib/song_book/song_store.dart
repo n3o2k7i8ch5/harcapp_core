@@ -7,15 +7,22 @@ import 'song_search_fields.dart';
 ///
 /// W pamięci siedzą tylko nagłówki ([SongHeader]) — wystarczają do spisu.
 /// Pełna piosenka ([song], [songs]) i szukanie ([search]) idą do źródła
-/// i są asynchroniczne. Źródła składa `SongBook`.
+/// i są asynchroniczne. Źródła składa `SongBook` i to on kieruje pytania do
+/// źródła według [pools] — źródło dostaje tylko pule ze swoich [pools].
+///
+/// Przed pierwszym udanym [load] i po [close] każda metoda poza [pools]
+/// i [close] rzuca [StateError].
 abstract interface class SongStore{
 
-  /// Wczytuje spis; pierwsze wołanie otwiera źródło. Do końca pierwszego
-  /// wczytania pozostałe metody nie działają. Kolejne wołanie wczytuje spis
-  /// od nowa, a do końca zostaje poprzedni — nikt nie zobaczy pustego.
+  /// Pule, których piosenki trzyma to źródło. Stałe.
+  Set<SongPool> get pools;
+
+  /// Wczytuje spis; pierwsze wołanie otwiera źródło. Kolejne wołanie
+  /// wczytuje spis od nowa, a do końca zostaje poprzedni — nikt nie zobaczy
+  /// pustego.
   Future<void> load();
 
-  /// Zamyka źródło (np. połączenie z bazą). Potem żadna metoda nie działa.
+  /// Zamyka źródło (np. połączenie z bazą). Ponowne wołanie nic nie robi.
   Future<void> close();
 
   /// Id piosenek, których nie dało się odczytać przy [load] — nie ma ich
@@ -23,8 +30,7 @@ abstract interface class SongStore{
   List<String> get errors;
 
   /// Nagłówki piosenek z puli w kolejności śpiewnika: oficjalne i ukryte
-  /// tak, jak je ułożył generator, własne — alfabetycznie po tytule. Pula,
-  /// której źródło nie trzyma — pusto.
+  /// tak, jak je ułożył generator, własne — alfabetycznie po tytule.
   List<SongHeader> headers(SongPool pool);
 
   /// Nagłówek piosenki o tym id. `null`, gdy jej nie ma.
@@ -39,13 +45,9 @@ abstract interface class SongStore{
   /// [song] po kolei.
   Future<List<Song>> songs(SongPool pool);
 
-  /// Piosenki z [pools] pasujące do [words] (fraza po `searchableWords`,
-  /// niepusta): id → jak pasuje ([SongSearchFields.match]). Kolejność wyników
-  /// ustala wołający. [registeredEmails] — adresy osób z rejestru, których
-  /// imię pasuje do frazy (`registeredEmailsMatching`).
-  Future<Map<String, SongSearchMatch>> search(String words, {
-    required Set<SongPool> pools,
-    required Set<String> registeredEmails,
-  });
+  /// Piosenki z [pools] pasujące do [phrase] (surowej, jak ją wpisano):
+  /// id → jak pasuje ([SongSearchFields.match]). Pusta fraza — pusto.
+  /// Kolejność wyników ustala wołający.
+  Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools});
 
 }

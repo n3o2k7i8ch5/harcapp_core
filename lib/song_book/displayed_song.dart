@@ -7,9 +7,10 @@ import 'song_user_state.dart';
 /// niej ustawił ([state]). Stan czytany na bieżąco z magazynu — zmiana
 /// transpozycji widać od razu, bez ponownego otwierania piosenki.
 ///
-/// Apka i strona dostają ją z `SongBook.open`, zawsze z pełnej piosenki —
-/// nie da się pokazać niewczytanej. Bez magazynu stanu — podgląd bez oceny
-/// i transpozycji (edytor, porównanie).
+/// Zawsze z pełnej piosenki — nie da się pokazać niewczytanej. Piosenki
+/// śpiewnika daje `SongBook.open` (ze stanem użytkownika i pamięcią
+/// otwartych); kto ma piosenkę spoza śpiewnika (edytor, porównanie), tworzy
+/// ją sam, zwykle bez magazynu stanu — wtedy bez oceny i transpozycji.
 final class DisplayedSong{
 
   final Song song;

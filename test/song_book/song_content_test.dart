@@ -69,6 +69,15 @@ void main(){
       expect(SongText(SongBody(parts: [SongStanza('a', ' C')])).hasChords, isTrue);
     });
 
+    test('nagłówek piosenki zgodny z treścią: hasChords z treści', (){
+      expect(Song(id: 'o!_x', title: 'X', content: _content('a C')).header.hasChords, isTrue);
+      expect(Song(id: 'o!_x', title: 'X', content: _content(' ')).header.hasChords, isFalse);
+      final song = Song(id: 'own-1', title: 'X', performers: ['A'], tags: ['#t'], youtubeVideoId: 'dQw4w9WgXcQ', content: _content(''));
+      expect((song.header.id, song.header.title, song.header.youtubeVideoId), ('own-1', 'X', 'dQw4w9WgXcQ'));
+      expect(song.header.performers, ['A']);
+      expect(song.header.tags, ['#t']);
+    });
+
     test('części: tekst i chwyty dopełnione do tej samej liczby linii', (){
       expect(paddedSongPart('a\nb\nc', 'C', false), ('a\nb\nc', 'C\n\n', false));
       expect(paddedSongPart('a', 'C\nG', true), ('a\n', 'C\nG', true));
@@ -145,9 +154,8 @@ void main(){
   });
 
   group('DisplayedSong', (){
-    final header = SongHeader(id: 'o!_x', title: 'X');
     DisplayedSong displayed(SongContent content, [SongUserStateStore? states]) =>
-        DisplayedSong(Song(header, content), states);
+        DisplayedSong(Song(id: 'o!_x', title: 'X', content: content), states);
 
     test('chwyty przesunięte o transpozycję użytkownika', (){
       final content = _content('a C\nG');
