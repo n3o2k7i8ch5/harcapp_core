@@ -5,8 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 
 import '../contributor_data.dart';
-import '../legacy_song_map.dart';
-import '../parse_song.dart';
+import '../song.dart';
 import '../song_ids.dart';
 import '../song_map_keys.dart';
 import '../song_element.dart';
@@ -162,56 +161,58 @@ class SongRaw{
   static String? ytLinkToVideoId(String? ytLink) => youtubeVideoIdFromLink(ytLink);
 
   static SongRaw fromApiRespMap(String id, Map respMap){
-    respMap = upgradeLegacySongMap(respMap);
-    bool hasRefren = false;
-
-    // Metadane czytane tak samo jak w spisie i przy otwarciu piosenki —
-    // jedna reguła, co jest piosenką, a co nie.
-    final (:header, :content) = parseSong(id, respMap);
-    PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
+    // Metadane i tekst czytane tak samo jak w spisie i przy otwarciu
+    // piosenki — jedna reguła, co jest piosenką, a co nie (stary format też
+    // zamienia kodek).
+    final PiosenkomatData? piosenkomatData = respMap[SongKeys.PARAM_PIOSENKOMAT]==null?null:
     PiosenkomatData.fromJsonMap(respMap[SongKeys.PARAM_PIOSENKOMAT] as Map<String, dynamic>);
-    String? basedOnSongId = respMap[SongKeys.PARAM_BASED_ON_SONG_ID] as String?;
-    SongPart refrenPart;
-    if (respMap.containsKey(SongKeys.PARAM_REFREN)) {
-      hasRefren = true;
-      Map refrenMap = respMap[SongKeys.PARAM_REFREN];
-      refrenPart = SongPart.from(SongElement(refrenMap['text'], refrenMap['chords'], true));
-    }else{
-      refrenPart = SongPart.empty(isRefrenTemplate: true);
-    }
+    return SongRaw.fromSong(Song.fromMap(id, respMap), piosenkomatData: piosenkomatData);
+  }
 
-    List<SongPart> songParts = [];
-    List<dynamic> partsList = respMap[SongKeys.PARAM_PARTS]??[];
-    for (Map partMap in partsList) {
-      if (partMap.containsKey('refren'))
-        for (int i = 0; i < partMap['refren']; i++)
-          songParts.add(SongPart.from(refrenPart.element));
-      else
-        songParts.add(SongPart.from(SongElement(partMap['text'], partMap['chords'], partMap['shift'])));
-
-    }
+  /// Piosenka do edycji z gotowej [Song] — bez przejścia przez mapę.
+  factory SongRaw.fromSong(Song song, {PiosenkomatData? piosenkomatData}){
+    final Song(:header, :content) = song;
+    final SongBody body = content.body;
+    final SongPart refrenPart = switch(body.refren){
+      // Refren zawsze wcięty.
+      final refren? => SongPart.from(SongElement(refren.text, refren.chords, true)),
+      null => SongPart.empty(isRefrenTemplate: true),
+    };
+    final List<SongPart> songParts = [
+      for(final SongBodyPart part in body.parts)
+        ...switch(part){
+          SongRefrenRepeat(:final times) => [
+            for(int i = 0; i < times; i++) SongPart.from(refrenPart.element),
+          ],
+          SongStanza(:final text, :final chords, :final shift) => [
+            SongPart.from(SongElement(text, chords, shift)),
+          ],
+        },
+    ];
 
     return SongRaw(
-      id: id,
+      id: header.id,
       title: header.title,
-      hidTitles: content.hidTitles,
-      origins: content.origins,
-      authors: content.authors,
-      composers: content.composers,
-      performers: header.performers,
+      // Kopie: SongRaw zmienia listy w miejscu, a listy Song bywają stałe
+      // albo należą do piosenki w pamięci śpiewnika.
+      hidTitles: List.of(content.hidTitles),
+      origins: List.of(content.origins),
+      authors: List.of(content.authors),
+      composers: List.of(content.composers),
+      performers: List.of(header.performers),
       releaseDate: content.releaseDate,
       showRelDateMonth: content.showRelDateMonth,
       showRelDateDay: content.showRelDateDay,
 
-      contribRefs: content.contribRefs,
+      contribRefs: List.of(content.contribRefs),
       contributorData: content.contributorData,
       youtubeVideoId: header.youtubeVideoId,
 
-      tags: header.tags,
+      tags: List.of(header.tags),
       piosenkomatData: piosenkomatData,
-      basedOnSongId: basedOnSongId,
+      basedOnSongId: content.basedOnSongId,
 
-      hasRefren: hasRefren,
+      hasRefren: body.refren != null,
       refrenPart: refrenPart,
 
       songParts: songParts,
@@ -268,11 +269,11 @@ class SongRaw{
   /// Nagłówek z bieżących pól — tak tę piosenkę pokazałby spis.
   SongHeader get header => _headerWith(hasChords: hasChords);
 
-  /// Nagłówek i treść z bieżących pól, treść liczona raz — [header] sam
-  /// liczy ją dla `hasChords`, więc kto potrzebuje obu, bierze je stąd.
-  ParsedSong get parsed {
+  /// Piosenka z bieżących pól, treść liczona raz — [header] sam liczy ją dla
+  /// `hasChords`, więc kto potrzebuje obu, bierze je stąd.
+  Song toSong(){
     final SongContent content = this.content;
-    return (header: _headerWith(hasChords: content.hasChords), content: content);
+    return Song(_headerWith(hasChords: content.hasChords), content);
   }
 
   SongHeader _headerWith({required bool hasChords}) => SongHeader(
@@ -297,6 +298,7 @@ class SongRaw{
     showRelDateDay: showRelDateDay,
     contribRefs: contribRefs.where((ref) => ref.isNotEmpty).toList(),
     contributorData: contributorData,
+    basedOnSongId: basedOnSongId,
   );
 
   /// Pola edytora bez pustych wpisów — jak w [toApiJsonMap], żeby podgląd
@@ -306,7 +308,7 @@ class SongRaw{
 
   /// Piosenka do pokazania (podgląd), bez oceny i transpozycji.
   SongReading get reading {
-    final (:header, :content) = parsed;
+    final Song(:header, :content) = toSong();
     return SongReading(header, content);
   }
 

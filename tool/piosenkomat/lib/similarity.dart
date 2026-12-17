@@ -4,18 +4,18 @@
 /// najbliższe zgłoszenie w paczce.
 library;
 
-import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 
 export 'package:harcapp_core/song_book/similarity/similarity.dart';
 
 /// Trafienie **w apce**: piosenka ze śpiewnika i dowody.
-typedef AppMatch = SongMatch<ParsedSong>;
+typedef AppMatch = SongMatch<Song>;
 
 /// Odcisk zgłoszenia — szkicu, który może się jeszcze zmienić (np. przejąć
 /// pochodzenie z poprawianej piosenki), więc liczony z jego bieżącego stanu.
-SongSimilarityProfile draftProfileOf(SongRaw song) => SongSimilarityProfile.ofParsed(song.parsed);
+SongSimilarityProfile draftProfileOf(SongRaw song) => SongSimilarityProfile.of(song.toSong());
 
 /// Najbliższe **inne zgłoszenie (inny wątek)** w tej paczce: trafienie jak
 /// z indeksu — [song] tamtego zgłoszenia, dowody, poziom — plus fakty
@@ -54,9 +54,9 @@ class BatchMatch extends SongMatch<SongRaw> {
   String get detail => '„$title” [$threadId]: ${similaritiesText(similarities)}';
 }
 
-/// Piosenki już w apce — pary z parsera, nie szkice: klasyfikacja czyta
+/// Piosenki już w apce — z parsera, nie szkice: klasyfikacja czyta
 /// z nich jeszcze pochodzenie ([SongContent.origins]).
-class SongbookIndex extends SimilarityIndex<ParsedSong> {
+class SongbookIndex extends SimilarityIndex<Song> {
   SongbookIndex(super.entries);
 
   static final SongbookIndex empty = SongbookIndex(const []);

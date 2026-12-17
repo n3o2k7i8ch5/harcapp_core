@@ -26,8 +26,6 @@ void main(){
     test('mapa bez starych kluczy — ta sama mapa', (){
       final Map map = {'title': 'A'};
       expect(identical(upgradeLegacySongMap(map), map), isTrue);
-      const String code = '{"title":"A"}';
-      expect(identical(upgradeLegacySongCode(code), code), isTrue);
     });
   });
 }

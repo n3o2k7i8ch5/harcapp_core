@@ -43,7 +43,7 @@ final class SongRefrenRepeat implements SongBodyPart{
 }
 
 /// Tekst piosenki tak, jak go zapisano: refren raz, części po kolei. Z tego
-/// [SongText] liczy części do śpiewania, a `songToMap` — zapis piosenki, więc
+/// [SongText] liczy części do śpiewania, a `Song.toMap` — zapis piosenki, więc
 /// edytor i udostępnianie dostają piosenkę w tej postaci, w jakiej ją wpisano.
 final class SongBody{
 

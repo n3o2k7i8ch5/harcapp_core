@@ -5,7 +5,7 @@ library;
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 
-SongSimilarityProfile profileOf(SongRaw song) => SongSimilarityProfile.ofParsed(song.parsed);
+SongSimilarityProfile profileOf(SongRaw song) => SongSimilarityProfile.of(song.toSong());
 
 SimilarityEntry<SongRaw> entryOf(SongRaw song) => (song: song, profile: profileOf(song));
 

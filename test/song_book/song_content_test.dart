@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_widgets/chord_shifter.dart';
-import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
@@ -54,7 +54,7 @@ void main(){
         'title': 'X',
         'parts': [{'text': 'Raz\ndwa', 'chords': '  \n \t', 'shift': false}],
       };
-      final (:header, :content) = parseSong('o!_x', map);
+      final Song(:header, :content) = Song.fromMap('o!_x', map);
       expect(content.hasChords, isFalse);
       expect(header.hasChords, isFalse);
       expect(SongRaw.fromApiRespMap('o!_x', map).hasChords, isFalse);
@@ -72,7 +72,7 @@ void main(){
 
     test('powtórzenie refrenu bez refrenu — FormatException, nie wysypanie', (){
       expect(() => songPartsOf(const SongBody(parts: [SongRefrenRepeat(1)])), throwsFormatException);
-      expect(() => parseSong('o!_x', {'title': 'X', 'parts': [{'refren': 1}]}), throwsFormatException);
+      expect(() => Song.fromMap('o!_x', {'title': 'X', 'parts': [{'refren': 1}]}), throwsFormatException);
     });
 
     test('numeracja linii: puste linie bez numeru', (){
