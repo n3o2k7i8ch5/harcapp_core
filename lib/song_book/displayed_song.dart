@@ -14,7 +14,7 @@ import 'song_user_state.dart';
 final class DisplayedSong{
 
   final Song song;
-  final SongUserStateStore? _userStates;
+  final SongUserStateReader? _userStates;
 
   DisplayedSong(this.song, [this._userStates]);
 

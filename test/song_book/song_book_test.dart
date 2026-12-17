@@ -764,6 +764,13 @@ void main(){
       expect((await book.open('own-1'))!.content.text, startsWith('Nowa zwrotka'));
     });
 
+    test('zmiana jednej własnej nie porzuca trwającego odczytu innej piosenki', () async {
+      final Future<DisplayedSong?> reading = book.open(published);
+      await own.save(ownSong('own-1', 'Zielona piosenka', 'Nowa zwrotka'));
+      await reading;
+      expect(book.opened(published), isNotNull);
+    });
+
     test('ponowne load zapomina otwarte i ogłasza w changes wszystkie piosenki', () async {
       final List<Set<String>> changes = [];
       final subscription = book.changes.listen(changes.add);

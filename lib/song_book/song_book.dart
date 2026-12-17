@@ -21,7 +21,7 @@ export 'displayed_song.dart';
 /// Zna tylko interfejsy źródeł, nie technologię za nimi.
 ///
 /// Piosenkę do pokazania daje [open]: z pełną piosenką i stanem użytkownika
-/// z [SongUserStateStore]. Ostatnio otwierane trzyma w pamięci
+/// z [SongUserStateReader]. Ostatnio otwierane trzyma w pamięci
 /// ([OpenedSongs]), a zmiana własnej piosenki je stamtąd usuwa i ogłasza
 /// w [changes].
 ///
@@ -33,7 +33,7 @@ class SongBook{
   /// Piosenki własne — także do zapisu. `null`, gdy ich nie ma (strona).
   final OwnSongStore? own;
 
-  final SongUserStateStore? _userStates;
+  final SongUserStateReader? _userStates;
 
   /// Ile otwartych piosenek ([open]) trzymać w pamięci.
   final int openedCapacity;
@@ -48,7 +48,7 @@ class SongBook{
   SongBook({
     PublishedSongStore? published,
     this.own,
-    SongUserStateStore? userStates,
+    SongUserStateReader? userStates,
     this.openedCapacity = 40,
   }): _published = published,
       _userStates = userStates,

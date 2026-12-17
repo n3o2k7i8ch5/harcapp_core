@@ -5,22 +5,17 @@ import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
-import 'package:harcapp_core/song_book/song_rate.dart';
 import 'package:harcapp_core/song_book/song_user_state.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 
 import 'published_songs_fixture.dart';
 
 /// Magazyn z jedną, zmienną transpozycją dla każdej piosenki.
-class _States implements SongUserStateStore{
+class _States implements SongUserStateReader{
   int chordShift;
   _States(this.chordShift);
   @override
   SongUserState of(String songId) => SongUserState(chordShift: chordShift);
-  @override
-  Future<void> setRate(String songId, SongRate? rate) async {}
-  @override
-  Future<void> setChordShift(String songId, int chordShift) async => this.chordShift = chordShift;
   @override
   Stream<Set<String>> get changes => const Stream.empty();
 }
@@ -154,7 +149,7 @@ void main(){
   });
 
   group('DisplayedSong', (){
-    DisplayedSong displayed(SongContent content, [SongUserStateStore? states]) =>
+    DisplayedSong displayed(SongContent content, [SongUserStateReader? states]) =>
         DisplayedSong(Song(id: 'o!_x', title: 'X', content: content), states);
 
     test('chwyty przesunięte o transpozycję użytkownika', (){
