@@ -4,8 +4,6 @@ import 'package:harcapp_core/comm_classes/text_utils.dart';
 
 import '../../song.dart';
 import '../../song_search_fields.dart';
-import '../../songs_db/read_songs.dart';
-import '../../songs_db/song_search_index.dart';
 import '../own_song_code.dart';
 import '../own_song_store.dart';
 import 'own_songs_db.dart';
@@ -14,7 +12,7 @@ typedef _Index = ({List<SongHeader> headers, Map<String, SongHeader> byId, List<
 
 /// [OwnSongStore] z bazy [OwnSongsDb]. W pamięci tylko nagłówki,
 /// alfabetycznie po tytule. Piosenki czytane z kodów, szukanie — w indeksie
-/// bazy, tym samym kodem, co w śpiewniku ([searchSongs]).
+/// bazy, tym samym kodem, co w śpiewniku ([OwnSongsDb.search]).
 class DriftOwnSongStore implements OwnSongStore{
 
   final Future<OwnSongsDb> Function() _openDb;
@@ -76,7 +74,7 @@ class DriftOwnSongStore implements OwnSongStore{
   Future<void> load() => _serialized(() async {
     if(_closed) throw StateError('Piosenki własne zamknięte.');
     final OwnSongsDb db = _db ??= await _openDb();
-    final (:headers, :errors) = await readSongHeaders(db.songTables);
+    final (:headers, :errors) = await db.readHeaders();
     final List<String> broken = await db.brokenIds();
     // Podmiana na końcu — przy odświeżaniu nikt nie zobaczy pustego spisu.
     _index = _indexOf(headers, [...broken, ...errors]);
@@ -127,7 +125,7 @@ class DriftOwnSongStore implements OwnSongStore{
   @override
   Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) async {
     assert(pools.every((pool) => pool.isOwn), 'Pule spoza piosenek własnych: $pools');
-    return searchSongs(_loadedDb.songTables, phrase, pools: pools);
+    return _loadedDb.search(phrase, pools: pools);
   }
 
   @override

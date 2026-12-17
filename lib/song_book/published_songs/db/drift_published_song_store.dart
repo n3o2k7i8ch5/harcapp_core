@@ -2,8 +2,6 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import '../../song.dart';
 import '../../song_search_fields.dart';
-import '../../songs_db/read_songs.dart';
-import '../../songs_db/song_search_index.dart';
 import '../published_song_store.dart';
 import '../published_songs_asset.dart';
 import 'open_native.dart' if (dart.library.js_interop) 'open_web.dart';
@@ -58,7 +56,7 @@ class DriftPublishedSongStore implements PublishedSongStore{
   Future<void> load() async {
     if(_closed) throw StateError('Śpiewnik zamknięty.');
     final PublishedSongsDb db = _db ??= await _openDb();
-    final (:headers, :errors) = await readSongHeaders(db.songTables);
+    final (:headers, :errors) = await db.readHeaders();
     // Zamknięty w trakcie odczytu.
     if(_db != db) return;
     final List<SongHeader> official = [], hidden = [];
@@ -99,24 +97,24 @@ class DriftPublishedSongStore implements PublishedSongStore{
   SongHeader? header(String id) => _loaded.byId[id];
 
   @override
-  Future<Song?> song(String id) async => readSong(_loadedDb.songTables, id);
+  Future<Song?> song(String id) async => _loadedDb.readSong(id);
 
   @override
   Future<List<Song>> songs(SongPool pool) async {
     assert(pools.contains(pool), 'Pula spoza śpiewnika: $pool');
-    return readSongs(_loadedDb.songTables, pool);
+    return _loadedDb.readSongs(pool);
   }
 
   @override
   Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) async {
     assert(pools.every(this.pools.contains), 'Pule spoza śpiewnika: $pools');
-    return searchSongs(_loadedDb.songTables, phrase, pools: pools);
+    return _loadedDb.search(phrase, pools: pools);
   }
 
   @override
   Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool) async {
     assert(pools.contains(pool), 'Pula spoza śpiewnika: $pool');
-    return readContributorRefs(_loadedDb.songTables, pool);
+    return _loadedDb.readContributorRefs(pool);
   }
 
 }

@@ -10,8 +10,8 @@ import 'package:harcapp_core/song_book/published_songs/db/open_native.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
 import 'package:harcapp_core/song_book/published_songs/db/drift_published_song_store.dart';
-import 'package:harcapp_core/song_book/songs_db/read_songs.dart';
-import 'package:harcapp_core/song_book/songs_db/song_pool_sql.dart';
+import 'package:harcapp_core/song_book/published_songs/db/read_published_songs.dart';
+import 'package:harcapp_core/song_book/published_songs/db/song_pool_sql.dart';
 import 'package:harcapp_core/song_book/songs_db/song_rows.dart';
 import 'package:harcapp_core/song_book/songs_db/song_search_index.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
@@ -110,7 +110,7 @@ void main(){
     test('dokładnie id z przedrostkiem puli — jak SongPool.ofId', () async {
       final db = await dbOf(ids);
       for(final pool in SongPool.values){
-        expect([for(final song in await readSongs(db.songTables, pool)) song.header.id],
+        expect([for(final song in await db.readSongs(pool)) song.header.id],
             [for(final id in ids) if(SongPool.ofId(id) == pool) id], reason: pool.name);
       }
       expect(() => songIdRange(SongPool.own), throwsArgumentError);

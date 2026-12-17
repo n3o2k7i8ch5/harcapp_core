@@ -1,6 +1,12 @@
 import 'package:drift/drift.dart';
+import 'package:harcapp_core/values/people/contributor_ref.dart';
 
+import '../../song.dart';
+import '../../song_search_fields.dart';
+import '../../songs_db/song_headers.dart';
+import '../../songs_db/song_search_index.dart';
 import '../../songs_db/songs_schema.dart';
+import 'read_published_songs.dart';
 import 'published_songs_db.drift.dart';
 
 export '../../songs_db/songs_schema.dart';
@@ -45,5 +51,22 @@ class PublishedSongsDb extends $PublishedSongsDb{
     // W apce, na stronie i w generatorze.
     beforeOpen: (details) => songTables.applyPragmas(),
   );
+
+  /// Nagłówki wszystkich piosenek w kolejności śpiewnika ([readSongHeaders]).
+  Future<({List<SongHeader> headers, List<String> errors})> readHeaders() => readSongHeaders(songTables);
+
+  /// Piosenka [id] cała, z tabel ([readSong]); `null`, gdy jej nie ma.
+  Future<Song?> readSong(String id) => readPublishedSong(songTables, id);
+
+  /// Piosenki z puli [pool] całe, z tabel ([readSongs]).
+  Future<List<Song>> readSongs(SongPool pool) => readPublishedSongs(songTables, pool);
+
+  /// Osoby dodające piosenki z puli [pool] ([readContributorRefs]).
+  Future<Map<String, List<ContributorRef>>> readContributorRefs(SongPool pool) =>
+      readPublishedContributorRefs(songTables, pool);
+
+  /// Szukanie w indeksie piosenek z [pools] ([searchSongs]).
+  Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) =>
+      searchSongs(songTables, phrase, pools: pools);
 
 }

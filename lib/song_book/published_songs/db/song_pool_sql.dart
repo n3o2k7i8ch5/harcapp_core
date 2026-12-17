@@ -1,9 +1,9 @@
-// Bez Fluttera: warunki puli w zapytaniach do każdej bazy ze wspólnym
-// schematem piosenek (`SongTables`).
+// Bez Fluttera: warunki puli w zapytaniach do bazy śpiewnika
+// ([PublishedSongsDb]).
 
 import 'package:drift/drift.dart';
 
-import '../song_pool.dart';
+import '../../song_pool.dart';
 
 /// Warunek „id piosenki z puli [pool]”. Oficjalne i ukryte to przedział:
 /// przedrostek ≤ id < przedrostek z ostatnim znakiem o jeden dalej. SQLite

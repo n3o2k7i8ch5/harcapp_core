@@ -1,6 +1,6 @@
 // Bez Fluttera: wiersze bazy liczy generator śpiewnika
 // (`tool/published_songs.dart`) i baza piosenek własnych. Czyta je
-// `read_songs.dart`.
+// `read_published_songs.dart`.
 
 import 'dart:convert';
 
