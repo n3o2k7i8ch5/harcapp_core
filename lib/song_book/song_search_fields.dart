@@ -3,8 +3,7 @@
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/values/people/email.dart';
 
-import 'song_content.dart';
-import 'song_header.dart';
+import 'song.dart';
 
 /// Jak mocno piosenka pasuje do szukanej frazy. Wyniki układa się w tej
 /// kolejności: najpierw tytuły zaczynające się od frazy, na końcu trafienia
@@ -25,10 +24,10 @@ enum SongSearchMatch{
   contributor,
 }
 
-/// Pola piosenki do szukania, już po [searchableWords]. Liczone z nagłówka
-/// i treści — tak samo w pamięci ([match]) i w indeksie FTS5 bazy śpiewnika
-/// (`song_search_index.dart`), więc szukanie w bazie i w pamięci daje
-/// to samo.
+/// Pola piosenki do szukania, już po [searchableWords]. Z nich powstaje
+/// indeks FTS5 każdej bazy piosenek (`song_search_index.dart`), a [match]
+/// to ta sama reguła szukania w pamięci — wzorzec, z którym testy
+/// porównują bazę. Apka i strona szukają tylko w bazie.
 ///
 /// Osoby z rejestru piosenka wskazuje adresem — ich imion tu nie ma.
 /// Dopasowuje je [match] po adresach: `registeredEmailsMatching` z frazy.
@@ -56,9 +55,11 @@ class SongSearchFields{
     required this.contributorEmails,
   });
 
-  /// Pola z nagłówka i treści piosenki (`parseSong`) — szukane jest to,
-  /// co widać na ekranie.
-  factory SongSearchFields.of(SongHeader header, SongContent content) => SongSearchFields(
+  /// Pola z nagłówka i treści piosenki — szukane jest to, co widać na
+  /// ekranie.
+  factory SongSearchFields.of(Song song) => _of(song.header, song.content);
+
+  static SongSearchFields _of(SongHeader header, SongContent content) => SongSearchFields(
     titles: [
       searchableWords(header.title),
       for(final hidTitle in content.hidTitles) searchableWords(hidTitle),

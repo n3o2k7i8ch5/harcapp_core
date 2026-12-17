@@ -1,4 +1,4 @@
-// Bez Fluttera: ocenę trzyma stan czytelnika (`SongReaderState`). Widżety
+// Bez Fluttera: ocenę trzyma stan użytkownika (`SongUserState`). Widżety
 // ocen — `song_rate_widgets.dart`.
 
 enum SongRate{

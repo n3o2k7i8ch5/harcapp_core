@@ -63,10 +63,12 @@ dependencies:
   drift_flutter: ^0.3.1
   sqlite3: ^3.9.3
   typed_data: ^1.4.0
+  web: ^1.1.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  shared_preferences_platform_interface: ^2.4.2
 
   # Autogeneration of code
   analyzer: ^13.3.0

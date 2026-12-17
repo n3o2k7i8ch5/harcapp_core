@@ -5,17 +5,17 @@ import 'package:harcapp_core/comm_widgets/smooth_size.dart';
 import 'package:provider/provider.dart';
 
 import 'providers.dart';
-import 'song_reading.dart';
+import 'displayed_song.dart';
 import 'widgets/song_text_and_chords_widget.dart';
 
 /// The chord player with the song book's settings: the instrument chosen
 /// there, which a switch in the player changes for the whole song book, and
-/// with [reading], the song's words and chords under the player on demand.
+/// with [song], the song's words and chords under the player on demand.
 Future<void> showSongBookChordPlayer(
   BuildContext context,
   List<String> names, {
   String? selected,
-  SongReading? reading,
+  DisplayedSong? song,
 }) {
   final instrument = ChordsDrawTypeProvider.of(context);
   return showChordPlayer(
@@ -24,7 +24,7 @@ Future<void> showSongBookChordPlayer(
     selected: selected,
     instrument: instrument.chordsDrawType,
     onInstrumentChanged: (value) => instrument.chordsDrawType = value,
-    footer: reading == null ? null : _SongText(reading),
+    footer: song == null ? null : _SongText(song),
   );
 }
 
@@ -45,9 +45,9 @@ class SongBookInstrumentButton extends StatelessWidget {
 /// The song's words and chords, or the button that shows them. It takes the
 /// room it is given and scrolls in it.
 class _SongText extends StatefulWidget {
-  final SongReading reading;
+  final DisplayedSong song;
 
-  const _SongText(this.reading);
+  const _SongText(this.song);
 
   @override
   State<_SongText> createState() => _SongTextState();
@@ -62,8 +62,8 @@ class _SongTextState extends State<_SongText> {
     child:
         _showing
             ? SongTextAndChordsWidget(
-              text: widget.reading.content.text,
-              chords: widget.reading.chords,
+              text: widget.song.content.text,
+              chords: widget.song.chords,
               chordsTrailing:
                   Provider.of<ChordsTrailingProvider>(context).chordsTrailing,
               onHide: () => setState(() => _showing = false),

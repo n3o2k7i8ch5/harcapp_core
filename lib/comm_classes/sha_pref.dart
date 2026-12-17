@@ -4,6 +4,14 @@ import 'dart:isolate';
 import 'package:harcapp_core/logger.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+/// Ustawienia apki nad [SharedPreferences]. Zapisy i usunięcia kończą się
+/// dopiero, gdy wartość trafi do pamięci ustawień; w wątkach bez niej
+/// (synchronizacja) działają metody podstawione przez [setCustomMethods].
+///
+/// Odczyty widzą nową wartość od razu po wywołaniu zapisu, jeszcze przed
+/// końcem jego `Future` — [SharedPreferences] i [setCustomMethodsWithMap]
+/// trzymają wartości w pamięci. Polegają na tym magazyny, które zapis i jego
+/// skutki (np. stan synchronizacji) robią w jednej synchronicznej turze.
 class ShaPref{
 
   static late SharedPreferences _preferences;
@@ -44,7 +52,7 @@ class ShaPref{
 
     required bool Function(String key)? customExists,
     required FutureOr<void> Function(String key)? customRemove,
-    required void Function()? customClear,
+    required FutureOr<void> Function()? customClear,
 
   }){
     ShaPref.customGetBoolOrNull = customGetBoolOrNull;
@@ -119,23 +127,23 @@ class ShaPref{
 
   static String badTypeErrMess(String key, dynamic e) => 'Tried to read value from shaPref key $key as incorrect type: ${e.toString()}';
 
-  static FutureOr<void> set(String key, dynamic value){
+  static Future<void> set(String key, dynamic value) async {
     if(value == null)
-      remove(key);
+      await remove(key);
     else if(value is bool)
-      setBool(key, value);
+      await setBool(key, value);
     else if(value is String)
-      setString(key, value);
+      await setString(key, value);
     else if(value is List<String>)
-      setStringList(key, value);
+      await setStringList(key, value);
     else if(value is Map)
-      setMap(key, value);
+      await setMap(key, value);
     else if(value is int)
-      setInt(key, value);
+      await setInt(key, value);
     else if(value is double)
-      setDouble(key, value);
+      await setDouble(key, value);
     else if(value is DateTime)
-      setDateTime(key, value);
+      await setDateTime(key, value);
   }
 
   static bool? Function(String key)? customGetBoolOrNull;
@@ -155,7 +163,7 @@ class ShaPref{
   static FutureOr<void> Function(String key, bool value)? customSetBool;
   static Future<void> setBool(String key, bool value) async {
     if(customSetBool != null) return await customSetBool!.call(key, value);
-    _preferences.setBool(key, value);
+    await _preferences.setBool(key, value);
   }
 
 
@@ -176,7 +184,7 @@ class ShaPref{
   static FutureOr<void> Function(String key, String value)? customSetString;
   static Future<void> setString(String key, String value) async {
     if(customSetString != null) return await customSetString!.call(key, value);
-    _preferences.setString(key, value);
+    await _preferences.setString(key, value);
   }
 
 
@@ -197,7 +205,7 @@ class ShaPref{
   static FutureOr<void> Function(String key, List<String> value)? customSetStringList;
   static Future<void> setStringList(String key, List<String> value) async {
     if(customSetStringList != null) return await customSetStringList!.call(key, value);
-    _preferences.setStringList(key, value);
+    await _preferences.setStringList(key, value);
   }
 
 
@@ -226,7 +234,7 @@ class ShaPref{
   static FutureOr<void>? Function(String key, Map value)? customSetMap;
   static Future<void> setMap(String key, Map value) async {
     if(customSetMap != null) return await customSetMap!.call(key, value);
-    _preferences.setString(key, jsonEncode(value));
+    await _preferences.setString(key, jsonEncode(value));
   }
 
 
@@ -247,7 +255,7 @@ class ShaPref{
   static FutureOr<void> Function(String key, int value)? customSetInt;
   static Future<void> setInt(String key, int value) async {
     if(customSetInt != null) return await customSetInt!.call(key, value);
-    _preferences.setInt(key, value);
+    await _preferences.setInt(key, value);
   }
 
   static double? Function(String key)? customGetDoubleOrNull;
@@ -267,7 +275,7 @@ class ShaPref{
   static FutureOr<void> Function(String key, double value)? customSetDouble;
   static Future<void> setDouble(String key, double value) async {
     if(customSetDouble != null) return await customSetDouble!.call(key, value);
-    _preferences.setDouble(key, value);
+    await _preferences.setDouble(key, value);
   }
 
 
@@ -301,13 +309,15 @@ class ShaPref{
 
 
   static FutureOr<void> Function(String key)? customRemove;
-  static Future<void> remove(String key) async =>
-      await (customRemove?.call(key)??_preferences.remove(key));
+  static Future<void> remove(String key) async {
+    if(customRemove != null) return await customRemove!.call(key);
+    await _preferences.remove(key);
+  }
 
-  static void Function()? customClear;
-  static void clear(){
-    if(customClear != null) return customClear!();
-    _preferences.clear();
+  static FutureOr<void> Function()? customClear;
+  static Future<void> clear() async {
+    if(customClear != null) return await customClear!();
+    await _preferences.clear();
   }
 
 

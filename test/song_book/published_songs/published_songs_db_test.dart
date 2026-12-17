@@ -5,16 +5,20 @@ import 'package:drift/drift.dart';
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/published_songs/db/open_native.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
-import 'package:harcapp_core/song_book/published_songs/published_songs_store.dart';
-import 'package:harcapp_core/song_book/published_songs/song_rows.dart';
-import 'package:harcapp_core/song_book/published_songs/song_search_index.dart';
+import 'package:harcapp_core/song_book/published_songs/db/drift_published_song_store.dart';
+import 'package:harcapp_core/song_book/published_songs/db/song_from_rows.dart';
+import 'package:harcapp_core/song_book/published_songs/db/song_pool_filter.dart';
+import 'package:harcapp_core/song_book/db/song_rows.dart';
+import 'package:harcapp_core/song_book/db/song_search_index.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
+import 'package:harcapp_core/values/people/data.all.g.dart';
+import 'package:harcapp_core/values/people/utils.dart';
 import 'package:sqlite3/sqlite3.dart';
 
 class _Asset implements BundledDbAsset{
@@ -51,11 +55,11 @@ void main(){
   String newDbPath() => '${tmp.path}/songs_${files++}.db';
 
   /// Baza z [official] i [hidden] otwarta tak, jak w apce.
-  Future<DriftPublishedSongsStore> storeOf(List<(String, Map<String, Object?>)> official, [List<(String, Map<String, Object?>)> hidden = const []]) async {
+  Future<DriftPublishedSongStore> storeOf(List<(String, Map<String, Object?>)> official, [List<(String, Map<String, Object?>)> hidden = const []]) async {
     final String path = newDbPath();
     await PublishedSongsDbFile.build(PublishedSongsYaml(official, hidden), path);
-    final store = DriftPublishedSongsStore.fromAsset(_Asset(File(path).readAsBytesSync()), path: newDbPath());
-    await store.open();
+    final store = DriftPublishedSongStore.fromAsset(_Asset(File(path).readAsBytesSync()), path: newDbPath());
+    await store.load();
     addTearDown(store.close);
     return store;
   }
@@ -95,7 +99,7 @@ void main(){
       addTearDown(db.close);
       await db.batch((b){
         for(final (i, id) in ids.indexed){
-          final rows = publishedSongRows(parseSong(id, _song('Piosenka $i')), position: i);
+          final rows = songRows(Song.fromMap(id, _song('Piosenka $i')), position: i);
           b.insert(db.songs, rows.song);
           b.insert(db.songIndex, rows.index);
         }
@@ -106,10 +110,11 @@ void main(){
     test('dokładnie id z przedrostkiem puli — jak SongPool.ofId', () async {
       final db = await dbOf(ids);
       for(final pool in [SongPool.official, SongPool.hidden]){
-        expect([for(final song in await readPublishedSongs(db, pool)) song.header.id],
+        expect([for(final song in await db.readSongs(pool)) song.header.id],
             [for(final id in ids) if(SongPool.ofId(id) == pool) id], reason: pool.name);
       }
-      expect(() => publishedSongIdRange(SongPool.own), throwsArgumentError);
+      expect(() => songIdRange(SongPool.own), throwsArgumentError);
+      expect(() => songInPool(db.songs.id, SongPool.own), throwsArgumentError);
     });
 
     test('zapytanie czyta przedział z indeksu klucza, bez przeglądania tabeli', () async {
@@ -121,14 +126,14 @@ void main(){
         return rows.map((row) => row.read<String>('detail')).join('\n');
       }
       for(final pool in [SongPool.official, SongPool.hidden]){
-        final songs = db.select(db.songs)..where((s) => publishedSongInPool(s.id, pool));
+        final songs = db.select(db.songs)..where((s) => songInPool(s.id, pool));
         expect(await plan(songs), contains('USING INDEX sqlite_autoindex_songs_1 (id>? AND id<?)'));
-        final parts = db.select(db.songParts)..where((p) => publishedSongInPool(p.songId, pool));
+        final parts = db.select(db.songParts)..where((p) => songInPool(p.songId, pool));
         expect(await plan(parts), contains('USING PRIMARY KEY (song_id>? AND song_id<?)'));
       }
     });
 
-    test('nagłówki, kody, osoby i szukanie każdej puli osobno', () async {
+    test('nagłówki, piosenki, osoby i szukanie każdej puli osobno', () async {
       final contrib = [{'person': {'name': 'Ala Kot'}, 'email_ref': null, 'user_key_ref': null}];
       final store = await storeOf(
         [('o!_a', _song('Ala', contribs: contrib)), ('o!_b', _song('Ala druga'))],
@@ -137,15 +142,16 @@ void main(){
       expect(store.headers(SongPool.official).map((h) => h.id), ['o!_a', 'o!_b']);
       expect(store.headers(SongPool.hidden).map((h) => h.id), ['oc!_c']);
       expect(store.header('oc!_c')!.pool, SongPool.hidden);
-      expect((await store.allCodes(SongPool.official)).keys, ['o!_a', 'o!_b']);
-      expect((await store.allCodes(SongPool.hidden)).keys, ['oc!_c']);
+      expect((await store.songs(SongPool.official)).map((s) => s.id), ['o!_a', 'o!_b']);
+      expect((await store.songs(SongPool.hidden)).map((s) => s.id), ['oc!_c']);
       expect((await store.contributorRefs(SongPool.official)).keys, ['o!_a']);
       expect((await store.contributorRefs(SongPool.hidden)).keys, ['oc!_c']);
-      expect((await store.search('ala', pools: {SongPool.hidden}, registeredEmails: const {})).keys, ['oc!_c']);
-      expect((await store.search('ala', pools: {SongPool.official, SongPool.hidden}, registeredEmails: const {})).keys,
+      expect((await store.search('ala', pools: {SongPool.hidden})).keys, ['oc!_c']);
+      expect((await store.search('ala', pools: {SongPool.official, SongPool.hidden})).keys,
           unorderedEquals(['o!_a', 'o!_b', 'oc!_c']));
-      expect(await store.search('ala kot', pools: {SongPool.official}, registeredEmails: const {}),
+      expect(await store.search('ala kot', pools: {SongPool.official}),
           {'o!_a': SongSearchMatch.contributor});
+      expect(await store.search('ala', pools: const {}), isEmpty);
     });
   });
 
@@ -170,16 +176,16 @@ void main(){
     ];
     final Map<String, SongSearchFields> fields = {
       for(final (id, song) in [...official, ...hidden])
-        id: switch(parseSong(id, song)){ (:final header, :final content) => SongSearchFields.of(header, content) },
+        id: SongSearchFields.of(Song.fromMap(id, song)),
     };
 
-    late DriftPublishedSongsStore store;
+    late DriftPublishedSongStore store;
     setUpAll(() async => store = await storeOf(official, hidden));
 
     /// Wynik z bazy — sprawdzony z tym samym szukaniem w pamięci.
     Future<Map<String, SongSearchMatch>> search(String phrase) async {
       final String p = searchableWords(phrase);
-      final got = await store.search(p, pools: {SongPool.official, SongPool.hidden}, registeredEmails: const {});
+      final got = await store.search(p, pools: {SongPool.official, SongPool.hidden});
       expect(got, {for(final MapEntry(:key, :value) in fields.entries) if(value.match(p) case final m?) key: m}, reason: phrase);
       return got;
     }
@@ -245,19 +251,20 @@ void main(){
     });
 
     test('osoba z rejestru: cały adres, tylko w piosenkach bez innego trafienia', () async {
+      // Osoba z rejestru z adresem; szuka się jej po imieniu i nazwisku.
+      final registered = allRegisteredPeople.firstWhere((p) => p.emails.any((e) => normalizedEmail(e).isNotEmpty));
+      final String name = registered.person.name;
+      final String email = normalizedEmail(registered.emails.firstWhere((e) => normalizedEmail(e).isNotEmpty));
+      expect(registeredEmailsMatching(searchableWords(name)), contains(email));
       final store = await storeOf([
-        ('o!_jan', _song('Jan', contribs: [{'email_ref': 'jan@x.pl'}])),
-        ('o!_inna', _song('Inna', contribs: [{'email_ref': 'jan@x.pl'}, {'email_ref': 'ola@x.pl'}])),
-        ('o!_ola', _song('Ola', contribs: [{'email_ref': 'ola@x.pl'}])),
-      ], [('oc!_jan', _song('Ukryta', contribs: [{'email_ref': 'jan@x.pl'}]))]);
-      Future<Map<String, SongSearchMatch>> byEmail(Set<String> emails, [Set<SongPool> pools = const {SongPool.official, SongPool.hidden}]) =>
-          store.search('jan', pools: pools, registeredEmails: emails);
+        ('o!_imie', _song(name, contribs: [{'email_ref': email}])),
+        ('o!_inna', _song('Inna', contribs: [{'email_ref': email}])),
+        ('o!_obca', _song('Obca', contribs: [{'email_ref': 'x$email'}])),
+      ], [('oc!_ukryta', _song('Ukryta', contribs: [{'email_ref': email}]))]);
       const SongSearchMatch contributor = SongSearchMatch.contributor;
-      expect(await byEmail({'jan@x.pl'}), {'o!_jan': SongSearchMatch.titleStart, 'o!_inna': contributor, 'oc!_jan': contributor});
-      expect(await byEmail({'jan@x.pl', 'ola@x.pl'}),
-          {'o!_jan': SongSearchMatch.titleStart, 'o!_inna': contributor, 'o!_ola': contributor, 'oc!_jan': contributor});
-      expect(await byEmail({'an@x.pl', 'jan@x', 'JAN@X.PL', ''}), {'o!_jan': SongSearchMatch.titleStart});
-      expect(await byEmail({'jan@x.pl'}, {SongPool.hidden}), {'oc!_jan': contributor});
+      expect(await store.search(name, pools: {SongPool.official, SongPool.hidden}),
+          {'o!_imie': SongSearchMatch.titleStart, 'o!_inna': contributor, 'oc!_ukryta': contributor});
+      expect(await store.search(name, pools: {SongPool.hidden}), {'oc!_ukryta': contributor});
     });
 
     test('wiersze indeksu: wartość na wiersz, z id piosenki i rodzajem pola', (){
@@ -289,7 +296,7 @@ void main(){
       final db = await openPublishedSongsDb(_Asset(File(path).readAsBytesSync()), path: newDbPath());
       addTearDown(db.close);
       Future<Map<String, SongSearchMatch>> raw(String phrase) =>
-          searchPublishedSongs(db, phrase, pools: {SongPool.official, SongPool.hidden}, registeredEmails: const {});
+          searchSongs(db.songTables, phrase, pools: {SongPool.official, SongPool.hidden});
       Map<String, SongSearchMatch> inMemory(String phrase) => {
         for(final MapEntry(:key, :value) in fields.entries)
           if(value.match(searchableWords(phrase)) case final m?) key: m,
@@ -324,10 +331,10 @@ void main(){
       final store = await storeOf(songs);
       final Map<String, SongSearchFields> fields = {
         for(final (id, song) in songs)
-          id: switch(parseSong(id, song)){ (:final header, :final content) => SongSearchFields.of(header, content) },
+          id: SongSearchFields.of(Song.fromMap(id, song)),
       };
       Future<Map<String, SongSearchMatch>> search(String phrase) async {
-        final got = await store.search(phrase, pools: {SongPool.official}, registeredEmails: const {});
+        final got = await store.search(phrase, pools: {SongPool.official});
         expect(got, {for(final MapEntry(:key, :value) in fields.entries) if(value.match(searchableWords(phrase)) case final m?) key: m}, reason: phrase);
         return got;
       }
@@ -370,13 +377,13 @@ void main(){
       final store = await storeOf([for(final e in cases.entries) (e.key, e.value.$1)]);
       for(final MapEntry(key: id, value: (song, expected)) in cases.entries){
         expect(store.header(id)!.hasChords, expected, reason: id);
-        expect(parseSong(id, song).header.hasChords, expected, reason: id);
-        expect((await store.content(id))!.hasChords, expected, reason: id);
+        expect(Song.fromMap(id, song).header.hasChords, expected, reason: id);
+        expect((await store.song(id))!.content.hasChords, expected, reason: id);
       }
       // Refren zero razy: w Dart bez chwytów, a do bazy nie wejdzie (CHECK
       // `times >= 1` — w śpiewniku najmniej 1).
       final zeroTimes = _song('G', refren: _verse('C'), parts: [_verse(''), {'refren': 0}]);
-      expect(parseSong('o!_refren_zero_razy', zeroTimes).header.hasChords, isFalse);
+      expect(Song.fromMap('o!_refren_zero_razy', zeroTimes).header.hasChords, isFalse);
       await expectLater(PublishedSongsDbFile.build(PublishedSongsYaml([('o!_refren_zero_razy', zeroTimes)], const []), newDbPath()),
           throwsA(isA<SqliteException>()));
     });
@@ -427,7 +434,7 @@ void main(){
         {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': 'ala@x.pl', 'user_key_ref': 'k'},
         {'email_ref': 'jan@x.pl', 'user_key_ref': null},
       ]))]);
-      final code = jsonDecode((await store.code('o!_x'))!) as Map;
+      final code = jsonDecode(jsonEncode((await store.song('o!_x'))!.toMap())) as Map;
       expect(code['add_pers'], [
         {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'rankInstr': null, 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': 'ala@x.pl', 'user_key_ref': 'k'},
         {'email_ref': 'jan@x.pl', 'user_key_ref': null},
@@ -449,7 +456,7 @@ void main(){
 
   group('spójność bazy', (){
     /// Wiersze piosenki [id] (refren, zwrotka, osoba dodająca).
-    PublishedSongRows songRows(String id, String title) => publishedSongRows(parseSong(id, _song(title,
+    SongRows rowsOf(String id, String title) => songRows(Song.fromMap(id, _song(title,
       refren: _verse('C'), parts: [_verse('a'), {'refren': 1}],
       contribs: [{'person': {'name': 'Ala'}, 'email_ref': null, 'user_key_ref': null}],
     )), position: 0);
@@ -463,7 +470,7 @@ void main(){
     Future<PublishedSongsDb> dbWithSong() async {
       final db = PublishedSongsDb(NativeDatabase.memory());
       addTearDown(db.close);
-      await db.batch((b) => insertPublishedSongRows(b, db, [songRows('o!_x', 'X')]));
+      await db.batch((b) => insertSongRows(b, db.songTables, [rowsOf('o!_x', 'X')]));
       return db;
     }
 
@@ -497,7 +504,7 @@ void main(){
 
     test('usunięcie i podmiana piosenki sprzątają jej wiersze szukania', () async {
       final db = await dbWithSong();
-      await db.batch((b) => insertPublishedSongRows(b, db, [songRows('o!_y', 'Y')]));
+      await db.batch((b) => insertSongRows(b, db.songTables, [rowsOf('o!_y', 'Y')]));
       expect(await searchRowsOf(db, 'o!_x'), greaterThan(0));
       final int yRows = await searchRowsOf(db, 'o!_y');
 
@@ -509,7 +516,7 @@ void main(){
 
       // INSERT OR REPLACE: stara piosenka usunięta razem z wierszami
       // (kaskada i wyzwalacz), nowe wiersze wstawia piszący.
-      final PublishedSongRows y2 = songRows('o!_y', 'Nowy tytuł');
+      final SongRows y2 = rowsOf('o!_y', 'Nowy tytuł');
       await db.batch((b){
         b.insert(db.songs, y2.song, mode: InsertMode.insertOrReplace);
         b.insert(db.songIndex, y2.index);
@@ -519,9 +526,9 @@ void main(){
       });
       expect(await searchRowsOf(db, 'o!_y'), yRows);
       await integrityCheck(db);
-      final hits = await searchPublishedSongs(db, 'y', pools: {SongPool.official}, registeredEmails: const {});
+      final hits = await searchSongs(db.songTables, 'y', pools: {SongPool.official});
       expect(hits, isEmpty);
-      expect(await searchPublishedSongs(db, 'nowy', pools: {SongPool.official}, registeredEmails: const {}),
+      expect(await searchSongs(db.songTables, 'nowy', pools: {SongPool.official}),
           {'o!_y': SongSearchMatch.titleStart});
     });
 
@@ -587,51 +594,51 @@ void main(){
         .having((e) => e.message, 'message', allOf(startsWith('$id: '), contains(message))));
 
     test('powtórzenie refrenu bez refrenu', (){
-      expect(() => publishedSongsOf([song('o!_a')], [verse('o!_a', 0), repeat('o!_a', 1)], const []),
+      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0), repeat('o!_a', 1)], const []),
           brokenSong('o!_a', 'powtórzenie refrenu bez refrenu'));
     });
 
     test('drugi refren', (){
-      expect(() => publishedSongsOf([song('o!_a')], [
+      expect(() => songsFromRows([song('o!_a')], [
         verse('o!_a', 0, kind: SongPartKind.refren), verse('o!_a', 1, kind: SongPartKind.refren), repeat('o!_a', 2),
       ], const []), brokenSong('o!_a', 'drugi refren'));
     });
 
     test('brak kolumny wymaganej przez rodzaj części', (){
-      expect(() => publishedSongsOf([song('o!_a')], [verse('o!_a', 0, text: null)], const []),
+      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0, text: null)], const []),
           brokenSong('o!_a', 'niezgodne z rodzajem „verse”'));
-      expect(() => publishedSongsOf([song('o!_a')], [verse('o!_a', 0, times: 2)], const []),
+      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0, times: 2)], const []),
           brokenSong('o!_a', 'niezgodne z rodzajem „verse”'));
-      expect(() => publishedSongsOf([song('o!_a')], [
+      expect(() => songsFromRows([song('o!_a')], [
         const SongPartRow(songId: 'o!_a', position: 0, kind: SongPartKind.refrenRepeat),
       ], const []), brokenSong('o!_a', 'niezgodne z rodzajem „refrenRepeat”'));
     });
 
     test('zła lista napisów, niepełna osoba dodająca, osoba nie jako mapa', (){
-      expect(() => publishedSongsOf([song('o!_a', performers: '{"a": 1}')], const [], const []), brokenSong('o!_a', 'lista napisów'));
-      expect(() => publishedSongsOf([song('o!_a', performers: '[1]')], const [], const []), brokenSong('o!_a', 'lista napisów'));
-      expect(() => publishedSongsOf([song('o!_a', performers: 'nie json')], const [], const []), throwsA(isA<FormatException>()
+      expect(() => songsFromRows([song('o!_a', performers: '{"a": 1}')], const [], const []), brokenSong('o!_a', 'lista napisów'));
+      expect(() => songsFromRows([song('o!_a', performers: '[1]')], const [], const []), brokenSong('o!_a', 'lista napisów'));
+      expect(() => songsFromRows([song('o!_a', performers: 'nie json')], const [], const []), throwsA(isA<FormatException>()
           .having((e) => e.message, 'message', startsWith('o!_a: '))));
-      expect(() => publishedSongsOf([song('o!_a', contributorEmail: 'ala@x.pl')], const [], const []), brokenSong('o!_a', 'niepełne'));
-      expect(() => publishedSongsOf([song('o!_a')], const [], [
+      expect(() => songsFromRows([song('o!_a', contributorEmail: 'ala@x.pl')], const [], const []), brokenSong('o!_a', 'niepełne'));
+      expect(() => songsFromRows([song('o!_a')], const [], [
         const SongContributorRow(songId: 'o!_a', position: 0, person: '[1]'),
       ]), brokenSong('o!_a', 'to nie mapa'));
     });
 
     test('w apce: nagłówek do spisu, a treść — czytelny błąd', () async {
       final db = PublishedSongsDb(NativeDatabase.memory());
-      final rows = publishedSongRows(parseSong('o!_a', _song('A', parts: [_verse('a')])), position: 0);
+      final rows = songRows(Song.fromMap('o!_a', _song('A', parts: [_verse('a')])), position: 0);
       await db.batch((b){
         b.insert(db.songs, rows.song);
         b.insert(db.songIndex, rows.index);
         b.insert(db.songParts, SongPartsCompanion.insert(songId: 'o!_a', position: 0, kind: SongPartKind.refrenRepeat, times: const Value(1)));
       });
-      final store = DriftPublishedSongsStore(() async => db);
-      await store.open();
+      final store = DriftPublishedSongStore(() async => db);
+      await store.load();
       addTearDown(store.close);
       expect(store.header('o!_a')!.title, 'A');
       expect(store.errors, isEmpty);
-      await expectLater(store.content('o!_a'), throwsA(isA<FormatException>()
+      await expectLater(store.song('o!_a'), throwsA(isA<FormatException>()
           .having((e) => e.message, 'message', 'o!_a: powtórzenie refrenu bez refrenu')));
     });
 
@@ -639,14 +646,14 @@ void main(){
       final db = PublishedSongsDb(NativeDatabase.memory());
       await db.batch((b){
         for(final (i, id) in ['o!_a', 'o!_b'].indexed){
-          final rows = publishedSongRows(parseSong(id, _song(id)), position: i);
+          final rows = songRows(Song.fromMap(id, _song(id)), position: i);
           b.insert(db.songs, rows.song);
           b.insert(db.songIndex, rows.index);
         }
       });
       await (db.update(db.songs)..where((s) => s.id.equals('o!_a'))).write(const SongsCompanion(tags: Value('zepsute')));
-      final store = DriftPublishedSongsStore(() async => db);
-      await store.open();
+      final store = DriftPublishedSongStore(() async => db);
+      await store.load();
       addTearDown(store.close);
       expect(store.errors, ['o!_a']);
       expect(store.headers(SongPool.official).map((h) => h.id), ['o!_b']);

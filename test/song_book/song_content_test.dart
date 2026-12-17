@@ -1,21 +1,26 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_widgets/chord_shifter.dart';
-import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/displayed_song.dart';
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_rate.dart';
-import 'package:harcapp_core/song_book/song_reading.dart';
+import 'package:harcapp_core/song_book/song_user_state.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 
 import 'published_songs_fixture.dart';
 
-class _State implements SongReaderState{
-  @override
-  SongRate? rate;
-  @override
+/// Magazyn z jedną, zmienną transpozycją dla każdej piosenki.
+class _States implements SongUserStateStore{
   int chordShift;
-  _State(this.chordShift);
+  _States(this.chordShift);
+  @override
+  SongUserState of(String songId) => SongUserState(chordShift: chordShift);
+  @override
+  Future<void> setRate(String songId, SongRate? rate) async {}
+  @override
+  Future<void> setChordShift(String songId, int chordShift) async {}
 }
 
 SongContent _content(String chords) => SongContent(SongBody(parts: [SongStanza('a', chords)]));
@@ -54,12 +59,21 @@ void main(){
         'title': 'X',
         'parts': [{'text': 'Raz\ndwa', 'chords': '  \n \t', 'shift': false}],
       };
-      final (:header, :content) = parseSong('o!_x', map);
+      final Song(:header, :content) = Song.fromMap('o!_x', map);
       expect(content.hasChords, isFalse);
       expect(header.hasChords, isFalse);
       expect(SongRaw.fromApiRespMap('o!_x', map).hasChords, isFalse);
       expect(SongRaw.fromApiRespMap('o!_x', map).content.hasChords, isFalse);
       expect(SongText(SongBody(parts: [SongStanza('a', ' C')])).hasChords, isTrue);
+    });
+
+    test('nagłówek piosenki zgodny z treścią: hasChords z treści', (){
+      expect(Song(id: 'o!_x', title: 'X', content: _content('a C')).header.hasChords, isTrue);
+      expect(Song(id: 'o!_x', title: 'X', content: _content(' ')).header.hasChords, isFalse);
+      final song = Song(id: 'own-1', title: 'X', performers: ['A'], tags: ['#t'], youtubeVideoId: 'dQw4w9WgXcQ', content: _content(''));
+      expect((song.header.id, song.header.title, song.header.youtubeVideoId), ('own-1', 'X', 'dQw4w9WgXcQ'));
+      expect(song.header.performers, ['A']);
+      expect(song.header.tags, ['#t']);
     });
 
     test('części: tekst i chwyty dopełnione do tej samej liczby linii', (){
@@ -72,7 +86,7 @@ void main(){
 
     test('powtórzenie refrenu bez refrenu — FormatException, nie wysypanie', (){
       expect(() => songPartsOf(const SongBody(parts: [SongRefrenRepeat(1)])), throwsFormatException);
-      expect(() => parseSong('o!_x', {'title': 'X', 'parts': [{'refren': 1}]}), throwsFormatException);
+      expect(() => Song.fromMap('o!_x', {'title': 'X', 'parts': [{'refren': 1}]}), throwsFormatException);
     });
 
     test('numeracja linii: puste linie bez numeru', (){
@@ -117,8 +131,8 @@ void main(){
       expect(raw.content.parts.length, 1);
       expect(raw.content.text, raw.text);
       expect(raw.header.title, 'Tytuł');
-      expect(raw.reading.content.text, raw.text);
-      expect(raw.reading.state.chordShift, 0);
+      expect(raw.preview.content.text, raw.text);
+      expect(raw.preview.state, SongUserState.none);
     });
 
     // Pola edytora startują od pustego wpisu — podgląd nie pokazuje dla nich etykiet.
@@ -137,33 +151,43 @@ void main(){
     });
   });
 
-  group('SongReading', (){
-    final header = SongHeader(id: 'o!_x', title: 'X');
+  group('DisplayedSong', (){
+    DisplayedSong displayed(SongContent content, [SongUserStateStore? states]) =>
+        DisplayedSong(Song(id: 'o!_x', title: 'X', content: content), states);
 
-    test('chwyty przesunięte o transpozycję czytelnika', (){
+    test('chwyty przesunięte o transpozycję użytkownika', (){
       final content = _content('a C\nG');
-      expect(SongReading(header, content).chords, 'a C\nG');
+      expect(displayed(content).chords, 'a C\nG');
       // Bez transpozycji — jak zapisano, bez upraszczania akordów.
-      expect(SongReading(header, _content('Dadd11 a')).chords, 'Dadd11 a');
-      expect(SongReading(header, content, _State(2)).chords, ChordShifter.run('a C\nG', 2));
-      expect(SongReading(header, content, _State(2)).chords, 'h D\nA');
+      expect(displayed(_content('Dadd11 a')).chords, 'Dadd11 a');
+      expect(displayed(content, _States(2)).chords, ChordShifter.run('a C\nG', 2));
+      expect(displayed(content, _States(2)).chords, 'h D\nA');
+    });
+
+    test('stan czytany na bieżąco z magazynu', (){
+      final states = _States(0);
+      final song = displayed(_content('a C\nG'), states);
+      expect(song.chords, 'a C\nG');
+      states.chordShift = 2;
+      expect(song.state.chordShift, 2);
+      expect(song.chords, 'h D\nA');
     });
 
     test('przesunięte chwyty liczone raz na treść i transpozycję', (){
       final content = _content('a C\nG');
-      final state = _State(3);
-      final String first = SongReading(header, content, state).chords;
-      expect(SongReading(header, content, state).chords, same(first));
+      final states = _States(3);
+      final String first = displayed(content, states).chords;
+      expect(displayed(content, states).chords, same(first));
 
-      state.chordShift = 5;
-      final String other = SongReading(header, content, state).chords;
+      states.chordShift = 5;
+      final String other = displayed(content, states).chords;
       expect(other, isNot(first));
-      expect(SongReading(header, content, state).chords, same(other));
+      expect(displayed(content, states).chords, same(other));
 
       // Inna treść — własna pamięć.
       final otherContent = _content('a C\nG');
-      expect(SongReading(header, otherContent, state).chords, isNot(same(other)));
-      expect(SongReading(header, otherContent, state).chords, other);
+      expect(displayed(otherContent, states).chords, isNot(same(other)));
+      expect(displayed(otherContent, states).chords, other);
     });
 
   });

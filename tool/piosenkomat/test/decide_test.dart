@@ -42,8 +42,8 @@ SongRaw _sent({
 const _fromLyrics = '\u0000z tekstu';
 
 AppMatch _match(SongRaw sent, SongRaw app) {
-  final parsed = app.parsed;
-  return SongMatch.of(draftProfileOf(sent), parsed, SongSimilarityProfile.ofParsed(parsed));
+  final song = app.toSong();
+  return SongMatch.of(draftProfileOf(sent), song, SongSimilarityProfile.of(song));
 }
 
 /// Zgłoszenie z samych faktów. Domyślnie: nowa piosenka od znanego nadawcy,

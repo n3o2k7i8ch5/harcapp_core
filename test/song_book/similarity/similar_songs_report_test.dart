@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/song_book/parse_song.dart';
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 
 import '../published_songs_fixture.dart';
@@ -22,11 +22,11 @@ void main() {
             : false,
     () async {
       final index = SimilarityIndex([
-        for (final song in await publishedParsedSongs())
-          (song: song, profile: SongSimilarityProfile.ofParsed(song)),
+        for (final song in await publishedSongs())
+          (song: song, profile: SongSimilarityProfile.of(song)),
       ]);
       final book = [for (final song in index.songs) song.header];
-      final at = Map<ParsedSong, int>.identity()
+      final at = Map<Song, int>.identity()
         ..addAll({for (var i = 0; i < index.length; i++) index.songs[i]: i});
 
       // Pary połączone treścią (tytuł i id same nie wystarczą).
