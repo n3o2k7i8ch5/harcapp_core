@@ -467,7 +467,7 @@ Deklaracja liczy się tylko w poprawce (piosenka przerobiona z cudzej i wysłana
 jako nowa też pamięta pierwowzór — to nie deklaracja) i tylko wtedy, gdy wskazane
 id **jest** w śpiewniku; inaczej to brak celu (`no-target-in-app`), nie cel.
 
-Oba pola nigdy nie jadą do śpiewnika: `toApiJsonMap` wypuszcza je tylko
+Oba pola nigdy nie jadą do śpiewnika: `SongDraft.toMap` wypuszcza je tylko
 na życzenie narzędzia, a `review --push` zdejmuje je w `final-*` — razem z pamięcią
 o pierwowzorze w samej piosence (`based_on_song_id`).
 
@@ -680,7 +680,7 @@ W komentarzach na końcu pliku:
 
 ## Dev
 
-Parser ciągnie `SongRaw`, a ten Fluttera, więc `dart run` nie działa. `./piosenkomat`
+Parser ciągnie `SongDraft`, a ten Fluttera, więc `dart run` nie działa. `./piosenkomat`
 odpala pod spodem `flutter test test/cli_harness.dart`, stąd prefiks `Shell:`
 w wyjściu. Testy: `flutter test` w `tool/piosenkomat`.
 

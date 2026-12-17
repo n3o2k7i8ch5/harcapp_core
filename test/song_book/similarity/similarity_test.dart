@@ -4,7 +4,7 @@ import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/similarity/src/chords.dart';
 import 'package:harcapp_core/song_book/similarity/src/normalize.dart'
     show lineWords;
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
 
 import 'drafts.dart';
@@ -15,14 +15,14 @@ const _v3 = 'O rycerzach i o wojnach\nO harcerskich dawnych dniach';
 const _ref = 'Hej ogniska blask\nRozświetla nasze twarze';
 
 /// Piosenka z częściami: `null` w [parts] to refren.
-SongRaw song(
+SongDraft song(
   List<String?> parts, {
   String title = 'Ognisko',
   String id = 'o!_x',
   String chords = 'a d\ne a',
   String refChords = 'C G\na e',
 }) {
-  final s = SongRaw.empty(id: id);
+  final s = SongDraft.empty(id: id);
   s.title = title;
   s.hasRefren = parts.contains(null);
   s.refrenPart = SongPart.from(SongElement(_ref, refChords, true));
@@ -35,9 +35,9 @@ SongRaw song(
   return s;
 }
 
-List<Similarity> cmp(SongRaw a, SongRaw b) =>
+List<Similarity> cmp(SongDraft a, SongDraft b) =>
     compare(profileOf(a), profileOf(b));
-MatchLevel? level(SongRaw a, SongRaw b) => levelOf(cmp(a, b));
+MatchLevel? level(SongDraft a, SongDraft b) => levelOf(cmp(a, b));
 
 void main() {
   group('normalizacja:', () {
@@ -355,14 +355,14 @@ void main() {
     const text =
         'Płonie ognisko i szumią knieje\nDrużynowy jest wśród nas\n'
         'Opowiada starodawne dzieje\nBohaterski wskrzesza czas';
-    SongRaw plain({
+    SongDraft plain({
       String id = 'o!_x',
       String title = 'Ognisko',
       String lyrics = text,
       String chords = 'a d e\na d e',
       String yt = 'dQw4w9WgXcQ',
     }) {
-      final s = SongRaw.empty(id: id);
+      final s = SongDraft.empty(id: id);
       s.title = title;
       s.youtubeVideoId = yt;
       s.authors = ['Autor Testowy'];

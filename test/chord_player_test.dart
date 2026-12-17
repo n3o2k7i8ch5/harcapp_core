@@ -14,7 +14,7 @@ import 'package:harcapp_core/comm_classes/sha_pref.dart';
 import 'package:harcapp_core/song_book/providers.dart';
 import 'package:harcapp_core/song_book/settings.dart';
 import 'package:harcapp_core/song_book/song_book_chords.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/widgets/song_text_and_chords_widget.dart';
 import 'package:oktoast/oktoast.dart';
 import 'package:provider/provider.dart';
@@ -32,8 +32,8 @@ class _Settings extends SongBookSettingsTemplate {
   dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
 }
 
-SongRaw _song() {
-  final song = SongRaw.empty();
+SongDraft _song() {
+  final song = SongDraft.empty();
   song.hasRefren = false;
   song.songParts.add(
     SongPart.empty()
@@ -59,7 +59,7 @@ void main() {
   /// [song]; with [sound] the plain player, playing on it.
   Future<void> open(
     WidgetTester tester,
-    SongRaw song,
+    SongDraft song,
     Size screen, {
     bool chordsTrailing = true,
     ChordSound? sound,
@@ -166,7 +166,7 @@ void main() {
   testWidgets('a long song scrolls inside the card, within the screen', (
     tester,
   ) async {
-    final song = SongRaw.empty()..hasRefren = false;
+    final song = SongDraft.empty()..hasRefren = false;
     for (int i = 0; i < 6; i++)
       song.songParts.add(
         SongPart.empty()

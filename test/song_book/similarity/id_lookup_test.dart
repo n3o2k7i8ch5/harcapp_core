@@ -2,13 +2,13 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/song_editor/correction_target.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
 
 import 'drafts.dart';
 
-SongRaw _song(String id, {String title = 'Barka'}) {
-  final s = SongRaw.empty(id: id);
+SongDraft _song(String id, {String title = 'Barka'}) {
+  final s = SongDraft.empty(id: id);
   s.title = title;
   s.hasRefren = false;
   s.songParts = [
@@ -17,7 +17,7 @@ SongRaw _song(String id, {String title = 'Barka'}) {
   return s;
 }
 
-SongRaw _correctionOf(String targetId) => _song('o!_barka_poprawiona')
+SongDraft _correctionOf(String targetId) => _song('o!_barka_poprawiona')
   ..piosenkomatData = PiosenkomatData(
     kind: SubmissionKind.correction,
     correctionTarget: targetId,
@@ -135,7 +135,7 @@ void main() {
         _song('o!_barka@dom'),
         _song('o!_inna@x'),
       ];
-      final ids = SongIdIndex<SongRaw>(songs, (s) => s.id);
+      final ids = SongIdIndex<SongDraft>(songs, (s) => s.id);
       final full = draftIndex(songs);
       for (final id in [
         'o!_barka@sdm',
@@ -152,7 +152,7 @@ void main() {
     test('allByExactId: tylko dokładnie to id — bez rundy bez @wykonawca', () {
       final a = _song('o!_barka@sdm');
       final b = _song('o!_barka@sdm');
-      final ids = SongIdIndex<SongRaw>([a, b, _song('o!_barka@dom')], (s) => s.id);
+      final ids = SongIdIndex<SongDraft>([a, b, _song('o!_barka@dom')], (s) => s.id);
       expect(ids.allByExactId('o!_barka@sdm'), [a, b]);
       expect(
         ids.allByExactId('o!_barka@nikt'),
@@ -166,7 +166,7 @@ void main() {
       expect(
         correctionTargetOf(
           _correctionOf('o!_barka@sdm'),
-          SongIdIndex<SongRaw>([target], (s) => s.id),
+          SongIdIndex<SongDraft>([target], (s) => s.id),
         ),
         same(target),
       );
@@ -177,7 +177,7 @@ void main() {
     test('podany odcisk trafia do indeksu bez przeliczania', () {
       final song = _song('o!_barka@sdm');
       final profile = profileOf(song);
-      final index = SimilarityIndex<SongRaw>([(song: song, profile: profile)]);
+      final index = SimilarityIndex<SongDraft>([(song: song, profile: profile)]);
       expect(index.profiles.single, same(profile));
     });
 
@@ -187,7 +187,7 @@ void main() {
         _song('o!_b', title: 'Barka'),
       ];
       final fresh = draftIndex(songs);
-      final reused = SimilarityIndex<SongRaw>([
+      final reused = SimilarityIndex<SongDraft>([
         for (var i = 0; i < songs.length; i++) (song: songs[i], profile: fresh.profiles[i]),
       ]);
       final probe = profileOf(_song('o!_c', title: 'Barka'));

@@ -10,7 +10,7 @@ import 'package:provider/provider.dart';
 
 import '../providers.dart';
 import 'song_part_card.dart';
-import '../song_raw.dart';
+import '../song_draft.dart';
 import 'scroll_to_bottom.dart';
 
 const Object _headerSentinel = '__song_parts_list_header__';

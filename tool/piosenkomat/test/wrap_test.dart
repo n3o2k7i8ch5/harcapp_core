@@ -69,7 +69,7 @@ void _oldApp() {
     final good = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty);
     final song = good.song!;
     // Stara apka nie znała zgody na regulamin, więc i piosenka jej nie niesie.
-    final songMap = song.toApiJsonMap(withId: false)..remove('contributor_data');
+    final songMap = song.toMap()..remove('contributor_data');
     final attachment = encodeHrcpsngEntries(official: [(song.id, songMap)]);
     final wrapped = hardWrap(jsonEncode({song.id: songMap}), width: 60);
     final body = 'Dzięki za chęć dzielenia się swoimi piosenkami!\n'

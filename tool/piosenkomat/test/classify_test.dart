@@ -345,7 +345,7 @@ void main() {
       from: 'Jan <jan.testowy@example.com>',
       body: 'Dzięki za chęć dzielenia się swoimi piosenkami!\n\n'
           '### Kod piosenki:\n\n'
-          '${jsonEncode({'o!_x': sampleSong().toApiJsonMap(withId: false)})}\n',
+          '${jsonEncode({'o!_x': sampleSong().toMap()})}\n',
     );
     final got = classify(oldApp, book: SongbookIndex.empty);
     expect(got.submission.isOldApp, isTrue);

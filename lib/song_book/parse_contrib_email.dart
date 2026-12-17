@@ -6,7 +6,7 @@ import 'package:harcapp_core/song_book/mail_quotes.dart';
 import 'package:harcapp_core/song_book/song_ids.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email_old_app.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/submission/submission_email.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
@@ -40,7 +40,7 @@ enum ContribEmailShape {
 
 class ParsedContribEmail{
 
-  final SongRaw song;
+  final SongDraft song;
   final String? senderEmail;
   final String? acceptedRulesVersion;
   final RegisteredContributor? registered;
@@ -210,12 +210,12 @@ Map<String, dynamic> _decodeSongMap(String json){
 
 /// Piosenka z mapy JSON-a; bez tytułu nie ma zgłoszenia. Po sklejeniu linii
 /// w `email_ref` bywa zbłąkana spacja — adres jej mieć nie może, więc won.
-SongRaw _songFromMap(Map<String, dynamic> songMap){
+SongDraft _songFromMap(Map<String, dynamic> songMap){
   String? title = songMap[SongKeys.PARAM_TITLE] as String?;
   if(title == null || title.isEmpty)
     throw ContribEmailParseError('Brak tytułu piosenki w JSON-ie.');
 
-  SongRaw song = SongRaw.fromApiRespMap(officialIdFromTitle(title), songMap);
+  SongDraft song = SongDraft.fromMap(officialIdFromTitle(title), songMap);
   song.contribRefs = [
     for(final c in song.contribRefs)
       ContributorRef(
@@ -233,7 +233,7 @@ SongRaw _songFromMap(Map<String, dynamic> songMap){
 
 ParsedContribEmail _parseFenced(String content, {_AttachedSong? attached}){
   String songJson = _extractFencedBlockAfter(content, kSongCodeMarker);
-  SongRaw song = attached != null
+  SongDraft song = attached != null
       ? _songFromMap(attached.map)
       : _unwrapped(songJson, _lineBreakRe, (json) => _songFromMap(_decodeSongMap(json)));
 
@@ -313,7 +313,7 @@ ParsedContribEmail _parseLegacy(String content, {_AttachedSong? attached}){
   // Odpowiedź z nowej apki cytuje stary mejl pod spodem — gdyby ten cytat
   // robił z niej zgłoszenie ze starej apki, przeszłaby bez sprawdzenia zgody.
   final String textBeforeCode = codeHeaderIdx == -1 ? content : content.substring(0, codeHeaderIdx);
-  ({SongRaw song, bool isOldAppFormat}) songOf(Map<String, dynamic> songMap){
+  ({SongDraft song, bool isOldAppFormat}) songOf(Map<String, dynamic> songMap){
     final oldAppDetection = detectOldAppFormat(songMap, textBeforeCode);
     songMap = oldAppDetection.songMap;
     // Najstarsza apka bywa niechlujna w `add_pers` — patrz
@@ -333,7 +333,7 @@ ParsedContribEmail _parseLegacy(String content, {_AttachedSong? attached}){
           codeHeaderIdx != -1 ? _lineBreakRe : _oldAppLineBreakRe,
           (section) => songOf(_decodeSongMap(_extractFirstJsonObject(section))),
         );
-  final SongRaw song = read.song;
+  final SongDraft song = read.song;
   final bool isOldAppFormat = read.isOldAppFormat;
 
   String? acceptedRulesVersion = _extractAcceptedRulesVersion(content);

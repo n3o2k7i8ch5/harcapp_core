@@ -5,7 +5,7 @@ import 'package:harcapp_core/comm_widgets/dialog/app_dialog.dart';
 import 'package:harcapp_core/values/dimen.dart';
 
 import '../../song_element.dart';
-import '../song_raw.dart';
+import '../song_draft.dart';
 import 'song_part_card.dart';
 
 typedef _SplitChunk = ({String text, String chords, bool shift});

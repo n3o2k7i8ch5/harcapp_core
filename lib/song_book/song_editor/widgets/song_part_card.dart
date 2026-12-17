@@ -12,7 +12,7 @@ import 'package:provider/provider.dart';
 
 import '../common.dart';
 import '../providers.dart';
-import '../song_raw.dart';
+import '../song_draft.dart';
 import 'song_part_split.dart';
 
 enum SongPartType{

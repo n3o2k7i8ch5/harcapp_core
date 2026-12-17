@@ -3,14 +3,14 @@ import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:harcapp_core/song_book/submission/submission_email.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
 import 'package:harcapp_core/values/people/models.dart';
 
-SongRaw _song({String title = 'Piosenka testowa XYZ'}) {
-  final s = SongRaw.empty(id: 'tmp');
+SongDraft _song({String title = 'Piosenka testowa XYZ'}) {
+  final s = SongDraft.empty(id: 'tmp');
   s.title = title;
   s.hasRefren = false;
   s.songParts = [

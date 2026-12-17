@@ -13,7 +13,7 @@ import 'package:harcapp_core/comm_widgets/app_text_field_hint.dart';
 import 'package:harcapp_core/comm_widgets/multi_text_field.dart';
 import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/youtube_video_id.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:provider/provider.dart';
 
@@ -232,7 +232,7 @@ class BasicDataWidget extends StatelessWidget{
                       style: _fieldStyle(context),
                       hintStyle: _fieldHintStyle(context),
                       onAnyChanged: (values) {
-                        currItemProv.setYoutubeVideoId(SongRaw.ytLinkToVideoId(values[0]), notify: false);
+                        currItemProv.setYoutubeVideoId(youtubeVideoIdFromLink(values[0]), notify: false);
                         onChangedYT?.call(values[0]);
                       }
                   ),
@@ -244,12 +244,12 @@ class BasicDataWidget extends StatelessWidget{
                     icon: Icon(MdiIcons.alertCircleOutline, color: Colors.red),
                     onTap: () => AppScaffold.showMessage(context, text: 'Podaj link do piosenki na jutubie'),
                   )
-                else if(currItemProv.ytLinkController.text.isNotEmpty && SongRaw.ytLinkToVideoId(currItemProv.ytLinkController.text) == null)
+                else if(currItemProv.ytLinkController.text.isNotEmpty && youtubeVideoIdFromLink(currItemProv.ytLinkController.text) == null)
                   AppButton(
                     icon: Icon(MdiIcons.alertCircleOutline, color: Colors.red),
                     onTap: () => AppScaffold.showMessage(context, text: 'Coś jest nie tak z linkiem do piosenki na jutubie'),
                   )
-                else if(SongRaw.ytLinkToVideoId(currItemProv.ytLinkController.text) != null)
+                else if(youtubeVideoIdFromLink(currItemProv.ytLinkController.text) != null)
                   AppButton(
                     icon: Icon(MdiIcons.openInNew),
                     onTap: (){

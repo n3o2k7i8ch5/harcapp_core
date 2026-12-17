@@ -8,7 +8,7 @@ import 'package:harcapp_core/song_book/parse_contrib_email.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email_old_app.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/submission/submission_email.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
 import 'package:harcapp_core/values/people/models.dart';
@@ -441,7 +441,7 @@ class Submission {
   final String? sender;
   final String? acceptedRulesVersion;
   /// `null` = nie sparsowało się.
-  final SongRaw? song;
+  final SongDraft? song;
   /// Odcisk [song] do porównań — liczony raz, w `buildSubmission`.
   final SongSimilarityProfile? profile;
   final RegisteredContributor? registered;
@@ -578,7 +578,7 @@ class Classified {
 
   ContribMessage get message => submission.message;
   String get title => submission.title;
-  SongRaw? get song => submission.song;
+  SongDraft? get song => submission.song;
   Destination get destination => decision.destination;
   List<PiosenkomatIssue> get issues => decision.issues;
   bool get goesToFile => destination.goesToFile;

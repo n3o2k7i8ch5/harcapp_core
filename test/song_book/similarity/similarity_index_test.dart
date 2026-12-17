@@ -2,7 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/song_editor/correction_target.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_element.dart';
 
 import 'drafts.dart';
@@ -14,14 +14,14 @@ const _morze =
 const _gory =
     'Hej góry moje góry\nWysoko pod chmury\nTam gdzie orzeł krąży\nA wiatr halny dąży';
 
-SongRaw song(
+SongDraft song(
   String id,
   String title,
   String lyrics, {
   String chords = 'a d e\na d e',
   List<String>? hidTitles,
 }) {
-  final s = SongRaw.empty(id: id);
+  final s = SongDraft.empty(id: id);
   s.title = title;
   s.hidTitles = hidTitles ?? [];
   s.performers = ['Zespół'];

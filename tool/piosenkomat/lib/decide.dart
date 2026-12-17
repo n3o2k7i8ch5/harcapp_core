@@ -5,7 +5,7 @@ library;
 
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
 
 import 'model.dart';
@@ -217,7 +217,7 @@ String _targetDetail(AppMatch app) {
 
 /// Ile linijek tekstu zostało bez chwytów — bez tego „brak chwytów” nie mówi,
 /// czy brakuje wszystkiego, czy jednej zwrotki.
-String _chordsDetail(SongRaw song) {
+String _chordsDetail(SongDraft song) {
   final lines = song.text.split('\n').where((l) => l.trim().isNotEmpty).length;
   return 'linijek tekstu: $lines, chwytów: brak';
 }

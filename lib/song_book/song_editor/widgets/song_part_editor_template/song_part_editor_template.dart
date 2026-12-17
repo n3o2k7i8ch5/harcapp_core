@@ -18,7 +18,7 @@ import 'package:flutter_material_design_icons/flutter_material_design_icons.dart
 import 'package:provider/provider.dart';
 
 import '../../common.dart';
-import '../../song_raw.dart';
+import '../../song_draft.dart';
 import 'errors.dart';
 import '../../providers.dart';
 import 'providers.dart';
@@ -212,7 +212,7 @@ class _SongTextWidgetState extends State<SongTextWidget>{
       if(!mounted)
         return;
 
-      textController.text = SongRaw.correctPartText(textController.text);
+      textController.text = SongDraft.correctPartText(textController.text);
     });
 
     textController.addListener(onChanged);
@@ -312,7 +312,7 @@ class _SongChordsWidgetState extends State<SongChordsWidget>{
       if(!mounted)
         return;
 
-      chordsController.text = SongRaw.correctPartChords(chordsController.text);
+      chordsController.text = SongDraft.correctPartChords(chordsController.text);
     });
 
     chordsController.addListener(_onChanged);
