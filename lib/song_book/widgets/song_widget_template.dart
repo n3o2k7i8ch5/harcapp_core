@@ -1249,16 +1249,11 @@ class _TextResizeWidget extends StatelessWidget{
             }),
 
         SizedBox(
-          width: 2*Dimen.iconFootprint,
+          width: 1.5*Dimen.iconFootprint,
           child: Consumer<TextSizeProvider>(
-            builder: (context, prov, _) => Text(
-              _sizeLabel(prov.value),
-              textAlign: TextAlign.center,
-              style: AppTextStyle(
-                fontSize: Dimen.textSizeAppBar,
-                fontWeight: weightHalfBold,
-                color: textEnab_(context),
-              ),
+            builder: (context, prov, _) => _SizeLabel(
+              prov.value,
+              label: _sizeLabel(prov.value),
             ),
           ),
         ),
@@ -1276,6 +1271,59 @@ class _TextResizeWidget extends StatelessWidget{
         ),
 
       ]
+  );
+
+}
+
+/// Rozmiar tekstu; przy zmianie nowa liczba wjeżdża od dołu (większy) albo
+/// od góry (mniejszy), a stara wyjeżdża w przeciwną stronę.
+class _SizeLabel extends StatefulWidget{
+
+  final double value;
+  final String label;
+
+  const _SizeLabel(this.value, {required this.label});
+
+  @override
+  State<_SizeLabel> createState() => _SizeLabelState();
+
+}
+
+class _SizeLabelState extends State<_SizeLabel>{
+
+  bool growing = true;
+
+  @override
+  void didUpdateWidget(_SizeLabel oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if(widget.value != oldWidget.value) growing = widget.value > oldWidget.value;
+  }
+
+  @override
+  Widget build(BuildContext context) => ClipRect(
+    child: AnimatedSwitcher(
+      duration: const Duration(milliseconds: 200),
+      switchInCurve: Curves.easeOut,
+      switchOutCurve: Curves.easeIn,
+      transitionBuilder: (child, animation){
+        bool incoming = child.key == ValueKey(widget.value);
+        double from = (incoming == growing)? 1: -1;
+        return SlideTransition(
+          position: Tween<Offset>(begin: Offset(0, from*0.7), end: Offset.zero).animate(animation),
+          child: FadeTransition(opacity: animation, child: child),
+        );
+      },
+      child: Text(
+        widget.label,
+        key: ValueKey(widget.value),
+        textAlign: TextAlign.center,
+        style: AppTextStyle(
+          fontSize: Dimen.textSizeBig,
+          fontWeight: weightHalfBold,
+          color: textEnab_(context),
+        ),
+      ),
+    ),
   );
 
 }
