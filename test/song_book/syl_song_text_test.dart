@@ -4,7 +4,6 @@ import 'dart:ui' as ui;
 
 // MaterialApp i motyw — jak w song_widget_template_test.dart.
 // ignore: deprecated_member_use
-import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
@@ -20,6 +19,7 @@ import 'package:harcapp_core/song_book/song_book.dart';
 import 'package:harcapp_core/song_book/song_user_state.dart';
 import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
 import 'package:harcapp_core/song_book/widgets/syl_song_text.dart';
+import 'package:harcapp_core/song_book/widgets/syl_view_icon.dart';
 
 class _Settings extends SongBookSettingsTemplate{
   @override bool alwaysOnScreen = false;
@@ -189,6 +189,8 @@ void main(){
     expect(find.text(lines.content.chords), findsOneWidget);
   });
 
+  Finder viewIcon({required bool over}) => find.byWidgetPredicate((w) => w is SylViewIcon && w.over == over);
+
   testWidgets('przycisk „Widok akordów”: chwyty w kolumnie obok i z powrotem nad sylabami', (tester) async {
     phone(tester);
     settings.showChords = true;
@@ -197,14 +199,14 @@ void main(){
     await tester.pumpAndSettle();
     expect(find.byType(SylSongText), findsOneWidget);
 
-    await tester.tap(find.byIcon(MdiIcons.formatSuperscript));
+    await tester.tap(viewIcon(over: true));
     await tester.pumpAndSettle();
     expect(settings.sylView, isFalse);
     expect(find.byType(SylSongText), findsNothing);
     expect(find.text(syl.content.text), findsOneWidget);
     expect(find.text(syl.content.chords), findsOneWidget);
 
-    await tester.tap(find.byIcon(MdiIcons.viewColumnOutline));
+    await tester.tap(viewIcon(over: false));
     await tester.pumpAndSettle();
     expect(settings.sylView, isTrue);
     expect(find.byType(SylSongText), findsOneWidget);
@@ -214,8 +216,7 @@ void main(){
     phone(tester);
     await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(_pastempomat().inLines), settings, scrollController: ScrollController())));
     await tester.pumpAndSettle();
-    expect(find.byIcon(MdiIcons.formatSuperscript), findsNothing);
-    expect(find.byIcon(MdiIcons.viewColumnOutline), findsNothing);
+    expect(find.byType(SylViewIcon), findsNothing);
   });
 
   testWidgets('wąski ekran: czcionka zmniejszona, aż najszersza linia z chwytami się mieści', (tester) async {

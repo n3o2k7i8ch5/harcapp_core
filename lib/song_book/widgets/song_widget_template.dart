@@ -29,6 +29,7 @@ import '../settings.dart';
 import '../displayed_song.dart';
 import '../song_rate_widgets.dart';
 import 'syl_song_text.dart';
+import 'syl_view_icon.dart';
 
 class SongController{
 
@@ -967,10 +968,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     _ButtonData(
         name: 'Widok akordów',
         iconWidget: (_, _, _) => Consumer<SylViewProvider>(
-          builder: (_, prov, _) => Icon(
-            prov.sylView? MdiIcons.formatSuperscript: MdiIcons.viewColumnOutline,
-            size: Dimen.iconSize,
-          ),
+          builder: (_, prov, _) => SylViewIcon(over: prov.sylView, size: Dimen.iconSize),
         ),
         onPressed: (context, _, _){
           final SylViewProvider prov = SylViewProvider.of(context);
@@ -1260,6 +1258,10 @@ class TextSizeIcon extends StatelessWidget{
 
 class _ContentWidget extends StatelessWidget{
 
+  /// Przejście między widokami chwytów (nad sylabami ↔ w kolumnie obok).
+  static const Duration _viewSwitchDuration = Duration(milliseconds: 300);
+
+
   static const double vertMargVal = SimpleButton.defMargVal;
   static const double vertPaddVal = SimpleButton.defPaddVal;
 
@@ -1351,7 +1353,20 @@ class _ContentWidget extends StatelessWidget{
                   bool chordsTrailing = settings.chordsTrailing;
                   // bool numTrailing = settings.chordsTrailing || !settings.showChords;
 
-                  return Row(
+                  return AnimatedSize(
+                    duration: _viewSwitchDuration,
+                    curve: Curves.easeInOut,
+                    alignment: Alignment.topCenter,
+                    child: AnimatedSwitcher(
+                      duration: _viewSwitchDuration,
+                      // Oba widoki od góry, nie wyśrodkowane, w czasie przenikania.
+                      layoutBuilder: (current, previous) => Stack(
+                        alignment: Alignment.topCenter,
+                        children: [...previous, if(current != null) current],
+                      ),
+                      child: KeyedSubtree(
+                        key: ValueKey(sylChords),
+                        child: Row(
                     mainAxisSize: MainAxisSize.max,
                     children: <Widget>[
 
@@ -1442,6 +1457,9 @@ class _ContentWidget extends StatelessWidget{
                       if(chordsTrailing) chordsWidget
 
                     ],
+                  ),
+                      ),
+                    ),
                   );
                 }
             );
