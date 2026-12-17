@@ -33,6 +33,9 @@ final class SongUserState{
 ///
 /// Metody zapisu to zmiany użytkownika. Magazyn, który synchronizuje stan,
 /// sam oznacza je do wysłania.
+///
+/// Nowy stan jest w [of] od razu po wywołaniu zapisu (przed końcem
+/// `Future`), a `Future` kończy się, gdy stan jest zapisany na trwałe.
 abstract interface class SongUserStateStore{
 
   /// Stan piosenki [songId]; [SongUserState.none], gdy nic nie ustawiono.
@@ -45,7 +48,8 @@ abstract interface class SongUserStateStore{
   Future<void> setChordShift(String songId, int chordShift);
 
   /// Id piosenek, których stan się zmienił — także nie przez użytkownika
-  /// (np. synchronizacja).
-  Stream<String> get changes;
+  /// (np. synchronizacja). Zmiany wielu piosenek naraz (np. stan z serwera)
+  /// mogą przyjść jednym zdarzeniem.
+  Stream<Set<String>> get changes;
 
 }

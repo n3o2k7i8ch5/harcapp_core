@@ -22,7 +22,7 @@ class _States implements SongUserStateStore{
   @override
   Future<void> setChordShift(String songId, int chordShift) async => this.chordShift = chordShift;
   @override
-  Stream<String> get changes => const Stream.empty();
+  Stream<Set<String>> get changes => const Stream.empty();
 }
 
 SongContent _content(String chords) => SongContent(SongBody(parts: [SongStanza('a', chords)]));

@@ -108,7 +108,7 @@ class _UserStates implements SongUserStateStore{
   Future<void> setChordShift(String songId, int chordShift) async =>
       states[songId] = SongUserState(rate: of(songId).rate, chordShift: chordShift);
   @override
-  Stream<String> get changes => const Stream.empty();
+  Stream<Set<String>> get changes => const Stream.empty();
 }
 
 String _ownCode(String title, String text) => jsonEncode({
