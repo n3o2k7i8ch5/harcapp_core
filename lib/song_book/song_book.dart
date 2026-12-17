@@ -21,11 +21,11 @@ export 'displayed_song.dart';
 /// Zna tylko interfejsy źródeł, nie technologię za nimi.
 ///
 /// Piosenkę do pokazania daje [open]: z pełną piosenką i stanem użytkownika
-/// z [SongUserStateStore]. Ostatnio otwierane trzyma w pamięci
+/// z [userStates]. Ostatnio otwierane trzyma w pamięci
 /// ([OpenedSongs]), a zmiana własnej piosenki je stamtąd usuwa i ogłasza
 /// w [changes].
 ///
-/// Tylko czyta; własne piosenki zapisuje się w [own].
+/// Sam tylko czyta; zapisuje się w [own] (piosenki własne) i [userStates].
 class SongBook{
 
   final PublishedSongStore? _published;
@@ -33,7 +33,9 @@ class SongBook{
   /// Piosenki własne — także do zapisu. `null`, gdy ich nie ma (strona).
   final OwnSongStore? own;
 
-  final SongUserStateStore? _userStates;
+  /// Ocena i transpozycja otwieranych piosenek ([open]) — także do zapisu.
+  /// `null`, gdy piosenki są bez stanu użytkownika (narzędzia).
+  final SongUserStateStore? userStates;
 
   /// Ile otwartych piosenek ([open]) trzymać w pamięci.
   final int openedCapacity;
@@ -43,15 +45,12 @@ class SongBook{
 
   late final OpenedSongs _opened = OpenedSongs(capacity: openedCapacity, read: _read);
 
-  /// [userStates] — ocena i transpozycja otwieranych piosenek; bez niego
-  /// piosenki są bez stanu użytkownika (narzędzia, wątek synchronizacji).
   SongBook({
     PublishedSongStore? published,
     this.own,
-    SongUserStateStore? userStates,
+    this.userStates,
     this.openedCapacity = 40,
   }): _published = published,
-      _userStates = userStates,
       _storeOfPool = _storesByPool([
         if(published case final published?) published,
         if(own case final own?) own,
@@ -92,10 +91,35 @@ class SongBook{
 
   /// Wczytuje spis wszystkich źródeł ([SongStore.load]); kolejne wołanie
   /// wczytuje go od nowa, zapomina otwarte piosenki ([open]) i ogłasza
-  /// to w [changes]. Zamknięcie ([close]) w trakcie przerywa wczytywanie
-  /// bez błędu; po nim [load] rzuca.
+  /// to w [changes]. Wołania w trakcie innego czekają na jego koniec.
+  /// Zamknięcie ([close]) w trakcie przerywa wczytywanie bez błędu; po nim
+  /// [load] rzuca.
   Future<void> load() async {
     if(_closed) throw StateError('SongBook: zamknięty.');
+    final Future<void> loading = _loading = _loadAfter(_loading);
+    try {
+      await loading;
+    } finally {
+      if(identical(_loading, loading)) _loading = null;
+    }
+  }
+
+  /// Ostatnie trwające [load].
+  Future<void>? _loading;
+
+  // Nie `SerialQueue`: ta zaczyna dopiero w następnej mikrotasce, a [load]
+  // bez poprzedniego zaczyna od razu — [close] zaraz po nim przerywa je
+  // w trakcie wczytywania, a nie przed nim.
+  Future<void> _loadAfter(Future<void>? previous) async {
+    if(previous != null){
+      try {
+        await previous;
+      } on Object {
+        // Błąd poprzedniego dostał jego wołający.
+      }
+      // Zamknięty, czekając: jak zamknięty w trakcie.
+      if(_closed) return;
+    }
     final bool reload = _loaded;
     final Set<String> before = reload? _allIds(): const {};
     try {
@@ -123,8 +147,13 @@ class SongBook{
   };
 
   /// Zamyka wszystkie źródła — każde, także gdy wcześniejsze rzuci. Potem
-  /// żadna metoda nie działa.
-  Future<void> close() async {
+  /// [load] i metody czytające ze źródeł rzucają. Kolejne wołania czekają
+  /// na to samo zamknięcie.
+  Future<void> close() => _closing ??= _close();
+
+  Future<void>? _closing;
+
+  Future<void> _close() async {
     _closed = true;
     await _ownChanges?.cancel();
     _opened.forget();
@@ -159,7 +188,7 @@ class SongBook{
   Future<DisplayedSong?> open(String id) => _opened.open(id);
 
   Future<DisplayedSong?> _read(String id) async => switch(await song(id)){
-    final song? => DisplayedSong(song, _userStates),
+    final song? => DisplayedSong(song, userStates),
     null => null,
   };
 

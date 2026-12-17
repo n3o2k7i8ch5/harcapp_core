@@ -109,6 +109,21 @@ class _SlowOfficialStore extends _OfficialOnlyStore{
   }
 }
 
+/// [_OfficialOnlyStore]: każde [load] kończy się, gdy test dokończy jego
+/// [Completer] z [loads]. Liczy zamknięcia.
+class _StepOfficialStore extends _OfficialOnlyStore{
+  final List<Completer<void>> loads = [];
+  int closes = 0;
+  @override
+  Future<void> load(){
+    final Completer<void> loading = Completer();
+    loads.add(loading);
+    return loading.future;
+  }
+  @override
+  Future<void> close() async => closes++;
+}
+
 /// [_OfficialOnlyStore] z pulą, którą ma też źródło własnych.
 class _OwnPoolStore extends _OfficialOnlyStore{
   @override
@@ -126,8 +141,6 @@ class _UserStates implements SongUserStateStore{
   @override
   Future<void> setChordShift(String songId, int chordShift) async =>
       states[songId] = SongUserState(rate: of(songId).rate, chordShift: chordShift);
-  @override
-  Stream<Set<String>> get changes => const Stream.empty();
 }
 
 String _ownCode(String title, String text) => jsonEncode({
@@ -886,6 +899,68 @@ void main(){
       // `own.load` po zamknięciu rzuciłby StateError.
       expect(ownOpened, 0);
       await expectLater(book.load(), throwsStateError);
+    });
+
+    test('SongBook: load w trakcie innego czeka na jego koniec, potem ogłasza zmiany raz', () async {
+      final store = _StepOfficialStore();
+      final book = SongBook(published: store);
+      final List<Set<String>> changes = [];
+      final subscription = book.changes.listen(changes.add);
+
+      final Future<void> first = book.load();
+      final Future<void> second = book.load();
+      await pumpEventQueue();
+      expect(store.loads, hasLength(1));
+
+      store.loads[0].complete();
+      await first;
+      await pumpEventQueue();
+      expect(store.loads, hasLength(2));
+      expect(changes, isEmpty);
+
+      store.loads[1].complete();
+      await second;
+      await pumpEventQueue();
+      expect(changes, [{'o!_a'}]);
+      await subscription.cancel();
+      await book.close();
+    });
+
+    test('SongBook: błąd load nie zatrzymuje czekającego', () async {
+      final store = _StepOfficialStore();
+      final book = SongBook(published: store);
+      final Future<void> first = book.load();
+      final Future<void> second = book.load();
+      store.loads[0].completeError(StateError('zepsuta baza'));
+      await expectLater(first, throwsStateError);
+      await pumpEventQueue();
+      store.loads[1].complete();
+      await second;
+      expect(book.headers(SongPool.official), hasLength(1));
+      await book.close();
+    });
+
+    test('SongBook: close, gdy load czeka na poprzednie — czekające kończy się bez błędu i nie wczytuje', () async {
+      final store = _StepOfficialStore();
+      final book = SongBook(published: store);
+      final Future<void> first = book.load();
+      final Future<void> second = book.load();
+      await book.close();
+      store.loads[0].complete();
+      await first;
+      await second;
+      expect(store.loads, hasLength(1));
+      await expectLater(book.load(), throwsStateError);
+    });
+
+    test('SongBook: close kilka razy — źródła zamknięte raz, każde wołanie czeka na koniec', () async {
+      final store = _StepOfficialStore();
+      final book = SongBook(published: store);
+      final Future<void> closing = book.close();
+      final Future<void> again = book.close();
+      await Future.wait([closing, again]);
+      await book.close();
+      expect(store.closes, 1);
     });
 
     test('SongBook: dwa źródła tej samej puli — ArgumentError', (){

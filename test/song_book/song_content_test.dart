@@ -18,8 +18,6 @@ class _States implements SongUserStateStore{
   @override
   SongUserState of(String songId) => SongUserState(chordShift: chordShift);
   @override
-  Stream<Set<String>> get changes => const Stream.empty();
-  @override
   Future<void> setRate(String songId, SongRate? rate) async {}
   @override
   Future<void> setChordShift(String songId, int chordShift) async {}

@@ -37,13 +37,11 @@ int normalizedChordShift(int chordShift) => chordShift % 12;
 /// zapis zmian użytkownika (ocena, transpozycja chwytów).
 ///
 /// Implementują go apka (pamięć telefonu synchronizowana z kontem) i strona
-/// (pamięć przeglądarki, bez synchronizacji). Czytają go tylko `SongBook`
-/// i `DisplayedSong`; zapisuje interfejs użytkownika.
+/// (pamięć przeglądarki, bez synchronizacji). Otwarta piosenka
+/// (`DisplayedSong`) czyta z niego swój stan na bieżąco.
 ///
 /// Nowy stan jest w [of] od razu po wywołaniu zapisu (przed końcem jego
-/// `Future`) i wtedy też idzie do [changes] — asynchronicznie, jak każdy
-/// `Stream`: słuchacz dostaje zmianę, gdy wartość już jest w [of].
-/// `Future` zapisu kończy się, gdy stan jest zapisany na trwałe.
+/// `Future`); `Future` kończy się, gdy stan jest zapisany na trwałe.
 ///
 /// Metody zapisu to zmiany użytkownika. Magazyn, który synchronizuje stan,
 /// sam oznacza je do wysłania.
@@ -51,11 +49,6 @@ abstract interface class SongUserStateStore{
 
   /// Stan piosenki [songId]; [SongUserState.none], gdy nic nie ustawiono.
   SongUserState of(String songId);
-
-  /// Id piosenek, których stan się zmienił — także nie przez użytkownika
-  /// (np. synchronizacja). Zmiany wielu piosenek naraz (np. stan z serwera)
-  /// mogą przyjść jednym zdarzeniem.
-  Stream<Set<String>> get changes;
 
   /// Ustawia ocenę; `null` kasuje ocenę.
   Future<void> setRate(String songId, SongRate? rate);
