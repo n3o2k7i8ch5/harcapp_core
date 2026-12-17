@@ -106,6 +106,7 @@ class TextSizeProvider extends ChangeNotifier{
   static const double defFontSize = 18.0;
   /// Krok zmiany rozmiaru — przyciskami i przy dopasowaniu do szerokości.
   static const double fontSizeStep = 0.5;
+  static const double maxFontSize = 24.0;
   static const String songFontFamily = 'Roboto';
   static const double songLineHeight = 1.2;
 
@@ -175,7 +176,7 @@ class TextSizeProvider extends ChangeNotifier{
 
     bool changedSize = true;
     if(scaleFactor == 1){
-      if(_value[_maxWidth]! >= 24) changedSize = false;
+      if(_value[_maxWidth]! >= maxFontSize) changedSize = false;
       else _value[_maxWidth] = _value[_maxWidth]! + fontSizeStep;
     }else
       changedSize = false;
@@ -185,19 +186,27 @@ class TextSizeProvider extends ChangeNotifier{
     return changedSize;
   }
 
-  /// Rozmiar z gestu szczypania: [size] zaokrąglony do [fontSizeStep],
-  /// w granicach od [Dimen.textSizeLimit] do 24 i nie większy, niż mieści
-  /// się na szerokość. Jak przyciski — zapamiętany jako wybrany.
-  void pinchTo(double size, DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
-    final double current = _value[_maxWidth]!;
-    double target = ((size/fontSizeStep).round()*fontSizeStep).clamp(Dimen.textSizeLimit, 24.0);
-    while(target > current && fits(_maxWidth, textScaler ?? _textScaler, song.content.text, chordsVisible? song.chords: null, song.content.lineNumStr, target) < 1)
-      target -= fontSizeStep;
-    if(target == current) return;
+  /// Ustawia rozmiar najbliższy [size]: co [fontSizeStep], od
+  /// [Dimen.textSizeLimit] do [maxFontSize] i nie większy, niż mieści się na
+  /// szerokość (wtedy największy mieszczący się, ale nie mniejszy od obecnego).
+  /// Zapamiętany jak z przycisków. Zwraca, czy rozmiar się zmienił.
+  bool setSize(double size, DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
+    final double? current = _value.isEmpty? null: _value[_maxWidth];
+    if(current == null) return false;
+    double target = _snap(size).clamp(Dimen.textSizeLimit, maxFontSize);
+    if(target == current) return false;
+    if(target > current){
+      final double scale = fits(_maxWidth, textScaler ?? _textScaler, song.content.text, chordsVisible? song.chords: null, song.content.lineNumStr, target);
+      target = max(current, _snap(scale*target));
+      if(target == current) return false;
+    }
     _value[_maxWidth] = target;
     _wantedValue[_maxWidth] = target;
     notifyListeners();
+    return true;
   }
+
+  static double _snap(double size) => (size/fontSizeStep).round()*fontSizeStep;
 
   /// Przycisk `-`. Jak [up].
   bool down(){

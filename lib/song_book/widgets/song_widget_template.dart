@@ -3,7 +3,6 @@ import 'dart:math';
 
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
@@ -15,6 +14,7 @@ import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/chords/model/chord.dart';
 import 'package:harcapp_core/chords/widgets/chord_draw_bar.dart';
 import 'package:harcapp_core/comm_widgets/person_card.dart';
+import 'package:harcapp_core/comm_widgets/pinch_detector.dart';
 import 'package:harcapp_core/comm_widgets/separated_column.dart';
 import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/logger.dart';
@@ -71,22 +71,17 @@ class SongAutoScrollController extends StatelessWidget{
 
 }
 
-/// Początek ([pinching]) i koniec szczypania tekstu piosenki — do
-/// zablokowania przewijania wokół (np. strony z piosenkami na boki).
-class SongPinchNotification extends Notification{
-
-  final bool pinching;
-
-  const SongPinchNotification(this.pinching);
-
-}
-
 class SongWidgetTemplate extends StatefulWidget{
 
   /// Czy rozmiar tekstu zmienia się szczypaniem. Na komputerze (także
   /// w przeglądarce) nie — tam przycisk „Aa”.
   static bool get pinchToZoom => !const {TargetPlatform.macOS, TargetPlatform.windows, TargetPlatform.linux}.contains(defaultTargetPlatform);
 
+  /// Rozmiar tekstu do pokazania: „18” albo „18,5”.
+  static String textSizeLabel(double size){
+    final String fixed = size.toStringAsFixed(1);
+    return fixed.endsWith('.0')? fixed.substring(0, fixed.length - 2): fixed.replaceAll('.', ',');
+  }
 
   static IconData iconSendSong = MdiIcons.sendCircleOutline;
   static IconData iconShareSong = MdiIcons.shareVariant;
@@ -123,6 +118,10 @@ class SongWidgetTemplate extends StatefulWidget{
 
   final void Function(BuildContext context, bool changedSize)? onMinusTap;
   final void Function(BuildContext context, bool changedSize)? onPlusTap;
+  /// Szczypanie zmieniło rozmiar tekstu — raz, po skończonym geście.
+  /// Szczypania nie ma bez [onMinusTap] i [onPlusTap] (rozmiar zablokowany)
+  /// ani na komputerze ([pinchToZoom]).
+  final void Function(BuildContext context)? onTextSizeChanged;
 
   final void Function()? onAlbumsTap;
 
@@ -182,6 +181,7 @@ class SongWidgetTemplate extends StatefulWidget{
 
         this.onMinusTap,
         this.onPlusTap,
+        this.onTextSizeChanged,
 
         this.onAlbumsTap,
 
@@ -251,6 +251,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   void Function(BuildContext context, bool changedSize)? get onMinusTap => widget.onMinusTap;
   void Function(BuildContext context, bool changedSize)? get onPlusTap => widget.onPlusTap;
+  void Function(BuildContext context)? get onTextSizeChanged => widget.onTextSizeChanged;
 
   void Function()? get onAlbumsTap => widget.onAlbumsTap;
 
@@ -295,54 +296,33 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   late bool tapScrolling;
 
-  final GlobalKey<_ButtonsWidgetState> _buttonsKey = GlobalKey();
-
-  /// Palce na ekranie (do szczypania): wskaźnik → pozycja.
-  final Map<int, Offset> _pointers = {};
-  /// Początek szczypania: odległość palców i rozmiar tekstu; `null` — nie
-  /// szczypie.
-  ({double distance, double size})? _pinchStart;
-
-  /// Czułość szczypania: rozmiar zmienia się jak (zmiana odległości palców)
-  /// do tej potęgi; mniej niż 1 — łagodniej niż palce.
+  /// Czułość szczypania: rozmiar zmienia się jak skala palców do tej potęgi;
+  /// mniej niż 1 — łagodniej niż palce.
   static const double _pinchSensitivity = 0.7;
 
-  double _pointersDistance() => (_pointers.values.first - _pointers.values.elementAt(1)).distance;
+  /// Rozmiar tekstu na początku szczypania; `null` — nie szczypie.
+  double? _pinchStartSize;
 
-  void _onPointerDown(PointerDownEvent event){
-    _pointers[event.pointer] = event.position;
-    if(_pointers.length != 2) return;
-    // Przy szczypaniu tekst się nie przewija; gospodarz blokuje swoje
-    // przewijanie (np. strony na boki) — [SongPinchNotification].
-    setState(() => _pinchStart = (distance: _pointersDistance(), size: textSizeProvider.value));
-    const SongPinchNotification(true).dispatch(context);
-    _buttonsKey.currentState?.showChangeSize();
-  }
+  /// Szczypanie: na telefonie, gdy rozmiar da się zmieniać (są `−`/`+`).
+  bool get _pinchEnabled => SongWidgetTemplate.pinchToZoom && (onMinusTap != null || onPlusTap != null);
 
-  void _onPointerMove(PointerMoveEvent event){
-    if(!_pointers.containsKey(event.pointer)) return;
-    _pointers[event.pointer] = event.position;
-    final start = _pinchStart;
-    if(start == null || _pointers.length < 2 || start.distance == 0) return;
-    textSizeProvider.pinchTo(
-      start.size*pow(_pointersDistance()/start.distance, _pinchSensitivity),
+  void _onPinchStart() => setState(() => _pinchStartSize = textSizeProvider.value);
+
+  void _onPinchUpdate(double scale){
+    final double? start = _pinchStartSize;
+    if(start == null) return;
+    textSizeProvider.setSize(
+      start*pow(scale, _pinchSensitivity),
       song,
       chordsVisible: showChords,
       textScaler: MediaQuery.textScalerOf(context),
     );
-    _buttonsKey.currentState?.scheduleAutoHide();
   }
 
-  void _onPointerUp(PointerEvent event){
-    _pointers.remove(event.pointer);
-    final start = _pinchStart;
-    if(start == null || _pointers.length >= 2) return;
-    setState(() => _pinchStart = null);
-    const SongPinchNotification(false).dispatch(context);
-    // Gospodarz dowiaduje się o zmianie jak po przycisku.
-    final double size = textSizeProvider.value;
-    if(size > start.size) onPlusTap?.call(context, true);
-    else if(size < start.size) onMinusTap?.call(context, true);
+  void _onPinchEnd(){
+    final double? start = _pinchStartSize;
+    setState(() => _pinchStartSize = null);
+    if(start != null && textSizeProvider.value != start) onTextSizeChanged?.call(context);
   }
 
   @override
@@ -361,6 +341,8 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     // Nowa wersja piosenki (edycja, synchronizacja): rozmiar tekstu liczony
     // od nowa, przy najbliższym rysowaniu.
     if(!identical(oldWidget.song.content, widget.song.content)) _textSizeProvider?.forgetSizes();
+    // Wyłączone w trakcie — rozpoznawacz znika bez końca gestu.
+    if(!_pinchEnabled) _pinchStartSize = null;
   }
 
   @override
@@ -381,25 +363,17 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
         }),
         ChangeNotifierProvider(create: (context) => ChordShiftProvider()),
       ],
-      builder: (context, child) => Listener(
-        // Szczypanie zmienia rozmiar tekstu. Surowe zdarzenia, nie gest —
-        // żeby nie konkurować z przewijaniem.
-        onPointerDown: _onPointerDown,
-        onPointerMove: _onPointerMove,
-        onPointerUp: _onPointerUp,
-        onPointerCancel: _onPointerUp,
-        child: RawGestureDetector(
-        gestures: {
-          _TwoFingerClaimRecognizer: GestureRecognizerFactoryWithHandlers<_TwoFingerClaimRecognizer>(
-            () => _TwoFingerClaimRecognizer(debugOwner: this),
-            (_){},
-          ),
-        },
+      // Szczypanie zmienia rozmiar tekstu; przy nim nic się nie przewija.
+      builder: (context, child) => PinchDetector(
+        enabled: _pinchEnabled,
+        onStart: _onPinchStart,
+        onUpdate: _onPinchUpdate,
+        onEnd: _onPinchEnd,
         child: NotificationListener<ScrollNotification>(
         child: CustomScrollView(
           key: scrollviewKey,
           shrinkWrap: true,
-          physics: _pinchStart != null? const NeverScrollableScrollPhysics(): physics??BouncingScrollPhysics(),
+          physics: physics??BouncingScrollPhysics(),
           cacheExtent: 999999999999999,
           slivers: [
 
@@ -475,7 +449,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
             SliverList(
               delegate: SliverChildListDelegate([
 
-                _ButtonsWidget(this, contentCardsKey, key: _buttonsKey),
+                _ButtonsWidget(this, contentCardsKey, pinching: _pinchStartSize != null),
 
                 _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, key: contentCardsKey),
 
@@ -546,7 +520,6 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
           onScroll?.call(scrollInfo, _textHeight, _textTopOffset, tapScrolling);
           return true;
         },
-        ),
         ),
       ),
     );
@@ -1013,8 +986,10 @@ class _ButtonsWidget extends StatefulWidget{
 
   final SongWidgetTemplateState fragmentState;
   final GlobalKey contentCardsKey;
+  /// Trwa szczypanie: pasek rozmiaru widoczny; po nim sam znika.
+  final bool pinching;
 
-  const _ButtonsWidget(this.fragmentState, this.contentCardsKey, {super.key});
+  const _ButtonsWidget(this.fragmentState, this.contentCardsKey, {this.pinching = false});
 
   @override
   State<StatefulWidget> createState() => _ButtonsWidgetState();
@@ -1103,27 +1078,45 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
   SongWidgetTemplateState get fragmentState => widget.fragmentState;
   GlobalKey get contentCardsKey => widget.contentCardsKey;
 
+  /// Pasek rozmiaru znika po tym czasie bez ruchu.
+  static const Duration _autoHideDelay = Duration(seconds: 5);
+
   late bool changeSizeVisible;
-  late int scheduleId;
+  Timer? _autoHideTimer;
 
   late List<_ButtonData> buttonData;
 
   @override
   void initState() {
-    changeSizeVisible = false;
-    scheduleId = 0;
+    changeSizeVisible = widget.pinching;
 
     buttonData = getButtonData();
 
     super.initState();
   }
 
-  Future<void> scheduleAutoHide() async {
-    int thisScheduleId = ++scheduleId;
-    await Future.delayed(Duration(seconds: 5));
+  @override
+  void didUpdateWidget(covariant _ButtonsWidget oldWidget){
+    super.didUpdateWidget(oldWidget);
+    if(widget.pinching == oldWidget.pinching) return;
+    if(widget.pinching){
+      _autoHideTimer?.cancel();
+      changeSizeVisible = true;
+    }else
+      scheduleAutoHide();
+  }
 
-    if(thisScheduleId == scheduleId)
-      setState(() => changeSizeVisible = false);
+  @override
+  void dispose(){
+    _autoHideTimer?.cancel();
+    super.dispose();
+  }
+
+  void scheduleAutoHide(){
+    _autoHideTimer?.cancel();
+    _autoHideTimer = Timer(_autoHideDelay, (){
+      if(mounted) setState(() => changeSizeVisible = false);
+    });
   }
 
   void showChangeSize(){
@@ -1132,10 +1125,9 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
   }
 
   void hideChangeSize(){
+    _autoHideTimer?.cancel();
     setState(() => changeSizeVisible = false);
-    scheduleId++;
   }
-
 
   @override
   Widget build(BuildContext context){
@@ -1204,6 +1196,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
         child: AnimatedChildSlider(
           direction: Axis.horizontal,
           duration: Duration(milliseconds: 300),
+          // Krzywe przenikania rzędów (przesuw ma własne).
           switchInCurve: Curves.easeOutCubic,
           switchOutCurve: Curves.easeInCubic,
           withOpacity: true,
@@ -1229,44 +1222,6 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
 
 
-/// Drugi palec na ekranie zabiera oba palce innym gestom: przy szczypaniu
-/// nie odpala się przytrzymanie ani dotknięcie pod palcem, który stoi.
-/// Z jednym palcem nie bierze udziału.
-class _TwoFingerClaimRecognizer extends OneSequenceGestureRecognizer{
-
-  _TwoFingerClaimRecognizer({super.debugOwner});
-
-  int _pointerCount = 0;
-
-  @override
-  void addAllowedPointer(PointerDownEvent event){
-    startTrackingPointer(event.pointer, event.transform);
-    _pointerCount++;
-    if(_pointerCount >= 2) resolve(GestureDisposition.accepted);
-  }
-
-  @override
-  void handleEvent(PointerEvent event){
-    if(event is! PointerUpEvent && event is! PointerCancelEvent) return;
-    // Jeden palec puszczony przed drugim — nie było szczypania.
-    if(_pointerCount < 2) resolve(GestureDisposition.rejected);
-    stopTrackingPointer(event.pointer);
-  }
-
-  @override
-  void didStopTrackingLastPointer(int pointer) => _pointerCount = 0;
-
-  @override
-  void acceptGesture(int pointer){}
-
-  @override
-  void rejectGesture(int pointer){}
-
-  @override
-  String get debugDescription => '_TwoFingerClaimRecognizer';
-
-}
-
 /// Zmiana rozmiaru tekstu: `−`, obecny rozmiar, `+`, z `×` do zamknięcia.
 /// Pokazywana zamiast przycisków przy szczypaniu; znika sama ([onResizeTap]
 /// odracza) albo po [onCloseTap].
@@ -1277,11 +1232,6 @@ class _TextResizeWidget extends StatelessWidget{
   final void Function()? onResizeTap;
 
   const _TextResizeWidget(this.fragmentState, {this.onCloseTap, this.onResizeTap});
-
-  /// Rozmiar do pokazania: „18” albo „18,5”.
-  static String _sizeLabel(double size) => size == size.roundToDouble()?
-    size.round().toString():
-    size.toStringAsFixed(1).replaceAll('.', ',');
 
   @override
   Widget build(BuildContext context) => Row(
@@ -1305,7 +1255,7 @@ class _TextResizeWidget extends StatelessWidget{
         SizedBox(
           width: 1.5*Dimen.iconFootprint,
           child: Consumer<TextSizeProvider>(
-            builder: (context, prov, _) => _SizeLabel(prov.value, label: _sizeLabel),
+            builder: (context, prov, _) => _SizeDrum(prov.value),
           ),
         ),
 
@@ -1326,18 +1276,71 @@ class _TextResizeWidget extends StatelessWidget{
 
 }
 
+class TextSizeIcon extends StatelessWidget{
+
+  final Color? color;
+  const TextSizeIcon({this.color});
+
+  @override
+  Widget build(BuildContext context) => Center(
+    child: SizedBox(
+        width: Dimen.iconSize,
+        height: Dimen.iconSize,
+        child: Padding(
+          padding: EdgeInsets.only(bottom: 1.9),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.end,
+            children: [
+
+              Align(
+                alignment: Alignment.bottomCenter,
+                child: Text(
+                    'A',
+                    style: TextStyle(
+                      height: 1,
+                      fontSize: 20.0,
+                      color: color??iconEnab_(context),
+                      fontFamily: 'packages/harcapp_core/RobotoFlex',
+                      fontVariations: [
+                        FontVariation('wght', 500),
+                      ],
+                    )
+                ),
+              ),
+
+              Align(
+                alignment: Alignment.bottomCenter,
+                child: Text('A', style: TextStyle(
+                  height: 1.17,
+                  fontSize: 14.0,
+                  color: color??iconEnab_(context),
+                  fontFamily: 'packages/harcapp_core/RobotoFlex',
+                  fontVariations: [
+                    FontVariation('wght', 740),
+                  ],
+                )),
+              ),
+
+            ],
+          ),
+        )
+    ),
+  );
+
+}
+
 /// Rozmiar tekstu jako przewijany bęben liczb co 0,5: większe leżą niżej,
 /// mniejsze wyżej. Przy zmianie bęben dojeżdża do nowej wartości, więc przy
 /// szybkim szczypaniu przelatują po drodze wszystkie liczby; im dalej od
 /// środka, tym bledsza liczba.
-class _SizeLabel extends StatelessWidget{
+class _SizeDrum extends StatelessWidget{
 
-  static const double step = 0.5;
+  static const double step = TextSizeProvider.fontSizeStep;
+  static const Duration duration = Duration(milliseconds: 120);
 
   final double value;
-  final String Function(double) label;
 
-  const _SizeLabel(this.value, {required this.label});
+  const _SizeDrum(this.value);
 
   @override
   Widget build(BuildContext context) {
@@ -1350,7 +1353,7 @@ class _SizeLabel extends StatelessWidget{
 
     return TweenAnimationBuilder<double>(
       tween: Tween<double>(end: value),
-      duration: const Duration(milliseconds: 120),
+      duration: duration,
       curve: Curves.easeOut,
       builder: (context, shown, _){
         // Siatka zaczepiona o docelową wartość, bo rozmiar dopasowany do
@@ -1367,7 +1370,13 @@ class _SizeLabel extends StatelessWidget{
                   offset: Offset(0, dist(k)*lineHeight),
                   child: Opacity(
                     opacity: 1 - dist(k).abs(),
-                    child: Text(label(value + k*step), textAlign: TextAlign.center, style: style),
+                    child: Text(
+                      SongWidgetTemplate.textSizeLabel(value + k*step),
+                      textAlign: TextAlign.center,
+                      maxLines: 1,
+                      softWrap: false,
+                      style: style,
+                    ),
                   ),
                 ),
           ],
@@ -1651,58 +1660,5 @@ class _AlwaysAliveNodeState extends State<_AlwaysAliveNode> with AutomaticKeepAl
 
   @override
   bool get wantKeepAlive => true;
-
-}
-
-class TextSizeIcon extends StatelessWidget{
-
-  final Color? color;
-  const TextSizeIcon({this.color});
-
-  @override
-  Widget build(BuildContext context) => Center(
-    child: SizedBox(
-        width: Dimen.iconSize,
-        height: Dimen.iconSize,
-        child: Padding(
-          padding: EdgeInsets.only(bottom: 1.9),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.end,
-            children: [
-
-              Align(
-                alignment: Alignment.bottomCenter,
-                child: Text(
-                    'A',
-                    style: TextStyle(
-                      height: 1,
-                      fontSize: 20.0,
-                      color: color??iconEnab_(context),
-                      fontFamily: 'packages/harcapp_core/RobotoFlex',
-                      fontVariations: [
-                        FontVariation('wght', 500),
-                      ],
-                    )
-                ),
-              ),
-
-              Align(
-                alignment: Alignment.bottomCenter,
-                child: Text('A', style: TextStyle(
-                  height: 1.17,
-                  fontSize: 14.0,
-                  color: color??iconEnab_(context),
-                  fontFamily: 'packages/harcapp_core/RobotoFlex',
-                  fontVariations: [
-                    FontVariation('wght', 740),
-                  ],
-                )),
-              ),
-
-            ],
-          ),
-        )
-    ),
-  );
 
 }

@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/chords/model/instrument.dart';
@@ -36,44 +35,83 @@ void main(){
   Future<void> pump(WidgetTester tester, DisplayedSong song, {
     void Function(BuildContext, bool)? onMinusTap,
     void Function(BuildContext, bool)? onPlusTap,
-    List<bool>? pinches,
+    void Function(BuildContext)? onTextSizeChanged,
     void Function(TextSizeProvider)? onChordsTap,
     void Function(TextSizeProvider)? onChordsLongPress,
-  }) => tester.pumpWidget(HarcAppSongBook(
-    Builder(builder: (context) => MaterialApp(theme: const ColorPackSimple().themeData(context), home: Material(child: NotificationListener<SongPinchNotification>(
-      onNotification: (n){ pinches?.add(n.pinching); return true; },
-      child: SongWidgetTemplate(
+    Widget Function(Widget template)? around,
+  }){
+    final Widget template = SongWidgetTemplate(
       song,
       settings,
       scrollController: ScrollController(),
       onMinusTap: onMinusTap,
       onPlusTap: onPlusTap,
+      onTextSizeChanged: onTextSizeChanged,
       onChordsTap: onChordsTap,
       onChordsLongPress: onChordsLongPress,
-    ))))),
-    settings,
-  ));
+    );
+    return tester.pumpWidget(HarcAppSongBook(
+      Builder(builder: (context) => MaterialApp(theme: const ColorPackSimple().themeData(context), home: Material(
+        child: around?.call(template) ?? template,
+      ))),
+      settings,
+    ));
+  }
+
+  /// Wąski ekran telefonu. Czcionka testowa ma kwadratowe litery — napisy
+  /// się nie mieszczą, więc błędy przepełnienia są pomijane.
+  void phoneView(WidgetTester tester){
+    tester.view.physicalSize = const Size(400, 1600);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final onError = FlutterError.onError;
+    FlutterError.onError = (details){
+      if(!details.exceptionAsString().contains('overflowed')) onError?.call(details);
+    };
+    addTearDown(() => FlutterError.onError = onError);
+  }
 
   double fontSize(WidgetTester tester) =>
       tester.state<SongWidgetTemplateState>(find.byType(SongWidgetTemplate)).textSizeProvider.value;
 
-  /// Szczypanie dwoma palcami na środku ekranu: odległość palców razy [factor].
-  Future<void> pinch(WidgetTester tester, double factor) async {
+  Finder sizeBar() => find.byIcon(MdiIcons.plus);
+
+  /// Dwa palce na środku ekranu, [half] od środka.
+  Future<(TestGesture, TestGesture)> twoFingers(WidgetTester tester, {double half = 60}) async {
     final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
-    const double half = 60;
-    final TestGesture a = await tester.startGesture(center - const Offset(half, 0), pointer: 1);
-    final TestGesture b = await tester.startGesture(center + const Offset(half, 0), pointer: 2);
+    final TestGesture a = await tester.startGesture(center - Offset(half, 0), pointer: 1);
+    final TestGesture b = await tester.startGesture(center + Offset(half, 0), pointer: 2);
     await tester.pump();
+    return (a, b);
+  }
+
+  /// Rozsuwa palce [a] i [b] (startujące [half] od środka) do [factor] razy
+  /// początkowej odległości, w 5 krokach; [shift] — przesunięcie obu palców.
+  Future<void> spread(WidgetTester tester, TestGesture a, TestGesture b, double factor, {double half = 60, Offset shift = Offset.zero}) async {
+    final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
     for(int i = 1; i <= 5; i++){
       final double d = half*(1 + (factor - 1)*i/5);
-      await a.moveTo(center - Offset(d, 0));
-      await b.moveTo(center + Offset(d, 0));
+      await a.moveTo(center - Offset(d, 0) + shift*(i/5));
+      await b.moveTo(center + Offset(d, 0) + shift*(i/5));
       await tester.pump();
     }
+  }
+
+  /// Całe szczypanie: odległość palców razy [factor].
+  Future<void> pinch(WidgetTester tester, double factor) async {
+    final (a, b) = await twoFingers(tester);
+    await spread(tester, a, b, factor);
     await a.up();
     await b.up();
     await tester.pumpAndSettle();
   }
+
+  test('textSizeLabel: „18”, „18,5”, bez śmieci zmiennoprzecinkowych', (){
+    expect(SongWidgetTemplate.textSizeLabel(18), '18');
+    expect(SongWidgetTemplate.textSizeLabel(18.5), '18,5');
+    expect(SongWidgetTemplate.textSizeLabel(17.99999999), '18');
+    expect(SongWidgetTemplate.textSizeLabel(14.500000000000002), '14,5');
+  });
 
   testWidgets('nowa wersja tej samej piosenki: rozmiar tekstu liczony od nowa', (tester) async {
     tester.view.physicalSize = const Size(400, 1600);
@@ -98,15 +136,7 @@ void main(){
   });
 
   testWidgets('rozmiar z przycisków -/+ przeżywa przeliczenie (np. po transpozycji)', (tester) async {
-    tester.view.physicalSize = const Size(400, 1600);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.reset);
-
-    // Czcionka testowa ma kwadratowe litery — napisy się nie mieszczą.
-    final onError = FlutterError.onError;
-    FlutterError.onError = (details){
-      if(!details.exceptionAsString().contains('overflowed')) onError?.call(details);
-    };
+    phoneView(tester);
 
     final List<bool> minus = [];
     final List<bool> plus = [];
@@ -136,24 +166,19 @@ void main(){
 
     state.textSizeProvider.recalculate(song, chordsVisible: true);
     expect(fontSize(tester), initial - TextSizeProvider.fontSizeStep);
-
-    // Po 6 s pasek rozmiaru chowa się sam.
-    await tester.pump(const Duration(seconds: 6));
-    FlutterError.onError = onError;
   });
 
   testWidgets('szczypanie: rozsunięcie powiększa, zsunięcie zmniejsza; pasek z rozmiarem', (tester) async {
-    tester.view.physicalSize = const Size(400, 1600);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.reset);
-    final onError = FlutterError.onError;
-    FlutterError.onError = (details){
-      if(!details.exceptionAsString().contains('overflowed')) onError?.call(details);
-    };
+    phoneView(tester);
 
     final List<bool> minus = [];
     final List<bool> plus = [];
-    await pump(tester, _song('Wers'), onMinusTap: (_, changed) => minus.add(changed), onPlusTap: (_, changed) => plus.add(changed));
+    int changes = 0;
+    await pump(tester, _song('Wers'),
+      onMinusTap: (_, changed) => minus.add(changed),
+      onPlusTap: (_, changed) => plus.add(changed),
+      onTextSizeChanged: (_) => changes++,
+    );
     await tester.pumpAndSettle();
     final double initial = fontSize(tester);
 
@@ -161,43 +186,65 @@ void main(){
     final double bigger = fontSize(tester);
     expect(bigger, greaterThan(initial));
     expect(bigger % TextSizeProvider.fontSizeStep, 0);
-    expect(plus, [true], reason: 'gospodarz dowiaduje się raz, po geście');
-    expect(find.byIcon(MdiIcons.plus), findsOneWidget);
-    final String label = bigger == bigger.roundToDouble()? '${bigger.round()}': bigger.toStringAsFixed(1).replaceAll('.', ',');
-    expect(find.text(label), findsOneWidget);
+    expect(changes, 1, reason: 'gospodarz dowiaduje się raz, po geście');
+    expect(sizeBar(), findsOneWidget);
+    expect(find.text(SongWidgetTemplate.textSizeLabel(bigger)), findsOneWidget);
+
+    // Bez zmiany rozmiaru — bez sygnału.
+    await pinch(tester, 1);
+    expect(changes, 1);
 
     await pinch(tester, 0.6);
     expect(fontSize(tester), lessThan(bigger));
-    expect(minus, [true]);
+    expect(changes, 2);
 
     // Daleko poza granice — w granicach.
     await pinch(tester, 0.05);
     expect(fontSize(tester), Dimen.textSizeLimit);
+    await pinch(tester, 20);
+    expect(fontSize(tester), TextSizeProvider.maxFontSize);
 
+    // Szczypanie to nie przyciski.
+    expect(minus, isEmpty);
+    expect(plus, isEmpty);
+  });
+
+  testWidgets('pasek rozmiaru: widoczny przez całe szczypanie, znika 5 s po nim', (tester) async {
+    phoneView(tester);
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){});
+    await tester.pumpAndSettle();
+
+    final (a, b) = await twoFingers(tester);
+    await tester.pumpAndSettle();
+    expect(sizeBar(), findsOneWidget);
     await tester.pump(const Duration(seconds: 6));
-    FlutterError.onError = onError;
+    expect(sizeBar(), findsOneWidget);
+
+    await a.up();
+    await b.up();
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 4));
+    expect(sizeBar(), findsOneWidget);
+    await tester.pump(const Duration(seconds: 1));
+    await tester.pumpAndSettle();
+    expect(sizeBar(), findsNothing);
   });
 
   testWidgets('na komputerze bez szczypania: przycisk „Aa” otwiera pasek rozmiaru', (tester) async {
-    debugDefaultTargetPlatformOverride = TargetPlatform.macOS;
-    tester.view.physicalSize = const Size(400, 1600);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.reset);
-    final onError = FlutterError.onError;
-    FlutterError.onError = (details){
-      if(!details.exceptionAsString().contains('overflowed')) onError?.call(details);
-    };
-
-    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){});
+    phoneView(tester);
+    int changes = 0;
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){}, onTextSizeChanged: (_) => changes++);
     await tester.pumpAndSettle();
+    final double initial = fontSize(tester);
+
+    await pinch(tester, 1.5);
+    expect((fontSize(tester), changes), (initial, 0));
+    expect(sizeBar(), findsNothing);
+
     await tester.tap(find.byType(TextSizeIcon));
     await tester.pumpAndSettle();
-    expect(find.byIcon(MdiIcons.plus), findsOneWidget);
-
-    await tester.pump(const Duration(seconds: 6));
-    FlutterError.onError = onError;
-    debugDefaultTargetPlatformOverride = null;
-  });
+    expect(sizeBar(), findsOneWidget);
+  }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
   testWidgets('na telefonie bez przycisku „Aa” (szczypanie)', (tester) async {
     await pump(tester, _song('Wers'));
@@ -205,40 +252,137 @@ void main(){
     expect(find.byType(TextSizeIcon), findsNothing);
   });
 
-  testWidgets('szczypanie: sygnał początku i końca dla gospodarza; × zamyka pasek rozmiaru', (tester) async {
-    tester.view.physicalSize = const Size(400, 1600);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.reset);
-    final onError = FlutterError.onError;
-    FlutterError.onError = (details){
-      if(!details.exceptionAsString().contains('overflowed')) onError?.call(details);
-    };
+  testWidgets('bez -/+ (rozmiar zablokowany) szczypanie nic nie robi', (tester) async {
+    phoneView(tester);
+    int changes = 0;
+    await pump(tester, _song('Wers'), onTextSizeChanged: (_) => changes++);
+    await tester.pumpAndSettle();
+    final double initial = fontSize(tester);
 
-    final List<bool> pinches = [];
-    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){}, pinches: pinches);
+    await pinch(tester, 1.5);
+    expect((fontSize(tester), changes), (initial, 0));
+    expect(sizeBar(), findsNothing);
+  });
+
+  testWidgets('× zamyka pasek rozmiaru', (tester) async {
+    phoneView(tester);
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){});
     await tester.pumpAndSettle();
 
     await pinch(tester, 1.2);
-    expect(pinches, [true, false]);
-    expect(find.byIcon(MdiIcons.plus), findsOneWidget);
+    expect(sizeBar(), findsOneWidget);
 
     await tester.tap(find.byIcon(MdiIcons.close));
     await tester.pumpAndSettle();
-    expect(find.byIcon(MdiIcons.plus), findsNothing);
-
-    await tester.pump(const Duration(seconds: 6));
-    FlutterError.onError = onError;
+    expect(sizeBar(), findsNothing);
   });
 
+  testWidgets('trzeci palec i puszczenie jednego z pary: rozmiar bez skoku', (tester) async {
+    phoneView(tester);
+    int changes = 0;
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){}, onTextSizeChanged: (_) => changes++);
+    await tester.pumpAndSettle();
+    final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
+
+    final (a, b) = await twoFingers(tester);
+    await spread(tester, a, b, 1.2);
+    final double pinched = fontSize(tester);
+
+    // Trzeci palec daleko od pary — para i rozmiar bez zmian.
+    final TestGesture c = await tester.startGesture(center + const Offset(0, 300), pointer: 3);
+    await tester.pump();
+    expect(fontSize(tester), pinched);
+
+    // Puszczony palec z pary: nowa para (a, c) startuje od obecnej skali.
+    await b.up();
+    await c.moveBy(const Offset(0, 1));
+    await tester.pump();
+    expect(fontSize(tester), pinched);
+
+    // I dalej szczypie: rozsunięcie (a, c) powiększa.
+    await c.moveBy(const Offset(0, 150));
+    await tester.pump();
+    expect(fontSize(tester), greaterThan(pinched));
+
+    await a.up();
+    await c.up();
+    await tester.pumpAndSettle();
+    expect(changes, 1);
+  });
+
+  testWidgets('przerwane szczypanie (cancel) kończy gest jak puszczenie', (tester) async {
+    phoneView(tester);
+    int changes = 0;
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){}, onTextSizeChanged: (_) => changes++);
+    await tester.pumpAndSettle();
+    final double initial = fontSize(tester);
+
+    final (a, b) = await twoFingers(tester);
+    await spread(tester, a, b, 1.2);
+    await a.cancel();
+    await b.cancel();
+    await tester.pump();
+    expect(fontSize(tester), greaterThan(initial));
+    expect(changes, 1);
+
+    await tester.pump(const Duration(seconds: 5));
+    await tester.pumpAndSettle();
+    expect(sizeBar(), findsNothing);
+  });
+
+  testWidgets('usunięcie z drzewa w trakcie szczypania — bez błędów', (tester) async {
+    phoneView(tester);
+    int changes = 0;
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){}, onTextSizeChanged: (_) => changes++);
+    await tester.pumpAndSettle();
+
+    final (a, b) = await twoFingers(tester);
+    await spread(tester, a, b, 1.2);
+    await tester.pumpWidget(const SizedBox());
+    await a.up();
+    await b.up();
+    await tester.pump(const Duration(seconds: 6));
+    expect(tester.takeException(), isNull);
+    expect(changes, 0);
+  });
+
+  testWidgets('szczypanie na stronach (PageView) z długim tekstem: ani strona, ani tekst się nie przesuwają', (tester) async {
+    phoneView(tester);
+    final PageController pages = PageController();
+    addTearDown(pages.dispose);
+    await pump(tester, _song(List.generate(120, (i) => 'Wers $i').join('\n')),
+      onMinusTap: (_, _){}, onPlusTap: (_, _){},
+      around: (template) => PageView(controller: pages, children: [template, const SizedBox()]),
+    );
+    await tester.pumpAndSettle();
+    final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
+    final double initial = fontSize(tester);
+    final ScrollPosition text = tester.state<ScrollableState>(find.descendant(
+      of: find.byType(SongWidgetTemplate),
+      matching: find.byType(Scrollable),
+    ).first).position;
+
+    // Szczypanie z przesunięciem obu palców w lewo i w górę.
+    final (a, b) = await twoFingers(tester);
+    await spread(tester, a, b, 1.2, shift: const Offset(-150, -150));
+    await a.up();
+    await b.up();
+    await tester.pumpAndSettle();
+    expect(fontSize(tester), greaterThan(initial));
+    expect(pages.page, 0);
+    expect(text.pixels, 0);
+
+    // Jeden palec przewija tekst i przesuwa strony.
+    await tester.dragFrom(center, const Offset(0, -150));
+    await tester.pumpAndSettle();
+    expect(text.pixels, greaterThan(0));
+    await tester.dragFrom(center, const Offset(-300, 0));
+    await tester.pumpAndSettle();
+    expect(pages.page, 1);
+  });
 
   testWidgets('drugi palec blokuje przytrzymanie i dotknięcie pod palcem, który stoi', (tester) async {
-    tester.view.physicalSize = const Size(400, 1600);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.reset);
-    final onError = FlutterError.onError;
-    FlutterError.onError = (details){
-      if(!details.exceptionAsString().contains('overflowed')) onError?.call(details);
-    };
+    phoneView(tester);
 
     int taps = 0;
     int longPresses = 0;
@@ -268,9 +412,6 @@ void main(){
     await still.up();
     await tester.pumpAndSettle();
     expect((taps, longPresses), (1, 1));
-
-    await tester.pump(const Duration(seconds: 6));
-    FlutterError.onError = onError;
   });
 
 }

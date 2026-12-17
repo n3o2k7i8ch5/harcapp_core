@@ -93,4 +93,62 @@ void main() {
       expect(prov.value, lessThan(short));
     });
   });
+  group('setSize (szczypanie)', () {
+    DisplayedSong song(String text) => DisplayedSong(Song.fromMap('own_1', {
+      'title': 'Piosenka',
+      'parts': [{'text': text, 'chords': 'a', 'shift': false}],
+    }));
+
+    // Czcionka testowa ma kwadratowe litery: długa linia mieści się
+    // w granicach rozmiaru dopiero na takiej szerokości.
+    TextSizeProvider init(DisplayedSong s) =>
+        TextSizeProvider(TextScaler.noScaling)..tryInit(s, 900, chordsVisible: true);
+
+    test('zaokrągla do kroku, w granicach', () {
+      final DisplayedSong short = song('Krótki');
+      final prov = init(short);
+      expect(prov.setSize(19.2, short, chordsVisible: true), isTrue);
+      expect(prov.value, 19.0);
+      prov.setSize(19.3, short, chordsVisible: true);
+      expect(prov.value, 19.5);
+      prov.setSize(100, short, chordsVisible: true);
+      expect(prov.value, TextSizeProvider.maxFontSize);
+      prov.setSize(1, short, chordsVisible: true);
+      expect(prov.value, Dimen.textSizeLimit);
+    });
+
+    test('długa linia: nie większy, niż mieści się na szerokość', () {
+      final DisplayedSong long = song(text);
+      final prov = init(long);
+      final double fitted = prov.value;
+      expect(fitted, inExclusiveRange(Dimen.textSizeLimit + 1, TextSizeProvider.defFontSize));
+      expect(prov.setSize(TextSizeProvider.maxFontSize, long, chordsVisible: true), isFalse);
+      expect(prov.value, fitted);
+      prov.down();
+      prov.down();
+      expect(prov.setSize(TextSizeProvider.maxFontSize, long, chordsVisible: true), isTrue);
+      expect(prov.value, fitted);
+    });
+
+    test('powiększanie z rozmiaru spoza kroku nie zmniejsza', () {
+      final DisplayedSong long = song(text);
+      final prov = init(long);
+      final double current = prov.value + 0.2;
+      prov.value = current;
+      expect(prov.setSize(current + TextSizeProvider.fontSizeStep, long, chordsVisible: true), isFalse);
+      expect(prov.value, current);
+    });
+
+    test('bez zmiany — bez powiadomienia; przed tryInit — nic', () {
+      final DisplayedSong short = song('Krótki');
+      expect(TextSizeProvider(TextScaler.noScaling).setSize(20, short, chordsVisible: true), isFalse);
+      final prov = init(short);
+      int notified = 0;
+      prov.addListener(() => notified++);
+      expect(prov.setSize(prov.value + 0.1, short, chordsVisible: true), isFalse);
+      expect(notified, 0);
+      prov.setSize(prov.value + 1, short, chordsVisible: true);
+      expect(notified, 1);
+    });
+  });
 }
