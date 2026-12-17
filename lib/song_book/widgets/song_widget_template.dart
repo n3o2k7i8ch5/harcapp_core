@@ -1190,7 +1190,10 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
         height: Dimen.iconFootprint,
         child: AnimatedChildSlider(
           direction: Axis.horizontal,
-          duration: Duration(milliseconds: 150),
+          duration: Duration(milliseconds: 300),
+          switchInCurve: Curves.easeOutCubic,
+          switchOutCurve: Curves.easeInCubic,
+          withOpacity: true,
           alignment: Alignment.centerRight,
           isCenter: false,
           index: changeSizeVisible?1:0,
