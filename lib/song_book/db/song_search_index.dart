@@ -6,6 +6,7 @@ import 'dart:convert';
 
 import 'package:drift/drift.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
+import 'package:harcapp_core/values/people/utils.dart';
 
 import '../song_pool.dart';
 import '../song_search_fields.dart';
@@ -54,7 +55,7 @@ void insertSongSearchRows(Batch batch, Iterable<SongSearchRow> rows){
 
 /// Scala indeks w jeden kawałek: mniejszy plik i szybsze szukanie. Dla bazy,
 /// która się już nie zmienia (generator śpiewnika).
-Future<void> optimizeSongSearchIndex(SongTables db) => db.customStatement(
+Future<void> optimizeSongSearchIndex(SongTables tables) => tables.customStatement(
   "INSERT INTO ${SongTables.searchTable} (${SongTables.searchTable}) VALUES ('optimize')",
 );
 
@@ -64,25 +65,26 @@ final String _strengthOfKind = 'CASE kind${[
   for(final MapEntry(key: match, value: code) in songSearchKindCodes.entries) " WHEN '$code' THEN ${match.index}",
 ].join()} END';
 
-/// Piosenki z pul [pools] w bazie [db] pasujące do [phrase]: id → jak
+/// Piosenki z pul [pools] w bazie [tables] pasujące do [phrase]: id → jak
 /// pasuje. To samo co [SongSearchFields.match]: fraza FTS5 `"…"*` to słowa
 /// jedno po drugim, ostatnie jako początek słowa; z `^` — od początku
-/// wartości, czyli tytułu. [registeredEmails] — adresy osób z rejestru
-/// (`normalizedEmail`), których imię pasuje do frazy.
+/// wartości, czyli tytułu. Osoby z rejestru, których imię pasuje do frazy
+/// ([registeredEmailsMatching]), szuka po adresie.
 ///
-/// [phrase] dowolna: ujednolica ją tu [searchableWords] — w słowach zostają
-/// same litery i cyfry, więc cudzysłów, `*`, `^`, `NEAR`, `kolumna:` ani inna
-/// składnia FTS5 do zapytania się nie dostanie. Pusta — nic.
+/// [phrase] surowa, jak ją wpisano: ujednolica ją tu [searchableWords] —
+/// jedyne takie miejsce. W słowach zostają same litery i cyfry, więc
+/// cudzysłów, `*`, `^`, `NEAR`, `kolumna:` ani inna składnia FTS5 do
+/// zapytania się nie dostanie. Pusta — nic.
 ///
 /// Szuka w całej bazie, pule odsiewa po id ([SongPool.ofId]) — trafień mało.
 /// Jedyne zapytanie pisane ręcznie: FTS5 i `json_each` Drift w Dart nie
 /// opisze.
-Future<Map<String, SongSearchMatch>> searchSongs(SongTables db, String phrase, {
+Future<Map<String, SongSearchMatch>> searchSongs(SongTables tables, String phrase, {
   required Set<SongPool> pools,
-  required Set<String> registeredEmails,
 }) async {
   final String words = searchableWords(phrase);
   if(words.isEmpty || pools.isEmpty) return {};
+  final Set<String> registeredEmails = registeredEmailsMatching(words);
   final String match = '"$words"*';
   const String search = SongTables.searchTable;
   final String titleCode = songSearchKindCodes[SongSearchMatch.title]!;
@@ -94,7 +96,7 @@ Future<Map<String, SongSearchMatch>> searchSongs(SongTables db, String phrase, {
       ' SELECT DISTINCT song_id, ${SongSearchMatch.contributor.index} FROM song_contributors'
       ' WHERE email_ref IN (SELECT value FROM json_each(?3))'
       ' AND song_id NOT IN (SELECT song_id FROM hits)';
-  final List<QueryRow> rows = await db.customSelect(
+  final List<QueryRow> rows = await tables.customSelect(
     'WITH hits(song_id, strength) AS MATERIALIZED ('
       "SELECT song_id, ${SongSearchMatch.titleStart.index} FROM $search WHERE $search MATCH ?1 AND kind = '$titleCode'"
       ' UNION ALL'
@@ -106,7 +108,7 @@ Future<Map<String, SongSearchMatch>> searchSongs(SongTables db, String phrase, {
       Variable.withString(match),
       if(registeredEmails.isNotEmpty) Variable.withString(jsonEncode(registeredEmails.toList())),
     ],
-    readsFrom: {db.songContributors},
+    readsFrom: {tables.songContributors},
   ).get();
   return {
     for(final row in rows)

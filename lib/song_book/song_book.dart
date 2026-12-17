@@ -1,11 +1,9 @@
 import 'dart:async';
-import 'dart:collection';
 
-import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
-import 'package:harcapp_core/values/people/utils.dart';
 
 import 'displayed_song.dart';
+import 'opened_songs.dart';
 import 'own_songs/own_song_store.dart';
 import 'published_songs/published_song_store.dart';
 import 'song.dart';
@@ -17,15 +15,17 @@ export 'displayed_song.dart';
 
 /// Śpiewnik: jedyne wejście apki i strony do piosenek. Składa źródła —
 /// śpiewnik ([PublishedSongStore], oficjalne i ukryte) i piosenki własne
-/// ([OwnSongStore]) — i kieruje każde pytanie według puli: z przedrostka id
-/// ([SongPool.ofId]) albo podanej wprost. Brak źródła (np. strona bez
-/// własnych) to brak jego piosenek.
+/// ([OwnSongStore]) — i kieruje każde pytanie do źródła tej puli
+/// ([SongStore.pools]): z przedrostka id ([SongPool.ofId]) albo podanej
+/// wprost. Brak źródła (np. strona bez własnych) to brak jego piosenek.
+/// Zna tylko interfejsy źródeł, nie technologię za nimi.
 ///
 /// Piosenkę do pokazania daje [open]: z pełną piosenką i stanem użytkownika
-/// z [SongUserStateStore]. Ostatnio otwierane trzyma w pamięci, a zmiana
-/// własnej piosenki je stamtąd usuwa i ogłasza w [changes].
+/// z [userStates]. Ostatnio otwierane trzyma w pamięci
+/// ([OpenedSongs]), a zmiana własnej piosenki je stamtąd usuwa i ogłasza
+/// w [changes].
 ///
-/// Tylko czyta; własne piosenki zapisuje się w [own].
+/// Sam tylko czyta; zapisuje się w [own] (piosenki własne) i [userStates].
 class SongBook{
 
   final PublishedSongStore? _published;
@@ -33,38 +33,46 @@ class SongBook{
   /// Piosenki własne — także do zapisu. `null`, gdy ich nie ma (strona).
   final OwnSongStore? own;
 
-  final SongUserStateStore? _userStates;
+  /// Ocena i transpozycja otwieranych piosenek ([open]) — także do zapisu.
+  /// `null`, gdy piosenki są bez stanu użytkownika (narzędzia).
+  final SongUserStateStore? userStates;
 
   /// Ile otwartych piosenek ([open]) trzymać w pamięci.
   final int openedCapacity;
 
-  /// [userStates] — ocena i transpozycja otwieranych piosenek; bez niego
-  /// piosenki są bez stanu użytkownika (narzędzia, wątek synchronizacji).
+  /// Źródło każdej puli, która jakieś ma.
+  final Map<SongPool, SongStore> _storeOfPool;
+
+  late final OpenedSongs _opened = OpenedSongs(capacity: openedCapacity, read: _read);
+
   SongBook({
     PublishedSongStore? published,
     this.own,
-    SongUserStateStore? userStates,
+    this.userStates,
     this.openedCapacity = 40,
-  }): _published = published, _userStates = userStates {
+  }): _published = published,
+      _storeOfPool = _storesByPool([
+        if(published case final published?) published,
+        if(own case final own?) own,
+      ]) {
     _ownChanges = own?.changes.listen(_onOwnChanged);
   }
 
-  SongStore? _storeOf(SongPool pool) => pool.isOwn? own: _published;
+  static Map<SongPool, SongStore> _storesByPool(List<SongStore> stores){
+    final Map<SongPool, SongStore> byPool = {};
+    for(final store in stores){
+      for(final pool in store.pools){
+        if(byPool.containsKey(pool)) throw ArgumentError('SongBook: dwa SongStore z puli $pool.');
+        byPool[pool] = store;
+      }
+    }
+    return byPool;
+  }
 
   Iterable<SongStore> get _stores => [
     if(_published case final published?) published,
     if(own case final own?) own,
   ];
-
-  /// Otwarte piosenki (id → piosenka), od najdawniej otwieranej.
-  final LinkedHashMap<String, DisplayedSong> _opened = LinkedHashMap();
-
-  /// Trwające odczyty [open] — drugie otwarcie tej samej piosenki na nie czeka.
-  final Map<String, Future<DisplayedSong?>> _opening = {};
-
-  /// Rośnie przy każdym zapomnieniu otwartych ([_forget]) — odczyt zaczęty
-  /// wcześniej nie trafia już do pamięci.
-  int _openedGeneration = 0;
 
   StreamSubscription<Set<String>>? _ownChanges;
   final StreamController<Set<String>> _changes = StreamController.broadcast();
@@ -78,22 +86,55 @@ class SongBook{
   /// Czy spis już raz się wczytał ([load]).
   bool _loaded = false;
 
+  /// Czy już zamknięty ([close]) — także w trakcie [load].
+  bool _closed = false;
+
   /// Wczytuje spis wszystkich źródeł ([SongStore.load]); kolejne wołanie
   /// wczytuje go od nowa, zapomina otwarte piosenki ([open]) i ogłasza
-  /// to w [changes].
+  /// to w [changes]. Wołania w trakcie innego czekają na jego koniec.
+  /// Zamknięcie ([close]) w trakcie przerywa wczytywanie bez błędu; po nim
+  /// [load] rzuca.
   Future<void> load() async {
+    if(_closed) throw StateError('SongBook: zamknięty.');
+    final Future<void> loading = _loading = _loadAfter(_loading);
+    try {
+      await loading;
+    } finally {
+      if(identical(_loading, loading)) _loading = null;
+    }
+  }
+
+  /// Ostatnie trwające [load].
+  Future<void>? _loading;
+
+  // Nie `SerialQueue`: ta zaczyna dopiero w następnej mikrotasce, a [load]
+  // bez poprzedniego zaczyna od razu — [close] zaraz po nim przerywa je
+  // w trakcie wczytywania, a nie przed nim.
+  Future<void> _loadAfter(Future<void>? previous) async {
+    if(previous != null){
+      try {
+        await previous;
+      } on Object {
+        // Błąd poprzedniego dostał jego wołający.
+      }
+      // Zamknięty, czekając: jak zamknięty w trakcie.
+      if(_closed) return;
+    }
     final bool reload = _loaded;
     final Set<String> before = reload? _allIds(): const {};
     try {
       // Pętla z klamrami: DDC (strona w trybie debug) kończy `for-in` bez
       // klamer z `await` w środku po pierwszym obrocie.
       for(final store in _stores){
+        // Zamknięty w trakcie: kolejne źródła już zamknięte.
+        if(_closed) return;
         await store.load();
       }
-      _loaded = true;
+      if(!_closed) _loaded = true;
     } finally {
-      _forget();
-      if(reload){
+      _opened.forget();
+      // Zamknięty w trakcie: spisu już nie ma, `changes` zamknięte.
+      if(reload && !_closed){
         final Set<String> changed = {...before, ..._allIds()};
         if(changed.isNotEmpty) _changes.add(changed);
       }
@@ -106,10 +147,16 @@ class SongBook{
   };
 
   /// Zamyka wszystkie źródła — każde, także gdy wcześniejsze rzuci. Potem
-  /// żadna metoda nie działa.
-  Future<void> close() async {
+  /// [load] i metody czytające ze źródeł rzucają. Kolejne wołania czekają
+  /// na to samo zamknięcie.
+  Future<void> close() => _closing ??= _close();
+
+  Future<void>? _closing;
+
+  Future<void> _close() async {
+    _closed = true;
     await _ownChanges?.cancel();
-    _forget();
+    _opened.forget();
     try {
       await _published?.close();
     } finally {
@@ -127,93 +174,51 @@ class SongBook{
   ]);
 
   /// Nagłówki piosenek z puli w kolejności śpiewnika ([SongStore.headers]).
-  List<SongHeader> headers(SongPool pool) => _storeOf(pool)?.headers(pool) ?? const [];
+  List<SongHeader> headers(SongPool pool) => _storeOfPool[pool]?.headers(pool) ?? const [];
 
   /// Nagłówek piosenki o tym id z dowolnej puli. `null`, gdy jej nie ma.
-  SongHeader? header(String id) => _storeOf(SongPool.ofId(id))?.header(id);
+  SongHeader? header(String id) => _storeOfPool[SongPool.ofId(id)]?.header(id);
 
   /// Pełna piosenka o tym id z dowolnej puli. `null`, gdy jej nie ma.
-  Future<Song?> song(String id) async => await _storeOf(SongPool.ofId(id))?.song(id);
+  Future<Song?> song(String id) async => _storeOfPool[SongPool.ofId(id)]?.song(id);
 
-  /// Piosenka o tym id do pokazania — jedyna droga do [DisplayedSong].
-  /// `null`, gdy jej nie ma. Ostatnio otwierane (najwyżej [openedCapacity])
-  /// czeka w pamięci; zmieniona własna wypada z niej ([changes]).
-  Future<DisplayedSong?> open(String id){
-    if(opened(id) case final displayed?) return Future.value(displayed);
-    return _opening[id] ??= _read(id);
-  }
+  /// Piosenka o tym id do pokazania, ze stanem użytkownika. `null`, gdy jej
+  /// nie ma. Ostatnio otwierane (najwyżej [openedCapacity]) czeka
+  /// w pamięci; zmieniona własna wypada z niej ([changes]).
+  Future<DisplayedSong?> open(String id) => _opened.open(id);
 
-  Future<DisplayedSong?> _read(String id) async {
-    final int generation = _openedGeneration;
-    try {
-      final Song? song = await this.song(id);
-      if(song == null) return null;
-      final DisplayedSong displayed = DisplayedSong(song, _userStates);
-      if(generation == _openedGeneration) _remember(displayed);
-      return displayed;
-    } finally {
-      if(generation == _openedGeneration) _opening.remove(id);
-    }
-  }
+  Future<DisplayedSong?> _read(String id) async => switch(await song(id)){
+    final song? => DisplayedSong(song, userStates),
+    null => null,
+  };
 
   /// Piosenka otwarta niedawno ([open]), jeszcze w pamięci — bez czekania.
   /// `null`, gdy trzeba ją otworzyć.
-  DisplayedSong? opened(String id){
-    final DisplayedSong? displayed = _opened.remove(id);
-    if(displayed != null) _opened[id] = displayed;
-    return displayed;
-  }
+  DisplayedSong? opened(String id) => _opened.opened(id);
 
   /// Otwiera z wyprzedzeniem piosenki [ids] (np. sąsiednie strony
   /// śpiewnika) — potem [opened] daje je od razu. Błędy odczytu pomija:
   /// wyjdą przy [open].
-  void prefetch(Iterable<String> ids){
-    for(final String id in ids)
-      if(!_opened.containsKey(id) && !_opening.containsKey(id))
-        open(id).ignore();
-  }
-
-  void _remember(DisplayedSong displayed){
-    _opened[displayed.id] = displayed;
-    while(_opened.length > openedCapacity)
-      _opened.remove(_opened.keys.first);
-  }
-
-  /// Zapomina otwarte piosenki [ids] (`null` — wszystkie) i porzuca
-  /// wszystkie trwające odczyty: skończą się, ale nie trafią do pamięci.
-  void _forget([Set<String>? ids]){
-    _openedGeneration++;
-    _opening.clear();
-    if(ids == null) _opened.clear();
-    else _opened.removeWhere((id, _) => ids.contains(id));
-  }
+  void prefetch(Iterable<String> ids) => _opened.prefetch(ids);
 
   void _onOwnChanged(Set<String> ids){
-    _forget(ids);
+    _opened.forget(ids);
     _changes.add(ids);
   }
 
   /// Wszystkie piosenki z puli w kolejności [headers] ([SongStore.songs]).
-  Future<List<Song>> songs(SongPool pool) async => await _storeOf(pool)?.songs(pool) ?? const [];
+  Future<List<Song>> songs(SongPool pool) async => await _storeOfPool[pool]?.songs(pool) ?? const [];
 
   /// Piosenki pasujące do [phrase] (surowej, jak ją wpisano): id → jak
   /// pasuje ([SongSearchMatch]; reguły — [SongSearchFields.match]). Kolejność
   /// wyników ustala wołający. [pools] zawęża szukanie; `null` — wszystkie
-  /// pule. Pusta fraza — pusty wynik. Każde źródło szuka tym samym
-  /// ujednoliceniem frazy, wyniki są rozłączne (pula z id).
+  /// pule. Pusta fraza — pusty wynik. Wyniki źródeł są rozłączne (pula z id).
   Future<Map<String, SongSearchMatch>> search(String phrase, {Set<SongPool>? pools}) async {
-    final String words = searchableWords(phrase);
-    if(words.isEmpty) return {};
     final Set<SongPool> searched = pools ?? SongPool.values.toSet();
-    final Set<SongStore> stores = {
-      for(final pool in searched)
-        if(_storeOf(pool) case final store?) store,
-    };
-    if(stores.isEmpty) return {};
-    final Set<String> registeredEmails = registeredEmailsMatching(words);
     final List<Map<String, SongSearchMatch>> results = await Future.wait([
-      for(final store in stores)
-        store.search(words, pools: searched, registeredEmails: registeredEmails),
+      for(final store in _stores)
+        if(store.pools.intersection(searched) case final storePools when storePools.isNotEmpty)
+          store.search(phrase, pools: storePools),
     ]);
     return {for(final result in results) ...result};
   }
@@ -221,7 +226,10 @@ class SongBook{
   /// Osoby dodające piosenki śpiewnika z puli (oficjalne albo ukryte; dla
   /// własnych — pusto), w kolejności [headers]: id → osoby. Tylko piosenki,
   /// które je mają. Dla rankingu osób dodających.
-  Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool) async =>
-      pool.isOwn? {}: await _published?.contributorRefs(pool) ?? {};
+  Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool) async {
+    final PublishedSongStore? published = _published;
+    if(published == null || !published.pools.contains(pool)) return {};
+    return published.contributorRefs(pool);
+  }
 
 }

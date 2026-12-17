@@ -9,12 +9,12 @@ import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/own_songs/db/open_own_songs_db.dart';
 import 'package:harcapp_core/song_book/own_songs/db/own_songs_db.dart';
 import 'package:harcapp_core/song_book/own_songs/own_song_code.dart';
-import 'package:harcapp_core/song_book/own_songs/own_song_store.dart';
+import 'package:harcapp_core/song_book/own_songs/db/drift_own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
-import 'package:harcapp_core/song_book/songs_db/song_rows.dart';
-import 'package:harcapp_core/song_book/songs_db/song_search_index.dart';
+import 'package:harcapp_core/song_book/db/song_rows.dart';
+import 'package:harcapp_core/song_book/db/song_search_index.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 
@@ -114,8 +114,8 @@ void main(){
       await db.writeCodes({'own-1': _code('Zmieniona'), 'zla': _code('Naprawiona')});
       expect(await db.brokenIds(), isEmpty);
       await expectIndexed(db, {'own-1', 'zla'});
-      expect(await searchSongs(db.songTables, 'pierwsza', pools: const {SongPool.own}, registeredEmails: const {}), isEmpty);
-      expect(await searchSongs(db.songTables, 'zmieniona', pools: const {SongPool.own}, registeredEmails: const {}),
+      expect(await searchSongs(db.songTables, 'pierwsza', pools: const {SongPool.own}), isEmpty);
+      expect(await searchSongs(db.songTables, 'zmieniona', pools: const {SongPool.own}),
         {'own-1': SongSearchMatch.titleStart});
 
       expect(await db.deleteCode('own-1'), isTrue);
@@ -163,7 +163,7 @@ void main(){
     }
 
     final OwnSongsDb db = await ownSongsDbInMemory();
-    final OwnSongStore store = OwnSongStore(() async => db);
+    final DriftOwnSongStore store = DriftOwnSongStore(() async => db);
     await store.load();
     final Map<String, Song> model = {};
 
@@ -188,7 +188,7 @@ void main(){
           for(final MapEntry(key: id, value: song) in model.entries)
             if(SongSearchFields.of(song).match(phrase, registeredEmails: registered) case final match?) id: match,
         };
-        expect(await store.search(phrase, pools: const {SongPool.own}, registeredEmails: registered), expected,
+        expect(await store.search(phrase, pools: const {SongPool.own}), expected,
           reason: '$step: „$phrase”');
       }
       for(final MapEntry(key: id, value: song) in model.entries){
@@ -242,7 +242,7 @@ void main(){
     expect(await upgraded.brokenIds(), ['zla']);
     expect((await upgraded.codes()).keys, unorderedEquals(['own-1', 'own-2']));
     await expectIndexed(upgraded, {'own-1', 'own-2'});
-    expect(await searchSongs(upgraded.songTables, 'druga', pools: const {SongPool.own}, registeredEmails: const {}),
+    expect(await searchSongs(upgraded.songTables, 'druga', pools: const {SongPool.own}),
       {'own-2': SongSearchMatch.titleStart});
     final OwnSongsDb fresh = OwnSongsDb(NativeDatabase.memory());
     try {
@@ -258,16 +258,16 @@ void main(){
   group('plik na telefonie', (){
     test('piszący w trybie WAL; czytający z drugiego połączenia widzi zapisy i nie pisze', () async {
       final String path = '${tmp.path}/own_songs.db';
-      final OwnSongStore writer = OwnSongStore(() => openOwnSongsDb(path));
+      final DriftOwnSongStore writer = DriftOwnSongStore(() => openOwnSongsDb(path));
       await writer.load();
       await writer.save(Song.fromMap('own-1', jsonDecode(_code('Pierwsza'))));
 
       final OwnSongsDb readerDb = await openOwnSongsDbReadOnly(path);
-      final OwnSongStore reader = OwnSongStore(() async => readerDb);
+      final DriftOwnSongStore reader = DriftOwnSongStore(() async => readerDb);
       await reader.load();
       expect(reader.header('own-1')!.title, 'Pierwsza');
       expect(await reader.code('own-1'), await writer.code('own-1'));
-      expect(await reader.search('pierw', pools: const {SongPool.own}, registeredEmails: const {}), {'own-1': SongSearchMatch.titleStart});
+      expect(await reader.search('pierw', pools: const {SongPool.own}), {'own-1': SongSearchMatch.titleStart});
       expect((await readerDb.customSelect('PRAGMA journal_mode').getSingle()).read<String>('journal_mode'), 'wal');
 
       // Zapis w trakcie otwartego odczytu.

@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
@@ -5,14 +6,19 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
+import 'package:drift/native.dart';
 import 'package:harcapp_core/song_book/own_songs/db/own_songs_db.dart';
-import 'package:harcapp_core/song_book/own_songs/own_song_store.dart';
+import 'package:harcapp_core/song_book/own_songs/db/drift_own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/open_native.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
-import 'package:harcapp_core/song_book/songs_db/song_rows.dart';
-import 'package:harcapp_core/song_book/songs_db/song_search_index.dart';
+import 'package:harcapp_core/song_book/db/song_rows.dart';
+import 'package:harcapp_core/song_book/db/song_search_index.dart';
+import 'package:harcapp_core/song_book/published_songs/db/drift_published_song_store.dart';
+import 'package:harcapp_core/song_book/own_songs/own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/published_song_store.dart';
+import 'package:harcapp_core/song_book/song_store.dart';
+import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
@@ -40,7 +46,7 @@ class _CountingAsset implements BundledDbAsset{
 }
 
 /// Własne piosenki, których odczyt pełnej piosenki rzuca, dopóki [failing].
-class _FlakyOwnSongStore extends OwnSongStore{
+class _FlakyOwnSongStore extends DriftOwnSongStore{
   bool failing = true;
   int reads = 0;
   _FlakyOwnSongStore(super.openDb);
@@ -50,6 +56,78 @@ class _FlakyOwnSongStore extends OwnSongStore{
     if(failing) throw StateError('odczyt się nie udał');
     return super.song(id);
   }
+}
+
+/// Śpiewnik w pamięci z samymi oficjalnymi — [SongBook] zna tylko
+/// interfejs. Zapisuje, o jakie pule go pytano.
+class _OfficialOnlyStore implements PublishedSongStore{
+  final List<Set<SongPool>> searched = [];
+  final SongHeader _header = SongHeader(id: 'o!_a', title: 'A');
+  @override
+  Set<SongPool> get pools => const {SongPool.official};
+  @override
+  Future<void> load() async {}
+  @override
+  Future<void> close() async {}
+  @override
+  List<String> get errors => const [];
+  @override
+  List<SongHeader> headers(SongPool pool){
+    assert(pools.contains(pool));
+    return [_header];
+  }
+  @override
+  SongHeader? header(String id) => id == _header.id? _header: null;
+  @override
+  Future<Song?> song(String id) async => null;
+  @override
+  Future<List<Song>> songs(SongPool pool) async {
+    assert(pools.contains(pool));
+    return const [];
+  }
+  @override
+  Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) async {
+    assert(pools.every(this.pools.contains));
+    searched.add(pools);
+    return {'o!_a': SongSearchMatch.titleStart};
+  }
+  @override
+  Future<Map<String, List<ContributorRef>>> contributorRefs(SongPool pool) async {
+    assert(pools.contains(pool));
+    return {'o!_a': const [ContributorRef(emailRef: 'a@b.pl')]};
+  }
+}
+
+/// [_OfficialOnlyStore], którego [load] kończy się, gdy test dokończy [loading].
+class _SlowOfficialStore extends _OfficialOnlyStore{
+  final Completer<void> loading = Completer();
+  int loads = 0;
+  @override
+  Future<void> load(){
+    loads++;
+    return loading.future;
+  }
+}
+
+/// [_OfficialOnlyStore]: każde [load] kończy się, gdy test dokończy jego
+/// [Completer] z [loads]. Liczy zamknięcia.
+class _StepOfficialStore extends _OfficialOnlyStore{
+  final List<Completer<void>> loads = [];
+  int closes = 0;
+  @override
+  Future<void> load(){
+    final Completer<void> loading = Completer();
+    loads.add(loading);
+    return loading.future;
+  }
+  @override
+  Future<void> close() async => closes++;
+}
+
+/// [_OfficialOnlyStore] z pulą, którą ma też źródło własnych.
+class _OwnPoolStore extends _OfficialOnlyStore{
+  @override
+  Set<SongPool> get pools => const {SongPool.official, SongPool.own};
 }
 
 /// Stan użytkownika w pamięci.
@@ -63,8 +141,6 @@ class _UserStates implements SongUserStateStore{
   @override
   Future<void> setChordShift(String songId, int chordShift) async =>
       states[songId] = SongUserState(rate: of(songId).rate, chordShift: chordShift);
-  @override
-  Stream<String> get changes => const Stream.empty();
 }
 
 String _ownCode(String title, String text) => jsonEncode({
@@ -137,8 +213,9 @@ void main(){
 
     test('wiersz: kolumny nagłówka, a w indeksie miejsce, „czy ma chwyty” jak w apce i słowa do szukania', (){
       final (id, song) = yaml.official.firstWhere((s) => (s.$2['hid_titles'] as List?)?.isNotEmpty??false);
-      final Song(:header, :content) = Song.fromMap(id, song);
-      final rows = songRows(Song(header, content), position: 3);
+      final Song parsed = Song.fromMap(id, song);
+      final Song(:header, :content) = parsed;
+      final rows = songRows(parsed, position: 3);
       final row = rows.song;
       expect(row.title.value, header.title);
       expect(jsonDecode(row.performers.value), header.performers);
@@ -148,7 +225,7 @@ void main(){
       expect(index.songId.value, id);
       expect(index.position.value, 3);
       expect(index.hasChords.value, content.hasChords);
-      final search = SongSearchFields.of(Song(header, content));
+      final search = SongSearchFields.of(parsed);
       expect(rows.search, songSearchRows(id, search));
       expect(rows.search.take(1 + content.hidTitles.length).map((r) => r.words),
           [header.title, ...content.hidTitles].map(searchableWords).where((w) => w.isNotEmpty));
@@ -243,16 +320,16 @@ void main(){
   group('SongBook', (){
 
     late OwnSongsDb db;
-    late OwnSongStore own;
+    late DriftOwnSongStore own;
     late SongBook book;
 
     Song ownSong(String id, String title, String text) => Song.fromMap(id, jsonDecode(_ownCode(title, text)));
 
     setUp(() async {
       db = await ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
-      own = OwnSongStore(() async => db);
+      own = DriftOwnSongStore(() async => db);
       book = SongBook(
-        published: PublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()),
+        published: DriftPublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()),
         own: own,
       );
       await book.load();
@@ -308,7 +385,7 @@ void main(){
 
     test('nakładające się pierwsze load otwierają bazę raz', () async {
       int opened = 0;
-      final OwnSongStore store = OwnSongStore(() async {
+      final DriftOwnSongStore store = DriftOwnSongStore(() async {
         opened++;
         return ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')});
       });
@@ -319,7 +396,7 @@ void main(){
     });
 
     test('bez bazy — same własne piosenki', () async {
-      final onlyOwn = SongBook(own: OwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')})));
+      final onlyOwn = SongBook(own: DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')})));
       await onlyOwn.load();
       expect(onlyOwn.headers(SongPool.official), isEmpty);
       expect(onlyOwn.header('own-1')!.title, 'Zielona piosenka');
@@ -330,7 +407,7 @@ void main(){
     });
 
     test('bez własnych — sam śpiewnik', () async {
-      final onlyPublished = SongBook(published: PublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()));
+      final onlyPublished = SongBook(published: DriftPublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()));
       await onlyPublished.load();
       expect(onlyPublished.own, isNull);
       expect(onlyPublished.headers(SongPool.own), isEmpty);
@@ -436,8 +513,6 @@ void main(){
       await own.save(ownSong('own-2', 'Ala ma kota', 'tekst'));
       expect((await allOwnSongCodes(db))['zla'], 'to nie json');
 
-      // Zepsutej nie ma w spisie — nie da się jej usunąć.
-      expect(await own.delete('zla'), isFalse);
       await own.delete('own-2');
       expect((await allOwnSongCodes(db))['zla'], 'to nie json');
 
@@ -446,6 +521,23 @@ void main(){
       expect(book.header('zla')!.title, 'Naprawiona');
       expect(book.errors, isEmpty);
       expect(jsonDecode((await own.code('zla'))!)['title'], 'Naprawiona');
+    });
+
+    test('zepsutą własną piosenkę da się usunąć', () async {
+      await db.writeCodes({'zla': 'to nie json'});
+      await book.load();
+      final List<Set<String>> changes = [];
+      final subscription = own.changes.listen(changes.add);
+
+      expect(await own.delete('zla'), isTrue);
+      expect(book.errors, isEmpty);
+      expect((await allOwnSongCodes(db)).containsKey('zla'), isFalse);
+      expect(await own.delete('zla'), isFalse);
+      expect(book.headers(SongPool.own).map((h) => h.id), ['own-1']);
+
+      await pumpEventQueue();
+      expect(changes, [{'zla'}]);
+      await subscription.cancel();
     });
 
     test('zapis wielu naraz, a złe id nie zmienia niczego', () async {
@@ -583,7 +675,7 @@ void main(){
       // Zostaje w bazie, jak każda zepsuta własna piosenka.
       await own.save(ownSong('own-2', 'Ala ma kota', 'tekst'));
       expect((await allOwnSongCodes(db))[id], isNotNull);
-      expect(await own.search('Podróbka', pools: const {SongPool.own}, registeredEmails: const {}), isEmpty);
+      expect(await own.search('Podróbka', pools: const {SongPool.own}), isEmpty);
     });
   });
 
@@ -591,17 +683,17 @@ void main(){
 
     const String published = 'o!_a_c_g_f@dh_natalia_gwizd';
 
-    late OwnSongStore own;
+    late DriftOwnSongStore own;
     late _UserStates userStates;
     late SongBook book;
 
     Song ownSong(String id, String title, String text) => Song.fromMap(id, jsonDecode(_ownCode(title, text)));
 
     setUp(() async {
-      own = OwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'Pierwsza zwrotka')}));
+      own = DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'Pierwsza zwrotka')}));
       userStates = _UserStates();
       book = SongBook(
-        published: PublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()),
+        published: DriftPublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()),
         own: own,
         userStates: userStates,
         openedCapacity: 2,
@@ -704,6 +796,17 @@ void main(){
       expect((await book.open('own-1'))!.content.text, startsWith('Nowa zwrotka'));
     });
 
+    test('zamknięcie w trakcie ponownego load: load kończy się bez błędu', () async {
+      final List<Set<String>> changes = [];
+      final subscription = book.changes.listen(changes.add);
+      final Future<void> reloading = book.load();
+      await book.close();
+      await reloading;
+      await pumpEventQueue();
+      expect(changes, isEmpty);
+      await subscription.cancel();
+    });
+
     test('ponowne load zapomina otwarte i ogłasza w changes wszystkie piosenki', () async {
       final List<Set<String>> changes = [];
       final subscription = book.changes.listen(changes.add);
@@ -714,6 +817,194 @@ void main(){
       expect(changes, hasLength(1));
       expect(changes.single, containsAll([published, 'own-1']));
       await subscription.cancel();
+    });
+  });
+  group('źródła: cykl życia i pule', (){
+
+    Matcher throwsStateErrorNow = throwsA(isA<StateError>());
+
+    /// Każda metoda źródła poza `pools` i `close` rzuca [StateError].
+    Future<void> expectUnusable(SongStore store) async {
+      expect(() => store.errors, throwsStateErrorNow);
+      expect(() => store.headers(store.pools.first), throwsStateErrorNow);
+      expect(() => store.header('o!_a'), throwsStateErrorNow);
+      await expectLater(store.song(store.pools.first.idPrefix), throwsStateError);
+      await expectLater(store.songs(store.pools.first), throwsStateError);
+      await expectLater(store.search('a', pools: store.pools), throwsStateError);
+      await expectLater(store.search('', pools: store.pools), throwsStateError);
+      switch(store){
+        case PublishedSongStore():
+          await expectLater(store.contributorRefs(SongPool.official), throwsStateError);
+        case OwnSongStore():
+          await expectLater(store.code('own-1'), throwsStateError);
+          await expectLater(store.save(Song.fromMap('own-2', jsonDecode(_ownCode('Druga', 'tekst')))), throwsStateError);
+          await expectLater(store.saveAll(const []), throwsStateError);
+          await expectLater(store.delete('own-1'), throwsStateError);
+      }
+    }
+
+    test('śpiewnik: przed load i po close każda metoda rzuca', () async {
+      final store = DriftPublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath());
+      expect(store.pools, {SongPool.official, SongPool.hidden});
+      await expectUnusable(store);
+      await store.load();
+      expect(store.headers(SongPool.official), isNotEmpty);
+      await store.close();
+      await store.close();
+      await expectUnusable(store);
+      await expectLater(store.load(), throwsStateError);
+    });
+
+    test('śpiewnik: nakładające się pierwsze load otwierają bazę raz', () async {
+      int opened = 0;
+      final store = DriftPublishedSongStore(() async {
+        opened++;
+        return PublishedSongsDb(NativeDatabase.memory());
+      });
+      await Future.wait([store.load(), store.load(), store.load()]);
+      expect(opened, 1);
+      expect(store.headers(SongPool.official), isEmpty);
+      await store.close();
+    });
+
+    test('śpiewnik: close w trakcie otwierania bazy zamyka ją, store zostaje zamknięty', () async {
+      final Completer<PublishedSongsDb> opening = Completer();
+      final store = DriftPublishedSongStore(() => opening.future);
+      final Future<void> loading = store.load();
+      final Future<void> closing = store.close();
+      await pumpEventQueue();
+
+      final PublishedSongsDb db = PublishedSongsDb(NativeDatabase.memory());
+      opening.complete(db);
+      await loading;
+      await closing;
+      await expectUnusable(store);
+      await expectLater(store.load(), throwsStateError);
+      // Baza zamknięta — nie wycieka.
+      await expectLater(db.readHeaders(), throwsA(anything));
+    });
+
+    test('SongBook: close w trakcie load — load kończy się bez błędu i nie wczytuje kolejnych źródeł', () async {
+      final slow = _SlowOfficialStore();
+      int ownOpened = 0;
+      final book = SongBook(published: slow, own: DriftOwnSongStore(() {
+        ownOpened++;
+        return ownSongsDbInMemory(const {});
+      }));
+      final Future<void> loading = book.load();
+      await book.close();
+      slow.loading.complete();
+      await loading;
+      expect(slow.loads, 1);
+      // `own.load` po zamknięciu rzuciłby StateError.
+      expect(ownOpened, 0);
+      await expectLater(book.load(), throwsStateError);
+    });
+
+    test('SongBook: load w trakcie innego czeka na jego koniec, potem ogłasza zmiany raz', () async {
+      final store = _StepOfficialStore();
+      final book = SongBook(published: store);
+      final List<Set<String>> changes = [];
+      final subscription = book.changes.listen(changes.add);
+
+      final Future<void> first = book.load();
+      final Future<void> second = book.load();
+      await pumpEventQueue();
+      expect(store.loads, hasLength(1));
+
+      store.loads[0].complete();
+      await first;
+      await pumpEventQueue();
+      expect(store.loads, hasLength(2));
+      expect(changes, isEmpty);
+
+      store.loads[1].complete();
+      await second;
+      await pumpEventQueue();
+      expect(changes, [{'o!_a'}]);
+      await subscription.cancel();
+      await book.close();
+    });
+
+    test('SongBook: błąd load nie zatrzymuje czekającego', () async {
+      final store = _StepOfficialStore();
+      final book = SongBook(published: store);
+      final Future<void> first = book.load();
+      final Future<void> second = book.load();
+      store.loads[0].completeError(StateError('zepsuta baza'));
+      await expectLater(first, throwsStateError);
+      await pumpEventQueue();
+      store.loads[1].complete();
+      await second;
+      expect(book.headers(SongPool.official), hasLength(1));
+      await book.close();
+    });
+
+    test('SongBook: close, gdy load czeka na poprzednie — czekające kończy się bez błędu i nie wczytuje', () async {
+      final store = _StepOfficialStore();
+      final book = SongBook(published: store);
+      final Future<void> first = book.load();
+      final Future<void> second = book.load();
+      await book.close();
+      store.loads[0].complete();
+      await first;
+      await second;
+      expect(store.loads, hasLength(1));
+      await expectLater(book.load(), throwsStateError);
+    });
+
+    test('SongBook: close kilka razy — źródła zamknięte raz, każde wołanie czeka na koniec', () async {
+      final store = _StepOfficialStore();
+      final book = SongBook(published: store);
+      final Future<void> closing = book.close();
+      final Future<void> again = book.close();
+      await Future.wait([closing, again]);
+      await book.close();
+      expect(store.closes, 1);
+    });
+
+    test('SongBook: dwa źródła tej samej puli — ArgumentError', (){
+      expect(() => SongBook(
+        published: _OwnPoolStore(),
+        own: DriftOwnSongStore(() => ownSongsDbInMemory(const {})),
+      ), throwsArgumentError);
+    });
+
+    test('własne: przed load i po close każda metoda rzuca', () async {
+      final store = DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')}));
+      expect(store.pools, {SongPool.own});
+      await expectUnusable(store);
+      await store.load();
+      expect(store.headers(SongPool.own), isNotEmpty);
+      await store.close();
+      await store.close();
+      await expectUnusable(store);
+      await expectLater(store.load(), throwsStateError);
+    });
+
+    test('spis bez kopiowania przy każdym wołaniu i niezmienny', () async {
+      final store = DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')}));
+      await store.load();
+      addTearDown(store.close);
+      expect(store.headers(SongPool.own), same(store.headers(SongPool.own)));
+      expect(() => store.headers(SongPool.own).clear(), throwsUnsupportedError);
+      expect(() => store.errors.add('x'), throwsUnsupportedError);
+    });
+
+    test('SongBook pyta źródło tylko o jego pule', () async {
+      final fake = _OfficialOnlyStore();
+      final book = SongBook(published: fake);
+      await book.load();
+      expect(book.headers(SongPool.official).single.id, 'o!_a');
+      expect(book.headers(SongPool.hidden), isEmpty);
+      expect(book.header('oc!_a'), isNull);
+      expect(await book.songs(SongPool.hidden), isEmpty);
+      expect(await book.contributorRefs(SongPool.hidden), isEmpty);
+      expect((await book.contributorRefs(SongPool.official)).keys, ['o!_a']);
+      expect(await book.search('a', pools: {SongPool.hidden, SongPool.own}), isEmpty);
+      expect(await book.search('a'), {'o!_a': SongSearchMatch.titleStart});
+      expect(fake.searched, [{SongPool.official}]);
+      await book.close();
     });
   });
 }

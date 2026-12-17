@@ -13,4 +13,12 @@ void main(){
     expect(const SongUserState(chordShift: 1), isNot(SongUserState.none));
   });
 
+  test('transpozycja w jednej oktawie: 0–11', (){
+    expect(normalizedChordShift(0), 0);
+    expect(normalizedChordShift(11), 11);
+    expect(normalizedChordShift(12), 0);
+    expect(normalizedChordShift(13), 1);
+    expect(normalizedChordShift(-1), 11);
+  });
+
 }

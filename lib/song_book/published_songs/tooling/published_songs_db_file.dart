@@ -9,14 +9,14 @@ import '../../../values/people/contributor_ref.dart';
 import '../../../values/people/email.dart';
 import '../../song.dart';
 import '../../song_map_keys.dart';
-import '../../songs_db/song_rows.dart';
-import '../../songs_db/song_search_index.dart';
+import '../../db/song_rows.dart';
+import '../../db/song_search_index.dart';
 import '../db/published_songs_db.dart';
 import 'published_songs_yaml.dart';
 
 /// Plik bazy śpiewnika na dysku: budowanie z YAML-i (generator) i odczyt
 /// (narzędzia, testy). Apka i strona otwierają ten sam plik z assetów przez
-/// `PublishedSongStore`.
+/// `DriftPublishedSongStore`.
 ///
 /// Bez Fluttera, ale z `dart:io` — nie na webie.
 class PublishedSongsDbFile{
@@ -84,7 +84,7 @@ class PublishedSongsDbFile{
   /// piosenki mają różne zapisy.
   static Future<void> _verify(String path, List<Song> expected) => _withDb(path, (db) async {
     final List<Song> stored = await _readAll(db);
-    final (:headers, :errors) = await readSongHeaders(db.songTables);
+    final (:headers, :errors) = await db.readHeaders();
     if(errors.isNotEmpty)
       throw StateError('Nagłówki nie do odczytania: ${errors.join(', ')}');
     final Map<String, SongHeader> headersById = {for(final header in headers) header.id: header};
@@ -115,12 +115,12 @@ class PublishedSongsDbFile{
       BundledDbFile.readVersion(path, infoTable: PublishedSongsDb.infoTable);
 
   /// Piosenki z pliku bazy [path] w kolejności śpiewnika: najpierw oficjalne,
-  /// potem ukryte — tak, jak czyta je apka ([readSongs]).
+  /// potem ukryte — tak, jak czyta je apka ([PublishedSongsDb.readSongs]).
   static Future<List<Song>> read(String path) => _withDb(path, _readAll);
 
   static Future<List<Song>> _readAll(PublishedSongsDb db) async => [
     for(final pool in const [SongPool.official, SongPool.hidden])
-      ...await readSongs(db.songTables, pool),
+      ...await db.readSongs(pool),
   ];
 
   /// [read] na bazie z pliku [path], otwartej tylko do odczytu — przez

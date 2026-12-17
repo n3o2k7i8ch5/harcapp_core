@@ -60,7 +60,7 @@ void main() {
 
   group('SongRaw.fromSong', () {
     test('lists are copies: editing the raw works on const defaults and leaves the song alone', () {
-      final song = Song(SongHeader(id: 'own-1', title: 'Tytuł'), SongContent(SongBody.empty));
+      final song = Song(id: 'own-1', title: 'Tytuł', content: SongContent(SongBody.empty));
       final raw = SongRaw.fromSong(song);
 
       raw.contribRefs.add(const ContributorRef(emailRef: 'a@b.pl'));
@@ -81,8 +81,8 @@ void main() {
 
     test('editing the raw of a filled song does not change the song', () {
       final song = Song(
-        SongHeader(id: 'own-1', title: 'Tytuł', tags: ['#Ognisko'], performers: ['Wykonawca']),
-        SongContent(SongBody.empty, authors: ['Autor'], contribRefs: [const ContributorRef(emailRef: 'a@b.pl')]),
+        id: 'own-1', title: 'Tytuł', tags: ['#Ognisko'], performers: ['Wykonawca'],
+        content: SongContent(SongBody.empty, authors: ['Autor'], contribRefs: [const ContributorRef(emailRef: 'a@b.pl')]),
       );
       final raw = SongRaw.fromSong(song);
 

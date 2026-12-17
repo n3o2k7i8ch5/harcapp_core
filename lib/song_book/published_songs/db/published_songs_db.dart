@@ -1,9 +1,16 @@
 import 'package:drift/drift.dart';
+import 'package:harcapp_core/values/people/contributor_ref.dart';
 
-import '../../songs_db/songs_schema.dart';
+import '../../song.dart';
+import '../../song_search_fields.dart';
+import '../../db/song_headers.dart';
+import '../../db/song_search_index.dart';
+import '../../db/songs_schema.dart';
+import 'song_from_rows.dart';
+import 'song_pool_filter.dart';
 import 'published_songs_db.drift.dart';
 
-export '../../songs_db/songs_schema.dart';
+export '../../db/songs_schema.dart';
 
 /// Dane o pliku bazy: klucz → wartość (np. wersja, [BundledDbFile.versionKey]).
 @DataClassName('PublishedSongsDbInfoRow')
@@ -45,5 +52,65 @@ class PublishedSongsDb extends $PublishedSongsDb{
     // W apce, na stronie i w generatorze.
     beforeOpen: (details) => songTables.applyPragmas(),
   );
+
+  /// Nagłówki wszystkich piosenek w kolejności śpiewnika ([readSongHeaders]).
+  Future<({List<SongHeader> headers, List<String> errors})> readHeaders() => readSongHeaders(songTables);
+
+  /// Piosenka [id] cała, z tabel ([readSongs] — te same straty); `null`, gdy
+  /// jej nie ma.
+  Future<Song?> readSong(String id) async =>
+      (await _readSongsWhere((songId) => songId.equals(id))).firstOrNull;
+
+  /// Piosenki z puli [pool] (oficjalnej albo ukrytej) w kolejności
+  /// [SongIndex.position] — złożone z kolumn i wierszy części, bez żadnej
+  /// kopii mapy. Zepsuta piosenka — [FormatException] z jej id.
+  ///
+  /// Tylko to, co niosą tabele ([songRows]): bez pierwowzoru, z ujednoliconym
+  /// adresem osoby dodającej. Dla śpiewnika to cała piosenka.
+  Future<List<Song>> readSongs(SongPool pool) => _readSongsWhere((id) => songInPool(id, pool));
+
+  /// Piosenki, których id spełnia [where], w kolejności śpiewnika. Części
+  /// i osoby czytane po tym samym warunku na swoim `song_id` — po kluczu,
+  /// bez złączenia.
+  Future<List<Song>> _readSongsWhere(Expression<bool> Function(Expression<String> id) where) async {
+    final $SongsTable table = songTables.songs;
+    final $SongIndexTable index = songTables.songIndex;
+    final List<SongRow> songs = [
+      for(final row in await (select(table).join([
+        innerJoin(index, index.songId.equalsExp(table.id), useColumns: false),
+      ])
+        ..where(where(table.id))
+        ..orderBy([OrderingTerm.asc(index.position)])
+      ).get())
+        row.readTable(table),
+    ];
+    final List<SongPartRow> parts = await (select(songTables.songParts)
+      ..where((p) => where(p.songId))
+      ..orderBy([(p) => OrderingTerm.asc(p.songId), (p) => OrderingTerm.asc(p.position)])
+    ).get();
+    final List<SongContributorRow> contributors = await (select(songTables.songContributors)
+      ..where((c) => where(c.songId))
+      ..orderBy([(c) => OrderingTerm.asc(c.songId), (c) => OrderingTerm.asc(c.position)])
+    ).get();
+    return songsFromRows(songs, parts, contributors);
+  }
+
+  /// Osoby dodające piosenki z puli [pool], w kolejności [SongIndex.position]:
+  /// id → osoby. Tylko piosenki, które je mają.
+  Future<Map<String, List<ContributorRef>>> readContributorRefs(SongPool pool) async {
+    final $SongContributorsTable contributors = songTables.songContributors;
+    final $SongIndexTable index = songTables.songIndex;
+    final List<TypedResult> rows = await (select(contributors).join([
+      innerJoin(index, index.songId.equalsExp(contributors.songId), useColumns: false),
+    ])
+      ..where(songInPool(contributors.songId, pool))
+      ..orderBy([OrderingTerm.asc(index.position), OrderingTerm.asc(contributors.position)])
+    ).get();
+    return contributorRefsFromRows([for(final row in rows) row.readTable(contributors)]);
+  }
+
+  /// Szukanie w indeksie piosenek z [pools] ([searchSongs]).
+  Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) =>
+      searchSongs(songTables, phrase, pools: pools);
 
 }

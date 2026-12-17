@@ -267,22 +267,17 @@ class SongRaw{
   }
 
   /// Nagłówek z bieżących pól — tak tę piosenkę pokazałby spis.
-  SongHeader get header => _headerWith(hasChords: hasChords);
+  SongHeader get header => toSong().header;
 
-  /// Piosenka z bieżących pól, treść liczona raz — [header] sam liczy ją dla
-  /// `hasChords`, więc kto potrzebuje obu, bierze je stąd.
-  Song toSong(){
-    final SongContent content = this.content;
-    return Song(_headerWith(hasChords: content.hasChords), content);
-  }
-
-  SongHeader _headerWith({required bool hasChords}) => SongHeader(
+  /// Piosenka z bieżących pól; treść liczona przy każdym wołaniu, więc kto
+  /// potrzebuje nagłówka i treści, bierze je z jednej piosenki.
+  Song toSong() => Song(
     id: id,
     title: title.trim(),
     performers: _filled(performers),
     youtubeVideoId: youtubeVideoId,
     tags: tags,
-    hasChords: hasChords,
+    content: content,
   );
 
   /// Treść z bieżących części — liczona przy każdym odczycie, bo edytor

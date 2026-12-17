@@ -10,8 +10,9 @@ export 'songs_schema.drift.dart';
 // Wspólny schemat piosenek: te same tabele w każdej bazie piosenek
 // (śpiewnik — `PublishedSongsDb`, piosenki własne — `OwnSongsDb`). Kod Drift generowany modułowo (`build.yaml`):
 // klasy tabel i wierszy powstają raz, tutaj, a nie osobno w każdej bazie —
-// dlatego jeden kod zapisu, odczytu i szukania (`song_rows.dart`,
-// `song_search_index.dart`) działa na każdej bazie przez [SongTables].
+// dlatego jeden kod zapisu, odczytu nagłówków i szukania (`song_rows.dart`,
+// `song_headers.dart`, `song_search_index.dart`) działa na każdej bazie przez
+// [SongTables].
 //
 // Pole piosenki leży w jednym miejscu: kolumna na pole w [Songs], części
 // w [SongParts], osoby dodające w [SongContributors]. Pula wynika
@@ -25,7 +26,7 @@ export 'songs_schema.drift.dart';
 // - adres osoby dodającej jest ujednolicony (`songRows`).
 // Baza piosenek własnych (`OwnSongsDb`) bierze więc z tych tabel tylko
 // nagłówki, indeks i szukanie, a pełną piosenkę czyta ze swojego źródła
-// prawdy — kodu piosenki — nie z `readSong`/`readSongs`.
+// prawdy — kodu piosenki — nie z `PublishedSongsDb.readSong`/`readSongs` (`songsFromRows`).
 
 @DataClassName('SongRow')
 class Songs extends Table{

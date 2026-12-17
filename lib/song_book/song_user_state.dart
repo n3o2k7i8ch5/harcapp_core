@@ -28,8 +28,20 @@ final class SongUserState{
 
 }
 
-/// Magazyn stanu użytkownika ([SongUserState]) po id piosenki. W apce —
-/// pamięć telefonu synchronizowana z kontem, na stronie — przeglądarka.
+/// Transpozycja sprowadzona do jednej oktawy: 0–11 półtonów w górę.
+/// Magazyny zapisują zmiany użytkownika ([SongUserStateStore.setChordShift])
+/// po tej normalizacji.
+int normalizedChordShift(int chordShift) => chordShift % 12;
+
+/// Magazyn stanu użytkownika ([SongUserState]) po id piosenki: odczyt i
+/// zapis zmian użytkownika (ocena, transpozycja chwytów).
+///
+/// Implementują go apka (pamięć telefonu synchronizowana z kontem) i strona
+/// (pamięć przeglądarki, bez synchronizacji). Otwarta piosenka
+/// (`DisplayedSong`) czyta z niego swój stan na bieżąco.
+///
+/// Nowy stan jest w [of] od razu po wywołaniu zapisu (przed końcem jego
+/// `Future`); `Future` kończy się, gdy stan jest zapisany na trwałe.
 ///
 /// Metody zapisu to zmiany użytkownika. Magazyn, który synchronizuje stan,
 /// sam oznacza je do wysłania.
@@ -41,11 +53,8 @@ abstract interface class SongUserStateStore{
   /// Ustawia ocenę; `null` kasuje ocenę.
   Future<void> setRate(String songId, SongRate? rate);
 
-  /// Ustawia transpozycję chwytów.
+  /// Ustawia transpozycję chwytów, znormalizowaną
+  /// ([normalizedChordShift]).
   Future<void> setChordShift(String songId, int chordShift);
-
-  /// Id piosenek, których stan się zmienił — także nie przez użytkownika
-  /// (np. synchronizacja).
-  Stream<String> get changes;
 
 }

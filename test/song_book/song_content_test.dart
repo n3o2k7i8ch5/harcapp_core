@@ -20,9 +20,7 @@ class _States implements SongUserStateStore{
   @override
   Future<void> setRate(String songId, SongRate? rate) async {}
   @override
-  Future<void> setChordShift(String songId, int chordShift) async => this.chordShift = chordShift;
-  @override
-  Stream<String> get changes => const Stream.empty();
+  Future<void> setChordShift(String songId, int chordShift) async {}
 }
 
 SongContent _content(String chords) => SongContent(SongBody(parts: [SongStanza('a', chords)]));
@@ -67,6 +65,15 @@ void main(){
       expect(SongRaw.fromApiRespMap('o!_x', map).hasChords, isFalse);
       expect(SongRaw.fromApiRespMap('o!_x', map).content.hasChords, isFalse);
       expect(SongText(SongBody(parts: [SongStanza('a', ' C')])).hasChords, isTrue);
+    });
+
+    test('nagłówek piosenki zgodny z treścią: hasChords z treści', (){
+      expect(Song(id: 'o!_x', title: 'X', content: _content('a C')).header.hasChords, isTrue);
+      expect(Song(id: 'o!_x', title: 'X', content: _content(' ')).header.hasChords, isFalse);
+      final song = Song(id: 'own-1', title: 'X', performers: ['A'], tags: ['#t'], youtubeVideoId: 'dQw4w9WgXcQ', content: _content(''));
+      expect((song.header.id, song.header.title, song.header.youtubeVideoId), ('own-1', 'X', 'dQw4w9WgXcQ'));
+      expect(song.header.performers, ['A']);
+      expect(song.header.tags, ['#t']);
     });
 
     test('części: tekst i chwyty dopełnione do tej samej liczby linii', (){
@@ -145,9 +152,8 @@ void main(){
   });
 
   group('DisplayedSong', (){
-    final header = SongHeader(id: 'o!_x', title: 'X');
     DisplayedSong displayed(SongContent content, [SongUserStateStore? states]) =>
-        DisplayedSong(Song(header, content), states);
+        DisplayedSong(Song(id: 'o!_x', title: 'X', content: content), states);
 
     test('chwyty przesunięte o transpozycję użytkownika', (){
       final content = _content('a C\nG');

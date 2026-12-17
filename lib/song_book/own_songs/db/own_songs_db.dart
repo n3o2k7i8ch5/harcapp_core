@@ -1,12 +1,15 @@
 import 'package:drift/drift.dart';
 
 import '../../song.dart';
-import '../../songs_db/song_rows.dart';
-import '../../songs_db/songs_schema.dart';
+import '../../song_search_fields.dart';
+import '../../db/song_headers.dart';
+import '../../db/song_search_index.dart';
+import '../../db/song_rows.dart';
+import '../../db/songs_schema.dart';
 import '../own_song_code.dart';
 import 'own_songs_db.drift.dart';
 
-export '../../songs_db/songs_schema.dart';
+export '../../db/songs_schema.dart';
 
 /// Kody piosenek własnych — źródło prawdy bazy [OwnSongsDb]. Kod to mapa
 /// piosenki w JSON (format wymiany, `own_song_code.dart`); wiersz na
@@ -82,6 +85,15 @@ class OwnSongsDb extends $OwnSongsDb{
   Future<List<String>> brokenIds() async => [
     for(final row in await (select(ownSongCodes)..where((c) => c.broken)).get()) row.id,
   ];
+
+  /// Nagłówki z indeksu, w kolejności indeksu ([readSongHeaders]).
+  /// Pełnej piosenki z tabel nie ma celowo — oddają ją ze stratą, czyta się
+  /// ją z kodu ([code]).
+  Future<({List<SongHeader> headers, List<String> errors})> readHeaders() => readSongHeaders(songTables);
+
+  /// Szukanie w indeksie piosenek z [pools] ([searchSongs]).
+  Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) =>
+      searchSongs(songTables, phrase, pools: pools);
 
   /// Zapisuje [codes] (id → kod) — nowe i zmienione piosenki — w jednej
   /// transakcji: wszystkie albo żaden. Kod, którego nie da się odczytać,

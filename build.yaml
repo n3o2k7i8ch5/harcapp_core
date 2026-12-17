@@ -21,7 +21,7 @@ targets:
       drift_dev:analyzer:
         enabled: true
         generate_for: &drift_files
-          - lib/song_book/songs_db/**
+          - lib/song_book/db/**
           - lib/song_book/published_songs/db/**
           - lib/song_book/own_songs/db/**
       drift_dev:modular:
