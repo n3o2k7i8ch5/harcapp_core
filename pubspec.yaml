@@ -67,6 +67,7 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  shared_preferences_platform_interface: ^2.4.2
 
   # Autogeneration of code
   analyzer: ^13.3.0
