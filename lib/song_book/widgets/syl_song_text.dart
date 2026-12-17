@@ -32,6 +32,10 @@ class SylSongLayout{
   /// tekstu, więc bez przesunięcia stoi nieco przed sylabą.
   static const double chordNudge = 0.04;
 
+  /// Obniżenie chwytu (w ułamku rozmiaru czcionki tekstu) — bliżej sylaby,
+  /// w miejsce nad małymi literami, które zostawia wysokość czcionki.
+  static const double chordDrop = 0.08;
+
   /// Znak pauzy na ekranie (w zapisie [kSylPauseMark]).
   static const String pauseGlyph = '•';
 
@@ -224,6 +228,7 @@ class SylSongText extends StatelessWidget{
 
   Widget _line(SylRow row, SylSongLayout layout){
     if(row.cells.isEmpty) return Text('', style: layout.textStyle);
+    final double fontSize = layout.textStyle.fontSize ?? TextSizeProvider.defFontSize;
     TextStyle shade(TextStyle style, bool lighter) => lighter? style.copyWith(color: lighterColor): style;
 
     if(!row.hasChords)
@@ -246,20 +251,24 @@ class SylSongText extends StatelessWidget{
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  GestureDetector(
-                    behavior: HitTestBehavior.opaque,
-                    onTap: onChordsTap,
-                    onLongPress: onChordsLongPress,
-                    child: SizedBox(
-                      width: pause? pauseWidth: row.widths[i],
-                      child: Padding(
-                        padding: EdgeInsets.only(left: pause? 0: SylSongLayout.chordNudge*(layout.textStyle.fontSize ?? TextSizeProvider.defFontSize)),
-                        child: Text(
-                          cell.chord ?? '',
-                          style: shade(layout.chordStyle, row.lighter[i]),
-                          textAlign: pause? TextAlign.center: TextAlign.start,
-                          softWrap: false,
-                          overflow: TextOverflow.visible,
+                  // Na miejscu nad małymi literami, które zostawia wysokość czcionki.
+                  Transform.translate(
+                    offset: Offset(0, SylSongLayout.chordDrop*fontSize),
+                    child: GestureDetector(
+                      behavior: HitTestBehavior.opaque,
+                      onTap: onChordsTap,
+                      onLongPress: onChordsLongPress,
+                      child: SizedBox(
+                        width: pause? pauseWidth: row.widths[i],
+                        child: Padding(
+                          padding: EdgeInsets.only(left: pause? 0: SylSongLayout.chordNudge*fontSize),
+                          child: Text(
+                            cell.chord ?? '',
+                            style: shade(layout.chordStyle, row.lighter[i]),
+                            textAlign: pause? TextAlign.center: TextAlign.start,
+                            softWrap: false,
+                            overflow: TextOverflow.visible,
+                          ),
                         ),
                       ),
                     ),
@@ -271,7 +280,7 @@ class SylSongText extends StatelessWidget{
                         SizedBox(
                           width: pauseWidth,
                           child: Transform.translate(
-                            offset: Offset(0, SylSongLayout.pauseDrop*(layout.textStyle.fontSize ?? TextSizeProvider.defFontSize)),
+                            offset: Offset(0, SylSongLayout.pauseDrop*fontSize),
                             child: Text(
                               SylSongLayout.pauseGlyph,
                               style: SylSongLayout.pauseStyleOf(textStyle),
