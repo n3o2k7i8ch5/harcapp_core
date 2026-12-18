@@ -4,7 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/song_header.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 
-/// Wspólny potok szukania apki i strony: [selectSongs] i [LatestSongSearch].
+/// Wspólny potok szukania apki i strony: [selectSongs] i [SongSearchRunner].
 void main(){
 
   // Kolejność spisu: a, b, c, d, e.
@@ -53,18 +53,18 @@ void main(){
 
   });
 
-  group('LatestSongSearch', (){
+  group('SongSearchRunner', (){
 
     late List<String> searched;
     late Map<String, Completer<Map<String, SongSearchMatch>>> pending;
-    late LatestSongSearch search;
+    late SongSearchRunner search;
     late List<Map<String, SongSearchMatch>?> reported;
 
     setUp((){
       searched = [];
       pending = {};
       reported = [];
-      search = LatestSongSearch((phrase){
+      search = SongSearchRunner((phrase){
         searched.add(phrase);
         return (pending[phrase] = Completer()).future;
       });
