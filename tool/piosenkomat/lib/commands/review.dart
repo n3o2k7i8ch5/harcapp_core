@@ -1,4 +1,5 @@
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
@@ -62,7 +63,7 @@ class ReviewCommand extends PiosenkomatCommand {
     // `final-*` i osoby z tego samego przeglądu, co etykiety.
     final otherEmails = otherEmailsBySender(plan);
     final sources = <ContributorSource>[];
-    final finals = <SubmissionKind, String>{};
+    final finals = <SubmissionKind, Uint8List>{};
     for (final result in results) {
       sources.addAll(contributorSourcesOf(result.acceptedSongs, otherEmailsBySender: otherEmails));
       final file = result.finalFile();
@@ -74,7 +75,7 @@ class ReviewCommand extends PiosenkomatCommand {
     final threads = replyThreadsOf(plan, labelsAfter(current, changes), notes);
     if (push) {
       for (final e in finals.entries) {
-        writeText(run.finalSongs(e.key), e.value);
+        writeBytes(run.finalSongs(e.key), e.value);
       }
       _writePeople(run, collectPeople(sources));
       await mailbox.ensureToolLabels();
@@ -98,7 +99,7 @@ typedef KindReview = ({ReviewResult result, int candidateCount, int reviewedCoun
 List<KindReview> kindReviews(RunDir run, RunPlan plan) {
   final out = <KindReview>[];
   for (final kind in run.kinds) {
-    final candidates = collectCandidates(plan, readHrcpsng(run.candidates(kind)), kind);
+    final candidates = collectCandidates(plan, run.readCandidates(kind), kind);
     if (candidates.isEmpty) continue;
     final reviewedPath = run.reviewed(kind);
     final reviewed = readHrcpsng(reviewedPath);
@@ -153,9 +154,8 @@ Future<List<String>> staleReview(Mailbox mailbox, RunDir run, RunPlan plan, List
     if (applicableChanges(reviewLabelChanges(results, plan, current).changes, current).isNotEmpty)
       'etykiety w Gmailu',
     for (final r in results)
-      if (File(run.finalSongs(r.kind)) case final file
-          when !file.existsSync() || file.readAsStringSync() != r.finalFile().content)
-        p.basename(file.path),
+      if (!run.hasFinalSongs(r.kind, r.finalFile().content))
+        p.basename(run.finalSongs(r.kind)),
     if (draftChanges(drafts) > 0) 'szkice odpowiedzi',
   ];
 }

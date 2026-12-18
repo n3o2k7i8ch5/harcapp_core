@@ -1,7 +1,9 @@
+import 'dart:convert';
 import 'dart:io';
+import 'dart:typed_data';
 
-import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
+import 'package:harcapp_core/song_book/hrcpsng_file.dart';
+import 'package:harcapp_core/song_book/legacy_hrcpsng_json.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
@@ -52,49 +54,88 @@ String uniqueName(String base, bool Function(String) taken, {String separator = 
   return unique;
 }
 
-/// [withPiosenkomatData] wypuszcza do pliku uwagi piosenkomatu. Włączamy je
-/// dla plików przebiegu, bo to one niosą przegląd; do bazy piosenek to pole
-/// nie ma prawa dojechać. Zdublowane id to [HrcpsngDuplicateIdError], nie
-/// cicha zmiana id przy zapisie.
+/// Plik `.hrcpsng` (zip YAML-i, [HrcpsngFile.encode]). [withPiosenkomatData]
+/// wypuszcza do pliku uwagi piosenkomatu. Włączamy je dla plików przebiegu,
+/// bo to one niosą przegląd; do bazy piosenek to pole nie ma prawa dojechać.
+/// Zdublowane id to [HrcpsngDuplicateIdError], nie cicha zmiana id przy
+/// zapisie.
 ///
-/// Sekcję wyznacza przedrostek id, jak na stronie: apka szuka piosenki `oc!_…`
-/// tylko w `conf`, więc poprawka takiej piosenki w `final-*` też tam leży.
-String encodeHrcpsng(List<SongDraft> songs, {bool withPiosenkomatData = false}) {
-  final sorted = [...songs]..sort((a, b) => compareText(a.title, b.title));
-  (String, Map) entryOf(SongDraft song) =>
-      (song.id, song.toMap(withPiosenkomatData: withPiosenkomatData));
-  return encodeHrcpsngEntries(
-    official: [for (final song in sorted) if (!song.isHidden) entryOf(song)],
-    hidden: [for (final song in sorted) if (song.isHidden) entryOf(song)],
-  );
-}
+/// Folder w zipie wyznacza przedrostek id, jak na stronie: poprawka piosenki
+/// `oc!_…` w `final-*` leży w `hidden/`.
+Uint8List encodeHrcpsng(List<SongDraft> songs, {bool withPiosenkomatData = false}) =>
+    HrcpsngFile.encode([
+      for (final song in songs) (song.id, song.toMap(withPiosenkomatData: withPiosenkomatData)),
+    ]);
 
 void writeHrcpsng(String path, List<SongDraft> songs,
         {bool withPiosenkomatData = false}) =>
-    writeText(path,
+    writeBytes(path,
         encodeHrcpsng(songs, withPiosenkomatData: withPiosenkomatData));
 
 /// Zapis z założeniem katalogów po drodze — każdy plik przebiegu tak ląduje.
-void writeText(String path, String text) {
+void writeText(String path, String text) => writeBytes(path, utf8.encode(text));
+
+void writeBytes(String path, List<int> bytes) {
   final file = File(path);
   file.parent.createSync(recursive: true);
-  file.writeAsStringSync(text);
+  file.writeAsBytesSync(bytes);
 }
 
-/// Piosenki z pliku `.hrcpsng`, tym samym parserem, co strona.
+/// Piosenki z pliku `.hrcpsng` (zip albo stary JSON), tym samym parserem, co
+/// strona.
 List<SongDraft> readHrcpsng(String path) {
   final file = File(path);
   if (!file.existsSync()) throw FileSystemException('Nie ma pliku piosenek', path);
   try {
-    final (official, hidden) = importHrcpsng(file.readAsStringSync());
-    return [...official, ...hidden];
+    return HrcpsngFile.decodeDrafts(file.readAsBytesSync()).all;
   } on HrcpsngImportError catch (e) {
     throw FileSystemException(e.message, path);
-  } on Error {
-    // Najczęściej dziury albo duplikaty w polach „index” po ręcznej edycji.
-    throw FileSystemException(
-        'Nie udało się wczytać pliku — wyeksportuj go ponownie ze strony', path);
   }
+}
+
+/// Własny plik przebiegu (`candidates-*`, `final-*`) zapisany jeszcze starym
+/// JSON-em przepisuje w miejscu na zip — dalej przebieg zna już tylko zip.
+/// Tylko dla plików, które piosenkomat sam pisze: eksportu ze strony
+/// (`reviewed-*`) ani plików od ludzi nie rusza. Plik, którego nie da się
+/// zapisać zipem (np. zdublowane id po ręcznej edycji), zostaje, jaki był.
+/// Zwraca, czy przepisał.
+bool upgradeLegacyHrcpsng(String path) {
+  final file = File(path);
+  if (!file.existsSync()) return false;
+  final bytes = file.readAsBytesSync();
+  if (!isLegacyHrcpsngJson(bytes)) return false;
+  final Uint8List zip;
+  try {
+    zip = encodeHrcpsng(HrcpsngFile.decodeDrafts(bytes).all, withPiosenkomatData: true);
+  } on Exception catch (e) {
+    stderr.writeln('upgradeLegacyHrcpsng: $path zostaje starym JSON-em — $e');
+    return false;
+  }
+  writeBytes(path, zip);
+  stdout.writeln('upgradeLegacyHrcpsng: $path — stary JSON przepisany na zip.');
+  return true;
+}
+
+/// Czy w pliku `.hrcpsng` pod [path] leżą te same piosenki, co w [bytes] —
+/// po treści, nie po bajtach: plik sprzed zipa (JSON) z tymi samymi
+/// piosenkami też się zgadza. Plik, którego nie ma albo nie da się
+/// odczytać, się nie zgadza.
+bool hrcpsngHasSameSongs(String path, Uint8List bytes) {
+  final file = File(path);
+  if (!file.existsSync()) return false;
+  try {
+    return _contentOf(file.readAsBytesSync()) == _contentOf(bytes);
+  } on HrcpsngImportError {
+    return false;
+  }
+}
+
+/// Treść pliku do porównań: piosenki po id, każda jako JSON ze śladem.
+String _contentOf(List<int> bytes) {
+  final songs = [
+    for (final s in HrcpsngFile.decodeDrafts(bytes).all) (s.id, jsonEncode(s.toMap(withPiosenkomatData: true))),
+  ]..sort((a, b) => a.$1 != b.$1 ? a.$1.compareTo(b.$1) : a.$2.compareTo(b.$2));
+  return jsonEncode([for (final (id, json) in songs) [id, json]]);
 }
 
 /// Plik bazy śpiewnika (`PublishedSongsYaml.dbFile`) szukany w górę. Inna

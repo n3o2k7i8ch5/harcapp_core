@@ -102,7 +102,10 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    `out/run/`:
    - `report.txt`, `plan.json`, `drafts.json` (co narzędzie wpisało do szkiców),
    - `candidates-new.hrcpsng`, `candidates-correction.hrcpsng` — o ile coś do nich
-     poszło,
+     poszło (`.hrcpsng` to zip z YAML-ami piosenek, jak w śpiewniku; pliki
+     przebiegu sprzed zipa — jeden JSON — też się wczytują, a własne
+     `candidates-*` i `final-*` narzędzie przy pierwszym otwarciu przepisuje
+     na zip),
    - puste `reviewed-*.hrcpsng` — miejsca na eksport po przeglądzie.
    ####
 2. **Przegląd na stronie.**  
@@ -415,23 +418,38 @@ autora, więc brak chwytów czy YouTube blokuje w każdej wersji apki.
 
 ### Pole `piosenkomat`
 
-Wszystko jedzie w polu `piosenkomat` piosenki (obok `tags`, ale to nie tagi —
-tagi widzi użytkownik apki):
+Wszystko jedzie w polu `piosenkomat` w YAML-u piosenki (obok `tags`, ale to nie
+tagi — tagi widzi użytkownik apki):
 
-```json
-"piosenkomat": {
-  "format": 1,
-  "kind": "correction", "old_app": true, "sent_at": "…",
-  "app_version": "2.4.1",
-  "sender": "jan@example.com", "sender_is_contributor": false,
-  "conversation": [{"text": "…", "at": "…"}, {"text": "…", "ours": true}],
-  "correction_message": "…",
-  "correction_target": "o!_plonie_ognisko", "correction_target_guessed": true,
-  "thread_id": "17a6…", "run": "run-…",
-  "issues": [{"issue": "no-consent"}, {"issue": "guessed-correction-target", "detail": "…"}],
-  "rejected": true, "review_note": "…"
-}
+```yaml
+piosenkomat:
+  format: 1
+  kind: correction
+  old_app: true
+  sent_at: "…"
+  app_version: 2.4.1
+  sender: jan@example.com
+  sender_is_contributor: false
+  conversation:
+    - text: …
+      at: "…"
+    - text: …
+      ours: true
+  correction_message: …
+  correction_target: o!_plonie_ognisko
+  correction_target_guessed: true
+  thread_id: 17a6…
+  run: run-…
+  issues:
+    - issue: no-consent
+    - issue: guessed-correction-target
+      detail: …
+  rejected: true
+  review_note: …
 ```
+
+Import do śpiewnika (`tool/published_songs.dart import`) plik z tym polem
+odrzuca — do śpiewnika idzie `final-*`, nie `reviewed-*`.
 
 **`format`** to wersja samego śladu — kontraktu między narzędziem a stroną.
 Ślad jedzie tam i z powrotem (narzędzie → `candidates-*` → edytor →

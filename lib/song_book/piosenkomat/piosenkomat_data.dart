@@ -1,4 +1,4 @@
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
+import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 
 import 'song_issue.dart';
 

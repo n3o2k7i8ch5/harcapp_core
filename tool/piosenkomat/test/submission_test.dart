@@ -9,7 +9,6 @@ import 'package:harcapp_core/values/people/models.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email.dart';
 import 'package:piosenkomat/decide.dart';
 import 'package:piosenkomat/classify.dart';
-import 'package:piosenkomat/hrcpsng.dart';
 import 'package:piosenkomat/model.dart';
 import 'package:piosenkomat/people.dart';
 import 'package:piosenkomat/similarity.dart';
@@ -246,7 +245,7 @@ void main() {
           subject: mail.subject,
           body: oldBody,
           attachments: {
-            'song_stara.hrcpsng': encodeHrcpsng([stara]),
+            'song_stara.hrcpsng': legacyHrcpsngJson([stara]),
             mail.fileName: submissionFile,
           },
         );

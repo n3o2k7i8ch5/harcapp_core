@@ -1,11 +1,9 @@
 import 'dart:convert';
 
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
 import 'package:harcapp_core/song_book/submission/submission_contributor.dart';
 import 'package:piosenkomat/classify.dart';
-import 'package:piosenkomat/hrcpsng.dart';
 import 'package:piosenkomat/model.dart';
 import 'package:piosenkomat/similarity.dart';
 import 'package:test/test.dart';
@@ -26,7 +24,7 @@ void main() {
   test('załącznik .hrcpsng wygrywa nad uszkodzoną treścią', () async {
     final good = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty);
     final song = good.song!;
-    final attachment = encodeHrcpsng([song]);
+    final attachment = legacyHrcpsngJson([song]);
 
     final broken = (await completeEmail()).replaceFirst('"title":"Piosenka testowa XYZ"',
         '"title":"Pios\r\nenka testowa XYZ"');
@@ -70,7 +68,7 @@ void _oldApp() {
     final song = good.song!;
     // Stara apka nie znała zgody na regulamin, więc i piosenka jej nie niesie.
     final songMap = song.toMap()..remove('contributor_data');
-    final attachment = encodeHrcpsngEntries(official: [(song.id, songMap)]);
+    final attachment = jsonEncode({'official': {song.id: {'song': songMap, 'index': 0}}, 'conf': {}});
     final wrapped = hardWrap(jsonEncode({song.id: songMap}), width: 60);
     final body = 'Dzięki za chęć dzielenia się swoimi piosenkami!\n'
         '!!! Nie edytuj poniższego tekstu !!!\n\n- - - - - - - - -\n\n'
@@ -92,7 +90,7 @@ void _oldApp() {
   test('nowsza apka bez fence\'a: załącznik nie robi z mejla starego formatu', () async {
     final good = classify(msgFrom(await completeEmail()), book: SongbookIndex.empty);
     final song = good.song!;
-    final attachment = encodeHrcpsng([song]);
+    final attachment = legacyHrcpsngJson([song]);
     // Format pośredni: zgoda i temat jak dziś, ale JSON goły, bez ```.
     final raw = (await completeEmail())
         .replaceFirst('### Kod piosenki:\n\n```json\n', '### Kod piosenki:\n\n')

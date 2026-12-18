@@ -1,22 +1,22 @@
 // Śpiewnik: pliki YAML (songs/official, songs/hidden) → plik bazy dla apki i strony.
 //
 //   dart run tool/published_songs.dart build            YAML → assets/songs/published_songs.db (+ .version), gdy coś się zmieniło
-//   dart run tool/published_songs.dart import X.hrcpsng YAML z piosenek pliku (nowe i podmiany po id), potem build
+//   dart run tool/published_songs.dart import X.hrcpsng YAML z piosenek pliku (nowe i podmiany po id), potem build;
+//                                                        zamiast pliku — katalog z official/ i hidden/ (YAML-e)
 //   dart run tool/published_songs.dart check            czy plik bazy zgadza się z YAML-ami
 //
 // Odpalane z korzenia harcapp_core. Plik bazy jest w git LFS (`git lfs install`).
 
-import 'dart:convert';
 import 'dart:io';
 
-import 'package:harcapp_core/song_book/hrcpsng_sections.dart';
-import 'package:harcapp_core/song_book/song_pool.dart';
+import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_import.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 
 Future<void> main(List<String> args) async {
   if(args.isEmpty){
-    stderr.writeln('Użycie: dart run tool/published_songs.dart build | check | import <plik.hrcpsng>...');
+    stderr.writeln('Użycie: dart run tool/published_songs.dart build | check | import <plik.hrcpsng | katalog>...');
     exit(64);
   }
   try {
@@ -24,7 +24,7 @@ Future<void> main(List<String> args) async {
       case 'build': await _build();
       case 'check': await _check();
       case 'import':
-        if(args.length < 2) throw const _Stop('Podaj plik(i) .hrcpsng.');
+        if(args.length < 2) throw const _Stop('Podaj plik(i) .hrcpsng albo katalog(i) z YAML-ami.');
         for(final path in args.skip(1)) _import(path);
         await _build();
       default: throw _Stop('Nieznane polecenie: ${args.first}');
@@ -37,6 +37,12 @@ Future<void> main(List<String> args) async {
     exit(1);
   } on FormatException catch(e){
     stderr.writeln('Zła piosenka — ${e.message}');
+    exit(1);
+  } on HrcpsngImportError catch(e){
+    stderr.writeln('Zły plik piosenek — ${e.message}');
+    exit(1);
+  } on HrcpsngDuplicateIdError catch(e){
+    stderr.writeln('Zły plik piosenek — ${e.message}');
     exit(1);
   }
 }
@@ -69,25 +75,6 @@ Future<void> _check() async {
 }
 
 void _import(String path){
-  final Map json = jsonDecode(File(path).readAsStringSync());
-  int added = 0, replaced = 0;
-  // Folder wyznacza przedrostek id, nie sekcja pliku — tak jak przy imporcie
-  // piosenek w apce i na stronie.
-  for(final String section in kHrcpsngSections){
-    final Map pool = (json[section]??{}) as Map;
-    for(final MapEntry entry in pool.entries){
-      final String id = entry.key as String;
-      final String dir = switch(SongPool.ofId(id)){
-        SongPool.official => PublishedSongsYaml.officialDir,
-        SongPool.hidden => PublishedSongsYaml.hiddenDir,
-        SongPool.own => throw _Stop('$path: id „$id” bez przedrostka „o!_” albo „oc!_”.'),
-      };
-      final Map song = (entry.value as Map)['song'] as Map;
-      Directory(dir).createSync(recursive: true);
-      final File file = File('$dir/${PublishedSongsYaml.fileNameOf(id)}');
-      file.existsSync()? replaced++: added++;
-      file.writeAsStringSync(songToYaml(id, song));
-    }
-  }
+  final (:added, :replaced) = PublishedSongsImport.write('.', PublishedSongsImport.read(path));
   stdout.writeln('$path: $added nowych, $replaced podmienionych.');
 }

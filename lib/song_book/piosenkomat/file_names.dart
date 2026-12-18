@@ -3,7 +3,7 @@
 /// po jednej stronie rozjeżdża przegląd po cichu.
 library;
 
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
+import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 

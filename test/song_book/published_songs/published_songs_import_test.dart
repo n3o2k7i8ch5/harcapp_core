@@ -1,0 +1,83 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:harcapp_core/song_book/hrcpsng_file.dart';
+import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_import.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
+
+Map<String, Object?> _song(String title) =>
+    (SongDraft.empty(id: 'x')..title = title).toMap();
+
+void main(){
+
+  late Directory tmp;
+  setUp(() => tmp = Directory.systemTemp.createTempSync('published_songs_import_'));
+  tearDown(() => tmp.deleteSync(recursive: true));
+
+  String fileWith(List<int> bytes){
+    final File file = File('${tmp.path}/new_songs.hrcpsng')..writeAsBytesSync(bytes);
+    return file.path;
+  }
+
+  String yamlOf(String id) => File('${tmp.path}/${PublishedSongsYaml.pathOf(id)}').readAsStringSync();
+
+  test('zip: YAML-e w folderach puli, nowe i podmiany', (){
+    File('${tmp.path}/${PublishedSongsYaml.pathOf('o!_barka')}')
+      ..createSync(recursive: true)
+      ..writeAsStringSync('stara');
+    final String path = fileWith(HrcpsngFile.encode([
+      ('o!_barka', _song('Barka')),
+      ('oc!_tajna', _song('Tajna')),
+    ]));
+
+    final result = PublishedSongsImport.write(tmp.path, PublishedSongsImport.read(path));
+    expect(result, (added: 1, replaced: 1));
+    expect(yamlOf('o!_barka'), songToYaml('o!_barka', _song('Barka')));
+    expect(yamlOf('oc!_tajna'), songToYaml('oc!_tajna', _song('Tajna')));
+  });
+
+  test('stary JSON: tak samo', (){
+    final String path = fileWith(utf8.encode(jsonEncode({
+      'official': {'o!_barka': {'song': _song('Barka'), 'index': 0}},
+      'conf': {'tajna': {'song': _song('Tajna'), 'index': 0}},
+    })));
+    PublishedSongsImport.write(tmp.path, PublishedSongsImport.read(path));
+    expect(yamlOf('o!_barka'), songToYaml('o!_barka', _song('Barka')));
+    expect(yamlOf('oc!_tajna'), songToYaml('oc!_tajna', _song('Tajna')));
+  });
+
+  test('katalog z YAML-ami', (){
+    final Directory dir = Directory('${tmp.path}/new_songs');
+    File('${dir.path}/official/barka.yaml')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(songToYaml('o!_barka', _song('Barka')));
+    File('${dir.path}/hidden/oc!_tajna.yaml')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(songToYaml('oc!_tajna', _song('Tajna')));
+    expect(PublishedSongsImport.read(dir.path).map((s) => s.id), ['o!_barka', 'oc!_tajna']);
+  });
+
+  test('ślad piosenkomatu (reviewed-* zamiast final-*) → cały plik odpada', (){
+    final SongDraft draft = SongDraft.empty(id: 'o!_szkic')
+      ..title = 'Szkic'
+      ..piosenkomatData = const PiosenkomatData(threadId: 't1');
+    final String path = fileWith(HrcpsngFile.encode([
+      ('o!_barka', _song('Barka')),
+      (draft.id, draft.toMap(withPiosenkomatData: true)),
+    ]));
+    expect(() => PublishedSongsImport.read(path),
+        throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', allOf(contains('o!_szkic'), contains('final-*')))));
+  });
+
+  test('zdublowane id → cały plik odpada', (){
+    final String path = fileWith(utf8.encode(
+        '{"official":{"o!_barka":{"song":${jsonEncode(_song('Barka'))},"index":0},'
+        '"o!_barka":{"song":${jsonEncode(_song('Barka 2'))},"index":1}},"conf":{}}'));
+    expect(() => PublishedSongsImport.read(path),
+        throwsA(isA<HrcpsngDuplicateIdError>().having((e) => e.ids, 'ids', ['o!_barka'])));
+  });
+
+}
