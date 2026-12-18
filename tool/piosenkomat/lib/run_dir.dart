@@ -1,10 +1,8 @@
 import 'dart:convert';
 import 'dart:io';
-import 'dart:typed_data';
 
 import 'package:harcapp_core/song_book/piosenkomat/file_names.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:path/path.dart' as p;
 
 import 'hrcpsng.dart';
@@ -33,23 +31,22 @@ class RunDir {
   bool get exists => Directory(path).existsSync();
 
   String candidates(SubmissionKind kind) => p.join(path, candidatesFileName(kind));
-
-  /// Piosenki z [candidates]; plik sprzed zipa najpierw przepisuje na zip
-  /// ([upgradeLegacyHrcpsng]).
-  List<SongDraft> readCandidates(SubmissionKind kind) {
-    upgradeLegacyHrcpsng(candidates(kind));
-    return readHrcpsng(candidates(kind));
-  }
   /// Miejsce na eksport ze strony po przeglądzie.
   String reviewed(SubmissionKind kind) => p.join(path, reviewedFileName(kind));
   /// Po `review`: bez pola `piosenkomat`, gotowe do importu do śpiewnika (`tool/published_songs.dart import`).
   String finalSongs(SubmissionKind kind) => p.join(path, finalFileName(kind));
 
-  /// Czy w [finalSongs] leżą piosenki z [content] (po treści,
-  /// [hrcpsngHasSameSongs]); plik sprzed zipa najpierw przepisuje na zip.
-  bool hasFinalSongs(SubmissionKind kind, Uint8List content) {
-    upgradeLegacyHrcpsng(finalSongs(kind));
-    return hrcpsngHasSameSongs(finalSongs(kind), content);
+  /// TYMCZASOWE — usunąć razem z `legacy_hrcpsng_json.dart` (lista tam).
+  ///
+  /// Własne pliki przebiegu sprzed zipa (`candidates-*`, `final-*`)
+  /// przepisuje na zip ([upgradeLegacyHrcpsng]). Woła to `--push` przy
+  /// otwarciu przebiegu (`pushedRun` w `review` i `finalize`) — na sucho niczego
+  /// nie zapisujemy, a stary JSON i tak się czyta.
+  void upgradeLegacyFiles() {
+    for (final kind in kinds) {
+      upgradeLegacyHrcpsng(candidates(kind));
+      upgradeLegacyHrcpsng(finalSongs(kind));
+    }
   }
   String get plan => p.join(path, 'plan.json');
   String get report => p.join(path, 'report.txt');

@@ -38,9 +38,9 @@ String _titleOf(YamlSong song) => switch(song.$2['title']){
 /// [kSongIdKey].
 YamlSong songFromYaml(String yaml){
   final Object? doc = _plain(loadYaml(yaml));
-  if(doc is! Map<String, Object?>) throw const FormatException('to nie mapa');
+  if(doc is! Map<String, Object?>) throw const FormatException('songFromYaml: to nie mapa');
   final Object? id = doc.remove(kSongIdKey);
-  if(id is! String || id.isEmpty) throw const FormatException('brak id');
+  if(id is! String || id.isEmpty) throw const FormatException('songFromYaml: brak pola $kSongIdKey');
   return (id, doc);
 }
 

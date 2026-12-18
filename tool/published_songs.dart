@@ -13,6 +13,7 @@ import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_import.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
+import 'package:harcapp_core/song_book/song.dart';
 
 Future<void> main(List<String> args) async {
   if(args.isEmpty){
@@ -25,7 +26,7 @@ Future<void> main(List<String> args) async {
       case 'check': await _check();
       case 'import':
         if(args.length < 2) throw const _Stop('Podaj plik(i) .hrcpsng albo katalog(i) z YAML-ami.');
-        for(final path in args.skip(1)) _import(path);
+        _import(args.skip(1).toList());
         await _build();
       default: throw _Stop('Nieznane polecenie: ${args.first}');
     }
@@ -74,7 +75,12 @@ Future<void> _check() async {
   stdout.writeln('Zgadza się.');
 }
 
-void _import(String path){
-  final (:added, :replaced) = PublishedSongsImport.write('.', PublishedSongsImport.read(path));
-  stdout.writeln('$path: $added nowych, $replaced podmienionych.');
+/// Najpierw czyta wszystkie [paths]: zły plik zatrzymuje import, zanim
+/// cokolwiek trafi do śpiewnika.
+void _import(List<String> paths){
+  final List<(String, List<Song>)> files = [for(final path in paths) (path, PublishedSongsImport.read(path))];
+  for(final (path, songs) in files){
+    final (:added, :replaced) = PublishedSongsImport.write('.', songs);
+    stdout.writeln('$path: $added nowych, $replaced podmienionych.');
+  }
 }

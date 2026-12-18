@@ -75,10 +75,14 @@ void writeHrcpsng(String path, List<SongDraft> songs,
 /// Zapis z założeniem katalogów po drodze — każdy plik przebiegu tak ląduje.
 void writeText(String path, String text) => writeBytes(path, utf8.encode(text));
 
+/// Jak [writeText]. Najpierw do pliku obok, potem zmiana nazwy (atomowa na
+/// jednym dysku): przerwany zapis nie zostawia uciętego pliku w miejscu
+/// dobrego.
 void writeBytes(String path, List<int> bytes) {
-  final file = File(path);
-  file.parent.createSync(recursive: true);
-  file.writeAsBytesSync(bytes);
+  File(path).parent.createSync(recursive: true);
+  File('$path.tmp')
+    ..writeAsBytesSync(bytes, flush: true)
+    ..renameSync(path);
 }
 
 /// Piosenki z pliku `.hrcpsng` (zip albo stary JSON), tym samym parserem, co
@@ -93,12 +97,14 @@ List<SongDraft> readHrcpsng(String path) {
   }
 }
 
+/// TYMCZASOWE — usunąć razem z `legacy_hrcpsng_json.dart` (lista tam).
+///
 /// Własny plik przebiegu (`candidates-*`, `final-*`) zapisany jeszcze starym
-/// JSON-em przepisuje w miejscu na zip — dalej przebieg zna już tylko zip.
-/// Tylko dla plików, które piosenkomat sam pisze: eksportu ze strony
-/// (`reviewed-*`) ani plików od ludzi nie rusza. Plik, którego nie da się
-/// zapisać zipem (np. zdublowane id po ręcznej edycji), zostaje, jaki był.
-/// Zwraca, czy przepisał.
+/// JSON-em przepisuje w miejscu na zip ([writeBytes]) — dalej przebieg zna
+/// już tylko zip. Tylko dla plików, które piosenkomat sam pisze: eksportu ze
+/// strony (`reviewed-*`) ani plików od ludzi nie rusza. Plik, którego nie da
+/// się zapisać zipem (np. zdublowane id po ręcznej edycji), zostaje, jaki
+/// był. Zwraca, czy przepisał.
 bool upgradeLegacyHrcpsng(String path) {
   final file = File(path);
   if (!file.existsSync()) return false;
@@ -117,9 +123,8 @@ bool upgradeLegacyHrcpsng(String path) {
 }
 
 /// Czy w pliku `.hrcpsng` pod [path] leżą te same piosenki, co w [bytes] —
-/// po treści, nie po bajtach: plik sprzed zipa (JSON) z tymi samymi
-/// piosenkami też się zgadza. Plik, którego nie ma albo nie da się
-/// odczytać, się nie zgadza.
+/// po treści, nie po bajtach: bajty zipa zależą od zlib platformy. Plik,
+/// którego nie ma albo nie da się odczytać, się nie zgadza.
 bool hrcpsngHasSameSongs(String path, Uint8List bytes) {
   final file = File(path);
   if (!file.existsSync()) return false;

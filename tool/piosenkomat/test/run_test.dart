@@ -240,15 +240,20 @@ void main() {
       expect(w.draftIn('a'), contains('Dodałem, popraw literówkę.'));
     });
 
-    test('przebieg mieszany: własne pliki w starym JSON-ie przepisują się na zip, eksport ze strony nie', () async {
+    test('przebieg mieszany: własne pliki w starym JSON-ie przepisuje dopiero --push, eksportu ze strony nie', () async {
       final w = _World()..submit('a');
       await w.cli(['scan', '--push']);
       // Przebieg otwarty przed zmianą formatu: kandydaci i eksport jako stary JSON.
       final candidates = readHrcpsng(w.run.candidates(_new));
-      File(w.run.candidates(_new)).writeAsStringSync(legacyHrcpsngJson(candidates, withPiosenkomatData: true));
-      final reviewed = roundTrip(candidates);
-      final reviewedJson = legacyHrcpsngJson(reviewed, withPiosenkomatData: true);
+      final candidatesJson = legacyHrcpsngJson(candidates, withPiosenkomatData: true);
+      File(w.run.candidates(_new)).writeAsStringSync(candidatesJson);
+      final reviewedJson = legacyHrcpsngJson(roundTrip(candidates), withPiosenkomatData: true);
       File(w.run.reviewed(_new)).writeAsStringSync(reviewedJson);
+
+      // Na sucho: stary JSON się czyta, nic się nie zapisuje.
+      expect(await w.cli(['status']), 0);
+      expect(await w.cli(['review']), 0);
+      expect(File(w.run.candidates(_new)).readAsStringSync(), candidatesJson);
 
       expect(await w.cli(['review', '--push']), 0);
       expect(isLegacyHrcpsngJson(File(w.run.candidates(_new)).readAsBytesSync()), isFalse,
@@ -259,14 +264,21 @@ void main() {
           reason: 'reviewed-* to eksport ze strony — nietknięty');
       expect(readHrcpsng(w.run.finalSongs(_new)).single.title, 'Ognisko');
 
-      // `final-*` sprzed zmiany z tymi samymi piosenkami: przepisany na zip
-      // i aktualny — porównanie idzie po treści.
-      File(w.run.finalSongs(_new)).writeAsStringSync(legacyHrcpsngJson(readHrcpsng(w.run.finalSongs(_new))));
+      // `final-*` sprzed zmiany z tymi samymi piosenkami: aktualny — porównanie
+      // idzie po treści; `status` go nie rusza, `finalize --push` przepisuje.
+      final finalJson = legacyHrcpsngJson(readHrcpsng(w.run.finalSongs(_new)));
+      File(w.run.finalSongs(_new)).writeAsStringSync(finalJson);
       final out = _Capture();
       await IOOverrides.runZoned(() => w.cli(['status']), stdout: () => out);
       expect(out.text, isNot(contains('nie zgadzają się')));
-      expect(out.text, contains('upgradeLegacyHrcpsng: ${w.run.finalSongs(_new)}'));
-      expect(isLegacyHrcpsngJson(File(w.run.finalSongs(_new)).readAsBytesSync()), isFalse);
+      expect(File(w.run.finalSongs(_new)).readAsStringSync(), finalJson);
+
+      w.paste();
+      final id = w.run.readRunPlan().id;
+      expect(await w.cli(['finalize', '--push']), 0);
+      final archive = RunDir(p.join(w.root, 'archive', id));
+      expect(isLegacyHrcpsngJson(File(archive.finalSongs(_new)).readAsBytesSync()), isFalse);
+      expect(File(archive.reviewed(_new)).readAsStringSync(), reviewedJson);
     });
 
     test('na sucho niczego nie zapisuje', () async {

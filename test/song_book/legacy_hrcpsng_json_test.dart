@@ -58,10 +58,10 @@ void main() {
     );
   });
 
-  test('decodeLegacyHrcpsng: to samo, co HrcpsngFile.decode na starym pliku', () {
-    final songs = decodeLegacyHrcpsng(_bytes(_withDuplicate()), (id, map) => '$id ${map['title']}');
-    expect(songs.official, ['o!_barka Barka', 'o!_barka Barka wklejona', 'o!_ognisko Ognisko']);
-    expect(songs.duplicateIds, ['o!_barka']);
+  test('legacyHrcpsngSongMaps: wpisy w kolejności z pliku, z powtórzeniami', () {
+    final maps = legacyHrcpsngSongMaps(_bytes(_withDuplicate()));
+    expect([for (final m in maps) '${m.id} ${(m.song as Map)['title']}'],
+        ['o!_barka Barka', 'o!_ognisko Ognisko', 'o!_barka Barka wklejona']);
   });
 
   test('rozpoznanie: pierwszy znak poza BOM-em i białymi to „{”', () {

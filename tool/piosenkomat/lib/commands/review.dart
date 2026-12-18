@@ -99,7 +99,7 @@ typedef KindReview = ({ReviewResult result, int candidateCount, int reviewedCoun
 List<KindReview> kindReviews(RunDir run, RunPlan plan) {
   final out = <KindReview>[];
   for (final kind in run.kinds) {
-    final candidates = collectCandidates(plan, run.readCandidates(kind), kind);
+    final candidates = collectCandidates(plan, readHrcpsng(run.candidates(kind)), kind);
     if (candidates.isEmpty) continue;
     final reviewedPath = run.reviewed(kind);
     final reviewed = readHrcpsng(reviewedPath);
@@ -154,7 +154,7 @@ Future<List<String>> staleReview(Mailbox mailbox, RunDir run, RunPlan plan, List
     if (applicableChanges(reviewLabelChanges(results, plan, current).changes, current).isNotEmpty)
       'etykiety w Gmailu',
     for (final r in results)
-      if (!run.hasFinalSongs(r.kind, r.finalFile().content))
+      if (!hrcpsngHasSameSongs(run.finalSongs(r.kind), r.finalFile().content))
         p.basename(run.finalSongs(r.kind)),
     if (draftChanges(drafts) > 0) 'szkice odpowiedzi',
   ];

@@ -45,7 +45,7 @@ void main() {
     expect(utf8.decode(file.content), songToYaml('o!_barka', _song('Barka')));
   });
 
-  test('deterministyczny: ten sam zestaw → te same bajty, w każdej kolejności', () async {
+  test('deterministyczny: ten sam zestaw → te same bajty na tej samej platformie, w każdej kolejności', () async {
     final songs = [('o!_a', _song('A')), ('o!_b', _song('B')), ('oc!_c', _song('C'))];
     final first = HrcpsngFile.encode(songs);
     await Future<void>.delayed(const Duration(milliseconds: 1100));
@@ -98,11 +98,53 @@ void main() {
       ('piosenki/official/._oc!_tajna.yaml', 'śmieci'),
       ('piosenki/.DS_Store', 'śmieci'),
       ('README.txt', 'śmieci'),
-      ('official/notatka.txt', 'śmieci'),
+      ('./piosenki/official/./o!_ognisko.yaml', songToYaml('o!_ognisko', _song('Ognisko'))),
     ]);
     final songs = HrcpsngFile.decodeDrafts(zip);
-    expect([for (final s in songs.official) s.id], ['o!_barka']);
+    expect([for (final s in songs.official) s.id], ['o!_barka', 'o!_ognisko']);
     expect([for (final s in songs.hidden) s.id], ['oc!_tajna']);
+  });
+
+  test('odczyt: plik w folderze puli nie na swoim miejscu → błąd ze ścieżką, nie cicha strata', () {
+    final yaml = songToYaml('o!_barka', _song('Barka'));
+    for (final (path, problem) in [
+      ('official/o!_barka.yml', '.yaml'),
+      ('official/notatka.txt', '.yaml'),
+      ('Official/o!_barka.yaml', 'ma się nazywać'),
+      ('official/stare/o!_barka.yaml', 'podfolderów'),
+      ('songs/new_songs/official/o!_barka.yaml', 'najwyżej w jednym folderze'),
+    ]) {
+      expect(
+        () => HrcpsngFile.decodeDrafts(_zip([('hidden/oc!_tajna.yaml', songToYaml('oc!_tajna', _song('Tajna'))), (path, yaml)])),
+        throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', allOf(contains(path), contains(problem)))),
+        reason: path,
+      );
+    }
+  });
+
+  test('odczyt: pliki są, piosenek nie ma → błąd; same śmieci systemowe — pusty plik', () {
+    expect(
+      () => HrcpsngFile.decodeDrafts(_zip([('piosenki/barka.yaml', songToYaml('o!_barka', _song('Barka')))])),
+      throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', contains('nie ma tu folderów'))),
+    );
+    expect(HrcpsngFile.decodeDrafts(_zip([('__MACOSX/._x', 'śmieci'), ('.DS_Store', 'śmieci')])).all, isEmpty);
+  });
+
+  test('odczyt: ucięty zip, śmieci za „PK”, uszkodzony wpis → HrcpsngImportError', () {
+    final zip = HrcpsngFile.encode([('o!_barka', _song('Barka')), ('oc!_tajna', _song('Tajna'))]);
+    expect(() => HrcpsngFile.decodeDrafts(zip.sublist(0, zip.length ~/ 2)), throwsA(isA<HrcpsngImportError>()),
+        reason: 'bez spisu plików na końcu dekoder oddałby puste archiwum');
+    expect(() => HrcpsngFile.decodeDrafts(zip.sublist(0, zip.length - 1)), throwsA(isA<HrcpsngImportError>()));
+    expect(() => HrcpsngFile.decodeDrafts([0x50, 0x4B, 3, 4, 1, 2, 3]), throwsA(isA<HrcpsngImportError>()));
+
+    // Bajty skompresowanej treści pierwszego wpisu (za nagłówkiem i nazwą).
+    final corrupted = [...zip];
+    final dataStart = 30 + (zip[26] | zip[27] << 8) + (zip[28] | zip[29] << 8);
+    for (var i = dataStart; i < dataStart + 8; i++) {
+      corrupted[i] ^= 0xFF;
+    }
+    expect(() => HrcpsngFile.decodeDrafts(corrupted),
+        throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', contains('hidden/oc!_tajna.yaml'))));
   });
 
   test('odczyt: id niepasujące do folderu albo bez przedrostka → błąd ze ścieżką', () {

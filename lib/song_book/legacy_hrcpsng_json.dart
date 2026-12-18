@@ -1,15 +1,29 @@
 // Stary `.hrcpsng`: jeden JSON
 // `{"official": {<id>: {"song": {...}, "index": n}}, "conf": {...}}`.
 //
-// TYMCZASOWE — tylko odczyt, zapisu tego formatu już nie ma. Jedyne miejsce
-// ze starym formatem; `HrcpsngFile.decode` woła [decodeLegacyHrcpsng], gdy
-// pierwszy znak pliku to `{`. Usunąć (razem z tą gałęzią i testami), gdy:
+// TYMCZASOWE — tylko odczyt, zapisu tego formatu już nie ma. Jedyne miejsce,
+// które ten format rozumie; `HrcpsngFile.decode` woła je, gdy pierwszy znak
+// pliku to `{`.
+//
+// Usunąć, gdy:
 // (a) nie ma otwartego przebiegu piosenkomatu sprzed zipa — własne pliki
-//     (`candidates-*`, `final-*`) piosenkomat przepisuje na zip sam, przy
-//     pierwszym otwarciu; zostają tylko eksporty `reviewed-*` ze strony,
+//     (`candidates-*`, `final-*`) piosenkomat przepisuje na zip przy
+//     `review --push`/`finalize --push`; zostają tylko eksporty `reviewed-*`,
 // (b) `assets/songs/HOW_TO_ADD.md` i pliki w korzeniu repo są już YAML-ami,
 // (c) minęło pół roku od wydania strony zapisującej zip (stare pliki
 //     użytkowników).
+//
+// Usunąć razem z tym plikiem:
+// - `HrcpsngFile.decode` — gałąź z [isLegacyHrcpsngJson];
+// - `test/song_book/legacy_hrcpsng_json_test.dart`; przypadki starego JSON-a
+//   w `published_songs_import_test.dart`;
+// - piosenkomat: `upgradeLegacyHrcpsng` (`lib/hrcpsng.dart`),
+//   `RunDir.upgradeLegacyFiles` i jego wywołanie w `pushedRun`, helper testów
+//   `legacyHrcpsngJson` i testy, które go wołają (`hrcpsng_test`, `run_test`),
+//   akapit o plikach sprzed zipa w `README.md`;
+// - apka: przypadek starego JSON-a w `test/own_songs_test.dart`;
+// - strona: przypadek starego JSON-a w `test/songs_file_duplicates_test.dart`.
+//
 // Osobne legacy z własnymi warunkami, niezwiązane z tym plikiem: migracja
 // `own_sngs.hrcpsng` → baza w apce i JSON-owe załączniki starych apek
 // w mejlach (`parse_contrib_email.dart`).
@@ -36,9 +50,11 @@ bool isLegacyHrcpsngJson(List<int> bytes){
   return i < bytes.length && bytes[i] == _JsonScanner._openObject;
 }
 
-/// Piosenki ze starego pliku — jak [HrcpsngFile.decode] dla zipa: po tytule,
-/// z policzonymi duplikatami. Wpisy czyta **z powtórzeniami** — zwykły
-/// `jsonDecode` zostawia z powtórzonego klucza tylko ostatni.
+/// Wpisy obu sekcji starego pliku w kolejności z pliku — resztę (odczyt
+/// piosenek, kolejność, duplikaty) robi [HrcpsngFile.decode], jak dla zipa.
+/// Wpisy czyta **z powtórzeniami** — zwykły `jsonDecode` zostawia
+/// z powtórzonego klucza tylko ostatni. Pod `song` to, co tam leży (`null`,
+/// gdy wpis nie jest mapą).
 ///
 /// O puli mówi przedrostek id (`o!_`, `oc!_`), nie sekcja: id to tożsamość
 /// piosenki (ulubione, albumy, oceny), więc zostaje, jakie jest. Sekcja dokłada
@@ -46,18 +62,14 @@ bool isLegacyHrcpsngJson(List<int> bytes){
 /// pierwszego (`o!_oc!_…`).
 ///
 /// Rzuca [HrcpsngImportError].
-HrcpsngSongs<T> decodeLegacyHrcpsng<T>(List<int> bytes, HrcpsngSongReader<T> read){
-  final List<HrcpsngMapSong> songs;
+List<HrcpsngMapSong> legacyHrcpsngSongMaps(List<int> bytes){
   try {
-    songs = _entriesOf(bytes);
-  } catch(_){
-    throw HrcpsngImportError('Błąd odczytu pliku (błąd dekodowania JSON)');
+    return _entriesOf(bytes);
+  } catch(e){
+    throw HrcpsngImportError('legacyHrcpsngSongMaps: błąd dekodowania JSON ($e)');
   }
-  return HrcpsngFile.fromMaps(songs, read);
 }
 
-/// Wpisy obu sekcji w kolejności z pliku: id i to, co leży pod `song`
-/// (`null`, gdy wpis nie jest mapą). Rzuca, gdy to nie obiekt JSON.
 List<HrcpsngMapSong> _entriesOf(List<int> bytes){
   String content = utf8.decode(bytes);
   if(content.startsWith('\uFEFF')) content = content.substring(1);
@@ -69,13 +81,14 @@ List<HrcpsngMapSong> _entriesOf(List<int> bytes){
       if(top.lastWhere((m) => m.$1 == section, orElse: () => (section, 'null')).$2 case final raw
           when raw.trimLeft().startsWith('{'))
         for(final (key, value) in _JsonScanner(raw).members())
-          if(_idOf(key, pool) case final id)
-            (id: id, source: id, song: switch(jsonDecode(value)){
-              final Map entry => entry['song'],
-              _ => null,
-            }),
+          _entryOf(_idOf(key, pool), value),
   ];
 }
+
+HrcpsngMapSong _entryOf(String id, String json) => (id: id, source: id, song: switch(jsonDecode(json)){
+  final Map entry => entry['song'],
+  _ => null,
+});
 
 String _idOf(String key, SongPool section) =>
     SongPool.ofId(key).isOwn? section.idPrefix + key: key;

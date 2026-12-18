@@ -6,6 +6,7 @@ import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_import.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 Map<String, Object?> _song(String title) =>
@@ -27,7 +28,7 @@ void main(){
   test('zip: YAML-e w folderach puli, nowe i podmiany', (){
     File('${tmp.path}/${PublishedSongsYaml.pathOf('o!_barka')}')
       ..createSync(recursive: true)
-      ..writeAsStringSync('stara');
+      ..writeAsStringSync(songToYaml('o!_barka', _song('Barka stara')));
     final String path = fileWith(HrcpsngFile.encode([
       ('o!_barka', _song('Barka')),
       ('oc!_tajna', _song('Tajna')),
@@ -78,6 +79,60 @@ void main(){
         '"o!_barka":{"song":${jsonEncode(_song('Barka 2'))},"index":1}},"conf":{}}'));
     expect(() => PublishedSongsImport.read(path),
         throwsA(isA<HrcpsngDuplicateIdError>().having((e) => e.ids, 'ids', ['o!_barka'])));
+  });
+
+  test('pole, którego generator by nie przyjął → cały plik odpada, nic nie zapisane', (){
+    for(final (key, value) in [('perfomers', ['Literówka']), ('year', 1998), ('based_on_song_id', 'o!_inna')]){
+      final String path = fileWith(HrcpsngFile.encode([
+        ('o!_barka', _song('Barka')),
+        ('o!_zla', {..._song('Zła'), key: value}),
+      ]));
+      expect(() => PublishedSongsImport.read(path),
+          throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', allOf(contains('o!_zla'), contains(key)))),
+          reason: key);
+    }
+  });
+
+  test('piosenka bez tytułu → cały plik odpada', (){
+    final Directory dir = Directory('${tmp.path}/new_songs');
+    File('${dir.path}/official/x.yaml')
+      ..createSync(recursive: true)
+      ..writeAsStringSync('id: o!_x\ntext: |-\n  Ala\n');
+    expect(() => PublishedSongsImport.read(dir.path),
+        throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', contains('brak tytułu'))));
+  });
+
+  test('plik .yml w katalogu → błąd, nie „0 nowych”', (){
+    final Directory dir = Directory('${tmp.path}/new_songs');
+    File('${dir.path}/official/barka.yml')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(songToYaml('o!_barka', _song('Barka')));
+    expect(() => PublishedSongsImport.read(dir.path),
+        throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', contains('barka.yml'))));
+  });
+
+  test('nieistniejąca ścieżka → HrcpsngImportError, nie wyjątek systemu plików', (){
+    expect(() => PublishedSongsImport.read('${tmp.path}/new_song'),
+        throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', contains('new_song'))));
+  });
+
+  test('podmiana po id: plik pod tą nazwą z inną piosenką → błąd przed zapisem', (){
+    File('${tmp.path}/${PublishedSongsYaml.pathOf('o!_a_b')}')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(songToYaml('o!_a_b', _song('Inna')));
+    final List<Song> songs = [Song.fromMap('o!_nowa', _song('Nowa')), Song.fromMap('o!_a b', _song('A b'))];
+    expect(() => PublishedSongsImport.write(tmp.path, songs),
+        throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', allOf(contains('o!_a_b'), contains('o!_a b')))));
+    expect(File('${tmp.path}/${PublishedSongsYaml.pathOf('o!_nowa')}').existsSync(), isFalse, reason: 'nic nie zapisane');
+    expect(yamlOf('o!_a_b'), songToYaml('o!_a_b', _song('Inna')));
+  });
+
+  test('dwie piosenki do jednego pliku (także różnica wielkości liter) → błąd przed zapisem', (){
+    for(final ids in [['o!_a b', 'o!_a_b'], ['o!_abc', 'o!_Abc']]){
+      expect(() => PublishedSongsImport.write(tmp.path, [for(final id in ids) Song.fromMap(id, _song(id))]),
+          throwsA(isA<HrcpsngImportError>()), reason: '$ids');
+      expect(Directory('${tmp.path}/${PublishedSongsYaml.officialDir}').existsSync(), isFalse);
+    }
   });
 
 }

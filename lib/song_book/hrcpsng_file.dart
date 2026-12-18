@@ -81,17 +81,19 @@ class HrcpsngSongs<T>{
 /// dodatkowo ślad piosenkomatu. Folder to pula, a pula wynika z przedrostka
 /// id. Kolejności w pliku nie ma — liczy się z tytułu, jak w śpiewniku.
 ///
-/// Odczyt przyjmuje też stary JSON ([decodeLegacyHrcpsng]).
+/// Odczyt przyjmuje też stary JSON ([legacyHrcpsngSongMaps]).
 abstract final class HrcpsngFile{
 
   static const String officialDir = 'official';
   static const String hiddenDir = 'hidden';
 
-  /// Stała data wpisów: ten sam zestaw piosenek to te same bajty.
+  /// Stała data wpisów — bez niej każdy zapis różniłby się bajtami.
   static final DateTime _entryTime = DateTime.utc(1980, 1, 1);
 
   /// Zip z piosenkami ([id], mapa piosenki jak `Song.toMap`). Ten sam zestaw
-  /// daje te same bajty, niezależnie od kolejności. Nazwa pliku to
+  /// daje ten sam zip niezależnie od kolejności: te same wpisy, daty
+  /// i treść. Bajty skompresowanej treści zależą jednak od zlib platformy
+  /// (VM, przeglądarka), więc pliki porównuje się po treści. Nazwa pliku to
   /// [songYamlFileName], a gdy dwa id dają tę samą (także bez względu na
   /// wielkość liter) — z sufiksem `_2`, `_3`…
   ///
@@ -134,22 +136,44 @@ abstract final class HrcpsngFile{
   static HrcpsngSongs<SongDraft> decodeDrafts(List<int> bytes) => decode(bytes, SongDraft.fromMap);
 
   /// Piosenki z pliku: zip albo stary JSON (pierwszy znak `{`,
-  /// [decodeLegacyHrcpsng]). Rzuca [HrcpsngImportError].
-  static HrcpsngSongs<T> decode<T>(List<int> bytes, HrcpsngSongReader<T> read){
-    if(isLegacyHrcpsngJson(bytes)) return decodeLegacyHrcpsng(bytes, read);
+  /// [legacyHrcpsngSongMaps]). Rzuca [HrcpsngImportError].
+  static HrcpsngSongs<T> decode<T>(List<int> bytes, HrcpsngSongReader<T> read) =>
+      isLegacyHrcpsngJson(bytes)?
+        _fromMaps(legacyHrcpsngSongMaps(bytes), read):
+        decodeFiles(_zipEntries(bytes), read);
 
-    // Dekoder zipa bez sygnatury po cichu oddaje puste archiwum.
+  /// Pliki zipa: (ścieżka, treść). Rzuca [HrcpsngImportError], gdy to nie
+  /// zip, zip jest ucięty albo wpis jest uszkodzony — dekoder sam o uciętym
+  /// zipie nie powie, tylko odda puste archiwum.
+  static List<(String, List<int>)> _zipEntries(List<int> bytes){
+    final ZipDecoder decoder = ZipDecoder();
     final Archive archive;
     try {
-      if(!_isZip(bytes)) throw const FormatException();
-      archive = ZipDecoder().decodeBytes(bytes);
-    } catch(_){
-      throw HrcpsngImportError('Błąd odczytu pliku (to nie zip z piosenkami ani stary plik JSON)');
+      archive = decoder.decodeBytes(bytes);
+    } catch(e){
+      throw HrcpsngImportError('HrcpsngFile.decode: to nie zip z piosenkami ani stary plik JSON ($e)');
     }
-    return decodeFiles([
+    final ZipDirectory directory = decoder.directory;
+    if(!_isZip(bytes) || directory.filePosition < 0)
+      throw HrcpsngImportError('HrcpsngFile.decode: to nie zip z piosenkami ani stary plik JSON (albo zip jest ucięty)');
+    if(directory.fileHeaders.length != directory.totalCentralDirectoryEntries)
+      throw HrcpsngImportError('HrcpsngFile.decode: uszkodzony spis plików zipa');
+    return [
       for(final ArchiveFile file in archive.files)
-        if(file.isFile) (file.name, file.content),
-    ], read);
+        if(file.isFile) (file.name, _contentOf(file)),
+    ];
+  }
+
+  /// Treść wpisu zipa, rozpakowana i sprawdzona sumą CRC.
+  static List<int> _contentOf(ArchiveFile file){
+    try {
+      final Uint8List content = file.content;
+      if(file.crc32 case final int crc when getCrc32(content) != crc)
+        throw const FormatException('zła suma kontrolna');
+      return content;
+    } catch(e){
+      throw HrcpsngImportError('HrcpsngFile.decode: uszkodzony plik ${file.name} w zipie ($e)');
+    }
   }
 
   /// Sygnatura zipa: wpis (`PK\x03\x04`), pusty zip (`PK\x05\x06`) albo
@@ -159,47 +183,75 @@ abstract final class HrcpsngFile{
       ((bytes[2] == 3 && bytes[3] == 4) || (bytes[2] == 5 && bytes[3] == 6) || (bytes[2] == 7 && bytes[3] == 8));
 
   /// Piosenki z plików YAML (ścieżka względem korzenia zipa albo katalogu,
-  /// treść). Liczą się tylko `official/*.yaml` i `hidden/*.yaml`, także pod
-  /// jednym folderem-opakowaniem; reszta (`__MACOSX/`, `._*`, `.DS_Store`)
-  /// jest pomijana. Id z pola `id`, nie z nazwy pliku; jego przedrostek musi
-  /// pasować do folderu. Rzuca [HrcpsngImportError].
+  /// treść): `official/*.yaml` i `hidden/*.yaml`, także pod jednym
+  /// folderem-opakowaniem. Śmieci systemowe (`__MACOSX/`, `._*`,
+  /// `.DS_Store`) i pliki spoza folderów pul są pomijane; plik w folderze
+  /// puli, który nie jest piosenką na swoim miejscu, to błąd — lepiej stanąć,
+  /// niż po cichu zgubić piosenkę. Tak samo, gdy są pliki, a żadnej piosenki.
+  /// Id z pola `id`, nie z nazwy pliku; jego przedrostek musi pasować do
+  /// folderu. Rzuca [HrcpsngImportError].
   static HrcpsngSongs<T> decodeFiles<T>(Iterable<(String path, List<int> bytes)> files, HrcpsngSongReader<T> read){
     final List<HrcpsngMapSong> raw = [];
+    bool hasOtherFiles = false;
     for(final (path, bytes) in files){
-      final SongPool? pool = _poolOfPath(path);
-      if(pool == null) continue;
+      final List<String> segments = path.replaceAll('\\', '/').split('/')..removeWhere((s) => s.isEmpty || s == '.');
+      if(segments.any(_isOsJunk)) continue;
+      final SongPool? pool = _poolOfPath(segments, path);
+      if(pool == null){
+        hasOtherFiles = true;
+        continue;
+      }
       final YamlSong song;
       try {
         song = songFromYaml(utf8.decode(bytes));
       } catch(e){
-        throw HrcpsngImportError('Błąd odczytu pliku (zły YAML w $path: $e)');
+        throw HrcpsngImportError('HrcpsngFile.decodeFiles: piosenka $path nie do odczytania ($e)');
       }
       final (id, map) = song;
       if(SongPool.ofId(id) != pool)
-        throw HrcpsngImportError('Błąd odczytu pliku ($path: id „$id” nie pasuje do folderu — '
-            'w $officialDir/ id zaczyna się od „${SongPool.official.idPrefix}”, w $hiddenDir/ od „${SongPool.hidden.idPrefix}”)');
+        throw HrcpsngImportError('HrcpsngFile.decodeFiles: $path — id „$id” nie pasuje do folderu '
+            '(w $officialDir/ id zaczyna się od „${SongPool.official.idPrefix}”, w $hiddenDir/ od „${SongPool.hidden.idPrefix}”)');
       raw.add((id: id, song: map, source: path));
     }
-    return fromMaps(raw, read);
+    if(raw.isEmpty && hasOtherFiles)
+      throw HrcpsngImportError('HrcpsngFile.decodeFiles: nie ma tu folderów $officialDir/ ani $hiddenDir/ z piosenkami');
+    return _fromMaps(raw, read);
   }
 
-  /// Pula z folderu ścieżki albo `null`, gdy to nie plik piosenki.
-  static SongPool? _poolOfPath(String path){
-    final List<String> segments = path.replaceAll('\\', '/').split('/')..removeWhere((s) => s.isEmpty);
-    if(segments.any((s) => s.startsWith('.') || s == '__MACOSX')) return null;
-    if(segments.length < 2 || segments.length > 3) return null;
-    if(!segments.last.toLowerCase().endsWith(kSongYamlExtension)) return null;
-    return switch(segments[segments.length - 2]){
-      officialDir => SongPool.official,
-      hiddenDir => SongPool.hidden,
-      _ => null,
-    };
+  /// Pliki, które system dokłada sam: zip z Findera (`__MACOSX/`, `._*`)
+  /// i podgląd folderu (`.DS_Store`).
+  static bool _isOsJunk(String segment) =>
+      segment == '__MACOSX' || segment == '.DS_Store' || segment.startsWith('._');
+
+  /// Pula pliku z jego ścieżki ([segments]) albo `null`, gdy plik leży poza
+  /// folderami pul. W folderze puli wolno leżeć tylko plikom `.yaml`, bez
+  /// podfolderów, a sam folder — w korzeniu albo pod jednym folderem-
+  /// opakowaniem. Rzuca [HrcpsngImportError].
+  static SongPool? _poolOfPath(List<String> segments, String path){
+    final int at = segments.indexWhere((s) => _poolOfDir(s.toLowerCase()) != null);
+    if(at < 0) return null;
+    final SongPool pool = _poolOfDir(segments[at].toLowerCase())!;
+    final String dir = pool.isHidden? hiddenDir: officialDir;
+    final String? problem =
+      segments[at] != dir? 'folder ma się nazywać „$dir”':
+      at > 1? 'folder $dir/ może leżeć najwyżej w jednym folderze':
+      segments.length != at + 2? 'w folderze $dir/ nie może być podfolderów':
+      !segments.last.endsWith(kSongYamlExtension)? 'w folderze $dir/ leżą tylko pliki $kSongYamlExtension':
+      null;
+    if(problem != null) throw HrcpsngImportError('HrcpsngFile.decodeFiles: $path — $problem');
+    return pool;
   }
+
+  static SongPool? _poolOfDir(String name) => switch(name){
+    officialDir => SongPool.official,
+    hiddenDir => SongPool.hidden,
+    _ => null,
+  };
 
   /// Piosenki z map już wyjętych z pliku: [read] na każdej, kolejność
   /// z tytułu, pula z przedrostka id, duplikaty policzone. Wspólny koniec
   /// odczytu zipa, katalogu i starego JSON-a. Rzuca [HrcpsngImportError].
-  static HrcpsngSongs<T> fromMaps<T>(List<HrcpsngMapSong> raw, HrcpsngSongReader<T> read){
+  static HrcpsngSongs<T> _fromMaps<T>(List<HrcpsngMapSong> raw, HrcpsngSongReader<T> read){
     final List<(int, HrcpsngMapSong)> sorted = raw.indexed.toList()..sort((a, b){
       final int byTitle = compareSongTitles(_yamlSongOf(a.$2), _yamlSongOf(b.$2));
       if(byTitle != 0) return byTitle;
@@ -215,7 +267,7 @@ abstract final class HrcpsngFile{
       } on HrcpsngExplainedError catch(e){
         throw HrcpsngImportError(e.message);
       } catch(_){
-        throw HrcpsngImportError('Błąd odczytu pliku (błąd dekodowania piosenki $source)');
+        throw HrcpsngImportError('HrcpsngFile.decode: błąd dekodowania piosenki $source');
       }
       (SongPool.ofId(id).isHidden? hidden: official).add(value);
     }

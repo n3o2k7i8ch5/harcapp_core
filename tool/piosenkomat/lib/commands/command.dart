@@ -101,7 +101,8 @@ abstract class PiosenkomatCommand extends Command<int> {
   /// i `finalize`. Nie ma takiego → [Stop]. Bez `out/run/` rozstrzyga Gmail
   /// ([current]), jak w `status`: przebieg otwarty gdzie indziej to co innego
   /// niż brak przebiegu — `scan --push` by przy nim stanął, więc nie ma po co
-  /// do niego odsyłać.
+  /// do niego odsyłać. Z `--push` przepisuje własne pliki przebiegu sprzed
+  /// zipa ([RunDir.upgradeLegacyFiles]).
   RunPlan pushedRun(Map<String, Set<String>> current) {
     if (!runDir.exists) {
       final open = openVerdicts(current);
@@ -111,6 +112,7 @@ abstract class PiosenkomatCommand extends Command<int> {
     }
     final plan = runDir.readRunPlan();
     if (plan.pushedAt == null) throw Stop(interruptedMessage(plan));
+    if (push) runDir.upgradeLegacyFiles();
     return plan;
   }
 }

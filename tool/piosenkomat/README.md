@@ -104,8 +104,8 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    - `candidates-new.hrcpsng`, `candidates-correction.hrcpsng` — o ile coś do nich
      poszło (`.hrcpsng` to zip z YAML-ami piosenek, jak w śpiewniku; pliki
      przebiegu sprzed zipa — jeden JSON — też się wczytują, a własne
-     `candidates-*` i `final-*` narzędzie przy pierwszym otwarciu przepisuje
-     na zip),
+     `candidates-*` i `final-*` przepisuje na zip `review --push`
+     i `finalize --push`),
    - puste `reviewed-*.hrcpsng` — miejsca na eksport po przeglądzie.
    ####
 2. **Przegląd na stronie.**  
