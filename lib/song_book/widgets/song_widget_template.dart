@@ -135,7 +135,7 @@ class SongWidgetTemplate extends StatefulWidget{
   /// Dotknięcie chwytów transponuje o półton w górę, przytrzymanie — w dół,
   /// gdy piosenka ma gdzie zapisać transpozycję
   /// ([DisplayedSong.canTranspose]). `false` — chwyty nie reagują (podgląd).
-  final bool transposable;
+  final bool transposeOnChordTap;
   /// Po transpozycji z chwytów — z nową transpozycją (np. na komunikat).
   final void Function(int chordShift)? onTransposed;
 
@@ -196,7 +196,7 @@ class SongWidgetTemplate extends StatefulWidget{
         this.onChordsTypeTap,
         this.onChordsTypeLongPress,
 
-        this.transposable = true,
+        this.transposeOnChordTap = true,
         this.onTransposed,
 
         this.header,
@@ -266,7 +266,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   void Function(Chord chord)? get onChordsTypeTap => widget.onChordsTypeTap;
   void Function(Chord chord)? get onChordsTypeLongPress => widget.onChordsTypeLongPress;
 
-  bool get canTranspose => widget.transposable && song.canTranspose;
+  bool get _chordTapTransposes => widget.transposeOnChordTap && song.canTranspose;
 
   Widget Function(BuildContext, ScrollController)? get header => widget.header;
   Widget Function(BuildContext, ScrollController)? get titleCardFooter => widget.titleCardFooter;
@@ -310,8 +310,8 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   /// Transpozycja z chwytów: zapis, rozmiar tekstu od nowa (inne chwyty
   /// bywają szersze), przerysowanie chwytów i powiadomienie gospodarza.
-  void _transpose(BuildContext context, {required bool up}){
-    final int chordShift = up? song.transposeUp(): song.transposeDown();
+  void _transposeBy(BuildContext context, int semitones){
+    final int chordShift = song.transposeBy(semitones);
     textSizeProvider.recalculate(
       song,
       chordsVisible: ShowChordsProvider.of(context).showChords,
@@ -1223,8 +1223,8 @@ class _ContentWidget extends StatelessWidget{
                                 color: textEnab_(context),
                               ),
                             ),
-                            onTap: parent.canTranspose? () => parent._transpose(context, up: true): null,
-                            onLongPress: parent.canTranspose? () => parent._transpose(context, up: false): null,
+                            onTap: parent._chordTapTransposes? () => parent._transposeBy(context, 1): null,
+                            onLongPress: parent._chordTapTransposes? () => parent._transposeBy(context, -1): null,
                         );
 
                       }

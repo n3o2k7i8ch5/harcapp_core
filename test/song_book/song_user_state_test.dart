@@ -22,11 +22,11 @@ void main(){
   });
 
   test('przesunięcie o półtony: w obie strony, w jednej oktawie', (){
-    expect(chordShiftBySemitones(0, 1), 1);
-    expect(chordShiftBySemitones(11, 1), 0);
-    expect(chordShiftBySemitones(0, -1), 11);
-    expect(chordShiftBySemitones(5, -2), 3);
-    expect(chordShiftBySemitones(3, 0), 3);
+    expect(shiftedChordShift(0, 1), 1);
+    expect(shiftedChordShift(11, 1), 0);
+    expect(shiftedChordShift(0, -1), 11);
+    expect(shiftedChordShift(5, -2), 3);
+    expect(shiftedChordShift(3, 0), 3);
   });
 
 }

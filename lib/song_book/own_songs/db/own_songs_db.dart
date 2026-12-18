@@ -83,9 +83,9 @@ class OwnSongsDb extends $OwnSongsDb{
   /// Bez pełnej piosenki z tabel (strata) — czytaj z [code].
   Future<({List<SongHeader> headers, List<String> errors})> readHeaders() => readSongHeaders(songTables);
 
-  /// Szukanie w indeksie piosenek z [pools] ([searchSongs]).
+  /// Szukanie w indeksie piosenek z [pools] ([searchSongIndex]).
   Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) =>
-      searchSongs(songTables, phrase, pools: pools);
+      searchSongIndex(songTables, phrase, pools: pools);
 
   /// Zapisuje [codes] (id → kod) — nowe i zmienione piosenki — w jednej
   /// transakcji: wszystkie albo żaden. Kod, którego nie da się odczytać,
