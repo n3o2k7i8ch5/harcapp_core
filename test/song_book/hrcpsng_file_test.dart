@@ -192,9 +192,10 @@ void main() {
     );
   });
 
-  test('nazwa pliku piosenek: .hrcpsng i .hrcpsng.zip', () {
+  test('nazwa pliku piosenek: tylko .hrcpsng', () {
     expect(isSongFileName('reviewed-new.hrcpsng'), isTrue);
-    expect(isSongFileName('3_songs.HRCPSNG.zip'), isTrue);
+    expect(isSongFileName('3_songs.HRCPSNG'), isTrue);
+    expect(isSongFileName('3_songs.hrcpsng.zip'), isFalse);
     expect(isSongFileName('piosenki.zip'), isFalse);
     expect(isSongFileName('zgloszenie.hrcpsngsbm'), isFalse);
   });
