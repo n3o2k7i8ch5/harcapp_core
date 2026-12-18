@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter/rendering.dart';
 import 'package:harcapp_core/song_book/providers.dart';
+import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
+import 'package:harcapp_core/song_book/widgets/key_bar.dart';
 import 'package:harcapp_core/song_book/widgets/song_text_pinch.dart';
 import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
 import 'package:harcapp_core/song_book/widgets/text_size_bar.dart';
@@ -323,20 +325,21 @@ void main(){
       expect(pages.page, 1);
     });
 
-    testWidgets('drugi palec blokuje przytrzymanie i dotknięcie pod palcem, który stoi', (tester) async {
+    testWidgets('drugi palec blokuje dotknięcie pod palcem, który stoi', (tester) async {
       phoneView(tester);
 
-      // Dotknięcie transponuje w górę, przytrzymanie w dół.
-      final List<int> transposed = [];
-      await pump(tester, testSong('Wers', userStates: TestUserStates()), onTransposed: transposed.add);
+      // Dotknięcie chwytów otwiera pasek tonacji.
+      await pump(tester, testSong('Wers', userStates: TestUserStates()));
       await tester.pumpAndSettle();
       final Offset chords = tester.getCenter(find.text('a'));
 
-      // Jeden palec: dotknięcie i przytrzymanie działają.
+      // Jeden palec: dotknięcie działa.
       await tester.tapAt(chords);
-      await tester.longPressAt(chords);
       await tester.pumpAndSettle();
-      expect(transposed, [1, 0]);
+      expect(find.byType(KeyBar), findsOneWidget);
+      await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.close)));
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsNothing);
 
       // Dwa palce, rusza się tylko drugi: ani przytrzymania, ani dotknięcia.
       final TestGesture still = await tester.startGesture(chords, pointer: 11);
@@ -349,7 +352,7 @@ void main(){
       await moving.up();
       await still.up();
       await tester.pumpAndSettle();
-      expect(transposed, [1, 0]);
+      expect(find.byType(KeyBar), findsNothing);
     });
 
   });

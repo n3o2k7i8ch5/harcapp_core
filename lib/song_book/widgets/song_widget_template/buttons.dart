@@ -67,8 +67,9 @@ class _ButtonData{
 
 }
 
-/// Przyciski piosenki (nadmiar w menu), a na ich miejscu pasek rozmiaru
-/// tekstu, gdy otwarty ([TextSizeBarSwitcher]).
+/// Przyciski piosenki (nadmiar w menu), a na ich miejscu pasek tonacji
+/// ([KeyBar]) albo pasek rozmiaru tekstu ([TextSizeBarSwitcher]), gdy
+/// otwarte; rozmiar przykrywa tonację.
 class _ButtonsWidget extends StatefulWidget{
 
   final SongWidgetTemplateState fragmentState;
@@ -129,6 +130,13 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     ),
 
     _ButtonData(
+        name: 'Tonacja',
+        iconWidget: (_, _, _) => KeyIcon(),
+        onPressed: (_, songWidget, _) => songWidget._keyBarOpen.value = true,
+        show: (context, songWidget, _) => _ButtonsWidgetState._keyChangeable(context, songWidget),
+    ),
+
+    _ButtonData(
         name: 'Albumy',
         iconData: MdiIcons.bookmarkOutline,
         onPressed: (_, songWidget, _) => songWidget.onAlbumsTap?.call(),
@@ -185,6 +193,15 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
   GlobalKey get contentCardsKey => widget.contentCardsKey;
 
   final GlobalKey<TextSizeBarSwitcherState> _sizeBarKey = GlobalKey();
+
+  static const Key _keyBarKey = ValueKey('keyBar');
+  static const Key _buttonRowKey = ValueKey('buttonRow');
+
+  /// Czy tonację można zmienić i widać, na co: chwyty widoczne.
+  static bool _keyChangeable(BuildContext context, SongWidgetTemplateState songWidget) =>
+      songWidget._canChangeKey &&
+      Provider.of<ShowChordsProvider>(context).showChords &&
+      songWidget.song.content.hasChords;
 
   late List<_ButtonData> buttonData;
 
@@ -257,6 +274,27 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
       },
     );
 
+    final bool keyChangeable = _keyChangeable(context, fragmentState);
+    final Widget keyBarOrButtons = ValueListenableBuilder<bool>(
+      valueListenable: fragmentState._keyBarOpen,
+      // Bez widocznych chwytów — przyciski; po ich pokazaniu pasek wraca.
+      builder: (context, open, _) => BarSwitcher(
+        child: open && keyChangeable?
+        KeyedSubtree(
+          key: _keyBarKey,
+          child: Consumer<ChordShiftProvider>(
+            builder: (context, _, _) => KeyBar(
+              tonic: KeyBar.tonicOf(fragmentState.song.content.chords),
+              chordShift: fragmentState.song.state.chordShift,
+              onSelect: (chordShift) => fragmentState._transposeTo(context, chordShift),
+              onClose: () => fragmentState._keyBarOpen.value = false,
+            ),
+          ),
+        ):
+        KeyedSubtree(key: _buttonRowKey, child: buttonWidget),
+      ),
+    );
+
     return TextSizeBarSwitcher(
       key: _sizeBarKey,
       pinching: widget.pinching,
@@ -272,7 +310,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
         );
         fragmentState.onPlusTap!(context, changedSize);
       },
-      buttons: buttonWidget,
+      buttons: keyBarOrButtons,
     );
   }
 

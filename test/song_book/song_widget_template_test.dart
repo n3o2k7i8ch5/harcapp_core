@@ -3,6 +3,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:harcapp_core/song_book/providers.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
+import 'package:harcapp_core/song_book/widgets/key_bar.dart';
+import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
 import 'package:harcapp_core/song_book/widgets/text_size_bar.dart';
 
 import 'song_widget_test_utils.dart';
@@ -82,29 +84,84 @@ void main(){
 
   });
 
-  group('transpozycja z chwytów', (){
+  group('pasek tonacji', (){
 
-    testWidgets('dotknięcie: półton w górę, przytrzymanie: w dół; zapis i powiadomienie', (tester) async {
+    Finder chip(String label) => find.descendant(of: find.byType(KeyBar), matching: find.text(label));
+
+    testWidgets('dotknięcie chwytów otwiera pasek; tonacja z paska: zapis, chwyty, powiadomienie', (tester) async {
       phoneView(tester);
       final TestUserStates states = TestUserStates();
       final List<int> transposed = [];
-      await pump(tester, testSong('Wers', userStates: states), onTransposed: transposed.add);
+      await pump(tester, testSong('Wers', chords: 'a C', userStates: states), onTransposed: transposed.add);
       await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsNothing);
 
-      await tester.tap(find.text('a'));
+      await tester.tap(find.text('a C'));
       await tester.pumpAndSettle();
-      expect(transposed, [1]);
-      expect(states.chordShifts['own_1'], 1);
-      expect(find.text('b'), findsOneWidget);
+      expect(find.byType(KeyBar), findsOneWidget);
+      // Lista leniwa — widać tonacje wokół obecnej.
+      expect(chip('fis'), findsOneWidget);
+      expect(chip('h'), findsOneWidget);
 
-      await tester.longPress(find.text('b'));
-      await tester.longPress(find.text('a'));
+      await tester.tap(chip('h'));
       await tester.pumpAndSettle();
-      expect(transposed, [1, 0, 11]);
-      expect(find.text('gis'), findsOneWidget);
+      expect(transposed, [2]);
+      expect(states.chordShifts['own_1'], 2);
+      expect(find.text('h D'), findsOneWidget);
+      expect(chip('+2'), findsOneWidget);
+
+      await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.restore)));
+      await tester.pumpAndSettle();
+      expect(transposed, [2, 0]);
+      expect(find.text('a C'), findsOneWidget);
+
+      // W dół: przesunięcie −2, zapisane jako 10.
+      await tester.tap(chip('g'));
+      await tester.pumpAndSettle();
+      expect(states.chordShifts['own_1'], 10);
+      expect(find.text('g B'), findsOneWidget);
+      expect(chip('−2'), findsOneWidget);
+
+      // Ta sama tonacja — nic.
+      await tester.tap(chip('g'));
+      await tester.pumpAndSettle();
+      expect(transposed, [2, 0, 10]);
+
+      await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.close)));
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsNothing);
     });
 
-    testWidgets('szersze chwyty po transpozycji: rozmiar tekstu od nowa', (tester) async {
+    testWidgets('przycisk „Tonacja” otwiera pasek', (tester) async {
+      phoneView(tester);
+      await pump(tester, testSong('Wers', userStates: TestUserStates()));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.byType(KeyIcon));
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsOneWidget);
+    });
+
+    testWidgets('chwyty pod ekranem: dotknięcie przewija do paska', (tester) async {
+      phoneView(tester);
+      final String text = List<String>.generate(80, (int i) => 'Wers $i').join('\n');
+      final String chords = List<String>.filled(80, 'a').join('\n');
+      await pump(tester, testSong(text, chords: chords, userStates: TestUserStates()));
+      await tester.pumpAndSettle();
+
+      await tester.drag(find.text(text), const Offset(0, -1200));
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyIcon), findsNothing);
+
+      final Rect chordsRect = tester.getRect(find.text(chords));
+      await tester.tapAt(Offset(chordsRect.center.dx, 800));
+      await tester.pumpAndSettle();
+      final Rect bar = tester.getRect(find.byType(KeyBar));
+      expect(bar.top, greaterThanOrEqualTo(0));
+      expect(bar.bottom, lessThan(1600));
+    });
+
+    testWidgets('szersze chwyty po zmianie tonacji: rozmiar tekstu od nowa', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers', chords: 'C C C C C C', userStates: TestUserStates()));
       await tester.pumpAndSettle();
@@ -112,29 +169,64 @@ void main(){
 
       await tester.tap(find.text('C C C C C C'));
       await tester.pumpAndSettle();
+      await tester.tap(chip('Cis'));
+      await tester.pumpAndSettle();
       expect(find.text('Cis Cis Cis Cis Cis Cis'), findsOneWidget);
       expect(fontSize(tester), lessThan(before));
     });
 
-    testWidgets('bez magazynu stanu albo z transposeOnChordTap: false chwyty nie reagują', (tester) async {
+    testWidgets('bez magazynu stanu albo z transposeOnChordTap: false — bez paska', (tester) async {
       phoneView(tester);
-      final List<int> transposed = [];
-      await pump(tester, testSong('Wers'), onTransposed: transposed.add);
+      await pump(tester, testSong('Wers'));
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyIcon), findsNothing);
+      await tester.tap(find.text('a'));
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsNothing);
+
+      await pump(tester, testSong('Wers', userStates: TestUserStates()), transposeOnChordTap: false);
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyIcon), findsNothing);
+      await tester.tap(find.text('a'));
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsNothing);
+    });
+
+    testWidgets('schowane chwyty chowają pasek, pokazane — przywracają', (tester) async {
+      phoneView(tester);
+      await pump(tester, testSong('Wers', userStates: TestUserStates()));
       await tester.pumpAndSettle();
       await tester.tap(find.text('a'));
-      await tester.longPress(find.text('a'));
       await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsOneWidget);
 
-      final TestUserStates states = TestUserStates();
-      await pump(tester, testSong('Wers', userStates: states), transposeOnChordTap: false, onTransposed: transposed.add);
+      addTearDown(() => testSettings.showChords = true);
+      final ShowChordsProvider showChords = ShowChordsProvider.of(tester.element(find.byType(SongWidgetTemplate)));
+      showChords.showChords = false;
       await tester.pumpAndSettle();
-      await tester.tap(find.text('a'));
-      await tester.longPress(find.text('a'));
-      await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsNothing);
 
-      expect(transposed, isEmpty);
-      expect(states.chordShifts, isEmpty);
-      expect(find.text('a'), findsOneWidget);
+      showChords.showChords = true;
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsOneWidget);
+    });
+
+  });
+
+  group('KeyBar', (){
+
+    test('tonicOf: pierwszy akord w zapisie śpiewnika', (){
+      expect(KeyBar.tonicOf('x2 | fis7 D')?.toString(), 'fis7');
+      expect(KeyBar.tonicOf('Dadd11 G')?.toString(), 'D');
+      expect(KeyBar.tonicOf('x2 |'), isNull);
+      expect(KeyBar.tonicOf(''), isNull);
+    });
+
+    test('signedOffset i offsetLabel', (){
+      expect([for(int shift = 0; shift < 12; shift++) KeyBar.signedOffset(shift)], [0, 1, 2, 3, 4, 5, 6, -5, -4, -3, -2, -1]);
+      expect(KeyBar.offsetLabel(3), '+3');
+      expect(KeyBar.offsetLabel(-2), '−2');
+      expect(KeyBar.offsetLabel(0), '0');
     });
 
   });

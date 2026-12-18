@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
@@ -31,6 +32,8 @@ import 'song_text_pinch.dart';
 import 'inline_song_text.dart';
 import 'chords_view_icon.dart';
 import 'text_size_bar.dart';
+import 'bar_switcher.dart';
+import 'key_bar.dart';
 
 part 'song_widget_template/autoscroll.dart';
 part 'song_widget_template/title_card.dart';
@@ -116,11 +119,12 @@ class SongWidgetTemplate extends StatefulWidget{
   final void Function(Chord chord)? onChordsTypeTap;
   final void Function(Chord chord)? onChordsTypeLongPress;
 
-  /// Dotknięcie chwytów transponuje o półton w górę, przytrzymanie — w dół,
-  /// gdy piosenka ma gdzie zapisać transpozycję
-  /// ([DisplayedSong.canTranspose]). `false` — chwyty nie reagują (podgląd).
+  /// Zmiana tonacji na pasku tonacji ([KeyBar]; otwiera go przycisk albo
+  /// dotknięcie chwytów), gdy piosenka ma gdzie zapisać transpozycję
+  /// ([DisplayedSong.canTranspose]). `false` — bez paska, chwyty nie reagują
+  /// (podgląd).
   final bool transposeOnChordTap;
-  /// Po transpozycji z chwytów — z nową transpozycją (np. na komunikat).
+  /// Po zmianie tonacji — z nową transpozycją.
   final void Function(int chordShift)? onTransposed;
 
   final Widget Function(BuildContext, ScrollController)? header;
@@ -250,7 +254,8 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   void Function(Chord chord)? get onChordsTypeTap => widget.onChordsTypeTap;
   void Function(Chord chord)? get onChordsTypeLongPress => widget.onChordsTypeLongPress;
 
-  bool get _chordTapTransposes => widget.transposeOnChordTap && song.canTranspose;
+  /// Czy tonację można zmienić (pasek tonacji, dotknięcie chwytów).
+  bool get _canChangeKey => widget.transposeOnChordTap && song.canTranspose;
 
   Widget Function(BuildContext, ScrollController)? get header => widget.header;
   Widget Function(BuildContext, ScrollController)? get titleCardFooter => widget.titleCardFooter;
@@ -313,10 +318,11 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     if(laidOut) sizes.tryInit(song, sizes.maxWidth, chordsVisible: settings.showChords);
   }
 
-  /// Transpozycja z chwytów: zapis, rozmiar tekstu od nowa (inne chwyty
-  /// bywają szersze), przerysowanie chwytów i powiadomienie gospodarza.
-  void _transposeBy(BuildContext context, int semitones){
-    final int chordShift = song.transposeBy(semitones);
+  /// Nowa tonacja z paska: zapis, rozmiar tekstu od nowa (inne chwyty bywają
+  /// szersze), przerysowanie chwytów i powiadomienie gospodarza.
+  void _transposeTo(BuildContext context, int chordShift){
+    if(chordShift == song.state.chordShift) return;
+    song.transposeBy(chordShift - song.state.chordShift);
     textSizeProvider.recalculate(
       song,
       chordsVisible: ShowChordsProvider.of(context).showChords,
@@ -324,6 +330,30 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     );
     ChordShiftProvider.of(context).notify();
     widget.onTransposed?.call(chordShift);
+  }
+
+  /// Pasek tonacji otwarty (w miejscu przycisków). Tu, nie w przyciskach —
+  /// te przy długiej piosence wypadają z drzewa po przewinięciu w dół.
+  final ValueNotifier<bool> _keyBarOpen = ValueNotifier<bool>(false);
+
+  /// Dotknięcie chwytów: pasek tonacji, a gdy przyciski są nad ekranem —
+  /// przewinięcie do nich.
+  void _openKeyBar(){
+    _keyBarOpen.value = true;
+
+    final BuildContext? content = contentCardsKey.currentContext;
+    final RenderObject? box = content?.findRenderObject();
+    final ScrollPosition? position = content == null? null: Scrollable.maybeOf(content)?.position;
+    if(box == null || position == null) return;
+    // Przyciski leżą tuż nad treścią i mają stałą wysokość ([BarSwitcher]);
+    // przesunięcie, przy którym są tuż pod przyklejonymi paskami.
+    final double revealed = RenderAbstractViewport.of(box).getOffsetToReveal(box, 0).offset - Dimen.iconFootprint;
+    if(position.pixels <= revealed) return;
+    position.animateTo(
+      max(revealed, position.minScrollExtent),
+      duration: const Duration(milliseconds: 400),
+      curve: Curves.easeInOutCubic,
+    );
   }
 
   @override
@@ -345,6 +375,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   @override
   void dispose() {
+    _keyBarOpen.dispose();
     controller.removeListener(_notify);
     super.dispose();
   }

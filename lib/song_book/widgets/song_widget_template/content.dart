@@ -74,8 +74,7 @@ class _ContentWidget extends StatelessWidget{
                                 color: textEnab_(context),
                               ),
                             ),
-                            onTap: parent._chordTapTransposes? () => parent._transposeBy(context, 1): null,
-                            onLongPress: parent._chordTapTransposes? () => parent._transposeBy(context, -1): null,
+                            onTap: parent._canChangeKey? parent._openKeyBar: null,
                         );
 
                       }
@@ -141,8 +140,7 @@ class _ContentWidget extends StatelessWidget{
                                 ),
                                 numStyle: numStyle,
                                 lighterColor: Color.lerp(textEnab_(context), hintEnab_(context), .55)!,
-                                onChordsTap: parent._chordTapTransposes? () => parent._transposeBy(context, 1): null,
-                                onChordsLongPress: parent._chordTapTransposes? () => parent._transposeBy(context, -1): null,
+                                onChordsTap: parent._canChangeKey? parent._openKeyBar: null,
                               ),
                             ):
                             Row(

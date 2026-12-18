@@ -10,7 +10,7 @@ import 'inline_song_layout.dart';
 /// na zmianę w kolorze tekstu i [lighterColor] —
 /// zmiana odcienia pokazuje, gdzie wchodzi następny chwyt. Linia bez
 /// chwytów — sam tekst. Numer linii po prawej, jak
-/// w formacie `column`. Dotknięcie chwytów — [onChordsTap] (transpozycja),
+/// w formacie `column`. Dotknięcie chwytów — [onChordsTap] (pasek tonacji),
 /// jak kolumna chwytów w formacie `column`.
 class InlineSongText extends StatelessWidget{
 
@@ -26,14 +26,12 @@ class InlineSongText extends StatelessWidget{
   /// Kolor co drugiego chwytu i jego tekstu.
   final Color lighterColor;
   final void Function()? onChordsTap;
-  final void Function()? onChordsLongPress;
 
   const InlineSongText(this.content, this.chordShift, {
     required this.textStyle,
     required this.numStyle,
     required this.lighterColor,
     this.onChordsTap,
-    this.onChordsLongPress,
     super.key,
   });
 
@@ -102,7 +100,6 @@ class InlineSongText extends StatelessWidget{
                     child: GestureDetector(
                       behavior: HitTestBehavior.opaque,
                       onTap: onChordsTap,
-                      onLongPress: onChordsLongPress,
                       child: SizedBox(
                         width: pause? pauseWidth: placed.width,
                         child: Padding(
