@@ -87,9 +87,8 @@ void main(){
   /// Odstęp tekstu od brzegów pola treści (margines i wypełnienie).
   const double textInset = Dimen.defMarg;
 
-  /// Lewy brzeg i góra tekstu na ekranie.
+  /// Lewy brzeg tekstu na ekranie.
   double textLeft(WidgetTester tester) => contentBox(tester).localToGlobal(Offset.zero).dx + textInset;
-  double textTop(WidgetTester tester) => contentBox(tester).localToGlobal(Offset.zero).dy + textInset;
 
   double snap(double size) => (size/TextSizeProvider.fontSizeStep).round()*TextSizeProvider.fontSizeStep;
 
