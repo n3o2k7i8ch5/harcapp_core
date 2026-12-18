@@ -345,23 +345,37 @@ void main(){
     expect(sizeBar(), findsNothing);
   });
 
-  testWidgets('kółko wokół × odlicza do schowania paska; przy szczypaniu pełne', (tester) async {
+  testWidgets('kółko wokół × odlicza do schowania paska; przy szczypaniu ukryte', (tester) async {
     phoneView(tester);
     await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){});
     await tester.pumpAndSettle();
     double ring() => tester.widget<CircularProgressIndicator>(find.byType(CircularProgressIndicator)).value!;
+    double ringOpacity() => tester.widget<AnimatedOpacity>(find.ancestor(
+      of: find.byType(CircularProgressIndicator),
+      matching: find.byType(AnimatedOpacity),
+    ).first).opacity;
 
-    final (a, b) = await twoFingers(tester);
+    var (a, b) = await twoFingers(tester);
     await settleBar(tester);
-    expect(ring(), 1);
+    expect((ring(), ringOpacity()), (1, 0));
     await tester.pump(const Duration(seconds: 3));
-    expect(ring(), 1, reason: 'w trakcie szczypania nie odlicza');
+    expect((ring(), ringOpacity()), (1, 0), reason: 'w trakcie szczypania nie odlicza i go nie ma');
 
     await a.up();
     await b.up();
     await tester.pump();
+    expect(ringOpacity(), 1, reason: 'po puszczeniu się pojawia');
     await tester.pump(const Duration(milliseconds: 2500));
     expect(ring(), closeTo(0.5, 0.05));
+
+    // Kolejne szczypanie w trakcie odliczania: znika, po puszczeniu od nowa.
+    (a, b) = await twoFingers(tester);
+    await tester.pump();
+    expect((ring(), ringOpacity()), (1, 0));
+    await a.up();
+    await b.up();
+    await tester.pump();
+    expect(ringOpacity(), 1);
 
     await tester.tap(find.byIcon(MdiIcons.plus));
     await tester.pump();

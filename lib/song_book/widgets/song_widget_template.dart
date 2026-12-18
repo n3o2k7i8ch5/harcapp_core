@@ -1276,6 +1276,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
             child: _TextResizeWidget(
                 fragmentState,
                 closeCountdown: _autoHide,
+                showCountdown: !widget.pinching,
                 onCloseTap: hideChangeSize,
                 onResizeTap: scheduleAutoHide
             ),
@@ -1313,15 +1314,19 @@ class _DropTransition extends AnimatedWidget{
 /// Zmiana rozmiaru tekstu: `−`, obecny rozmiar, `+`, z `×` do zamknięcia.
 /// Pokazywana zamiast przycisków przy szczypaniu; znika sama ([onResizeTap]
 /// odracza) albo po [onCloseTap]; blade kółko wokół `×` odlicza
-/// ([closeCountdown]) do schowania.
+/// ([closeCountdown]) do schowania. W trakcie szczypania kółka nie ma
+/// ([showCountdown]) — pojawia się po puszczeniu.
 class _TextResizeWidget extends StatelessWidget{
+
+  static const Duration _countdownFade = Duration(milliseconds: 250);
 
   final SongWidgetTemplateState fragmentState;
   final Animation<double> closeCountdown;
+  final bool showCountdown;
   final void Function()? onCloseTap;
   final void Function()? onResizeTap;
 
-  const _TextResizeWidget(this.fragmentState, {required this.closeCountdown, this.onCloseTap, this.onResizeTap});
+  const _TextResizeWidget(this.fragmentState, {required this.closeCountdown, required this.showCountdown, this.onCloseTap, this.onResizeTap});
 
   @override
   Widget build(BuildContext context) => Row(
@@ -1332,15 +1337,20 @@ class _TextResizeWidget extends StatelessWidget{
           icon: Stack(
             alignment: Alignment.center,
             children: [
-              SizedBox.square(
-                dimension: Dimen.iconSize + 10,
-                child: AnimatedBuilder(
-                  animation: closeCountdown,
-                  builder: (context, _) => CircularProgressIndicator(
-                    value: 1 - closeCountdown.value,
-                    strokeWidth: 2,
-                    color: iconEnab_(context).withValues(alpha: 0.25),
-                    backgroundColor: Colors.transparent,
+              AnimatedOpacity(
+                opacity: showCountdown? 1: 0,
+                duration: _countdownFade,
+                curve: Curves.easeOut,
+                child: SizedBox.square(
+                  dimension: Dimen.iconSize + 10,
+                  child: AnimatedBuilder(
+                    animation: closeCountdown,
+                    builder: (context, _) => CircularProgressIndicator(
+                      value: 1 - closeCountdown.value,
+                      strokeWidth: 2,
+                      color: iconEnab_(context).withValues(alpha: 0.25),
+                      backgroundColor: Colors.transparent,
+                    ),
                   ),
                 ),
               ),
