@@ -201,10 +201,11 @@ class SongBook{
   /// Wszystkie piosenki z puli w kolejności [headers] ([SongStore.songs]).
   Future<List<Song>> songs(SongPool pool) async => await _storeOfPool[pool]?.songs(pool) ?? const [];
 
-  /// Piosenki pasujące do [phrase] (surowej, jak ją wpisano): id → jak
-  /// pasuje ([SongSearchMatch]; reguły — [SongSearchFields.match]). Kolejność
-  /// wyników ustala wołający. [pools] zawęża szukanie; `null` — wszystkie
-  /// pule. Pusta fraza — pusty wynik. Wyniki źródeł są rozłączne (pula z id).
+  /// Piosenki pul [pools] (`null` — wszystkich) pasujące do [phrase]
+  /// (surowej, jak ją wpisano): id → jak pasuje ([SongSearchMatch]; reguły —
+  /// [SongSearchFields.match]). Pusta fraza — pusty wynik. Wyniki źródeł są
+  /// rozłączne (pula z id). Listę ze spisu — zawężoną i ułożoną, także bez
+  /// frazy — daje [filterAndRankSongs].
   Future<Map<String, SongSearchMatch>> search(String phrase, {Set<SongPool>? pools}) async {
     final Set<SongPool> searched = pools ?? SongPool.values.toSet();
     final List<Map<String, SongSearchMatch>> results = await Future.wait([
@@ -214,21 +215,6 @@ class SongBook{
     ]);
     return {for(final result in results) ...result};
   }
-
-  /// Piosenki z [songs] pasujące do [phrase] (w [pools]; `null` — wszystkie
-  /// pule) i [where], ułożone wg [SongSearchMatch], a w grupie w kolejności
-  /// wejściowej [songs]. Bez frazy — sam filtr [where], bez pytania bazy.
-  Future<List<SongHeader>> searchIn(
-    List<SongHeader> songs, {
-    String phrase = '',
-    Set<SongPool>? pools,
-    bool Function(SongHeader song)? where,
-  }) => searchSongsIn(
-    songs,
-    phrase: phrase,
-    matchInStore: (p) => search(p, pools: pools),
-    where: where,
-  );
 
   /// Osoby dodające piosenki śpiewnika z puli (oficjalne albo ukryte; dla
   /// własnych — pusto), w kolejności [headers]: id → osoby. Tylko piosenki,

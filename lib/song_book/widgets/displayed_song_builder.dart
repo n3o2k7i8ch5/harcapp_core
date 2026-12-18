@@ -5,15 +5,19 @@ import 'package:flutter/widgets.dart';
 import '../../logger.dart';
 import '../song_book.dart';
 
-/// Pokazuje [builder] z piosenką [songId] otwartą w [book] ([SongBook.open]),
-/// wspólne dla apki i strony. Niedawno otwierana ([SongBook.opened]) jest
-/// od razu; inaczej do czasu otwarcia — [loadingBuilder]. Brak piosenki —
-/// [missingBuilder], nieudane otwarcie — [failedBuilder] (z ponowieniem).
-/// Zmiana [songId] albo [book] — od nowa, bez poprzedniej piosenki. Gdy
-/// piosenka się zmieni ([SongBook.changes], np. edycja własnej), otwiera ją
-/// od nowa, a do tego czasu (także gdy to się nie uda) pokazuje poprzednią
-/// wersję. Otwarta piosenka niesie całą treść, więc nic nie zniknie spod
-/// widżetu ani spod stron otwartych nad nim.
+/// Pokazuje piosenkę [songId] otwartą w [book] ([SongBook.open]) — wspólne
+/// dla apki i strony.
+///
+/// Co pokazuje: [builder] z piosenką; póki się otwiera — [loadingBuilder]
+/// (niedawno otwierana, [SongBook.opened], jest od razu); gdy jej nie ma —
+/// [missingBuilder]; gdy otwarcie się nie uda — [failedBuilder] z ponowieniem.
+///
+/// Zmiana [songId] albo [book] — od nowa, bez poprzedniej piosenki.
+///
+/// Zmiana piosenki ([SongBook.changes], np. edycja własnej) — otwiera ją
+/// ponownie, a do tego czasu (i gdy to się nie uda) zostaje poprzednia
+/// wersja. Treść jest w pamięci ([DisplayedSong]), nie czytana z bazy przy
+/// budowaniu, więc poprzednia wersja nie zniknie spod widżetu.
 class DisplayedSongBuilder extends StatefulWidget{
 
   final SongBook book;
@@ -44,16 +48,15 @@ class DisplayedSongBuilder extends StatefulWidget{
 
 }
 
-/// Co pokazać, póki nie ma piosenki.
-enum _Status{opening, missing, failed}
+/// Co pokazać zamiast piosenki, póki jej nie ma.
+enum _Placeholder{loading, missing, failed}
 
 class _DisplayedSongBuilderState extends State<DisplayedSongBuilder>{
 
   /// Ostatnio otwarta wersja; zostaje do końca ponownego otwarcia po zmianie.
   DisplayedSong? _song;
 
-  /// Znaczy tylko bez [_song].
-  _Status _status = _Status.opening;
+  _Placeholder _placeholder = _Placeholder.loading;
   StreamSubscription<Set<String>>? _changes;
 
   /// Rośnie przy każdym otwarciu — wynik starszego przepada.
@@ -67,42 +70,43 @@ class _DisplayedSongBuilderState extends State<DisplayedSongBuilder>{
         if(!mounted || run != _openRun) return;
         setState((){
           _song = song;
-          if(song == null) _status = _Status.missing;
+          if(song == null) _placeholder = _Placeholder.missing;
         });
       },
       onError: (Object e){
-        logger.e('DisplayedSongBuilder: cannot open "$songId".\n$e');
+        logger.e('DisplayedSongBuilder._open: cannot open "$songId".\n$e');
         // Z piosenką na ekranie (nieudane ponowne otwarcie) — zostaje ona.
         if(!mounted || run != _openRun || _song != null) return;
-        setState(() => _status = _Status.failed);
+        setState(() => _placeholder = _Placeholder.failed);
       },
     );
   }
 
-  /// [SongBook.opened] od razu; inaczej otwiera.
-  void _show(){
-    _status = _Status.opening;
+  /// Od nowa dla bieżącej [DisplayedSongBuilder.songId]: z pamięci
+  /// ([SongBook.opened]) od razu, inaczej otwiera.
+  void _startForCurrentSong(){
+    _placeholder = _Placeholder.loading;
     _song = widget.book.opened(widget.songId);
     if(_song == null) _open();
-    else _openRun++;
+    else _openRun++; // unieważnia trwające otwarcie poprzedniej piosenki
   }
 
-  void _listen(){
+  void _listenToChanges(){
     _changes = widget.book.changes.listen((songIds){
       if(songIds.contains(widget.songId)) _open();
     });
   }
 
   void _retry(){
-    setState(() => _status = _Status.opening);
+    setState(() => _placeholder = _Placeholder.loading);
     _open();
   }
 
   @override
   void initState() {
     super.initState();
-    _listen();
-    _show();
+    _listenToChanges();
+    _startForCurrentSong();
   }
 
   @override
@@ -110,9 +114,9 @@ class _DisplayedSongBuilderState extends State<DisplayedSongBuilder>{
     super.didUpdateWidget(oldWidget);
     if(oldWidget.book != widget.book){
       unawaited(_changes?.cancel());
-      _listen();
+      _listenToChanges();
     }
-    if(oldWidget.book != widget.book || oldWidget.songId != widget.songId) _show();
+    if(oldWidget.book != widget.book || oldWidget.songId != widget.songId) _startForCurrentSong();
   }
 
   @override
@@ -124,10 +128,10 @@ class _DisplayedSongBuilderState extends State<DisplayedSongBuilder>{
   @override
   Widget build(BuildContext context) {
     if(_song case final DisplayedSong song) return widget.builder(context, song);
-    return switch(_status){
-      _Status.opening => widget.loadingBuilder?.call(context) ?? const SizedBox.shrink(),
-      _Status.missing => widget.missingBuilder(context),
-      _Status.failed => widget.failedBuilder(context, _retry),
+    return switch(_placeholder){
+      _Placeholder.loading => widget.loadingBuilder?.call(context) ?? const SizedBox.shrink(),
+      _Placeholder.missing => widget.missingBuilder(context),
+      _Placeholder.failed => widget.failedBuilder(context, _retry),
     };
   }
 

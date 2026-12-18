@@ -8,29 +8,37 @@ export 'song_search_fields.dart';
 bool songHasTags(SongHeader song, List<String> checkedTags) =>
     checkedTags.every(song.tags.contains);
 
-/// Piosenki z [songs] pasujące do [phrase] (sprawdzanej w [matchInStore])
-/// i [where], ułożone wg [SongSearchMatch] (początek tytułu → tytuł →
-/// twórcy → pochodzenie → tekst → dodający), a w obrębie grupy — w kolejności
-/// wejściowej [songs].
+/// Szukanie w spisie apki i strony — jedyne wejście: piosenki z [songs]
+/// spełniające [filter] i pasujące do [phrase], ułożone wg siły dopasowania.
 ///
-/// Gdy [phrase] nie ma słów ([searchableWords]), zwraca [songs] po samym
-/// filtrze [where], bez pytania bazy.
-Future<List<SongHeader>> searchSongsIn(
+/// Podział ról: baza tylko znajduje frazę ([findMatches], zwykle
+/// `SongBook.search`) — we wszystkich piosenkach pul, nie w [songs].
+/// Zawężenie do kontekstu użytkownika (album, tagi, oceny, kolejność) daje
+/// wołający przez [songs] i [filter].
+///
+/// Kroki:
+/// 1. kandydaci — piosenki [songs] spełniające [filter] (`null` — wszystkie);
+/// 2. fraza bez słów ([searchableWords]) — wynikiem są kandydaci, bez bazy;
+/// 3. inaczej [findMatches] daje dopasowania frazy (id → [SongSearchMatch]);
+/// 4. zostają kandydaci z dopasowaniem;
+/// 5. grupy wg siły dopasowania ([SongSearchMatch]), w grupie — kolejność
+///    [songs].
+Future<List<SongHeader>> filterAndRankSongs(
   List<SongHeader> songs, {
   String phrase = '',
-  required Future<Map<String, SongSearchMatch>> Function(String phrase) matchInStore,
-  bool Function(SongHeader song)? where,
+  required Future<Map<String, SongSearchMatch>> Function(String phrase) findMatches,
+  bool Function(SongHeader song)? filter,
 }) async {
   final List<SongHeader> candidates =
-      where == null? songs: [for(final s in songs) if(where(s)) s];
+      filter == null? List.of(songs): [for(final s in songs) if(filter(s)) s];
 
-  if(searchableWords(phrase).isEmpty) return List.of(candidates);
+  if(searchableWords(phrase).isEmpty) return candidates;
 
-  final Map<String, SongSearchMatch> matchesById = await matchInStore(phrase);
-  return _groupByRelevance(candidates, matchesById);
+  final Map<String, SongSearchMatch> matchesById = await findMatches(phrase);
+  return _groupByMatch(candidates, matchesById);
 }
 
-List<SongHeader> _groupByRelevance(
+List<SongHeader> _groupByMatch(
   List<SongHeader> songs,
   Map<String, SongSearchMatch> matchesById,
 ){
@@ -61,16 +69,16 @@ final class SongSearchRunner{
     void Function(List<SongHeader> results) onResults,
   ) async {
     final int runId = ++_lastRunId;
-    bool stillValid() => runId == _lastRunId;
+    bool isLatest() => runId == _lastRunId;
 
     final List<SongHeader> results;
     try {
       results = await search();
     } on Object {
-      if(!stillValid()) return;
+      if(!isLatest()) return;
       rethrow;
     }
-    if(!stillValid()) return;
+    if(!isLatest()) return;
 
     onResults(results);
   }

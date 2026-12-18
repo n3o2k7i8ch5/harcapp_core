@@ -50,8 +50,8 @@ class _ContentWidget extends StatelessWidget{
                                 color: textEnab_(context),
                               ),
                             ),
-                            onTap: parent.canTranspose? () => parent._transpose(context, up: true): null,
-                            onLongPress: parent.canTranspose? () => parent._transpose(context, up: false): null,
+                            onTap: parent._chordTapTransposes? () => parent._transposeBy(context, 1): null,
+                            onLongPress: parent._chordTapTransposes? () => parent._transposeBy(context, -1): null,
                         );
 
                       }
