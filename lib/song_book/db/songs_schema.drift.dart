@@ -3917,7 +3917,7 @@ class SongContributorRow extends i0.DataClass
   final int position;
 
   /// Adres w postaci `normalizedEmail` — ujednolicany przy wstawianiu
-  /// (`songRows`). Osoby z rejestru szuka się po nim wprost (`searchSongs`).
+  /// (`songRows`). Osoby z rejestru szuka się po nim wprost (`searchSongIndex`).
   final String? emailRef;
   final String? userKeyRef;
 

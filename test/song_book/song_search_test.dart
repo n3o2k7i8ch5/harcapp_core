@@ -228,31 +228,82 @@ Future<void> main() async {
       expect(f.match('shrek'), SongSearchMatch.origin);
       expect(f.match('kraina'), isNull);
     });
+  });
 
-    test('searchSongsIn: grupy wg trafienia, w grupie kolejność listy', () async {
-      final List<String> titles = ['Zakopane', 'Wiatr', 'O wietrze', 'Wiatraki'];
-      final List<SongHeader> headers = [
-        for(int i = 0; i < titles.length; i++) SongHeader(id: 'o!_$i', title: titles[i]),
-      ];
-      final Map<String, SongSearchFields> fieldsById = {
-        for(int i = 0; i < titles.length; i++) 'o!_$i': _fieldsOf({'title': titles[i], 'parts': []}),
-      };
-      Future<List<int>> order(String phrase) async {
-        final List<SongHeader> result = await searchSongsIn(
-          headers,
-          phrase: phrase,
-          matchInStore: (p) async => {
-            for(final entry in fieldsById.entries)
-              if(entry.value.match(searchableWords(p)) case final m?) entry.key: m,
-          },
-        );
-        return [for(final h in result) headers.indexOf(h)];
-      }
-      expect(await order('wiatr'), [1, 3]);
-      expect(await order('w'), [1, 3, 2]);
-      expect(await order('e'), isEmpty);
-      expect(await order(''), [0, 1, 2, 3]);
+  group('filterAndRankSongs', (){
+
+    // Kolejność spisu: a, b, c, d, e.
+    final List<SongHeader> songs = [
+      for(final (id, tags) in [('a', ['ognisko']), ('b', ['ognisko', 'religijne']), ('c', <String>[]), ('d', ['religijne']), ('e', ['ognisko'])])
+        SongHeader(id: 'o!_$id', title: id, tags: tags),
+    ];
+    List<String> idsOf(List<SongHeader> songs) => [for(final song in songs) song.id];
+    bool ognisko(SongHeader song) => songHasTags(song, ['ognisko']);
+
+    test('bez frazy i filtra — wszystkie, w kolejności spisu, bez pytania bazy', () async {
+      bool called = false;
+      final List<SongHeader> result = await filterAndRankSongs(
+        songs,
+        phrase: ' :- ',
+        findMatches: (_) async {
+          called = true;
+          return {};
+        },
+      );
+      expect(called, isFalse);
+      expect(idsOf(result), idsOf(songs));
+      expect(identical(result, songs), isFalse);
     });
+
+    test('trafienia grupami wg dopasowania, w grupie — kolejność spisu', () async {
+      final Map<String, SongSearchMatch> hits = {
+        'o!_e': SongSearchMatch.contributor,
+        'o!_d': SongSearchMatch.titleStart,
+        'o!_c': SongSearchMatch.text,
+        'o!_b': SongSearchMatch.text,
+        'o!_a': SongSearchMatch.titleStart,
+      };
+      final result = await filterAndRankSongs(songs, phrase: 'ognisko', findMatches: (_) async => hits);
+      expect(idsOf(result), ['o!_a', 'o!_d', 'o!_b', 'o!_c', 'o!_e']);
+    });
+
+    test('piosenki bez trafienia wypadają', () async {
+      expect(
+        idsOf(await filterAndRankSongs(songs, phrase: 'x', findMatches: (_) async => {'o!_c': SongSearchMatch.creators})),
+        ['o!_c'],
+      );
+      expect(await filterAndRankSongs(songs, phrase: 'x', findMatches: (_) async => {}), isEmpty);
+    });
+
+    test('sam filtr: przepuszczone, w kolejności spisu, bez pytania bazy', () async {
+      bool called = false;
+      final result = await filterAndRankSongs(
+        songs,
+        filter: ognisko,
+        findMatches: (_) async {
+          called = true;
+          return {};
+        },
+      );
+      expect(called, isFalse);
+      expect(idsOf(result), ['o!_a', 'o!_b', 'o!_e']);
+    });
+
+    test('fraza i filtr razem', () async {
+      final Map<String, SongSearchMatch> hits = {
+        'o!_a': SongSearchMatch.text,
+        'o!_d': SongSearchMatch.titleStart, // Bez tagu.
+        'o!_e': SongSearchMatch.title,
+      };
+      final result = await filterAndRankSongs(
+        songs,
+        phrase: 'ognisko',
+        filter: ognisko,
+        findMatches: (_) async => hits,
+      );
+      expect(idsOf(result), ['o!_e', 'o!_a']);
+    });
+
   });
 
   group('szukanie w bazie', (){
@@ -365,12 +416,12 @@ Future<void> main() async {
           for(final MapEntry(key: id, value: fields) in ownFields.entries)
             if(fields.match(phrase, registeredEmails: registered) case final match?) id: match,
         };
-        final got = await searchSongs(db.songTables, phrase, pools: const {SongPool.own});
+        final got = await searchSongIndex(db.songTables, phrase, pools: const {SongPool.own});
         expect(got, expected, reason: phrase);
         if(got.values.contains(SongSearchMatch.contributor)) byEmail++;
       }
       expect(byEmail, greaterThan(0));
-      expect(await searchSongs(db.songTables, registeredName, pools: const {SongPool.official}), isEmpty);
+      expect(await searchSongIndex(db.songTables, registeredName, pools: const {SongPool.official}), isEmpty);
     });
   });
 

@@ -57,7 +57,7 @@ Future<void> pump(WidgetTester tester, DisplayedSong song, {
   void Function(BuildContext, bool)? onMinusTap,
   void Function(BuildContext, bool)? onPlusTap,
   void Function(BuildContext)? onTextSizeChanged,
-  bool transposable = true,
+  bool transposeOnChordTap = true,
   void Function(int chordShift)? onTransposed,
   Widget Function(Widget template)? around,
 }){
@@ -70,7 +70,7 @@ Future<void> pump(WidgetTester tester, DisplayedSong song, {
     onMinusTap: onMinusTap ?? (resizable? _noSize: null),
     onPlusTap: onPlusTap ?? (resizable? _noSize: null),
     onTextSizeChanged: onTextSizeChanged,
-    transposable: transposable,
+    transposeOnChordTap: transposeOnChordTap,
     onTransposed: onTransposed,
   );
   return tester.pumpWidget(HarcAppSongBook(

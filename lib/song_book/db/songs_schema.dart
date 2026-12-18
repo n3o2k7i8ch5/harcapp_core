@@ -126,7 +126,7 @@ class SongContributors extends Table{
   TextColumn get songId => text().references(Songs, #id, onDelete: KeyAction.cascade)();
   IntColumn get position => integer()();
   /// Adres w postaci `normalizedEmail` — ujednolicany przy wstawianiu
-  /// (`songRows`). Osoby z rejestru szuka się po nim wprost (`searchSongs`).
+  /// (`songRows`). Osoby z rejestru szuka się po nim wprost (`searchSongIndex`).
   TextColumn get emailRef => text().nullable()();
   TextColumn get userKeyRef => text().nullable()();
   /// Osoba (`Person.toApiJsonMap`, JSON) tak, jak w mapie piosenki — migawka,
