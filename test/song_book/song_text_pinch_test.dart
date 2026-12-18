@@ -320,12 +320,9 @@ void main(){
     testWidgets('drugi palec blokuje przytrzymanie i dotknięcie pod palcem, który stoi', (tester) async {
       phoneView(tester);
 
-      int taps = 0;
-      int longPresses = 0;
-      await pump(tester, testSong('Wers'),
-        onChordsTap: (_) => taps++,
-        onChordsLongPress: (_) => longPresses++,
-      );
+      // Dotknięcie transponuje w górę, przytrzymanie w dół.
+      final List<int> transposed = [];
+      await pump(tester, testSong('Wers', userStates: TestUserStates()), onTransposed: transposed.add);
       await tester.pumpAndSettle();
       final Offset chords = tester.getCenter(find.text('a'));
 
@@ -333,7 +330,7 @@ void main(){
       await tester.tapAt(chords);
       await tester.longPressAt(chords);
       await tester.pumpAndSettle();
-      expect((taps, longPresses), (1, 1));
+      expect(transposed, [1, 0]);
 
       // Dwa palce, rusza się tylko drugi: ani przytrzymania, ani dotknięcia.
       final TestGesture still = await tester.startGesture(chords, pointer: 11);
@@ -346,7 +343,7 @@ void main(){
       await moving.up();
       await still.up();
       await tester.pumpAndSettle();
-      expect((taps, longPresses), (1, 1));
+      expect(transposed, [1, 0]);
     });
 
   });
