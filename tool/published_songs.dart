@@ -1,8 +1,9 @@
 // Śpiewnik: pliki YAML (songs/official, songs/hidden) → plik bazy dla apki i strony.
 //
 //   dart run tool/published_songs.dart build            YAML → assets/songs/published_songs.db (+ .version), gdy coś się zmieniło
-//   dart run tool/published_songs.dart import X.hrcpsng YAML z piosenek pliku (nowe i podmiany po id), potem build;
-//                                                        zamiast pliku — katalog z official/ i hidden/ (YAML-e)
+//   dart run tool/published_songs.dart import X.hrcpsng… YAML z piosenek plików (nowe i podmiany po id), potem build;
+//                                                        zamiast pliku — katalog z official/ i hidden/ (YAML-e);
+//                                                        kilka ścieżek to jeden import: przy błędzie nic nie zapisane
 //   dart run tool/published_songs.dart check            czy plik bazy zgadza się z YAML-ami
 //
 // Odpalane z korzenia harcapp_core. Plik bazy jest w git LFS (`git lfs install`).
@@ -13,7 +14,6 @@ import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_import.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
-import 'package:harcapp_core/song_book/song.dart';
 
 Future<void> main(List<String> args) async {
   if(args.isEmpty){
@@ -45,6 +45,9 @@ Future<void> main(List<String> args) async {
   } on HrcpsngDuplicateIdError catch(e){
     stderr.writeln('Zły plik piosenek — ${e.message}');
     exit(1);
+  } on PublishedSongsImportConflict catch(e){
+    stderr.writeln('Konflikt importu — ${e.message}');
+    exit(1);
   }
 }
 
@@ -75,12 +78,9 @@ Future<void> _check() async {
   stdout.writeln('Zgadza się.');
 }
 
-/// Najpierw czyta wszystkie [paths]: zły plik zatrzymuje import, zanim
-/// cokolwiek trafi do śpiewnika.
+/// Wszystkie [paths] to jeden import: najpierw odczyt i sprawdzenie całości,
+/// potem jeden zapis — przy błędzie gdziekolwiek nic nie trafia do śpiewnika.
 void _import(List<String> paths){
-  final List<(String, List<Song>)> files = [for(final path in paths) (path, PublishedSongsImport.read(path))];
-  for(final (path, songs) in files){
-    final (:added, :replaced) = PublishedSongsImport.write('.', songs);
-    stdout.writeln('$path: $added nowych, $replaced podmienionych.');
-  }
+  final (:added, :replaced) = PublishedSongsImport.write('.', PublishedSongsImport.readAll(paths));
+  stdout.writeln('Import: $added nowych, $replaced podmienionych.');
 }

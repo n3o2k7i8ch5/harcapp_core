@@ -90,12 +90,15 @@ void main() {
     expect(songs.duplicateIds, ['o!_barka']);
   });
 
-  test('odczyt: id z treści, nie z nazwy pliku; obce pliki pominięte; folder-opakowanie', () {
+  test('odczyt: id z treści, nie z nazwy pliku; obce i ukryte pliki pominięte; folder-opakowanie', () {
     final zip = _zip([
       ('piosenki/official/zmieniona_nazwa.yaml', songToYaml('o!_barka', _song('Barka'))),
       ('piosenki/hidden/oc!_tajna.yaml', songToYaml('oc!_tajna', _song('Tajna'))),
       ('__MACOSX/piosenki/official/._zmieniona_nazwa.yaml', 'śmieci'),
       ('piosenki/official/._oc!_tajna.yaml', 'śmieci'),
+      ('piosenki/official/.gitkeep', ''),
+      ('piosenki/official/.o!_barka.yaml.swp', 'śmieci'),
+      ('piosenki/hidden/.~lock.notatki#', 'śmieci'),
       ('piosenki/.DS_Store', 'śmieci'),
       ('README.txt', 'śmieci'),
       ('./piosenki/official/./o!_ognisko.yaml', songToYaml('o!_ognisko', _song('Ognisko'))),
@@ -164,10 +167,22 @@ void main() {
   test('odczyt: zły YAML, zła piosenka, nie zip → HrcpsngImportError', () {
     expect(() => HrcpsngFile.decodeDrafts(_zip([('official/x.yaml', 'title: [')])),
         throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', contains('official/x.yaml'))));
-    expect(() => HrcpsngFile.decodeDrafts(_zip([('official/x.yaml', 'id: o!_x\nparts: 5\n')])),
-        throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', contains('official/x.yaml'))));
+    expect(() => HrcpsngFile.decodeDrafts(_zip([('official/x.yaml', 'id: o!_x\ntitle: X\nparts: 5\n')])),
+        throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message',
+            allOf(contains('official/x.yaml'), contains('„parts”'), contains("type 'int'")))),
+        reason: 'komunikat mówi, które pole i co z nim nie tak');
     expect(() => HrcpsngFile.decodeDrafts(utf8.encode('to nie zip')), throwsA(isA<HrcpsngImportError>()));
     expect(() => HrcpsngFile.decodeDrafts(const []), throwsA(isA<HrcpsngImportError>()));
+  });
+
+  test('błąd odczytu: opis dla człowieka osobno, klasa i funkcja w toString', () {
+    try {
+      HrcpsngFile.decodeDrafts(utf8.encode('to nie zip'));
+      fail('HrcpsngImportError expected');
+    } on HrcpsngImportError catch (e) {
+      expect(e.message, 'to nie zip z piosenkami ani stary plik JSON');
+      expect('$e', 'HrcpsngImportError: HrcpsngFile.decode: ${e.message}');
+    }
   });
 
   test('szkice: ślad piosenkomatu jedzie i wraca', () {

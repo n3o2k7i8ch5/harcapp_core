@@ -25,11 +25,27 @@ abstract final class PublishedSongsImport{
   static List<Song> read(String path){
     final HrcpsngSongs<Song> songs = switch(FileSystemEntity.typeSync(path)){
       FileSystemEntityType.directory => HrcpsngFile.decodeFiles(_filesIn(Directory(path)), _songbookSongOf),
-      FileSystemEntityType.notFound => throw HrcpsngImportError('PublishedSongsImport.read: nie ma $path'),
+      FileSystemEntityType.notFound => throw HrcpsngImportError('PublishedSongsImport.read', 'nie ma $path'),
       _ => HrcpsngFile.decode(File(path).readAsBytesSync(), _songbookSongOf),
     };
     if(songs.duplicateIds.isNotEmpty) throw HrcpsngDuplicateIdError(songs.duplicateIds);
     return songs.all;
+  }
+
+  /// Piosenki ze wszystkich [paths] jako jeden import — każda ścieżka jak
+  /// w [read], a to samo id w dwóch ścieżkach to
+  /// [PublishedSongsImportConflict].
+  static List<Song> readAll(List<String> paths){
+    final Map<String, String> pathById = {};
+    final List<Song> songs = [];
+    for(final String path in paths)
+      for(final Song song in read(path)){
+        if(pathById[song.id] case final other?)
+          throw PublishedSongsImportConflict('PublishedSongsImport.readAll: „${song.id}” jest i w $other, i w $path');
+        pathById[song.id] = path;
+        songs.add(song);
+      }
+    return songs;
   }
 
   /// Zapisuje [songs] w śpiewniku w [root]: nowe i podmiany po id. Najpierw
@@ -37,7 +53,7 @@ abstract final class PublishedSongsImport{
   /// piosenką (to samo id), a dwie piosenki nie mogą trafić do jednego
   /// pliku — nazwa pliku to [songYamlFileName], która różne id potrafi skleić
   /// (`a b` i `a_b`, a na macOS także `Abc` i `abc`). Inaczej
-  /// [HrcpsngImportError] i nic nie zapisane.
+  /// [PublishedSongsImportConflict] i nic nie zapisane.
   static ({int added, int replaced}) write(String root, List<Song> songs){
     final Map<String, String> idByPath = {};
     final List<(File, Song)> planned = [];
@@ -45,14 +61,14 @@ abstract final class PublishedSongsImport{
     for(final Song song in songs){
       final String path = PublishedSongsYaml.pathOf(song.id);
       if(idByPath[path.toLowerCase()] case final other?)
-        throw HrcpsngImportError('PublishedSongsImport.write: „${song.id}” i „$other” trafiłyby do jednego pliku $path');
+        throw PublishedSongsImportConflict('PublishedSongsImport.write: „${song.id}” i „$other” trafiłyby do jednego pliku $path');
       idByPath[path.toLowerCase()] = song.id;
 
       final File file = File(p.join(root, path));
       if(file.existsSync()){
         final String existing = _idIn(file);
         if(existing != song.id)
-          throw HrcpsngImportError('PublishedSongsImport.write: w $path jest „$existing”, nie „${song.id}” — '
+          throw PublishedSongsImportConflict('PublishedSongsImport.write: w $path jest „$existing”, nie „${song.id}” — '
               'podmiana nadpisałaby inną piosenkę');
         replaced++;
       }
@@ -98,5 +114,17 @@ class _SongbookSongError implements HrcpsngExplainedError{
   const _SongbookSongError(this.id, this.problem);
 
   @override
-  String get message => 'PublishedSongsImport: piosenka „$id” — $problem';
+  String get message => 'piosenka „$id” — $problem';
+}
+
+/// Import nie pasuje do śpiewnika albo sam do siebie: dwie piosenki do
+/// jednego pliku, pod tą nazwą już inna piosenka, to samo id w dwóch
+/// importowanych plikach. Same pliki mogą być dobre — to nie
+/// [HrcpsngImportError].
+class PublishedSongsImportConflict implements Exception{
+  final String message;
+  const PublishedSongsImportConflict(this.message);
+
+  @override
+  String toString() => 'PublishedSongsImportConflict: $message';
 }

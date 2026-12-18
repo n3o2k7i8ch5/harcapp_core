@@ -9,7 +9,8 @@
 // (a) nie ma otwartego przebiegu piosenkomatu sprzed zipa — własne pliki
 //     (`candidates-*`, `final-*`) piosenkomat przepisuje na zip przy
 //     `review --push`/`finalize --push`; zostają tylko eksporty `reviewed-*`,
-// (b) `assets/songs/HOW_TO_ADD.md` i pliki w korzeniu repo są już YAML-ami,
+// (b) pliki `.hrcpsng` w korzeniu repo (np. `new_songs*.hrcpsng`) są
+//     zaimportowane albo przerobione na zip,
 // (c) minęło pół roku od wydania strony zapisującej zip (stare pliki
 //     użytkowników).
 //
@@ -19,14 +20,15 @@
 //   w `published_songs_import_test.dart`;
 // - piosenkomat: `upgradeLegacyHrcpsng` (`lib/hrcpsng.dart`),
 //   `RunDir.upgradeLegacyFiles` i jego wywołanie w `pushedRun`, helper testów
-//   `legacyHrcpsngJson` i testy, które go wołają (`hrcpsng_test`, `run_test`),
-//   akapit o plikach sprzed zipa w `README.md`;
+//   `legacyHrcpsngJson` i przypadki, które go wołają (`hrcpsng_test`,
+//   `run_test`), akapit o plikach sprzed zipa w `README.md`;
 // - apka: przypadek starego JSON-a w `test/own_songs_test.dart`;
-// - strona: przypadek starego JSON-a w `test/songs_file_duplicates_test.dart`.
+// - strona: przypadki starego JSON-a w `test/songs_file_duplicates_test.dart`.
 //
 // Osobne legacy z własnymi warunkami, niezwiązane z tym plikiem: migracja
 // `own_sngs.hrcpsng` → baza w apce i JSON-owe załączniki starych apek
-// w mejlach (`parse_contrib_email.dart`).
+// w mejlach (`parse_contrib_email.dart`, w testach piosenkomatu
+// `oldAppSongAttachment`).
 //
 // Bez Fluttera i bez `dart:io`.
 
@@ -66,7 +68,7 @@ List<HrcpsngMapSong> legacyHrcpsngSongMaps(List<int> bytes){
   try {
     return _entriesOf(bytes);
   } catch(e){
-    throw HrcpsngImportError('legacyHrcpsngSongMaps: błąd dekodowania JSON ($e)');
+    throw HrcpsngImportError('legacyHrcpsngSongMaps', 'stary plik JSON jest uszkodzony ($e)');
   }
 }
 

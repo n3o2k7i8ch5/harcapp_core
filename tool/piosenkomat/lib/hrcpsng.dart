@@ -72,12 +72,12 @@ void writeHrcpsng(String path, List<SongDraft> songs,
     writeBytes(path,
         encodeHrcpsng(songs, withPiosenkomatData: withPiosenkomatData));
 
-/// Zapis z założeniem katalogów po drodze — każdy plik przebiegu tak ląduje.
+/// [text] w UTF-8 przez [writeBytes].
 void writeText(String path, String text) => writeBytes(path, utf8.encode(text));
 
-/// Jak [writeText]. Najpierw do pliku obok, potem zmiana nazwy (atomowa na
-/// jednym dysku): przerwany zapis nie zostawia uciętego pliku w miejscu
-/// dobrego.
+/// Zapis z założeniem katalogów po drodze — każdy plik przebiegu tak ląduje.
+/// Najpierw do pliku obok, potem zmiana nazwy (atomowa na jednym dysku):
+/// przerwany zapis nie zostawia uciętego pliku w miejscu dobrego.
 void writeBytes(String path, List<int> bytes) {
   File(path).parent.createSync(recursive: true);
   File('$path.tmp')
@@ -129,14 +129,15 @@ bool hrcpsngHasSameSongs(String path, Uint8List bytes) {
   final file = File(path);
   if (!file.existsSync()) return false;
   try {
-    return _contentOf(file.readAsBytesSync()) == _contentOf(bytes);
+    return _songsFingerprint(file.readAsBytesSync()) == _songsFingerprint(bytes);
   } on HrcpsngImportError {
     return false;
   }
 }
 
-/// Treść pliku do porównań: piosenki po id, każda jako JSON ze śladem.
-String _contentOf(List<int> bytes) {
+/// Odcisk piosenek pliku do porównań: piosenki po id, każda jako JSON ze
+/// śladem.
+String _songsFingerprint(List<int> bytes) {
   final songs = [
     for (final s in HrcpsngFile.decodeDrafts(bytes).all) (s.id, jsonEncode(s.toMap(withPiosenkomatData: true))),
   ]..sort((a, b) => a.$1 != b.$1 ? a.$1.compareTo(b.$1) : a.$2.compareTo(b.$2));
