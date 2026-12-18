@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/chords/model/chord.dart';
-import 'package:harcapp_core/comm_widgets/chord_draw.dart';
-import 'package:harcapp_core/comm_widgets/chord_normalizer.dart';
-import 'package:harcapp_core/comm_widgets/chord_shifter.dart';
+import 'package:harcapp_core/chords/model/chord_draw.dart';
+import 'package:harcapp_core/chords/model/chord_normalizer.dart';
+import 'package:harcapp_core/chords/model/chord_shifter.dart';
 
 void main() {
   test('chords are transposed', () {

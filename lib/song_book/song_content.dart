@@ -1,7 +1,7 @@
 // Bez Fluttera: treść piosenki (do kolumn szukania) liczy też generator
 // śpiewnika.
 
-import 'package:harcapp_core/comm_widgets/chord_shifter.dart';
+import 'package:harcapp_core/chords/model/chord_shifter.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import 'contributor_data.dart';

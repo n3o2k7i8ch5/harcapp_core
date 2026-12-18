@@ -8,7 +8,7 @@ import 'package:harcapp_core/comm_widgets/animated_child_slider.dart';
 import 'package:harcapp_core/comm_widgets/app_button.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/comm_widgets/app_scaffold.dart';
-import 'package:harcapp_core/comm_widgets/chord_shifter.dart';
+import 'package:harcapp_core/chords/model/chord_shifter.dart';
 import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/comm_widgets/text_field_fit.dart';
 import 'package:harcapp_core/comm_widgets/text_field_fit_chords.dart';
