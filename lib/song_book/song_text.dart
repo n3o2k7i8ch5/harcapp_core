@@ -34,7 +34,7 @@ final class SongStanza implements SongBodyPart{
     chords = inline.chords;
 
   /// Ta strofa w formacie [SongFormat.column]: [text] i [chords] bez [inline].
-  SongStanza get inColumn => inline == null? this: SongStanza(text, chords, shift: shift);
+  SongStanza get asColumn => inline == null? this: SongStanza(text, chords, shift: shift);
 
   @override
   bool operator ==(Object other) =>
@@ -132,12 +132,12 @@ final class SongBody{
   /// Ten sam tekst w formacie [SongFormat.column]: chwyty z tekstu przeniesione
   /// do kolumny obok, linia w linię. Dla tych, którzy znają tylko ten format
   /// (starsze apki, edytor, piosenki własne).
-  SongBody get inColumn => format == SongFormat.column? this: SongBody(
-    refren: refren?.inColumn,
+  SongBody get asColumn => format == SongFormat.column? this: SongBody(
+    refren: refren?.asColumn,
     parts: [
       for(final part in parts)
         switch(part){
-          SongStanza() => part.inColumn,
+          SongStanza() => part.asColumn,
           SongRefrenRepeat() => part,
         },
     ],

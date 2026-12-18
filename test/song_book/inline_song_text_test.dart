@@ -190,7 +190,7 @@ void main(){
     expect(find.text(inline.content.text), findsOneWidget);
 
     settings.showChords = true;
-    final Song column = inline.inColumn;
+    final Song column = inline.asColumn;
     await pump(column);
     expect(find.byType(InlineSongText), findsNothing);
     expect(find.text(column.content.text), findsOneWidget);
@@ -199,7 +199,7 @@ void main(){
 
   Finder viewIcon(ChordsView view) => find.byWidgetPredicate((w) => w is ChordsViewIcon && w.view == view);
 
-  testWidgets('przycisk „Widok akordów”: chwyty w kolumnie obok i z powrotem nad sylabami', (tester) async {
+  testWidgets('przycisk „Widok chwytów”: chwyty w kolumnie obok i z powrotem nad sylabami', (tester) async {
     phone(tester);
     settings.showChords = true;
     final Song inline = _pastempomat();
@@ -220,14 +220,14 @@ void main(){
     expect(find.byType(InlineSongText), findsOneWidget);
   });
 
-  testWidgets('przycisk „Widok akordów” tylko przy piosence w formacie inline', (tester) async {
+  testWidgets('przycisk „Widok chwytów” tylko przy piosence w formacie inline', (tester) async {
     phone(tester);
-    await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(_pastempomat().inColumn), settings, scrollController: ScrollController())));
+    await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(_pastempomat().asColumn), settings, scrollController: ScrollController())));
     await tester.pumpAndSettle();
     expect(find.byType(ChordsViewIcon), findsNothing);
   });
 
-  testWidgets('przycisk „Widok akordów” schowany, gdy chwyty schowane', (tester) async {
+  testWidgets('przycisk „Widok chwytów” schowany, gdy chwyty schowane', (tester) async {
     phone(tester);
     settings.showChords = false;
     await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(_pastempomat()), settings, scrollController: ScrollController())));
@@ -333,7 +333,7 @@ void main(){
     tester.view.physicalSize = const Size(400, 500);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
-    final Song song = inline? _pastempomat(): _pastempomat().inColumn;
+    final Song song = inline? _pastempomat(): _pastempomat().asColumn;
     final GlobalKey<NestedScrollViewState> nested = GlobalKey();
     // Jak w śpiewniku apki: strony w zagnieżdżonym przewijaniu z paskiem.
     await tester.pumpWidget(app(NestedScrollView(

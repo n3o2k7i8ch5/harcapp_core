@@ -103,21 +103,21 @@ class Song{
     };
   }
 
-  /// Mapa piosenki w zapisie sprzed formatów: [inColumn] bez pola `format`
+  /// Mapa piosenki w zapisie sprzed formatów: [asColumn] bez pola `format`
   /// ([SongBody.fromSongMap] czyta brak jako [SongFormat.column]). Dla tego, co
   /// czytają też starsze apki: JSON piosenek własnych (synchronizacja) i kod QR.
-  Map<String, Object?> toLegacyMap() => inColumn.toMap()..remove(SongKeys.PARAM_FORMAT);
+  Map<String, Object?> toLegacyMap() => asColumn.toMap()..remove(SongKeys.PARAM_FORMAT);
 
-  /// Ta piosenka w formacie [SongFormat.column] ([SongBody.inColumn]) — dla
+  /// Ta piosenka w formacie [SongFormat.column] ([SongBody.asColumn]) — dla
   /// tych, którzy innego nie znają: edytor, piosenki własne, zapis starych
   /// apek ([toLegacyMap]). W tym formacie — ta sama piosenka.
-  Song get inColumn => content.body.format == SongFormat.column? this: Song(
+  Song get asColumn => content.body.format == SongFormat.column? this: Song(
     id: header.id,
     title: header.title,
     performers: header.performers,
     tags: header.tags,
     youtubeVideoId: header.youtubeVideoId,
-    content: content.withBody(content.body.inColumn),
+    content: content.withBody(content.body.asColumn),
   );
 
   /// Ta sama treść, co [other]: wszystko, co niesie zapis piosenki ([toMap]).

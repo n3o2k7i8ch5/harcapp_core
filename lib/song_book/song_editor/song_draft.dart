@@ -183,10 +183,10 @@ class SongDraft{
 
   /// Szkic do edycji istniejącej piosenki — bez przejścia przez mapę.
   /// Edytor zna tylko format [SongFormat.column]: piosenka w innym formacie
-  /// trafia do niego przeniesiona do kolumny ([SongBody.inColumn]).
+  /// trafia do niego przeniesiona do kolumny ([SongBody.asColumn]).
   factory SongDraft.fromSong(Song song, {PiosenkomatData? piosenkomatData}){
     final Song(:header, :content) = song;
-    final SongBody body = content.body.inColumn;
+    final SongBody body = content.body.asColumn;
     final SongPart refrenPart = switch(body.refren){
       // Refren zawsze z wcięciem (`shift = true`).
       final refren? => SongPart(refren.text, refren.chords, true),

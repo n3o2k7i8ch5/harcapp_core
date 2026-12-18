@@ -63,7 +63,7 @@ class SongContent extends SongText{
     basedOnSongId: map[SongKeys.PARAM_BASED_ON_SONG_ID] as String?,
   );
 
-  /// Ta sama treść z tekstem [body] (np. w innym formacie, `SongBody.inColumn`).
+  /// Ta sama treść z tekstem [body] (np. w innym formacie, `SongBody.asColumn`).
   SongContent withBody(SongBody body) => SongContent(
     body,
     hidTitles: hidTitles,

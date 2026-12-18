@@ -244,7 +244,7 @@ void main(){
       expect(song.content.inlineParts, isNull);
       expect(song.toMap()['format'], {'name': 'column', 'version': 1});
       expect(song.toLegacyMap().containsKey('format'), isFalse);
-      expect(identical(song.inColumn, song), isTrue);
+      expect(identical(song.asColumn, song), isTrue);
     });
 
     test('YAML bez pola format albo z pustym polem — błąd z id', (){
@@ -258,10 +258,10 @@ void main(){
     });
   });
 
-  group('inline → column (inColumn, toLegacyMap)', (){
+  group('inline → column (asColumn, toLegacyMap)', (){
     test('chwyty w kolumnie, zapis sprzed formatów bez pola format; ta sama treść do pokazania', (){
       final Song song = Song.fromMap('o!_sylaby', _inlineSong());
-      final Song column = song.inColumn;
+      final Song column = song.asColumn;
       expect(column.toMap()['format'], {'name': 'column', 'version': 1});
       final Map<String, Object?> map = song.toLegacyMap();
       expect(map.containsKey('format'), isFalse);
@@ -291,7 +291,7 @@ void main(){
     test('chwyty po transpozycji tak samo jak w formacie column, po kolei', (){
       final Song song = Song.fromMap('o!_sylaby', _inlineSong());
       final DisplayedSong shifted = DisplayedSong(song, _Shift(2));
-      expect(shifted.chords, song.inColumn.content.chordsShiftedBy(2));
+      expect(shifted.chords, song.asColumn.content.chordsShiftedBy(2));
       // Polska notacja: B to B♭, więc o dwa półtony wyżej — C.
       expect(shifted.chords.split('\n').first, 'C G');
       expect(shifted.chords.split(RegExp(r'\s+')).where((s) => s.isNotEmpty).length,

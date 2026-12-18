@@ -110,7 +110,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     ),
 
     _ButtonData(
-        name: 'Widok akordów',
+        name: 'Widok chwytów',
         iconWidget: (_, _, _) => Consumer<ChordsViewProvider>(
           builder: (_, prov, _) => ChordsViewIcon(prov.view, size: Dimen.iconSize),
         ),
