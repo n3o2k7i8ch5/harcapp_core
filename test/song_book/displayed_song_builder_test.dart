@@ -4,14 +4,14 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
-import 'package:harcapp_core/song_book/widgets/displayed_song_loader.dart';
+import 'package:harcapp_core/song_book/widgets/displayed_song_builder.dart';
 
 Song _song(String id, String title) => Song.fromMap(id, {
   'title': title,
   'parts': [{'text': 'Zwrotka', 'chords': 'a', 'shift': false}],
 });
 
-/// Śpiewnik bez bazy: tyle, ile czyta [DisplayedSongLoader]. Otwarcie
+/// Śpiewnik bez bazy: tyle, ile czyta [DisplayedSongBuilder]. Otwarcie
 /// piosenki z [pending] czeka, aż test je dokończy; z [failing] rzuca.
 class _FakeSongBook extends Fake implements SongBook{
 
@@ -46,7 +46,7 @@ class _FakeSongBook extends Fake implements SongBook{
 
 Future<void> _pump(WidgetTester tester, SongBook book, String songId) => tester.pumpWidget(Directionality(
   textDirection: TextDirection.ltr,
-  child: DisplayedSongLoader(
+  child: DisplayedSongBuilder(
     book: book,
     songId: songId,
     builder: (context, song) => Text('piosenka ${song.header.title}'),
@@ -76,7 +76,7 @@ void main(){
     book.pending['o!_a'] = Completer();
     await tester.pumpWidget(Directionality(
       textDirection: TextDirection.ltr,
-      child: DisplayedSongLoader(
+      child: DisplayedSongBuilder(
         book: book,
         songId: 'o!_a',
         builder: (context, song) => const Text('piosenka'),

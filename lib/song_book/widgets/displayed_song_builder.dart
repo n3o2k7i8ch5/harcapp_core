@@ -14,7 +14,7 @@ import '../song_book.dart';
 /// od nowa, a do tego czasu (także gdy to się nie uda) pokazuje poprzednią
 /// wersję. Otwarta piosenka niesie całą treść, więc nic nie zniknie spod
 /// widżetu ani spod stron otwartych nad nim.
-class DisplayedSongLoader extends StatefulWidget{
+class DisplayedSongBuilder extends StatefulWidget{
 
   final SongBook book;
   final String songId;
@@ -29,7 +29,7 @@ class DisplayedSongLoader extends StatefulWidget{
   /// Otwarcie się nie udało; [retry] otwiera od nowa.
   final Widget Function(BuildContext context, void Function() retry) failedBuilder;
 
-  const DisplayedSongLoader({
+  const DisplayedSongBuilder({
     required this.book,
     required this.songId,
     required this.builder,
@@ -40,14 +40,14 @@ class DisplayedSongLoader extends StatefulWidget{
   });
 
   @override
-  State<DisplayedSongLoader> createState() => _DisplayedSongLoaderState();
+  State<DisplayedSongBuilder> createState() => _DisplayedSongBuilderState();
 
 }
 
 /// Co pokazać, póki nie ma piosenki.
 enum _Status{opening, missing, failed}
 
-class _DisplayedSongLoaderState extends State<DisplayedSongLoader>{
+class _DisplayedSongBuilderState extends State<DisplayedSongBuilder>{
 
   /// Ostatnio otwarta wersja; zostaje do końca ponownego otwarcia po zmianie.
   DisplayedSong? _song;
@@ -71,7 +71,7 @@ class _DisplayedSongLoaderState extends State<DisplayedSongLoader>{
         });
       },
       onError: (Object e){
-        logger.e('DisplayedSongLoader: cannot open "$songId".\n$e');
+        logger.e('DisplayedSongBuilder: cannot open "$songId".\n$e');
         // Z piosenką na ekranie (nieudane ponowne otwarcie) — zostaje ona.
         if(!mounted || run != _openRun || _song != null) return;
         setState(() => _status = _Status.failed);
@@ -106,7 +106,7 @@ class _DisplayedSongLoaderState extends State<DisplayedSongLoader>{
   }
 
   @override
-  void didUpdateWidget(covariant DisplayedSongLoader oldWidget) {
+  void didUpdateWidget(covariant DisplayedSongBuilder oldWidget) {
     super.didUpdateWidget(oldWidget);
     if(oldWidget.book != widget.book){
       unawaited(_changes?.cancel());
