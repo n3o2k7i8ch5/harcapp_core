@@ -222,7 +222,7 @@ void main() {
 
       test('$name: refrain repeats follow the refrain of the copy', () {
         final copied = copyOf(filled());
-        expect([for(final part in copied.songParts) copied.isRefren(part)], [false, true, true]);
+        expect([for(final part in copied.songParts) part.isRefren], [false, true, true]);
         copied.refrenPart.text = 'Nowy refren';
         expect(copied.songParts[1].text, 'Nowy refren');
         expect(copied.toSong().content.body.parts.last, const SongRefrenRepeat(2));
@@ -258,9 +258,9 @@ void main() {
       final repeat = SongPart.repeat(draft.refrenPart);
       draft.songParts = [SongPart('Zwrotka', 'a', false), repeat];
 
-      expect(draft.isRefren(repeat), isTrue);
-      expect(draft.isRefren(draft.refrenPart), isTrue);
-      expect(draft.isRefren(draft.songParts.first), isFalse);
+      expect(repeat.isRefren, isTrue);
+      expect(draft.refrenPart.isRefren, isTrue);
+      expect(draft.songParts.first.isRefren, isFalse);
       expect(identical(SongPart.repeat(repeat).repeatedRefren, draft.refrenPart), isTrue);
 
       repeat.chords = 'G';
