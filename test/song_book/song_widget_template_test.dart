@@ -116,7 +116,7 @@ void main(){
       expect(fontSize(tester), lessThan(before));
     });
 
-    testWidgets('bez magazynu stanu albo z transposable: false chwyty nie reagują', (tester) async {
+    testWidgets('bez magazynu stanu albo z transposeOnChordTap: false chwyty nie reagują', (tester) async {
       phoneView(tester);
       final List<int> transposed = [];
       await pump(tester, testSong('Wers'), onTransposed: transposed.add);
@@ -126,7 +126,7 @@ void main(){
       await tester.pumpAndSettle();
 
       final TestUserStates states = TestUserStates();
-      await pump(tester, testSong('Wers', userStates: states), transposable: false, onTransposed: transposed.add);
+      await pump(tester, testSong('Wers', userStates: states), transposeOnChordTap: false, onTransposed: transposed.add);
       await tester.pumpAndSettle();
       await tester.tap(find.text('a'));
       await tester.longPress(find.text('a'));

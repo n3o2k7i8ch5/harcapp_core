@@ -296,7 +296,7 @@ void main(){
       final db = await openPublishedSongsDb(_Asset(File(path).readAsBytesSync()), path: newDbPath());
       addTearDown(db.close);
       Future<Map<String, SongSearchMatch>> raw(String phrase) =>
-          searchSongs(db.songTables, phrase, pools: {SongPool.official, SongPool.hidden});
+          searchSongIndex(db.songTables, phrase, pools: {SongPool.official, SongPool.hidden});
       Map<String, SongSearchMatch> inMemory(String phrase) => {
         for(final MapEntry(:key, :value) in fields.entries)
           if(value.match(searchableWords(phrase)) case final m?) key: m,
@@ -526,9 +526,9 @@ void main(){
       });
       expect(await searchRowsOf(db, 'o!_y'), yRows);
       await integrityCheck(db);
-      final hits = await searchSongs(db.songTables, 'y', pools: {SongPool.official});
+      final hits = await searchSongIndex(db.songTables, 'y', pools: {SongPool.official});
       expect(hits, isEmpty);
-      expect(await searchSongs(db.songTables, 'nowy', pools: {SongPool.official}),
+      expect(await searchSongIndex(db.songTables, 'nowy', pools: {SongPool.official}),
           {'o!_y': SongSearchMatch.titleStart});
     });
 
