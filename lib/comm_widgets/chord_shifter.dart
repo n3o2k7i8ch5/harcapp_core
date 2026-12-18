@@ -131,14 +131,4 @@ class ChordShifter{
   List<ChordDraw> getChordList() => chordList;
   List<String> getSeparatorList() => separatorList;
   int? get shift => _shift;
-
-  static int shiftToneUp(int shift) {
-    shift = (shift + 1)%12;
-    return shift;
-  }
-
-  static int shiftToneDown(int shift) {
-    shift = (shift + 11)%12;
-    return shift;
-  }
 }
