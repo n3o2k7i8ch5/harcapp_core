@@ -441,15 +441,12 @@ void main(){
       matching: find.byType(Scrollable),
     ).first).position;
 
-    // Szczypanie z przesunięciem obu palców w lewo: strona stoi, a tekst
-    // przewija się tylko po to, by wiersz pod palcami został na swojej
-    // wysokości.
-    final double line = center.dy - textTop(tester);
+    // Szczypanie z przesunięciem obu palców w lewo: ani strona, ani tekst.
     final (a, b) = await twoFingers(tester, half: 40);
     await spread(tester, a, b, 3, half: 40, shift: const Offset(-60, 0));
     expect(fontSize(tester), greaterThan(initial));
     expect(pages.page, 0);
-    expect(textTop(tester) + line*fontSize(tester)/initial, closeTo(center.dy, 2));
+    expect(text.pixels, 0);
 
     // Oba palce w górę bez zmiany rozstawu: ani rozmiar, ani tekst.
     final double size = fontSize(tester);
@@ -541,41 +538,7 @@ void main(){
     expect(fontSize(tester), snap(initial*1.2));
   });
 
-  testWidgets('szczypanie: wiersz pod punktem ogniskowym zostaje na swojej wysokości', (tester) async {
-    phoneView(tester);
-    await pump(tester, _song(List.generate(120, (i) => 'Wers $i').join('\n')), onMinusTap: (_, _){}, onPlusTap: (_, _){});
-    await tester.pumpAndSettle();
-    final ScrollPosition text = tester.state<ScrollableState>(find.descendant(
-      of: find.byType(SongWidgetTemplate),
-      matching: find.byType(Scrollable),
-    ).first).position;
-    text.jumpTo(300);
-    await tester.pump();
-    final double initial = fontSize(tester);
-    final double left = textLeft(tester);
-
-    final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
-    final Offset still = center - const Offset(60, 0);
-    final Offset start = center + const Offset(20, 0);
-    // Wiersz pod punktem ogniskowym (palce na jednej wysokości), w starym układzie.
-    final double line = center.dy - textTop(tester);
-    void expectLineInPlace(){
-      final double ratio = fontSize(tester)/initial;
-      expect(textTop(tester) + line*ratio, closeTo(center.dy, 2), reason: 'rozmiar $ratio×');
-    }
-
-    final (a, b, _) = await stillAndMoving(tester, still, start, steps: 8, step: const Offset(5, 0), check: (_) => expectLineInPlace());
-    expect(fontSize(tester), greaterThan(initial));
-    expect(text.pixels, greaterThan(300));
-    expect(textLeft(tester), left);
-
-    await a.up();
-    await b.up();
-    await tester.pumpAndSettle();
-    expectLineInPlace();
-  });
-
-  testWidgets('szczypanie: oba palce w jednej klatce — wiersz pod punktem ogniskowym i tak na swojej wysokości', (tester) async {
+  testWidgets('szczypanie nie przewija tekstu — strona stoi', (tester) async {
     phoneView(tester);
     await pump(tester, _song(List.generate(120, (i) => 'Wers $i').join('\n')), onMinusTap: (_, _){}, onPlusTap: (_, _){});
     await tester.pumpAndSettle();
@@ -588,23 +551,18 @@ void main(){
     final double initial = fontSize(tester);
 
     final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
-    final double line = center.dy - textTop(tester);
-    void expectLineInPlace() =>
-        expect(textTop(tester) + line*fontSize(tester)/initial, closeTo(center.dy, 2), reason: 'rozmiar ${fontSize(tester)}');
-
-    // Oba palce jadą od środka w każdej klatce (dwie zmiany rozmiaru przed
-    // ułożeniem), potem z powrotem.
     final (a, b) = await twoFingers(tester, half: 50);
     for(final double half in [56.0, 62, 68, 74, 80, 70, 60, 50, 44]){
       await a.moveTo(center - Offset(half, 0));
       await b.moveTo(center + Offset(half, 0));
       await tester.pump();
-      expectLineInPlace();
+      expect(text.pixels, 300);
     }
+    expect(fontSize(tester), isNot(initial));
     await a.up();
     await b.up();
     await tester.pumpAndSettle();
-    expectLineInPlace();
+    expect(text.pixels, 300);
   });
 
   testWidgets('szczypanie: stoi palec po prawej, lewy jedzie w lewo — powiększa', (tester) async {

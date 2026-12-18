@@ -308,11 +308,9 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   double _pinchRawSize = 0;
   int _pinchPairIndex = 0;
 
-  /// Lewy brzeg tekstu na ekranie i jego góra w treści przewijanej (góra na
-  /// ekranie plus przewinięcie), z początku szczypania. Tekst wyrównany do
-  /// lewej, a nad nim nic nie zależy od rozmiaru, więc w trakcie stoją.
+  /// Lewy brzeg tekstu na ekranie z początku szczypania. Tekst wyrównany do
+  /// lewej, więc w trakcie stoi.
   double _pinchTextLeft = 0;
-  double _pinchTextTop = 0;
 
   /// Rozstaw palców (px) w poziomie, od którego skala idzie z poziomu; przy
   /// węższym — z pionu.
@@ -358,14 +356,13 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     if(preview == null || box == null) return;
     final Offset origin = box.localToGlobal(Offset.zero);
     _pinchTextLeft = origin.dx + _textInset;
-    _pinchTextTop = origin.dy + _textInset + (_scrollPosition?.pixels ?? 0);
     _pinchBaseSize = _pinchRawSize = preview.start;
     _pinchPairIndex = 0;
     setState(() => _pinch = preview);
   }
 
-  /// Rozmiar co klatkę (zwykłe układanie tekstu); wiersz pod punktem
-  /// ogniskowym zostaje na swojej wysokości.
+  /// Rozmiar co klatkę (zwykłe układanie tekstu). Bez przewijania — strona
+  /// stoi.
   void _onPinchUpdate(PinchUpdateDetails details){
     final TextSizePreview? preview = _pinch;
     if(preview == null) return;
@@ -375,9 +372,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
       _pinchBaseSize = _pinchRawSize;
     }
     _pinchRawSize = _pinchBaseSize*pinchTextScale(start: details.pairStart, now: details.pair, textLeft: _pinchTextLeft);
-    final double? before = _textSizeProvider?.currentValue;
-    if(!preview.commit(_pinchRawSize) || before == null) return;
-    _keepLineAt(details.focalPoint.dy, textSizeProvider.value/before);
+    preview.commit(_pinchRawSize);
   }
 
   void _onPinchEnd(){
@@ -386,32 +381,6 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     setState(() => _pinch = null);
     final double? end = _textSizeProvider?.currentValue;
     if(end != null && end != preview.start) onTextSizeChanged?.call(context);
-  }
-
-  ScrollPosition? get _scrollPosition{
-    final BuildContext? contentContext = contentCardsKey.currentContext;
-    final ScrollPosition? position = contentContext == null? null: Scrollable.maybeOf(contentContext)?.position;
-    return position != null && position.hasPixels? position: null;
-  }
-
-  /// Po zmianie rozmiaru tekstu o [ratio] przewija tak, żeby wiersz na
-  /// wysokości [y] (ekran) na niej został: tekst rośnie w dół od swojej góry,
-  /// więc ten wiersz zjeżdża o `(y − góra)·(ratio − 1)`. Góra z przewinięcia,
-  /// nie z układu — kilka zmian w jednej klatce (przed ułożeniem) liczy się
-  /// dobrze. Przewija od razu (nowy układ i przewinięcie w tej samej
-  /// klatce); poza zakres przewijania wraca po ułożeniu.
-  void _keepLineAt(double y, double ratio){
-    final ScrollPosition? position = _scrollPosition;
-    if(position == null) return;
-    final double textTop = _pinchTextTop - position.pixels;
-    final double delta = max(0.0, y - textTop)*(ratio - 1);
-    if(delta == 0) return;
-    position.jumpTo(position.pixels + delta);
-    WidgetsBinding.instance.addPostFrameCallback((_){
-      if(!position.hasPixels || !position.hasContentDimensions) return;
-      final double clamped = position.pixels.clamp(position.minScrollExtent, position.maxScrollExtent);
-      if(clamped != position.pixels) position.jumpTo(clamped);
-    });
   }
 
   @override
