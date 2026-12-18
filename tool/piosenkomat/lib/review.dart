@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
@@ -108,8 +110,9 @@ class ReviewResult {
   /// `final-*` z tego przeglądu: przyjęte piosenki w postaci do `published_songs`
   /// ([stripPiosenkomat]), treść pliku i lista „co podmienić”. `review` go
   /// zapisuje, a `finalize` składa jeszcze raz i porównuje z tym, co leży
-  /// na dysku — jedna definicja, więc porównanie nie rozjedzie się z zapisem.
-  ({List<SongDraft> songs, String content, List<Replacement> replacements}) finalFile() {
+  /// na dysku ([hrcpsngHasSameSongs]) — jedna definicja, więc porównanie nie
+  /// rozjedzie się z zapisem.
+  ({List<SongDraft> songs, Uint8List content, List<Replacement> replacements}) finalFile() {
     final (:songs, :replacements) = stripPiosenkomat(acceptedSongs);
     return (songs: songs, content: encodeHrcpsng(songs), replacements: replacements);
   }

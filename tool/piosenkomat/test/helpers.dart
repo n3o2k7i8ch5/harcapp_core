@@ -1,8 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:harcapp_core/comm_classes/text_utils.dart';
-
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
 import 'package:piosenkomat/model.dart';
@@ -10,7 +8,7 @@ import 'package:piosenkomat/similarity.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
+import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:piosenkomat/hrcpsng.dart';
@@ -138,13 +136,20 @@ List<SongDraft> roundTrip(List<SongDraft> songs) {
     return id;
   }
 
-  // W kolejności, w jakiej zapisuje `encodeHrcpsng`: po tytule.
-  final sorted = [...songs]..sort((a, b) => compareText(a.title, b.title));
-  final hrcpsng = encodeHrcpsngEntries(official: [
-    for (final s in sorted) (idOf(s), s.toMap(withPiosenkomatData: true)),
+  final hrcpsng = HrcpsngFile.encode([
+    for (final s in songs) (idOf(s), s.toMap(withPiosenkomatData: true)),
   ]);
-  final (official, hidden) = importHrcpsng(hrcpsng);
-  return [...official, ...hidden];
+  return HrcpsngFile.decodeDrafts(hrcpsng).all;
+}
+
+/// Stary `.hrcpsng` (jeden JSON) — tak wyglądają pliki przebiegów sprzed zipa
+/// (`legacy_hrcpsng_json.dart`). Zapisu tego formatu w kodzie już nie ma.
+String legacyHrcpsngJson(List<SongDraft> songs, {bool withPiosenkomatData = false}) {
+  Map<String, Object?> section(bool hidden) => {
+        for (final (i, s) in songs.where((s) => s.isHidden == hidden).indexed)
+          s.id: {'song': s.toMap(withPiosenkomatData: withPiosenkomatData), 'index': i},
+      };
+  return jsonEncode({'official': section(false), 'conf': section(true)});
 }
 
 /// Piosenki „już w apce” z podanych piosenek — jako pary, jak z bazy.
@@ -313,6 +318,14 @@ String oldAppSongJson({
         {'text': lyrics, 'chords': 'a d\ne a', 'shift': false},
         if (refren != null) {'refren': 1},
       ],
+    });
+
+/// Załącznik `.hrcpsng`, który stara apka dołączała do mejla: jedna piosenka
+/// w sekcji `official` starego JSON-a. Legacy mejli (`parse_contrib_email.dart`),
+/// nie `legacy_hrcpsng_json.dart` — zostaje, póki parser czyta stare mejle.
+String oldAppSongAttachment(String id, Map<String, Object?> song) => jsonEncode({
+      'official': {id: {'song': song, 'index': 0}},
+      'conf': {},
     });
 
 // ---------------------------------------------------------------------------

@@ -35,6 +35,7 @@ class RunDir {
   String reviewed(SubmissionKind kind) => p.join(path, reviewedFileName(kind));
   /// Po `review`: bez pola `piosenkomat`, gotowe do importu do śpiewnika (`tool/published_songs.dart import`).
   String finalSongs(SubmissionKind kind) => p.join(path, finalFileName(kind));
+
   String get plan => p.join(path, 'plan.json');
   String get report => p.join(path, 'report.txt');
   String get people => p.join(path, 'people.dart');
@@ -44,6 +45,19 @@ class RunDir {
   /// Podsumowanie przebiegu — pisze je `finalize`, zanim przeniesie katalog
   /// do archiwum.
   String get summary => p.join(path, 'summary.md');
+
+  /// TYMCZASOWE — usunąć razem z `legacy_hrcpsng_json.dart` (lista tam).
+  ///
+  /// Własne pliki przebiegu sprzed zipa (`candidates-*`, `final-*`)
+  /// przepisuje na zip ([upgradeLegacyHrcpsng]). Woła to `--push` przy
+  /// otwarciu przebiegu (`pushedRun` w `review` i `finalize`) — na sucho niczego
+  /// nie zapisujemy, a stary JSON i tak się czyta.
+  void upgradeLegacyFiles() {
+    for (final kind in kinds) {
+      upgradeLegacyHrcpsng(candidates(kind));
+      upgradeLegacyHrcpsng(finalSongs(kind));
+    }
+  }
 
   RunPlan readRunPlan() => readPlan(plan);
 
@@ -67,11 +81,11 @@ class RunDir {
       ];
 
   /// Czy eksport ze strony jest zapisany: plik zwrotny istnieje i nie jest
-  /// pustym miejscem ze `scan`. Eksport bez żadnej piosenki to co innego —
-  /// to „odrzucam wszystko”.
+  /// pustym miejscem ze `scan`. Eksport bez żadnej piosenki (pusty zip) to
+  /// co innego — to „odrzucam wszystko”.
   bool isExported(SubmissionKind kind) {
     final file = File(reviewed(kind));
-    return file.existsSync() && file.readAsStringSync().trim().isNotEmpty;
+    return file.existsSync() && file.lengthSync() > 0;
   }
 
   /// Pliki zwrotne rodzajów z kandydatami, których eksportu jeszcze nie ma.
