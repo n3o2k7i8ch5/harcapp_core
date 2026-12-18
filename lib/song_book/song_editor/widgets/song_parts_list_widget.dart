@@ -104,7 +104,7 @@ class SongPartsListWidget extends StatelessWidget{
             SongPart item = prov.song.songParts[songPartIndex];
             Widget child;
 
-            if(prov.song.isRefren(item))
+            if(item.isRefren)
               child = Consumer<RefrenPartProvider>(
                   builder: (context, prov, child) => SongPartCard(
                     type: SongPartType.REFREN,

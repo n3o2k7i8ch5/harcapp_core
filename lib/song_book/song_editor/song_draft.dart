@@ -67,15 +67,11 @@ class SongDraft{
   /// Refren szkicu; nigdy powtórzenie — przypisane powtórzenie
   /// ([SongPart.repeat]) zostaje rozwinięte do refrenu, który powtarza.
   SongPart get refrenPart => _refrenPart;
-  set refrenPart(SongPart part) => _refrenPart = part.repeatedRefren ?? part;
+  set refrenPart(SongPart part) => _refrenPart = (part.repeatedRefren ?? part).._isRefren = true;
   late SongPart _refrenPart;
 
   /// Zwrotki i powtórzenia refrenu ([SongPart.repeat]) w kolejności piosenki.
   List<SongPart> songParts;
-
-  /// Czy [part] to refren tego szkicu albo jego powtórzenie.
-  bool isRefren(SongPart part) =>
-      identical(part, refrenPart) || identical(part.repeatedRefren, refrenPart);
 
   bool get hasChords => content.hasChords;
 
@@ -282,7 +278,7 @@ class SongDraft{
       stanzaOf(refrenPart, shift: corrected? true: null);
     final List<SongBodyPart> parts = [];
     for(final SongPart part in songParts){
-      if(!isRefren(part))
+      if(!part.isRefren)
         parts.add(stanzaOf(part));
       else if(refren == null)
         continue;
@@ -506,6 +502,13 @@ class SongPart{
 
   /// Refren, który ta część powtarza; `null` — część z własną treścią.
   final SongPart? repeatedRefren;
+
+  /// Refren szkicu (ustawia [SongDraft.refrenPart]).
+  bool _isRefren = false;
+
+  /// Refren albo jego powtórzenie (na liście części refren jest zawsze
+  /// powtórzeniem).
+  bool get isRefren => _isRefren || repeatedRefren != null;
 
   SongPart._(this._text, this._chords, this._shift, this.repeatedRefren);
 
