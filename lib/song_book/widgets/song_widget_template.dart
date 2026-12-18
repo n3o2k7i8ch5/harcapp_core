@@ -1055,7 +1055,7 @@ class _ButtonsWidget extends StatefulWidget{
 
 }
 
-class _ButtonsWidgetState extends State<_ButtonsWidget>{
+class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProviderStateMixin{
 
   // Reversed order of buttons to show them from right to left.
   static List<_ButtonData> getButtonData() => [
@@ -1145,13 +1145,20 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
   static const Key _buttonsKey = ValueKey('buttons');
 
   late bool changeSizeVisible;
-  Timer? _autoHideTimer;
+
+  /// Odliczanie do schowania paska rozmiaru (0 → 1); jego koniec chowa
+  /// pasek, a kółko wokół `×` pokazuje, ile zostało.
+  late final AnimationController _autoHide;
 
   late List<_ButtonData> buttonData;
 
   @override
   void initState() {
     changeSizeVisible = widget.pinching;
+    _autoHide = AnimationController(vsync: this, duration: _autoHideDelay)
+      ..addStatusListener((status){
+        if(status == AnimationStatus.completed && mounted) setState(() => changeSizeVisible = false);
+      });
 
     buttonData = getButtonData();
 
@@ -1163,7 +1170,8 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     super.didUpdateWidget(oldWidget);
     if(widget.pinching == oldWidget.pinching) return;
     if(widget.pinching){
-      _autoHideTimer?.cancel();
+      // Przy szczypaniu pasek stoi: pełne kółko.
+      _autoHide.value = 0;
       changeSizeVisible = true;
     }else
       scheduleAutoHide();
@@ -1171,16 +1179,11 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
   @override
   void dispose(){
-    _autoHideTimer?.cancel();
+    _autoHide.dispose();
     super.dispose();
   }
 
-  void scheduleAutoHide(){
-    _autoHideTimer?.cancel();
-    _autoHideTimer = Timer(_autoHideDelay, (){
-      if(mounted) setState(() => changeSizeVisible = false);
-    });
-  }
+  void scheduleAutoHide() => _autoHide.forward(from: 0);
 
   void showChangeSize(){
     setState(() => changeSizeVisible = true);
@@ -1188,7 +1191,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
   }
 
   void hideChangeSize(){
-    _autoHideTimer?.cancel();
+    _autoHide.stop();
     setState(() => changeSizeVisible = false);
   }
 
@@ -1272,6 +1275,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
             key: _sizeBarKey,
             child: _TextResizeWidget(
                 fragmentState,
+                closeCountdown: _autoHide,
                 onCloseTap: hideChangeSize,
                 onResizeTap: scheduleAutoHide
             ),
@@ -1308,14 +1312,16 @@ class _DropTransition extends AnimatedWidget{
 
 /// Zmiana rozmiaru tekstu: `−`, obecny rozmiar, `+`, z `×` do zamknięcia.
 /// Pokazywana zamiast przycisków przy szczypaniu; znika sama ([onResizeTap]
-/// odracza) albo po [onCloseTap].
+/// odracza) albo po [onCloseTap]; blade kółko wokół `×` odlicza
+/// ([closeCountdown]) do schowania.
 class _TextResizeWidget extends StatelessWidget{
 
   final SongWidgetTemplateState fragmentState;
+  final Animation<double> closeCountdown;
   final void Function()? onCloseTap;
   final void Function()? onResizeTap;
 
-  const _TextResizeWidget(this.fragmentState, {this.onCloseTap, this.onResizeTap});
+  const _TextResizeWidget(this.fragmentState, {required this.closeCountdown, this.onCloseTap, this.onResizeTap});
 
   @override
   Widget build(BuildContext context) => Row(
@@ -1323,7 +1329,24 @@ class _TextResizeWidget extends StatelessWidget{
       children: [
 
         AppButton(
-          icon: Icon(MdiIcons.close, color: iconEnab_(context)),
+          icon: Stack(
+            alignment: Alignment.center,
+            children: [
+              SizedBox.square(
+                dimension: Dimen.iconSize + 10,
+                child: AnimatedBuilder(
+                  animation: closeCountdown,
+                  builder: (context, _) => CircularProgressIndicator(
+                    value: 1 - closeCountdown.value,
+                    strokeWidth: 2,
+                    color: iconEnab_(context).withValues(alpha: 0.25),
+                    backgroundColor: Colors.transparent,
+                  ),
+                ),
+              ),
+              Icon(MdiIcons.close, color: iconEnab_(context)),
+            ],
+          ),
           onTap: onCloseTap,
         ),
 

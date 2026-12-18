@@ -132,13 +132,20 @@ void main(){
     }
   }
 
+  /// Do końca przejścia paska rozmiaru — bez czekania na odliczanie do jego
+  /// schowania (`pumpAndSettle` doczekałby końca odliczania).
+  Future<void> settleBar(WidgetTester tester) async {
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+  }
+
   /// Całe szczypanie: odległość palców razy [factor].
   Future<void> pinch(WidgetTester tester, double factor) async {
     final (a, b) = await twoFingers(tester);
     await spread(tester, a, b, factor);
     await a.up();
     await b.up();
-    await tester.pumpAndSettle();
+    await settleBar(tester);
   }
 
   test('textSizeLabel: „18”, „18,5”, bez śmieci zmiennoprzecinkowych', (){
@@ -240,7 +247,7 @@ void main(){
       final (a, b, _) = await stillAndMoving(tester, Offset(10, y), Offset(from, y), step: Offset((to - from)/5, 0));
       await a.up();
       await b.up();
-      await tester.pumpAndSettle();
+      await settleBar(tester);
     }
     await drag(300, 20);
     expect(fontSize(tester), Dimen.textSizeLimit);
@@ -316,7 +323,7 @@ void main(){
     expect(sizeBar(), findsNothing);
 
     await tester.tap(find.byType(TextSizeIcon));
-    await tester.pumpAndSettle();
+    await settleBar(tester);
     expect(sizeBar(), findsOneWidget);
   }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
@@ -335,6 +342,31 @@ void main(){
 
     await pinch(tester, 1.5);
     expect((fontSize(tester), changes), (initial, 0));
+    expect(sizeBar(), findsNothing);
+  });
+
+  testWidgets('kółko wokół × odlicza do schowania paska; przy szczypaniu pełne', (tester) async {
+    phoneView(tester);
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){});
+    await tester.pumpAndSettle();
+    double ring() => tester.widget<CircularProgressIndicator>(find.byType(CircularProgressIndicator)).value!;
+
+    final (a, b) = await twoFingers(tester);
+    await settleBar(tester);
+    expect(ring(), 1);
+    await tester.pump(const Duration(seconds: 3));
+    expect(ring(), 1, reason: 'w trakcie szczypania nie odlicza');
+
+    await a.up();
+    await b.up();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 2500));
+    expect(ring(), closeTo(0.5, 0.05));
+
+    await tester.tap(find.byIcon(MdiIcons.plus));
+    await tester.pump();
+    expect(ring(), closeTo(1, 0.05), reason: '−/+ zaczyna odliczanie od nowa');
+    await tester.pumpAndSettle();
     expect(sizeBar(), findsNothing);
   });
 
