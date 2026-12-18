@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Szanty"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Czas wypłynąć na morze, już czas

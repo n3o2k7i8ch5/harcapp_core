@@ -26,6 +26,9 @@ tags:
   - "#OMiłości"
   - "#Spokojne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Słabe ogniwa

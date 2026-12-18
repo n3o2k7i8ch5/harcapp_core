@@ -21,6 +21,9 @@ tags:
   - "#OMiłości"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Dla ciebie jestem sobą

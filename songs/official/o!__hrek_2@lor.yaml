@@ -27,6 +27,9 @@ contributor_data: null
 tags:
   - "#OMiłości"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Całe moje miasto zanieczyszcza gęsty dym

@@ -27,7 +27,7 @@ void main(){
     void write(String dir, String id) {
       Directory('${root.path}/$dir').createSync(recursive: true);
       File('${root.path}/$dir/${songYamlFileName(id)}')
-          .writeAsStringSync(songToYaml(id, {'title': id}));
+          .writeAsStringSync(songToYaml(id, {'title': id, 'format': {'name': 'column', 'version': 1}}));
     }
 
     Matcher fileError(String fragment) =>

@@ -24,6 +24,9 @@ tags:
   - "#Ludowe"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Hej z góry z góry

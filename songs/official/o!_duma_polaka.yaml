@@ -26,6 +26,9 @@ tags:
   - "#Harcerskie"
   - "#Historyczne"
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Powstańcie z kurhanów Kresowi rycerze

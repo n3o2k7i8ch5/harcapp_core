@@ -26,6 +26,9 @@ tags:
   - "#Patriotyczne"
   - "#Powstańcze"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie szumcie wierzby nam

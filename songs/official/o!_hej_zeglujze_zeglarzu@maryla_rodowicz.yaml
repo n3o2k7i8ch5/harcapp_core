@@ -22,6 +22,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Hej, żeglujże, żeglarzu

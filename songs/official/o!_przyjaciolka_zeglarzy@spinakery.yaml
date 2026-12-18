@@ -35,6 +35,9 @@ tags:
   - "#Spokojne"
   - "#Szanty"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Przyjaciółko żeglarzy, o Tobie każdy marzy

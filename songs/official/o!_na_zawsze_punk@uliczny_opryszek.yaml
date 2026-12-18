@@ -28,6 +28,9 @@ contributor_data:
   accepted_contribution_rules_version: v05.10.2025
 tags:
   - "#Historyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Na zawsze punk, takim chcę być!

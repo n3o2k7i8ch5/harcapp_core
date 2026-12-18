@@ -1,7 +1,9 @@
 // Bez Fluttera: z tego liczy treść piosenki także generator śpiewnika.
 
-/// Gdzie wchodzą chwyty jednego nawiasu w zapisie `syl`.
-enum SylPlace{
+import '../chords/model/chords_text.dart';
+
+/// Gdzie wchodzą chwyty jednego nawiasu w zapisie `inline`.
+enum InlineChordPlace{
   /// Za nawiasem litera: chwyt wchodzi razem z tą głoską (`o[B]statni`).
   onChar,
   /// Za nawiasem `_`: chwyt wchodzi w środku przeciąganej głoski sprzed
@@ -13,56 +15,56 @@ enum SylPlace{
 }
 
 /// Chwyty jednego nawiasu: w kolejności grania, w miejscu [offset] tekstu
-/// linii ([SylLine.text]):
-/// - [SylPlace.onChar] — znak, z którym wchodzą;
-/// - [SylPlace.prolonged] — zaraz za przeciąganą głoską;
-/// - [SylPlace.pause] — miejsce pauzy: przed tekstem, który po niej idzie
+/// linii ([InlineLine.text]):
+/// - [InlineChordPlace.onChar] — znak, z którym wchodzą;
+/// - [InlineChordPlace.prolonged] — zaraz za przeciąganą głoską;
+/// - [InlineChordPlace.pause] — miejsce pauzy: przed tekstem, który po niej idzie
 ///   (na końcu linii — długość tekstu).
-final class SylChords{
+final class InlineChordGroup{
 
   final List<String> chords;
-  final SylPlace place;
+  final InlineChordPlace place;
   final int offset;
 
-  const SylChords(this.chords, this.place, this.offset);
+  const InlineChordGroup(this.chords, this.place, this.offset);
 
   @override
   bool operator ==(Object other) =>
-      other is SylChords && other.place == place && other.offset == offset && _listEquals(other.chords, chords);
+      other is InlineChordGroup && other.place == place && other.offset == offset && _listEquals(other.chords, chords);
 
   @override
   int get hashCode => Object.hash(place, offset, Object.hashAll(chords));
 
   @override
-  String toString() => 'SylChords($chords, ${place.name}, $offset)';
+  String toString() => 'InlineChordGroup($chords, ${place.name}, $offset)';
 
 }
 
-/// Linia zapisu `syl`: tekst bez znaczników ([text]) i chwyty w nim
-/// ([chords], w kolejności linii). Zasady zapisu: `FORMAT.md` akordomatu,
+/// Linia zapisu `inline`: tekst bez znaczników ([text]) i chwyty w nim
+/// ([chords], w kolejności linii). Zasady zapisu: `songs/FORMATS.md`,
 /// w skrócie — chwyt wchodzi na znaku zaraz za nawiasem; `_` za nawiasem
 /// to przedłużenie głoski sprzed nawiasu; nawias otoczony spacjami to pauza;
 /// chwyty z jednego miejsca w jednym nawiasie (`[F C]`).
-final class SylLine{
+final class InlineLine{
 
   /// Tekst do śpiewania: bez nawiasów i `_`; pauza zabiera jedną spację
   /// obok siebie, więc nie zostają podwójne.
   final String text;
-  final List<SylChords> chords;
+  final List<InlineChordGroup> chords;
 
-  const SylLine(this.text, [this.chords = const []]);
+  const InlineLine(this.text, [this.chords = const []]);
 
-  /// Chwyty linii po kolei — jak w kolumnie chwytów starego formatu.
+  /// Chwyty linii po kolei — jak w kolumnie chwytów formatu `column`.
   Iterable<String> get chordNames => chords.expand((c) => c.chords);
 
-  /// Linia z zapisu `syl`. Zły zapis — [FormatException] z nazwą funkcji
+  /// Linia z zapisu `inline`. Zły zapis — [FormatException] z nazwą funkcji
   /// i miejscem w linii.
-  factory SylLine.parse(String line){
+  factory InlineLine.parse(String line){
     Never fail(int at, String message) =>
-        throw FormatException('SylLine.parse: $message', line, at);
+        throw FormatException('InlineLine.parse: $message', line, at);
 
     final StringBuffer text = StringBuffer();
-    final List<SylChords> chords = [];
+    final List<InlineChordGroup> chords = [];
     int i = 0;
     while(i < line.length){
       final String c = line[i];
@@ -85,48 +87,48 @@ final class SylLine{
       final String? after = close + 1 < line.length? line[close + 1]: null;
       if(before == ']' || after == '[') fail(i, 'dwa nawiasy obok siebie — chwyty z jednego miejsca w jednym nawiasie, np. [G C2]');
 
-      final SylPlace place;
+      final InlineChordPlace place;
       if(after == '_'){
         if(before == '_') fail(i, 'dwa nawiasy na jednym przedłużeniu — chwyty w jednym nawiasie, np. [F C]_');
         if(before == null || before == ' ') fail(i, '„_” bez głoski do przedłużenia');
-        place = SylPlace.prolonged;
+        place = InlineChordPlace.prolonged;
       }else if(before == null || before == ' '){
-        place = after == null || after == ' '? SylPlace.pause: SylPlace.onChar;
+        place = after == null || after == ' '? InlineChordPlace.pause: InlineChordPlace.onChar;
       }else if(after == null || after == ' '){
         fail(i, 'nawias przyklejony do końca słowa — „[…]_” (zmiana w trakcie głoski) albo „ […]” (po zamilknięciu)');
       }else
-        place = SylPlace.onChar;
+        place = InlineChordPlace.onChar;
 
       int next = close + 1;
-      if(place == SylPlace.prolonged) next++;
-      else if(place == SylPlace.pause){
+      if(place == InlineChordPlace.prolonged) next++;
+      else if(place == InlineChordPlace.pause){
         // Pauza zabiera spację za sobą, a na końcu linii — przed sobą.
         if(after == ' ') next++;
         else if(before == ' ') _dropLastChar(text);
       }
-      chords.add(SylChords(names, place, text.length));
+      chords.add(InlineChordGroup(names, place, text.length));
       i = next;
     }
 
-    final SylLine result = SylLine(text.toString(), chords);
+    final InlineLine result = InlineLine(text.toString(), chords);
     for(int k = 1; k < chords.length; k++)
       if(_placeOrder(chords[k - 1]).compareTo(_placeOrder(chords[k])) >= 0)
         fail(0, 'dwa nawiasy w jednym miejscu — chwyty w jednym nawiasie, np. [a d]');
     return result;
   }
 
-  /// Zapis `syl` linii — odwrotność [SylLine.parse].
-  String toSyl(){
+  /// Zapis `inline` linii — odwrotność [InlineLine.parse].
+  String encode(){
     final StringBuffer out = StringBuffer();
     int at = 0;
-    for(final SylChords c in chords){
+    for(final InlineChordGroup c in chords){
       out.write(text.substring(at, c.offset));
       at = c.offset;
       final String bracket = '[${c.chords.join(' ')}]';
       switch(c.place){
-        case SylPlace.onChar: out.write(bracket);
-        case SylPlace.prolonged: out.write('${bracket}_');
-        case SylPlace.pause:
+        case InlineChordPlace.onChar: out.write(bracket);
+        case InlineChordPlace.prolonged: out.write('${bracket}_');
+        case InlineChordPlace.pause:
           if(text.isEmpty) out.write(bracket);
           else if(c.offset == text.length) out.write(' $bracket');
           else out.write('$bracket ');
@@ -138,22 +140,22 @@ final class SylLine{
 
   @override
   bool operator ==(Object other) =>
-      other is SylLine && other.text == text && _listEquals(other.chords, chords);
+      other is InlineLine && other.text == text && _listEquals(other.chords, chords);
 
   @override
   int get hashCode => Object.hash(text, Object.hashAll(chords));
 
   @override
-  String toString() => 'SylLine(${toSyl()})';
+  String toString() => 'InlineLine(${encode()})';
 
 }
 
 /// Kolejność nawiasów w jednym miejscu tekstu: przedłużenie kończy głoskę
 /// przed miejscem, pauza idzie po nim, a chwyt na znaku — z następnym znakiem.
-(int, int) _placeOrder(SylChords c) => (c.offset, switch(c.place){
-  SylPlace.prolonged => 0,
-  SylPlace.pause => 1,
-  SylPlace.onChar => 2,
+(int, int) _placeOrder(InlineChordGroup c) => (c.offset, switch(c.place){
+  InlineChordPlace.prolonged => 0,
+  InlineChordPlace.pause => 1,
+  InlineChordPlace.onChar => 2,
 });
 
 extension on (int, int){
@@ -166,39 +168,39 @@ void _dropLastChar(StringBuffer buffer){
   buffer..clear()..write(s.substring(0, s.length - 1));
 }
 
-/// Część piosenki w zapisie `syl`: linie z chwytami przy sylabach. Tekst
-/// i chwyty starego formatu ([text], [chords]) wyliczone z linii — nic nie
+/// Część piosenki w zapisie `inline`: linie z chwytami przy sylabach. Tekst
+/// i chwyty formatu `column` ([text], [chords]) wyliczone z linii — nic nie
 /// jest zapisane dwa razy.
-final class SylText{
+final class InlineText{
 
-  final List<SylLine> lines;
+  final List<InlineLine> lines;
 
-  const SylText(this.lines);
+  const InlineText(this.lines);
 
-  /// Część z zapisu `syl` (linie rozdzielone `\n`). Zły zapis —
+  /// Część z zapisu `inline` (linie rozdzielone `\n`). Zły zapis —
   /// [FormatException] z numerem linii.
-  factory SylText.parse(String syl){
-    final List<SylLine> lines = [];
-    for(final (i, line) in syl.split('\n').indexed)
+  factory InlineText.parse(String encoded){
+    final List<InlineLine> lines = [];
+    for(final (i, line) in encoded.split('\n').indexed)
       try {
-        lines.add(SylLine.parse(line));
+        lines.add(InlineLine.parse(line));
       } on FormatException catch(e){
-        throw FormatException('SylText.parse: linia ${i + 1}: ${e.message}', line, e.offset);
+        throw FormatException('InlineText.parse: linia ${i + 1}: ${e.message}', line, e.offset);
       }
-    return SylText(lines);
+    return InlineText(lines);
   }
 
-  String toSyl() => lines.map((line) => line.toSyl()).join('\n');
+  String encode() => lines.map((line) => line.encode()).join('\n');
 
   /// Tekst bez znaczników, linia w linię z zapisem.
   String get text => lines.map((line) => line.text).join('\n');
 
-  /// Chwyty starego formatu: chwyty linii po kolei, oddzielone spacją, linia
+  /// Chwyty formatu `column`: chwyty linii po kolei, oddzielone spacją, linia
   /// w linię z [text] (pauza na końcu linii zostaje w tej linii).
   String get chords => lines.map((line) => line.chordNames.join(' ')).join('\n');
 
   @override
-  bool operator ==(Object other) => other is SylText && _listEquals(other.lines, lines);
+  bool operator ==(Object other) => other is InlineText && _listEquals(other.lines, lines);
 
   @override
   int get hashCode => Object.hashAll(lines);
@@ -206,24 +208,23 @@ final class SylText{
 }
 
 /// Fragment linii do pokazania: chwyt (albo nic) nad kawałkiem tekstu.
-typedef SylCell = ({String? chord, String text});
+typedef InlineCell = ({String? chord, String text});
 
 /// Znak pauzy na ekranie — jeden na chwyt w pauzie.
-const String kSylPauseMark = '·';
+const String kInlinePauseMark = '·';
 /// Znak przedłużenia głoski na ekranie.
-const String kSylProlongMark = '_';
+const String kInlineProlongMark = '_';
 
 /// Linia [line] do pokazania chwytów nad sylabami: kawałki tekstu, każdy
 /// z chwytem, który wchodzi na jego początku (pierwszy kawałek bywa bez).
-/// Przedłużenie pokazane jako [kSylProlongMark] z chwytem nad nim, pauza —
-/// [kSylPauseMark] na każdy chwyt. Nazwy chwytów z [names] (np. po
-/// transpozycji), po kolei, gdy podane; inaczej z linii.
-List<SylCell> sylCells(SylLine line, [List<String>? names]){
-  final Iterator<String>? shifted = names?.iterator;
-  String name(String original) => shifted != null && shifted.moveNext()? shifted.current: original;
+/// Przedłużenie pokazane jako [kInlineProlongMark] z chwytem nad nim, pauza —
+/// [kInlinePauseMark] na każdy chwyt. Chwyty przesunięte o [chordShift]
+/// półtonów ([transposeChord]); bez przesunięcia — tak, jak je zapisano.
+List<InlineCell> inlineCells(InlineLine line, {int chordShift = 0}){
+  String name(String original) => chordShift == 0? original: transposeChord(original, chordShift);
 
   final String text = line.text;
-  final List<SylCell> cells = [];
+  final List<InlineCell> cells = [];
   String? chord;
   final StringBuffer piece = StringBuffer();
   void cut(String? nextChord){
@@ -233,22 +234,22 @@ List<SylCell> sylCells(SylLine line, [List<String>? names]){
   }
 
   int at = 0;
-  for(final SylChords c in line.chords){
+  for(final InlineChordGroup c in line.chords){
     piece.write(text.substring(at, c.offset));
     at = c.offset;
     final List<String> group = [for(final n in c.chords) name(n)];
     switch(c.place){
-      case SylPlace.onChar:
+      case InlineChordPlace.onChar:
         cut(group.join(' '));
-      case SylPlace.prolonged:
+      case InlineChordPlace.prolonged:
         cut(group.join(' '));
-        piece.write(kSylProlongMark);
-      case SylPlace.pause:
+        piece.write(kInlineProlongMark);
+      case InlineChordPlace.pause:
         for(final String n in group){
           if(piece.isNotEmpty && !piece.toString().endsWith(' ')) piece.write(' ');
           else if(piece.isEmpty && cells.isNotEmpty && !cells.last.text.endsWith(' ')) piece.write(' ');
           cut(n);
-          piece.write(kSylPauseMark);
+          piece.write(kInlinePauseMark);
         }
         if(at < text.length && text[at] != ' ') piece.write(' ');
     }

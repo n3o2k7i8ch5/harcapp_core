@@ -25,6 +25,9 @@ tags:
   - "#Ballady"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ze światłem w mej duszy

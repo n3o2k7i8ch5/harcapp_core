@@ -27,6 +27,9 @@ tags:
   - "#Ludowe"
   - "#Patriotyczne"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Jechał Litwin dy pa Sinich Wodach

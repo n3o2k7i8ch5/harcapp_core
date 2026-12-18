@@ -32,6 +32,9 @@ tags:
   - "#Patriotyczne"
   - "#Powstańcze"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tak jeden za drugim podawał swe nazawisko

@@ -25,6 +25,9 @@ tags:
   - "#OMiłości"
   - "#Spokojne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Drżysz jeszcze oczy zamglone

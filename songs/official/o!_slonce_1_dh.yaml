@@ -31,6 +31,9 @@ tags:
   - "#Harcerskie"
   - "#PiosenkiŚrodowisk"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Hej hej bo Słońcu jest przewielka siłaaaa

@@ -21,6 +21,9 @@ contributor_data: null
 tags:
   - "#Humorystyczne"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Rodzina nie cieszy

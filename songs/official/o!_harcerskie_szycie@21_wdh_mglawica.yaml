@@ -28,6 +28,9 @@ tags:
   - "#Harcerskie"
   - "#PiosenkiŚrodowisk"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I smak Twojej kuchni kochana ciociu

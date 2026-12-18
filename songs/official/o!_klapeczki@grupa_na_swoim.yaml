@@ -29,6 +29,9 @@ contributor_data:
 tags:
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Klapeczkami, klapeczkami, klap klap klap

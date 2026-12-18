@@ -11,18 +11,17 @@ import 'song_formats.drift.dart';
 
 export 'song_formats.drift.dart';
 
-/// Format zapisu piosenki śpiewnika (`SongFormat`), gdy inny niż stary:
-/// wiersz tylko dla takich piosenek, więc reszta bazy jest jak bez tej tabeli.
-/// Strofy piosenki w formacie `syl` leżą w `song_parts` jak zwykłe: zapis `syl`
-/// w kolumnie `text`, a `chords` puste — tekst i chwyty starego formatu
-/// wylicza się z `syl`.
+/// Format zapisu piosenki śpiewnika (`SongFormat`): wiersz dla każdej
+/// piosenki, jak pole `format` w jej YAML-u. Strofy piosenki w formacie
+/// `inline` leżą w `song_parts` jak zwykłe: tekst z chwytami w kolumnie
+/// `text`, a `chords` puste — chwyty w kolumnie wylicza się z tekstu.
 ///
-/// Tylko w bazie śpiewnika: piosenki własne są w starym formacie, a wspólny
-/// schemat ([SongTables]) zostaje bez zmian.
+/// Tylko w bazie śpiewnika: piosenki własne są zawsze w formacie `column`,
+/// a wspólny schemat ([SongTables]) zostaje bez zmian.
 @DataClassName('SongFormatRow')
 class SongFormats extends Table{
   TextColumn get songId => text().references(Songs, #id, onDelete: KeyAction.cascade)();
-  /// [SongFormat.key].
+  /// [SongFormat.formatName].
   TextColumn get name => text()();
   /// [SongFormat.version].
   IntColumn get version => integer()();
@@ -34,11 +33,12 @@ class SongFormats extends Table{
   bool get withoutRowId => true;
 }
 
-/// Wiersz [SongFormats] piosenki [song]; `null` — stary format, bez wiersza.
-SongFormatsCompanion? songFormatRow(Song song) => switch(song.content.body.format){
-  SongFormat.lines => null,
-  final format => SongFormatsCompanion.insert(songId: song.id, name: format.key!, version: format.version!),
-};
+/// Wiersz [SongFormats] piosenki [song].
+SongFormatsCompanion songFormatRow(Song song) => SongFormatsCompanion.insert(
+  songId: song.id,
+  name: song.content.body.format.formatName,
+  version: song.content.body.format.version,
+);
 
 /// Format z wiersza (`SongFormat.fromMap`: nieznany — [FormatException]).
 SongFormat songFormatOfRow(SongFormatRow row) =>

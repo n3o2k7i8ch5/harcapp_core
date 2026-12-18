@@ -18,6 +18,9 @@ tags:
   - "#OMiłości"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       You're a part time lover and a full time friend

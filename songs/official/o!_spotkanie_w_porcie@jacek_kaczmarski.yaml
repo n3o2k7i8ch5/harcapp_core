@@ -28,6 +28,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A ja na to Ja w niebo ślę rakiety

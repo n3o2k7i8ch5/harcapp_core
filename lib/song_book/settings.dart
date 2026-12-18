@@ -1,6 +1,10 @@
 import 'package:harcapp_core/chords/model/instrument.dart';
 import 'package:harcapp_core/song_book/playback/autoplay_mode.dart';
 
+/// Jak pokazać chwyty piosenki w formacie `inline`: w tekście, nad sylabami,
+/// albo w kolumnie obok tekstu, jak w formacie `column`.
+enum ChordsView{inline, column}
+
 abstract class SongBookSettingsTemplate{
 
   bool get alwaysOnScreen;
@@ -33,13 +37,12 @@ abstract class SongBookSettingsTemplate{
   bool get stickyPlaybackBar => true;
   set stickyPlaybackBar(bool value) {}
 
-  /// Czy piosenki w formacie `syl` pokazywać z chwytami nad sylabami
-  /// (inaczej — jak w starym formacie, chwyty w kolumnie obok). Domyślnie
-  /// tak, pamiętane do końca sesji; gospodarz, który chce je zapisać,
-  /// nadpisuje oba.
-  bool get sylView => _sylView;
-  set sylView(bool value) => _sylView = value;
-  bool _sylView = true;
+  /// Widok chwytów piosenek w formacie `inline`. Domyślnie
+  /// [ChordsView.inline], pamiętany do końca sesji; gospodarz, który chce go
+  /// zapisać, nadpisuje oba.
+  ChordsView get chordsView => _chordsView;
+  set chordsView(ChordsView value) => _chordsView = value;
+  ChordsView _chordsView = ChordsView.inline;
 
   /// Co po skończonym nagraniu.
   AutoplayMode get autoplayMode;

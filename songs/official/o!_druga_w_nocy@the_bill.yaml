@@ -25,6 +25,9 @@ contributor_data:
   contribution_date: "2026-07-30T11:06:31.000Z"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Daj mi siłę by wstać

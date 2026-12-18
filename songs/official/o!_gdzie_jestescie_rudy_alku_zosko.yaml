@@ -38,6 +38,9 @@ contributor_data:
 tags:
   - "#Harcerskie"
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Gdzie jesteście

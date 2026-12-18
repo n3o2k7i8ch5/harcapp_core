@@ -29,6 +29,9 @@ tags:
   - "#Angielski"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Fade into you

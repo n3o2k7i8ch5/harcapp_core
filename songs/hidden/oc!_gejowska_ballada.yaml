@@ -26,6 +26,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Angielski"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     To gejowska jest ballada x3

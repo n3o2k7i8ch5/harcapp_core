@@ -29,6 +29,9 @@ tags:
   - "#Ballady"
   - "#PiosenkiŚrodowisk"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Szynka szynka fajna jest

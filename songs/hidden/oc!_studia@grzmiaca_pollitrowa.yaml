@@ -26,6 +26,9 @@ contributor_data:
   contribution_date: "2026-03-09T23:46:37.351"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Studia, to były złudzenia

@@ -34,6 +34,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Kasjopejo

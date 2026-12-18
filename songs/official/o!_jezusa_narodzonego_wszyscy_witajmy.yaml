@@ -23,6 +23,9 @@ tags:
   - "#Kolędy"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Oddajmy wesoło, skłaniajmy swe czoło

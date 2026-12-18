@@ -32,6 +32,9 @@ contributor_data:
 tags:
   - "#OMiłości"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Po raz ostani zdołałem uwierzyć

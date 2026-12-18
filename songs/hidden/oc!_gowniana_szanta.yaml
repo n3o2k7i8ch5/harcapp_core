@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Płyniemy łódką z gówna, w oceanu dal

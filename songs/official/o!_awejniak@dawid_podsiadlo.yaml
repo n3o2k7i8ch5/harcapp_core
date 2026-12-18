@@ -26,6 +26,9 @@ tags:
   - "#OMiłości"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Twoje włosy, ja tonę w nich, tonę w nich

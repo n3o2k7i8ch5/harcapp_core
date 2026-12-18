@@ -24,6 +24,9 @@ tags:
   - "#Ballady"
   - "#Popularne"
   - "#Religijne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ja jednak widzę krew Boga

@@ -24,6 +24,9 @@ tags:
   - "#Angielski"
   - "#Popularne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Soon may the Wellerman come

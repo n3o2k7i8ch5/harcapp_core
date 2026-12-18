@@ -41,6 +41,9 @@ tags:
   - "#Refleksyjne"
   - "#Religijne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Niebo już pełne gwiazd, ukołysany świat

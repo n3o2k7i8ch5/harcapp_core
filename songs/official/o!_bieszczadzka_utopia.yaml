@@ -28,6 +28,9 @@ contributor_data: null
 tags:
   - "#Harcerskie"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bieszczadzkie lasy

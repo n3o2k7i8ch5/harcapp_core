@@ -23,6 +23,9 @@ tags:
   - "#Harcerskie"
   - "#PiosenkiŚrodowisk"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Płomienie z ognia płomienie

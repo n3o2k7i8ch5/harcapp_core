@@ -29,6 +29,9 @@ contributor_data:
 tags:
   - "#Harcerskie"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     W nas siła taka tkwi, że od ponad stu lat

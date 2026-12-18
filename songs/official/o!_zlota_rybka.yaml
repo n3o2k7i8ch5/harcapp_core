@@ -19,6 +19,9 @@ contributor_data:
   accepted_contribution_rules_version: v19.08.2025
 tags:
   - "#DlaDzieci"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Plusk plusk, plasku plasku

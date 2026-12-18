@@ -19,6 +19,9 @@ tags:
   - "#Ballady"
   - "#Ludowe"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tu straszy biała dama bardzo zła

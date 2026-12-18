@@ -60,6 +60,7 @@ void main(){
     final Map<String, Object?> song = {
       'title': 'true',
       'hid_titles': ['', ' spacja', 'a: b', '#tag', '- myślnik', '80 lat', 'null', '"cudzysłów"', 'ą@!'],
+      'format': {'name': 'column', 'version': 1},
       'parts': [
         {'text': '  wcięta\nlinia', 'chords': 'a\n\n', 'shift': false},
         {'text': 'x\n   \ny', 'chords': '\n\na', 'shift': true},

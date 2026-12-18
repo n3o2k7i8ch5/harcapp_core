@@ -19,6 +19,9 @@ tags:
   - "#Humorystyczne"
   - "#PoezjaŚpiewana"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Laj laj laj, laj laj laj

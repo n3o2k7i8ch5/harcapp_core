@@ -24,6 +24,9 @@ tags:
   - "#Ballady"
   - "#PoezjaŚpiewana"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Mija dzień, koło się toczy

@@ -4,10 +4,10 @@ import 'dart:math';
 
 import 'song_format.dart';
 import 'song_map_keys.dart';
-import 'syl.dart';
+import 'inline_chords.dart';
 
 export 'song_format.dart';
-export 'syl.dart';
+export 'inline_chords.dart';
 
 /// Część piosenki tak, jak ją zapisano ([SongKeys.PARAM_PARTS]): zwrotka
 /// ([SongStanza]) albo powtórzenie refrenu ([SongRefrenRepeat]).
@@ -16,32 +16,32 @@ sealed class SongBodyPart{}
 /// Strofa — zwrotka albo refren — tak, jak ją zapisano: tekst, chwyty i czy
 /// przesunięta. Wcięcie i dopełnienie liniami dokłada dopiero [songPartsOf].
 ///
-/// W formacie `syl` ([SongFormat.syl]) strofę niesie [syl], a [text]
-/// i [chords] są z niego wyliczone ([SylText.text], [SylText.chords]) — tak
-/// czytają ją wszyscy, którzy znają tylko stary format.
+/// W formacie [SongFormat.inline] strofę niesie [inline], a [text]
+/// i [chords] są z niego wyliczone ([InlineText.text], [InlineText.chords]) —
+/// tak czytają ją wszyscy, którzy znają tylko format [SongFormat.column].
 final class SongStanza implements SongBodyPart{
 
   final String text;
   final String chords;
   final bool shift;
-  /// Zapis `syl`; `null` — stary format.
-  final SylText? syl;
+  /// Tekst z chwytami przy sylabach; `null` — format [SongFormat.column].
+  final InlineText? inline;
 
-  const SongStanza(this.text, this.chords, {this.shift = false}): syl = null;
+  const SongStanza(this.text, this.chords, {this.shift = false}): inline = null;
 
-  SongStanza.syl(SylText this.syl, {this.shift = false}):
-    text = syl.text,
-    chords = syl.chords;
+  SongStanza.inline(InlineText this.inline, {this.shift = false}):
+    text = inline.text,
+    chords = inline.chords;
 
-  /// Ta strofa w starym formacie: [text] i [chords] bez [syl].
-  SongStanza get inLines => syl == null? this: SongStanza(text, chords, shift: shift);
+  /// Ta strofa w formacie [SongFormat.column]: [text] i [chords] bez [inline].
+  SongStanza get inColumn => inline == null? this: SongStanza(text, chords, shift: shift);
 
   @override
   bool operator ==(Object other) =>
-      other is SongStanza && other.text == text && other.chords == chords && other.shift == shift && other.syl == syl;
+      other is SongStanza && other.text == text && other.chords == chords && other.shift == shift && other.inline == inline;
 
   @override
-  int get hashCode => Object.hash(text, chords, shift, syl);
+  int get hashCode => Object.hash(text, chords, shift, inline);
 
 }
 
@@ -65,21 +65,22 @@ final class SongRefrenRepeat implements SongBodyPart{
 /// edytor i udostępnianie dostają piosenkę w tej postaci, w jakiej ją wpisano.
 final class SongBody{
 
-  /// Format strof: w [SongFormat.syl] każda strofa ma [SongStanza.syl],
-  /// w [SongFormat.lines] — żadna ([SongBody.fromSongMap] tego pilnuje).
+  /// Format strof: w [SongFormat.inline] każda strofa ma [SongStanza.inline],
+  /// w [SongFormat.column] — żadna ([SongBody.fromSongMap] tego pilnuje).
   final SongFormat format;
   /// `null` — piosenka bez refrenu. Refren jest zawsze wcięty (`shift == true`); jego
   /// [SongStanza.shift] jest tylko przenoszony przy zapisie.
   final SongStanza? refren;
   final List<SongBodyPart> parts;
 
-  const SongBody({this.format = SongFormat.lines, this.refren, this.parts = const []});
+  const SongBody({this.format = SongFormat.column, this.refren, this.parts = const []});
 
   static const SongBody empty = SongBody();
 
   /// Z mapy piosenki (jak w `.hrcpsng`). Format z pola `format`
-  /// ([SongFormat.fromMap]). Część bez tekstu albo chwytów (w `syl` — bez
-  /// `syl`), z kluczami drugiego formatu albo ze złym zapisem `syl` — błąd.
+  /// ([SongFormat.fromMap]). Część bez tekstu albo chwytów (w [SongFormat.inline]
+  /// — bez tekstu albo z chwytami obok) albo ze złym zapisem chwytów
+  /// w tekście — błąd.
   factory SongBody.fromSongMap(Map songMap){
     final SongFormat format = SongFormat.fromMap(songMap[SongKeys.PARAM_FORMAT]);
     return SongBody(
@@ -102,33 +103,32 @@ final class SongBody{
   static SongStanza _stanzaOf(Map map, SongFormat format){
     final bool shift = map[SongKeys.PARAM_PART_SHIFT] == true;
     switch(format){
-      case SongFormat.lines:
-        if(map.containsKey(SongKeys.PARAM_PART_SYL))
-          throw const FormatException('SongBody.fromSongMap: część z „${SongKeys.PARAM_PART_SYL}” w piosence bez formatu syl');
+      case SongFormat.column:
         return SongStanza(
           map[SongKeys.PARAM_PART_TEXT] as String,
           map[SongKeys.PARAM_PART_CHORDS] as String,
           shift: shift,
         );
-      case SongFormat.syl:
-        if(map.containsKey(SongKeys.PARAM_PART_TEXT) || map.containsKey(SongKeys.PARAM_PART_CHORDS))
-          throw const FormatException('SongBody.fromSongMap: część z „${SongKeys.PARAM_PART_TEXT}” albo „${SongKeys.PARAM_PART_CHORDS}” w piosence w formacie syl');
-        return switch(map[SongKeys.PARAM_PART_SYL]){
-          final String syl => SongStanza.syl(SylText.parse(syl), shift: shift),
-          final other => throw FormatException('SongBody.fromSongMap: część bez „${SongKeys.PARAM_PART_SYL}” w piosence w formacie syl: $other'),
+      case SongFormat.inline:
+        // Chwyty są w tekście — kolumna obok byłaby drugim, sprzecznym zapisem.
+        if(map.containsKey(SongKeys.PARAM_PART_CHORDS))
+          throw const FormatException('SongBody.fromSongMap: część z „${SongKeys.PARAM_PART_CHORDS}” w piosence w formacie inline');
+        return switch(map[SongKeys.PARAM_PART_TEXT]){
+          final String text => SongStanza.inline(InlineText.parse(text), shift: shift),
+          final other => throw FormatException('SongBody.fromSongMap: część bez „${SongKeys.PARAM_PART_TEXT}” w piosence w formacie inline: $other'),
         };
     }
   }
 
-  /// Ten sam tekst w starym formacie ([SongFormat.lines]): strofy `syl`
-  /// zamienione na tekst i chwyty przy linijkach. Dla tych, którzy znają
-  /// tylko stary format (starsze apki, edytor, piosenki własne).
-  SongBody get inLines => format == SongFormat.lines? this: SongBody(
-    refren: refren?.inLines,
+  /// Ten sam tekst w formacie [SongFormat.column]: chwyty z tekstu przeniesione
+  /// do kolumny obok, linia w linię. Dla tych, którzy znają tylko ten format
+  /// (starsze apki, edytor, piosenki własne).
+  SongBody get inColumn => format == SongFormat.column? this: SongBody(
+    refren: refren?.inColumn,
     parts: [
       for(final part in parts)
         switch(part){
-          SongStanza() => part.inLines,
+          SongStanza() => part.inColumn,
           SongRefrenRepeat() => part,
         },
     ],
@@ -185,32 +185,33 @@ List<(String, String, bool)> songPartsOf(SongBody body) => [
     },
 ];
 
-/// Część piosenki w formacie `syl` do pokazania: linie, czy wcięta (refren
-/// zawsze) i czy to refren.
-typedef SylSongPart = ({SylText syl, bool shifted, bool isRefren});
+/// Część piosenki w formacie [SongFormat.inline] do pokazania: tekst
+/// z chwytami, czy wcięta (refren zawsze) i czy to refren.
+typedef InlineSongPart = ({InlineText text, bool shifted, bool isRefren});
 
-/// Części piosenki w formacie `syl` w kolejności śpiewania — te same, co
-/// [songPartsOf], ale z liniami `syl`. Piosenka w starym formacie — `null`.
-List<SylSongPart>? sylPartsOf(SongBody body){
-  if(body.format != SongFormat.syl) return null;
+/// Części piosenki w formacie [SongFormat.inline] w kolejności śpiewania — te
+/// same, co [songPartsOf], ale z chwytami w tekście. Piosenka w innym
+/// formacie — `null`.
+List<InlineSongPart>? inlinePartsOf(SongBody body){
+  if(body.format != SongFormat.inline) return null;
   return [
     for(final SongBodyPart part in body.parts)
       ...switch(part){
         SongRefrenRepeat(:final times) => [
           for(int i=0; i<times; i++)
-            (syl: _sylOf(body.refren), shifted: true, isRefren: true),
+            (text: _inlineOf(body.refren), shifted: true, isRefren: true),
         ],
         SongStanza(:final shift) => [
-          (syl: _sylOf(part), shifted: shift, isRefren: false),
+          (text: _inlineOf(part), shifted: shift, isRefren: false),
         ],
       },
   ];
 }
 
-SylText _sylOf(SongStanza? stanza) => switch(stanza){
-  SongStanza(:final syl?) => syl,
-  null => throw const FormatException('sylPartsOf: powtórzenie refrenu bez refrenu'),
-  _ => throw const FormatException('sylPartsOf: strofa bez syl w piosence w formacie syl'),
+InlineText _inlineOf(SongStanza? stanza) => switch(stanza){
+  SongStanza(:final inline?) => inline,
+  null => throw const FormatException('inlinePartsOf: powtórzenie refrenu bez refrenu'),
+  _ => throw const FormatException('inlinePartsOf: strofa bez chwytów w tekście w piosence w formacie inline'),
 };
 
 /// Tekst piosenki: części i całość tak, jak pokazuje ją apka — części
@@ -234,8 +235,8 @@ class SongText{
   /// Tekst z mapy piosenki (jak w `.hrcpsng`).
   SongText.fromSongMap(Map songMap): this(SongBody.fromSongMap(songMap));
 
-  /// Części w formacie `syl` ([sylPartsOf]); `null` w starym formacie.
-  late final List<SylSongPart>? sylParts = sylPartsOf(body);
+  /// Części w formacie [SongFormat.inline] ([inlinePartsOf]); `null` w innym.
+  late final List<InlineSongPart>? inlineParts = inlinePartsOf(body);
 
   /// Chwyty bez samych odstępów i pustych linii. Z tego generator zapisuje
   /// „czy ma chwyty” w bazie śpiewnika (`SongIndex.hasChords`).

@@ -19,6 +19,9 @@ contributor_data:
   contribution_date: "2026-05-19T12:23:39.123"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     We're building it up

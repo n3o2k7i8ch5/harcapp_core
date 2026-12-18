@@ -24,6 +24,9 @@ tags:
   - "#Historyczne"
   - "#Patriotyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Oj – da, oj – dadana

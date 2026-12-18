@@ -25,6 +25,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Miła nie przychodź na wołanie

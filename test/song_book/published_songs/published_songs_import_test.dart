@@ -99,7 +99,7 @@ void main(){
     final Directory dir = Directory('${tmp.path}/new_songs');
     File('${dir.path}/official/x.yaml')
       ..createSync(recursive: true)
-      ..writeAsStringSync('id: o!_x\ntext: |-\n  Ala\n');
+      ..writeAsStringSync('id: o!_x\nformat:\n  name: column\n  version: 1\ntext: |-\n  Ala\n');
     expect(() => PublishedSongsImport.read(dir.path),
         throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', contains('brak tytułu'))));
   });

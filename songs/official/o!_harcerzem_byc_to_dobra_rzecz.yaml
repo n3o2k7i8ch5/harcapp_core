@@ -23,6 +23,9 @@ tags:
   - "#Harcerskie"
   - "#Patriotyczne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Harcerzem być to dobra rzecz

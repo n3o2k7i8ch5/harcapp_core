@@ -23,6 +23,9 @@ tags:
   - "#Kolędy"
   - "#Religijne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Śpiewojcies i grojcies Mu

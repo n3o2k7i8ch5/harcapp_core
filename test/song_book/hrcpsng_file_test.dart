@@ -167,7 +167,7 @@ void main() {
   test('odczyt: zły YAML, zła piosenka, nie zip → HrcpsngImportError', () {
     expect(() => HrcpsngFile.decodeDrafts(_zip([('official/x.yaml', 'title: [')])),
         throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', contains('official/x.yaml'))));
-    expect(() => HrcpsngFile.decodeDrafts(_zip([('official/x.yaml', 'id: o!_x\ntitle: X\nparts: 5\n')])),
+    expect(() => HrcpsngFile.decodeDrafts(_zip([('official/x.yaml', 'id: o!_x\ntitle: X\nformat:\n  name: column\n  version: 1\nparts: 5\n')])),
         throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message',
             allOf(contains('official/x.yaml'), contains('„parts”'), contains("type 'int'")))),
         reason: 'komunikat mówi, które pole i co z nim nie tak');

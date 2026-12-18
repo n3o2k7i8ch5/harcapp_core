@@ -25,6 +25,9 @@ tags:
   - "#OMiłości"
   - "#Popularne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie chcę wiedzieć jak i co

@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ten stary port, wąskich ulic gwar

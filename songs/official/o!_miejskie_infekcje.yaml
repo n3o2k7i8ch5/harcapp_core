@@ -24,6 +24,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bo wszystkie miasta i miejsca gdzie jestem

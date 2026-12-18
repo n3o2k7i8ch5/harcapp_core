@@ -24,6 +24,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Beton Beton Beton punk

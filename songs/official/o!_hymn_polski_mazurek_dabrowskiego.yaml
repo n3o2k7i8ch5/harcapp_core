@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Patriotyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Marsz, marsz Dąbrowski

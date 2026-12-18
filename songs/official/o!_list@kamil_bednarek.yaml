@@ -30,6 +30,9 @@ tags:
   - "#Ballady"
   - "#OMiłości"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Przecież wiesz jak bardzo Ciebie Kocham

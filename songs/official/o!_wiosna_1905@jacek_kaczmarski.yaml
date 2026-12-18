@@ -31,6 +31,9 @@ tags:
   - "#Powstańcze"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: ""
   chords: |-

@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Harcerskie"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Numery 24, 6, 23, 26

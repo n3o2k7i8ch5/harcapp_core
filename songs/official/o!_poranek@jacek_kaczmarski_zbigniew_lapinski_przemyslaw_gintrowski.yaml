@@ -29,6 +29,9 @@ contributor_data:
   contribution_date: "2026-07-12T22:33:30.000Z"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Słońce wstaje złocą się gnojówki

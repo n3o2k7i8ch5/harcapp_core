@@ -24,6 +24,9 @@ contributor_data: null
 tags:
   - "#Ludowe"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tam szum Prutu, Czeremószu

@@ -25,6 +25,9 @@ tags:
   - "#Ballady"
   - "#PoezjaŚpiewana"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Święty Mikołaju

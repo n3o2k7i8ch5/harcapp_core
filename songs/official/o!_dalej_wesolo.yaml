@@ -26,6 +26,9 @@ contributor_data:
 tags:
   - "#Harcerskie"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Glory, Glory Alleluja

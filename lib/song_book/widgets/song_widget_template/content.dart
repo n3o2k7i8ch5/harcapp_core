@@ -15,7 +15,7 @@ class _ContentWidget extends StatelessWidget{
   /// Na słowach — od ich lewego brzegu liczone jest szczypanie.
   final GlobalKey lyricsKey;
   /// To samo w widoku z chwytami nad sylabami.
-  final GlobalKey sylLyricsKey;
+  final GlobalKey inlineLyricsKey;
 
   DisplayedSong get song => parent.song;
   SongBookSettingsTemplate get settings => parent.settings;
@@ -24,7 +24,7 @@ class _ContentWidget extends StatelessWidget{
   String get chords => song.chords;
   String get lineNum => song.content.lineNumStr;
 
-  const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {required this.lyricsKey, required this.sylLyricsKey, Key? key}):super(key: key);
+  const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {required this.lyricsKey, required this.inlineLyricsKey, Key? key}):super(key: key);
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
@@ -35,9 +35,9 @@ class _ContentWidget extends StatelessWidget{
                 builder: (context, textSizeProv, showChordsProv, chordsTrailProv, _){
 
                   // Inny widok — inna szerokość do zmieszczenia.
-                  final bool sylView = Provider.of<SylViewProvider>(context).sylView;
-                  if(textSizeProv.sylView != sylView){
-                    textSizeProv.sylView = sylView;
+                  final ChordsView chordsView = Provider.of<ChordsViewProvider>(context).view;
+                  if(textSizeProv.chordsView != chordsView){
+                    textSizeProv.chordsView = chordsView;
                     textSizeProv.forgetSizes();
                   }
 
@@ -46,14 +46,14 @@ class _ContentWidget extends StatelessWidget{
                       chordsVisible: showChordsProv.showChords
                   );
 
-                  // Format `syl` z chwytami: chwyty nad sylabami, w tekście,
+                  // Format `inline` z chwytami: chwyty nad sylabami, w tekście,
                   // bez osobnej kolumny (chyba że wybrany widok z kolumną).
-                  final bool sylChords = showChordsProv.showChords && sylView && song.content.sylParts != null;
+                  final bool inlineChords = showChordsProv.showChords && chordsView == ChordsView.inline && song.content.inlineParts != null;
 
                   Widget chordsWidget = Builder(
                       builder: (context){
 
-                        if(!showChordsProv.showChords || sylChords)
+                        if(!showChordsProv.showChords || inlineChords)
                           return Container();
 
                         return SimpleButton(
@@ -102,7 +102,7 @@ class _ContentWidget extends StatelessWidget{
                         children: [...previous, if(current != null) current],
                       ),
                       child: KeyedSubtree(
-                        key: ValueKey(sylChords),
+                        key: ValueKey(inlineChords),
                         child: Row(
                     mainAxisSize: MainAxisSize.max,
                     children: <Widget>[
@@ -113,12 +113,12 @@ class _ContentWidget extends StatelessWidget{
                         child: SimpleButton(
                             margin: EdgeInsets.all(SimpleButton.defMargVal),
                             padding: EdgeInsets.all(SimpleButton.defPaddVal),
-                            child: sylChords?
+                            child: inlineChords?
                             Consumer<ChordShiftProvider>(
-                              builder: (context, _, __) => SylSongText(
+                              builder: (context, _, __) => InlineSongText(
                                 song.content,
-                                chords,
-                                key: sylLyricsKey,
+                                song.state.chordShift,
+                                key: inlineLyricsKey,
                                 textStyle: TextSizeProvider.songTextStyle(
                                   textSizeProv.value,
                                   color: textEnab_(context),

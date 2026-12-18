@@ -14,6 +14,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Historyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Lance do boju, szable w dłoń

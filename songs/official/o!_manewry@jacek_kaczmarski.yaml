@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Bez ruchu każą tkwić nam tu

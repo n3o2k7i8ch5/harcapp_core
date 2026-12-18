@@ -29,6 +29,9 @@ tags:
   - "#Humorystyczne"
   - "#OMiłości"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Rzeki przepłynąłem, góry pokonałem

@@ -24,6 +24,9 @@ tags:
   - "#Popularne"
   - "#ZBajek"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A kiedy dzień nadchodzi, dzień nadchodzi

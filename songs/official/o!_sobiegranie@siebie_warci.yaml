@@ -35,6 +35,9 @@ tags:
   - "#Harcerskie"
   - "#PiosenkiŚrodowisk"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Sobiegranie i spiewanie

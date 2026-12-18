@@ -25,6 +25,9 @@ tags:
   - "#Angielski"
   - "#Historyczne"
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I'll place my knapsack on my back

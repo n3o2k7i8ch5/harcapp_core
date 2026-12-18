@@ -433,7 +433,7 @@ class SongFormatRow extends i0.DataClass
     implements i0.Insertable<i1.SongFormatRow> {
   final String songId;
 
-  /// [SongFormat.key].
+  /// [SongFormat.formatName].
   final String name;
 
   /// [SongFormat.version].

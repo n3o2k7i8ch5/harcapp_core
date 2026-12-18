@@ -31,6 +31,9 @@ contributor_data:
   accepted_contribution_rules_version: v05.10.2025
 tags:
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie mów nic, daj mi żyć

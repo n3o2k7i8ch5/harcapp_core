@@ -24,6 +24,9 @@ tags:
   - "#Harcerskie"
   - "#PoezjaŚpiewana"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Zielony Płomień, zielony mundur

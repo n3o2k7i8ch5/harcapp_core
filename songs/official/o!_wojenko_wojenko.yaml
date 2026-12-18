@@ -24,6 +24,9 @@ tags:
   - "#Historyczne"
   - "#Patriotyczne"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Wojenko, wojenko

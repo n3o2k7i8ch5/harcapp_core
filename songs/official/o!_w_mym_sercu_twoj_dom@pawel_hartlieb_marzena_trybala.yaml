@@ -23,6 +23,9 @@ tags:
   - "#OMiłości"
   - "#Spokojne"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Już nie płacz więcej

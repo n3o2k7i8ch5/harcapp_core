@@ -27,6 +27,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nic mnie to nie obchodzi, ja nic o tym nie chcę wiedzieć

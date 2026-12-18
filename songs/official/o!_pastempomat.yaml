@@ -25,35 +25,35 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
 format:
-  name: syl
+  name: inline
   version: 1
 refren:
-  syl: |-
+  text: |-
     [B]Proszę, dowiedz się
     [F]Czemu jest mi tutaj [d]aż tak źle[a]_
     [B]Krzywdzisz mnie już mniej
     [F]Nocą łatwiej mi to [d]przyznać je[a]_st
   shift: true
 parts:
-  - syl: |-
+  - text: |-
       Wpatrzony w [B]białe snopy światła [F]
       Późną nocą pod [a]prąd
       Bo jeśli [d]to ostatni [B]re[F]_js [a d]
     shift: false
-  - syl: |-
+  - text: |-
       Mijam o[B]statni promień słońca [F]
       Wiesz, że tak bardzo lubię [a]dzień
       Gdy ciebie [d]nie ma, tracę [B]sens [F a d]
     shift: false
   - refren: 1
-  - syl: "[B F a d B F a d]"
+  - text: "[B F a d B F a d]"
     shift: false
-  - syl: |-
+  - text: |-
       Wpatrzony w [B]mijające auta [F]
       Tempomaty, pasy, [a]bieg historii
       [d]Zasępionych [B]głó[F]_w [a d]
     shift: false
-  - syl: |-
+  - text: |-
       [B]Czy ktoś zapamięta mnie [F]
       Jeśli dzisiaj znik[a]nę
       Odnajdę swój [d]pas, tempomat, [B]bieg [F a d]

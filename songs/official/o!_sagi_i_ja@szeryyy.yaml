@@ -38,6 +38,9 @@ contributor_data:
 tags:
   - "#OMiłości"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Sagi i jaaaaa

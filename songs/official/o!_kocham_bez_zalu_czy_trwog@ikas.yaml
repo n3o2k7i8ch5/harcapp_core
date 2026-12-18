@@ -32,6 +32,9 @@ tags:
   - "#Historyczne"
   - "#OMiłości"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Dla niej stały

@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Popularne"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tę pszczółkę

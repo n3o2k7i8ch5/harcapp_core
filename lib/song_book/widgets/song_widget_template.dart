@@ -28,8 +28,8 @@ import '../settings.dart';
 import '../displayed_song.dart';
 import '../song_rate_widgets.dart';
 import 'song_text_pinch.dart';
-import 'syl_song_text.dart';
-import 'syl_view_icon.dart';
+import 'inline_song_text.dart';
+import 'chords_view_icon.dart';
 import 'text_size_bar.dart';
 
 part 'song_widget_template/autoscroll.dart';
@@ -273,14 +273,14 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   /// w kolumnie i nad sylabami osobno: przy przełączaniu widoków przez
   /// chwilę są oba.
   late GlobalKey _lyricsKey;
-  late GlobalKey _sylLyricsKey;
+  late GlobalKey _inlineLyricsKey;
 
   late bool tapScrolling;
 
   /// Lewy brzeg słów na ekranie — od niego liczone jest szczypanie; `null`
   /// przed ułożeniem treści.
   double? get _lyricsLeft{
-    final RenderObject? box = (_sylLyricsKey.currentContext ?? _lyricsKey.currentContext)?.findRenderObject();
+    final RenderObject? box = (_inlineLyricsKey.currentContext ?? _lyricsKey.currentContext)?.findRenderObject();
     return box is RenderBox && box.hasSize? box.localToGlobal(Offset.zero).dx: null;
   }
 
@@ -315,7 +315,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     scrollviewKey = GlobalKey();
     contentCardsKey = GlobalKey();
     _lyricsKey = GlobalKey();
-    _sylLyricsKey = GlobalKey();
+    _inlineLyricsKey = GlobalKey();
     tapScrolling = false;
     super.initState();
   }
@@ -434,7 +434,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
                 _ButtonsWidget(this, contentCardsKey, pinching: pinching),
 
-                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, lyricsKey: _lyricsKey, sylLyricsKey: _sylLyricsKey, key: contentCardsKey),
+                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, lyricsKey: _lyricsKey, inlineLyricsKey: _inlineLyricsKey, key: contentCardsKey),
 
                 if(song.content.releaseDate != null)
                   Padding(

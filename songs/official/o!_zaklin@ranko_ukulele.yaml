@@ -26,6 +26,9 @@ tags:
   - "#Harcerskie"
   - "#OMiłości"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Żaklin to moja alpaka

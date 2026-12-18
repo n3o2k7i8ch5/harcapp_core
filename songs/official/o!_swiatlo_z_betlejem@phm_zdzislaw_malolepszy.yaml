@@ -26,6 +26,9 @@ tags:
   - "#Harcerskie"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Światło z Betlejem

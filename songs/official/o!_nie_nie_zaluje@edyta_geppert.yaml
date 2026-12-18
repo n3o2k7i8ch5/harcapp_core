@@ -19,6 +19,9 @@ contributor_data: null
 tags:
   - "#Patriotyczne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Że nie dałaś mi mamo zielonookich snów

@@ -28,6 +28,9 @@ contributor_data:
 tags:
   - "#Refleksyjne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Lecz widzę drogi kres w gęstniejącej nocy

@@ -26,6 +26,9 @@ tags:
   - "#Angielski"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Knock-knock-knockin' on heaven's door

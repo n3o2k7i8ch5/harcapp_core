@@ -26,6 +26,9 @@ tags:
   - "#Popularne"
   - "#ZBajek"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Hakuna Matata, jak cudownie to brzmi

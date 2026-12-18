@@ -8,19 +8,19 @@ import '../song_content.dart';
 import '../song_map_keys.dart';
 import '../song_text.dart';
 
-/// Wiersz tekstu piosenki w formacie `syl` do pokazania: kawałki linii
-/// ([SylCell]) z szerokościami, odcieniem (`lighter` — co drugi chwyt
+/// Wiersz tekstu piosenki w formacie `inline` do pokazania: kawałki linii
+/// ([InlineCell]) z szerokościami, odcieniem (`lighter` — co drugi chwyt
 /// jaśniej) i szerokością miejsca na kropkę pauzy (`pauseWidths`, 0 — kawałek
 /// bez pauzy) albo pusta linia między częściami.
-typedef SylRow = ({List<SylCell> cells, List<double> widths, List<bool> lighter, List<double> pauseWidths, double indent, String lineNum, bool hasChords});
+typedef InlineRow = ({List<InlineCell> cells, List<double> widths, List<bool> lighter, List<double> pauseWidths, double indent, String lineNum, bool hasChords});
 
-/// Układ piosenki w formacie `syl` z chwytami nad sylabami: dla każdej linii
+/// Układ piosenki w formacie `inline` z chwytami nad sylabami: dla każdej linii
 /// kawałki tekstu, każdy z chwytem, który wchodzi na jego początku, i ich
 /// szerokości. Kawałek jest szeroki na tekst albo na chwyt z odstępem, więc
 /// chwyty nie nachodzą na siebie, a tekst rozsuwa się tylko tam, gdzie
-/// trzeba. Ten sam układ rysuje [SylSongText] i mierzy dopasowanie czcionki
+/// trzeba. Ten sam układ rysuje [InlineSongText] i mierzy dopasowanie czcionki
 /// do ekranu (`TextSizeProvider`).
-class SylSongLayout{
+class InlineSongLayout{
 
   /// Odstęp za chwytem (w ułamku rozmiaru czcionki).
   static const double chordGap = 0.3;
@@ -37,7 +37,7 @@ class SylSongLayout{
   /// w miejsce nad małymi literami, które zostawia wysokość czcionki.
   static const double chordDrop = 0.08;
 
-  /// Znak pauzy na ekranie (w zapisie [kSylPauseMark]): mała nutka.
+  /// Znak pauzy na ekranie (w zapisie [kInlinePauseMark]): mała nutka.
   static const IconData pauseIcon = MdiIcons.musicNoteEighth;
 
   /// Rozmiar nutki pauzy (w ułamku rozmiaru czcionki).
@@ -50,11 +50,11 @@ class SylSongLayout{
   /// małych liter.
   static const double pauseDrop = 0.05;
 
-  final List<SylRow> rows;
+  final List<InlineRow> rows;
   final TextStyle textStyle;
   final TextStyle chordStyle;
 
-  SylSongLayout._(this.rows, this.textStyle, this.chordStyle);
+  InlineSongLayout._(this.rows, this.textStyle, this.chordStyle);
 
   /// Styl chwytów nad tekstem: mniejszy, pogrubiony, bez interlinii.
   static TextStyle chordStyleOf(TextStyle textStyle) => textStyle.copyWith(
@@ -66,21 +66,21 @@ class SylSongLayout{
 
   /// Tekst kawałka [cell] za kropką pauzy (bez spacji — odstęp daje
   /// miejsce na kropkę) albo cały tekst, gdy kawałek nie jest pauzą.
-  static String textAfterPause(SylCell cell){
+  static String textAfterPause(InlineCell cell){
     if(!isPause(cell)) return cell.text;
-    final String rest = cell.text.substring(kSylPauseMark.length);
+    final String rest = cell.text.substring(kInlinePauseMark.length);
     return rest.startsWith(' ')? rest.substring(1): rest;
   }
 
   /// Czy kawałek [cell] zaczyna się pauzą (kropka pod chwytem).
-  static bool isPause(SylCell cell) => cell.chord != null && cell.text.startsWith(kSylPauseMark);
+  static bool isPause(InlineCell cell) => cell.chord != null && cell.text.startsWith(kInlinePauseMark);
 
-  /// Układ treści [content] (w formacie `syl`, inaczej — [StateError])
-  /// z chwytami [chords] (po transpozycji, jak `DisplayedSong.chords`;
-  /// chwyty po kolei te same, co w [SongText.chords]).
-  factory SylSongLayout.of(SongContent content, String chords, TextStyle textStyle, TextScaler textScaler){
-    final List<SylSongPart> parts = content.sylParts ??
-        (throw StateError('SylSongLayout.of: piosenka nie jest w formacie syl'));
+  /// Układ treści [content] (w formacie `inline`, inaczej — [StateError])
+  /// z chwytami przesuniętymi o [chordShift] półtonów (transpozycja,
+  /// `SongUserState.chordShift`).
+  factory InlineSongLayout.of(SongContent content, int chordShift, TextStyle textStyle, TextScaler textScaler){
+    final List<InlineSongPart> parts = content.inlineParts ??
+        (throw StateError('InlineSongLayout.of: piosenka nie jest w formacie inline'));
     final TextStyle chordStyle = chordStyleOf(textStyle);
     final double fontSize = textStyle.fontSize ?? TextSizeProvider.defFontSize;
     final double gap = chordGap*fontSize;
@@ -88,30 +88,21 @@ class SylSongLayout{
     final double dotWidth = (pauseIconScale + 2*pausePad)*fontSize;
     final double tabWidth = _width(TextSpan(text: kSongTabChar, style: textStyle), textScaler);
 
-    // Transpozycja zmienia nazwy chwytów, nie ich liczbę ani kolejność. Gdy
-    // liczba się nie zgadza — chwyty z zapisu.
-    final List<String> names = chords.split(RegExp(r'\s+')).where((s) => s.isNotEmpty).toList();
-    final int count = parts.fold(0, (sum, part) => sum + part.syl.lines.fold(0, (s, line) => s + line.chordNames.length));
-    final bool shifted = names.length == count;
-
     final List<String> lineNums = content.lineNumStr.split('\n');
     int lineIdx = 0;
-    int nameIdx = 0;
     // Odcień zmienia się z każdym chwytem, także między liniami: tekst przed
     // pierwszym chwytem linii ma odcień ostatniego chwytu linii wcześniej.
     bool lighter = true;
-    final List<SylRow> rows = [];
+    final List<InlineRow> rows = [];
     for(final (partIdx, part) in parts.indexed){
       if(partIdx > 0){
         rows.add((cells: const [], widths: const [], lighter: const [], pauseWidths: const [], indent: 0, lineNum: '', hasChords: false));
         lineIdx++;
       }
-      for(final SylLine line in part.syl.lines){
-        final int n = line.chordNames.length;
-        final List<SylCell> cells = sylCells(line, shifted? names.sublist(nameIdx, nameIdx + n): null);
-        nameIdx += n;
+      for(final InlineLine line in part.text.lines){
+        final List<InlineCell> cells = inlineCells(line, chordShift: chordShift);
         final List<double> chordWidths = [
-          for(final SylCell cell in cells)
+          for(final InlineCell cell in cells)
             cell.chord == null? 0: _width(TextSpan(text: cell.chord, style: chordStyle), textScaler) + (isPause(cell)? 0: nudge),
         ];
         // Kropka pauzy na środku pod chwytem.
@@ -130,17 +121,17 @@ class SylSongLayout{
           ],
           pauseWidths: pauseWidths,
           lighter: [
-            for(final SylCell cell in cells)
+            for(final InlineCell cell in cells)
               cell.chord == null? lighter: (lighter = !lighter),
           ],
           indent: part.shifted? tabWidth: 0,
           lineNum: lineIdx < lineNums.length? lineNums[lineIdx]: '',
-          hasChords: n > 0,
+          hasChords: line.chords.isNotEmpty,
         ));
         lineIdx++;
       }
     }
-    return SylSongLayout._(rows, textStyle, chordStyle);
+    return InlineSongLayout._(rows, textStyle, chordStyle);
   }
 
   /// Szerokość najszerszej linii (z wcięciem).
@@ -162,22 +153,22 @@ class SylSongLayout{
 
 }
 
-/// Tekst piosenki w formacie `syl`: mniejsze chwyty tuż nad sylabami, na
+/// Tekst piosenki w formacie `inline`: mniejsze chwyty tuż nad sylabami, na
 /// których wchodzą, przedłużenie głoski jako `_`, pauza jako gruba kropka.
 /// Tekst, kropki i chwyty na zmianę w kolorze tekstu i [lighterColor] —
 /// zmiana odcienia pokazuje, gdzie wchodzi następny chwyt. Linia bez
 /// chwytów — sam tekst. Numer linii po prawej, jak
-/// w starym formacie. Dotknięcie chwytów — [onChordsTap] (transpozycja),
-/// jak kolumna chwytów w starym formacie.
-class SylSongText extends StatelessWidget{
+/// w formacie `column`. Dotknięcie chwytów — [onChordsTap] (transpozycja),
+/// jak kolumna chwytów w formacie `column`.
+class InlineSongText extends StatelessWidget{
 
   /// Odstęp nad linią z chwytami (w ułamku rozmiaru czcionki) — chwyty
   /// bliżej swojej linii niż poprzedniej.
   static const double chordRowGap = 0.25;
 
   final SongContent content;
-  /// Chwyty po transpozycji (`DisplayedSong.chords`).
-  final String chords;
+  /// Transpozycja w półtonach (`SongUserState.chordShift`).
+  final int chordShift;
   final TextStyle textStyle;
   final TextStyle numStyle;
   /// Kolor co drugiego chwytu i jego tekstu.
@@ -185,7 +176,7 @@ class SylSongText extends StatelessWidget{
   final void Function()? onChordsTap;
   final void Function()? onChordsLongPress;
 
-  const SylSongText(this.content, this.chords, {
+  const InlineSongText(this.content, this.chordShift, {
     required this.textStyle,
     required this.numStyle,
     required this.lighterColor,
@@ -196,7 +187,7 @@ class SylSongText extends StatelessWidget{
 
   @override
   Widget build(BuildContext context){
-    final SylSongLayout layout = SylSongLayout.of(content, chords, textStyle, MediaQuery.textScalerOf(context));
+    final InlineSongLayout layout = InlineSongLayout.of(content, chordShift, textStyle, MediaQuery.textScalerOf(context));
     final double fontSize = textStyle.fontSize ?? TextSizeProvider.defFontSize;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -228,7 +219,7 @@ class SylSongText extends StatelessWidget{
     );
   }
 
-  Widget _line(SylRow row, SylSongLayout layout){
+  Widget _line(InlineRow row, InlineSongLayout layout){
     if(row.cells.isEmpty) return Text('', style: layout.textStyle);
     final double fontSize = layout.textStyle.fontSize ?? TextSizeProvider.defFontSize;
     TextStyle shade(TextStyle style, bool lighter) => lighter? style.copyWith(color: lighterColor): style;
@@ -255,7 +246,7 @@ class SylSongText extends StatelessWidget{
                 children: [
                   // Na miejscu nad małymi literami, które zostawia wysokość czcionki.
                   Transform.translate(
-                    offset: Offset(0, SylSongLayout.chordDrop*fontSize),
+                    offset: Offset(0, InlineSongLayout.chordDrop*fontSize),
                     child: GestureDetector(
                       behavior: HitTestBehavior.opaque,
                       onTap: onChordsTap,
@@ -263,7 +254,7 @@ class SylSongText extends StatelessWidget{
                       child: SizedBox(
                         width: pause? pauseWidth: row.widths[i],
                         child: Padding(
-                          padding: EdgeInsets.only(left: pause? 0: SylSongLayout.chordNudge*fontSize),
+                          padding: EdgeInsets.only(left: pause? 0: InlineSongLayout.chordNudge*fontSize),
                           child: Text(
                             cell.chord ?? '',
                             style: shade(layout.chordStyle, row.lighter[i]),
@@ -287,13 +278,13 @@ class SylSongText extends StatelessWidget{
                             children: [
                               Text(' ', style: textStyle, textHeightBehavior: tight),
                               Transform.translate(
-                                offset: Offset(0, SylSongLayout.pauseDrop*fontSize),
-                                child: Icon(SylSongLayout.pauseIcon, size: SylSongLayout.pauseIconScale*fontSize, color: textStyle.color),
+                                offset: Offset(0, InlineSongLayout.pauseDrop*fontSize),
+                                child: Icon(InlineSongLayout.pauseIcon, size: InlineSongLayout.pauseIconScale*fontSize, color: textStyle.color),
                               ),
                             ],
                           ),
                         ),
-                        Text(SylSongLayout.textAfterPause(cell), style: textStyle, softWrap: false, overflow: TextOverflow.visible, textHeightBehavior: tight),
+                        Text(InlineSongLayout.textAfterPause(cell), style: textStyle, softWrap: false, overflow: TextOverflow.visible, textHeightBehavior: tight),
                       ],
                     )
                   else

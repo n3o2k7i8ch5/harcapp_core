@@ -28,6 +28,9 @@ contributor_data: null
 tags:
   - "#Żywe"
   - "#Humorystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Sex appeal to nasza broń kobieca

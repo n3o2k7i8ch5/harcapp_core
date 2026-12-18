@@ -25,6 +25,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Graj nam, graj pieśni skrzydlata

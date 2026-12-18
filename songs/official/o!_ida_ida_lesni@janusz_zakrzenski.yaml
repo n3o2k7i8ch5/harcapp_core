@@ -27,6 +27,9 @@ tags:
   - "#Historyczne"
   - "#Patriotyczne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Idą, idą leśni, kompas mając z gwiazd

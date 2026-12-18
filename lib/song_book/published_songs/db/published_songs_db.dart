@@ -94,7 +94,7 @@ class PublishedSongsDb extends $PublishedSongsDb{
     final List<SongFormatRow> formats = await (select(songFormats)
       ..where((f) => where(f.songId))
     ).get();
-    return songsFromRows(songs, parts, contributors, formats: formats);
+    return songsFromRows(songs, parts, contributors, formats);
   }
 
   /// Osoby dodające piosenki z puli [pool], w kolejności [SongIndex.position]:

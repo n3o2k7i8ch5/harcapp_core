@@ -28,6 +28,9 @@ tags:
   - "#Humorystyczne"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Dajcie mi proszę co łaska

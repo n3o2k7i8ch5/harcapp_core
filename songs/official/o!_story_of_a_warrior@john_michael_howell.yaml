@@ -35,6 +35,9 @@ tags:
   - "#Refleksyjne"
   - "#Religijne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I'll tell you the

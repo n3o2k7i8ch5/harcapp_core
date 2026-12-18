@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Hej, hej, hej sokoły

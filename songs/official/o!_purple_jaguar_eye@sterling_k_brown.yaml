@@ -26,6 +26,9 @@ contributor_data: null
 tags:
   - "#Angielski"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Ah, ah, ah, ah

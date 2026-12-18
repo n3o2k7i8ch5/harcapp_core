@@ -25,6 +25,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I do południa budzikom śmierć

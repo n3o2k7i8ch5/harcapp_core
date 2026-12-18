@@ -21,6 +21,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#OMiłości"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A ty mówisz

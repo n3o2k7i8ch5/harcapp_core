@@ -25,6 +25,9 @@ tags:
   - "#OMiłości"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Gdzieś w każdym z nas

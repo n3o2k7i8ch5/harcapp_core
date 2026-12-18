@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Kolędy"
   - "#Religijne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       O, Gwiazdo Betlejemska

@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#OMiłości"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jesiennieję, jak ten sad, czy ogród

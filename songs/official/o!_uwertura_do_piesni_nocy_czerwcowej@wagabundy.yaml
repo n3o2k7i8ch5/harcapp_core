@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#PoezjaŚpiewana"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ja jestem noc czerwcowa

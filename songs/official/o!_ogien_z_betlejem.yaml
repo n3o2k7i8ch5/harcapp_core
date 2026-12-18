@@ -23,6 +23,9 @@ tags:
   - "#Harcerskie"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Zapalmy ogień niech połączy nas

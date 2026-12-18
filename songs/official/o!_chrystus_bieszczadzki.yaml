@@ -26,6 +26,9 @@ tags:
   - "#Refleksyjne"
   - "#Religijne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wskaż nam Panie drogę po Bieszczadzkich szlakach

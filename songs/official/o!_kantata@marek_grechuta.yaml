@@ -19,6 +19,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Śniły mi się ptaki bez nieba

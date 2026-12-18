@@ -24,6 +24,9 @@ tags:
   - "#Patriotyczne"
   - "#Powstańcze"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Otwierać drzwi, otwierać drzwi

@@ -18,6 +18,9 @@ contributor_data:
   contribution_date: "2026-05-19T13:46:00.264"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Aborygen, Aborygen

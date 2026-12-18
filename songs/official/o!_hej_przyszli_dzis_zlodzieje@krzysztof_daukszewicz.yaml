@@ -22,6 +22,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Hej przyszli dziś złodzieje zabrać mi nadzieję

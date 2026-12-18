@@ -41,6 +41,9 @@ tags:
   - "#Refleksyjne"
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I feel so near to the howling of the winds

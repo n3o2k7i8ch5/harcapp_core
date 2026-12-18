@@ -41,6 +41,9 @@ tags:
   - "#Historyczne"
   - "#Popularne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie wierzę politykom nie

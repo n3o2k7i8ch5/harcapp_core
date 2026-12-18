@@ -26,6 +26,9 @@ tags:
   - "#Refleksyjne"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie jest łatwo pojąć nawet to

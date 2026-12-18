@@ -31,6 +31,9 @@ tags:
   - "#Patriotyczne"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tutaj był kiedyś Rzym mój Grecja moja

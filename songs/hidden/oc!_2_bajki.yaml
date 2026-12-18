@@ -26,6 +26,9 @@ contributor_data: null
 tags:
   - "#OMiłości"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Snem było życie, dopóki Ty

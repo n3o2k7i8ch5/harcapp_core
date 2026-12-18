@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#OMiłości"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Już mi niosą suknię z welonem

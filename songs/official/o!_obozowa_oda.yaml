@@ -24,6 +24,9 @@ tags:
   - "#Ballady"
   - "#Harcerskie"
   - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wołaj, krzycz z całej siły

@@ -23,6 +23,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I ciągle dal, za dalą dal

@@ -19,10 +19,12 @@ String transposeChords(String chords, int semitones) => chords
     .split('\n')
     .map(
       (line) =>
-          _names(line).map((name) => _transposed(name, semitones)).join(' '),
+          _names(line).map((name) => transposeChord(name, semitones)).join(' '),
     )
     .join('\n');
 
-String _transposed(String name, int semitones) =>
+/// Jeden akord [name] przesunięty o [semitones] półtonów — jak w
+/// [transposeChords].
+String transposeChord(String name, int semitones) =>
     ChordSymbol.tryParseSimplified(name)?.transposed(semitones).toString() ??
     name;

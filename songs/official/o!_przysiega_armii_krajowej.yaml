@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Harcerskie"
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       W obliczu Boga Wszechmogącego

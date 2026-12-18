@@ -28,6 +28,9 @@ tags:
   - "#Ballady"
   - "#DlaDzieci"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Daleka jest droga do Rio

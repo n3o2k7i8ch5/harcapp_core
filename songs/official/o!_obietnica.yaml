@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Harcerskie"
   - "#OMiłości"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Póki jeszcze nas na to stać

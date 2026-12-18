@@ -25,6 +25,9 @@ tags:
   - "#Historyczne"
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     80 lat wciąż otwarci na świat

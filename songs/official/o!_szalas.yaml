@@ -23,6 +23,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#DlaDzieci"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jeśli bym zawsze forsę miał

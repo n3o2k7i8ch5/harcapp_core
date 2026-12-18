@@ -131,6 +131,9 @@ void main(){
         final String written = '${const JsonEncoder.withIndent('  ').convert(Song.fromMap(id, map).toMap())}\n';
         if(autoUpdateGoldenFiles) golden..createSync(recursive: true)..writeAsStringSync(written);
         expect(written, golden.readAsStringSync());
+        // Do starszych apek (synchronizacja, QR) idzie to samo, ale bez pola format.
+        final Map<String, Object?> legacy = (jsonDecode(written) as Map<String, Object?>)..remove('format');
+        expect(Song.fromMap(id, map).toLegacyMap(), legacy);
       });
   });
 

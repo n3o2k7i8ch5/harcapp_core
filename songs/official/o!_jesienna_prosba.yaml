@@ -14,6 +14,9 @@ add_pers: []
 contributor_data: null
 tags:
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ja was kocham moje góry

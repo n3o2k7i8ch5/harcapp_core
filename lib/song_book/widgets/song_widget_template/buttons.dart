@@ -111,14 +111,17 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
     _ButtonData(
         name: 'Widok akordów',
-        iconWidget: (_, _, _) => Consumer<SylViewProvider>(
-          builder: (_, prov, _) => SylViewIcon(over: prov.sylView, size: Dimen.iconSize),
+        iconWidget: (_, _, _) => Consumer<ChordsViewProvider>(
+          builder: (_, prov, _) => ChordsViewIcon(prov.view, size: Dimen.iconSize),
         ),
         onPressed: (context, _, _){
-          final SylViewProvider prov = SylViewProvider.of(context);
-          prov.sylView = !prov.sylView;
+          final ChordsViewProvider prov = ChordsViewProvider.of(context);
+          prov.view = switch(prov.view){
+            ChordsView.inline => ChordsView.column,
+            ChordsView.column => ChordsView.inline,
+          };
         },
-        show: (_, songWidget, _) => songWidget.song.content.sylParts != null,
+        show: (_, songWidget, _) => songWidget.song.content.inlineParts != null,
     ),
 
     _ButtonData(

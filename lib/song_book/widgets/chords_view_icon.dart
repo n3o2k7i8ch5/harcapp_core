@@ -1,16 +1,17 @@
 import 'package:flutter/widgets.dart';
 
-/// Ikonka widoku chwytów: kreski tekstu z chwytami nad nimi ([over]) albo
+import '../settings.dart';
+
+/// Ikonka widoku chwytów [view]: kreski tekstu z chwytami nad nimi albo
 /// w kolumnie obok. Kolor i rozmiar jak [Icon] — z [IconTheme], o ile nie
 /// podane.
-class SylViewIcon extends StatelessWidget{
+class ChordsViewIcon extends StatelessWidget{
 
-  /// Chwyty nad tekstem (inaczej — w kolumnie obok).
-  final bool over;
+  final ChordsView view;
   final double? size;
   final Color? color;
 
-  const SylViewIcon({required this.over, this.size, this.color, super.key});
+  const ChordsViewIcon(this.view, {this.size, this.color, super.key});
 
   @override
   Widget build(BuildContext context){
@@ -20,18 +21,18 @@ class SylViewIcon extends StatelessWidget{
     return SizedBox(
       width: size,
       height: size,
-      child: CustomPaint(painter: _SylViewIconPainter(over, color)),
+      child: CustomPaint(painter: _ChordsViewIconPainter(view, color)),
     );
   }
 
 }
 
-class _SylViewIconPainter extends CustomPainter{
+class _ChordsViewIconPainter extends CustomPainter{
 
-  final bool over;
+  final ChordsView view;
   final Color color;
 
-  const _SylViewIconPainter(this.over, this.color);
+  const _ChordsViewIconPainter(this.view, this.color);
 
   @override
   void paint(Canvas canvas, Size size){
@@ -46,7 +47,7 @@ class _SylViewIconPainter extends CustomPainter{
       ..strokeWidth = h*.11
       ..strokeCap = StrokeCap.round;
 
-    if(over){
+    if(view == ChordsView.inline){
       // Dwie linie tekstu, nad każdą dwa chwyty.
       for(final double y in const [.40, .82]){
         canvas.drawLine(Offset(w*.12, h*y), Offset(w*.88, h*y), text);
@@ -63,6 +64,6 @@ class _SylViewIconPainter extends CustomPainter{
   }
 
   @override
-  bool shouldRepaint(_SylViewIconPainter old) => old.over != over || old.color != color;
+  bool shouldRepaint(_ChordsViewIconPainter old) => old.view != view || old.color != color;
 
 }

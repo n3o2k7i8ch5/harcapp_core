@@ -29,6 +29,9 @@ tags:
   - "#Ballady"
   - "#OMiłości"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Od Jokohamy najkrótszą drogą

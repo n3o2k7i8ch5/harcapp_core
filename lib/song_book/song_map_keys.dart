@@ -30,24 +30,23 @@ abstract final class SongKeys{
   /// link do źródła ginie w pierwszym kroku. Do bazy piosenek nie trafia —
   /// zdejmuje je `review --push` piosenkomatu, składając `final-*`.
   static const String PARAM_BASED_ON_SONG_ID = 'based_on_song_id';
-  /// Format zapisu części (`SongFormat`): `{name: syl, version: 1}` albo
-  /// bez klucza — stary format (`text` + `chords`).
+  /// Format zapisu części (`SongFormat`): `{name: column, version: 1}`
+  /// albo `{name: inline, version: 1}`. Bez klucza — `column` (zapis sprzed
+  /// formatów; YAML klucza wymaga).
   static const String PARAM_FORMAT = 'format';
   static const String PARAM_FORMAT_NAME = 'name';
   static const String PARAM_FORMAT_VERSION = 'version';
-  /// Refren: `text`, `chords`, `shift` (w formacie `syl`: `syl`, `shift`).
+  /// Refren: `text`, `chords`, `shift` (w formacie `inline` bez `chords`).
   static const String PARAM_REFREN = 'refren';
-  /// Części w kolejności śpiewania: `text`, `chords`, `shift` albo
-  /// `refren` — ile razy refren.
+  /// Części w kolejności śpiewania: `text`, `chords` (w formacie `inline`
+  /// bez), `shift` albo `refren` — ile razy refren.
   static const String PARAM_PARTS = 'parts';
 
   // Klucze części i refrenu.
+  /// W formacie `inline` tekst z chwytami w nawiasach (`InlineText`).
   static const String PARAM_PART_TEXT = 'text';
   static const String PARAM_PART_CHORDS = 'chords';
   static const String PARAM_PART_SHIFT = 'shift';
-  /// W formacie `syl` zamiast `text` i `chords`: tekst z chwytami przy
-  /// sylabach (`SylText`).
-  static const String PARAM_PART_SYL = 'syl';
   /// W części: ile razy w tym miejscu śpiewa się refren.
   static const String PARAM_PART_REFREN = 'refren';
 

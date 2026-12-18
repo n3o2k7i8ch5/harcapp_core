@@ -26,6 +26,9 @@ tags:
   - "#Powstańcze"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ile Orłów sprzedano zbyt tanio?

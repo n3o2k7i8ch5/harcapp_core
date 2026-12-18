@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#OMiłości"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     High life, Bon ton

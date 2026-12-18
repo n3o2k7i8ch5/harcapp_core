@@ -29,6 +29,9 @@ contributor_data:
 tags:
   - "#Popularne"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bitwa! My ją wygramy!

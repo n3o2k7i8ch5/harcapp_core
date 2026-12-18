@@ -22,6 +22,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Kto to wstawi się za nami

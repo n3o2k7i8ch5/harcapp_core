@@ -70,7 +70,7 @@ class PublishedSongsDbFile{
     try {
       await db.batch((b){
         insertSongRows(b, db.songTables, rows);
-        b.insertAll(db.songFormats, songs.map(songFormatRow).nonNulls);
+        b.insertAll(db.songFormats, songs.map(songFormatRow));
       });
       await optimizeSongSearchIndex(db.songTables);
     } finally {

@@ -19,6 +19,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie ma mnie nie ma mnie (kiedy Ciebie nie ma)

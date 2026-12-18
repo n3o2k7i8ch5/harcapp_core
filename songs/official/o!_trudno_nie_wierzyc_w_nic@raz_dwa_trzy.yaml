@@ -28,6 +28,9 @@ tags:
   - "#Refleksyjne"
   - "#Religijne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Trudno nie wierzyć w nic

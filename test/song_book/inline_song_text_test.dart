@@ -18,8 +18,8 @@ import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
 import 'package:harcapp_core/song_book/song_user_state.dart';
 import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
-import 'package:harcapp_core/song_book/widgets/syl_song_text.dart';
-import 'package:harcapp_core/song_book/widgets/syl_view_icon.dart';
+import 'package:harcapp_core/song_book/widgets/inline_song_text.dart';
+import 'package:harcapp_core/song_book/widgets/chords_view_icon.dart';
 
 class _Settings extends SongBookSettingsTemplate{
   @override bool alwaysOnScreen = false;
@@ -89,7 +89,7 @@ void main(){
   /// Chwyty nad tekstem: każdy chwyt zaczyna się tam, gdzie kawałek tekstu,
   /// na który wchodzi, i stoi nad nim; chwyty w linii nie nachodzą na siebie.
   void expectChordsOverSyllables(WidgetTester tester){
-    final Iterable<Element> cells = find.descendant(of: find.byType(SylSongText), matching: find.byType(SizedBox))
+    final Iterable<Element> cells = find.descendant(of: find.byType(InlineSongText), matching: find.byType(SizedBox))
         .evaluate().where((e) => e.widget is SizedBox && (e.widget as SizedBox).child is Column);
     expect(cells, isNotEmpty);
     double? lastChordRight;
@@ -107,7 +107,7 @@ void main(){
       final Rect textRect = tester.getRect(textFinder);
       if(pause) expect(chordRect.center.dx, moreOrLessEquals(textRect.center.dx), reason: '„${chord.data}” nad kropką');
       else expect(chordRect.left - textRect.left, inInclusiveRange(0, 1), reason: '„${chord.data}” nad sylabą');
-      expect(chordRect.bottom, lessThanOrEqualTo(textRect.top + SylSongLayout.chordDrop*textRect.height), reason: '„${chord.data}” nad sylabą');
+      expect(chordRect.bottom, lessThanOrEqualTo(textRect.top + InlineSongLayout.chordDrop*textRect.height), reason: '„${chord.data}” nad sylabą');
       if(chord.data!.isEmpty) continue;
       final RenderParagraph paragraph = tester.renderObject<RenderParagraph>(find.descendant(of: chordFinder, matching: find.byType(RichText)));
       final double chordWidth = paragraph.getMaxIntrinsicWidth(double.infinity);
@@ -123,9 +123,9 @@ void main(){
   testWidgets('Pastempomat: chwyty nad sylabami, na których wchodzą', (tester) async {
     phone(tester);
     final Song song = _pastempomat();
-    await tester.pumpWidget(app(SingleChildScrollView(child: SylSongText(
+    await tester.pumpWidget(app(SingleChildScrollView(child: InlineSongText(
       song.content,
-      song.content.chords,
+      0,
       textStyle: TextSizeProvider.songTextStyle(16),
       numStyle: TextSizeProvider.songTextStyle(12),
       lighterColor: const Color(0xFF888888),
@@ -136,7 +136,7 @@ void main(){
     Rect rectOf(String text) => tester.getRect(find.text(text).first);
     expect(rectOf('re').left, rectOf('_js ').left - (rectOf('_js ').left - rectOf('re').left));
     expect(find.text('_js '), findsOneWidget);
-    expect(find.byIcon(SylSongLayout.pauseIcon), findsWidgets);
+    expect(find.byIcon(InlineSongLayout.pauseIcon), findsWidgets);
     expect(find.text('_st'), findsNWidgets(3), reason: 'refren trzy razy');
     // Przejście bez tekstu: same pauzy.
     expect(find.text('B'), findsWidgets);
@@ -145,78 +145,83 @@ void main(){
   testWidgets('transpozycja: nazwy nad tymi samymi sylabami', (tester) async {
     phone(tester);
     final Song song = _pastempomat();
-    final String shifted = DisplayedSong(song, _Shift(2)).chords;
-    await tester.pumpWidget(app(SingleChildScrollView(child: SylSongText(
+    await tester.pumpWidget(app(SingleChildScrollView(child: InlineSongText(
       song.content,
-      shifted,
+      2,
       textStyle: TextSizeProvider.songTextStyle(16),
       numStyle: TextSizeProvider.songTextStyle(12),
       lighterColor: const Color(0xFF888888),
     ))));
     expectChordsOverSyllables(tester);
     // „Wpatrzony w [B]białe snopy światła [F]” → C i G.
-    final SylSongLayout layout = SylSongLayout.of(song.content, shifted, TextSizeProvider.songTextStyle(16), TextScaler.noScaling);
+    final InlineSongLayout layout = InlineSongLayout.of(song.content, 2, TextSizeProvider.songTextStyle(16), TextScaler.noScaling);
     expect(layout.rows.first.cells, [
       (chord: null, text: 'Wpatrzony w '),
       (chord: 'C', text: 'białe snopy światła '),
       (chord: 'G', text: '·'),
     ]);
+    // Te same chwyty, co w kolumnie po transpozycji (`DisplayedSong.chords`).
+    final String shifted = DisplayedSong(song, _Shift(2)).chords;
+    expect(
+      [for(final row in layout.rows) for(final cell in row.cells) if(cell.chord case final chord?) ...chord.split(' ')],
+      shifted.split(RegExp(r'\s+')).where((s) => s.isNotEmpty).toList(),
+    );
   });
 
-  testWidgets('w stronie piosenki: syl z chwytami nad tekstem, bez chwytów — sam tekst, stary format bez zmian', (tester) async {
+  testWidgets('w stronie piosenki: inline z chwytami nad tekstem, bez chwytów — sam tekst, format column bez zmian', (tester) async {
     phone(tester);
-    final Song syl = _pastempomat();
+    final Song inline = _pastempomat();
     Future<void> pump(Song song) async {
       await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(song), settings, scrollController: ScrollController())));
       await tester.pumpAndSettle();
     }
 
     settings.showChords = true;
-    await pump(syl);
-    expect(find.byType(SylSongText), findsOneWidget);
+    await pump(inline);
+    expect(find.byType(InlineSongText), findsOneWidget);
     expectChordsOverSyllables(tester);
 
     settings.showChords = false;
-    await pump(syl);
-    expect(find.byType(SylSongText), findsNothing);
-    expect(find.text(syl.content.text), findsOneWidget);
+    await pump(inline);
+    expect(find.byType(InlineSongText), findsNothing);
+    expect(find.text(inline.content.text), findsOneWidget);
 
     settings.showChords = true;
-    final Song lines = syl.inLines;
+    final Song lines = inline.inColumn;
     await pump(lines);
-    expect(find.byType(SylSongText), findsNothing);
+    expect(find.byType(InlineSongText), findsNothing);
     expect(find.text(lines.content.text), findsOneWidget);
     expect(find.text(lines.content.chords), findsOneWidget);
   });
 
-  Finder viewIcon({required bool over}) => find.byWidgetPredicate((w) => w is SylViewIcon && w.over == over);
+  Finder viewIcon(ChordsView view) => find.byWidgetPredicate((w) => w is ChordsViewIcon && w.view == view);
 
   testWidgets('przycisk „Widok akordów”: chwyty w kolumnie obok i z powrotem nad sylabami', (tester) async {
     phone(tester);
     settings.showChords = true;
-    final Song syl = _pastempomat();
-    await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(syl), settings, scrollController: ScrollController())));
+    final Song inline = _pastempomat();
+    await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(inline), settings, scrollController: ScrollController())));
     await tester.pumpAndSettle();
-    expect(find.byType(SylSongText), findsOneWidget);
+    expect(find.byType(InlineSongText), findsOneWidget);
 
-    await tester.tap(viewIcon(over: true));
+    await tester.tap(viewIcon(ChordsView.inline));
     await tester.pumpAndSettle();
-    expect(settings.sylView, isFalse);
-    expect(find.byType(SylSongText), findsNothing);
-    expect(find.text(syl.content.text), findsOneWidget);
-    expect(find.text(syl.content.chords), findsOneWidget);
+    expect(settings.chordsView, ChordsView.column);
+    expect(find.byType(InlineSongText), findsNothing);
+    expect(find.text(inline.content.text), findsOneWidget);
+    expect(find.text(inline.content.chords), findsOneWidget);
 
-    await tester.tap(viewIcon(over: false));
+    await tester.tap(viewIcon(ChordsView.column));
     await tester.pumpAndSettle();
-    expect(settings.sylView, isTrue);
-    expect(find.byType(SylSongText), findsOneWidget);
+    expect(settings.chordsView, ChordsView.inline);
+    expect(find.byType(InlineSongText), findsOneWidget);
   });
 
-  testWidgets('przycisk „Widok akordów” tylko przy piosence w formacie syl', (tester) async {
+  testWidgets('przycisk „Widok akordów” tylko przy piosence w formacie inline', (tester) async {
     phone(tester);
-    await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(_pastempomat().inLines), settings, scrollController: ScrollController())));
+    await tester.pumpWidget(app(SongWidgetTemplate(DisplayedSong(_pastempomat().inColumn), settings, scrollController: ScrollController())));
     await tester.pumpAndSettle();
-    expect(find.byType(SylViewIcon), findsNothing);
+    expect(find.byType(ChordsViewIcon), findsNothing);
   });
 
   testWidgets('wąski ekran: czcionka zmniejszona, aż najszersza linia z chwytami się mieści', (tester) async {
@@ -228,8 +233,8 @@ void main(){
     await tester.pumpAndSettle();
     final double size = tester.state<SongWidgetTemplateState>(find.byType(SongWidgetTemplate)).textSizeProvider.value;
     expect(size, lessThan(TextSizeProvider.defFontSize));
-    final Rect content = tester.getRect(find.byType(SylSongText));
-    for(final Element row in find.descendant(of: find.byType(SylSongText), matching: find.byType(FittedBox)).evaluate()){
+    final Rect content = tester.getRect(find.byType(InlineSongText));
+    for(final Element row in find.descendant(of: find.byType(InlineSongText), matching: find.byType(FittedBox)).evaluate()){
       final RenderBox box = row.renderObject as RenderBox;
       final RenderBox child = (box as RenderProxyBox).child!;
       expect(child.size.width, lessThanOrEqualTo(box.size.width + 0.5), reason: 'linia zmniejszona przez FittedBox');
@@ -237,9 +242,28 @@ void main(){
     expect(content.width, lessThanOrEqualTo(260));
   });
 
-  // Zrzut ekranu Pastempomatu: SYL_SCREENSHOT=ścieżka.png flutter test …
-  final String? screenshot = Platform.environment['SYL_SCREENSHOT'];
-  testWidgets('zrzut: Pastempomat w formacie syl', (tester) async {
+  test('szczypanie w górę nie dalej, niż mieści się linia z chwytami nad sylabami', (){
+    final DisplayedSong song = DisplayedSong(_pastempomat());
+    const double width = 300;
+    final TextSizeProvider prov = TextSizeProvider(TextScaler.noScaling)
+      ..tryInit(song, width, chordsVisible: true);
+    final double fitted = prov.value;
+    final TextSizeSession session = prov.startResize(song, chordsVisible: true)!;
+    session.set(TextSizeProvider.maxFontSize);
+    expect(prov.value, fitted, reason: 'dopasowany rozmiar to już najszersza linia z chwytami');
+    final double inlineWidth = InlineSongLayout.of(song.content, 0, TextSizeProvider.songTextStyle(prov.value), TextScaler.noScaling).width;
+    expect(inlineWidth, lessThanOrEqualTo(width));
+
+    // W widoku z kolumną mierzy się tekst obok kolumny chwytów.
+    final TextSizeProvider column = TextSizeProvider(TextScaler.noScaling)
+      ..chordsView = ChordsView.column
+      ..tryInit(song, width, chordsVisible: true);
+    expect(column.value, TextSizeProvider.fitsSong(width, TextScaler.noScaling, song, TextSizeProvider.defFontSize, chordsVisible: true, chordsView: ChordsView.column)*TextSizeProvider.defFontSize);
+  });
+
+  // Zrzut ekranu Pastempomatu: INLINE_SCREENSHOT=ścieżka.png flutter test …
+  final String? screenshot = Platform.environment['INLINE_SCREENSHOT'];
+  testWidgets('zrzut: Pastempomat w formacie inline', (tester) async {
     tester.view.physicalSize = const Size(840, 3320);
     tester.view.devicePixelRatio = 2;
     addTearDown(tester.view.reset);

@@ -66,9 +66,9 @@ class Song{
   /// `Song.fromMap(id, song.toMap())` to ta sama piosenka ([sameAs]). Jedyny
   /// zapis piosenki do formatu wymiany: JSON piosenki ze śpiewnika składa się
   /// z tego, a nie z kopii w bazie. Kolejność kluczy jak w YAML-ach
-  /// śpiewnika; klucze, których nie trzeba (pochodzenie, refren, pierwowzór,
-  /// format), tylko gdy są. Piosenka w formacie `syl` zapisana w nim —
-  /// starsze apki go nie znają, więc do nich idzie [inLines].
+  /// śpiewnika; klucze, których nie trzeba (pochodzenie, refren, pierwowzór),
+  /// tylko gdy są. Format zawsze — w nim YAML-e i `.hrcpsng`; do tych, którzy
+  /// czytają zapis starych apek, idzie [toLegacyMap].
   Map<String, Object?> toMap(){
     final SongBody body = content.body;
     return {
@@ -88,8 +88,7 @@ class Song{
       SongKeys.PARAM_TAGS: header.tags,
       if(content.basedOnSongId case final basedOnSongId?)
         SongKeys.PARAM_BASED_ON_SONG_ID: basedOnSongId,
-      if(body.format.toMap() case final format?)
-        SongKeys.PARAM_FORMAT: format,
+      SongKeys.PARAM_FORMAT: body.format.toMap(),
       if(body.refren case final refren?)
         SongKeys.PARAM_REFREN: _stanzaMap(refren),
       SongKeys.PARAM_PARTS: [
@@ -102,16 +101,21 @@ class Song{
     };
   }
 
-  /// Ta piosenka w starym formacie ([SongBody.inLines]) — dla tych, którzy
-  /// innego nie znają: starsze apki (kod QR, plik, mejl), edytor, piosenki
-  /// własne. W starym formacie — ta sama piosenka.
-  Song get inLines => content.body.format == SongFormat.lines? this: Song(
+  /// Mapa piosenki w zapisie sprzed formatów: [inColumn] bez pola `format`
+  /// ([SongFormat.fromMap] czyta brak jako [SongFormat.column]). Dla tego, co
+  /// czytają też starsze apki: JSON piosenek własnych (synchronizacja) i kod QR.
+  Map<String, Object?> toLegacyMap() => inColumn.toMap()..remove(SongKeys.PARAM_FORMAT);
+
+  /// Ta piosenka w formacie [SongFormat.column] ([SongBody.inColumn]) — dla
+  /// tych, którzy innego nie znają: edytor, piosenki własne, zapis starych
+  /// apek ([toLegacyMap]). W tym formacie — ta sama piosenka.
+  Song get inColumn => content.body.format == SongFormat.column? this: Song(
     id: header.id,
     title: header.title,
     performers: header.performers,
     tags: header.tags,
     youtubeVideoId: header.youtubeVideoId,
-    content: content.withBody(content.body.inLines),
+    content: content.withBody(content.body.inColumn),
   );
 
   /// Ta sama treść, co [other]: wszystko, co niesie zapis piosenki ([toMap]).
@@ -122,8 +126,8 @@ class Song{
 }
 
 Map<String, Object?> _stanzaMap(SongStanza stanza) => {
-  if(stanza.syl case final syl?)
-    SongKeys.PARAM_PART_SYL: syl.toSyl()
+  if(stanza.inline case final inline?)
+    SongKeys.PARAM_PART_TEXT: inline.encode()
   else ...{
     SongKeys.PARAM_PART_TEXT: stanza.text,
     SongKeys.PARAM_PART_CHORDS: stanza.chords,

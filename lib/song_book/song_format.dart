@@ -3,40 +3,43 @@
 import 'song_map_keys.dart';
 
 /// Format zapisu tekstu i chwytów piosenki ([SongKeys.PARAM_FORMAT]). Cała
-/// piosenka jest w jednym formacie.
+/// piosenka jest w jednym formacie. Opis formatów i ich wersji:
+/// `songs/FORMATS.md`.
 enum SongFormat{
 
-  /// Bez pola `format`: części mają `text` i `chords` — chwyty przy linijkach.
-  lines(null, null),
+  /// `{name: column, version: 1}`: części mają `text` i `chords` — chwyty
+  /// w kolumnie obok tekstu, linia w linię.
+  column('column', 1),
 
-  /// `{name: syl, version: 1}`: części mają tylko `syl` — tekst z chwytami
-  /// przy sylabach (`syl.dart`).
-  syl(SongFormat.sylName, 1);
+  /// `{name: inline, version: 1}`: części mają tylko `text`, z chwytami
+  /// w nawiasach przy sylabach, na których wchodzą (`inline_chords.dart`).
+  inline('inline', 1);
 
-  static const String sylName = 'syl';
+  /// Nazwa i wersja w polu `format`.
+  final String formatName;
+  final int version;
 
-  /// Nazwa i wersja w polu `format`; `null` — stary format, bez pola.
-  final String? key;
-  final int? version;
+  const SongFormat(this.formatName, this.version);
 
-  const SongFormat(this.key, this.version);
-
-  /// Pole `format` piosenki; `null` — bez pola.
-  Map<String, Object?>? toMap() => switch(this){
-    lines => null,
-    _ => {SongKeys.PARAM_FORMAT_NAME: key, SongKeys.PARAM_FORMAT_VERSION: version},
+  /// Pole `format` piosenki.
+  Map<String, Object?> toMap() => {
+    SongKeys.PARAM_FORMAT_NAME: formatName,
+    SongKeys.PARAM_FORMAT_VERSION: version,
   };
 
   /// Format z pola `format` piosenki ([map] — jego wartość). Brak pola —
-  /// [lines]. Nieznana nazwa albo wersja — [FormatException]: piosenki
-  /// w formacie, którego ta wersja apki nie zna, nie da się pokazać dobrze.
+  /// [column]: tak zapisywały piosenki wszystkie apki sprzed formatów (JSON
+  /// piosenek własnych, kody QR, stary `.hrcpsng`); YAML pola wymaga
+  /// (`songFromYaml`). Nieznana nazwa albo wersja — [FormatException]:
+  /// piosenki w formacie, którego ta wersja apki nie zna, nie da się pokazać
+  /// dobrze.
   static SongFormat fromMap(Object? map){
-    if(map == null) return lines;
+    if(map == null) return column;
     if(map is! Map) throw FormatException('SongFormat.fromMap: pole „${SongKeys.PARAM_FORMAT}” to nie mapa: $map');
     final Object? name = map[SongKeys.PARAM_FORMAT_NAME];
     final Object? version = map[SongKeys.PARAM_FORMAT_VERSION];
     for(final SongFormat format in values)
-      if(format.key != null && format.key == name){
+      if(format.formatName == name){
         if(format.version != version)
           throw FormatException('SongFormat.fromMap: format „$name” w wersji $version nieobsługiwany (obsługiwana: ${format.version})');
         return format;

@@ -26,6 +26,9 @@ tags:
   - "#Ballady"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Imperium bogowie wciąż dają nam zdrowie

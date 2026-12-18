@@ -19,6 +19,9 @@ tags:
   - "#OMiłości"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Na błękicie jest polana

@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A droga wiedzie w przód i w przód

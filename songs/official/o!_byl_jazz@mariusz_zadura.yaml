@@ -19,6 +19,9 @@ tags:
   - "#Historyczne"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Czerwone krawaty już dawno zostały

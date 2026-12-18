@@ -24,6 +24,9 @@ tags:
   - "#OMiłości"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ko ko ko, ko ko ko
