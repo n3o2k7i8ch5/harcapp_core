@@ -140,10 +140,10 @@ List<SongDraft> roundTrip(List<SongDraft> songs) {
 
   // W kolejności, w jakiej zapisuje `encodeHrcpsng`: po tytule.
   final sorted = [...songs]..sort((a, b) => compareText(a.title, b.title));
-  final code = encodeHrcpsngEntries(official: [
+  final hrcpsng = encodeHrcpsngEntries(official: [
     for (final s in sorted) (idOf(s), s.toMap(withPiosenkomatData: true)),
   ]);
-  final (official, hidden) = importHrcpsng(code);
+  final (official, hidden) = importHrcpsng(hrcpsng);
   return [...official, ...hidden];
 }
 
@@ -384,7 +384,7 @@ Future<String> _fencedEmailBody({
 
   final firstSong = _isFirstSong(registered);
 
-  String encodedSong = await song.code;
+  String encodedSong = await song.songJson;
 
   return "${_fencedEmailBase(acceptedRulesVersion, firstSong, registered, song.contribRefs)}"
       "${
@@ -398,7 +398,7 @@ Future<String> _fencedEmailBody({
           ''
       }"
       "\n"
-      "\n$kSongCodeMarker"
+      "\n$kSongJsonMarker"
       "\n"
       "\n```json"
       "\n$encodedSong"
@@ -428,8 +428,8 @@ Future<String> legacyEmail({
       '\n### Źródło piosenki: harcapp.web.app\n'
       '\n### Osoba dodająca ( + świeżak + ):\n'
       '\n$personCode\n'
-      '\n$kSongCodeMarker\n'
-      '\n${await song.code}';
+      '\n$kSongJsonMarker\n'
+      '\n${await song.songJson}';
   return 'From: $from\n'
       'To: $kHarcappEmail\n'
       'Subject: Nowa piosenka "${song.title}" ( + świeżak + )\n'

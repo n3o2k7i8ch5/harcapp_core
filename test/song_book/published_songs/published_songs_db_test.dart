@@ -434,8 +434,8 @@ void main(){
         {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': 'ala@x.pl', 'user_key_ref': 'k'},
         {'email_ref': 'jan@x.pl', 'user_key_ref': null},
       ]))]);
-      final code = jsonDecode(jsonEncode((await store.song('o!_x'))!.toMap())) as Map;
-      expect(code['add_pers'], [
+      final songMap = jsonDecode(jsonEncode((await store.song('o!_x'))!.toMap())) as Map;
+      expect(songMap['add_pers'], [
         {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'rankInstr': null, 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': 'ala@x.pl', 'user_key_ref': 'k'},
         {'email_ref': 'jan@x.pl', 'user_key_ref': null},
       ]);

@@ -21,7 +21,7 @@ export 'songs_schema.drift.dart';
 //   kolumna podbiłaby schemat bazy w apce),
 // - adres osoby dodającej jest ujednolicony (`songRows`).
 // Dlatego `OwnSongsDb` bierze z nich tylko nagłówki, indeks i szukanie,
-// a pełną piosenkę czyta z kodu; `PublishedSongsDb.readSong`/`readSongs`
+// a pełną piosenkę czyta z JSON-a; `PublishedSongsDb.readSong`/`readSongs`
 // (`songsFromRows`) wystarczają śpiewnikowi.
 
 @DataClassName('SongRow')

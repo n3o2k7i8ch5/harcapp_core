@@ -119,9 +119,9 @@ void main() {
     expect(const ContribMessage(id: 'c', body: 'x', subject: 'Re: grupa FB').isSongSubmission, isFalse);
   });
 
-  test('hasOwnSongCode: cytat to nie własny kod', () {
-    expect(const ContribMessage(id: 'a', body: 'Dzięki!\n> ### Kod piosenki:\n> {}').hasOwnSongCode, isFalse);
-    expect(const ContribMessage(id: 'b', body: '### Kod piosenki:\n{}').hasOwnSongCode, isTrue);
-    expect(const ContribMessage(id: 'c', body: 'x', songAttachment: '{}').hasOwnSongCode, isTrue);
+  test('hasUnquotedSong: cytat to nie własna piosenka', () {
+    expect(const ContribMessage(id: 'a', body: 'Dzięki!\n> ### Kod piosenki:\n> {}').hasUnquotedSong, isFalse);
+    expect(const ContribMessage(id: 'b', body: '### Kod piosenki:\n{}').hasUnquotedSong, isTrue);
+    expect(const ContribMessage(id: 'c', body: 'x', songAttachment: '{}').hasUnquotedSong, isTrue);
   });
 }

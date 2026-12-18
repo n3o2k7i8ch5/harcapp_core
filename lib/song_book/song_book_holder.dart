@@ -28,7 +28,9 @@ final class SongBookHolder{
   Future<SongBook> open() async {
     final SongBook? existing = _book;
     if(existing != null) return existing;
-    final Future<SongBook> opening = _opening ??= _open();
+    // `opening` przypisane, zanim `_open` dojdzie do sprawdzenia.
+    late final Future<SongBook> opening;
+    opening = _opening ??= _open(isCurrent: () => identical(_opening, opening));
     try {
       return await opening;
     } finally {
@@ -36,20 +38,31 @@ final class SongBookHolder{
     }
   }
 
-  Future<SongBook> _open() async {
+  /// [isCurrent] — czy to otwarcie nadal jest [_opening]; porzucone (przez
+  /// [replaceBookForTest]) zamyka swój śpiewnik zamiast go zapisać.
+  Future<SongBook> _open({required bool Function() isCurrent}) async {
     final SongBook book = _newSongBook();
     try {
       await book.load();
     } on Object {
-      // Błąd zamykania nie przesłoni błędu wczytania.
-      try {
-        await book.close();
-      } on Object catch(e) {
-        logger.w('SongBookHolder._open: close after failed load failed.\n$e');
-      }
+      await _closeQuietly(book);
       rethrow;
     }
+    if(!isCurrent()){
+      await _closeQuietly(book);
+      throw StateError('SongBookHolder._open: opening abandoned by replaceBookForTest');
+    }
     return _book = book;
+  }
+
+  /// Zamyka [book]; błąd zamykania trafia do logu i nie przesłoni
+  /// właściwego błędu.
+  static Future<void> _closeQuietly(SongBook book) async {
+    try {
+      await book.close();
+    } on Object catch(e) {
+      logger.w('SongBookHolder._closeQuietly: cannot close SongBook.\n$e');
+    }
   }
 
   /// Podstawia śpiewnik (`null` — jak przed otwarciem); trwające otwarcie

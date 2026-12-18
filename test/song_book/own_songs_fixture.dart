@@ -2,19 +2,19 @@ import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/own_songs/db/own_songs_db.dart';
 
-/// Baza piosenek własnych w pamięci z kodami [codes] (id → kod).
-Future<OwnSongsDb> ownSongsDbInMemory([Map<String, String> codes = const {}]) async {
+/// Baza piosenek własnych w pamięci z JSON-ami [songJsons] (id → JSON).
+Future<OwnSongsDb> ownSongsDbInMemory([Map<String, String> songJsons = const {}]) async {
   final OwnSongsDb db = OwnSongsDb(NativeDatabase.memory());
-  await db.writeCodes(codes);
+  await db.writeSongJsons(songJsons);
   return db;
 }
 
-/// Wszystkie kody w bazie, także zepsute: id → kod.
-Future<Map<String, String>> allOwnSongCodes(OwnSongsDb db) async => {
-  for(final row in await db.select(db.ownSongCodes).get()) row.id: row.code,
+/// Wszystkie JSON-y w bazie, także zepsute: id → JSON.
+Future<Map<String, String>> allOwnSongJsons(OwnSongsDb db) async => {
+  for(final row in await db.select(db.ownSongJsons).get()) row.id: row.songJson,
 };
 
-/// Indeks [db] zgodny z kodami: piosenki [ids] — i tylko one — są w tabeli
+/// Indeks [db] zgodny z JSON-ami: piosenki [ids] — i tylko one — są w tabeli
 /// piosenek, w indeksie i w indeksie szukania, a części i osoby są tylko ich
 /// (kaskada kluczy obcych działa).
 Future<void> expectIndexed(OwnSongsDb db, Set<String> ids, {String? reason}) async {

@@ -144,7 +144,7 @@ void main() {
       expect(jsonEncode(draft.toMap()), jsonEncode(full.toMap()));
       final keys = draft.toMap(withPiosenkomatData: true).keys.toList();
       expect(keys[keys.indexOf('tags') + 1], 'piosenkomat');
-      expect(draft.code, jsonEncode(full.toMap()));
+      expect(draft.songJson, jsonEncode(full.toMap()));
     });
 
     test('toSong corrects the parts and contributor addresses; asEntered keeps them as typed', () {
@@ -208,11 +208,11 @@ void main() {
     ]){
       test('$name: editing the copy leaves the original alone and back', () {
         final original = filled();
-        final String code = original.code;
+        final String songJson = original.songJson;
 
         final copied = copyOf(original);
         edit(copied);
-        expect(original.code, code);
+        expect(original.songJson, songJson);
 
         final again = copyOf(original);
         edit(original);
@@ -240,19 +240,27 @@ void main() {
         final original = filled();
         final SongPart other = SongPart('Inny refren', 'G', true);
         original.songParts.add(SongPart.repeat(other));
-        original.refrenPart = SongPart.repeat(other);
-        final String code = original.code;
+        final String songJson = original.songJson;
 
         final copied = copyOf(original);
         copied.songParts.last.text = 'x';
         copied.refrenPart.text = 'y';
         expect(other.text, 'Inny refren');
-        expect(original.code, code);
+        expect(original.songJson, songJson);
       });
     }
   });
 
   group('SongPart', () {
+    test('refrenPart set to a repeat keeps the refrain it repeats', () {
+      final SongPart other = SongPart('Ref', 'C', true);
+      final draft = SongDraft.empty()..refrenPart = SongPart.repeat(other);
+      final repeat = SongPart.repeat(draft.refrenPart);
+
+      expect(identical(draft.refrenPart, other), isTrue);
+      expect(repeat.isRefren, isTrue);
+    });
+
     test('a repeat reads and edits the refrain it repeats', () {
       final draft = SongDraft.empty()..refrenPart = SongPart('Ref', 'C', true);
       final repeat = SongPart.repeat(draft.refrenPart);

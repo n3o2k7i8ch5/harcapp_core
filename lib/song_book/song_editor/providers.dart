@@ -67,13 +67,13 @@ class CurrentItemProvider extends ChangeNotifier{
     if(notify) notifyListeners();
   }
 
-  String setLclIdFromTitleAndPerformer({bool withPerformer = true, bool notify = true}){
-    String newLclId = song.idFromTitle(withPerformer: withPerformer);
-    setLclId(newLclId, notify: notify);
-    return newLclId;
+  String setIdFromTitleAndPerformer({bool withPerformer = true, bool notify = true}){
+    String newId = song.idFromTitle(withPerformer: withPerformer);
+    setId(newId, notify: notify);
+    return newId;
   }
 
-  void setLclId(String value, {bool notify = true}){
+  void setId(String value, {bool notify = true}){
     _song.id = value;
     if(notify) notifyListeners();
   }

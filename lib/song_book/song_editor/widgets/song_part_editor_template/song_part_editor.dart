@@ -43,8 +43,8 @@ class SongPartEditor extends StatefulWidget{
   final bool? initShifted;
   final bool isRefren;
 
-  final void Function(String text, int errCount)? onTextChanged;
-  final void Function(String chords, int errCount)? onChordsChanged;
+  final void Function(String text)? onTextChanged;
+  final void Function(String chords)? onChordsChanged;
   final void Function(bool shifted)? onShiftedChanged;
   final void Function() onConfirm;
 
@@ -119,7 +119,6 @@ class _SongPartEditorState extends State<SongPartEditor>{
           isRefren: widget.isRefren,
           onAlertTap: () => setState(() => showErrBar = !showErrBar),
           errorsShown: showErrBar,
-          onChordsChanged: widget.onChordsChanged,
         ),
         ErrorListWidget(showErrBar),
       ],

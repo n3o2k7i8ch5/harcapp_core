@@ -116,7 +116,7 @@ typedef Replacement = ({String id, String title, bool guessed});
 /// Piosenki do wgrania w `published_songs`: kopie [songs] bez śladu piosenkomatu.
 /// Same [songs] zostają nietknięte, więc przegląd da się czytać i przed,
 /// i po. Przy poprawkach kopia dostaje **`id = correction_target`**: w apce
-/// piosenki są referencjonowane po `lclId` (ulubione, albumy, oceny), więc
+/// piosenki są referencjonowane po id (ulubione, albumy, oceny), więc
 /// poprawiony tytuł nie może zmienić id. Obok lista „co podmienić”.
 ({List<SongDraft> songs, List<Replacement> replacements}) stripPiosenkomat(List<SongDraft> songs) {
   final stripped = <SongDraft>[];

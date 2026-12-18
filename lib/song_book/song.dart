@@ -64,7 +64,7 @@ class Song{
 
   /// Mapa piosenki (jak w `.hrcpsng`, bez id) — odwrotność [Song.fromMap]:
   /// `Song.fromMap(id, song.toMap())` to ta sama piosenka ([sameAs]). Jedyny
-  /// zapis piosenki do formatu wymiany: kod piosenki ze śpiewnika składa się
+  /// zapis piosenki do formatu wymiany: JSON piosenki ze śpiewnika składa się
   /// z tego, a nie z kopii w bazie. Kolejność kluczy jak w YAML-ach
   /// śpiewnika; klucze, których nie trzeba (pochodzenie, refren, pierwowzór),
   /// tylko gdy są.
@@ -101,7 +101,7 @@ class Song{
 
   /// Ta sama treść, co [other]: wszystko, co niesie zapis piosenki ([toMap]).
   /// Id nie porównuje. Dla synchronizacji i sprawdzania zapisów — porównanie
-  /// kodów jako napisów myli się na kolejności kluczy i starych formatach.
+  /// JSON-ów jako napisów myli się na kolejności kluczy i starych formatach.
   bool sameAs(Song other) => identical(this, other) || jsonEncode(toMap()) == jsonEncode(other.toMap());
 
 }
