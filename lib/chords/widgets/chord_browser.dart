@@ -7,21 +7,20 @@ import 'package:harcapp_core/values/dimen.dart';
 
 import '../audio/chord_sound.dart';
 import '../model/chord_lookup.dart';
-import '../model/chord_name.dart';
+import '../model/chord_notation.dart';
 import '../model/instrument.dart';
 import 'chord_draw_bar.dart';
 import 'chord_tile.dart';
 import 'hold_hint.dart';
 
-/// Każdy akord, jaki jest dla [instrument], do wyboru: dwanaście prym,
-/// potem wybrana pryma jako dur (górny rząd) i moll (dolny rząd) — zwykły,
-/// septymowy, sekstowy...
+/// Wybór spośród akordów, jakie są dla [instrument]: dwanaście prym, a pod
+/// nimi akordy wybranej prymy, dur (górny rząd) i moll (dolny) — zwykły,
+/// septymowy, sekstowy…
 ///
-/// Stuknięty akord sam gra i jest zgłaszany do [onSelected]; stuknięta pryma
-/// otwiera swoje akordy i wybiera zwykły dur. Który akord jest zaznaczony, zależy
-/// od tego, kto go używa ([selected]); pokazana pryma jest jego własna, idzie za
-/// zaznaczonym akordem. Jego wysokość zmienia się z prymą i instrumentem:
-/// kto go używa, animuje to, jeśli chce.
+/// Stuknięty akord gra i trafia do [onSelected]; stuknięta pryma pokazuje
+/// swoje akordy i wybiera zwykły dur. Zaznaczony akord ustala wywołujący
+/// ([selected]), a pokazana pryma idzie za nim. Wysokość zmienia się z prymą
+/// i instrumentem; animuje ją wywołujący, jeśli chce.
 class ChordBrowser extends StatefulWidget {
   final InstrumentType instrument;
 
@@ -30,8 +29,7 @@ class ChordBrowser extends StatefulWidget {
 
   final ValueChanged<String> onSelected;
 
-  /// Kolor niewybranych prym: domyślnie tła, żeby
-  /// wyróżniały się na karcie.
+  /// Kolor niewybranych prym: domyślnie tła, żeby wyróżniały się na karcie.
   final Color? rootColor;
 
   /// Na czym grają akordy, domyślnie [ChordSound.instance].
@@ -53,8 +51,8 @@ class ChordBrowser extends StatefulWidget {
 /// Pryma [chordName], tak jak zapisuje ją [chordRoots]; null, jeśli to nie
 /// akord.
 String? _rootOf(String chordName) {
-  final pitchClass = rootPitchClass(chordName);
-  return pitchClass == null ? null : chordRootName(pitchClass);
+  final symbol = ChordSymbol.tryParseSimplified(chordName);
+  return symbol == null ? null : chordRootName(symbol.rootPitchClass);
 }
 
 class _ChordBrowserState extends State<ChordBrowser> {
@@ -65,7 +63,7 @@ class _ChordBrowserState extends State<ChordBrowser> {
   @override
   void didUpdateWidget(ChordBrowser oldWidget) {
     super.didUpdateWidget(oldWidget);
-    // Akord zaznaczony skądinąd przynosi swoją prymę.
+    // Akord zaznaczony z zewnątrz przełącza też prymę.
     final selected = widget.selected;
     if (selected != null && selected != oldWidget.selected)
       _root = _rootOf(selected) ?? _root;
@@ -91,8 +89,8 @@ class _ChordBrowserState extends State<ChordBrowser> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        // Jeden margines wszędzie: wokół prym, między nimi a
-        // akordami, między akordami (każdy ma go po prawej i na dole).
+        // Jeden margines wszędzie: wokół prym, między nimi a akordami, między
+        // akordami (każdy ma go po prawej i na dole).
         Padding(
           padding: const EdgeInsets.fromLTRB(
             Dimen.defMarg,
@@ -127,8 +125,7 @@ class _ChordBrowserState extends State<ChordBrowser> {
     );
   }
 
-  /// Jeden diagram rzędów: [chordName], pusty, gdy instrument
-  /// go nie ma.
+  /// Jeden diagram rzędów: [chordName], pusty, gdy instrument go nie ma.
   Widget _cell(String chordName) {
     final variants = chordVariants(chordName, widget.instrument);
     return Padding(

@@ -22,10 +22,9 @@ import 'chord_player_controller.dart';
 import 'chord_card.dart';
 import 'fingers_info.dart';
 
-/// Gryf pokazanego akordu, pod nim progresja (pasek)
-/// z przyciskiem odtwarzania oraz pasek z tempem, instrumentem i
-/// objaśnieniem palców. To, co pokazuje i gra, należy do
-/// [controller].
+/// Gryf pokazanego akordu, pod nim progresja (pasek) z przyciskiem odtwarzania
+/// oraz pasek z tempem, instrumentem i objaśnieniem palców. To, co pokazuje
+/// i gra, należy do [controller].
 ///
 /// Jego strzałki: góra i dół uderzają pokazany akord (w poprzek strun w
 /// kierunku strzałki), lewo i prawo przechodzą do sąsiedniego akordu.
@@ -35,20 +34,19 @@ class ChordPlayer extends StatefulWidget {
   /// Otwiera objaśnienie palców; null — brak przycisku.
   final VoidCallback? onInfo;
 
-  /// Tu przełączany instrument. Bez tego odtwarzacz sam przełącza swój
-  /// [controller]; z tym tylko o tym informuje, a kto jest właścicielem
-  /// instrumentu, ustawia go w [controller].
+  /// Zgłasza wybrany instrument. Bez tego odtwarzacz sam go przełącza
+  /// w [controller]; z tym robi to wywołujący.
   final ValueChanged<InstrumentType>? onInstrumentChanged;
 
   /// Czy jest częścią innego widoku, a nie własnym dialogiem (zob.
-  /// [ChordCard.embedded]); jego gryf i akordy są wtedy w linii
-  /// z treścią widoku, w pewnym odstępie od jego krawędzi.
+  /// [ChordCard.embedded]); jego gryf i akordy są wtedy w linii z treścią
+  /// widoku, w pewnym odstępie od jego krawędzi.
   final bool embedded;
 
-  /// Przycisk tego, kto go używa, w pasku, przed przyciskiem odtwarzania.
+  /// Przycisk wywołującego w pasku, przed przyciskiem odtwarzania.
   final Widget? stripAction;
 
-  /// To, co ten, kto go używa, pokazuje pod paskiem.
+  /// Widget wywołującego pod paskiem.
   final Widget? belowStrip;
 
   const ChordPlayer({
@@ -328,7 +326,6 @@ class _ProgressionStrip extends StatelessWidget {
   /// Restartuje pasek postępu z każdym akordem.
   final int chordsStarted;
 
-  /// Jak długo trwa akord.
   final Duration step;
   final bool playing;
 
@@ -339,7 +336,6 @@ class _ProgressionStrip extends StatelessWidget {
   final void Function(int index) onPlayChord;
   final VoidCallback? onTogglePlaying;
 
-  /// Zob. [ChordPlayer.stripAction].
   final Widget? action;
 
   const _ProgressionStrip({
@@ -420,7 +416,6 @@ class _ProgressionStrip extends StatelessWidget {
   Widget _mark(BuildContext context, int i) {
     final color = accent_(context);
     return Stack(
-      // Obie warstwy pokrywają cały akord.
       fit: StackFit.expand,
       children: [
         ColoredBox(color: color.withValues(alpha: .25)),
@@ -440,15 +435,16 @@ class _ProgressionStrip extends StatelessWidget {
                 ),
           )
         else if (previous == i)
-          // Akord, który właśnie się skończył: jego pełny pasek blaknie razem z podpowiedzią.
+          // Akord, który właśnie się skończył: jego pełny pasek blaknie
+          // razem z podpowiedzią.
           ColoredBox(color: color.withValues(alpha: .3)),
       ],
     );
   }
 }
 
-/// Suwak tempa, w osobnej karcie. Zjeżdża w dół i pojawia się, gdy
-/// [visible], i znika z powrotem, gdy nie; zostaje w drzewie, więc oba kierunki są
+/// Suwak tempa, w osobnej karcie. Zjeżdża w dół i pojawia się, gdy [visible],
+/// i znika z powrotem, gdy nie; zostaje w drzewie, więc oba kierunki są
 /// animowane.
 class _TempoMenu extends StatelessWidget {
   static const _fade = Duration(milliseconds: 180);

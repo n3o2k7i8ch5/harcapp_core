@@ -37,8 +37,8 @@ Future<void> showFingersInfo(BuildContext context) => openDialogRoute(
       ),
 );
 
-/// Samo objaśnienie: palce w kropkach, progi pod
-/// strunami; [onBack] z niego wychodzi.
+/// Samo objaśnienie: palce w kropkach, progi pod strunami; [onBack] z niego
+/// wychodzi.
 class FingersInfoCard extends StatelessWidget {
   final VoidCallback onBack;
 

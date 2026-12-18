@@ -8,7 +8,7 @@ class TextFieldFitChords extends StatefulWidget {
   final double minWidth;
   final InputDecoration? decoration;
   final TextStyle? style;
-  final TextAlign? textAlign;
+  final TextAlign textAlign;
   final TextDirection? textDirection;
   final Locale? locale;
   final StrutStyle? strutStyle;
@@ -19,34 +19,74 @@ class TextFieldFitChords extends StatefulWidget {
   final TextEditingController? controller;
   final bool autofocus;
   final bool enabled;
-  final Function(String)? onChanged;
+  final ValueChanged<String>? onChanged;
   final TextInputType? keyboardType;
 
-  const TextFieldFitChords({this.minWidth = 30, this.decoration, this.style, this.textAlign, this.textDirection, this.locale, this.strutStyle, this.minLines, this.maxLines, this.focusNode, this.expands = false, this.controller, this.autofocus = false, this.enabled = true, this.onChanged, this.keyboardType});
+  const TextFieldFitChords({
+    this.minWidth = 30,
+    this.decoration,
+    this.style,
+    this.textAlign = TextAlign.start,
+    this.textDirection,
+    this.locale,
+    this.strutStyle,
+    this.minLines,
+    this.maxLines,
+    this.focusNode,
+    this.expands = false,
+    this.controller,
+    this.autofocus = false,
+    this.enabled = true,
+    this.onChanged,
+    this.keyboardType,
+    super.key,
+  });
 
   @override
-  State<StatefulWidget> createState() => TextFieldFitChordsState();
+  State<TextFieldFitChords> createState() => _TextFieldFitChordsState();
 }
 
-class TextFieldFitChordsState extends State<TextFieldFitChords>{
+class _TextFieldFitChordsState extends State<TextFieldFitChords>{
 
-  TextEditingController? _controller;
+  /// Własny kontroler, gdy [TextFieldFitChords.controller] nie podano.
+  TextEditingController? _ownController;
+
+  TextEditingController get _controller =>
+      widget.controller ?? _ownController!;
 
   @override
   void initState() {
-    if(widget.controller == null)
-      _controller = TextEditingController(text: '');
     super.initState();
+    if (widget.controller == null) _ownController = TextEditingController();
+  }
+
+  @override
+  void didUpdateWidget(TextFieldFitChords oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.controller == null && oldWidget.controller != null)
+      _ownController = TextEditingController.fromValue(
+        oldWidget.controller!.value,
+      );
+    else if (widget.controller != null && oldWidget.controller == null) {
+      _ownController!.dispose();
+      _ownController = null;
+    }
+  }
+
+  @override
+  void dispose() {
+    _ownController?.dispose();
+    super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
 
     TextFieldChords textField = TextFieldChords(
-      textStyle: widget.style,
+      style: widget.style,
       strutStyle: widget.strutStyle,
       decoration: widget.decoration,
-      controller: widget.controller??_controller,
+      controller: _controller,
       minLines: widget.minLines,
       maxLines: widget.maxLines,
       focusNode: widget.focusNode,
@@ -58,13 +98,13 @@ class TextFieldFitChordsState extends State<TextFieldFitChords>{
       },
       enabled: widget.enabled,
       keyboardType: widget.keyboardType,
+      textAlign: widget.textAlign,
     );
 
-    // Szerokość tekstu z TextPaintera
-    TextSpan ts = TextSpan(style: textField.textStyle, text: textField.controller!.text);
+    TextSpan ts = TextSpan(style: widget.style, text: _controller.text);
     TextPainter tp = TextPainter(
       text: ts,
-      textAlign: widget.textAlign ?? TextAlign.left,
+      textAlign: widget.textAlign,
       textDirection: widget.textDirection ?? TextDirection.ltr,
       textScaler: MediaQuery.textScalerOf(context),
       locale: widget.locale,
@@ -74,7 +114,6 @@ class TextFieldFitChordsState extends State<TextFieldFitChords>{
     tp.layout();
     var textWidth = 1.15*tp.width;
 
-    // Nie węższe niż minimum
     if ( textWidth < widget.minWidth )
       textWidth = widget.minWidth;
 

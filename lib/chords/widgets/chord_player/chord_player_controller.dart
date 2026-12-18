@@ -10,12 +10,11 @@ import '../../model/strum_plan.dart';
 
 /// Co pokazuje i gra odtwarzacz akordów.
 ///
-/// Gra progresję: akordy z [names], dla których instrument ma diagramy
-/// (to [playlist]). Pokazuje jeden akord na gryfie: jeden z
-/// progresji ([index], zob. [showAt]) albo dowolny inny ([otherChord], zob.
-/// [showOther]) — wtedy żaden akord progresji nie jest zaznaczony. Pamięta
-/// palcowanie wybrane dla każdego akordu i gra progresję w ustawionym
-/// tempie.
+/// Gra progresję: akordy z [names], dla których instrument ma diagramy (to
+/// [playlist]). Pokazuje jeden akord na gryfie: jeden z progresji ([index],
+/// zob. [showAt]) albo dowolny inny ([otherChord], zob. [showOther]) — wtedy
+/// żaden akord progresji nie jest zaznaczony. Pamięta palcowanie wybrane dla
+/// każdego akordu i gra progresję w ustawionym tempie.
 class ChordPlayerController extends ChangeNotifier {
   static const double minBpm = 40, maxBpm = 160;
 
@@ -39,15 +38,14 @@ class ChordPlayerController extends ChangeNotifier {
   InstrumentType _instrument;
   late List<String> _playlist;
 
-  // Pokazany akord: jeden z progresji albo inny — nigdy oba;
-  // żaden tylko wtedy, gdy nie ma co pokazać.
+  // Pokazany akord: jeden z progresji albo inny — nigdy oba; żaden tylko wtedy,
+  // gdy nie ma co pokazać.
   int? _index;
   String? _otherChord;
 
   /// Palcowanie wybrane dla każdego akordu, na każdym instrumencie.
   final Map<(InstrumentType, String), int> _chosenVariant = {};
 
-  /// Grająca progresja, null, gdy nie gra.
   Playback? _playback;
 
   double _bpm = 75;
@@ -100,8 +98,8 @@ class ChordPlayerController extends ChangeNotifier {
   // ---------------------------------------------------------------------
   // Pokazany akord
 
-  /// Pokazany akord progresji i ten, który brzmi podczas
-  /// grania; null, gdy pokazany jest inny akord albo żaden.
+  /// Pokazany akord progresji i ten, który brzmi podczas grania; null, gdy
+  /// pokazany jest inny akord albo żaden.
   int? get index => _index;
 
   /// Pokazany akord, który nie należy do progresji, jeśli taki jest.
@@ -111,11 +109,10 @@ class ChordPlayerController extends ChangeNotifier {
   String? get name =>
       _otherChord ?? (_index == null ? null : _playlist[_index!]);
 
-  /// Palcowania pokazanego akordu.
   List<Chord> get variants =>
       name == null ? const [] : chordVariants(name!, _instrument);
 
-  /// Palcowanie pokazanego akordu.
+  /// Które z [variants] jest pokazane.
   int get variant {
     final name = this.name;
     if (name == null) return 0;
@@ -152,9 +149,9 @@ class ChordPlayerController extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Pokazuje akord progresji obok pokazanego, o [by] akordów
-  /// dalej (wstecz, gdy ujemne), gdy taki jest. Od innego akordu przechodzi
-  /// do pierwszego akordu (naprzód) lub ostatniego (wstecz).
+  /// Pokazuje akord progresji obok pokazanego, o [by] akordów dalej (wstecz,
+  /// gdy ujemne), gdy taki jest. Od innego akordu przechodzi do pierwszego
+  /// akordu (naprzód) lub ostatniego (wstecz).
   void move(int by) {
     if (_playlist.isEmpty) return;
     final i = switch (_index) {
@@ -178,7 +175,7 @@ class ChordPlayerController extends ChangeNotifier {
 
   bool get playing => _playback != null;
 
-  /// Uderzeń na minutę; akord trwa dwa uderzenia. Nowe tempo obowiązuje od
+  /// Tempo (BPM); akord trwa dwie miary. Nowe tempo obowiązuje od
   /// następnego [applyTempo].
   double get bpm => _bpm;
 
@@ -190,21 +187,20 @@ class ChordPlayerController extends ChangeNotifier {
   /// Czas na akord przy [bpm].
   Duration get step => Duration(milliseconds: (120000 / _bpm).round());
 
-  /// Czas na akord grającej progresji (jej [step], gdy
-  /// się zaczęła), którego dźwięk się trzyma, gdy wybierane jest nowe tempo.
+  /// Czas na akord grającej progresji ([step] z chwili jej startu); trzyma
+  /// się go, gdy wybierane jest nowe tempo.
   Duration get runStep => _runStep;
 
   /// Ile akordów zaczęło brzmieć: rośnie, gdy zaczyna się każdy akord
   /// progresji, więc to, co pokazuje jego czas, może zacząć od nowa.
   int get chordsStarted => _chordsStarted;
 
-  /// Gra progresję od akordu [from], domyślnie pokazanego
-  /// (pierwszego, gdy pokazany jest inny akord).
+  /// Gra progresję od akordu [from], domyślnie pokazanego (pierwszego, gdy
+  /// pokazany jest inny akord).
   void play([int? from]) {
     from ??= _index ?? 0;
     _stopPlayback();
     if (_playlist.isEmpty) {
-      // Nie ma nic do zagrania na tym instrumencie.
       notifyListeners();
       return;
     }
@@ -231,9 +227,9 @@ class ChordPlayerController extends ChangeNotifier {
       // Zatrzymana tu albo zastąpiona nowym przebiegiem: nic więcej do roboty.
       if (!identical(_playback, playback)) return;
       _playback = null;
-      // Odegrana do końca, wraca na początek. Ucięta innym dźwiękiem (
-      // akord stuknięty na gryfie) albo zakończona błędem, zostaje na akordzie, na którym
-      // była; błąd pokazuje aplikacja, zob. SamplePlayer.failures.
+      // Odegrana do końca, wraca na początek. Ucięta innym dźwiękiem (akord
+      // stuknięty na gryfie) albo błędem zostaje na akordzie, na którym była;
+      // błąd pokazuje aplikacja, zob. SamplePlayer.failures.
       if (end is PlaybackFinished) _index = 0;
       if (!_disposed) notifyListeners();
     });
@@ -279,10 +275,9 @@ class ChordPlayerController extends ChangeNotifier {
     return list[_variantOf(chordName).clamp(0, list.length - 1)];
   }
 
-  /// Akord playlisty do pokazania dla [chordName]: pierwszy
-  /// o tej nazwie — liczy się też własna nazwa diagramu, bo inne instrumenty
-  /// odrzucają rozszerzenia — albo pierwszy akord; null, gdy playlista
-  /// jest pusta.
+  /// Akord playlisty do pokazania dla [chordName]: pierwszy o tej nazwie —
+  /// liczy się też własna nazwa diagramu, bo inne instrumenty odrzucają
+  /// rozszerzenia — albo pierwszy akord; null, gdy playlista jest pusta.
   int? _playlistIndexNear(String? chordName) {
     if (_playlist.isEmpty) return null;
     if (chordName == null) return 0;

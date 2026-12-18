@@ -1,10 +1,9 @@
 import 'package:flutter/widgets.dart';
 
-/// Wykrywa palec przesuwany po strunach [Fretboard] i zgłasza
-/// każdą przekroczoną strunę, więc powolne przesunięcie szarpie je po kolei,
-/// a szybkie uderza całość. Stuknięcia przechodzą nietknięte. Bez [onStringStrummed]
-/// nic nie robi (ale zachowuje miejsce w drzewie, więc to, co pod nim,
-/// zachowuje stan).
+/// Wykrywa palec przesuwany po strunach [Fretboard] i zgłasza każdą
+/// przekroczoną strunę: powolny ruch szarpie je po kolei, szybki uderza
+/// całość. Stuknięcia przepuszcza. Bez [onStringStrummed] nic nie robi, ale
+/// zostaje w drzewie, więc to, co pod nim, zachowuje stan.
 class StringStrumDetector extends StatefulWidget {
   final int stringCount;
   final double height;
@@ -28,15 +27,15 @@ class _StringStrumDetectorState extends State<StringStrumDetector> {
   double _lastY = 0;
   Offset _start = Offset.zero;
 
-  /// W którą stronę idzie palec, gdy przesunie się dość, by to stwierdzić: tylko w górę i
-  /// w dół uderza.
+  /// Czy palec idzie pionowo (tylko taki ruch uderza); null, dopóki nie
+  /// przesunie się dość, by to ocenić.
   bool? _vertical;
   Duration _lastTime = Duration.zero;
 
   @override
   void didUpdateWidget(StringStrumDetector old) {
     super.didUpdateWidget(old);
-    // Palec już położony nigdy nie byłby widziany przy odejściu.
+    // Wyłączony nie zobaczy już podniesienia palca, który leży.
     if (widget.onStringStrummed == null) _pointer = null;
   }
 
@@ -60,7 +59,8 @@ class _StringStrumDetectorState extends State<StringStrumDetector> {
     if (_vertical == false) return;
     final y = e.localPosition.dy;
     final dt = (e.timeStamp - _lastTime).inMicroseconds / 1000.0;
-    // Szybsze uderzenie jest głośniejsze: ~0,2 px/ms to łagodne szarpnięcie, ~2 px/ms mocne uderzenie.
+    // Szybsze uderzenie jest głośniejsze: ~0,2 px/ms to łagodne szarpnięcie,
+    // ~2 px/ms mocne uderzenie.
     final speed = dt > 0 ? (y - _lastY).abs() / dt : 2.0;
     final velocity = (0.35 + 0.35 * speed).clamp(0.35, 1.0);
 

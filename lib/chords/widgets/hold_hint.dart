@@ -3,9 +3,9 @@ import 'package:harcapp_core/comm_widgets/app_toast.dart';
 
 bool _holdHintShown = false;
 
-/// Mówi, że stuknięcie gra cały akord, a tylko przytrzymanie szarpie jego struny;
-/// raz na uruchomienie aplikacji. Na [top] ekranu, gdzie dół jest
-/// zajęty.
+/// Mówi, że stuknięcie gra cały akord, a tylko przytrzymanie szarpie jego
+/// struny; raz na uruchomienie aplikacji. Gdy [top], u góry ekranu (dół jest
+/// zajęty).
 void showHoldHint(BuildContext context, {bool top = false}) {
   if (_holdHintShown) return;
   _holdHintShown = true;

@@ -5,7 +5,8 @@ import 'chord.dart';
 typedef Recordings = ({String folder, int lowest, int highest});
 
 /// Jak brzmią względem siebie dwie struny chóru: odrobinę różnią się
-/// wysokością ([detune]) i czasem ([delay]), każda [volume] razy głośności pojedynczej struny.
+/// wysokością ([detune]) i czasem ([delay]), każda ma [volume] głośności
+/// pojedynczej struny.
 typedef DoubleStrings = ({double detune, Duration delay, double volume});
 
 /// Instrumenty z progami, dla których rysuje się i gra diagramy akordów, ze
@@ -28,11 +29,11 @@ enum InstrumentType {
     diagrams: _guitarDiagrams,
   ),
   UKULELE(
-    openStringsMidi: [67, 60, 64, 69], // G4 C4 E4 A4: re-entrant, wysokie G
+    openStringsMidi: [67, 60, 64, 69], // G4 C4 E4 A4: wysokie G (strój reentrant)
     displayName: 'Ukulele',
     displayNameGenitive: 'Ukulele',
     shortLabel: 'UKULELE',
-    // Gitara nylonowa: ukulele ma swoje struny.
+    // Gitara nylonowa: ukulele też ma nylonowe struny.
     recordings: (folder: 'guitar_nylon', lowest: 59, highest: 86),
     doubleStrings: null,
     strumSpacingMs: 18,
@@ -85,32 +86,29 @@ enum InstrumentType {
   final String displayName;
   final String displayNameGenitive;
 
-  /// Krótka etykieta wielkimi literami.
   final String shortLabel;
 
-  /// Nagrania, które grają jej struny.
   final Recordings recordings;
 
-  /// Null, gdy każda struna jest pojedyncza; inaczej jak różnią się dwie struny chóru.
+  /// Jak różnią się dwie struny chóru; null, gdy każda struna jest pojedyncza.
   final DoubleStrings? doubleStrings;
 
   /// Czas między strunami uderzenia w dół, w milisekundach: kostka
   /// dłużej przechodzi przez cieńsze struny małego instrumentu.
   final double strumSpacingMs;
 
-  /// Czy akord wytłumia puste struny obce jemu i basowe
-  /// struny poniżej jego prymy, jak robią gitarzyści (x32010 dla C).
+  /// Czy akord tłumi puste struny spoza akordu i basowe poniżej prymy, jak
+  /// robią gitarzyści (x32010 dla C).
   final bool mutesForeignStrings;
 
-  /// Ile strun basowych jest owiniętych.
   final int woundStrings;
 
-  /// Końcówki nazw akordów, dla których ma diagramy, w kolejności, w jakiej
-  /// są wymienione: najpierw zwykły akord, potem rozszerzenia, rodzina po rodzinie.
+  /// Końcówki nazw akordów, dla których ma diagramy: najpierw zwykły akord,
+  /// potem rozszerzenia, rodzina po rodzinie.
   final List<String> chordExtensions;
 
-  /// Wzorzec końcówek, dla których nie ma diagramów, odrzucanych z nazwy akordu
-  /// (ukulele gra `C` za `C7`); null, gdy ma je wszystkie.
+  /// Wzorzec końcówek bez diagramów, odrzucanych z nazwy akordu (ukulele gra
+  /// `C` za `C7`); null, gdy ma wszystkie.
   final String? missingExtensions;
 
   final List<Chord> Function(String name) _diagrams;
@@ -138,8 +136,8 @@ List<Chord> _mandolinDiagrams(String name) => [
 int instrumentTypeToInt(InstrumentType type) => type.index;
 
 /// Instrument zapisany jako [value] (zob. [instrumentTypeToInt]); gitara dla
-/// wartości, która żadnym nie jest.
-InstrumentType intToTstrumentType(int value) =>
+/// nieznanej wartości.
+InstrumentType intToInstrumentType(int value) =>
     value >= 0 && value < InstrumentType.values.length
         ? InstrumentType.values[value]
         : InstrumentType.GUITAR;

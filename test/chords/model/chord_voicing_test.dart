@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/chords/model/chord.dart';
-import 'package:harcapp_core/chords/model/chord_name.dart';
+import 'package:harcapp_core/chords/model/chord_notation.dart';
 import 'package:harcapp_core/chords/model/chord_voicing.dart';
 import 'package:harcapp_core/chords/model/instrument.dart';
 
@@ -15,10 +15,10 @@ void main() {
     expect(InstrumentType.UKULELE.stringCount, 4);
     expect(InstrumentType.MANDOLIN.next, InstrumentType.GUITAR);
     expect(
-      intToTstrumentType(instrumentTypeToInt(InstrumentType.UKULELE)),
+      intToInstrumentType(instrumentTypeToInt(InstrumentType.UKULELE)),
       InstrumentType.UKULELE,
     );
-    expect(intToTstrumentType(7), InstrumentType.GUITAR);
+    expect(intToInstrumentType(7), InstrumentType.GUITAR);
   });
 
   test('common guitar voicings', () {
@@ -45,8 +45,9 @@ void main() {
     for (final list in GChord.chordDrawableMap.values)
       for (final c in list) {
         final v = guitar(c);
-        final tones = chordPitchClasses(c.name)!;
-        final root = rootPitchClass(c.name)!;
+        final symbol = ChordSymbol.tryParse(c.name)!;
+        final tones = symbol.pitchClasses!;
+        final root = symbol.rootPitchClass;
         final sounding = [
           for (int s = 0; s < 6; s++)
             if (!v.isMuted(s)) s,
@@ -82,7 +83,7 @@ void main() {
     ])
       for (final c in GChord.chordDrawableMap[name]!) {
         final v = guitar(c);
-        final tones = chordPitchClasses(name)!;
+        final tones = ChordSymbol.tryParse(name)!.pitchClasses!;
         final sounding = {
           for (int s = 0; s < 6; s++)
             if (!v.isMuted(s)) v.midi(s)! % 12,

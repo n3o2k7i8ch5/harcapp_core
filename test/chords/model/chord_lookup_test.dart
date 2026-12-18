@@ -20,9 +20,7 @@ void main() {
     expect(chordVariants('nope', InstrumentType.GUITAR), isEmpty);
   });
 
-  test('chord names in text', () {
-    expect(splitChordNames('C  G\na7\n\n'), ['C', 'G', 'a7']);
-    expect(splitChordNames(' \n'), isEmpty);
+  test('diagrams of the chords in text', () {
     expect(chordDiagramsFor('C nope G', InstrumentType.GUITAR).map((c) => c.name), [
       'C',
       'G',

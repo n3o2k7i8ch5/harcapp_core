@@ -10,9 +10,9 @@ import '../model/strum_plan.dart';
 import 'chord_diagram.dart';
 import 'hold_hint.dart';
 
-/// Mały diagram akordu, który gra: stuknięcie uderza akord, przytrzymanie gra go
-/// struna po strunie, a [onPlay] dostaje informację, które. [color] to jego tło,
-/// [underlay] wypełnia kafelek za diagramem. Dopóki jest widoczny, jego
+/// Mały diagram akordu, który gra: stuknięcie uderza akord, przytrzymanie gra
+/// go struna po strunie, a [onPlay] dostaje informację, które. [color] to jego
+/// tło, [underlay] wypełnia kafelek za diagramem. Dopóki jest widoczny, jego
 /// nagrania pozostają załadowane, więc dotyk brzmi od razu.
 class ChordTile extends StatefulWidget {
   final Chord chord;

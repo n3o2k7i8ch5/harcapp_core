@@ -36,7 +36,7 @@ class InstrumentButton extends StatelessWidget {
 
   // Jak przyciski obok (ten sam rozmiar i efekt dotyku), ikona na
   // środku; podpis jest plakietką nad czubkiem ikony, więc nie zajmuje
-  // własnego miejsca. Przestrzeń wokół jest poza polem atramentu.
+  // własnego miejsca. Odstęp wokół leży poza obszarem efektu dotyku.
   @override
   Widget build(BuildContext context) => Padding(
     padding: padding,

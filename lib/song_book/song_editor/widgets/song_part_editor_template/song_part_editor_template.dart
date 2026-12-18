@@ -2,7 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:harcapp_core/chords/model/chord_transposition.dart';
+import 'package:harcapp_core/chords/model/chords_text.dart';
 import 'package:harcapp_core/chords/widgets/text_field_fit_chords.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';

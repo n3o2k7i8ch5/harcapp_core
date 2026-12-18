@@ -14,12 +14,11 @@ import 'fretboard.dart';
 import 'hold_hint.dart';
 
 /// [Fretboard], który brzmi: palec przesunięty po strunach gra każdą
-/// przekroczoną strunę, stuknięcie gra cały akord, przytrzymanie gra go struna po
-/// strunie. Akord z kilkoma palcowaniami pokazuje je obok siebie, z kropkami
-/// nad gryfem do przełączania. Jego struny świecą, gdy tylko
-/// brzmią, niezależnie od tego, co je gra (kafelek akordu, progresja).
+/// przekroczoną strunę, stuknięcie gra cały akord, przytrzymanie gra go
+/// struna po strunie. Akord z kilkoma palcowaniami pokazuje je obok siebie,
+/// z kropkami nad gryfem do przełączania. Struny świecą, gdy tylko brzmią,
+/// niezależnie od tego, co je gra (kafelek akordu, progresja).
 class PlayableFretboard extends StatefulWidget {
-  /// Wygodna wysokość gryfu.
   static const double defaultHeight = 144;
 
   final double height;
@@ -30,14 +29,14 @@ class PlayableFretboard extends StatefulWidget {
   final int variant;
   final void Function(int variant)? onVariantChanged;
 
-  /// Kwadratowy i od krawędzi do krawędzi, bez marginesów: dla gryfu, który wypełnia
-  /// szerokość okna dialogowego.
+  /// Kwadratowy i od krawędzi do krawędzi, bez marginesów: dla gryfu, który
+  /// wypełnia szerokość okna dialogowego.
   final bool flush;
 
   /// Co go gra; domyślnie dźwięk akordów aplikacji.
   final ChordSound? sound;
 
-  /// Pokazywane po stuknięciu; domyślnie, że przytrzymanie gra struny po kolei.
+  /// Pokazywane po stuknięciu; domyślnie: przytrzymanie gra struny po kolei.
   final void Function(BuildContext context) tapHint;
 
   const PlayableFretboard({
@@ -57,20 +56,18 @@ class PlayableFretboard extends StatefulWidget {
 }
 
 class _PlayableFretboardState extends State<PlayableFretboard> {
-  /// Jak długo struna świeci po uderzeniu.
   static const Duration _glow = Duration(milliseconds: 180);
 
   ChordSound get _sound => widget.sound ?? ChordSound.instance;
 
-  /// Jak brzmi każde palcowanie.
   List<ChordVoicing> _voicings = const [];
 
-  /// Nagrania pokazanego akordu, trzymane załadowane.
   SampleLease? _lease;
 
-  /// Świecące struny, z akordem, w którym każda została uderzona: struna świeci
-  /// tylko wtedy, gdy gryf pokazuje ten akord. Struna jest uderzana, gdy gra dźwięk
-  /// akordu, co może być tuż przed tym, jak gryf się do niego przełączy.
+  /// Świecące struny, z akordem, w którym każda została uderzona: struna
+  /// świeci tylko wtedy, gdy gryf pokazuje ten akord. Struna jest uderzana,
+  /// gdy gra dźwięk akordu, co może być tuż przed tym, jak gryf się do niego
+  /// przełączy.
   final Map<int, ChordVoicing> _lit = {};
   final Map<int, Timer> _glowTimers = {};
   StreamSubscription<StringHit>? _hits;
@@ -82,7 +79,6 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
 
   int get _index => _clamped(widget.variants, widget.variant);
 
-  /// Pokazany akord, null, gdy go brak.
   ChordVoicing? get _voicing => _voicings.isEmpty ? null : _voicings[_index];
 
   void _updateVoicings() {
@@ -166,7 +162,6 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
     });
   }
 
-  /// Struny [voicing] świecące teraz.
   Set<int> _litOf(ChordVoicing voicing) => {
     for (final MapEntry(key: string, value: hitIn) in _lit.entries)
       if (hitIn == voicing) string,
@@ -230,8 +225,8 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
           child: PageView.builder(
             controller: _pages,
             clipBehavior: Clip.none,
-            // Przesuwane tylko strzałkami i kropkami: palec przesunięty po gryfie
-            // gra jego struny.
+            // Przesuwane tylko strzałkami i kropkami: palec przesunięty po
+            // gryfie gra jego struny.
             physics: const NeverScrollableScrollPhysics(),
             itemCount: count == 0 ? 1 : count,
             itemBuilder:

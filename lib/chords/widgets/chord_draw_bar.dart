@@ -6,6 +6,7 @@ import 'package:harcapp_core/values/dimen.dart';
 
 import '../model/chord.dart';
 import '../model/chord_lookup.dart';
+import '../model/chords_text.dart';
 import '../model/instrument.dart';
 import 'chord_diagram.dart';
 

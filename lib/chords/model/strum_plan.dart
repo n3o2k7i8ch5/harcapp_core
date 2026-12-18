@@ -35,9 +35,10 @@ const double _strumFirstVelocity = 0.95;
 const double _strumVelocityDrop = 0.04;
 const double _arpeggioVelocity = 0.85;
 
-/// Kiedy i jak mocno uderzana jest każda brzmiąca struna [v], lekko nieregularnie
-/// jak prawdziwa ręka. W uderzeniu kostka wciąż potrzebuje czasu, by przejść
-/// przez wytłumioną strunę; granie struna po strunie ją po prostu pomija.
+/// Kiedy i jak mocno uderzana jest każda brzmiąca struna [v], lekko
+/// nieregularnie jak prawdziwa ręka. W uderzeniu kostka wciąż potrzebuje czasu,
+/// by przejść przez wytłumioną strunę; granie struna po strunie ją po prostu
+/// pomija.
 List<StrumNote> strumPlan(ChordVoicing v, StrumStyle style, {int seed = 0}) {
   final rnd = Random(seed);
   final double spacingMs = switch (style) {

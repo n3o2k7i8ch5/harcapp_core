@@ -1,7 +1,7 @@
 import 'dart:math';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/chords/widgets/text_field_chords.dart';
+import 'package:harcapp_core/chords/widgets/chords_text_input_formatter.dart';
 
 /// A finished text: chords and line breaks, nothing half typed.
 final done = RegExp(

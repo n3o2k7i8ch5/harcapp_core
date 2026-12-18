@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/chords/model/chord_transposition.dart';
+import 'package:harcapp_core/chords/model/chords_text.dart';
 import 'package:harcapp_core/song_book/displayed_song.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';

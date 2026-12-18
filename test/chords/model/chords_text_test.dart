@@ -1,8 +1,14 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/chords/model/chord.dart';
-import 'package:harcapp_core/chords/model/chord_transposition.dart';
+import 'package:harcapp_core/chords/model/chords_text.dart';
 
 void main() {
+  test('chord names in text', () {
+    expect(splitChordNames('C  G\na7\n\n'), ['C', 'G', 'a7']);
+    expect(splitChordNames('C\tG\r\na'), ['C', 'G', 'a']);
+    expect(splitChordNames(' \n'), isEmpty);
+  });
+
   test('chords are transposed', () {
     expect(transposeChords('C a\nd G7', 2), 'D h\ne A7');
     expect(transposeChords('H Fis+ gis9', 1), 'C G+ a9');
@@ -18,10 +24,15 @@ void main() {
     expect(transposeChords('  C a  \n G ', 0), 'C a\nG');
   });
 
-  test('chords outside the song book come down to their root, at their pitch',
-      () {
+  test('a tab separates chords', () {
+    expect(transposeChords('C\tG', 0), 'C G');
+    expect(transposeChords('C \t a\tG7', 2), 'D h A7');
+  });
+
+  test('chords outside the song book come down to it, at their pitch', () {
     expect(transposeChords('Dadd11 Gsus4 Es', 0), 'D G Dis');
     expect(transposeChords('Es Am Amaj7', 1), 'E b B');
+    expect(transposeChords('Es7 Am7 Hm7', 0), 'Dis7 a7 h7');
   });
 
   test('what is not a chord is left as it is', () {

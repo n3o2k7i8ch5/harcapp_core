@@ -8,9 +8,9 @@ import '../model/strum_plan.dart';
 import 'chord_score.dart';
 
 /// Gra akordy i pojedyncze struny instrumentu z progami. Ponowne szarpnięcie
-/// struny tłumi nutę, która jeszcze brzmiała, jak na prawdziwym; nowe uderzenie lub
-/// progresja ucina wszystko. Każde uderzenie struny jest ogłaszane w [hits], żeby
-/// widget pokazujący akord mógł ją podświetlić.
+/// struny tłumi nutę, która jeszcze brzmiała, jak na prawdziwym; nowe uderzenie
+/// lub progresja ucina wszystko. Każde uderzenie struny jest ogłaszane
+/// w [hits], żeby widget pokazujący akord mógł ją podświetlić.
 class ChordSound {
   ChordSound([SamplePlayer? player]) : player = player ?? SamplePlayer.instance;
 
@@ -51,8 +51,8 @@ class ChordSound {
 
   /// Gra [chords] jeden po drugim, co [step], każdy jednym uderzeniem w dół,
   /// każda struna według zegara silnika; akord brzmi do uderzenia następnego.
-  /// [onChord] dostaje indeks akordu, gdy zaczyna brzmieć.
-  /// [failureMessage] mówi użytkownikowi, że nie da się zagrać, zob. [Playback].
+  /// [onChord] dostaje indeks akordu, gdy zaczyna brzmieć. [failureMessage]
+  /// mówi użytkownikowi, że nie da się zagrać, zob. [Playback].
   Playback playProgression(
     List<ChordVoicing> chords, {
     required Duration step,

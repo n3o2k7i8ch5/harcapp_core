@@ -8,12 +8,11 @@ import 'chord_player.dart';
 import 'chord_player_controller.dart';
 import 'fingers_info.dart';
 
-/// Otwiera gryf do grania. Przy jednym akordzie to po prostu ten akord; przy
+/// Otwiera gryf do grania; wszystko, co brzmiało wcześniej, milknie. Przy
 /// progresji ma też przycisk odtwarzania/pauzy i menu tempa oraz pokazuje
-/// każdy akord, gdy brzmi. Wszystko, co brzmiało wcześniej, milknie. [selected] to
-/// akord, od którego się zaczyna, pierwszy o tej nazwie; domyślnie pierwszy.
-/// [instrument] można zmienić w dialogu, [onInstrumentChanged]
-/// jest o tym informowany. [footer] trafia pod odtwarzacz, w pozostałe miejsce (słowa
+/// akord, który brzmi. [selected] to akord na start (pierwszy o tej nazwie;
+/// domyślnie pierwszy akord). Zmianę [instrument] w dialogu zgłasza
+/// [onInstrumentChanged]. [footer] zajmuje miejsce pod odtwarzaczem (słowa
 /// piosenki).
 Future<void> showChordPlayer(
   BuildContext context,
@@ -41,9 +40,8 @@ Future<void> showChordPlayer(
   );
 }
 
-/// Dialog: odtwarzacz, a pod nim [footer]. Objaśnienie
-/// palców zajmuje miejsce odtwarzacza w tym samym dialogu, więc jest jedno
-/// tło.
+/// Dialog: odtwarzacz, a pod nim [footer]. Objaśnienie palców zajmuje miejsce
+/// odtwarzacza w tym samym dialogu, więc jest jedno tło.
 class _PlayerDialog extends StatefulWidget {
   final List<String> names;
   final InstrumentType instrument;
@@ -111,7 +109,8 @@ class _PlayerDialogState extends State<_PlayerDialog>
           child: Stack(
             alignment: Alignment.center,
             children: [
-              // Tylko ukryty pod objaśnieniem: jego akord i odtwarzanie zostają.
+              // Tylko ukryty pod objaśnieniem: jego akord i odtwarzanie
+              // zostają.
               Offstage(offstage: _showingInfo, child: _controllerAndFooter()),
               if (_showingInfo) FingersInfoCard(onBack: () => _setInfo(false)),
             ],
@@ -128,14 +127,13 @@ class _PlayerDialogState extends State<_PlayerDialog>
       ChordPlayer(
         controller: _controller,
         onInfo: () => _setInfo(true),
-        // Dialog jest właścicielem instrumentu, gdy jest otwarty, i przekazuje go dalej.
+        // Otwarty dialog sam ustawia instrument i przekazuje go dalej.
         onInstrumentChanged: (instrument) {
           _controller.instrument = instrument;
           widget.onInstrumentChanged?.call(instrument);
         },
       ),
       if (widget.footer case final footer?)
-        // Zajmuje pozostałe miejsce pod odtwarzaczem.
         Flexible(
           child: Padding(
             padding: const EdgeInsets.only(top: Dimen.sideMarg),

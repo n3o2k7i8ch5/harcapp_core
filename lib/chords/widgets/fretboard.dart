@@ -12,7 +12,6 @@ import '../model/instrument.dart';
 import 'finger_dot.dart';
 import 'string_strum_detector.dart';
 
-/// Ile progów pokazuje diagram.
 const int _fretsShown = 4;
 
 /// Nazwa akordu i numery progów, wyryte w drewnie.
@@ -27,15 +26,16 @@ class Fretboard extends StatelessWidget {
   static double totalHeight(double height, {bool flush = false}) =>
       height + belowStrings(flush: flush);
 
-  /// Ile gryfu leży pod jego strunami: numery progów i
-  /// margines, chyba że [flush].
+  /// Ile gryfu leży pod jego strunami: numery progów i margines, chyba że
+  /// [flush].
   static double belowStrings({bool flush = false}) =>
       fretRulerHeight + (flush ? 0 : _boardMargin.bottom);
 
   final double height;
   final InstrumentType instrument;
 
-  /// Akord tak, jak narysowany: jego pierwszy wciśnięty próg w pierwszej kolumnie.
+  /// Akord tak, jak narysowany: jego pierwszy wciśnięty próg w pierwszej
+  /// kolumnie.
   final Chord chord;
 
   /// Numer progu w pierwszej kolumnie.
@@ -50,8 +50,8 @@ class Fretboard extends StatelessWidget {
   /// Wołane dla każdej struny, przez którą przechodzi palec, z siłą 0..1.
   final void Function(int string, double velocity)? onStringStrummed;
 
-  /// Kwadratowy i od krawędzi do krawędzi, bez marginesów i cienia: dla gryfu, który
-  /// wypełnia szerokość tego, co go trzyma.
+  /// Kwadratowy i od krawędzi do krawędzi, bez marginesów i cienia: dla gryfu,
+  /// który wypełnia szerokość tego, co go trzyma.
   final bool flush;
 
   const Fretboard._({
@@ -172,8 +172,8 @@ class Fretboard extends StatelessWidget {
             textAlign: TextAlign.start,
             style: const AppTextStyle(
               fontSize: 72.0,
-              // Pełny, z ciemnym brzegiem: nie może zlewać się z perłowymi kropkami
-              // pod nim.
+              // Pełny, z ciemnym brzegiem: nie może zlewać się z perłowymi
+              // kropkami pod nim.
               color: _onWood,
               fontWeight: weightBold,
             ).copyWith(
@@ -296,9 +296,9 @@ const EdgeInsets _boardMargin = EdgeInsets.only(
   bottom: AppCard.normMargVal,
 );
 
-/// Jedna struna gryfu: basowe złote i owinięte, wysokie
-/// srebrne, z miękkim cieniem na drewnie. Uderzona struna świeci i
-/// przez chwilę drga, a drganie wygasa.
+/// Jedna struna gryfu: basowe złote i owinięte, wysokie srebrne, z miękkim
+/// cieniem na drewnie. Uderzona struna świeci i przez chwilę drga, a drganie
+/// wygasa.
 class _FretString extends StatefulWidget {
   final double rowHeight;
   final double thickness;
@@ -446,7 +446,8 @@ class _StringPainter extends CustomPainter {
     }
 
     // Owinięcie złotej struny: każdy zwój to skośne, wypukłe pasmo, ciemne
-    // z jednej strony i rozjaśnione z drugiej, tak że wygląda jak owinięty drut.
+    // z jednej strony i rozjaśnione z drugiej, tak że wygląda jak owinięty
+    // drut.
     if (wound && !muted) {
       final step = 2.4 + thickness * .75;
       final slant = thickness * .55;

@@ -31,7 +31,7 @@ Iterable<String> recordingsOf(ChordVoicing v) sync* {
     if (v.midi(s) case final midi?) yield recordingOf(v.instrument, midi).asset;
 }
 
-/// Uderzana struna: [string] chwytu [voicing].
+/// Uderzana struna: [string] akordu [voicing].
 class StringHit {
   final ChordVoicing voicing;
   final int string;
@@ -40,7 +40,8 @@ class StringHit {
 }
 
 /// Jak brzmi fragment akordów: jego nuty, kiedy uderzana jest każda struna
-/// i zaczyna się każdy akord, oraz kiedy się kończy (gdy skończą się jego nuty, jeśli null).
+/// i zaczyna się każdy akord, oraz kiedy się kończy (gdy skończą się jego nuty,
+/// jeśli null).
 class ChordScore {
   final List<ScoreNote> notes;
   final List<(Duration, StringHit)> hits;
@@ -62,8 +63,8 @@ const double _velocityVolume = 0.4;
 /// Jak długo wybrzmiewa ostatni akord progresji.
 const Duration _progressionTail = Duration(milliseconds: 2500);
 
-/// Dźwięki jednego uderzenia struny w [at]: jedna nuta, albo dwie przy podwójnej
-/// strunie.
+/// Dźwięki jednego uderzenia struny w [at]: jedna nuta, albo dwie przy
+/// podwójnej strunie.
 List<ScoreNote> _notes(
   ChordVoicing v,
   StrumNote hit,

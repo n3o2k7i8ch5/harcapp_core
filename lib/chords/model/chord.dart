@@ -35,9 +35,8 @@ abstract class Chord{
     return nearestDotPostion;
   }
 
-  /// Ten akord ze strunami i barré przesuniętymi w dół tak, by pierwszy
-  /// wciśnięty próg był pierwszym progiem diagramu: palce zostają takie
-  /// jak były.
+  /// Ten akord przesunięty w dół tak, by pierwszy wciśnięty próg wypadł na
+  /// pierwszym progu diagramu (palce bez zmian).
   Chord shiftToFirstDot(){
     final pos = nearestDotPosition - 1;
     return withFrets(

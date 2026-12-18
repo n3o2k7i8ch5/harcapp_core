@@ -58,8 +58,8 @@ class _Grid extends StatelessWidget{
 
 }
 
-/// Mały diagram akordu: palce na siatce strun i progów,
-/// próg, od którego się zaczyna, nad nim, nazwa akordu pod nim.
+/// Mały diagram akordu: palce na siatce strun i progów, próg, od którego się
+/// zaczyna, nad nim, nazwa akordu pod nim.
 class ChordDiagram extends StatelessWidget{
 
   static const double defSize = 32.0;
@@ -76,7 +76,6 @@ class ChordDiagram extends StatelessWidget{
   static double padding(double size) => defPadding * size/defSize;
   
   
-  /// Wysokość diagramu akordów [instrument].
   static double height(InstrumentType instrument, {double size = defSize, int frets = defFretCnt}){
     return instrument.stringCount*frets + chordNameSize(size) + positionTextSize(size) + 2*marg(size) + 2*padding(size);
   }

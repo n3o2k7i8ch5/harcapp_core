@@ -1,4 +1,4 @@
-/// Chwyty, które brzmią: ich dźwięk, widgety do ich grania i odtwarzacz
+/// Akordy, które brzmią: ich dźwięk, widgety do ich grania i odtwarzacz
 /// akordów. Wciąga silnik audio; `chords.dart` tylko je rysuje.
 library;
 

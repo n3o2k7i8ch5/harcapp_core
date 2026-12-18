@@ -4,19 +4,18 @@ import 'package:harcapp_core/comm_widgets/app_bar.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/comm_widgets/smooth_size.dart';
 
-/// Karta widoków akordów (odtwarzacz, objaśnienie palców):
-/// pasek (z opcjonalnym [title], drogą wstecz i [actions]) nad
-/// [child]. Płynnie rośnie i maleje, bo inny instrument ma inne
-/// wysokości diagramów.
+/// Karta widoków akordów (odtwarzacz, objaśnienie palców): pasek
+/// (z opcjonalnym [title], przyciskiem wstecz i [actions]) nad [child].
+/// Płynnie rośnie i maleje, bo inny instrument ma inne wysokości diagramów.
 ///
-/// Samodzielna (w dialogu) jest zaokrąglona, ma drogę wstecz i rośnie od
+/// Samodzielna (w dialogu) jest zaokrąglona, ma przycisk wstecz i rośnie od
 /// środka, bo dialog zostaje wyśrodkowany. [embedded] w innym widoku jest
-/// jego częścią: kanciasta, bez drogi wstecz (widok ma własną), rosnąca
+/// jego częścią: kanciasta, bez przycisku wstecz (widok ma własny), rosnąca
 /// w dół.
 class ChordCard extends StatelessWidget {
   final String? title;
 
-  /// W miejsce drogi wstecz.
+  /// Zamiast przycisku wstecz.
   final Widget? leading;
   final List<Widget> actions;
   final CrossAxisAlignment crossAxisAlignment;

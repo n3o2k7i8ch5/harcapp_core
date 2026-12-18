@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 
-import 'fretboard.dart';
-
 /// [color] jaśniejszy (dodatnie [by]) lub ciemniejszy (ujemne) o tyle.
 Color _shade(Color color, double by) {
   final hsl = HSLColor.fromColor(color);
@@ -12,12 +10,11 @@ Color _shade(Color color, double by) {
 /// Palec na gryfie: cieniowana kropka albo, wyższa niż szeroka, belka (barré)
 /// z numerem palca w środku.
 class FingerDot extends StatelessWidget {
-  /// Kolor palców na [Fretboard].
   static const fingerColor = Color.fromARGB(255, 40, 184, 166);
 
   final double height;
 
-  /// Kwadrat (o wysokości), chyba że podano.
+  /// Domyślnie równa [height] (kwadrat).
   final double? width;
   final Color color;
   final String? text;
@@ -39,8 +36,8 @@ class FingerDot extends StatelessWidget {
         width: width,
         height: height,
         decoration: BoxDecoration(
-          // Gładkie cieniowanie od jasnego do ciemnego, bez plamy: w poprzek wysokiej belki jak
-          // na walcu, po przekątnej na okrągłym palcu.
+          // Gładkie cieniowanie od jasnego do ciemnego, bez plamy: w poprzek
+          // wysokiej belki jak na walcu, po przekątnej na okrągłym palcu.
           gradient: LinearGradient(
             begin: tall ? Alignment.centerLeft : Alignment.topLeft,
             end: tall ? Alignment.centerRight : Alignment.bottomRight,

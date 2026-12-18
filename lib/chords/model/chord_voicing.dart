@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 
 import 'chord.dart';
-import 'chord_name.dart';
+import 'chord_notation.dart';
 import 'instrument.dart';
 
 /// Co faktycznie brzmi na każdej strunie, gdy gra się diagram akordu.
@@ -13,11 +13,9 @@ class ChordVoicing {
 
   const ChordVoicing(this.instrument, this.frets);
 
-  /// Diagramy przechowują na strunę wciśnięty próg (0 = nic niewciśnięte)
-  /// i próg barré. Nie mówią, które struny są wytłumione, więc tam, gdzie
-  /// [InstrumentType.mutesForeignStrings], wytłumiane są puste struny obce
-  /// akordowi i struny basowe poniżej jego prymy (x32010 dla C,
-  /// xx0232 dla D).
+  /// Diagram mówi, które progi wcisnąć, ale nie, które struny wytłumić. Gdy
+  /// [InstrumentType.mutesForeignStrings], tłumi puste struny spoza akordu
+  /// i basowe poniżej prymy (x32010 dla C, xx0232 dla D).
   factory ChordVoicing.fromChord(Chord chord, InstrumentType instrument) {
     final open = instrument.openStringsMidi;
     final frets = <int?>[
@@ -26,13 +24,14 @@ class ChordVoicing {
     ];
 
     if (instrument.mutesForeignStrings) {
-      final tones = chordPitchClasses(chord.name);
+      final symbol = ChordSymbol.tryParse(chord.name);
+      final tones = symbol?.pitchClasses;
       if (tones != null)
         for (int i = 0; i < frets.length; i++)
           if (frets[i] == 0 && !tones.contains(open[i] % 12)) frets[i] = null;
 
-      final root = rootPitchClass(chord.name);
-      if (root != null) {
+      if (symbol != null) {
+        final root = symbol.rootPitchClass;
         final firstRoot = Iterable<int>.generate(frets.length).firstWhere(
           (i) => frets[i] != null && (open[i] + frets[i]!) % 12 == root,
           orElse: () => -1,
