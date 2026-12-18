@@ -9,6 +9,8 @@ class _ContentWidget extends StatelessWidget{
   final ScrollController scrollController;
   final GlobalKey contentCardsKey;
   final GlobalKey scrollviewKey;
+  /// Na słowach — od ich lewego brzegu liczone jest szczypanie.
+  final GlobalKey lyricsKey;
 
   DisplayedSong get song => parent.song;
   SongBookSettingsTemplate get settings => parent.settings;
@@ -17,7 +19,7 @@ class _ContentWidget extends StatelessWidget{
   String get chords => song.chords;
   String get lineNum => song.content.lineNumStr;
 
-  const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {Key? key}):super(key: key);
+  const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {required this.lyricsKey, Key? key}):super(key: key);
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
@@ -92,6 +94,7 @@ class _ContentWidget extends StatelessWidget{
                                 Expanded(
                                     child: Text(
                                       text,
+                                      key: lyricsKey,
                                       style: TextSizeProvider.songTextStyle(
                                         textSizeProv.value,
                                         color: textEnab_(context),

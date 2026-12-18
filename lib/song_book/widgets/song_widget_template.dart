@@ -7,7 +7,6 @@ import 'package:flutter/services.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_classes/date_to_str.dart';
-import 'package:harcapp_core/comm_widgets/animated_child_slider.dart';
 import 'package:harcapp_core/comm_widgets/app_button.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/chords/model/chord.dart';
@@ -28,11 +27,12 @@ import '../providers.dart';
 import '../settings.dart';
 import '../displayed_song.dart';
 import '../song_rate_widgets.dart';
+import 'song_text_pinch.dart';
+import 'text_size_bar.dart';
 
 part 'song_widget_template/autoscroll.dart';
 part 'song_widget_template/title_card.dart';
 part 'song_widget_template/buttons.dart';
-part 'song_widget_template/text_resize.dart';
 part 'song_widget_template/content.dart';
 
 class SongController{
@@ -89,6 +89,10 @@ class SongWidgetTemplate extends StatefulWidget{
 
   final void Function(BuildContext context, bool changedSize)? onMinusTap;
   final void Function(BuildContext context, bool changedSize)? onPlusTap;
+  /// Szczypanie zmieniło rozmiar tekstu — raz, po skończonym geście.
+  /// Szczypania nie ma bez [onMinusTap] i [onPlusTap] (rozmiar zablokowany)
+  /// ani na komputerze ([SongTextPinch.supported]).
+  final void Function(BuildContext context)? onTextSizeChanged;
 
   final void Function()? onAlbumsTap;
 
@@ -148,6 +152,7 @@ class SongWidgetTemplate extends StatefulWidget{
 
         this.onMinusTap,
         this.onPlusTap,
+        this.onTextSizeChanged,
 
         this.onAlbumsTap,
 
@@ -217,6 +222,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   void Function(BuildContext context, bool changedSize)? get onMinusTap => widget.onMinusTap;
   void Function(BuildContext context, bool changedSize)? get onPlusTap => widget.onPlusTap;
+  void Function(BuildContext context)? get onTextSizeChanged => widget.onTextSizeChanged;
 
   void Function()? get onAlbumsTap => widget.onAlbumsTap;
 
@@ -258,8 +264,28 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   TextSizeProvider get textSizeProvider => _textSizeProvider!;
   late GlobalKey scrollviewKey;
   late GlobalKey contentCardsKey;
+  /// Słowa piosenki (bez chwytów i numerów linii).
+  late GlobalKey _lyricsKey;
 
   late bool tapScrolling;
+
+  /// Lewy brzeg słów na ekranie — od niego liczone jest szczypanie; `null`
+  /// przed ułożeniem treści.
+  double? get _lyricsLeft{
+    final RenderObject? box = _lyricsKey.currentContext?.findRenderObject();
+    return box is RenderBox && box.hasSize? box.localToGlobal(Offset.zero).dx: null;
+  }
+
+  /// Nowa treść piosenki: rozmiar tekstu od nowa — dla obecnej szerokości od
+  /// razu (pasek rozmiaru pokazuje go już w tej klatce), dla innych przy ich
+  /// ułożeniu.
+  void _recalculateTextSize(){
+    final TextSizeProvider? sizes = _textSizeProvider;
+    if(sizes == null) return;
+    final bool laidOut = sizes.currentValue != null;
+    sizes.forgetSizes();
+    if(laidOut) sizes.tryInit(song, sizes.maxWidth, chordsVisible: settings.showChords);
+  }
 
   @override
   void initState() {
@@ -267,6 +293,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     controller.addListener(_notify);
     scrollviewKey = GlobalKey();
     contentCardsKey = GlobalKey();
+    _lyricsKey = GlobalKey();
     tapScrolling = false;
     super.initState();
   }
@@ -274,9 +301,8 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   @override
   void didUpdateWidget(covariant SongWidgetTemplate oldWidget) {
     super.didUpdateWidget(oldWidget);
-    // Nowa wersja piosenki (edycja, synchronizacja): rozmiar tekstu liczony
-    // od nowa, przy najbliższym rysowaniu.
-    if(!identical(oldWidget.song.content, widget.song.content)) _textSizeProvider?.forgetSizes();
+    // Nowa wersja piosenki (edycja, synchronizacja).
+    if(!identical(oldWidget.song.content, widget.song.content)) _recalculateTextSize();
   }
 
   @override
@@ -297,7 +323,14 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
         }),
         ChangeNotifierProvider(create: (context) => ChordShiftProvider()),
       ],
-      builder: (context, child) => NotificationListener<ScrollNotification>(
+      // Szczypanie zmienia rozmiar tekstu, gdy da się go zmieniać (są `−`/`+`).
+      builder: (context, child) => SongTextPinch(
+        enabled: onMinusTap != null || onPlusTap != null,
+        song: song,
+        chordsVisible: showChords,
+        textLeft: () => _lyricsLeft,
+        onSizeChanged: () => onTextSizeChanged?.call(this.context),
+        builder: (context, pinching) => NotificationListener<ScrollNotification>(
         child: CustomScrollView(
           key: scrollviewKey,
           shrinkWrap: true,
@@ -377,9 +410,9 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
             SliverList(
               delegate: SliverChildListDelegate([
 
-                _ButtonsWidget(this, contentCardsKey),
+                _ButtonsWidget(this, contentCardsKey, pinching: pinching),
 
-                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, key: contentCardsKey),
+                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, lyricsKey: _lyricsKey, key: contentCardsKey),
 
                 if(song.content.releaseDate != null)
                   Padding(
@@ -448,6 +481,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
           onScroll?.call(scrollInfo, _textHeight, _textTopOffset, tapScrolling);
           return true;
         },
+        ),
       ),
     );
 

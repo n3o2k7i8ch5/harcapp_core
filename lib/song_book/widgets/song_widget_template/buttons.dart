@@ -71,14 +71,18 @@ class _ButtonsWidget extends StatefulWidget{
 
   final SongWidgetTemplateState fragmentState;
   final GlobalKey contentCardsKey;
+  /// Trwa szczypanie — pasek rozmiaru otwarty ([TextSizeBarSwitcher.pinching]).
+  final bool pinching;
 
-  const _ButtonsWidget(this.fragmentState, this.contentCardsKey);
+  const _ButtonsWidget(this.fragmentState, this.contentCardsKey, {this.pinching = false});
 
   @override
   State<StatefulWidget> createState() => _ButtonsWidgetState();
 
 }
 
+/// Przyciski piosenki (nadmiar w menu), a na ich miejscu pasek rozmiaru
+/// tekstu, gdy otwarty ([TextSizeBarSwitcher]).
 class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
   // Reversed order of buttons to show them from right to left.
@@ -97,11 +101,12 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
       show: (_, songWidget, _) => songWidget.onRateTap != null,
     ),
 
+    // Bez dotyku (komputer) nie ma szczypania — rozmiar z przycisku.
     _ButtonData(
         name: 'Rozmiar czcionki',
         iconWidget: (_, _, _) => TextSizeIcon(),
-        onPressed: (_, _, buttonsWidget) => buttonsWidget.showChangeSize(),
-        show: (_, _, _) => true
+        onPressed: (_, _, buttonsWidget) => buttonsWidget._sizeBarKey.currentState?.open(),
+        show: (_, _, _) => !SongTextPinch.supported,
     ),
 
     _ButtonData(
@@ -160,37 +165,15 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
   SongWidgetTemplateState get fragmentState => widget.fragmentState;
   GlobalKey get contentCardsKey => widget.contentCardsKey;
 
-  late bool changeSizeVisible;
-  late int scheduleId;
+  final GlobalKey<TextSizeBarSwitcherState> _sizeBarKey = GlobalKey();
 
   late List<_ButtonData> buttonData;
 
   @override
   void initState() {
-    changeSizeVisible = false;
-    scheduleId = 0;
-
     buttonData = getButtonData();
 
     super.initState();
-  }
-
-  Future<void> scheduleAutoHide() async {
-    int thisScheduleId = ++scheduleId;
-    await Future.delayed(Duration(seconds: 5));
-
-    if(thisScheduleId == scheduleId)
-      setState(() => changeSizeVisible = false);
-  }
-
-  void showChangeSize(){
-    setState(() => changeSizeVisible = true);
-    scheduleAutoHide();
-  }
-
-  void hideChangeSize(){
-    setState(() => changeSizeVisible = false);
-    scheduleId++;
   }
 
   @override
@@ -255,26 +238,22 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
       },
     );
 
-    return SizedBox(
-        height: Dimen.iconFootprint,
-        child: AnimatedChildSlider(
-          direction: Axis.horizontal,
-          duration: Duration(milliseconds: 150),
-          alignment: Alignment.centerRight,
-          isCenter: false,
-          index: changeSizeVisible?1:0,
-          children: [
-
-            buttonWidget,
-
-            _TextResizeWidget(
-                fragmentState,
-                onCloseTap: hideChangeSize,
-                onResizeTap: scheduleAutoHide
-            )
-
-          ],
-        )
+    return TextSizeBarSwitcher(
+      key: _sizeBarKey,
+      pinching: widget.pinching,
+      onMinus: fragmentState.onMinusTap==null?null:(context){
+        bool changedSize = TextSizeProvider.of(context).down();
+        fragmentState.onMinusTap!(context, changedSize);
+      },
+      onPlus: fragmentState.onPlusTap==null?null:(context){
+        bool changedSize = TextSizeProvider.of(context).up(
+            fragmentState.song,
+            chordsVisible: fragmentState.showChords,
+            textScaler: MediaQuery.textScalerOf(context)
+        );
+        fragmentState.onPlusTap!(context, changedSize);
+      },
+      buttons: buttonWidget,
     );
   }
 
