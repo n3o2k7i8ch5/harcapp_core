@@ -74,13 +74,7 @@ class SongWidgetTemplate extends StatefulWidget{
 
   /// Czy rozmiar tekstu zmienia się szczypaniem. Na komputerze (także
   /// w przeglądarce) nie — tam przycisk „Aa”.
-  static bool get pinchToZoom => !const {TargetPlatform.macOS, TargetPlatform.windows, TargetPlatform.linux}.contains(defaultTargetPlatform);
-
-  /// Rozmiar tekstu do pokazania: „18” albo „18,5”.
-  static String textSizeLabel(double size){
-    final String fixed = size.toStringAsFixed(1);
-    return fixed.endsWith('.0')? fixed.substring(0, fixed.length - 2): fixed.replaceAll('.', ',');
-  }
+  static bool get supportsPinchToZoom => !const {TargetPlatform.macOS, TargetPlatform.windows, TargetPlatform.linux}.contains(defaultTargetPlatform);
 
   static IconData iconSendSong = MdiIcons.sendCircleOutline;
   static IconData iconShareSong = MdiIcons.shareVariant;
@@ -119,7 +113,7 @@ class SongWidgetTemplate extends StatefulWidget{
   final void Function(BuildContext context, bool changedSize)? onPlusTap;
   /// Szczypanie zmieniło rozmiar tekstu — raz, po skończonym geście.
   /// Szczypania nie ma bez [onMinusTap] i [onPlusTap] (rozmiar zablokowany)
-  /// ani na komputerze ([pinchToZoom]).
+  /// ani na komputerze ([supportsPinchToZoom]).
   final void Function(BuildContext context)? onTextSizeChanged;
 
   final void Function()? onAlbumsTap;
@@ -292,95 +286,49 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   TextSizeProvider get textSizeProvider => _textSizeProvider!;
   late GlobalKey scrollviewKey;
   late GlobalKey contentCardsKey;
+  /// Słowa piosenki (bez chwytów i numerów linii).
+  late GlobalKey _lyricsKey;
 
   late bool tapScrolling;
 
   /// Szczypanie: na telefonie, gdy rozmiar da się zmieniać (są `−`/`+`).
-  bool get _pinchEnabled => SongWidgetTemplate.pinchToZoom && (onMinusTap != null || onPlusTap != null);
+  bool get _pinchEnabled => SongWidgetTemplate.supportsPinchToZoom && (onMinusTap != null || onPlusTap != null);
 
-  /// Szczypanie w toku: rozmiar ustawiany co klatkę (pomiary szerokości raz
-  /// na gest); `null` — nie szczypie.
-  TextSizePreview? _pinch;
+  /// Szczypanie w toku; `null` — nie szczypie.
+  _PinchResizeSession? _pinch;
 
-  /// Rozmiar (przed zaokrągleniem) na starcie obecnej pary palców, ostatni
-  /// wyliczony i numer pary, od której liczony.
-  double _pinchBaseSize = 0;
-  double _pinchRawSize = 0;
-  int _pinchPairIndex = 0;
-
-  /// Lewy brzeg tekstu na ekranie z początku szczypania. Tekst wyrównany do
-  /// lewej, więc w trakcie stoi.
-  double _pinchTextLeft = 0;
-
-  /// Rozstaw palców (px) w poziomie, od którego skala idzie z poziomu; przy
-  /// węższym — z pionu.
-  static const double pinchMinSpan = 40;
-
-  /// Odstęp tekstu od brzegów pola treści (margines i wypełnienie).
-  static const double _textInset = _ContentWidget.vertMargVal + _ContentWidget.vertPaddVal;
-
-  /// Skala tekstu z ruchu pary palców ([start] → [now]), tak żeby litera pod
-  /// ruchomym palcem została pod nim. Tekst jest wyrównany do lewej, więc po
-  /// zmianie rozmiaru litera z `x` trafia do `textLeft + s·(x − textLeft)`.
-  /// Rozstaw palców w poziomie rośnie o `Δ` — tyle przesuwa się litera pod
-  /// palcem dalszym od lewego brzegu: `s = 1 + Δ/(x − textLeft)`, `x` — jego
-  /// start. Gdy bliższy stoi, to `s = (x' − textLeft)/(x − textLeft)`; gdy
-  /// stoi dalszy, a bliższy jedzie od niego — też powiększa.
-  /// Palce prawie jeden nad drugim (w poziomie bliżej niż [pinchMinSpan]) —
-  /// `s` z odległości w pionie; gdy i ta za mała — z odległości palców.
-  @visibleForTesting
-  static double pinchTextScale({required (Offset, Offset) start, required (Offset, Offset) now, required double textLeft}){
-    final (Offset a0, Offset b0) = start;
-    final (Offset a, Offset b) = now;
-    if((a0.dx - b0.dx).abs() >= pinchMinSpan){
-      final bool aFarther = a0.dx >= b0.dx;
-      final double from = (aFarther? a0: b0).dx - textLeft;
-      final double grown = (aFarther? (a.dx - b.dx) - (a0.dx - b0.dx): (b.dx - a.dx) - (b0.dx - a0.dx));
-      if(from >= pinchMinSpan) return max(0, 1 + grown/from);
-    }
-    final double vertical = (a0.dy - b0.dy).abs();
-    if(vertical >= pinchMinSpan) return (a.dy - b.dy).abs()/vertical;
-    final double distance = (a0 - b0).distance;
-    return distance == 0? 1: (a - b).distance/distance;
-  }
-
-  RenderBox? get _contentBox{
-    final RenderObject? box = contentCardsKey.currentContext?.findRenderObject();
-    return box is RenderBox && box.hasSize? box: null;
+  /// Lewy brzeg słów na ekranie; `null` przed ułożeniem treści.
+  double? get _lyricsLeft{
+    final RenderObject? box = _lyricsKey.currentContext?.findRenderObject();
+    return box is RenderBox && box.hasSize? box.localToGlobal(Offset.zero).dx: null;
   }
 
   /// Przed policzeniem rozmiaru i ułożeniem treści szczypanie nic nie robi.
-  void _onPinchStart(Offset focalPoint){
-    final TextSizePreview? preview = _textSizeProvider?.preview(song, chordsVisible: showChords, textScaler: MediaQuery.textScalerOf(context));
-    final RenderBox? box = _contentBox;
-    if(preview == null || box == null) return;
-    final Offset origin = box.localToGlobal(Offset.zero);
-    _pinchTextLeft = origin.dx + _textInset;
-    _pinchBaseSize = _pinchRawSize = preview.start;
-    _pinchPairIndex = 0;
-    setState(() => _pinch = preview);
+  void _onPinchStart(){
+    final TextSizeSession? resize = _textSizeProvider?.startResize(song, chordsVisible: showChords, textScaler: MediaQuery.textScalerOf(context));
+    final double? textLeft = _lyricsLeft;
+    if(resize == null || textLeft == null) return;
+    setState(() => _pinch = _PinchResizeSession(resize, textLeft: textLeft));
   }
 
-  /// Rozmiar co klatkę (zwykłe układanie tekstu). Bez przewijania — strona
-  /// stoi.
-  void _onPinchUpdate(PinchUpdateDetails details){
-    final TextSizePreview? preview = _pinch;
-    if(preview == null) return;
-    // Nowa para (trzeci palec) liczy od obecnego rozmiaru.
-    if(details.pairIndex != _pinchPairIndex){
-      _pinchPairIndex = details.pairIndex;
-      _pinchBaseSize = _pinchRawSize;
-    }
-    _pinchRawSize = _pinchBaseSize*pinchTextScale(start: details.pairStart, now: details.pair, textLeft: _pinchTextLeft);
-    preview.commit(_pinchRawSize);
-  }
+  void _onPinchUpdate(PinchUpdateDetails details) => _pinch?.update(details);
 
   void _onPinchEnd(){
-    final TextSizePreview? preview = _pinch;
-    if(preview == null) return;
+    final _PinchResizeSession? pinch = _pinch;
+    if(pinch == null) return;
     setState(() => _pinch = null);
-    final double? end = _textSizeProvider?.currentValue;
-    if(end != null && end != preview.start) onTextSizeChanged?.call(context);
+    if(pinch.changedSize) onTextSizeChanged?.call(context);
+  }
+
+  /// Nowa treść piosenki: rozmiar tekstu od nowa — dla obecnej szerokości od
+  /// razu (pasek rozmiaru pokazuje go już w tej klatce), dla innych przy ich
+  /// ułożeniu.
+  void _recalculateTextSize(){
+    final TextSizeProvider? sizes = _textSizeProvider;
+    if(sizes == null) return;
+    final bool laidOut = sizes.currentValue != null;
+    sizes.forgetSizes();
+    if(laidOut) sizes.tryInit(song, sizes.maxWidth, chordsVisible: settings.showChords);
   }
 
   @override
@@ -389,6 +337,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     controller.addListener(_notify);
     scrollviewKey = GlobalKey();
     contentCardsKey = GlobalKey();
+    _lyricsKey = GlobalKey();
     tapScrolling = false;
     super.initState();
   }
@@ -396,9 +345,12 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   @override
   void didUpdateWidget(covariant SongWidgetTemplate oldWidget) {
     super.didUpdateWidget(oldWidget);
-    // Nowa wersja piosenki (edycja, synchronizacja): rozmiar tekstu liczony
-    // od nowa, przy najbliższym rysowaniu.
-    if(!identical(oldWidget.song.content, widget.song.content)) _textSizeProvider?.forgetSizes();
+    // Nowa wersja piosenki (edycja, synchronizacja). Szczypanie w toku
+    // mierzyło starą treść — przestaje działać.
+    if(!identical(oldWidget.song.content, widget.song.content)){
+      _recalculateTextSize();
+      _pinch = null;
+    }
     // Wyłączone w trakcie — rozpoznawacz znika bez końca gestu.
     if(!_pinchEnabled) _pinch = null;
   }
@@ -510,7 +462,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
                 _ButtonsWidget(this, contentCardsKey, pinching: _pinch != null),
 
-                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, key: contentCardsKey),
+                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, lyricsKey: _lyricsKey, key: contentCardsKey),
 
                 if(song.content.releaseDate != null)
                   Padding(
@@ -1045,7 +997,7 @@ class _ButtonsWidget extends StatefulWidget{
 
   final SongWidgetTemplateState fragmentState;
   final GlobalKey contentCardsKey;
-  /// Trwa szczypanie: pasek rozmiaru widoczny; po nim sam znika.
+  /// Trwa szczypanie — pasek rozmiaru otwarty ([_SizeBarController.setPinching]).
   final bool pinching;
 
   const _ButtonsWidget(this.fragmentState, this.contentCardsKey, {this.pinching = false});
@@ -1055,6 +1007,8 @@ class _ButtonsWidget extends StatefulWidget{
 
 }
 
+/// Przyciski piosenki (nadmiar w menu), a na ich miejscu pasek rozmiaru
+/// tekstu, gdy otwarty ([_SizeBarController]).
 class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProviderStateMixin{
 
   // Reversed order of buttons to show them from right to left.
@@ -1077,8 +1031,8 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
     _ButtonData(
         name: 'Rozmiar czcionki',
         iconWidget: (_, _, _) => TextSizeIcon(),
-        onPressed: (_, _, buttonsWidget) => buttonsWidget.showChangeSize(),
-        show: (_, _, _) => !SongWidgetTemplate.pinchToZoom,
+        onPressed: (_, _, buttonsWidget) => buttonsWidget._sizeBar.open(),
+        show: (_, _, _) => !SongWidgetTemplate.supportsPinchToZoom,
     ),
 
     _ButtonData(
@@ -1134,37 +1088,19 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
 
   ];
 
-  SongWidgetTemplateState get fragmentState => widget.fragmentState;
-  GlobalKey get contentCardsKey => widget.contentCardsKey;
-
-  /// Pasek rozmiaru znika po tym czasie bez ruchu.
-  static const Duration _autoHideDelay = Duration(seconds: 5);
-
-  static const Duration _barSwitchDuration = Duration(milliseconds: 300);
-  static const Duration _countdownRefill = Duration(milliseconds: 250);
   static const Key _sizeBarKey = ValueKey('sizeBar');
   static const Key _buttonsKey = ValueKey('buttons');
 
-  late bool changeSizeVisible;
+  SongWidgetTemplateState get fragmentState => widget.fragmentState;
+  GlobalKey get contentCardsKey => widget.contentCardsKey;
 
-  /// Odliczanie do schowania paska rozmiaru (0 → 1); jego koniec chowa
-  /// pasek, a kółko wokół `×` pokazuje, ile zostało.
-  late final AnimationController _autoHide;
-
-  /// Kółko widać poza szczypaniem; przy nowym szczypaniu znika dopiero po
-  /// doładowaniu do pełna.
-  late bool _countdownVisible;
+  late final _SizeBarController _sizeBar;
 
   late List<_ButtonData> buttonData;
 
   @override
   void initState() {
-    changeSizeVisible = widget.pinching;
-    _countdownVisible = !widget.pinching;
-    _autoHide = AnimationController(vsync: this, duration: _autoHideDelay)
-      ..addStatusListener((status){
-        if(status == AnimationStatus.completed && mounted) setState(() => changeSizeVisible = false);
-      });
+    _sizeBar = _SizeBarController(vsync: this)..setPinching(widget.pinching);
 
     buttonData = getButtonData();
 
@@ -1174,44 +1110,13 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
   @override
   void didUpdateWidget(covariant _ButtonsWidget oldWidget){
     super.didUpdateWidget(oldWidget);
-    if(widget.pinching == oldWidget.pinching) return;
-    if(widget.pinching){
-      // Przy szczypaniu pasek stoi: kółko doładowuje się i znika.
-      changeSizeVisible = true;
-      _refillCountdown().then((_){
-        if(mounted && widget.pinching) setState(() => _countdownVisible = false);
-      });
-    }else{
-      _countdownVisible = true;
-      scheduleAutoHide();
-    }
+    _sizeBar.setPinching(widget.pinching);
   }
 
   @override
   void dispose(){
-    _autoHide.dispose();
+    _sizeBar.dispose();
     super.dispose();
-  }
-
-  void scheduleAutoHide() => _autoHide.forward(from: 0);
-
-  /// Szybkie „doładowanie” kółka do pełna; przerwane (np. nowym
-  /// odliczaniem) nie kończy się.
-  Future<void> _refillCountdown() => _autoHide.value == 0?
-    Future.value():
-    _autoHide.animateBack(0, duration: _countdownRefill, curve: Curves.easeOut);
-
-  /// −/+: kółko doładowuje się i odlicza od nowa.
-  void _restartAutoHide() => _refillCountdown().then((_) => _autoHide.forward());
-
-  void showChangeSize(){
-    setState(() => changeSizeVisible = true);
-    scheduleAutoHide();
-  }
-
-  void hideChangeSize(){
-    _autoHide.stop();
-    setState(() => changeSizeVisible = false);
   }
 
   @override
@@ -1276,39 +1181,56 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
       },
     );
 
-    // W obie strony z góry: pasek albo przyciski zjeżdżają z góry i się
-    // pojawiają, a to, co było, zjeżdża w dół i gaśnie.
-    return SizedBox(
-      height: Dimen.iconFootprint,
-      child: ClipRect(
-        child: AnimatedSwitcher(
-          duration: _barSwitchDuration,
-          switchInCurve: Curves.easeOutCubic,
-          switchOutCurve: Curves.easeInCubic,
-          transitionBuilder: (child, animation) => FadeTransition(
-            opacity: animation,
-            child: _DropTransition(animation, child: child),
+    return ListenableBuilder(
+      listenable: _sizeBar,
+      builder: (context, _) => _BarSwitcher(
+        child: _sizeBar.visible?
+        KeyedSubtree(
+          key: _sizeBarKey,
+          child: _TextResizeWidget(
+              fragmentState,
+              countdown: _sizeBar.countdown,
+              showCountdown: _sizeBar.countdownVisible,
+              onCloseTap: _sizeBar.close,
+              onResizeTap: _sizeBar.restart
           ),
-          child: changeSizeVisible?
-          KeyedSubtree(
-            key: _sizeBarKey,
-            child: _TextResizeWidget(
-                fragmentState,
-                closeCountdown: _autoHide,
-                showCountdown: _countdownVisible,
-                onCloseTap: hideChangeSize,
-                onResizeTap: _restartAutoHide
-            ),
-          ):
-          KeyedSubtree(key: _buttonsKey, child: buttonWidget),
-        ),
+        ):
+        KeyedSubtree(key: _buttonsKey, child: buttonWidget),
       ),
     );
   }
 
 }
 
+/// Pasek na wysokość przycisku. Zmiana [child] (na widżet z innym kluczem)
+/// w obie strony z góry: nowy zjeżdża z góry i się pojawia, poprzedni
+/// zjeżdża w dół i gaśnie.
+class _BarSwitcher extends StatelessWidget{
 
+  static const Duration duration = Duration(milliseconds: 300);
+
+  final Widget child;
+
+  const _BarSwitcher({required this.child});
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+    height: Dimen.iconFootprint,
+    child: ClipRect(
+      child: AnimatedSwitcher(
+        duration: duration,
+        switchInCurve: Curves.easeOutCubic,
+        switchOutCurve: Curves.easeInCubic,
+        transitionBuilder: (child, animation) => FadeTransition(
+          opacity: animation,
+          child: _DropTransition(animation, child: child),
+        ),
+        child: child,
+      ),
+    ),
+  );
+
+}
 
 /// Przesuw w dół: wchodzący ([animation] naprzód) zjeżdża z góry na swoje
 /// miejsce, wychodzący ([animation] wstecz) — ze swojego miejsca w dół.
@@ -1330,54 +1252,194 @@ class _DropTransition extends AnimatedWidget{
 
 }
 
-/// Zmiana rozmiaru tekstu: `−`, obecny rozmiar, `+`, z `×` do zamknięcia.
-/// Pokazywana zamiast przycisków przy szczypaniu; znika sama ([onResizeTap]
-/// odracza) albo po [onCloseTap]; blade kółko wokół `×` odlicza
-/// ([closeCountdown]) do schowania. W trakcie szczypania kółka nie ma
-/// ([showCountdown]) — pojawia się po puszczeniu.
+/// Jedno szczypanie: rozmiar tekstu z ruchu pary palców ([textScale]),
+/// ustawiany co klatkę ([TextSizeSession]).
+class _PinchResizeSession{
+
+  /// Rozstaw palców (px) w poziomie, od którego skala idzie z poziomu; przy
+  /// węższym — z pionu.
+  static const double minSpan = 40;
+
+  final TextSizeSession _resize;
+
+  /// Lewy brzeg słów na ekranie ze startu. Tekst wyrównany do lewej, więc
+  /// w trakcie stoi.
+  final double textLeft;
+
+  /// Rozmiar (przed zaokrągleniem) na starcie obecnej pary palców i ostatni
+  /// wyliczony.
+  double _baseSize;
+  double _rawSize;
+
+  /// Para, od której liczony jest [_baseSize].
+  int _pairIndex = 0;
+
+  _PinchResizeSession(this._resize, {required this.textLeft}):
+    _baseSize = _resize.start,
+    _rawSize = _resize.start;
+
+  /// Czy rozmiar jest inny niż na starcie.
+  bool get changedSize => _resize.changed;
+
+  void update(PinchUpdateDetails details){
+    // Nowa para (trzeci palec) liczy od obecnego rozmiaru — w granicach, więc
+    // bez martwej strefy po wyjściu za nie.
+    if(details.pairIndex != _pairIndex){
+      _pairIndex = details.pairIndex;
+      _baseSize = _rawSize.clamp(Dimen.textSizeLimit, TextSizeProvider.maxFontSize);
+    }
+    _rawSize = _baseSize*textScale(start: details.pairStart, now: details.pair, textLeft: textLeft);
+    _resize.set(_rawSize);
+  }
+
+  /// Skala tekstu z ruchu pary palców ([start] → [now]), tak żeby litera pod
+  /// ruchomym palcem została pod nim. Tekst jest wyrównany do lewej, więc po
+  /// zmianie rozmiaru litera z `x` trafia do `textLeft + s·(x − textLeft)`.
+  /// Rozstaw palców w poziomie rośnie o `Δ` — tyle przesuwa się litera pod
+  /// palcem dalszym od lewego brzegu: `s = 1 + Δ/(x − textLeft)`, `x` — jego
+  /// start. Gdy bliższy stoi, to `s = (x' − textLeft)/(x − textLeft)`; gdy
+  /// stoi dalszy, a bliższy jedzie od niego — też powiększa.
+  /// Palce prawie jeden nad drugim (w poziomie bliżej niż [minSpan]) — `s`
+  /// z odległości w pionie; gdy i ta za mała — z odległości palców.
+  static double textScale({required (Offset, Offset) start, required (Offset, Offset) now, required double textLeft}){
+    final (Offset a0, Offset b0) = start;
+    final (Offset a, Offset b) = now;
+    final double span0 = (a0.dx - b0.dx).abs();
+    if(span0 >= minSpan){
+      final double from = max(a0.dx, b0.dx) - textLeft;
+      final double span = a0.dx >= b0.dx? a.dx - b.dx: b.dx - a.dx;
+      if(from >= minSpan) return max(0, 1 + (span - span0)/from);
+    }
+    final double vertical = (a0.dy - b0.dy).abs();
+    if(vertical >= minSpan) return (a.dy - b.dy).abs()/vertical;
+    final double distance = (a0 - b0).distance;
+    return distance == 0? 1: (a - b).distance/distance;
+  }
+
+}
+
+/// [_PinchResizeSession.textScale] do testów.
+@visibleForTesting
+const pinchTextScale = _PinchResizeSession.textScale;
+
+/// Pasek rozmiaru tekstu: czy widoczny i odliczanie do jego schowania
+/// ([countdown]: 0 → 1; kółko wokół `×`).
+/// - Szczypanie otwiera pasek bez kółka; gdy pasek był już otwarty, kółko
+///   najpierw doładowuje się do pełna, potem gaśnie. Po puszczeniu kółko się
+///   pojawia i odlicza.
+/// - [open] (przycisk „Aa”): pasek z kółkiem, które od razu odlicza.
+/// - [restart] (`−`/`+`): kółko doładowuje się i odlicza od nowa; w trakcie
+///   szczypania i przy zamkniętym pasku nic.
+/// - [close] (`×`) albo koniec odliczania: pasek znika.
+class _SizeBarController extends ChangeNotifier{
+
+  /// Pasek znika po tym czasie bez ruchu.
+  static const Duration autoHideDelay = Duration(seconds: 5);
+
+  final AnimationController _countdown;
+  bool _visible = false;
+  bool _countdownVisible = false;
+  bool _pinching = false;
+
+  /// Rośnie przy każdym przejściu; doładowanie, w trakcie którego stan się
+  /// zmienił, już nic nie robi.
+  int _generation = 0;
+
+  _SizeBarController({required TickerProvider vsync}):
+    _countdown = AnimationController(vsync: vsync, duration: autoHideDelay){
+    _countdown.addStatusListener((status){
+      if(status == AnimationStatus.completed) close();
+    });
+  }
+
+  Animation<double> get countdown => _countdown;
+  bool get visible => _visible;
+  bool get countdownVisible => _countdownVisible;
+
+  void open(){
+    _generation++;
+    _visible = true;
+    _countdownVisible = true;
+    _countdown.forward(from: 0);
+    notifyListeners();
+  }
+
+  void setPinching(bool pinching){
+    if(pinching == _pinching) return;
+    _pinching = pinching;
+    _generation++;
+    if(pinching){
+      if(_visible && _countdownVisible){
+        _refill((){
+          _countdownVisible = false;
+          notifyListeners();
+        });
+      }else{
+        // Z zamkniętego: od razu bez kółka, pełne na później.
+        _visible = true;
+        _countdownVisible = false;
+        _countdown.value = 0;
+      }
+    }else if(_visible){
+      _countdownVisible = true;
+      _countdown.forward(from: 0);
+    }
+    notifyListeners();
+  }
+
+  void restart(){
+    if(_pinching || !_visible) return;
+    _generation++;
+    _refill(_countdown.forward);
+  }
+
+  /// Odliczanie stoi, gdzie było (wychodzący pasek go nie zmienia); otwarcie
+  /// zaczyna od pełnego kółka.
+  void close(){
+    _generation++;
+    _countdown.stop();
+    _visible = false;
+    _countdownVisible = false;
+    notifyListeners();
+  }
+
+  /// Szybkie doładowanie kółka do pełna, potem [then] — o ile w międzyczasie
+  /// nic się nie zmieniło.
+  void _refill(VoidCallback then){
+    if(_countdown.value == 0) return then();
+    final int generation = _generation;
+    _countdown.animateBack(0, duration: _CountdownCloseButton.ringDuration, curve: Curves.easeOut).then((_){
+      if(generation == _generation) then();
+    });
+  }
+
+  @override
+  void dispose(){
+    _countdown.dispose();
+    super.dispose();
+  }
+
+}
+
+/// Pasek zmiany rozmiaru tekstu: `×` z odliczaniem do schowania paska
+/// ([_CountdownCloseButton]), `−`, obecny rozmiar ([_SizeDrum]), `+`.
+/// [onResizeTap] — po `−`/`+`.
 class _TextResizeWidget extends StatelessWidget{
 
-  static const Duration _countdownFade = Duration(milliseconds: 250);
-
   final SongWidgetTemplateState fragmentState;
-  final Animation<double> closeCountdown;
+  final Animation<double> countdown;
   final bool showCountdown;
   final void Function()? onCloseTap;
   final void Function()? onResizeTap;
 
-  const _TextResizeWidget(this.fragmentState, {required this.closeCountdown, required this.showCountdown, this.onCloseTap, this.onResizeTap});
+  const _TextResizeWidget(this.fragmentState, {required this.countdown, required this.showCountdown, this.onCloseTap, this.onResizeTap});
 
   @override
   Widget build(BuildContext context) => Row(
       mainAxisSize: MainAxisSize.max,
       children: [
 
-        AppButton(
-          icon: Stack(
-            alignment: Alignment.center,
-            children: [
-              AnimatedOpacity(
-                opacity: showCountdown? 1: 0,
-                duration: _countdownFade,
-                curve: Curves.easeOut,
-                child: SizedBox.square(
-                  dimension: Dimen.iconSize + 10,
-                  child: AnimatedBuilder(
-                    animation: closeCountdown,
-                    builder: (context, _) => CircularProgressIndicator(
-                      value: 1 - closeCountdown.value,
-                      strokeWidth: 2,
-                      color: iconEnab_(context).withValues(alpha: 0.25),
-                      backgroundColor: Colors.transparent,
-                    ),
-                  ),
-                ),
-              ),
-              Icon(MdiIcons.close, color: iconEnab_(context)),
-            ],
-          ),
-          onTap: onCloseTap,
-        ),
+        _CountdownCloseButton(countdown: countdown, showCountdown: showCountdown, onTap: onCloseTap),
 
         Expanded(child: Container()),
 
@@ -1391,7 +1453,11 @@ class _TextResizeWidget extends StatelessWidget{
         SizedBox(
           width: 1.5*Dimen.iconFootprint,
           child: Consumer<TextSizeProvider>(
-            builder: (context, prov, _) => _SizeDrum(prov.value),
+            builder: (context, prov, _){
+              // Przed policzeniem rozmiaru (przy układaniu treści) — pusto.
+              final double? size = prov.currentValue;
+              return size == null? const SizedBox.shrink(): _SizeDrum(size);
+            },
           ),
         ),
 
@@ -1408,6 +1474,50 @@ class _TextResizeWidget extends StatelessWidget{
         ),
 
       ]
+  );
+
+}
+
+/// `×` z bladym kółkiem, które odlicza do schowania paska ([countdown]:
+/// 0 → 1, kółko pełne → puste). Kółko pojawia się i gaśnie ([showCountdown])
+/// płynnie.
+class _CountdownCloseButton extends StatelessWidget{
+
+  /// Pojawianie się, gaśnięcie i doładowanie kółka.
+  static const Duration ringDuration = Duration(milliseconds: 250);
+
+  final Animation<double> countdown;
+  final bool showCountdown;
+  final void Function()? onTap;
+
+  const _CountdownCloseButton({required this.countdown, required this.showCountdown, this.onTap});
+
+  @override
+  Widget build(BuildContext context) => AppButton(
+    icon: Stack(
+      alignment: Alignment.center,
+      children: [
+        AnimatedOpacity(
+          opacity: showCountdown? 1: 0,
+          duration: ringDuration,
+          curve: Curves.easeOut,
+          child: SizedBox.square(
+            dimension: Dimen.iconSize + 10,
+            child: AnimatedBuilder(
+              animation: countdown,
+              builder: (context, _) => CircularProgressIndicator(
+                value: 1 - countdown.value,
+                strokeWidth: 2,
+                color: iconEnab_(context).withValues(alpha: 0.25),
+                backgroundColor: Colors.transparent,
+              ),
+            ),
+          ),
+        ),
+        Icon(MdiIcons.close, color: iconEnab_(context)),
+      ],
+    ),
+    onTap: onTap,
   );
 
 }
@@ -1507,7 +1617,7 @@ class _SizeDrum extends StatelessWidget{
                   child: Opacity(
                     opacity: 1 - dist(k).abs(),
                     child: Text(
-                      SongWidgetTemplate.textSizeLabel(value + k*step),
+                      formatTextSize(value + k*step),
                       textAlign: TextAlign.center,
                       maxLines: 1,
                       softWrap: false,
@@ -1523,6 +1633,13 @@ class _SizeDrum extends StatelessWidget{
 
 }
 
+/// Rozmiar tekstu do pokazania: „18” albo „18,5”.
+@visibleForTesting
+String formatTextSize(double size){
+  final String fixed = size.toStringAsFixed(1);
+  return fixed.endsWith('.0')? fixed.substring(0, fixed.length - 2): fixed.replaceAll('.', ',');
+}
+
 class _ContentWidget extends StatelessWidget{
 
   static const double vertMargVal = SimpleButton.defMargVal;
@@ -1532,6 +1649,8 @@ class _ContentWidget extends StatelessWidget{
   final ScrollController scrollController;
   final GlobalKey contentCardsKey;
   final GlobalKey scrollviewKey;
+  /// Na słowach — od ich lewego brzegu liczone jest szczypanie.
+  final GlobalKey lyricsKey;
 
   DisplayedSong get song => parent.song;
   SongBookSettingsTemplate get settings => parent.settings;
@@ -1540,7 +1659,7 @@ class _ContentWidget extends StatelessWidget{
   String get chords => song.chords;
   String get lineNum => song.content.lineNumStr;
 
-  const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {Key? key}):super(key: key);
+  const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {required this.lyricsKey, Key? key}):super(key: key);
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
@@ -1619,6 +1738,7 @@ class _ContentWidget extends StatelessWidget{
                                 Expanded(
                                     child: Text(
                                       text,
+                                      key: lyricsKey,
                                       style: TextSizeProvider.songTextStyle(
                                         textSizeProv.value,
                                         color: textEnab_(context),

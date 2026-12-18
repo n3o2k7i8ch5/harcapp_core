@@ -1,5 +1,5 @@
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_widgets/pinch_detector.dart';
 
@@ -54,15 +54,11 @@ void main(){
 
   late int starts;
   late int ends;
-  late List<double> scales;
-  late List<Offset> focals;
   late List<PinchUpdateDetails> updates;
 
   setUp((){
     starts = 0;
     ends = 0;
-    scales = [];
-    focals = [];
     updates = [];
   });
 
@@ -70,15 +66,8 @@ void main(){
     textDirection: TextDirection.ltr,
     child: PinchDetector(
       enabled: enabled,
-      onStart: (focal){
-        starts++;
-        focals.add(focal);
-      },
-      onUpdate: (details){
-        scales.add(details.scale);
-        focals.add(details.focalPoint);
-        updates.add(details);
-      },
+      onStart: () => starts++,
+      onUpdate: updates.add,
       onEnd: () => ends++,
       child: child,
     ),
@@ -111,7 +100,7 @@ void main(){
     await a.up();
     await b.up();
     await tester.pumpAndSettle();
-    expect((starts, scales.length, ends), (0, 0, 0));
+    expect((starts, updates.length, ends), (0, 0, 0));
   });
 
   testWidgets('drugi palec wygrany przez wewnętrzny gest: bez szczypania, pierwszy palec nietknięty', (tester) async {
@@ -135,31 +124,35 @@ void main(){
     await b.up();
     await a.up();
     await tester.pump();
-    expect((starts, scales.length, ends), (0, 0, 0));
+    expect((starts, updates.length, ends), (0, 0, 0));
     expect(inner.rejected, isNot(contains(1)));
   });
 
-  testWidgets('po puszczeniu jednego palca nowy drugi palec zaczyna nowe szczypanie od skali 1', (tester) async {
+  testWidgets('po puszczeniu jednego palca nowy drugi palec zaczyna nowe szczypanie od pierwszej pary', (tester) async {
     await tester.pumpWidget(detector(_area));
     final Offset center = tester.getCenter(find.byType(ColoredBox));
+    final Offset pa = center - const Offset(50, 0);
+    final Offset pb = center + const Offset(50, 0);
 
-    final TestGesture a = await tester.startGesture(center - const Offset(50, 0), pointer: 1);
-    final TestGesture b = await tester.startGesture(center + const Offset(50, 0), pointer: 2);
+    final TestGesture a = await tester.startGesture(pa, pointer: 1);
+    final TestGesture b = await tester.startGesture(pb, pointer: 2);
     await b.moveBy(const Offset(100, 0));
     await tester.pump();
     expect(starts, 1);
-    expect(scales.last, closeTo(2, 1e-9));
+    expect(updates.last.pair, (pa, pb + const Offset(100, 0)));
 
     await b.up();
     await tester.pump();
     expect(ends, 1);
-    scales.clear();
+    updates.clear();
 
-    final TestGesture c = await tester.startGesture(center + const Offset(50, 0), pointer: 3);
+    final TestGesture c = await tester.startGesture(pb, pointer: 3);
     await c.moveBy(const Offset(10, 0));
     await tester.pump();
     expect(starts, 2);
-    expect(scales.single, closeTo(1.1, 1e-9));
+    expect(updates.single.pairIndex, 0);
+    expect(updates.single.pairStart, (pa, pb));
+    expect(updates.single.pair, (pa, pb + const Offset(10, 0)));
 
     await a.up();
     await c.up();
@@ -170,24 +163,26 @@ void main(){
   testWidgets('trzeci palec poza parą: bez onUpdate, gdy rusza się tylko on', (tester) async {
     await tester.pumpWidget(detector(_area));
     final Offset center = tester.getCenter(find.byType(ColoredBox));
+    final Offset pa = center - const Offset(50, 0);
+    final Offset pb = center + const Offset(50, 0);
 
-    final TestGesture a = await tester.startGesture(center - const Offset(50, 0), pointer: 1);
-    final TestGesture b = await tester.startGesture(center + const Offset(50, 0), pointer: 2);
+    final TestGesture a = await tester.startGesture(pa, pointer: 1);
+    final TestGesture b = await tester.startGesture(pb, pointer: 2);
     final TestGesture c = await tester.startGesture(center + const Offset(0, 100), pointer: 3);
     await c.moveBy(const Offset(0, 50));
     await tester.pump();
-    expect(scales, isEmpty);
+    expect(updates, isEmpty);
 
     await b.moveBy(const Offset(50, 0));
     await tester.pump();
-    expect(scales.single, closeTo(1.5, 1e-9));
+    expect(updates.single.pair, (pa, pb + const Offset(50, 0)));
 
     for(final g in [a, b, c]) await g.up();
     await tester.pump();
     expect((starts, ends), (1, 1));
   });
 
-  testWidgets('para startuje z palców w jednym punkcie: skala od pierwszego rozsunięcia', (tester) async {
+  testWidgets('para startuje z palców w jednym punkcie: start pary od pierwszego rozsunięcia', (tester) async {
     await tester.pumpWidget(detector(_area));
     final Offset center = tester.getCenter(find.byType(ColoredBox));
 
@@ -196,25 +191,8 @@ void main(){
     await b.moveBy(const Offset(40, 0));
     await b.moveBy(const Offset(40, 0));
     await tester.pump();
-    expect(scales.single, closeTo(2, 1e-9));
-
-    await a.up();
-    await b.up();
-    await tester.pump();
-  });
-
-  testWidgets('punkt ogniskowy: środek pary, na ekranie', (tester) async {
-    await tester.pumpWidget(detector(_area));
-    final Offset center = tester.getCenter(find.byType(ColoredBox));
-
-    final TestGesture a = await tester.startGesture(center - const Offset(50, 0), pointer: 1);
-    final TestGesture b = await tester.startGesture(center + const Offset(50, 20), pointer: 2);
-    await tester.pump();
-    expect(focals.single, center + const Offset(0, 10));
-
-    await b.moveBy(const Offset(40, 0));
-    await tester.pump();
-    expect(focals.last, center + const Offset(20, 10));
+    expect(updates.single.pairStart, (center, center + const Offset(40, 0)));
+    expect(updates.single.pair, (center, center + const Offset(80, 0)));
 
     await a.up();
     await b.up();
@@ -248,6 +226,7 @@ void main(){
     await a.up();
     await c.up();
     await tester.pump();
+    expect((starts, ends), (1, 1));
 
     // Następne szczypanie znów od pierwszej pary.
     final TestGesture d = await tester.startGesture(pa, pointer: 4);
@@ -258,32 +237,6 @@ void main(){
     await d.up();
     await e.up();
     await tester.pump();
-  });
-
-  testWidgets('zmiana pary (trzeci palec): punkt ogniskowy i skala bez skoku', (tester) async {
-    await tester.pumpWidget(detector(_area));
-    final Offset center = tester.getCenter(find.byType(ColoredBox));
-
-    final TestGesture a = await tester.startGesture(center - const Offset(50, 0), pointer: 1);
-    final TestGesture b = await tester.startGesture(center + const Offset(50, 0), pointer: 2);
-    final TestGesture c = await tester.startGesture(center + const Offset(0, 100), pointer: 3);
-    await b.moveBy(const Offset(50, 0));
-    await tester.pump();
-    final Offset focal = focals.last;
-    final double scale = scales.last;
-
-    // Puszczony palec z pary: para (a, c), punkt ogniskowy jedzie dalej od starego.
-    await b.up();
-    await c.moveBy(const Offset(0, 1));
-    await tester.pump();
-    expect(focals.last.dx, closeTo(focal.dx, 1e-9));
-    expect(focals.last.dy, closeTo(focal.dy + 0.5, 1e-9));
-    expect(scales.last, closeTo(scale*(Offset(50, 101).distance/Offset(50, 100).distance), 1e-9));
-
-    await a.up();
-    await c.up();
-    await tester.pump();
-    expect((starts, ends), (1, 1));
   });
 
   testWidgets('włączanie i wyłączanie nie przebudowuje dziecka', (tester) async {
@@ -302,7 +255,7 @@ void main(){
     await a.up();
     await b.up();
     await tester.pump();
-    expect((starts, scales.length, ends), (0, 0, 0));
+    expect((starts, updates.length, ends), (0, 0, 0));
 
     await tester.pumpWidget(detector(const _Counter()));
     expect(counter().value, 7);

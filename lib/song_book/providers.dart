@@ -189,26 +189,12 @@ class TextSizeProvider extends ChangeNotifier{
     return changedSize;
   }
 
-  /// Ustawia rozmiar najbliższy [size]: co [fontSizeStep], od
-  /// [Dimen.textSizeLimit] do [maxFontSize] i nie większy, niż mieści się na
-  /// szerokość (wtedy największy mieszczący się, ale nie mniejszy od obecnego).
-  /// Zapamiętany jak z przycisków. Zwraca, czy rozmiar się zmienił.
-  bool setSize(double size, DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}) =>
-      preview(song, chordsVisible: chordsVisible, textScaler: textScaler)?.commit(size) ?? false;
-
-  /// [setSize] na czas jednego gestu (np. szczypania): rozmiar liczony od
-  /// obecnego, pomiary szerokości raz na gest — ustawiać można co klatkę.
-  /// `null`, gdy rozmiaru jeszcze nie policzono.
-  TextSizePreview? preview(DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
+  /// Zmiana rozmiaru na czas jednego gestu (np. szczypania), od obecnego
+  /// rozmiaru. `null`, gdy rozmiaru jeszcze nie policzono.
+  TextSizeSession? startResize(DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
     final double? current = currentValue;
     if(current == null) return null;
-    return TextSizePreview._(this, song, current, _maxWidth, chordsVisible, textScaler ?? _textScaler);
-  }
-
-  void _commit(double size){
-    _value[_maxWidth] = size;
-    _wantedValue[_maxWidth] = size;
-    notifyListeners();
+    return TextSizeSession._(this, song, current, chordsVisible, textScaler ?? _textScaler);
   }
 
   static double _snap(double size) => (size/fontSizeStep).round()*fontSizeStep;
@@ -316,35 +302,68 @@ class TextSizeProvider extends ChangeNotifier{
 
 }
 
-/// [TextSizeProvider.setSize] na czas jednego gestu: rozmiar liczony od
-/// rozmiaru z chwili utworzenia ([start]). Pomiary szerokości zapamiętuje —
-/// każdy krok rozmiaru mierzony najwyżej raz, więc pytać i ustawiać można
-/// co klatkę.
-class TextSizePreview{
+/// Zmiana rozmiaru na czas jednego gestu ([TextSizeProvider.startResize]):
+/// [set] można wołać co klatkę — pomiary szerokości zapamiętuje, każdy krok
+/// rozmiaru mierzony najwyżej raz.
+class TextSizeSession{
 
   final TextSizeProvider _provider;
-  final DisplayedSong song;
-  final double start;
-  final double _maxWidth;
+  final DisplayedSong _song;
   final bool _chordsVisible;
   final TextScaler _textScaler;
 
-  /// Największy sprawdzony rozmiar, który się mieści (nie mniejszy od [start]).
-  double _fitted;
+  /// Rozmiar na starcie gestu.
+  final double start;
+
+  /// Rozmiar, od którego liczone jest powiększanie (w górę nie mniej niż
+  /// on): ze startu albo ze zmiany z zewnątrz.
+  late double _base;
+  late double _maxWidth;
+  /// Największy sprawdzony rozmiar, który się mieści (nie mniejszy od [_base]).
+  late double _fitted;
   /// Najmniejszy sprawdzony rozmiar, przy którym tekst się zawija.
   double? _wraps;
-  /// Ostatni ustawiony przez [commit]; `null` — jeszcze nic.
-  double? _committed;
+  /// Rozmiar w [TextSizeProvider] po ostatnim [set].
+  late double _current;
 
-  TextSizePreview._(this._provider, this.song, this.start, this._maxWidth, this._chordsVisible, this._textScaler):
-    _fitted = start;
+  TextSizeSession._(this._provider, this._song, this.start, this._chordsVisible, this._textScaler){
+    _restart(start);
+  }
 
-  /// Rozmiar najbliższy [size]: co [TextSizeProvider.fontSizeStep], od
-  /// [Dimen.textSizeLimit] do [TextSizeProvider.maxFontSize] i w górę nie
-  /// dalej, niż mieści się na szerokość (ale nie mniej niż [start]).
-  double sizeFor(double size){
+  /// Czy rozmiar jest inny niż na starcie gestu.
+  bool get changed{
+    final double? now = _provider.currentValue;
+    return now != null && now != start;
+  }
+
+  /// Ustawia w [TextSizeProvider] rozmiar najbliższy [size]: co
+  /// [TextSizeProvider.fontSizeStep], od [Dimen.textSizeLimit] do
+  /// [TextSizeProvider.maxFontSize] i w górę nie dalej, niż mieści się na
+  /// szerokość (ale nie mniej niż rozmiar, od którego gest ruszył). Gdy
+  /// rozmiar lub szerokość zmieniły się z zewnątrz — liczy od nich. Zwraca,
+  /// czy rozmiar się zmienił.
+  bool set(double size){
+    final double? current = _provider.currentValue;
+    if(current == null) return false;
+    if(current != _current || _provider.maxWidth != _maxWidth) _restart(current);
+    final double target = _sizeFor(size);
+    if(target == _current) return false;
+    _provider.value = target;
+    _current = target;
+    return true;
+  }
+
+  void _restart(double size){
+    _base = size;
+    _current = size;
+    _fitted = size;
+    _wraps = null;
+    _maxWidth = _provider.maxWidth;
+  }
+
+  double _sizeFor(double size){
     final double target = TextSizeProvider._snap(size).clamp(Dimen.textSizeLimit, TextSizeProvider.maxFontSize);
-    if(target <= start) return target;
+    if(target <= _base) return target;
     // W górę krok po kroku, od ostatniego sprawdzonego.
     while(_wraps == null && _fitted < target){
       final double next = (_fitted/TextSizeProvider.fontSizeStep).floor()*TextSizeProvider.fontSizeStep + TextSizeProvider.fontSizeStep;
@@ -358,27 +377,11 @@ class TextSizePreview{
   bool _wrapsAt(double fontSize) => TextSizeProvider._lyricsWrap(
     maxWidth: _maxWidth,
     textScaler: _textScaler,
-    text: song.content.text,
-    chords: _chordsVisible? song.chords: null,
-    nums: song.content.lineNumStr,
+    text: _song.content.text,
+    chords: _chordsVisible? _song.chords: null,
+    nums: _song.content.lineNumStr,
     fontSize: fontSize,
   );
-
-  /// Ustawia [sizeFor] w [TextSizeProvider] jak [TextSizeProvider.setSize].
-  /// Gdy rozmiar lub szerokość zmieniły się z zewnątrz (nie przez [commit])
-  /// — liczy od nowa. Zwraca, czy rozmiar się zmienił.
-  bool commit(double size){
-    final double current = _committed ?? start;
-    if(_provider.currentValue != current || _provider._maxWidth != _maxWidth){
-      final TextSizePreview? fresh = _provider.preview(song, chordsVisible: _chordsVisible, textScaler: _textScaler);
-      return fresh != null && fresh.commit(size);
-    }
-    final double target = sizeFor(size);
-    if(target == current) return false;
-    _provider._commit(target);
-    _committed = target;
-    return true;
-  }
 
 }
 
