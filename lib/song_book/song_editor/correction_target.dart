@@ -6,7 +6,7 @@ library;
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 
-import 'song_raw.dart';
+import 'song_draft.dart';
 
 /// Którą piosenkę z [index] [song] **deklaruje**, że poprawia — albo `null`,
 /// gdy nic nie deklaruje albo pierwowzoru nie ma w indeksie.
@@ -17,7 +17,7 @@ import 'song_raw.dart';
 /// pamięta, z czego powstała). Sama kolizja id deklaracją **nie jest** — nowa
 /// piosenka o zajętym id to konflikt, nie poprawka; o nim mówi dowód
 /// [SameId] w [SimilarityIndex.matches].
-T? correctionTargetOf<T>(SongRaw song, SongIdLookup<T> index) =>
+T? correctionTargetOf<T>(SongDraft song, SongIdLookup<T> index) =>
     correctionTargetLookupOf(song, index)?.song;
 
 /// To samo, co [correctionTargetOf], plus **czy to domysł**: pierwowzór
@@ -25,7 +25,7 @@ T? correctionTargetOf<T>(SongRaw song, SongIdLookup<T> index) =>
 /// albo cel, który piosenkomat sam zgadł (`correction_target_guessed`).
 /// Przy kilku pasujących bez wykonawcy nic nie wybieramy — `null`.
 ({T song, bool guessed})? correctionTargetLookupOf<T>(
-    SongRaw song, SongIdLookup<T> index) {
+    SongDraft song, SongIdLookup<T> index) {
   final data = song.piosenkomatData;
   final basedOnSongId = song.basedOnSongId;
 

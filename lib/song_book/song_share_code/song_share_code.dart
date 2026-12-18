@@ -78,7 +78,7 @@ class SongShareCode{
     return jsonEncode(result);
   }
 
-  /// Mapa piosenki (bez id, jak `SongRaw.toApiJsonMap(withId: false)`) → kod.
+  /// Mapa piosenki (bez id, jak `Song.toMap`) → kod.
   ///
   /// Trwa rząd dziesiątek–setek milisekund i zajmuje kilkanaście MB: w
   /// aplikacji wołać poza wątkiem UI (`Isolate.run`).
@@ -90,15 +90,15 @@ class SongShareCode{
   /// Kod → mapa piosenki. Przyjmuje też stary format (base64 JSON-a).
   ///
   /// Rzuca [FormatException], gdy to nie jest kod piosenki.
-  static Map<String, dynamic> decode(String code){
-    code = code.trim();
+  static Map<String, dynamic> decode(String shareCode){
+    shareCode = shareCode.trim();
     final Object? json;
     try {
-      if (code.startsWith(prefix)) {
-        final bytes = _compressor.decompress(QrAlphanumeric.decode(code.substring(prefix.length)));
+      if (shareCode.startsWith(prefix)) {
+        final bytes = _compressor.decompress(QrAlphanumeric.decode(shareCode.substring(prefix.length)));
         json = jsonDecode(utf8.decode(bytes));
       } else {
-        json = jsonDecode(utf8.decode(base64.decode(code)));
+        json = jsonDecode(utf8.decode(base64.decode(shareCode)));
       }
     } on FormatException {
       rethrow;
@@ -116,9 +116,9 @@ class SongShareCode{
 
   /// Kod QR w trybie alfanumerycznym, najmniejszej wersji, w której kod się
   /// mieści. `null`, gdy kod nie mieści się nawet w największym QR.
-  static QrCode? qrCode(String code, {int errorCorrectLevel = QrErrorCorrectLevel.L}){
+  static QrCode? qrCode(String shareCode, {int errorCorrectLevel = QrErrorCorrectLevel.L}){
     for(int version = 1; version <= 40; version++){
-      final qr = QrCode(version, errorCorrectLevel)..addAlphaNumeric(code);
+      final qr = QrCode(version, errorCorrectLevel)..addAlphaNumeric(shareCode);
       try{
         // Zbyt mała wersja rzuca już przy układaniu danych, przed maskowaniem.
         QrImage(qr);

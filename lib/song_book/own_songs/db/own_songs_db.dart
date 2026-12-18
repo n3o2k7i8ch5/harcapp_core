@@ -6,20 +6,26 @@ import '../../db/song_headers.dart';
 import '../../db/song_search_index.dart';
 import '../../db/song_rows.dart';
 import '../../db/songs_schema.dart';
-import '../own_song_code.dart';
+import '../own_song_json.dart';
 import 'own_songs_db.drift.dart';
 
 export '../../db/songs_schema.dart';
 
-/// Kody piosenek własnych — źródło prawdy bazy [OwnSongsDb]. Kod to mapa
-/// piosenki w JSON (format wymiany, `own_song_code.dart`); wiersz na
-/// piosenkę, także na taką, której kodu nie da się odczytać.
-@DataClassName('OwnSongCodeRow')
-class OwnSongCodes extends Table{
+/// JSON-y piosenek własnych — źródło prawdy bazy [OwnSongsDb]: mapa
+/// piosenki w JSON (format wymiany, `own_song_json.dart`); wiersz na
+/// piosenkę, także na taką, której JSON-a nie da się odczytać.
+@DataClassName('OwnSongJsonRow')
+class OwnSongJsons extends Table{
+  // Nazwy w SQL (i w JSON-ie wiersza) z dawnego „kodu piosenki” — plik
+  // bazy już je ma.
+  @override
+  String get tableName => 'own_song_codes';
+
   TextColumn get id => text()();
-  TextColumn get code => text()();
-  /// Kodu nie da się odczytać ([ownSongFromCode]): piosenki nie ma
-  /// w tabelach piosenek, ale kod zostaje — może go odczytać nowsza apka.
+  @JsonKey('code')
+  TextColumn get songJson => text().named('code')();
+  /// JSON-a nie da się odczytać ([ownSongFromJson]): piosenki nie ma
+  /// w tabelach piosenek, ale JSON zostaje — może go odczytać nowsza apka.
   BoolColumn get broken => boolean()();
 
   @override
@@ -27,14 +33,14 @@ class OwnSongCodes extends Table{
 }
 
 /// Piosenki własne w osobnym pliku (plik śpiewnika podmienia każda
-/// aktualizacja apki). Źródłem prawdy są kody ([OwnSongCodes]); tabele
-/// wspólnego schematu ([SongTables]) i indeks szukania to tylko indeks z kodów
-/// (spis, nagłówki, szukanie). Pełną piosenkę czyta się z kodu (tabele oddają
-/// ją ze stratą — `songs_schema.dart`). Indeks piszą tylko [writeCodes],
-/// [addMissingCodes] i [deleteCode], w jednej transakcji z kodem; piosenka
+/// aktualizacja apki). Źródłem prawdy są JSON-y ([OwnSongJsons]); tabele
+/// wspólnego schematu ([SongTables]) i indeks szukania to tylko indeks z JSON-ów
+/// (spis, nagłówki, szukanie). Pełną piosenkę czyta się z JSON-a (tabele oddają
+/// ją ze stratą — `songs_schema.dart`). Indeks piszą tylko [writeSongJsons],
+/// [addMissingSongJsons] i [deleteSong], w jednej transakcji z JSON-em; piosenka
 /// w indeksie jest zawsze usuwana i wstawiana od nowa.
 @DriftDatabase(
-  tables: [Songs, SongIndex, SongParts, SongContributors, OwnSongCodes],
+  tables: [Songs, SongIndex, SongParts, SongContributors, OwnSongJsons],
   views: [SongHeaders],
   daos: [SongTables],
 )
@@ -42,8 +48,8 @@ class OwnSongsDb extends $OwnSongsDb{
 
   /// Wersja schematu. Podbić przy zmianie wspólnego schematu
   /// (`songs_schema.dart`) albo tego, co z piosenki liczy indeks (`songRows`,
-  /// `songSearchRows`) — indeks przebuduje się z kodów ([_rebuildIndex]).
-  /// Format kodów zmienia tylko kodek (`Song.fromMap`); zmiana tabeli kodów
+  /// `songSearchRows`) — indeks przebuduje się z JSON-ów ([_rebuildIndex]).
+  /// Format JSON-ów zmienia tylko kodek (`Song.fromMap`); zmiana tabeli JSON-ów
   /// wymaga osobnego kroku w [migration].
   static const int schema = 1;
 
@@ -62,71 +68,71 @@ class OwnSongsDb extends $OwnSongsDb{
     beforeOpen: (details) => songTables.applyPragmas(),
   );
 
-  /// Kod piosenki [id], którą da się odczytać; `null`, gdy jej nie ma albo
-  /// jej kod jest zepsuty.
-  Future<String?> code(String id) async => (await (select(ownSongCodes)
+  /// JSON piosenki [id], którą da się odczytać; `null`, gdy jej nie ma albo
+  /// jej JSON jest zepsuty.
+  Future<String?> songJson(String id) async => (await (select(ownSongJsons)
     ..where((c) => c.id.equals(id) & c.broken.not())
-  ).getSingleOrNull())?.code;
+  ).getSingleOrNull())?.songJson;
 
-  /// Kody wszystkich piosenek, które da się odczytać: id → kod.
-  Future<Map<String, String>> codes() async => {
-    for(final row in await (select(ownSongCodes)..where((c) => c.broken.not())).get())
-      row.id: row.code,
+  /// JSON-y wszystkich piosenek, które da się odczytać: id → JSON.
+  Future<Map<String, String>> songJsons() async => {
+    for(final row in await (select(ownSongJsons)..where((c) => c.broken.not())).get())
+      row.id: row.songJson,
   };
 
-  /// Id piosenek, których kodu nie da się odczytać ([OwnSongCodes.broken]).
+  /// Id piosenek, których JSON-a nie da się odczytać ([OwnSongJsons.broken]).
   Future<List<String>> brokenIds() async => [
-    for(final row in await (select(ownSongCodes)..where((c) => c.broken)).get()) row.id,
+    for(final row in await (select(ownSongJsons)..where((c) => c.broken)).get()) row.id,
   ];
 
   /// Nagłówki z indeksu, w kolejności indeksu ([readSongHeaders]).
-  /// Bez pełnej piosenki z tabel (strata) — czytaj z [code].
+  /// Bez pełnej piosenki z tabel (strata) — czytaj z [songJson].
   Future<({List<SongHeader> headers, List<String> errors})> readHeaders() => readSongHeaders(songTables);
 
-  /// Szukanie w indeksie piosenek z [pools] ([searchSongs]).
+  /// Szukanie w indeksie piosenek z [pools] ([searchSongIndex]).
   Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) =>
-      searchSongs(songTables, phrase, pools: pools);
+      searchSongIndex(songTables, phrase, pools: pools);
 
-  /// Zapisuje [codes] (id → kod) — nowe i zmienione piosenki — w jednej
-  /// transakcji: wszystkie albo żaden. Kod, którego nie da się odczytać,
-  /// też jest zapisany, z [OwnSongCodes.broken].
-  Future<void> writeCodes(Map<String, String> codes) => batch((b) => _replace(b, codes));
+  /// Zapisuje [songJsons] (id → JSON) — nowe i zmienione piosenki — w jednej
+  /// transakcji: wszystkie albo żaden. JSON, którego nie da się odczytać,
+  /// też jest zapisany, z [OwnSongJsons.broken].
+  Future<void> writeSongJsons(Map<String, String> songJsons) => batch((b) => _replace(b, songJsons));
 
-  /// [writeCodes] tylko dla id, których w bazie jeszcze nie ma — kod
+  /// [writeSongJsons] tylko dla id, których w bazie jeszcze nie ma — JSON
   /// w bazie wygrywa. Zwraca id dopisanych.
-  Future<Set<String>> addMissingCodes(Map<String, String> codes) async {
-    if(codes.isEmpty) return const {};
+  Future<Set<String>> addMissingSongJsons(Map<String, String> songJsons) async {
+    if(songJsons.isEmpty) return const {};
     return transaction(() async {
-      // Wszystkie id, a nie `IN (…)` z id [codes]: bez limitu parametrów
+      // Wszystkie id, a nie `IN (…)` z id [songJsons]: bez limitu parametrów
       // zapytania, a przy przenoszeniu całego pliku i tak to prawie wszystko.
       final Set<String> existing = {
-        for(final row in await (selectOnly(ownSongCodes)..addColumns([ownSongCodes.id])).get())
-          row.read(ownSongCodes.id)!,
+        for(final row in await (selectOnly(ownSongJsons)..addColumns([ownSongJsons.id])).get())
+          row.read(ownSongJsons.id)!,
       };
-      final Map<String, String> missing = {...codes}..removeWhere((id, _) => existing.contains(id));
+      final Map<String, String> missing = {...songJsons}..removeWhere((id, _) => existing.contains(id));
       await batch((b) => _replace(b, missing));
       return missing.keys.toSet();
     });
   }
 
-  /// Usuwa piosenkę [id] — kod i indeks. `false`, gdy jej nie było.
-  Future<bool> deleteCode(String id) => transaction(() async {
+  /// Usuwa piosenkę [id] — JSON i indeks. `false`, gdy jej nie było.
+  Future<bool> deleteSong(String id) => transaction(() async {
     await (delete(songTables.songs)..where((s) => s.id.equals(id))).go();
-    return await (delete(ownSongCodes)..where((c) => c.id.equals(id))).go() > 0;
+    return await (delete(ownSongJsons)..where((c) => c.id.equals(id))).go() > 0;
   });
 
-  /// Jedyny zapis kodów i indeksu. Piosenkę w indeksie najpierw usuwa —
+  /// Jedyny zapis JSON-ów i indeksu. Piosenkę w indeksie najpierw usuwa —
   /// kaskada kluczy obcych i wyzwalacz czyszczą jej części, osoby, indeks
   /// i wiersze szukania — potem wstawia od nowa.
-  void _replace(Batch batch, Map<String, String> codes){
-    if(codes.isEmpty) return;
+  void _replace(Batch batch, Map<String, String> songJsons){
+    if(songJsons.isEmpty) return;
     final Map<String, Song?> songs = {
-      for(final MapEntry(key: id, value: code) in codes.entries) id: _songOrNull(id, code),
+      for(final MapEntry(key: id, value: songJson) in songJsons.entries) id: _songOrNull(id, songJson),
     };
-    batch.deleteWhere(songTables.songs, (s) => s.id.isIn(codes.keys));
-    batch.insertAll(ownSongCodes, [
-      for(final MapEntry(key: id, value: code) in codes.entries)
-        OwnSongCodesCompanion.insert(id: id, code: code, broken: songs[id] == null),
+    batch.deleteWhere(songTables.songs, (s) => s.id.isIn(songJsons.keys));
+    batch.insertAll(ownSongJsons, [
+      for(final MapEntry(key: id, value: songJson) in songJsons.entries)
+        OwnSongJsonsCompanion.insert(id: id, songJson: songJson, broken: songs[id] == null),
     ], mode: InsertMode.insertOrReplace);
     // Kolejność własnych liczy się przy odczycie (alfabetycznie), nie w bazie.
     insertSongRows(batch, songTables, [
@@ -134,29 +140,29 @@ class OwnSongsDb extends $OwnSongsDb{
     ]);
   }
 
-  static Song? _songOrNull(String id, String code){
+  static Song? _songOrNull(String id, String songJson){
     try {
-      return ownSongFromCode(id, code);
+      return ownSongFromJson(id, songJson);
     } on Object {
       return null;
     }
   }
 
-  /// Odbudowuje indeks z kodów: usuwa wszystko poza tabelą kodów (tabele
+  /// Odbudowuje indeks z JSON-ów: usuwa wszystko poza tabelą JSON-ów (tabele
   /// piosenek, widoki, wyzwalacze, indeks szukania — także obiekty, których
-  /// nowy schemat już nie ma), zakłada je w nowym schemacie i czyta kody
+  /// nowy schemat już nie ma), zakłada je w nowym schemacie i czyta JSON-y
   /// jeszcze raz, także zepsute (nowsza apka mogła nauczyć się je czytać).
   Future<void> _rebuildIndex(Migrator m) => transaction(() async {
     await songTables.dropSearchIndex();
-    await _dropAllBut(ownSongCodes.actualTableName);
+    await _dropAllBut(ownSongJsons.actualTableName);
     for(final entity in allSchemaEntities)
-      if(entity != ownSongCodes) await m.create(entity);
+      if(entity != ownSongJsons) await m.create(entity);
     await songTables.createSearchIndex();
 
-    final Map<String, String> codes = {
-      for(final row in await select(ownSongCodes).get()) row.id: row.code,
+    final Map<String, String> songJsons = {
+      for(final row in await select(ownSongJsons).get()) row.id: row.songJson,
     };
-    await batch((b) => _replace(b, codes));
+    await batch((b) => _replace(b, songJsons));
   });
 
   /// Usuwa wszystko poza tabelą [keep] (z jej indeksami i wyzwalaczami)

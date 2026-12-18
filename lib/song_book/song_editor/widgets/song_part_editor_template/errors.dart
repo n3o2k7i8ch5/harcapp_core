@@ -2,19 +2,14 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../common.dart';
+import '../../song_part_errors.dart';
 import 'providers.dart';
 
-const int MAX_CHORDS_IN_LINE = 8;
-const int MAX_TEXT_LINE_LENGTH = 52;
+export '../../song_part_errors.dart';
 
-isChordMissing(String text, String? chords) => text.length>0 && (chords == null || chords.length==0);
-
-int handleAllErrors(BuildContext context){
-  int errCount = 0;
-  errCount += TextTooLongError.handleNotifyErrorsFrom(context);
-  errCount += ChordsMissingError.handleNotifyErrorsFrom(context);
-  
-  return errCount;
+void handleAllErrors(BuildContext context){
+  TextTooLongError.handleNotifyErrorsFrom(context);
+  ChordsMissingError.handleNotifyErrorsFrom(context);
 }
 
 abstract class SongEditError{
@@ -58,18 +53,6 @@ class ChordsMissingError extends SongEditError{
     return errProv.length;
   }
 
-  static bool hasError(String text, String chords){
-
-    List<String> textLines = text.split('\n');
-    List<String> chordsLines = chords.split('\n');
-
-    for(int i=0; i<textLines.length; i++)
-      if (isChordMissing(textLines[i], i<chordsLines.length?chordsLines[i]:null))
-        return true;
-
-    return false;
-  }
-
 }
 
 class TextTooLongError extends SongEditError{
@@ -98,17 +81,6 @@ class TextTooLongError extends SongEditError{
     return errProv.length;
 
   }
-
-  static bool hasError(String text, String chords){
-
-    List<String> textLines = text.split('\n');
-
-    for(int i=0; i<textLines.length; i++)
-      if(textLines[i].length>MAX_TEXT_LINE_LENGTH)
-        return true;
-
-    return false;
-  }
 }
 
 class AnyError extends StatelessWidget{
@@ -126,6 +98,3 @@ class AnyError extends StatelessWidget{
   );
 
 }
-
-bool hasAnyErrors(String text, String chords) =>
-  ChordsMissingError.hasError(text, chords) || TextTooLongError.hasError(text, chords);

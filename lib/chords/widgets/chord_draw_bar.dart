@@ -6,6 +6,7 @@ import 'package:harcapp_core/values/dimen.dart';
 
 import '../model/chord.dart';
 import '../model/chord_lookup.dart';
+import '../model/chords_text.dart';
 import '../model/instrument.dart';
 import 'chord_diagram.dart';
 
@@ -21,9 +22,9 @@ class ChordDrawBar extends StatelessWidget{
   final String chords;
   final Color background;
 
-  /// The colour the chords fade into at the edges where the bar scrolls: the
-  /// one it lies on. By default the [background], or the page's if that is
-  /// transparent.
+  /// Kolor, w który akordy blakną na brzegach, gdzie pasek się przewija: ten,
+  /// na którym leży. Domyślnie [background], albo tło strony, jeśli jest
+  /// przezroczyste.
   final Color? fadeColor;
   final Color? chordColor;
   final double elevation;
@@ -54,8 +55,8 @@ class ChordDrawBar extends StatelessWidget{
   @override
   Widget build(BuildContext context) {
 
-    // Each chord once, as the instrument has it (a ukulele has no `C7`, so
-    // `C` and `C7` are one diagram on it).
+    // Każdy akord raz, tak jak ma go instrument (ukulele nie ma `C7`, więc
+    // `C` i `C7` to na nim jeden diagram).
     final seen = <String>{};
     final diagrams = [
       for (final name in splitChordNames(chords))

@@ -102,7 +102,10 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    `out/run/`:
    - `report.txt`, `plan.json`, `drafts.json` (co narzędzie wpisało do szkiców),
    - `candidates-new.hrcpsng`, `candidates-correction.hrcpsng` — o ile coś do nich
-     poszło,
+     poszło (`.hrcpsng` to zip z YAML-ami piosenek, jak w śpiewniku; pliki
+     przebiegu sprzed zipa — jeden JSON — też się wczytują, a własne
+     `candidates-*` i `final-*` przepisuje na zip `review --push`
+     i `finalize --push`),
    - puste `reviewed-*.hrcpsng` — miejsca na eksport po przeglądzie.
    ####
 2. **Przegląd na stronie.**  
@@ -135,7 +138,8 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    `dart run tool/published_songs.dart import out/run/final-*.hrcpsng` — piosenki
    trafiają jako pliki YAML do `songs/official` (`oc!_…` do `songs/hidden`),
    a plik bazy `assets/songs/published_songs.db` generuje się od nowa. Poprawki
-   podmieniają plik o tym samym id — listę „podmień” wypisuje `review`.
+   podmieniają plik o tym samym id — listę „podmień” wypisuje `review`. Oba
+   pliki to jeden import: błąd w którymkolwiek → nic nie zapisane.
    Commitujesz YAML-e razem z wygenerowanym plikiem.
    ####
 5. **Domknięcie.**  
@@ -278,7 +282,7 @@ song/
   wątku**, i bez zgłoszeń ze strony (`[hrcpsng/web]` w temacie) — te odpadają
   już w query, więc nie zajmują miejsc w `-n`. Innych mejli narzędzie nie czyta
   i nie etykietuje.
-- **Zgłoszenie = wątek.** Reprezentantem jest najnowsza wiadomość z własnym kodem
+- **Zgłoszenie = wątek.** Reprezentantem jest najnowsza wiadomość z własnym JSON-em
   piosenki (nie z cytatu) od nadawcy ≠ skrzynka HarcApp; gdy takiej nie ma poza
   pierwszą — pierwsza. Pozostałe wiadomości to dopiski. Etykiety idą na cały wątek.
 - `song/auto` zawsze towarzyszy jednej etykiecie stanu. Twoje decyzje to te bez `auto`.
@@ -415,23 +419,38 @@ autora, więc brak chwytów czy YouTube blokuje w każdej wersji apki.
 
 ### Pole `piosenkomat`
 
-Wszystko jedzie w polu `piosenkomat` piosenki (obok `tags`, ale to nie tagi —
-tagi widzi użytkownik apki):
+Wszystko jedzie w polu `piosenkomat` w YAML-u piosenki (obok `tags`, ale to nie
+tagi — tagi widzi użytkownik apki):
 
-```json
-"piosenkomat": {
-  "format": 1,
-  "kind": "correction", "old_app": true, "sent_at": "…",
-  "app_version": "2.4.1",
-  "sender": "jan@example.com", "sender_is_contributor": false,
-  "conversation": [{"text": "…", "at": "…"}, {"text": "…", "ours": true}],
-  "correction_message": "…",
-  "correction_target": "o!_plonie_ognisko", "correction_target_guessed": true,
-  "thread_id": "17a6…", "run": "run-…",
-  "issues": [{"issue": "no-consent"}, {"issue": "guessed-correction-target", "detail": "…"}],
-  "rejected": true, "review_note": "…"
-}
+```yaml
+piosenkomat:
+  format: 1
+  kind: correction
+  old_app: true
+  sent_at: "…"
+  app_version: 2.4.1
+  sender: jan@example.com
+  sender_is_contributor: false
+  conversation:
+    - text: …
+      at: "…"
+    - text: …
+      ours: true
+  correction_message: …
+  correction_target: o!_plonie_ognisko
+  correction_target_guessed: true
+  thread_id: 17a6…
+  run: run-…
+  issues:
+    - issue: no-consent
+    - issue: guessed-correction-target
+      detail: …
+  rejected: true
+  review_note: …
 ```
+
+Import do śpiewnika (`tool/published_songs.dart import`) plik z tym polem
+odrzuca — do śpiewnika idzie `final-*`, nie `reviewed-*`.
 
 **`format`** to wersja samego śladu — kontraktu między narzędziem a stroną.
 Ślad jedzie tam i z powrotem (narzędzie → `candidates-*` → edytor →
@@ -467,7 +486,7 @@ Deklaracja liczy się tylko w poprawce (piosenka przerobiona z cudzej i wysłana
 jako nowa też pamięta pierwowzór — to nie deklaracja) i tylko wtedy, gdy wskazane
 id **jest** w śpiewniku; inaczej to brak celu (`no-target-in-app`), nie cel.
 
-Oba pola nigdy nie jadą do śpiewnika: `toApiJsonMap` wypuszcza je tylko
+Oba pola nigdy nie jadą do śpiewnika: `SongDraft.toMap` wypuszcza je tylko
 na życzenie narzędzia, a `review --push` zdejmuje je w `final-*` — razem z pamięcią
 o pierwowzorze w samej piosence (`based_on_song_id`).
 
@@ -515,7 +534,7 @@ Nowa piosenka rozbita na stronie na dwie wchodzi cała. **Bezpieczniki**
 (`--force` przechodzi): eksport bez żadnej piosenki, odrzucona ponad połowa.
 
 **`final-*`** to `reviewed-*` bez pola `piosenkomat`. Przy poprawkach `review`
-ustawia `id = correction_target` — apka referencjonuje piosenki po `lclId`
+ustawia `id = correction_target` — apka referencjonuje piosenki po `id`
 (ulubione, albumy, oceny), więc poprawiony tytuł nie może zmienić id — i wypisuje
 listę „co podmienić”. Cel zgadnięty dostaje w tej liście dopisek, bo podmiana po
 złym id kosztuje cudzą piosenkę.
@@ -680,9 +699,10 @@ W komentarzach na końcu pliku:
 
 ## Dev
 
-Parser ciągnie `SongRaw`, a ten Fluttera, więc `dart run` nie działa. `./piosenkomat`
-odpala pod spodem `flutter test test/cli_harness.dart`, stąd prefiks `Shell:`
-w wyjściu. Testy: `flutter test` w `tool/piosenkomat`.
+Narzędzie to czysty Dart: `./piosenkomat` odpala pod spodem `dart run
+bin/piosenkomat.dart` (Dart z Fluttera — `harcapp_core` zależy od Fluttera,
+choć to, czego używa narzędzie, go nie importuje). Testy: `dart test`
+w `tool/piosenkomat`.
 
 Komendy łączą się ze skrzynką przez `Mailbox` (`mailbox.dart`); `GmailMailbox`
 to prawdziwy Gmail, a testy podstawiają `FakeMailbox` (`test/fake_mailbox.dart`)

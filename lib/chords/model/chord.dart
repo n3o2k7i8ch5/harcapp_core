@@ -2,20 +2,20 @@ import 'dart:math';
 
 import 'package:flutter/foundation.dart';
 
-/// A chord diagram: where to put the fingers on a fretted instrument.
+/// Diagram akordu: gdzie położyć palce na instrumencie z progami.
 abstract class Chord{
 
   final String name;
 
-  /// The fret the index finger lies across all the strings at, 0 for none.
+  /// Próg, w którym palec wskazujący leży na wszystkich strunach, 0 gdy brak.
   final int bar;
 
-  /// Per string, from the lowest sounding one: the fret pressed, 0 for a string
-  /// that is not pressed (open, muted, or under the barre).
+  /// Na strunę, od najniższej brzmiącej: wciśnięty próg, 0 dla struny, która
+  /// nie jest wciśnięta (pustej, wytłumionej lub pod barré).
   final List<int> strings;
 
-  /// Per string, in the same order: the finger that presses it, 1 index, 2
-  /// middle, 3 ring, 4 little finger; 0 for a string that is not pressed.
+  /// Na strunę, w tej samej kolejności: palec, który ją wciska, 1 wskazujący, 2
+  /// środkowy, 3 serdeczny, 4 mały; 0 dla struny niewciśniętej.
   final List<int> fingers;
 
   const Chord(this.name, this.bar, this.strings, this.fingers);
@@ -35,9 +35,8 @@ abstract class Chord{
     return nearestDotPostion;
   }
 
-  /// This chord with its strings and barre moved down so that the first
-  /// fret pressed is the first fret of a diagram: the fingers stay as they
-  /// are.
+  /// Ten akord przesunięty w dół tak, by pierwszy wciśnięty próg wypadł na
+  /// pierwszym progu diagramu (palce bez zmian).
   Chord shiftToFirstDot(){
     final pos = nearestDotPosition - 1;
     return withFrets(
@@ -46,7 +45,7 @@ abstract class Chord{
     );
   }
 
-  /// This chord with other [bar] and [strings] (same name and fingers).
+  /// Ten akord z innym [bar] i [strings] (ta sama nazwa i palce).
   @protected
   Chord withFrets(int bar, List<int> strings);
 }

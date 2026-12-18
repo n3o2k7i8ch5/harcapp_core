@@ -11,10 +11,10 @@ abstract interface class OwnSongStore implements SongStore{
   /// się skończy.
   Stream<Set<String>> get changes;
 
-  /// Kod piosenki tak, jak leży w źródle — dokładnie ten zapisany
+  /// JSON piosenki tak, jak leży w źródle — dokładnie ten zapisany
   /// (synchronizacja wysyła go bez zmian). `null`, gdy piosenki nie ma albo
-  /// jej kodu nie da się odczytać.
-  Future<String?> code(String id);
+  /// jej JSON-a nie da się odczytać.
+  Future<String?> songJson(String id);
 
   /// Zapisuje piosenkę (nową lub zmienioną); po zapisie spis jest aktualny.
   /// Nieudany zapis rzuca i nic nie zmienia; rzuca też przy id z przedrostkiem
@@ -25,7 +25,7 @@ abstract interface class OwnSongStore implements SongStore{
   /// żadna nie jest zapisana.
   Future<void> saveAll(Iterable<Song> songs);
 
-  /// Usuwa piosenkę, także taką, której kodu nie da się odczytać (jest
+  /// Usuwa piosenkę, także taką, której JSON-a nie da się odczytać (jest
   /// w [errors]). `false`, gdy jej nie ma.
   Future<bool> delete(String id);
 

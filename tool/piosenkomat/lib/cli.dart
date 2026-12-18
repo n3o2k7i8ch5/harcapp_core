@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:args/args.dart';
 import 'package:args/command_runner.dart';
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
+import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 import 'package:harcapp_core/values/strings.dart';
 
 import 'commands/command.dart';
@@ -45,6 +45,9 @@ Future<int> runPiosenkomat(List<String> args, {MailboxConnector? connect, String
     return 1;
   } on HrcpsngDuplicateIdError catch (e) {
     stderr.writeln('STOP. ${e.message} — pliku z duplikatami nie zapisuję.');
+    return 1;
+  } on HrcpsngUnprefixedIdError catch (e) {
+    stderr.writeln('STOP. ${e.message} — takiej piosenki nie da się zapisać do pliku.');
     return 1;
   }
 }

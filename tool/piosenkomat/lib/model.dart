@@ -2,13 +2,13 @@ import 'dart:convert';
 
 import 'package:harcapp_core/comm_classes/regexp_email.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
+import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 import 'package:harcapp_core/song_book/mail_quotes.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email_old_app.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/submission/submission_email.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
 import 'package:harcapp_core/values/people/models.dart';
@@ -261,11 +261,11 @@ String labelQuery(String label) => 'label:${labelQueryName(label)}';
 /// … z którąkolwiek z [labels].
 String anyLabelQuery(Iterable<String> labels) => '(${labels.map(labelQuery).join(' OR ')})';
 
-/// Po czym poznać zgłoszenie piosenki (obok [kSongCodeMarker] w treści).
+/// Po czym poznać zgłoszenie piosenki (obok [kSongJsonMarker] w treści).
 /// Inne mejle narzędzie omija szerokim łukiem: nie czyta ich i nie etykietuje.
 const List<String> kSongSubjects = [kNewSongSubject, kCorrectionSubject];
 
-/// Najstarsza apka nie ma [kSongCodeMarker] — JSON wkleja między znaczniki
+/// Najstarsza apka nie ma [kSongJsonMarker] — JSON wkleja między znaczniki
 /// „nie edytuj". Bez tego jej zgłoszenia w ogóle nie wchodziły do kolejki.
 const String kOldAppMarker = 'NIE EDYTUJ PONIŻSZEGO TEKSTU';
 
@@ -286,7 +286,7 @@ final String kQueueQuery = 'in:inbox '
     '(${kSongSubjects.map((s) => 'subject:"$s"').join(' OR ')} '
     'OR subject:"${submissionSubjectTag(SubmissionOrigin.appAndroid)}" '
     'OR filename:$kSubmissionFileExtension '
-    'OR "$kSongCodeMarker" OR "$kOldAppMarker") '
+    'OR "$kSongJsonMarker" OR "$kOldAppMarker") '
     // Zgłoszenia ze strony (temat i załącznik jak z apki) odsiewamy już tu,
     // a nie dopiero po pobraniu: narzędzie ich nie etykietuje, więc stałyby
     // na czele kolejki i zjadały `-n` przy każdym `scan`. Temat bez znacznika
@@ -344,7 +344,7 @@ class ContribMessage {
           || submissionAttachment != null
           || (subject ?? '').contains(kAppSubmissionMarker)
           || kSongSubjects.any((s) => (subject ?? '').contains(s))
-          || body.contains(kSongCodeMarker)
+          || body.contains(kSongJsonMarker)
           || hasOldAppRegion);
 
   /// Mejl może być ze starej apki: ma jej region z JSON-em. Ten sam luźny
@@ -356,13 +356,13 @@ class ContribMessage {
   /// `origin` w pliku) sprawdza `isWebSubmission` w `classify`.
   bool get hasWebSubjectMarker => (subject ?? '').contains(kWebSubmissionMarker);
 
-  /// Czy wiadomość niesie **własny** kod piosenki, nie tylko cytat cudzego.
+  /// Czy wiadomość niesie **własną** piosenkę (JSON, plik), nie tylko cytat cudzej.
   /// Po tym wybieramy reprezentanta wątku: odpowiedź z samym cytatem
   /// oryginału parsuje się do tej samej piosenki, ale nie jest zgłoszeniem.
-  bool get hasOwnSongCode {
+  bool get hasUnquotedSong {
     if (submissionAttachment != null || songAttachment != null) return true;
     final own = withoutQuotedLines(body);
-    return own.contains(kSongCodeMarker) || oldAppSongRegion(own) != null;
+    return own.contains(kSongJsonMarker) || oldAppSongRegion(own) != null;
   }
 
   /// Mejl jako tekst (plik `.eml` wczytany jako napis, testy). To samo, co
@@ -405,7 +405,7 @@ class ContribMessage {
 /// a porównanie z resztą paczki — `matchWithinBatch`, bo to fakt o paczce,
 /// nie o zgłoszeniu.
 class Submission {
-  /// Reprezentant wątku: najnowsza wiadomość z własnym kodem piosenki od
+  /// Reprezentant wątku: najnowsza wiadomość z własnym JSON-em piosenki od
   /// nadawcy ≠ skrzynka HarcApp; gdy takiej nie ma poza pierwszą — pierwsza.
   final ContribMessage message;
   /// Wszystkie wiadomości wątku, od najstarszej.
@@ -441,7 +441,7 @@ class Submission {
   final String? sender;
   final String? acceptedRulesVersion;
   /// `null` = nie sparsowało się.
-  final SongRaw? song;
+  final SongDraft? song;
   /// Odcisk [song] do porównań — liczony raz, w `buildSubmission`.
   final SongSimilarityProfile? profile;
   final RegisteredContributor? registered;
@@ -452,7 +452,7 @@ class Submission {
   /// łączy — najwyżej dwie, od najsilniejszej. Tylko do podpowiedzi przy
   /// uwadze: o decyzji mówi [appMatch].
   final List<AppMatch> alsoInApp;
-  /// `lclId` poprawianej piosenki **zadeklarowany przez apkę** w mejlu.
+  /// Id poprawianej piosenki **zadeklarowany przez apkę** w mejlu.
   /// Fakt, nie zgadywanie: gdy jest, to on rozstrzyga, co autor poprawiał.
   final String? declaredCorrectionTarget;
   /// Jak znaleźliśmy [declaredCorrectionTarget] w śpiewniku: dokładnie, bez
@@ -578,7 +578,7 @@ class Classified {
 
   ContribMessage get message => submission.message;
   String get title => submission.title;
-  SongRaw? get song => submission.song;
+  SongDraft? get song => submission.song;
   Destination get destination => decision.destination;
   List<PiosenkomatIssue> get issues => decision.issues;
   bool get goesToFile => destination.goesToFile;

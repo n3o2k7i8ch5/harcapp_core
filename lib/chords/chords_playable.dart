@@ -1,5 +1,5 @@
-/// Chords that sound: their sound, the widgets that play them, and the chord
-/// player. It brings in the audio engine; `chords.dart` only draws them.
+/// Akordy, które brzmią: ich dźwięk, widgety do ich grania i odtwarzacz
+/// akordów. Wciąga silnik audio; `chords.dart` tylko je rysuje.
 library;
 
 export 'audio/chord_score.dart';

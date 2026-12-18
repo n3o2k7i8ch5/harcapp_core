@@ -4,8 +4,7 @@ import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/comm_widgets/dialog/app_dialog.dart';
 import 'package:harcapp_core/values/dimen.dart';
 
-import '../../song_element.dart';
-import '../song_raw.dart';
+import '../song_draft.dart';
 import 'song_part_card.dart';
 
 typedef _SplitChunk = ({String text, String chords, bool shift});
@@ -51,7 +50,7 @@ List<String> _distributeChords(List<String> chordChunks, int textCount){
   return result;
 }
 
-List<String> _textChunks(SongPart part) => _splitParagraphs(part.getText())
+List<String> _textChunks(SongPart part) => _splitParagraphs(part.text)
     .where((c) => c.isNotEmpty)
     .toList();
 
@@ -68,7 +67,7 @@ List<_SplitChunk> _computeSplit(SongPart part){
 
 bool canSplitSongPart(SongPart part) => _textChunks(part).length > 1;
 
-SongPart _toSongPart(_SplitChunk c) => SongPart.from(SongElement(c.text, c.chords, c.shift));
+SongPart _toSongPart(_SplitChunk c) => SongPart(c.text, c.chords, c.shift);
 
 /// Precondition: `canSplitSongPart(part)` must be true.
 Future<void> openSplitSongPartDialog(

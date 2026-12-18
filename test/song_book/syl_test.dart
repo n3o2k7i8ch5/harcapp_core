@@ -11,7 +11,7 @@ import 'package:harcapp_core/song_book/published_songs/db/song_from_rows.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_search_fields.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 import 'package:harcapp_core/song_book/song_user_state.dart';
@@ -244,7 +244,7 @@ void main(){
     });
 
     test('edytor dostaje stary format', (){
-      final SongRaw raw = SongRaw.fromSong(Song.fromMap('o!_sylaby', _sylSong()));
+      final SongDraft raw = SongDraft.fromSong(Song.fromMap('o!_sylaby', _sylSong()));
       final Song edited = raw.toSong();
       expect(edited.content.body.format, SongFormat.lines);
       expect(edited.content.text, Song.fromMap('o!_sylaby', _sylSong()).content.text);

@@ -4,9 +4,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_editor/providers.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_editor/widgets/song_origins_widget.dart';
-import 'package:harcapp_core/song_book/song_element.dart';
 import 'package:harcapp_core/song_book/song_origin.dart';
 import 'package:harcapp_core/song_book/song_tags.dart';
 import 'package:provider/provider.dart';
@@ -15,22 +14,22 @@ import 'similarity/drafts.dart';
 
 const _shrek = SongOrigin(SongOriginType.animation, 'Shrek');
 
-SongRaw _song(
+SongDraft _song(
   String id,
   String title,
   String text, {
   List<SongOrigin> origins = const [],
 }) {
   final s =
-      SongRaw.empty(id: id)
+      SongDraft.empty(id: id)
         ..title = title
         ..hasRefren = false
         ..origins = origins;
-  s.songParts = [SongPart.from(SongElement(text, 'a d e\na d e', false))];
+  s.songParts = [SongPart(text, 'a d e\na d e', false)];
   return s;
 }
 
-Map _json(SongRaw s) => s.toApiJsonMap(withId: false);
+Map _json(SongDraft s) => s.toMap();
 
 void main() {
   group('zapis i odczyt:', () {
@@ -57,7 +56,7 @@ void main() {
           {'type': 'animation', 'value': 'Shrek'},
           {'type': 'rewrite', 'value': 'Pieśń wielorybników'},
         ]);
-        expect(SongRaw.fromApiRespMap('o!_all_star', json).origins, [
+        expect(SongDraft.fromMap('o!_all_star', json).origins, [
           _shrek,
           const SongOrigin(SongOriginType.rewrite, 'Pieśń wielorybników'),
         ]);
@@ -89,7 +88,7 @@ void main() {
         isFalse,
         reason: 'tytuł i tekst są — pusta nazwa nic tu nie zmienia',
       );
-      expect((SongRaw.empty()..origins = [_shrek]).isEmpty, isFalse);
+      expect((SongDraft.empty()..origins = [_shrek]).isEmpty, isFalse);
     });
 
     test('nieznany rodzaj i śmieci wypadają, reszta piosenki się wczytuje', () {
@@ -101,7 +100,7 @@ void main() {
           'Shrek',
           {'type': 'animation', 'value': 'Shrek'},
         ];
-      final song = SongRaw.fromApiRespMap('o!_x', json);
+      final song = SongDraft.fromMap('o!_x', json);
       expect(song.origins, [_shrek]);
       expect(song.title, 'X');
     });
@@ -183,7 +182,7 @@ void main() {
 
     Future<(CurrentItemProvider, TagsProvider)> pumpEditor(
       WidgetTester tester,
-      SongRaw song,
+      SongDraft song,
     ) async {
       final prov = CurrentItemProvider(song: song);
       final tags = TagsProvider(song.tags);

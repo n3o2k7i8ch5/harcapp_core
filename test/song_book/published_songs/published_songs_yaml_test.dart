@@ -1,4 +1,3 @@
-import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -11,37 +10,6 @@ void main(){
 
   test('plik bazy zgadza się z YAML-ami (inaczej: dart run tool/published_songs.dart build)', () async {
     expect(await PublishedSongsDbFile.isUpToDate(yaml), isTrue);
-  });
-
-  test('każda piosenka przeżywa zapis do YAML i odczyt', (){
-    for(final (id, song) in [...yaml.official, ...yaml.hidden]){
-      final (readId, readSong) = songFromYaml(songToYaml(id, song));
-      expect(readId, id);
-      expect(jsonEncode(readSong), jsonEncode(song), reason: id);
-    }
-  });
-
-  test('trudne napisy', (){
-    final Map<String, Object?> song = {
-      'title': 'true',
-      'hid_titles': ['', ' spacja', 'a: b', '#tag', '- myślnik', '80 lat', 'null', '"cudzysłów"', 'ą@!'],
-      'parts': [
-        {'text': '  wcięta\nlinia', 'chords': 'a\n\n', 'shift': false},
-        {'text': 'x\n   \ny', 'chords': '\n\na', 'shift': true},
-        {'text': 'koniec\n', 'chords': 'tab\tw\nśrodku\r\n'},
-        {'refren': 1},
-      ],
-      'empty_map': {},
-      'nested': {'a': [1, 2.5, null], 'b': {'c': 'd'}},
-    };
-    final (id, read) = songFromYaml(songToYaml('o!_x/y?', song));
-    expect(id, 'o!_x/y?');
-    expect(jsonEncode(read), jsonEncode(song));
-  });
-
-  test('nazwa pliku z id', (){
-    expect(PublishedSongsYaml.fileNameOf('o!_winda_do_nieba_/_capo_5@2_plus_1'), 'o!_winda_do_nieba___capo_5@2_plus_1.yaml');
-    expect(PublishedSongsYaml.fileNameOf('o!_czy_tam?@michal_langowski'), 'o!_czy_tam_@michal_langowski.yaml');
   });
 
   test('kolejność z tytułu, przy tym samym tytule po id', (){
@@ -58,7 +26,7 @@ void main(){
 
     void write(String dir, String id) {
       Directory('${root.path}/$dir').createSync(recursive: true);
-      File('${root.path}/$dir/${PublishedSongsYaml.fileNameOf(id)}')
+      File('${root.path}/$dir/${songYamlFileName(id)}')
           .writeAsStringSync(songToYaml(id, {'title': id}));
     }
 

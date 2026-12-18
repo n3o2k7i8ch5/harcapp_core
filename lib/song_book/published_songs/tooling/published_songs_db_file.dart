@@ -57,9 +57,7 @@ class PublishedSongsDbFile{
         } on Object catch(e){
           throw FormatException('$id: nie da się odczytać piosenki ($e)');
         }
-        if(songMapLoss(song, parsed.toMap()) case final loss?)
-          throw SongFileError(PublishedSongsYaml.pathOf(id), loss);
-        if(contributorEmailError(parsed.content.contribRefs) case final error?)
+        if(publishedSongError(song, parsed) case final error?)
           throw SongFileError(PublishedSongsYaml.pathOf(id), error);
         songs.add(parsed);
         rows.add(songRows(parsed, position: i));
@@ -138,6 +136,13 @@ class PublishedSongsDbFile{
   }
 
 }
+
+/// Czemu piosenki [parsed], odczytanej z mapy [song] (po
+/// [upgradeLegacySongMap]), nie wolno wpuścić do bazy; `null` — wolno.
+/// Sprawdza to generator ([PublishedSongsDbFile.build]) i import do śpiewnika
+/// (`PublishedSongsImport`) — ten, zanim cokolwiek zapisze.
+String? publishedSongError(Map song, Song parsed) =>
+    songMapLoss(song, parsed.toMap()) ?? contributorEmailError(parsed.content.contribRefs);
 
 /// Co jest nie tak z adresami osób dodających [refs]; `null` — nic. Adres
 /// musi być w postaci [normalizedEmail] i niepusty: baza zapisuje go

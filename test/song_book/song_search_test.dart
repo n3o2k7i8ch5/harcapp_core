@@ -6,7 +6,7 @@ import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/own_songs/db/own_songs_db.dart';
-import 'package:harcapp_core/song_book/own_songs/own_song_code.dart';
+import 'package:harcapp_core/song_book/own_songs/own_song_json.dart';
 import 'package:harcapp_core/song_book/own_songs/db/drift_own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/published_songs_asset.dart';
 import 'package:harcapp_core/song_book/published_songs/db/drift_published_song_store.dart';
@@ -30,7 +30,7 @@ class _Asset implements BundledDbAsset{
   Future<Uint8List> load() async => bytes;
 }
 
-String _ownCode(String title, {String text = 'tekst', List<Map> contribs = const []}) => jsonEncode({
+String _ownSongJson(String title, {String text = 'tekst', List<Map> contribs = const []}) => jsonEncode({
   'title': title,
   'text_authors': ['Ja'],
   'add_pers': contribs,
@@ -228,20 +228,82 @@ Future<void> main() async {
       expect(f.match('shrek'), SongSearchMatch.origin);
       expect(f.match('kraina'), isNull);
     });
+  });
 
-    test('orderByMatch: grupy wg trafienia, w grupie kolejność listy', (){
-      final List<String> titles = ['Zakopane', 'Wiatr', 'O wietrze', 'Wiatraki'];
-      final List<SongSearchFields> items = [
-        for(final t in titles) _fieldsOf({'title': t, 'parts': []}),
-      ];
-      List<int> order(String phrase) => [
-        for(final f in orderByMatch(items, (f) => f.match(phrase))) items.indexOf(f),
-      ];
-      expect(order('wiatr'), [1, 3]);
-      expect(order('w'), [1, 3, 2]);
-      expect(order('e'), isEmpty);
-      expect(order(''), isEmpty);
+  group('filterAndRankSongs', (){
+
+    // Kolejność spisu: a, b, c, d, e.
+    final List<SongHeader> songs = [
+      for(final (id, tags) in [('a', ['ognisko']), ('b', ['ognisko', 'religijne']), ('c', <String>[]), ('d', ['religijne']), ('e', ['ognisko'])])
+        SongHeader(id: 'o!_$id', title: id, tags: tags),
+    ];
+    List<String> idsOf(List<SongHeader> songs) => [for(final song in songs) song.id];
+    bool ognisko(SongHeader song) => songHasTags(song, ['ognisko']);
+
+    test('bez frazy i filtra — wszystkie, w kolejności spisu, bez pytania bazy', () async {
+      bool called = false;
+      final List<SongHeader> result = await filterAndRankSongs(
+        songs,
+        phrase: ' :- ',
+        findMatches: (_) async {
+          called = true;
+          return {};
+        },
+      );
+      expect(called, isFalse);
+      expect(idsOf(result), idsOf(songs));
+      expect(identical(result, songs), isFalse);
     });
+
+    test('trafienia grupami wg dopasowania, w grupie — kolejność spisu', () async {
+      final Map<String, SongSearchMatch> hits = {
+        'o!_e': SongSearchMatch.contributor,
+        'o!_d': SongSearchMatch.titleStart,
+        'o!_c': SongSearchMatch.text,
+        'o!_b': SongSearchMatch.text,
+        'o!_a': SongSearchMatch.titleStart,
+      };
+      final result = await filterAndRankSongs(songs, phrase: 'ognisko', findMatches: (_) async => hits);
+      expect(idsOf(result), ['o!_a', 'o!_d', 'o!_b', 'o!_c', 'o!_e']);
+    });
+
+    test('piosenki bez trafienia wypadają', () async {
+      expect(
+        idsOf(await filterAndRankSongs(songs, phrase: 'x', findMatches: (_) async => {'o!_c': SongSearchMatch.creators})),
+        ['o!_c'],
+      );
+      expect(await filterAndRankSongs(songs, phrase: 'x', findMatches: (_) async => {}), isEmpty);
+    });
+
+    test('sam filtr: przepuszczone, w kolejności spisu, bez pytania bazy', () async {
+      bool called = false;
+      final result = await filterAndRankSongs(
+        songs,
+        filter: ognisko,
+        findMatches: (_) async {
+          called = true;
+          return {};
+        },
+      );
+      expect(called, isFalse);
+      expect(idsOf(result), ['o!_a', 'o!_b', 'o!_e']);
+    });
+
+    test('fraza i filtr razem', () async {
+      final Map<String, SongSearchMatch> hits = {
+        'o!_a': SongSearchMatch.text,
+        'o!_d': SongSearchMatch.titleStart, // Bez tagu.
+        'o!_e': SongSearchMatch.title,
+      };
+      final result = await filterAndRankSongs(
+        songs,
+        phrase: 'ognisko',
+        filter: ognisko,
+        findMatches: (_) async => hits,
+      );
+      expect(idsOf(result), ['o!_e', 'o!_a']);
+    });
+
   });
 
   group('szukanie w bazie', (){
@@ -342,7 +404,7 @@ Future<void> main() async {
             }),
       ];
       ownFields = {for(final song in songs) song.id: SongSearchFields.of(song)};
-      db = await ownSongsDbInMemory({for(final song in songs) song.id: ownSongCode(song)});
+      db = await ownSongsDbInMemory({for(final song in songs) song.id: songToJson(song)});
     });
     tearDownAll(() => db.close());
 
@@ -354,12 +416,12 @@ Future<void> main() async {
           for(final MapEntry(key: id, value: fields) in ownFields.entries)
             if(fields.match(phrase, registeredEmails: registered) case final match?) id: match,
         };
-        final got = await searchSongs(db.songTables, phrase, pools: const {SongPool.own});
+        final got = await searchSongIndex(db.songTables, phrase, pools: const {SongPool.own});
         expect(got, expected, reason: phrase);
         if(got.values.contains(SongSearchMatch.contributor)) byEmail++;
       }
       expect(byEmail, greaterThan(0));
-      expect(await searchSongs(db.songTables, registeredName, pools: const {SongPool.official}), isEmpty);
+      expect(await searchSongIndex(db.songTables, registeredName, pools: const {SongPool.official}), isEmpty);
     });
   });
 
@@ -369,8 +431,8 @@ Future<void> main() async {
 
     setUp(() async {
       db = await ownSongsDbInMemory({
-        'own-1': _ownCode('Zielona piosenka', text: 'Moja własna zwrotka'),
-        'own-2': _ownCode('Inna', contribs: [{'person': {'name': 'Ala Kot'}}]),
+        'own-1': _ownSongJson('Zielona piosenka', text: 'Moja własna zwrotka'),
+        'own-2': _ownSongJson('Inna', contribs: [{'person': {'name': 'Ala Kot'}}]),
       });
       own = DriftOwnSongStore(() async => db);
       await own.load();
@@ -385,14 +447,14 @@ Future<void> main() async {
       expect(await own.search('mojawlasna', pools: const {SongPool.own}), isEmpty);
       expect(await own.search('', pools: const {SongPool.own}), isEmpty);
 
-      await own.save(Song.fromMap('own-1', jsonDecode(_ownCode('Czerwona piosenka'))));
+      await own.save(Song.fromMap('own-1', jsonDecode(_ownSongJson('Czerwona piosenka'))));
       expect(await own.search('zielona', pools: const {SongPool.own}), isEmpty);
       expect(await own.search('czerwona', pools: const {SongPool.own}), {'own-1': SongSearchMatch.titleStart});
 
       await own.delete('own-1');
       expect(await own.search('czerwona', pools: const {SongPool.own}), isEmpty);
 
-      await db.writeCodes({'own-3': _ownCode('Zielona trzecia')});
+      await db.writeSongJsons({'own-3': _ownSongJson('Zielona trzecia')});
       await own.load();
       expect(await own.search('zielona', pools: const {SongPool.own}), {'own-3': SongSearchMatch.titleStart});
     });
@@ -404,7 +466,7 @@ Future<void> main() async {
           _Asset(File(PublishedSongsYaml.dbFile).readAsBytesSync()),
           path: '${tmp.path}/songs.db',
         ),
-        own: DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka')})),
+        own: DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka')})),
       );
       await book.load();
       try {

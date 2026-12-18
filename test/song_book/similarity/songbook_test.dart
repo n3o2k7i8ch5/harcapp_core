@@ -3,7 +3,7 @@ import 'dart:math';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 import '../published_songs_fixture.dart';
 import 'drafts.dart';
@@ -99,13 +99,13 @@ const _unrelated = [
 
 void main() {
   // Śpiewnik jak w piosenkomacie i na stronie: indeks par z parsera,
-  // zgłoszenia i szkice — [SongRaw]. [book] to te same piosenki jako szkice,
+  // zgłoszenia i szkice — [SongDraft]. [book] to te same piosenki jako szkice,
   // pod tymi samymi numerami — z nich robimy zmienione zgłoszenia.
-  late final List<SongRaw> book;
+  late final List<SongDraft> book;
   late final SimilarityIndex<Song> index;
 
   setUpAll(() async {
-    book = await publishedSongRaws();
+    book = await publishedSongDrafts();
     index = SimilarityIndex([
       for (final song in await publishedSongs())
         (song: song, profile: SongSimilarityProfile.of(song)),
@@ -125,7 +125,7 @@ void main() {
       // Śpiewnik wczytany drugi raz — jak przy imporcie śpiewnika do
       // warsztatu na stronie: inne obiekty, ta sama treść.
       final notFound = [
-        for (final song in await publishedSongRaws())
+        for (final song in await publishedSongDrafts())
           if (index.matches(profileOf(song)).firstOrNull case final best
               when best?.id != song.id ||
                   best?.level != MatchLevel.identical)

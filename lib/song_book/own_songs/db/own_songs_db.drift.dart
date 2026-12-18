@@ -8,24 +8,24 @@ import 'package:harcapp_core/song_book/db/songs_schema.dart' as i3;
 import 'package:drift/src/runtime/api/runtime_api.dart' as i4;
 import 'package:harcapp_core/song_book/own_songs/db/own_songs_db.dart' as i5;
 
-typedef $$OwnSongCodesTableCreateCompanionBuilder =
-    i2.OwnSongCodesCompanion Function({
+typedef $$OwnSongJsonsTableCreateCompanionBuilder =
+    i2.OwnSongJsonsCompanion Function({
       required String id,
-      required String code,
+      required String songJson,
       required bool broken,
       i0.Value<int> rowid,
     });
-typedef $$OwnSongCodesTableUpdateCompanionBuilder =
-    i2.OwnSongCodesCompanion Function({
+typedef $$OwnSongJsonsTableUpdateCompanionBuilder =
+    i2.OwnSongJsonsCompanion Function({
       i0.Value<String> id,
-      i0.Value<String> code,
+      i0.Value<String> songJson,
       i0.Value<bool> broken,
       i0.Value<int> rowid,
     });
 
-class $$OwnSongCodesTableFilterComposer
-    extends i0.Composer<i0.GeneratedDatabase, i2.$OwnSongCodesTable> {
-  $$OwnSongCodesTableFilterComposer({
+class $$OwnSongJsonsTableFilterComposer
+    extends i0.Composer<i0.GeneratedDatabase, i2.$OwnSongJsonsTable> {
+  $$OwnSongJsonsTableFilterComposer({
     required super.$db,
     required super.$table,
     super.joinBuilder,
@@ -37,8 +37,8 @@ class $$OwnSongCodesTableFilterComposer
     builder: (column) => i0.ColumnFilters(column),
   );
 
-  i0.ColumnFilters<String> get code => $composableBuilder(
-    column: $table.code,
+  i0.ColumnFilters<String> get songJson => $composableBuilder(
+    column: $table.songJson,
     builder: (column) => i0.ColumnFilters(column),
   );
 
@@ -48,9 +48,9 @@ class $$OwnSongCodesTableFilterComposer
   );
 }
 
-class $$OwnSongCodesTableOrderingComposer
-    extends i0.Composer<i0.GeneratedDatabase, i2.$OwnSongCodesTable> {
-  $$OwnSongCodesTableOrderingComposer({
+class $$OwnSongJsonsTableOrderingComposer
+    extends i0.Composer<i0.GeneratedDatabase, i2.$OwnSongJsonsTable> {
+  $$OwnSongJsonsTableOrderingComposer({
     required super.$db,
     required super.$table,
     super.joinBuilder,
@@ -62,8 +62,8 @@ class $$OwnSongCodesTableOrderingComposer
     builder: (column) => i0.ColumnOrderings(column),
   );
 
-  i0.ColumnOrderings<String> get code => $composableBuilder(
-    column: $table.code,
+  i0.ColumnOrderings<String> get songJson => $composableBuilder(
+    column: $table.songJson,
     builder: (column) => i0.ColumnOrderings(column),
   );
 
@@ -73,9 +73,9 @@ class $$OwnSongCodesTableOrderingComposer
   );
 }
 
-class $$OwnSongCodesTableAnnotationComposer
-    extends i0.Composer<i0.GeneratedDatabase, i2.$OwnSongCodesTable> {
-  $$OwnSongCodesTableAnnotationComposer({
+class $$OwnSongJsonsTableAnnotationComposer
+    extends i0.Composer<i0.GeneratedDatabase, i2.$OwnSongJsonsTable> {
+  $$OwnSongJsonsTableAnnotationComposer({
     required super.$db,
     required super.$table,
     super.joinBuilder,
@@ -85,76 +85,76 @@ class $$OwnSongCodesTableAnnotationComposer
   i0.GeneratedColumn<String> get id =>
       $composableBuilder(column: $table.id, builder: (column) => column);
 
-  i0.GeneratedColumn<String> get code =>
-      $composableBuilder(column: $table.code, builder: (column) => column);
+  i0.GeneratedColumn<String> get songJson =>
+      $composableBuilder(column: $table.songJson, builder: (column) => column);
 
   i0.GeneratedColumn<bool> get broken =>
       $composableBuilder(column: $table.broken, builder: (column) => column);
 }
 
-class $$OwnSongCodesTableTableManager
+class $$OwnSongJsonsTableTableManager
     extends
         i0.RootTableManager<
           i0.GeneratedDatabase,
-          i2.$OwnSongCodesTable,
-          i2.OwnSongCodeRow,
-          i2.$$OwnSongCodesTableFilterComposer,
-          i2.$$OwnSongCodesTableOrderingComposer,
-          i2.$$OwnSongCodesTableAnnotationComposer,
-          $$OwnSongCodesTableCreateCompanionBuilder,
-          $$OwnSongCodesTableUpdateCompanionBuilder,
+          i2.$OwnSongJsonsTable,
+          i2.OwnSongJsonRow,
+          i2.$$OwnSongJsonsTableFilterComposer,
+          i2.$$OwnSongJsonsTableOrderingComposer,
+          i2.$$OwnSongJsonsTableAnnotationComposer,
+          $$OwnSongJsonsTableCreateCompanionBuilder,
+          $$OwnSongJsonsTableUpdateCompanionBuilder,
           (
-            i2.OwnSongCodeRow,
+            i2.OwnSongJsonRow,
             i0.BaseReferences<
               i0.GeneratedDatabase,
-              i2.$OwnSongCodesTable,
-              i2.OwnSongCodeRow
+              i2.$OwnSongJsonsTable,
+              i2.OwnSongJsonRow
             >,
           ),
-          i2.OwnSongCodeRow,
+          i2.OwnSongJsonRow,
           i0.PrefetchHooks Function()
         > {
-  $$OwnSongCodesTableTableManager(
+  $$OwnSongJsonsTableTableManager(
     i0.GeneratedDatabase db,
-    i2.$OwnSongCodesTable table,
+    i2.$OwnSongJsonsTable table,
   ) : super(
         i0.TableManagerState(
           db: db,
           table: table,
           createFilteringComposer:
               () =>
-                  i2.$$OwnSongCodesTableFilterComposer($db: db, $table: table),
+                  i2.$$OwnSongJsonsTableFilterComposer($db: db, $table: table),
           createOrderingComposer:
-              () => i2.$$OwnSongCodesTableOrderingComposer(
+              () => i2.$$OwnSongJsonsTableOrderingComposer(
                 $db: db,
                 $table: table,
               ),
           createComputedFieldComposer:
-              () => i2.$$OwnSongCodesTableAnnotationComposer(
+              () => i2.$$OwnSongJsonsTableAnnotationComposer(
                 $db: db,
                 $table: table,
               ),
           updateCompanionCallback:
               ({
                 i0.Value<String> id = const i0.Value.absent(),
-                i0.Value<String> code = const i0.Value.absent(),
+                i0.Value<String> songJson = const i0.Value.absent(),
                 i0.Value<bool> broken = const i0.Value.absent(),
                 i0.Value<int> rowid = const i0.Value.absent(),
-              }) => i2.OwnSongCodesCompanion(
+              }) => i2.OwnSongJsonsCompanion(
                 id: id,
-                code: code,
+                songJson: songJson,
                 broken: broken,
                 rowid: rowid,
               ),
           createCompanionCallback:
               ({
                 required String id,
-                required String code,
+                required String songJson,
                 required bool broken,
                 i0.Value<int> rowid = const i0.Value.absent(),
-              }) => i2.OwnSongCodesCompanion.insert(
+              }) => i2.OwnSongJsonsCompanion.insert(
                 id: id,
-                code: code,
+                songJson: songJson,
                 broken: broken,
                 rowid: rowid,
               ),
@@ -163,13 +163,13 @@ class $$OwnSongCodesTableTableManager
                   p0
                       .map(
                         (e) => (
-                          e.readTable<i2.$OwnSongCodesTable, i2.OwnSongCodeRow>(
+                          e.readTable<i2.$OwnSongJsonsTable, i2.OwnSongJsonRow>(
                             table,
                           ),
                           i0.BaseReferences<
                             i0.GeneratedDatabase,
-                            i2.$OwnSongCodesTable,
-                            i2.OwnSongCodeRow
+                            i2.$OwnSongJsonsTable,
+                            i2.OwnSongJsonRow
                           >(db, table, e),
                         ),
                       )
@@ -179,25 +179,25 @@ class $$OwnSongCodesTableTableManager
       );
 }
 
-typedef $$OwnSongCodesTableProcessedTableManager =
+typedef $$OwnSongJsonsTableProcessedTableManager =
     i0.ProcessedTableManager<
       i0.GeneratedDatabase,
-      i2.$OwnSongCodesTable,
-      i2.OwnSongCodeRow,
-      i2.$$OwnSongCodesTableFilterComposer,
-      i2.$$OwnSongCodesTableOrderingComposer,
-      i2.$$OwnSongCodesTableAnnotationComposer,
-      $$OwnSongCodesTableCreateCompanionBuilder,
-      $$OwnSongCodesTableUpdateCompanionBuilder,
+      i2.$OwnSongJsonsTable,
+      i2.OwnSongJsonRow,
+      i2.$$OwnSongJsonsTableFilterComposer,
+      i2.$$OwnSongJsonsTableOrderingComposer,
+      i2.$$OwnSongJsonsTableAnnotationComposer,
+      $$OwnSongJsonsTableCreateCompanionBuilder,
+      $$OwnSongJsonsTableUpdateCompanionBuilder,
       (
-        i2.OwnSongCodeRow,
+        i2.OwnSongJsonRow,
         i0.BaseReferences<
           i0.GeneratedDatabase,
-          i2.$OwnSongCodesTable,
-          i2.OwnSongCodeRow
+          i2.$OwnSongJsonsTable,
+          i2.OwnSongJsonRow
         >,
       ),
-      i2.OwnSongCodeRow,
+      i2.OwnSongJsonRow,
       i0.PrefetchHooks Function()
     >;
 
@@ -209,7 +209,7 @@ abstract class $OwnSongsDb extends i0.GeneratedDatabase {
   late final i1.$SongPartsTable songParts = i1.$SongPartsTable(this);
   late final i1.$SongContributorsTable songContributors = i1
       .$SongContributorsTable(this);
-  late final i2.$OwnSongCodesTable ownSongCodes = i2.$OwnSongCodesTable(this);
+  late final i2.$OwnSongJsonsTable ownSongJsons = i2.$OwnSongJsonsTable(this);
   late final i1.$SongHeadersView songHeaders = i1.$SongHeadersView(this);
   late final i3.SongTables songTables = i3.SongTables(
     this as i4.GeneratedDatabase,
@@ -223,7 +223,7 @@ abstract class $OwnSongsDb extends i0.GeneratedDatabase {
     songIndex,
     songParts,
     songContributors,
-    ownSongCodes,
+    ownSongJsons,
     songHeaders,
   ];
   @override
@@ -266,16 +266,16 @@ class $OwnSongsDbManager {
       i1.$$SongPartsTableTableManager(_db, _db.songParts);
   i1.$$SongContributorsTableTableManager get songContributors =>
       i1.$$SongContributorsTableTableManager(_db, _db.songContributors);
-  i2.$$OwnSongCodesTableTableManager get ownSongCodes =>
-      i2.$$OwnSongCodesTableTableManager(_db, _db.ownSongCodes);
+  i2.$$OwnSongJsonsTableTableManager get ownSongJsons =>
+      i2.$$OwnSongJsonsTableTableManager(_db, _db.ownSongJsons);
 }
 
-class $OwnSongCodesTable extends i5.OwnSongCodes
-    with i0.TableInfo<$OwnSongCodesTable, i2.OwnSongCodeRow> {
+class $OwnSongJsonsTable extends i5.OwnSongJsons
+    with i0.TableInfo<$OwnSongJsonsTable, i2.OwnSongJsonRow> {
   @override
   final i0.GeneratedDatabase attachedDatabase;
   final String? _alias;
-  $OwnSongCodesTable(this.attachedDatabase, [this._alias]);
+  $OwnSongJsonsTable(this.attachedDatabase, [this._alias]);
   static const i0.VerificationMeta _idMeta = const i0.VerificationMeta('id');
   @override
   late final i0.GeneratedColumn<String> id = i0.GeneratedColumn<String>(
@@ -285,11 +285,11 @@ class $OwnSongCodesTable extends i5.OwnSongCodes
     type: i0.DriftSqlType.string,
     requiredDuringInsert: true,
   );
-  static const i0.VerificationMeta _codeMeta = const i0.VerificationMeta(
-    'code',
+  static const i0.VerificationMeta _songJsonMeta = const i0.VerificationMeta(
+    'songJson',
   );
   @override
-  late final i0.GeneratedColumn<String> code = i0.GeneratedColumn<String>(
+  late final i0.GeneratedColumn<String> songJson = i0.GeneratedColumn<String>(
     'code',
     aliasedName,
     false,
@@ -311,7 +311,7 @@ class $OwnSongCodesTable extends i5.OwnSongCodes
     ),
   );
   @override
-  List<i0.GeneratedColumn> get $columns => [id, code, broken];
+  List<i0.GeneratedColumn> get $columns => [id, songJson, broken];
   @override
   String get aliasedName => _alias ?? actualTableName;
   @override
@@ -319,7 +319,7 @@ class $OwnSongCodesTable extends i5.OwnSongCodes
   static const String $name = 'own_song_codes';
   @override
   i0.VerificationContext validateIntegrity(
-    i0.Insertable<i2.OwnSongCodeRow> instance, {
+    i0.Insertable<i2.OwnSongJsonRow> instance, {
     bool isInserting = false,
   }) {
     final context = i0.VerificationContext();
@@ -331,11 +331,11 @@ class $OwnSongCodesTable extends i5.OwnSongCodes
     }
     if (data.containsKey('code')) {
       context.handle(
-        _codeMeta,
-        code.isAcceptableOrUnknown(data['code']!, _codeMeta),
+        _songJsonMeta,
+        songJson.isAcceptableOrUnknown(data['code']!, _songJsonMeta),
       );
     } else if (isInserting) {
-      context.missing(_codeMeta);
+      context.missing(_songJsonMeta);
     }
     if (data.containsKey('broken')) {
       context.handle(
@@ -351,15 +351,15 @@ class $OwnSongCodesTable extends i5.OwnSongCodes
   @override
   Set<i0.GeneratedColumn> get $primaryKey => {id};
   @override
-  i2.OwnSongCodeRow map(Map<String, dynamic> data, {String? tablePrefix}) {
+  i2.OwnSongJsonRow map(Map<String, dynamic> data, {String? tablePrefix}) {
     final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
-    return i2.OwnSongCodeRow(
+    return i2.OwnSongJsonRow(
       id:
           attachedDatabase.typeMapping.read(
             i0.DriftSqlType.string,
             data['${effectivePrefix}id'],
           )!,
-      code:
+      songJson:
           attachedDatabase.typeMapping.read(
             i0.DriftSqlType.string,
             data['${effectivePrefix}code'],
@@ -373,49 +373,49 @@ class $OwnSongCodesTable extends i5.OwnSongCodes
   }
 
   @override
-  $OwnSongCodesTable createAlias(String alias) {
-    return $OwnSongCodesTable(attachedDatabase, alias);
+  $OwnSongJsonsTable createAlias(String alias) {
+    return $OwnSongJsonsTable(attachedDatabase, alias);
   }
 }
 
-class OwnSongCodeRow extends i0.DataClass
-    implements i0.Insertable<i2.OwnSongCodeRow> {
+class OwnSongJsonRow extends i0.DataClass
+    implements i0.Insertable<i2.OwnSongJsonRow> {
   final String id;
-  final String code;
+  final String songJson;
 
-  /// Kodu nie da się odczytać ([ownSongFromCode]): piosenki nie ma
-  /// w tabelach piosenek, ale kod zostaje — może go odczytać nowsza apka.
+  /// JSON-a nie da się odczytać ([ownSongFromJson]): piosenki nie ma
+  /// w tabelach piosenek, ale JSON zostaje — może go odczytać nowsza apka.
   final bool broken;
-  const OwnSongCodeRow({
+  const OwnSongJsonRow({
     required this.id,
-    required this.code,
+    required this.songJson,
     required this.broken,
   });
   @override
   Map<String, i0.Expression> toColumns(bool nullToAbsent) {
     final map = <String, i0.Expression>{};
     map['id'] = i0.Variable<String>(id);
-    map['code'] = i0.Variable<String>(code);
+    map['code'] = i0.Variable<String>(songJson);
     map['broken'] = i0.Variable<bool>(broken);
     return map;
   }
 
-  i2.OwnSongCodesCompanion toCompanion(bool nullToAbsent) {
-    return i2.OwnSongCodesCompanion(
+  i2.OwnSongJsonsCompanion toCompanion(bool nullToAbsent) {
+    return i2.OwnSongJsonsCompanion(
       id: i0.Value(id),
-      code: i0.Value(code),
+      songJson: i0.Value(songJson),
       broken: i0.Value(broken),
     );
   }
 
-  factory OwnSongCodeRow.fromJson(
+  factory OwnSongJsonRow.fromJson(
     Map<String, dynamic> json, {
     i0.ValueSerializer? serializer,
   }) {
     serializer ??= i0.driftRuntimeOptions.defaultSerializer;
-    return OwnSongCodeRow(
+    return OwnSongJsonRow(
       id: serializer.fromJson<String>(json['id']),
-      code: serializer.fromJson<String>(json['code']),
+      songJson: serializer.fromJson<String>(json['code']),
       broken: serializer.fromJson<bool>(json['broken']),
     );
   }
@@ -424,88 +424,88 @@ class OwnSongCodeRow extends i0.DataClass
     serializer ??= i0.driftRuntimeOptions.defaultSerializer;
     return <String, dynamic>{
       'id': serializer.toJson<String>(id),
-      'code': serializer.toJson<String>(code),
+      'code': serializer.toJson<String>(songJson),
       'broken': serializer.toJson<bool>(broken),
     };
   }
 
-  i2.OwnSongCodeRow copyWith({String? id, String? code, bool? broken}) =>
-      i2.OwnSongCodeRow(
+  i2.OwnSongJsonRow copyWith({String? id, String? songJson, bool? broken}) =>
+      i2.OwnSongJsonRow(
         id: id ?? this.id,
-        code: code ?? this.code,
+        songJson: songJson ?? this.songJson,
         broken: broken ?? this.broken,
       );
-  OwnSongCodeRow copyWithCompanion(i2.OwnSongCodesCompanion data) {
-    return OwnSongCodeRow(
+  OwnSongJsonRow copyWithCompanion(i2.OwnSongJsonsCompanion data) {
+    return OwnSongJsonRow(
       id: data.id.present ? data.id.value : this.id,
-      code: data.code.present ? data.code.value : this.code,
+      songJson: data.songJson.present ? data.songJson.value : this.songJson,
       broken: data.broken.present ? data.broken.value : this.broken,
     );
   }
 
   @override
   String toString() {
-    return (StringBuffer('OwnSongCodeRow(')
+    return (StringBuffer('OwnSongJsonRow(')
           ..write('id: $id, ')
-          ..write('code: $code, ')
+          ..write('songJson: $songJson, ')
           ..write('broken: $broken')
           ..write(')'))
         .toString();
   }
 
   @override
-  int get hashCode => Object.hash(id, code, broken);
+  int get hashCode => Object.hash(id, songJson, broken);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
-      (other is i2.OwnSongCodeRow &&
+      (other is i2.OwnSongJsonRow &&
           other.id == this.id &&
-          other.code == this.code &&
+          other.songJson == this.songJson &&
           other.broken == this.broken);
 }
 
-class OwnSongCodesCompanion extends i0.UpdateCompanion<i2.OwnSongCodeRow> {
+class OwnSongJsonsCompanion extends i0.UpdateCompanion<i2.OwnSongJsonRow> {
   final i0.Value<String> id;
-  final i0.Value<String> code;
+  final i0.Value<String> songJson;
   final i0.Value<bool> broken;
   final i0.Value<int> rowid;
-  const OwnSongCodesCompanion({
+  const OwnSongJsonsCompanion({
     this.id = const i0.Value.absent(),
-    this.code = const i0.Value.absent(),
+    this.songJson = const i0.Value.absent(),
     this.broken = const i0.Value.absent(),
     this.rowid = const i0.Value.absent(),
   });
-  OwnSongCodesCompanion.insert({
+  OwnSongJsonsCompanion.insert({
     required String id,
-    required String code,
+    required String songJson,
     required bool broken,
     this.rowid = const i0.Value.absent(),
   }) : id = i0.Value(id),
-       code = i0.Value(code),
+       songJson = i0.Value(songJson),
        broken = i0.Value(broken);
-  static i0.Insertable<i2.OwnSongCodeRow> custom({
+  static i0.Insertable<i2.OwnSongJsonRow> custom({
     i0.Expression<String>? id,
-    i0.Expression<String>? code,
+    i0.Expression<String>? songJson,
     i0.Expression<bool>? broken,
     i0.Expression<int>? rowid,
   }) {
     return i0.RawValuesInsertable({
       if (id != null) 'id': id,
-      if (code != null) 'code': code,
+      if (songJson != null) 'code': songJson,
       if (broken != null) 'broken': broken,
       if (rowid != null) 'rowid': rowid,
     });
   }
 
-  i2.OwnSongCodesCompanion copyWith({
+  i2.OwnSongJsonsCompanion copyWith({
     i0.Value<String>? id,
-    i0.Value<String>? code,
+    i0.Value<String>? songJson,
     i0.Value<bool>? broken,
     i0.Value<int>? rowid,
   }) {
-    return i2.OwnSongCodesCompanion(
+    return i2.OwnSongJsonsCompanion(
       id: id ?? this.id,
-      code: code ?? this.code,
+      songJson: songJson ?? this.songJson,
       broken: broken ?? this.broken,
       rowid: rowid ?? this.rowid,
     );
@@ -517,8 +517,8 @@ class OwnSongCodesCompanion extends i0.UpdateCompanion<i2.OwnSongCodeRow> {
     if (id.present) {
       map['id'] = i0.Variable<String>(id.value);
     }
-    if (code.present) {
-      map['code'] = i0.Variable<String>(code.value);
+    if (songJson.present) {
+      map['code'] = i0.Variable<String>(songJson.value);
     }
     if (broken.present) {
       map['broken'] = i0.Variable<bool>(broken.value);
@@ -531,9 +531,9 @@ class OwnSongCodesCompanion extends i0.UpdateCompanion<i2.OwnSongCodeRow> {
 
   @override
   String toString() {
-    return (StringBuffer('OwnSongCodesCompanion(')
+    return (StringBuffer('OwnSongJsonsCompanion(')
           ..write('id: $id, ')
-          ..write('code: $code, ')
+          ..write('songJson: $songJson, ')
           ..write('broken: $broken, ')
           ..write('rowid: $rowid')
           ..write(')'))

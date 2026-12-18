@@ -26,7 +26,7 @@ typedef SongRows = ({
 /// wartości wyliczone ([SongIndex], [songSearchRows]); czyta je
 /// `songsFromRows`. [position] — miejsce w puli. Adres osoby dodającej jest
 /// ujednolicony ([normalizedEmail]; pusty = brak) — po nim szuka się osób
-/// z rejestru (`searchSongs`). Ze stratą — zob. `songs_schema.dart`.
+/// z rejestru (`searchSongIndex`). Ze stratą — zob. `songs_schema.dart`.
 SongRows songRows(Song song, {required int position}){
   final Song(:header, :content) = song;
   final String id = header.id;

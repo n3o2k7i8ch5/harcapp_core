@@ -8,7 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/own_songs/db/open_own_songs_db.dart';
 import 'package:harcapp_core/song_book/own_songs/db/own_songs_db.dart';
-import 'package:harcapp_core/song_book/own_songs/own_song_code.dart';
+import 'package:harcapp_core/song_book/own_songs/own_song_json.dart';
 import 'package:harcapp_core/song_book/own_songs/db/drift_own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/song.dart';
@@ -28,7 +28,7 @@ class _UpgradedOwnSongsDb extends OwnSongsDb{
   int get schemaVersion => OwnSongsDb.schema + 1;
 }
 
-String _code(String title, {String text = 'tekst'}) => jsonEncode({
+String _songJson(String title, {String text = 'tekst'}) => jsonEncode({
   'title': title,
   'parts': [{'text': text, 'chords': 'a C', 'shift': false}],
 });
@@ -72,7 +72,7 @@ void main(){
       await db.close();
       final File golden = File('test/song_book/goldens/own_songs_db_schema.txt');
       expect(schema, golden.readAsStringSync().trimRight(),
-        reason: 'Zmienił się schemat bazy własnych: podbij OwnSongsDb.schema (indeks przebuduje się z kodów) i zaktualizuj ${golden.path}.');
+        reason: 'Zmienił się schemat bazy własnych: podbij OwnSongsDb.schema (indeks przebuduje się z JSON-ów) i zaktualizuj ${golden.path}.');
     });
   });
 
@@ -84,7 +84,7 @@ void main(){
     map['hid_titles'] = ['Żółta Łódź, ach!'];
     (map['add_pers'] as List).first['email_ref'] = ' Ala@X.PL ';
     final Song song = Song.fromMap('own-full', map);
-    final OwnSongsDb db = await ownSongsDbInMemory({'own-full': ownSongCode(song)});
+    final OwnSongsDb db = await ownSongsDbInMemory({'own-full': songToJson(song)});
     final List<String> lines = ['version ${OwnSongsDb.schema}'];
     for(final table in ['songs', 'song_index', 'song_parts', 'song_contributors', 'song_headers'])
       for(final row in await db.customSelect('SELECT * FROM $table').get())
@@ -97,45 +97,45 @@ void main(){
     final String rows = lines.join('\n');
     if(autoUpdateGoldenFiles) golden.writeAsStringSync('$rows\n');
     expect(rows, golden.readAsStringSync().trimRight(),
-      reason: 'Zmieniło się to, co z piosenki liczy indeks bazy własnych: podbij OwnSongsDb.schema (indeks przebuduje się z kodów) i zaktualizuj ${golden.path}.');
+      reason: 'Zmieniło się to, co z piosenki liczy indeks bazy własnych: podbij OwnSongsDb.schema (indeks przebuduje się z JSON-ów) i zaktualizuj ${golden.path}.');
   });
 
   group('zapis', (){
-    test('kod, indeks i szukanie zmieniają się razem; zepsuty kod zostaje poza indeksem', () async {
-      final OwnSongsDb db = await ownSongsDbInMemory({'own-1': _code('Pierwsza'), 'zla': 'to nie json'});
-      expect(await db.codes(), {'own-1': _code('Pierwsza')});
+    test('JSON, indeks i szukanie zmieniają się razem; zepsuty JSON zostaje poza indeksem', () async {
+      final OwnSongsDb db = await ownSongsDbInMemory({'own-1': _songJson('Pierwsza'), 'zla': 'to nie json'});
+      expect(await db.songJsons(), {'own-1': _songJson('Pierwsza')});
       expect(await db.brokenIds(), ['zla']);
-      expect(await db.code('zla'), isNull);
+      expect(await db.songJson('zla'), isNull);
       await expectIndexed(db, {'own-1'});
 
-      await db.writeCodes({'own-1': _code('Zmieniona'), 'zla': _code('Naprawiona')});
+      await db.writeSongJsons({'own-1': _songJson('Zmieniona'), 'zla': _songJson('Naprawiona')});
       expect(await db.brokenIds(), isEmpty);
       await expectIndexed(db, {'own-1', 'zla'});
-      expect(await searchSongs(db.songTables, 'pierwsza', pools: const {SongPool.own}), isEmpty);
-      expect(await searchSongs(db.songTables, 'zmieniona', pools: const {SongPool.own}),
+      expect(await searchSongIndex(db.songTables, 'pierwsza', pools: const {SongPool.own}), isEmpty);
+      expect(await searchSongIndex(db.songTables, 'zmieniona', pools: const {SongPool.own}),
         {'own-1': SongSearchMatch.titleStart});
 
-      expect(await db.deleteCode('own-1'), isTrue);
-      expect(await db.deleteCode('own-1'), isFalse);
+      expect(await db.deleteSong('own-1'), isTrue);
+      expect(await db.deleteSong('own-1'), isFalse);
       await expectIndexed(db, {'zla'});
       await db.close();
     });
 
-    test('dopisanie brakujących: kod w bazie wygrywa', () async {
-      final OwnSongsDb db = await ownSongsDbInMemory({'own-1': _code('W bazie')});
-      final Set<String> added = await db.addMissingCodes({'own-1': _code('Z pliku'), 'own-2': _code('Nowa'), 'zla': '[]'});
+    test('dopisanie brakujących: JSON w bazie wygrywa', () async {
+      final OwnSongsDb db = await ownSongsDbInMemory({'own-1': _songJson('W bazie')});
+      final Set<String> added = await db.addMissingSongJsons({'own-1': _songJson('Z pliku'), 'own-2': _songJson('Nowa'), 'zla': '[]'});
       expect(added, {'own-2', 'zla'});
-      expect(await allOwnSongCodes(db), {'own-1': _code('W bazie'), 'own-2': _code('Nowa'), 'zla': '[]'});
+      expect(await allOwnSongJsons(db), {'own-1': _songJson('W bazie'), 'own-2': _songJson('Nowa'), 'zla': '[]'});
       expect(await db.brokenIds(), ['zla']);
       await expectIndexed(db, {'own-1', 'own-2'});
-      expect(await db.addMissingCodes({'own-2': _code('Jeszcze raz')}), isEmpty);
+      expect(await db.addMissingSongJsons({'own-2': _songJson('Jeszcze raz')}), isEmpty);
       await db.close();
     });
   });
 
-  // Losowe zapisy i usunięcia przez store: indeks zawsze zgodny z kodami,
+  // Losowe zapisy i usunięcia przez store: indeks zawsze zgodny z JSON-ami,
   // a szukanie w bazie — z regułą w pamięci (`SongSearchFields.match`).
-  test('własność: po losowych zapisach i usunięciach indeks i szukanie zgodne z kodami', () async {
+  test('własność: po losowych zapisach i usunięciach indeks i szukanie zgodne z JSON-ami', () async {
     final List<Map> sources = [
       for(final (i, e) in (await publishedSongEntries()).indexed)
         if(i % 25 == 0) e.song,
@@ -177,7 +177,7 @@ void main(){
 
     Future<void> check(String step) async {
       expect(store.headers(SongPool.own).map((h) => h.id).toSet(), model.keys.toSet(), reason: step);
-      expect((await db.codes()).keys.toSet(), model.keys.toSet(), reason: step);
+      expect((await db.songJsons()).keys.toSet(), model.keys.toSet(), reason: step);
       await expectIndexed(db, model.keys.toSet(), reason: step);
       for(final phrase in phrases){
         final Set<String> registered = registeredEmailsMatching(phrase);
@@ -216,17 +216,17 @@ void main(){
     await store.close();
   }, timeout: const Timeout(Duration(minutes: 3)));
 
-  test('nowa wersja schematu przebudowuje indeks z kodów', () async {
+  test('nowa wersja schematu przebudowuje indeks z JSON-ów', () async {
     final String path = '${tmp.path}/own.db';
     final OwnSongsDb old = OwnSongsDb(NativeDatabase(File(path)));
-    await old.writeCodes({'own-1': _code('Pierwsza'), 'own-2': _code('Druga'), 'zla': 'to nie json'});
-    // Indeks rozjechany z kodami: kod uznany za zepsuty, choć nowa apka go
+    await old.writeSongJsons({'own-1': _songJson('Pierwsza'), 'own-2': _songJson('Druga'), 'zla': 'to nie json'});
+    // Indeks rozjechany z JSON-ami: JSON uznany za zepsuty, choć nowa apka go
     // czyta, i śmieci w indeksie szukania.
     await old.customStatement("UPDATE own_song_codes SET broken = 1 WHERE id = 'own-2'");
     await old.customStatement("DELETE FROM songs WHERE id = 'own-2'");
     await old.customStatement("INSERT INTO ${SongTables.searchTable} (words, song_id, kind) VALUES ('smieci', 'nie-ma', 'title')");
     // Obiekty, których nowy schemat już nie ma (np. po zmianie nazwy):
-    // przebudowa ich nie zostawia. Wyzwalacz na tabeli kodów zostaje.
+    // przebudowa ich nie zostawia. Wyzwalacz na tabeli JSON-ów zostaje.
     await old.customStatement('CREATE TABLE stara_tabela (song_id TEXT REFERENCES songs (id))');
     await old.customStatement('CREATE INDEX stary_indeks ON stara_tabela (song_id)');
     await old.customStatement('CREATE VIEW stary_widok AS SELECT id FROM songs');
@@ -237,9 +237,9 @@ void main(){
 
     final OwnSongsDb upgraded = _UpgradedOwnSongsDb(NativeDatabase(File(path)));
     expect(await upgraded.brokenIds(), ['zla']);
-    expect((await upgraded.codes()).keys, unorderedEquals(['own-1', 'own-2']));
+    expect((await upgraded.songJsons()).keys, unorderedEquals(['own-1', 'own-2']));
     await expectIndexed(upgraded, {'own-1', 'own-2'});
-    expect(await searchSongs(upgraded.songTables, 'druga', pools: const {SongPool.own}),
+    expect(await searchSongIndex(upgraded.songTables, 'druga', pools: const {SongPool.own}),
       {'own-2': SongSearchMatch.titleStart});
     final OwnSongsDb fresh = OwnSongsDb(NativeDatabase.memory());
     try {
@@ -257,22 +257,22 @@ void main(){
       final String path = '${tmp.path}/own_songs.db';
       final DriftOwnSongStore writer = DriftOwnSongStore(() => openOwnSongsDb(path));
       await writer.load();
-      await writer.save(Song.fromMap('own-1', jsonDecode(_code('Pierwsza'))));
+      await writer.save(Song.fromMap('own-1', jsonDecode(_songJson('Pierwsza'))));
 
       final OwnSongsDb readerDb = await openOwnSongsDbReadOnly(path);
       final DriftOwnSongStore reader = DriftOwnSongStore(() async => readerDb);
       await reader.load();
       expect(reader.header('own-1')!.title, 'Pierwsza');
-      expect(await reader.code('own-1'), await writer.code('own-1'));
+      expect(await reader.songJson('own-1'), await writer.songJson('own-1'));
       expect(await reader.search('pierw', pools: const {SongPool.own}), {'own-1': SongSearchMatch.titleStart});
       expect((await readerDb.customSelect('PRAGMA journal_mode').getSingle()).read<String>('journal_mode'), 'wal');
 
       // Zapis w trakcie otwartego odczytu.
-      await writer.save(Song.fromMap('own-2', jsonDecode(_code('Druga'))));
+      await writer.save(Song.fromMap('own-2', jsonDecode(_songJson('Druga'))));
       await reader.load();
       expect(reader.header('own-2')!.title, 'Druga');
 
-      await expectLater(reader.save(Song.fromMap('own-3', jsonDecode(_code('Trzecia')))), throwsA(isA<SqliteException>()));
+      await expectLater(reader.save(Song.fromMap('own-3', jsonDecode(_songJson('Trzecia')))), throwsA(isA<SqliteException>()));
       expect(writer.header('own-3'), isNull);
 
       await reader.close();
@@ -286,11 +286,11 @@ void main(){
     });
   });
 
-  test('kod piosenki: zapis i odczyt, zepsuty i z przedrostkiem śpiewnika rzucają', (){
-    final Song song = Song.fromMap('own-1', jsonDecode(_code('Pierwsza')));
-    expect(ownSongFromCode('own-1', ownSongCode(song)).sameAs(song), isTrue);
-    expect(() => ownSongFromCode('own-1', 'to nie json'), throwsFormatException);
-    expect(() => ownSongFromCode('own-1', '[]'), throwsFormatException);
-    expect(() => ownSongFromCode('o!_x', _code('Śpiewnik')), throwsArgumentError);
+  test('JSON piosenki: zapis i odczyt, zepsuty i z przedrostkiem śpiewnika rzucają', (){
+    final Song song = Song.fromMap('own-1', jsonDecode(_songJson('Pierwsza')));
+    expect(ownSongFromJson('own-1', songToJson(song)).sameAs(song), isTrue);
+    expect(() => ownSongFromJson('own-1', 'to nie json'), throwsFormatException);
+    expect(() => ownSongFromJson('own-1', '[]'), throwsFormatException);
+    expect(() => ownSongFromJson('o!_x', _songJson('Śpiewnik')), throwsArgumentError);
   });
 }

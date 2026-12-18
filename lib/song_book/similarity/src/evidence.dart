@@ -21,7 +21,7 @@ sealed class Similarity {
   String get text;
 }
 
-/// To samo id (`lclId`). Najtwardszy sygnał z możliwych: w apce piosenki są
+/// To samo id. Najtwardszy sygnał z możliwych: w apce piosenki są
 /// referencjonowane po id, a w `final-*` poprawka **ma** id pierwowzoru.
 /// Dwie różne piosenki pod jednym id to konflikt, nawet gdy nic poza tym
 /// ich nie łączy.

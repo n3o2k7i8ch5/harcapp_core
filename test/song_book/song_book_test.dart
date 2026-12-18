@@ -22,7 +22,7 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_rate.dart';
@@ -143,7 +143,7 @@ class _UserStates implements SongUserStateStore{
       states[songId] = SongUserState(rate: of(songId).rate, chordShift: chordShift);
 }
 
-String _ownCode(String title, String text) => jsonEncode({
+String _ownSongJson(String title, String text) => jsonEncode({
   'title': title,
   'text_authors': ['Ja'],
   'parts': [{'text': text, 'chords': 'a C', 'shift': false}],
@@ -175,12 +175,12 @@ void main(){
     });
 
     // Generator czyta piosenki przez `Song.fromMap` — tu także edytor.
-    test('każda piosenka czyta się jako nagłówek, treść i SongRaw', (){
+    test('każda piosenka czyta się jako nagłówek, treść i SongDraft', (){
       final List<String> broken = [];
       for(final (:id, :song) in entries){
         try {
           Song.fromMap(id, song);
-          SongRaw.fromApiRespMap(id, song);
+          SongDraft.fromMap(id, song);
         } on Object catch(e){
           broken.add('$id: $e');
         }
@@ -269,17 +269,17 @@ void main(){
     });
   });
 
-  group('SongHeader i SongRaw czytają metadane tak samo', (){
+  group('SongHeader i SongDraft czytają metadane tak samo', (){
     test('bez tytułu — błąd w obu', (){
       final Map map = {'parts': []};
       expect(() => Song.fromMap('o!_x', map), throwsA(anything));
-      expect(() => SongRaw.fromApiRespMap('o!_x', map), throwsA(anything));
+      expect(() => SongDraft.fromMap('o!_x', map), throwsA(anything));
     });
 
-    test('metadane treści: nagłówek, treść i SongRaw zgodne', () async {
+    test('metadane treści: nagłówek, treść i SongDraft zgodne', () async {
       for(final (:id, :song) in (await publishedSongEntries()).take(300)){
         final Song(:header, :content) = Song.fromMap(id, song);
-        final raw = SongRaw.fromApiRespMap(id, song);
+        final raw = SongDraft.fromMap(id, song);
         expect(raw.title, header.title);
         expect(raw.performers, header.performers);
         expect(raw.tags, header.tags);
@@ -302,7 +302,7 @@ void main(){
         'tags': ['', 'Harcerskie'],
       };
       final header = Song.fromMap('o!_stara', map).header;
-      final raw = SongRaw.fromApiRespMap('o!_stara', map);
+      final raw = SongDraft.fromMap('o!_stara', map);
       expect(header.youtubeVideoId, 'dQw4w9WgXcQ');
       expect(raw.youtubeVideoId, header.youtubeVideoId);
       expect(raw.performers, header.performers);
@@ -323,10 +323,10 @@ void main(){
     late DriftOwnSongStore own;
     late SongBook book;
 
-    Song ownSong(String id, String title, String text) => Song.fromMap(id, jsonDecode(_ownCode(title, text)));
+    Song ownSong(String id, String title, String text) => Song.fromMap(id, jsonDecode(_ownSongJson(title, text)));
 
     setUp(() async {
-      db = await ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'Moja własna zwrotka')});
+      db = await ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka', 'Moja własna zwrotka')});
       own = DriftOwnSongStore(() async => db);
       book = SongBook(
         published: DriftPublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()),
@@ -339,7 +339,7 @@ void main(){
 
     test('ponowne load odświeża ten sam śpiewnik', () async {
       final String id = book.headers(SongPool.official).first.id;
-      await db.writeCodes({'own-2': _ownCode('Druga', 'tekst')});
+      await db.writeSongJsons({'own-2': _ownSongJson('Druga', 'tekst')});
       final Future<void> refresh = book.load();
       // W trakcie odświeżania spis zostaje.
       expect(book.header(id), isNotNull);
@@ -372,22 +372,22 @@ void main(){
     });
 
     test('własna piosenka ze starym yt_link — w bazie i przy zapisie dostaje id', () async {
-      final Map oldSong = {...jsonDecode(_ownCode('Stara', 'tekst')) as Map, 'yt_link': 'https://youtu.be/dQw4w9WgXcQ'};
-      await db.writeCodes({'own-old': jsonEncode(oldSong)});
+      final Map oldSong = {...jsonDecode(_ownSongJson('Stara', 'tekst')) as Map, 'yt_link': 'https://youtu.be/dQw4w9WgXcQ'};
+      await db.writeSongJsons({'own-old': jsonEncode(oldSong)});
       await book.load();
       expect(book.header('own-old')!.youtubeVideoId, 'dQw4w9WgXcQ');
       expect((await book.song('own-old'))!.toMap(), isNot(contains('yt_link')));
 
       await own.save(Song.fromMap('own-saved', oldSong));
       expect(book.header('own-saved')!.youtubeVideoId, 'dQw4w9WgXcQ');
-      expect(jsonDecode((await own.code('own-saved'))!)[SongKeys.PARAM_YT_VIDEO_ID], 'dQw4w9WgXcQ');
+      expect(jsonDecode((await own.songJson('own-saved'))!)[SongKeys.PARAM_YT_VIDEO_ID], 'dQw4w9WgXcQ');
     });
 
     test('nakładające się pierwsze load otwierają bazę raz', () async {
       int opened = 0;
       final DriftOwnSongStore store = DriftOwnSongStore(() async {
         opened++;
-        return ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')});
+        return ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka', 'tekst')});
       });
       await Future.wait([store.load(), store.load(), store.load()]);
       expect(opened, 1);
@@ -396,7 +396,7 @@ void main(){
     });
 
     test('bez bazy — same własne piosenki', () async {
-      final onlyOwn = SongBook(own: DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')})));
+      final onlyOwn = SongBook(own: DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka', 'tekst')})));
       await onlyOwn.load();
       expect(onlyOwn.headers(SongPool.official), isEmpty);
       expect(onlyOwn.header('own-1')!.title, 'Zielona piosenka');
@@ -457,7 +457,7 @@ void main(){
 
       await own.save(ownSong('own-2', 'Ala ma kota', 'tekst'));
       expect(book.headers(SongPool.own).map((s) => s.title), ['Ala ma kota', 'Zielona piosenka']);
-      expect((await db.codes()).keys, containsAll(['own-1', 'own-2']));
+      expect((await db.songJsons()).keys, containsAll(['own-1', 'own-2']));
 
       await own.save(ownSong('own-2', 'Ala ma psa', 'tekst'));
       expect(book.header('own-2')!.title, 'Ala ma psa');
@@ -466,7 +466,7 @@ void main(){
       expect(await own.delete('own-2'), isTrue);
       expect(await own.delete('own-2'), isFalse);
       expect(book.header('own-2'), isNull);
-      expect((await db.codes()).keys, ['own-1']);
+      expect((await db.songJsons()).keys, ['own-1']);
       await expectIndexed(db, {'own-1'});
 
       await pumpEventQueue();
@@ -476,62 +476,62 @@ void main(){
 
     test('niezmieniona własna piosenka zostaje w bazie tak, jak leżała', () async {
       const String stored = '{"parts":[{"text":"t","chords":"","shift":false}],"title":"Po swojemu"}';
-      await db.writeCodes({'own-raw': stored});
+      await db.writeSongJsons({'own-raw': stored});
       await book.load();
       await own.save(ownSong('own-2', 'Ala ma kota', 'tekst'));
-      expect(await own.code('own-raw'), stored);
-      expect(await own.code('own-2'), jsonEncode((await book.song('own-2'))!.toMap()));
+      expect(await own.songJson('own-raw'), stored);
+      expect(await own.songJson('own-2'), jsonEncode((await book.song('own-2'))!.toMap()));
     });
 
     test('pierwowzór poprawki przeżywa zapis', () async {
       final Song correction = Song.fromMap('own-2', {
-        ...jsonDecode(_ownCode('Poprawka', 'tekst')) as Map,
+        ...jsonDecode(_ownSongJson('Poprawka', 'tekst')) as Map,
         SongKeys.PARAM_BASED_ON_SONG_ID: 'o!_a_c_g_f@dh_natalia_gwizd',
       });
       await own.save(correction);
       expect((await book.song('own-2'))!.content.basedOnSongId, 'o!_a_c_g_f@dh_natalia_gwizd');
-      expect(jsonDecode((await own.code('own-2'))!)[SongKeys.PARAM_BASED_ON_SONG_ID], 'o!_a_c_g_f@dh_natalia_gwizd');
+      expect(jsonDecode((await own.songJson('own-2'))!)[SongKeys.PARAM_BASED_ON_SONG_ID], 'o!_a_c_g_f@dh_natalia_gwizd');
       await book.load();
       expect((await book.song('own-2'))!.content.basedOnSongId, 'o!_a_c_g_f@dh_natalia_gwizd');
     });
 
     test('zepsuta własna piosenka trafia do błędów, reszta działa', () async {
-      await db.writeCodes({'zla': 'to nie json', 'bez-tytulu': jsonEncode({'parts': []})});
+      await db.writeSongJsons({'zla': 'to nie json', 'bez-tytulu': jsonEncode({'parts': []})});
       await book.load();
       expect(book.errors.length, 2);
       expect(book.errors, containsAll(['zla', 'bez-tytulu']));
       expect(book.headers(SongPool.own).length, 1);
       expect(await book.song('zla'), isNull);
-      expect(await own.code('zla'), isNull);
+      expect(await own.songJson('zla'), isNull);
       await expectIndexed(db, {'own-1'});
     });
 
     test('zepsuta własna piosenka przeżywa zapis i usunięcie innych', () async {
-      await db.writeCodes({'zla': 'to nie json'});
+      await db.writeSongJsons({'zla': 'to nie json'});
       await book.load();
 
       await own.save(ownSong('own-2', 'Ala ma kota', 'tekst'));
-      expect((await allOwnSongCodes(db))['zla'], 'to nie json');
+      expect((await allOwnSongJsons(db))['zla'], 'to nie json');
 
       await own.delete('own-2');
-      expect((await allOwnSongCodes(db))['zla'], 'to nie json');
+      expect((await allOwnSongJsons(db))['zla'], 'to nie json');
 
       // Zapisana od nowa — już poprawna, zamiast zepsutej.
       await own.save(ownSong('zla', 'Naprawiona', 'tekst'));
       expect(book.header('zla')!.title, 'Naprawiona');
       expect(book.errors, isEmpty);
-      expect(jsonDecode((await own.code('zla'))!)['title'], 'Naprawiona');
+      expect(jsonDecode((await own.songJson('zla'))!)['title'], 'Naprawiona');
     });
 
     test('zepsutą własną piosenkę da się usunąć', () async {
-      await db.writeCodes({'zla': 'to nie json'});
+      await db.writeSongJsons({'zla': 'to nie json'});
       await book.load();
       final List<Set<String>> changes = [];
       final subscription = own.changes.listen(changes.add);
 
       expect(await own.delete('zla'), isTrue);
       expect(book.errors, isEmpty);
-      expect((await allOwnSongCodes(db)).containsKey('zla'), isFalse);
+      expect((await allOwnSongJsons(db)).containsKey('zla'), isFalse);
       expect(await own.delete('zla'), isFalse);
       expect(book.headers(SongPool.own).map((h) => h.id), ['own-1']);
 
@@ -546,33 +546,33 @@ void main(){
         ownSong('own-3', 'Bajka', 'tekst'),
       ]);
       expect(book.headers(SongPool.own).map((s) => s.title), ['Ala ma kota', 'Bajka', 'Zielona piosenka']);
-      final Map<String, String> codes = await allOwnSongCodes(db);
+      final Map<String, String> songJsons = await allOwnSongJsons(db);
 
       await expectLater(own.saveAll([
         ownSong('own-4', 'Cztery', 'tekst'),
         ownSong('o!_piec', 'Pięć', 'tekst'),
       ]), throwsArgumentError);
       expect(book.header('own-4'), isNull);
-      expect(await allOwnSongCodes(db), codes);
+      expect(await allOwnSongJsons(db), songJsons);
     });
 
     test('pusty zapis wielu naraz nic nie robi', () async {
       final List<Set<String>> changes = [];
       final subscription = own.changes.listen(changes.add);
-      final Map<String, String> codes = await allOwnSongCodes(db);
+      final Map<String, String> songJsons = await allOwnSongJsons(db);
       await own.saveAll([]);
       await pumpEventQueue();
-      expect(await allOwnSongCodes(db), codes);
+      expect(await allOwnSongJsons(db), songJsons);
       expect(changes, isEmpty);
       await subscription.cancel();
     });
 
     test('nieudany zapis nie zmienia niczego — ani w bazie, ani w pamięci', () async {
-      await db.writeCodes({'zla': 'to nie json'});
+      await db.writeSongJsons({'zla': 'to nie json'});
       await book.load();
       final List<Set<String>> changes = [];
       final subscription = own.changes.listen(changes.add);
-      final Map<String, String> before = await allOwnSongCodes(db);
+      final Map<String, String> before = await allOwnSongJsons(db);
       await failOwnSongWrites(db);
 
       await expectLater(own.save(ownSong('own-2', 'Ala ma kota', 'tekst')), throwsA(anything));
@@ -592,7 +592,7 @@ void main(){
       // Po naprawie zapis bierze stan sprzed nieudanych prób.
       await allowOwnSongWrites(db);
       await own.save(ownSong('own-3', 'Trzecia', 'tekst'));
-      expect(await allOwnSongCodes(db), {...before, 'own-3': await own.code('own-3')});
+      expect(await allOwnSongJsons(db), {...before, 'own-3': await own.songJson('own-3')});
       await pumpEventQueue();
       expect(changes, [{'own-3'}]);
       await subscription.cancel();
@@ -603,7 +603,7 @@ void main(){
         own.save(ownSong('own-2', 'Ala ma kota', 'tekst')),
         own.save(ownSong('own-3', 'Bajka', 'tekst')),
       ]);
-      expect((await allOwnSongCodes(db)).keys, unorderedEquals(['own-1', 'own-2', 'own-3']));
+      expect((await allOwnSongJsons(db)).keys, unorderedEquals(['own-1', 'own-2', 'own-3']));
       expect(book.headers(SongPool.own).map((s) => s.id), ['own-2', 'own-3', 'own-1']);
 
       await Future.wait([
@@ -611,13 +611,13 @@ void main(){
         own.save(ownSong('own-4', 'Cztery', 'tekst')),
         own.delete('own-1'),
       ]);
-      expect((await allOwnSongCodes(db)).keys, unorderedEquals(['own-3', 'own-4']));
+      expect((await allOwnSongJsons(db)).keys, unorderedEquals(['own-3', 'own-4']));
       expect(book.headers(SongPool.own).map((s) => s.id), ['own-3', 'own-4']);
       await expectIndexed(db, {'own-3', 'own-4'});
 
       // Load w trakcie zapisu widzi zapisaną bazę.
       await Future.wait([own.save(ownSong('own-5', 'Pięć', 'tekst')), own.load()]);
-      expect((await allOwnSongCodes(db)).keys, unorderedEquals(['own-3', 'own-4', 'own-5']));
+      expect((await allOwnSongJsons(db)).keys, unorderedEquals(['own-3', 'own-4', 'own-5']));
       expect(book.headers(SongPool.own).map((s) => s.id), ['own-3', 'own-4', 'own-5']);
     });
 
@@ -660,13 +660,13 @@ void main(){
     test('własna piosenka nie zasłoni piosenki śpiewnika', () async {
       const String id = 'o!_a_c_g_f@dh_natalia_gwizd';
       final Song bookSong = (await book.song(id))!;
-      final Map<String, String> codes = await allOwnSongCodes(db);
+      final Map<String, String> songJsons = await allOwnSongJsons(db);
 
       await expectLater(own.save(ownSong(id, 'Podróbka', 'tekst')), throwsArgumentError);
-      expect(await allOwnSongCodes(db), codes);
+      expect(await allOwnSongJsons(db), songJsons);
 
       // Tak zapisana (np. stara apka) leży w bazie jak zepsuta.
-      await db.writeCodes({id: _ownCode('Podróbka', 'tekst')});
+      await db.writeSongJsons({id: _ownSongJson('Podróbka', 'tekst')});
       await book.load();
       expect(book.errors, contains(id));
       expect(book.header(id)!.isOfficial, isTrue);
@@ -674,7 +674,7 @@ void main(){
 
       // Zostaje w bazie, jak każda zepsuta własna piosenka.
       await own.save(ownSong('own-2', 'Ala ma kota', 'tekst'));
-      expect((await allOwnSongCodes(db))[id], isNotNull);
+      expect((await allOwnSongJsons(db))[id], isNotNull);
       expect(await own.search('Podróbka', pools: const {SongPool.own}), isEmpty);
     });
   });
@@ -687,10 +687,10 @@ void main(){
     late _UserStates userStates;
     late SongBook book;
 
-    Song ownSong(String id, String title, String text) => Song.fromMap(id, jsonDecode(_ownCode(title, text)));
+    Song ownSong(String id, String title, String text) => Song.fromMap(id, jsonDecode(_ownSongJson(title, text)));
 
     setUp(() async {
-      own = DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'Pierwsza zwrotka')}));
+      own = DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka', 'Pierwsza zwrotka')}));
       userStates = _UserStates();
       book = SongBook(
         published: DriftPublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()),
@@ -744,7 +744,7 @@ void main(){
     });
 
     test('błąd odczytu: prefetch go pomija, open go zgłasza, potem odczyt można ponowić', () async {
-      final _FlakyOwnSongStore flaky = _FlakyOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'Pierwsza zwrotka')}));
+      final _FlakyOwnSongStore flaky = _FlakyOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka', 'Pierwsza zwrotka')}));
       final SongBook flakyBook = SongBook(own: flaky, userStates: userStates);
       await flakyBook.load();
       try {
@@ -836,8 +836,8 @@ void main(){
         case PublishedSongStore():
           await expectLater(store.contributorRefs(SongPool.official), throwsStateError);
         case OwnSongStore():
-          await expectLater(store.code('own-1'), throwsStateError);
-          await expectLater(store.save(Song.fromMap('own-2', jsonDecode(_ownCode('Druga', 'tekst')))), throwsStateError);
+          await expectLater(store.songJson('own-1'), throwsStateError);
+          await expectLater(store.save(Song.fromMap('own-2', jsonDecode(_ownSongJson('Druga', 'tekst')))), throwsStateError);
           await expectLater(store.saveAll(const []), throwsStateError);
           await expectLater(store.delete('own-1'), throwsStateError);
       }
@@ -971,7 +971,7 @@ void main(){
     });
 
     test('własne: przed load i po close każda metoda rzuca', () async {
-      final store = DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')}));
+      final store = DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka', 'tekst')}));
       expect(store.pools, {SongPool.own});
       await expectUnusable(store);
       await store.load();
@@ -983,7 +983,7 @@ void main(){
     });
 
     test('spis bez kopiowania przy każdym wołaniu i niezmienny', () async {
-      final store = DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownCode('Zielona piosenka', 'tekst')}));
+      final store = DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka', 'tekst')}));
       await store.load();
       addTearDown(store.close);
       expect(store.headers(SongPool.own), same(store.headers(SongPool.own)));

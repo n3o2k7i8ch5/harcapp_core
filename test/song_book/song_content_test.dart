@@ -1,9 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/comm_widgets/chord_shifter.dart';
+import 'package:harcapp_core/chords/model/chords_text.dart';
 import 'package:harcapp_core/song_book/displayed_song.dart';
 import 'package:harcapp_core/song_book/song.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
-import 'package:harcapp_core/song_book/song_element.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_rate.dart';
 import 'package:harcapp_core/song_book/song_user_state.dart';
@@ -62,8 +61,8 @@ void main(){
       final Song(:header, :content) = Song.fromMap('o!_x', map);
       expect(content.hasChords, isFalse);
       expect(header.hasChords, isFalse);
-      expect(SongRaw.fromApiRespMap('o!_x', map).hasChords, isFalse);
-      expect(SongRaw.fromApiRespMap('o!_x', map).content.hasChords, isFalse);
+      expect(SongDraft.fromMap('o!_x', map).hasChords, isFalse);
+      expect(SongDraft.fromMap('o!_x', map).content.hasChords, isFalse);
       expect(SongText(SongBody(parts: [SongStanza('a', ' C')])).hasChords, isTrue);
     });
 
@@ -97,9 +96,9 @@ void main(){
       expect(SongContent.empty.lineCount, 1);
     });
 
-    // Podgląd w edytorze pokazuje to samo, co dotąd SongRaw.text i chords.
-    test('SongRaw.content: tekst i chwyty jak SongRaw.text i chords', () async {
-      for(final raw in await publishedSongRaws()){
+    // Podgląd w edytorze pokazuje to samo, co dotąd SongDraft.text i chords.
+    test('SongDraft.content: tekst i chwyty jak SongDraft.text i chords', () async {
+      for(final raw in await publishedSongDrafts()){
         final content = raw.content;
         expect(content.text, raw.text, reason: raw.id);
         expect(content.chords, raw.chords, reason: raw.id);
@@ -109,14 +108,14 @@ void main(){
       }
     });
 
-    test('SongRaw.content z bieżących części; refren pominięty, gdy wyłączony', (){
-      final raw = SongRaw.empty(id: 'x')..title = 'Tytuł';
-      raw.refrenPart = SongPart.from(SongElement('Ref', 'C', true));
-      raw.songParts = [SongPart.from(SongElement('Raz\ndwa', 'a', false)), raw.refrenPart];
+    test('SongDraft.content z bieżących części; refren pominięty, gdy wyłączony', (){
+      final raw = SongDraft.empty(id: 'x')..title = 'Tytuł';
+      raw.refrenPart = SongPart('Ref', 'C', true);
+      raw.songParts = [SongPart('Raz\ndwa', 'a', false), SongPart.repeat(raw.refrenPart)];
       expect(raw.content.parts, [('Raz\ndwa', 'a\n', false), ('   Ref', 'C', true)]);
       expect(raw.content.text, raw.text);
       // Tekst tak, jak go zapisano: kolejne refreny to jedno powtórzenie.
-      raw.songParts.add(raw.refrenPart);
+      raw.songParts.add(SongPart.repeat(raw.refrenPart));
       expect(raw.content.body, SongBody(
         refren: SongStanza('Ref', 'C', shift: true),
         parts: [SongStanza('Raz\ndwa', 'a'), SongRefrenRepeat(2)],
@@ -124,7 +123,7 @@ void main(){
       expect(raw.content.parts.length, 3);
       raw.songParts.removeLast();
 
-      raw.songParts.first.setText('Trzy');
+      raw.songParts.first.text = 'Trzy';
       expect(raw.content.text, startsWith('Trzy'));
 
       raw.hasRefren = false;
@@ -136,8 +135,8 @@ void main(){
     });
 
     // Pola edytora startują od pustego wpisu — podgląd nie pokazuje dla nich etykiet.
-    test('SongRaw.header i content: bez pustych wpisów, jak w zapisie', (){
-      final raw = SongRaw.empty(id: 'x')
+    test('SongDraft.header i content: bez pustych wpisów, jak w zapisie', (){
+      final raw = SongDraft.empty(id: 'x')
         ..title = ' Tytuł '
         ..authors = ['', ' Autor ']
         ..composers = ['  ']
@@ -160,7 +159,7 @@ void main(){
       expect(displayed(content).chords, 'a C\nG');
       // Bez transpozycji — jak zapisano, bez upraszczania akordów.
       expect(displayed(_content('Dadd11 a')).chords, 'Dadd11 a');
-      expect(displayed(content, _States(2)).chords, ChordShifter.run('a C\nG', 2));
+      expect(displayed(content, _States(2)).chords, transposeChords('a C\nG', 2));
       expect(displayed(content, _States(2)).chords, 'h D\nA');
     });
 

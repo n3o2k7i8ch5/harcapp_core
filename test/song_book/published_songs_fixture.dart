@@ -1,5 +1,5 @@
 import 'package:harcapp_core/song_book/song.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_db_file.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 
@@ -15,8 +15,8 @@ Future<List<PublishedSongEntry>> publishedSongEntries() async => [
   for(final song in await publishedSongs()) (id: song.id, song: song.toMap()),
 ];
 
-/// [publishedSongs] jako [SongRaw] — jak szkice po imporcie śpiewnika
+/// [publishedSongs] jako [SongDraft] — jak szkice po imporcie śpiewnika
 /// do warsztatu.
-Future<List<SongRaw>> publishedSongRaws() async => [
-  for(final song in await publishedSongs()) SongRaw.fromSong(song),
+Future<List<SongDraft>> publishedSongDrafts() async => [
+  for(final song in await publishedSongs()) SongDraft.fromSong(song),
 ];

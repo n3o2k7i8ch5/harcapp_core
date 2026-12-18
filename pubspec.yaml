@@ -41,6 +41,7 @@ dependencies:
   just_audio: ^0.10.4
   linked_scroll_controller: ^0.2.0
   logger: ^2.5.0
+  meta: ^1.16.0
   flutter_material_design_icons: ^3.1.0+7447
   mime: ^2.0.0
   native_device_orientation: ^2.0.3

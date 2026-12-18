@@ -1,4 +1,4 @@
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
+import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 
 import 'song_issue.dart';
 
@@ -137,7 +137,7 @@ class PiosenkomatFormatError implements HrcpsngExplainedError{
 ///
 /// Jest `null` dla każdej normalnej piosenki — obecność tego pola znaczy
 /// „ta piosenka jest w trakcie przeglądu”. Do śpiewnika nigdy nie
-/// jedzie: `SongRaw.toApiJsonMap` serializuje je tylko na wyraźne życzenie
+/// jedzie: `SongDraft.toMap` zapisuje je tylko na wyraźne życzenie
 /// (`withPiosenkomatData`), a `review --push` piosenkomatu zdejmuje je
 /// w `final-*`.
 class PiosenkomatData{
@@ -180,7 +180,7 @@ class PiosenkomatData{
   final List<PiosenkomatMessage> conversation;
   /// Co autor napisał w bloku „Propozycja poprawki”. Przy poprawce oczekiwane.
   final String? correctionMessage;
-  /// Którą piosenkę w apce poprawia (`lclId`); `null` = nie znaleziono.
+  /// Którą piosenkę w apce poprawia (id); `null` = nie znaleziono.
   /// Skąd się wziął, mówi [correctionTargetGuessed].
   final String? correctionTarget;
   /// Czy [correctionTarget] to **domysł** narzędzia (najbliższa piosenka po

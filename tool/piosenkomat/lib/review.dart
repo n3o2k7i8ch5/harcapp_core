@@ -1,6 +1,8 @@
+import 'dart:typed_data';
+
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 import 'hrcpsng.dart';
 import 'model.dart';
@@ -26,7 +28,7 @@ class ReviewCandidate {
   final PlannedSong planned;
   /// Piosenka z pliku kandydatów — do porównań awaryjnych. `null`, gdy jej
   /// tam nie ma (plan i plik się rozjechały).
-  final SongRaw? song;
+  final SongDraft? song;
 
   ReviewCandidate({
     required this.threadId,
@@ -44,7 +46,7 @@ class ReviewCandidate {
 class Matched {
   final ReviewCandidate candidate;
   final MatchedBy matchedBy;
-  final SongRaw reviewed;
+  final SongDraft reviewed;
 
   const Matched(this.candidate, this.matchedBy, this.reviewed);
 }
@@ -70,9 +72,9 @@ class ReviewResult {
   final Map<String, String> reviewNotes;
   /// Piosenki z `reviewed`, których nie ma w kandydatach — obcy `thread_id`
   /// albo dorzucone na stronie. STOP.
-  final List<SongRaw> foreign;
+  final List<SongDraft> foreign;
   /// Piosenki innego rodzaju niż plik (poprawka w `reviewed-new`). STOP.
-  final List<SongRaw> wrongKind;
+  final List<SongDraft> wrongKind;
   /// Dwie zachowane poprawki tej samej piosenki w apce. STOP.
   final Map<String, List<String>> duplicateTargets;
   /// Kilka piosenek z jednego zgłoszenia, które się wykluczają: różne
@@ -103,13 +105,14 @@ class ReviewResult {
   List<String> get acceptedThreads => {for (final m in accepted) m.candidate.threadId}.toList();
 
   /// Piosenki, które idą do `final-*` — jeszcze ze śladem piosenkomatu.
-  List<SongRaw> get acceptedSongs => [for (final m in accepted) m.reviewed];
+  List<SongDraft> get acceptedSongs => [for (final m in accepted) m.reviewed];
 
   /// `final-*` z tego przeglądu: przyjęte piosenki w postaci do `published_songs`
   /// ([stripPiosenkomat]), treść pliku i lista „co podmienić”. `review` go
   /// zapisuje, a `finalize` składa jeszcze raz i porównuje z tym, co leży
-  /// na dysku — jedna definicja, więc porównanie nie rozjedzie się z zapisem.
-  ({List<SongRaw> songs, String content, List<Replacement> replacements}) finalFile() {
+  /// na dysku ([hrcpsngHasSameSongs]) — jedna definicja, więc porównanie nie
+  /// rozjedzie się z zapisem.
+  ({List<SongDraft> songs, Uint8List content, List<Replacement> replacements}) finalFile() {
     final (:songs, :replacements) = stripPiosenkomat(acceptedSongs);
     return (songs: songs, content: encodeHrcpsng(songs), replacements: replacements);
   }
@@ -125,7 +128,7 @@ class ReviewResult {
 /// piosenkę z wątkiem), plik dokłada tekst do porównań awaryjnych.
 List<ReviewCandidate> collectCandidates(
   RunPlan plan,
-  List<SongRaw> candidateSongs,
+  List<SongDraft> candidateSongs,
   SubmissionKind kind,
 ) {
   final byId = {for (final s in candidateSongs) s.id: s};
@@ -143,11 +146,11 @@ List<ReviewCandidate> collectCandidates(
 ReviewResult reviewDiff({
   required SubmissionKind kind,
   required List<ReviewCandidate> candidates,
-  required List<SongRaw> reviewed,
+  required List<SongDraft> reviewed,
 }) {
   final matched = <ReviewCandidate, List<Matched>>{};
-  final foreign = <SongRaw>[];
-  final wrongKind = <SongRaw>[];
+  final foreign = <SongDraft>[];
+  final wrongKind = <SongDraft>[];
 
   for (final song in reviewed) {
     final songKind = song.piosenkomatData?.kind;
@@ -225,7 +228,7 @@ ReviewResult reviewDiff({
   );
 }
 
-Matched? _match(SongRaw song, List<ReviewCandidate> candidates) {
+Matched? _match(SongDraft song, List<ReviewCandidate> candidates) {
   final threadId = song.piosenkomatData?.threadId;
   if (threadId != null) {
     // Wątek to jedno zgłoszenie, więc i jeden kandydat. Id wątku spoza
@@ -239,7 +242,7 @@ Matched? _match(SongRaw song, List<ReviewCandidate> candidates) {
   return hit == null ? null : Matched(hit.$1, hit.$2, song);
 }
 
-(ReviewCandidate, MatchedBy)? _narrow(SongRaw song, List<ReviewCandidate> candidates) {
+(ReviewCandidate, MatchedBy)? _narrow(SongDraft song, List<ReviewCandidate> candidates) {
   // Dokładnie: `o!_barka@sdm` i `o!_barka@sdm~2` to dwie różne piosenki z paczki.
   final byId = [for (final c in candidates) if (c.songId == song.id) c];
   if (byId.length == 1) return (byId.single, MatchedBy.songId);
@@ -254,7 +257,7 @@ Matched? _match(SongRaw song, List<ReviewCandidate> candidates) {
   // zwrotka), ale to ma być dalej ta sama piosenka — ta sama definicja, co
   // przy wykrywaniu duplikatów, i ta sama kolejność trafień, co wszędzie.
   final profile = draftProfileOf(song);
-  (ReviewCandidate, SongMatch<SongRaw>)? best;
+  (ReviewCandidate, SongMatch<SongDraft>)? best;
   for (final c in byTitle.isEmpty ? candidates : byTitle) {
     if (c.song case final other?) {
       final m = SongMatch.of(profile, other, c.profile!, source: MatchSource.batch);

@@ -1,9 +1,10 @@
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:path/path.dart' as p;
 
 import '../hrcpsng.dart';
@@ -62,7 +63,7 @@ class ReviewCommand extends PiosenkomatCommand {
     // `final-*` i osoby z tego samego przeglądu, co etykiety.
     final otherEmails = otherEmailsBySender(plan);
     final sources = <ContributorSource>[];
-    final finals = <SubmissionKind, String>{};
+    final finals = <SubmissionKind, Uint8List>{};
     for (final result in results) {
       sources.addAll(contributorSourcesOf(result.acceptedSongs, otherEmailsBySender: otherEmails));
       final file = result.finalFile();
@@ -74,7 +75,7 @@ class ReviewCommand extends PiosenkomatCommand {
     final threads = replyThreadsOf(plan, labelsAfter(current, changes), notes);
     if (push) {
       for (final e in finals.entries) {
-        writeText(run.finalSongs(e.key), e.value);
+        writeBytes(run.finalSongs(e.key), e.value);
       }
       _writePeople(run, collectPeople(sources));
       await mailbox.ensureToolLabels();
@@ -153,9 +154,8 @@ Future<List<String>> staleReview(Mailbox mailbox, RunDir run, RunPlan plan, List
     if (applicableChanges(reviewLabelChanges(results, plan, current).changes, current).isNotEmpty)
       'etykiety w Gmailu',
     for (final r in results)
-      if (File(run.finalSongs(r.kind)) case final file
-          when !file.existsSync() || file.readAsStringSync() != r.finalFile().content)
-        p.basename(file.path),
+      if (!hrcpsngHasSameSongs(run.finalSongs(r.kind), r.finalFile().content))
+        p.basename(run.finalSongs(r.kind)),
     if (draftChanges(drafts) > 0) 'szkice odpowiedzi',
   ];
 }
@@ -221,7 +221,7 @@ void _printStop(ReviewResult result, SubmissionKind kind) {
 void _printFinal(
   RunDir run,
   ReviewResult result,
-  List<SongRaw> songs,
+  List<SongDraft> songs,
   List<Replacement> replacements,
 ) {
   stdout.writeln('${result.kind.groupName}: '
