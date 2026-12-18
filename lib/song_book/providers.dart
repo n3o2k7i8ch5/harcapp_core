@@ -398,6 +398,9 @@ class TextSizeSession{
     _restart(start);
   }
 
+  /// Rozmiar teraz; `null`, gdy go zapomniano (zmiana z zewnątrz).
+  double? get current => _provider.currentValue;
+
   /// Czy rozmiar jest inny niż na starcie gestu.
   bool get changed{
     final double? now = _provider.currentValue;

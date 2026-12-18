@@ -327,4 +327,51 @@ void main(){
     });
   }, skip: screenshot == null);
 
+
+  for(final bool inline in [true, false])
+  testWidgets('szczypanie w układzie apki: linia między palcami zostaje na miejscu (${inline? 'inline': 'column'})', (tester) async {
+    tester.view.physicalSize = const Size(400, 500);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final Song song = inline? _pastempomat(): _pastempomat().inColumn;
+    final GlobalKey<NestedScrollViewState> nested = GlobalKey();
+    // Jak w śpiewniku apki: strony w zagnieżdżonym przewijaniu z paskiem.
+    await tester.pumpWidget(app(NestedScrollView(
+      key: nested,
+      floatHeaderSlivers: true,
+      headerSliverBuilder: (context, _) => [const SliverAppBar(floating: true, title: Text('Śpiewnik'))],
+      body: PageView(children: [
+        Builder(builder: (context) => SongWidgetTemplate(DisplayedSong(song), settings,
+          scrollController: nested.currentState!.innerController, onPlusTap: (_, _){}, onMinusTap: (_, _){})),
+      ]),
+    )));
+    await tester.pumpAndSettle();
+    await tester.dragFrom(const Offset(200, 450), const Offset(0, -300));
+    await tester.pumpAndSettle();
+
+    const double fingersY = 250;
+    final TextSizeProvider sizes = tester.state<SongWidgetTemplateState>(find.byType(SongWidgetTemplate)).textSizeProvider;
+    final Finder lyrics = inline? find.byType(InlineSongText): find.text(song.content.text);
+    // Miejsce w słowach na wysokości palców, w rozmiarach czcionki.
+    double lineUnderFingers() => (fingersY - tester.getRect(lyrics).top)/sizes.value;
+    final double line = lineUnderFingers();
+
+    // Najpierw w dół (dopasowany rozmiar to zwykle największy, który się
+    // mieści), ale nie tak, żeby cała piosenka zmieściła się bez przewijania.
+    for(final double spread in [-30.0, 80.0]){
+      final double before = sizes.value;
+      final TestGesture a = await tester.startGesture(const Offset(150, fingersY), pointer: 1);
+      final TestGesture b = await tester.startGesture(const Offset(250, fingersY), pointer: 2);
+      for(int k = 1; k <= 10; k++){
+        await a.moveTo(Offset(150 - spread*k/20, fingersY));
+        await b.moveTo(Offset(250 + spread*k/20, fingersY));
+        await tester.pump(const Duration(milliseconds: 16));
+      }
+      await a.up();
+      await b.up();
+      await tester.pumpAndSettle();
+      expect(sizes.value, spread > 0? greaterThan(before): lessThan(before));
+      expect(lineUnderFingers(), moreOrLessEquals(line, epsilon: .05));
+    }
+  });
 }

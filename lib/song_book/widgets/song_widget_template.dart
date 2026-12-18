@@ -288,12 +288,19 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   late bool tapScrolling;
 
-  /// Lewy brzeg słów na ekranie — od niego liczone jest szczypanie; `null`
-  /// przed ułożeniem treści.
-  double? get _lyricsLeft{
+  /// Lewy górny róg słów na ekranie — od niego liczone jest szczypanie;
+  /// `null` przed ułożeniem treści.
+  Offset? get _lyricsOrigin{
     final RenderObject? box = _lyricsKey.currentContext?.findRenderObject();
-    return box is RenderBox && box.hasSize? box.localToGlobal(Offset.zero).dx: null;
+    return box is RenderBox && box.hasSize? box.localToGlobal(Offset.zero): null;
   }
+
+  /// Pozycja przewijania słów tej strony (w apce kontroler bywa wspólny dla
+  /// kilku stron); `null` przed ułożeniem treści.
+  ScrollPosition? get _lyricsScrollPosition => switch(_lyricsKey.currentContext){
+    final BuildContext context => Scrollable.maybeOf(context)?.position,
+    null => null,
+  };
 
   /// Nowa treść piosenki: rozmiar tekstu od nowa — dla obecnej szerokości od
   /// razu (pasek rozmiaru pokazuje go już w tej klatce), dla innych przy ich
@@ -359,7 +366,9 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
         enabled: onMinusTap != null || onPlusTap != null,
         song: song,
         chordsVisible: showChords,
-        textLeft: () => _lyricsLeft,
+        textLeft: () => _lyricsOrigin?.dx,
+        textTop: () => _lyricsOrigin?.dy,
+        scrollPosition: () => _lyricsScrollPosition,
         onSizeChanged: () => onTextSizeChanged?.call(this.context),
         builder: (context, pinching) => NotificationListener<ScrollNotification>(
         child: CustomScrollView(
