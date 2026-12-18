@@ -244,6 +244,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
       onMinus: fragmentState.onMinusTap==null?null:(context){
         bool changedSize = TextSizeProvider.of(context).down();
         fragmentState.onMinusTap!(context, changedSize);
+        return changedSize;
       },
       onPlus: fragmentState.onPlusTap==null?null:(context){
         bool changedSize = TextSizeProvider.of(context).up(
@@ -252,6 +253,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
             textScaler: MediaQuery.textScalerOf(context)
         );
         fragmentState.onPlusTap!(context, changedSize);
+        return changedSize;
       },
       buttons: buttonWidget,
     );

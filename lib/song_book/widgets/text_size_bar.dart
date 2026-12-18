@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
@@ -17,10 +19,11 @@ class TextSizeBarSwitcher extends StatefulWidget{
   /// Trwa szczypanie — pasek otwarty, bez odliczania.
   final bool pinching;
 
-  /// `−` i `+` (zmiana rozmiaru i powiadomienie gospodarza); `null` —
-  /// przycisk nieaktywny. Potem odliczanie od nowa.
-  final void Function(BuildContext context)? onMinus;
-  final void Function(BuildContext context)? onPlus;
+  /// `−` i `+` (zmiana rozmiaru i powiadomienie gospodarza); zwraca, czy
+  /// rozmiar się zmienił (przytrzymanie staje na granicy). `null` — przycisk
+  /// nieaktywny. Potem odliczanie od nowa.
+  final bool Function(BuildContext context)? onMinus;
+  final bool Function(BuildContext context)? onPlus;
 
   final Widget buttons;
 
@@ -138,7 +141,7 @@ class _DropTransition extends AnimatedWidget{
 ///   pojawia i odlicza.
 /// - [open] (przycisk „Aa”): pasek z kółkiem, które od razu odlicza.
 /// - [restart] (`−`/`+`): kółko doładowuje się i odlicza od nowa; w trakcie
-///   szczypania i przy zamkniętym pasku nic.
+///   szczypania, doładowania i przy zamkniętym pasku nic.
 /// - [close] (`×`) albo koniec odliczania: pasek znika.
 class _SizeBarController extends ChangeNotifier{
 
@@ -198,6 +201,9 @@ class _SizeBarController extends ChangeNotifier{
 
   void restart(){
     if(_pinching || !_visible) return;
+    // Trwające doładowanie (kroki przytrzymanego `−`/`+`) dojeżdża do końca,
+    // zamiast zaczynać od nowa i nigdy nie dojść do pełna.
+    if(_countdown.status == AnimationStatus.reverse) return;
     _generation++;
     _refill(_countdown.forward);
   }
@@ -232,17 +238,28 @@ class _SizeBarController extends ChangeNotifier{
 
 /// Pasek zmiany rozmiaru tekstu: `×` z odliczaniem do schowania paska
 /// ([_CountdownCloseButton]), `−`, obecny rozmiar ([_SizeDrum]), `+`.
-/// [onResizeTap] — po `−`/`+`.
+/// `−`/`+` przytrzymane powtarzają krok ([_RepeatingButton]); [onResizeTap] —
+/// po każdym kroku.
 class _TextResizeWidget extends StatelessWidget{
 
   final Animation<double> countdown;
   final bool showCountdown;
   final void Function()? onCloseTap;
-  final void Function(BuildContext context)? onMinusTap;
-  final void Function(BuildContext context)? onPlusTap;
+  final bool Function(BuildContext context)? onMinusTap;
+  final bool Function(BuildContext context)? onPlusTap;
   final void Function()? onResizeTap;
 
   const _TextResizeWidget({required this.countdown, required this.showCountdown, this.onCloseTap, this.onMinusTap, this.onPlusTap, this.onResizeTap});
+
+  /// Krok [onResize] i odliczanie od nowa; `null`, gdy przycisk nieaktywny.
+  bool Function()? _step(BuildContext context, bool Function(BuildContext context)? onResize){
+    if(onResize == null) return null;
+    return (){
+      final bool changed = onResize(context);
+      onResizeTap?.call();
+      return changed;
+    };
+  }
 
   @override
   Widget build(BuildContext context) => Row(
@@ -253,11 +270,7 @@ class _TextResizeWidget extends StatelessWidget{
 
         Expanded(child: Container()),
 
-        AppButton(icon: Icon(MdiIcons.minus, color: iconEnab_(context)),
-            onTap: onMinusTap==null?null:(){
-              onMinusTap!(context);
-              onResizeTap?.call();
-            }),
+        _RepeatingButton(icon: Icon(MdiIcons.minus, color: iconEnab_(context)), onStep: _step(context, onMinusTap)),
 
         SizedBox(
           width: 1.5*Dimen.iconFootprint,
@@ -270,14 +283,74 @@ class _TextResizeWidget extends StatelessWidget{
           ),
         ),
 
-        AppButton(icon: Icon(MdiIcons.plus, color: iconEnab_(context)),
-            onTap: onPlusTap==null?null:(){
-              onPlusTap!(context);
-              onResizeTap?.call();
-            }
-        ),
+        _RepeatingButton(icon: Icon(MdiIcons.plus, color: iconEnab_(context)), onStep: _step(context, onPlusTap)),
 
       ]
+  );
+
+}
+
+/// [AppButton], który przytrzymany powtarza krok jak klawisz na klawiaturze.
+/// - Stuknięcie: jeden krok.
+/// - Przytrzymanie: krok, gdy przytrzymanie zostaje rozpoznane, potem co
+///   [repeatInterval], aż do puszczenia, krok bez zmiany ([onStep] zwraca
+///   `false`, granica rozmiaru), wyłączenia przycisku albo usunięcia z drzewa.
+class _RepeatingButton extends StatefulWidget{
+
+  static const Duration repeatInterval = Duration(milliseconds: 100);
+
+  final Widget icon;
+
+  /// Zwraca, czy krok coś zmienił; `null` — przycisk nieaktywny.
+  final bool Function()? onStep;
+
+  const _RepeatingButton({required this.icon, this.onStep});
+
+  @override
+  State<_RepeatingButton> createState() => _RepeatingButtonState();
+
+}
+
+class _RepeatingButtonState extends State<_RepeatingButton>{
+
+  Timer? _repeat;
+
+  void _start(){
+    _stop();
+    if(widget.onStep?.call() != true) return;
+    _repeat = Timer.periodic(_RepeatingButton.repeatInterval, (Timer _){
+      if(widget.onStep?.call() != true) _stop();
+    });
+  }
+
+  void _stop(){
+    _repeat?.cancel();
+    _repeat = null;
+  }
+
+  @override
+  void didUpdateWidget(covariant _RepeatingButton oldWidget){
+    super.didUpdateWidget(oldWidget);
+    if(widget.onStep == null) _stop();
+  }
+
+  @override
+  void dispose(){
+    _stop();
+    super.dispose();
+  }
+
+  // Puszczenie po przytrzymaniu nie dociera do [AppButton] (rozpoznane
+  // przytrzymanie kończy gest), więc łapie je [Listener].
+  @override
+  Widget build(BuildContext context) => Listener(
+    onPointerUp: (PointerUpEvent _) => _stop(),
+    onPointerCancel: (PointerCancelEvent _) => _stop(),
+    child: AppButton(
+      icon: widget.icon,
+      onTap: widget.onStep == null? null: (){ widget.onStep!(); },
+      onLongPress: widget.onStep == null? null: _start,
+    ),
   );
 
 }
@@ -381,8 +454,10 @@ class TextSizeIcon extends StatelessWidget{
 
 /// Rozmiar tekstu jako przewijany bęben liczb co 0,5: większe leżą niżej,
 /// mniejsze wyżej. Przy zmianie bęben dojeżdża do nowej wartości, więc przy
-/// szybkim szczypaniu przelatują po drodze wszystkie liczby; im dalej od
-/// środka, tym bledsza liczba.
+/// szybkim szczypaniu albo przytrzymanym `−`/`+` przelatują po drodze
+/// wszystkie liczby; im dalej od środka, tym bledsza liczba. Jedzie ze stałą
+/// prędkością: przy krokach co [_RepeatingButton.repeatInterval] (krótszym
+/// niż [duration]) każdy kolejny cel przejmuje ruch bez szarpnięcia.
 class _SizeDrum extends StatelessWidget{
 
   static const double step = TextSizeProvider.fontSizeStep;
@@ -404,7 +479,6 @@ class _SizeDrum extends StatelessWidget{
     return TweenAnimationBuilder<double>(
       tween: Tween<double>(end: value),
       duration: duration,
-      curve: Curves.easeOut,
       builder: (context, shown, _){
         // Siatka zaczepiona o docelową wartość, bo rozmiar dopasowany do
         // ekranu nie musi być wielokrotnością kroku.

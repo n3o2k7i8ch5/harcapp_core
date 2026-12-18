@@ -1,7 +1,10 @@
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
+import 'package:harcapp_core/song_book/providers.dart';
 import 'package:harcapp_core/song_book/widgets/text_size_bar.dart';
+import 'package:harcapp_core/values/dimen.dart';
 
 import 'song_widget_test_utils.dart';
 
@@ -209,6 +212,132 @@ void main(){
       await tester.pump(const Duration(milliseconds: 2500));
       await tester.pumpAndSettle();
       expect(sizeBar(), findsNothing);
+    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+
+  });
+
+  group('przytrzymanie −/+', (){
+
+    /// Pasek otwarty „Aa”; zwraca kroki `−` (czy zmieniły rozmiar).
+    Future<List<bool>> open(WidgetTester tester) async {
+      phoneView(tester);
+      final List<bool> steps = <bool>[];
+      await pump(tester, testSong('Wers'), onMinusTap: (BuildContext _, bool changed) => steps.add(changed));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byType(TextSizeIcon));
+      await frames(tester, 400);
+      return steps;
+    }
+
+    Future<TestGesture> press(WidgetTester tester) => tester.startGesture(tester.getCenter(find.byIcon(MdiIcons.minus)));
+
+    testWidgets('stuknięcie: jeden krok', (WidgetTester tester) async {
+      final List<bool> steps = await open(tester);
+      final double initial = fontSize(tester);
+
+      await tester.tap(find.byIcon(MdiIcons.minus));
+      await tester.pump(const Duration(seconds: 1));
+      expect(steps, <bool>[true]);
+      expect(fontSize(tester), initial - TextSizeProvider.fontSizeStep);
+    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+
+    testWidgets('przytrzymanie: krok po rozpoznaniu, potem co 100 ms; puszczenie zatrzymuje', (WidgetTester tester) async {
+      final List<bool> steps = await open(tester);
+      final double initial = fontSize(tester);
+
+      final TestGesture finger = await press(tester);
+      await tester.pump(kLongPressTimeout - const Duration(milliseconds: 1));
+      expect(steps, isEmpty);
+      await tester.pump(const Duration(milliseconds: 1));
+      expect(steps.length, 1);
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(steps.length, 6);
+
+      await finger.up();
+      await tester.pump(const Duration(seconds: 1));
+      expect(steps, List<bool>.filled(6, true));
+      expect(fontSize(tester), initial - 6*TextSizeProvider.fontSizeStep);
+    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+
+    testWidgets('przytrzymanie odracza znikanie paska; po puszczeniu pełne 5 s', (WidgetTester tester) async {
+      final List<bool> steps = await open(tester);
+
+      await tester.pump(const Duration(seconds: 4));
+      final TestGesture finger = await press(tester);
+      await tester.pump(kLongPressTimeout);
+      // Kółko doładowuje się mimo kroków co 100 ms i zostaje pełne.
+      for(int i = 0; i < 15; i++){
+        await frames(tester, 100);
+        if(i >= 2) expect(ring(tester), greaterThan(0.95), reason: 'krok ${i + 2}: kółko pełne');
+      }
+      expect(steps.length, 16);
+      expect(sizeBar(), findsOneWidget);
+
+      await finger.up();
+      await tester.pump(const Duration(milliseconds: 4500));
+      expect(sizeBar(), findsOneWidget);
+      await tester.pump(const Duration(seconds: 1));
+      await tester.pumpAndSettle();
+      expect(sizeBar(), findsNothing);
+    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+
+    testWidgets('przytrzymanie staje na granicy rozmiaru', (WidgetTester tester) async {
+      final List<bool> steps = await open(tester);
+
+      final TestGesture finger = await press(tester);
+      await tester.pump(kLongPressTimeout);
+      await tester.pump(const Duration(seconds: 4));
+      final int count = steps.length;
+      expect(steps.last, isFalse);
+      expect(steps.where((bool changed) => !changed).length, 1, reason: 'jeden krok bez zmiany i koniec');
+      expect(fontSize(tester), Dimen.textSizeLimit);
+      await tester.pump(const Duration(seconds: 1));
+      expect(steps.length, count);
+      await finger.up();
+    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+
+    testWidgets('bęben przy przytrzymaniu jedzie równo, bez zatrzymań między krokami', (WidgetTester tester) async {
+      await open(tester);
+
+      /// Wartość na środku bębna, z położenia dowolnej widocznej liczby.
+      double shown(){
+        final Finder drum = find.byWidgetPredicate((Widget widget) => widget.runtimeType.toString() == '_SizeDrum');
+        final Finder number = find.descendant(of: drum, matching: find.byType(Text)).first;
+        final double value = double.parse(tester.widget<Text>(number).data!.replaceAll(',', '.'));
+        final Transform transform = tester.widget<Transform>(find.ancestor(of: number, matching: find.byType(Transform)).first);
+        return value - transform.transform.getTranslation().y/(1.1*Dimen.textSizeBig)*TextSizeProvider.fontSizeStep;
+      }
+
+      final TestGesture finger = await press(tester);
+      await tester.pump(kLongPressTimeout);
+      await frames(tester, 300);
+      final List<double> moves = <double>[];
+      double last = shown();
+      for(int t = 0; t < 600; t += 20){
+        await tester.pump(const Duration(milliseconds: 20));
+        final double now = shown();
+        moves.add(last - now);
+        last = now;
+      }
+      await finger.up();
+
+      // Krok co 100 ms, więc na klatkę 20 ms przypada średnio 1/5 kroku.
+      const double perFrame = TextSizeProvider.fontSizeStep/5;
+      for(final double move in moves) expect(move, closeTo(perFrame, perFrame/10));
+    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+
+    testWidgets('usunięcie z drzewa w trakcie przytrzymania — koniec kroków, bez błędów', (WidgetTester tester) async {
+      final List<bool> steps = await open(tester);
+
+      final TestGesture finger = await press(tester);
+      await tester.pump(kLongPressTimeout);
+      await tester.pump(const Duration(milliseconds: 200));
+      final int count = steps.length;
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 1));
+      expect(steps.length, count);
+      expect(tester.takeException(), isNull);
+      await finger.up();
     }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
   });
