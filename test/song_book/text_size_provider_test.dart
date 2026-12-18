@@ -157,7 +157,7 @@ void main() {
       expect(prov.currentValue, isNull);
     });
 
-    test('preview: jak setSize, bez zmiany i powiadomień; commit ustawia raz', () {
+    test('preview: jak setSize, bez zmiany i powiadomień; commit co klatkę tego samego gestu', () {
       final DisplayedSong long = song(text);
       final prov = init(long);
       final double fitted = prov.value;
@@ -173,9 +173,18 @@ void main() {
       expect((prov.value, notified), (fitted - 2*TextSizeProvider.fontSizeStep, 0));
       expect(preview.commit(TextSizeProvider.maxFontSize), isTrue);
       expect((prov.value, notified), (fitted, 1));
-      // Rozmiar zmienił się po utworzeniu podglądu — liczy od nowa.
       expect(preview.commit(TextSizeProvider.maxFontSize), isFalse);
       expect(notified, 1);
+      // Kolejne klatki gestu: w dół i z powrotem, od rozmiaru ze startu.
+      expect(preview.commit(fitted - 3*TextSizeProvider.fontSizeStep), isTrue);
+      expect((prov.value, notified), (fitted - 3*TextSizeProvider.fontSizeStep, 2));
+      expect(preview.commit(TextSizeProvider.maxFontSize), isTrue);
+      expect((prov.value, notified), (fitted, 3));
+      // Rozmiar zmieniony z zewnątrz — liczy od niego.
+      prov.down();
+      expect(preview.commit(fitted - TextSizeProvider.fontSizeStep), isFalse);
+      expect(preview.commit(TextSizeProvider.maxFontSize), isTrue);
+      expect(prov.value, fitted);
     });
 
     test('bez zmiany — bez powiadomienia; przed tryInit — nic', () {

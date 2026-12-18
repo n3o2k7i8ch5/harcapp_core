@@ -196,9 +196,9 @@ class TextSizeProvider extends ChangeNotifier{
   bool setSize(double size, DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}) =>
       preview(song, chordsVisible: chordsVisible, textScaler: textScaler)?.commit(size) ?? false;
 
-  /// Podgląd [setSize] na czas jednego gestu (np. szczypania): pyta, jaki
-  /// rozmiar wyszedłby z danego, bez zmiany i bez powiadamiania. `null`, gdy
-  /// rozmiaru jeszcze nie policzono.
+  /// [setSize] na czas jednego gestu (np. szczypania): rozmiar liczony od
+  /// obecnego, pomiary szerokości raz na gest — ustawiać można co klatkę.
+  /// `null`, gdy rozmiaru jeszcze nie policzono.
   TextSizePreview? preview(DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
     final double? current = currentValue;
     if(current == null) return null;
@@ -316,9 +316,10 @@ class TextSizeProvider extends ChangeNotifier{
 
 }
 
-/// Rozmiar, jaki dałby [TextSizeProvider.setSize], liczony od rozmiaru
-/// z chwili utworzenia ([start]). Pomiary szerokości zapamiętuje — każdy
-/// krok rozmiaru mierzony najwyżej raz, więc pytać można co klatkę.
+/// [TextSizeProvider.setSize] na czas jednego gestu: rozmiar liczony od
+/// rozmiaru z chwili utworzenia ([start]). Pomiary szerokości zapamiętuje —
+/// każdy krok rozmiaru mierzony najwyżej raz, więc pytać i ustawiać można
+/// co klatkę.
 class TextSizePreview{
 
   final TextSizeProvider _provider;
@@ -332,6 +333,8 @@ class TextSizePreview{
   double _fitted;
   /// Najmniejszy sprawdzony rozmiar, przy którym tekst się zawija.
   double? _wraps;
+  /// Ostatni ustawiony przez [commit]; `null` — jeszcze nic.
+  double? _committed;
 
   TextSizePreview._(this._provider, this.song, this.start, this._maxWidth, this._chordsVisible, this._textScaler):
     _fitted = start;
@@ -362,16 +365,18 @@ class TextSizePreview{
   );
 
   /// Ustawia [sizeFor] w [TextSizeProvider] jak [TextSizeProvider.setSize].
-  /// Gdy od utworzenia zmienił się rozmiar lub szerokość — liczy od nowa.
-  /// Zwraca, czy rozmiar się zmienił.
+  /// Gdy rozmiar lub szerokość zmieniły się z zewnątrz (nie przez [commit])
+  /// — liczy od nowa. Zwraca, czy rozmiar się zmienił.
   bool commit(double size){
-    if(_provider.currentValue != start || _provider._maxWidth != _maxWidth){
+    final double current = _committed ?? start;
+    if(_provider.currentValue != current || _provider._maxWidth != _maxWidth){
       final TextSizePreview? fresh = _provider.preview(song, chordsVisible: _chordsVisible, textScaler: _textScaler);
       return fresh != null && fresh.commit(size);
     }
     final double target = sizeFor(size);
-    if(target == start) return false;
+    if(target == current) return false;
     _provider._commit(target);
+    _committed = target;
     return true;
   }
 

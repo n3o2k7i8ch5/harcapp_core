@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/chords/model/instrument.dart';
@@ -79,25 +80,31 @@ void main(){
   SongWidgetTemplateState template(WidgetTester tester) =>
       tester.state<SongWidgetTemplateState>(find.byType(SongWidgetTemplate));
 
-  /// Pole treści (słowa i chwyty); `localToGlobal` uwzględnia powiększenie.
+  /// Pole treści (słowa i chwyty).
   RenderBox contentBox(WidgetTester tester) =>
       template(tester).contentCardsKey.currentContext!.findRenderObject() as RenderBox;
 
-  void expectNear(Offset actual, Offset expected, {double tolerance = 1}) =>
-      expect((actual - expected).distance, lessThan(tolerance), reason: '$actual ≠ $expected');
+  /// Odstęp tekstu od brzegów pola treści (margines i wypełnienie).
+  const double textInset = Dimen.defMarg;
 
-  /// Szczypanie stojącym palcem i drugim, który jedzie w prawo o [steps]×[step].
+  /// Lewy brzeg i góra tekstu na ekranie.
+  double textLeft(WidgetTester tester) => contentBox(tester).localToGlobal(Offset.zero).dx + textInset;
+  double textTop(WidgetTester tester) => contentBox(tester).localToGlobal(Offset.zero).dy + textInset;
+
+  double snap(double size) => (size/TextSizeProvider.fontSizeStep).round()*TextSizeProvider.fontSizeStep;
+
+  /// Szczypanie stojącym palcem i drugim, który jedzie o [steps]×[step].
   /// [check] po każdym kroku. Zwraca palce i ostatnią pozycję ruchomego.
   Future<(TestGesture, TestGesture, Offset)> stillAndMoving(WidgetTester tester, Offset still, Offset moving, {
     int steps = 5,
-    double step = 4,
+    Offset step = const Offset(4, 0),
     void Function(Offset moving)? check,
   }) async {
     final TestGesture a = await tester.startGesture(still, pointer: 1);
     final TestGesture b = await tester.startGesture(moving, pointer: 2);
     await tester.pump();
     for(int i = 1; i <= steps; i++){
-      moving += Offset(step, 0);
+      moving += step;
       await b.moveTo(moving);
       await tester.pump();
       check?.call(moving);
@@ -227,10 +234,18 @@ void main(){
     expect(fontSize(tester), lessThan(bigger));
     expect(changes, 2);
 
-    // Daleko poza granice — w granicach.
-    await pinch(tester, 0.05);
+    // Daleko poza granice — w granicach: ruchomy palec pod lewy brzeg
+    // tekstu i daleko od niego.
+    final double y = tester.getCenter(find.byType(SongWidgetTemplate)).dy;
+    Future<void> drag(double from, double to) async {
+      final (a, b, _) = await stillAndMoving(tester, Offset(10, y), Offset(from, y), step: Offset((to - from)/5, 0));
+      await a.up();
+      await b.up();
+      await tester.pumpAndSettle();
+    }
+    await drag(300, 20);
     expect(fontSize(tester), Dimen.textSizeLimit);
-    await pinch(tester, 20);
+    await drag(60, 390);
     expect(fontSize(tester), TextSizeProvider.maxFontSize);
 
     // Szczypanie to nie przyciski.
@@ -344,25 +359,27 @@ void main(){
     await tester.pumpAndSettle();
     final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
 
+    final double initial = fontSize(tester);
     final (a, b) = await twoFingers(tester);
     await spread(tester, a, b, 1.2);
-    final double pinched = template(tester).pinchSize!;
+    final double pinched = fontSize(tester);
+    expect(pinched, greaterThan(initial));
 
     // Trzeci palec daleko od pary — para i rozmiar bez zmian.
     final TestGesture c = await tester.startGesture(center + const Offset(0, 300), pointer: 3);
     await tester.pump();
-    expect(template(tester).pinchSize, pinched);
+    expect(fontSize(tester), pinched);
 
-    // Puszczony palec z pary: nowa para (a, c) startuje od obecnej skali.
+    // Puszczony palec z pary: nowa para (a, c) startuje od obecnego rozmiaru.
     await b.up();
     await c.moveBy(const Offset(0, 1));
     await tester.pump();
-    expect(template(tester).pinchSize, pinched);
+    expect(fontSize(tester), pinched);
 
-    // I dalej szczypie: rozsunięcie (a, c) powiększa.
-    await c.moveBy(const Offset(0, 150));
+    // I dalej szczypie: c (dalej od lewego brzegu) w prawo powiększa.
+    await c.moveBy(const Offset(60, 0));
     await tester.pump();
-    final double last = template(tester).pinchSize!;
+    final double last = fontSize(tester);
     expect(last, greaterThan(pinched));
 
     await a.up();
@@ -424,16 +441,29 @@ void main(){
       matching: find.byType(Scrollable),
     ).first).position;
 
-    // Szczypanie z przesunięciem obu palców w lewo i w górę. Po puszczeniu
-    // tekst przewija się tylko po to, by wiersz pod palcami został na miejscu.
-    final (a, b) = await twoFingers(tester);
-    await spread(tester, a, b, 1.2, shift: const Offset(-150, -150));
-    expect(text.pixels, 0);
+    // Szczypanie z przesunięciem obu palców w lewo: strona stoi, a tekst
+    // przewija się tylko po to, by wiersz pod palcami został na swojej
+    // wysokości.
+    final double line = center.dy - textTop(tester);
+    final (a, b) = await twoFingers(tester, half: 40);
+    await spread(tester, a, b, 3, half: 40, shift: const Offset(-60, 0));
+    expect(fontSize(tester), greaterThan(initial));
+    expect(pages.page, 0);
+    expect(textTop(tester) + line*fontSize(tester)/initial, closeTo(center.dy, 2));
+
+    // Oba palce w górę bez zmiany rozstawu: ani rozmiar, ani tekst.
+    final double size = fontSize(tester);
+    final double pixels = text.pixels;
+    for(int i = 1; i <= 5; i++){
+      await a.moveBy(const Offset(0, -15));
+      await b.moveBy(const Offset(0, -15));
+      await tester.pump();
+    }
+    expect((fontSize(tester), text.pixels, pages.page), (size, pixels, 0));
     await a.up();
     await b.up();
     await tester.pumpAndSettle();
-    expect(fontSize(tester), greaterThan(initial));
-    expect(pages.page, 0);
+    expect((fontSize(tester), text.pixels, pages.page), (size, pixels, 0));
 
     // Jeden palec przewija tekst i przesuwa strony.
     await tester.dragFrom(center, const Offset(0, -150));
@@ -444,76 +474,74 @@ void main(){
     expect(pages.page, 1);
   });
 
-  testWidgets('szczypanie: treść pod stojącym i ruchomym palcem zostaje pod nimi; rozmiar dopiero po puszczeniu', (tester) async {
+  test('pinchTextScale: z rozstawu w poziomie względem palca dalszego od lewego brzegu; prawie pionowo — z pionu', (){
+    double scale((Offset, Offset) start, (Offset, Offset) now) =>
+        SongWidgetTemplateState.pinchTextScale(start: start, now: now, textLeft: 10);
+    // Dalszy palec z 110 na 160: (160 − 10)/(110 − 10); kolejność palców bez znaczenia.
+    expect(scale((const Offset(50, 0), const Offset(110, 0)), (const Offset(50, 0), const Offset(160, 0))), 1.5);
+    expect(scale((const Offset(110, 0), const Offset(50, 0)), (const Offset(160, 0), const Offset(50, 0))), 1.5);
+    // Stoi dalszy, bliższy jedzie od niego o 30: rozstaw rośnie jak przy
+    // dalszym jadącym o 30 — (140 − 10)/(110 − 10).
+    expect(scale((const Offset(50, 0), const Offset(110, 0)), (const Offset(20, 0), const Offset(110, 0))), closeTo(1.3, 1e-9));
+    // Oba w tę samą stronę (rozstaw bez zmian) — bez zmiany.
+    expect(scale((const Offset(50, 0), const Offset(110, 0)), (const Offset(90, 5), const Offset(150, 5))), 1);
+    // W poziomie bliżej niż 40 px — odległość w pionie.
+    expect(scale((const Offset(100, 0), const Offset(120, 100)), (const Offset(100, 0), const Offset(300, 150))), 1.5);
+    // Palce w jednym miejscu (w obu osiach blisko) — odległość palców.
+    expect(scale((const Offset(100, 0), const Offset(110, 0)), (const Offset(100, 0), const Offset(130, 0))), 3);
+    // Za lewy brzeg — nie poniżej 0.
+    expect(scale((const Offset(50, 0), const Offset(110, 0)), (const Offset(50, 0), const Offset(0, 0))), 0);
+  });
+
+  testWidgets('szczypanie: stojący palec i ruchomy w poziomie — rozmiar co klatkę, litera zostaje pod ruchomym palcem', (tester) async {
     phoneView(tester);
     int changes = 0;
-    await pump(tester, _song('Wers\nWers dwa'), onMinusTap: (_, _){}, onPlusTap: (_, _){}, onTextSizeChanged: (_) => changes++);
+    const String lyrics = 'Wers pierwszy';
+    await pump(tester, _song(lyrics), onMinusTap: (_, _){}, onPlusTap: (_, _){}, onTextSizeChanged: (_) => changes++);
     await tester.pumpAndSettle();
     final double initial = fontSize(tester);
-    int notified = 0;
-    template(tester).textSizeProvider.addListener(() => notified++);
+    final double left = textLeft(tester);
+    final RenderParagraph paragraph = tester.renderObject<RenderParagraph>(find.text(lyrics));
 
     final Offset center = tester.getCenter(find.byKey(template(tester).contentCardsKey));
-    final Offset still = center - const Offset(40, 0);
-    final RenderBox box = contentBox(tester);
-    final Offset underStill = box.globalToLocal(still);
-    final Offset underMoving = box.globalToLocal(center + const Offset(40, 0));
+    final Offset start = Offset(200, center.dy);
+    final TextPosition letter = paragraph.getPositionForOffset(paragraph.globalToLocal(start));
+    expect(letter.offset, inExclusiveRange(0, lyrics.length));
 
-    // Odległość palców 80 → 100: skala 1,25.
-    final (a, b, _) = await stillAndMoving(tester, still, center + const Offset(40, 0), check: (moving){
-      expectNear(box.localToGlobal(underStill), still);
-      expectNear(box.localToGlobal(underMoving), moving);
+    final (a, b, moving) = await stillAndMoving(tester, start - const Offset(80, 0), start, steps: 8, step: const Offset(5, 0), check: (moving){
+      expect(fontSize(tester), snap(initial*(moving.dx - left)/(start.dx - left)), reason: 'rozmiar w trakcie gestu');
     });
-    expect(fontSize(tester), initial, reason: 'w trakcie gestu bez układania tekstu');
-    expect(notified, 0);
-    expect(template(tester).pinchSize, initial*1.25);
+    expect(fontSize(tester), greaterThan(initial));
+
+    // Ta sama litera pod ruchomym palcem (z dokładnością do kroku rozmiaru).
+    final double letterLeft = paragraph.localToGlobal(paragraph.getOffsetForCaret(letter, Rect.zero)).dx;
+    expect(moving.dx, inInclusiveRange(letterLeft - 5, letterLeft + fontSize(tester) + 5));
+    expect(textLeft(tester), left, reason: 'tekst się nie przesuwa');
 
     await a.up();
     await b.up();
-    await tester.pump();
-    expect(fontSize(tester), initial*1.25);
-    expect(notified, 1);
-    expect(changes, 1);
-    expect(template(tester).pinchSize, isNull);
-
-    // Po dojechaniu treść bez powiększenia: lewy brzeg na swoim miejscu.
     await tester.pumpAndSettle();
-    expectNear(box.localToGlobal(const Offset(100, 0)) - box.localToGlobal(Offset.zero), const Offset(100, 0), tolerance: 1e-6);
+    expect(changes, 1);
   });
 
-  testWidgets('szczypanie ponad szerokość: podgląd stoi na największym rozmiarze, treść wraca', (tester) async {
+  testWidgets('szczypanie palcami jeden nad drugim: rozmiar z odległości w pionie', (tester) async {
     phoneView(tester);
-    int changes = 0;
-    await pump(tester, _song('Bardzo długi wers piosenki, który na wąskim ekranie musi zmniejszyć czcionkę'),
-      onMinusTap: (_, _){}, onPlusTap: (_, _){}, onTextSizeChanged: (_) => changes++,
-    );
+    await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){});
     await tester.pumpAndSettle();
     final double initial = fontSize(tester);
-    expect(initial, lessThan(TextSizeProvider.defFontSize));
-    final RenderBox box = contentBox(tester);
-    final Offset origin = box.localToGlobal(Offset.zero);
-    double shownScale() => (box.localToGlobal(const Offset(100, 0)) - box.localToGlobal(Offset.zero)).dx/100;
+    final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
 
-    // Odległość palców 80 → 120: skala 1,5.
-    final Offset center = tester.getCenter(find.byKey(template(tester).contentCardsKey));
-    final (a, b, _) = await stillAndMoving(tester, center - const Offset(40, 0), center + const Offset(40, 0), step: 8);
-    expect(shownScale(), closeTo(1.5, 1e-6));
-    expect(template(tester).pinchSize, initial);
-
+    // Odległość w pionie 60 → 72.
+    final (a, b, _) = await stillAndMoving(tester, center, center + const Offset(10, 60), steps: 4, step: const Offset(0, 3));
+    expect(fontSize(tester), snap(initial*1.2));
+    expect(fontSize(tester), lessThan(TextSizeProvider.maxFontSize));
     await a.up();
     await b.up();
-    await tester.pump();
-    expect(shownScale(), closeTo(1.5, 1e-6), reason: 'po puszczeniu bez skoku');
-    await tester.pump(const Duration(milliseconds: 100));
-    expect(shownScale(), inExclusiveRange(1, 1.5));
     await tester.pumpAndSettle();
-    expect(shownScale(), closeTo(1, 1e-9));
-    expect(box.localToGlobal(Offset.zero), origin);
-    expect(fontSize(tester), initial);
-    expect(changes, 0);
+    expect(fontSize(tester), snap(initial*1.2));
   });
 
-  testWidgets('po szczypaniu wiersz pod palcami zostaje na swojej wysokości', (tester) async {
+  testWidgets('szczypanie: wiersz pod punktem ogniskowym zostaje na swojej wysokości', (tester) async {
     phoneView(tester);
     await pump(tester, _song(List.generate(120, (i) => 'Wers $i').join('\n')), onMinusTap: (_, _){}, onPlusTap: (_, _){});
     await tester.pumpAndSettle();
@@ -524,60 +552,119 @@ void main(){
     text.jumpTo(300);
     await tester.pump();
     final double initial = fontSize(tester);
-    final RenderBox box = contentBox(tester);
-    final double left = box.localToGlobal(Offset.zero).dx;
+    final double left = textLeft(tester);
 
     final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
-    final Offset still = center - const Offset(40, 0);
-    final (a, b, moving) = await stillAndMoving(tester, still, center + const Offset(40, 0));
-    // Punkt treści (w starym układzie) pod punktem ogniskowym i pod ruchomym palcem.
-    final Offset focal = (still + moving)/2;
-    final Offset underFocal = box.globalToLocal(focal);
-    final Offset underMoving = box.globalToLocal(moving);
+    final Offset still = center - const Offset(60, 0);
+    final Offset start = center + const Offset(20, 0);
+    // Wiersz pod punktem ogniskowym (palce na jednej wysokości), w starym układzie.
+    final double line = center.dy - textTop(tester);
+    void expectLineInPlace(){
+      final double ratio = fontSize(tester)/initial;
+      expect(textTop(tester) + line*ratio, closeTo(center.dy, 2), reason: 'rozmiar $ratio×');
+    }
+
+    final (a, b, _) = await stillAndMoving(tester, still, start, steps: 8, step: const Offset(5, 0), check: (_) => expectLineInPlace());
+    expect(fontSize(tester), greaterThan(initial));
+    expect(text.pixels, greaterThan(300));
+    expect(textLeft(tester), left);
 
     await a.up();
     await b.up();
-    await tester.pump();
-    final double layoutScale = fontSize(tester)/initial;
-    expect(layoutScale, 1.25);
-    expect(text.pixels, greaterThan(300));
-    // Nowy układ ≈ stary w skali; pierwsza klatka rysuje to, co pod palcami.
-    expectNear(box.localToGlobal(underMoving*layoutScale), moving);
-
     await tester.pumpAndSettle();
-    expect(box.localToGlobal(underFocal*layoutScale).dy, closeTo(focal.dy, 1));
-    expect(box.localToGlobal(Offset.zero).dx, left);
+    expectLineInPlace();
   });
 
-  testWidgets('pasek rozmiaru wjeżdża z góry i się pojawia; wraca w górę i gaśnie', (tester) async {
+  testWidgets('szczypanie: oba palce w jednej klatce — wiersz pod punktem ogniskowym i tak na swojej wysokości', (tester) async {
+    phoneView(tester);
+    await pump(tester, _song(List.generate(120, (i) => 'Wers $i').join('\n')), onMinusTap: (_, _){}, onPlusTap: (_, _){});
+    await tester.pumpAndSettle();
+    final ScrollPosition text = tester.state<ScrollableState>(find.descendant(
+      of: find.byType(SongWidgetTemplate),
+      matching: find.byType(Scrollable),
+    ).first).position;
+    text.jumpTo(300);
+    await tester.pump();
+    final double initial = fontSize(tester);
+
+    final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
+    final double line = center.dy - textTop(tester);
+    void expectLineInPlace() =>
+        expect(textTop(tester) + line*fontSize(tester)/initial, closeTo(center.dy, 2), reason: 'rozmiar ${fontSize(tester)}');
+
+    // Oba palce jadą od środka w każdej klatce (dwie zmiany rozmiaru przed
+    // ułożeniem), potem z powrotem.
+    final (a, b) = await twoFingers(tester, half: 50);
+    for(final double half in [56.0, 62, 68, 74, 80, 70, 60, 50, 44]){
+      await a.moveTo(center - Offset(half, 0));
+      await b.moveTo(center + Offset(half, 0));
+      await tester.pump();
+      expectLineInPlace();
+    }
+    await a.up();
+    await b.up();
+    await tester.pumpAndSettle();
+    expectLineInPlace();
+  });
+
+  testWidgets('szczypanie: stoi palec po prawej, lewy jedzie w lewo — powiększa', (tester) async {
+    phoneView(tester);
+    await pump(tester, _song('Wers pierwszy'), onMinusTap: (_, _){}, onPlusTap: (_, _){});
+    await tester.pumpAndSettle();
+    final double initial = fontSize(tester);
+    final double left = textLeft(tester);
+    final Offset center = tester.getCenter(find.byKey(template(tester).contentCardsKey));
+    final Offset still = Offset(250, center.dy);
+
+    // Rozstaw rośnie o 30 — jak przy prawym jadącym o 30 w prawo.
+    final (a, b, _) = await stillAndMoving(tester, still, Offset(170, center.dy), steps: 6, step: const Offset(-5, 0));
+    expect(fontSize(tester), snap(initial*(still.dx + 30 - left)/(still.dx - left)));
+    expect(fontSize(tester), greaterThan(initial));
+    await a.up();
+    await b.up();
+    await tester.pumpAndSettle();
+  });
+
+  testWidgets('pasek rozmiaru i przyciski: w obie strony wchodzą z góry, wychodzą w dół', (tester) async {
     phoneView(tester);
     await pump(tester, _song('Wers'), onMinusTap: (_, _){}, onPlusTap: (_, _){});
     await tester.pumpAndSettle();
-    double opacityOf(Finder finder) => tester.widget<FadeTransition>(find.ancestor(of: finder, matching: find.byType(FadeTransition)).first).opacity.value;
-    final Finder bar = find.byIcon(MdiIcons.close);
+    final Finder bar = find.byKey(const ValueKey('sizeBar'));
+    final Finder buttons = find.byKey(const ValueKey('buttons'));
+    double top(Finder finder) => tester.getTopLeft(finder).dy;
+    double opacity(Finder finder) => tester.widget<FadeTransition>(find.ancestor(of: finder, matching: find.byType(FadeTransition)).first).opacity.value;
+    final double rest = top(buttons);
+
+    /// W połowie przejścia: [incoming] nad swoim miejscem, [outgoing] pod nim,
+    /// oba w trakcie pojawiania/gaśnięcia i oba jadą w dół.
+    Future<void> expectDrop(Finder incoming, Finder outgoing) async {
+      await tester.pump(const Duration(milliseconds: 100));
+      final (double inTop, double outTop) = (top(incoming), top(outgoing));
+      final (double inOpacity, double outOpacity) = (opacity(incoming), opacity(outgoing));
+      expect(inTop, lessThan(rest), reason: 'wchodzi z góry');
+      expect(outTop, greaterThan(rest), reason: 'wychodzi w dół');
+      expect(inOpacity, inExclusiveRange(0, 1));
+      expect(outOpacity, inExclusiveRange(0, 1));
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(top(incoming), greaterThan(inTop));
+      expect(top(outgoing), greaterThan(outTop));
+      expect(opacity(incoming), greaterThan(inOpacity));
+      expect(opacity(outgoing), lessThan(outOpacity));
+      await tester.pumpAndSettle();
+      expect(top(incoming), rest);
+      expect(opacity(incoming), 1);
+      expect(outgoing, findsNothing);
+    }
 
     final (a, b) = await twoFingers(tester);
-    await tester.pump(const Duration(milliseconds: 100));
-    final double barTop = tester.getTopLeft(bar).dy;
-    final double barOpacity = opacityOf(bar);
-    expect(barOpacity, inExclusiveRange(0, 1));
-    await tester.pumpAndSettle();
-    expect(tester.getTopLeft(bar).dy, greaterThan(barTop), reason: 'wjeżdża z góry');
-    expect(opacityOf(bar), 1);
+    await expectDrop(bar, buttons);
 
     await a.up();
     await b.up();
     await tester.pump();
-    await tester.tap(bar);
+    await tester.tap(find.byIcon(MdiIcons.close));
     await tester.pump();
-    await tester.pump(const Duration(milliseconds: 100));
-    final double leavingTop = tester.getTopLeft(bar).dy;
-    final double leavingOpacity = opacityOf(bar);
-    await tester.pump(const Duration(milliseconds: 100));
-    expect(tester.getTopLeft(bar).dy, lessThan(leavingTop), reason: 'wraca w górę');
-    expect(opacityOf(bar), lessThan(leavingOpacity));
-    await tester.pumpAndSettle();
-    expect(bar, findsNothing);
+    await expectDrop(buttons, bar);
   });
 
   testWidgets('drugi palec blokuje przytrzymanie i dotknięcie pod palcem, który stoi', (tester) async {

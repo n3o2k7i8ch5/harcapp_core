@@ -56,12 +56,14 @@ void main(){
   late int ends;
   late List<double> scales;
   late List<Offset> focals;
+  late List<PinchUpdateDetails> updates;
 
   setUp((){
     starts = 0;
     ends = 0;
     scales = [];
     focals = [];
+    updates = [];
   });
 
   Widget detector(Widget child, {bool enabled = true}) => Directionality(
@@ -72,9 +74,10 @@ void main(){
         starts++;
         focals.add(focal);
       },
-      onUpdate: (scale, focal){
-        scales.add(scale);
-        focals.add(focal);
+      onUpdate: (details){
+        scales.add(details.scale);
+        focals.add(details.focalPoint);
+        updates.add(details);
       },
       onEnd: () => ends++,
       child: child,
@@ -215,6 +218,45 @@ void main(){
 
     await a.up();
     await b.up();
+    await tester.pump();
+  });
+
+  testWidgets('pozycje pary: na jej starcie i teraz; numer pary rośnie przy zmianie', (tester) async {
+    await tester.pumpWidget(detector(_area));
+    final Offset center = tester.getCenter(find.byType(ColoredBox));
+    final Offset pa = center - const Offset(50, 0);
+    final Offset pb = center + const Offset(50, 0);
+    final Offset pc = center + const Offset(0, 100);
+
+    final TestGesture a = await tester.startGesture(pa, pointer: 1);
+    final TestGesture b = await tester.startGesture(pb, pointer: 2);
+    final TestGesture c = await tester.startGesture(pc, pointer: 3);
+    await b.moveBy(const Offset(30, 0));
+    await tester.pump();
+    expect(updates.last.pairIndex, 0);
+    expect(updates.last.pairStart, (pa, pb));
+    expect(updates.last.pair, (pa, pb + const Offset(30, 0)));
+
+    // Puszczony palec z pary: para (a, c) od pozycji z chwili zmiany.
+    await b.up();
+    await c.moveBy(const Offset(0, 20));
+    await tester.pump();
+    expect(updates.last.pairIndex, 1);
+    expect(updates.last.pairStart, (pa, pc));
+    expect(updates.last.pair, (pa, pc + const Offset(0, 20)));
+
+    await a.up();
+    await c.up();
+    await tester.pump();
+
+    // Następne szczypanie znów od pierwszej pary.
+    final TestGesture d = await tester.startGesture(pa, pointer: 4);
+    final TestGesture e = await tester.startGesture(pb, pointer: 5);
+    await e.moveBy(const Offset(10, 0));
+    await tester.pump();
+    expect(updates.last.pairIndex, 0);
+    await d.up();
+    await e.up();
     await tester.pump();
   });
 

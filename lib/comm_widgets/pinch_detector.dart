@@ -9,9 +9,7 @@ class PinchDetector extends StatelessWidget{
   final bool enabled;
   /// Punkt ogniskowy (środek pary palców) we współrzędnych ekranu.
   final void Function(Offset focalPoint)? onStart;
-  /// Skala od początku szczypania (odległość palców przez początkową)
-  /// i punkt ogniskowy we współrzędnych ekranu.
-  final void Function(double scale, Offset focalPoint)? onUpdate;
+  final void Function(PinchUpdateDetails details)? onUpdate;
   final VoidCallback? onEnd;
   final Widget child;
 
@@ -40,6 +38,36 @@ class PinchDetector extends StatelessWidget{
 
 }
 
+/// Ruch szczypania; pozycje we współrzędnych ekranu.
+@immutable
+class PinchUpdateDetails{
+
+  /// Skala od początku szczypania: odległość palców przez początkową (przez
+  /// zmiany pary — bez skoku).
+  final double scale;
+
+  /// Środek pary palców; po zmianie pary jedzie dalej od miejsca, w którym
+  /// był, bez skoku.
+  final Offset focalPoint;
+
+  /// Numer obecnej pary w tym szczypaniu (0 — pierwsza); rośnie, gdy palec
+  /// z pary puszcza, a zostają co najmniej dwa.
+  final int pairIndex;
+
+  /// Palce obecnej pary na jej starcie i teraz (w tej samej kolejności).
+  final (Offset, Offset) pairStart;
+  final (Offset, Offset) pair;
+
+  const PinchUpdateDetails({
+    required this.scale,
+    required this.focalPoint,
+    required this.pairIndex,
+    required this.pairStart,
+    required this.pair,
+  });
+
+}
+
 /// Szczypanie dwoma palcami. Z jednym palcem bierny: oddaje go innym gestom
 /// (przewijanie, dotknięcie); gdy inny gest go wygra — zapomina o nim. Drugi
 /// palec zgłasza się tylko po siebie; dopiero gdy go wygra, zabiera innym
@@ -56,15 +84,18 @@ class TwoFingerPinchRecognizer extends OneSequenceGestureRecognizer{
   TwoFingerPinchRecognizer({super.debugOwner});
 
   void Function(Offset focalPoint)? onStart;
-  void Function(double scale, Offset focalPoint)? onUpdate;
+  void Function(PinchUpdateDetails details)? onUpdate;
   VoidCallback? onEnd;
 
   /// Śledzone palce: wskaźnik → pozycja, w kolejności dotknięcia.
   final Map<int, Offset> _positions = {};
 
-  /// Para, z której liczona jest skala, i jej odległość na starcie pary;
-  /// `null` — nie szczypie.
-  ({int a, int b, double distance})? _pair;
+  /// Para, z której liczona jest skala, jej pozycje i odległość na starcie
+  /// pary; `null` — nie szczypie.
+  ({int a, int b, Offset startA, Offset startB, double distance})? _pair;
+
+  /// Numer obecnej pary w tym szczypaniu.
+  int _pairIndex = 0;
 
   /// Skala z poprzednich par tego samego szczypania.
   double _scaleBefore = 1;
@@ -109,7 +140,18 @@ class TwoFingerPinchRecognizer extends OneSequenceGestureRecognizer{
     }
     final int a = _positions.keys.first;
     final int b = _positions.keys.elementAt(1);
-    _pair = (a: a, b: b, distance: _distance(a, b));
+    _pair = (a: a, b: b, startA: _positions[a]!, startB: _positions[b]!, distance: _distance(a, b));
+  }
+
+  PinchUpdateDetails get _details{
+    final pair = _pair!;
+    return PinchUpdateDetails(
+      scale: _scale,
+      focalPoint: _focal,
+      pairIndex: _pairIndex,
+      pairStart: (pair.startA, pair.startB),
+      pair: (_positions[pair.a]!, _positions[pair.b]!),
+    );
   }
 
   void _forget(int pointer){
@@ -122,11 +164,13 @@ class TwoFingerPinchRecognizer extends OneSequenceGestureRecognizer{
     _fold();
     _positions.remove(pointer);
     _pickPair();
-    if(_pinching)
+    if(_pinching){
       _focalShift = focal - _mid;
-    else{
+      _pairIndex++;
+    }else{
       _scaleBefore = 1;
       _focalShift = Offset.zero;
+      _pairIndex = 0;
       if(onEnd != null) invokeCallback<void>('onEnd', onEnd!);
     }
   }
@@ -144,6 +188,7 @@ class TwoFingerPinchRecognizer extends OneSequenceGestureRecognizer{
     if(_pinching || _positions.length < 2) return;
     _pickPair();
     _focalShift = Offset.zero;
+    _pairIndex = 0;
     // Wszystkie śledzone palce są odtąd tylko nasze (wraca tu dla każdego).
     resolve(GestureDisposition.accepted);
     if(onStart != null){
@@ -161,10 +206,13 @@ class TwoFingerPinchRecognizer extends OneSequenceGestureRecognizer{
       final pair = _pair!;
       // Para wystartowała z palców w jednym punkcie — liczy od pierwszego rozsunięcia.
       if(pair.distance == 0){
-        _pair = (a: pair.a, b: pair.b, distance: _distance(pair.a, pair.b));
+        _pickPair();
         return;
       }
-      if(onUpdate != null) invokeCallback<void>('onUpdate', () => onUpdate!(_scale, _focal));
+      if(onUpdate != null){
+        final PinchUpdateDetails details = _details;
+        invokeCallback<void>('onUpdate', () => onUpdate!(details));
+      }
     }else if(event is PointerUpEvent || event is PointerCancelEvent){
       // Puszczony palec bez szczypania — nie nasz.
       if(!_pinching) resolvePointer(event.pointer, GestureDisposition.rejected);
@@ -187,6 +235,7 @@ class TwoFingerPinchRecognizer extends OneSequenceGestureRecognizer{
     _pair = null;
     _scaleBefore = 1;
     _focalShift = Offset.zero;
+    _pairIndex = 0;
   }
 
   @override
