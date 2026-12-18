@@ -5,6 +5,21 @@ class _ContentWidget extends StatelessWidget{
   /// Przejście między widokami chwytów (nad sylabami ↔ w kolumnie obok).
   static const Duration _viewSwitchDuration = Duration(milliseconds: 300);
 
+  /// O ile przesuwa się widok w trakcie przejścia.
+  static const double _viewSwitchShift = 32;
+
+  /// Przejście widoku [child] ([animation] od 0 do 1 dla wchodzącego,
+  /// od 1 do 0 dla wychodzącego): wchodzący ([incoming]) zjeżdża z góry na
+  /// swoje miejsce, wychodzący — ze swojego miejsca w dół; oba przenikają.
+  static Widget _viewSwitchTransition(Widget child, Animation<double> animation, {required bool incoming}) => AnimatedBuilder(
+    animation: animation,
+    child: child,
+    builder: (context, child) => Transform.translate(
+      offset: Offset(0, (incoming? -1: 1)*(1 - animation.value)*_viewSwitchShift),
+      child: Opacity(opacity: animation.value, child: child),
+    ),
+  );
+
   static const double vertMargVal = SimpleButton.defMargVal;
   static const double vertPaddVal = SimpleButton.defPaddVal;
 
@@ -89,6 +104,14 @@ class _ContentWidget extends StatelessWidget{
                     alignment: Alignment.topCenter,
                     child: AnimatedSwitcher(
                       duration: _viewSwitchDuration,
+                      switchInCurve: Curves.easeOut,
+                      switchOutCurve: Curves.easeIn,
+                      // Stary widok zjeżdża w dół i znika, nowy wjeżdża z góry.
+                      transitionBuilder: (child, animation) => _viewSwitchTransition(
+                        child,
+                        animation,
+                        incoming: child.key == ObjectKey(lyricsKey),
+                      ),
                       // Oba widoki od góry, nie wyśrodkowane, w czasie przenikania.
                       layoutBuilder: (current, previous) => Stack(
                         alignment: Alignment.topCenter,
