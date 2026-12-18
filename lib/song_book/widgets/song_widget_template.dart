@@ -27,6 +27,7 @@ import 'package:provider/provider.dart';
 import '../providers.dart';
 import '../settings.dart';
 import '../displayed_song.dart';
+import '../song_user_state.dart';
 import '../song_rate_widgets.dart';
 import 'song_text_pinch.dart';
 import 'inline_song_text.dart';
@@ -255,7 +256,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   void Function(Chord chord)? get onChordsTypeLongPress => widget.onChordsTypeLongPress;
 
   /// Czy tonację można zmienić (pasek tonacji, dotknięcie chwytów).
-  bool get _canChangeKey => widget.transposeOnChordTap && song.canTranspose;
+  bool get _canChangeKey => widget.transposeOnChordTap && song.canTranspose && song.content.hasChords;
 
   Widget Function(BuildContext, ScrollController)? get header => widget.header;
   Widget Function(BuildContext, ScrollController)? get titleCardFooter => widget.titleCardFooter;
@@ -321,8 +322,9 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   /// Nowa tonacja z paska: zapis, rozmiar tekstu od nowa (inne chwyty bywają
   /// szersze), przerysowanie chwytów i powiadomienie gospodarza.
   void _transposeTo(BuildContext context, int chordShift){
-    if(chordShift == song.state.chordShift) return;
-    song.transposeBy(chordShift - song.state.chordShift);
+    final int current = song.state.chordShift;
+    if(normalizedChordShift(chordShift) == normalizedChordShift(current)) return;
+    song.transposeBy(chordShift - current);
     textSizeProvider.recalculate(
       song,
       chordsVisible: ShowChordsProvider.of(context).showChords,
@@ -336,32 +338,47 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   /// otwiera go też dotknięcie chwytów w treści.
   final ValueNotifier<bool> _keyBarOpen = ValueNotifier<bool>(false);
 
-  final GlobalKey _buttonsKey = GlobalKey();
+  /// Przyciski są w drzewie i ułożone także po przewinięciu daleko w dół
+  /// (`cacheExtent` widoku) — od nich liczone jest przewijanie do paska.
+  final GlobalKey<_ButtonsWidgetState> _buttonsKey = GlobalKey<_ButtonsWidgetState>();
 
   /// Miejsce czytania sprzed przewinięcia do paska tonacji i przesunięcie,
   /// do którego przewinięto; `null` — bez przewijania.
   ({double from, double to})? _keyBarReveal;
 
+  /// Trwa przewijanie do paska — kolejne dotknięcie nie zmienia miejsca
+  /// czytania na pośrednie.
+  bool _keyBarRevealing = false;
+
   static const Duration _keyBarScrollDuration = Duration(milliseconds: 400);
 
-  /// Dotknięcie chwytów: pasek tonacji, a gdy przyciski są nad ekranem —
-  /// przewinięcie do nich (zamknięcie paska wraca do miejsca czytania).
+  ScrollPosition? get _buttonsScrollPosition => switch(_buttonsKey.currentContext){
+    final BuildContext context => Scrollable.maybeOf(context)?.position,
+    null => null,
+  };
+
+  /// Dotknięcie chwytów: pasek tonacji (także spod paska rozmiaru), a gdy
+  /// przyciski są nad ekranem — przewinięcie do nich (zamknięcie paska wraca
+  /// do miejsca czytania).
   void _openKeyBar(){
     _keyBarOpen.value = true;
-    _keyBarReveal = null;
+    _buttonsKey.currentState?._closeSizeBar();
+    if(_keyBarRevealing) return;
 
-    final BuildContext? buttons = _buttonsKey.currentContext;
-    final RenderObject? box = buttons?.findRenderObject();
-    final ScrollPosition? position = buttons == null? null: Scrollable.maybeOf(buttons)?.position;
+    final RenderObject? box = _buttonsKey.currentContext?.findRenderObject();
+    final ScrollPosition? position = _buttonsScrollPosition;
     if(box == null || position == null) return;
     // Przesunięcie, przy którym przyciski są tuż pod przyklejonymi paskami.
     final double revealed = max(
       RenderAbstractViewport.of(box).getOffsetToReveal(box, 0).offset,
       position.minScrollExtent,
     );
-    if(position.pixels <= revealed) return;
+    // Przyciski na ekranie — miejsce czytania z poprzedniego otwarcia zostaje.
+    if(position.pixels <= revealed + 1) return;
     _keyBarReveal = (from: position.pixels, to: revealed);
-    position.animateTo(revealed, duration: _keyBarScrollDuration, curve: Curves.easeInOutCubic);
+    _keyBarRevealing = true;
+    position.animateTo(revealed, duration: _keyBarScrollDuration, curve: Curves.easeInOutCubic)
+        .whenComplete(() => _keyBarRevealing = false);
   }
 
   /// `×` na pasku tonacji: przyciski, a jeśli otwarcie przewinęło do nich
@@ -370,8 +387,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     _keyBarOpen.value = false;
     final ({double from, double to})? reveal = _keyBarReveal;
     _keyBarReveal = null;
-    final BuildContext? buttons = _buttonsKey.currentContext;
-    final ScrollPosition? position = buttons == null? null: Scrollable.maybeOf(buttons)?.position;
+    final ScrollPosition? position = _buttonsScrollPosition;
     if(reveal == null || position == null) return;
     if((position.pixels - reveal.to).abs() > 1) return;
     position.animateTo(

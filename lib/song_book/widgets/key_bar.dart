@@ -7,6 +7,8 @@ import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_widgets/app_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
 
+import '../song_user_state.dart';
+
 /// Ikona tonacji: bemol i krzyżyk (♭♯) z ikon MDI.
 class KeyIcon extends StatelessWidget{
 
@@ -65,9 +67,10 @@ class KeyBar extends StatefulWidget{
     return null;
   }
 
-  /// [chordShift] (0–11) jako przesunięcie od −5 do +6.
+  /// [chordShift] (dowolny, z magazynu bywa spoza 0–11) jako przesunięcie
+  /// od −5 do +6.
   static int signedOffset(int chordShift){
-    final int shift = chordShift % 12;
+    final int shift = normalizedChordShift(chordShift);
     return shift > 6? shift - 12: shift;
   }
 
@@ -101,14 +104,14 @@ class _KeyBarState extends State<KeyBar>{
   @override
   void initState(){
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) => _showCurrent(animate: false));
+    WidgetsBinding.instance.addPostFrameCallback((Duration _) => _showCurrent(animate: false));
   }
 
   @override
   void didUpdateWidget(covariant KeyBar oldWidget){
     super.didUpdateWidget(oldWidget);
-    if(oldWidget.chordShift != widget.chordShift)
-      WidgetsBinding.instance.addPostFrameCallback((_) => _showCurrent(animate: true));
+    if(KeyBar.signedOffset(oldWidget.chordShift) != _currentOffset)
+      WidgetsBinding.instance.addPostFrameCallback((Duration _) => _showCurrent(animate: true));
   }
 
   @override
@@ -160,16 +163,20 @@ class _KeyBarState extends State<KeyBar>{
 
       SizedBox(
         width: Dimen.iconFootprint,
-        child: Text(
-          KeyBar.offsetLabel(_currentOffset),
-          textAlign: TextAlign.center,
-          style: AppTextStyle(fontSize: Dimen.textSizeBig, fontWeight: weightHalfBold, color: textEnab_(context)),
+        child: FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text(
+            KeyBar.offsetLabel(_currentOffset),
+            maxLines: 1,
+            softWrap: false,
+            style: AppTextStyle(fontSize: Dimen.textSizeBig, fontWeight: weightHalfBold, color: textEnab_(context)),
+          ),
         ),
       ),
 
       AppButton(
-        icon: Icon(MdiIcons.restore, color: widget.chordShift == 0? iconDisab_(context): iconEnab_(context)),
-        onTap: widget.chordShift == 0? null: () => widget.onSelect(0),
+        icon: Icon(MdiIcons.restore, color: _currentOffset == 0? iconDisab_(context): iconEnab_(context)),
+        onTap: _currentOffset == 0? null: () => widget.onSelect(0),
       ),
 
     ],
@@ -193,13 +200,13 @@ class _KeyChip extends StatelessWidget{
 
   @override
   Widget build(BuildContext context){
-    final ColorScheme colors = Theme.of(context).colorScheme;
+    final Color accent = accent_(context);
     final BorderRadius borderRadius = BorderRadius.circular(radius);
     return Center(
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: KeyBar.chipMargin),
         child: Material(
-          color: current? accent_(context): Colors.transparent,
+          color: current? accent: Colors.transparent,
           shape: RoundedRectangleBorder(
             borderRadius: borderRadius,
             side: original && !current?
@@ -223,7 +230,7 @@ class _KeyChip extends StatelessWidget{
                     style: AppTextStyle(
                       fontSize: Dimen.textSizeBig,
                       fontWeight: current? weightBold: weightHalfBold,
-                      color: current? colors.onSecondary: textEnab_(context),
+                      color: current? _onColor(accent): textEnab_(context),
                     ),
                   ),
                 ),
@@ -236,3 +243,8 @@ class _KeyChip extends StatelessWidget{
   }
 
 }
+
+/// Czarny lub biały, zależnie od tego, co czytelne na [background]
+/// (`onSecondary` motywów apki to sam akcent).
+Color _onColor(Color background) =>
+    ThemeData.estimateBrightnessForColor(background) == Brightness.dark? Colors.white: Colors.black;

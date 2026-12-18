@@ -131,9 +131,9 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
     _ButtonData(
         name: 'Tonacja',
-        iconWidget: (_, _, _) => KeyIcon(),
-        onPressed: (_, songWidget, _) => songWidget._keyBarOpen.value = true,
-        show: (context, songWidget, _) => _ButtonsWidgetState._keyChangeable(context, songWidget),
+        iconWidget: (BuildContext _, SongWidgetTemplateState _, _ButtonsWidgetState _) => KeyIcon(),
+        onPressed: (BuildContext _, SongWidgetTemplateState songWidget, _ButtonsWidgetState _) => songWidget._keyBarOpen.value = true,
+        show: (BuildContext context, SongWidgetTemplateState songWidget, _ButtonsWidgetState _) => _ButtonsWidgetState._keyChangeable(context, songWidget),
     ),
 
     _ButtonData(
@@ -200,28 +200,17 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
   /// Czy tonację można zmienić i widać, na co: chwyty widoczne.
   static bool _keyChangeable(BuildContext context, SongWidgetTemplateState songWidget) =>
       songWidget._canChangeKey &&
-      Provider.of<ShowChordsProvider>(context).showChords &&
-      songWidget.song.content.hasChords;
+      Provider.of<ShowChordsProvider>(context).showChords;
 
   late List<_ButtonData> buttonData;
 
   @override
   void initState() {
     buttonData = getButtonData();
-    fragmentState._keyBarOpen.addListener(_onKeyBarOpen);
     super.initState();
   }
 
-  @override
-  void dispose(){
-    fragmentState._keyBarOpen.removeListener(_onKeyBarOpen);
-    super.dispose();
-  }
-
-  /// Otwarty pasek tonacji nie czeka pod paskiem rozmiaru.
-  void _onKeyBarOpen(){
-    if(fragmentState._keyBarOpen.value) _sizeBarKey.currentState?.close();
-  }
+  void _closeSizeBar() => _sizeBarKey.currentState?.close();
 
   @override
   Widget build(BuildContext context){
