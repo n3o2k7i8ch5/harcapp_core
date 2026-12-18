@@ -6,13 +6,13 @@ import '../model/chord_voicing.dart';
 import '../model/instrument.dart';
 import '../model/strum_plan.dart';
 
-/// The recordings of a real guitar, one per semitone (FluidR3 GM, MIT, see
-/// assets/sounds/LICENSE.txt), in this package's assets: their names carry
-/// its prefix.
+/// Nagrania prawdziwej gitary, po jednym na półton (FluidR3 GM, MIT, zob.
+/// assets/sounds/LICENSE.txt), w zasobach tego pakietu: ich nazwy mają jego
+/// prefiks.
 const String _assets = 'packages/harcapp_core/assets/sounds/';
 
-/// The recording of [midi] on [instrument] and the playback speed that tunes
-/// it (1 unless the note lies outside the recorded range).
+/// Nagranie [midi] na [instrument] i prędkość odtwarzania, która je stroi
+/// (1, chyba że nuta leży poza nagranym zakresem).
 ({String asset, double speed}) recordingOf(
   InstrumentType instrument,
   int midi,
@@ -25,13 +25,13 @@ const String _assets = 'packages/harcapp_core/assets/sounds/';
   );
 }
 
-/// The recordings the strings of [v] sound.
+/// Nagrania, które brzmią na strunach [v].
 Iterable<String> recordingsOf(ChordVoicing v) sync* {
   for (int s = 0; s < v.stringCount; s++)
     if (v.midi(s) case final midi?) yield recordingOf(v.instrument, midi).asset;
 }
 
-/// A string being hit: [string] of the chord [voicing].
+/// Uderzana struna: [string] chwytu [voicing].
 class StringHit {
   final ChordVoicing voicing;
   final int string;
@@ -39,8 +39,8 @@ class StringHit {
   const StringHit(this.voicing, this.string);
 }
 
-/// What a piece of chords sounds: its notes, when each string is hit and
-/// each chord begins, and when it ends (when its notes have, if null).
+/// Jak brzmi fragment akordów: jego nuty, kiedy uderzana jest każda struna
+/// i zaczyna się każdy akord, oraz kiedy się kończy (gdy skończą się jego nuty, jeśli null).
 class ChordScore {
   final List<ScoreNote> notes;
   final List<(Duration, StringHit)> hits;
@@ -55,15 +55,15 @@ class ChordScore {
   });
 }
 
-/// Loudness of a string: a soft pick still sounds, a hard one is louder.
+/// Głośność struny: miękkie szarpnięcie wciąż brzmi, mocne jest głośniejsze.
 const double _minVolume = 0.2;
 const double _velocityVolume = 0.4;
 
-/// How long the last chord of a progression rings.
+/// Jak długo wybrzmiewa ostatni akord progresji.
 const Duration _progressionTail = Duration(milliseconds: 2500);
 
-/// The sounds of one hit of a string at [at]: one note, or two for a double
-/// string.
+/// Dźwięki jednego uderzenia struny w [at]: jedna nuta, albo dwie przy podwójnej
+/// strunie.
 List<ScoreNote> _notes(
   ChordVoicing v,
   StrumNote hit,
@@ -90,7 +90,7 @@ List<ScoreNote> _notes(
   ];
 }
 
-/// One string of [v], hit with [velocity] 0..1; it rings out.
+/// Jedna struna [v], uderzona z [velocity] 0..1; wybrzmiewa.
 ChordScore stringScore(ChordVoicing v, int string, double velocity) {
   final hit = StrumNote(string, Duration.zero, velocity.clamp(0.0, 1.0));
   return ChordScore(
@@ -99,7 +99,7 @@ ChordScore stringScore(ChordVoicing v, int string, double velocity) {
   );
 }
 
-/// The whole chord [v], strummed or picked string by string; it rings out.
+/// Cały akord [v], uderzony lub grany struna po strunie; wybrzmiewa.
 ChordScore strumScore(ChordVoicing v, StrumStyle style) {
   final plan = strumPlan(v, style);
   return ChordScore(
@@ -108,8 +108,8 @@ ChordScore strumScore(ChordVoicing v, StrumStyle style) {
   );
 }
 
-/// [chords] one after another, [step] apart, one down-strum each: a chord
-/// rings until the next is strummed, the last one a while longer.
+/// [chords] jeden po drugim, co [step], każdy jednym uderzeniem w dół: akord
+/// brzmi do uderzenia następnego, ostatni nieco dłużej.
 ChordScore progressionScore(List<ChordVoicing> chords, Duration step) {
   final notes = <ScoreNote>[];
   final hits = <(Duration, StringHit)>[];

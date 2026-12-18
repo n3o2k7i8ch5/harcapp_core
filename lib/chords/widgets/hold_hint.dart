@@ -3,9 +3,9 @@ import 'package:harcapp_core/comm_widgets/app_toast.dart';
 
 bool _holdHintShown = false;
 
-/// Tells that a tap plays the whole chord and only a hold picks its strings;
-/// once per run of the app. At the [top] of the screen where the bottom is
-/// taken.
+/// Mówi, że stuknięcie gra cały akord, a tylko przytrzymanie szarpie jego struny;
+/// raz na uruchomienie aplikacji. Na [top] ekranu, gdzie dół jest
+/// zajęty.
 void showHoldHint(BuildContext context, {bool top = false}) {
   if (_holdHintShown) return;
   _holdHintShown = true;
@@ -18,5 +18,5 @@ void showHoldHint(BuildContext context, {bool top = false}) {
   );
 }
 
-/// The hold hint at the top of the screen.
+/// Podpowiedź o przytrzymaniu na górze ekranu.
 void showHoldHintOnTop(BuildContext context) => showHoldHint(context, top: true);

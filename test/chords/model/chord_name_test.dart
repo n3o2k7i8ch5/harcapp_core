@@ -10,6 +10,8 @@ void main() {
     expect(rootPitchClass('H9'), 11);
     expect(rootPitchClass('Fis0'), 6);
     expect(rootPitchClass('Es'), 3);
+    expect(rootPitchClass('Gsus4'), 7);
+    expect(rootPitchClass('Esus4'), 4);
     expect(rootPitchClass('x'), isNull);
   });
 

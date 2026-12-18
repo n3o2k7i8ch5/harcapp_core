@@ -3,7 +3,6 @@ import 'package:flutter_material_design_icons/flutter_material_design_icons.dart
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_widgets/app_button.dart';
-import 'package:harcapp_core/comm_widgets/instrument_type.dart';
 import 'package:harcapp_core/song_book/playback/playback_controller.dart';
 import 'package:harcapp_core/song_book/playback/playback_session.dart';
 import 'package:harcapp_core/song_book/playback/playback_source.dart';

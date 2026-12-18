@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/chords/model/chord_shifter.dart';
+import 'package:harcapp_core/chords/model/chord_transposition.dart';
 import 'package:harcapp_core/song_book/displayed_song.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
@@ -159,7 +159,7 @@ void main(){
       expect(displayed(content).chords, 'a C\nG');
       // Bez transpozycji — jak zapisano, bez upraszczania akordów.
       expect(displayed(_content('Dadd11 a')).chords, 'Dadd11 a');
-      expect(displayed(content, _States(2)).chords, ChordShifter.run('a C\nG', 2));
+      expect(displayed(content, _States(2)).chords, transposeChords('a C\nG', 2));
       expect(displayed(content, _States(2)).chords, 'h D\nA');
     });
 

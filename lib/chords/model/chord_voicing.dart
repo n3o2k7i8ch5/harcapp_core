@@ -4,20 +4,20 @@ import 'chord.dart';
 import 'chord_name.dart';
 import 'instrument.dart';
 
-/// What each string actually sounds when a chord diagram is played.
+/// Co faktycznie brzmi na każdej strunie, gdy gra się diagram akordu.
 class ChordVoicing {
   final InstrumentType instrument;
 
-  /// Absolute fret per string (0 = open), `null` = muted.
+  /// Bezwzględny próg na strunę (0 = pusta), `null` = wytłumiona.
   final List<int?> frets;
 
   const ChordVoicing(this.instrument, this.frets);
 
-  /// The diagrams store, per string, the fret pressed (0 = nothing pressed)
-  /// and the barré fret. They do not say which strings are muted, so where
-  /// the [InstrumentType.mutesForeignStrings] open strings foreign to the
-  /// chord and the bass strings below its root are muted (x32010 for C,
-  /// xx0232 for D).
+  /// Diagramy przechowują na strunę wciśnięty próg (0 = nic niewciśnięte)
+  /// i próg barré. Nie mówią, które struny są wytłumione, więc tam, gdzie
+  /// [InstrumentType.mutesForeignStrings], wytłumiane są puste struny obce
+  /// akordowi i struny basowe poniżej jego prymy (x32010 dla C,
+  /// xx0232 dla D).
   factory ChordVoicing.fromChord(Chord chord, InstrumentType instrument) {
     final open = instrument.openStringsMidi;
     final frets = <int?>[
@@ -37,7 +37,7 @@ class ChordVoicing {
           (i) => frets[i] != null && (open[i] + frets[i]!) % 12 == root,
           orElse: () => -1,
         );
-        // Never leave fewer than three strings sounding.
+        // Nigdy nie zostawiaj mniej niż trzech brzmiących strun.
         if (firstRoot > 0 && firstRoot <= frets.length - 3)
           for (int i = 0; i < firstRoot; i++) frets[i] = null;
       }
@@ -50,7 +50,7 @@ class ChordVoicing {
 
   bool isMuted(int string) => frets[string] == null;
 
-  /// MIDI note of [string], `null` if it is muted.
+  /// Nuta MIDI [string], `null` jeśli jest wytłumiona.
   int? midi(int string) => switch (frets[string]) {
     null => null,
     final fret => instrument.openStringsMidi[string] + fret,

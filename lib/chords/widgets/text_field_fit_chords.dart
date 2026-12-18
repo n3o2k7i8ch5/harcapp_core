@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:harcapp_core/comm_widgets/text_field_chords.dart';
+import 'text_field_chords.dart';
 
+/// [TextFieldChords] o szerokości dopasowanej do wpisanego tekstu (nie
+/// węższe niż [minWidth]).
 class TextFieldFitChords extends StatefulWidget {
 
   final double minWidth;
@@ -27,11 +29,6 @@ class TextFieldFitChords extends StatefulWidget {
 }
 
 class TextFieldFitChordsState extends State<TextFieldFitChords>{
-
-  // We will use this text style for the TextPainter used to calculate the width
-  // and for the TextField so that we calculate the correct size for the text
-  // we are actually displaying
-  //TextStyle textStyle = TextStyle(color: Colors.grey[600]);
 
   TextEditingController? _controller;
 
@@ -60,9 +57,10 @@ class TextFieldFitChordsState extends State<TextFieldFitChords>{
         widget.onChanged?.call(text);
       },
       enabled: widget.enabled,
+      keyboardType: widget.keyboardType,
     );
 
-    // Use TextPainter to calculate the width of our text
+    // Szerokość tekstu z TextPaintera
     TextSpan ts = TextSpan(style: textField.textStyle, text: textField.controller!.text);
     TextPainter tp = TextPainter(
       text: ts,
@@ -74,9 +72,9 @@ class TextFieldFitChordsState extends State<TextFieldFitChords>{
     );
 
     tp.layout();
-    var textWidth = 1.15*tp.width; // We will use this width for the container wrapping our TextField
+    var textWidth = 1.15*tp.width;
 
-    // Enforce a minimum width
+    // Nie węższe niż minimum
     if ( textWidth < widget.minWidth )
       textWidth = widget.minWidth;
 

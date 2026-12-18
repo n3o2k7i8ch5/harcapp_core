@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/comm_widgets/text_field_chords.dart';
+import 'package:harcapp_core/chords/widgets/text_field_chords.dart';
 
 void main() {
   testWidgets('C+ can be typed into the field', (tester) async {

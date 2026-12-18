@@ -1,6 +1,6 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/comm_widgets/text_field_chords.dart';
+import 'package:harcapp_core/chords/widgets/text_field_chords.dart';
 
 /// Types [chars] one by one at the end of the text, as the keyboard does.
 String type(TextInputFormatter f, String chars, [String start = '']) {

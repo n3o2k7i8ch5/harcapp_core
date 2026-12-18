@@ -7,10 +7,10 @@ import '../model/chord_voicing.dart';
 import '../model/strum_plan.dart';
 import 'chord_score.dart';
 
-/// Plays chords and single strings of a fretted instrument. Re-plucking a
-/// string damps the note it was ringing, as on a real one; a new strum or
-/// progression cuts off everything. Each string hit is told on [hits], so
-/// what shows the chord can light it.
+/// Gra akordy i pojedyncze struny instrumentu z progami. Ponowne szarpnięcie
+/// struny tłumi nutę, która jeszcze brzmiała, jak na prawdziwym; nowe uderzenie lub
+/// progresja ucina wszystko. Każde uderzenie struny jest ogłaszane w [hits], żeby
+/// widget pokazujący akord mógł ją podświetlić.
 class ChordSound {
   ChordSound([SamplePlayer? player]) : player = player ?? SamplePlayer.instance;
 
@@ -20,19 +20,19 @@ class ChordSound {
 
   final StreamController<StringHit> _hits = StreamController.broadcast();
 
-  /// The strings plucked one by one and still ringing, by the string.
+  /// Struny szarpane pojedynczo i wciąż brzmiące, wg struny.
   final Map<int, Playback> _strings = {};
 
-  /// The strum or progression sounding.
+  /// Brzmiące uderzenie lub progresja.
   Playback? _nowPlaying;
 
-  /// Every string as it is hit, whatever plays it.
+  /// Każda struna w chwili uderzenia, niezależnie od tego, co ją gra.
   Stream<StringHit> get hits => _hits.stream;
 
-  /// Keeps the recordings of [v] loaded, so a touch plays at once.
+  /// Trzyma nagrania [v] załadowane, żeby dotyk grał od razu.
   SampleLease hold(ChordVoicing v) => player.hold(recordingsOf(v));
 
-  /// One string, [velocity] 0..1; a muted string stays silent.
+  /// Jedna struna, [velocity] 0..1; wytłumiona struna milczy.
   Playback playString(ChordVoicing v, int string, {double velocity = 0.8}) {
     if (v.isMuted(string)) return _play(const ChordScore([], hits: []));
     _strings.remove(string)?.cutOff();
@@ -43,16 +43,16 @@ class ChordSound {
     return playback;
   }
 
-  /// The whole chord, strummed or picked string by string.
+  /// Cały akord, uderzony lub grany struna po strunie.
   Playback strum(ChordVoicing v, StrumStyle style) {
     _cutOffAll();
     return _nowPlaying = _play(strumScore(v, style));
   }
 
-  /// Plays [chords] one after another, [step] apart, one down-strum each,
-  /// every string on the engine's clock; each chord rings until the next is
-  /// strummed. [onChord] gets the index of the chord as it begins to sound.
-  /// [failureMessage] tells the user it cannot play, see [Playback].
+  /// Gra [chords] jeden po drugim, co [step], każdy jednym uderzeniem w dół,
+  /// każda struna według zegara silnika; akord brzmi do uderzenia następnego.
+  /// [onChord] dostaje indeks akordu, gdy zaczyna brzmieć.
+  /// [failureMessage] mówi użytkownikowi, że nie da się zagrać, zob. [Playback].
   Playback playProgression(
     List<ChordVoicing> chords, {
     required Duration step,
@@ -67,7 +67,7 @@ class ChordSound {
     );
   }
 
-  /// Damps every string still ringing and stops a strum or progression.
+  /// Tłumi każdą wciąż brzmiącą strunę i zatrzymuje uderzenie lub progresję.
   void stop() {
     _nowPlaying?.stop();
     _nowPlaying = null;
@@ -88,7 +88,7 @@ class ChordSound {
     Score(
       score.notes,
       cues: [
-        // A chord begins before its strings light up.
+        // Akord zaczyna się, zanim jego struny się podświetlą.
         if (onChord != null)
           for (int i = 0; i < score.chordStarts.length; i++)
             (score.chordStarts[i], () => onChord(i)),

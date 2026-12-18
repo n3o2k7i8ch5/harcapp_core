@@ -1,7 +1,7 @@
 // Bez Fluttera: treść piosenki (do kolumn szukania) liczy też generator
 // śpiewnika.
 
-import 'package:harcapp_core/chords/model/chord_shifter.dart';
+import 'package:harcapp_core/chords/model/chord_transposition.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 
 import 'contributor_data.dart';
@@ -76,13 +76,13 @@ class SongContent extends SongText{
   (int, String)? _shiftedChords;
 
   /// Chwyty po transpozycji o [shift]. Bez transpozycji — tak, jak je
-  /// zapisano: [ChordShifter] upraszcza nieobsługiwane akordy (`Dadd11` → `D`),
+  /// zapisano: [transposeChords] upraszcza nieobsługiwane akordy (`Dadd11` → `D`),
   /// a podgląd w edytorze ma pokazać to, co wpisano.
   String chordsShiftedBy(int shift){
     if(shift == 0) return chords;
     if(_shiftedChords case (final int cachedShift, final String cached) when cachedShift == shift)
       return cached;
-    final String shifted = ChordShifter.run(chords, shift);
+    final String shifted = transposeChords(chords, shift);
     _shiftedChords = (shift, shifted);
     return shifted;
   }

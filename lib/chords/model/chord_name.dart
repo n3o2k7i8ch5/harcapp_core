@@ -1,9 +1,8 @@
-/// Reading chord names written in Polish notation: `C`, `cis`, `Fis7`,
-/// `B` (= B flat), `H` (= B), `h9`... Lower case is minor.
+/// Nazwy akordów w polskiej notacji: `C`, `cis`, `Fis7`, `B` (Bb po
+/// angielsku), `H` (B po angielsku), `h9`… Mała litera to moll.
 library;
 
-/// The twelve roots, spelled as the song book writes them, each at its pitch
-/// class (C = 0).
+/// Dwanaście prym w zapisie śpiewnika, każda pod swoją wysokością (C = 0).
 const List<String> chordRoots = [
   'C',
   'Cis',
@@ -19,14 +18,15 @@ const List<String> chordRoots = [
   'H',
 ];
 
-/// The root at [pitchClass] (any whole number, taken round the twelve), in
-/// lower case for a [minor] chord.
+/// Pryma o wysokości [pitchClass] (dowolna liczba całkowita, brana modulo
+/// 12), małą literą dla akordu [minor].
 String chordRootName(int pitchClass, {bool minor = false}) {
   final root = chordRoots[pitchClass % 12];
   return minor ? root.toLowerCase() : root;
 }
 
-final RegExp _chordName = RegExp(r'^([A-Ha-h])(is|es|s)?(.*)$');
+// Litera prymy, znak chromatyczny (`s` nie jako początek `sus`) i reszta.
+final RegExp _chordName = RegExp(r'^([A-Ha-h])(is|es|s(?!us))?(.*)$');
 
 const Map<String, int> _naturals = {
   'c': 0,
@@ -39,8 +39,8 @@ const Map<String, int> _naturals = {
   'h': 11,
 };
 
-/// Pitch class (C = 0) of the chord's root, `null` if [name] is not a chord.
-/// Flats are understood too (`Es`, `as`).
+/// Wysokość prymy akordu (C = 0); `null`, gdy [name] nie jest akordem.
+/// Rozumie też bemole (`Es`, `as`).
 int? rootPitchClass(String name) {
   final m = _chordName.firstMatch(name);
   if (m == null) return null;
@@ -52,12 +52,12 @@ int? rootPitchClass(String name) {
   return (_naturals[m.group(1)!.toLowerCase()]! + accidental) % 12;
 }
 
-/// Pitch classes (C = 0) of the chord: `6` adds the sixth, `7` the minor
-/// seventh, `9` the seventh and ninth, `0` and `7+` the major seventh (two
-/// spellings of the same chord in the song book); `4` and `2` replace the third
-/// with the fourth or the second (suspended), `5` leaves only root and fifth,
-/// `+` raises the fifth (augmented) and `9+` is the ninth chord with it.
-/// `null` for a name it does not understand, and for a minor chord with `+`.
+/// Wysokości dźwięków akordu (C = 0): `6` dodaje sekstę, `7` septymę małą,
+/// `9` septymę i nonę, `0` i `7+` septymę wielką (dwa zapisy tego samego
+/// akordu w śpiewniku); `4` i `2` zastępują tercję kwartą lub sekundą
+/// (zawieszony), `5` zostawia tylko prymę i kwintę, `+` podwyższa kwintę
+/// (zwiększony), a `9+` to akord nonowy z podwyższoną kwintą. `null` dla
+/// nieznanej nazwy i dla akordu molowego z `+`.
 Set<int>? chordPitchClasses(String name) {
   final m = _chordName.firstMatch(name);
   final root = rootPitchClass(name);
