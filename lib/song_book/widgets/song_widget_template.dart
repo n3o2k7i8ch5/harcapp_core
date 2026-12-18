@@ -333,25 +333,50 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   }
 
   /// Pasek tonacji otwarty (w miejscu przycisków). Tu, nie w przyciskach —
-  /// te przy długiej piosence wypadają z drzewa po przewinięciu w dół.
+  /// otwiera go też dotknięcie chwytów w treści.
   final ValueNotifier<bool> _keyBarOpen = ValueNotifier<bool>(false);
 
+  final GlobalKey _buttonsKey = GlobalKey();
+
+  /// Miejsce czytania sprzed przewinięcia do paska tonacji i przesunięcie,
+  /// do którego przewinięto; `null` — bez przewijania.
+  ({double from, double to})? _keyBarReveal;
+
+  static const Duration _keyBarScrollDuration = Duration(milliseconds: 400);
+
   /// Dotknięcie chwytów: pasek tonacji, a gdy przyciski są nad ekranem —
-  /// przewinięcie do nich.
+  /// przewinięcie do nich (zamknięcie paska wraca do miejsca czytania).
   void _openKeyBar(){
     _keyBarOpen.value = true;
+    _keyBarReveal = null;
 
-    final BuildContext? content = contentCardsKey.currentContext;
-    final RenderObject? box = content?.findRenderObject();
-    final ScrollPosition? position = content == null? null: Scrollable.maybeOf(content)?.position;
+    final BuildContext? buttons = _buttonsKey.currentContext;
+    final RenderObject? box = buttons?.findRenderObject();
+    final ScrollPosition? position = buttons == null? null: Scrollable.maybeOf(buttons)?.position;
     if(box == null || position == null) return;
-    // Przyciski leżą tuż nad treścią i mają stałą wysokość ([BarSwitcher]);
-    // przesunięcie, przy którym są tuż pod przyklejonymi paskami.
-    final double revealed = RenderAbstractViewport.of(box).getOffsetToReveal(box, 0).offset - Dimen.iconFootprint;
+    // Przesunięcie, przy którym przyciski są tuż pod przyklejonymi paskami.
+    final double revealed = max(
+      RenderAbstractViewport.of(box).getOffsetToReveal(box, 0).offset,
+      position.minScrollExtent,
+    );
     if(position.pixels <= revealed) return;
+    _keyBarReveal = (from: position.pixels, to: revealed);
+    position.animateTo(revealed, duration: _keyBarScrollDuration, curve: Curves.easeInOutCubic);
+  }
+
+  /// `×` na pasku tonacji: przyciski, a jeśli otwarcie przewinęło do nich
+  /// i nikt potem nie przewijał — powrót do miejsca czytania.
+  void _closeKeyBar(){
+    _keyBarOpen.value = false;
+    final ({double from, double to})? reveal = _keyBarReveal;
+    _keyBarReveal = null;
+    final BuildContext? buttons = _buttonsKey.currentContext;
+    final ScrollPosition? position = buttons == null? null: Scrollable.maybeOf(buttons)?.position;
+    if(reveal == null || position == null) return;
+    if((position.pixels - reveal.to).abs() > 1) return;
     position.animateTo(
-      max(revealed, position.minScrollExtent),
-      duration: const Duration(milliseconds: 400),
+      min(reveal.from, position.maxScrollExtent),
+      duration: _keyBarScrollDuration,
       curve: Curves.easeInOutCubic,
     );
   }
@@ -371,6 +396,11 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     super.didUpdateWidget(oldWidget);
     // Nowa wersja piosenki (edycja, synchronizacja).
     if(!identical(oldWidget.song.content, widget.song.content)) _recalculateTextSize();
+    // Inna piosenka — bez paska tonacji poprzedniej.
+    if(oldWidget.song.id != widget.song.id){
+      _keyBarOpen.value = false;
+      _keyBarReveal = null;
+    }
   }
 
   @override
@@ -481,7 +511,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
             SliverList(
               delegate: SliverChildListDelegate([
 
-                _ButtonsWidget(this, contentCardsKey, pinching: pinching),
+                _ButtonsWidget(this, contentCardsKey, pinching: pinching, key: _buttonsKey),
 
                 _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, key: contentCardsKey),
 

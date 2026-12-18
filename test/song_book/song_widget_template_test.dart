@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:harcapp_core/song_book/providers.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
+import 'package:harcapp_core/chords/widgets/chord_draw_bar.dart';
 import 'package:harcapp_core/song_book/widgets/key_bar.dart';
 import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
 import 'package:harcapp_core/song_book/widgets/text_size_bar.dart';
@@ -142,8 +143,34 @@ void main(){
       expect(find.byType(KeyBar), findsOneWidget);
     });
 
-    testWidgets('chwyty pod ekranem: dotknięcie przewija do paska', (tester) async {
+    testWidgets('chwyty pod ekranem: dotknięcie przewija do paska, zamknięcie wraca', (tester) async {
       phoneView(tester);
+      final String text = List<String>.generate(80, (int i) => 'Wers $i').join('\n');
+      final String chords = List<String>.filled(80, 'a').join('\n');
+      await pump(tester, testSong(text, chords: chords, userStates: TestUserStates()));
+      await tester.pumpAndSettle();
+      final ScrollPosition position = tester.state<ScrollableState>(find.byType(Scrollable).first).position;
+
+      await tester.drag(find.text(text), const Offset(0, -1200));
+      await tester.pumpAndSettle();
+      final double reading = position.pixels;
+      expect(find.byType(KeyIcon), findsNothing);
+
+      final Rect chordsRect = tester.getRect(find.text(chords));
+      await tester.tapAt(Offset(chordsRect.center.dx, 800));
+      await tester.pumpAndSettle();
+      final Rect bar = tester.getRect(find.byType(KeyBar));
+      expect(bar.top, moreOrLessEquals(0));
+
+      await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.close)));
+      await tester.pumpAndSettle();
+      expect(position.pixels, moreOrLessEquals(reading));
+    });
+
+    testWidgets('pasek pod przyklejonymi rysunkami chwytów', (tester) async {
+      phoneView(tester);
+      testSettings.chordsDrawShow = true;
+      addTearDown(() => testSettings.chordsDrawShow = false);
       final String text = List<String>.generate(80, (int i) => 'Wers $i').join('\n');
       final String chords = List<String>.filled(80, 'a').join('\n');
       await pump(tester, testSong(text, chords: chords, userStates: TestUserStates()));
@@ -151,14 +178,60 @@ void main(){
 
       await tester.drag(find.text(text), const Offset(0, -1200));
       await tester.pumpAndSettle();
-      expect(find.byType(KeyIcon), findsNothing);
-
       final Rect chordsRect = tester.getRect(find.text(chords));
       await tester.tapAt(Offset(chordsRect.center.dx, 800));
       await tester.pumpAndSettle();
-      final Rect bar = tester.getRect(find.byType(KeyBar));
-      expect(bar.top, greaterThanOrEqualTo(0));
-      expect(bar.bottom, lessThan(1600));
+      expect(tester.getRect(find.byType(KeyBar)).top, moreOrLessEquals(tester.getRect(find.byType(ChordDrawBar)).bottom));
+    });
+
+    testWidgets('przyciski na ekranie: bez przewijania; zamknięcie też nie przewija', (tester) async {
+      phoneView(tester);
+      final String text = List<String>.generate(80, (int i) => 'Wers $i').join('\n');
+      final String chords = List<String>.filled(80, 'a').join('\n');
+      await pump(tester, testSong(text, chords: chords, userStates: TestUserStates()));
+      await tester.pumpAndSettle();
+      final ScrollPosition position = tester.state<ScrollableState>(find.byType(Scrollable).first).position;
+
+      await tester.tapAt(tester.getTopLeft(find.text(chords)) + const Offset(8, 8));
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsOneWidget);
+      expect(position.pixels, 0);
+
+      // Przewinięte ręcznie po otwarciu — zamknięcie zostawia, gdzie jest.
+      await tester.drag(find.text(text), const Offset(0, -100));
+      await tester.pumpAndSettle();
+      final double scrolled = position.pixels;
+      expect(scrolled, greaterThan(0));
+      await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.close)));
+      await tester.pumpAndSettle();
+      expect(position.pixels, scrolled);
+    });
+
+    testWidgets('inna piosenka zamyka pasek', (tester) async {
+      phoneView(tester);
+      final TestUserStates states = TestUserStates();
+      await pump(tester, testSong('Wers', userStates: states));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('a'));
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsOneWidget);
+
+      await pump(tester, testSong('Wers', userStates: states, id: 'own_2'));
+      await tester.pumpAndSettle();
+      expect(find.byType(KeyBar), findsNothing);
+    });
+
+    testWidgets('dotknięcie chwytów przy pasku rozmiaru: pasek tonacji zamiast niego', (tester) async {
+      phoneView(tester);
+      await pump(tester, testSong('Wers', userStates: TestUserStates()));
+      await tester.pumpAndSettle();
+      await pinch(tester, 1);
+      expect(find.byKey(const ValueKey<String>('sizeBar')), findsOneWidget);
+
+      await tester.tap(find.text('a'));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey<String>('sizeBar')), findsNothing);
+      expect(find.byType(KeyBar), findsOneWidget);
     });
 
     testWidgets('szersze chwyty po zmianie tonacji: rozmiar tekstu od nowa', (tester) async {

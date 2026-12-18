@@ -42,6 +42,12 @@ class TextSizeBarSwitcherState extends State<TextSizeBarSwitcher> with SingleTic
   /// Pasek z odliczającym kółkiem (przycisk „Aa”).
   void open() => _sizeBar.open();
 
+  /// Bez paska (np. gdy w jego miejscu otwiera się inny); w trakcie
+  /// szczypania nic.
+  void close(){
+    if(!widget.pinching) _sizeBar.close();
+  }
+
   @override
   void initState(){
     super.initState();

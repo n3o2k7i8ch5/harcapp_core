@@ -213,14 +213,18 @@ class _KeyChip extends StatelessWidget{
               width: KeyBar.chipWidth,
               height: height,
               child: Center(
-                child: Text(
-                  label,
-                  maxLines: 1,
-                  softWrap: false,
-                  style: AppTextStyle(
-                    fontSize: Dimen.textSizeBig,
-                    fontWeight: current? weightBold: weightHalfBold,
-                    color: current? colors.onSecondary: textEnab_(context),
+                // Przy dużym tekście systemowym „Gis” się zmniejsza, nie ucina.
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    label,
+                    maxLines: 1,
+                    softWrap: false,
+                    style: AppTextStyle(
+                      fontSize: Dimen.textSizeBig,
+                      fontWeight: current? weightBold: weightHalfBold,
+                      color: current? colors.onSecondary: textEnab_(context),
+                    ),
                   ),
                 ),
               ),

@@ -42,7 +42,7 @@ class TestUserStates implements SongUserStateStore{
 }
 
 /// Z [userStates] — do transpozycji.
-DisplayedSong testSong(String text, {String chords = 'a', SongUserStateStore? userStates}) => DisplayedSong(Song.fromMap('own_1', {
+DisplayedSong testSong(String text, {String chords = 'a', SongUserStateStore? userStates, String id = 'own_1'}) => DisplayedSong(Song.fromMap(id, {
   'title': 'Piosenka',
   'parts': [{'text': text, 'chords': chords, 'shift': false}],
 }), userStates);

@@ -77,7 +77,7 @@ class _ButtonsWidget extends StatefulWidget{
   /// Trwa szczypanie — pasek rozmiaru otwarty ([TextSizeBarSwitcher.pinching]).
   final bool pinching;
 
-  const _ButtonsWidget(this.fragmentState, this.contentCardsKey, {this.pinching = false});
+  const _ButtonsWidget(this.fragmentState, this.contentCardsKey, {this.pinching = false, super.key});
 
   @override
   State<StatefulWidget> createState() => _ButtonsWidgetState();
@@ -194,8 +194,8 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
   final GlobalKey<TextSizeBarSwitcherState> _sizeBarKey = GlobalKey();
 
-  static const Key _keyBarKey = ValueKey('keyBar');
-  static const Key _buttonRowKey = ValueKey('buttonRow');
+  static const Key _keyBarSubtree = ValueKey<String>('keyBar');
+  static const Key _buttonRowSubtree = ValueKey<String>('buttonRow');
 
   /// Czy tonację można zmienić i widać, na co: chwyty widoczne.
   static bool _keyChangeable(BuildContext context, SongWidgetTemplateState songWidget) =>
@@ -208,8 +208,19 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
   @override
   void initState() {
     buttonData = getButtonData();
-
+    fragmentState._keyBarOpen.addListener(_onKeyBarOpen);
     super.initState();
+  }
+
+  @override
+  void dispose(){
+    fragmentState._keyBarOpen.removeListener(_onKeyBarOpen);
+    super.dispose();
+  }
+
+  /// Otwarty pasek tonacji nie czeka pod paskiem rozmiaru.
+  void _onKeyBarOpen(){
+    if(fragmentState._keyBarOpen.value) _sizeBarKey.currentState?.close();
   }
 
   @override
@@ -278,20 +289,20 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     final Widget keyBarOrButtons = ValueListenableBuilder<bool>(
       valueListenable: fragmentState._keyBarOpen,
       // Bez widocznych chwytów — przyciski; po ich pokazaniu pasek wraca.
-      builder: (context, open, _) => BarSwitcher(
+      builder: (BuildContext context, bool open, Widget? _) => BarSwitcher(
         child: open && keyChangeable?
         KeyedSubtree(
-          key: _keyBarKey,
+          key: _keyBarSubtree,
           child: Consumer<ChordShiftProvider>(
-            builder: (context, _, _) => KeyBar(
+            builder: (BuildContext context, ChordShiftProvider _, Widget? _) => KeyBar(
               tonic: KeyBar.tonicOf(fragmentState.song.content.chords),
               chordShift: fragmentState.song.state.chordShift,
-              onSelect: (chordShift) => fragmentState._transposeTo(context, chordShift),
-              onClose: () => fragmentState._keyBarOpen.value = false,
+              onSelect: (int chordShift) => fragmentState._transposeTo(context, chordShift),
+              onClose: fragmentState._closeKeyBar,
             ),
           ),
         ):
-        KeyedSubtree(key: _buttonRowKey, child: buttonWidget),
+        KeyedSubtree(key: _buttonRowSubtree, child: buttonWidget),
       ),
     );
 
