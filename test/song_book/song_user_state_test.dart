@@ -21,4 +21,12 @@ void main(){
     expect(normalizedChordShift(-1), 11);
   });
 
+  test('przesunięcie o półtony: w obie strony, w jednej oktawie', (){
+    expect(shiftedChordShift(0, 1), 1);
+    expect(shiftedChordShift(11, 1), 0);
+    expect(shiftedChordShift(0, -1), 11);
+    expect(shiftedChordShift(5, -2), 3);
+    expect(shiftedChordShift(3, 0), 3);
+  });
+
 }

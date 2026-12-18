@@ -81,4 +81,61 @@ void main(){
     });
 
   });
+
+  group('transpozycja z chwytów', (){
+
+    testWidgets('dotknięcie: półton w górę, przytrzymanie: w dół; zapis i powiadomienie', (tester) async {
+      phoneView(tester);
+      final TestUserStates states = TestUserStates();
+      final List<int> transposed = [];
+      await pump(tester, testSong('Wers', userStates: states), onTransposed: transposed.add);
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('a'));
+      await tester.pumpAndSettle();
+      expect(transposed, [1]);
+      expect(states.chordShifts['own_1'], 1);
+      expect(find.text('b'), findsOneWidget);
+
+      await tester.longPress(find.text('b'));
+      await tester.longPress(find.text('a'));
+      await tester.pumpAndSettle();
+      expect(transposed, [1, 0, 11]);
+      expect(find.text('gis'), findsOneWidget);
+    });
+
+    testWidgets('szersze chwyty po transpozycji: rozmiar tekstu od nowa', (tester) async {
+      phoneView(tester);
+      await pump(tester, testSong('Wers', chords: 'C C C C C C', userStates: TestUserStates()));
+      await tester.pumpAndSettle();
+      final double before = fontSize(tester);
+
+      await tester.tap(find.text('C C C C C C'));
+      await tester.pumpAndSettle();
+      expect(find.text('Cis Cis Cis Cis Cis Cis'), findsOneWidget);
+      expect(fontSize(tester), lessThan(before));
+    });
+
+    testWidgets('bez magazynu stanu albo z transposeOnChordTap: false chwyty nie reagują', (tester) async {
+      phoneView(tester);
+      final List<int> transposed = [];
+      await pump(tester, testSong('Wers'), onTransposed: transposed.add);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('a'));
+      await tester.longPress(find.text('a'));
+      await tester.pumpAndSettle();
+
+      final TestUserStates states = TestUserStates();
+      await pump(tester, testSong('Wers', userStates: states), transposeOnChordTap: false, onTransposed: transposed.add);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('a'));
+      await tester.longPress(find.text('a'));
+      await tester.pumpAndSettle();
+
+      expect(transposed, isEmpty);
+      expect(states.chordShifts, isEmpty);
+      expect(find.text('a'), findsOneWidget);
+    });
+
+  });
 }

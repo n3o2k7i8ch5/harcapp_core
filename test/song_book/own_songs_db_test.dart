@@ -111,8 +111,8 @@ void main(){
       await db.writeCodes({'own-1': _code('Zmieniona'), 'zla': _code('Naprawiona')});
       expect(await db.brokenIds(), isEmpty);
       await expectIndexed(db, {'own-1', 'zla'});
-      expect(await searchSongs(db.songTables, 'pierwsza', pools: const {SongPool.own}), isEmpty);
-      expect(await searchSongs(db.songTables, 'zmieniona', pools: const {SongPool.own}),
+      expect(await searchSongIndex(db.songTables, 'pierwsza', pools: const {SongPool.own}), isEmpty);
+      expect(await searchSongIndex(db.songTables, 'zmieniona', pools: const {SongPool.own}),
         {'own-1': SongSearchMatch.titleStart});
 
       expect(await db.deleteCode('own-1'), isTrue);
@@ -239,7 +239,7 @@ void main(){
     expect(await upgraded.brokenIds(), ['zla']);
     expect((await upgraded.codes()).keys, unorderedEquals(['own-1', 'own-2']));
     await expectIndexed(upgraded, {'own-1', 'own-2'});
-    expect(await searchSongs(upgraded.songTables, 'druga', pools: const {SongPool.own}),
+    expect(await searchSongIndex(upgraded.songTables, 'druga', pools: const {SongPool.own}),
       {'own-2': SongSearchMatch.titleStart});
     final OwnSongsDb fresh = OwnSongsDb(NativeDatabase.memory());
     try {

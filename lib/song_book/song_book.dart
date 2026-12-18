@@ -7,7 +7,7 @@ import 'opened_songs.dart';
 import 'own_songs/own_song_store.dart';
 import 'published_songs/published_song_store.dart';
 import 'song.dart';
-import 'song_search_fields.dart';
+import 'song_search.dart';
 import 'song_store.dart';
 import 'song_user_state.dart';
 
@@ -201,10 +201,11 @@ class SongBook{
   /// Wszystkie piosenki z puli w kolejności [headers] ([SongStore.songs]).
   Future<List<Song>> songs(SongPool pool) async => await _storeOfPool[pool]?.songs(pool) ?? const [];
 
-  /// Piosenki pasujące do [phrase] (surowej, jak ją wpisano): id → jak
-  /// pasuje ([SongSearchMatch]; reguły — [SongSearchFields.match]). Kolejność
-  /// wyników ustala wołający. [pools] zawęża szukanie; `null` — wszystkie
-  /// pule. Pusta fraza — pusty wynik. Wyniki źródeł są rozłączne (pula z id).
+  /// Piosenki pul [pools] (`null` — wszystkich) pasujące do [phrase]
+  /// (surowej, jak ją wpisano): id → jak pasuje ([SongSearchMatch]; reguły —
+  /// [SongSearchFields.match]). Pusta fraza — pusty wynik. Wyniki źródeł są
+  /// rozłączne (pula z id). Listę ze spisu — zawężoną i ułożoną, także bez
+  /// frazy — daje [filterAndRankSongs].
   Future<Map<String, SongSearchMatch>> search(String phrase, {Set<SongPool>? pools}) async {
     final Set<SongPool> searched = pools ?? SongPool.values.toSet();
     final List<Map<String, SongSearchMatch>> results = await Future.wait([

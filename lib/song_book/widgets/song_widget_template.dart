@@ -132,8 +132,12 @@ class SongWidgetTemplate extends StatefulWidget{
   final void Function(Chord chord)? onChordsTypeTap;
   final void Function(Chord chord)? onChordsTypeLongPress;
 
-  final void Function(TextSizeProvider provider)? onChordsTap;
-  final void Function(TextSizeProvider provider)? onChordsLongPress;
+  /// Dotknięcie chwytów transponuje o półton w górę, przytrzymanie — w dół,
+  /// gdy piosenka ma gdzie zapisać transpozycję
+  /// ([DisplayedSong.canTranspose]). `false` — chwyty nie reagują (podgląd).
+  final bool transposeOnChordTap;
+  /// Po transpozycji z chwytów — z nową transpozycją (np. na komunikat).
+  final void Function(int chordShift)? onTransposed;
 
   final Widget Function(BuildContext, ScrollController)? header;
   final Widget Function(BuildContext, ScrollController)? titleCardFooter;
@@ -192,8 +196,8 @@ class SongWidgetTemplate extends StatefulWidget{
         this.onChordsTypeTap,
         this.onChordsTypeLongPress,
 
-        this.onChordsTap,
-        this.onChordsLongPress,
+        this.transposeOnChordTap = true,
+        this.onTransposed,
 
         this.header,
         this.titleCardFooter,
@@ -262,8 +266,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   void Function(Chord chord)? get onChordsTypeTap => widget.onChordsTypeTap;
   void Function(Chord chord)? get onChordsTypeLongPress => widget.onChordsTypeLongPress;
 
-  void Function(TextSizeProvider provider)? get onChordsTap => widget.onChordsTap;
-  void Function(TextSizeProvider provider)? get onChordsLongPress => widget.onChordsLongPress;
+  bool get _chordTapTransposes => widget.transposeOnChordTap && song.canTranspose;
 
   Widget Function(BuildContext, ScrollController)? get header => widget.header;
   Widget Function(BuildContext, ScrollController)? get titleCardFooter => widget.titleCardFooter;
@@ -303,6 +306,19 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     final bool laidOut = sizes.currentValue != null;
     sizes.forgetSizes();
     if(laidOut) sizes.tryInit(song, sizes.maxWidth, chordsVisible: settings.showChords);
+  }
+
+  /// Transpozycja z chwytów: zapis, rozmiar tekstu od nowa (inne chwyty
+  /// bywają szersze), przerysowanie chwytów i powiadomienie gospodarza.
+  void _transposeBy(BuildContext context, int semitones){
+    final int chordShift = song.transposeBy(semitones);
+    textSizeProvider.recalculate(
+      song,
+      chordsVisible: ShowChordsProvider.of(context).showChords,
+      textScaler: MediaQuery.textScalerOf(context),
+    );
+    ChordShiftProvider.of(context).notify();
+    widget.onTransposed?.call(chordShift);
   }
 
   @override
@@ -1207,14 +1223,8 @@ class _ContentWidget extends StatelessWidget{
                                 color: textEnab_(context),
                               ),
                             ),
-                            onTap: parent.onChordsTap==null?null:(){
-                              parent.onChordsTap!(textSizeProv);
-                              ChordShiftProvider.of(context).notify();
-                            },
-                            onLongPress: parent.onChordsLongPress==null?null:(){
-                              parent.onChordsLongPress!(textSizeProv);
-                              ChordShiftProvider.of(context).notify();
-                            }
+                            onTap: parent._chordTapTransposes? () => parent._transposeBy(context, 1): null,
+                            onLongPress: parent._chordTapTransposes? () => parent._transposeBy(context, -1): null,
                         );
 
                       }

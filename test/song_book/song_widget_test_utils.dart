@@ -7,6 +7,8 @@ import 'package:harcapp_core/song_book/providers.dart';
 import 'package:harcapp_core/song_book/settings.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
+import 'package:harcapp_core/song_book/song_rate.dart';
+import 'package:harcapp_core/song_book/song_user_state.dart';
 import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 
@@ -23,10 +25,27 @@ class TestSettings extends SongBookSettingsTemplate{
   @override bool autoplayRandom = false;
 }
 
-DisplayedSong testSong(String text, {String chords = 'a'}) => DisplayedSong(Song.fromMap('own_1', {
+/// Transpozycje w pamięci; zapis widać od razu.
+class TestUserStates implements SongUserStateStore{
+
+  final Map<String, int> chordShifts = {};
+
+  @override
+  SongUserState of(String songId) => SongUserState(chordShift: chordShifts[songId] ?? 0);
+
+  @override
+  Future<void> setRate(String songId, SongRate? rate) async {}
+
+  @override
+  Future<void> setChordShift(String songId, int chordShift) async => chordShifts[songId] = chordShift;
+
+}
+
+/// Z [userStates] — do transpozycji.
+DisplayedSong testSong(String text, {String chords = 'a', SongUserStateStore? userStates}) => DisplayedSong(Song.fromMap('own_1', {
   'title': 'Piosenka',
   'parts': [{'text': text, 'chords': chords, 'shift': false}],
-}));
+}), userStates);
 
 void _noSize(BuildContext context, bool changedSize){}
 
@@ -38,8 +57,8 @@ Future<void> pump(WidgetTester tester, DisplayedSong song, {
   void Function(BuildContext, bool)? onMinusTap,
   void Function(BuildContext, bool)? onPlusTap,
   void Function(BuildContext)? onTextSizeChanged,
-  void Function(TextSizeProvider)? onChordsTap,
-  void Function(TextSizeProvider)? onChordsLongPress,
+  bool transposeOnChordTap = true,
+  void Function(int chordShift)? onTransposed,
   Widget Function(Widget template)? around,
 }){
   final ScrollController scrollController = ScrollController();
@@ -51,8 +70,8 @@ Future<void> pump(WidgetTester tester, DisplayedSong song, {
     onMinusTap: onMinusTap ?? (resizable? _noSize: null),
     onPlusTap: onPlusTap ?? (resizable? _noSize: null),
     onTextSizeChanged: onTextSizeChanged,
-    onChordsTap: onChordsTap,
-    onChordsLongPress: onChordsLongPress,
+    transposeOnChordTap: transposeOnChordTap,
+    onTransposed: onTransposed,
   );
   return tester.pumpWidget(HarcAppSongBook(
     Builder(builder: (context) => MaterialApp(theme: const ColorPackSimple().themeData(context), home: Material(

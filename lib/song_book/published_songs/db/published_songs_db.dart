@@ -105,8 +105,8 @@ class PublishedSongsDb extends $PublishedSongsDb{
     return contributorRefsFromRows([for(final row in rows) row.readTable(contributors)]);
   }
 
-  /// Szukanie w indeksie piosenek z [pools] ([searchSongs]).
+  /// Szukanie w indeksie piosenek z [pools] ([searchSongIndex]).
   Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) =>
-      searchSongs(songTables, phrase, pools: pools);
+      searchSongIndex(songTables, phrase, pools: pools);
 
 }
