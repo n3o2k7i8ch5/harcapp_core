@@ -4,11 +4,11 @@ import 'dart:math';
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_classes/date_to_str.dart';
-import 'package:harcapp_core/comm_widgets/animated_child_slider.dart';
 import 'package:harcapp_core/comm_widgets/app_button.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/chords/model/chord.dart';
@@ -222,7 +222,7 @@ class SongWidgetTemplate extends StatefulWidget{
 
 }
 
-class SongWidgetTemplateState extends State<SongWidgetTemplate>{
+class SongWidgetTemplateState extends State<SongWidgetTemplate> with SingleTickerProviderStateMixin{
 
   DisplayedSong get song => widget.song;
   SongBookSettingsTemplate get settings => widget.settings;
@@ -296,38 +296,108 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   late bool tapScrolling;
 
-  /// Czułość szczypania: rozmiar zmienia się jak skala palców do tej potęgi;
-  /// mniej niż 1 — łagodniej niż palce.
-  static const double _pinchSensitivity = 0.7;
-
-  /// Rozmiar tekstu na początku szczypania; `null` — nie szczypie.
-  double? _pinchStartSize;
-
   /// Szczypanie: na telefonie, gdy rozmiar da się zmieniać (są `−`/`+`).
   bool get _pinchEnabled => SongWidgetTemplate.pinchToZoom && (onMinusTap != null || onPlusTap != null);
 
-  /// Przed policzeniem rozmiaru (`null`) szczypanie nic nie robi.
-  void _onPinchStart(){
-    final double? size = _textSizeProvider?.currentValue;
-    if(size != null) setState(() => _pinchStartSize = size);
+  /// Podgląd rozmiaru na czas szczypania; `null` — nie szczypie.
+  TextSizePreview? _pinch;
+
+  /// Rozmiar, który ustawi puszczenie palców (bęben w pasku); `null` — nie
+  /// szczypie.
+  final ValueNotifier<double?> _pinchSize = ValueNotifier(null);
+
+  /// Treść na ekranie w trakcie szczypania i dojeżdżania po nim — samo
+  /// rysowanie, bez układania tekstu od nowa.
+  final ValueNotifier<_Zoom> _zoom = ValueNotifier(_Zoom.identity);
+  final GlobalKey _zoomKey = GlobalKey();
+
+  /// Dojeżdżanie treści po szczypaniu do nowego układu.
+  late final AnimationController _settle = AnimationController(vsync: this, duration: const Duration(milliseconds: 220))
+    ..addListener(() => _zoom.value = _Zoom.lerp(_settleFrom, Curves.easeOut.transform(_settle.value)));
+  _Zoom _settleFrom = _Zoom.identity;
+
+  /// Na starcie szczypania: pole treści na ekranie, powiększenie, punkt
+  /// ogniskowy (w polu treści); w trakcie — punkt ogniskowy i skala palców.
+  Offset _pinchOrigin = Offset.zero;
+  _Zoom _zoomBefore = _Zoom.identity;
+  Offset _startFocal = Offset.zero;
+  Offset _focal = Offset.zero;
+  double _scale = 1;
+
+  /// Rozmiar, który ustawi puszczenie palców; `null` — nie szczypie.
+  @visibleForTesting
+  double? get pinchSize => _pinchSize.value;
+
+  /// Treść pod palcami: powiększenie od startu gestu, wokół punktu
+  /// ogniskowego, przesunięte za nim; na wcześniejszym powiększeniu.
+  _Zoom get _pinchZoom => _zoomBefore.then(_Zoom(
+    scale: _scale,
+    offset: _focal - _startFocal*_scale,
+    anchor: _pinchOrigin,
+  ));
+
+  /// Przed policzeniem rozmiaru i ułożeniem treści szczypanie nic nie robi.
+  void _onPinchStart(Offset focalPoint){
+    final TextSizePreview? preview = _textSizeProvider?.preview(song, chordsVisible: showChords, textScaler: MediaQuery.textScalerOf(context));
+    final RenderBox? box = _zoomKey.currentContext?.findRenderObject() as RenderBox?;
+    if(preview == null || box == null || !box.hasSize) return;
+    _settle.stop();
+    _pinchOrigin = box.localToGlobal(Offset.zero);
+    _zoomBefore = _zoom.value.at(_pinchOrigin);
+    _startFocal = _focal = focalPoint - _pinchOrigin;
+    _scale = 1;
+    _zoom.value = _pinchZoom;
+    _pinchSize.value = preview.sizeFor(preview.start*_zoomBefore.scale);
+    setState(() => _pinch = preview);
   }
 
-  void _onPinchUpdate(double scale){
-    final double? start = _pinchStartSize;
-    if(start == null) return;
-    textSizeProvider.setSize(
-      start*pow(scale, _pinchSensitivity),
-      song,
-      chordsVisible: showChords,
-      textScaler: MediaQuery.textScalerOf(context),
-    );
+  void _onPinchUpdate(double scale, Offset focalPoint){
+    final TextSizePreview? preview = _pinch;
+    if(preview == null) return;
+    _scale = scale;
+    _focal = focalPoint - _pinchOrigin;
+    final _Zoom zoom = _pinchZoom;
+    _zoom.value = zoom;
+    _pinchSize.value = preview.sizeFor(preview.start*zoom.scale);
   }
 
+  /// Ustawia rozmiar (jedno układanie tekstu), przewija tak, żeby wiersz pod
+  /// palcami został na swojej wysokości, i dojeżdża treścią do nowego układu.
   void _onPinchEnd(){
-    final double? start = _pinchStartSize;
-    setState(() => _pinchStartSize = null);
-    final double? end = _textSizeProvider?.currentValue;
-    if(start != null && end != null && end != start) onTextSizeChanged?.call(context);
+    final TextSizePreview? preview = _pinch;
+    if(preview == null) return;
+    setState(() => _pinch = null);
+    _pinchSize.value = null;
+    final _Zoom zoom = _zoom.value;
+    final bool changed = preview.commit(preview.start*zoom.scale);
+    final double layoutScale = (_textSizeProvider?.currentValue ?? preview.start)/preview.start;
+    // Nowy układ to w przybliżeniu stary w skali [layoutScale].
+    final Offset under = zoom.invert(_focal);
+    _scrollBy(layoutScale*under.dy - _focal.dy);
+    _settleFrom = _Zoom(scale: zoom.scale/layoutScale, offset: zoom.offset, anchor: zoom.anchor);
+    _settle.forward(from: 0);
+    if(changed) onTextSizeChanged?.call(context);
+  }
+
+  /// Przewija o [delta]; poza zakres przewijania wraca po ułożeniu (treść
+  /// na ekranie trzyma [_Zoom.anchor], więc bez skoku).
+  void _scrollBy(double delta){
+    final BuildContext? zoomContext = _zoomKey.currentContext;
+    final ScrollPosition? position = zoomContext == null? null: Scrollable.maybeOf(zoomContext)?.position;
+    if(position == null || !position.hasPixels || delta.abs() < 0.5) return;
+    position.jumpTo(position.pixels + delta);
+    WidgetsBinding.instance.addPostFrameCallback((_){
+      if(!position.hasPixels || !position.hasContentDimensions) return;
+      final double clamped = position.pixels.clamp(position.minScrollExtent, position.maxScrollExtent);
+      if(clamped != position.pixels) position.jumpTo(clamped);
+    });
+  }
+
+  void _stopPinch(){
+    _pinch = null;
+    _pinchSize.value = null;
+    _settle.stop();
+    _zoom.value = _Zoom.identity;
   }
 
   @override
@@ -347,12 +417,15 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     // od nowa, przy najbliższym rysowaniu.
     if(!identical(oldWidget.song.content, widget.song.content)) _textSizeProvider?.forgetSizes();
     // Wyłączone w trakcie — rozpoznawacz znika bez końca gestu.
-    if(!_pinchEnabled) _pinchStartSize = null;
+    if(!_pinchEnabled && _pinch != null) _stopPinch();
   }
 
   @override
   void dispose() {
     controller.removeListener(_notify);
+    _settle.dispose();
+    _zoom.dispose();
+    _pinchSize.dispose();
     super.dispose();
   }
 
@@ -368,7 +441,8 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
         }),
         ChangeNotifierProvider(create: (context) => ChordShiftProvider()),
       ],
-      // Szczypanie zmienia rozmiar tekstu; przy nim nic się nie przewija.
+      // Szczypanie powiększa treść pod palcami, a po puszczeniu ustawia
+      // rozmiar tekstu; przy nim nic się nie przewija.
       builder: (context, child) => PinchDetector(
         enabled: _pinchEnabled,
         onStart: _onPinchStart,
@@ -454,9 +528,13 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
             SliverList(
               delegate: SliverChildListDelegate([
 
-                _ButtonsWidget(this, contentCardsKey, pinching: _pinchStartSize != null),
+                _ButtonsWidget(this, contentCardsKey, pinching: _pinch != null),
 
-                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, key: contentCardsKey),
+                _Zoomed(
+                  _zoom,
+                  key: _zoomKey,
+                  child: _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, key: contentCardsKey),
+                ),
 
                 if(song.content.releaseDate != null)
                   Padding(
@@ -1086,6 +1164,10 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
   /// Pasek rozmiaru znika po tym czasie bez ruchu.
   static const Duration _autoHideDelay = Duration(seconds: 5);
 
+  static const Duration _barSwitchDuration = Duration(milliseconds: 300);
+  static const Key _sizeBarKey = ValueKey('sizeBar');
+  static const Key _buttonsKey = ValueKey('buttons');
+
   late bool changeSizeVisible;
   Timer? _autoHideTimer;
 
@@ -1196,30 +1278,37 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
       },
     );
 
+    // Pasek rozmiaru wjeżdża z góry i się pojawia, wraca w górę i gaśnie;
+    // przyciski gasną, lekko jadąc w tę samą stronę.
     return SizedBox(
-        height: Dimen.iconFootprint,
-        child: AnimatedChildSlider(
-          direction: Axis.horizontal,
-          duration: Duration(milliseconds: 300),
-          // Krzywa wygaszania rzędu, który odjeżdża (przesuw ma własną;
-          // wjeżdżający pojawia się od razu w pełni).
+      height: Dimen.iconFootprint,
+      child: ClipRect(
+        child: AnimatedSwitcher(
+          duration: _barSwitchDuration,
+          switchInCurve: Curves.easeOutCubic,
           switchOutCurve: Curves.easeInCubic,
-          withOpacity: true,
-          alignment: Alignment.centerRight,
-          isCenter: false,
-          index: changeSizeVisible?1:0,
-          children: [
-
-            buttonWidget,
-
-            _TextResizeWidget(
+          transitionBuilder: (child, animation) => FadeTransition(
+            opacity: animation,
+            child: SlideTransition(
+              position: Tween<Offset>(
+                begin: child.key == _sizeBarKey? const Offset(0, -1): const Offset(0, 0.25),
+                end: Offset.zero,
+              ).animate(animation),
+              child: child,
+            ),
+          ),
+          child: changeSizeVisible?
+          KeyedSubtree(
+            key: _sizeBarKey,
+            child: _TextResizeWidget(
                 fragmentState,
                 onCloseTap: hideChangeSize,
                 onResizeTap: scheduleAutoHide
-            )
-
-          ],
-        )
+            ),
+          ):
+          KeyedSubtree(key: _buttonsKey, child: buttonWidget),
+        ),
+      ),
     );
   }
 
@@ -1259,8 +1348,12 @@ class _TextResizeWidget extends StatelessWidget{
 
         SizedBox(
           width: 1.5*Dimen.iconFootprint,
-          child: Consumer<TextSizeProvider>(
-            builder: (context, prov, _) => _SizeDrum(prov.value),
+          // W trakcie szczypania — rozmiar, który ustawi puszczenie palców.
+          child: ValueListenableBuilder<double?>(
+            valueListenable: fragmentState._pinchSize,
+            builder: (context, pinchSize, _) => Consumer<TextSizeProvider>(
+              builder: (context, prov, _) => _SizeDrum(pinchSize ?? prov.value),
+            ),
           ),
         ),
 
@@ -1388,6 +1481,150 @@ class _SizeDrum extends StatelessWidget{
         );
       },
     );
+  }
+
+}
+
+/// Powiększenie treści na ekranie, bez zmiany układu: punkt `p` pola treści
+/// rysowany w `offset + scale·p`. [anchor] — gdzie na ekranie stało pole, gdy
+/// liczono [offset]; gdy pole się przesunie (przewinięcie), rysunek zostaje
+/// w miejscu w części [pin] (1 — cały, 0 — jedzie z polem).
+@immutable
+class _Zoom{
+
+  static const _Zoom identity = _Zoom();
+
+  final double scale;
+  final Offset offset;
+  final Offset? anchor;
+  final double pin;
+
+  const _Zoom({this.scale = 1, this.offset = Offset.zero, this.anchor, this.pin = 1});
+
+  bool get isIdentity => scale == 1 && offsetAt(Offset.zero) == Offset.zero && (anchor == null || pin == 0);
+
+  /// Przesunięcie rysunku, gdy pole stoi w [origin] na ekranie.
+  Offset offsetAt(Offset origin) => anchor == null || pin == 0? offset: offset + (anchor! - origin)*pin;
+
+  /// To samo na ekranie dla pola stojącego w [origin], już bez kotwicy.
+  _Zoom at(Offset origin) => _Zoom(scale: scale, offset: offsetAt(origin));
+
+  /// Punkt pola, który jest rysowany w [p] (bez kotwicy).
+  Offset invert(Offset p) => (p - offset)/scale;
+
+  /// Najpierw to, potem [outer]; kotwica z [outer].
+  _Zoom then(_Zoom outer) => _Zoom(
+    scale: outer.scale*scale,
+    offset: outer.offset + offset*outer.scale,
+    anchor: outer.anchor,
+    pin: outer.pin,
+  );
+
+  /// Od [from] (`t` = 0) do tożsamości (`t` = 1).
+  static _Zoom lerp(_Zoom from, double t) => _Zoom(
+    scale: from.scale + (1 - from.scale)*t,
+    offset: from.offset*(1 - t),
+    anchor: from.anchor,
+    pin: from.pin*(1 - t),
+  );
+
+  Matrix4 matrixAt(Offset origin){
+    final Offset o = offsetAt(origin);
+    return Matrix4.diagonal3Values(scale, scale, 1)..setTranslationRaw(o.dx, o.dy, 0);
+  }
+
+}
+
+/// Rysuje [child] w powiększeniu [zoom] (dotyk i `localToGlobal` też),
+/// przycięte do swojego pola, gdy to nie tożsamość. Układ bez zmian; zmiana
+/// [zoom] tylko przerysowuje.
+class _Zoomed extends SingleChildRenderObjectWidget{
+
+  final ValueListenable<_Zoom> zoom;
+
+  const _Zoomed(this.zoom, {super.key, super.child});
+
+  @override
+  RenderObject createRenderObject(BuildContext context) => _RenderZoomed(zoom);
+
+  @override
+  void updateRenderObject(BuildContext context, _RenderZoomed renderObject) => renderObject.zoom = zoom;
+
+}
+
+class _RenderZoomed extends RenderProxyBox{
+
+  _RenderZoomed(this._zoom);
+
+  ValueListenable<_Zoom> _zoom;
+  set zoom(ValueListenable<_Zoom> value){
+    if(value == _zoom) return;
+    if(attached){
+      _zoom.removeListener(markNeedsPaint);
+      value.addListener(markNeedsPaint);
+    }
+    _zoom = value;
+    markNeedsPaint();
+  }
+
+  final LayerHandle<ClipRectLayer> _clip = LayerHandle();
+  final LayerHandle<TransformLayer> _transform = LayerHandle();
+
+  /// `null` — bez powiększenia.
+  Matrix4? get _matrix{
+    final _Zoom zoom = _zoom.value;
+    if(zoom.isIdentity) return null;
+    return zoom.matrixAt(zoom.anchor == null? Offset.zero: localToGlobal(Offset.zero));
+  }
+
+  @override
+  void attach(PipelineOwner owner){
+    super.attach(owner);
+    _zoom.addListener(markNeedsPaint);
+  }
+
+  @override
+  void detach(){
+    _zoom.removeListener(markNeedsPaint);
+    super.detach();
+  }
+
+  @override
+  void dispose(){
+    _clip.layer = null;
+    _transform.layer = null;
+    super.dispose();
+  }
+
+  @override
+  void paint(PaintingContext context, Offset offset){
+    final Matrix4? matrix = child == null? null: _matrix;
+    if(matrix == null){
+      _clip.layer = null;
+      _transform.layer = null;
+      super.paint(context, offset);
+      return;
+    }
+    _clip.layer = context.pushClipRect(needsCompositing, offset, Offset.zero & size, (context, offset){
+      _transform.layer = context.pushTransform(needsCompositing, offset, matrix, super.paint, oldLayer: _transform.layer);
+    }, oldLayer: _clip.layer);
+  }
+
+  @override
+  bool hitTestChildren(BoxHitTestResult result, {required Offset position}){
+    final Matrix4? matrix = _matrix;
+    if(matrix == null) return super.hitTestChildren(result, position: position);
+    return result.addWithPaintTransform(
+      transform: matrix,
+      position: position,
+      hitTest: (result, position) => super.hitTestChildren(result, position: position),
+    );
+  }
+
+  @override
+  void applyPaintTransform(RenderBox child, Matrix4 transform){
+    final Matrix4? matrix = _matrix;
+    if(matrix != null) transform.multiply(matrix);
   }
 
 }

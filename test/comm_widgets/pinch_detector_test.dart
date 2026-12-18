@@ -55,19 +55,27 @@ void main(){
   late int starts;
   late int ends;
   late List<double> scales;
+  late List<Offset> focals;
 
   setUp((){
     starts = 0;
     ends = 0;
     scales = [];
+    focals = [];
   });
 
   Widget detector(Widget child, {bool enabled = true}) => Directionality(
     textDirection: TextDirection.ltr,
     child: PinchDetector(
       enabled: enabled,
-      onStart: () => starts++,
-      onUpdate: scales.add,
+      onStart: (focal){
+        starts++;
+        focals.add(focal);
+      },
+      onUpdate: (scale, focal){
+        scales.add(scale);
+        focals.add(focal);
+      },
       onEnd: () => ends++,
       child: child,
     ),
@@ -190,6 +198,50 @@ void main(){
     await a.up();
     await b.up();
     await tester.pump();
+  });
+
+  testWidgets('punkt ogniskowy: środek pary, na ekranie', (tester) async {
+    await tester.pumpWidget(detector(_area));
+    final Offset center = tester.getCenter(find.byType(ColoredBox));
+
+    final TestGesture a = await tester.startGesture(center - const Offset(50, 0), pointer: 1);
+    final TestGesture b = await tester.startGesture(center + const Offset(50, 20), pointer: 2);
+    await tester.pump();
+    expect(focals.single, center + const Offset(0, 10));
+
+    await b.moveBy(const Offset(40, 0));
+    await tester.pump();
+    expect(focals.last, center + const Offset(20, 10));
+
+    await a.up();
+    await b.up();
+    await tester.pump();
+  });
+
+  testWidgets('zmiana pary (trzeci palec): punkt ogniskowy i skala bez skoku', (tester) async {
+    await tester.pumpWidget(detector(_area));
+    final Offset center = tester.getCenter(find.byType(ColoredBox));
+
+    final TestGesture a = await tester.startGesture(center - const Offset(50, 0), pointer: 1);
+    final TestGesture b = await tester.startGesture(center + const Offset(50, 0), pointer: 2);
+    final TestGesture c = await tester.startGesture(center + const Offset(0, 100), pointer: 3);
+    await b.moveBy(const Offset(50, 0));
+    await tester.pump();
+    final Offset focal = focals.last;
+    final double scale = scales.last;
+
+    // Puszczony palec z pary: para (a, c), punkt ogniskowy jedzie dalej od starego.
+    await b.up();
+    await c.moveBy(const Offset(0, 1));
+    await tester.pump();
+    expect(focals.last.dx, closeTo(focal.dx, 1e-9));
+    expect(focals.last.dy, closeTo(focal.dy + 0.5, 1e-9));
+    expect(scales.last, closeTo(scale*(Offset(50, 101).distance/Offset(50, 100).distance), 1e-9));
+
+    await a.up();
+    await c.up();
+    await tester.pump();
+    expect((starts, ends), (1, 1));
   });
 
   testWidgets('włączanie i wyłączanie nie przebudowuje dziecka', (tester) async {

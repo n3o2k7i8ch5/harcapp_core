@@ -193,33 +193,22 @@ class TextSizeProvider extends ChangeNotifier{
   /// [Dimen.textSizeLimit] do [maxFontSize] i nie większy, niż mieści się na
   /// szerokość (wtedy największy mieszczący się, ale nie mniejszy od obecnego).
   /// Zapamiętany jak z przycisków. Zwraca, czy rozmiar się zmienił.
-  bool setSize(double size, DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
+  bool setSize(double size, DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}) =>
+      preview(song, chordsVisible: chordsVisible, textScaler: textScaler)?.commit(size) ?? false;
+
+  /// Podgląd [setSize] na czas jednego gestu (np. szczypania): pyta, jaki
+  /// rozmiar wyszedłby z danego, bez zmiany i bez powiadamiania. `null`, gdy
+  /// rozmiaru jeszcze nie policzono.
+  TextSizePreview? preview(DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
     final double? current = currentValue;
-    if(current == null) return false;
-    double target = _snap(size).clamp(Dimen.textSizeLimit, maxFontSize);
-    if(target == current) return false;
-    if(target > current){
-      // W górę od obecnego, krok po kroku: przy szczypaniu ponad to, co się
-      // mieści, to jeden pomiar na ruch palców zamiast całego zakresu.
-      final TextScaler scaler = textScaler ?? _textScaler;
-      bool wrapsAt(double fontSize) => _lyricsWrap(
-        maxWidth: _maxWidth,
-        textScaler: scaler,
-        text: song.content.text,
-        chords: chordsVisible? song.chords: null,
-        nums: song.content.lineNumStr,
-        fontSize: fontSize,
-      );
-      double fitted = current;
-      for(double s = (current/fontSizeStep).floor()*fontSizeStep + fontSizeStep; s <= target && !wrapsAt(s); s += fontSizeStep)
-        fitted = s;
-      if(fitted == current) return false;
-      target = fitted;
-    }
-    _value[_maxWidth] = target;
-    _wantedValue[_maxWidth] = target;
+    if(current == null) return null;
+    return TextSizePreview._(this, song, current, _maxWidth, chordsVisible, textScaler ?? _textScaler);
+  }
+
+  void _commit(double size){
+    _value[_maxWidth] = size;
+    _wantedValue[_maxWidth] = size;
     notifyListeners();
-    return true;
   }
 
   static double _snap(double size) => (size/fontSizeStep).round()*fontSizeStep;
@@ -324,6 +313,67 @@ class TextSizeProvider extends ChangeNotifier{
     return size / fontSize;
   }
 
+
+}
+
+/// Rozmiar, jaki dałby [TextSizeProvider.setSize], liczony od rozmiaru
+/// z chwili utworzenia ([start]). Pomiary szerokości zapamiętuje — każdy
+/// krok rozmiaru mierzony najwyżej raz, więc pytać można co klatkę.
+class TextSizePreview{
+
+  final TextSizeProvider _provider;
+  final DisplayedSong song;
+  final double start;
+  final double _maxWidth;
+  final bool _chordsVisible;
+  final TextScaler _textScaler;
+
+  /// Największy sprawdzony rozmiar, który się mieści (nie mniejszy od [start]).
+  double _fitted;
+  /// Najmniejszy sprawdzony rozmiar, przy którym tekst się zawija.
+  double? _wraps;
+
+  TextSizePreview._(this._provider, this.song, this.start, this._maxWidth, this._chordsVisible, this._textScaler):
+    _fitted = start;
+
+  /// Rozmiar najbliższy [size]: co [TextSizeProvider.fontSizeStep], od
+  /// [Dimen.textSizeLimit] do [TextSizeProvider.maxFontSize] i w górę nie
+  /// dalej, niż mieści się na szerokość (ale nie mniej niż [start]).
+  double sizeFor(double size){
+    final double target = TextSizeProvider._snap(size).clamp(Dimen.textSizeLimit, TextSizeProvider.maxFontSize);
+    if(target <= start) return target;
+    // W górę krok po kroku, od ostatniego sprawdzonego.
+    while(_wraps == null && _fitted < target){
+      final double next = (_fitted/TextSizeProvider.fontSizeStep).floor()*TextSizeProvider.fontSizeStep + TextSizeProvider.fontSizeStep;
+      if(next > target) break;
+      if(_wrapsAt(next)) _wraps = next;
+      else _fitted = next;
+    }
+    return min(target, _fitted);
+  }
+
+  bool _wrapsAt(double fontSize) => TextSizeProvider._lyricsWrap(
+    maxWidth: _maxWidth,
+    textScaler: _textScaler,
+    text: song.content.text,
+    chords: _chordsVisible? song.chords: null,
+    nums: song.content.lineNumStr,
+    fontSize: fontSize,
+  );
+
+  /// Ustawia [sizeFor] w [TextSizeProvider] jak [TextSizeProvider.setSize].
+  /// Gdy od utworzenia zmienił się rozmiar lub szerokość — liczy od nowa.
+  /// Zwraca, czy rozmiar się zmienił.
+  bool commit(double size){
+    if(_provider.currentValue != start || _provider._maxWidth != _maxWidth){
+      final TextSizePreview? fresh = _provider.preview(song, chordsVisible: _chordsVisible, textScaler: _textScaler);
+      return fresh != null && fresh.commit(size);
+    }
+    final double target = sizeFor(size);
+    if(target == start) return false;
+    _provider._commit(target);
+    return true;
+  }
 
 }
 

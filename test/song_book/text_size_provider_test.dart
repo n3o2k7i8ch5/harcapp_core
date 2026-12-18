@@ -157,6 +157,27 @@ void main() {
       expect(prov.currentValue, isNull);
     });
 
+    test('preview: jak setSize, bez zmiany i powiadomień; commit ustawia raz', () {
+      final DisplayedSong long = song(text);
+      final prov = init(long);
+      final double fitted = prov.value;
+      prov.down();
+      prov.down();
+      expect(TextSizeProvider(TextScaler.noScaling).preview(long, chordsVisible: true), isNull);
+      int notified = 0;
+      prov.addListener(() => notified++);
+      final preview = prov.preview(long, chordsVisible: true)!;
+      expect(preview.sizeFor(TextSizeProvider.maxFontSize), fitted);
+      expect(preview.sizeFor(fitted - 0.2), fitted);
+      expect(preview.sizeFor(1), Dimen.textSizeLimit);
+      expect((prov.value, notified), (fitted - 2*TextSizeProvider.fontSizeStep, 0));
+      expect(preview.commit(TextSizeProvider.maxFontSize), isTrue);
+      expect((prov.value, notified), (fitted, 1));
+      // Rozmiar zmienił się po utworzeniu podglądu — liczy od nowa.
+      expect(preview.commit(TextSizeProvider.maxFontSize), isFalse);
+      expect(notified, 1);
+    });
+
     test('bez zmiany — bez powiadomienia; przed tryInit — nic', () {
       final DisplayedSong short = song('Krótki');
       expect(TextSizeProvider(TextScaler.noScaling).setSize(20, short, chordsVisible: true), isFalse);
