@@ -4,7 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/song_header.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
 
-/// Wspólny potok szukania apki i strony: [selectSongs] i [SongSearchRunner].
+/// Wspólny potok szukania apki i strony: [searchSongsIn] i [SongSearchRunner].
 void main(){
 
   // Kolejność spisu: a, b, c, d, e.
@@ -15,15 +15,24 @@ void main(){
   List<String> idsOf(List<SongHeader> songs) => [for(final song in songs) song.id];
   bool ognisko(SongHeader song) => songHasTags(song, ['ognisko']);
 
-  group('selectSongs', (){
+  group('searchSongsIn', (){
 
-    test('bez frazy i filtra — wszystkie, w kolejności spisu, w nowej liście', (){
-      final List<SongHeader> result = selectSongs(songs, null);
+    test('bez frazy i filtra — wszystkie, w kolejności spisu, bez pytania bazy', () async {
+      bool called = false;
+      final List<SongHeader> result = await searchSongsIn(
+        songs,
+        phrase: ' :- ',
+        matchInStore: (_) async {
+          called = true;
+          return {};
+        },
+      );
+      expect(called, isFalse);
       expect(idsOf(result), idsOf(songs));
       expect(identical(result, songs), isFalse);
     });
 
-    test('trafienia grupami wg dopasowania, w grupie — kolejność spisu', (){
+    test('trafienia grupami wg dopasowania, w grupie — kolejność spisu', () async {
       final Map<String, SongSearchMatch> hits = {
         'o!_e': SongSearchMatch.contributor,
         'o!_d': SongSearchMatch.titleStart,
@@ -31,101 +40,111 @@ void main(){
         'o!_b': SongSearchMatch.text,
         'o!_a': SongSearchMatch.titleStart,
       };
-      expect(idsOf(selectSongs(songs, hits)), ['o!_a', 'o!_d', 'o!_b', 'o!_c', 'o!_e']);
+      final result = await searchSongsIn(songs, phrase: 'ognisko', matchInStore: (_) async => hits);
+      expect(idsOf(result), ['o!_a', 'o!_d', 'o!_b', 'o!_c', 'o!_e']);
     });
 
-    test('piosenki bez trafienia wypadają', (){
-      expect(idsOf(selectSongs(songs, {'o!_c': SongSearchMatch.creators})), ['o!_c']);
-      expect(selectSongs(songs, {}), isEmpty);
+    test('piosenki bez trafienia wypadają', () async {
+      expect(
+        idsOf(await searchSongsIn(songs, phrase: 'x', matchInStore: (_) async => {'o!_c': SongSearchMatch.creators})),
+        ['o!_c'],
+      );
+      expect(await searchSongsIn(songs, phrase: 'x', matchInStore: (_) async => {}), isEmpty);
     });
 
-    test('sam filtr: przepuszczone, w kolejności spisu', () =>
-        expect(idsOf(selectSongs(songs, null, filter: ognisko)), ['o!_a', 'o!_b', 'o!_e']));
+    test('sam filtr: przepuszczone, w kolejności spisu, bez pytania bazy', () async {
+      bool called = false;
+      final result = await searchSongsIn(
+        songs,
+        where: ognisko,
+        matchInStore: (_) async {
+          called = true;
+          return {};
+        },
+      );
+      expect(called, isFalse);
+      expect(idsOf(result), ['o!_a', 'o!_b', 'o!_e']);
+    });
 
-    test('fraza i filtr razem', (){
+    test('fraza i filtr razem', () async {
       final Map<String, SongSearchMatch> hits = {
         'o!_a': SongSearchMatch.text,
         'o!_d': SongSearchMatch.titleStart, // Bez tagu.
         'o!_e': SongSearchMatch.title,
       };
-      expect(idsOf(selectSongs(songs, hits, filter: ognisko)), ['o!_e', 'o!_a']);
+      final result = await searchSongsIn(
+        songs,
+        phrase: 'ognisko',
+        where: ognisko,
+        matchInStore: (_) async => hits,
+      );
+      expect(idsOf(result), ['o!_e', 'o!_a']);
     });
 
   });
 
   group('SongSearchRunner', (){
 
-    late List<String> searched;
-    late Map<String, Completer<Map<String, SongSearchMatch>>> pending;
-    late SongSearchRunner search;
-    late List<Map<String, SongSearchMatch>?> reported;
+    late Map<String, Completer<List<SongHeader>>> pending;
+    late SongSearchRunner runner;
+    late List<List<String>> reported;
 
     setUp((){
-      searched = [];
       pending = {};
       reported = [];
-      search = SongSearchRunner((phrase){
-        searched.add(phrase);
-        return (pending[phrase] = Completer()).future;
-      });
+      runner = SongSearchRunner();
     });
 
-    void onHits(Map<String, SongSearchMatch>? hits) => reported.add(hits);
+    Future<List<SongHeader>> start(String key) => (pending[key] = Completer()).future;
+    void onResults(List<SongHeader> results) => reported.add(idsOf(results));
 
-    test('fraza bez słów: bez szukania, trafienia null', () async {
-      await search.run(' :- ', onHits);
-      expect(searched, isEmpty);
-      expect(reported, [null]);
-    });
-
-    test('trafienia frazy trafiają do onHits', () async {
-      final Future<void> run = search.run('ogni', onHits);
-      pending['ogni']!.complete({'o!_a': SongSearchMatch.titleStart});
+    test('wynik trafia do onResults', () async {
+      final Future<void> run = runner.run(() => start('ogni'), onResults);
+      pending['ogni']!.complete([songs[0]]);
       await run;
-      expect(searched, ['ogni']);
-      expect(reported, [{'o!_a': SongSearchMatch.titleStart}]);
+      expect(reported, [['o!_a']]);
     });
 
     test('starsze szukanie, zastąpione nowym, przepada — także gdy kończy później', () async {
-      final Future<void> first = search.run('ogni', onHits);
-      final Future<void> second = search.run('rzeka', onHits);
-      pending['rzeka']!.complete({'o!_b': SongSearchMatch.title});
+      final Future<void> first = runner.run(() => start('ogni'), onResults);
+      final Future<void> second = runner.run(() => start('rzeka'), onResults);
+      pending['rzeka']!.complete([songs[1]]);
       await second;
-      pending['ogni']!.complete({'o!_a': SongSearchMatch.titleStart});
+      pending['ogni']!.complete([songs[0]]);
       await first;
-      expect(reported, [{'o!_b': SongSearchMatch.title}]);
+      expect(reported, [['o!_b']]);
     });
 
-    test('szukanie zastąpione pustą frazą przepada', () async {
-      final Future<void> run = search.run('ogni', onHits);
-      await search.run('', onHits);
-      pending['ogni']!.complete({'o!_a': SongSearchMatch.titleStart});
+    test('szukanie zastąpione natychmiastowym wynikiem przepada', () async {
+      final Future<void> run = runner.run(() => start('ogni'), onResults);
+      await runner.run(() async => songs, onResults);
+      pending['ogni']!.complete([songs[0]]);
       await run;
-      expect(reported, [null]);
+      expect(reported, [idsOf(songs)]);
     });
 
     test('cancel: trwające szukanie przepada', () async {
-      final Future<void> run = search.run('ogni', onHits);
-      search.cancel();
-      pending['ogni']!.complete({});
+      final Future<void> run = runner.run(() => start('ogni'), onResults);
+      runner.cancel();
+      pending['ogni']!.complete([]);
       await run;
       expect(reported, isEmpty);
     });
 
     test('błąd aktualnego szukania leci dalej', () async {
-      final Future<void> run = search.run('ogni', onHits);
+      final Future<void> run = runner.run(() => start('ogni'), onResults);
       pending['ogni']!.completeError(StateError('zamknięta baza'));
       await expectLater(run, throwsStateError);
       expect(reported, isEmpty);
     });
 
     test('błąd zastąpionego albo porzuconego szukania przepada', () async {
-      final Future<void> replaced = search.run('ogni', onHits);
-      final Future<void> latest = search.run('rzeka', onHits);
+      final Future<void> replaced = runner.run(() => start('ogni'), onResults);
+      final Future<void> latest = runner.run(() => start('rzeka'), onResults);
       pending['ogni']!.completeError(StateError('zamknięta baza'));
       await replaced;
 
-      search.cancel();
+      runner.cancel();
       pending['rzeka']!.completeError(StateError('zamknięta baza'));
       await latest;
       expect(reported, isEmpty);

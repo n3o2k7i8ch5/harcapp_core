@@ -7,7 +7,7 @@ import 'opened_songs.dart';
 import 'own_songs/own_song_store.dart';
 import 'published_songs/published_song_store.dart';
 import 'song.dart';
-import 'song_search_fields.dart';
+import 'song_search.dart';
 import 'song_store.dart';
 import 'song_user_state.dart';
 
@@ -214,6 +214,21 @@ class SongBook{
     ]);
     return {for(final result in results) ...result};
   }
+
+  /// Piosenki z [songs] pasujące do [phrase] (w [pools]; `null` — wszystkie
+  /// pule) i [where], ułożone wg [SongSearchMatch], a w grupie w kolejności
+  /// wejściowej [songs]. Bez frazy — sam filtr [where], bez pytania bazy.
+  Future<List<SongHeader>> searchIn(
+    List<SongHeader> songs, {
+    String phrase = '',
+    Set<SongPool>? pools,
+    bool Function(SongHeader song)? where,
+  }) => searchSongsIn(
+    songs,
+    phrase: phrase,
+    matchInStore: (p) => search(p, pools: pools),
+    where: where,
+  );
 
   /// Osoby dodające piosenki śpiewnika z puli (oficjalne albo ukryte; dla
   /// własnych — pusto), w kolejności [headers]: id → osoby. Tylko piosenki,
