@@ -34,7 +34,7 @@ int normalizedChordShift(int chordShift) => chordShift % 12;
 
 /// Transpozycja [chordShift] przesunięta o [semitones] półtonów (ujemne — w
 /// dół), znormalizowana ([normalizedChordShift]).
-int chordShiftBySemitones(int chordShift, int semitones) =>
+int shiftedChordShift(int chordShift, int semitones) =>
     normalizedChordShift(chordShift + semitones);
 
 /// Magazyn stanu użytkownika ([SongUserState]) po id piosenki: odczyt i

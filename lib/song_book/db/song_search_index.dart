@@ -75,7 +75,7 @@ final String _strengthOfKind = 'CASE kind${[
 /// ([registeredEmailsMatching]). Szuka w całej bazie i pule odsiewa po id
 /// ([SongPool.ofId]) — trafień mało. Ręczne zapytanie, bo Drift nie opisze
 /// FTS5 ani `json_each`.
-Future<Map<String, SongSearchMatch>> searchSongs(SongTables tables, String phrase, {
+Future<Map<String, SongSearchMatch>> searchSongIndex(SongTables tables, String phrase, {
   required Set<SongPool> pools,
 }) async {
   final String words = searchableWords(phrase);
