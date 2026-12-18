@@ -15,12 +15,10 @@ import 'song_yaml.dart';
 /// Rozszerzenie pliku piosenek.
 const String kSongFileExtension = 'hrcpsng';
 
-/// Czy [fileName] to plik piosenek: `.hrcpsng` albo `.hrcpsng.zip` (tak go
-/// czasem nazywa przeglądarka albo system, który rozpoznał zip).
-bool isSongFileName(String fileName){
-  final String name = fileName.toLowerCase();
-  return name.endsWith('.$kSongFileExtension') || name.endsWith('.$kSongFileExtension.zip');
-}
+/// Czy [fileName] to plik piosenek (`.hrcpsng`). W środku to zip, ale jak
+/// przy `.docx` liczy się tylko własne rozszerzenie.
+bool isSongFileName(String fileName) =>
+    fileName.toLowerCase().endsWith('.$kSongFileExtension');
 
 class HrcpsngImportError implements Exception {
   final String message;
