@@ -106,6 +106,7 @@ class TextSizeProvider extends ChangeNotifier{
   static const double defFontSize = 18.0;
   /// Krok zmiany rozmiaru — przyciskami i przy dopasowaniu do szerokości.
   static const double fontSizeStep = 0.5;
+  static const double maxFontSize = 24.0;
   static const String songFontFamily = 'Roboto';
   static const double songLineHeight = 1.2;
 
@@ -128,6 +129,9 @@ class TextSizeProvider extends ChangeNotifier{
   late TextScaler _textScaler;
 
   double get value => _value[_maxWidth]!;
+  /// [value] albo `null`, gdy rozmiaru jeszcze nie policzono (przed [tryInit],
+  /// po [forgetSizes]).
+  double? get currentValue => _value.isEmpty? null: _value[_maxWidth];
   /// Rozmiar wybrany ręcznie — od niego startuje [recalculate].
   set value(double val){
     _value[_maxWidth] = val;
@@ -175,7 +179,7 @@ class TextSizeProvider extends ChangeNotifier{
 
     bool changedSize = true;
     if(scaleFactor == 1){
-      if(_value[_maxWidth]! >= 24) changedSize = false;
+      if(_value[_maxWidth]! >= maxFontSize) changedSize = false;
       else _value[_maxWidth] = _value[_maxWidth]! + fontSizeStep;
     }else
       changedSize = false;
@@ -184,6 +188,16 @@ class TextSizeProvider extends ChangeNotifier{
     notifyListeners();
     return changedSize;
   }
+
+  /// Zmiana rozmiaru na czas jednego gestu (np. szczypania), od obecnego
+  /// rozmiaru. `null`, gdy rozmiaru jeszcze nie policzono.
+  TextSizeSession? startResize(DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
+    final double? current = currentValue;
+    if(current == null) return null;
+    return TextSizeSession._(this, song, current, chordsVisible, textScaler ?? _textScaler);
+  }
+
+  static double _snap(double size) => (size/fontSizeStep).round()*fontSizeStep;
 
   /// Przycisk `-`. Jak [up].
   bool down(){
@@ -285,6 +299,89 @@ class TextSizeProvider extends ChangeNotifier{
     return size / fontSize;
   }
 
+
+}
+
+/// Zmiana rozmiaru na czas jednego gestu ([TextSizeProvider.startResize]):
+/// [set] można wołać co klatkę — pomiary szerokości zapamiętuje, każdy krok
+/// rozmiaru mierzony najwyżej raz.
+class TextSizeSession{
+
+  final TextSizeProvider _provider;
+  final DisplayedSong _song;
+  final bool _chordsVisible;
+  final TextScaler _textScaler;
+
+  /// Rozmiar na starcie gestu.
+  final double start;
+
+  /// Rozmiar, od którego liczone jest powiększanie (w górę nie mniej niż
+  /// on): ze startu albo ze zmiany z zewnątrz.
+  late double _base;
+  late double _maxWidth;
+  /// Największy sprawdzony rozmiar, który się mieści (nie mniejszy od [_base]).
+  late double _fitted;
+  /// Najmniejszy sprawdzony rozmiar, przy którym tekst się zawija.
+  double? _wraps;
+  /// Rozmiar w [TextSizeProvider] po ostatnim [set].
+  late double _current;
+
+  TextSizeSession._(this._provider, this._song, this.start, this._chordsVisible, this._textScaler){
+    _restart(start);
+  }
+
+  /// Czy rozmiar jest inny niż na starcie gestu.
+  bool get changed{
+    final double? now = _provider.currentValue;
+    return now != null && now != start;
+  }
+
+  /// Ustawia w [TextSizeProvider] rozmiar najbliższy [size]: co
+  /// [TextSizeProvider.fontSizeStep], od [Dimen.textSizeLimit] do
+  /// [TextSizeProvider.maxFontSize] i w górę nie dalej, niż mieści się na
+  /// szerokość (ale nie mniej niż rozmiar, od którego gest ruszył). Gdy
+  /// rozmiar lub szerokość zmieniły się z zewnątrz — liczy od nich. Zwraca,
+  /// czy rozmiar się zmienił.
+  bool set(double size){
+    final double? current = _provider.currentValue;
+    if(current == null) return false;
+    if(current != _current || _provider.maxWidth != _maxWidth) _restart(current);
+    final double target = _sizeFor(size);
+    if(target == _current) return false;
+    _provider.value = target;
+    _current = target;
+    return true;
+  }
+
+  void _restart(double size){
+    _base = size;
+    _current = size;
+    _fitted = size;
+    _wraps = null;
+    _maxWidth = _provider.maxWidth;
+  }
+
+  double _sizeFor(double size){
+    final double target = TextSizeProvider._snap(size).clamp(Dimen.textSizeLimit, TextSizeProvider.maxFontSize);
+    if(target <= _base) return target;
+    // W górę krok po kroku, od ostatniego sprawdzonego.
+    while(_wraps == null && _fitted < target){
+      final double next = (_fitted/TextSizeProvider.fontSizeStep).floor()*TextSizeProvider.fontSizeStep + TextSizeProvider.fontSizeStep;
+      if(next > target) break;
+      if(_wrapsAt(next)) _wraps = next;
+      else _fitted = next;
+    }
+    return min(target, _fitted);
+  }
+
+  bool _wrapsAt(double fontSize) => TextSizeProvider._lyricsWrap(
+    maxWidth: _maxWidth,
+    textScaler: _textScaler,
+    text: _song.content.text,
+    chords: _chordsVisible? _song.chords: null,
+    nums: _song.content.lineNumStr,
+    fontSize: fontSize,
+  );
 
 }
 
