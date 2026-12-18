@@ -12,7 +12,7 @@ import 'song_formats.drift.dart';
 export 'song_formats.drift.dart';
 
 /// Format zapisu piosenki śpiewnika (`SongFormat`): wiersz dla każdej
-/// piosenki, jak pole `format` w jej YAML-u. Strofy piosenki w formacie
+/// piosenki, jak pole `format` w jej YAML-u. Bloki piosenki w formacie
 /// `inline` leżą w `song_parts` jak zwykłe: tekst z chwytami w kolumnie
 /// `text`, a `chords` puste — chwyty w kolumnie wylicza się z tekstu.
 ///

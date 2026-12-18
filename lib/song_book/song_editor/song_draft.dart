@@ -198,7 +198,7 @@ class SongDraft{
           SongRefrenRepeat(:final times) => [
             for(int i = 0; i < times; i++) SongPart.repeat(refrenPart),
           ],
-          SongStanza(:final text, :final chords, :final shift) => [
+          SongBlock(:final text, :final chords, :final shift) => [
             SongPart(text, chords, shift),
           ],
         },
@@ -269,19 +269,19 @@ class SongDraft{
   /// pusty refren pominięty razem z powtórzeniami. Bez tego — tak, jak
   /// wpisano (podgląd ma pokazać to, co wpisano).
   SongBody _bodyOf({required bool corrected}){
-    SongStanza stanzaOf(SongPart part, {bool? shift}) => corrected?
-      SongStanza(correctPartText(part.text), correctPartChords(part.chords), shift: shift ?? part.shift):
-      SongStanza(part.text, part.chords, shift: shift ?? part.shift);
+    SongBlock blockOf(SongPart part, {bool? shift}) => corrected?
+      SongBlock(correctPartText(part.text), correctPartChords(part.chords), shift: shift ?? part.shift):
+      SongBlock(part.text, part.chords, shift: shift ?? part.shift);
 
     // Lokalnie — zapis nie zmienia szkicu (pusty refren nie wyłącza
     // `this.hasRefren`, tylko znika z zapisu).
     final bool hasRefren = this.hasRefren && !(corrected && refrenPart.isEmpty);
-    final SongStanza? refren = !hasRefren? null:
-      stanzaOf(refrenPart, shift: corrected? true: null);
+    final SongBlock? refren = !hasRefren? null:
+      blockOf(refrenPart, shift: corrected? true: null);
     final List<SongBodyPart> parts = [];
     for(final SongPart part in songParts){
       if(!part.isRefren)
-        parts.add(stanzaOf(part));
+        parts.add(blockOf(part));
       else if(refren == null)
         continue;
       else if(parts.lastOrNull case SongRefrenRepeat(:final times))

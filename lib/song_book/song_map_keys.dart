@@ -43,7 +43,7 @@ abstract final class SongKeys{
   static const String PARAM_PARTS = 'parts';
 
   // Klucze części i refrenu.
-  /// W formacie `inline` tekst z chwytami w nawiasach (`InlineText`).
+  /// W formacie `inline` tekst z chwytami w nawiasach (`InlineBlock`).
   static const String PARAM_PART_TEXT = 'text';
   static const String PARAM_PART_CHORDS = 'chords';
   static const String PARAM_PART_SHIFT = 'shift';

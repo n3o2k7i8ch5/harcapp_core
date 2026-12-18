@@ -10,35 +10,35 @@ export 'song_format.dart';
 export 'inline_chords.dart';
 
 /// Część piosenki tak, jak ją zapisano ([SongKeys.PARAM_PARTS]): zwrotka
-/// ([SongStanza]) albo powtórzenie refrenu ([SongRefrenRepeat]).
+/// ([SongBlock]) albo powtórzenie refrenu ([SongRefrenRepeat]).
 sealed class SongBodyPart{}
 
-/// Strofa — zwrotka albo refren — tak, jak ją zapisano: tekst, chwyty i czy
+/// Blok — zwrotka albo refren — tak, jak ją zapisano: tekst, chwyty i czy
 /// przesunięta. Wcięcie i dopełnienie liniami dokłada dopiero [songPartsOf].
 ///
-/// W formacie [SongFormat.inline] strofę niesie [inline], a [text]
-/// i [chords] są z niego wyliczone ([InlineText.text], [InlineText.chords]) —
+/// W formacie [SongFormat.inline] blok niesie [inline], a [text]
+/// i [chords] są z niego wyliczone ([InlineBlock.text], [InlineBlock.chords]) —
 /// tak czytają ją wszyscy, którzy znają tylko format [SongFormat.column].
-final class SongStanza implements SongBodyPart{
+final class SongBlock implements SongBodyPart{
 
   final String text;
   final String chords;
   final bool shift;
   /// Tekst z chwytami przy sylabach; `null` — format [SongFormat.column].
-  final InlineText? inline;
+  final InlineBlock? inline;
 
-  const SongStanza(this.text, this.chords, {this.shift = false}): inline = null;
+  const SongBlock(this.text, this.chords, {this.shift = false}): inline = null;
 
-  SongStanza.inline(InlineText this.inline, {this.shift = false}):
+  SongBlock.inline(InlineBlock this.inline, {this.shift = false}):
     text = inline.text,
     chords = inline.chords;
 
-  /// Ta strofa w formacie [SongFormat.column]: [text] i [chords] bez [inline].
-  SongStanza get asColumn => inline == null? this: SongStanza(text, chords, shift: shift);
+  /// Ten blok w formacie [SongFormat.column]: [text] i [chords] bez [inline].
+  SongBlock get asColumn => inline == null? this: SongBlock(text, chords, shift: shift);
 
   @override
   bool operator ==(Object other) =>
-      other is SongStanza && other.text == text && other.chords == chords && other.shift == shift && other.inline == inline;
+      other is SongBlock && other.text == text && other.chords == chords && other.shift == shift && other.inline == inline;
 
   @override
   int get hashCode => Object.hash(text, chords, shift, inline);
@@ -65,20 +65,20 @@ final class SongRefrenRepeat implements SongBodyPart{
 /// edytor i udostępnianie dostają piosenkę w tej postaci, w jakiej ją wpisano.
 final class SongBody{
 
-  /// Format strof: w [SongFormat.inline] każda strofa ma [SongStanza.inline],
-  /// w [SongFormat.column] — żadna.
+  /// Format bloków: w [SongFormat.inline] każdy blok ma [SongBlock.inline],
+  /// w [SongFormat.column] — żaden.
   final SongFormat format;
   /// `null` — piosenka bez refrenu. Refren jest zawsze wcięty (`shift == true`); jego
-  /// [SongStanza.shift] jest tylko przenoszony przy zapisie.
-  final SongStanza? refren;
+  /// [SongBlock.shift] jest tylko przenoszony przy zapisie.
+  final SongBlock? refren;
   final List<SongBodyPart> parts;
 
-  /// Strofy ([refren], [parts]) w formacie [format]: z [SongStanza.inline]
+  /// Bloki ([refren], [parts]) w formacie [format]: z [SongBlock.inline]
   /// tylko w [SongFormat.inline], i odwrotnie.
   SongBody({this.format = SongFormat.column, this.refren, this.parts = const []}):
     assert(
-      [if(refren != null) refren, ...parts.whereType<SongStanza>()].every((s) => (s.inline != null) == (format == SongFormat.inline)),
-      'SongBody: strofy niezgodne z formatem ${format.formatName}',
+      [if(refren != null) refren, ...parts.whereType<SongBlock>()].every((s) => (s.inline != null) == (format == SongFormat.inline)),
+      'SongBody: bloki niezgodne z formatem ${format.formatName}',
     );
 
   static final SongBody empty = SongBody();
@@ -96,7 +96,7 @@ final class SongBody{
       format: format,
       refren: switch(songMap[SongKeys.PARAM_REFREN]){
         null => null,
-        final Map refren => _stanzaOf(refren, format),
+        final Map refren => _blockOf(refren, format),
         final other => throw FormatException('SongBody.fromSongMap: refren to nie mapa: $other'),
       },
       parts: [
@@ -104,16 +104,16 @@ final class SongBody{
           if(part.containsKey(SongKeys.PARAM_PART_REFREN))
             SongRefrenRepeat(part[SongKeys.PARAM_PART_REFREN] as int)
           else
-            _stanzaOf(part, format),
+            _blockOf(part, format),
       ],
     );
   }
 
-  static SongStanza _stanzaOf(Map map, SongFormat format){
+  static SongBlock _blockOf(Map map, SongFormat format){
     final bool shift = map[SongKeys.PARAM_PART_SHIFT] == true;
     switch(format){
       case SongFormat.column:
-        return SongStanza(
+        return SongBlock(
           map[SongKeys.PARAM_PART_TEXT] as String,
           map[SongKeys.PARAM_PART_CHORDS] as String,
           shift: shift,
@@ -123,7 +123,7 @@ final class SongBody{
         if(map.containsKey(SongKeys.PARAM_PART_CHORDS))
           throw const FormatException('SongBody.fromSongMap: część z „${SongKeys.PARAM_PART_CHORDS}” w piosence w formacie inline');
         return switch(map[SongKeys.PARAM_PART_TEXT]){
-          final String text => SongStanza.inline(InlineText.parse(text), shift: shift),
+          final String text => SongBlock.inline(InlineBlock.parse(text), shift: shift),
           final other => throw FormatException('SongBody.fromSongMap: część bez „${SongKeys.PARAM_PART_TEXT}” w piosence w formacie inline: $other'),
         };
     }
@@ -137,7 +137,7 @@ final class SongBody{
     parts: [
       for(final part in parts)
         switch(part){
-          SongStanza() => part.asColumn,
+          SongBlock() => part.asColumn,
           SongRefrenRepeat() => part,
         },
     ],
@@ -188,7 +188,7 @@ List<(String, String, bool)> songPartsOf(SongBody body) => [
         ],
         null => throw const FormatException('powtórzenie refrenu bez refrenu'),
       },
-      SongStanza(:final text, :final chords, :final shift) => [
+      SongBlock(:final text, :final chords, :final shift) => [
         paddedSongPart(shift? _tabbed(text): text, chords, false),
       ],
     },
@@ -196,7 +196,7 @@ List<(String, String, bool)> songPartsOf(SongBody body) => [
 
 /// Część piosenki w formacie [SongFormat.inline] do pokazania: tekst
 /// z chwytami, czy wcięta (refren zawsze) i czy to refren.
-typedef InlineSongPart = ({InlineText text, bool shifted, bool isRefren});
+typedef InlineSongPart = ({InlineBlock block, bool shifted, bool isRefren});
 
 /// Części piosenki w formacie [SongFormat.inline] w kolejności śpiewania — te
 /// same, co [songPartsOf], ale z chwytami w tekście. Piosenka w innym
@@ -208,19 +208,19 @@ List<InlineSongPart>? inlinePartsOf(SongBody body){
       ...switch(part){
         SongRefrenRepeat(:final times) => [
           for(int i=0; i<times; i++)
-            (text: _inlineOf(body.refren), shifted: true, isRefren: true),
+            (block: _inlineOf(body.refren), shifted: true, isRefren: true),
         ],
-        SongStanza(:final shift) => [
-          (text: _inlineOf(part), shifted: shift, isRefren: false),
+        SongBlock(:final shift) => [
+          (block: _inlineOf(part), shifted: shift, isRefren: false),
         ],
       },
   ];
 }
 
-InlineText _inlineOf(SongStanza? stanza) => switch(stanza){
-  SongStanza(:final inline?) => inline,
+InlineBlock _inlineOf(SongBlock? block) => switch(block){
+  SongBlock(:final inline?) => inline,
   null => throw const FormatException('inlinePartsOf: powtórzenie refrenu bez refrenu'),
-  _ => throw const FormatException('inlinePartsOf: strofa bez chwytów w tekście w piosence w formacie inline'),
+  _ => throw const FormatException('inlinePartsOf: blok bez chwytów w tekście w piosence w formacie inline'),
 };
 
 /// Tekst piosenki: części i całość tak, jak pokazuje ją apka — części

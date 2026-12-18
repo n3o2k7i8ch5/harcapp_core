@@ -155,11 +155,11 @@ void main() {
 
       final Song song = draft.toSong();
       expect(song.header.title, 'Tytuł');
-      expect(song.content.body.parts.single, const SongStanza('Ala ma kota', 'a d'));
+      expect(song.content.body.parts.single, const SongBlock('Ala ma kota', 'a d'));
       expect(song.content.contribRefs.single.emailRef, 'ala@ma.pl');
 
       final Song entered = draft.asEntered();
-      expect(entered.content.body.parts.single, const SongStanza('ala  ma kota,', ' a d '));
+      expect(entered.content.body.parts.single, const SongBlock('ala  ma kota,', ' a d '));
       expect(entered.content.contribRefs.single.emailRef, ' Ala@Ma.PL ');
     });
 
@@ -360,7 +360,7 @@ void main() {
       expect(saved.id, 'own-1');
       expect(saved.header.title, 'Nowy tytuł');
       expect(saved.header.performers, ['Wykonawca']);
-      expect(saved.content.body.parts, const [SongStanza('Zwrotka', 'a'), SongStanza('Druga zwrotka', 'C')]);
+      expect(saved.content.body.parts, const [SongBlock('Zwrotka', 'a'), SongBlock('Druga zwrotka', 'C')]);
       // Piosenka, z której ruszył edytor, zostaje bez zmian.
       expect(song.header.title, 'Stary tytuł');
       expect(song.content.body.parts, hasLength(1));

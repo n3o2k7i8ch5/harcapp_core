@@ -48,26 +48,26 @@ void main(){
     test('chwyt na znaku, przedłużenie, pauza — miejsca w tekście bez znaczników', (){
       final InlineLine line = InlineLine.parse('Bo jeśli [d]to ostatni [B]re[F]_js [a d]');
       expect(line.text, 'Bo jeśli to ostatni rejs');
-      expect(line.chords, [
-        InlineChordGroup(['d'], InlineChordPlace.onChar, 9),
-        InlineChordGroup(['B'], InlineChordPlace.onChar, 20),
-        InlineChordGroup(['F'], InlineChordPlace.prolonged, 22),
-        InlineChordGroup(['a', 'd'], InlineChordPlace.pause, 24),
+      expect(line.chordMarks, [
+        InlineChordMark(['d'], InlineChordPlace.onChar, 9),
+        InlineChordMark(['B'], InlineChordPlace.onChar, 20),
+        InlineChordMark(['F'], InlineChordPlace.prolonged, 22),
+        InlineChordMark(['a', 'd'], InlineChordPlace.pause, 24),
       ]);
-      expect(line.chordNames, ['d', 'B', 'F', 'a', 'd']);
+      expect(line.chords, 'd B F a d');
     });
 
     test('pauza w środku, na początku i cała linia; przedłużenie na końcu', (){
       expect(InlineLine.parse('mieście [C2] - co').text, 'mieście - co');
-      expect(InlineLine.parse('mieście [C2] - co').chords.single, InlineChordGroup(['C2'], InlineChordPlace.pause, 8));
+      expect(InlineLine.parse('mieście [C2] - co').chordMarks.single, InlineChordMark(['C2'], InlineChordPlace.pause, 8));
       expect(InlineLine.parse('[a] Czego').text, 'Czego');
-      expect(InlineLine.parse('[a] Czego').chords.single, InlineChordGroup(['a'], InlineChordPlace.pause, 0));
+      expect(InlineLine.parse('[a] Czego').chordMarks.single, InlineChordMark(['a'], InlineChordPlace.pause, 0));
       expect(InlineLine.parse('[G C2 G C2]').text, '');
-      expect(InlineLine.parse('[G C2 G C2]').chordNames, ['G', 'C2', 'G', 'C2']);
-      expect(InlineLine.parse('aż tak źle[a]_').chords.single, InlineChordGroup(['a'], InlineChordPlace.prolonged, 10));
-      expect(InlineLine.parse('źle[a]_ [d]').chords, [
-        InlineChordGroup(['a'], InlineChordPlace.prolonged, 3),
-        InlineChordGroup(['d'], InlineChordPlace.pause, 3),
+      expect(InlineLine.parse('[G C2 G C2]').chords, 'G C2 G C2');
+      expect(InlineLine.parse('aż tak źle[a]_').chordMarks.single, InlineChordMark(['a'], InlineChordPlace.prolonged, 10));
+      expect(InlineLine.parse('źle[a]_ [d]').chordMarks, [
+        InlineChordMark(['a'], InlineChordPlace.prolonged, 3),
+        InlineChordMark(['d'], InlineChordPlace.pause, 3),
       ]);
       expect(InlineLine.parse('').text, '');
     });
@@ -106,7 +106,7 @@ void main(){
     });
 
     test('chwyty w nawiasie oddzielone dowolnym odstępem', (){
-      expect(InlineLine.parse('rejs [a\td]').chordNames, ['a', 'd']);
+      expect(InlineLine.parse('rejs [a\td]').chords, 'a d');
     });
 
     test('zły zapis — FormatException z nazwą funkcji', (){
@@ -124,13 +124,13 @@ void main(){
     });
 
     test('część: numer złej linii w błędzie', (){
-      expect(() => InlineText.parse('dobra [a]linia\nźle[a]'), _formatError('InlineText.parse', 'linia 2'));
+      expect(() => InlineBlock.parse('dobra [a]linia\nźle[a]'), _formatError('InlineBlock.parse', 'linia 2'));
     });
   });
 
-  group('część z chwytami (InlineText): tekst i chwyty formatu column', (){
+  group('część z chwytami (InlineBlock): tekst i chwyty formatu column', (){
     test('tekst bez znaczników, chwyty linii po kolei — pauza na końcu linii w tej linii', (){
-      final InlineText inline = InlineText.parse('Wpatrzony w [B]białe snopy światła [F]\nPóźną nocą pod [a]prąd\n[G C2]');
+      final InlineBlock inline = InlineBlock.parse('Wpatrzony w [B]białe snopy światła [F]\nPóźną nocą pod [a]prąd\n[G C2]');
       expect(inline.text, 'Wpatrzony w białe snopy światła\nPóźną nocą pod prąd\n');
       expect(inline.chords, 'B F\na\nG C2');
     });
@@ -190,7 +190,7 @@ void main(){
   });
 
   group('piosenka w formacie inline (Song)', (){
-    test('odczyt: strofy z chwytami w tekście, tekst i chwyty kolumny wyliczone', (){
+    test('odczyt: bloki z chwytami w tekście, tekst i chwyty kolumny wyliczone', (){
       final Song song = Song.fromMap('o!_sylaby', _inlineSong());
       final SongBody body = song.content.body;
       expect(body.format, SongFormat.inline);
@@ -252,9 +252,9 @@ void main(){
       expect(() => songFromYaml('id: o!_x\ntitle: X\nformat:\n'), _formatError('songFromYaml', 'o!_x: brak pola format'));
     });
 
-    test('strofy niezgodne z formatem — asercja w SongBody', (){
-      expect(() => SongBody(format: SongFormat.inline, parts: const [SongStanza('a', 'b')]), throwsA(isA<AssertionError>()));
-      expect(() => SongBody(parts: [SongStanza.inline(InlineText.parse('[a]x'))]), throwsA(isA<AssertionError>()));
+    test('bloki niezgodne z formatem — asercja w SongBody', (){
+      expect(() => SongBody(format: SongFormat.inline, parts: const [SongBlock('a', 'b')]), throwsA(isA<AssertionError>()));
+      expect(() => SongBody(parts: [SongBlock.inline(InlineBlock.parse('[a]x'))]), throwsA(isA<AssertionError>()));
     });
   });
 

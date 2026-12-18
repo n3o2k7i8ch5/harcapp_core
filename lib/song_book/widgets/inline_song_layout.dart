@@ -97,7 +97,7 @@ class InlineSongLayout{
         rows.add((cells: const [], indent: 0, lineNum: '', hasChords: false));
         lineIdx++;
       }
-      for(final InlineLine line in part.text.lines){
+      for(final InlineLine line in part.block.lines){
         final List<InlineCell> cells = inlineCells(line, chordShift: chordShift);
         rows.add((
           cells: [
@@ -112,7 +112,7 @@ class InlineSongLayout{
           ],
           indent: part.shifted? tabWidth: 0,
           lineNum: lineIdx < lineNums.length? lineNums[lineIdx]: '',
-          hasChords: line.chords.isNotEmpty,
+          hasChords: line.chordMarks.isNotEmpty,
         ));
         lineIdx++;
       }

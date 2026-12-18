@@ -14,34 +14,34 @@ enum InlineChordPlace{
   pause,
 }
 
-/// Chwyty jednego nawiasu: w kolejności grania, w miejscu [offset] tekstu
-/// linii ([InlineLine.text]):
+/// Znacznik chwytów: jeden nawias zapisu `inline` — chwyty [names]
+/// w kolejności grania, w miejscu [offset] tekstu linii ([InlineLine.text]):
 /// - [InlineChordPlace.onChar] — znak, z którym wchodzą;
 /// - [InlineChordPlace.prolonged] — zaraz za przeciąganą głoską;
 /// - [InlineChordPlace.pause] — miejsce pauzy: przed tekstem, który po niej idzie
 ///   (na końcu linii — długość tekstu).
-final class InlineChordGroup{
+final class InlineChordMark{
 
-  final List<String> chords;
+  final List<String> names;
   final InlineChordPlace place;
   final int offset;
 
-  const InlineChordGroup(this.chords, this.place, this.offset);
+  const InlineChordMark(this.names, this.place, this.offset);
 
   @override
   bool operator ==(Object other) =>
-      other is InlineChordGroup && other.place == place && other.offset == offset && _listEquals(other.chords, chords);
+      other is InlineChordMark && other.place == place && other.offset == offset && _listEquals(other.names, names);
 
   @override
-  int get hashCode => Object.hash(place, offset, Object.hashAll(chords));
+  int get hashCode => Object.hash(place, offset, Object.hashAll(names));
 
   @override
-  String toString() => 'InlineChordGroup($chords, ${place.name}, $offset)';
+  String toString() => 'InlineChordMark($names, ${place.name}, $offset)';
 
 }
 
-/// Linia zapisu `inline`: tekst bez znaczników ([text]) i chwyty w nim
-/// ([chords], w kolejności linii). Zasady zapisu: `songs/FORMATS.md`,
+/// Linia zapisu `inline`: tekst bez znaczników ([text]) i znaczniki chwytów
+/// w nim ([chordMarks], w kolejności linii). Zasady zapisu: `songs/FORMATS.md`,
 /// w skrócie — chwyt wchodzi na znaku zaraz za nawiasem; `_` za nawiasem
 /// to przedłużenie głoski sprzed nawiasu; nawias otoczony spacjami to pauza;
 /// chwyty z jednego miejsca w jednym nawiasie (`[F C]`).
@@ -50,12 +50,13 @@ final class InlineLine{
   /// Tekst do śpiewania: bez nawiasów i `_`; pauza zabiera jedną spację
   /// obok siebie, więc nie zostają podwójne.
   final String text;
-  final List<InlineChordGroup> chords;
+  final List<InlineChordMark> chordMarks;
 
-  const InlineLine(this.text, [this.chords = const []]);
+  const InlineLine(this.text, [this.chordMarks = const []]);
 
-  /// Chwyty linii po kolei — jak w kolumnie chwytów formatu `column`.
-  Iterable<String> get chordNames => chords.expand((c) => c.chords);
+  /// Chwyty linii po kolei, oddzielone spacją — jak w kolumnie chwytów
+  /// formatu `column`.
+  String get chords => chordMarks.expand((mark) => mark.names).join(' ');
 
   /// Linia z zapisu `inline`. Zły zapis — [FormatException] z nazwą funkcji
   /// i miejscem w linii.
@@ -64,7 +65,7 @@ final class InlineLine{
         throw FormatException('InlineLine.parse: $message', line, at);
 
     final StringBuffer text = StringBuffer();
-    final List<InlineChordGroup> chords = [];
+    final List<InlineChordMark> marks = [];
     // Miejsce w [line] spacji zabranej przez ostatnią pauzę — nie ma jej w tekście.
     int takenSpace = -1;
     int i = 0;
@@ -115,13 +116,13 @@ final class InlineLine{
           next++;
         }
       }
-      chords.add(InlineChordGroup(names, place, text.length));
+      marks.add(InlineChordMark(names, place, text.length));
       i = next;
     }
 
-    final InlineLine result = InlineLine(text.toString(), chords);
-    for(int k = 1; k < chords.length; k++)
-      if(_placeOrder(chords[k - 1]).compareTo(_placeOrder(chords[k])) >= 0)
+    final InlineLine result = InlineLine(text.toString(), marks);
+    for(int k = 1; k < marks.length; k++)
+      if(_placeOrder(marks[k - 1]).compareTo(_placeOrder(marks[k])) >= 0)
         fail(0, 'dwa nawiasy w jednym miejscu — chwyty w jednym nawiasie, np. [a d]');
     return result;
   }
@@ -130,10 +131,10 @@ final class InlineLine{
   String encode(){
     final StringBuffer out = StringBuffer();
     int at = 0;
-    for(final InlineChordGroup c in chords){
+    for(final InlineChordMark c in chordMarks){
       out.write(text.substring(at, c.offset));
       at = c.offset;
-      final String bracket = '[${c.chords.join(' ')}]';
+      final String bracket = '[${c.names.join(' ')}]';
       switch(c.place){
         case InlineChordPlace.onChar: out.write(bracket);
         case InlineChordPlace.prolonged: out.write('${bracket}_');
@@ -149,10 +150,10 @@ final class InlineLine{
 
   @override
   bool operator ==(Object other) =>
-      other is InlineLine && other.text == text && _listEquals(other.chords, chords);
+      other is InlineLine && other.text == text && _listEquals(other.chordMarks, chordMarks);
 
   @override
-  int get hashCode => Object.hash(text, Object.hashAll(chords));
+  int get hashCode => Object.hash(text, Object.hashAll(chordMarks));
 
   @override
   String toString() => 'InlineLine(${encode()})';
@@ -161,7 +162,7 @@ final class InlineLine{
 
 /// Kolejność nawiasów w jednym miejscu tekstu: przedłużenie kończy głoskę
 /// przed miejscem, pauza idzie po nim, a chwyt na znaku — z następnym znakiem.
-(int, int) _placeOrder(InlineChordGroup c) => (c.offset, switch(c.place){
+(int, int) _placeOrder(InlineChordMark c) => (c.offset, switch(c.place){
   InlineChordPlace.prolonged => 0,
   InlineChordPlace.pause => 1,
   InlineChordPlace.onChar => 2,
@@ -180,23 +181,23 @@ void _dropLastChar(StringBuffer buffer){
 /// Część piosenki w zapisie `inline`: linie z chwytami przy sylabach. Tekst
 /// i chwyty formatu `column` ([text], [chords]) wyliczone z linii — nic nie
 /// jest zapisane dwa razy.
-final class InlineText{
+final class InlineBlock{
 
   final List<InlineLine> lines;
 
-  const InlineText(this.lines);
+  const InlineBlock(this.lines);
 
   /// Część z zapisu `inline` (linie rozdzielone `\n`). Zły zapis —
   /// [FormatException] z numerem linii.
-  factory InlineText.parse(String encoded){
+  factory InlineBlock.parse(String encoded){
     final List<InlineLine> lines = [];
     for(final (i, line) in encoded.split('\n').indexed)
       try {
         lines.add(InlineLine.parse(line));
       } on FormatException catch(e){
-        throw FormatException('InlineText.parse: linia ${i + 1}: ${e.message}', line, e.offset);
+        throw FormatException('InlineBlock.parse: linia ${i + 1}: ${e.message}', line, e.offset);
       }
-    return InlineText(lines);
+    return InlineBlock(lines);
   }
 
   String encode() => lines.map((line) => line.encode()).join('\n');
@@ -206,10 +207,10 @@ final class InlineText{
 
   /// Chwyty formatu `column`: chwyty linii po kolei, oddzielone spacją, linia
   /// w linię z [text] (pauza na końcu linii zostaje w tej linii).
-  String get chords => lines.map((line) => line.chordNames.join(' ')).join('\n');
+  String get chords => lines.map((line) => line.chords).join('\n');
 
   @override
-  bool operator ==(Object other) => other is InlineText && _listEquals(other.lines, lines);
+  bool operator ==(Object other) => other is InlineBlock && _listEquals(other.lines, lines);
 
   @override
   int get hashCode => Object.hashAll(lines);
@@ -246,19 +247,19 @@ List<InlineCell> inlineCells(InlineLine line, {int chordShift = 0}){
   }
 
   int at = 0;
-  for(final InlineChordGroup c in line.chords){
+  for(final InlineChordMark c in line.chordMarks){
     piece.write(text.substring(at, c.offset));
     at = c.offset;
-    final List<String> group = [for(final n in c.chords) name(n)];
+    final List<String> names = [for(final n in c.names) name(n)];
     switch(c.place){
       case InlineChordPlace.onChar:
-        cut(group.join(' '));
+        cut(names.join(' '));
       case InlineChordPlace.prolonged:
-        cut(group.join(' '));
+        cut(names.join(' '));
         piece.write(kInlineProlongMark);
       case InlineChordPlace.pause:
         if(piece.toString().endsWith(' ')) _dropLastChar(piece);
-        for(final String n in group) cut(n, nextPause: true);
+        for(final String n in names) cut(n, nextPause: true);
     }
   }
   piece.write(text.substring(at));

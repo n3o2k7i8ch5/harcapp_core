@@ -93,20 +93,20 @@ Song _songFromRow(SongRow song, List<SongPartRow> parts, List<SongContributorRow
 /// z chwytami, a `chords` są puste (`songRows`). Powtórzenie refrenu bez refrenu odrzuca dopiero
 /// `songPartsOf` — jedna reguła dla bazy i mapy piosenki.
 SongBody _bodyFromRows(List<SongPartRow> rows, SongFormat format){
-  SongStanza? refren;
+  SongBlock? refren;
   final List<SongBodyPart> parts = [];
   for(final row in rows){
     switch(row){
       case SongPartRow(kind: SongPartKind.refrenRepeat, :final times?, partText: null, chords: null, shift: null):
         parts.add(SongRefrenRepeat(times));
       case SongPartRow(kind: SongPartKind.refren || SongPartKind.verse, :final partText?, :final chords?, :final shift?, times: null):
-        final SongStanza stanza = switch(format){
-          SongFormat.column => SongStanza(partText, chords, shift: shift),
-          SongFormat.inline when chords.isEmpty => SongStanza.inline(InlineText.parse(partText), shift: shift),
+        final SongBlock block = switch(format){
+          SongFormat.column => SongBlock(partText, chords, shift: shift),
+          SongFormat.inline when chords.isEmpty => SongBlock.inline(InlineBlock.parse(partText), shift: shift),
           SongFormat.inline => throw FormatException('SongPartRow ${row.position}: chwyty obok tekstu w części piosenki w formacie inline'),
         };
-        if(row.kind == SongPartKind.verse) parts.add(stanza);
-        else if(refren == null) refren = stanza;
+        if(row.kind == SongPartKind.verse) parts.add(block);
+        else if(refren == null) refren = block;
         else throw FormatException('SongPartRow: drugi refren (część ${row.position})');
       default:
         throw FormatException('SongPartRow ${row.position}: kolumny niezgodne z rodzajem „${row.kind.name}”');
