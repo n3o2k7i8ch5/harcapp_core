@@ -110,8 +110,25 @@ void main() {
         reason: 'o liście mówi przedrostek id, nie sekcja',
       );
       expect([for (final s in hidden) s.id], ['oc!_barka', 'oc!_tajna']);
+
+      // Piosenki zamiast szkiców — te same id i ta sama treść.
+      final (officialSongs, hiddenSongs) = importHrcpsngSongs(content);
+      expect([for (final s in officialSongs) s.id], ['o!_ognisko', 'o!_kotek']);
+      expect([for (final s in hiddenSongs) s.id], ['oc!_barka', 'oc!_tajna']);
+      expect(
+        [for (final s in [...officialSongs, ...hiddenSongs]) jsonEncode(s.toMap())],
+        [for (final s in [...official, ...hidden]) s.code],
+      );
     },
   );
+
+  test('importHrcpsngSongs: zdublowane id jak w importHrcpsng', () {
+    expect(importHrcpsngSongs(_withDuplicate()).$1.map((s) => s.id), ['o!_barka', 'o!_barka', 'o!_ognisko']);
+    expect(
+      () => importHrcpsngSongs(_withDuplicate(), allowDuplicateIds: false),
+      throwsA(isA<HrcpsngDuplicateIdError>()),
+    );
+  });
 
   test('to nie JSON → błąd odczytu, jak dotąd', () {
     expect(

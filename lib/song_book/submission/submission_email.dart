@@ -107,7 +107,7 @@ SongSubmissionEmail composeSongSubmissionEmail({
   return (
     subject: composeSubmissionEmailSubject(
       origin: origin,
-      title: single?.song.title,
+      title: single?.song.header.title,
       isNewSong: !(single?.isCorrection ?? false),
       songCount: submissions.length,
     ),

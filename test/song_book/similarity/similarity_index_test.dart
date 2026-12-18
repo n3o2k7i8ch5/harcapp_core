@@ -3,7 +3,6 @@ import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
 import 'package:harcapp_core/song_book/song_editor/correction_target.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
-import 'package:harcapp_core/song_book/song_element.dart';
 
 import 'drafts.dart';
 
@@ -26,7 +25,7 @@ SongDraft song(
   s.hidTitles = hidTitles ?? [];
   s.performers = ['Zespół'];
   s.hasRefren = false;
-  s.songParts = [SongPart.from(SongElement(lyrics, chords, false))];
+  s.songParts = [SongPart(lyrics, chords, false)];
   return s;
 }
 

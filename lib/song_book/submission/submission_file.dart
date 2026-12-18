@@ -3,8 +3,8 @@ import 'dart:convert';
 import 'package:crypto/crypto.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/song_ids.dart';
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
-import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/values/people/models.dart';
 
 /// Rozszerzenie pliku zgłoszenia: nazwa formatu plus `sbm`.
@@ -116,7 +116,8 @@ class SongSubmission{
   /// wyłącznie do odpisania i nie trafia do karty osoby dodającej.
   final bool senderIsContributor;
   final RegisteredContributor? registered;
-  final SongDraft song;
+  /// Gotowa piosenka — idzie do pliku kodekiem ([Song.toMap]) bez zmian.
+  final Song song;
 
   const SongSubmission({
     required this.kind,
@@ -162,12 +163,12 @@ class SongSubmission{
     }
   }
 
-  static SongDraft _songOf(Object? raw){
+  static Song _songOf(Object? raw){
     if(raw is! Map) _corrupted('Zgłoszenie bez piosenki.');
     final title = raw[SongKeys.PARAM_TITLE];
     if(title is! String) _corrupted('Piosenka bez tytułu.');
     try {
-      return SongDraft.fromMap(
+      return Song.fromMap(
         raw[PARAM_SONG_ID] as String? ?? officialIdFromTitle(title),
         raw,
       );

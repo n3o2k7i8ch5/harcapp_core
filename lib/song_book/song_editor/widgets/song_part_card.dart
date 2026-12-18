@@ -187,7 +187,7 @@ class _SongTextWidget extends StatelessWidget{
   );
 
   String get _text {
-    String songText = songPart.getText();
+    String songText = songPart.text;
     int textLineCnt = songText.split('\n').length;
     int chrdLineCnt = songPart.chords.split('\n').length;
     return songText + '\n' * _calculateNewLines(textLineCnt, chrdLineCnt);
@@ -214,7 +214,7 @@ class _SongChordsWidget extends StatelessWidget{
   String get _text {
     String songChords = songPart.chords;
     int chrdLineCnt = songChords.split('\n').length;
-    int textLineCnt = songPart.getText().split('\n').length;
+    int textLineCnt = songPart.text.split('\n').length;
     return songChords + '\n' * _calculateNewLines(chrdLineCnt, textLineCnt);
   }
 }

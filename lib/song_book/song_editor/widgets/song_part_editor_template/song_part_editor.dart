@@ -16,17 +16,15 @@ import 'song_part_editor_template.dart';
 /// between are not counted.
 int verseNumberAt(SongDraft song, int index) => song.songParts
     .take(index + 1)
-    .where((part) => !_isRefren(song, part))
+    .where((part) => !part.isRefren)
     .length;
 
 /// The verse number [number] (from 1) of [song], or null when there is no
 /// such verse.
 SongPart? verseOf(SongDraft song, int number){
   if(number < 1) return null;
-  return song.songParts.where((part) => !_isRefren(song, part)).skip(number - 1).firstOrNull;
+  return song.songParts.where((part) => !part.isRefren).skip(number - 1).firstOrNull;
 }
-
-bool _isRefren(SongDraft song, SongPart part) => part.element == song.refrenPart.element;
 
 /// The title of the editor of a part: the refrain, or the verse [verseNumber].
 String songPartTitle(int? verseNumber) => verseNumber == null ? 'Refren' : 'Zwrotka $verseNumber';

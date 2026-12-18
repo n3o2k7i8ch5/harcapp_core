@@ -1,7 +1,7 @@
+// Bez Fluttera: szkic czytają i zapisują też narzędzia (`tool/piosenkomat`).
+
 import 'dart:convert';
 
-import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
 
 import '../contributor_data.dart';
@@ -9,16 +9,13 @@ import '../displayed_song.dart';
 import '../song.dart';
 import '../song_ids.dart';
 import '../song_map_keys.dart';
-import '../song_element.dart';
 import '../song_origin.dart';
 import '../song_text.dart';
-import '../song_share_code/song_share_code.dart';
 import '../youtube_video_id.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'package:harcapp_core/values/people/email.dart';
-import 'providers.dart';
-import 'widgets/song_part_editor_template/errors.dart';
+import 'song_part_errors.dart';
 
 
 /// Zmienny szkic piosenki w edytorze: pola tak, jak je wpisano, części jako
@@ -30,8 +27,7 @@ class SongDraft{
   String id;
   String title;
   List<String> hidTitles;
-  /// Zmieniane przez podmianę listy, nie w miejscu — kopie piosenki ją
-  /// współdzielą.
+  /// Zmieniane przez podmianę listy, nie w miejscu.
   List<SongOrigin> origins;
   List<String> authors;
   List<String> performers;
@@ -67,34 +63,52 @@ class SongDraft{
   String? basedOnSongId;
 
   bool hasRefren;
-  late SongPart refrenPart;
+  SongPart get refrenPart => _refrenPart;
+  set refrenPart(SongPart part) => _refrenPart = part.._isRefren = true;
+  late SongPart _refrenPart;
 
+  /// Zwrotki i powtórzenia refrenu ([SongPart.repeat]) w kolejności piosenki.
   List<SongPart> songParts;
 
   bool get hasChords => content.hasChords;
 
+  /// Przepisuje wszystko z [song] — jako kopię: dalsze zmiany jednego
+  /// szkicu nie ruszają drugiego.
   void set(SongDraft song){
     this.id = song.id;
     this.title = song.title;
-    this.hidTitles = song.hidTitles;
-    this.origins = song.origins;
-    this.authors = song.authors;
-    this.composers = song.composers;
-    this.performers = song.performers;
+    this.hidTitles = List.of(song.hidTitles);
+    this.origins = List.of(song.origins);
+    this.authors = List.of(song.authors);
+    this.composers = List.of(song.composers);
+    this.performers = List.of(song.performers);
     this.releaseDate = song.releaseDate;
     this.showRelDateMonth = song.showRelDateMonth;
     this.showRelDateDay = song.showRelDateDay;
-    this.contribRefs = song.contribRefs;
+    this.contribRefs = List.of(song.contribRefs);
     this.youtubeVideoId = song.youtubeVideoId;
-    this.tags = song.tags.toList();
+    this.tags = List.of(song.tags);
     this.piosenkomatData = song.piosenkomatData;
     this.contributorData = song.contributorData;
     this.basedOnSongId = song.basedOnSongId;
 
     this.hasRefren = song.hasRefren;
-    this.refrenPart = song.refrenPart;
+    final (refrenPart, songParts) = song._copyParts();
+    this.refrenPart = refrenPart;
+    this.songParts = songParts;
+  }
 
-    this.songParts = song.songParts;
+  /// Kopie refrenu i części; powtórzenia refrenu w kopii powtarzają kopię
+  /// refrenu. Reszta (także powtórzenie innego refrenu) — z własną kopią
+  /// treści, więc kopia nie dzieli z oryginałem żadnej części.
+  (SongPart, List<SongPart>) _copyParts(){
+    final SongPart refren = refrenPart.copy();
+    return (refren, [
+      for(final SongPart part in songParts)
+        if(identical(part, refrenPart)) refren
+        else if(identical(part.repeatedRefren, refrenPart)) SongPart.repeat(refren)
+        else part.copy(),
+    ]);
   }
 
   /// Piosenka ze śpiewnika wzięta do poprawienia: kopia bez id (bo to będzie
@@ -164,28 +178,23 @@ class SongDraft{
     return SongDraft.fromSong(Song.fromMap(id, map), piosenkomatData: piosenkomatData);
   }
 
-  /// Szkic z kodu QR ([SongShareCode]); dekodowanie poza wątkiem UI. Rzuca
-  /// [FormatException], gdy to nie jest kod piosenki.
-  static Future<SongDraft> fromShareCode(String code) async =>
-      SongDraft.fromMap(newId, await compute(SongShareCode.decode, code));
-
   /// Szkic do edycji istniejącej piosenki — bez przejścia przez mapę.
   factory SongDraft.fromSong(Song song, {PiosenkomatData? piosenkomatData}){
     final Song(:header, :content) = song;
     final SongBody body = content.body;
     final SongPart refrenPart = switch(body.refren){
       // Refren zawsze z wcięciem (`shift = true`).
-      final refren? => SongPart.from(SongElement(refren.text, refren.chords, true)),
+      final refren? => SongPart(refren.text, refren.chords, true),
       null => SongPart.empty(isRefrenTemplate: true),
     };
     final List<SongPart> songParts = [
       for(final SongBodyPart part in body.parts)
         ...switch(part){
           SongRefrenRepeat(:final times) => [
-            for(int i = 0; i < times; i++) SongPart.from(refrenPart.element),
+            for(int i = 0; i < times; i++) SongPart.repeat(refrenPart),
           ],
           SongStanza(:final text, :final chords, :final shift) => [
-            SongPart.from(SongElement(text, chords, shift)),
+            SongPart(text, chords, shift),
           ],
         },
     ];
@@ -221,26 +230,30 @@ class SongDraft{
 
   /// Kopia bez śladu piosenkomatu — ten opisuje zgłoszenie, nie piosenkę.
   /// [withContributorData] — razem z `contributor_data` (domyślnie bez).
-  SongDraft copy({bool withId = true, bool withContributorData = false}) => SongDraft(
-    id: withId?id:newId,
-    title: title,
-    hidTitles: hidTitles,
-    origins: origins,
-    authors: authors,
-    composers: composers,
-    performers: performers,
-    releaseDate: releaseDate,
-    showRelDateMonth: showRelDateMonth,
-    showRelDateDay: showRelDateDay,
-    contribRefs: contribRefs,
-    contributorData: withContributorData?contributorData:null,
-    youtubeVideoId: youtubeVideoId,
-    tags: tags,
-    basedOnSongId: basedOnSongId,
-    hasRefren: hasRefren,
-    refrenPart: refrenPart,
-    songParts: songParts,
-  );
+  /// Niezależna: listy i części skopiowane.
+  SongDraft copy({bool withId = true, bool withContributorData = false}){
+    final (refrenPart, songParts) = _copyParts();
+    return SongDraft(
+      id: withId?id:newId,
+      title: title,
+      hidTitles: List.of(hidTitles),
+      origins: List.of(origins),
+      authors: List.of(authors),
+      composers: List.of(composers),
+      performers: List.of(performers),
+      releaseDate: releaseDate,
+      showRelDateMonth: showRelDateMonth,
+      showRelDateDay: showRelDateDay,
+      contribRefs: List.of(contribRefs),
+      contributorData: withContributorData?contributorData:null,
+      youtubeVideoId: youtubeVideoId,
+      tags: List.of(tags),
+      basedOnSongId: basedOnSongId,
+      hasRefren: hasRefren,
+      refrenPart: refrenPart,
+      songParts: songParts,
+    );
+  }
 
   String get text => content.text;
   String get chords => content.chords;
@@ -252,8 +265,8 @@ class SongDraft{
   /// wpisano (podgląd ma pokazać to, co wpisano).
   SongBody _bodyOf({required bool corrected}){
     SongStanza stanzaOf(SongPart part, {bool? shift}) => corrected?
-      SongStanza(correctPartText(part.getText()), correctPartChords(part.chords), shift: shift ?? part.shift):
-      SongStanza(part.getText(), part.chords, shift: shift ?? part.shift);
+      SongStanza(correctPartText(part.text), correctPartChords(part.chords), shift: shift ?? part.shift):
+      SongStanza(part.text, part.chords, shift: shift ?? part.shift);
 
     // Lokalnie — zapis nie zmienia szkicu (pusty refren nie wyłącza
     // `this.hasRefren`, tylko znika z zapisu).
@@ -262,7 +275,7 @@ class SongDraft{
       stanzaOf(refrenPart, shift: corrected? true: null);
     final List<SongBodyPart> parts = [];
     for(final SongPart part in songParts){
-      if(part.element != refrenPart.element)
+      if(!part.isRefren)
         parts.add(stanzaOf(part));
       else if(refren == null)
         continue;
@@ -275,13 +288,13 @@ class SongDraft{
   }
 
   /// Nagłówek z bieżących pól — tak tę piosenkę pokazałby spis.
-  SongHeader get header => asTyped().header;
+  SongHeader get header => asEntered().header;
 
   /// Piosenka z bieżących pól tak, jak je wpisano — do podglądu i porównań
   /// (podobieństwo). Bez poprawek i bez sprawdzania; treść liczona przy
   /// każdym wołaniu, więc kto potrzebuje nagłówka i treści, bierze je
   /// z jednej piosenki. Do zapisu — [toSong] albo [validate].
-  Song asTyped() => _songOf(content);
+  Song asEntered() => _songOf(content);
 
   /// Piosenka ze szkicu w postaci do zapisu: części poprawione, pusty refren
   /// pominięty ([_bodyOf]), adresy osób dodających znormalizowane
@@ -294,7 +307,9 @@ class SongDraft{
     title: title.trim(),
     performers: _filled(performers),
     youtubeVideoId: youtubeVideoId,
-    tags: tags,
+    // Kopia: piosenka nie dzieli list ze szkicem, który edytor zmienia w miejscu.
+    // Bez pustych — jak czyta je kodek ([Song.fromMap]).
+    tags: [for(final tag in tags) if(tag.isNotEmpty) tag],
     content: content,
   );
 
@@ -305,7 +320,11 @@ class SongDraft{
   SongContent _contentOf(SongBody body, {required bool normalizedRefs}) => SongContent(
     body,
     hidTitles: _filled(hidTitles),
-    origins: [for(final origin in origins) if(origin.value.trim().isNotEmpty) origin],
+    // Przycięte — jak czyta je kodek ([SongOrigin.fromJsonMap]).
+    origins: [
+      for(final origin in origins)
+        if(origin.value.trim() case final value when value.isNotEmpty) origin.withValue(value),
+    ],
     authors: _filled(authors),
     composers: _filled(composers),
     releaseDate: releaseDate,
@@ -332,22 +351,16 @@ class SongDraft{
   );
 
   /// Piosenka do pokazania (podgląd), bez oceny i transpozycji.
-  DisplayedSong get preview => DisplayedSong(asTyped());
+  DisplayedSong get preview => DisplayedSong(asEntered());
 
-  /// Piosenka ze szkicu, sprawdzona: z tytułem i czytana z powrotem kodekiem
-  /// ([Song.fromMap] na [code]) — dokładnie taka, jaką zapisze i odczyta
-  /// apka. [id] — inne niż szkicu (np. nowa piosenka własna).
+  /// Piosenka ze szkicu ([toSong]), sprawdzona: z tytułem. [toSong] daje
+  /// piosenkę taką, jaką kodek czyta z jej zapisu, więc apka zapisze ją
+  /// i odczyta bez zmian. [id] — inne niż szkicu (np. nowa piosenka własna).
   SongDraftValidation validate({String? id}){
-    final List<SongDraftError> errors = [
+    final List<SongDraftError> errors = List.unmodifiable([
       if(title.trim().isEmpty) SongDraftError.missingTitle,
-    ];
-    Song? song;
-    try{
-      song = Song.fromMap(id ?? this.id, jsonDecode(code) as Map);
-    } on Object{
-      errors.add(SongDraftError.unreadable);
-    }
-    return SongDraftValidation._(errors.isEmpty? song: null, List.unmodifiable(errors));
+    ]);
+    return SongDraftValidation._(errors.isEmpty? toSong(id: id): null, errors);
   }
 
   /// Zapis szkicu (jak w `.hrcpsng`, bez id): [toSong] przez kodek
@@ -460,8 +473,6 @@ class SongDraft{
 enum SongDraftError{
   /// Pusty tytuł.
   missingTitle,
-  /// Zapis szkicu nie czyta się z powrotem kodekiem ([Song.fromMap]).
-  unreadable,
 }
 
 /// Wynik [SongDraft.validate]: piosenka albo błędy, nigdy oba.
@@ -477,38 +488,54 @@ final class SongDraftValidation{
 
 }
 
+/// Część szkicu: zwrotka, refren ([SongDraft.refrenPart]) albo powtórzenie
+/// refrenu w [SongDraft.songParts] ([SongPart.repeat]). Powtórzenie nie ma
+/// własnej treści — czyta i zmienia treść refrenu, który powtarza.
 class SongPart{
 
-  final SongElement _songElement;
-  bool isError;
+  String _text;
+  String _chords;
+  bool _shift;
 
-  String getText({bool withTabs = false}) => _songElement.getText(withTabs: withTabs);
-  void setText(String text) => _songElement.text = text;
+  /// Refren, który ta część powtarza; `null` — część z własną treścią.
+  final SongPart? repeatedRefren;
 
-  SongElement get element => _songElement;
+  /// Refren szkicu (ustawia [SongDraft.refrenPart]).
+  bool _isRefren = false;
 
-  String get chords => _songElement.chords;
-  set chords(String text) => _songElement.chords = text;
+  /// Refren albo jego powtórzenie (na liście części refren jest zawsze
+  /// powtórzeniem).
+  bool get isRefren => _isRefren || repeatedRefren != null;
 
-  bool get shift => _songElement.shift;
-  set shift(bool value) => _songElement.shift = value;
+  SongPart._(this._text, this._chords, this._shift, this.repeatedRefren);
 
-  bool get isEmpty => chords.length==0 && getText().length==0;
+  /// Część z własną treścią.
+  SongPart(String text, String chords, bool shift): this._(text, chords, shift, null);
 
-  SongPart copy() => SongPart.from(
-    element.copy(),
-  );
+  /// Powtórzenie refrenu [refren] (albo refrenu, który [refren] powtarza).
+  SongPart.repeat(SongPart refren): this._('', '', false, refren.repeatedRefren ?? refren);
 
-  static SongPart from(SongElement songElement) => SongPart(
-      songElement,
-      hasAnyErrors(songElement.getText(), songElement.chords)
-  );
+  static SongPart empty({bool isRefrenTemplate = false}) => SongPart('', '', isRefrenTemplate);
 
-  static empty({isRefrenTemplate = false}) => SongPart.from(SongElement.empty(isRefrenTemplate: isRefrenTemplate));
+  /// Część, która niesie treść: refren dla powtórzenia, inaczej ta sama.
+  SongPart get _content => repeatedRefren ?? this;
 
-  SongPart(this._songElement, this.isError);
+  String get text => _content._text;
+  set text(String value) => _content._text = value;
 
-  bool isRefren(BuildContext context) =>
-      CurrentItemProvider.of(context).song.refrenPart.element == element;
+  String get chords => _content._chords;
+  set chords(String value) => _content._chords = value;
+
+  bool get shift => _content._shift;
+  set shift(bool value) => _content._shift = value;
+
+  bool get isEmpty => chords.length==0 && text.length==0;
+
+  /// Czy treść ma błędy ([hasAnyErrors]) — liczone z treści, więc powtórzenie
+  /// i jego refren zawsze zgodne.
+  bool get isError => hasAnyErrors(text, chords);
+
+  /// Osobna część z tą samą treścią (np. zduplikowana zwrotka).
+  SongPart copy() => SongPart(text, chords, shift);
 
 }

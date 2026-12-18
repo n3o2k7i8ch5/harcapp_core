@@ -46,7 +46,7 @@ class AddButtonsWidget extends StatelessWidget{
               radius: AppCard.bigRadius,
               padding: EdgeInsets.all(Dimen.iconMarg),
               onTap: currItemProv.hasRefren?(){
-                currItemProv.addPart(SongPart.from(currItemProv.song.refrenPart.element));
+                currItemProv.addPart(SongPart.repeat(currItemProv.song.refrenPart));
                 onPressed?.call();
               }:null,
               child: Row(

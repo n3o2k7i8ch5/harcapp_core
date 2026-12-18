@@ -15,7 +15,7 @@ typedef AppMatch = SongMatch<Song>;
 
 /// Odcisk zgłoszenia — szkicu, który może się jeszcze zmienić (np. przejąć
 /// pochodzenie z poprawianej piosenki), więc liczony z jego bieżącego stanu.
-SongSimilarityProfile draftProfileOf(SongDraft song) => SongSimilarityProfile.of(song.asTyped());
+SongSimilarityProfile draftProfileOf(SongDraft song) => SongSimilarityProfile.of(song.asEntered());
 
 /// Najbliższe **inne zgłoszenie (inny wątek)** w tej paczce: trafienie jak
 /// z indeksu — [song] tamtego zgłoszenia, dowody, poziom — plus fakty
