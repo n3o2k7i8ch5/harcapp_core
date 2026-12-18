@@ -38,12 +38,12 @@ List<SongHeader> selectSongs(
 /// Szukanie frazy w śpiewniku, z którego liczy się tylko najnowsze: wynik
 /// szukania, które w międzyczasie zastąpiło nowe ([run]) albo porzucono
 /// ([cancel]), przepada. Wspólne dla apki i strony.
-final class LatestSongSearch{
+final class SongSearchRunner{
 
   /// Piosenki pasujące do frazy: id → jak pasuje (np. `SongBook.search`).
   final Future<Map<String, SongSearchMatch>> Function(String phrase) search;
 
-  LatestSongSearch(this.search);
+  SongSearchRunner(this.search);
 
   int _lastRunId = 0;
 
