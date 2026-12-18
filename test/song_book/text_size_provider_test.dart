@@ -60,12 +60,12 @@ void main() {
     expect(atFitted, 1);
   });
 
-  group('rozmiar wybrany przyciskami', () {
-    DisplayedSong song(String text, {String chords = 'a'}) => DisplayedSong(Song.fromMap('own_1', {
-      'title': 'Piosenka',
-      'parts': [{'text': text, 'chords': chords, 'shift': false}],
-    }));
+  DisplayedSong song(String text, {String chords = 'a'}) => DisplayedSong(Song.fromMap('own_1', {
+    'title': 'Piosenka',
+    'parts': [{'text': text, 'chords': chords, 'shift': false}],
+  }));
 
+  group('rozmiar wybrany przyciskami', () {
     test('przelicza od wybranego, nie od przeliczonego po drodze', () {
       final prov = TextSizeProvider(TextScaler.noScaling);
       final DisplayedSong short = song('Krótki');
@@ -91,6 +91,136 @@ void main() {
       prov.forgetSizes();
       prov.tryInit(song(text), 300, chordsVisible: true);
       expect(prov.value, lessThan(short));
+    });
+
+    test('currentValue: null przed tryInit i po forgetSizes', () {
+      final prov = TextSizeProvider(TextScaler.noScaling);
+      expect(prov.currentValue, isNull);
+      prov.tryInit(song('Krótki'), 900, chordsVisible: true);
+      expect(prov.currentValue, prov.value);
+      prov.forgetSizes();
+      expect(prov.currentValue, isNull);
+    });
+  });
+
+  group('TextSizeSession (szczypanie)', () {
+    // Czcionka testowa ma kwadratowe litery: długa linia mieści się
+    // w granicach rozmiaru dopiero na takiej szerokości.
+    TextSizeProvider init(DisplayedSong s) =>
+        TextSizeProvider(TextScaler.noScaling)..tryInit(s, 900, chordsVisible: true);
+
+    TextSizeSession session(TextSizeProvider prov, DisplayedSong s) =>
+        prov.startResize(s, chordsVisible: true)!;
+
+    test('przed tryInit — bez sesji', () {
+      expect(TextSizeProvider(TextScaler.noScaling).startResize(song('Krótki'), chordsVisible: true), isNull);
+    });
+
+    test('zaokrągla do kroku, w granicach', () {
+      final DisplayedSong short = song('Krótki');
+      final prov = init(short);
+      final resize = session(prov, short);
+      expect(resize.set(19.2), isTrue);
+      expect(prov.value, 19.0);
+      resize.set(19.3);
+      expect(prov.value, 19.5);
+      resize.set(100);
+      expect(prov.value, TextSizeProvider.maxFontSize);
+      resize.set(1);
+      expect(prov.value, Dimen.textSizeLimit);
+    });
+
+    test('długa linia: nie większy, niż mieści się na szerokość', () {
+      final DisplayedSong long = song(text);
+      final prov = init(long);
+      final double fitted = prov.value;
+      expect(fitted, inExclusiveRange(Dimen.textSizeLimit + 1, TextSizeProvider.defFontSize));
+      expect(session(prov, long).set(TextSizeProvider.maxFontSize), isFalse);
+      expect(prov.value, fitted);
+      prov.down();
+      prov.down();
+      expect(session(prov, long).set(TextSizeProvider.maxFontSize), isTrue);
+      expect(prov.value, fitted);
+    });
+
+    test('powiększanie z rozmiaru spoza kroku nie zmniejsza', () {
+      final DisplayedSong long = song(text);
+      final prov = init(long);
+      final double current = prov.value + 0.2;
+      prov.value = current;
+      expect(session(prov, long).set(current + TextSizeProvider.fontSizeStep), isFalse);
+      expect(prov.value, current);
+    });
+
+    test('rozmiar ze szczypania przeżywa przeliczenie (np. po transpozycji)', () {
+      final DisplayedSong short = song('Krótki');
+      final prov = init(short);
+      session(prov, short).set(20);
+      expect(prov.recalculate(short, chordsVisible: true), 20);
+      expect(prov.value, 20);
+    });
+
+    test('bez zmiany — bez powiadomienia', () {
+      final DisplayedSong short = song('Krótki');
+      final prov = init(short);
+      final resize = session(prov, short);
+      int notified = 0;
+      prov.addListener(() => notified++);
+      expect(resize.set(prov.value + 0.1), isFalse);
+      expect(notified, 0);
+      expect(resize.changed, isFalse);
+      resize.set(prov.value + 1);
+      expect(notified, 1);
+      expect(resize.changed, isTrue);
+    });
+
+    test('co klatkę tego samego gestu: w dół i z powrotem, od rozmiaru ze startu', () {
+      final DisplayedSong long = song(text);
+      final prov = init(long);
+      final double fitted = prov.value;
+      const double step = TextSizeProvider.fontSizeStep;
+      prov.down();
+      prov.down();
+      int notified = 0;
+      prov.addListener(() => notified++);
+      final resize = session(prov, long);
+      expect(resize.start, fitted - 2*step);
+      expect(resize.set(TextSizeProvider.maxFontSize), isTrue);
+      expect((prov.value, notified), (fitted, 1));
+      expect(resize.set(TextSizeProvider.maxFontSize), isFalse);
+      expect(notified, 1);
+      expect(resize.set(fitted - 3*step), isTrue);
+      expect((prov.value, notified), (fitted - 3*step, 2));
+      expect(resize.set(TextSizeProvider.maxFontSize), isTrue);
+      expect((prov.value, notified), (fitted, 3));
+    });
+
+    test('zmiana z zewnątrz (np. −): kolejne klatki liczą od niej', () {
+      final DisplayedSong long = song(text);
+      final prov = init(long);
+      final double fitted = prov.value;
+      const double step = TextSizeProvider.fontSizeStep;
+      final resize = session(prov, long);
+      expect(resize.set(fitted - step), isTrue);
+
+      prov.down();
+      expect(prov.value, fitted - 2*step);
+      // Ten sam rozmiar co z zewnątrz — bez zmiany; potem w górę do dopasowanego.
+      expect(resize.set(fitted - 2*step), isFalse);
+      expect(resize.set(TextSizeProvider.maxFontSize), isTrue);
+      expect(prov.value, fitted);
+      expect(resize.set(fitted - step), isTrue);
+      expect(resize.set(TextSizeProvider.maxFontSize), isTrue);
+      expect(prov.value, fitted);
+
+      // Z zewnątrz ponad dopasowany: w górę nie mniej niż on, także po
+      // zmniejszeniu w tym samym geście.
+      prov.value = fitted + 1;
+      expect(resize.set(TextSizeProvider.maxFontSize), isFalse);
+      expect(resize.set(fitted), isTrue);
+      expect(resize.set(TextSizeProvider.maxFontSize), isTrue);
+      expect(prov.value, fitted + 1);
+      expect(resize.changed, isTrue);
     });
   });
 }

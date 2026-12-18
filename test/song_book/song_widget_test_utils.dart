@@ -1,0 +1,163 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:harcapp_core/chords/model/instrument.dart';
+import 'package:harcapp_core/comm_classes/color_pack.dart';
+import 'package:harcapp_core/song_book/playback/autoplay_mode.dart';
+import 'package:harcapp_core/song_book/providers.dart';
+import 'package:harcapp_core/song_book/settings.dart';
+import 'package:harcapp_core/song_book/song.dart';
+import 'package:harcapp_core/song_book/song_book.dart';
+import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
+import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
+
+/// Wspólne dla testów [SongWidgetTemplate], szczypania i paska rozmiaru.
+class TestSettings extends SongBookSettingsTemplate{
+  @override bool alwaysOnScreen = false;
+  @override bool scrollText = false;
+  @override double autoscrollTextSpeed = 0.1;
+  @override bool showChords = true;
+  @override bool chordsTrailing = false;
+  @override bool chordsDrawShow = false;
+  @override InstrumentType chordsDrawType = InstrumentType.GUITAR;
+  @override AutoplayMode autoplayMode = AutoplayMode.one;
+  @override bool autoplayRandom = false;
+}
+
+DisplayedSong testSong(String text, {String chords = 'a'}) => DisplayedSong(Song.fromMap('own_1', {
+  'title': 'Piosenka',
+  'parts': [{'text': text, 'chords': chords, 'shift': false}],
+}));
+
+void _noSize(BuildContext context, bool changedSize){}
+
+final TestSettings testSettings = TestSettings();
+
+/// Rozmiar zmieniany przyciskami (i szczypaniem), gdy [resizable].
+Future<void> pump(WidgetTester tester, DisplayedSong song, {
+  bool resizable = true,
+  void Function(BuildContext, bool)? onMinusTap,
+  void Function(BuildContext, bool)? onPlusTap,
+  void Function(BuildContext)? onTextSizeChanged,
+  void Function(TextSizeProvider)? onChordsTap,
+  void Function(TextSizeProvider)? onChordsLongPress,
+  Widget Function(Widget template)? around,
+}){
+  final ScrollController scrollController = ScrollController();
+  addTearDown(scrollController.dispose);
+  final Widget template = SongWidgetTemplate(
+    song,
+    testSettings,
+    scrollController: scrollController,
+    onMinusTap: onMinusTap ?? (resizable? _noSize: null),
+    onPlusTap: onPlusTap ?? (resizable? _noSize: null),
+    onTextSizeChanged: onTextSizeChanged,
+    onChordsTap: onChordsTap,
+    onChordsLongPress: onChordsLongPress,
+  );
+  return tester.pumpWidget(HarcAppSongBook(
+    Builder(builder: (context) => MaterialApp(theme: const ColorPackSimple().themeData(context), home: Material(
+      child: around?.call(template) ?? template,
+    ))),
+    testSettings,
+  ));
+}
+
+/// Wąski ekran telefonu. Czcionka testowa ma kwadratowe litery — napisy
+/// się nie mieszczą, więc błędy przepełnienia są pomijane.
+void phoneView(WidgetTester tester){
+  tester.view.physicalSize = const Size(400, 1600);
+  tester.view.devicePixelRatio = 1;
+  addTearDown(tester.view.reset);
+  final onError = FlutterError.onError;
+  FlutterError.onError = (details){
+    if(!details.exceptionAsString().contains('overflowed')) onError?.call(details);
+  };
+  addTearDown(() => FlutterError.onError = onError);
+}
+
+void chordsTrailing(bool trailing){
+  testSettings.chordsTrailing = trailing;
+  addTearDown(() => testSettings.chordsTrailing = false);
+}
+
+SongWidgetTemplateState template(WidgetTester tester) =>
+    tester.state<SongWidgetTemplateState>(find.byType(SongWidgetTemplate));
+
+double fontSize(WidgetTester tester) => template(tester).textSizeProvider.value;
+
+Finder sizeBar() => find.byIcon(MdiIcons.plus);
+
+/// Lewy brzeg słów [lyrics] na ekranie.
+double textLeft(WidgetTester tester, String lyrics) => tester.getTopLeft(find.text(lyrics)).dx;
+
+double snap(double size) => (size/TextSizeProvider.fontSizeStep).round()*TextSizeProvider.fontSizeStep;
+
+/// Klatki co 20 ms przez [ms] — animacje widać tak, jak na ekranie.
+Future<void> frames(WidgetTester tester, int ms) async {
+  for(int t = 0; t < ms; t += 20) await tester.pump(const Duration(milliseconds: 20));
+}
+
+/// Ile zostało do schowania paska: 1 — pełne kółko.
+double ring(WidgetTester tester) => tester.widget<CircularProgressIndicator>(find.byType(CircularProgressIndicator)).value!;
+
+/// Krycie kółka w tej klatce.
+double ringOpacity(WidgetTester tester) => tester.widget<FadeTransition>(find.descendant(
+  of: find.byType(AnimatedOpacity),
+  matching: find.byType(FadeTransition),
+).first).opacity.value;
+
+/// Szczypanie stojącym palcem i drugim, który jedzie o [steps]×[step].
+/// [check] po każdym kroku. Zwraca palce i ostatnią pozycję ruchomego.
+Future<(TestGesture, TestGesture, Offset)> stillAndMoving(WidgetTester tester, Offset still, Offset moving, {
+  int steps = 5,
+  Offset step = const Offset(4, 0),
+  void Function(Offset moving)? check,
+}) async {
+  final TestGesture a = await tester.startGesture(still, pointer: 1);
+  final TestGesture b = await tester.startGesture(moving, pointer: 2);
+  await tester.pump();
+  for(int i = 1; i <= steps; i++){
+    moving += step;
+    await b.moveTo(moving);
+    await tester.pump();
+    check?.call(moving);
+  }
+  return (a, b, moving);
+}
+
+/// Dwa palce na środku ekranu, [half] od środka.
+Future<(TestGesture, TestGesture)> twoFingers(WidgetTester tester, {double half = 60}) async {
+  final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
+  final TestGesture a = await tester.startGesture(center - Offset(half, 0), pointer: 1);
+  final TestGesture b = await tester.startGesture(center + Offset(half, 0), pointer: 2);
+  await tester.pump();
+  return (a, b);
+}
+
+/// Rozsuwa palce [a] i [b] (startujące [half] od środka) do [factor] razy
+/// początkowej odległości, w 5 krokach; [shift] — przesunięcie obu palców.
+Future<void> spread(WidgetTester tester, TestGesture a, TestGesture b, double factor, {double half = 60, Offset shift = Offset.zero}) async {
+  final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
+  for(int i = 1; i <= 5; i++){
+    final double d = half*(1 + (factor - 1)*i/5);
+    await a.moveTo(center - Offset(d, 0) + shift*(i/5));
+    await b.moveTo(center + Offset(d, 0) + shift*(i/5));
+    await tester.pump();
+  }
+}
+
+/// Do końca przejścia paska rozmiaru — bez czekania na odliczanie do jego
+/// schowania (`pumpAndSettle` doczekałby końca odliczania).
+Future<void> settleBar(WidgetTester tester) async {
+  await tester.pump();
+  await tester.pump(const Duration(milliseconds: 400));
+}
+
+/// Całe szczypanie: odległość palców razy [factor].
+Future<void> pinch(WidgetTester tester, double factor) async {
+  final (a, b) = await twoFingers(tester);
+  await spread(tester, a, b, factor);
+  await a.up();
+  await b.up();
+  await settleBar(tester);
+}
