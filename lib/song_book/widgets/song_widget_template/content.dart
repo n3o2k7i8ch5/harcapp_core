@@ -130,7 +130,7 @@ class _ContentWidget extends StatelessWidget{
                                 }
                               }
                             },
-                            onLongPress: () => SongWidgetTemplateState._startAutoscroll(
+                            onLongPress: () => _startAutoscroll(
                                 context,
                                 song,
                                 scrollController,

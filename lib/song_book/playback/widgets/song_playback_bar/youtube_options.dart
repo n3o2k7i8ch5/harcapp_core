@@ -1,7 +1,5 @@
 part of '../song_playback_bar.dart';
 
-// --- menu pod przytrzymaniem kafelka YouTube'a ---
-
 /// Co można zrobić z filmem poza odtworzeniem go w pasku. Trzymane tu, a nie
 /// pod osobną ikoną w rzędzie przycisków, bo dotyczy dokładnie tego kafelka.
 enum _YoutubeAction {

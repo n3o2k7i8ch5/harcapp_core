@@ -67,6 +67,8 @@ class _ButtonData{
 
 }
 
+/// Przyciski piosenki (nadmiar w menu), a na ich miejscu pasek rozmiaru
+/// tekstu, gdy otwarty ([TextSizeBarSwitcher]).
 class _ButtonsWidget extends StatefulWidget{
 
   final SongWidgetTemplateState fragmentState;
@@ -81,8 +83,6 @@ class _ButtonsWidget extends StatefulWidget{
 
 }
 
-/// Przyciski piosenki (nadmiar w menu), a na ich miejscu pasek rozmiaru
-/// tekstu, gdy otwarty ([TextSizeBarSwitcher]).
 class _ButtonsWidgetState extends State<_ButtonsWidget>{
 
   // Reversed order of buttons to show them from right to left.
