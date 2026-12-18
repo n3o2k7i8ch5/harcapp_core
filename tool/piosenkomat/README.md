@@ -138,7 +138,8 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    `dart run tool/published_songs.dart import out/run/final-*.hrcpsng` — piosenki
    trafiają jako pliki YAML do `songs/official` (`oc!_…` do `songs/hidden`),
    a plik bazy `assets/songs/published_songs.db` generuje się od nowa. Poprawki
-   podmieniają plik o tym samym id — listę „podmień” wypisuje `review`.
+   podmieniają plik o tym samym id — listę „podmień” wypisuje `review`. Oba
+   pliki to jeden import: błąd w którymkolwiek → nic nie zapisane.
    Commitujesz YAML-e razem z wygenerowanym plikiem.
    ####
 5. **Domknięcie.**  

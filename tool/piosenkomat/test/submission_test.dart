@@ -245,7 +245,7 @@ void main() {
           subject: mail.subject,
           body: oldBody,
           attachments: {
-            'song_stara.hrcpsng': legacyHrcpsngJson([stara]),
+            'song_stara.hrcpsng': oldAppSongAttachment(stara.id, stara.toMap()),
             mail.fileName: submissionFile,
           },
         );

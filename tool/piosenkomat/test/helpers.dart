@@ -143,7 +143,7 @@ List<SongDraft> roundTrip(List<SongDraft> songs) {
 }
 
 /// Stary `.hrcpsng` (jeden JSON) — tak wyglądają pliki przebiegów sprzed zipa
-/// i załączniki starych apek. Zapisu tego formatu w kodzie już nie ma.
+/// (`legacy_hrcpsng_json.dart`). Zapisu tego formatu w kodzie już nie ma.
 String legacyHrcpsngJson(List<SongDraft> songs, {bool withPiosenkomatData = false}) {
   Map<String, Object?> section(bool hidden) => {
         for (final (i, s) in songs.where((s) => s.isHidden == hidden).indexed)
@@ -318,6 +318,14 @@ String oldAppSongJson({
         {'text': lyrics, 'chords': 'a d\ne a', 'shift': false},
         if (refren != null) {'refren': 1},
       ],
+    });
+
+/// Załącznik `.hrcpsng`, który stara apka dołączała do mejla: jedna piosenka
+/// w sekcji `official` starego JSON-a. Legacy mejli (`parse_contrib_email.dart`),
+/// nie `legacy_hrcpsng_json.dart` — zostaje, póki parser czyta stare mejle.
+String oldAppSongAttachment(String id, Map<String, Object?> song) => jsonEncode({
+      'official': {id: {'song': song, 'index': 0}},
+      'conf': {},
     });
 
 // ---------------------------------------------------------------------------

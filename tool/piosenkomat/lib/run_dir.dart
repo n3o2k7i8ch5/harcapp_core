@@ -36,6 +36,16 @@ class RunDir {
   /// Po `review`: bez pola `piosenkomat`, gotowe do importu do śpiewnika (`tool/published_songs.dart import`).
   String finalSongs(SubmissionKind kind) => p.join(path, finalFileName(kind));
 
+  String get plan => p.join(path, 'plan.json');
+  String get report => p.join(path, 'report.txt');
+  String get people => p.join(path, 'people.dart');
+  /// Co narzędzie samo wpisało do szkiców, po wątku — po tym poznaje szkic,
+  /// którego nie poprawiałeś w Gmailu.
+  String get drafts => p.join(path, 'drafts.json');
+  /// Podsumowanie przebiegu — pisze je `finalize`, zanim przeniesie katalog
+  /// do archiwum.
+  String get summary => p.join(path, 'summary.md');
+
   /// TYMCZASOWE — usunąć razem z `legacy_hrcpsng_json.dart` (lista tam).
   ///
   /// Własne pliki przebiegu sprzed zipa (`candidates-*`, `final-*`)
@@ -48,15 +58,6 @@ class RunDir {
       upgradeLegacyHrcpsng(finalSongs(kind));
     }
   }
-  String get plan => p.join(path, 'plan.json');
-  String get report => p.join(path, 'report.txt');
-  String get people => p.join(path, 'people.dart');
-  /// Co narzędzie samo wpisało do szkiców, po wątku — po tym poznaje szkic,
-  /// którego nie poprawiałeś w Gmailu.
-  String get drafts => p.join(path, 'drafts.json');
-  /// Podsumowanie przebiegu — pisze je `finalize`, zanim przeniesie katalog
-  /// do archiwum.
-  String get summary => p.join(path, 'summary.md');
 
   RunPlan readRunPlan() => readPlan(plan);
 
@@ -84,10 +85,8 @@ class RunDir {
   /// co innego — to „odrzucam wszystko”.
   bool isExported(SubmissionKind kind) {
     final file = File(reviewed(kind));
-    return file.existsSync() && file.readAsBytesSync().any((b) => !_isWhitespace(b));
+    return file.existsSync() && file.lengthSync() > 0;
   }
-
-  static bool _isWhitespace(int byte) => byte == 0x20 || byte == 0x09 || byte == 0x0A || byte == 0x0D;
 
   /// Pliki zwrotne rodzajów z kandydatami, których eksportu jeszcze nie ma.
   List<String> get missingExports => [

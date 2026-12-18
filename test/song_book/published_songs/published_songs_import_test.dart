@@ -18,8 +18,8 @@ void main(){
   setUp(() => tmp = Directory.systemTemp.createTempSync('published_songs_import_'));
   tearDown(() => tmp.deleteSync(recursive: true));
 
-  String fileWith(List<int> bytes){
-    final File file = File('${tmp.path}/new_songs.hrcpsng')..writeAsBytesSync(bytes);
+  String fileWith(List<int> bytes, {String name = 'new_songs.hrcpsng'}){
+    final File file = File('${tmp.path}/$name')..writeAsBytesSync(bytes);
     return file.path;
   }
 
@@ -74,10 +74,12 @@ void main(){
   });
 
   test('zdublowane id → cały plik odpada', (){
-    final String path = fileWith(utf8.encode(
-        '{"official":{"o!_barka":{"song":${jsonEncode(_song('Barka'))},"index":0},'
-        '"o!_barka":{"song":${jsonEncode(_song('Barka 2'))},"index":1}},"conf":{}}'));
-    expect(() => PublishedSongsImport.read(path),
+    final Directory dir = Directory('${tmp.path}/new_songs');
+    for(final (name, title) in [('barka', 'Barka'), ('barka_2', 'Barka 2')])
+      File('${dir.path}/official/$name.yaml')
+        ..createSync(recursive: true)
+        ..writeAsStringSync(songToYaml('o!_barka', _song(title)));
+    expect(() => PublishedSongsImport.read(dir.path),
         throwsA(isA<HrcpsngDuplicateIdError>().having((e) => e.ids, 'ids', ['o!_barka'])));
   });
 
@@ -122,7 +124,7 @@ void main(){
       ..writeAsStringSync(songToYaml('o!_a_b', _song('Inna')));
     final List<Song> songs = [Song.fromMap('o!_nowa', _song('Nowa')), Song.fromMap('o!_a b', _song('A b'))];
     expect(() => PublishedSongsImport.write(tmp.path, songs),
-        throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', allOf(contains('o!_a_b'), contains('o!_a b')))));
+        throwsA(isA<PublishedSongsImportConflict>().having((e) => e.message, 'message', allOf(contains('o!_a_b'), contains('o!_a b')))));
     expect(File('${tmp.path}/${PublishedSongsYaml.pathOf('o!_nowa')}').existsSync(), isFalse, reason: 'nic nie zapisane');
     expect(yamlOf('o!_a_b'), songToYaml('o!_a_b', _song('Inna')));
   });
@@ -130,9 +132,35 @@ void main(){
   test('dwie piosenki do jednego pliku (także różnica wielkości liter) → błąd przed zapisem', (){
     for(final ids in [['o!_a b', 'o!_a_b'], ['o!_abc', 'o!_Abc']]){
       expect(() => PublishedSongsImport.write(tmp.path, [for(final id in ids) Song.fromMap(id, _song(id))]),
-          throwsA(isA<HrcpsngImportError>()), reason: '$ids');
+          throwsA(isA<PublishedSongsImportConflict>()), reason: '$ids');
       expect(Directory('${tmp.path}/${PublishedSongsYaml.officialDir}').existsSync(), isFalse);
     }
+  });
+
+  test('kilka plików: piosenki ze wszystkich, jeden zapis', (){
+    final List<String> paths = [
+      fileWith(HrcpsngFile.encode([('o!_barka', _song('Barka'))]), name: 'a.hrcpsng'),
+      fileWith(HrcpsngFile.encode([('oc!_tajna', _song('Tajna'))]), name: 'b.hrcpsng'),
+    ];
+    expect(PublishedSongsImport.write(tmp.path, PublishedSongsImport.readAll(paths)), (added: 2, replaced: 0));
+    expect(yamlOf('oc!_tajna'), songToYaml('oc!_tajna', _song('Tajna')));
+  });
+
+  test('kilka plików z tym samym id → konflikt z obiema ścieżkami, nic nie zapisane', (){
+    final String a = fileWith(HrcpsngFile.encode([('o!_x', _song('X'))]), name: 'a.hrcpsng');
+    final String b = fileWith(HrcpsngFile.encode([('o!_x', _song('X inna'))]), name: 'b.hrcpsng');
+    expect(() => PublishedSongsImport.readAll([a, b]),
+        throwsA(isA<PublishedSongsImportConflict>().having((e) => e.message, 'message', allOf(contains('o!_x'), contains(a), contains(b)))));
+  });
+
+  test('kilka plików, których piosenki trafiłyby do jednego pliku → nic nie zapisane', (){
+    final List<String> paths = [
+      fileWith(HrcpsngFile.encode([('o!_nowa', _song('Nowa')), ('o!_a b', _song('A b'))]), name: 'a.hrcpsng'),
+      fileWith(HrcpsngFile.encode([('o!_a_b', _song('A_b'))]), name: 'b.hrcpsng'),
+    ];
+    expect(() => PublishedSongsImport.write(tmp.path, PublishedSongsImport.readAll(paths)),
+        throwsA(isA<PublishedSongsImportConflict>()));
+    expect(Directory('${tmp.path}/${PublishedSongsYaml.officialDir}').existsSync(), isFalse, reason: 'nic nie zapisane');
   });
 
 }
