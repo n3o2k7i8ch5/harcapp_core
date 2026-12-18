@@ -4,19 +4,18 @@ import 'package:harcapp_core/comm_widgets/app_bar.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/comm_widgets/smooth_size.dart';
 
-/// The card of the chord views (the player, the explanation of the fingers):
-/// a bar (with the optional [title], the way back and the [actions]) over
-/// [child]. It grows and shrinks smoothly, as another instrument has other
-/// diagram heights.
+/// Karta widoków akordów (odtwarzacz, objaśnienie palców): pasek
+/// (z opcjonalnym [title], przyciskiem wstecz i [actions]) nad [child].
+/// Płynnie rośnie i maleje, bo inny instrument ma inne wysokości diagramów.
 ///
-/// On its own (in a dialog) it is rounded, has the way back and grows from
-/// its centre, as the dialog stays centred. [embedded] in another view it is
-/// part of it: square, without the way back (the view has its own), growing
-/// downwards.
+/// Samodzielna (w dialogu) jest zaokrąglona, ma przycisk wstecz i rośnie od
+/// środka, bo dialog zostaje wyśrodkowany. [embedded] w innym widoku jest
+/// jego częścią: kanciasta, bez przycisku wstecz (widok ma własny), rosnąca
+/// w dół.
 class ChordCard extends StatelessWidget {
   final String? title;
 
-  /// In place of the way back.
+  /// Zamiast przycisku wstecz.
   final Widget? leading;
   final List<Widget> actions;
   final CrossAxisAlignment crossAxisAlignment;

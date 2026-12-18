@@ -8,13 +8,12 @@ import 'chord_player.dart';
 import 'chord_player_controller.dart';
 import 'fingers_info.dart';
 
-/// Opens a fretboard to play on. With one chord it is just that chord; with a
-/// progression it also has a play/pause button and a tempo menu, and shows
-/// each chord as it sounds. Whatever was sounding before stops. [selected] is
-/// the chord to start with, the first one of that name; default is the first.
-/// The [instrument] can be switched in the dialog, [onInstrumentChanged]
-/// is told. A [footer] goes under the player, in the room left (a song's
-/// words).
+/// Otwiera gryf do grania; wszystko, co brzmiało wcześniej, milknie. Przy
+/// progresji ma też przycisk odtwarzania/pauzy i menu tempa oraz pokazuje
+/// akord, który brzmi. [selected] to akord na start (pierwszy o tej nazwie;
+/// domyślnie pierwszy akord). Zmianę [instrument] w dialogu zgłasza
+/// [onInstrumentChanged]. [footer] zajmuje miejsce pod odtwarzaczem (słowa
+/// piosenki).
 Future<void> showChordPlayer(
   BuildContext context,
   List<String> names, {
@@ -41,9 +40,8 @@ Future<void> showChordPlayer(
   );
 }
 
-/// The dialog: the player, and under it the [footer]. The explanation of the
-/// fingers takes the player's place inside the same dialog, so there is one
-/// backdrop.
+/// Dialog: odtwarzacz, a pod nim [footer]. Objaśnienie palców zajmuje miejsce
+/// odtwarzacza w tym samym dialogu, więc jest jedno tło.
 class _PlayerDialog extends StatefulWidget {
   final List<String> names;
   final InstrumentType instrument;
@@ -74,10 +72,10 @@ class _PlayerDialogState extends State<_PlayerDialog>
     sound: widget.sound,
   );
 
-  /// Whether the explanation of the fingers is shown instead of the player.
+  /// Czy zamiast odtwarzacza pokazane jest objaśnienie palców.
   bool _showingInfo = false;
 
-  /// Fades in whichever of the player and the explanation is shown.
+  /// Płynnie pokazuje to z odtwarzacza i objaśnienia, co jest widoczne.
   late final AnimationController _fade = AnimationController(
     vsync: this,
     duration: const Duration(milliseconds: 220),
@@ -98,7 +96,7 @@ class _PlayerDialogState extends State<_PlayerDialog>
 
   @override
   Widget build(BuildContext context) => PopScope(
-    // Back leaves the explanation first, and only then the dialog.
+    // Wstecz najpierw opuszcza objaśnienie, dopiero potem dialog.
     canPop: !_showingInfo,
     onPopInvokedWithResult: (didPop, _) {
       if (!didPop) _setInfo(false);
@@ -111,7 +109,8 @@ class _PlayerDialogState extends State<_PlayerDialog>
           child: Stack(
             alignment: Alignment.center,
             children: [
-              // Only hidden under the explanation: its chord and playback stay.
+              // Tylko ukryty pod objaśnieniem: jego akord i odtwarzanie
+              // zostają.
               Offstage(offstage: _showingInfo, child: _controllerAndFooter()),
               if (_showingInfo) FingersInfoCard(onBack: () => _setInfo(false)),
             ],
@@ -128,14 +127,13 @@ class _PlayerDialogState extends State<_PlayerDialog>
       ChordPlayer(
         controller: _controller,
         onInfo: () => _setInfo(true),
-        // The dialog owns the instrument while open, and tells it on.
+        // Otwarty dialog sam ustawia instrument i przekazuje go dalej.
         onInstrumentChanged: (instrument) {
           _controller.instrument = instrument;
           widget.onInstrumentChanged?.call(instrument);
         },
       ),
       if (widget.footer case final footer?)
-        // Takes the room left under the player.
         Flexible(
           child: Padding(
             padding: const EdgeInsets.only(top: Dimen.sideMarg),

@@ -7,13 +7,13 @@ import 'package:harcapp_core/comm_widgets/app_toast.dart';
 
 import '../model/instrument.dart';
 
-/// Switches the instrument the chords are shown and played for: an icon
-/// captioned with the [value]'s name; a tap moves to the next one.
+/// Przełącza instrument, dla którego pokazuje się i gra akordy: ikona
+/// z podpisem nazwy [value]; stuknięcie przechodzi do następnego.
 class InstrumentButton extends StatelessWidget {
   final InstrumentType value;
   final ValueChanged<InstrumentType> onChanged;
 
-  /// Room around the button: by default as at the end of an app bar.
+  /// Miejsce wokół przycisku: domyślnie jak na końcu paska aplikacji.
   final EdgeInsetsGeometry padding;
 
   const InstrumentButton({
@@ -26,7 +26,7 @@ class InstrumentButton extends StatelessWidget {
   void _next(BuildContext context) {
     final instrument = value.next;
     onChanged(instrument);
-    // Whichever way it changes, say what it changed to.
+    // Niezależnie od kierunku zmiany, powiedz, na co się zmieniło.
     showAppToast(
       context,
       text:
@@ -34,9 +34,9 @@ class InstrumentButton extends StatelessWidget {
     );
   }
 
-  // Like the buttons next to it (the same size and splash), the icon at the
-  // centre; the caption is a badge over the tip of the icon, so it takes no
-  // room of its own. The space around is outside the ink well.
+  // Jak przyciski obok (ten sam rozmiar i efekt dotyku), ikona na
+  // środku; podpis jest plakietką nad czubkiem ikony, więc nie zajmuje
+  // własnego miejsca. Odstęp wokół leży poza obszarem efektu dotyku.
   @override
   Widget build(BuildContext context) => Padding(
     padding: padding,

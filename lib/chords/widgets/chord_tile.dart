@@ -10,10 +10,10 @@ import '../model/strum_plan.dart';
 import 'chord_diagram.dart';
 import 'hold_hint.dart';
 
-/// A chord's small diagram that plays: a tap strums the chord, a hold picks it
-/// string by string, and [onPlay] is told which. [color] is its background,
-/// [underlay] fills the tile behind the diagram. While it is shown its
-/// recordings stay loaded, so a touch sounds at once.
+/// Mały diagram akordu, który gra: stuknięcie uderza akord, przytrzymanie gra
+/// go struna po strunie, a [onPlay] dostaje informację, które. [color] to jego
+/// tło, [underlay] wypełnia kafelek za diagramem. Dopóki jest widoczny, jego
+/// nagrania pozostają załadowane, więc dotyk brzmi od razu.
 class ChordTile extends StatefulWidget {
   final Chord chord;
   final InstrumentType instrument;
@@ -21,10 +21,10 @@ class ChordTile extends StatefulWidget {
   final Color color;
   final Widget? underlay;
 
-  /// What plays it; the app's chord sound by default.
+  /// Co go gra; domyślnie dźwięk akordów aplikacji.
   final ChordSound? sound;
 
-  /// Shown after a tap; by default that a hold picks the strings.
+  /// Pokazywane po stuknięciu; domyślnie, że przytrzymanie gra struny po kolei.
   final void Function(BuildContext context) tapHint;
 
   const ChordTile({
@@ -52,7 +52,7 @@ class _ChordTileState extends State<ChordTile> {
     final old = _lease;
     _voicing = ChordVoicing.fromChord(widget.chord, widget.instrument);
     _lease = _sound.hold(_voicing);
-    // Let go after taking the new ones: what both share stays loaded.
+    // Puść po wzięciu nowych: to, co oba mają wspólne, zostaje załadowane.
     old?.release();
   }
 

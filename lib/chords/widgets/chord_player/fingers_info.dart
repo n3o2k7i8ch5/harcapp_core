@@ -9,9 +9,9 @@ import 'package:harcapp_core/values/dimen.dart';
 import '../finger_dot.dart';
 import 'chord_card.dart';
 
-/// An "i" in a circle that tells what the numbers on the fretboard mean: by
-/// default in a dialog of its own, or by [onTap] when the caller shows the
-/// explanation itself (see [FingersInfoCard]).
+/// „i” w kółku, które mówi, co znaczą numery na gryfie: domyślnie
+/// we własnym dialogu, albo przez [onTap], gdy wywołujący sam pokazuje
+/// objaśnienie (zob. [FingersInfoCard]).
 class FingersInfoButton extends StatelessWidget {
   final VoidCallback? onTap;
 
@@ -25,7 +25,7 @@ class FingersInfoButton extends StatelessWidget {
   );
 }
 
-/// Explains the numbers of a chord diagram in a dialog of its own.
+/// Objaśnia numery diagramu akordu we własnym dialogu.
 Future<void> showFingersInfo(BuildContext context) => openDialogRoute(
   context: context,
   builder:
@@ -37,8 +37,8 @@ Future<void> showFingersInfo(BuildContext context) => openDialogRoute(
       ),
 );
 
-/// The explanation itself: the fingers in the dots, the frets under the
-/// strings; [onBack] leaves it.
+/// Samo objaśnienie: palce w kropkach, progi pod strunami; [onBack] z niego
+/// wychodzi.
 class FingersInfoCard extends StatelessWidget {
   final VoidCallback onBack;
 

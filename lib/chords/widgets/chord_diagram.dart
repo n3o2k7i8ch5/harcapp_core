@@ -7,7 +7,7 @@ import 'package:harcapp_core/values/dimen.dart';
 import '../model/chord.dart';
 import '../model/instrument.dart';
 
-/// The grid of a [ChordDiagram]: the strings across, the frets down.
+/// Siatka [ChordDiagram]: struny w poprzek, progi w dół.
 class _Grid extends StatelessWidget{
 
   final double size;
@@ -58,8 +58,8 @@ class _Grid extends StatelessWidget{
 
 }
 
-/// A chord's small diagram: the fingers on the grid of strings and frets,
-/// the fret it starts at above, the chord's name under it.
+/// Mały diagram akordu: palce na siatce strun i progów, próg, od którego się
+/// zaczyna, nad nim, nazwa akordu pod nim.
 class ChordDiagram extends StatelessWidget{
 
   static const double defSize = 32.0;
@@ -76,7 +76,6 @@ class ChordDiagram extends StatelessWidget{
   static double padding(double size) => defPadding * size/defSize;
   
   
-  /// The height of a diagram of [instrument]'s chords.
   static double height(InstrumentType instrument, {double size = defSize, int frets = defFretCnt}){
     return instrument.stringCount*frets + chordNameSize(size) + positionTextSize(size) + 2*marg(size) + 2*padding(size);
   }
