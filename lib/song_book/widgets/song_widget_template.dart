@@ -1141,6 +1141,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
   static const Duration _autoHideDelay = Duration(seconds: 5);
 
   static const Duration _barSwitchDuration = Duration(milliseconds: 300);
+  static const Duration _countdownRefill = Duration(milliseconds: 250);
   static const Key _sizeBarKey = ValueKey('sizeBar');
   static const Key _buttonsKey = ValueKey('buttons');
 
@@ -1184,6 +1185,16 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
   }
 
   void scheduleAutoHide() => _autoHide.forward(from: 0);
+
+  /// −/+: kółko szybko „doładowuje się” do pełna i odlicza od nowa.
+  void _restartAutoHide(){
+    if(_autoHide.value == 0){
+      scheduleAutoHide();
+      return;
+    }
+    _autoHide.animateBack(0, duration: _countdownRefill, curve: Curves.easeOut)
+        .then((_) => _autoHide.forward());
+  }
 
   void showChangeSize(){
     setState(() => changeSizeVisible = true);
@@ -1278,7 +1289,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
                 closeCountdown: _autoHide,
                 showCountdown: !widget.pinching,
                 onCloseTap: hideChangeSize,
-                onResizeTap: scheduleAutoHide
+                onResizeTap: _restartAutoHide
             ),
           ):
           KeyedSubtree(key: _buttonsKey, child: buttonWidget),

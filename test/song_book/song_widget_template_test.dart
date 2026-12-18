@@ -377,9 +377,15 @@ void main(){
     await tester.pump();
     expect(ringOpacity(), 1);
 
+    // −/+: szybkie „doładowanie” do pełna, potem odliczanie od nowa.
+    await tester.pump(const Duration(milliseconds: 2500));
+    final double before = ring();
     await tester.tap(find.byIcon(MdiIcons.plus));
     await tester.pump();
-    expect(ring(), closeTo(1, 0.05), reason: '−/+ zaczyna odliczanie od nowa');
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(ring(), allOf(greaterThan(before), lessThan(1)));
+    await tester.pump(const Duration(milliseconds: 150));
+    expect(ring(), closeTo(1, 0.01), reason: '−/+ zaczyna odliczanie od nowa');
     await tester.pumpAndSettle();
     expect(sizeBar(), findsNothing);
   });
