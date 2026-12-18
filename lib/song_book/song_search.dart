@@ -8,69 +8,74 @@ export 'song_search_fields.dart';
 bool songHasTags(SongHeader song, List<String> checkedTags) =>
     checkedTags.every(song.tags.contains);
 
-/// Elementy [items], do których [matchOf] daje trafienie, ułożone wg
-/// [SongSearchMatch], a w obrębie grupy — w kolejności [items]. `null` —
-/// element wypada. Kolejność wyników szukania wspólna dla apki i strony.
-List<T> orderByMatch<T>(Iterable<T> items, SongSearchMatch? Function(T item) matchOf){
-  final List<List<T>> groups = [for(final _ in SongSearchMatch.values) []];
-  for(final T item in items)
-    if(matchOf(item) case final match?) groups[match.index].add(item);
-  return [for(final group in groups) ...group];
+/// Piosenki z [songs] pasujące do [phrase] (sprawdzanej w [matchInStore])
+/// i [where], ułożone wg [SongSearchMatch] (początek tytułu → tytuł →
+/// twórcy → pochodzenie → tekst → dodający), a w obrębie grupy — w kolejności
+/// wejściowej [songs].
+///
+/// Gdy [phrase] nie ma słów ([searchableWords]), zwraca [songs] po samym
+/// filtrze [where], bez pytania bazy.
+Future<List<SongHeader>> searchSongsIn(
+  List<SongHeader> songs, {
+  String phrase = '',
+  required Future<Map<String, SongSearchMatch>> Function(String phrase) matchInStore,
+  bool Function(SongHeader song)? where,
+}) async {
+  final List<SongHeader> candidates =
+      where == null? songs: [for(final s in songs) if(where(s)) s];
+
+  if(searchableWords(phrase).isEmpty) return List.of(candidates);
+
+  final Map<String, SongSearchMatch> matchesById = await matchInStore(phrase);
+  return _groupByRelevance(candidates, matchesById);
 }
 
-/// Piosenki z [songs] pasujące do szukania: trafione we frazę ([hits]: id →
-/// jak pasuje; `null` — bez frazy, pasują wszystkie) i przepuszczone przez
-/// [filter] (tagi, oceny…; `null` — bez filtra), ułożone [orderByMatch].
-/// Bez frazy i filtra — wszystkie w kolejności [songs]. Wspólne dla apki
-/// i strony.
-List<SongHeader> selectSongs(
+List<SongHeader> _groupByRelevance(
   List<SongHeader> songs,
-  Map<String, SongSearchMatch>? hits, {
-  bool Function(SongHeader song)? filter,
-}){
-  if(hits == null && filter == null) return List.of(songs);
-  return orderByMatch(songs, (song) {
-    if(filter != null && !filter(song)) return null;
-    return hits == null? SongSearchMatch.titleStart: hits[song.id];
-  });
+  Map<String, SongSearchMatch> matchesById,
+){
+  final Map<SongSearchMatch, List<SongHeader>> buckets = {
+    for(final rank in SongSearchMatch.values) rank: [],
+  };
+  for(final song in songs){
+    final SongSearchMatch? match = matchesById[song.id];
+    if(match != null) buckets[match]!.add(song);
+  }
+  return [
+    for(final rank in SongSearchMatch.values) ...buckets[rank]!,
+  ];
 }
 
-/// Szukanie frazy w śpiewniku, z którego liczy się tylko najnowsze: wynik
-/// szukania, które w międzyczasie zastąpiło nowe ([run]) albo porzucono
-/// ([cancel]), przepada. Wspólne dla apki i strony.
+/// Szukanie piosenek, z którego liczy się tylko najnowsze: wynik szukania,
+/// które w międzyczasie zastąpiło nowe ([run]) albo porzucono ([cancel]),
+/// przepada. Wspólne dla apki i strony.
 final class SongSearchRunner{
-
-  /// Piosenki pasujące do frazy: id → jak pasuje (np. `SongBook.search`).
-  final Future<Map<String, SongSearchMatch>> Function(String phrase) search;
-
-  SongSearchRunner(this.search);
 
   int _lastRunId = 0;
 
-  /// Szuka [phrase] i podaje trafienia [onHits] — chyba że w międzyczasie
-  /// zaczęło się nowe szukanie albo [cancel]. Fraza bez słów
-  /// ([searchableWords]) — bez szukania, trafienia `null`. Błąd [search]
-  /// przepada razem z wynikiem nieaktualnego szukania; aktualnego — leci dalej.
+  /// Uruchamia [search] i podaje wynik [onResults] — chyba że w międzyczasie
+  /// zaczęło się nowe szukanie albo [cancel]. Błąd nieaktualnego szukania
+  /// przepada; aktualnego — leci dalej.
   Future<void> run(
-    String phrase,
-    void Function(Map<String, SongSearchMatch>? hits) onHits,
+    Future<List<SongHeader>> Function() search,
+    void Function(List<SongHeader> results) onResults,
   ) async {
     final int runId = ++_lastRunId;
     bool stillValid() => runId == _lastRunId;
 
-    final Map<String, SongSearchMatch>? hits;
+    final List<SongHeader> results;
     try {
-      hits = searchableWords(phrase).isEmpty? null: await search(phrase);
+      results = await search();
     } on Object {
       if(!stillValid()) return;
       rethrow;
     }
     if(!stillValid()) return;
 
-    onHits(hits);
+    onResults(results);
   }
 
-  /// Porzuca trwające szukanie — jego wynik nie trafi do `onHits` ([run]).
+  /// Porzuca trwające szukanie — jego wynik nie trafi do `onResults` ([run]).
   void cancel() => _lastRunId++;
 
 }
