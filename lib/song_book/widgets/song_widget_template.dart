@@ -1151,11 +1151,16 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
   /// pasek, a kółko wokół `×` pokazuje, ile zostało.
   late final AnimationController _autoHide;
 
+  /// Kółko widać poza szczypaniem; przy nowym szczypaniu znika dopiero po
+  /// doładowaniu do pełna.
+  late bool _countdownVisible;
+
   late List<_ButtonData> buttonData;
 
   @override
   void initState() {
     changeSizeVisible = widget.pinching;
+    _countdownVisible = !widget.pinching;
     _autoHide = AnimationController(vsync: this, duration: _autoHideDelay)
       ..addStatusListener((status){
         if(status == AnimationStatus.completed && mounted) setState(() => changeSizeVisible = false);
@@ -1171,11 +1176,15 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
     super.didUpdateWidget(oldWidget);
     if(widget.pinching == oldWidget.pinching) return;
     if(widget.pinching){
-      // Przy szczypaniu pasek stoi: pełne kółko.
-      _autoHide.value = 0;
+      // Przy szczypaniu pasek stoi: kółko doładowuje się i znika.
       changeSizeVisible = true;
-    }else
+      _refillCountdown().then((_){
+        if(mounted && widget.pinching) setState(() => _countdownVisible = false);
+      });
+    }else{
+      _countdownVisible = true;
       scheduleAutoHide();
+    }
   }
 
   @override
@@ -1186,15 +1195,14 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
 
   void scheduleAutoHide() => _autoHide.forward(from: 0);
 
-  /// −/+: kółko szybko „doładowuje się” do pełna i odlicza od nowa.
-  void _restartAutoHide(){
-    if(_autoHide.value == 0){
-      scheduleAutoHide();
-      return;
-    }
-    _autoHide.animateBack(0, duration: _countdownRefill, curve: Curves.easeOut)
-        .then((_) => _autoHide.forward());
-  }
+  /// Szybkie „doładowanie” kółka do pełna; przerwane (np. nowym
+  /// odliczaniem) nie kończy się.
+  Future<void> _refillCountdown() => _autoHide.value == 0?
+    Future.value():
+    _autoHide.animateBack(0, duration: _countdownRefill, curve: Curves.easeOut);
+
+  /// −/+: kółko doładowuje się i odlicza od nowa.
+  void _restartAutoHide() => _refillCountdown().then((_) => _autoHide.forward());
 
   void showChangeSize(){
     setState(() => changeSizeVisible = true);
@@ -1287,7 +1295,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget> with SingleTickerProvide
             child: _TextResizeWidget(
                 fragmentState,
                 closeCountdown: _autoHide,
-                showCountdown: !widget.pinching,
+                showCountdown: _countdownVisible,
                 onCloseTap: hideChangeSize,
                 onResizeTap: _restartAutoHide
             ),

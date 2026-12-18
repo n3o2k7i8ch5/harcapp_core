@@ -368,9 +368,14 @@ void main(){
     await tester.pump(const Duration(milliseconds: 2500));
     expect(ring(), closeTo(0.5, 0.05));
 
-    // Kolejne szczypanie w trakcie odliczania: znika, po puszczeniu od nowa.
+    // Kolejne szczypanie w trakcie odliczania: doładowanie do pełna, potem
+    // znika; po puszczeniu od nowa.
     (a, b) = await twoFingers(tester);
     await tester.pump();
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(ringOpacity(), 1);
+    expect(ring(), allOf(greaterThan(0.5), lessThan(1)));
+    await tester.pump(const Duration(milliseconds: 200));
     expect((ring(), ringOpacity()), (1, 0));
     await a.up();
     await b.up();
