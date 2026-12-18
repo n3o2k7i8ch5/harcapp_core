@@ -229,18 +229,29 @@ Future<void> main() async {
       expect(f.match('kraina'), isNull);
     });
 
-    test('orderByMatch: grupy wg trafienia, w grupie kolejność listy', (){
+    test('searchSongsIn: grupy wg trafienia, w grupie kolejność listy', () async {
       final List<String> titles = ['Zakopane', 'Wiatr', 'O wietrze', 'Wiatraki'];
-      final List<SongSearchFields> items = [
-        for(final t in titles) _fieldsOf({'title': t, 'parts': []}),
+      final List<SongHeader> headers = [
+        for(int i = 0; i < titles.length; i++) SongHeader(id: 'o!_$i', title: titles[i]),
       ];
-      List<int> order(String phrase) => [
-        for(final f in orderByMatch(items, (f) => f.match(phrase))) items.indexOf(f),
-      ];
-      expect(order('wiatr'), [1, 3]);
-      expect(order('w'), [1, 3, 2]);
-      expect(order('e'), isEmpty);
-      expect(order(''), isEmpty);
+      final Map<String, SongSearchFields> fieldsById = {
+        for(int i = 0; i < titles.length; i++) 'o!_$i': _fieldsOf({'title': titles[i], 'parts': []}),
+      };
+      Future<List<int>> order(String phrase) async {
+        final List<SongHeader> result = await searchSongsIn(
+          headers,
+          phrase: phrase,
+          matchInStore: (p) async => {
+            for(final entry in fieldsById.entries)
+              if(entry.value.match(searchableWords(p)) case final m?) entry.key: m,
+          },
+        );
+        return [for(final h in result) headers.indexOf(h)];
+      }
+      expect(await order('wiatr'), [1, 3]);
+      expect(await order('w'), [1, 3, 2]);
+      expect(await order('e'), isEmpty);
+      expect(await order(''), [0, 1, 2, 3]);
     });
   });
 
