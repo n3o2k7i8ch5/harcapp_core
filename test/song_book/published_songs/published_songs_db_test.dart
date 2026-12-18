@@ -457,11 +457,11 @@ void main(){
   });
 
   group('spójność bazy', (){
-    /// Wiersze piosenki [id] (refren, zwrotka, osoba dodająca).
-    SongRows rowsOf(String id, String title) => songRows(Song.fromMap(id, _song(title,
+    /// Piosenka [id] (refren, zwrotka, osoba dodająca) na pierwszym miejscu puli.
+    (Song, int) songOf(String id, String title) => (Song.fromMap(id, _song(title,
       refren: _verse('C'), parts: [_verse('a'), {'refren': 1}],
       contribs: [{'person': {'name': 'Ala'}, 'email_ref': null, 'user_key_ref': null}],
-    )), position: 0);
+    )), 0);
 
     /// FTS5 sprawdza swój indeks; zepsuty — wyjątek.
     Future<void> integrityCheck(PublishedSongsDb db) => db.customStatement(
@@ -472,7 +472,7 @@ void main(){
     Future<PublishedSongsDb> dbWithSong() async {
       final db = PublishedSongsDb(NativeDatabase.memory());
       addTearDown(db.close);
-      await db.batch((b) => insertSongRows(b, db.songTables, [rowsOf('o!_x', 'X')]));
+      await db.batch((b) => insertPublishedSongs(b, db, [songOf('o!_x', 'X')]));
       return db;
     }
 
@@ -506,7 +506,7 @@ void main(){
 
     test('usunięcie i podmiana piosenki sprzątają jej wiersze szukania', () async {
       final db = await dbWithSong();
-      await db.batch((b) => insertSongRows(b, db.songTables, [rowsOf('o!_y', 'Y')]));
+      await db.batch((b) => insertPublishedSongs(b, db, [songOf('o!_y', 'Y')]));
       expect(await searchRowsOf(db, 'o!_x'), greaterThan(0));
       final int yRows = await searchRowsOf(db, 'o!_y');
 
@@ -518,7 +518,7 @@ void main(){
 
       // INSERT OR REPLACE: stara piosenka usunięta razem z wierszami
       // (kaskada i wyzwalacz), nowe wiersze wstawia piszący.
-      final SongRows y2 = rowsOf('o!_y', 'Nowy tytuł');
+      final SongRows y2 = songRows(songOf('o!_y', 'Nowy tytuł').$1, position: 0);
       await db.batch((b){
         b.insert(db.songs, y2.song, mode: InsertMode.insertOrReplace);
         b.insert(db.songIndex, y2.index);

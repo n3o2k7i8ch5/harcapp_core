@@ -90,8 +90,7 @@ Song _songFromRow(SongRow song, List<SongPartRow> parts, List<SongContributorRow
 
 /// Tekst piosenki w formacie [format] z wierszy `song_parts` (po
 /// `position`). W formacie [SongFormat.inline] kolumna `text` niesie tekst
-/// z chwytami, a `chords`
-/// są puste (`songRows`). Powtórzenie refrenu bez refrenu odrzuca dopiero
+/// z chwytami, a `chords` są puste (`songRows`). Powtórzenie refrenu bez refrenu odrzuca dopiero
 /// `songPartsOf` — jedna reguła dla bazy i mapy piosenki.
 SongBody _bodyFromRows(List<SongPartRow> rows, SongFormat format){
   SongStanza? refren;

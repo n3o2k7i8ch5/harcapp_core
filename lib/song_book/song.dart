@@ -17,9 +17,11 @@ export 'song_header.dart';
 /// i treść ([SongContent]). Pula wynika z [id]. Nagłówek składa konstruktor,
 /// więc zawsze zgadza się z treścią (np. [SongHeader.hasChords]).
 ///
-/// Format wymiany (plik `.hrcpsng`, kod QR, synchronizacja, mejl) ma jeden
-/// kodek: [Song.fromMap] i [toMap]. Spis, strona, edytor i generator bazy
-/// zgadzają się więc, co jest piosenką.
+/// Zapis piosenki ma jeden kodek: [Song.fromMap] i [toMap] (YAML śpiewnika,
+/// plik `.hrcpsng`, mejl). Tam, gdzie czytają go też starsze apki (kod QR,
+/// synchronizacja piosenek własnych) — [toLegacyMap], w formacie
+/// [SongFormat.column]. Spis, strona, edytor i generator bazy zgadzają się
+/// więc, co jest piosenką.
 class Song{
 
   final SongHeader header;
@@ -102,7 +104,7 @@ class Song{
   }
 
   /// Mapa piosenki w zapisie sprzed formatów: [inColumn] bez pola `format`
-  /// ([SongFormat.fromMap] czyta brak jako [SongFormat.column]). Dla tego, co
+  /// ([SongBody.fromSongMap] czyta brak jako [SongFormat.column]). Dla tego, co
   /// czytają też starsze apki: JSON piosenek własnych (synchronizacja) i kod QR.
   Map<String, Object?> toLegacyMap() => inColumn.toMap()..remove(SongKeys.PARAM_FORMAT);
 

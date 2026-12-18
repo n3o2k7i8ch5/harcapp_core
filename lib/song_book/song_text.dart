@@ -66,29 +66,38 @@ final class SongRefrenRepeat implements SongBodyPart{
 final class SongBody{
 
   /// Format strof: w [SongFormat.inline] każda strofa ma [SongStanza.inline],
-  /// w [SongFormat.column] — żadna ([SongBody.fromSongMap] tego pilnuje).
+  /// w [SongFormat.column] — żadna.
   final SongFormat format;
   /// `null` — piosenka bez refrenu. Refren jest zawsze wcięty (`shift == true`); jego
   /// [SongStanza.shift] jest tylko przenoszony przy zapisie.
   final SongStanza? refren;
   final List<SongBodyPart> parts;
 
-  const SongBody({this.format = SongFormat.column, this.refren, this.parts = const []});
+  /// Strofy ([refren], [parts]) w formacie [format]: z [SongStanza.inline]
+  /// tylko w [SongFormat.inline], i odwrotnie.
+  SongBody({this.format = SongFormat.column, this.refren, this.parts = const []}):
+    assert(
+      [if(refren != null) refren, ...parts.whereType<SongStanza>()].every((s) => (s.inline != null) == (format == SongFormat.inline)),
+      'SongBody: strofy niezgodne z formatem ${format.formatName}',
+    );
 
-  static const SongBody empty = SongBody();
+  static final SongBody empty = SongBody();
 
   /// Z mapy piosenki (jak w `.hrcpsng`). Format z pola `format`
-  /// ([SongFormat.fromMap]). Część bez tekstu albo chwytów (w [SongFormat.inline]
+  /// ([SongFormat.fromMap]; bez pola — [SongFormat.column]). Część bez tekstu albo chwytów (w [SongFormat.inline]
   /// — bez tekstu albo z chwytami obok) albo ze złym zapisem chwytów
   /// w tekście — błąd.
   factory SongBody.fromSongMap(Map songMap){
-    final SongFormat format = SongFormat.fromMap(songMap[SongKeys.PARAM_FORMAT]);
+    // Brak pola — zapis sprzed formatów; pole bez wartości — błąd.
+    final SongFormat format = songMap.containsKey(SongKeys.PARAM_FORMAT)?
+      SongFormat.fromMap(songMap[SongKeys.PARAM_FORMAT]):
+      SongFormat.column;
     return SongBody(
       format: format,
       refren: switch(songMap[SongKeys.PARAM_REFREN]){
         null => null,
         final Map refren => _stanzaOf(refren, format),
-        final other => throw FormatException('refren to nie mapa: $other'),
+        final other => throw FormatException('SongBody.fromSongMap: refren to nie mapa: $other'),
       },
       parts: [
         for(final Map part in (songMap[SongKeys.PARAM_PARTS]??const []) as List)

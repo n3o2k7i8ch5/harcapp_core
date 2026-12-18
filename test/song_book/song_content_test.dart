@@ -84,7 +84,7 @@ void main(){
     });
 
     test('powtórzenie refrenu bez refrenu — FormatException, nie wysypanie', (){
-      expect(() => songPartsOf(const SongBody(parts: [SongRefrenRepeat(1)])), throwsFormatException);
+      expect(() => songPartsOf(SongBody(parts: const [SongRefrenRepeat(1)])), throwsFormatException);
       expect(() => Song.fromMap('o!_x', {'title': 'X', 'parts': [{'refren': 1}]}), throwsFormatException);
     });
 

@@ -44,7 +44,7 @@ YamlSong songFromYaml(String yaml){
   if(doc is! Map<String, Object?>) throw const FormatException('songFromYaml: to nie mapa');
   final Object? id = doc.remove(kSongIdKey);
   if(id is! String || id.isEmpty) throw const FormatException('songFromYaml: brak pola $kSongIdKey');
-  if(!doc.containsKey(SongKeys.PARAM_FORMAT)) throw FormatException('songFromYaml: $id: brak pola ${SongKeys.PARAM_FORMAT}');
+  if(doc[SongKeys.PARAM_FORMAT] == null) throw FormatException('songFromYaml: $id: brak pola ${SongKeys.PARAM_FORMAT}');
   return (id, doc);
 }
 

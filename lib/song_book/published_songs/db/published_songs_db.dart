@@ -4,6 +4,7 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 import '../../song.dart';
 import '../../song_search_fields.dart';
 import '../../db/song_headers.dart';
+import '../../db/song_rows.dart';
 import '../../db/song_search_index.dart';
 import '../../db/songs_schema.dart';
 import 'song_formats.dart';
@@ -115,4 +116,13 @@ class PublishedSongsDb extends $PublishedSongsDb{
   Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) =>
       searchSongIndex(songTables, phrase, pools: pools);
 
+}
+
+/// Wstawia do bazy [db] w [batch] piosenki [songs], każdą z jej miejscem
+/// w spisie puli (`SongIndex.position`): wiersze wspólnego schematu
+/// ([insertSongRows]) i format ([songFormatRow]) — bez niego piosenki nie da
+/// się odczytać.
+void insertPublishedSongs(Batch batch, PublishedSongsDb db, Iterable<(Song, int)> songs){
+  insertSongRows(batch, db.songTables, [for(final (song, position) in songs) songRows(song, position: position)]);
+  batch.insertAll(db.songFormats, [for(final (song, _) in songs) songFormatRow(song)]);
 }

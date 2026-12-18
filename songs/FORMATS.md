@@ -8,7 +8,7 @@ format:
   version: 1
 ```
 
-Cała piosenka jest w jednym formacie. Plik YAML bez pola `format` to błąd. To samo pole jest w YAML-ach w pliku `.hrcpsng`.
+Cała piosenka jest w jednym formacie. Plik YAML bez pola `format` albo z pustym polem to błąd. To samo pole jest w YAML-ach w pliku `.hrcpsng`.
 
 Apka, która nie zna formatu albo jego wersji, nie pokazuje piosenki. To lepsze niż pokazanie jej źle. Zmiana zasad formatu to nowa wersja i nowa sekcja niżej.
 
@@ -85,7 +85,9 @@ Pierwsza wersja. Na start w tym formacie jest tylko Pastempomat.
 | `mieście [C2] - co` | pauza w środku linii                              |
 | `[G C2 G C2]`       | linia bez tekstu, np. wstęp albo przejście        |
 
-**4. Pauza między dwiema liniami idzie na koniec wcześniejszej linii.** Chwyt przed tekstem (`[a] Czego…`) stoi tylko na początku części.
+**4. Pauza między dwiema liniami idzie na koniec wcześniejszej linii.** Chwyt przed tekstem (`[a] Czego…`) stoi tylko na początku części. To zasada pisania: odczyt jej nie sprawdza.
+
+Pauza zabiera jedną spację obok siebie: tę za sobą, a na końcu linii tę przed sobą. Spacja na końcu linii za pauzą znika.
 
 **5. Chwyty z jednego miejsca idą do jednego nawiasu**, oddzielone spacjami, w kolejności grania: `[B]re[F C]_js`, `rejs [a d]`.
 
@@ -93,8 +95,11 @@ Pierwsza wersja. Na start w tym formacie jest tylko Pastempomat.
 - `źle[a]`: nawias przyklejony do końca słowa. Trzeba napisać `źle[a]_` (zmiana w trakcie „e”) albo `źle [a]` (zmiana po zamilknięciu).
 - `[G][C2]`: dwa nawiasy obok siebie. Trzeba napisać `[G C2]`.
 - `[F]_[C]_`: dwa nawiasy na jednym przedłużeniu. Trzeba napisać `[F C]_`.
+- `[a] [b]`: dwie pauzy w jednym miejscu. Trzeba napisać `[a b]`.
 - Nawias pusty, bez `]`, w nawiasie, a także `_` nie zaraz za nawiasem.
 - Pole `chords` w części.
+
+**`shift` i `refren: n`** działają tak samo jak w `column`.
 
 **Nazwy chwytów** są takie jak w `column`: polska notacja (`a` moll, `B` to B♭). Transpozycja przesuwa każdy chwyt na swoim miejscu.
 

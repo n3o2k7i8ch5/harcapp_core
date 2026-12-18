@@ -121,7 +121,11 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
             ChordsView.column => ChordsView.inline,
           };
         },
-        show: (_, songWidget, _) => songWidget.song.content.inlineParts != null,
+        // Tylko gdy widać chwyty — bez nich oba widoki są takie same.
+        show: (context, songWidget, _) =>
+            Provider.of<ShowChordsProvider>(context).showChords &&
+            songWidget.song.content.hasChords &&
+            songWidget.song.content.inlineParts != null,
     ),
 
     _ButtonData(

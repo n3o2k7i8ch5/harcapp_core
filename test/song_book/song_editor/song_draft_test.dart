@@ -144,7 +144,7 @@ void main() {
       expect(jsonEncode(draft.toMap()), jsonEncode(full.toMap()));
       final keys = draft.toMap(withPiosenkomatData: true).keys.toList();
       expect(keys[keys.indexOf('tags') + 1], 'piosenkomat');
-      expect(draft.songJson, jsonEncode(full.toMap()));
+      expect(draft.songJson, jsonEncode(full.toLegacyMap()), reason: 'JSON jak piosenki własnej — bez pola format');
     });
 
     test('toSong corrects the parts and contributor addresses; asEntered keeps them as typed', () {

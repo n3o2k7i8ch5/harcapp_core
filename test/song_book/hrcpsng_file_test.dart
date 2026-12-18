@@ -175,6 +175,14 @@ void main() {
     expect(() => HrcpsngFile.decodeDrafts(const []), throwsA(isA<HrcpsngImportError>()));
   });
 
+  test('odczyt: YAML bez pola format albo z pustym → HrcpsngImportError ze ścieżką', () {
+    for (final String yaml in ['id: o!_x\ntitle: X\n', 'id: o!_x\ntitle: X\nformat:\n']) {
+      expect(() => HrcpsngFile.decodeSongs(_zip([('official/x.yaml', yaml)])),
+          throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', allOf(contains('official/x.yaml'), contains('format')))),
+          reason: yaml);
+    }
+  });
+
   test('błąd odczytu: opis dla człowieka osobno, klasa i funkcja w toString', () {
     try {
       HrcpsngFile.decodeDrafts(utf8.encode('to nie zip'));

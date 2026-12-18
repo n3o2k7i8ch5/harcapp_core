@@ -182,9 +182,11 @@ class SongDraft{
   }
 
   /// Szkic do edycji istniejącej piosenki — bez przejścia przez mapę.
+  /// Edytor zna tylko format [SongFormat.column]: piosenka w innym formacie
+  /// trafia do niego przeniesiona do kolumny ([SongBody.inColumn]).
   factory SongDraft.fromSong(Song song, {PiosenkomatData? piosenkomatData}){
     final Song(:header, :content) = song;
-    final SongBody body = content.body;
+    final SongBody body = content.body.inColumn;
     final SongPart refrenPart = switch(body.refren){
       // Refren zawsze z wcięciem (`shift = true`).
       final refren? => SongPart(refren.text, refren.chords, true),
@@ -384,8 +386,9 @@ class SongDraft{
     };
   }
 
-  /// [toMap] w JSON — JSON piosenki (jak `songJson` piosenki własnej).
-  String get songJson => jsonEncode(toMap());
+  /// JSON piosenki w zapisie sprzed formatów, jak piosenki własnej
+  /// (`songToJson`, [Song.toLegacyMap]).
+  String get songJson => jsonEncode(toSong().toLegacyMap());
 
   static String correctPartText(String text){
 

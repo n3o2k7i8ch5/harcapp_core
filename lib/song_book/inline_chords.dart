@@ -65,6 +65,8 @@ final class InlineLine{
 
     final StringBuffer text = StringBuffer();
     final List<InlineChordGroup> chords = [];
+    // Miejsce w [line] spacji zabranej przez ostatnią pauzę — nie ma jej w tekście.
+    int takenSpace = -1;
     int i = 0;
     while(i < line.length){
       final String c = line[i];
@@ -80,7 +82,7 @@ final class InlineLine{
       if(close < 0) fail(i, 'nawias bez „]”');
       final String inside = line.substring(i + 1, close);
       if(inside.contains('[')) fail(i, 'nawias w nawiasie');
-      final List<String> names = inside.split(' ').where((s) => s.isNotEmpty).toList();
+      final List<String> names = inside.split(RegExp(r'\s+')).where((s) => s.isNotEmpty).toList();
       if(names.isEmpty) fail(i, 'pusty nawias');
 
       final String? before = i == 0? null: line[i - 1];
@@ -102,9 +104,16 @@ final class InlineLine{
       int next = close + 1;
       if(place == InlineChordPlace.prolonged) next++;
       else if(place == InlineChordPlace.pause){
-        // Pauza zabiera spację za sobą, a na końcu linii — przed sobą.
-        if(after == ' ') next++;
-        else if(before == ' ') _dropLastChar(text);
+        // Pauza zabiera spację za sobą, a na końcu linii (także przed
+        // spacją, która go kończy) — przed sobą.
+        final bool atLineEnd = after == null || (after == ' ' && next + 1 == line.length);
+        if(atLineEnd){
+          next = line.length;
+          if(before == ' ' && takenSpace != i - 1) _dropLastChar(text);
+        }else if(after == ' '){
+          takenSpace = next;
+          next++;
+        }
       }
       chords.add(InlineChordGroup(names, place, text.length));
       i = next;
@@ -208,29 +217,32 @@ final class InlineText{
 }
 
 /// Fragment linii do pokazania: chwyt (albo nic) nad kawałkiem tekstu.
-typedef InlineCell = ({String? chord, String text});
+/// [pause] — chwyt w pauzie: przed tekstem miejsce na znak pauzy.
+typedef InlineCell = ({String? chord, String text, bool pause});
 
-/// Znak pauzy na ekranie — jeden na chwyt w pauzie.
-const String kInlinePauseMark = '·';
 /// Znak przedłużenia głoski na ekranie.
 const String kInlineProlongMark = '_';
 
 /// Linia [line] do pokazania chwytów nad sylabami: kawałki tekstu, każdy
 /// z chwytem, który wchodzi na jego początku (pierwszy kawałek bywa bez).
 /// Przedłużenie pokazane jako [kInlineProlongMark] z chwytem nad nim, pauza —
-/// [kInlinePauseMark] na każdy chwyt. Chwyty przesunięte o [chordShift]
-/// półtonów ([transposeChord]); bez przesunięcia — tak, jak je zapisano.
+/// osobny kawałek ([InlineCell.pause]) na każdy chwyt; spacja przed pauzą
+/// znika, odstęp po obu stronach daje znak pauzy. Chwyty przesunięte
+/// o [chordShift] półtonów ([transposeChord]); bez przesunięcia — tak, jak je
+/// zapisano.
 List<InlineCell> inlineCells(InlineLine line, {int chordShift = 0}){
   String name(String original) => chordShift == 0? original: transposeChord(original, chordShift);
 
   final String text = line.text;
   final List<InlineCell> cells = [];
   String? chord;
+  bool pause = false;
   final StringBuffer piece = StringBuffer();
-  void cut(String? nextChord){
-    if(piece.isNotEmpty || chord != null) cells.add((chord: chord, text: piece.toString()));
+  void cut(String? nextChord, {bool nextPause = false}){
+    if(piece.isNotEmpty || chord != null) cells.add((chord: chord, text: piece.toString(), pause: pause));
     piece.clear();
     chord = nextChord;
+    pause = nextPause;
   }
 
   int at = 0;
@@ -245,13 +257,8 @@ List<InlineCell> inlineCells(InlineLine line, {int chordShift = 0}){
         cut(group.join(' '));
         piece.write(kInlineProlongMark);
       case InlineChordPlace.pause:
-        for(final String n in group){
-          if(piece.isNotEmpty && !piece.toString().endsWith(' ')) piece.write(' ');
-          else if(piece.isEmpty && cells.isNotEmpty && !cells.last.text.endsWith(' ')) piece.write(' ');
-          cut(n);
-          piece.write(kInlinePauseMark);
-        }
-        if(at < text.length && text[at] != ' ') piece.write(' ');
+        if(piece.toString().endsWith(' ')) _dropLastChar(piece);
+        for(final String n in group) cut(n, nextPause: true);
     }
   }
   piece.write(text.substring(at));

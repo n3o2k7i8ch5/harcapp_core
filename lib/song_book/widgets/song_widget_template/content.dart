@@ -12,10 +12,6 @@ class _ContentWidget extends StatelessWidget{
   final ScrollController scrollController;
   final GlobalKey contentCardsKey;
   final GlobalKey scrollviewKey;
-  /// Na słowach — od ich lewego brzegu liczone jest szczypanie.
-  final GlobalKey lyricsKey;
-  /// To samo w widoku z chwytami nad sylabami.
-  final GlobalKey inlineLyricsKey;
 
   DisplayedSong get song => parent.song;
   SongBookSettingsTemplate get settings => parent.settings;
@@ -24,7 +20,7 @@ class _ContentWidget extends StatelessWidget{
   String get chords => song.chords;
   String get lineNum => song.content.lineNumStr;
 
-  const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {required this.lyricsKey, required this.inlineLyricsKey, Key? key}):super(key: key);
+  const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {Key? key}):super(key: key);
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
@@ -34,13 +30,8 @@ class _ContentWidget extends StatelessWidget{
             return Consumer3<TextSizeProvider, ShowChordsProvider, ChordsTrailingProvider>(
                 builder: (context, textSizeProv, showChordsProv, chordsTrailProv, _){
 
-                  // Inny widok — inna szerokość do zmieszczenia.
                   final ChordsView chordsView = Provider.of<ChordsViewProvider>(context).view;
-                  if(textSizeProv.chordsView != chordsView){
-                    textSizeProv.chordsView = chordsView;
-                    textSizeProv.forgetSizes();
-                  }
-
+                  textSizeProv.updateChordsView(song, chordsView, chordsVisible: showChordsProv.showChords);
                   textSizeProv.tryInit(
                       song, constraints.maxWidth,
                       chordsVisible: showChordsProv.showChords
@@ -49,6 +40,8 @@ class _ContentWidget extends StatelessWidget{
                   // Format `inline` z chwytami: chwyty nad sylabami, w tekście,
                   // bez osobnej kolumny (chyba że wybrany widok z kolumną).
                   final bool inlineChords = showChordsProv.showChords && chordsView == ChordsView.inline && song.content.inlineParts != null;
+                  // Na słowach — od ich lewego brzegu liczone jest szczypanie.
+                  final GlobalKey lyricsKey = parent._lyricsKeyFor(inlineChords);
 
                   Widget chordsWidget = Builder(
                       builder: (context){
@@ -102,7 +95,7 @@ class _ContentWidget extends StatelessWidget{
                         children: [...previous, if(current != null) current],
                       ),
                       child: KeyedSubtree(
-                        key: ValueKey(inlineChords),
+                        key: ObjectKey(lyricsKey),
                         child: Row(
                     mainAxisSize: MainAxisSize.max,
                     children: <Widget>[
@@ -118,7 +111,7 @@ class _ContentWidget extends StatelessWidget{
                               builder: (context, _, __) => InlineSongText(
                                 song.content,
                                 song.state.chordShift,
-                                key: inlineLyricsKey,
+                                key: lyricsKey,
                                 textStyle: TextSizeProvider.songTextStyle(
                                   textSizeProv.value,
                                   color: textEnab_(context),

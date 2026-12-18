@@ -92,11 +92,30 @@ void main(){
         expect(InlineLine.parse(line).encode(), line, reason: line);
     });
 
+    test('spacja na końcu linii za pauzą znika; odczyt zapisu daje to samo', (){
+      for(final (String line, String encoded) in [
+        ('a [F] ', 'a [F]'),
+        ('[a] ', '[a]'),
+        ('a [F]  ', 'a [F]  '),
+      ]){
+        final InlineLine parsed = InlineLine.parse(line);
+        expect(parsed.encode(), encoded, reason: line);
+        expect(InlineLine.parse(parsed.encode()), parsed, reason: line);
+      }
+      expect(InlineLine.parse('a [F] ').text, 'a');
+    });
+
+    test('chwyty w nawiasie oddzielone dowolnym odstępem', (){
+      expect(InlineLine.parse('rejs [a\td]').chordNames, ['a', 'd']);
+    });
+
     test('zły zapis — FormatException z nazwą funkcji', (){
       expect(() => InlineLine.parse('źle[a]'), _formatError('InlineLine.parse', 'przyklejony do końca słowa'));
       expect(() => InlineLine.parse('[G][C2] x'), _formatError('InlineLine.parse', 'dwa nawiasy obok siebie'));
       expect(() => InlineLine.parse('re[F]_[C]_js'), _formatError('InlineLine.parse', 'dwa nawiasy na jednym przedłużeniu'));
       expect(() => InlineLine.parse('rejs [a] [d]'), _formatError('InlineLine.parse', 'dwa nawiasy w jednym miejscu'));
+      expect(() => InlineLine.parse('[a] [b]'), _formatError('InlineLine.parse', 'dwa nawiasy w jednym miejscu'));
+      expect(() => InlineLine.parse('x [a] [b]'), _formatError('InlineLine.parse', 'dwa nawiasy w jednym miejscu'));
       expect(() => InlineLine.parse('[]x'), _formatError('InlineLine.parse', 'pusty nawias'));
       expect(() => InlineLine.parse('[a x'), _formatError('InlineLine.parse', 'bez „]”'));
       expect(() => InlineLine.parse('a] x'), _formatError('InlineLine.parse', 'bez „[”'));
@@ -118,39 +137,42 @@ void main(){
   });
 
   group('do pokazania (inlineCells)', (){
-    test('chwyt nad kawałkiem, przedłużenie jako _, pauza jako · na chwyt', (){
+    test('chwyt nad kawałkiem, przedłużenie jako _, pauza — osobny kawałek na chwyt, bez spacji obok', (){
       expect(inlineCells(InlineLine.parse('Bo jeśli [d]to ostatni [B]re[F]_js [a d]')), [
-        (chord: null, text: 'Bo jeśli '),
-        (chord: 'd', text: 'to ostatni '),
-        (chord: 'B', text: 're'),
-        (chord: 'F', text: '_js '),
-        (chord: 'a', text: '· '),
-        (chord: 'd', text: '·'),
+        (chord: null, text: 'Bo jeśli ', pause: false),
+        (chord: 'd', text: 'to ostatni ', pause: false),
+        (chord: 'B', text: 're', pause: false),
+        (chord: 'F', text: '_js', pause: false),
+        (chord: 'a', text: '', pause: true),
+        (chord: 'd', text: '', pause: true),
       ]);
       expect(inlineCells(InlineLine.parse('[a] Czego[F C]_')), [
-        (chord: 'a', text: '· Czego'),
-        (chord: 'F C', text: '_'),
+        (chord: 'a', text: 'Czego', pause: true),
+        (chord: 'F C', text: '_', pause: false),
       ]);
       expect(inlineCells(InlineLine.parse('mieście [C2] - co')), [
-        (chord: null, text: 'mieście '),
-        (chord: 'C2', text: '· - co'),
+        (chord: null, text: 'mieście', pause: false),
+        (chord: 'C2', text: '- co', pause: true),
       ]);
-      expect(inlineCells(InlineLine.parse('bez chwytów')), [(chord: null, text: 'bez chwytów')]);
+      // Znak, który kiedyś oznaczał pauzę, to zwykły tekst.
+      expect(inlineCells(InlineLine.parse('[a]·x')), [(chord: 'a', text: '·x', pause: false)]);
+      expect(inlineCells(InlineLine.parse('bez chwytów')), [(chord: null, text: 'bez chwytów', pause: false)]);
     });
 
     test('transpozycja: każdy chwyt przesunięty, w tym samym miejscu', (){
       // Polska notacja: B to B♭, więc o dwa półtony wyżej — C.
       expect(inlineCells(InlineLine.parse('[d]to [B]re[F C]_js'), chordShift: 2), [
-        (chord: 'e', text: 'to '),
-        (chord: 'C', text: 're'),
-        (chord: 'G D', text: '_js'),
+        (chord: 'e', text: 'to ', pause: false),
+        (chord: 'C', text: 're', pause: false),
+        (chord: 'G D', text: '_js', pause: false),
       ]);
     });
   });
 
   group('format piosenki (SongFormat)', (){
-    test('nazwa i wersja; brak pola — column (zapis sprzed formatów)', (){
-      expect(SongFormat.fromMap(null), SongFormat.column);
+    test('nazwa i wersja; brak pola — column (zapis sprzed formatów), pole bez wartości — błąd', (){
+      expect(Song.fromMap('o!_x', {'title': 'X'}).content.body.format, SongFormat.column);
+      expect(() => Song.fromMap('o!_x', {'title': 'X', 'format': null}), _formatError('SongFormat.fromMap', 'to nie mapa'));
       expect(SongFormat.fromMap({'name': 'column', 'version': 1}), SongFormat.column);
       expect(SongFormat.fromMap({'name': 'inline', 'version': 1}), SongFormat.inline);
       expect(SongFormat.inline.toMap(), {'name': 'inline', 'version': 1});
@@ -224,13 +246,23 @@ void main(){
       expect(song.toLegacyMap().containsKey('format'), isFalse);
       expect(identical(song.inColumn, song), isTrue);
     });
+
+    test('YAML bez pola format albo z pustym polem — błąd z id', (){
+      expect(() => songFromYaml('id: o!_x\ntitle: X\n'), _formatError('songFromYaml', 'o!_x: brak pola format'));
+      expect(() => songFromYaml('id: o!_x\ntitle: X\nformat:\n'), _formatError('songFromYaml', 'o!_x: brak pola format'));
+    });
+
+    test('strofy niezgodne z formatem — asercja w SongBody', (){
+      expect(() => SongBody(format: SongFormat.inline, parts: const [SongStanza('a', 'b')]), throwsA(isA<AssertionError>()));
+      expect(() => SongBody(parts: [SongStanza.inline(InlineText.parse('[a]x'))]), throwsA(isA<AssertionError>()));
+    });
   });
 
   group('inline → column (inColumn, toLegacyMap)', (){
     test('chwyty w kolumnie, zapis sprzed formatów bez pola format; ta sama treść do pokazania', (){
       final Song song = Song.fromMap('o!_sylaby', _inlineSong());
-      final Song lines = song.inColumn;
-      expect(lines.toMap()['format'], {'name': 'column', 'version': 1});
+      final Song column = song.inColumn;
+      expect(column.toMap()['format'], {'name': 'column', 'version': 1});
       final Map<String, Object?> map = song.toLegacyMap();
       expect(map.containsKey('format'), isFalse);
       expect(map['refren'], {'text': 'Proszę, dowiedz się\nCzemu jest mi tutaj aż tak źle', 'chords': 'B\nF d a', 'shift': true});
@@ -239,11 +271,11 @@ void main(){
         {'refren': 2},
         {'text': '', 'chords': 'G C2 G C2', 'shift': false},
       ]);
-      expect(lines.content.text, song.content.text);
-      expect(lines.content.chords, song.content.chords);
-      expect(lines.header.title, song.header.title);
+      expect(column.content.text, song.content.text);
+      expect(column.content.chords, song.content.chords);
+      expect(column.header.title, song.header.title);
       // Stara apka czyta to jak każdą piosenkę.
-      expect(Song.fromMap('o!_sylaby', jsonDecode(jsonEncode(map)) as Map).sameAs(lines), isTrue);
+      expect(Song.fromMap('o!_sylaby', jsonDecode(jsonEncode(map)) as Map).sameAs(column), isTrue);
     });
 
     test('edytor dostaje format column', (){

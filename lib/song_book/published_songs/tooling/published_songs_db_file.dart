@@ -9,7 +9,6 @@ import '../../../values/people/contributor_ref.dart';
 import '../../../values/people/email.dart';
 import '../../song.dart';
 import '../../song_map_keys.dart';
-import '../../db/song_rows.dart';
 import '../../db/song_search_index.dart';
 import '../db/published_songs_db.dart';
 import 'published_songs_yaml.dart';
@@ -47,8 +46,7 @@ class PublishedSongsDbFile{
   ///   dodającej nie jest w postaci [normalizedEmail] ([SongFileError]);
   /// - piosenka odczytana z gotowej bazy nie jest tą z YAML-a ([StateError]).
   static Future<void> build(PublishedSongsYaml yaml, String path) async {
-    final List<Song> songs = [];
-    final List<SongRows> rows = [];
+    final List<(Song, int)> songs = [];
     for(final pool in [yaml.official, yaml.hidden])
       for(final (i, (id, song)) in pool.indexed){
         final Song parsed;
@@ -59,8 +57,7 @@ class PublishedSongsDbFile{
         }
         if(publishedSongError(song, parsed) case final error?)
           throw SongFileError(PublishedSongsYaml.pathOf(id), error);
-        songs.add(parsed);
-        rows.add(songRows(parsed, position: i));
+        songs.add((parsed, i));
       }
 
     final File file = File(path);
@@ -68,15 +65,12 @@ class PublishedSongsDbFile{
     file.parent.createSync(recursive: true);
     final PublishedSongsDb db = PublishedSongsDb(NativeDatabase(file));
     try {
-      await db.batch((b){
-        insertSongRows(b, db.songTables, rows);
-        b.insertAll(db.songFormats, songs.map(songFormatRow));
-      });
+      await db.batch((b) => insertPublishedSongs(b, db, songs));
       await optimizeSongSearchIndex(db.songTables);
     } finally {
       await db.close();
     }
-    await _verify(path, songs);
+    await _verify(path, [for(final (song, _) in songs) song]);
   }
 
   /// Każda piosenka z bazy (cała i sam nagłówek ze spisu), czytana tym samym

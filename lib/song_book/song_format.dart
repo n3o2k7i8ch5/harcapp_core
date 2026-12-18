@@ -27,14 +27,13 @@ enum SongFormat{
     SongKeys.PARAM_FORMAT_VERSION: version,
   };
 
-  /// Format z pola `format` piosenki ([map] — jego wartość). Brak pola —
-  /// [column]: tak zapisywały piosenki wszystkie apki sprzed formatów (JSON
-  /// piosenek własnych, kody QR, stary `.hrcpsng`); YAML pola wymaga
-  /// (`songFromYaml`). Nieznana nazwa albo wersja — [FormatException]:
-  /// piosenki w formacie, którego ta wersja apki nie zna, nie da się pokazać
-  /// dobrze.
+  /// Format z wartości [map] pola `format` piosenki. Bez pola piosenka jest
+  /// w [column] — tak zapisywały je wszystkie apki sprzed formatów (JSON
+  /// piosenek własnych, kody QR, stary `.hrcpsng`; `SongBody.fromSongMap`);
+  /// YAML pola wymaga (`songFromYaml`). Pole bez mapy, nieznana nazwa albo
+  /// wersja — [FormatException]: piosenki w formacie, którego ta wersja apki
+  /// nie zna, nie da się pokazać dobrze.
   static SongFormat fromMap(Object? map){
-    if(map == null) return column;
     if(map is! Map) throw FormatException('SongFormat.fromMap: pole „${SongKeys.PARAM_FORMAT}” to nie mapa: $map');
     final Object? name = map[SongKeys.PARAM_FORMAT_NAME];
     final Object? version = map[SongKeys.PARAM_FORMAT_VERSION];

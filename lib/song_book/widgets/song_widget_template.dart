@@ -269,18 +269,29 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   TextSizeProvider get textSizeProvider => _textSizeProvider!;
   late GlobalKey scrollviewKey;
   late GlobalKey contentCardsKey;
-  /// Słowa piosenki (bez chwytów i numerów linii) — w widoku z chwytami
-  /// w kolumnie i nad sylabami osobno: przy przełączaniu widoków przez
-  /// chwilę są oba.
-  late GlobalKey _lyricsKey;
-  late GlobalKey _inlineLyricsKey;
+  /// Słowa piosenki (bez chwytów i numerów linii) w obecnym widoku. Każda
+  /// zmiana widoku dostaje nowy klucz: znikający widok przez chwilę zostaje
+  /// na ekranie (przenikanie) ze swoim, także przy szybkim przełączaniu tam
+  /// i z powrotem.
+  GlobalKey _lyricsKey = GlobalKey();
+  /// Czy [_lyricsKey] jest na słowach z chwytami nad sylabami.
+  bool? _lyricsInline;
+
+  /// [_lyricsKey] dla widoku z chwytami nad sylabami ([inline]) albo bez.
+  GlobalKey _lyricsKeyFor(bool inline){
+    if(_lyricsInline != inline){
+      if(_lyricsInline != null) _lyricsKey = GlobalKey();
+      _lyricsInline = inline;
+    }
+    return _lyricsKey;
+  }
 
   late bool tapScrolling;
 
   /// Lewy brzeg słów na ekranie — od niego liczone jest szczypanie; `null`
   /// przed ułożeniem treści.
   double? get _lyricsLeft{
-    final RenderObject? box = (_inlineLyricsKey.currentContext ?? _lyricsKey.currentContext)?.findRenderObject();
+    final RenderObject? box = _lyricsKey.currentContext?.findRenderObject();
     return box is RenderBox && box.hasSize? box.localToGlobal(Offset.zero).dx: null;
   }
 
@@ -314,8 +325,6 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     controller.addListener(_notify);
     scrollviewKey = GlobalKey();
     contentCardsKey = GlobalKey();
-    _lyricsKey = GlobalKey();
-    _inlineLyricsKey = GlobalKey();
     tapScrolling = false;
     super.initState();
   }
@@ -434,7 +443,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
                 _ButtonsWidget(this, contentCardsKey, pinching: pinching),
 
-                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, lyricsKey: _lyricsKey, inlineLyricsKey: _inlineLyricsKey, key: contentCardsKey),
+                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, key: contentCardsKey),
 
                 if(song.content.releaseDate != null)
                   Padding(

@@ -7,7 +7,7 @@ import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:harcapp_core/song_book/settings.dart';
 import 'package:harcapp_core/song_book/displayed_song.dart';
-import 'package:harcapp_core/song_book/widgets/inline_song_text.dart';
+import 'package:harcapp_core/song_book/widgets/inline_song_layout.dart';
 import 'package:provider/provider.dart';
 
 class HarcAppSongBook extends StatelessWidget{
@@ -161,7 +161,24 @@ class TextSizeProvider extends ChangeNotifier{
 
   /// Widok chwytów piosenek `inline` ([ChordsViewProvider]) — od niego
   /// zależy, co ma się zmieścić.
-  ChordsView chordsView = ChordsView.inline;
+  ChordsView get chordsView => _chordsView;
+  ChordsView _chordsView = ChordsView.inline;
+
+  /// Nowy widok chwytów [view]. Piosenka `inline` ([song]) mieści się wtedy
+  /// inaczej: rozmiar dla obecnej szerokości od nowa — od wybranego ręcznie,
+  /// więc po powrocie do poprzedniego widoku wraca i on; dla innych szerokości
+  /// przy ich ułożeniu. Bez powiadomienia — do wołania w trakcie budowania,
+  /// przed [tryInit].
+  void updateChordsView(DisplayedSong song, ChordsView view, {required bool chordsVisible}){
+    if(view == _chordsView) return;
+    _chordsView = view;
+    if(song.content.inlineParts == null || _value.isEmpty) return;
+    final double? wanted = _wantedValue[_maxWidth];
+    forgetSizes();
+    if(wanted == null) return;
+    _value[_maxWidth] = calculate(_maxWidth, _textScaler, song, chordsVisible: chordsVisible, initSize: wanted);
+    _wantedValue[_maxWidth] = wanted;
+  }
 
   TextSizeProvider(TextScaler textScaler, {bool cacheSizes = true}){
     _value = {};
@@ -241,8 +258,12 @@ class TextSizeProvider extends ChangeNotifier{
   }
 
   /// [fits] dla piosenki [song] ([_songWraps]).
-  static double fitsSong(double maxWidth, TextScaler textScaler, DisplayedSong song, double fontSize, {required bool chordsVisible, required ChordsView chordsView}){
-    bool wrapsAt(double size) => _songWraps(maxWidth, textScaler, song, size, chordsVisible: chordsVisible, chordsView: chordsView);
+  static double fitsSong(double maxWidth, TextScaler textScaler, DisplayedSong song, double fontSize, {required bool chordsVisible, required ChordsView chordsView}) =>
+      _fitScale(fontSize, (size) => _songWraps(maxWidth, textScaler, song, size, chordsVisible: chordsVisible, chordsView: chordsView));
+
+  /// Ułamek [fontSize], w którym tekst się mieści ([wrapsAt] — czy się
+  /// zawija): w dół co [fontSizeStep], nie poniżej [Dimen.textSizeLimit].
+  static double _fitScale(double fontSize, bool Function(double size) wrapsAt){
     if(!wrapsAt(fontSize)) return 1;
     double size = fontSize;
     while(size - fontSizeStep >= Dimen.textSizeLimit && wrapsAt(size)) size -= fontSizeStep;
@@ -265,14 +286,9 @@ class TextSizeProvider extends ChangeNotifier{
         fontSize: fontSize,
       );
 
-    final double numsWidth = _unconstrainedWidth(
-      song.content.lineNumStr,
-      songTextStyle(min(fontSize, Dimen.textSizeTiny)),
-      textScaler,
-    );
     final double width = InlineSongLayout.of(song.content, song.state.chordShift, songTextStyle(fontSize), textScaler).width;
     // 1 px: zaokrąglenie TextPainter vs Text.
-    return width > maxWidth - _buttonHPad(true) - numsWidth - 1;
+    return width > maxWidth - _buttonHPad(true) - _numsWidth(song.content.lineNumStr, fontSize, textScaler) - 1;
   }
 
   /// Liczy od szerokości kolumny z [tryInit], nie od szerokości ekranu.
@@ -301,6 +317,10 @@ class TextSizeProvider extends ChangeNotifier{
     return width;
   }
 
+  /// Szerokość kolumny numerów linii [nums] przy tekście w rozmiarze [fontSize].
+  static double _numsWidth(String nums, double fontSize, TextScaler textScaler) =>
+      _unconstrainedWidth(nums, songTextStyle(min(fontSize, Dimen.textSizeTiny)), textScaler);
+
   static bool _wraps(String text, TextStyle style, TextScaler textScaler, double maxWidth) {
     if (text.isEmpty) return false;
     if (maxWidth <= 0) return true;
@@ -322,11 +342,7 @@ class TextSizeProvider extends ChangeNotifier{
   }) {
     final style = songTextStyle(fontSize);
     final chordsWidth = chords == null ? 0.0 : _unconstrainedWidth(chords, style, textScaler);
-    final numsWidth = _unconstrainedWidth(
-      nums,
-      songTextStyle(min(fontSize, Dimen.textSizeTiny)),
-      textScaler,
-    );
+    final numsWidth = _numsWidth(nums, fontSize, textScaler);
     // 1 px: zaokrąglenie TextPainter vs Text.
     final lyricsMax = maxWidth
         - (horizontalPadding ?? _buttonHPad(true) + _buttonHPad(chords != null))
@@ -336,25 +352,20 @@ class TextSizeProvider extends ChangeNotifier{
     return _wraps(text, style, textScaler, lyricsMax);
   }
 
-  /// [horizontalPadding] is all the room around and between the words and the
-  /// chords; by default that of the song book's page.
-  static double fits(double maxWidth, TextScaler textScaler, String text, String? chords, String nums, double fontSize, {double? horizontalPadding}){
-    bool wrapsAt(double size) => _lyricsWrap(
-      maxWidth: maxWidth,
-      textScaler: textScaler,
-      text: text,
-      chords: chords,
-      nums: nums,
-      fontSize: size,
-      horizontalPadding: horizontalPadding,
-    );
-    if (!wrapsAt(fontSize)) return 1;
-
-    double size = fontSize;
-    while (size - fontSizeStep >= Dimen.textSizeLimit && wrapsAt(size)) size -= fontSizeStep;
-
-    return size / fontSize;
-  }
+  /// Ułamek [fontSize], w którym tekst [text] z kolumną chwytów [chords]
+  /// i numerów [nums] mieści się na szerokość [maxWidth].
+  /// [horizontalPadding] — całe miejsce wokół i między słowami a chwytami;
+  /// domyślnie jak na stronie śpiewnika.
+  static double fits(double maxWidth, TextScaler textScaler, String text, String? chords, String nums, double fontSize, {double? horizontalPadding}) =>
+      _fitScale(fontSize, (size) => _lyricsWrap(
+        maxWidth: maxWidth,
+        textScaler: textScaler,
+        text: text,
+        chords: chords,
+        nums: nums,
+        fontSize: size,
+        horizontalPadding: horizontalPadding,
+      ));
 
 
 }
