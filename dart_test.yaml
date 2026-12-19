@@ -1,0 +1,5 @@
+# Testy, które nie lecą przy zwykłym `flutter test` ani w CI (test/README.md):
+# - `@Tags(['slow'])` — wolne. Ręcznie: flutter test --run-skipped --tags slow
+tags:
+  slow:
+    skip: "Wolny test — tylko ręcznie: flutter test --run-skipped --tags slow"
