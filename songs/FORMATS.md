@@ -104,10 +104,3 @@ Pauza zabiera jedną spację obok siebie: tę za sobą, a na końcu linii tę pr
 **Nazwy chwytów** są takie jak w `column`: polska notacja (`a` moll, `B` to B♭). Transpozycja przesuwa każdy chwyt na swoim miejscu.
 
 **Format `column` z `inline`:** tekst to linie bez nawiasów i bez `_`. Chwyty linii to chwyty z jej nawiasów po kolei, razem z pauzą na końcu linii.
-
-**Tak to wyświetla apka:** chwyt stoi nad sylabą, na której wchodzi, a pauza to mała nutka pod chwytem. Można też przełączyć widok na chwyty w kolumnie.
-
-```
-         d          B F   a d
-Bo jeśli to ostatni re_js ♪ ♪
-```
