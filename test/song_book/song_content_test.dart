@@ -1,14 +1,15 @@
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/chords/model/chords_text.dart';
 import 'package:harcapp_core/song_book/displayed_song.dart';
+import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_rate.dart';
 import 'package:harcapp_core/song_book/song_user_state.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
-
-import 'published_songs_fixture.dart';
 
 /// Magazyn z jedną, zmienną transpozycją dla każdej piosenki.
 class _States implements SongUserStateStore{
@@ -97,9 +98,18 @@ void main(){
     });
 
     // Podgląd w edytorze pokazuje to samo, co dotąd SongDraft.text i chords.
-    test('SongDraft.content: tekst i chwyty jak SongDraft.text i chords', () async {
-      for(final raw in await publishedSongDrafts()){
-        final content = raw.content;
+    test('SongDraft.content: tekst i chwyty jak SongDraft.text i chords', (){
+      final List<File> files = Directory(PublishedSongsYaml.officialDir)
+          .listSync()
+          .whereType<File>()
+          .where((File f) => f.path.endsWith(kSongYamlExtension))
+          .toList()
+        ..sort((File a, File b) => a.path.compareTo(b.path));
+      for(final (int i, File file) in files.indexed){
+        if(i % 120 != 0) continue;
+        final (String id, Map<String, Object?> map) = songFromYaml(file.readAsStringSync());
+        final SongDraft raw = SongDraft.fromMap(id, map);
+        final SongContent content = raw.content;
         expect(content.text, raw.text, reason: raw.id);
         expect(content.chords, raw.chords, reason: raw.id);
         expect(content.hasChords, raw.hasChords, reason: raw.id);

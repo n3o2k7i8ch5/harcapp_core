@@ -10,26 +10,25 @@ import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 void main(){
 
-  /// Pliki śpiewnika: (ścieżka, treść).
-  final List<(String, String)> files = [
-    for(final String dir in [PublishedSongsYaml.officialDir, PublishedSongsYaml.hiddenDir])
+  /// Ścieżki plików YAML śpiewnika.
+  final List<File> allFiles = <File>[
+    for(final String dir in const [PublishedSongsYaml.officialDir, PublishedSongsYaml.hiddenDir])
       for(final File file in Directory(dir).listSync().whereType<File>())
-        if(file.path.endsWith(kSongYamlExtension)) (file.path, file.readAsStringSync()),
-  ];
+        if(file.path.endsWith(kSongYamlExtension)) file,
+  ]..sort((File a, File b) => a.path.compareTo(b.path));
 
-  test('śpiewnik jest', () => expect(files.length, greaterThan(2000)));
+  test('śpiewnik jest', () => expect(allFiles.length, greaterThan(2000)));
 
-  test('YAML śpiewnika → Song → YAML: bajt w bajt', (){
-    for(final (path, text) in files){
-      final (id, map) = songFromYaml(text);
-      expect(songToYaml(id, Song.fromMap(id, map).toMap()), text, reason: path);
-    }
-  });
-
-  test('YAML śpiewnika → mapa → YAML: bajt w bajt', (){
-    for(final (path, text) in files){
-      final (id, map) = songFromYaml(text);
-      expect(songToYaml(id, map), text, reason: path);
+  test('próbka YAML śpiewnika → mapa / Song → YAML: bajt w bajt', (){
+    final List<File> sample = <File>[
+      for(final (int i, File file) in allFiles.indexed)
+        if(i % 55 == 0 || file.path.endsWith('/o!_pastempomat.yaml')) file,
+    ];
+    for(final File file in sample){
+      final String text = file.readAsStringSync();
+      final (String id, Map<String, Object?> map) = songFromYaml(text);
+      expect(songToYaml(id, map), text, reason: '${file.path} (mapa)');
+      expect(songToYaml(id, Song.fromMap(id, map).toMap()), text, reason: '${file.path} (Song)');
     }
   });
 

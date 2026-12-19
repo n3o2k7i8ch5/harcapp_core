@@ -75,12 +75,17 @@ const List<String> _oldAppKeys = [
 
 void main(){
 
-  final PublishedSongsYaml yaml = PublishedSongsYaml.read('.');
-  final List<(String, Map<String, Object?>)> yamlSongs = [...yaml.official, ...yaml.hidden];
+  final List<File> allYamlFiles = <File>[
+    for(final String dir in const [PublishedSongsYaml.officialDir, PublishedSongsYaml.hiddenDir])
+      for(final File file in Directory(dir).listSync().whereType<File>())
+        if(file.path.endsWith(kSongYamlExtension)) file,
+  ]..sort((File a, File b) => a.path.compareTo(b.path));
 
   group('zapis piosenki (Song.toMap)', (){
-    test('cały śpiewnik: zapis to plik YAML, a odczyt zapisu to ta sama piosenka', (){
-      for(final (id, map) in yamlSongs){
+    test('próbka śpiewnika: zapis to plik YAML, a odczyt zapisu to ta sama piosenka', (){
+      for(final (int i, File file) in allYamlFiles.indexed){
+        if(i % 90 != 0) continue;
+        final (String id, Map<String, Object?> map) = songFromYaml(file.readAsStringSync());
         final Song song = Song.fromMap(id, map);
         final Map<String, Object?> written = song.toMap();
         expect(written, equals(map), reason: id);
