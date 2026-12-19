@@ -1,3 +1,4 @@
+import 'package:flutter/scheduler.dart';
 import 'package:flutter/widgets.dart';
 
 /// Fades out the edges of a scroll view, on the sides where there is more to
@@ -53,31 +54,42 @@ class ScrollEdgeFade extends StatefulWidget {
 }
 
 class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
-  static const Duration _fade = Duration(milliseconds: 150);
+  /// How strong the fade is beyond the left/top edge, and beyond the
+  /// right/bottom one (0..1): full once there is [ScrollEdgeFade.extent] more
+  /// to scroll to, less as the edge comes. It follows the scroll offset
+  /// itself — a fade animated on its own lags behind a fast fling and cuts the
+  /// content off.
+  double _start = 0;
+  double _end = 0;
 
-  /// Whether there is more to scroll to beyond the left/top edge, and beyond
-  /// the right/bottom one.
-  bool _beyondStart = false;
-  bool _beyondEnd = false;
+  double _strength(double extent) =>
+      (extent / widget.extent).clamp(0.0, 1.0);
 
   bool _update(ScrollMetrics m, int depth) {
     if (depth != 0 || m.axis != widget.axis) return false;
     // The content before the viewport lies beyond the start of a normal
     // scroll view, beyond its end when reversed.
-    final before = m.extentBefore > 1;
-    final after = m.extentAfter > 1;
+    final before = _strength(m.extentBefore);
+    final after = _strength(m.extentAfter);
     final reversed = axisDirectionIsReversed(m.axisDirection);
-    final beyondStart = reversed ? after : before;
-    final beyondEnd = reversed ? before : after;
-    if (beyondStart == _beyondStart && beyondEnd == _beyondEnd) return false;
-    // Notifications may arrive while the tree is being built.
-    WidgetsBinding.instance.addPostFrameCallback((_) {
+    final start = reversed ? after : before;
+    final end = reversed ? before : after;
+    if (start == _start && end == _end) return false;
+    void apply() {
       if (!mounted) return;
       setState(() {
-        _beyondStart = beyondStart;
-        _beyondEnd = beyondEnd;
+        _start = start;
+        _end = end;
       });
-    });
+    }
+    // Scrolling by a finger or a fling — right in this frame; notifications
+    // sent while the tree is being built or laid out — after it.
+    if (SchedulerBinding.instance.schedulerPhase ==
+        SchedulerPhase.persistentCallbacks) {
+      SchedulerBinding.instance.addPostFrameCallback((_) => apply());
+    } else {
+      apply();
+    }
     return false;
   }
 
@@ -90,12 +102,12 @@ class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
     clipBehavior: widget.clipBehavior,
     children: [
       widget.child,
-      _edge(color, start: true, shown: _beyondStart),
-      _edge(color, start: false, shown: _beyondEnd),
+      _edge(color, start: true, strength: _start),
+      _edge(color, start: false, strength: _end),
     ],
   );
 
-  Widget _edge(Color color, {required bool start, required bool shown}) {
+  Widget _edge(Color color, {required bool start, required double strength}) {
     final horizontal = _horizontal;
     final from =
         horizontal
@@ -113,9 +125,8 @@ class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
       width: horizontal ? widget.extent : null,
       height: horizontal ? null : widget.extent,
       child: IgnorePointer(
-        child: AnimatedOpacity(
-          opacity: shown ? 1 : 0,
-          duration: _fade,
+        child: Opacity(
+          opacity: strength,
           child: DecoratedBox(
             decoration: BoxDecoration(
               gradient: LinearGradient(
@@ -137,26 +148,15 @@ class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
   /// goes around it.
   final GlobalKey _contentKey = GlobalKey();
 
-  Widget _contentFading() => TweenAnimationBuilder<double>(
-    tween: Tween(end: _beyondStart ? 1 : 0),
-    duration: _fade,
-    builder:
-        (context, start, child) => TweenAnimationBuilder<double>(
-          tween: Tween(end: _beyondEnd ? 1 : 0),
-          duration: _fade,
-          builder:
-              (context, end, child) =>
-                  start == 0 && end == 0
-                      ? child!
-                      : ShaderMask(
-                        blendMode: BlendMode.dstIn,
-                        shaderCallback: (bounds) => _mask(bounds, start, end),
-                        child: child,
-                      ),
-          child: child,
-        ),
-    child: KeyedSubtree(key: _contentKey, child: widget.child),
-  );
+  Widget _contentFading() {
+    final Widget child = KeyedSubtree(key: _contentKey, child: widget.child);
+    if (_start == 0 && _end == 0) return child;
+    return ShaderMask(
+      blendMode: BlendMode.dstIn,
+      shaderCallback: (bounds) => _mask(bounds, _start, _end),
+      child: child,
+    );
+  }
 
   /// Opaque in the middle, fading out over [ScrollEdgeFade.extent] at the
   /// start and the end, as much as [start] and [end] (0..1) say.

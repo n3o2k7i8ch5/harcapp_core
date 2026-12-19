@@ -20,8 +20,8 @@ Widget row(double content) => MaterialApp(
 
 /// The fades, left then right, by how visible they are.
 List<double> fades(WidgetTester tester) => [
-  for (final o in tester.widgetList<AnimatedOpacity>(
-    find.byType(AnimatedOpacity),
+  for (final o in tester.widgetList<Opacity>(
+    find.descendant(of: find.byType(ScrollEdgeFade), matching: find.byType(Opacity)),
   ))
     o.opacity,
 ];
@@ -42,6 +42,47 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(fades(tester), [1, 0]);
+  });
+
+  testWidgets('the fade follows the scroll offset, in the same frame', (
+    tester,
+  ) async {
+    await tester.pumpWidget(row(300));
+    await tester.pumpAndSettle();
+
+    // A finger: the fade at once, as strong as how far there is to go back.
+    final TestGesture gesture = await tester.startGesture(
+      tester.getCenter(find.byType(SingleChildScrollView)),
+    );
+    await gesture.moveBy(const Offset(-10, 0));
+    await gesture.moveBy(const Offset(-10, 0));
+    await tester.pump();
+    final ScrollPosition position =
+        tester.state<ScrollableState>(find.byType(Scrollable)).position;
+    expect(
+      fades(tester)[0],
+      moreOrLessEquals((position.extentBefore / 28).clamp(0.0, 1.0)),
+    );
+    expect(fades(tester)[0], inExclusiveRange(0, 1));
+    await gesture.moveBy(const Offset(-30, 0));
+    await tester.pump();
+    expect(fades(tester)[0], 1);
+    await gesture.up();
+    await tester.pumpAndSettle();
+
+    // A fling back: no frame where the fade lags behind the offset.
+    await tester.fling(
+      find.byType(SingleChildScrollView),
+      const Offset(300, 0),
+      2000,
+    );
+    for (int i = 0; i < 30; i++) {
+      await tester.pump(const Duration(milliseconds: 16));
+      expect(
+        fades(tester)[0],
+        moreOrLessEquals((position.extentBefore / 28).clamp(0.0, 1.0)),
+      );
+    }
   });
 
   testWidgets('nothing fades when everything fits', (tester) async {
