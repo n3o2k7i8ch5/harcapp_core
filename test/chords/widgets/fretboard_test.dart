@@ -18,43 +18,55 @@ Widget app(Widget child) => OKToast(
 );
 
 void main() {
-  testWidgets('a fretboard draws every chord of every instrument', (
-    tester,
+  testWidgets('gryf rysuje każdy chwyt każdego instrumentu', (
+    WidgetTester tester,
   ) async {
-    final all = [
-      for (final l in GChord.chordDrawableMap.values)
-        for (final c in l) (c, InstrumentType.GUITAR),
-      for (final c in UChord.chordDrawableMap.values)
+    final List<(Chord, InstrumentType)> all = <(Chord, InstrumentType)>[
+      for (final List<GChord> l in GChord.chordDrawableMap.values)
+        for (final GChord c in l) (c, InstrumentType.GUITAR),
+      for (final UChord c in UChord.chordDrawableMap.values)
         (c, InstrumentType.UKULELE),
-      for (final c in MChord.chordDrawableMap.values)
+      for (final MChord c in MChord.chordDrawableMap.values)
         (c, InstrumentType.MANDOLIN),
     ];
-    for (final (chord, instrument) in all) {
-      await tester.pumpWidget(
-        app(Fretboard(height: 144, instrument: instrument, chord: chord)),
-      );
-      expect(tester.takeException(), isNull, reason: chord.name);
-    }
-  });
+    // Duży widok, żeby każdy gryf w [Wrap] został ułożony i narysowany w jednej klatce.
+    tester.view.physicalSize = const Size(2400, 4000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
 
-  testWidgets('an empty fretboard draws', (tester) async {
-    await tester.pumpWidget(app(Fretboard(height: 144, instrument: InstrumentType.GUITAR)));
+    await tester.pumpWidget(
+      app(
+        Wrap(
+          children: <Widget>[
+            for (final (Chord chord, InstrumentType instrument) in all)
+              Fretboard(height: 144, instrument: instrument, chord: chord),
+          ],
+        ),
+      ),
+    );
+    expect(find.byType(Fretboard), findsNWidgets(all.length));
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('playable fretboard shows fingerings and moves between them', (
-    tester,
+  testWidgets('pusty gryf się rysuje', (WidgetTester tester) async {
+    await tester.pumpWidget(
+      app(Fretboard(height: 144, instrument: InstrumentType.GUITAR)),
+    );
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('interaktywny gryf pokazuje chwyty i przełącza warianty', (
+    WidgetTester tester,
   ) async {
-    var variant = 0;
+    int variant = 0;
     Widget board() => app(
       StatefulBuilder(
-        builder:
-            (context, setState) => PlayableFretboard(
-              instrument: InstrumentType.GUITAR,
-              variants: GChord.chordDrawableMap['C']!,
-              variant: variant,
-              onVariantChanged: (v) => setState(() => variant = v),
-            ),
+        builder: (BuildContext context, StateSetter setState) => PlayableFretboard(
+          instrument: InstrumentType.GUITAR,
+          variants: GChord.chordDrawableMap['C']!,
+          variant: variant,
+          onVariantChanged: (int v) => setState(() => variant = v),
+        ),
       ),
     );
     await tester.pumpWidget(board());
@@ -65,12 +77,12 @@ void main() {
     await tester.pumpAndSettle();
     expect(variant, 1);
 
-    // The dialog form, flush, with no chord at all.
+    // Wersja dialogowa, bez wcięć i bez wariantów chwytu.
     await tester.pumpWidget(
       app(
         const PlayableFretboard(
           instrument: InstrumentType.UKULELE,
-          variants: [],
+          variants: <Chord>[],
           flush: true,
         ),
       ),

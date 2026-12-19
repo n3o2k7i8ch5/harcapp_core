@@ -77,30 +77,30 @@ void main() {
     );
   });
 
-  test('every sound has a file', () {
-    for (final (c, type) in allChords())
-      for (final (midi, asset) in recordings(c, type)) {
+  test('każdy dźwięk ma plik na dysku i wczytuje się z zasobów paczki', () async {
+    final Set<String> assets = <String>{};
+    for (final (Chord c, InstrumentType type) in allChords()) {
+      for (final (int midi, String asset) in recordings(c, type)) {
         expect(asset, startsWith(package), reason: '${c.name} $midi');
-        expect(
-          File(asset.substring(package.length)).existsSync(),
-          isTrue,
-          reason: '${c.name} $midi',
-        );
+        assets.add(asset);
       }
-  });
-
-  test('every sound loads from the bundle by its name', () async {
-    // Only what the pubspec declares is in the bundle.
-    final assets = {
-      for (final (c, type) in allChords())
-        for (final (_, asset) in recordings(c, type)) asset,
-    };
-    for (final asset in assets)
+    }
+    expect(assets, isNotEmpty);
+    for (final String asset in assets) {
+      expect(
+        File(asset.substring(package.length)).existsSync(),
+        isTrue,
+        reason: asset,
+      );
+    }
+    // W paczce dostępne jest tylko to, co deklaruje pubspec.
+    for (final String asset in assets) {
       expect(
         (await rootBundle.load(asset)).lengthInBytes,
         isPositive,
         reason: asset,
       );
+    }
   });
 
   test('a mandolin string sounds twice, a hair apart', () {
