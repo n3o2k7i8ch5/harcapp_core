@@ -415,7 +415,8 @@ void main(){
       final double size = fontSize(tester);
       final int count = steps.length;
       await tester.tap(find.byIcon(MdiIcons.close), pointer: 2);
-      await settleHidden(tester);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 400));
       expect(sizeBar(), findsNothing);
       expect((steps.length, fontSize(tester)), (count, size));
       await finger.up();
@@ -532,8 +533,8 @@ void main(){
 
       final TestGesture finger = await press(tester);
       await tester.pump(kLongPressTimeout);
-      await tester.pump(const Duration(milliseconds: 100));
-      await tester.pump(const Duration(milliseconds: 100));
+      // Rozbieg bębna (300 ms = 3 kroki powtarzania po 100 ms).
+      for(int i = 0; i < 3; i++) await tester.pump(const Duration(milliseconds: 100));
       final List<double> moves = <double>[];
       double last = shown();
       for(int t = 0; t < 600; t += 20){
