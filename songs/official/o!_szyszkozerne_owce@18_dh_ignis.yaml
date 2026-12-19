@@ -27,6 +27,9 @@ contributor_data:
 tags:
   - "#Humorystyczne"
   - "#Przeróbki"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Moje szyszki gdzieś zniknęły

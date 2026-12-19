@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#OMiłości"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Na głowie kwietny ma wianek

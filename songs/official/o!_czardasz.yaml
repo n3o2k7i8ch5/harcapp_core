@@ -26,6 +26,9 @@ tags:
   - "#PiosenkiŚrodowisk"
   - "#Spokojne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I zatoczmy kręgiem w koło

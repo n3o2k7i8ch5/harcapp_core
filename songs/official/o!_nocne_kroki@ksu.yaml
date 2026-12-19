@@ -24,6 +24,9 @@ tags:
   - "#Historyczne"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Co to, kto to, czy to sen czy jawa

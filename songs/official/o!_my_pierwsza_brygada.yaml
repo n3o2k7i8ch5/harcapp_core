@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Historyczne"
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     My pierwsza brygada

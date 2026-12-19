@@ -16,6 +16,9 @@ contributor_data: null
 tags:
   - "#Spokojne"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Chodź, proszę, ze mną tam

@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#PiosenkiŚrodowisk"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Może nie jesteśmy silni

@@ -20,6 +20,9 @@ add_pers:
     user_key_ref: null
 contributor_data: null
 tags: []
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Sto lat, sto lat niech żyją, żyją nam

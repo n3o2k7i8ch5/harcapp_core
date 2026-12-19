@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#Historyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A my Wilno zdobędziemy

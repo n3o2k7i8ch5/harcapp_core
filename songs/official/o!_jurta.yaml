@@ -32,6 +32,9 @@ tags:
   - "#PiosenkiŚrodowisk"
   - "#Refleksyjne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Każdy świt to początek nowych dróg

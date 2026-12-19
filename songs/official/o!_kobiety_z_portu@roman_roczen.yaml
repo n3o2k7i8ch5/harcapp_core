@@ -26,6 +26,9 @@ tags:
   - "#OMiłości"
   - "#Refleksyjne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A nasze kobiety w porcie są

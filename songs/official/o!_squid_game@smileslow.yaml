@@ -31,6 +31,9 @@ tags:
   - "#Religijne"
   - "#Spokojne"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Squid game, game, game, game

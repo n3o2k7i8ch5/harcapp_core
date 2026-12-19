@@ -16,6 +16,9 @@ tags:
   - "#DlaDzieci"
   - "#ZBajek"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bo już nie czuję rytmu

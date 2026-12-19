@@ -16,6 +16,9 @@ tags:
   - "#Angielski"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Lady, running down to the riptide

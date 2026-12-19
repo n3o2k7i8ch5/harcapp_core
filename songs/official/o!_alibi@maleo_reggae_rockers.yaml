@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#OMiłości"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie będę tłumaczył się jak winny ktoś

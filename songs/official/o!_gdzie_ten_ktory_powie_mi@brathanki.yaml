@@ -26,6 +26,9 @@ tags:
   - "#OMiłości"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Gdzie ten, który powie mi

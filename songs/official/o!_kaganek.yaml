@@ -23,6 +23,9 @@ tags:
   - "#Harcerskie"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Każdy z nas szuka gdzieś swego światła

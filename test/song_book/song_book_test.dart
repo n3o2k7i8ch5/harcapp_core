@@ -234,9 +234,9 @@ void main(){
 
     test('YAML ze starym yt_link — generator zamienia link na id', (){
       final dir = Directory('${tmp.path}/yaml_${files++}/${PublishedSongsYaml.officialDir}')..createSync(recursive: true);
-      File('${dir.path}/o!_stara.yaml').writeAsStringSync(songToYaml('o!_stara', {'title': 'Stara', 'yt_link': 'https://youtu.be/dQw4w9WgXcQ'}));
+      File('${dir.path}/o!_stara.yaml').writeAsStringSync(songToYaml('o!_stara', {'title': 'Stara', 'yt_link': 'https://youtu.be/dQw4w9WgXcQ', 'format': {'name': 'column', 'version': 1}}));
       final (_, song) = PublishedSongsYaml.read(dir.parent.parent.path).official.single;
-      expect(song, {'title': 'Stara', SongKeys.PARAM_YT_VIDEO_ID: 'dQw4w9WgXcQ'});
+      expect(song, {'title': 'Stara', SongKeys.PARAM_YT_VIDEO_ID: 'dQw4w9WgXcQ', 'format': {'name': 'column', 'version': 1}});
     });
 
     test('generator nie zbuduje bazy z piosenką, której nie da się odczytać', () async {
@@ -480,7 +480,7 @@ void main(){
       await book.load();
       await own.save(ownSong('own-2', 'Ala ma kota', 'tekst'));
       expect(await own.songJson('own-raw'), stored);
-      expect(await own.songJson('own-2'), jsonEncode((await book.song('own-2'))!.toMap()));
+      expect(await own.songJson('own-2'), jsonEncode((await book.song('own-2'))!.toLegacyMap())); // własne w JSON-ie bez pola format
     });
 
     test('pierwowzór poprawki przeżywa zapis', () async {

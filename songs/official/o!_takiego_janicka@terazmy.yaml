@@ -24,6 +24,9 @@ tags:
   - "#OMiłości"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Takiego Janicka serdusko by chciało

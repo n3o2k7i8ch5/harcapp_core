@@ -21,6 +21,9 @@ contributor_data:
 tags:
   - "#OMiłości"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jakbym miał uciekać za słońcem czy księżycem

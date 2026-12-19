@@ -18,6 +18,9 @@ tags:
   - "#Popularne"
   - "#Szanty"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Pierwszy raz kiedym stanął w La Valette

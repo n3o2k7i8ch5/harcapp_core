@@ -30,6 +30,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Harcerskie"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Przez zamiecie i burze

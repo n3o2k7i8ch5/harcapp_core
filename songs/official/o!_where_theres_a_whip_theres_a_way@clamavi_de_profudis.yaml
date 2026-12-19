@@ -26,6 +26,9 @@ tags:
   - "#Angielski"
   - "#Popularne"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
 

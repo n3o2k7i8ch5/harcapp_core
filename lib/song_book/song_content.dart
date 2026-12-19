@@ -63,6 +63,21 @@ class SongContent extends SongText{
     basedOnSongId: map[SongKeys.PARAM_BASED_ON_SONG_ID] as String?,
   );
 
+  /// Ta sama treść z tekstem [body] (np. w innym formacie, `SongBody.asColumn`).
+  SongContent withBody(SongBody body) => SongContent(
+    body,
+    hidTitles: hidTitles,
+    origins: origins,
+    authors: authors,
+    composers: composers,
+    releaseDate: releaseDate,
+    showRelDateMonth: showRelDateMonth,
+    showRelDateDay: showRelDateDay,
+    contribRefs: contribRefs,
+    contributorData: contributorData,
+    basedOnSongId: basedOnSongId,
+  );
+
   String get authorsStr => authors.join(', ');
   String get composersStr => composers.join(', ');
 

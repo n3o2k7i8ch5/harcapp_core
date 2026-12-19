@@ -29,6 +29,9 @@ tags:
   - "#Popularne"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Kto nie boi się wierzyć, że się uda

@@ -29,6 +29,9 @@ contributor_data:
   contribution_date: "2026-09-20T16:39:43.481"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Decisions as I go, to anywhere I flow

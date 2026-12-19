@@ -24,6 +24,9 @@ tags:
   - "#Patriotyczne"
   - "#Powstańcze"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Przyjdzie kiedyś odwetu czas

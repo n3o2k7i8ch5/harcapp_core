@@ -32,6 +32,9 @@ tags:
   - "#Ballady"
   - "#OMiłości"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Sernik, sernik, mój jedyny

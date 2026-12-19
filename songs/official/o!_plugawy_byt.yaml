@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Szanty"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Gnaj do szmat, liny brać - stary krzyknął tylko raz

@@ -31,6 +31,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
   - "#Religijne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Jestem młody, nie mam nic i mieć nie będę

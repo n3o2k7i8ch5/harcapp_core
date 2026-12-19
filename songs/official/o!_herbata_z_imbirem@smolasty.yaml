@@ -26,6 +26,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Może się zakochałem, a może jestem świrem

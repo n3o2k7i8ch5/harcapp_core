@@ -22,6 +22,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Przeróbki"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wąskotorowa, ciuchcia parowa

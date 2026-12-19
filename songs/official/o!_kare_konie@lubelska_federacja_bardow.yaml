@@ -29,6 +29,9 @@ contributor_data:
 tags:
   - "#Ludowe"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ach gdzież moje kare konie

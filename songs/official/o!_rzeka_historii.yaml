@@ -33,6 +33,9 @@ tags:
   - "#Historyczne"
   - "#Patriotyczne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Płyń nam zawsze i nie ustawaj

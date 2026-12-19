@@ -21,6 +21,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ty mnie pilnujesz, ja czuje

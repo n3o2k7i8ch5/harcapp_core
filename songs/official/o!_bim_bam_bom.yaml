@@ -23,6 +23,9 @@ tags:
   - "#Angielski"
   - "#DlaDzieci"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bim bam bom, bimbam parara

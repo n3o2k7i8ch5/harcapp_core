@@ -24,6 +24,9 @@ tags:
   - "#Ballady"
   - "#Harcerskie"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bo do nas młodych włóczęgów

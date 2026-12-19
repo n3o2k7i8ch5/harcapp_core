@@ -14,6 +14,9 @@ contributor_data: null
 tags:
   - "#Historyczne"
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       O, mój rozmarynie, rozwijaj się

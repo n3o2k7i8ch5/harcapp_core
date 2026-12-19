@@ -25,6 +25,9 @@ tags:
   - "#Spokojne"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jedno dziś marzenie mam

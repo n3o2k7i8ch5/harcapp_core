@@ -25,6 +25,9 @@ tags:
   - "#Ludowe"
   - "#OMiłości"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Z wysokiego pola, z rajskiego podwórza

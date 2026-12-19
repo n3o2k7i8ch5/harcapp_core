@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Angielski"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I wonder how I wonder

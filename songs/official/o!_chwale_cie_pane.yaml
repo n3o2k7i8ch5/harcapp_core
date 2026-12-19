@@ -15,6 +15,9 @@ contributor_data: null
 tags:
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Chwalę Cię, Panie

@@ -23,6 +23,9 @@ tags:
   - "#DlaDzieci"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tropiki, tropiki, tropiki

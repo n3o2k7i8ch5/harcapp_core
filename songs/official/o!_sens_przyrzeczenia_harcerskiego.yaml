@@ -16,6 +16,9 @@ contributor_data: null
 tags:
   - "#Harcerskie"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bo harcerstwo, to rzut w ciemno

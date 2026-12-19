@@ -29,6 +29,9 @@ tags:
   - "#Ludowe"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Kochaj mnie kochaj mnie do rana

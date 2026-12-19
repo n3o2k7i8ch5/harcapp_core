@@ -33,6 +33,9 @@ tags:
   - "#PiosenkiŚrodowisk"
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Popłyniemy Enigmową rzeką

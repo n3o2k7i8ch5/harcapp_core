@@ -23,6 +23,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tyle dni minęło, tyle marzeń

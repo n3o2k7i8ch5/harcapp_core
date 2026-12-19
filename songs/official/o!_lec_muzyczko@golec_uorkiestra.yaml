@@ -30,6 +30,9 @@ tags:
   - "#Patriotyczne"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Leć muzyczko do niebiańskiej krainy

@@ -28,6 +28,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       There is a house in New Orleans

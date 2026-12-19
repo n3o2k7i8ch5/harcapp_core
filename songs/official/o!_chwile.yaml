@@ -23,6 +23,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Harcerskie"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jak rozkołysany dzwon

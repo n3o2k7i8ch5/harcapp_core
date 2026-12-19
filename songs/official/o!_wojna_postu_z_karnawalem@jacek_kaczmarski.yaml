@@ -37,6 +37,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Oszalało miasto całe

@@ -26,6 +26,9 @@ tags:
   - "#Angielski"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I thought that I heard you laughing

@@ -28,6 +28,9 @@ contributor_data:
 tags:
   - "#Humorystyczne"
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Człowieku! No przecież

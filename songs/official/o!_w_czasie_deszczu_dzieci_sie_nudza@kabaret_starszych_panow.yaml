@@ -21,6 +21,9 @@ tags:
   - "#Humorystyczne"
   - "#Żywe"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     W czasie deszczu dzieci się nudzą

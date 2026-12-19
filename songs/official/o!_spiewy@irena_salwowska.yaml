@@ -28,6 +28,9 @@ contributor_data:
 tags:
   - "#PoezjaŚpiewana"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Idź tam, gdzie słyszysz śpiew

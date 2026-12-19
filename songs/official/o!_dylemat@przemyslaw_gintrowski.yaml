@@ -29,6 +29,9 @@ tags:
   - "#Patriotyczne"
   - "#Powstańcze"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       W tej kamienicy, w której syn mój razem ze mną żył

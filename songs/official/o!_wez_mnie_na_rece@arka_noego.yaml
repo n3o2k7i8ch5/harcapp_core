@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#DlaDzieci"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Weź mnie, weź mnie na ręce!

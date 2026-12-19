@@ -30,6 +30,9 @@ tags:
   - "#Refleksyjne"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       W pustym raju dni po wygnaniu

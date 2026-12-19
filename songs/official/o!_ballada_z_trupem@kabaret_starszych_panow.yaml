@@ -19,6 +19,9 @@ contributor_data: null
 tags:
   - "#Humorystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ach strach, strach

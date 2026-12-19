@@ -23,6 +23,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Czuję jak me serce wrze i wrzeszczy

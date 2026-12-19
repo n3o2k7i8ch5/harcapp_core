@@ -49,6 +49,9 @@ tags:
   - "#Szanty"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A więc krzycz plecak w dłoń

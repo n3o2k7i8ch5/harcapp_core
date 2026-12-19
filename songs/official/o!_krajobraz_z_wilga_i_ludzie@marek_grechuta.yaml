@@ -20,6 +20,9 @@ tags:
   - "#Ludowe"
   - "#PoezjaŚpiewana"
   - "#Religijne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       W tej okolicy jest zbyt uroczyście

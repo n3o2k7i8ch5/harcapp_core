@@ -21,6 +21,9 @@ tags:
   - "#Humorystyczne"
   - "#PoezjaŚpiewana"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Uha, tra la la!

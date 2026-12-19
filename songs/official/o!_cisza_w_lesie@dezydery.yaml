@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nienawiścią nieskażone

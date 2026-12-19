@@ -29,6 +29,9 @@ tags:
   - "#Humorystyczne"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Moja śmierć prędko mnie nie oswobodzi

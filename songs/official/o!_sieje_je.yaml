@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Sieje je sieje je

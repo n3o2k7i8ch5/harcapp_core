@@ -18,6 +18,9 @@ tags:
   - "#Kolędy"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Północ już była, gdy się zjawiła

@@ -26,6 +26,9 @@ tags:
   - "#OMiłości"
   - "#PoezjaŚpiewana"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Miły mój w deszczu do mnie biegł

@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Historyczne"
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A wokół nie ma, nie ma nic

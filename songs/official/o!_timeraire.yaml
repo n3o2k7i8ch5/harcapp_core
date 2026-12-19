@@ -24,6 +24,9 @@ tags:
   - "#Refleksyjne"
   - "#Spokojne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Skończył się liniowców czas

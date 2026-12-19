@@ -23,6 +23,9 @@ tags:
   - "#Ballady"
   - "#Harcerskie"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Hej, hej, daleka drogo

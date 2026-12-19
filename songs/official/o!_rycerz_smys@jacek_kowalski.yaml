@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#Historyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     W czerwonym polu złota łódź

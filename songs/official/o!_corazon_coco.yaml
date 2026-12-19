@@ -29,6 +29,9 @@ tags:
   - "#DlaDzieci"
   - "#OMiłości"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ay mi familia razem śpiewamy

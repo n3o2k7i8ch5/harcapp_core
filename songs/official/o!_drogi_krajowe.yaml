@@ -27,6 +27,9 @@ tags:
   - "#Spokojne"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Drogi krajowe weźcie mnie do domu

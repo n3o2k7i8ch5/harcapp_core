@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     We wtorek w schronisku po sezonie

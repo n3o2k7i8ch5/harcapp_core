@@ -25,6 +25,9 @@ contributor_data:
   contribution_date: "2026-07-13T08:46:51.000Z"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Oh.... Chciałbym wrócić do Derry

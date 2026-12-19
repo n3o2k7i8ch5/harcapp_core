@@ -26,6 +26,9 @@ tags:
   - "#Ballady"
   - "#PoezjaŚpiewana"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wszystkie drogi prowadzą do Mrągowa

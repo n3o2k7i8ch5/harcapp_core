@@ -26,6 +26,9 @@ contributor_data:
 tags:
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Drogą pełną marzeń, przygód i wrażeń

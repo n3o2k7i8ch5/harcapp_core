@@ -30,6 +30,9 @@ contributor_data:
 tags:
   - "#Ballady"
   - "#Historyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     On nie umarł za Ciebie

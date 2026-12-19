@@ -39,6 +39,9 @@ tags:
   - "#Angielski"
   - "#Refleksyjne"
   - "#Religijne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     And I don't wanna lose my soul

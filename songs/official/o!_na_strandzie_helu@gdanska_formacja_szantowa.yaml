@@ -24,6 +24,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Szanty"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jeśli zostanie choć jeden świadek

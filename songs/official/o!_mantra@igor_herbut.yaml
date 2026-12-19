@@ -22,6 +22,9 @@ tags:
   - "#Refleksyjne"
   - "#Spokojne"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Martwe niebo otacza nas

@@ -26,6 +26,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     To jest tylko rock'n'roll

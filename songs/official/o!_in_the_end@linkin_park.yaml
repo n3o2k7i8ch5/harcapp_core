@@ -21,6 +21,9 @@ contributor_data:
 tags:
   - "#Popularne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I tried so hard and got so far

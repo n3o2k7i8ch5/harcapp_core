@@ -26,6 +26,9 @@ tags:
   - "#Angielski"
   - "#Harcerskie"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Druhu czy ty to pamiętasz

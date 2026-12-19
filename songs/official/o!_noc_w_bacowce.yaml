@@ -25,6 +25,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I dziury w tym niebie

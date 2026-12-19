@@ -31,6 +31,9 @@ tags:
   - "#PiosenkiŚrodowisk"
   - "#Przeróbki"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Słyszcie, druhny i druhowie

@@ -27,6 +27,9 @@ tags:
   - "#DlaDzieci"
   - "#Popularne"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Gdyby mi los dać coś chciał

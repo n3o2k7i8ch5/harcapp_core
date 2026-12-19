@@ -31,6 +31,9 @@ contributor_data:
 tags:
   - "#Humorystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Łąka na niebie się kończy

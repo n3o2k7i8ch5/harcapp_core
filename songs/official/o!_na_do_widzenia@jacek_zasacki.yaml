@@ -26,6 +26,9 @@ tags:
   - "#Harcerskie"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie zabieraj mi - na do widzenia

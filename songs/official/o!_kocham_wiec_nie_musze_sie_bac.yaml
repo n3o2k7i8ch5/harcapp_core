@@ -23,6 +23,9 @@ tags:
   - "#OMiłości"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jezus mówi ci, że miłość ta

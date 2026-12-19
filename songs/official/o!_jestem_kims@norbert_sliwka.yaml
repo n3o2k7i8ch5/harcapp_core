@@ -21,6 +21,9 @@ tags:
   - "#Refleksyjne"
   - "#ZBajek"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bo ja chcę nareszcie zacząć żyć

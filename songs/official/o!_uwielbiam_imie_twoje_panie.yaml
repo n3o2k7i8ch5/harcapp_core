@@ -28,6 +28,9 @@ tags:
   - "#Popularne"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     O Panie Jezu, chcę wyznać, że

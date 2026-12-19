@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Spokojne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Gdzie ta keja, przy niej ten jacht

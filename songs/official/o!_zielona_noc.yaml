@@ -23,6 +23,9 @@ tags:
   - "#Harcerskie"
   - "#OMiłości"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Może jeszcze spotkamy się

@@ -24,6 +24,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#Historyczne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Wezwał raz król Ludwik na dwór

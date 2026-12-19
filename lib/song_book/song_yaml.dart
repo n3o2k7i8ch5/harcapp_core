@@ -6,6 +6,7 @@ import 'dart:convert';
 import 'package:yaml/yaml.dart';
 
 import '../comm_classes/text_utils.dart';
+import 'song_map_keys.dart';
 
 /// Piosenka z pliku YAML: id i mapa piosenki (jak `Song.toMap`, bez id).
 typedef YamlSong = (String id, Map<String, Object?> song);
@@ -35,12 +36,15 @@ String _titleOf(YamlSong song) => switch(song.$2['title']){
 };
 
 /// Piosenka z treści pliku YAML. Rzuca, gdy to nie mapa z napisem pod
-/// [kSongIdKey].
+/// [kSongIdKey] albo nie ma pola [SongKeys.PARAM_FORMAT] — YAML piosenki
+/// zawsze mówi, w jakim jest formacie (`songs/FORMATS.md`); domyślny format
+/// jest tylko dla zapisu sprzed formatów.
 YamlSong songFromYaml(String yaml){
   final Object? doc = _plain(loadYaml(yaml));
   if(doc is! Map<String, Object?>) throw const FormatException('songFromYaml: to nie mapa');
   final Object? id = doc.remove(kSongIdKey);
   if(id is! String || id.isEmpty) throw const FormatException('songFromYaml: brak pola $kSongIdKey');
+  if(doc[SongKeys.PARAM_FORMAT] == null) throw FormatException('songFromYaml: $id: brak pola ${SongKeys.PARAM_FORMAT}');
   return (id, doc);
 }
 

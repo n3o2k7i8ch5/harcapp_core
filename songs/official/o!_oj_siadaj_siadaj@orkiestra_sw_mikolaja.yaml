@@ -22,6 +22,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Ludowe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Oj, siadaj, siadaj kochanie moje

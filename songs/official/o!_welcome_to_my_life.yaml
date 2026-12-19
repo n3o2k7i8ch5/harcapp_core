@@ -26,6 +26,9 @@ contributor_data:
 tags:
   - "#Angielski"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     To be hurt, to feel lost

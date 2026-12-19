@@ -28,6 +28,9 @@ contributor_data:
 tags:
   - "#Historyczne"
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wołasz za mną Polsko ale już nie słyszę

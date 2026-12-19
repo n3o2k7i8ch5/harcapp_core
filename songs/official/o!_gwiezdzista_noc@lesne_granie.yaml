@@ -28,6 +28,9 @@ tags:
   - "#Harcerskie"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Gdy nadchodzi ciemna noc

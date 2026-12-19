@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Też jestem człowiekiem, też serce posiadam

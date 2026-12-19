@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Te buty, te buty, te buty rajdowe

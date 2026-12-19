@@ -33,6 +33,9 @@ tags:
   - "#Patriotyczne"
   - "#PoezjaŚpiewana"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Miło bracia, miło

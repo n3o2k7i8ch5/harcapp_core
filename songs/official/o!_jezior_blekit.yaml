@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#Refleksyjne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: Jezior błękit, grozaa skał to jest ojczyzna ma
   chords: G e C D

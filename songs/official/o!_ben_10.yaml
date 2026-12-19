@@ -17,6 +17,9 @@ tags:
   - "#Popularne"
   - "#ZBajek"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Mały chłopak na tym świecie główną rolę gra

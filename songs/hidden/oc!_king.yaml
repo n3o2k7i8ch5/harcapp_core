@@ -25,6 +25,9 @@ tags:
   - "#Ballady"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Mówiono o nim King, w mieście Świętej Wieży

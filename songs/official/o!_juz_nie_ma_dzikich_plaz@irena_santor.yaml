@@ -19,6 +19,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Już nie ma dzikich plaż

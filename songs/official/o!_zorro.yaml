@@ -24,6 +24,9 @@ tags:
   - "#DlaDzieci"
   - "#Harcerskie"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     O bonanza! Jupi jupi ja!

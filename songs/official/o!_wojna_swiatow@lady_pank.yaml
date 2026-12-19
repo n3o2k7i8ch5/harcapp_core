@@ -27,6 +27,9 @@ tags:
   - "#Patriotyczne"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ty jesteś niepodległa

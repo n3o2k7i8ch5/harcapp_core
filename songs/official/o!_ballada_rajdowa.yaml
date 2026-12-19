@@ -23,6 +23,9 @@ tags:
   - "#Ballady"
   - "#Harcerskie"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Naszej ziemi śpiewamy ziemi pokłon składamy	

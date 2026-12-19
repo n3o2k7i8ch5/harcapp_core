@@ -22,6 +22,9 @@ tags:
   - "#Harcerskie"
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Na północ-tam gdzie trzyma nas braterstwo

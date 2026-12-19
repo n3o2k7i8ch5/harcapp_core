@@ -14,6 +14,9 @@ add_pers: []
 contributor_data: null
 tags:
   - "#Religijne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bo Droga szuka wędrowców

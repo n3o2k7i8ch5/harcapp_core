@@ -26,6 +26,9 @@ tags:
   - "#Harcerskie"
   - "#Historyczne"
   - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Był wśród nich i 'Zośka'

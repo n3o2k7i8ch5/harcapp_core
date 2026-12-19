@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#DlaDzieci"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Idziemy do zoo, zoo, zoo

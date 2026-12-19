@@ -2,13 +2,15 @@ import 'dart:convert';
 
 import '../song.dart';
 
-// JSON piosenki: mapa piosenki (`Song.toMap`) w JSON — format wymiany, jak
-// w `.hrcpsng`, przed kompresją do kodu QR (`SongShareCode`) i w
-// synchronizacji. Tak piosenka własna leży w bazie (`OwnSongsDb`) i tak idzie
+// JSON piosenki: mapa piosenki w zapisie sprzed formatów
+// (`Song.toLegacyMap`) w JSON — format wymiany starych apek: kod QR
+// (`SongShareCode`) i synchronizacja. Tak piosenka własna leży w bazie (`OwnSongsDb`) i tak idzie
 // na serwer (klucz `code` — nazwa z protokołu).
 
-/// JSON piosenki [song] ([Song.toMap] w JSON).
-String songToJson(Song song) => jsonEncode(song.toMap());
+/// JSON piosenki [song] w zapisie sprzed formatów ([Song.toLegacyMap]):
+/// piosenki własne synchronizują się ze starszymi apkami, które formatów nie
+/// znają.
+String songToJson(Song song) => jsonEncode(song.toLegacyMap());
 
 /// Piosenka własna [id] z JSON-a. Stare formaty podnosi kodek
 /// ([Song.fromMap]). Rzuca, gdy JSON nie jest piosenką (zły JSON, nie mapa,

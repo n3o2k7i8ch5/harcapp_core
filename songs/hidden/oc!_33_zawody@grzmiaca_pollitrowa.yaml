@@ -22,6 +22,9 @@ tags:
   - "#Humorystyczne"
   - "#PoezjaŚpiewana"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Trzydzieści trzy zawody, dwadzieścia parę lat

@@ -24,6 +24,9 @@ contributor_data:
   contribution_date: "2026-09-20T16:47:24.006"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Aaaa

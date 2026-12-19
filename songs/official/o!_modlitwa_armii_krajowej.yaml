@@ -25,6 +25,9 @@ tags:
   - "#Powstańcze"
   - "#Refleksyjne"
   - "#Religijne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     O, Boże, skrusz ten miecz, co siecze kraj

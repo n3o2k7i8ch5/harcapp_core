@@ -31,6 +31,9 @@ tags:
   - "#Ballady"
   - "#Historyczne"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Na drzwi się nie oglądaj, nasienie sobacze

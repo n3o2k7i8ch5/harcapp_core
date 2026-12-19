@@ -28,6 +28,9 @@ tags:
   - "#OMiłości"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wiem, że słów na pewno mi zabraknie

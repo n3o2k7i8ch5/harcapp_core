@@ -22,6 +22,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Odkąd los rzucił nas tu na Ziemię

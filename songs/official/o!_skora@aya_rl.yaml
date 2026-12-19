@@ -27,6 +27,9 @@ contributor_data:
   accepted_contribution_rules_version: v05.10.2025
 tags:
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tam tam tam tararara tam tam

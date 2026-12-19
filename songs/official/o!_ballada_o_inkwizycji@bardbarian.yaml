@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     To ballada o hojności tak ogromnej

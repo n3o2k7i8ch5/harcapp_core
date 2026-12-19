@@ -26,6 +26,9 @@ tags:
   - "#Refleksyjne"
   - "#Szanty"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Żeglarze wszystkich świata stron

@@ -31,6 +31,9 @@ contributor_data:
   accepted_contribution_rules_version: v05.10.2025
 tags:
   - "#OMiłości"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Kocham cię, kocham cię o Pola Ar!

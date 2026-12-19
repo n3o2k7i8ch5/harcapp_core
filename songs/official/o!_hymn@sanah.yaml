@@ -25,6 +25,9 @@ tags:
   - "#Patriotyczne"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Smutno mi, Boże, dla mnie mnie na zachodzie

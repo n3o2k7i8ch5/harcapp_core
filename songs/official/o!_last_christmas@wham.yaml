@@ -26,6 +26,9 @@ tags:
   - "#Angielski"
   - "#Kolędy"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Last Christmas I gave you my heart

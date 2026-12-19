@@ -19,6 +19,9 @@ tags:
   - "#OMiłości"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     W kinie, w Lublinie – kochaj mnie

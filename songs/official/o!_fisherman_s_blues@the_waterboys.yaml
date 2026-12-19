@@ -26,6 +26,9 @@ tags:
   - "#Angielski"
   - "#Szanty"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     With light in my head

@@ -25,6 +25,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tylko nocą do klubu "Puls"

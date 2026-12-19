@@ -20,6 +20,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Tak mi się nie chce

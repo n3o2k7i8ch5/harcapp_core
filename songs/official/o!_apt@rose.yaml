@@ -28,6 +28,9 @@ contributor_data: null
 tags:
   - "#Angielski"
   - "#OMiłości"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Don't you want me like I want you, baby?

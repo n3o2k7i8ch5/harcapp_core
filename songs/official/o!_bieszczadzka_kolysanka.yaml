@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#PoezjaŚpiewana"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Śpij, bajkę ci daje

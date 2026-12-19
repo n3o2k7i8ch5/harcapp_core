@@ -30,6 +30,9 @@ tags:
   - "#OMiłości"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Noc

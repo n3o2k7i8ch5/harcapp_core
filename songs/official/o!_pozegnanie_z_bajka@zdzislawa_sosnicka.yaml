@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#DlaDzieci"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Dzisiaj, gdy przymkniesz oczy

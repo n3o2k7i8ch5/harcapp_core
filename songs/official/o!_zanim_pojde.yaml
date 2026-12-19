@@ -25,6 +25,9 @@ tags:
   - "#OMiłości"
   - "#Popularne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Miłość to nie pluszowy miś ani kwiaty

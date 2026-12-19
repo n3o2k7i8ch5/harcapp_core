@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#OMiłości"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A ty jak?

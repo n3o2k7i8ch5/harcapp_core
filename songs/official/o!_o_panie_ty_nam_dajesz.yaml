@@ -23,6 +23,9 @@ tags:
   - "#OMiłości"
   - "#Religijne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ty jesteś Bogiem wiernym

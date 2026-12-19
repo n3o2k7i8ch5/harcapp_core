@@ -26,6 +26,9 @@ tags:
   - "#Ballady"
   - "#OMiłości"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: Hamaczek, leżaczek, słonko i palemka
   chords: G e C D

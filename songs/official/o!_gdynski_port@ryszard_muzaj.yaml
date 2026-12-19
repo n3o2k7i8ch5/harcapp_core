@@ -40,6 +40,9 @@ contributor_data:
 tags:
   - "#Spokojne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Kotwicę mokrą zawieśmy u burt

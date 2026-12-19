@@ -26,6 +26,9 @@ tags:
   - "#Angielski"
   - "#OMiłości"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     It's an American wedding

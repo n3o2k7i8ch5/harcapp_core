@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#Harcerskie"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Mundur zielony, Krzyża, lilijki znak

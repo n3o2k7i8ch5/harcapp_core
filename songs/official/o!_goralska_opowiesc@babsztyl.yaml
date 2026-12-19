@@ -26,6 +26,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Góry moje, wierchy moje, otwórzcie swe ramiona

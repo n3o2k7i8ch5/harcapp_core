@@ -23,6 +23,9 @@ tags:
   - "#Harcerskie"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A ja pójdę dalej
