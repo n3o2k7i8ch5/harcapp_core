@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
+import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/song_book/providers.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
 import 'package:harcapp_core/chords/widgets/chord_draw_bar.dart';
@@ -89,10 +90,8 @@ void main(){
 
     Finder chip(String label) => find.descendant(of: find.byType(KeyBar), matching: find.text(label));
 
-    /// Grubość obwódki tonacji [label] — obecna ma mocniejszą.
-    double border(WidgetTester tester, String label) => (tester.widget<Material>(
-      find.ancestor(of: chip(label), matching: find.byType(Material)).first,
-    ).shape! as RoundedRectangleBorder).side.width;
+    /// Czy tonacja [label] jest obecna — ma pogrubiony podpis.
+    bool current(WidgetTester tester, String label) => tester.widget<Text>(chip(label)).style!.fontWeight == weightBold;
 
     testWidgets('dotknięcie chwytów otwiera pasek; tonacja z paska: zapis, chwyty, powiadomienie', (tester) async {
       phoneView(tester);
@@ -114,7 +113,7 @@ void main(){
       expect(transposed, [2]);
       expect(states.chordShifts['own_1'], 2);
       expect(find.text('h D'), findsOneWidget);
-      expect((border(tester, 'h'), border(tester, 'a')), (2, 1));
+      expect((current(tester, 'h'), current(tester, 'a')), (true, false));
 
       await tester.tap(chip('a'));
       await settleKeyBar(tester);
@@ -126,7 +125,7 @@ void main(){
       await settleKeyBar(tester);
       expect(states.chordShifts['own_1'], 10);
       expect(find.text('g B'), findsOneWidget);
-      expect(border(tester, 'g'), 2);
+      expect(current(tester, 'g'), isTrue);
 
       // Ta sama tonacja — nic.
       await tester.tap(chip('g'));
@@ -248,6 +247,13 @@ void main(){
 
       for(final (String key, String offset) in [('gis', '−1'), ('a', '0'), ('b', '+1')])
         expect(tester.getCenter(find.descendant(of: find.byType(KeyBar), matching: find.text(offset))).dx, moreOrLessEquals(tester.getCenter(chip(key)).dx));
+      // Przesunięcie w tle tonacji, pod podpisem, który zostaje na środku.
+      final Rect chipBox = tester.getRect(find.ancestor(of: chip('a'), matching: find.byType(InkWell)).first);
+      final Rect label = tester.getRect(chip('a'));
+      final Rect offset = tester.getRect(find.descendant(of: find.byType(KeyBar), matching: find.text('0')));
+      expect(label.center.dy, moreOrLessEquals(chipBox.center.dy));
+      expect(chipBox.contains(offset.topLeft) && chipBox.contains(offset.bottomRight), isTrue);
+      expect(offset.top, greaterThanOrEqualTo(label.bottom));
     });
 
     testWidgets('przytrzymanie ♭♯: z powrotem do zapisanej tonacji', (tester) async {
@@ -299,7 +305,7 @@ void main(){
       await settleKeyBar(tester);
 
       // 12 to zapisana tonacja: obecna, jej dotknięcie nic nie robi.
-      expect(border(tester, 'a'), 2);
+      expect(current(tester, 'a'), isTrue);
       await tester.tap(chip('a'));
       await settleKeyBar(tester);
       expect(transposed, isEmpty);
@@ -310,7 +316,7 @@ void main(){
       await tester.pumpAndSettle();
       await tester.tap(find.text('g B'));
       await settleKeyBar(tester);
-      expect(border(tester, 'g'), 2);
+      expect(current(tester, 'g'), isTrue);
       await tester.tap(chip('g'));
       await settleKeyBar(tester);
       expect(transposed, isEmpty);
@@ -323,9 +329,9 @@ void main(){
       await tester.pumpAndSettle();
       await tester.tap(find.byType(KeyIcon));
       await settleKeyBar(tester);
-      // Podpis i przesunięcie pod nim.
-      expect(chip('+1'), findsNWidgets(2));
-      expect(chip('−1'), findsNWidgets(2));
+      // Sam podpis, bez powtórzonego przesunięcia.
+      expect(chip('+1'), findsOneWidget);
+      expect(chip('−1'), findsOneWidget);
     });
 
     testWidgets('piosenka bez chwytów: bez paska', (tester) async {

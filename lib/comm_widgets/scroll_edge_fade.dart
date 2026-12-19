@@ -133,6 +133,10 @@ class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
   // ---------------------------------------------------------------------
   // The content fading
 
+  /// Keeps the scroll view's state (its scroll offset) when the mask comes and
+  /// goes around it.
+  final GlobalKey _contentKey = GlobalKey();
+
   Widget _contentFading() => TweenAnimationBuilder<double>(
     tween: Tween(end: _beyondStart ? 1 : 0),
     duration: _fade,
@@ -151,7 +155,7 @@ class _ScrollEdgeFadeState extends State<ScrollEdgeFade> {
                       ),
           child: child,
         ),
-    child: widget.child,
+    child: KeyedSubtree(key: _contentKey, child: widget.child),
   );
 
   /// Opaque in the middle, fading out over [ScrollEdgeFade.extent] at the

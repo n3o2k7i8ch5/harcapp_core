@@ -170,4 +170,34 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byType(ShaderMask), findsNothing);
   });
+
+  testWidgets('the content keeps its scroll offset when the mask comes', (
+    tester,
+  ) async {
+    final ScrollController controller = ScrollController();
+    addTearDown(controller.dispose);
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Center(
+          child: SizedBox(
+            width: 100,
+            height: 40,
+            child: ScrollEdgeFade.content(
+              child: SingleChildScrollView(
+                controller: controller,
+                scrollDirection: Axis.horizontal,
+                child: SizedBox(width: 300, height: 40),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    // Scrolled before the mask comes, a frame after the first one.
+    expect(find.byType(ShaderMask), findsNothing);
+    controller.jumpTo(50);
+    await tester.pumpAndSettle();
+    expect(find.byType(ShaderMask), findsOneWidget);
+    expect(controller.offset, 50);
+  });
 }

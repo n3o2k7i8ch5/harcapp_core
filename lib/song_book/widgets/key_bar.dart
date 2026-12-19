@@ -4,6 +4,7 @@ import 'package:harcapp_core/chords/model/chord_notation.dart';
 import 'package:harcapp_core/chords/model/chords_text.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
+import 'package:harcapp_core/comm_widgets/scroll_edge_fade.dart';
 import 'package:harcapp_core/values/dimen.dart';
 
 import '../song_user_state.dart';
@@ -46,9 +47,9 @@ class KeyIcon extends StatelessWidget{
 
 /// Pasek tonacji: `×` z odliczaniem do schowania paska
 /// ([CountdownCloseButton]) i dwanaście tonacji od pięciu półtonów niżej do
-/// sześciu wyżej niż zapisana, każda z przesunięciem pod spodem. Tonacje
-/// podpisane prymą [tonic] (pierwszego akordu piosenki), a bez niej —
-/// przesunięciem.
+/// sześciu wyżej niż zapisana, każda z przesunięciem. Tonacje podpisane
+/// prymą [tonic] (pierwszego akordu piosenki), a bez niej — samym
+/// przesunięciem. Krawędzie listy wygaszone, gdy jest dokąd przewinąć.
 class KeyBar extends StatefulWidget{
 
   /// Przesunięcia tonacji na pasku, od lewej.
@@ -164,20 +165,22 @@ class _KeyBarState extends State<KeyBar>{
             if(notification.dragDetails != null) widget.onBrowse?.call();
             return false;
           },
-          child: ListView.builder(
-            controller: _scroll,
-            scrollDirection: Axis.horizontal,
-            itemExtent: KeyBar.chipExtent,
-            itemCount: KeyBar.offsets.length,
-            itemBuilder: (BuildContext context, int index){
-              final int offset = KeyBar.offsets[index];
-              return _KeyChip(
-                label: _label(offset),
-                offset: KeyBar.offsetLabel(offset),
-                current: offset == _currentOffset,
-                onTap: () => widget.onSelect(normalizedChordShift(offset)),
-              );
-            },
+          child: ScrollEdgeFade.content(
+            child: ListView.builder(
+              controller: _scroll,
+              scrollDirection: Axis.horizontal,
+              itemExtent: KeyBar.chipExtent,
+              itemCount: KeyBar.offsets.length,
+              itemBuilder: (BuildContext context, int index){
+                final int offset = KeyBar.offsets[index];
+                return _KeyChip(
+                  label: _label(offset),
+                  offset: widget.tonic == null? null: KeyBar.offsetLabel(offset),
+                  current: offset == _currentOffset,
+                  onTap: () => widget.onSelect(normalizedChordShift(offset)),
+                );
+              },
+            ),
           ),
         ),
       ),
@@ -187,77 +190,66 @@ class _KeyBarState extends State<KeyBar>{
 
 }
 
-/// Jedna tonacja w obwódce, pod nią przesunięcie; obecna ([current])
-/// mocniej.
+/// Jedna tonacja na wypełnionym tle, w nim na dole małe przesunięcie
+/// ([offset]; bez niego, gdy podpis to już przesunięcie). Podpis zawsze na
+/// środku, przesunięcie go nie podnosi. Obecna ([current]) ma mocniejsze tło.
 class _KeyChip extends StatelessWidget{
 
-  static const double height = 28;
+  static const double verticalMargin = 2;
+  static const double height = Dimen.iconFootprint - 2*verticalMargin;
   static const double radius = 8;
+  static const double offsetBottom = 3;
 
   final String label;
-  final String offset;
+  final String? offset;
   final bool current;
   final void Function() onTap;
 
   const _KeyChip({required this.label, required this.offset, required this.current, required this.onTap});
 
+  /// Napis w stałej wysokości [fontSize] — przy dużym tekście systemowym
+  /// zmniejsza się, nie ucina („Gis”) i nie wchodzi na sąsiada.
+  static Widget _fitted(String text, {required double fontSize, required FontWeight fontWeight, required Color color}) => SizedBox(
+    height: fontSize,
+    child: FittedBox(
+      fit: BoxFit.scaleDown,
+      child: Text(
+        text,
+        maxLines: 1,
+        softWrap: false,
+        style: AppTextStyle(fontSize: fontSize, fontWeight: fontWeight, color: color),
+      ),
+    ),
+  );
+
   @override
   Widget build(BuildContext context){
-    final Color color = current? textEnab_(context): hintEnab_(context);
-    final BorderRadius borderRadius = BorderRadius.circular(radius);
+    final Color text = textEnab_(context);
+    final String? offset = this.offset;
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: KeyBar.chipMargin),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Material(
-            color: Colors.transparent,
-            shape: RoundedRectangleBorder(
-              borderRadius: borderRadius,
-              side: BorderSide(color: color, width: current? 2: 1),
-            ),
-            clipBehavior: Clip.antiAlias,
-            child: InkWell(
-              onTap: onTap,
-              child: SizedBox(
-                width: KeyBar.chipWidth,
-                height: height,
-                child: Center(
-                  // Przy dużym tekście systemowym „Gis” się zmniejsza, nie ucina.
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text(
-                      label,
-                      maxLines: 1,
-                      softWrap: false,
-                      style: AppTextStyle(
-                        fontSize: Dimen.textSizeBig,
-                        fontWeight: current? weightBold: weightHalfBold,
-                        color: textEnab_(context),
-                      ),
-                    ),
+      padding: const EdgeInsets.symmetric(horizontal: KeyBar.chipMargin, vertical: verticalMargin),
+      child: Material(
+        color: current? text.withValues(alpha: text.a*.15): backgroundIcon_(context),
+        borderRadius: BorderRadius.circular(radius),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTap,
+          child: SizedBox(
+            width: KeyBar.chipWidth,
+            height: height,
+            child: Stack(
+              alignment: Alignment.center,
+              children: [
+                _fitted(label, fontSize: Dimen.textSizeBig, fontWeight: current? weightBold: weightHalfBold, color: text),
+                if(offset != null)
+                  Positioned(
+                    bottom: offsetBottom,
+                    child: _fitted(offset, fontSize: Dimen.textSizeTiny, fontWeight: current? weightBold: weightNormal, color: current? text: hintEnab_(context)),
                   ),
-                ),
-              ),
+              ],
             ),
           ),
-          SizedBox(
-            height: Dimen.textSizeTiny + 4,
-            child: FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Text(
-                offset,
-                maxLines: 1,
-                softWrap: false,
-                style: AppTextStyle(
-                  fontSize: Dimen.textSizeTiny,
-                  fontWeight: current? weightBold: weightNormal,
-                  color: color,
-                ),
-              ),
-            ),
-          ),
-        ],
+        ),
       ),
     );
   }
