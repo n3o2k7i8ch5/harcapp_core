@@ -229,17 +229,31 @@ void main() {
       SongbookPlaybackController.instance.autoplayMode = AutoplayMode.next;
       await tester.pump();
       expect(shuffleButton().onTap, isNotNull);
-
-      // Podmiana piosenki na tym samym pasku przelicza kafelki (`didUpdateWidget`).
-      await tester.pumpWidget(
-        wrap(SongPlaybackBar(s, settings: TestSettings())),
-      );
-      expect(find.text('Ktoś'), findsOneWidget);
-      await tester.pumpWidget(
-        wrap(SongPlaybackBar(song('o!_y', yt: 'xyz'), settings: TestSettings())),
-      );
-      expect(find.text('YouTube'), findsOneWidget);
     });
+  });
+
+  testWidgets('podmiana piosenki na tym samym pasku przelicza kafelki', (
+    WidgetTester tester,
+  ) async {
+    final SongHeader s = song('o!_x', yt: 'abc');
+    await tester.pumpWidget(
+      wrap(SongPlaybackBar(s, settings: TestSettings())),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Ktoś'), findsOneWidget);
+
+    // Ponowne zbudowanie z tą samą piosenką zostawia jej kafelki.
+    await tester.pumpWidget(
+      wrap(SongPlaybackBar(s, settings: TestSettings())),
+    );
+    expect(find.text('Ktoś'), findsOneWidget);
+
+    // Podmiana piosenki przelicza kafelki (`didUpdateWidget`).
+    await tester.pumpWidget(
+      wrap(SongPlaybackBar(song('o!_y', yt: 'xyz'), settings: TestSettings())),
+    );
+    expect(find.text('Ktoś'), findsNothing);
+    expect(find.text('YouTube'), findsOneWidget);
   });
 
   test('heightFor: dwa rzędy, gdy przyciski nie mieszczą się obok nazwy', () {
