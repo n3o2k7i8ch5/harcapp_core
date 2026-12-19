@@ -354,6 +354,9 @@ void main(){
       expect(SongPool.ofId('o!_a'), SongPool.official);
       expect(SongPool.ofId('oc!_a'), SongPool.hidden);
       expect(SongPool.ofId('3f2a-uuid'), SongPool.own);
+      expect(SongPool.official.withoutIdPrefix('o!_a'), 'a');
+      expect(SongPool.hidden.withoutIdPrefix('oc!_a'), 'a');
+      expect(SongPool.official.withoutIdPrefix('bez'), 'bez');
     });
   });
 

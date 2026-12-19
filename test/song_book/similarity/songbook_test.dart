@@ -111,9 +111,14 @@ void main() {
       for (final (String a, String b) in [..._sameSong, ..._related, ..._unrelated]) ...[a, b],
     };
     final List<Song> all = await publishedSongs();
+    final RegExp cyrillic = RegExp(r'[\u0400-\u04FF]');
+    final String? cyrillicId = all
+        .where((Song s) => cyrillic.hasMatch(s.content.text))
+        .firstOrNull
+        ?.id;
     sampleSongs = <Song>[
       for (final (int i, Song song) in all.indexed)
-        if (pinnedIds.contains(song.id) || i % 9 == 0) song,
+        if (pinnedIds.contains(song.id) || song.id == cyrillicId || i % 9 == 0) song,
     ];
     book = <SongDraft>[for (final Song song in sampleSongs) SongDraft.fromSong(song)];
     index = SimilarityIndex<Song>([
