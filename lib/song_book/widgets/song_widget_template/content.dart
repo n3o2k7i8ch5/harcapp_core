@@ -72,7 +72,8 @@ class _ContentWidget extends StatelessWidget{
                   bool chordsTrailing = settings.chordsTrailing;
                   // bool numTrailing = settings.chordsTrailing || !settings.showChords;
 
-                  return Row(
+                  // Szczypanie tylko nad tekstem i chwytami.
+                  return SongTextPinchArea(child: Row(
                     mainAxisSize: MainAxisSize.max,
                     children: <Widget>[
 
@@ -143,7 +144,7 @@ class _ContentWidget extends StatelessWidget{
                       if(chordsTrailing) chordsWidget
 
                     ],
-                  );
+                  ));
                 }
             );
           }));

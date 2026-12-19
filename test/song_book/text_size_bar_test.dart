@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:harcapp_core/song_book/displayed_song.dart';
 import 'package:harcapp_core/song_book/providers.dart';
+import 'package:harcapp_core/song_book/widgets/song_text_pinch.dart';
 import 'package:harcapp_core/song_book/widgets/text_size_bar.dart';
 import 'package:harcapp_core/values/dimen.dart';
 
@@ -220,23 +221,46 @@ void main(){
 
   group('przytrzymanie −/+', (){
 
-    /// Pasek otwarty „Aa”; zwraca kroki `−` (czy zmieniły rozmiar), kroki `+`
-    /// trafiają do [plusSteps], wciśnięcia `−` i `+` naraz do [both].
-    Future<List<bool>> open(WidgetTester tester, {List<bool>? plusSteps, List<int>? both}) async {
+    final TargetPlatformVariant mobile = TargetPlatformVariant(<TargetPlatform>{TargetPlatform.android, TargetPlatform.iOS});
+    final TargetPlatformVariant allPlatforms = TargetPlatformVariant(<TargetPlatform>{TargetPlatform.macOS, TargetPlatform.android, TargetPlatform.iOS});
+
+    /// Otwiera pasek: „Aa” na komputerze, szczypaniem tekstu na telefonie.
+    Future<void> openBar(WidgetTester tester) async {
+      if(SongTextPinch.supported){
+        await pinch(tester, 1);
+      }else{
+        await tester.tap(find.byType(TextSizeIcon));
+        await frames(tester, 400);
+      }
+    }
+
+    /// Otwarty pasek ([openBar]); zwraca kroki `−` (czy zmieniły rozmiar),
+    /// kroki `+` trafiają do [plusSteps]; [onBoth] — `−` i `+` wciśnięte
+    /// naraz. Bez [minusEnabled] `−` nieaktywny.
+    Future<List<bool>> open(WidgetTester tester, {
+      List<bool>? plusSteps,
+      VoidCallback? onBoth,
+      void Function(BuildContext context)? onTextSizeChanged,
+      bool minusEnabled = true,
+    }) async {
       phoneView(tester);
       final List<bool> steps = <bool>[];
       await pump(
         tester,
         testSong('Wers'),
+        minusEnabled: minusEnabled,
         onMinusTap: (BuildContext _, bool changed) => steps.add(changed),
         onPlusTap: (BuildContext _, bool changed) => plusSteps?.add(changed),
-        onPlusAndMinusTap: (BuildContext _) => both?.add(1),
+        onMinusAndPlusTap: (BuildContext _) => onBoth?.call(),
+        onTextSizeChanged: onTextSizeChanged,
       );
       await tester.pumpAndSettle();
-      await tester.tap(find.byType(TextSizeIcon));
-      await frames(tester, 400);
+      await openBar(tester);
       return steps;
     }
+
+    /// Czy pasek dostaje informację o trwającym szczypaniu.
+    bool pinching(WidgetTester tester) => tester.widget<TextSizeBarSwitcher>(find.byType(TextSizeBarSwitcher)).pinching;
 
     /// Palec na `−` albo [icon].
     Future<TestGesture> press(WidgetTester tester, {IconData? icon, int? pointer}) =>
@@ -410,7 +434,8 @@ void main(){
     }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
     testWidgets('drugi palec na tym samym przycisku nie przerywa przytrzymania', (WidgetTester tester) async {
-      final List<bool> steps = await open(tester);
+      int both = 0;
+      final List<bool> steps = await open(tester, onBoth: () => both++);
 
       final TestGesture first = await press(tester, pointer: 1);
       await tester.pump(kLongPressTimeout);
@@ -426,7 +451,8 @@ void main(){
       final int released = steps.length;
       await tester.pump(const Duration(seconds: 1));
       expect(steps.length, released);
-    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+      expect(both, 0, reason: 'dwa palce na jednym przycisku to nie − i + naraz');
+    }, variant: allPlatforms);
 
     testWidgets('wyłączenie przycisku w trakcie przytrzymania kończy kroki na dobre', (WidgetTester tester) async {
       final List<bool> steps = <bool>[];
@@ -533,10 +559,10 @@ void main(){
       expect(tester.takeException(), isNull);
     }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
-    testWidgets('− i + naraz: raz onPlusAndMinusTap, bez kroków', (WidgetTester tester) async {
+    testWidgets('− i + naraz: raz onMinusAndPlusTap, bez kroków', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
-      final List<int> both = <int>[];
-      final List<bool> steps = await open(tester, plusSteps: plusSteps, both: both);
+      int both = 0;
+      final List<bool> steps = await open(tester, plusSteps: plusSteps, onBoth: () => both++);
 
       final TestGesture minus = await press(tester, pointer: 1);
       await tester.pump(kLongPressTimeout);
@@ -544,13 +570,13 @@ void main(){
       final int count = steps.length;
       final double size = fontSize(tester);
       expect(count, greaterThan(0));
-      expect(both, isEmpty);
+      expect(both, 0);
 
       final TestGesture plus = await press(tester, icon: MdiIcons.plus, pointer: 2);
-      expect(both.length, 1);
+      expect(both, 1);
       await tester.pump(kLongPressTimeout);
       await tester.pump(const Duration(seconds: 1));
-      expect(both.length, 1, reason: 'raz na zdarzenie');
+      expect(both, 1, reason: 'raz na zdarzenie');
       expect(steps.length, count);
       expect(plusSteps, isEmpty);
       expect(fontSize(tester), size);
@@ -558,13 +584,13 @@ void main(){
       await plus.up();
       await minus.up();
       await tester.pump(const Duration(seconds: 1));
-      expect((both.length, steps.length, plusSteps.length), (1, count, 0));
-    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+      expect((both, steps.length, plusSteps.length), (1, count, 0));
+    }, variant: allPlatforms);
 
     testWidgets('− i + stuknięte naraz: puszczenie żadnego nie daje kroku', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
-      final List<int> both = <int>[];
-      final List<bool> steps = await open(tester, plusSteps: plusSteps, both: both);
+      int both = 0;
+      final List<bool> steps = await open(tester, plusSteps: plusSteps, onBoth: () => both++);
       final double size = fontSize(tester);
 
       final TestGesture minus = await press(tester, pointer: 1);
@@ -575,14 +601,14 @@ void main(){
       await tester.pump(const Duration(milliseconds: 50));
       await minus.up();
       await tester.pump(const Duration(seconds: 1));
-      expect((both.length, steps.length, plusSteps.length), (1, 0, 0));
+      expect((both, steps.length, plusSteps.length), (1, 0, 0));
       expect(fontSize(tester), size);
-    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+    }, variant: allPlatforms);
 
     testWidgets('po puszczeniu jednego z − i + drugi nie wraca do powtarzania', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
-      final List<int> both = <int>[];
-      final List<bool> steps = await open(tester, plusSteps: plusSteps, both: both);
+      int both = 0;
+      final List<bool> steps = await open(tester, plusSteps: plusSteps, onBoth: () => both++);
 
       final TestGesture minus = await press(tester, pointer: 1);
       await tester.pump(kLongPressTimeout);
@@ -601,7 +627,7 @@ void main(){
       await tester.pump(const Duration(milliseconds: 50));
       await plusAgain.up();
       await tester.pump(const Duration(milliseconds: 500));
-      expect((both.length, steps.length, plusSteps.length), (1, count, 0));
+      expect((both, steps.length, plusSteps.length), (1, count, 0));
 
       await minus.up();
       await tester.pump(const Duration(seconds: 1));
@@ -611,11 +637,11 @@ void main(){
       await tester.tap(find.byIcon(MdiIcons.minus));
       await tester.pump(const Duration(milliseconds: 500));
       expect(steps.length, count + 1);
-    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+    }, variant: allPlatforms);
 
-    testWidgets('− i + naraz po puszczeniu obu: onPlusAndMinusTap znów', (WidgetTester tester) async {
-      final List<int> both = <int>[];
-      await open(tester, both: both);
+    testWidgets('− i + naraz po puszczeniu obu: onMinusAndPlusTap znów', (WidgetTester tester) async {
+      int both = 0;
+      await open(tester, onBoth: () => both++);
 
       for(int i = 1; i <= 2; i++){
         final TestGesture plus = await press(tester, icon: MdiIcons.plus, pointer: 2*i);
@@ -625,9 +651,251 @@ void main(){
         await minus.up();
         await plus.up();
         await tester.pump(const Duration(milliseconds: 500));
-        expect(both.length, i);
+        expect(both, i);
       }
-    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+    }, variant: allPlatforms);
+
+    testWidgets('telefon: dwa palce na − i + (z lekkim ruchem) nie szczypią i nie zmieniają rozmiaru; raz onMinusAndPlusTap', (WidgetTester tester) async {
+      final List<bool> plusSteps = <bool>[];
+      int both = 0;
+      int changes = 0;
+      final List<bool> steps = await open(tester, plusSteps: plusSteps, onBoth: () => both++, onTextSizeChanged: (BuildContext _) => changes++);
+      final double size = fontSize(tester);
+
+      final TestGesture minus = await press(tester, pointer: 1);
+      final TestGesture plus = await press(tester, icon: MdiIcons.plus, pointer: 2);
+      await tester.pump();
+      for(int i = 1; i <= 5; i++){
+        await minus.moveBy(const Offset(-2, 1));
+        await plus.moveBy(const Offset(3, -1));
+        await tester.pump(const Duration(milliseconds: 100));
+        expect(pinching(tester), isFalse, reason: 'ruch $i: bez szczypania');
+        expect(fontSize(tester), size);
+      }
+      await tester.pump(kLongPressTimeout);
+      expect(ringOpacity(tester), 1, reason: 'kółko widać — to nie szczypanie');
+      await minus.up();
+      await plus.up();
+      await tester.pump(const Duration(seconds: 1));
+      expect((both, steps.length, plusSteps.length, changes, fontSize(tester)), (1, 0, 0, 0, size));
+    }, variant: mobile);
+
+    testWidgets('po − i + naraz i puszczeniu obu czytnik ekranu znów daje kroki', (WidgetTester tester) async {
+      final SemanticsHandle semantics = tester.ensureSemantics();
+      final List<bool> plusSteps = <bool>[];
+      int both = 0;
+      final List<bool> steps = await open(tester, plusSteps: plusSteps, onBoth: () => both++);
+
+      final TestGesture minus = await press(tester, pointer: 1);
+      final TestGesture plus = await press(tester, icon: MdiIcons.plus, pointer: 2);
+      await tester.pump(const Duration(milliseconds: 50));
+      await plus.up();
+      await minus.up();
+      await tester.pump(const Duration(milliseconds: 50));
+      expect((both, steps.length, plusSteps.length), (1, 0, 0), reason: 'stuknięcia z puszczenia zablokowane');
+
+      for(final IconData icon in <IconData>[MdiIcons.minus, MdiIcons.plus]){
+        final SemanticsNode node = tester.getSemantics(find.byIcon(icon));
+        node.owner!.performAction(node.id, SemanticsAction.tap);
+        await tester.pump(const Duration(milliseconds: 300));
+      }
+      expect((both, steps.length, plusSteps.length), (1, 1, 1));
+      semantics.dispose();
+    }, variant: allPlatforms);
+
+    testWidgets('wyłączony − nie trzyma paska i nie daje − i + naraz', (WidgetTester tester) async {
+      final List<bool> plusSteps = <bool>[];
+      int both = 0;
+      await open(tester, plusSteps: plusSteps, onBoth: () => both++, minusEnabled: false);
+
+      final TestGesture minus = await press(tester, pointer: 1);
+      await tester.pump(kLongPressTimeout);
+      await tester.tap(find.byIcon(MdiIcons.plus), pointer: 2);
+      await tester.pump(const Duration(milliseconds: 300));
+      expect(both, 0);
+      expect(plusSteps, <bool>[true]);
+
+      await tester.pump(const Duration(milliseconds: 5200));
+      await tester.pumpAndSettle();
+      expect(sizeBar(), findsNothing, reason: 'palec na wyłączonym − nie wstrzymuje odliczania');
+      await minus.up();
+    }, variant: allPlatforms);
+
+    testWidgets('wyłączenie i od razu włączenie (między krokami) kończy powtarzanie; wyłączenie puszcza trzymanie', (WidgetTester tester) async {
+      final List<bool> steps = <bool>[];
+      final DisplayedSong song = testSong('Wers');
+      void recordMinus(BuildContext _, bool changed) => steps.add(changed);
+      phoneView(tester);
+      await pump(tester, song, onMinusTap: recordMinus);
+      await tester.pumpAndSettle();
+      await openBar(tester);
+
+      final TestGesture finger = await press(tester);
+      await tester.pump(kLongPressTimeout);
+      await tester.pump(const Duration(milliseconds: 250));
+      final int count = steps.length;
+      await pump(tester, song, minusEnabled: false);
+      await pump(tester, song, onMinusTap: recordMinus);
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(steps.length, count);
+
+      // Palec dalej na −, ale trzymanie puszczone — pasek się chowa.
+      await tester.pump(const Duration(milliseconds: 5000));
+      await tester.pumpAndSettle();
+      expect(sizeBar(), findsNothing);
+      await finger.up();
+    }, variant: allPlatforms);
+
+    testWidgets('palec z zamkniętego paska nie rusza nowego: puszczony przy trzymanym − na nowym pasku', (WidgetTester tester) async {
+      final List<bool> steps = await open(tester);
+      // Na granicy rozmiaru przytrzymanie nie powtarza kroków (nie odnawia
+      // odliczania) — pasek trzyma tylko palec.
+      await holdToLimit(tester);
+      await tester.pump(const Duration(milliseconds: 500));
+
+      final TestGesture old = await press(tester, pointer: 1);
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.tap(find.byIcon(MdiIcons.close), pointer: 2);
+      await tester.pump(const Duration(milliseconds: 100));
+      // Wychodzący pasek nie przyjmuje palców.
+      expect(find.byIcon(MdiIcons.minus).hitTestable(), findsNothing);
+      await tester.pump(const Duration(milliseconds: 50));
+
+      // Nowy pasek, zanim stary zniknie.
+      if(SongTextPinch.supported){
+        final (TestGesture a, TestGesture b) = await twoFingers(tester, pointer: 7);
+        await a.up();
+        await b.up();
+      }else{
+        // „Aa” w trakcie przejścia jest jeszcze za krawędzią paska.
+        tester.state<TextSizeBarSwitcherState>(find.byType(TextSizeBarSwitcher)).open();
+      }
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(find.byIcon(MdiIcons.minus), findsNWidgets(2), reason: 'stary pasek jeszcze wychodzi');
+      final TestGesture fresh = await tester.startGesture(tester.getCenter(find.byIcon(MdiIcons.minus).hitTestable()), pointer: 6);
+      await tester.pump(const Duration(milliseconds: 20));
+      expect(find.byIcon(MdiIcons.minus), findsNWidgets(2), reason: 'stary palec puszcza na wciąż obecnym starym pasku');
+      await old.up();
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(find.byIcon(MdiIcons.minus), findsOneWidget);
+
+      for(int i = 0; i < 7; i++) await tester.pump(const Duration(seconds: 1));
+      expect(sizeBar(), findsOneWidget, reason: 'nowy palec trzyma — puszczenie starego nic nie zmienia');
+      expect(steps.last, isFalse, reason: 'nowy palec trzyma − na granicy');
+
+      await fresh.up();
+      await tester.pump(const Duration(milliseconds: 4500));
+      expect(sizeBar(), findsOneWidget);
+      await tester.pump(const Duration(seconds: 1));
+      await tester.pumpAndSettle();
+      expect(sizeBar(), findsNothing);
+    }, variant: allPlatforms);
+
+    testWidgets('telefon: dotknięcie zamykanego paska nic nie robi; po otwarciu szczypaniem − działa, pasek się chowa', (WidgetTester tester) async {
+      final List<bool> plusSteps = <bool>[];
+      int both = 0;
+      final List<bool> steps = await open(tester, plusSteps: plusSteps, onBoth: () => both++);
+
+      await tester.tap(find.byIcon(MdiIcons.close));
+      await tester.pump(const Duration(milliseconds: 100));
+      final TestGesture minus = await tester.startGesture(tester.getCenter(find.byIcon(MdiIcons.minus)), pointer: 5);
+      final TestGesture plus = await tester.startGesture(tester.getCenter(find.byIcon(MdiIcons.plus)), pointer: 6);
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(sizeBar(), findsNothing);
+      await minus.up();
+      await plus.up();
+      await tester.pump();
+
+      await pinch(tester, 1);
+      await tester.tap(find.byIcon(MdiIcons.minus));
+      await tester.pump(const Duration(milliseconds: 300));
+      expect(both, 0);
+      expect(steps, <bool>[true]);
+      expect(plusSteps, isEmpty);
+      await tester.pump(const Duration(seconds: 5));
+      await tester.pumpAndSettle();
+      expect(sizeBar(), findsNothing);
+    }, variant: mobile);
+
+    testWidgets('telefon: szczypanie w trakcie powtarzania − zatrzymuje kroki', (WidgetTester tester) async {
+      final List<bool> steps = await open(tester);
+
+      final TestGesture finger = await press(tester, pointer: 1);
+      await tester.pump(kLongPressTimeout);
+      await tester.pump(const Duration(milliseconds: 250));
+      expect(steps.length, greaterThan(1));
+      final (TestGesture a, TestGesture b) = await twoFingers(tester, pointer: 7);
+      expect(pinching(tester), isTrue);
+      final int count = steps.length;
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(steps.length, count, reason: 'w trakcie szczypania − nie zmienia rozmiaru');
+      await a.up();
+      await b.up();
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(steps.length, count, reason: 'powtarzanie skończone na dobre');
+      await finger.up();
+    }, variant: mobile);
+
+    testWidgets('telefon: szczypanie przy trzymanym −: po jego końcu pasek dalej czeka na puszczenie', (WidgetTester tester) async {
+      await open(tester);
+
+      final TestGesture finger = await press(tester, pointer: 1);
+      await tester.pump(const Duration(milliseconds: 300));
+      final (TestGesture a, TestGesture b) = await twoFingers(tester, pointer: 7);
+      await tester.pump(const Duration(milliseconds: 300));
+      await a.up();
+      await b.up();
+      await tester.pump();
+      await tester.pump(const Duration(seconds: 6));
+      expect(sizeBar(), findsOneWidget, reason: 'palec trzyma — bez odliczania');
+      expect(ring(tester), 1);
+
+      await finger.up();
+      await tester.pump(const Duration(milliseconds: 4500));
+      expect(sizeBar(), findsOneWidget);
+      await tester.pump(const Duration(seconds: 1));
+      await tester.pumpAndSettle();
+      expect(sizeBar(), findsNothing);
+    }, variant: mobile);
+
+    testWidgets('telefon: szczypanie kończy się w trakcie doładowania przy trzymanym −, puszczonym przed końcem doładowania — pasek się chowa', (WidgetTester tester) async {
+      await open(tester);
+      await tester.pump(const Duration(milliseconds: 2500));
+      expect(ring(tester), lessThan(0.6));
+
+      final TestGesture finger = await press(tester, pointer: 1);
+      await tester.pump(const Duration(milliseconds: 30));
+      final (TestGesture a, TestGesture b) = await twoFingers(tester, pointer: 7);
+      await tester.pump(const Duration(milliseconds: 30));
+      await a.up();
+      await b.up();
+      await tester.pump(const Duration(milliseconds: 30));
+      expect(ring(tester), lessThan(1), reason: 'doładowanie trwa');
+      await finger.up();
+      await tester.pump(const Duration(milliseconds: 30));
+      expect(ring(tester), lessThan(1), reason: 'doładowanie trwa');
+
+      await tester.pump(const Duration(seconds: 6));
+      await tester.pumpAndSettle();
+      expect(sizeBar(), findsNothing);
+    }, variant: mobile);
+
+    testWidgets('szybkie stuknięcia nie zaczynają doładowania od nowa', (WidgetTester tester) async {
+      await open(tester);
+      await tester.pump(const Duration(milliseconds: 2500));
+
+      // Doładowanie 250 ms; stuknięcia co 60 ms go nie wstrzymują.
+      // Doładowanie (250 ms od pierwszej klatki po pierwszym stuknięciu)
+      // kończy się jak bez kolejnych stuknięć; od nowa po każdym — dopiero
+      // 250 ms po ostatnim.
+      for(int i = 0; i < 4; i++){
+        await tester.tap(find.byIcon(MdiIcons.plus));
+        await tester.pump(const Duration(milliseconds: 60));
+      }
+      await tester.pump(const Duration(milliseconds: 80));
+      expect(ring(tester), closeTo(1, 0.005));
+    }, variant: allPlatforms);
 
   });
 

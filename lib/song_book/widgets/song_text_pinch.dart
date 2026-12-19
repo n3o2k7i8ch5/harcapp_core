@@ -8,10 +8,12 @@ import 'package:harcapp_core/values/dimen.dart';
 import '../displayed_song.dart';
 import '../providers.dart';
 
-/// Zmiana rozmiaru tekstu piosenki szczypaniem dwoma palcami nad [builder].
-/// Rozmiar zmienia się co klatkę ([TextSizeProvider] z drzewa, nad tym
-/// widżetem), tak żeby litera pod ruchomym palcem została pod nim; przy
-/// szczypaniu nic pod palcami się nie przewija ([PinchDetector]).
+/// Zmiana rozmiaru tekstu piosenki szczypaniem dwoma palcami. Szczypie się
+/// tylko nad [SongTextPinchArea] (tekst i chwyty) w [builder] — nie nad
+/// nagłówkiem, paskiem rozmiaru ani przyciskami. Rozmiar zmienia się co
+/// klatkę ([TextSizeProvider] z drzewa, nad tym widżetem), tak żeby litera
+/// pod ruchomym palcem została pod nim; przy szczypaniu nic pod palcami się
+/// nie przewija ([PinchDetector]).
 class SongTextPinch extends StatefulWidget{
 
   /// Czy rozmiar tekstu zmienia się szczypaniem. Na komputerze (także
@@ -34,7 +36,7 @@ class SongTextPinch extends StatefulWidget{
   /// Szczypanie zmieniło rozmiar — raz, po skończonym geście.
   final VoidCallback? onSizeChanged;
 
-  /// Treść; `pinching` — trwa szczypanie.
+  /// Treść z [SongTextPinchArea]; `pinching` — trwa szczypanie.
   final Widget Function(BuildContext context, bool pinching) builder;
 
   const SongTextPinch({
@@ -85,13 +87,49 @@ class _SongTextPinchState extends State<SongTextPinch>{
   }
 
   @override
-  Widget build(BuildContext context) => PinchDetector(
+  Widget build(BuildContext context) => _SongTextPinchScope(
+    state: this,
     enabled: _enabled,
-    onStart: _onStart,
-    onUpdate: _onUpdate,
-    onEnd: _onEnd,
     child: widget.builder(context, _session != null),
   );
+
+}
+
+/// [SongTextPinch] dla [SongTextPinchArea] w jego [SongTextPinch.builder].
+class _SongTextPinchScope extends InheritedWidget{
+
+  final _SongTextPinchState state;
+  final bool enabled;
+
+  const _SongTextPinchScope({required this.state, required this.enabled, required super.child});
+
+  @override
+  bool updateShouldNotify(_SongTextPinchScope oldWidget) => state != oldWidget.state || enabled != oldWidget.enabled;
+
+}
+
+/// Jedyne miejsce szczypania [SongTextPinch] nad nim: oba palce muszą
+/// zacząć na [child]. Bez [SongTextPinch] nad sobą — sam [child].
+class SongTextPinchArea extends StatelessWidget{
+
+  final Widget child;
+
+  const SongTextPinchArea({required this.child, super.key});
+
+  @override
+  Widget build(BuildContext context){
+    final _SongTextPinchScope? scope = context.dependOnInheritedWidgetOfExactType<_SongTextPinchScope>();
+    if(scope == null) return child;
+    final _SongTextPinchState pinch = scope.state;
+    return PinchDetector(
+      enabled: scope.enabled,
+      behavior: HitTestBehavior.translucent,
+      onStart: pinch._onStart,
+      onUpdate: pinch._onUpdate,
+      onEnd: pinch._onEnd,
+      child: child,
+    );
+  }
 
 }
 

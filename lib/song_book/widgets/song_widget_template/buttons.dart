@@ -255,7 +255,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
         fragmentState.onPlusTap!(context, changedSize);
         return changedSize;
       },
-      onPlusAndMinus: fragmentState.onPlusAndMinusTap,
+      onMinusAndPlus: fragmentState.onMinusAndPlusTap,
       buttons: buttonWidget,
     );
   }
