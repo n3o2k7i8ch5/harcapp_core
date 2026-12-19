@@ -25,9 +25,13 @@ class TextSizeBarSwitcher extends StatefulWidget{
   final bool Function(BuildContext context)? onMinus;
   final bool Function(BuildContext context)? onPlus;
 
+  /// `−` i `+` wciśnięte naraz — raz na takie zdarzenie; kroków wtedy nie ma
+  /// ([_SizeBarController.conflict]).
+  final void Function(BuildContext context)? onPlusAndMinus;
+
   final Widget buttons;
 
-  const TextSizeBarSwitcher({required this.pinching, this.onMinus, this.onPlus, required this.buttons, super.key});
+  const TextSizeBarSwitcher({required this.pinching, this.onMinus, this.onPlus, this.onPlusAndMinus, required this.buttons, super.key});
 
   @override
   State<TextSizeBarSwitcher> createState() => TextSizeBarSwitcherState();
@@ -63,16 +67,24 @@ class TextSizeBarSwitcherState extends State<TextSizeBarSwitcher> with SingleTic
   }
 
   /// Krok [onResize] i odliczanie od nowa; `null`, gdy przycisk nieaktywny.
-  /// Przy chowającym się pasku (przytrzymanie w trakcie wyjścia) nic i koniec
-  /// powtarzania.
+  /// Przy chowającym się pasku (przytrzymanie w trakcie wyjścia) i po
+  /// wciśnięciu `−` i `+` naraz nic i koniec powtarzania.
   bool Function(BuildContext context)? _step(bool Function(BuildContext context)? onResize){
     if(onResize == null) return null;
     return (BuildContext context){
-      if(!_sizeBar.visible) return false;
+      if(!_sizeBar.visible || _sizeBar.conflict) return false;
       final bool changed = onResize(context);
       _sizeBar.restart();
       return changed;
     };
+  }
+
+  /// [_SizeBarController.setHolding]; gdy właśnie wciśnięto `−` i `+` naraz —
+  /// [TextSizeBarSwitcher.onPlusAndMinus].
+  void _setHolding(bool held){
+    final bool wasConflict = _sizeBar.conflict;
+    _sizeBar.setHolding(held);
+    if(!wasConflict && _sizeBar.conflict) widget.onPlusAndMinus?.call(context);
   }
 
   @override
@@ -88,7 +100,7 @@ class TextSizeBarSwitcherState extends State<TextSizeBarSwitcher> with SingleTic
             onCloseTap: _sizeBar.close,
             onMinus: _step(widget.onMinus),
             onPlus: _step(widget.onPlus),
-            onHold: _sizeBar.setHolding
+            onHold: _setHolding
         ),
       ):
       KeyedSubtree(key: _buttonsKey, child: widget.buttons),
@@ -154,7 +166,7 @@ class _DropTransition extends AnimatedWidget{
 ///   pojawia i odlicza.
 /// - [open] (przycisk „Aa”): pasek z kółkiem, które od razu odlicza.
 /// - [setHolding] (palec na `−`/`+`): kółko doładowuje się i stoi pełne, póki
-///   palec trzyma; potem odlicza od nowa.
+///   palec trzyma; potem odlicza od nowa. `−` i `+` naraz — [conflict].
 /// - [restart] (krok `−`/`+`): kółko doładowuje się i odlicza od nowa; w
 ///   trakcie szczypania, trzymania, doładowania i przy zamkniętym pasku nic.
 /// - [close] (`×`) albo koniec odliczania: pasek znika.
@@ -171,6 +183,10 @@ class _SizeBarController extends ChangeNotifier{
   /// Ile przycisków trzyma palec (`−` i `+` naraz — dwa).
   int _holds = 0;
 
+  /// `−` i `+` wciśnięte naraz. Trwa po puszczeniu jednego i obu (puszczenie
+  /// wyzwala jeszcze stuknięcie) — do następnego pierwszego palca.
+  bool _conflict = false;
+
   /// Rośnie przy każdym przejściu; doładowanie, w trakcie którego stan się
   /// zmienił, już nic nie robi.
   int _generation = 0;
@@ -185,10 +201,12 @@ class _SizeBarController extends ChangeNotifier{
   Animation<double> get countdown => _countdown;
   bool get visible => _visible;
   bool get countdownVisible => _countdownVisible;
+  bool get conflict => _conflict;
 
   void open(){
     _generation++;
     _holds = 0;
+    _conflict = false;
     _visible = true;
     _countdownVisible = true;
     _countdown.forward(from: 0);
@@ -222,6 +240,8 @@ class _SizeBarController extends ChangeNotifier{
     final bool wasHeld = _holds > 0;
     // Puszczenie po zerowaniu ([open]/[close]) nie schodzi poniżej zera.
     _holds = holding? _holds + 1: (_holds > 0? _holds - 1: 0);
+    // Pierwszy palec zeruje [conflict], drugi przycisk go ustawia.
+    if(holding) _conflict = _holds > 1;
     if((_holds > 0) == wasHeld || _pinching || !_visible) return;
     if(holding){
       _generation++;
@@ -247,6 +267,7 @@ class _SizeBarController extends ChangeNotifier{
   void close(){
     _generation++;
     _holds = 0;
+    _conflict = false;
     _countdown.stop();
     _visible = false;
     _countdownVisible = false;

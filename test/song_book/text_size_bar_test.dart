@@ -221,8 +221,8 @@ void main(){
   group('przytrzymanie −/+', (){
 
     /// Pasek otwarty „Aa”; zwraca kroki `−` (czy zmieniły rozmiar), kroki `+`
-    /// trafiają do [plusSteps].
-    Future<List<bool>> open(WidgetTester tester, {List<bool>? plusSteps}) async {
+    /// trafiają do [plusSteps], wciśnięcia `−` i `+` naraz do [both].
+    Future<List<bool>> open(WidgetTester tester, {List<bool>? plusSteps, List<int>? both}) async {
       phoneView(tester);
       final List<bool> steps = <bool>[];
       await pump(
@@ -230,6 +230,7 @@ void main(){
         testSong('Wers'),
         onMinusTap: (BuildContext _, bool changed) => steps.add(changed),
         onPlusTap: (BuildContext _, bool changed) => plusSteps?.add(changed),
+        onPlusAndMinusTap: (BuildContext _) => both?.add(1),
       );
       await tester.pumpAndSettle();
       await tester.tap(find.byType(TextSizeIcon));
@@ -530,6 +531,102 @@ void main(){
       await finger.up();
       await tester.pump();
       expect(tester.takeException(), isNull);
+    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+
+    testWidgets('− i + naraz: raz onPlusAndMinusTap, bez kroków', (WidgetTester tester) async {
+      final List<bool> plusSteps = <bool>[];
+      final List<int> both = <int>[];
+      final List<bool> steps = await open(tester, plusSteps: plusSteps, both: both);
+
+      final TestGesture minus = await press(tester, pointer: 1);
+      await tester.pump(kLongPressTimeout);
+      await tester.pump(const Duration(milliseconds: 200));
+      final int count = steps.length;
+      final double size = fontSize(tester);
+      expect(count, greaterThan(0));
+      expect(both, isEmpty);
+
+      final TestGesture plus = await press(tester, icon: MdiIcons.plus, pointer: 2);
+      expect(both.length, 1);
+      await tester.pump(kLongPressTimeout);
+      await tester.pump(const Duration(seconds: 1));
+      expect(both.length, 1, reason: 'raz na zdarzenie');
+      expect(steps.length, count);
+      expect(plusSteps, isEmpty);
+      expect(fontSize(tester), size);
+
+      await plus.up();
+      await minus.up();
+      await tester.pump(const Duration(seconds: 1));
+      expect((both.length, steps.length, plusSteps.length), (1, count, 0));
+    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+
+    testWidgets('− i + stuknięte naraz: puszczenie żadnego nie daje kroku', (WidgetTester tester) async {
+      final List<bool> plusSteps = <bool>[];
+      final List<int> both = <int>[];
+      final List<bool> steps = await open(tester, plusSteps: plusSteps, both: both);
+      final double size = fontSize(tester);
+
+      final TestGesture minus = await press(tester, pointer: 1);
+      await tester.pump(const Duration(milliseconds: 50));
+      final TestGesture plus = await press(tester, icon: MdiIcons.plus, pointer: 2);
+      await tester.pump(const Duration(milliseconds: 50));
+      await plus.up();
+      await tester.pump(const Duration(milliseconds: 50));
+      await minus.up();
+      await tester.pump(const Duration(seconds: 1));
+      expect((both.length, steps.length, plusSteps.length), (1, 0, 0));
+      expect(fontSize(tester), size);
+    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+
+    testWidgets('po puszczeniu jednego z − i + drugi nie wraca do powtarzania', (WidgetTester tester) async {
+      final List<bool> plusSteps = <bool>[];
+      final List<int> both = <int>[];
+      final List<bool> steps = await open(tester, plusSteps: plusSteps, both: both);
+
+      final TestGesture minus = await press(tester, pointer: 1);
+      await tester.pump(kLongPressTimeout);
+      await tester.pump(const Duration(milliseconds: 200));
+      final TestGesture plus = await press(tester, icon: MdiIcons.plus, pointer: 2);
+      await tester.pump(const Duration(milliseconds: 100));
+      final int count = steps.length;
+
+      await plus.up();
+      await tester.pump(kLongPressTimeout);
+      await tester.pump(const Duration(seconds: 1));
+      expect(steps.length, count, reason: 'trzymany − stoi');
+
+      // Ponowne + przy wciąż trzymanym − to nadal to samo zdarzenie.
+      final TestGesture plusAgain = await press(tester, icon: MdiIcons.plus, pointer: 3);
+      await tester.pump(const Duration(milliseconds: 50));
+      await plusAgain.up();
+      await tester.pump(const Duration(milliseconds: 500));
+      expect((both.length, steps.length, plusSteps.length), (1, count, 0));
+
+      await minus.up();
+      await tester.pump(const Duration(seconds: 1));
+      expect(steps.length, count);
+
+      // Świeże wciśnięcie znów działa.
+      await tester.tap(find.byIcon(MdiIcons.minus));
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(steps.length, count + 1);
+    }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
+
+    testWidgets('− i + naraz po puszczeniu obu: onPlusAndMinusTap znów', (WidgetTester tester) async {
+      final List<int> both = <int>[];
+      await open(tester, both: both);
+
+      for(int i = 1; i <= 2; i++){
+        final TestGesture plus = await press(tester, icon: MdiIcons.plus, pointer: 2*i);
+        await tester.pump(const Duration(milliseconds: 50));
+        final TestGesture minus = await press(tester, pointer: 2*i + 1);
+        await tester.pump(const Duration(milliseconds: 50));
+        await minus.up();
+        await plus.up();
+        await tester.pump(const Duration(milliseconds: 500));
+        expect(both.length, i);
+      }
     }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
   });

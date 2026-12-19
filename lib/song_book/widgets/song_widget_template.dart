@@ -89,6 +89,8 @@ class SongWidgetTemplate extends StatefulWidget{
 
   final void Function(BuildContext context, bool changedSize)? onMinusTap;
   final void Function(BuildContext context, bool changedSize)? onPlusTap;
+  /// `−` i `+` wciśnięte naraz ([TextSizeBarSwitcher.onPlusAndMinus]).
+  final void Function(BuildContext context)? onPlusAndMinusTap;
   /// Szczypanie zmieniło rozmiar tekstu — raz, po skończonym geście.
   /// Szczypania nie ma bez [onMinusTap] i [onPlusTap] (rozmiar zablokowany)
   /// ani na komputerze ([SongTextPinch.supported]).
@@ -156,6 +158,7 @@ class SongWidgetTemplate extends StatefulWidget{
 
         this.onMinusTap,
         this.onPlusTap,
+        this.onPlusAndMinusTap,
         this.onTextSizeChanged,
 
         this.onAlbumsTap,
@@ -226,6 +229,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   void Function(BuildContext context, bool changedSize)? get onMinusTap => widget.onMinusTap;
   void Function(BuildContext context, bool changedSize)? get onPlusTap => widget.onPlusTap;
+  void Function(BuildContext context)? get onPlusAndMinusTap => widget.onPlusAndMinusTap;
   void Function(BuildContext context)? get onTextSizeChanged => widget.onTextSizeChanged;
 
   void Function()? get onAlbumsTap => widget.onAlbumsTap;
