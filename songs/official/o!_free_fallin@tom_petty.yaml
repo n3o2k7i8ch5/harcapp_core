@@ -30,6 +30,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     And I'm free

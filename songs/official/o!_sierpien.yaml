@@ -23,6 +23,9 @@ tags:
   - "#Harcerskie"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Gwiezdna panna patrzy z nieba jak święta

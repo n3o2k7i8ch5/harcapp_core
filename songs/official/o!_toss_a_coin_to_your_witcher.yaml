@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Angielski"
   - "#Ballady"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Toss a coin to your Witcher

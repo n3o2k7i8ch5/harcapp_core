@@ -24,6 +24,9 @@ contributor_data: null
 tags:
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Co się stało z naszą klasą?

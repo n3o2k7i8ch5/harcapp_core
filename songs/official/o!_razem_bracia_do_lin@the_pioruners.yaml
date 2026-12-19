@@ -28,6 +28,9 @@ contributor_data: null
 tags:
   - "#Spokojne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Razem bracia do lin!

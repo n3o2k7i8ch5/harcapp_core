@@ -182,9 +182,11 @@ class SongDraft{
   }
 
   /// Szkic do edycji istniejącej piosenki — bez przejścia przez mapę.
+  /// Edytor zna tylko format [SongFormat.column]: piosenka w innym formacie
+  /// trafia do niego przeniesiona do kolumny ([SongBody.asColumn]).
   factory SongDraft.fromSong(Song song, {PiosenkomatData? piosenkomatData}){
     final Song(:header, :content) = song;
-    final SongBody body = content.body;
+    final SongBody body = content.body.asColumn;
     final SongPart refrenPart = switch(body.refren){
       // Refren zawsze z wcięciem (`shift = true`).
       final refren? => SongPart(refren.text, refren.chords, true),
@@ -196,7 +198,7 @@ class SongDraft{
           SongRefrenRepeat(:final times) => [
             for(int i = 0; i < times; i++) SongPart.repeat(refrenPart),
           ],
-          SongStanza(:final text, :final chords, :final shift) => [
+          SongBlock(:final text, :final chords, :final shift) => [
             SongPart(text, chords, shift),
           ],
         },
@@ -267,19 +269,19 @@ class SongDraft{
   /// pusty refren pominięty razem z powtórzeniami. Bez tego — tak, jak
   /// wpisano (podgląd ma pokazać to, co wpisano).
   SongBody _bodyOf({required bool corrected}){
-    SongStanza stanzaOf(SongPart part, {bool? shift}) => corrected?
-      SongStanza(correctPartText(part.text), correctPartChords(part.chords), shift: shift ?? part.shift):
-      SongStanza(part.text, part.chords, shift: shift ?? part.shift);
+    SongBlock blockOf(SongPart part, {bool? shift}) => corrected?
+      SongBlock(correctPartText(part.text), correctPartChords(part.chords), shift: shift ?? part.shift):
+      SongBlock(part.text, part.chords, shift: shift ?? part.shift);
 
     // Lokalnie — zapis nie zmienia szkicu (pusty refren nie wyłącza
     // `this.hasRefren`, tylko znika z zapisu).
     final bool hasRefren = this.hasRefren && !(corrected && refrenPart.isEmpty);
-    final SongStanza? refren = !hasRefren? null:
-      stanzaOf(refrenPart, shift: corrected? true: null);
+    final SongBlock? refren = !hasRefren? null:
+      blockOf(refrenPart, shift: corrected? true: null);
     final List<SongBodyPart> parts = [];
     for(final SongPart part in songParts){
       if(!part.isRefren)
-        parts.add(stanzaOf(part));
+        parts.add(blockOf(part));
       else if(refren == null)
         continue;
       else if(parts.lastOrNull case SongRefrenRepeat(:final times))
@@ -384,8 +386,9 @@ class SongDraft{
     };
   }
 
-  /// [toMap] w JSON — JSON piosenki (jak `songJson` piosenki własnej).
-  String get songJson => jsonEncode(toMap());
+  /// JSON piosenki w zapisie sprzed formatów, jak piosenki własnej
+  /// (`songToJson`, [Song.toLegacyMap]).
+  String get songJson => jsonEncode(toSong().toLegacyMap());
 
   static String correctPartText(String text){
 

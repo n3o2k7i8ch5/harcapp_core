@@ -22,6 +22,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Droga moja, wyboista, przeszkód na niej stoi wiele

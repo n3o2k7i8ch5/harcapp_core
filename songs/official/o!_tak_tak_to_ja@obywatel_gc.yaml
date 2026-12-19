@@ -24,6 +24,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tak tak tam w lustrze to niestety ja

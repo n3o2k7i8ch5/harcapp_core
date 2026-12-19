@@ -19,6 +19,9 @@ tags:
   - "#Refleksyjne"
   - "#Spokojne"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Śmierć ptaka to jest mała śmierć

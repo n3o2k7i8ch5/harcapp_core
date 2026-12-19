@@ -27,6 +27,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Na ziemi, co zawsze pod wodą lub śniegiem

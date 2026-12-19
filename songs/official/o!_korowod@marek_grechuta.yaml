@@ -19,6 +19,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Popularne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Zapatrzeni w tańcu

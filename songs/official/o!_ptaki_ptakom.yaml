@@ -24,6 +24,9 @@ tags:
   - "#Harcerskie"
   - "#Historyczne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Harcerze, którym słowa na ustach zamierały

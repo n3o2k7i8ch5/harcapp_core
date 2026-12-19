@@ -23,6 +23,9 @@ tags:
   - "#Ballady"
   - "#OMiłości"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Kto odmłodzi pusty las

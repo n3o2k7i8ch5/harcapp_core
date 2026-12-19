@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Harcerskie"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Każdy z was zobaczy, gwiazdy jednym z nas

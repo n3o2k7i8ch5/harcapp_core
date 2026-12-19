@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#Refleksyjne"
   - "#Religijne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Krzyżu Święty co świat obejmujesz

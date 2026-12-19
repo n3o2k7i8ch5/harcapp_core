@@ -31,6 +31,9 @@ tags:
   - "#Spokojne"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ogień się pali, tylko nasi rano wstali

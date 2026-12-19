@@ -28,6 +28,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wokół góry góry i góry

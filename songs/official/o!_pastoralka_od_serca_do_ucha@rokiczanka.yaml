@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Kolędy"
   - "#Religijne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Zaśpiewajmy pastorałkę od serca do ucha

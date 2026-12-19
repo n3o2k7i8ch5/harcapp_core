@@ -25,6 +25,9 @@ tags:
   - "#PiosenkiŚrodowisk"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nogi unieś w górę, kręć rowerki raźno

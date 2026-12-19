@@ -27,6 +27,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wczoraj, kiedy twoje imię

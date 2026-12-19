@@ -24,6 +24,9 @@ tags:
   - "#OMiłości"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bo wciąż pamiętam te wakacje, gdy

@@ -33,6 +33,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Popularne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Tak, jakby nie było jutra

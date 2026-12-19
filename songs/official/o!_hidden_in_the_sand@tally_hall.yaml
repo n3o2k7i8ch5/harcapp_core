@@ -24,6 +24,9 @@ tags:
   - "#Angielski"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       We were playing in the sand

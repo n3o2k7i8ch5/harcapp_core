@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#Harcerskie"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Przygodo, przygodo w lesie i nad wodą (nad wodą)

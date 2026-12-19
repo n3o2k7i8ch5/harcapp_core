@@ -30,6 +30,9 @@ tags:
   - "#OMiłości"
   - "#Popularne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ufam, że racje masz

@@ -26,6 +26,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Spokojne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Dalekie są kraje i bliskie są kraje

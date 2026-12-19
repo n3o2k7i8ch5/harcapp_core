@@ -23,6 +23,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Piłem w Spale, spałem w Pile

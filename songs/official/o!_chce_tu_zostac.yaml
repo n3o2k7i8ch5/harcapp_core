@@ -25,6 +25,9 @@ tags:
   - "#OMiłości"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Chcę tu zostać i zawsze z Tobą być

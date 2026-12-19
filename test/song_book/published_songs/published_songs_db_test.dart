@@ -99,9 +99,11 @@ void main(){
       addTearDown(db.close);
       await db.batch((b){
         for(final (i, id) in ids.indexed){
-          final rows = songRows(Song.fromMap(id, _song('Piosenka $i')), position: i);
+          final song = Song.fromMap(id, _song('Piosenka $i'));
+          final rows = songRows(song, position: i);
           b.insert(db.songs, rows.song);
           b.insert(db.songIndex, rows.index);
+          b.insert(db.songFormats, songFormatRow(song));
         }
       });
       return db;
@@ -455,11 +457,11 @@ void main(){
   });
 
   group('spójność bazy', (){
-    /// Wiersze piosenki [id] (refren, zwrotka, osoba dodająca).
-    SongRows rowsOf(String id, String title) => songRows(Song.fromMap(id, _song(title,
+    /// Piosenka [id] (refren, zwrotka, osoba dodająca) na pierwszym miejscu puli.
+    (Song, int) songOf(String id, String title) => (Song.fromMap(id, _song(title,
       refren: _verse('C'), parts: [_verse('a'), {'refren': 1}],
       contribs: [{'person': {'name': 'Ala'}, 'email_ref': null, 'user_key_ref': null}],
-    )), position: 0);
+    )), 0);
 
     /// FTS5 sprawdza swój indeks; zepsuty — wyjątek.
     Future<void> integrityCheck(PublishedSongsDb db) => db.customStatement(
@@ -470,7 +472,7 @@ void main(){
     Future<PublishedSongsDb> dbWithSong() async {
       final db = PublishedSongsDb(NativeDatabase.memory());
       addTearDown(db.close);
-      await db.batch((b) => insertSongRows(b, db.songTables, [rowsOf('o!_x', 'X')]));
+      await db.batch((b) => insertPublishedSongs(b, db, [songOf('o!_x', 'X')]));
       return db;
     }
 
@@ -504,7 +506,7 @@ void main(){
 
     test('usunięcie i podmiana piosenki sprzątają jej wiersze szukania', () async {
       final db = await dbWithSong();
-      await db.batch((b) => insertSongRows(b, db.songTables, [rowsOf('o!_y', 'Y')]));
+      await db.batch((b) => insertPublishedSongs(b, db, [songOf('o!_y', 'Y')]));
       expect(await searchRowsOf(db, 'o!_x'), greaterThan(0));
       final int yRows = await searchRowsOf(db, 'o!_y');
 
@@ -516,7 +518,7 @@ void main(){
 
       // INSERT OR REPLACE: stara piosenka usunięta razem z wierszami
       // (kaskada i wyzwalacz), nowe wiersze wstawia piszący.
-      final SongRows y2 = rowsOf('o!_y', 'Nowy tytuł');
+      final SongRows y2 = songRows(songOf('o!_y', 'Nowy tytuł').$1, position: 0);
       await db.batch((b){
         b.insert(db.songs, y2.song, mode: InsertMode.insertOrReplace);
         b.insert(db.songIndex, y2.index);
@@ -590,47 +592,51 @@ void main(){
     SongPartRow repeat(String id, int position) =>
         SongPartRow(songId: id, position: position, kind: SongPartKind.refrenRepeat, times: 1);
 
+    const List<SongFormatRow> column = [SongFormatRow(songId: 'o!_a', name: 'column', version: 1)];
+
     Matcher brokenSong(String id, String message) => throwsA(isA<FormatException>()
         .having((e) => e.message, 'message', allOf(startsWith('$id: '), contains(message))));
 
     test('powtórzenie refrenu bez refrenu', (){
-      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0), repeat('o!_a', 1)], const []),
+      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0), repeat('o!_a', 1)], const [], column),
           brokenSong('o!_a', 'powtórzenie refrenu bez refrenu'));
     });
 
     test('drugi refren', (){
       expect(() => songsFromRows([song('o!_a')], [
         verse('o!_a', 0, kind: SongPartKind.refren), verse('o!_a', 1, kind: SongPartKind.refren), repeat('o!_a', 2),
-      ], const []), brokenSong('o!_a', 'drugi refren'));
+      ], const [], column), brokenSong('o!_a', 'drugi refren'));
     });
 
     test('brak kolumny wymaganej przez rodzaj części', (){
-      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0, text: null)], const []),
+      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0, text: null)], const [], column),
           brokenSong('o!_a', 'niezgodne z rodzajem „verse”'));
-      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0, times: 2)], const []),
+      expect(() => songsFromRows([song('o!_a')], [verse('o!_a', 0, times: 2)], const [], column),
           brokenSong('o!_a', 'niezgodne z rodzajem „verse”'));
       expect(() => songsFromRows([song('o!_a')], [
         const SongPartRow(songId: 'o!_a', position: 0, kind: SongPartKind.refrenRepeat),
-      ], const []), brokenSong('o!_a', 'niezgodne z rodzajem „refrenRepeat”'));
+      ], const [], column), brokenSong('o!_a', 'niezgodne z rodzajem „refrenRepeat”'));
     });
 
     test('zła lista napisów, niepełna osoba dodająca, osoba nie jako mapa', (){
-      expect(() => songsFromRows([song('o!_a', performers: '{"a": 1}')], const [], const []), brokenSong('o!_a', 'lista napisów'));
-      expect(() => songsFromRows([song('o!_a', performers: '[1]')], const [], const []), brokenSong('o!_a', 'lista napisów'));
-      expect(() => songsFromRows([song('o!_a', performers: 'nie json')], const [], const []), throwsA(isA<FormatException>()
+      expect(() => songsFromRows([song('o!_a', performers: '{"a": 1}')], const [], const [], column), brokenSong('o!_a', 'lista napisów'));
+      expect(() => songsFromRows([song('o!_a', performers: '[1]')], const [], const [], column), brokenSong('o!_a', 'lista napisów'));
+      expect(() => songsFromRows([song('o!_a', performers: 'nie json')], const [], const [], column), throwsA(isA<FormatException>()
           .having((e) => e.message, 'message', startsWith('o!_a: '))));
-      expect(() => songsFromRows([song('o!_a', contributorEmail: 'ala@x.pl')], const [], const []), brokenSong('o!_a', 'niepełne'));
+      expect(() => songsFromRows([song('o!_a', contributorEmail: 'ala@x.pl')], const [], const [], column), brokenSong('o!_a', 'niepełne'));
       expect(() => songsFromRows([song('o!_a')], const [], [
         const SongContributorRow(songId: 'o!_a', position: 0, person: '[1]'),
-      ]), brokenSong('o!_a', 'to nie mapa'));
+      ], column), brokenSong('o!_a', 'to nie mapa'));
     });
 
     test('w apce: nagłówek do spisu, a treść — czytelny błąd', () async {
       final db = PublishedSongsDb(NativeDatabase.memory());
-      final rows = songRows(Song.fromMap('o!_a', _song('A', parts: [_verse('a')])), position: 0);
+      final song = Song.fromMap('o!_a', _song('A', parts: [_verse('a')]));
+      final rows = songRows(song, position: 0);
       await db.batch((b){
         b.insert(db.songs, rows.song);
         b.insert(db.songIndex, rows.index);
+        b.insert(db.songFormats, songFormatRow(song));
         b.insert(db.songParts, SongPartsCompanion.insert(songId: 'o!_a', position: 0, kind: SongPartKind.refrenRepeat, times: const Value(1)));
       });
       final store = DriftPublishedSongStore(() async => db);

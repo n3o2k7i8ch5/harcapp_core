@@ -103,8 +103,8 @@ void main(){
       };
       final Song song = Song.fromMap('o!_x', map);
       expect(song.content.body, SongBody(
-        refren: SongStanza('Ref', 'C', shift: true),
-        parts: [SongStanza('Raz', 'a', shift: true), SongRefrenRepeat(2), SongStanza('Dwa', ''), SongRefrenRepeat(0)],
+        refren: SongBlock('Ref', 'C', shift: true),
+        parts: [SongBlock('Raz', 'a', shift: true), SongRefrenRepeat(2), SongBlock('Dwa', ''), SongRefrenRepeat(0)],
       ));
       expect(song.content.parts.map((p) => p.$3), [false, true, true, false]);
       expect(song.toMap(), map);
@@ -131,6 +131,9 @@ void main(){
         final String written = '${const JsonEncoder.withIndent('  ').convert(Song.fromMap(id, map).toMap())}\n';
         if(autoUpdateGoldenFiles) golden..createSync(recursive: true)..writeAsStringSync(written);
         expect(written, golden.readAsStringSync());
+        // Do starszych apek (synchronizacja, QR) idzie to samo, ale bez pola format.
+        final Map<String, Object?> legacy = (jsonDecode(written) as Map<String, Object?>)..remove('format');
+        expect(Song.fromMap(id, map).toLegacyMap(), legacy);
       });
   });
 

@@ -30,6 +30,9 @@ tags:
   - "#Powstańcze"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Potrafimy zaszlochać kiedy bity jest pies

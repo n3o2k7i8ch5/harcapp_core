@@ -17,6 +17,9 @@ contributor_data: null
 tags:
   - "#Religijne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Zobaczcie tylko jaki On jest

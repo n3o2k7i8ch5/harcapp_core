@@ -26,6 +26,9 @@ tags:
   - "#Ballady"
   - "#Harcerskie"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jak nasz Feniks płonie ogniem

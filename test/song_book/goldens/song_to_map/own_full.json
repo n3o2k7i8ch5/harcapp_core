@@ -49,6 +49,10 @@
     "Harcerskie"
   ],
   "based_on_song_id": "o!_pierwowzor",
+  "format": {
+    "name": "column",
+    "version": 1
+  },
   "refren": {
     "text": "Ref",
     "chords": "C",

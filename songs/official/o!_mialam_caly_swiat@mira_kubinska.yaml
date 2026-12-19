@@ -20,6 +20,9 @@ tags:
   - "#OMiłości"
   - "#PiosenkiŚrodowisk"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Spadało dla nas tyle gwiazd

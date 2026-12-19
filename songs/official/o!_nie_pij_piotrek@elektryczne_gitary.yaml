@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Popularne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Nie pij Piotrek nie pij w piątek

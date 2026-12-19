@@ -32,6 +32,9 @@ tags:
   - "#Spokojne"
   - "#ZBajek"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Upadłe królestwo, zgliszcza i dym

@@ -20,6 +20,9 @@ tags:
   - "#Refleksyjne"
   - "#Humorystyczne"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Zima trudna, zima brudna

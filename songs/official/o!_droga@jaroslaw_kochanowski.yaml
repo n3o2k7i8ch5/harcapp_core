@@ -26,6 +26,9 @@ contributor_data:
   contribution_date: "2026-03-10T00:45:52.376"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Gdy rzeka stanie na mej drodze

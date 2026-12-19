@@ -27,6 +27,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Na przekór podnieśmy ku niebu ektenie

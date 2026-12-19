@@ -23,6 +23,9 @@ tags:
   - "#OMiłości"
   - "#Refleksyjne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie zapomnisz nigdy już

@@ -23,6 +23,9 @@ contributor_data:
   accepted_contribution_rules_version: v19.08.2025
 tags:
   - "#Harcerskie"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     By wciąż serca biły, gdzie śmierć

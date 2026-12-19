@@ -25,6 +25,9 @@ contributor_data:
   accepted_contribution_rules_version: brak
 tags:
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wszyscy politycy, dziennikarze

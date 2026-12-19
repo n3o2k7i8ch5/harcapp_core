@@ -6,6 +6,7 @@ import '../../hrcpsng_file.dart';
 import '../../legacy_song_map.dart';
 import '../../song.dart';
 import '../../song_map_keys.dart';
+import '../../song_text.dart';
 import 'published_songs_db_file.dart';
 import 'published_songs_yaml.dart';
 
@@ -52,7 +53,10 @@ abstract final class PublishedSongsImport{
   /// sprawdza wszystkie, potem pisze: plik, który już jest, musi być tą samą
   /// piosenką (to samo id), a dwie piosenki nie mogą trafić do jednego
   /// pliku — nazwa pliku to [songYamlFileName], która różne id potrafi skleić
-  /// (`a b` i `a_b`, a na macOS także `Abc` i `abc`). Inaczej
+  /// (`a b` i `a_b`, a na macOS także `Abc` i `abc`). Podmiana nie zmienia
+  /// też formatu z innego niż [SongFormat.column]: edytor i piosenkomat znają
+  /// tylko ten, więc poprawka piosenki np. w [SongFormat.inline] przyszłaby
+  /// przeniesiona do kolumny i zgubiłaby chwyty przy sylabach. Inaczej
   /// [PublishedSongsImportConflict] i nic nie zapisane.
   static ({int added, int replaced}) write(String root, List<Song> songs){
     final Map<String, String> idByPath = {};
@@ -66,10 +70,14 @@ abstract final class PublishedSongsImport{
 
       final File file = File(p.join(root, path));
       if(file.existsSync()){
-        final String existing = _idIn(file);
-        if(existing != song.id)
-          throw PublishedSongsImportConflict('PublishedSongsImport.write: w $path jest „$existing”, nie „${song.id}” — '
+        final (String existingId, SongFormat existingFormat) = _songIn(file);
+        if(existingId != song.id)
+          throw PublishedSongsImportConflict('PublishedSongsImport.write: w $path jest „$existingId”, nie „${song.id}” — '
               'podmiana nadpisałaby inną piosenkę');
+        final SongFormat format = song.content.body.format;
+        if(existingFormat != SongFormat.column && format != existingFormat)
+          throw PublishedSongsImportConflict('PublishedSongsImport.write: „${song.id}” jest w formacie ${existingFormat.formatName}, '
+              'a import w ${format.formatName} — podmiana zgubiłaby zapis; popraw plik $path ręcznie');
         replaced++;
       }
       planned.add((file, song));
@@ -82,9 +90,11 @@ abstract final class PublishedSongsImport{
     return (added: planned.length - replaced, replaced: replaced);
   }
 
-  static String _idIn(File file){
+  /// Id i format piosenki z pliku [file].
+  static (String, SongFormat) _songIn(File file){
     try {
-      return songFromYaml(file.readAsStringSync()).$1;
+      final (String id, Map<String, Object?> map) = songFromYaml(file.readAsStringSync());
+      return (id, SongFormat.fromMap(map[SongKeys.PARAM_FORMAT]));
     } on Object catch(e){
       throw SongFileError(file.path, '$e');
     }

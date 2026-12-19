@@ -27,6 +27,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I tym tylko, od innych, różni się ta ballada

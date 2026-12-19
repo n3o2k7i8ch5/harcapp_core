@@ -26,6 +26,9 @@ tags:
   - "#Harcerskie"
   - "#PiosenkiŚrodowisk"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wielki potwór siedzi w lesie

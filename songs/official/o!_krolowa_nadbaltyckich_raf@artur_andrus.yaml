@@ -26,6 +26,9 @@ tags:
   - "#OMiłości"
   - "#Popularne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Spójrzże na mnie, ejże

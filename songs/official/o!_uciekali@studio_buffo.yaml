@@ -26,6 +26,9 @@ tags:
   - "#Kolędy"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Uciekali uciekali uciekali

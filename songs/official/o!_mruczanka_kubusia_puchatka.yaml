@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#OMiłości"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Mruczanka mrucznaka mruczanka na na na na na

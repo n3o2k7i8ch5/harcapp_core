@@ -19,6 +19,9 @@ tags:
   - "#Humorystyczne"
   - "#OMiłości"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie pozwól krwi tak płonąć, by

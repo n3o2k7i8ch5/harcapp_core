@@ -28,6 +28,9 @@ contributor_data:
 tags:
   - "#Harcerskie"
   - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Przez szkolenia i biwaki górskie szlaki i kajaki

@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Każdy ziom, zbiera złom

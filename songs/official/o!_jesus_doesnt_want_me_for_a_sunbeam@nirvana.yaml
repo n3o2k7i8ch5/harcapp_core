@@ -31,6 +31,9 @@ tags:
   - "#Popularne"
   - "#Religijne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Don't expect me to cry

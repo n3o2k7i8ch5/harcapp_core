@@ -27,6 +27,9 @@ contributor_data:
   accepted_contribution_rules_version: v05.10.2025
 tags:
   - "#Harcerskie"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A w plecaku sny

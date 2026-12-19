@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#DlaDzieci"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I nawet gwiazdki mówią Tobie już dobranoc

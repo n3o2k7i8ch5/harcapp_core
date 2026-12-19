@@ -26,6 +26,9 @@ tags:
   - "#OMiłości"
   - "#Patriotyczne"
   - "#Powstańcze"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     To wymarsz Uderzenia

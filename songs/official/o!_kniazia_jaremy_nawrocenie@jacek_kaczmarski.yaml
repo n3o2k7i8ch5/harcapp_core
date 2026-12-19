@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Historyczne"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Drży ze strachu czerń kozacza

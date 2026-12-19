@@ -23,6 +23,9 @@ tags:
   - "#Harcerskie"
   - "#Refleksyjne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Świętokrzyskie buki stare oraz jodły

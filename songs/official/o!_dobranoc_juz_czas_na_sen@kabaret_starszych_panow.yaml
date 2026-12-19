@@ -22,6 +22,9 @@ tags:
   - "#Refleksyjne"
   - "#PoezjaŚpiewana"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Dobranoc, dobranoc mężczyzno

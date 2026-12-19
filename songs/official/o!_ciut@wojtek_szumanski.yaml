@@ -20,6 +20,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Więc codziennie będę śpiewał Ci jak z nut

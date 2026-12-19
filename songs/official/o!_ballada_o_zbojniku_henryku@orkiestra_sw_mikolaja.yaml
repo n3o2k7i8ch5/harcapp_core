@@ -24,6 +24,9 @@ tags:
   - "#Ballady"
   - "#Ludowe"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       W ciemnym lasku ptaszek siada

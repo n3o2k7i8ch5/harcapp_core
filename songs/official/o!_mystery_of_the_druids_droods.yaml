@@ -19,6 +19,9 @@ tags:
   - "#Angielski"
   - "#Ballady"
   - "#Humorystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     It's the Mystery of the Druids

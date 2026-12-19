@@ -24,6 +24,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Lato już odeszło, zatrzasnęło drzwi za sobą

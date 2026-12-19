@@ -21,6 +21,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Harcerskie"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie zapomnij nakręcić budzika

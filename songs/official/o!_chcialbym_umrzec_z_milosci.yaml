@@ -26,6 +26,9 @@ tags:
   - "#Popularne"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jeśli muszę i wybrać będę mógł jak odejść

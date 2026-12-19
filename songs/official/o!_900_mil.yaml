@@ -24,6 +24,9 @@ tags:
   - "#Refleksyjne"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Gdyby pociąg szybciej biegł

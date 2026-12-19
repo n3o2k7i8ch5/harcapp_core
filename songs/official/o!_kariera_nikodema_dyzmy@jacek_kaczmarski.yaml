@@ -26,6 +26,9 @@ contributor_data:
 tags:
   - "#Historyczne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Więc śmiech piskliwy we mnie wzbiera

@@ -27,6 +27,9 @@ tags:
   - "#DlaDzieci"
   - "#OMiłości"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Ujrzałem po raz pierwszy ją gdzieś w tłumie na ulicy

@@ -28,6 +28,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Spokojne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Czerwona róża jest

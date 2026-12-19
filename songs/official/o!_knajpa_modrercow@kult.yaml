@@ -26,6 +26,9 @@ tags:
   - "#Ballady"
   - "#Historyczne"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Nie szukaj drogi, znajdziesz ją w sercu

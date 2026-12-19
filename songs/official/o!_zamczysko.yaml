@@ -28,6 +28,9 @@ contributor_data:
 tags:
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     W mieście gdzie mieszkał król

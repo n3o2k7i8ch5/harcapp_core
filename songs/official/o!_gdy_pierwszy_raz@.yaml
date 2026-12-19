@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#Harcerskie"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Gdy pierwszy raz ubrałem mundur

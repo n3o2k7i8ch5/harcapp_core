@@ -36,6 +36,9 @@ tags:
   - "#OMiłości"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ja wiem, że nie będę nigdy sam

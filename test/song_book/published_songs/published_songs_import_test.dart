@@ -8,9 +8,17 @@ import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_i
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
+import 'package:harcapp_core/song_book/song_text.dart';
 
 Map<String, Object?> _song(String title) =>
     (SongDraft.empty(id: 'x')..title = title).toMap();
+
+/// Piosenka w formacie `inline` (chwyty w tekście).
+Map<String, Object?> _inlineSong(String title) => {
+  ...Song.fromMap('x', {'title': title}).toMap(),
+  'format': SongFormat.inline.toMap(),
+  'parts': [{'text': 'Raz [a]dwa', 'shift': false}],
+};
 
 void main(){
 
@@ -48,6 +56,41 @@ void main(){
     PublishedSongsImport.write(tmp.path, PublishedSongsImport.read(path));
     expect(yamlOf('o!_barka'), songToYaml('o!_barka', _song('Barka')));
     expect(yamlOf('oc!_tajna'), songToYaml('oc!_tajna', _song('Tajna')));
+  });
+
+  test('stary JSON bez pola format → YAML z formatem column', (){
+    final Map<String, Object?> legacy = Song.fromMap('x', _song('Barka')).toLegacyMap();
+    expect(legacy.containsKey('format'), isFalse);
+    final String path = fileWith(utf8.encode(jsonEncode({
+      'official': {'o!_barka': {'song': legacy, 'index': 0}},
+    })));
+    PublishedSongsImport.write(tmp.path, PublishedSongsImport.read(path));
+    expect(songFromYaml(yamlOf('o!_barka')).$2['format'], SongFormat.column.toMap());
+  });
+
+  test('zip: piosenka inline przechodzi bez zmian', (){
+    final String path = fileWith(HrcpsngFile.encode([('o!_sylaby', _inlineSong('Sylaby'))]));
+    final Song song = PublishedSongsImport.read(path).single;
+    expect(song.content.body.format, SongFormat.inline);
+    PublishedSongsImport.write(tmp.path, [song]);
+    expect(yamlOf('o!_sylaby'), songToYaml('o!_sylaby', _inlineSong('Sylaby')));
+  });
+
+  test('podmiana piosenki inline piosenką w innym formacie → błąd przed zapisem; w tym samym — podmiana', (){
+    File('${tmp.path}/${PublishedSongsYaml.pathOf('o!_sylaby')}')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(songToYaml('o!_sylaby', _inlineSong('Sylaby')));
+    // Poprawka z edytora (zawsze column) zgubiłaby chwyty przy sylabach.
+    expect(() => PublishedSongsImport.write(tmp.path, [Song.fromMap('o!_sylaby', _song('Sylaby'))]),
+        throwsA(isA<PublishedSongsImportConflict>().having((e) => e.message, 'message', allOf(contains('o!_sylaby'), contains('inline')))));
+    expect(yamlOf('o!_sylaby'), songToYaml('o!_sylaby', _inlineSong('Sylaby')), reason: 'nic nie zapisane');
+
+    expect(PublishedSongsImport.write(tmp.path, [Song.fromMap('o!_sylaby', _inlineSong('Sylaby nowe'))]), (added: 0, replaced: 1));
+    // Z column do inline — świadoma zmiana, wolno.
+    File('${tmp.path}/${PublishedSongsYaml.pathOf('o!_barka')}')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(songToYaml('o!_barka', _song('Barka')));
+    expect(PublishedSongsImport.write(tmp.path, [Song.fromMap('o!_barka', _inlineSong('Barka'))]), (added: 0, replaced: 1));
   });
 
   test('katalog z YAML-ami', (){
@@ -99,7 +142,7 @@ void main(){
     final Directory dir = Directory('${tmp.path}/new_songs');
     File('${dir.path}/official/x.yaml')
       ..createSync(recursive: true)
-      ..writeAsStringSync('id: o!_x\ntext: |-\n  Ala\n');
+      ..writeAsStringSync('id: o!_x\nformat:\n  name: column\n  version: 1\ntext: |-\n  Ala\n');
     expect(() => PublishedSongsImport.read(dir.path),
         throwsA(isA<HrcpsngImportError>().having((e) => e.message, 'message', contains('brak tytułu'))));
   });

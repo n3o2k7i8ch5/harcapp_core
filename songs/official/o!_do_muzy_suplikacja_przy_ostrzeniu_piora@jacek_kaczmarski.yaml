@@ -25,6 +25,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Obdaruj, Muzo, Twego ucznia

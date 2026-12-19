@@ -26,6 +26,9 @@ tags:
   - "#Historyczne"
   - "#Religijne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Żyjemy! Dobra nasza!

@@ -24,6 +24,9 @@ tags:
   - "#Patriotyczne"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A gdzieś na końcu tej drogi

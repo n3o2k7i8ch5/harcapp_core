@@ -26,6 +26,9 @@ tags:
   - "#OMiłości"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie poddaj się, bierz życie jakim jest

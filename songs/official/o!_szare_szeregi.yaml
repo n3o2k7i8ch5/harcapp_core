@@ -23,6 +23,9 @@ tags:
   - "#Harcerskie"
   - "#Historyczne"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Szare szeregi szeregi

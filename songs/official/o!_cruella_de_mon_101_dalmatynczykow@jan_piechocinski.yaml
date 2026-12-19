@@ -28,6 +28,9 @@ contributor_data:
 tags:
   - "#DlaDzieci"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Cruella de Mon, Cruella de Mon

@@ -31,6 +31,9 @@ tags:
   - "#Popularne"
   - "#Przeróbki"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tam, gdzie jest ciągle maj

@@ -24,6 +24,9 @@ tags:
   - "#OMiłości"
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Pod parafie ksiedza sowy

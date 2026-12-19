@@ -24,6 +24,9 @@ contributor_data: null
 tags:
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       I jeżeli spontaniczna to rzecz

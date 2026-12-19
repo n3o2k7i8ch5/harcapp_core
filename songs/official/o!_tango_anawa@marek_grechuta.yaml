@@ -22,6 +22,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Pani mi mówi niemożliwe

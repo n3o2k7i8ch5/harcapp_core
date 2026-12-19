@@ -26,6 +26,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
   - "#Religijne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Coś mi wewnątrz niewygodnie

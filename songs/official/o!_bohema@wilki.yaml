@@ -26,6 +26,9 @@ tags:
   - "#Ballady"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Lecę, bo chcę

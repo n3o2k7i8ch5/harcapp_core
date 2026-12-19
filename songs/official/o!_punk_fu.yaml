@@ -19,6 +19,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Czuję, że uciekam hen

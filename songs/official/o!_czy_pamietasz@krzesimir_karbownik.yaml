@@ -31,6 +31,9 @@ tags:
   - "#OMiłości"
   - "#PoezjaŚpiewana"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bo ja bym chciał

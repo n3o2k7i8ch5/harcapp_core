@@ -31,6 +31,9 @@ tags:
   - "#Ludowe"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Rohajz, szlaka, szarża, ingot

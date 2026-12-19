@@ -26,6 +26,9 @@ tags:
   - "#Harcerskie"
   - "#PoezjaŚpiewana"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Zaśpiewaj z nami, dawaj z nami

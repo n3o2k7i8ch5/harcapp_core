@@ -23,6 +23,9 @@ tags:
   - "#Refleksyjne"
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Hej panie Kolejrzu

@@ -25,6 +25,9 @@ contributor_data:
 tags:
   - "#Spokojne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Pod żaglami Zawiszy

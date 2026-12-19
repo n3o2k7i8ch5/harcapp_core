@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#OMiłości"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Dłonie plecione

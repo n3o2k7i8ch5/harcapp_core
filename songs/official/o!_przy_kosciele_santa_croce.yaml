@@ -29,6 +29,9 @@ tags:
   - "#Ballady"
   - "#Historyczne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie da się żyć samą nadzieją

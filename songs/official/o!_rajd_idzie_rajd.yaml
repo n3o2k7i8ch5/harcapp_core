@@ -23,6 +23,9 @@ contributor_data: null
 tags:
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A to rajd idzie, rajd! Rajd idzie, rajd

@@ -21,6 +21,9 @@ add_pers:
     user_key_ref: null
 contributor_data: null
 tags: []
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Kolejny skok, znów jestem jak ptak

@@ -37,6 +37,9 @@ contributor_data:
 tags:
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Masz do skrzydeł

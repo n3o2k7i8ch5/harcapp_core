@@ -25,6 +25,9 @@ tags:
   - "#Ballady"
   - "#PoezjaŚpiewana"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Ojców dom pożegnał Głupi Jasio

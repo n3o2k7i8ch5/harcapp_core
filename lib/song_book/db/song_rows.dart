@@ -59,10 +59,17 @@ SongRows songRows(Song song, {required int position}){
       for(final (i, (kind, part)) in [
         if(body.refren case final refren?) (SongPartKind.refren, refren),
         for(final part in body.parts)
-          (part is SongStanza? SongPartKind.verse: SongPartKind.refrenRepeat, part),
+          (part is SongBlock? SongPartKind.verse: SongPartKind.refrenRepeat, part),
       ].indexed)
         switch(part){
-          SongStanza(:final text, :final chords, :final shift) => SongPartsCompanion.insert(
+          // Blok `inline`: tekst z chwytami w `text`, kolumna chwytów
+          // pusta — wylicza się ją z tekstu (format piosenki: `SongFormats`
+          // w bazie śpiewnika).
+          SongBlock(:final inline?, :final shift) => SongPartsCompanion.insert(
+            songId: id, position: i, kind: kind,
+            partText: Value(inline.encode()), chords: const Value(''), shift: Value(shift),
+          ),
+          SongBlock(:final text, :final chords, :final shift) => SongPartsCompanion.insert(
             songId: id, position: i, kind: kind,
             partText: Value(text), chords: Value(chords), shift: Value(shift),
           ),

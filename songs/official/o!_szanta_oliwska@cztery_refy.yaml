@@ -28,6 +28,9 @@ tags:
   - "#Patriotyczne"
   - "#Refleksyjne"
   - "#Szanty"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ma Anglia Nelsona i Francja Villeneuve'a

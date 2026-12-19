@@ -27,6 +27,9 @@ tags:
   - "#PiosenkiŚrodowisk"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Wstań przyjaciółko moja

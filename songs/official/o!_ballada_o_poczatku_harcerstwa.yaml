@@ -23,6 +23,9 @@ tags:
   - "#Ballady"
   - "#Harcerskie"
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Czuwaj, czuwaj niesie wiatr

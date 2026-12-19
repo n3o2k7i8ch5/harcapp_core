@@ -26,6 +26,9 @@ tags:
   - "#Harcerskie"
   - "#PiosenkiŚrodowisk"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie pozwól zniweczyć marzeń ci bliskich

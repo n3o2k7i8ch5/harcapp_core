@@ -28,6 +28,9 @@ tags:
   - "#Refleksyjne"
   - "#Spokojne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Bo to czasem nie odmienna rzecz

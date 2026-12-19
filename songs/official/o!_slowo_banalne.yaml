@@ -25,6 +25,9 @@ tags:
   - "#Ballada"
   - "#OMiłości"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Słowo banalne eksperymentalne

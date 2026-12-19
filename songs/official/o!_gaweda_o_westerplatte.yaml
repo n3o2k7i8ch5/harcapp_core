@@ -15,6 +15,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Patriotyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Każdy z nas ma swoje Westerplatte

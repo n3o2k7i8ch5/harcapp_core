@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Religijne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Otwórzcie bramy, co nietknione stały

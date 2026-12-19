@@ -25,6 +25,9 @@ tags:
   - "#DlaDzieci"
   - "#Harcerskie"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Uczmy się od dziś jak mądry jest liść

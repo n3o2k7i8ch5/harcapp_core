@@ -25,6 +25,9 @@ tags:
   - "#OMiłości"
   - "#Szanty"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Żegnaj Irlandio, czas w drogę mi już

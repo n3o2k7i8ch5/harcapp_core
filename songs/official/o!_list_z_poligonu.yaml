@@ -23,6 +23,9 @@ tags:
   - "#Harcerskie"
   - "#Historyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jeśli zobaczę cię z facetem

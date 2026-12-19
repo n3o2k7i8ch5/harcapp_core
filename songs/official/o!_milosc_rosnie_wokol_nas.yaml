@@ -22,6 +22,9 @@ contributor_data: null
 tags:
   - "#Spokojne"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Czuję, co się święci

@@ -14,6 +14,9 @@ add_pers:
     user_key_ref: null
 contributor_data: null
 tags: []
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Boli nas tak samo

@@ -18,6 +18,9 @@ contributor_data: null
 tags:
   - "#Patriotyczne"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Gdy pytasz mnie czym jest Ojczyzna odpowiem

@@ -22,6 +22,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     O, Mary i John

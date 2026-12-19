@@ -18,6 +18,9 @@ tags:
   - "#Historyczne"
   - "#Patriotyczne"
   - "#Powstańcze"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Dziś do ciebie przyjść nie mogę

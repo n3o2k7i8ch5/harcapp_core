@@ -23,6 +23,9 @@ add_pers:
 contributor_data: null
 tags:
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Wielkich upadków więcej widzieliśmy niż wzlotów

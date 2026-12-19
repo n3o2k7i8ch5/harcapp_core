@@ -17,9 +17,11 @@ export 'song_header.dart';
 /// i treść ([SongContent]). Pula wynika z [id]. Nagłówek składa konstruktor,
 /// więc zawsze zgadza się z treścią (np. [SongHeader.hasChords]).
 ///
-/// Format wymiany (plik `.hrcpsng`, kod QR, synchronizacja, mejl) ma jeden
-/// kodek: [Song.fromMap] i [toMap]. Spis, strona, edytor i generator bazy
-/// zgadzają się więc, co jest piosenką.
+/// Zapis piosenki ma jeden kodek: [Song.fromMap] i [toMap] (YAML śpiewnika,
+/// plik `.hrcpsng`, mejl). Tam, gdzie czytają go też starsze apki (kod QR,
+/// synchronizacja piosenek własnych) — [toLegacyMap], w formacie
+/// [SongFormat.column]. Spis, strona, edytor i generator bazy zgadzają się
+/// więc, co jest piosenką.
 class Song{
 
   final SongHeader header;
@@ -67,7 +69,8 @@ class Song{
   /// zapis piosenki do formatu wymiany: JSON piosenki ze śpiewnika składa się
   /// z tego, a nie z kopii w bazie. Kolejność kluczy jak w YAML-ach
   /// śpiewnika; klucze, których nie trzeba (pochodzenie, refren, pierwowzór),
-  /// tylko gdy są.
+  /// tylko gdy są. Format zawsze — w nim YAML-e i `.hrcpsng`; do tych, którzy
+  /// czytają zapis starych apek, idzie [toLegacyMap].
   Map<String, Object?> toMap(){
     final SongBody body = content.body;
     return {
@@ -87,17 +90,35 @@ class Song{
       SongKeys.PARAM_TAGS: header.tags,
       if(content.basedOnSongId case final basedOnSongId?)
         SongKeys.PARAM_BASED_ON_SONG_ID: basedOnSongId,
+      SongKeys.PARAM_FORMAT: body.format.toMap(),
       if(body.refren case final refren?)
-        SongKeys.PARAM_REFREN: _stanzaMap(refren),
+        SongKeys.PARAM_REFREN: _blockMap(refren),
       SongKeys.PARAM_PARTS: [
         for(final SongBodyPart part in body.parts)
           switch(part){
-            SongStanza() => _stanzaMap(part),
+            SongBlock() => _blockMap(part),
             SongRefrenRepeat(:final times) => {SongKeys.PARAM_PART_REFREN: times},
           },
       ],
     };
   }
+
+  /// Mapa piosenki w zapisie sprzed formatów: [asColumn] bez pola `format`
+  /// ([SongBody.fromSongMap] czyta brak jako [SongFormat.column]). Dla tego, co
+  /// czytają też starsze apki: JSON piosenek własnych (synchronizacja) i kod QR.
+  Map<String, Object?> toLegacyMap() => asColumn.toMap()..remove(SongKeys.PARAM_FORMAT);
+
+  /// Ta piosenka w formacie [SongFormat.column] ([SongBody.asColumn]) — dla
+  /// tych, którzy innego nie znają: edytor, piosenki własne, zapis starych
+  /// apek ([toLegacyMap]). W tym formacie — ta sama piosenka.
+  Song get asColumn => content.body.format == SongFormat.column? this: Song(
+    id: header.id,
+    title: header.title,
+    performers: header.performers,
+    tags: header.tags,
+    youtubeVideoId: header.youtubeVideoId,
+    content: content.withBody(content.body.asColumn),
+  );
 
   /// Ta sama treść, co [other]: wszystko, co niesie zapis piosenki ([toMap]).
   /// Id nie porównuje. Dla synchronizacji i sprawdzania zapisów — porównanie
@@ -106,10 +127,14 @@ class Song{
 
 }
 
-Map<String, Object?> _stanzaMap(SongStanza stanza) => {
-  SongKeys.PARAM_PART_TEXT: stanza.text,
-  SongKeys.PARAM_PART_CHORDS: stanza.chords,
-  SongKeys.PARAM_PART_SHIFT: stanza.shift,
+Map<String, Object?> _blockMap(SongBlock block) => {
+  if(block.inline case final inline?)
+    SongKeys.PARAM_PART_TEXT: inline.encode()
+  else ...{
+    SongKeys.PARAM_PART_TEXT: block.text,
+    SongKeys.PARAM_PART_CHORDS: block.chords,
+  },
+  SongKeys.PARAM_PART_SHIFT: block.shift,
 };
 
 /// Osoba dodająca tak, jak ją zapisano — bez [ContributorRef.toApiJsonMap],

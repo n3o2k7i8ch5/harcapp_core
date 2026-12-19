@@ -28,6 +28,9 @@ tags:
   - "#Ballady"
   - "#OMiłości"
   - "#Popularne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Co los chce dać lub zabrać mi

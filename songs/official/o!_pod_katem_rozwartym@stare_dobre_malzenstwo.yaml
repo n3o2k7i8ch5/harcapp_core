@@ -26,6 +26,9 @@ tags:
   - "#OMiłości"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Jest jeszcze kąt dla mnie na ziemi

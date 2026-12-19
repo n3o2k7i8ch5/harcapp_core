@@ -23,6 +23,9 @@ tags:
   - "#Refleksyjne"
   - "#Religijne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tchnij moc, tchnij miłość

@@ -30,6 +30,9 @@ tags:
   - "#Angielski"
   - "#Popularne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I-I-I got this feeling, yeah, you know

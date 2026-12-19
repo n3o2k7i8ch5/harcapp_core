@@ -78,7 +78,8 @@ class SongShareCode{
     return jsonEncode(result);
   }
 
-  /// Mapa piosenki (bez id, jak `Song.toMap`) → kod.
+  /// Mapa piosenki (bez id, jak `Song.toLegacyMap` — kod czytają też starsze
+  /// apki) → kod.
   ///
   /// Trwa rząd dziesiątek–setek milisekund i zajmuje kilkanaście MB: w
   /// aplikacji wołać poza wątkiem UI (`Isolate.run`).

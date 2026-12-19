@@ -31,6 +31,9 @@ contributor_data:
 tags:
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Dziś nie chce mi się spać

@@ -53,7 +53,7 @@ void main() {
     expect([for (final s in songs.official) s.id], ['o!_kotek', 'o!_ognisko']);
     expect([for (final s in songs.hidden) s.id], ['oc!_barka', 'oc!_tajna']);
     expect(
-      [for (final s in songs.all) jsonEncode(s.toMap())],
+      [for (final s in songs.all) jsonEncode(s.toLegacyMap())],
       [for (final s in drafts.all) s.songJson],
     );
   });

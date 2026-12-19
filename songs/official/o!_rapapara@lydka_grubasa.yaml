@@ -27,6 +27,9 @@ contributor_data:
 tags:
   - "#OMiłości"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Rapapara, rapapara

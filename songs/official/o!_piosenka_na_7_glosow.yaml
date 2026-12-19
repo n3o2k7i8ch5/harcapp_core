@@ -26,6 +26,9 @@ tags:
   - "#Harcerskie"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Ręka w rękę rajd czternaście butów mam

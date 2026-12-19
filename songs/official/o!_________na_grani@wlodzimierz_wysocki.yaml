@@ -22,6 +22,9 @@ tags:
   - "#Ballady"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Zdies wam nie rawnina, zdies klimat inoj

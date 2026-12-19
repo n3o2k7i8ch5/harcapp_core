@@ -20,6 +20,9 @@ tags:
   - "#Angielski"
   - "#Popularne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     I want you to know that I'm never leaving

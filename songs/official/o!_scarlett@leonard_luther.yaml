@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Historyczne"
   - "#OMiłości"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Scarlett, czemu słowa takie zimne

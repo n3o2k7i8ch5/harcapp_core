@@ -23,6 +23,9 @@ tags:
   - "#OMiłości"
   - "#Turystyczne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Gdy zaśpiewajmy wróci słońce ( na pewno)

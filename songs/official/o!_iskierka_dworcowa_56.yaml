@@ -25,6 +25,9 @@ tags:
   - "#Harcerskie"
   - "#Refleksyjne"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A jednak widzę dziś nasz jeden wspólny dom

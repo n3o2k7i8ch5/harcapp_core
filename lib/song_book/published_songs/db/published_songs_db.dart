@@ -4,13 +4,16 @@ import 'package:harcapp_core/values/people/contributor_ref.dart';
 import '../../song.dart';
 import '../../song_search_fields.dart';
 import '../../db/song_headers.dart';
+import '../../db/song_rows.dart';
 import '../../db/song_search_index.dart';
 import '../../db/songs_schema.dart';
+import 'song_formats.dart';
 import 'song_from_rows.dart';
 import 'song_pool_filter.dart';
 import 'published_songs_db.drift.dart';
 
 export '../../db/songs_schema.dart';
+export 'song_formats.dart';
 
 /// Dane o pliku bazy: klucz → wartość (np. wersja, [BundledDbFile.versionKey]).
 @DataClassName('PublishedSongsDbInfoRow')
@@ -26,7 +29,7 @@ class PublishedSongsDbInfo extends Table{
 /// ([SongTables]). Plik bazy buduje generator z YAML-i
 /// (`tool/published_songs.dart`); apka i strona tylko z niego czytają.
 @DriftDatabase(
-  tables: [Songs, SongIndex, SongParts, SongContributors, PublishedSongsDbInfo],
+  tables: [Songs, SongIndex, SongParts, SongContributors, SongFormats, PublishedSongsDbInfo],
   views: [SongHeaders],
   daos: [SongTables],
 )
@@ -36,7 +39,8 @@ class PublishedSongsDb extends $PublishedSongsDb{
   /// `.version` obok bazy w assetach.
   static const String infoTable = 'published_songs_db_info';
 
-  static const int schema = 10;
+  /// 11: format zapisu piosenki ([SongFormats]).
+  static const int schema = 11;
 
   PublishedSongsDb(super.executor);
 
@@ -65,9 +69,9 @@ class PublishedSongsDb extends $PublishedSongsDb{
   /// śpiewnika to cała piosenka (zob. `songs_schema.dart` o stratach).
   Future<List<Song>> readSongs(SongPool pool) => _readSongsWhere((id) => songInPool(id, pool));
 
-  /// Piosenki, których id spełnia [where], w kolejności śpiewnika. Części
-  /// i osoby czytane po tym samym warunku na swoim `song_id` — po kluczu,
-  /// bez złączenia.
+  /// Piosenki, których id spełnia [where], w kolejności śpiewnika. Części,
+  /// osoby i formaty czytane po tym samym warunku na swoim `song_id` — po
+  /// kluczu, bez złączenia.
   Future<List<Song>> _readSongsWhere(Expression<bool> Function(Expression<String> id) where) async {
     final $SongsTable table = songTables.songs;
     final $SongIndexTable index = songTables.songIndex;
@@ -88,7 +92,10 @@ class PublishedSongsDb extends $PublishedSongsDb{
       ..where((c) => where(c.songId))
       ..orderBy([(c) => OrderingTerm.asc(c.songId), (c) => OrderingTerm.asc(c.position)])
     ).get();
-    return songsFromRows(songs, parts, contributors);
+    final List<SongFormatRow> formats = await (select(songFormats)
+      ..where((f) => where(f.songId))
+    ).get();
+    return songsFromRows(songs, parts, contributors, formats);
   }
 
   /// Osoby dodające piosenki z puli [pool], w kolejności [SongIndex.position]:
@@ -109,4 +116,13 @@ class PublishedSongsDb extends $PublishedSongsDb{
   Future<Map<String, SongSearchMatch>> search(String phrase, {required Set<SongPool> pools}) =>
       searchSongIndex(songTables, phrase, pools: pools);
 
+}
+
+/// Wstawia do bazy [db] w [batch] piosenki [songs], każdą z jej miejscem
+/// w spisie puli (`SongIndex.position`): wiersze wspólnego schematu
+/// ([insertSongRows]) i format ([songFormatRow]) — bez niego piosenki nie da
+/// się odczytać.
+void insertPublishedSongs(Batch batch, PublishedSongsDb db, Iterable<(Song, int)> songs){
+  insertSongRows(batch, db.songTables, [for(final (song, position) in songs) songRows(song, position: position)]);
+  batch.insertAll(db.songFormats, [for(final (song, _) in songs) songFormatRow(song)]);
 }

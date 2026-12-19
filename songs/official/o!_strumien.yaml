@@ -34,6 +34,9 @@ contributor_data:
 tags:
   - "#PoezjaŚpiewana"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Strumień cicho szumi w dole

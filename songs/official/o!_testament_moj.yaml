@@ -25,6 +25,9 @@ tags:
   - "#Patriotyczne"
   - "#PoezjaŚpiewana"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Jednak zostanie po mnie ta siła fatalna

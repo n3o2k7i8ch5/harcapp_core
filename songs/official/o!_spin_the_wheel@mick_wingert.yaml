@@ -24,6 +24,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#Refleksyjne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Go spin the wheel and see where it lands

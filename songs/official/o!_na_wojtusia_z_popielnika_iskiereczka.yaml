@@ -24,6 +24,9 @@ tags:
   - "#PoezjaŚpiewana"
   - "#Spokojne"
   - "#ZBajek"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Na Wojtusia z popielnika

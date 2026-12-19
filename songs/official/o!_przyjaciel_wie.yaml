@@ -24,6 +24,9 @@ contributor_data:
   contribution_date: "2026-06-28T15:32:27.342"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Znam twoje sny wszystko chcesz wiedzieć sam

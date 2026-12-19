@@ -31,6 +31,9 @@ contributor_data: null
 tags:
   - "#Harcerskie"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Weź mnie w góry dalekie

@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Ballady"
   - "#Harcerskie"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Konik bułany, złotem pas dziany

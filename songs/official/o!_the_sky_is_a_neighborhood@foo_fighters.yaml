@@ -25,6 +25,9 @@ tags:
   - "#Angielski"
   - "#Ballady"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     The sky is a neighborhood

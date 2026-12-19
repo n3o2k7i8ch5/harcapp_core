@@ -30,6 +30,9 @@ tags:
   - "#Ballady"
   - "#Humorystyczne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 parts:
   - text: |-
       Pośród nas żyją ci, co przeżyli

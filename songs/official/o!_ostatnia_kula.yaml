@@ -25,6 +25,9 @@ tags:
   - "#Patriotyczne"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Za to, że wolnym chciałem być, ścigają mnie jak sfora psów

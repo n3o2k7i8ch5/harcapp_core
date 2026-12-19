@@ -25,6 +25,9 @@ contributor_data: null
 tags:
   - "#Spokojne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Więc leśny domie znowu jestem z tobą

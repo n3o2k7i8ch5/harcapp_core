@@ -26,6 +26,9 @@ tags:
   - "#Historyczne"
   - "#Refleksyjne"
   - "#Spokojne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Tak Panie Waldku, Pan się nie boi

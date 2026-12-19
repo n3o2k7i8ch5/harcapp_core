@@ -28,6 +28,9 @@ contributor_data:
 tags:
   - "#PoezjaŚpiewana"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     La la la la la la la, la la la la

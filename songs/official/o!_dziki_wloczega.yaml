@@ -25,6 +25,9 @@ tags:
   - "#Ballady"
   - "#Szanty"
   - "#Żywe"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Już nie wrócę morze

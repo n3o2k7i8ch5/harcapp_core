@@ -14,6 +14,9 @@ yt_video_id: null
 add_pers: []
 contributor_data: null
 tags: []
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Nie wróż z kart, bądź jak brat

@@ -25,6 +25,9 @@ tags:
   - "#Ballady"
   - "#Refleksyjne"
   - "#Turystyczne"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     O tym jak kiedyś w górach

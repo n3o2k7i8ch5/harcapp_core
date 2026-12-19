@@ -22,6 +22,9 @@ contributor_data:
 tags:
   - "#OMiłości"
   - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     A schody jadą, choć mogłyby stać

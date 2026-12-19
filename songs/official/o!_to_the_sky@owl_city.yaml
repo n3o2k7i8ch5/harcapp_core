@@ -29,6 +29,9 @@ contributor_data:
   contribution_date: "2026-06-28T14:46:04.397"
   accepted_contribution_rules_version: v05.10.2025
 tags: []
+format:
+  name: column
+  version: 1
 refren:
   text: |-
     Birds-eye view, awake the stars 'cause
