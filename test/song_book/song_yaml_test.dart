@@ -7,7 +7,8 @@ import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
 import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
-import 'package:harcapp_core/values/people/contributor_ref.dart';
+
+import 'song_fingerprint.dart';
 
 /// Głębokie porównanie z zachowaniem kolejności kluczy w mapach — równe mapy
 /// z tą samą kolejnością kluczy dają ten sam YAML bajt w bajt.
@@ -31,20 +32,6 @@ bool _deepEqualsOrdered(Object? a, Object? b){
     return true;
   }
   return a == b;
-}
-
-/// Wszystko, co wie piosenka, niezależnie od [Song.toMap].
-List<Object?> _songFingerprint(Song song){
-  final Song(:SongHeader header, :SongContent content) = song;
-  return <Object?>[
-    header.id, header.title, header.performers, header.tags, header.youtubeVideoId, header.hasChords,
-    content.body.refren, content.body.parts, content.parts, content.text, content.chords,
-    content.hidTitles, content.origins, content.authors, content.composers,
-    content.releaseDate, content.showRelDateMonth, content.showRelDateDay,
-    <Object?>[for(final ContributorRef ref in content.contribRefs) <Object?>[ref.person?.toApiJsonMap(), ref.emailRef, ref.userKeyRef]],
-    content.contributorData?.toJsonMap(),
-    content.basedOnSongId,
-  ];
 }
 
 void main(){
@@ -75,29 +62,30 @@ void main(){
         if(!_deepEqualsOrdered(written, map)){
           errors.add('${file.path}: Song.toMap różni się od mapy z YAML');
         }
-        final List<Object?> fp = _songFingerprint(song);
-        if(!_deepEqualsOrdered(_songFingerprint(Song.fromMap(id, written)), fp)){
+        final List<Object?> fp = songFingerprint(song);
+        if(!_deepEqualsOrdered(songFingerprint(Song.fromMap(id, written)), fp)){
           errors.add('${file.path}: Song.fromMap(toMap) zmieniło piosenkę');
         }
         final Map<String, Object?> decoded = (jsonDecode(jsonEncode(written)) as Map<Object?, Object?>).cast<String, Object?>();
-        if(!_deepEqualsOrdered(_songFingerprint(Song.fromMap(id, decoded)), fp)){
+        if(!_deepEqualsOrdered(songFingerprint(Song.fromMap(id, decoded)), fp)){
           errors.add('${file.path}: JSON round-trip zmienił piosenkę');
         }
         final SongDraft fromMapDraft = SongDraft.fromMap(id, map);
         final Song(:SongHeader header, :SongContent content) = song;
-        if(fromMapDraft.title != header.title ||
-            !_deepEqualsOrdered(fromMapDraft.performers, header.performers) ||
-            !_deepEqualsOrdered(fromMapDraft.tags, header.tags) ||
-            fromMapDraft.youtubeVideoId != header.youtubeVideoId ||
-            !_deepEqualsOrdered(fromMapDraft.hidTitles, content.hidTitles) ||
-            !_deepEqualsOrdered(fromMapDraft.origins, content.origins) ||
-            !_deepEqualsOrdered(fromMapDraft.authors, content.authors) ||
-            !_deepEqualsOrdered(fromMapDraft.composers, content.composers) ||
-            fromMapDraft.releaseDate != content.releaseDate ||
-            fromMapDraft.contribRefs.length != content.contribRefs.length ||
-            header.hasChords != content.hasChords){
-          errors.add('${file.path}: SongDraft.fromMap niezgodny z Song');
+        void checkDraftField(String field, bool ok){
+          if(!ok) errors.add('${file.path}: SongDraft.fromMap niezgodny z Song ($field)');
         }
+        checkDraftField('title', fromMapDraft.title == header.title);
+        checkDraftField('performers', _deepEqualsOrdered(fromMapDraft.performers, header.performers));
+        checkDraftField('tags', _deepEqualsOrdered(fromMapDraft.tags, header.tags));
+        checkDraftField('youtubeVideoId', fromMapDraft.youtubeVideoId == header.youtubeVideoId);
+        checkDraftField('hidTitles', _deepEqualsOrdered(fromMapDraft.hidTitles, content.hidTitles));
+        checkDraftField('origins', _deepEqualsOrdered(fromMapDraft.origins, content.origins));
+        checkDraftField('authors', _deepEqualsOrdered(fromMapDraft.authors, content.authors));
+        checkDraftField('composers', _deepEqualsOrdered(fromMapDraft.composers, content.composers));
+        checkDraftField('releaseDate', fromMapDraft.releaseDate == content.releaseDate);
+        checkDraftField('contribRefs.length', fromMapDraft.contribRefs.length == content.contribRefs.length);
+        checkDraftField('hasChords', header.hasChords == content.hasChords);
         final SongDraft fromSongDraft = SongDraft.fromSong(song);
         final SongContent draftContent = fromSongDraft.content;
         if(draftContent.text != fromSongDraft.text ||

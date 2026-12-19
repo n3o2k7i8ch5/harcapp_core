@@ -5,22 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
-import 'package:harcapp_core/values/people/contributor_ref.dart';
 
-/// Wszystko, co wie piosenka, w porównywalnej postaci — niezależnie od
-/// [Song.toMap], żeby test zapisu nie sprawdzał sam siebie.
-List<Object?> _fingerprint(Song song){
-  final Song(:SongHeader header, :SongContent content) = song;
-  return <Object?>[
-    header.id, header.title, header.performers, header.tags, header.youtubeVideoId, header.hasChords,
-    content.body.refren, content.body.parts, content.parts, content.text, content.chords,
-    content.hidTitles, content.origins, content.authors, content.composers,
-    content.releaseDate, content.showRelDateMonth, content.showRelDateDay,
-    <Object?>[for(final ContributorRef ref in content.contribRefs) <Object?>[ref.person?.toApiJsonMap(), ref.emailRef, ref.userKeyRef]],
-    content.contributorData?.toJsonMap(),
-    content.basedOnSongId,
-  ];
-}
+import 'song_fingerprint.dart';
 
 /// Piosenki do testów „złotych” zapisu: id → mapa z zewnątrz.
 final Map<String, (String, Map<String, Object?>)> _goldenSongs = {
@@ -81,9 +67,9 @@ void main(){
       for(final (String id, Map<String, Object?> map) in _goldenSongs.values){
         final Song song = Song.fromMap(id, map);
         final Map<String, Object?> written = song.toMap();
-        expect(_fingerprint(Song.fromMap(id, written)), equals(_fingerprint(song)), reason: id);
+        expect(songFingerprint(Song.fromMap(id, written)), equals(songFingerprint(song)), reason: id);
         final Map<String, Object?> decoded = (jsonDecode(jsonEncode(written)) as Map<Object?, Object?>).cast<String, Object?>();
-        expect(_fingerprint(Song.fromMap(id, decoded)), equals(_fingerprint(song)), reason: id);
+        expect(songFingerprint(Song.fromMap(id, decoded)), equals(songFingerprint(song)), reason: id);
       }
     });
 
