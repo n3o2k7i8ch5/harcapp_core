@@ -45,11 +45,20 @@ void main() {
     expect(utf8.decode(file.content), songToYaml('o!_barka', _song('Barka')));
   });
 
-  test('deterministyczny: ten sam zestaw → te same bajty na tej samej platformie, w każdej kolejności', () async {
-    final songs = [('o!_a', _song('A')), ('o!_b', _song('B')), ('oc!_c', _song('C'))];
-    final first = HrcpsngFile.encode(songs);
-    await Future<void>.delayed(const Duration(milliseconds: 1100));
+  test('deterministyczny: stała data wpisów, ten sam zestaw → te same bajty w każdej kolejności', () {
+    final List<(String, Map<String, Object?>)> songs = [
+      ('o!_a', _song('A')),
+      ('o!_b', _song('B')),
+      ('oc!_c', _song('C')),
+    ];
+    final List<int> first = HrcpsngFile.encode(songs);
     expect(HrcpsngFile.encode(songs.reversed), first);
+    // Stała data wpisów w nagłówku ZIP (1980-01-01 00:00:00 w formacie DOS) —
+    // niezależna od zegara systemowego.
+    const int dos1980Jan1 = (1 << 21) | (1 << 16);
+    for (final ArchiveFile file in ZipDecoder().decodeBytes(first).files) {
+      expect(file.lastModTime, dos1980Jan1, reason: file.name);
+    }
   });
 
   test('pusty warsztat: pusty zip, który się wczytuje', () {

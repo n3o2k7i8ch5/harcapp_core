@@ -18,43 +18,80 @@ Widget app(Widget child) => OKToast(
 );
 
 void main() {
-  testWidgets('a fretboard draws every chord of every instrument', (
-    tester,
+  testWidgets('gryf rysuje każdy chwyt każdego instrumentu', (
+    WidgetTester tester,
   ) async {
-    final all = [
-      for (final l in GChord.chordDrawableMap.values)
-        for (final c in l) (c, InstrumentType.GUITAR),
-      for (final c in UChord.chordDrawableMap.values)
+    final List<(Chord, InstrumentType)> all = <(Chord, InstrumentType)>[
+      for (final List<GChord> l in GChord.chordDrawableMap.values)
+        for (final GChord c in l) (c, InstrumentType.GUITAR),
+      for (final UChord c in UChord.chordDrawableMap.values)
         (c, InstrumentType.UKULELE),
-      for (final c in MChord.chordDrawableMap.values)
+      for (final MChord c in MChord.chordDrawableMap.values)
         (c, InstrumentType.MANDOLIN),
     ];
-    for (final (chord, instrument) in all) {
-      await tester.pumpWidget(
-        app(Fretboard(height: 144, instrument: instrument, chord: chord)),
-      );
-      expect(tester.takeException(), isNull, reason: chord.name);
+    // Wszystkie gryfy w jednym [Stack] w małym widoku: każdy jest ułożony
+    // i narysowany w jednej klatce bez rozdmuchiwania bufora obrazu.
+    tester.view.physicalSize = const Size(250, 200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    final List<Widget> boards = <Widget>[];
+    for (int i = 0; i < all.length; i++) {
+      final (Chord chord, InstrumentType instrument) = all[i];
+      try {
+        boards.add(
+          Fretboard(
+            key: ValueKey<String>('${instrument.name}:${chord.name}:$i'),
+            height: 144,
+            instrument: instrument,
+            chord: chord,
+          ),
+        );
+      } on Object catch (e, stack) {
+        Error.throwWithStackTrace(
+          TestFailure('${instrument.name}: ${chord.name} — $e'),
+          stack,
+        );
+      }
     }
+    await tester.pumpWidget(app(Stack(children: boards)));
+    final Object? batchError = tester.takeException();
+    if (batchError != null) {
+      // Przy błędzie w grupie sprawdzamy po kolei, żeby wskazać winny chwyt.
+      for (final (Chord chord, InstrumentType instrument) in all) {
+        await tester.pumpWidget(
+          app(Fretboard(height: 144, instrument: instrument, chord: chord)),
+        );
+        expect(
+          tester.takeException(),
+          isNull,
+          reason: '${instrument.name}: ${chord.name}',
+        );
+      }
+      expect(batchError, isNull);
+    }
+    expect(find.byType(Fretboard), findsNWidgets(all.length));
   });
 
-  testWidgets('an empty fretboard draws', (tester) async {
-    await tester.pumpWidget(app(Fretboard(height: 144, instrument: InstrumentType.GUITAR)));
+  testWidgets('pusty gryf się rysuje', (WidgetTester tester) async {
+    await tester.pumpWidget(
+      app(Fretboard(height: 144, instrument: InstrumentType.GUITAR)),
+    );
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('playable fretboard shows fingerings and moves between them', (
-    tester,
+  testWidgets('interaktywny gryf pokazuje chwyty i przełącza warianty', (
+    WidgetTester tester,
   ) async {
-    var variant = 0;
+    int variant = 0;
     Widget board() => app(
       StatefulBuilder(
-        builder:
-            (context, setState) => PlayableFretboard(
-              instrument: InstrumentType.GUITAR,
-              variants: GChord.chordDrawableMap['C']!,
-              variant: variant,
-              onVariantChanged: (v) => setState(() => variant = v),
-            ),
+        builder: (BuildContext context, StateSetter setState) => PlayableFretboard(
+          instrument: InstrumentType.GUITAR,
+          variants: GChord.chordDrawableMap['C']!,
+          variant: variant,
+          onVariantChanged: (int v) => setState(() => variant = v),
+        ),
       ),
     );
     await tester.pumpWidget(board());
@@ -65,12 +102,12 @@ void main() {
     await tester.pumpAndSettle();
     expect(variant, 1);
 
-    // The dialog form, flush, with no chord at all.
+    // Wersja dialogowa, bez wcięć i bez wariantów chwytu.
     await tester.pumpWidget(
       app(
         const PlayableFretboard(
           instrument: InstrumentType.UKULELE,
-          variants: [],
+          variants: <Chord>[],
           flush: true,
         ),
       ),

@@ -8,8 +8,6 @@ import 'package:harcapp_core/song_book/song_rate.dart';
 import 'package:harcapp_core/song_book/song_user_state.dart';
 import 'package:harcapp_core/song_book/song_text.dart';
 
-import 'published_songs_fixture.dart';
-
 /// Magazyn z jedną, zmienną transpozycją dla każdej piosenki.
 class _States implements SongUserStateStore{
   int chordShift;
@@ -96,16 +94,25 @@ void main(){
       expect(SongContent.empty.lineCount, 1);
     });
 
-    // Podgląd w edytorze pokazuje to samo, co dotąd SongDraft.text i chords.
-    test('SongDraft.content: tekst i chwyty jak SongDraft.text i chords', () async {
-      for(final raw in await publishedSongDrafts()){
-        final content = raw.content;
-        expect(content.text, raw.text, reason: raw.id);
-        expect(content.chords, raw.chords, reason: raw.id);
-        expect(content.hasChords, raw.hasChords, reason: raw.id);
-        expect(content.authors, raw.authors, reason: raw.id);
-        expect(content.parts.length, raw.songParts.length, reason: raw.id);
-      }
+    // Podgląd w edytorze pokazuje to samo, co dotąd SongDraft.text i chords
+    // (cały śpiewnik sprawdzany w `song_yaml_test.dart`).
+    test('SongDraft.content: tekst i chwyty jak SongDraft.text i chords', (){
+      final Song song = Song.fromMap('o!_x', const <String, Object?>{
+        'title': 'Piosenka',
+        'text_authors': <String>['Autor'],
+        'refren': <String, Object?>{'text': 'Refren', 'chords': 'C G', 'shift': true},
+        'parts': <Map<String, Object?>>[
+          <String, Object?>{'text': 'Zwrotka pierwsza', 'chords': 'a d', 'shift': false},
+          <String, Object?>{'refren': 2},
+        ],
+      });
+      final SongDraft raw = SongDraft.fromSong(song);
+      final SongContent content = raw.content;
+      expect(content.text, raw.text);
+      expect(content.chords, raw.chords);
+      expect(content.hasChords, raw.hasChords);
+      expect(content.authors, raw.authors);
+      expect(content.parts.length, raw.songParts.length);
     });
 
     test('SongDraft.content z bieżących części; refren pominięty, gdy wyłączony', (){

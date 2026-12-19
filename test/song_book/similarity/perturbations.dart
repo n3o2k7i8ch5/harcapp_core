@@ -16,8 +16,20 @@ typedef SongJson = Map<String, dynamic>;
 typedef Perturbation =
     SongJson? Function(SongJson song, Random r, List<SongDraft> book);
 
-SongJson songJson(SongDraft s) =>
-    jsonDecode(jsonEncode(s.toMap())) as SongJson;
+dynamic _copyJsonValue(Object? value) {
+  if (value is Map) {
+    return <String, dynamic>{
+      for (final MapEntry<Object?, Object?> e in value.entries)
+        e.key as String: _copyJsonValue(e.value),
+    };
+  }
+  if (value is List) {
+    return <dynamic>[for (final Object? item in value) _copyJsonValue(item)];
+  }
+  return value;
+}
+
+SongJson songJson(SongDraft s) => _copyJsonValue(s.toMap()) as SongJson;
 
 SongDraft fromJson(String id, SongJson m) => SongDraft.fromMap(id, m);
 
@@ -123,11 +135,43 @@ void _mapChords(SongJson m, String Function(String) f) {
     );
 }
 
+final RegExp _letter = RegExp(r'\p{L}', unicode: true);
+final Map<int, bool> _isLetterCache = <int, bool>{};
+
+bool _isLetter(int c) {
+  if ((c >= 0x41 && c <= 0x5a) || (c >= 0x61 && c <= 0x7a)) return true;
+  if (c < 0x80) return false;
+  return _isLetterCache.putIfAbsent(c, () => _letter.hasMatch(String.fromCharCode(c)));
+}
+
+void _collectWords(String text, List<String> out) {
+  final int len = text.length;
+  int start = -1;
+  for (int i = 0; i < len; i++) {
+    if (_isLetter(text.codeUnitAt(i))) {
+      if (start < 0) start = i;
+    } else if (start >= 0) {
+      if (i - start >= 2) out.add(text.substring(start, i));
+      start = -1;
+    }
+  }
+  if (start >= 0 && len - start >= 2) {
+    out.add(text.substring(start, len));
+  }
+}
+
 List<String>? _vocabulary;
 List<String> _vocab(List<SongDraft> book) =>
-    _vocabulary ??= [
-      for (final s in book) ..._word.allMatches(s.text).map((e) => e[0]!),
-    ];
+    _vocabulary ??= () {
+      final List<String> out = <String>[];
+      for (final SongDraft s in book) {
+        if (s.hasRefren) _collectWords(s.refrenPart.text, out);
+        for (final SongPart p in s.songParts) {
+          if (!p.isRefren) _collectWords(p.text, out);
+        }
+      }
+      return out;
+    }();
 
 // ---------------------------------------------------------------------------
 
@@ -189,22 +233,25 @@ SongJson? reorderVerses(SongJson m, Random r, List<SongDraft> book) {
 
 /// [k] nowych zwrotek: układ wersów z prawdziwej zwrotki innej piosenki,
 /// ale słowa losowe — dopisany tekst nie może być kopią niczego ze śpiewnika.
-Perturbation addVerses(int k) => (m, r, book) {
+Perturbation addVerses(int k) => (SongJson m, Random r, List<SongDraft> book) {
   if (_verses(m).isEmpty) return null;
-  final parts = _parts(m);
-  final vocab = _vocab(book);
-  for (var n = 0; n < k; n++) {
-    final donor = _verses(songJson(book[r.nextInt(book.length)]));
+  final List<SongJson> parts = _parts(m);
+  final List<String> vocab = _vocab(book);
+  for (int n = 0; n < k; n++) {
+    final List<SongPart> donor = <SongPart>[
+      for (final SongPart p in book[r.nextInt(book.length)].songParts)
+        if (!p.isRefren) p,
+    ];
     if (donor.isEmpty) continue;
-    final v = donor[r.nextInt(donor.length)];
-    parts.add({
+    final SongPart v = donor[r.nextInt(donor.length)];
+    parts.add(<String, dynamic>{
       'text': _mapWords(
-        v['text'] as String,
+        v.text,
         1,
         r,
-        (_) => vocab[r.nextInt(vocab.length)],
+        (String _) => vocab[r.nextInt(vocab.length)],
       ),
-      'chords': v['chords'],
+      'chords': v.chords,
       'shift': false,
     });
   }

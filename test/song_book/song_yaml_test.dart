@@ -8,29 +8,98 @@ import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_y
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
+import 'song_fingerprint.dart';
+
+/// Głębokie porównanie z zachowaniem kolejności kluczy w mapach — równe mapy
+/// z tą samą kolejnością kluczy dają ten sam YAML bajt w bajt.
+bool _deepEqualsOrdered(Object? a, Object? b){
+  if(identical(a, b)) return true;
+  if(a is Map<Object?, Object?> && b is Map<Object?, Object?>){
+    if(a.length != b.length) return false;
+    final Iterator<MapEntry<Object?, Object?>> ia = a.entries.iterator;
+    final Iterator<MapEntry<Object?, Object?>> ib = b.entries.iterator;
+    while(ia.moveNext() && ib.moveNext()){
+      if(ia.current.key != ib.current.key) return false;
+      if(!_deepEqualsOrdered(ia.current.value, ib.current.value)) return false;
+    }
+    return true;
+  }
+  if(a is List<Object?> && b is List<Object?>){
+    if(a.length != b.length) return false;
+    for(int i = 0; i < a.length; i++){
+      if(!_deepEqualsOrdered(a[i], b[i])) return false;
+    }
+    return true;
+  }
+  return a == b;
+}
+
 void main(){
 
-  /// Pliki śpiewnika: (ścieżka, treść).
-  final List<(String, String)> files = [
-    for(final String dir in [PublishedSongsYaml.officialDir, PublishedSongsYaml.hiddenDir])
+  /// Ścieżki plików YAML śpiewnika (oficjalne i ukryte).
+  final List<File> allFiles = <File>[
+    for(final String dir in const <String>[PublishedSongsYaml.officialDir, PublishedSongsYaml.hiddenDir])
       for(final File file in Directory(dir).listSync().whereType<File>())
-        if(file.path.endsWith(kSongYamlExtension)) (file.path, file.readAsStringSync()),
-  ];
+        if(file.path.endsWith(kSongYamlExtension)) file,
+  ]..sort((File a, File b) => a.path.compareTo(b.path));
 
-  test('śpiewnik jest', () => expect(files.length, greaterThan(2000)));
+  test('śpiewnik jest', () => expect(allFiles.length, greaterThan(2000)));
 
-  test('YAML śpiewnika → Song → YAML: bajt w bajt', (){
-    for(final (path, text) in files){
-      final (id, map) = songFromYaml(text);
-      expect(songToYaml(id, Song.fromMap(id, map).toMap()), text, reason: path);
+  // Jedno przejście po całym śpiewniku (oficjalne i ukryte): każdy plik YAML
+  // czytany raz; pilnuje zapisu YAML bajt w bajt, Song.toMap/fromMap, JSON
+  // oraz SongDraft.fromMap i SongDraft.fromSong.
+  test('cały śpiewnik: YAML, Song, JSON i SongDraft bez strat', (){
+    final List<String> errors = <String>[];
+    for(final File file in allFiles){
+      try {
+        final String text = file.readAsStringSync();
+        final (String id, Map<String, Object?> map) = songFromYaml(text);
+        if(songToYaml(id, map) != text){
+          errors.add('${file.path}: songToYaml(id, map) różni się od pliku');
+        }
+        final Song song = Song.fromMap(id, map);
+        final Map<String, Object?> written = song.toMap();
+        if(!_deepEqualsOrdered(written, map)){
+          errors.add('${file.path}: Song.toMap różni się od mapy z YAML');
+        }
+        final List<Object?> fp = songFingerprint(song);
+        if(!_deepEqualsOrdered(songFingerprint(Song.fromMap(id, written)), fp)){
+          errors.add('${file.path}: Song.fromMap(toMap) zmieniło piosenkę');
+        }
+        final Map<String, Object?> decoded = (jsonDecode(jsonEncode(written)) as Map<Object?, Object?>).cast<String, Object?>();
+        if(!_deepEqualsOrdered(songFingerprint(Song.fromMap(id, decoded)), fp)){
+          errors.add('${file.path}: JSON round-trip zmienił piosenkę');
+        }
+        final SongDraft fromMapDraft = SongDraft.fromMap(id, map);
+        final Song(:SongHeader header, :SongContent content) = song;
+        void checkDraftField(String field, bool ok){
+          if(!ok) errors.add('${file.path}: SongDraft.fromMap niezgodny z Song ($field)');
+        }
+        checkDraftField('title', fromMapDraft.title == header.title);
+        checkDraftField('performers', _deepEqualsOrdered(fromMapDraft.performers, header.performers));
+        checkDraftField('tags', _deepEqualsOrdered(fromMapDraft.tags, header.tags));
+        checkDraftField('youtubeVideoId', fromMapDraft.youtubeVideoId == header.youtubeVideoId);
+        checkDraftField('hidTitles', _deepEqualsOrdered(fromMapDraft.hidTitles, content.hidTitles));
+        checkDraftField('origins', _deepEqualsOrdered(fromMapDraft.origins, content.origins));
+        checkDraftField('authors', _deepEqualsOrdered(fromMapDraft.authors, content.authors));
+        checkDraftField('composers', _deepEqualsOrdered(fromMapDraft.composers, content.composers));
+        checkDraftField('releaseDate', fromMapDraft.releaseDate == content.releaseDate);
+        checkDraftField('contribRefs.length', fromMapDraft.contribRefs.length == content.contribRefs.length);
+        checkDraftField('hasChords', header.hasChords == content.hasChords);
+        final SongDraft fromSongDraft = SongDraft.fromSong(song);
+        final SongContent draftContent = fromSongDraft.content;
+        if(draftContent.text != fromSongDraft.text ||
+            draftContent.chords != fromSongDraft.chords ||
+            draftContent.hasChords != fromSongDraft.hasChords ||
+            !_deepEqualsOrdered(draftContent.authors, fromSongDraft.authors) ||
+            draftContent.parts.length != fromSongDraft.songParts.length){
+          errors.add('${file.path}: SongDraft.fromSong.content niezgodny z SongDraft');
+        }
+      } on Object catch(e){
+        errors.add('${file.path}: $e');
+      }
     }
-  });
-
-  test('YAML śpiewnika → mapa → YAML: bajt w bajt', (){
-    for(final (path, text) in files){
-      final (id, map) = songFromYaml(text);
-      expect(songToYaml(id, map), text, reason: path);
-    }
+    expect(errors, isEmpty, reason: errors.take(10).join('\n'));
   });
 
   test('szkic ze śladem piosenkomatu przeżywa YAML', (){
