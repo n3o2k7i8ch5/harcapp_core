@@ -35,18 +35,42 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
 
-    await tester.pumpWidget(
-      app(
-        Stack(
-          children: <Widget>[
-            for (final (Chord chord, InstrumentType instrument) in all)
-              Fretboard(height: 144, instrument: instrument, chord: chord),
-          ],
-        ),
-      ),
-    );
+    final List<Widget> boards = <Widget>[];
+    for (int i = 0; i < all.length; i++) {
+      final (Chord chord, InstrumentType instrument) = all[i];
+      try {
+        boards.add(
+          Fretboard(
+            key: ValueKey<String>('${instrument.name}:${chord.name}:$i'),
+            height: 144,
+            instrument: instrument,
+            chord: chord,
+          ),
+        );
+      } on Object catch (e, stack) {
+        Error.throwWithStackTrace(
+          TestFailure('${instrument.name}: ${chord.name} — $e'),
+          stack,
+        );
+      }
+    }
+    await tester.pumpWidget(app(Stack(children: boards)));
+    final Object? batchError = tester.takeException();
+    if (batchError != null) {
+      // Przy błędzie w grupie sprawdzamy po kolei, żeby wskazać winny chwyt.
+      for (final (Chord chord, InstrumentType instrument) in all) {
+        await tester.pumpWidget(
+          app(Fretboard(height: 144, instrument: instrument, chord: chord)),
+        );
+        expect(
+          tester.takeException(),
+          isNull,
+          reason: '${instrument.name}: ${chord.name}',
+        );
+      }
+      expect(batchError, isNull);
+    }
     expect(find.byType(Fretboard), findsNWidgets(all.length));
-    expect(tester.takeException(), isNull);
   });
 
   testWidgets('pusty gryf się rysuje', (WidgetTester tester) async {

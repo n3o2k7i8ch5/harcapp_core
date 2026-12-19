@@ -399,7 +399,7 @@ Future<void> main() async {
               // Adres osoby z rejestru tak, jak bywa w piosence własnej.
               'add_pers': [
                 for(final Object? ref in (map['add_pers'] as List<Object?>?) ?? const <Object?>[])
-                  if(ref case <String, Object?>{'email_ref': final String email}) <String, Object?>{...(ref as Map<Object?, Object?>).cast<String, Object?>(), 'email_ref': ' ${email.toUpperCase()} '}
+                  if(ref case <String, Object?>{'email_ref': final String email}) <String, Object?>{...ref, 'email_ref': ' ${email.toUpperCase()} '}
                   else ref,
               ],
             });
