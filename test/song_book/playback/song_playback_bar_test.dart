@@ -8,7 +8,6 @@ import 'package:harcapp_core/song_book/playback/playback_session.dart';
 import 'package:harcapp_core/song_book/playback/playback_source.dart';
 import 'package:harcapp_core/song_book/playback/song_audio.dart';
 import 'package:harcapp_core/song_book/playback/widgets/song_playback_bar.dart';
-import 'package:harcapp_core/song_book/settings.dart';
 import 'package:harcapp_core/song_book/song_header.dart';
 
 import 'test_settings.dart';
@@ -134,7 +133,8 @@ void main() {
 
     // Start z kontrolera (jak z ikony w rzędzie przycisków albo autoodtwarzania).
     await ctrl.play(preferredPlaybackSourceOf(s)!);
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 300));
 
     expect(find.byIcon(MdiIcons.pause), findsOneWidget);
     final rewindAfter = tester.widget<AnimatedOpacity>(
@@ -199,36 +199,36 @@ void main() {
       );
     });
 
-    testWidgets('losowanie klikalne tylko przy „następnej”', (tester) async {
-      final s = song('o!_x', yt: 'abc');
-
-      Future<AppButton> shuffleButton() async {
-        await tester.pumpWidget(
-          wrap(SongPlaybackBar(s, settings: TestSettings())),
-        );
-        await tester.pumpAndSettle();
-        return tester.widget<AppButton>(
-          find
-              .ancestor(
-                of: find.byIcon(MdiIcons.shuffleDisabled),
-                matching: find.byType(AppButton),
-              )
-              .first,
-        );
-      }
-
+    testWidgets('losowanie klikalne tylko przy „następnej”', (WidgetTester tester) async {
+      final SongHeader s = song('o!_x', yt: 'abc');
       SongbookPlaybackController.instance.autoplayMode = AutoplayMode.one;
+      await tester.pumpWidget(
+        wrap(SongPlaybackBar(s, settings: TestSettings())),
+      );
+      await tester.pumpAndSettle();
+
+      AppButton shuffleButton() => tester.widget<AppButton>(
+        find
+            .ancestor(
+              of: find.byIcon(MdiIcons.shuffleDisabled),
+              matching: find.byType(AppButton),
+            )
+            .first,
+      );
+
       expect(
-        (await shuffleButton()).onTap,
+        shuffleButton().onTap,
         isNull,
         reason: 'wyszarzony ma być też martwy',
       );
 
       SongbookPlaybackController.instance.autoplayMode = AutoplayMode.repeat;
-      expect((await shuffleButton()).onTap, isNull);
+      await tester.pump();
+      expect(shuffleButton().onTap, isNull);
 
       SongbookPlaybackController.instance.autoplayMode = AutoplayMode.next;
-      expect((await shuffleButton()).onTap, isNotNull);
+      await tester.pump();
+      expect(shuffleButton().onTap, isNotNull);
     });
   });
 

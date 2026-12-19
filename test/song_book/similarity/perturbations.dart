@@ -125,8 +125,12 @@ void _mapChords(SongJson m, String Function(String) f) {
 
 List<String>? _vocabulary;
 List<String> _vocab(List<SongDraft> book) =>
-    _vocabulary ??= [
-      for (final s in book) ..._word.allMatches(s.text).map((e) => e[0]!),
+    _vocabulary ??= <String>[
+      for (final SongDraft s in book) ...<String>[
+        if (s.hasRefren) ..._word.allMatches(s.refrenPart.text).map((RegExpMatch e) => e[0]!),
+        for (final SongPart p in s.songParts)
+          if (!p.isRefren) ..._word.allMatches(p.text).map((RegExpMatch e) => e[0]!),
+      ],
     ];
 
 // ---------------------------------------------------------------------------
@@ -189,22 +193,25 @@ SongJson? reorderVerses(SongJson m, Random r, List<SongDraft> book) {
 
 /// [k] nowych zwrotek: układ wersów z prawdziwej zwrotki innej piosenki,
 /// ale słowa losowe — dopisany tekst nie może być kopią niczego ze śpiewnika.
-Perturbation addVerses(int k) => (m, r, book) {
+Perturbation addVerses(int k) => (SongJson m, Random r, List<SongDraft> book) {
   if (_verses(m).isEmpty) return null;
-  final parts = _parts(m);
-  final vocab = _vocab(book);
-  for (var n = 0; n < k; n++) {
-    final donor = _verses(songJson(book[r.nextInt(book.length)]));
+  final List<SongJson> parts = _parts(m);
+  final List<String> vocab = _vocab(book);
+  for (int n = 0; n < k; n++) {
+    final List<SongPart> donor = <SongPart>[
+      for (final SongPart p in book[r.nextInt(book.length)].songParts)
+        if (!p.isRefren) p,
+    ];
     if (donor.isEmpty) continue;
-    final v = donor[r.nextInt(donor.length)];
-    parts.add({
+    final SongPart v = donor[r.nextInt(donor.length)];
+    parts.add(<String, dynamic>{
       'text': _mapWords(
-        v['text'] as String,
+        v.text,
         1,
         r,
-        (_) => vocab[r.nextInt(vocab.length)],
+        (String _) => vocab[r.nextInt(vocab.length)],
       ),
-      'chords': v['chords'],
+      'chords': v.chords,
       'shift': false,
     });
   }
