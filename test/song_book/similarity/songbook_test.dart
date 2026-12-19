@@ -103,6 +103,11 @@ void main() {
   late final List<SongDraft> book;
   late final SimilarityIndex<Song> index;
   late final Map<String, SongSimilarityProfile> profileById;
+  late final List<int> baseEligible = <int>[
+    for (int i = 0; i < book.length; i++)
+      if (index.profiles[i].words.length >= 40 && book[i].songParts.length >= 2)
+        i,
+  ];
   // Trafienia każdej piosenki (jako szkic po imporcie) w pełnym indeksie —
   // liczone raz przy pierwszym użyciu i współdzielone między testem ponownego
   // importu a strażnikiem tła.
@@ -242,12 +247,7 @@ void main() {
         in cases.entries) {
       test(name, () {
         final Random r = Random(7);
-        final List<int> eligible = <int>[
-          for (int i = 0; i < book.length; i++)
-            if (index.profiles[i].words.length >= 40 &&
-                book[i].songParts.length >= 2)
-              i,
-        ]..shuffle(r);
+        final List<int> eligible = List<int>.of(baseEligible)..shuffle(r);
         int n = 0, hits = 0, first = 0;
         for (final int i in eligible) {
           if (n == 60) break;
@@ -257,10 +257,20 @@ void main() {
           json['hid_titles'] = <String>[];
           final SongSimilarityProfile probe = profileOf(fromJson('probe_$n', json));
           n++;
-          if (ok(levelOf(compare(probe, index.profiles[i])))) hits++;
-          if (identical(index.matches(probe).firstOrNull?.song, index.songs[i])) {
+          final List<SongMatch<Song>> matches = index.matches(probe);
+          if (identical(matches.firstOrNull?.song, index.songs[i])) {
             first++;
           }
+          SongMatch<Song>? own;
+          for (final SongMatch<Song> m in matches) {
+            if (identical(m.song, index.songs[i])) {
+              own = m;
+              break;
+            }
+          }
+          final MatchLevel? level =
+              own != null ? own.level : levelOf(compare(probe, index.profiles[i]));
+          if (ok(level)) hits++;
         }
         // ignore: avoid_print
         print(
