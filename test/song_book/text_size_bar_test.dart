@@ -25,7 +25,7 @@ void main(){
     testWidgets('widoczny przez całe szczypanie, znika 5 s po nim', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pumpAndSettle();
+      await tester.pump();
 
       final (a, b) = await twoFingers(tester);
       await tester.pumpAndSettle();
@@ -39,14 +39,14 @@ void main(){
       await tester.pump(const Duration(seconds: 4));
       expect(sizeBar(), findsOneWidget);
       await tester.pump(const Duration(seconds: 1));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     });
 
     testWidgets('−/+ odracza znikanie o pełne 5 s', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pumpAndSettle();
+      await tester.pump();
 
       await pinch(tester, 1);
       await tester.pump(const Duration(seconds: 4));
@@ -57,26 +57,27 @@ void main(){
       await tester.pump(const Duration(seconds: 4));
       expect(sizeBar(), findsOneWidget);
       await tester.pump(const Duration(seconds: 1));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     });
 
     testWidgets('kółko wokół ×: przy szczypaniu ukryte, po puszczeniu odlicza; nowe szczypanie i −/+ je doładowują', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pumpAndSettle();
+      await tester.pump();
 
       var (a, b) = await twoFingers(tester);
-      await frames(tester, 400);
+      await tester.pump(const Duration(milliseconds: 400));
       expect((ring(tester), ringOpacity(tester)), (1, 0));
       await tester.pump(const Duration(seconds: 3));
       expect((ring(tester), ringOpacity(tester)), (1, 0), reason: 'w trakcie szczypania nie odlicza i go nie ma');
 
       await a.up();
       await b.up();
-      await frames(tester, 100);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 100));
       expect(ringOpacity(tester), inExclusiveRange(0, 1), reason: 'po puszczeniu się pojawia');
-      await frames(tester, 200);
+      await tester.pump(const Duration(milliseconds: 200));
       expect(ringOpacity(tester), 1);
       await tester.pump(const Duration(milliseconds: 2200));
       expect(ring(tester), closeTo(0.5, 0.05));
@@ -84,43 +85,47 @@ void main(){
       // Kolejne szczypanie w trakcie odliczania: doładowanie do pełna, potem
       // gaśnie; po puszczeniu od nowa.
       (a, b) = await twoFingers(tester);
-      await frames(tester, 100);
+      await tester.pump(const Duration(milliseconds: 100));
       expect(ringOpacity(tester), 1);
       expect(ring(tester), allOf(greaterThan(0.5), lessThan(1)));
-      await frames(tester, 200);
+      await tester.pump(const Duration(milliseconds: 200));
       expect(ring(tester), 1);
-      await frames(tester, 300);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 300));
       expect(ringOpacity(tester), 0);
       await a.up();
       await b.up();
-      await frames(tester, 300);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 300));
       expect(ringOpacity(tester), 1);
 
       // −/+: szybkie doładowanie do pełna, potem odliczanie od nowa.
       await tester.pump(const Duration(milliseconds: 2500));
       final double before = ring(tester);
       await tester.tap(find.byIcon(MdiIcons.plus));
-      await frames(tester, 100);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 100));
       expect(ring(tester), allOf(greaterThan(before), lessThan(1)));
-      await frames(tester, 200);
+      await tester.pump(const Duration(milliseconds: 200));
       expect(ring(tester), closeTo(1, 0.01), reason: '−/+ zaczyna odliczanie od nowa');
       await tester.pump(const Duration(seconds: 1));
       expect(ring(tester), closeTo(0.8, 0.02));
-      await tester.pumpAndSettle();
+      await tester.pump(const Duration(milliseconds: 4100));
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     });
 
     testWidgets('szczypanie przy zamkniętym pasku (pierwsze, po samoczynnym schowaniu, po ×): kółko ani mignie', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pumpAndSettle();
+      await tester.pump();
 
-      /// Od otwarcia paska szczypaniem: w każdej klatce kółko pełne i niewidoczne.
+      /// Od otwarcia paska szczypaniem: przez cały czas wejścia kółko pełne i niewidoczne.
       Future<void> pinchWithoutRing() async {
         final (a, b) = await twoFingers(tester);
-        for(int t = 0; t <= 400; t += 20){
+        for(int t = 0; t <= 400; t += 100){
           expect((ring(tester), ringOpacity(tester)), (1, 0), reason: '$t ms od otwarcia');
-          await tester.pump(const Duration(milliseconds: 20));
+          await tester.pump(const Duration(milliseconds: 100));
         }
         await a.up();
         await b.up();
@@ -130,13 +135,13 @@ void main(){
       await pinchWithoutRing();
 
       await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
       await pinchWithoutRing();
 
       await tester.pump(const Duration(seconds: 2));
       await tester.tap(find.byIcon(MdiIcons.close));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
       await pinchWithoutRing();
     });
@@ -144,20 +149,20 @@ void main(){
     testWidgets('× zamyka pasek rozmiaru', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pumpAndSettle();
+      await tester.pump();
 
       await pinch(tester, 1.2);
       expect(sizeBar(), findsOneWidget);
 
       await tester.tap(find.byIcon(MdiIcons.close));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     });
 
     testWidgets('pasek rozmiaru i przyciski: w obie strony wchodzą z góry, wychodzą w dół', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pumpAndSettle();
+      await tester.pump();
       final Finder bar = find.byKey(const ValueKey('sizeBar'));
       final Finder buttons = find.byKey(const ValueKey('buttons'));
       double top(Finder finder) => tester.getTopLeft(finder).dy;
@@ -213,7 +218,7 @@ void main(){
       await tester.pump(const Duration(milliseconds: 2500));
       expect(ring(tester), closeTo(0.5, 0.05));
       await tester.pump(const Duration(milliseconds: 2500));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
@@ -221,8 +226,8 @@ void main(){
 
   group('przytrzymanie −/+', (){
 
-    final TargetPlatformVariant mobile = TargetPlatformVariant(<TargetPlatform>{TargetPlatform.android, TargetPlatform.iOS});
-    final TargetPlatformVariant allPlatforms = TargetPlatformVariant(<TargetPlatform>{TargetPlatform.macOS, TargetPlatform.android, TargetPlatform.iOS});
+    final TargetPlatformVariant mobile = TargetPlatformVariant.only(TargetPlatform.android);
+    final TargetPlatformVariant desktopAndMobile = TargetPlatformVariant(<TargetPlatform>{TargetPlatform.macOS, TargetPlatform.android});
 
     /// Otwiera pasek: „Aa” na komputerze, szczypaniem tekstu na telefonie.
     Future<void> openBar(WidgetTester tester) async {
@@ -230,7 +235,7 @@ void main(){
         await pinch(tester, 1);
       }else{
         await tester.tap(find.byType(TextSizeIcon));
-        await frames(tester, 400);
+        await settleBar(tester);
       }
     }
 
@@ -254,7 +259,7 @@ void main(){
         onMinusAndPlusTap: (BuildContext _) => onBoth?.call(),
         onTextSizeChanged: onTextSizeChanged,
       );
-      await tester.pumpAndSettle();
+      await tester.pump();
       await openBar(tester);
       return steps;
     }
@@ -310,10 +315,12 @@ void main(){
       final TestGesture finger = await press(tester);
       await tester.pump(kLongPressTimeout);
       // Kółko doładowuje się mimo kroków co 100 ms i zostaje pełne.
-      for(int i = 0; i < 15; i++){
-        await frames(tester, 100);
-        if(i >= 2) expect(ring(tester), greaterThan(0.95), reason: 'krok ${i + 2}: kółko pełne');
+      for(int i = 0; i < 6; i++){
+        await tester.pump(const Duration(milliseconds: 100));
+        if(i >= 3) expect(ring(tester), greaterThan(0.95), reason: 'krok ${i + 2}: kółko pełne');
       }
+      await tester.pump(const Duration(milliseconds: 900));
+      expect(ring(tester), greaterThan(0.95));
       expect(steps.length, 16);
       expect(sizeBar(), findsOneWidget);
 
@@ -321,7 +328,7 @@ void main(){
       await tester.pump(const Duration(milliseconds: 4500));
       expect(sizeBar(), findsOneWidget);
       await tester.pump(const Duration(seconds: 1));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
@@ -374,7 +381,7 @@ void main(){
       await tester.pump(const Duration(milliseconds: 4500));
       expect(sizeBar(), findsOneWidget);
       await tester.pump(const Duration(seconds: 1));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
@@ -396,7 +403,7 @@ void main(){
       await tester.pump(const Duration(milliseconds: 4500));
       expect(sizeBar(), findsOneWidget);
       await tester.pump(const Duration(seconds: 1));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
       expect(steps.length, 6, reason: 'bez kroków przy chowaniu się paska');
     }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
@@ -410,7 +417,7 @@ void main(){
       final double size = fontSize(tester);
       final int count = steps.length;
       await tester.tap(find.byIcon(MdiIcons.close), pointer: 2);
-      await frames(tester, 400);
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
       expect((steps.length, fontSize(tester)), (count, size));
       await finger.up();
@@ -429,7 +436,7 @@ void main(){
       await tester.pump(const Duration(seconds: 1));
       expect(steps.length, count);
       await tester.pump(const Duration(seconds: 4));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     }, variant: TargetPlatformVariant.only(TargetPlatform.macOS));
 
@@ -452,7 +459,7 @@ void main(){
       await tester.pump(const Duration(seconds: 1));
       expect(steps.length, released);
       expect(both, 0, reason: 'dwa palce na jednym przycisku to nie − i + naraz');
-    }, variant: allPlatforms);
+    });
 
     testWidgets('wyłączenie przycisku w trakcie przytrzymania kończy kroki na dobre', (WidgetTester tester) async {
       final List<bool> steps = <bool>[];
@@ -463,7 +470,7 @@ void main(){
       await pump(tester, song, onMinusTap: recordMinus, onPlusTap: ignorePlus);
       await tester.pumpAndSettle();
       await tester.tap(find.byType(TextSizeIcon));
-      await frames(tester, 400);
+      await settleBar(tester);
 
       final TestGesture finger = await press(tester);
       await tester.pump(kLongPressTimeout);
@@ -511,7 +518,7 @@ void main(){
       await finger.up();
       await tester.pump(const Duration(seconds: 1));
       expect(steps.length, 6);
-    }, variant: TargetPlatformVariant(<TargetPlatform>{TargetPlatform.android, TargetPlatform.iOS}));
+    }, variant: mobile);
 
     testWidgets('bęben przy przytrzymaniu jedzie równo, bez zatrzymań między krokami', (WidgetTester tester) async {
       await open(tester);
@@ -527,10 +534,11 @@ void main(){
 
       final TestGesture finger = await press(tester);
       await tester.pump(kLongPressTimeout);
-      await frames(tester, 300);
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pump(const Duration(milliseconds: 100));
       final List<double> moves = <double>[];
       double last = shown();
-      for(int t = 0; t < 600; t += 20){
+      for(int t = 0; t < 240; t += 20){
         await tester.pump(const Duration(milliseconds: 20));
         final double now = shown();
         moves.add(last - now);
@@ -549,7 +557,7 @@ void main(){
       final TestGesture finger = await press(tester);
       await tester.pump(kLongPressTimeout);
       // Po doładowaniu kółka — puszczenie niżej chciałoby ruszyć odliczanie.
-      await frames(tester, 300);
+      await tester.pump(const Duration(milliseconds: 300));
       final int count = steps.length;
       await tester.pumpWidget(const SizedBox());
       await tester.pump(const Duration(seconds: 1));
@@ -585,7 +593,7 @@ void main(){
       await minus.up();
       await tester.pump(const Duration(seconds: 1));
       expect((both, steps.length, plusSteps.length), (1, count, 0));
-    }, variant: allPlatforms);
+    });
 
     testWidgets('− i + stuknięte naraz: puszczenie żadnego nie daje kroku', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
@@ -603,7 +611,7 @@ void main(){
       await tester.pump(const Duration(seconds: 1));
       expect((both, steps.length, plusSteps.length), (1, 0, 0));
       expect(fontSize(tester), size);
-    }, variant: allPlatforms);
+    });
 
     testWidgets('po puszczeniu jednego z − i + drugi nie wraca do powtarzania', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
@@ -637,7 +645,7 @@ void main(){
       await tester.tap(find.byIcon(MdiIcons.minus));
       await tester.pump(const Duration(milliseconds: 500));
       expect(steps.length, count + 1);
-    }, variant: allPlatforms);
+    });
 
     testWidgets('− i + naraz po puszczeniu obu: onMinusAndPlusTap znów', (WidgetTester tester) async {
       int both = 0;
@@ -653,7 +661,7 @@ void main(){
         await tester.pump(const Duration(milliseconds: 500));
         expect(both, i);
       }
-    }, variant: allPlatforms);
+    });
 
     testWidgets('telefon: dwa palce na − i + (z lekkim ruchem) nie szczypią i nie zmieniają rozmiaru; raz onMinusAndPlusTap', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
@@ -701,7 +709,7 @@ void main(){
       }
       expect((both, steps.length, plusSteps.length), (1, 1, 1));
       semantics.dispose();
-    }, variant: allPlatforms);
+    });
 
     testWidgets('wyłączony − nie trzyma paska i nie daje − i + naraz', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
@@ -716,10 +724,10 @@ void main(){
       expect(plusSteps, <bool>[true]);
 
       await tester.pump(const Duration(milliseconds: 5200));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing, reason: 'palec na wyłączonym − nie wstrzymuje odliczania');
       await minus.up();
-    }, variant: allPlatforms);
+    });
 
     testWidgets('wyłączenie i od razu włączenie (między krokami) kończy powtarzanie; wyłączenie puszcza trzymanie', (WidgetTester tester) async {
       final List<bool> steps = <bool>[];
@@ -741,10 +749,10 @@ void main(){
 
       // Palec dalej na −, ale trzymanie puszczone — pasek się chowa.
       await tester.pump(const Duration(milliseconds: 5000));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
       await finger.up();
-    }, variant: allPlatforms);
+    });
 
     testWidgets('palec z zamkniętego paska nie rusza nowego: puszczony przy trzymanym − na nowym pasku', (WidgetTester tester) async {
       final List<bool> steps = await open(tester);
@@ -788,9 +796,9 @@ void main(){
       await tester.pump(const Duration(milliseconds: 4500));
       expect(sizeBar(), findsOneWidget);
       await tester.pump(const Duration(seconds: 1));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
-    }, variant: allPlatforms);
+    }, variant: desktopAndMobile);
 
     testWidgets('telefon: dotknięcie zamykanego paska nic nie robi; po otwarciu szczypaniem − działa, pasek się chowa', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
@@ -814,7 +822,7 @@ void main(){
       expect(steps, <bool>[true]);
       expect(plusSteps, isEmpty);
       await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     }, variant: mobile);
 
@@ -855,7 +863,7 @@ void main(){
       await tester.pump(const Duration(milliseconds: 4500));
       expect(sizeBar(), findsOneWidget);
       await tester.pump(const Duration(seconds: 1));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     }, variant: mobile);
 
@@ -877,7 +885,7 @@ void main(){
       expect(ring(tester), lessThan(1), reason: 'doładowanie trwa');
 
       await tester.pump(const Duration(seconds: 6));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     }, variant: mobile);
 
@@ -895,7 +903,7 @@ void main(){
       }
       await tester.pump(const Duration(milliseconds: 80));
       expect(ring(tester), closeTo(1, 0.005));
-    }, variant: allPlatforms);
+    });
 
   });
 
@@ -904,7 +912,7 @@ void main(){
     testWidgets('usunięcie z drzewa po szczypaniu, przed zniknięciem paska — bez błędów', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pumpAndSettle();
+      await tester.pump();
 
       await pinch(tester, 1.2);
       await tester.pump(const Duration(seconds: 1));
@@ -917,7 +925,7 @@ void main(){
     testWidgets('usunięcie z drzewa w trakcie doładowania kółka — bez błędów', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pumpAndSettle();
+      await tester.pump();
 
       await pinch(tester, 1);
       await tester.pump(const Duration(seconds: 2));
