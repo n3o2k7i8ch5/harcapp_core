@@ -91,7 +91,10 @@ class SongWidgetTemplate extends StatefulWidget{
 
   final void Function(BuildContext context, bool changedSize)? onMinusTap;
   final void Function(BuildContext context, bool changedSize)? onPlusTap;
-  /// Szczypanie zmieniło rozmiar tekstu — raz, po skończonym geście.
+  /// `−` i `+` wciśnięte naraz ([TextSizeBarSwitcher.onMinusAndPlus]).
+  final void Function(BuildContext context)? onMinusAndPlusTap;
+  /// Szczypanie (nad tekstem i chwytami) zmieniło rozmiar tekstu — raz, po
+  /// skończonym geście.
   /// Szczypania nie ma bez [onMinusTap] i [onPlusTap] (rozmiar zablokowany)
   /// ani na komputerze ([SongTextPinch.supported]).
   final void Function(BuildContext context)? onTextSizeChanged;
@@ -158,6 +161,7 @@ class SongWidgetTemplate extends StatefulWidget{
 
         this.onMinusTap,
         this.onPlusTap,
+        this.onMinusAndPlusTap,
         this.onTextSizeChanged,
 
         this.onAlbumsTap,
@@ -228,6 +232,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
   void Function(BuildContext context, bool changedSize)? get onMinusTap => widget.onMinusTap;
   void Function(BuildContext context, bool changedSize)? get onPlusTap => widget.onPlusTap;
+  void Function(BuildContext context)? get onMinusAndPlusTap => widget.onMinusAndPlusTap;
   void Function(BuildContext context)? get onTextSizeChanged => widget.onTextSizeChanged;
 
   void Function()? get onAlbumsTap => widget.onAlbumsTap;
@@ -361,7 +366,8 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
         }),
         ChangeNotifierProvider(create: (context) => ChordShiftProvider()),
       ],
-      // Szczypanie zmienia rozmiar tekstu, gdy da się go zmieniać (są `−`/`+`).
+      // Szczypanie nad tekstem i chwytami ([SongTextPinchArea] w
+      // [_ContentWidget]) zmienia rozmiar tekstu, gdy da się go zmieniać (są `−`/`+`).
       builder: (context, child) => SongTextPinch(
         enabled: onMinusTap != null || onPlusTap != null,
         song: song,
