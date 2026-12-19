@@ -13,6 +13,7 @@ import 'package:harcapp_core/song_book/own_songs/db/drift_own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
+import 'package:harcapp_core/song_book/song_text.dart';
 import 'package:harcapp_core/song_book/db/song_rows.dart';
 import 'package:harcapp_core/song_book/db/song_search_index.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
@@ -225,7 +226,7 @@ void main(){
     final OwnSongsDb db = await ownSongsDbInMemory();
     final DriftOwnSongStore store = DriftOwnSongStore(() async => db);
     await store.load();
-    final Map<String, ({Song song, SongSearchFields fields})> model = <String, ({Song song, SongSearchFields fields})>{};
+    final Map<String, ({Song original, Song expected, SongSearchFields fields})> model = <String, ({Song original, Song expected, SongSearchFields fields})>{};
 
     final List<String> phrases = <String>[
       'zielona', 'ukryty', 'skal', 'watra', 'cisza', 'laka', 'gorska',
@@ -237,10 +238,13 @@ void main(){
     ];
 
     void putModel(Song song){
-      // Baza własnych zapisuje piosenki przez [songToJson] (`toLegacyMap`),
-      // więc piosenka inline wraca jako kolumnowa, z tą samą treścią szukania.
-      final Song storedForm = ownSongFromJson(song.id, songToJson(song));
-      model[song.id] = (song: storedForm, fields: SongSearchFields.of(song));
+      // Baza własnych zapisuje piosenki przez [songToJson] (`toLegacyMap`):
+      // kolumnowa wraca bez zmian (porównujemy z oryginałem), a inline wraca
+      // w postaci kolumnowej (dodatkowo sprawdzamy jej tekst i pola szukania).
+      final Song expected = song.content.body.format == SongFormat.inline
+          ? ownSongFromJson(song.id, songToJson(song))
+          : song;
+      model[song.id] = (original: song, expected: expected, fields: SongSearchFields.of(song));
     }
 
     Future<void> check(String step) async {
@@ -250,16 +254,27 @@ void main(){
       for(final String phrase in phrases){
         final Set<String> registered = registeredEmailsMatching(phrase);
         final Map<String, SongSearchMatch> expected = <String, SongSearchMatch>{
-          for(final MapEntry<String, ({Song song, SongSearchFields fields})>(key: String id, value: (:SongSearchFields fields, song: Song _)) in model.entries)
+          for(final MapEntry<String, ({Song original, Song expected, SongSearchFields fields})>(key: String id, value: (:SongSearchFields fields, original: Song _, expected: Song _)) in model.entries)
             if(fields.match(phrase, registeredEmails: registered) case final SongSearchMatch match) id: match,
         };
         expect(await store.search(phrase, pools: const {SongPool.own}), expected,
           reason: '$step: „$phrase”');
       }
-      for(final MapEntry<String, ({Song song, SongSearchFields fields})>(key: String id, value: (:Song song, fields: SongSearchFields _)) in model.entries){
+      for(final MapEntry<String, ({Song original, Song expected, SongSearchFields fields})>(key: String id, value: (:Song original, :Song expected, :SongSearchFields fields)) in model.entries){
         final Song stored = (await store.song(id))!;
-        expect(stored.sameAs(song), isTrue, reason: '$step: $id');
-        expect(stored.content.basedOnSongId, song.content.basedOnSongId, reason: '$step: $id');
+        expect(stored.sameAs(expected), isTrue, reason: '$step: $id');
+        expect(stored.content.basedOnSongId, original.content.basedOnSongId, reason: '$step: $id');
+        if(original.content.body.format == SongFormat.inline){
+          expect(stored.content.text, original.content.text, reason: '$step: $id');
+          expect(stored.content.chords, original.content.chords, reason: '$step: $id');
+          final SongSearchFields storedFields = SongSearchFields.of(stored);
+          expect(storedFields.titles, fields.titles, reason: '$step: $id');
+          expect(storedFields.creators, fields.creators, reason: '$step: $id');
+          expect(storedFields.origins, fields.origins, reason: '$step: $id');
+          expect(storedFields.text, fields.text, reason: '$step: $id');
+          expect(storedFields.contributorNames, fields.contributorNames, reason: '$step: $id');
+          expect(storedFields.contributorEmails, fields.contributorEmails, reason: '$step: $id');
+        }
       }
     }
 
@@ -277,7 +292,7 @@ void main(){
           final String id = ids[random.nextInt(ids.length)];
           expect(await store.delete(id), model.remove(id) != null);
       }
-      if(step % 10 == 9) await check('krok $step');
+      if(step % 6 == 5) await check('krok $step');
     }
     await store.load();
     await check('po ponownym wczytaniu');
