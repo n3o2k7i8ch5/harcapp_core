@@ -4,6 +4,7 @@ import 'package:flutter_material_design_icons/flutter_material_design_icons.dart
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/song_book/providers.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
+import 'package:harcapp_core/chords/model/chord_notation.dart';
 import 'package:harcapp_core/chords/widgets/chord_draw_bar.dart';
 import 'package:harcapp_core/song_book/widgets/key_bar.dart';
 import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
@@ -104,31 +105,34 @@ void main(){
       await tester.tap(find.text('a C'));
       await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsOneWidget);
-      // Lista leniwa — widać tonacje wokół obecnej.
-      expect(chip('fis'), findsOneWidget);
+      // Lista leniwa — widać tonacje wokół obecnej; pod nimi akordy w tej
+      // tonacji (w czcionce testów mieści się jeden).
+      expect(chip('−2'), findsOneWidget);
+      expect(chip('g'), findsOneWidget);
+      expect(chip('+2'), findsOneWidget);
       expect(chip('h'), findsOneWidget);
 
-      await tester.tap(chip('h'));
+      await tester.tap(chip('+2'));
       await settleKeyBar(tester);
       expect(transposed, [2]);
       expect(states.chordShifts['own_1'], 2);
       expect(find.text('h D'), findsOneWidget);
-      expect((current(tester, 'h'), current(tester, 'a')), (true, false));
+      expect((current(tester, '+2'), current(tester, '0')), (true, false));
 
-      await tester.tap(chip('a'));
+      await tester.tap(chip('0'));
       await settleKeyBar(tester);
       expect(transposed, [2, 0]);
       expect(find.text('a C'), findsOneWidget);
 
       // W dół: przesunięcie −2, zapisane jako 10.
-      await tester.tap(chip('g'));
+      await tester.tap(chip('−2'));
       await settleKeyBar(tester);
       expect(states.chordShifts['own_1'], 10);
       expect(find.text('g B'), findsOneWidget);
-      expect(current(tester, 'g'), isTrue);
+      expect(current(tester, '−2'), isTrue);
 
       // Ta sama tonacja — nic.
-      await tester.tap(chip('g'));
+      await tester.tap(chip('−2'));
       await settleKeyBar(tester);
       expect(transposed, [2, 0, 10]);
 
@@ -238,22 +242,40 @@ void main(){
       expect(find.byType(KeyBar), findsOneWidget);
     });
 
-    testWidgets('pod każdą tonacją jej przesunięcie', (tester) async {
+    testWidgets('pod przesunięciem akordy w tej tonacji, przesunięcie na środku', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers', userStates: TestUserStates()));
       await tester.pumpAndSettle();
       await tester.tap(find.byType(KeyIcon));
       await settleKeyBar(tester);
 
-      for(final (String key, String offset) in [('gis', '−1'), ('a', '0'), ('b', '+1')])
-        expect(tester.getCenter(find.descendant(of: find.byType(KeyBar), matching: find.text(offset))).dx, moreOrLessEquals(tester.getCenter(chip(key)).dx));
-      // Przesunięcie w tle tonacji, pod podpisem, który zostaje na środku.
-      final Rect chipBox = tester.getRect(find.ancestor(of: chip('a'), matching: find.byType(InkWell)).first);
-      final Rect label = tester.getRect(chip('a'));
-      final Rect offset = tester.getRect(find.descendant(of: find.byType(KeyBar), matching: find.text('0')));
+      for(final (String offset, String hint) in [('−1', 'gis'), ('0', 'a'), ('+1', 'b')])
+        expect(tester.getCenter(chip(hint)).dx, moreOrLessEquals(tester.getCenter(chip(offset)).dx));
+      final Rect chipBox = tester.getRect(find.ancestor(of: chip('0'), matching: find.byType(InkWell)).first);
+      final Rect label = tester.getRect(chip('0'));
+      final Rect hint = tester.getRect(chip('a'));
       expect(label.center.dy, moreOrLessEquals(chipBox.center.dy));
-      expect(chipBox.contains(offset.topLeft) && chipBox.contains(offset.bottomRight), isTrue);
-      expect(offset.top, greaterThanOrEqualTo(label.bottom));
+      expect(chipBox.contains(hint.topLeft) && chipBox.contains(hint.bottomRight), isTrue);
+      expect(hint.top, greaterThanOrEqualTo(label.bottom));
+    });
+
+    testWidgets('na końcach listy taki odstęp jak między kafelkami', (tester) async {
+      phoneView(tester);
+      await pump(tester, testSong('Wers', userStates: TestUserStates()));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byType(KeyIcon));
+      await settleKeyBar(tester);
+
+      Rect tile(String offset) => tester.getRect(find.ancestor(of: chip(offset), matching: find.byType(InkWell)).first);
+      final double gap = tile('0').left - tile('−1').right;
+      final Rect list = tester.getRect(find.descendant(of: find.byType(KeyBar), matching: find.byType(ListView)));
+      final ScrollableState scrollable = tester.state<ScrollableState>(find.descendant(of: find.byType(KeyBar), matching: find.byType(Scrollable)));
+      scrollable.position.jumpTo(0);
+      await tester.pump();
+      expect(tile('−5').left - list.left, moreOrLessEquals(gap));
+      scrollable.position.jumpTo(scrollable.position.maxScrollExtent);
+      await tester.pump();
+      expect(list.right - tile('+6').right, moreOrLessEquals(gap));
     });
 
     testWidgets('przytrzymanie ♭♯: z powrotem do zapisanej tonacji', (tester) async {
@@ -283,7 +305,7 @@ void main(){
 
       await tester.tap(find.text('a'));
       await wait(4);
-      await tester.tap(chip('b'));
+      await tester.tap(chip('+1'));
       await wait(4);
       expect(find.byType(KeyBar), findsOneWidget);
 
@@ -305,8 +327,8 @@ void main(){
       await settleKeyBar(tester);
 
       // 12 to zapisana tonacja: obecna, jej dotknięcie nic nie robi.
-      expect(current(tester, 'a'), isTrue);
-      await tester.tap(chip('a'));
+      expect(current(tester, '0'), isTrue);
+      await tester.tap(chip('0'));
       await settleKeyBar(tester);
       expect(transposed, isEmpty);
 
@@ -316,8 +338,8 @@ void main(){
       await tester.pumpAndSettle();
       await tester.tap(find.text('g B'));
       await settleKeyBar(tester);
-      expect(current(tester, 'g'), isTrue);
-      await tester.tap(chip('g'));
+      expect(current(tester, '−2'), isTrue);
+      await tester.tap(chip('−2'));
       await settleKeyBar(tester);
       expect(transposed, isEmpty);
       expect(states.chordShifts['own_2'], -2);
@@ -329,9 +351,10 @@ void main(){
       await tester.pumpAndSettle();
       await tester.tap(find.byType(KeyIcon));
       await settleKeyBar(tester);
-      // Sam podpis, bez powtórzonego przesunięcia.
+      // Same przesunięcia, bez akordów pod nimi.
       expect(chip('+1'), findsOneWidget);
       expect(chip('−1'), findsOneWidget);
+      expect(find.descendant(of: find.byType(KeyBar), matching: find.byWidgetPredicate((Widget widget) => widget is Text && !RegExp(r'^(0|[+−]\d)$').hasMatch(widget.data!))), findsNothing);
     });
 
     testWidgets('piosenka bez chwytów: bez paska', (tester) async {
@@ -388,7 +411,7 @@ void main(){
 
       await tester.tap(find.text('C C C C C C'));
       await settleKeyBar(tester);
-      await tester.tap(chip('Cis'));
+      await tester.tap(chip('+1'));
       await settleKeyBar(tester);
       expect(find.text('Cis Cis Cis Cis Cis Cis'), findsOneWidget);
       expect(fontSize(tester), lessThan(before));
@@ -434,11 +457,31 @@ void main(){
 
   group('KeyBar', (){
 
-    test('tonicOf: pierwszy akord w zapisie śpiewnika', (){
-      expect(KeyBar.tonicOf('x2 | fis7 D')?.toString(), 'fis7');
-      expect(KeyBar.tonicOf('Dadd11 G')?.toString(), 'D');
-      expect(KeyBar.tonicOf('x2 |'), isNull);
-      expect(KeyBar.tonicOf(''), isNull);
+    test('keyChordsOf: różne akordy w kolejności, sama pryma i dur/moll', (){
+      List<String> names(String chords) => [for(final ChordSymbol chord in KeyBar.keyChordsOf(chords)) KeyBar.hintChordName(chord, 0)];
+      expect(names('x2 | fis7 D fis a7 Dadd11 a'), ['fis', 'D', 'a']);
+      expect(names('x2 |'), isEmpty);
+      expect(names(''), isEmpty);
+    });
+
+    test('hintOf: pierwsze akordy przesunięte', (){
+      final List<ChordSymbol> chords = KeyBar.keyChordsOf('a C G');
+      expect(KeyBar.hintOf(chords, 2, 2), 'h D');
+      expect(KeyBar.hintOf(chords, -1, 4), 'gis H Fis');
+    });
+
+    testWidgets('hintCountFor: tyle akordów, ile mieści się w każdej tonacji', (tester) async {
+      // Czcionka testów: znak (i spacja) szeroki na rozmiar czcionki.
+      const TextScaler half = TextScaler.linear(.5);
+      // Kafelek mieści 58: „dis Fis Cis” (+6) to 55 — trzy; czwarty
+      // („dis Fis Cis Ais”, 75) już nie, więc wszędzie po trzy.
+      expect(KeyBar.hintCountFor(KeyBar.keyChordsOf('a C G E'), half), 3);
+      expect(KeyBar.hintCountFor(KeyBar.keyChordsOf('a C G'), half), 3);
+      expect(KeyBar.hintCountFor(KeyBar.keyChordsOf('C D'), half), 2);
+      expect(KeyBar.hintCountFor(KeyBar.keyChordsOf('a'), half), 1);
+      expect(KeyBar.hintCountFor(const [], half), 1);
+      // Większy tekst — mniej.
+      expect(KeyBar.hintCountFor(KeyBar.keyChordsOf('a C G'), TextScaler.noScaling), 1);
     });
 
     test('signedOffset i offsetLabel', (){

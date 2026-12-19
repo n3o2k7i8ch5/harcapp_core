@@ -287,7 +287,7 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
           key: _keyBarSubtree,
           child: Consumer<ChordShiftProvider>(
             builder: (BuildContext context, ChordShiftProvider _, Widget? _) => KeyBar(
-              tonic: KeyBar.tonicOf(fragmentState.song.content.chords),
+              chords: KeyBar.keyChordsOf(fragmentState.song.content.chords),
               chordShift: fragmentState.song.state.chordShift,
               countdown: keyBar.countdown,
               showCountdown: keyBar.countdownVisible,
