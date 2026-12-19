@@ -1,9 +1,6 @@
-import 'dart:io';
-
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/chords/model/chords_text.dart';
 import 'package:harcapp_core/song_book/displayed_song.dart';
-import 'package:harcapp_core/song_book/published_songs/tooling/published_songs_yaml.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
@@ -97,25 +94,25 @@ void main(){
       expect(SongContent.empty.lineCount, 1);
     });
 
-    // Podgląd w edytorze pokazuje to samo, co dotąd SongDraft.text i chords.
+    // Podgląd w edytorze pokazuje to samo, co dotąd SongDraft.text i chords
+    // (cały śpiewnik sprawdzany w `song_yaml_test.dart`).
     test('SongDraft.content: tekst i chwyty jak SongDraft.text i chords', (){
-      final List<File> files = Directory(PublishedSongsYaml.officialDir)
-          .listSync()
-          .whereType<File>()
-          .where((File f) => f.path.endsWith(kSongYamlExtension))
-          .toList()
-        ..sort((File a, File b) => a.path.compareTo(b.path));
-      for(final (int i, File file) in files.indexed){
-        if(i % 120 != 0) continue;
-        final (String id, Map<String, Object?> map) = songFromYaml(file.readAsStringSync());
-        final SongDraft raw = SongDraft.fromMap(id, map);
-        final SongContent content = raw.content;
-        expect(content.text, raw.text, reason: raw.id);
-        expect(content.chords, raw.chords, reason: raw.id);
-        expect(content.hasChords, raw.hasChords, reason: raw.id);
-        expect(content.authors, raw.authors, reason: raw.id);
-        expect(content.parts.length, raw.songParts.length, reason: raw.id);
-      }
+      final Song song = Song.fromMap('o!_x', const <String, Object?>{
+        'title': 'Piosenka',
+        'text_authors': <String>['Autor'],
+        'refren': <String, Object?>{'text': 'Refren', 'chords': 'C G', 'shift': true},
+        'parts': <Map<String, Object?>>[
+          <String, Object?>{'text': 'Zwrotka pierwsza', 'chords': 'a d', 'shift': false},
+          <String, Object?>{'refren': 2},
+        ],
+      });
+      final SongDraft raw = SongDraft.fromSong(song);
+      final SongContent content = raw.content;
+      expect(content.text, raw.text);
+      expect(content.chords, raw.chords);
+      expect(content.hasChords, raw.hasChords);
+      expect(content.authors, raw.authors);
+      expect(content.parts.length, raw.songParts.length);
     });
 
     test('SongDraft.content z bieżących części; refren pominięty, gdy wyłączony', (){
