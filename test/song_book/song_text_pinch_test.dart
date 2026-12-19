@@ -11,6 +11,8 @@ import 'song_widget_test_utils.dart';
 
 void main(){
 
+  final TargetPlatformVariant mobile = TargetPlatformVariant(<TargetPlatform>{TargetPlatform.android, TargetPlatform.iOS});
+
   group('szczypanie i rozmiar', (){
 
     test('pinchTextScale: z rozstawu w poziomie względem palca dalszego od lewego brzegu; prawie pionowo — z pionu', (){
@@ -86,7 +88,7 @@ void main(){
 
       // Daleko poza granice — w granicach: ruchomy palec pod lewy brzeg
       // tekstu i daleko od niego.
-      final double y = tester.getCenter(find.byType(SongWidgetTemplate)).dy;
+      final double y = pinchCenter(tester).dy;
       Future<void> drag(double from, double to) async {
         final (a, b, _) = await stillAndMoving(tester, Offset(10, y), Offset(from, y), step: Offset((to - from)/5, 0));
         await a.up();
@@ -101,7 +103,49 @@ void main(){
       // Szczypanie to nie przyciski.
       expect(minus, isEmpty);
       expect(plus, isEmpty);
-    });
+    }, variant: mobile);
+
+    testWidgets('szczypanie poza tekstem i chwytami (nagłówek, pasek przycisków) nic nie robi', (WidgetTester tester) async {
+      phoneView(tester);
+      int changes = 0;
+      await pump(tester, testSong('Wers'), onTextSizeChanged: (BuildContext _) => changes++);
+      await tester.pumpAndSettle();
+      final double initial = fontSize(tester);
+
+      /// Palce w [a] i [b] rozsuwane o 40 px każdy.
+      Future<void> pinchAt(Offset a, Offset b) async {
+        final TestGesture first = await tester.startGesture(a, pointer: 1);
+        final TestGesture second = await tester.startGesture(b, pointer: 2);
+        await tester.pump();
+        for(int i = 1; i <= 5; i++){
+          await first.moveBy(const Offset(-8, 0));
+          await second.moveBy(const Offset(8, 0));
+          await tester.pump();
+        }
+        await first.up();
+        await second.up();
+        await settleBar(tester);
+      }
+
+      final Offset title = tester.getCenter(find.text('Piosenka').first);
+      final Offset buttons = tester.getCenter(find.byKey(const ValueKey('buttons')));
+      final Offset text = pinchCenter(tester);
+      expect(tester.getRect(find.byType(SongTextPinchArea)).contains(buttons), isFalse);
+
+      await pinchAt(title - const Offset(60, 0), title + const Offset(60, 0));
+      await pinchAt(buttons - const Offset(60, 0), buttons + const Offset(60, 0));
+      // Jeden palec na tekście, drugi poza nim — też nie.
+      await pinchAt(text, title);
+      await pinchAt(buttons, text);
+      expect((fontSize(tester), changes), (initial, 0));
+      expect(sizeBar(), findsNothing);
+
+      // Ten sam ruch na tekście — szczypie.
+      await pinchAt(text - const Offset(60, 0), text + const Offset(60, 0));
+      expect(fontSize(tester), greaterThan(initial));
+      expect(changes, 1);
+      expect(sizeBar(), findsOneWidget);
+    }, variant: mobile);
 
     testWidgets('stojący palec i ruchomy w poziomie: rozmiar co klatkę, litera zostaje pod ruchomym palcem', (tester) async {
       phoneView(tester);
@@ -158,7 +202,7 @@ void main(){
       int changes = 0;
       await pump(tester, testSong('Wers'), onTextSizeChanged: (_) => changes++);
       await tester.pumpAndSettle();
-      final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
+      final Offset center = pinchCenter(tester);
 
       final double initial = fontSize(tester);
       final (a, b) = await twoFingers(tester);
@@ -166,8 +210,8 @@ void main(){
       final double pinched = fontSize(tester);
       expect(pinched, greaterThan(initial));
 
-      // Trzeci palec daleko od pary — para i rozmiar bez zmian.
-      final TestGesture c = await tester.startGesture(center + const Offset(0, 300), pointer: 3);
+      // Trzeci palec dalej na tekście — para i rozmiar bez zmian.
+      final TestGesture c = await tester.startGesture(center + const Offset(130, 0), pointer: 3);
       await tester.pump();
       expect(fontSize(tester), pinched);
 
@@ -201,7 +245,7 @@ void main(){
       final (a, b, _) = await stillAndMoving(tester, Offset(left + 50, y), Offset(left + 250, y), step: const Offset(-50, 0));
       expect(fontSize(tester), Dimen.textSizeLimit);
 
-      final TestGesture c = await tester.startGesture(Offset(left + 200, y + 100), pointer: 3);
+      final TestGesture c = await tester.startGesture(Offset(left + 200, y), pointer: 3);
       await b.up();
       await tester.pump();
       // Para (a, c): c z 200 na 260 od lewego brzegu — skala 1,3 od minimum.
@@ -334,7 +378,7 @@ void main(){
 
       // Dwa palce, rusza się tylko drugi: ani przytrzymania, ani dotknięcia.
       final TestGesture still = await tester.startGesture(chords, pointer: 11);
-      final TestGesture moving = await tester.startGesture(chords + const Offset(0, 100), pointer: 12);
+      final TestGesture moving = await tester.startGesture(chords + const Offset(100, 0), pointer: 12);
       await tester.pump();
       for(int i = 1; i <= 5; i++){
         await moving.moveBy(const Offset(0, 20));

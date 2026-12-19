@@ -7,6 +7,8 @@ import 'package:flutter/widgets.dart';
 class PinchDetector extends StatelessWidget{
 
   final bool enabled;
+  /// Jak [RawGestureDetector.behavior].
+  final HitTestBehavior? behavior;
   final VoidCallback? onStart;
   final void Function(PinchUpdateDetails details)? onUpdate;
   final VoidCallback? onEnd;
@@ -14,6 +16,7 @@ class PinchDetector extends StatelessWidget{
 
   const PinchDetector({
     this.enabled = true,
+    this.behavior,
     this.onStart,
     this.onUpdate,
     this.onEnd,
@@ -23,6 +26,7 @@ class PinchDetector extends StatelessWidget{
 
   @override
   Widget build(BuildContext context) => RawGestureDetector(
+    behavior: behavior,
     gestures: enabled? {
       TwoFingerPinchRecognizer: GestureRecognizerFactoryWithHandlers<TwoFingerPinchRecognizer>(
         () => TwoFingerPinchRecognizer(debugOwner: this),
