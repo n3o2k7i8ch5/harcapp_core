@@ -37,26 +37,57 @@ void main(){
     expect(SongShareCode.decode(_songCodeH1), _song);
   });
 
-  test('piosenki ze śpiewnika wracają bez zmian', (){
+  test('piosenki ze śpiewnika (najdłuższe i przekrój) wracają bez zmian', (){
     final List<File> files = Directory(PublishedSongsYaml.officialDir)
         .listSync()
         .whereType<File>()
         .where((File f) => f.path.endsWith(kSongYamlExtension))
         .toList()
       ..sort((File a, File b) => a.path.compareTo(b.path));
-    // Trzy różnorodne piosenki z początku, środka i końca śpiewnika.
-    final List<File> sample = <File>[
-      files.first,
-      files[files.length ~/ 2],
-      files.last,
+    // Najdłuższe pliki YAML jako kandydaci na najdłuższy JSON Song.toMap —
+    // to one sprawdzają, czy piosenka mieści się w kodzie QR.
+    final List<File> bySize = List<File>.of(files)
+      ..sort((File a, File b) => b.lengthSync().compareTo(a.lengthSync()));
+    final List<({File file, String id, Map<String, Object?> song, int jsonLength})> candidates =
+        <({File file, String id, Map<String, Object?> song, int jsonLength})>[
+      for(final File file in bySize.take(20))
+        (){
+          final (String id, Map<String, Object?> map) = songFromYaml(file.readAsStringSync());
+          final String encoded = jsonEncode(Song.fromMap(id, map).toMap());
+          final Map<String, Object?> song = (jsonDecode(encoded) as Map<Object?, Object?>).cast<String, Object?>();
+          return (file: file, id: id, song: song, jsonLength: encoded.length);
+        }(),
+    ]..sort((
+        ({File file, String id, Map<String, Object?> song, int jsonLength}) a,
+        ({File file, String id, Map<String, Object?> song, int jsonLength}) b,
+      ) => b.jsonLength.compareTo(a.jsonLength));
+
+    final Set<String> seen = <String>{};
+    final List<Map<String, Object?>> sample = <Map<String, Object?>>[
+      for(final ({File file, String id, Map<String, Object?> song, int jsonLength}) c in candidates.take(3))
+        if(seen.add(c.file.path)) c.song,
+      for(final File file in <File>[files.first, files[files.length ~/ 2], files.last])
+        if(seen.add(file.path))
+          (){
+            final (String id, Map<String, Object?> map) = songFromYaml(file.readAsStringSync());
+            return (jsonDecode(jsonEncode(Song.fromMap(id, map).toMap())) as Map<Object?, Object?>).cast<String, Object?>();
+          }(),
     ];
-    for(final File file in sample){
-      final (String id, Map<String, Object?> map) = songFromYaml(file.readAsStringSync());
-      final Map song = jsonDecode(jsonEncode(Song.fromMap(id, map).toMap())) as Map;
+    // Najdłuższe piosenki: decode zawsze odtwarza oryginał; w QR v40 (poziom L,
+    // tryb alfanumeryczny) mieści się do 4296 znaków — sprawdzamy i próg, i
+    // piosenki mieszczące się blisko limitu.
+    int fittingLongest = 0;
+    for(final Map<String, Object?> song in sample){
       final String code = SongShareCode.encode(song);
       expect(SongShareCode.decode(code), song, reason: '${song['title']}');
-      expect(SongShareCode.qrCode(code), isNotNull, reason: '${song['title']}');
+      if(code.length <= 4296){
+        expect(SongShareCode.qrCode(code), isNotNull, reason: '${song['title']} (${code.length} znaków)');
+        fittingLongest++;
+      } else {
+        expect(SongShareCode.qrCode(code), isNull, reason: '${song['title']} (${code.length} znaków)');
+      }
     }
+    expect(fittingLongest, greaterThanOrEqualTo(4));
     expect(SongShareCode.qrCode('A' * 5000), isNull);
   });
 

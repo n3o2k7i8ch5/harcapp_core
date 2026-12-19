@@ -437,14 +437,19 @@ void main(){
     });
 
     test('osoba dodająca: adres i osoba bez poprawek', () async {
-      final store = await storeOf([('o!_x', _song('X', contribs: [
-        {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': 'ala@x.pl', 'user_key_ref': 'k'},
-        {'email_ref': 'jan@x.pl', 'user_key_ref': null},
-      ]))]);
-      final songMap = jsonDecode(jsonEncode((await store.song('o!_x'))!.toMap())) as Map;
-      expect(songMap['add_pers'], [
-        {'person': {'name': 'Ala', 'rankHarc': 'ZhpHOd', 'rankInstr': null, 'druzyna': '1 DH', 'srodowisko': {'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': 'ala@x.pl', 'user_key_ref': 'k'},
-        {'email_ref': 'jan@x.pl', 'user_key_ref': null},
+      final String builtPath = newDbPath();
+      await PublishedSongsDbFile.build(PublishedSongsYaml(<(String, Map<String, Object?>)>[('o!_x', _song('X', contribs: <Map<String, Object?>>[
+        <String, Object?>{'person': <String, Object?>{'name': 'Ala', 'rankHarc': 'ZhpHOd', 'druzyna': '1 DH', 'srodowisko': <String, Object?>{'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': 'ala@x.pl', 'user_key_ref': 'k'},
+        <String, Object?>{'email_ref': 'jan@x.pl', 'user_key_ref': null},
+      ]))], const <(String, Map<String, Object?>)>[]), builtPath);
+      final PublishedSongsDb appDb = await openPublishedSongsDb(_Asset(File(builtPath).readAsBytesSync()), path: newDbPath());
+      final DriftPublishedSongStore store = DriftPublishedSongStore(() async => appDb);
+      await store.load();
+      addTearDown(store.close);
+      final Map<String, Object?> songMap = (jsonDecode(jsonEncode((await store.song('o!_x'))!.toMap())) as Map<Object?, Object?>).cast<String, Object?>();
+      expect(songMap['add_pers'], <Map<String, Object?>>[
+        <String, Object?>{'person': <String, Object?>{'name': 'Ala', 'rankHarc': 'ZhpHOd', 'rankInstr': null, 'druzyna': '1 DH', 'srodowisko': <String, Object?>{'hufiecSlug': 'x', 'hideOrg': true}, 'comment': 'c'}, 'email_ref': 'ala@x.pl', 'user_key_ref': 'k'},
+        <String, Object?>{'email_ref': 'jan@x.pl', 'user_key_ref': null},
       ]);
     });
 

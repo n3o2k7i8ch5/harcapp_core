@@ -101,11 +101,11 @@ Future<void> main() async {
     'żółw', 'zolw', 'łzy', 'lzy', 'źródło', 'ŻÓŁTY', 'ćma', 'gęś', 'pieśń', 'ąę', 'ść', "don't", 'dont', "rock'n'roll",
     'Skål', 'skal', 'Čechomor', 'cechomor', 'Kamakawiwoʻole', 'kamakawiwoole', 'å', 'č', 'ö', 'ß', 'Æ',
     for(final (int i, Song song) in songs.indexed)
-      if(i % 400 == 0) ...<String>[
+      if(i % 40 == 0) ...<String>[
         song.header.title,
         if(song.header.title.length > 4) song.header.title.substring(0, song.header.title.length ~/ 2),
-        ...song.content.hidTitles.take(1),
-        ...song.header.performers.take(1),
+        ...song.content.hidTitles,
+        ...song.header.performers,
         if(song.content.text.split(RegExp(r'\s+')) case final List<String> words when words.length > 12) ...<String>[
           words[3],
           '${words[5]} ${words[6]} ${words[7].substring(0, (words[7].length + 1) ~/ 2)}',
@@ -311,6 +311,7 @@ Future<void> main() async {
     tearDownAll(() => store.close());
 
     test('to samo co w pamięci, z poziomem trafienia — przekrój fraz ze śpiewnika', () async {
+      expect(searchablePhrases.length, greaterThan(400));
       for(final String phrase in searchablePhrases){
         final Map<String, SongSearchMatch> got = await store.search(phrase,
           pools: const {SongPool.official, SongPool.hidden},
@@ -397,8 +398,8 @@ Future<void> main() async {
               ...map,
               // Adres osoby z rejestru tak, jak bywa w piosence własnej.
               'add_pers': [
-                for(final Object? ref in (map['add_pers'] as List?) ?? const [])
-                  if(ref case {'email_ref': final String email}) <String, Object?>{...(ref as Map).cast<String, Object?>(), 'email_ref': ' ${email.toUpperCase()} '}
+                for(final Object? ref in (map['add_pers'] as List<Object?>?) ?? const <Object?>[])
+                  if(ref case <String, Object?>{'email_ref': final String email}) <String, Object?>{...(ref as Map<Object?, Object?>).cast<String, Object?>(), 'email_ref': ' ${email.toUpperCase()} '}
                   else ref,
               ],
             });
@@ -448,7 +449,7 @@ Future<void> main() async {
       expect(await own.search('mojawlasna', pools: const {SongPool.own}), isEmpty);
       expect(await own.search('', pools: const {SongPool.own}), isEmpty);
 
-      await own.save(Song.fromMap('own-1', jsonDecode(_ownSongJson('Czerwona piosenka')) as Map));
+      await own.save(Song.fromMap('own-1', (jsonDecode(_ownSongJson('Czerwona piosenka')) as Map<Object?, Object?>).cast<String, Object?>()));
       expect(await own.search('zielona', pools: const {SongPool.own}), isEmpty);
       expect(await own.search('czerwona', pools: const {SongPool.own}), {'own-1': SongSearchMatch.titleStart});
 

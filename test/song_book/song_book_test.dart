@@ -5,7 +5,7 @@ import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:drift/drift.dart' show driftRuntimeOptions;
+import 'package:drift/drift.dart' show Batch, driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:harcapp_core/song_book/own_songs/db/own_songs_db.dart';
 import 'package:harcapp_core/song_book/own_songs/db/drift_own_song_store.dart';
@@ -211,7 +211,7 @@ void main(){
   /// Baza śpiewnika z zestawu testowego w pamięci.
   Future<PublishedSongsDb> inMemoryPublishedDb() async {
     final PublishedSongsDb db = PublishedSongsDb(NativeDatabase.memory());
-    await db.batch((b) => insertPublishedSongs(b, db, [
+    await db.batch((Batch b) => insertPublishedSongs(b, db, [
       for(final (int i, (String id, Map<String, Object?> song)) in fixtureOfficial.indexed) (Song.fromMap(id, song), i),
       for(final (int i, (String id, Map<String, Object?> song)) in fixtureHidden.indexed) (Song.fromMap(id, song), i),
     ]));

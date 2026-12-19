@@ -98,31 +98,19 @@ const _unrelated = [
 ];
 
 void main() {
-  // Próbka śpiewnika: wszystkie piosenki z par referencyjnych plus co 9. z bazy
-  // (~400 piosenek) — wystarczająca dla indeksu, strażnika tła i scenariuszy,
-  // a rząd wielkości szybsza niż cały śpiewnik.
-  late final List<Song> sampleSongs;
+  // Pełny śpiewnik jak w piosenkomacie i na stronie: jedno wczytanie z bazy,
+  // jeden indeks dla wszystkich testów i gotowe odciski po id.
   late final List<SongDraft> book;
   late final SimilarityIndex<Song> index;
   late final Map<String, SongSimilarityProfile> profileById;
+  List<List<SongMatch<Song>>>? cachedMatches;
+  int allMatchesMs = 0;
 
   setUpAll(() async {
-    final Set<String> pinnedIds = <String>{
-      for (final (String a, String b) in [..._sameSong, ..._related, ..._unrelated]) ...[a, b],
-    };
-    final List<Song> all = await publishedSongs();
-    final RegExp cyrillic = RegExp(r'[\u0400-\u04FF]');
-    final String? cyrillicId = all
-        .where((Song s) => cyrillic.hasMatch(s.content.text))
-        .firstOrNull
-        ?.id;
-    sampleSongs = <Song>[
-      for (final (int i, Song song) in all.indexed)
-        if (pinnedIds.contains(song.id) || song.id == cyrillicId || i % 9 == 0) song,
-    ];
-    book = <SongDraft>[for (final Song song in sampleSongs) SongDraft.fromSong(song)];
-    index = SimilarityIndex<Song>([
-      for (final Song song in sampleSongs)
+    final List<Song> allSongs = await publishedSongs();
+    book = <SongDraft>[for (final Song song in allSongs) SongDraft.fromSong(song)];
+    index = SimilarityIndex<Song>(<SimilarityEntry<Song>>[
+      for (final Song song in allSongs)
         (song: song, profile: SongSimilarityProfile.of(song)),
     ]);
     profileById = <String, SongSimilarityProfile>{
@@ -130,24 +118,31 @@ void main() {
     };
   });
 
+  /// Trafienia każdej piosenki (jako szkic po imporcie) w pełnym indeksie —
+  /// liczone raz i współdzielone między testem ponownego importu a strażnikiem tła.
+  List<List<SongMatch<Song>>> allMatches() {
+    if (cachedMatches != null) return cachedMatches!;
+    final Stopwatch sw = Stopwatch()..start();
+    cachedMatches = <List<SongMatch<Song>>>[
+      for (int i = 0; i < book.length; i++) index.matches(profileOf(book[i])),
+    ];
+    allMatchesMs = sw.elapsedMilliseconds;
+    return cachedMatches!;
+  }
+
   MatchLevel? between(String a, String b) =>
       levelOf(compare(profileById[a]!, profileById[b]!));
 
   test(
-    'ponowny import: piosenki jako szkice znajdują w śpiewniku siebie, bez różnic',
+    'ponowny import: każda piosenka znajduje w śpiewniku siebie, bez różnic',
     () {
-      // Przekrój piosenek (z najkrótszymi, najdłuższymi i co 6. z próbki):
-      // inne obiekty [SongDraft], ta sama treść.
-      final List<Song> probes = <Song>[
-        for (final (int i, Song song) in sampleSongs.indexed)
-          if (i % 6 == 0 || index.profiles[i].words.isEmpty || song.content.body.format.name == 'inline')
-            song,
-      ];
+      // Każda piosenka śpiewnika jako szkic (inne obiekty [SongDraft], ta sama treść).
+      final List<List<SongMatch<Song>>> hits = allMatches();
       final List<String> notFound = <String>[
-        for (final Song song in probes)
-          if (index.matches(profileOf(SongDraft.fromSong(song))).firstOrNull case final SongMatch<Song>? best
-              when best?.id != song.id || best?.level != MatchLevel.identical)
-            '${song.id}: ${best?.detail}',
+        for (int i = 0; i < book.length; i++)
+          if (hits[i].firstOrNull case final SongMatch<Song>? best
+              when best?.id != book[i].id || best?.level != MatchLevel.identical)
+            '${book[i].id}: ${best?.detail}',
       ];
       expect(notFound, isEmpty);
     },
@@ -181,17 +176,16 @@ void main() {
     });
   });
 
-  test('tło: ile par w próbce śpiewnika coś łączy', () {
+  test('tło: ile par w całym śpiewniku coś łączy', () {
     // Strażnik progów: gdy po zmianie reguł ta liczba skoczy, znaczy, że
-    // mechanizm zaczął łączyć przypadkowe pary.
+    // mechanizm zaczął łączyć przypadkowe pary. Przy przyroście śpiewnika
+    // trzeba ją przejrzeć i przestawić.
     final Map<MatchLevel, Set<String>> pairs = <MatchLevel, Set<String>>{};
-    final Stopwatch sw = Stopwatch()..start();
+    final List<List<SongMatch<Song>>> hits = allMatches();
     for (int i = 0; i < index.length; i++) {
       final Song song = index.songs[i];
-      for (final SongMatch<Song> m in index.matches(
-        index.profiles[i],
-        exclude: (Song s) => identical(s, song),
-      )) {
+      for (final SongMatch<Song> m in hits[i]) {
+        if (identical(m.song, song)) continue;
         pairs
             .putIfAbsent(m.level!, () => <String>{})
             .add((<String>[index.profiles[i].id, m.id]..sort()).join(' ~ '));
@@ -202,7 +196,7 @@ void main() {
     };
     // ignore: avoid_print
     print(
-      'pary w próbce śpiewnika: $counts (${sw.elapsedMilliseconds} ms na ${index.length} zapytań)',
+      'pary w śpiewniku: $counts ($allMatchesMs ms na ${index.length} zapytań)',
     );
     final int sameSong = MatchLevel.values
         .where((MatchLevel l) => l.isSameSong)
@@ -210,10 +204,9 @@ void main() {
     final int byContent = MatchLevel.values
         .where((MatchLevel l) => l.byContent)
         .fold<int>(0, (int a, MatchLevel l) => a + counts[l]!);
-    // Stan dla próbki 391 piosenek (zawiera wszystkie pary referencyjne):
-    // 22 pary tej samej piosenki, 41 połączonych treścią.
-    expect(sameSong, inInclusiveRange(19, 28));
-    expect(byContent, inInclusiveRange(38, 52));
+    // Zakres pilnuje stabilności progów w pełnym śpiewniku.
+    expect(sameSong, inInclusiveRange(30, 42));
+    expect(byContent, inInclusiveRange(70, 95));
   });
 
   group('scenariusze — zgłoszenie pod nowym tytułem:', () {
@@ -221,19 +214,19 @@ void main() {
     // których wniosek jest taki, jak trzeba.
     bool same(MatchLevel? l) => l?.isSameSong ?? false;
     // (zmiana, jaki wniosek jest dobry, minimalny odsetek dobrych wniosków).
-    // Zmierzone na 60 piosenkach: 98–100% wszędzie — progi mają zapas na
-    // losowość, nie na gorszy mechanizm.
-    final cases = <String, (Perturbation, bool Function(MatchLevel?), double)>{
+    // Progi mają zapas na losowość, nie na gorszy mechanizm.
+    final Map<String, (Perturbation, bool Function(MatchLevel?), double)> cases =
+        <String, (Perturbation, bool Function(MatchLevel?), double)>{
       'inne tylko metadane': (metadataOnly, same, 0.97),
       'refren nieoznaczony': (refrainNotMarked, same, 0.97),
       'refren tylko raz': (refrainOnce, same, 0.97),
       'refren na początku': (refrainFirst, same, 0.97),
       'inna kolejność zwrotek': (reorderVerses, same, 0.97),
       '+1 zwrotka': (addVerses(1), same, 0.97),
-      '+4 zwrotki': (addVerses(4), (l) => l == MatchLevel.longer, 0.95),
+      '+4 zwrotki': (addVerses(4), (MatchLevel? l) => l == MatchLevel.longer, 0.95),
       'tylko 1. zwrotka': (
         firstVerseOnly,
-        (l) => l == MatchLevel.shorter,
+        (MatchLevel? l) => l == MatchLevel.shorter,
         0.95,
       ),
       'literówki w 5% słów': (typos(0.05), same, 0.97),
@@ -243,10 +236,10 @@ void main() {
       'wszystko naraz': (everything, same, 0.95),
       'przeróbka: 40% słów': (
         parody(0.4),
-        (l) => (l?.byContent ?? false) && !l!.isSameSong,
+        (MatchLevel? l) => (l?.byContent ?? false) && !l!.isSameSong,
         0.9,
       ),
-      'przeróbka: 60% słów': (parody(0.6), (l) => l?.byContent ?? false, 0.85),
+      'przeróbka: 60% słów': (parody(0.6), (MatchLevel? l) => l?.byContent ?? false, 0.85),
     };
 
     for (final MapEntry<String, (Perturbation, bool Function(MatchLevel?), double)>(key: String name, value: (Perturbation change, bool Function(MatchLevel?) ok, double minRate))
@@ -261,17 +254,31 @@ void main() {
         ]..shuffle(r);
         int n = 0, hits = 0, first = 0;
         for (final int i in eligible) {
-          if (n == 40) break;
+          if (n == 60) break;
           final Map<String, dynamic>? json = change(songJson(book[i]), r, book);
           if (json == null) continue;
           json['title'] = 'Zupełnie nowy tytuł $n';
           json['hid_titles'] = <String>[];
           final SongSimilarityProfile probe = profileOf(fromJson('probe_$n', json));
           n++;
-          if (ok(levelOf(compare(probe, index.profiles[i])))) hits++;
-          if (identical(index.matches(probe).firstOrNull?.song, index.songs[i]))
-            first++;
+          final List<SongMatch<Song>> matches = index.matches(probe);
+          SongMatch<Song>? ownMatch;
+          for (final SongMatch<Song> m in matches) {
+            if (identical(m.song, index.songs[i])) {
+              ownMatch = m;
+              break;
+            }
+          }
+          final MatchLevel? ownLevel = ownMatch != null
+              ? ownMatch.level
+              : levelOf(compare(probe, index.profiles[i]));
+          if (ok(ownLevel)) hits++;
+          if (identical(matches.firstOrNull?.song, index.songs[i])) first++;
         }
+        // ignore: avoid_print
+        print(
+          '$name: ${(100 * hits / n).round()}% wniosków, ${(100 * first / n).round()}% na pierwszym miejscu (n=$n)',
+        );
         expect(hits / n, greaterThanOrEqualTo(minRate), reason: '$name: $hits/$n');
         // Ta sama piosenka pod nowym tytułem ma wygrać z każdą inną —
         // piosenkomat bierze właśnie najsilniejsze trafienie.

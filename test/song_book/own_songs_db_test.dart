@@ -174,9 +174,44 @@ void main(){
         'title': 'Cisza',
         'parts': [{'text': 'Tylko gwiazdy i las', 'chords': 'e H7', 'shift': false}],
       },
+      // Format inline: chwyty w nawiasach w środku słów nie rozbijają wyrazów w szukaniu.
+      {
+        'title': 'Tempomat w nocy',
+        'format': {'name': 'inline', 'version': 1},
+        'performers': ['Dawid Test'],
+        'refren': {'text': '[B]Proszę, dowiedz się\n[F]Nocą łatwiej przyznać je[a]_st', 'shift': true},
+        'parts': [
+          {'text': 'Mijam o[B]statni promień słońca [F]\nBo jeśli [d]to ostatni [B]re[F]_js [a d]', 'shift': false},
+          {'refren': 1},
+          {'text': 'Tempomaty, pasy, [a]bieg historii\n[d]Zasępionych [B]głó[F]_w [a d]', 'shift': false},
+        ],
+      },
+      // Długa wielozwrotkowa piosenka z refrenem i wieloma częściami.
+      {
+        'title': 'Długi harcerski marsz',
+        'hid_titles': ['Pieśń wędrowca', 'Wieczorna warta'],
+        'text_authors': ['Krzysztof Wędrowny', 'Maria Leśna'],
+        'composers': ['Tomasz Struna'],
+        'origins': [{'type': 'film', 'value': 'Złoty szlak'}],
+        'add_pers': [
+          {'person': {'name': 'Piotr Drużynowy'}, 'email_ref': null},
+          {'email_ref': ' ${registeredEmail.toUpperCase()} '},
+        ],
+        'refren': {'text': 'Hej, naprzód idzie drużyna\nŚpiew niesie wiatr po dolinach', 'chords': 'a C\nG E', 'shift': true},
+        'parts': <Map<String, Object?>>[
+          for(int v = 1; v <= 10; v++) ...<Map<String, Object?>>[
+            {
+              'text': 'Zwrotka $v na szlaku wśród gór i lasów\nSłychać wieczorny śpiew przy ognisku\nKrok za krokiem wędrujemy dalej\nPod rozgwieżdżonym niebem nocy',
+              'chords': 'a d\nG C\nF d\nE a',
+              'shift': false,
+            },
+            if(v.isOdd) {'refren': 1},
+          ],
+        ],
+      },
     ];
     final Random random = Random(33);
-    final List<String> ids = <String>[for(int i = 0; i < 10; i++) 'own-$i'];
+    final List<String> ids = <String>[for(int i = 0; i < 24; i++) 'own-$i'];
 
     Song randomSong(String id){
       final Map<String, Object?> source = sources[random.nextInt(sources.length)];
@@ -197,10 +232,15 @@ void main(){
       'zolwinski', 'cechomor', 'cma', 'zrodlo', 'shrek',
       'plonie ogni', 'fale morskie', 'idziemy w gory', 'harcerz',
       'ala kot', 'slek', registeredName, 'a', '1', 'nieistnieje',
+      'ostatni promien', 'rejs', 'zasepionych glow', 'tempomat',
+      'harcerski marsz', 'wieczorna warta', 'zloty szlak', 'druzynowy', 'rozgwiezdzonym',
     ];
 
     void putModel(Song song){
-      model[song.id] = (song: song, fields: SongSearchFields.of(song));
+      // Baza własnych zapisuje piosenki przez [songToJson] (`toLegacyMap`),
+      // więc piosenka inline wraca jako kolumnowa, z tą samą treścią szukania.
+      final Song storedForm = ownSongFromJson(song.id, songToJson(song));
+      model[song.id] = (song: storedForm, fields: SongSearchFields.of(song));
     }
 
     Future<void> check(String step) async {
@@ -223,7 +263,7 @@ void main(){
       }
     }
 
-    for(int step = 0; step < 24; step++){
+    for(int step = 0; step < 60; step++){
       switch(random.nextInt(4)){
         case 0 || 1:
           final Song song = randomSong(ids[random.nextInt(ids.length)]);
@@ -237,7 +277,7 @@ void main(){
           final String id = ids[random.nextInt(ids.length)];
           expect(await store.delete(id), model.remove(id) != null);
       }
-      if(step % 6 == 5) await check('krok $step');
+      if(step % 10 == 9) await check('krok $step');
     }
     await store.load();
     await check('po ponownym wczytaniu');
