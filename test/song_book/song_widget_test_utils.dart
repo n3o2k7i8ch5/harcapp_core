@@ -9,6 +9,7 @@ import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
 import 'package:harcapp_core/song_book/song_rate.dart';
 import 'package:harcapp_core/song_book/song_user_state.dart';
+import 'package:harcapp_core/song_book/widgets/song_text_pinch.dart';
 import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 
@@ -51,11 +52,14 @@ void _noSize(BuildContext context, bool changedSize){}
 
 final TestSettings testSettings = TestSettings();
 
-/// Rozmiar zmieniany przyciskami (i szczypaniem), gdy [resizable].
+/// Rozmiar zmieniany przyciskami (i szczypaniem), gdy [resizable]; bez
+/// [minusEnabled] — `−` nieaktywny.
 Future<void> pump(WidgetTester tester, DisplayedSong song, {
   bool resizable = true,
+  bool minusEnabled = true,
   void Function(BuildContext, bool)? onMinusTap,
   void Function(BuildContext, bool)? onPlusTap,
+  void Function(BuildContext)? onMinusAndPlusTap,
   void Function(BuildContext)? onTextSizeChanged,
   bool transposeOnChordTap = true,
   void Function(int chordShift)? onTransposed,
@@ -67,8 +71,9 @@ Future<void> pump(WidgetTester tester, DisplayedSong song, {
     song,
     testSettings,
     scrollController: scrollController,
-    onMinusTap: onMinusTap ?? (resizable? _noSize: null),
+    onMinusTap: minusEnabled? onMinusTap ?? (resizable? _noSize: null): null,
     onPlusTap: onPlusTap ?? (resizable? _noSize: null),
+    onMinusAndPlusTap: onMinusAndPlusTap,
     onTextSizeChanged: onTextSizeChanged,
     transposeOnChordTap: transposeOnChordTap,
     onTransposed: onTransposed,
@@ -144,11 +149,16 @@ Future<(TestGesture, TestGesture, Offset)> stillAndMoving(WidgetTester tester, O
   return (a, b, moving);
 }
 
-/// Dwa palce na środku ekranu, [half] od środka.
-Future<(TestGesture, TestGesture)> twoFingers(WidgetTester tester, {double half = 60}) async {
-  final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
-  final TestGesture a = await tester.startGesture(center - Offset(half, 0), pointer: 1);
-  final TestGesture b = await tester.startGesture(center + Offset(half, 0), pointer: 2);
+/// Środek widocznej części tekstu i chwytów — tylko tam się szczypie
+/// ([SongTextPinchArea]).
+Offset pinchCenter(WidgetTester tester) =>
+    tester.getRect(find.byType(SongTextPinchArea)).intersect(tester.getRect(find.byType(SongWidgetTemplate))).center;
+
+/// Dwa palce ([pointer] i następny) na środku tekstu, [half] od środka.
+Future<(TestGesture, TestGesture)> twoFingers(WidgetTester tester, {double half = 60, int pointer = 1}) async {
+  final Offset center = pinchCenter(tester);
+  final TestGesture a = await tester.startGesture(center - Offset(half, 0), pointer: pointer);
+  final TestGesture b = await tester.startGesture(center + Offset(half, 0), pointer: pointer + 1);
   await tester.pump();
   return (a, b);
 }
@@ -156,7 +166,7 @@ Future<(TestGesture, TestGesture)> twoFingers(WidgetTester tester, {double half 
 /// Rozsuwa palce [a] i [b] (startujące [half] od środka) do [factor] razy
 /// początkowej odległości, w 5 krokach; [shift] — przesunięcie obu palców.
 Future<void> spread(WidgetTester tester, TestGesture a, TestGesture b, double factor, {double half = 60, Offset shift = Offset.zero}) async {
-  final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
+  final Offset center = pinchCenter(tester);
   for(int i = 1; i <= 5; i++){
     final double d = half*(1 + (factor - 1)*i/5);
     await a.moveTo(center - Offset(d, 0) + shift*(i/5));

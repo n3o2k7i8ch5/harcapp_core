@@ -118,7 +118,8 @@ class _ContentWidget extends StatelessWidget{
                       ),
                       child: KeyedSubtree(
                         key: ObjectKey(lyricsKey),
-                        child: Row(
+                        // Szczypanie tylko nad tekstem i chwytami.
+                        child: SongTextPinchArea(child: Row(
                     mainAxisSize: MainAxisSize.max,
                     children: <Widget>[
 
@@ -204,7 +205,7 @@ class _ContentWidget extends StatelessWidget{
                       if(chordsTrailing) chordsWidget
 
                     ],
-                  ),
+                  )),
                       ),
                     ),
                   );

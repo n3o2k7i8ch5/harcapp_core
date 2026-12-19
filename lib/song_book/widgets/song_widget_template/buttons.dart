@@ -307,18 +307,21 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     return TextSizeBarSwitcher(
       key: _sizeBarKey,
       pinching: widget.pinching,
-      onMinus: fragmentState.onMinusTap==null?null:(context){
+      onMinus: fragmentState.onMinusTap==null?null:(BuildContext context){
         bool changedSize = TextSizeProvider.of(context).down();
         fragmentState.onMinusTap!(context, changedSize);
+        return changedSize;
       },
-      onPlus: fragmentState.onPlusTap==null?null:(context){
+      onPlus: fragmentState.onPlusTap==null?null:(BuildContext context){
         bool changedSize = TextSizeProvider.of(context).up(
             fragmentState.song,
             chordsVisible: fragmentState.showChords,
             textScaler: MediaQuery.textScalerOf(context)
         );
         fragmentState.onPlusTap!(context, changedSize);
+        return changedSize;
       },
+      onMinusAndPlus: fragmentState.onMinusAndPlusTap,
       buttons: keyBarOrButtons,
     );
   }

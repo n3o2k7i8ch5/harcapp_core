@@ -36,6 +36,7 @@ class BarSwitcher extends StatelessWidget{
 
 /// Przesuw w dół: wchodzący ([animation] naprzód) zjeżdża z góry na swoje
 /// miejsce, wychodzący ([animation] wstecz) — ze swojego miejsca w dół.
+/// Wychodzący nie przyjmuje nowych palców.
 class _DropTransition extends AnimatedWidget{
 
   final Widget child;
@@ -48,7 +49,7 @@ class _DropTransition extends AnimatedWidget{
     final bool leaving = animation.status == AnimationStatus.reverse || animation.status == AnimationStatus.dismissed;
     return FractionalTranslation(
       translation: Offset(0, leaving? 1 - animation.value: animation.value - 1),
-      child: child,
+      child: IgnorePointer(ignoring: leaving, child: child),
     );
   }
 
@@ -60,11 +61,11 @@ class _DropTransition extends AnimatedWidget{
 /// - [open]: pasek z kółkiem, które od razu odlicza; przy otwartym — jak
 ///   [restart].
 /// - [restart] (ruch na pasku): kółko doładowuje się i odlicza od nowa;
-///   przy wstrzymanym ([setHeld]) i zamkniętym pasku nic.
-/// - [setHeld] (np. szczypanie): pasek otwarty, bez kółka; gdy był już
-///   otwarty, kółko najpierw doładowuje się do pełna, potem gaśnie. Po
-///   puszczeniu kółko się pojawia i odlicza.
+///   przy wstrzymanym ([paused]) i zamkniętym pasku nic.
 /// - [close] (`×`) albo koniec odliczania: pasek znika.
+/// Każde otwarcie to nowa [session]; zdarzenia ze starej nic nie robią.
+/// Podklasy wstrzymują odliczanie ([paused]) i otwierają pasek bez kółka
+/// ([openWithoutCountdown], [hideCountdown], [showCountdown]).
 class AutoHideBarController extends ChangeNotifier{
 
   /// Pasek znika po tym czasie bez ruchu.
@@ -73,80 +74,108 @@ class AutoHideBarController extends ChangeNotifier{
   final AnimationController _countdown;
   bool _visible = false;
   bool _countdownVisible = false;
-  bool _held = false;
+  int _session = 0;
 
-  /// Rośnie przy każdym przejściu; doładowanie, w trakcie którego stan się
-  /// zmienił, już nic nie robi.
-  int _generation = 0;
+  /// Co zrobić, gdy doładowanie kółka dojdzie do pełna (`dismissed`);
+  /// `null` — kółko się nie doładowuje.
+  VoidCallback? _afterRefill;
 
   AutoHideBarController({required TickerProvider vsync}):
     _countdown = AnimationController(vsync: vsync, duration: autoHideDelay){
-    _countdown.addStatusListener((AnimationStatus status){
-      if(status == AnimationStatus.completed) close();
-    });
+    _countdown.addStatusListener(_onCountdownStatus);
   }
 
   Animation<double> get countdown => _countdown;
   bool get visible => _visible;
   bool get countdownVisible => _countdownVisible;
+  int get session => _session;
+
+  /// Czy coś (np. palec na pasku) wstrzymuje odliczanie.
+  @protected
+  bool get paused => false;
 
   void open(){
     if(_visible) return restart();
-    _generation++;
+    newSession();
     _visible = true;
     _countdownVisible = true;
+    _afterRefill = null;
     _countdown.forward(from: 0);
     notifyListeners();
   }
 
-  void setHeld(bool held){
-    if(held == _held) return;
-    _held = held;
-    _generation++;
-    if(held){
-      if(_visible && _countdownVisible){
-        _refill((){
-          _countdownVisible = false;
-          notifyListeners();
-        });
-      }else{
-        // Z zamkniętego: od razu bez kółka, pełne na później.
-        _visible = true;
-        _countdownVisible = false;
-        _countdown.value = 0;
-      }
-    }else if(_visible){
-      _countdownVisible = true;
-      _countdown.forward(from: 0);
-    }
-    notifyListeners();
-  }
-
   void restart(){
-    if(_held || !_visible) return;
-    _generation++;
-    _refill(_countdown.forward);
+    if(paused || !_visible) return;
+    refill(resumeCountdown);
   }
 
   /// Odliczanie stoi, gdzie było (wychodzący pasek go nie zmienia); otwarcie
   /// zaczyna od pełnego kółka.
   void close(){
     if(!_visible) return;
-    _generation++;
+    newSession();
+    _afterRefill = null;
     _countdown.stop();
     _visible = false;
     _countdownVisible = false;
     notifyListeners();
   }
 
-  /// Szybkie doładowanie kółka do pełna, potem [then] — o ile w międzyczasie
-  /// nic się nie zmieniło.
-  void _refill(VoidCallback then){
-    if(_countdown.value == 0) return then();
-    final int generation = _generation;
-    _countdown.animateBack(0, duration: CountdownCloseButton.ringDuration, curve: Curves.easeOut).then((_){
-      if(generation == _generation) then();
-    });
+  /// Otwarcie od razu bez kółka, pełnego na później (np. szczypanie).
+  @protected
+  void openWithoutCountdown(){
+    newSession();
+    _visible = true;
+    _countdownVisible = false;
+    _afterRefill = null;
+    _countdown.value = 0;
+  }
+
+  /// Kółko doładowuje się do pełna, potem gaśnie.
+  @protected
+  void hideCountdown() => refill((){
+    _countdownVisible = false;
+    notifyListeners();
+  });
+
+  /// Kółko się pojawia, doładowuje i odlicza.
+  @protected
+  void showCountdown(){
+    _countdownVisible = true;
+    refill(resumeCountdown);
+  }
+
+  @protected
+  @mustCallSuper
+  void newSession() => _session++;
+
+  /// Kółko pełne: odliczanie, o ile nic go nie wstrzymuje.
+  @protected
+  void resumeCountdown(){
+    if(_visible && !paused) _countdown.forward();
+  }
+
+  /// Szybkie doładowanie kółka do pełna, potem [then]. Trwające doładowanie
+  /// jedzie dalej (bez startu od nowa), tylko z nowym [then].
+  @protected
+  void refill(VoidCallback then){
+    if(_countdown.value == 0){
+      _afterRefill = null;
+      _countdown.stop();
+      then();
+      return;
+    }
+    final bool refilling = _afterRefill != null;
+    _afterRefill = then;
+    if(!refilling) _countdown.animateBack(0, duration: CountdownCloseButton.ringDuration, curve: Curves.easeOut);
+  }
+
+  void _onCountdownStatus(AnimationStatus status){
+    if(status == AnimationStatus.completed) return close();
+    if(status != AnimationStatus.dismissed) return;
+    final VoidCallback? after = _afterRefill;
+    _afterRefill = null;
+    after?.call();
   }
 
   @override
