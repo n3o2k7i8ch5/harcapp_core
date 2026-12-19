@@ -78,6 +78,9 @@ int compareSongMatches(SongMatch a, SongMatch b) {
   return b.score.compareTo(a.score);
 }
 
+/// Spakowana lista numerów piosenek i waga IDF jednego słowa w [SimilarityIndex].
+typedef _WordPosting = ({Int32List posting, double weight});
+
 /// Piosenka i jej odcisk — wejście [SimilarityIndex]. Odcisk liczy ten, kto
 /// buduje indeks: on wie, z czego (szkic, para z bazy) i czy ma go już
 /// z poprzedniego razu.
@@ -143,12 +146,14 @@ class SimilarityIndex<T> implements SongIdLookup<T> {
       index._add(e);
       await yieldIfDue();
     }
-    final sums = Float64List(index.length);
-    for (final posting in index._byWord.values) {
-      index._addIdf(posting, sums);
+    final Float64List sums = Float64List(index.length);
+    final Map<String, _WordPosting> postings = <String, _WordPosting>{};
+    for (final MapEntry<String, List<int>> entry in index._byWord.entries) {
+      index._addIdf(entry.key, entry.value, sums, postings);
       await yieldIfDue();
     }
     index._idfSumCache = sums;
+    index._postingsCache = postings;
     return index;
   }
 
@@ -197,23 +202,36 @@ class SimilarityIndex<T> implements SongIdLookup<T> {
   /// (warsztat, paczka) nie zerował wag.
   double _idf(int documents) => log(1 + (profiles.length + 1) / (documents + 1));
 
-  /// Suma wag słów każdej piosenki — mianownik Jaccarda. Liczona po słowach,
-  /// nie po piosenkach: jeden `log` na słowo zamiast wyszukiwania w mapie
-  /// dla każdego słowa każdej piosenki.
-  List<double> get _idfSum => _idfSumCache ??= () {
-        final sums = Float64List(profiles.length);
-        for (final posting in _byWord.values) {
-          _addIdf(posting, sums);
-        }
-        return sums;
-      }();
-  List<double>? _idfSumCache;
-
-  void _addIdf(List<int> posting, Float64List sums) {
-    final weight = _idf(posting.length);
-    for (final i in posting) {
-      sums[i] += weight;
+  /// Suma wag słów każdej piosenki — mianownik Jaccarda — oraz spakowane listy
+  /// wystąpień słów z gotową wagą IDF. Liczone raz, po słowach: jeden `log` na
+  /// słowo i płaski [Int32List] zamiast wielokrotnych `log` w każdym zapytaniu.
+  void _ensureIdf() {
+    if (_idfSumCache != null) return;
+    final Float64List sums = Float64List(profiles.length);
+    final Map<String, _WordPosting> postings = <String, _WordPosting>{};
+    for (final MapEntry<String, List<int>> entry in _byWord.entries) {
+      _addIdf(entry.key, entry.value, sums, postings);
     }
+    _idfSumCache = sums;
+    _postingsCache = postings;
+  }
+
+  Float64List? _idfSumCache;
+  Map<String, _WordPosting>? _postingsCache;
+  Float64List? _sharedBuf;
+
+  void _addIdf(
+    String word,
+    List<int> posting,
+    Float64List sums,
+    Map<String, _WordPosting> postings,
+  ) {
+    final double weight = _idf(posting.length);
+    final Int32List packed = Int32List.fromList(posting);
+    for (int k = 0; k < packed.length; k++) {
+      sums[packed[k]] += weight;
+    }
+    postings[word] = (posting: packed, weight: weight);
   }
 
   /// Najbliższe tekstem po słowach: Jaccard zbiorów słów ważonych rzadkością,
@@ -221,39 +239,66 @@ class SimilarityIndex<T> implements SongIdLookup<T> {
   /// zbiorów. Częste słowa („i”, „się”, „nie”) ważą mało, więc nie ciągną
   /// wszystkiego do wszystkiego.
   Iterable<int> _nearestByWords(SongSimilarityProfile song) {
-    final shared = Float64List(profiles.length);
-    final touched = <int>[];
-    var own = 0.0;
-    for (final w in song.words) {
-      final posting = _byWord[w];
-      final weight = _idf(posting?.length ?? 0);
+    final int n = profiles.length;
+    if (n == 0) return const <int>[];
+    _ensureIdf();
+    final Float64List shared = _sharedBuf ??= Float64List(n);
+    shared.fillRange(0, n, 0.0);
+    final Map<String, _WordPosting> postings = _postingsCache!;
+    final double missingWeight = _idf(0);
+    double own = 0.0;
+    for (final String w in song.words) {
+      final _WordPosting? entry = postings[w];
+      if (entry == null) {
+        own += missingWeight;
+        continue;
+      }
+      final double weight = entry.weight;
       own += weight;
-      if (posting == null) continue;
-      for (final i in posting) {
-        if (shared[i] == 0) touched.add(i);
-        shared[i] += weight;
+      final Int32List posting = entry.posting;
+      final int len = posting.length;
+      for (int k = 0; k < len; k++) {
+        shared[posting[k]] += weight;
       }
     }
     // Każdy dość bliski wchodzi, a z dalszych — tylu najbliższych, żeby
     // razem było [_nearest]. Bez sortowania wszystkich dotkniętych: częste
     // słowa („i”, „w”, „się”) dotykają prawie całego śpiewnika.
-    final near = <int>[];
-    final far = <(int, double)>[]; // najbliżsi z dalszych, od najbliższego
-    final idfSum = _idfSum;
-    for (final i in touched) {
-      final score = shared[i] / (own + idfSum[i] - shared[i]);
+    final List<int> near = <int>[];
+    final Int32List farIds = Int32List(_nearest);
+    final Float64List farScores = Float64List(_nearest);
+    int farLen = 0;
+    double farMin = -1.0;
+    final Float64List idfSum = _idfSumCache!;
+    for (int i = 0; i < n; i++) {
+      final double s = shared[i];
+      if (s == 0.0) continue;
+      final double score = s / (own + idfSum[i] - s);
       if (score >= _nearEnough) {
         near.add(i);
-      } else if (far.length < _nearest || score > far.last.$2) {
-        var at = far.length;
-        while (at > 0 && far[at - 1].$2 < score) {
+      } else if (near.length < _nearest && (farLen < _nearest || score > farMin)) {
+        int at = farLen;
+        while (at > 0 && farScores[at - 1] < score) {
           at--;
         }
-        far.insert(at, (i, score));
-        if (far.length > _nearest) far.removeLast();
+        final int shiftEnd = farLen < _nearest ? farLen : _nearest - 1;
+        for (int k = shiftEnd; k > at; k--) {
+          farIds[k] = farIds[k - 1];
+          farScores[k] = farScores[k - 1];
+        }
+        farIds[at] = i;
+        farScores[at] = score;
+        if (farLen < _nearest) farLen++;
+        if (farLen == _nearest) farMin = farScores[_nearest - 1];
       }
     }
-    return [...near, for (final (i, _) in far.take(max(0, _nearest - near.length))) i];
+    final int takeFar = _nearest - near.length;
+    if (takeFar <= 0 || farLen == 0) return near;
+    final int limit = takeFar < farLen ? takeFar : farLen;
+    for (int k = 0; k < limit; k++) {
+      near.add(farIds[k]);
+    }
+    return near;
   }
 
   /// Kto w ogóle może mieć poziom: wspólny tytuł, id, nagranie, dosłowny

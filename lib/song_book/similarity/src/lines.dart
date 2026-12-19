@@ -4,7 +4,7 @@
 /// asymetrii.
 library;
 
-import 'dart:math';
+import 'dart:typed_data';
 
 import 'profile.dart';
 
@@ -41,30 +41,97 @@ double _dice(List<int> a, List<int> b) {
   return 2 * shared / (a.length + b.length);
 }
 
+/// Współdzielony bufor zliczeń wspólnych trigramów w [alignLines] — unika
+/// alokacji macierzy na każde porównanie.
+Int32List _alignCounts = Int32List(0);
+
+Int32List _countsBuffer(int size) {
+  if (_alignCounts.length < size) {
+    _alignCounts = Int32List(size);
+  } else {
+    _alignCounts.fillRange(0, size, 0);
+  }
+  return _alignCounts;
+}
+
 /// Najlepsze podobieństwo każdego wersu [a] do wersu [b] i odwrotnie.
 ({List<double> a, List<double> b}) alignLines(SongSimilarityProfile a, SongSimilarityProfile b) {
-  final la = a.lines, lb = b.lines;
-  final bestA = List<double>.filled(la.length, 0);
-  final bestB = List<double>.filled(lb.length, 0);
-  for (var i = 0; i < la.length; i++) {
-    final x = la[i].trigrams;
-    for (var j = 0; j < lb.length; j++) {
-      final y = lb[j].trigrams;
-      // Dice nie przekroczy 2·min/(suma): gdy to nie poprawi żadnej ze stron,
-      // nie ma czego liczyć. Większość par odpada tu, zanim policzymy wspólne.
-      final bound = 2 * min(x.length, y.length) / (x.length + y.length);
-      if (bound <= bestA[i] && bound <= bestB[j]) continue;
-      final s = _dice(x, y);
-      if (s > bestA[i]) bestA[i] = s;
-      if (s > bestB[j]) bestB[j] = s;
+  final List<ProfileLine> la = a.lines, lb = b.lines;
+  final int na = la.length, nb = lb.length;
+  // Ten sam surowy tekst daje te same niepuste wersy — każdy ma Dice = 1.0,
+  // a okna i tak nic nie poprawią (>= _windowBelow).
+  if (a.hasSameRawText(b)) {
+    return (
+      a: List<double>.filled(na, 1.0),
+      b: List<double>.filled(nb, 1.0),
+    );
+  }
+
+  final LineTrigramIndex ia = a.lineTrigrams;
+  final LineTrigramIndex ib = b.lineTrigrams;
+  final List<int> ta = ia.trigrams, tb = ib.trigrams;
+  final Int32List oa = ia.offsets, ob = ib.offsets;
+  final Int32List pa = ia.lineIds, pb = ib.lineIds;
+  final Int32List counts = _countsBuffer(na * nb);
+
+  // Jedno scalenie posortowanych trigramów piosenek zamiast O(na·nb·L)
+  // osobnych przecięć par wersów.
+  int ka = 0, kb = 0;
+  final int lenTa = ta.length, lenTb = tb.length;
+  while (ka < lenTa && kb < lenTb) {
+    final int va = ta[ka], vb = tb[kb];
+    if (va == vb) {
+      final int aStart = oa[ka], aEnd = oa[ka + 1];
+      final int bStart = ob[kb], bEnd = ob[kb + 1];
+      for (int x = aStart; x < aEnd; x++) {
+        final int row = pa[x] * nb;
+        for (int y = bStart; y < bEnd; y++) {
+          counts[row + pb[y]]++;
+        }
+      }
+      ka++;
+      kb++;
+    } else if (va < vb) {
+      ka++;
+    } else {
+      kb++;
     }
   }
 
+  final Int32List lenAs = ia.lineLengths, lenBs = ib.lineLengths;
+  final Float64List bestA = Float64List(na);
+  final Float64List bestB = Float64List(nb);
+  for (int i = 0; i < na; i++) {
+    final int lenA = lenAs[i];
+    final int row = i * nb;
+    double ba = 0.0;
+    for (int j = 0; j < nb; j++) {
+      final int shared = counts[row + j];
+      if (shared == 0) continue;
+      final double s = (2 * shared) / (lenA + lenBs[j]);
+      if (s > ba) ba = s;
+      if (s > bestB[j]) bestB[j] = s;
+    }
+    bestA[i] = ba;
+  }
+
   void windows(SongSimilarityProfile p, List<double> bestP, SongSimilarityProfile q, List<double> bestQ) {
-    for (var i = 0; i < p.lines.length; i++) {
+    final List<ProfileLine> lp = p.lines;
+    List<LineWindow>? qWindows;
+    for (int i = 0; i < lp.length; i++) {
       if (bestP[i] < _windowFrom || bestP[i] >= _windowBelow) continue;
-      for (final w in q.windows) {
-        final s = _dice(p.lines[i].trigrams, w.trigrams);
+      qWindows ??= q.windows;
+      final List<int> x = lp[i].trigrams;
+      final int lx = x.length;
+      for (final LineWindow w in qWindows) {
+        final List<int> y = w.trigrams;
+        final int ly = y.length;
+        final double bound = 2 * (lx < ly ? lx : ly) / (lx + ly);
+        if (bound <= bestP[i] &&
+            (bound < kLineMatch || (bound <= bestQ[w.first] && bound <= bestQ[w.second]))) {
+          continue;
+        }
+        final double s = _dice(x, y);
         if (s > bestP[i]) bestP[i] = s;
         // Wers pasuje do dwóch sklejonych — oba mają parę.
         if (s >= kLineMatch) {
@@ -86,17 +153,32 @@ double _dice(List<int> a, List<int> b) {
 /// z kwadratem.
 double meterSimilarity(List<int> a, List<int> b) {
   if (a.isEmpty || b.isEmpty) return 0;
-  final x = a.length > _meterCap ? a.sublist(0, _meterCap) : a;
-  final y = b.length > _meterCap ? b.sublist(0, _meterCap) : b;
-  var prev = List<int>.filled(y.length + 1, 0);
-  for (var i = 1; i <= x.length; i++) {
-    final cur = List<int>.filled(y.length + 1, 0);
-    for (var j = 1; j <= y.length; j++) {
-      cur[j] = x[i - 1] == y[j - 1] ? prev[j - 1] + 1 : max(prev[j], cur[j - 1]);
+  final int xLen = a.length > _meterCap ? _meterCap : a.length;
+  final int yLen = b.length > _meterCap ? _meterCap : b.length;
+  if (xLen == yLen) {
+    bool same = true;
+    for (int i = 0; i < xLen; i++) {
+      if (a[i] != b[i]) {
+        same = false;
+        break;
+      }
     }
-    prev = cur;
+    if (same) return 1.0;
   }
-  return prev[y.length] / min(x.length, y.length);
+  final Int32List dp = Int32List(yLen + 1);
+  for (int i = 1; i <= xLen; i++) {
+    final int xi = a[i - 1];
+    int prevDiag = 0;
+    for (int j = 1; j <= yLen; j++) {
+      final int up = dp[j];
+      final int val = xi == b[j - 1]
+          ? prevDiag + 1
+          : (up > dp[j - 1] ? up : dp[j - 1]);
+      prevDiag = up;
+      dp[j] = val;
+    }
+  }
+  return dp[yLen] / (xLen < yLen ? xLen : yLen);
 }
 
 const _meterCap = 150;
