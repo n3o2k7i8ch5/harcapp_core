@@ -25,7 +25,7 @@ void main(){
     testWidgets('widoczny przez całe szczypanie, znika 5 s po nim', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       final (a, b) = await twoFingers(tester);
       await tester.pumpAndSettle();
@@ -46,7 +46,7 @@ void main(){
     testWidgets('−/+ odracza znikanie o pełne 5 s', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       await pinch(tester, 1);
       await tester.pump(const Duration(seconds: 4));
@@ -64,7 +64,7 @@ void main(){
     testWidgets('kółko wokół ×: przy szczypaniu ukryte, po puszczeniu odlicza; nowe szczypanie i −/+ je doładowują', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       var (a, b) = await twoFingers(tester);
       await tester.pump(const Duration(milliseconds: 400));
@@ -118,14 +118,14 @@ void main(){
     testWidgets('szczypanie przy zamkniętym pasku (pierwsze, po samoczynnym schowaniu, po ×): kółko ani mignie', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       /// Od otwarcia paska szczypaniem: przez cały czas wejścia kółko pełne i niewidoczne.
       Future<void> pinchWithoutRing() async {
         final (a, b) = await twoFingers(tester);
-        for(int t = 0; t <= 400; t += 100){
+        for(int t = 0; t <= 400; t += 20){
           expect((ring(tester), ringOpacity(tester)), (1, 0), reason: '$t ms od otwarcia');
-          await tester.pump(const Duration(milliseconds: 100));
+          await tester.pump(const Duration(milliseconds: 20));
         }
         await a.up();
         await b.up();
@@ -149,7 +149,7 @@ void main(){
     testWidgets('× zamyka pasek rozmiaru', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       await pinch(tester, 1.2);
       expect(sizeBar(), findsOneWidget);
@@ -162,7 +162,7 @@ void main(){
     testWidgets('pasek rozmiaru i przyciski: w obie strony wchodzą z góry, wychodzą w dół', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
       final Finder bar = find.byKey(const ValueKey('sizeBar'));
       final Finder buttons = find.byKey(const ValueKey('buttons'));
       double top(Finder finder) => tester.getTopLeft(finder).dy;
@@ -259,7 +259,7 @@ void main(){
         onMinusAndPlusTap: (BuildContext _) => onBoth?.call(),
         onTextSizeChanged: onTextSizeChanged,
       );
-      await tester.pump();
+      await tester.pumpAndSettle();
       await openBar(tester);
       return steps;
     }
@@ -315,12 +315,10 @@ void main(){
       final TestGesture finger = await press(tester);
       await tester.pump(kLongPressTimeout);
       // Kółko doładowuje się mimo kroków co 100 ms i zostaje pełne.
-      for(int i = 0; i < 6; i++){
+      for(int i = 0; i < 15; i++){
         await tester.pump(const Duration(milliseconds: 100));
-        if(i >= 3) expect(ring(tester), greaterThan(0.95), reason: 'krok ${i + 2}: kółko pełne');
+        if(i >= 2) expect(ring(tester), greaterThan(0.95), reason: 'krok ${i + 2}: kółko pełne');
       }
-      await tester.pump(const Duration(milliseconds: 900));
-      expect(ring(tester), greaterThan(0.95));
       expect(steps.length, 16);
       expect(sizeBar(), findsOneWidget);
 
@@ -459,7 +457,7 @@ void main(){
       await tester.pump(const Duration(seconds: 1));
       expect(steps.length, released);
       expect(both, 0, reason: 'dwa palce na jednym przycisku to nie − i + naraz');
-    });
+    }, variant: desktopAndMobile);
 
     testWidgets('wyłączenie przycisku w trakcie przytrzymania kończy kroki na dobre', (WidgetTester tester) async {
       final List<bool> steps = <bool>[];
@@ -538,7 +536,7 @@ void main(){
       await tester.pump(const Duration(milliseconds: 100));
       final List<double> moves = <double>[];
       double last = shown();
-      for(int t = 0; t < 240; t += 20){
+      for(int t = 0; t < 600; t += 20){
         await tester.pump(const Duration(milliseconds: 20));
         final double now = shown();
         moves.add(last - now);
@@ -593,7 +591,7 @@ void main(){
       await minus.up();
       await tester.pump(const Duration(seconds: 1));
       expect((both, steps.length, plusSteps.length), (1, count, 0));
-    });
+    }, variant: desktopAndMobile);
 
     testWidgets('− i + stuknięte naraz: puszczenie żadnego nie daje kroku', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
@@ -611,7 +609,7 @@ void main(){
       await tester.pump(const Duration(seconds: 1));
       expect((both, steps.length, plusSteps.length), (1, 0, 0));
       expect(fontSize(tester), size);
-    });
+    }, variant: desktopAndMobile);
 
     testWidgets('po puszczeniu jednego z − i + drugi nie wraca do powtarzania', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
@@ -645,7 +643,7 @@ void main(){
       await tester.tap(find.byIcon(MdiIcons.minus));
       await tester.pump(const Duration(milliseconds: 500));
       expect(steps.length, count + 1);
-    });
+    }, variant: desktopAndMobile);
 
     testWidgets('− i + naraz po puszczeniu obu: onMinusAndPlusTap znów', (WidgetTester tester) async {
       int both = 0;
@@ -661,7 +659,7 @@ void main(){
         await tester.pump(const Duration(milliseconds: 500));
         expect(both, i);
       }
-    });
+    }, variant: desktopAndMobile);
 
     testWidgets('telefon: dwa palce na − i + (z lekkim ruchem) nie szczypią i nie zmieniają rozmiaru; raz onMinusAndPlusTap', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
@@ -709,7 +707,7 @@ void main(){
       }
       expect((both, steps.length, plusSteps.length), (1, 1, 1));
       semantics.dispose();
-    });
+    }, variant: desktopAndMobile);
 
     testWidgets('wyłączony − nie trzyma paska i nie daje − i + naraz', (WidgetTester tester) async {
       final List<bool> plusSteps = <bool>[];
@@ -727,7 +725,7 @@ void main(){
       await settleHidden(tester);
       expect(sizeBar(), findsNothing, reason: 'palec na wyłączonym − nie wstrzymuje odliczania');
       await minus.up();
-    });
+    }, variant: desktopAndMobile);
 
     testWidgets('wyłączenie i od razu włączenie (między krokami) kończy powtarzanie; wyłączenie puszcza trzymanie', (WidgetTester tester) async {
       final List<bool> steps = <bool>[];
@@ -752,7 +750,7 @@ void main(){
       await settleHidden(tester);
       expect(sizeBar(), findsNothing);
       await finger.up();
-    });
+    }, variant: desktopAndMobile);
 
     testWidgets('palec z zamkniętego paska nie rusza nowego: puszczony przy trzymanym − na nowym pasku', (WidgetTester tester) async {
       final List<bool> steps = await open(tester);
@@ -903,7 +901,7 @@ void main(){
       }
       await tester.pump(const Duration(milliseconds: 80));
       expect(ring(tester), closeTo(1, 0.005));
-    });
+    }, variant: desktopAndMobile);
 
   });
 
@@ -912,7 +910,7 @@ void main(){
     testWidgets('usunięcie z drzewa po szczypaniu, przed zniknięciem paska — bez błędów', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       await pinch(tester, 1.2);
       await tester.pump(const Duration(seconds: 1));
@@ -925,7 +923,7 @@ void main(){
     testWidgets('usunięcie z drzewa w trakcie doładowania kółka — bez błędów', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       await pinch(tester, 1);
       await tester.pump(const Duration(seconds: 2));

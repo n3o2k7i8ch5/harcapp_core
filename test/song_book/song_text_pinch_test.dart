@@ -174,7 +174,7 @@ void main(){
 
       await a.up();
       await b.up();
-      await tester.pump();
+      await settleHidden(tester);
       expect(changes, 1);
     });
 
@@ -229,7 +229,7 @@ void main(){
 
       await a.up();
       await c.up();
-      await tester.pump();
+      await settleHidden(tester);
       expect(fontSize(tester), last);
       expect(changes, 1);
     });
@@ -237,7 +237,7 @@ void main(){
     testWidgets('trzeci palec po zsunięciu poniżej minimum: nowa para od minimum, znów powiększa', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
       final double left = textLeft(tester, 'Wers');
       final double y = tester.getCenter(find.text('Wers')).dy;
 
@@ -272,7 +272,7 @@ void main(){
 
     testWidgets('na telefonie bez przycisku „Aa” (szczypanie)', (tester) async {
       await pump(tester, testSong('Wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
       expect(find.byType(TextSizeIcon), findsNothing);
     });
 

@@ -15,16 +15,16 @@ void main(){
       phoneView(tester);
 
       await pump(tester, testSong('Krótki wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
       final double short = fontSize(tester);
 
       // Ten sam widżet, nowa piosenka z wersem, który się nie zmieści.
       await pump(tester, testSong('Bardzo długi wers piosenki, który na wąskim ekranie musi zmniejszyć czcionkę'));
-      await tester.pump();
+      await tester.pumpAndSettle();
       expect(fontSize(tester), lessThan(short));
 
       await pump(tester, testSong('Krótki wers'));
-      await tester.pump();
+      await tester.pumpAndSettle();
       expect(fontSize(tester), short);
     });
 
@@ -89,17 +89,17 @@ void main(){
       final TestUserStates states = TestUserStates();
       final List<int> transposed = [];
       await pump(tester, testSong('Wers', userStates: states), onTransposed: transposed.add);
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       await tester.tap(find.text('a'));
-      await tester.pump();
+      await tester.pumpAndSettle();
       expect(transposed, [1]);
       expect(states.chordShifts['own_1'], 1);
       expect(find.text('b'), findsOneWidget);
 
       await tester.longPress(find.text('b'));
       await tester.longPress(find.text('a'));
-      await tester.pump();
+      await tester.pumpAndSettle();
       expect(transposed, [1, 0, 11]);
       expect(find.text('gis'), findsOneWidget);
     });
@@ -107,11 +107,11 @@ void main(){
     testWidgets('szersze chwyty po transpozycji: rozmiar tekstu od nowa', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers', chords: 'C C C C C C', userStates: TestUserStates()));
-      await tester.pump();
+      await tester.pumpAndSettle();
       final double before = fontSize(tester);
 
       await tester.tap(find.text('C C C C C C'));
-      await tester.pump();
+      await tester.pumpAndSettle();
       expect(find.text('Cis Cis Cis Cis Cis Cis'), findsOneWidget);
       expect(fontSize(tester), lessThan(before));
     });
@@ -120,17 +120,17 @@ void main(){
       phoneView(tester);
       final List<int> transposed = [];
       await pump(tester, testSong('Wers'), onTransposed: transposed.add);
-      await tester.pump();
+      await tester.pumpAndSettle();
       await tester.tap(find.text('a'));
       await tester.longPress(find.text('a'));
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       final TestUserStates states = TestUserStates();
       await pump(tester, testSong('Wers', userStates: states), transposeOnChordTap: false, onTransposed: transposed.add);
-      await tester.pump();
+      await tester.pumpAndSettle();
       await tester.tap(find.text('a'));
       await tester.longPress(find.text('a'));
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       expect(transposed, isEmpty);
       expect(states.chordShifts, isEmpty);
