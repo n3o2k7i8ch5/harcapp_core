@@ -112,6 +112,11 @@ class PublishedSongsDbFile{
   /// potem ukryte — tak, jak czyta je apka ([PublishedSongsDb.readSongs]).
   static Future<List<Song>> read(String path) => _withDb(path, _readAll);
 
+  /// Jedna piosenka [id] z pliku bazy [path] (tylko do odczytu); `null`, gdy
+  /// jej nie ma.
+  static Future<Song?> readSong(String path, String id) =>
+      _withDb(path, (PublishedSongsDb db) => db.readSong(id));
+
   static Future<List<Song>> _readAll(PublishedSongsDb db) async => [
     for(final pool in const [SongPool.official, SongPool.hidden])
       ...await db.readSongs(pool),

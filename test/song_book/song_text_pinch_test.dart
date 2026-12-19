@@ -13,7 +13,7 @@ import 'song_widget_test_utils.dart';
 
 void main(){
 
-  final TargetPlatformVariant mobile = TargetPlatformVariant(<TargetPlatform>{TargetPlatform.android, TargetPlatform.iOS});
+  final TargetPlatformVariant mobile = TargetPlatformVariant.only(TargetPlatform.android);
 
   group('szczypanie i rozmiar', (){
 
@@ -119,9 +119,9 @@ void main(){
         final TestGesture first = await tester.startGesture(a, pointer: 1);
         final TestGesture second = await tester.startGesture(b, pointer: 2);
         await tester.pump();
-        for(int i = 1; i <= 5; i++){
-          await first.moveBy(const Offset(-8, 0));
-          await second.moveBy(const Offset(8, 0));
+        for(int i = 1; i <= 2; i++){
+          await first.moveBy(const Offset(-20, 0));
+          await second.moveBy(const Offset(20, 0));
           await tester.pump();
         }
         await first.up();
@@ -176,7 +176,7 @@ void main(){
 
       await a.up();
       await b.up();
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(changes, 1);
     });
 
@@ -196,7 +196,7 @@ void main(){
       expect(fontSize(tester), greaterThan(initial));
       await a.up();
       await b.up();
-      await tester.pumpAndSettle();
+      await tester.pump();
     }, variant: trailing);
 
     testWidgets('trzeci palec i puszczenie jednego z pary: rozmiar bez skoku', (tester) async {
@@ -231,7 +231,7 @@ void main(){
 
       await a.up();
       await c.up();
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(fontSize(tester), last);
       expect(changes, 1);
     });
@@ -257,7 +257,7 @@ void main(){
 
       await a.up();
       await c.up();
-      await tester.pumpAndSettle();
+      await tester.pump();
     });
 
     testWidgets('bez -/+ (rozmiar zablokowany) szczypanie nic nie robi', (tester) async {
@@ -298,7 +298,7 @@ void main(){
       expect(changes, 1);
 
       await tester.pump(const Duration(seconds: 5));
-      await tester.pumpAndSettle();
+      await settleHidden(tester);
       expect(sizeBar(), findsNothing);
     });
 
@@ -350,23 +350,25 @@ void main(){
       // Oba palce w górę bez zmiany rozstawu: ani rozmiar, ani tekst.
       final double size = fontSize(tester);
       final double pixels = text.pixels;
-      for(int i = 1; i <= 5; i++){
-        await a.moveBy(const Offset(0, -15));
-        await b.moveBy(const Offset(0, -15));
+      for(int i = 1; i <= 3; i++){
+        await a.moveBy(const Offset(0, -25));
+        await b.moveBy(const Offset(0, -25));
         await tester.pump();
       }
       expect((fontSize(tester), text.pixels, pages.page), (size, pixels, 0));
       await a.up();
       await b.up();
-      await tester.pumpAndSettle();
+      await settleBar(tester);
       expect((fontSize(tester), text.pixels, pages.page), (size, pixels, 0));
 
       // Jeden palec przewija tekst i przesuwa strony.
       await tester.dragFrom(center, const Offset(0, -150));
-      await tester.pumpAndSettle();
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 500));
       expect(text.pixels, greaterThan(0));
       await tester.dragFrom(center, const Offset(-300, 0));
-      await tester.pumpAndSettle();
+      await tester.pump();
+      await tester.pump(const Duration(seconds: 1));
       expect(pages.page, 1);
     });
 

@@ -13,13 +13,15 @@ import 'package:harcapp_core/song_book/own_songs/db/drift_own_song_store.dart';
 import 'package:harcapp_core/song_book/published_songs/db/published_songs_db.dart';
 import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/song_map_keys.dart';
+import 'package:harcapp_core/song_book/song_text.dart';
 import 'package:harcapp_core/song_book/db/song_rows.dart';
 import 'package:harcapp_core/song_book/db/song_search_index.dart';
 import 'package:harcapp_core/song_book/song_search.dart';
+import 'package:harcapp_core/values/people/data.all.g.dart';
+import 'package:harcapp_core/values/people/models.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 
 import 'own_songs_fixture.dart';
-import 'published_songs_fixture.dart';
 
 /// [OwnSongsDb] z wyższą wersją schematu — jak po aktualizacji apki.
 class _UpgradedOwnSongsDb extends OwnSongsDb{
@@ -136,25 +138,87 @@ void main(){
   // Losowe zapisy i usunięcia przez store: indeks zawsze zgodny z JSON-ami,
   // a szukanie w bazie — z regułą w pamięci (`SongSearchFields.match`).
   test('własność: po losowych zapisach i usunięciach indeks i szukanie zgodne z JSON-ami', () async {
-    final List<Map> sources = [
-      for(final (i, e) in (await publishedSongEntries()).indexed)
-        if(i % 25 == 0) e.song,
+    final RegisteredContributor registeredPerson = allRegisteredPeople.firstWhere((RegisteredContributor p) => p.emails.any((String e) => normalizedEmail(e).isNotEmpty));
+    final String registeredEmail = normalizedEmail(registeredPerson.emails.firstWhere((String e) => normalizedEmail(e).isNotEmpty));
+    final String registeredName = searchableWords(registeredPerson.person.name);
+
+    final List<Map<String, Object?>> sources = <Map<String, Object?>>[
+      {
+        'title': 'Zielona łąka',
+        'hid_titles': ['Ukryty świt'],
+        'text_authors': ['Jan Żółwiński'],
+        'performers': ['Zespół Ćma'],
+        'origins': [{'type': 'film', 'value': 'Źródło mocy'}],
+        'add_pers': [{'email_ref': ' ${registeredEmail.toUpperCase()} '}],
+        'refren': {'text': 'Płonie ognisko w lesie', 'chords': 'a C', 'shift': true},
+        'parts': [{'text': 'Wiatr wieje nad wodą', 'chords': 'G E', 'shift': false}, {'refren': 1}],
+      },
+      {
+        'title': 'Skål nad morzem',
+        'composers': ['Čechomor'],
+        'add_pers': [{'person': {'name': 'Ala Kot'}, 'email_ref': null}],
+        'parts': [{'text': 'Fale morskie szumią nocą', 'chords': '', 'shift': false}],
+      },
+      {
+        'title': 'Błękitny szlak',
+        'hid_titles': ['Górska pieśń'],
+        'text_authors': ['Anna Łąka'],
+        'parts': [{'text': 'Idziemy w góry plecak na plecy', 'chords': 'd a', 'shift': false}],
+      },
+      {
+        'title': 'Watra płonie',
+        'origins': [{'type': 'animation', 'value': 'Shrek'}],
+        'add_pers': [{'person': {'name': 'Ńina Ślęk'}, 'email_ref': ' ${registeredEmail.toUpperCase()}'}],
+        'parts': [{'text': 'Harcerz śpiewa przy ogniu', 'chords': 'C G', 'shift': false}],
+      },
+      {
+        'title': 'Cisza',
+        'parts': [{'text': 'Tylko gwiazdy i las', 'chords': 'e H7', 'shift': false}],
+      },
+      // Format inline: chwyty w nawiasach w środku słów nie rozbijają wyrazów w szukaniu.
+      {
+        'title': 'Tempomat w nocy',
+        'format': {'name': 'inline', 'version': 1},
+        'performers': ['Dawid Test'],
+        'refren': {'text': '[B]Proszę, dowiedz się\n[F]Nocą łatwiej przyznać je[a]_st', 'shift': true},
+        'parts': [
+          {'text': 'Mijam o[B]statni promień słońca [F]\nBo jeśli [d]to ostatni [B]re[F]_js [a d]', 'shift': false},
+          {'refren': 1},
+          {'text': 'Tempomaty, pasy, [a]bieg historii\n[d]Zasępionych [B]głó[F]_w [a d]', 'shift': false},
+        ],
+      },
+      // Długa wielozwrotkowa piosenka z refrenem i wieloma częściami.
+      {
+        'title': 'Długi harcerski marsz',
+        'hid_titles': ['Pieśń wędrowca', 'Wieczorna warta'],
+        'text_authors': ['Krzysztof Wędrowny', 'Maria Leśna'],
+        'composers': ['Tomasz Struna'],
+        'origins': [{'type': 'film', 'value': 'Złoty szlak'}],
+        'add_pers': [
+          {'person': {'name': 'Piotr Drużynowy'}, 'email_ref': null},
+          {'email_ref': ' ${registeredEmail.toUpperCase()} '},
+        ],
+        'refren': {'text': 'Hej, naprzód idzie drużyna\nŚpiew niesie wiatr po dolinach', 'chords': 'a C\nG E', 'shift': true},
+        'parts': <Map<String, Object?>>[
+          for(int v = 1; v <= 10; v++) ...<Map<String, Object?>>[
+            {
+              'text': 'Zwrotka $v na szlaku wśród gór i lasów\nSłychać wieczorny śpiew przy ognisku\nKrok za krokiem wędrujemy dalej\nPod rozgwieżdżonym niebem nocy',
+              'chords': 'a d\nG C\nF d\nE a',
+              'shift': false,
+            },
+            if(v.isOdd) {'refren': 1},
+          ],
+        ],
+      },
     ];
     final Random random = Random(33);
-    final List<String> ids = [for(int i = 0; i < 24; i++) 'own-$i'];
+    final List<String> ids = <String>[for(int i = 0; i < 24; i++) 'own-$i'];
 
-    // Piosenka własna z piosenki śpiewnika: adres osoby dodającej zapisany
-    // byle jak, czasem z pierwowzorem.
     Song randomSong(String id){
-      final Map source = sources[random.nextInt(sources.length)];
-      return Song.fromMap(id, {
+      final Map<String, Object?> source = sources[random.nextInt(sources.length)];
+      return Song.fromMap(id, <String, Object?>{
         ...source,
-        'title': '${source['title']} ${random.nextInt(5)}',
-        'add_pers': [
-          for(final ref in (source['add_pers'] as List?) ?? const [])
-            if(ref case {'email_ref': final String email}) <String, dynamic>{...ref, 'email_ref': ' ${email.toUpperCase()}'}
-            else ref,
-        ],
+        'title': '${source['title']} ${random.nextInt(4)}',
         if(random.nextBool()) SongKeys.PARAM_BASED_ON_SONG_ID: 'o!_pierwowzor_$id',
       });
     }
@@ -162,36 +226,55 @@ void main(){
     final OwnSongsDb db = await ownSongsDbInMemory();
     final DriftOwnSongStore store = DriftOwnSongStore(() async => db);
     await store.load();
-    final Map<String, Song> model = {};
+    final Map<String, ({Song original, Song expected, SongSearchFields fields})> model = <String, ({Song original, Song expected, SongSearchFields fields})>{};
 
-    final List<String> phrases = {
-      for(final source in sources) ...[
-        searchableWords('${source['title']}'),
-        ...searchableWords(SongContent.fromSongMap(source).text).split(' ').take(3),
-      ],
-      'a', 'zie', '1', '3',
-      for(final source in sources)
-        for(final ref in (source['add_pers'] as List?) ?? const [])
-          if(ref case {'person': {'name': final String name}}) searchableWords(name),
-    }.where((p) => p.isNotEmpty).toList();
+    final List<String> phrases = <String>[
+      'zielona', 'ukryty', 'skal', 'watra', 'cisza', 'laka', 'gorska',
+      'zolwinski', 'cechomor', 'cma', 'zrodlo', 'shrek',
+      'plonie ogni', 'fale morskie', 'idziemy w gory', 'harcerz',
+      'ala kot', 'slek', registeredName, 'a', '1', 'nieistnieje',
+      'ostatni promien', 'rejs', 'zasepionych glow', 'tempomat',
+      'harcerski marsz', 'wieczorna warta', 'zloty szlak', 'druzynowy', 'rozgwiezdzonym',
+    ];
+
+    void putModel(Song song){
+      // Baza własnych zapisuje piosenki przez [songToJson] (`toLegacyMap`):
+      // kolumnowa wraca bez zmian (porównujemy z oryginałem), a inline wraca
+      // w postaci kolumnowej (dodatkowo sprawdzamy jej tekst i pola szukania).
+      final Song expected = song.content.body.format == SongFormat.inline
+          ? ownSongFromJson(song.id, songToJson(song))
+          : song;
+      model[song.id] = (original: song, expected: expected, fields: SongSearchFields.of(song));
+    }
 
     Future<void> check(String step) async {
-      expect(store.headers(SongPool.own).map((h) => h.id).toSet(), model.keys.toSet(), reason: step);
+      expect(store.headers(SongPool.own).map((SongHeader h) => h.id).toSet(), model.keys.toSet(), reason: step);
       expect((await db.songJsons()).keys.toSet(), model.keys.toSet(), reason: step);
       await expectIndexed(db, model.keys.toSet(), reason: step);
-      for(final phrase in phrases){
+      for(final String phrase in phrases){
         final Set<String> registered = registeredEmailsMatching(phrase);
-        final Map<String, SongSearchMatch> expected = {
-          for(final MapEntry(key: id, value: song) in model.entries)
-            if(SongSearchFields.of(song).match(phrase, registeredEmails: registered) case final match?) id: match,
+        final Map<String, SongSearchMatch> expected = <String, SongSearchMatch>{
+          for(final MapEntry<String, ({Song original, Song expected, SongSearchFields fields})>(key: String id, value: (:SongSearchFields fields, original: Song _, expected: Song _)) in model.entries)
+            if(fields.match(phrase, registeredEmails: registered) case final SongSearchMatch match) id: match,
         };
         expect(await store.search(phrase, pools: const {SongPool.own}), expected,
           reason: '$step: „$phrase”');
       }
-      for(final MapEntry(key: id, value: song) in model.entries){
+      for(final MapEntry<String, ({Song original, Song expected, SongSearchFields fields})>(key: String id, value: (:Song original, :Song expected, :SongSearchFields fields)) in model.entries){
         final Song stored = (await store.song(id))!;
-        expect(stored.sameAs(song), isTrue, reason: '$step: $id');
-        expect(stored.content.basedOnSongId, song.content.basedOnSongId, reason: '$step: $id');
+        expect(stored.sameAs(expected), isTrue, reason: '$step: $id');
+        expect(stored.content.basedOnSongId, original.content.basedOnSongId, reason: '$step: $id');
+        if(original.content.body.format == SongFormat.inline){
+          expect(stored.content.text, original.content.text, reason: '$step: $id');
+          expect(stored.content.chords, original.content.chords, reason: '$step: $id');
+          final SongSearchFields storedFields = SongSearchFields.of(stored);
+          expect(storedFields.titles, fields.titles, reason: '$step: $id');
+          expect(storedFields.creators, fields.creators, reason: '$step: $id');
+          expect(storedFields.origins, fields.origins, reason: '$step: $id');
+          expect(storedFields.text, fields.text, reason: '$step: $id');
+          expect(storedFields.contributorNames, fields.contributorNames, reason: '$step: $id');
+          expect(storedFields.contributorEmails, fields.contributorEmails, reason: '$step: $id');
+        }
       }
     }
 
@@ -200,11 +283,11 @@ void main(){
         case 0 || 1:
           final Song song = randomSong(ids[random.nextInt(ids.length)]);
           await store.save(song);
-          model[song.id] = song;
+          putModel(song);
         case 2:
-          final List<Song> songs = [for(int i = random.nextInt(4); i >= 0; i--) randomSong(ids[random.nextInt(ids.length)])];
-          await store.saveAll(songs);
-          for(final song in songs) model[song.id] = song;
+          final List<Song> batch = <Song>[for(int i = random.nextInt(4); i >= 0; i--) randomSong(ids[random.nextInt(ids.length)])];
+          await store.saveAll(batch);
+          for(final Song song in batch) putModel(song);
         default:
           final String id = ids[random.nextInt(ids.length)];
           expect(await store.delete(id), model.remove(id) != null);
@@ -214,7 +297,7 @@ void main(){
     await store.load();
     await check('po ponownym wczytaniu');
     await store.close();
-  }, timeout: const Timeout(Duration(minutes: 3)));
+  });
 
   test('nowa wersja schematu przebudowuje indeks z JSON-ów', () async {
     final String path = '${tmp.path}/own.db';
