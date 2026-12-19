@@ -103,8 +103,16 @@ void main() {
   late final List<SongDraft> book;
   late final SimilarityIndex<Song> index;
   late final Map<String, SongSimilarityProfile> profileById;
-  List<List<SongMatch<Song>>>? cachedMatches;
-  int allMatchesMs = 0;
+  // Trafienia każdej piosenki (jako szkic po imporcie) w pełnym indeksie —
+  // liczone raz przy pierwszym użyciu i współdzielone między testem ponownego
+  // importu a strażnikiem tła.
+  late final ({List<List<SongMatch<Song>>> hits, int elapsedMs}) allMatches = () {
+    final Stopwatch sw = Stopwatch()..start();
+    final List<List<SongMatch<Song>>> hits = <List<SongMatch<Song>>>[
+      for (int i = 0; i < book.length; i++) index.matches(profileOf(book[i])),
+    ];
+    return (hits: hits, elapsedMs: sw.elapsedMilliseconds);
+  }();
 
   setUpAll(() async {
     final List<Song> allSongs = await publishedSongs();
@@ -118,18 +126,6 @@ void main() {
     };
   });
 
-  /// Trafienia każdej piosenki (jako szkic po imporcie) w pełnym indeksie —
-  /// liczone raz i współdzielone między testem ponownego importu a strażnikiem tła.
-  List<List<SongMatch<Song>>> allMatches() {
-    if (cachedMatches != null) return cachedMatches!;
-    final Stopwatch sw = Stopwatch()..start();
-    cachedMatches = <List<SongMatch<Song>>>[
-      for (int i = 0; i < book.length; i++) index.matches(profileOf(book[i])),
-    ];
-    allMatchesMs = sw.elapsedMilliseconds;
-    return cachedMatches!;
-  }
-
   MatchLevel? between(String a, String b) =>
       levelOf(compare(profileById[a]!, profileById[b]!));
 
@@ -137,7 +133,7 @@ void main() {
     'ponowny import: każda piosenka znajduje w śpiewniku siebie, bez różnic',
     () {
       // Każda piosenka śpiewnika jako szkic (inne obiekty [SongDraft], ta sama treść).
-      final List<List<SongMatch<Song>>> hits = allMatches();
+      final List<List<SongMatch<Song>>> hits = allMatches.hits;
       final List<String> notFound = <String>[
         for (int i = 0; i < book.length; i++)
           if (hits[i].firstOrNull case final SongMatch<Song>? best
@@ -181,7 +177,7 @@ void main() {
     // mechanizm zaczął łączyć przypadkowe pary. Przy przyroście śpiewnika
     // trzeba ją przejrzeć i przestawić.
     final Map<MatchLevel, Set<String>> pairs = <MatchLevel, Set<String>>{};
-    final List<List<SongMatch<Song>>> hits = allMatches();
+    final List<List<SongMatch<Song>>> hits = allMatches.hits;
     for (int i = 0; i < index.length; i++) {
       final Song song = index.songs[i];
       for (final SongMatch<Song> m in hits[i]) {
@@ -196,7 +192,7 @@ void main() {
     };
     // ignore: avoid_print
     print(
-      'pary w śpiewniku: $counts ($allMatchesMs ms na ${index.length} zapytań)',
+      'pary w śpiewniku: $counts (${allMatches.elapsedMs} ms na ${index.length} zapytań)',
     );
     final int sameSong = MatchLevel.values
         .where((MatchLevel l) => l.isSameSong)
@@ -204,7 +200,7 @@ void main() {
     final int byContent = MatchLevel.values
         .where((MatchLevel l) => l.byContent)
         .fold<int>(0, (int a, MatchLevel l) => a + counts[l]!);
-    // Zakres pilnuje stabilności progów w pełnym śpiewniku.
+    // Stan z września 2026: 36 par tej samej piosenki, 82 połączone treścią.
     expect(sameSong, inInclusiveRange(30, 42));
     expect(byContent, inInclusiveRange(70, 95));
   });
@@ -261,19 +257,10 @@ void main() {
           json['hid_titles'] = <String>[];
           final SongSimilarityProfile probe = profileOf(fromJson('probe_$n', json));
           n++;
-          final List<SongMatch<Song>> matches = index.matches(probe);
-          SongMatch<Song>? ownMatch;
-          for (final SongMatch<Song> m in matches) {
-            if (identical(m.song, index.songs[i])) {
-              ownMatch = m;
-              break;
-            }
+          if (ok(levelOf(compare(probe, index.profiles[i])))) hits++;
+          if (identical(index.matches(probe).firstOrNull?.song, index.songs[i])) {
+            first++;
           }
-          final MatchLevel? ownLevel = ownMatch != null
-              ? ownMatch.level
-              : levelOf(compare(probe, index.profiles[i]));
-          if (ok(ownLevel)) hits++;
-          if (identical(matches.firstOrNull?.song, index.songs[i])) first++;
         }
         // ignore: avoid_print
         print(
