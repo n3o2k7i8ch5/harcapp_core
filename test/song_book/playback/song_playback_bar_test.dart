@@ -229,6 +229,16 @@ void main() {
       SongbookPlaybackController.instance.autoplayMode = AutoplayMode.next;
       await tester.pump();
       expect(shuffleButton().onTap, isNotNull);
+
+      // Podmiana piosenki na tym samym pasku przelicza kafelki (`didUpdateWidget`).
+      await tester.pumpWidget(
+        wrap(SongPlaybackBar(s, settings: TestSettings())),
+      );
+      expect(find.text('Ktoś'), findsOneWidget);
+      await tester.pumpWidget(
+        wrap(SongPlaybackBar(song('o!_y', yt: 'xyz'), settings: TestSettings())),
+      );
+      expect(find.text('YouTube'), findsOneWidget);
     });
   });
 
