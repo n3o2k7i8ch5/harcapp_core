@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/scheduler.dart';
 import 'package:flutter/widgets.dart';
 import 'package:harcapp_core/comm_widgets/pinch_detector.dart';
 import 'package:harcapp_core/values/dimen.dart';
@@ -12,8 +13,9 @@ import '../providers.dart';
 /// tylko nad [SongTextPinchArea] (tekst i chwyty) w [builder] — nie nad
 /// nagłówkiem, paskiem rozmiaru ani przyciskami. Rozmiar zmienia się co
 /// klatkę ([TextSizeProvider] z drzewa, nad tym widżetem), tak żeby litera
-/// pod ruchomym palcem została pod nim; przy szczypaniu nic pod palcami się
-/// nie przewija ([PinchDetector]).
+/// pod ruchomym palcem została pod nim, a linia między palcami — między nimi
+/// (przewinięcie [scrollPosition]); przy szczypaniu nic pod palcami się nie
+/// przewija ([PinchDetector]).
 class SongTextPinch extends StatefulWidget{
 
   /// Czy rozmiar tekstu zmienia się szczypaniem. Na komputerze (także
@@ -33,6 +35,14 @@ class SongTextPinch extends StatefulWidget{
   /// szczypanie nic nie robi.
   final double? Function() textLeft;
 
+  /// Górny brzeg słów na ekranie; `null` przed ułożeniem treści. Z nim
+  /// i [scrollPosition] linia między palcami zostaje na miejscu.
+  final double? Function() textTop;
+
+  /// Pozycja przewijania, w którym leżą słowa; `null` — bez trzymania linii
+  /// w pionie.
+  final ScrollPosition? Function() scrollPosition;
+
   /// Szczypanie zmieniło rozmiar — raz, po skończonym geście.
   final VoidCallback? onSizeChanged;
 
@@ -44,6 +54,8 @@ class SongTextPinch extends StatefulWidget{
     required this.song,
     required this.chordsVisible,
     required this.textLeft,
+    required this.textTop,
+    required this.scrollPosition,
     this.onSizeChanged,
     required this.builder,
     super.key,
@@ -66,7 +78,12 @@ class _SongTextPinchState extends State<SongTextPinch>{
     final TextSizeSession? resize = TextSizeProvider.of(context).startResize(widget.song, chordsVisible: widget.chordsVisible, textScaler: MediaQuery.textScalerOf(context));
     final double? textLeft = widget.textLeft();
     if(resize == null || textLeft == null) return;
-    setState(() => _session = _PinchResizeSession(resize, textLeft: textLeft));
+    setState(() => _session = _PinchResizeSession(
+      resize,
+      textLeft: textLeft,
+      textTop: widget.textTop,
+      scroll: widget.scrollPosition(),
+    ));
   }
 
   void _onUpdate(PinchUpdateDetails details) => _session?.update(details);
@@ -147,15 +164,29 @@ class _PinchResizeSession{
   /// w trakcie stoi.
   final double textLeft;
 
+  /// Górny brzeg słów na ekranie (z ostatniego ułożenia).
+  final double? Function() textTop;
+
+  /// Przewijanie słów; `null` — bez trzymania linii w pionie.
+  final ScrollPosition? scroll;
+
   /// Rozmiar (przed zaokrągleniem) na starcie obecnej pary palców i ostatni
   /// wyliczony.
   double _baseSize;
   double _rawSize;
 
   /// Para, od której liczony jest [_baseSize].
-  int _pairIndex = 0;
+  int _pairIndex = -1;
 
-  _PinchResizeSession(this._resize, {required this.textLeft}):
+  /// Miejsce w słowach pod środkiem obecnej pary na jej starcie — od górnego
+  /// brzegu, w rozmiarach czcionki (wysokość tekstu rośnie z rozmiarem);
+  /// `null` — słów jeszcze nie ułożono.
+  double? _anchor;
+
+  /// Przewinięcie od ostatniego ułożenia — [textTop] go jeszcze nie widzi.
+  double _scrolledSinceLayout = 0;
+
+  _PinchResizeSession(this._resize, {required this.textLeft, required this.textTop, required this.scroll}):
     _baseSize = _resize.start,
     _rawSize = _resize.start;
 
@@ -166,11 +197,46 @@ class _PinchResizeSession{
     // Nowa para (trzeci palec) liczy od obecnego rozmiaru — w granicach, więc
     // bez martwej strefy po wyjściu za nie.
     if(details.pairIndex != _pairIndex){
+      if(_pairIndex >= 0) _baseSize = _rawSize.clamp(Dimen.textSizeLimit, TextSizeProvider.maxFontSize);
       _pairIndex = details.pairIndex;
-      _baseSize = _rawSize.clamp(Dimen.textSizeLimit, TextSizeProvider.maxFontSize);
+      final double? top = _textTop;
+      final double? size = _resize.current;
+      _anchor = top == null || size == null? null: (_middle(details.pairStart) - top)/size;
     }
     _rawSize = _baseSize*textScale(start: details.pairStart, now: details.pair, textLeft: textLeft);
     _resize.set(_rawSize);
+    _keepLine(_middle(details.pairStart));
+  }
+
+  static double _middle((Offset, Offset) pair) => (pair.$1.dy + pair.$2.dy)/2;
+
+  /// Górny brzeg słów teraz: z ostatniego ułożenia, po przewinięciu od niego.
+  double? get _textTop => switch(textTop()){
+    final double top => top - _scrolledSinceLayout,
+    null => null,
+  };
+
+  /// Przewija tak, żeby miejsce [_anchor] w słowach w obecnym rozmiarze stało
+  /// na wysokości [y] ekranu — tam, gdzie para palców zaczęła: przesunięcie
+  /// palców bez zmiany rozstawu niczego nie przewija.
+  void _keepLine(double y){
+    final ScrollPosition? scroll = this.scroll;
+    final double? anchor = _anchor;
+    final double? top = _textTop;
+    final double? size = _resize.current;
+    if(scroll == null || anchor == null || top == null || size == null || !scroll.hasPixels) return;
+    final double delta = top - (y - anchor*size);
+    if(delta.abs() < .5) return;
+    // Jak kółkiem myszy: w zagnieżdżonym przewijaniu (apka) przesuwa treść
+    // o tyle samo, a `jumpTo` od razu chowałby pasek nad nią.
+    final double before = scroll.pixels;
+    scroll.pointerScroll(delta);
+    _scrolledSinceLayout += switch(scroll.pixels - before){
+      // Zagnieżdżone przewijanie bywa, że przesuwa najpierw pasek nad nim.
+      0 => delta,
+      final double moved => moved,
+    };
+    SchedulerBinding.instance.addPostFrameCallback((_) => _scrolledSinceLayout = 0);
   }
 
   /// Skala tekstu z ruchu pary palców ([start] → [now]), tak żeby litera pod

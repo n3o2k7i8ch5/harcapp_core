@@ -28,6 +28,8 @@ import '../settings.dart';
 import '../displayed_song.dart';
 import '../song_rate_widgets.dart';
 import 'song_text_pinch.dart';
+import 'inline_song_text.dart';
+import 'chords_view_icon.dart';
 import 'text_size_bar.dart';
 
 part 'song_widget_template/autoscroll.dart';
@@ -272,17 +274,38 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   TextSizeProvider get textSizeProvider => _textSizeProvider!;
   late GlobalKey scrollviewKey;
   late GlobalKey contentCardsKey;
-  /// Słowa piosenki (bez chwytów i numerów linii).
-  late GlobalKey _lyricsKey;
+  /// Słowa piosenki (bez chwytów i numerów linii) w obecnym widoku. Każda
+  /// zmiana widoku dostaje nowy klucz: znikający widok przez chwilę zostaje
+  /// na ekranie (przenikanie) ze swoim, także przy szybkim przełączaniu tam
+  /// i z powrotem.
+  GlobalKey _lyricsKey = GlobalKey();
+  /// Czy [_lyricsKey] jest na słowach z chwytami nad sylabami.
+  bool? _lyricsInline;
+
+  /// [_lyricsKey] dla widoku z chwytami nad sylabami ([inline]) albo bez.
+  GlobalKey _lyricsKeyFor(bool inline){
+    if(_lyricsInline != inline){
+      if(_lyricsInline != null) _lyricsKey = GlobalKey();
+      _lyricsInline = inline;
+    }
+    return _lyricsKey;
+  }
 
   late bool tapScrolling;
 
-  /// Lewy brzeg słów na ekranie — od niego liczone jest szczypanie; `null`
-  /// przed ułożeniem treści.
-  double? get _lyricsLeft{
+  /// Lewy górny róg słów na ekranie — od niego liczone jest szczypanie;
+  /// `null` przed ułożeniem treści.
+  Offset? get _lyricsOrigin{
     final RenderObject? box = _lyricsKey.currentContext?.findRenderObject();
-    return box is RenderBox && box.hasSize? box.localToGlobal(Offset.zero).dx: null;
+    return box is RenderBox && box.hasSize? box.localToGlobal(Offset.zero): null;
   }
+
+  /// Pozycja przewijania słów tej strony (w apce kontroler bywa wspólny dla
+  /// kilku stron); `null` przed ułożeniem treści.
+  ScrollPosition? get _lyricsScrollPosition => switch(_lyricsKey.currentContext){
+    final BuildContext context => Scrollable.maybeOf(context)?.position,
+    null => null,
+  };
 
   /// Nowa treść piosenki: rozmiar tekstu od nowa — dla obecnej szerokości od
   /// razu (pasek rozmiaru pokazuje go już w tej klatce), dla innych przy ich
@@ -314,7 +337,6 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     controller.addListener(_notify);
     scrollviewKey = GlobalKey();
     contentCardsKey = GlobalKey();
-    _lyricsKey = GlobalKey();
     tapScrolling = false;
     super.initState();
   }
@@ -350,7 +372,9 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
         enabled: onMinusTap != null || onPlusTap != null,
         song: song,
         chordsVisible: showChords,
-        textLeft: () => _lyricsLeft,
+        textLeft: () => _lyricsOrigin?.dx,
+        textTop: () => _lyricsOrigin?.dy,
+        scrollPosition: () => _lyricsScrollPosition,
         onSizeChanged: () => onTextSizeChanged?.call(this.context),
         builder: (context, pinching) => NotificationListener<ScrollNotification>(
         child: CustomScrollView(
@@ -434,7 +458,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
 
                 _ButtonsWidget(this, contentCardsKey, pinching: pinching),
 
-                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, lyricsKey: _lyricsKey, key: contentCardsKey),
+                _ContentWidget(this, scrollController, contentCardsKey, scrollviewKey, key: contentCardsKey),
 
                 if(song.content.releaseDate != null)
                   Padding(

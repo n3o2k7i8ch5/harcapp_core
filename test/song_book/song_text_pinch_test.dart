@@ -316,27 +316,34 @@ void main(){
       expect(changes, 0);
     });
 
-    testWidgets('szczypanie na stronach (PageView) z długim tekstem: ani strona, ani tekst się nie przesuwają', (tester) async {
+    testWidgets('szczypanie na stronach (PageView) z długim tekstem: strona stoi, linia między palcami zostaje na miejscu', (tester) async {
       phoneView(tester);
       final PageController pages = PageController();
       addTearDown(pages.dispose);
-      await pump(tester, testSong(List.generate(120, (i) => 'Wers $i').join('\n')),
+      final String lyrics = List.generate(120, (i) => 'Wers $i').join('\n');
+      await pump(tester, testSong(lyrics),
         around: (template) => PageView(controller: pages, children: [template, const SizedBox()]),
       );
       await tester.pumpAndSettle();
-      final Offset center = tester.getCenter(find.byType(SongWidgetTemplate));
+      // Palce na środku tekstu ([twoFingers]).
+      final Offset center = pinchCenter(tester);
       final double initial = fontSize(tester);
       final ScrollPosition text = tester.state<ScrollableState>(find.descendant(
         of: find.byType(SongWidgetTemplate),
         matching: find.byType(Scrollable),
       ).first).position;
 
-      // Szczypanie z przesunięciem obu palców w lewo: ani strona, ani tekst.
+      // Miejsce w słowach na wysokości palców, w rozmiarach czcionki.
+      double lineAt(double y) => (y - tester.getRect(find.text(lyrics)).top)/fontSize(tester);
+      final double line = lineAt(center.dy);
+
+      // Szczypanie z przesunięciem obu palców w lewo: strona stoi, tekst
+      // przewija się tylko tyle, żeby linia między palcami została.
       final (a, b) = await twoFingers(tester, half: 40);
       await spread(tester, a, b, 3, half: 40, shift: const Offset(-60, 0));
       expect(fontSize(tester), greaterThan(initial));
       expect(pages.page, 0);
-      expect(text.pixels, 0);
+      expect(lineAt(center.dy), moreOrLessEquals(line, epsilon: .05));
 
       // Oba palce w górę bez zmiany rozstawu: ani rozmiar, ani tekst.
       final double size = fontSize(tester);

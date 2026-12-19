@@ -110,6 +110,25 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     ),
 
     _ButtonData(
+        name: 'Widok chwytów',
+        iconWidget: (_, _, _) => Consumer<ChordsViewProvider>(
+          builder: (_, prov, _) => ChordsViewIcon(prov.view, size: Dimen.iconSize),
+        ),
+        onPressed: (context, _, _){
+          final ChordsViewProvider prov = ChordsViewProvider.of(context);
+          prov.view = switch(prov.view){
+            ChordsView.inline => ChordsView.column,
+            ChordsView.column => ChordsView.inline,
+          };
+        },
+        // Tylko gdy widać chwyty — bez nich oba widoki są takie same.
+        show: (context, songWidget, _) =>
+            Provider.of<ShowChordsProvider>(context).showChords &&
+            songWidget.song.content.hasChords &&
+            songWidget.song.content.inlineParts != null,
+    ),
+
+    _ButtonData(
         name: 'Albumy',
         iconData: MdiIcons.bookmarkOutline,
         onPressed: (_, songWidget, _) => songWidget.onAlbumsTap?.call(),

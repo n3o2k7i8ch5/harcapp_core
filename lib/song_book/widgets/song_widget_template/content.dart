@@ -2,6 +2,24 @@ part of '../song_widget_template.dart';
 
 class _ContentWidget extends StatelessWidget{
 
+  /// Przejście między widokami chwytów (nad sylabami ↔ w kolumnie obok).
+  static const Duration _viewSwitchDuration = Duration(milliseconds: 300);
+
+  /// O ile przesuwa się widok w trakcie przejścia.
+  static const double _viewSwitchShift = 32;
+
+  /// Przejście widoku [child] ([animation] od 0 do 1 dla wchodzącego,
+  /// od 1 do 0 dla wychodzącego): wchodzący ([incoming]) zjeżdża z góry na
+  /// swoje miejsce, wychodzący — ze swojego miejsca w dół; oba przenikają.
+  static Widget _viewSwitchTransition(Widget child, Animation<double> animation, {required bool incoming}) => AnimatedBuilder(
+    animation: animation,
+    child: child,
+    builder: (context, child) => Transform.translate(
+      offset: Offset(0, (incoming? -1: 1)*(1 - animation.value)*_viewSwitchShift),
+      child: Opacity(opacity: animation.value, child: child),
+    ),
+  );
+
   static const double vertMargVal = SimpleButton.defMargVal;
   static const double vertPaddVal = SimpleButton.defPaddVal;
 
@@ -9,8 +27,6 @@ class _ContentWidget extends StatelessWidget{
   final ScrollController scrollController;
   final GlobalKey contentCardsKey;
   final GlobalKey scrollviewKey;
-  /// Na słowach — od ich lewego brzegu liczone jest szczypanie.
-  final GlobalKey lyricsKey;
 
   DisplayedSong get song => parent.song;
   SongBookSettingsTemplate get settings => parent.settings;
@@ -19,7 +35,7 @@ class _ContentWidget extends StatelessWidget{
   String get chords => song.chords;
   String get lineNum => song.content.lineNumStr;
 
-  const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {required this.lyricsKey, Key? key}):super(key: key);
+  const _ContentWidget(this.parent, this.scrollController, this.contentCardsKey, this.scrollviewKey, {Key? key}):super(key: key);
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
@@ -29,15 +45,23 @@ class _ContentWidget extends StatelessWidget{
             return Consumer3<TextSizeProvider, ShowChordsProvider, ChordsTrailingProvider>(
                 builder: (context, textSizeProv, showChordsProv, chordsTrailProv, _){
 
+                  final ChordsView chordsView = Provider.of<ChordsViewProvider>(context).view;
+                  textSizeProv.updateChordsView(song, chordsView, chordsVisible: showChordsProv.showChords);
                   textSizeProv.tryInit(
                       song, constraints.maxWidth,
                       chordsVisible: showChordsProv.showChords
                   );
 
+                  // Format `inline` z chwytami: chwyty nad sylabami, w tekście,
+                  // bez osobnej kolumny (chyba że wybrany widok z kolumną).
+                  final bool inlineChords = showChordsProv.showChords && chordsView == ChordsView.inline && song.content.inlineParts != null;
+                  // Na słowach — od ich lewego brzegu liczone jest szczypanie.
+                  final GlobalKey lyricsKey = parent._lyricsKeyFor(inlineChords);
+
                   Widget chordsWidget = Builder(
                       builder: (context){
 
-                        if(!showChordsProv.showChords)
+                        if(!showChordsProv.showChords || inlineChords)
                           return Container();
 
                         return SimpleButton(
@@ -57,23 +81,46 @@ class _ContentWidget extends StatelessWidget{
                       }
                   );
 
+                  final TextStyle numStyle = TextSizeProvider.songTextStyle(
+                    min(textSizeProv.value, Dimen.textSizeTiny),
+                    color: hintEnab_(context),
+                    height: textSizeProv.value<Dimen.textSizeTiny?
+                      TextSizeProvider.songLineHeight:
+                      TextSizeProvider.songLineHeight*(textSizeProv.value / Dimen.textSizeTiny),
+                  );
+
                   Widget numWidget = Text(
                     lineNum,
                     textAlign: TextAlign.end,
-                    style: TextSizeProvider.songTextStyle(
-                      min(textSizeProv.value, Dimen.textSizeTiny),
-                      color: hintEnab_(context),
-                      height: textSizeProv.value<Dimen.textSizeTiny?
-                        TextSizeProvider.songLineHeight:
-                        TextSizeProvider.songLineHeight*(textSizeProv.value / Dimen.textSizeTiny),
-                    ),
+                    style: numStyle,
                   );
 
                   bool chordsTrailing = settings.chordsTrailing;
                   // bool numTrailing = settings.chordsTrailing || !settings.showChords;
 
-                  // Szczypanie tylko nad tekstem i chwytami.
-                  return SongTextPinchArea(child: Row(
+                  return AnimatedSize(
+                    duration: _viewSwitchDuration,
+                    curve: Curves.easeInOut,
+                    alignment: Alignment.topCenter,
+                    child: AnimatedSwitcher(
+                      duration: _viewSwitchDuration,
+                      switchInCurve: Curves.easeOut,
+                      switchOutCurve: Curves.easeIn,
+                      // Stary widok zjeżdża w dół i znika, nowy wjeżdża z góry.
+                      transitionBuilder: (child, animation) => _viewSwitchTransition(
+                        child,
+                        animation,
+                        incoming: child.key == ObjectKey(lyricsKey),
+                      ),
+                      // Oba widoki od góry, nie wyśrodkowane, w czasie przenikania.
+                      layoutBuilder: (current, previous) => Stack(
+                        alignment: Alignment.topCenter,
+                        children: [...previous, if(current != null) current],
+                      ),
+                      child: KeyedSubtree(
+                        key: ObjectKey(lyricsKey),
+                        // Szczypanie tylko nad tekstem i chwytami.
+                        child: SongTextPinchArea(child: Row(
                     mainAxisSize: MainAxisSize.max,
                     children: <Widget>[
 
@@ -83,7 +130,23 @@ class _ContentWidget extends StatelessWidget{
                         child: SimpleButton(
                             margin: EdgeInsets.all(SimpleButton.defMargVal),
                             padding: EdgeInsets.all(SimpleButton.defPaddVal),
-                            child: Row(
+                            child: inlineChords?
+                            Consumer<ChordShiftProvider>(
+                              builder: (context, _, __) => InlineSongText(
+                                song.content,
+                                song.state.chordShift,
+                                key: lyricsKey,
+                                textStyle: TextSizeProvider.songTextStyle(
+                                  textSizeProv.value,
+                                  color: textEnab_(context),
+                                ),
+                                numStyle: numStyle,
+                                lighterColor: Color.lerp(textEnab_(context), hintEnab_(context), .55)!,
+                                onChordsTap: parent._chordTapTransposes? () => parent._transposeBy(context, 1): null,
+                                onChordsLongPress: parent._chordTapTransposes? () => parent._transposeBy(context, -1): null,
+                              ),
+                            ):
+                            Row(
                               mainAxisSize: MainAxisSize.max,
                               children: <Widget>[
                                 Expanded(
@@ -144,7 +207,10 @@ class _ContentWidget extends StatelessWidget{
                       if(chordsTrailing) chordsWidget
 
                     ],
-                  ));
+                  )),
+                      ),
+                    ),
+                  );
                 }
             );
           }));

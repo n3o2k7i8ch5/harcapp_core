@@ -7,6 +7,7 @@ import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:harcapp_core/song_book/settings.dart';
 import 'package:harcapp_core/song_book/displayed_song.dart';
+import 'package:harcapp_core/song_book/widgets/inline_song_layout.dart';
 import 'package:provider/provider.dart';
 
 class HarcAppSongBook extends StatelessWidget{
@@ -23,6 +24,7 @@ class HarcAppSongBook extends StatelessWidget{
       ChangeNotifierProvider(create: (context) => ChordsTrailingProvider(settings)),
       ChangeNotifierProvider(create: (context) => ChordsDrawTypeProvider(settings)),
       ChangeNotifierProvider(create: (context) => ChordsDrawShowProvider(settings)),
+      ChangeNotifierProvider(create: (context) => ChordsViewProvider(settings)),
     ],
     builder: (context, _) => this.child,
   );
@@ -99,6 +101,22 @@ class ChordsDrawShowProvider extends ChangeNotifier{
   }
 }
 
+/// [SongBookSettingsTemplate.chordsView]: widok chwytów piosenek w formacie
+/// `inline`.
+class ChordsViewProvider extends ChangeNotifier{
+
+  static ChordsViewProvider of(BuildContext context) => Provider.of<ChordsViewProvider>(context, listen: false);
+
+  SongBookSettingsTemplate settings;
+  ChordsViewProvider(this.settings);
+
+  ChordsView get view => settings.chordsView;
+  set view(ChordsView value){
+    settings.chordsView = value;
+    notifyListeners();
+  }
+}
+
 class TextSizeProvider extends ChangeNotifier{
 
   static TextSizeProvider of(BuildContext context) => Provider.of<TextSizeProvider>(context, listen: false);
@@ -141,6 +159,27 @@ class TextSizeProvider extends ChangeNotifier{
 
   double get maxWidth => _maxWidth;
 
+  /// Widok chwytów piosenek `inline` ([ChordsViewProvider]) — od niego
+  /// zależy, co ma się zmieścić.
+  ChordsView get chordsView => _chordsView;
+  ChordsView _chordsView = ChordsView.inline;
+
+  /// Nowy widok chwytów [view]. Piosenka `inline` ([song]) mieści się wtedy
+  /// inaczej: rozmiar dla obecnej szerokości od nowa — od wybranego ręcznie,
+  /// więc po powrocie do poprzedniego widoku wraca i on; dla innych szerokości
+  /// przy ich ułożeniu. Bez powiadomienia — do wołania w trakcie budowania,
+  /// przed [tryInit].
+  void updateChordsView(DisplayedSong song, ChordsView view, {required bool chordsVisible}){
+    if(view == _chordsView) return;
+    _chordsView = view;
+    if(song.content.inlineParts == null || _value.isEmpty) return;
+    final double? wanted = _wantedValue[_maxWidth];
+    forgetSizes();
+    if(wanted == null) return;
+    _value[_maxWidth] = calculate(_maxWidth, _textScaler, song, chordsVisible: chordsVisible, initSize: wanted);
+    _wantedValue[_maxWidth] = wanted;
+  }
+
   TextSizeProvider(TextScaler textScaler, {bool cacheSizes = true}){
     _value = {};
     _wantedValue = {};
@@ -169,13 +208,13 @@ class TextSizeProvider extends ChangeNotifier{
   /// Przycisk `+`. Wybrany rozmiar zapamiętuje, żeby [recalculate] (np. po
   /// transpozycji) od niego startował.
   bool up(DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
-    double scaleFactor = TextSizeProvider.fits(
+    double scaleFactor = fitsSong(
         _maxWidth,
         textScaler ?? _textScaler,
-        song.content.text,
-        chordsVisible?song.chords:null,
-        song.content.lineNumStr,
-        _value[_maxWidth]! + fontSizeStep);
+        song,
+        _value[_maxWidth]! + fontSizeStep,
+        chordsVisible: chordsVisible,
+        chordsView: chordsView);
 
     bool changedSize = true;
     if(scaleFactor == 1){
@@ -214,8 +253,42 @@ class TextSizeProvider extends ChangeNotifier{
   }
 
   double calculate(double maxWidth, TextScaler textScaler, DisplayedSong song, {required bool chordsVisible, double initSize=defFontSize}){
-    double scale = fits(maxWidth, textScaler, song.content.text, chordsVisible?song.chords:null, song.content.lineNumStr, initSize);
+    double scale = fitsSong(maxWidth, textScaler, song, initSize, chordsVisible: chordsVisible, chordsView: chordsView);
     return scale*initSize;
+  }
+
+  /// [fits] dla piosenki [song] ([_songWraps]).
+  static double fitsSong(double maxWidth, TextScaler textScaler, DisplayedSong song, double fontSize, {required bool chordsVisible, required ChordsView chordsView}) =>
+      _fitScale(fontSize, (size) => _songWraps(maxWidth, textScaler, song, size, chordsVisible: chordsVisible, chordsView: chordsView));
+
+  /// Ułamek [fontSize], w którym tekst się mieści ([wrapsAt] — czy się
+  /// zawija): w dół co [fontSizeStep], nie poniżej [Dimen.textSizeLimit].
+  static double _fitScale(double fontSize, bool Function(double size) wrapsAt){
+    if(!wrapsAt(fontSize)) return 1;
+    double size = fontSize;
+    while(size - fontSizeStep >= Dimen.textSizeLimit && wrapsAt(size)) size -= fontSizeStep;
+    return size / fontSize;
+  }
+
+  /// Czy piosenka [song] w rozmiarze [fontSize] nie mieści się na szerokość
+  /// [maxWidth]. W formacie `inline` z chwytami nad tekstem
+  /// ([ChordsView.inline]) chwyty stoją nad sylabami ([InlineSongLayout]), więc
+  /// mieści się najszersza linia razem z chwytami; inaczej — tekst obok
+  /// kolumny chwytów ([_lyricsWrap]).
+  static bool _songWraps(double maxWidth, TextScaler textScaler, DisplayedSong song, double fontSize, {required bool chordsVisible, required ChordsView chordsView}){
+    if(!chordsVisible || chordsView != ChordsView.inline || song.content.inlineParts == null)
+      return _lyricsWrap(
+        maxWidth: maxWidth,
+        textScaler: textScaler,
+        text: song.content.text,
+        chords: chordsVisible? song.chords: null,
+        nums: song.content.lineNumStr,
+        fontSize: fontSize,
+      );
+
+    final double width = InlineSongLayout.of(song.content, song.state.chordShift, songTextStyle(fontSize), textScaler).width;
+    // 1 px: zaokrąglenie TextPainter vs Text.
+    return width > maxWidth - _buttonHPad(true) - _numsWidth(song.content.lineNumStr, fontSize, textScaler) - 1;
   }
 
   /// Liczy od szerokości kolumny z [tryInit], nie od szerokości ekranu.
@@ -244,6 +317,10 @@ class TextSizeProvider extends ChangeNotifier{
     return width;
   }
 
+  /// Szerokość kolumny numerów linii [nums] przy tekście w rozmiarze [fontSize].
+  static double _numsWidth(String nums, double fontSize, TextScaler textScaler) =>
+      _unconstrainedWidth(nums, songTextStyle(min(fontSize, Dimen.textSizeTiny)), textScaler);
+
   static bool _wraps(String text, TextStyle style, TextScaler textScaler, double maxWidth) {
     if (text.isEmpty) return false;
     if (maxWidth <= 0) return true;
@@ -265,11 +342,7 @@ class TextSizeProvider extends ChangeNotifier{
   }) {
     final style = songTextStyle(fontSize);
     final chordsWidth = chords == null ? 0.0 : _unconstrainedWidth(chords, style, textScaler);
-    final numsWidth = _unconstrainedWidth(
-      nums,
-      songTextStyle(min(fontSize, Dimen.textSizeTiny)),
-      textScaler,
-    );
+    final numsWidth = _numsWidth(nums, fontSize, textScaler);
     // 1 px: zaokrąglenie TextPainter vs Text.
     final lyricsMax = maxWidth
         - (horizontalPadding ?? _buttonHPad(true) + _buttonHPad(chords != null))
@@ -279,25 +352,20 @@ class TextSizeProvider extends ChangeNotifier{
     return _wraps(text, style, textScaler, lyricsMax);
   }
 
-  /// [horizontalPadding] is all the room around and between the words and the
-  /// chords; by default that of the song book's page.
-  static double fits(double maxWidth, TextScaler textScaler, String text, String? chords, String nums, double fontSize, {double? horizontalPadding}){
-    bool wrapsAt(double size) => _lyricsWrap(
-      maxWidth: maxWidth,
-      textScaler: textScaler,
-      text: text,
-      chords: chords,
-      nums: nums,
-      fontSize: size,
-      horizontalPadding: horizontalPadding,
-    );
-    if (!wrapsAt(fontSize)) return 1;
-
-    double size = fontSize;
-    while (size - fontSizeStep >= Dimen.textSizeLimit && wrapsAt(size)) size -= fontSizeStep;
-
-    return size / fontSize;
-  }
+  /// Ułamek [fontSize], w którym tekst [text] z kolumną chwytów [chords]
+  /// i numerów [nums] mieści się na szerokość [maxWidth].
+  /// [horizontalPadding] — całe miejsce wokół i między słowami a chwytami;
+  /// domyślnie jak na stronie śpiewnika.
+  static double fits(double maxWidth, TextScaler textScaler, String text, String? chords, String nums, double fontSize, {double? horizontalPadding}) =>
+      _fitScale(fontSize, (size) => _lyricsWrap(
+        maxWidth: maxWidth,
+        textScaler: textScaler,
+        text: text,
+        chords: chords,
+        nums: nums,
+        fontSize: size,
+        horizontalPadding: horizontalPadding,
+      ));
 
 
 }
@@ -329,6 +397,9 @@ class TextSizeSession{
   TextSizeSession._(this._provider, this._song, this.start, this._chordsVisible, this._textScaler){
     _restart(start);
   }
+
+  /// Rozmiar teraz; `null`, gdy go zapomniano (zmiana z zewnątrz).
+  double? get current => _provider.currentValue;
 
   /// Czy rozmiar jest inny niż na starcie gestu.
   bool get changed{
@@ -374,13 +445,10 @@ class TextSizeSession{
     return min(target, _fitted);
   }
 
-  bool _wrapsAt(double fontSize) => TextSizeProvider._lyricsWrap(
-    maxWidth: _maxWidth,
-    textScaler: _textScaler,
-    text: _song.content.text,
-    chords: _chordsVisible? _song.chords: null,
-    nums: _song.content.lineNumStr,
-    fontSize: fontSize,
+  bool _wrapsAt(double fontSize) => TextSizeProvider._songWraps(
+    _maxWidth, _textScaler, _song, fontSize,
+    chordsVisible: _chordsVisible,
+    chordsView: _provider.chordsView,
   );
 
 }
