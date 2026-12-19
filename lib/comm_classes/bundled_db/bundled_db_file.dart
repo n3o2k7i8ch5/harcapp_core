@@ -46,7 +46,7 @@ class BundledDbFile{
   Future<bool> isUpToDate(Future<void> Function(String path) build) async {
     final Directory tmp = Directory.systemTemp.createTempSync('bundled_db_');
     try {
-      return isAt(await _buildWithVersion(build, '${tmp.path}/db'));
+      return isAt(await _buildWithVersion(build, '${tmp.path}/db', finalize: false));
     } finally {
       tmp.deleteSync(recursive: true);
     }
@@ -105,18 +105,21 @@ class BundledDbFile{
     return sha256.convert(utf8.encode(content.toString())).toString().substring(0, 16);
   }
 
-  /// [build] do [path], potem wersja z zawartości wpisana do bazy i VACUUM.
-  Future<String> _buildWithVersion(Future<void> Function(String path) build, String path) async {
+  /// [build] do [path], potem wersja z zawartości; gdy [finalize] (zapis
+  /// pliku docelowego), wpisuje wersję do bazy i wykonuje VACUUM.
+  Future<String> _buildWithVersion(Future<void> Function(String path) build, String path, {bool finalize = true}) async {
     final File file = File(path);
     if(file.existsSync()) file.deleteSync();
     file.parent.createSync(recursive: true);
     try {
       await build(path);
-      final Database db = sqlite3.open(path);
+      final Database db = sqlite3.open(path, mode: finalize? OpenMode.readWrite: OpenMode.readOnly);
       try {
         final String version = contentVersionOf(db, infoTable: infoTable);
-        db.execute('INSERT OR REPLACE INTO "$infoTable" (key, value) VALUES (?, ?)', [versionKey, version]);
-        db.execute('VACUUM');
+        if(finalize){
+          db.execute('INSERT OR REPLACE INTO "$infoTable" (key, value) VALUES (?, ?)', [versionKey, version]);
+          db.execute('VACUUM');
+        }
         return version;
       } finally {
         db.close();

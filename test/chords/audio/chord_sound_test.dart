@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/services.dart';
@@ -12,26 +13,26 @@ import 'package:harcapp_core/chords/model/chord_voicing.dart';
 import 'package:harcapp_core/chords/model/instrument.dart';
 import 'package:harcapp_core/chords/model/strum_plan.dart';
 
-/// The prefix of this package's assets in the bundle of an app that uses it.
+/// Prefiks zasobów tej paczki w paczce aplikacji, która z niej korzysta.
 const String package = 'packages/harcapp_core/';
 
 Iterable<(Chord, InstrumentType)> allChords() sync* {
-  for (final list in GChord.chordDrawableMap.values)
-    for (final c in list) yield (c, InstrumentType.GUITAR);
-  for (final c in UChord.chordDrawableMap.values)
+  for (final List<GChord> list in GChord.chordDrawableMap.values)
+    for (final GChord c in list) yield (c, InstrumentType.GUITAR);
+  for (final UChord c in UChord.chordDrawableMap.values)
     yield (c, InstrumentType.UKULELE);
-  for (final c in MChord.chordDrawableMap.values)
+  for (final MChord c in MChord.chordDrawableMap.values)
     yield (c, InstrumentType.MANDOLIN);
 }
 
 ChordVoicing guitar(Chord c) =>
     ChordVoicing.fromChord(c, InstrumentType.GUITAR);
 
-/// The recording of each string that sounds in [c] on [type].
+/// Nagranie każdej brzmiącej struny w chwycie [c] na instrumencie [type].
 Iterable<(int, String)> recordings(Chord c, InstrumentType type) sync* {
-  final v = ChordVoicing.fromChord(c, type);
+  final ChordVoicing v = ChordVoicing.fromChord(c, type);
   for (int s = 0; s < v.stringCount; s++) {
-    final midi = v.midi(s);
+    final int? midi = v.midi(s);
     if (midi != null) yield (midi, recordingOf(type, midi).asset);
   }
 }
@@ -39,127 +40,134 @@ Iterable<(int, String)> recordings(Chord c, InstrumentType type) sync* {
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('strum plan', () {
-    final d = guitar(GChord.chordDrawableMap['D']![0]); // xx0232
-    final down = strumPlan(d, StrumStyle.down);
-    expect(down.map((n) => n.string), [2, 3, 4, 5]);
-    // The pick crosses the two muted strings before the first that sounds.
+  test('plan bicia: w dół, arpeggio i w górę', () {
+    final ChordVoicing d = guitar(GChord.chordDrawableMap['D']![0]); // xx0232
+    final List<StrumNote> down = strumPlan(d, StrumStyle.down);
+    expect(down.map((StrumNote n) => n.string), <int>[2, 3, 4, 5]);
+    // Kostka mija dwie tłumione struny przed pierwszą brzmiącą.
     expect(down.first.at, greaterThan(Duration.zero));
     for (int i = 1; i < down.length; i++)
       expect(down[i].at, greaterThan(down[i - 1].at));
 
-    final picked = strumPlan(d, StrumStyle.arpeggio);
+    final List<StrumNote> picked = strumPlan(d, StrumStyle.arpeggio);
     expect(picked.first.at, Duration.zero);
     expect(picked.last.at, greaterThan(const Duration(milliseconds: 500)));
 
-    // Back up: treble first, the muted bass strings last, so no wait.
-    final up = strumPlan(d, StrumStyle.up);
-    expect(up.map((n) => n.string), [5, 4, 3, 2]);
+    // W górę: najpierw wiolinowe, tłumione basy na końcu — bez opóźnienia na starcie.
+    final List<StrumNote> up = strumPlan(d, StrumStyle.up);
+    expect(up.map((StrumNote n) => n.string), <int>[5, 4, 3, 2]);
     expect(up.first.at, Duration.zero);
     expect(up.last.at, lessThan(down.last.at));
   });
 
-  test('strum plan is repeatable and in range', () {
-    final d = guitar(GChord.chordDrawableMap['D']![0]);
-    for (final style in StrumStyle.values) {
-      final a = strumPlan(d, style, seed: 3), b = strumPlan(d, style, seed: 3);
+  test('plan bicia jest powtarzalny, a siła uderzeń mieści się w zakresie', () {
+    final ChordVoicing d = guitar(GChord.chordDrawableMap['D']![0]);
+    for (final StrumStyle style in StrumStyle.values) {
+      final List<StrumNote> a = strumPlan(d, style, seed: 3);
+      final List<StrumNote> b = strumPlan(d, style, seed: 3);
       expect(
-        [for (final n in a) (n.string, n.at, n.velocity)],
-        [for (final n in b) (n.string, n.at, n.velocity)],
+        <(int, Duration, double)>[for (final StrumNote n in a) (n.string, n.at, n.velocity)],
+        <(int, Duration, double)>[for (final StrumNote n in b) (n.string, n.at, n.velocity)],
       );
-      for (final n in a) expect(n.velocity, inInclusiveRange(0, 1));
+      for (final StrumNote n in a) expect(n.velocity, inInclusiveRange(0, 1));
     }
-    // Picking string by string skips a muted string without a gap.
-    final picked = strumPlan(d, StrumStyle.arpeggio);
+    // Arpeggio struna po strunie omija tłumioną bez przerwy.
+    final List<StrumNote> picked = strumPlan(d, StrumStyle.arpeggio);
     expect(
       picked[1].at - picked[0].at,
       lessThan(const Duration(milliseconds: 300)),
     );
   });
 
-  test('every sound has a file', () {
-    for (final (c, type) in allChords())
-      for (final (midi, asset) in recordings(c, type)) {
+  test('każdy dźwięk ma plik na dysku i wczytuje się z zasobów paczki', () async {
+    final Set<String> assets = <String>{};
+    for (final (Chord c, InstrumentType type) in allChords()) {
+      for (final (int midi, String asset) in recordings(c, type)) {
         expect(asset, startsWith(package), reason: '${c.name} $midi');
-        expect(
-          File(asset.substring(package.length)).existsSync(),
-          isTrue,
-          reason: '${c.name} $midi',
-        );
+        assets.add(asset);
       }
-  });
-
-  test('every sound loads from the bundle by its name', () async {
-    // Only what the pubspec declares is in the bundle.
-    final assets = {
-      for (final (c, type) in allChords())
-        for (final (_, asset) in recordings(c, type)) asset,
-    };
-    for (final asset in assets)
+    }
+    expect(assets, isNotEmpty);
+    for (final String asset in assets) {
+      expect(
+        File(asset.substring(package.length)).existsSync(),
+        isTrue,
+        reason: asset,
+      );
+    }
+    // W paczce dostępne jest tylko to, co deklaruje pubspec.
+    for (final String asset in assets) {
       expect(
         (await rootBundle.load(asset)).lengthInBytes,
         isPositive,
         reason: asset,
       );
+    }
   });
 
-  test('a mandolin string sounds twice, a hair apart', () {
-    final c = ChordVoicing.fromChord(
+  test('struna mandoliny brzmi podwójnie, z minimalnym przesunięciem', () {
+    final ChordVoicing c = ChordVoicing.fromChord(
       MChord.chordDrawableMap['C']!,
       InstrumentType.MANDOLIN,
     );
-    final single = strumScore(guitar(GChord.chordDrawableMap['C']![0]),
-        StrumStyle.down);
-    final doubled = strumScore(c, StrumStyle.down);
+    final ChordScore single = strumScore(
+      guitar(GChord.chordDrawableMap['C']![0]),
+      StrumStyle.down,
+    );
+    final ChordScore doubled = strumScore(c, StrumStyle.down);
     expect(single.notes.length, single.hits.length);
     expect(doubled.notes.length, 2 * doubled.hits.length);
-    final (first, second) = (doubled.notes[0], doubled.notes[1]);
+    final (ScoreNote first, ScoreNote second) = (
+      doubled.notes[0],
+      doubled.notes[1],
+    );
     expect(first.asset, second.asset);
     expect(second.at - first.at, const Duration(milliseconds: 3));
     expect(first.speed, greaterThan(second.speed));
   });
 
-  test('a progression strums each chord a step apart and rings out', () {
-    final c = guitar(GChord.chordDrawableMap['C']![0]);
-    final g = guitar(GChord.chordDrawableMap['G']![0]);
-    const step = Duration(seconds: 1);
-    final score = progressionScore([c, g, c], step);
-    expect(score.chordStarts, [Duration.zero, step, step * 2]);
+  test('progresja uderza kolejne chwyty co krok i pozwala im wybrzmieć', () {
+    final ChordVoicing c = guitar(GChord.chordDrawableMap['C']![0]);
+    final ChordVoicing g = guitar(GChord.chordDrawableMap['G']![0]);
+    const Duration step = Duration(seconds: 1);
+    final ChordScore score = progressionScore(<ChordVoicing>[c, g, c], step);
+    expect(score.chordStarts, <Duration>[Duration.zero, step, step * 2]);
     expect(score.end, greaterThan(step * 2));
-    // A chord rings until the next one; the last one longer.
-    final firstChord = score.notes.first;
+    // Chwyt wybrzmiewa do kolejnego, a ostatni dłużej.
+    final ScoreNote firstChord = score.notes.first;
     expect(firstChord.at + firstChord.length!, step);
-    final last = score.notes.last;
+    final ScoreNote last = score.notes.last;
     expect(last.at + last.length!, score.end);
     expect(
-      score.hits.map((h) => h.$2.voicing).toSet(),
-      {c, g},
+      score.hits.map(((Duration, StringHit) h) => h.$2.voicing).toSet(),
+      <ChordVoicing>{c, g},
     );
   });
 
-  testWidgets('a strum cuts a progression off, and every hit is told', (
-    tester,
+  testWidgets('bicie przerywa progresję, a każde uderzenie struny jest zgłaszane', (
+    WidgetTester tester,
   ) async {
-    final sound = ChordSound(SamplePlayer(FakeAudioEngine()));
-    final c = guitar(GChord.chordDrawableMap['C']![0]);
-    final hits = <int>[];
-    final listening = sound.hits.listen((h) => hits.add(h.string));
-    final chords = <int>[];
-    final progression = sound.playProgression(
-      [c, c],
+    final ChordSound sound = ChordSound(SamplePlayer(FakeAudioEngine()));
+    final ChordVoicing c = guitar(GChord.chordDrawableMap['C']![0]);
+    final List<int> hits = <int>[];
+    final StreamSubscription<StringHit> listening =
+        sound.hits.listen((StringHit h) => hits.add(h.string));
+    final List<int> chords = <int>[];
+    final Playback progression = sound.playProgression(
+      <ChordVoicing>[c, c],
       step: const Duration(seconds: 1),
       onChord: chords.add,
     );
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 500));
-    expect(chords, [0]);
-    // x32010: the five strings that sound, bass first.
-    expect(hits, [1, 2, 3, 4, 5]);
+    expect(chords, <int>[0]);
+    // x32010: pięć brzmiących strun, od basów.
+    expect(hits, <int>[1, 2, 3, 4, 5]);
 
-    final strum = sound.strum(c, StrumStyle.down);
+    final Playback strum = sound.strum(c, StrumStyle.down);
     expect(await progression.done, isA<PlaybackCutOff>());
     await tester.pump(const Duration(seconds: 3));
-    expect(chords, [0]);
+    expect(chords, <int>[0]);
     expect(await strum.done, isA<PlaybackFinished>());
     listening.cancel();
   });

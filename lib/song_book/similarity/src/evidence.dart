@@ -211,24 +211,28 @@ List<Similarity> compare(SongSimilarityProfile a, SongSimilarityProfile b) {
   final out = <Similarity>[];
   if (a.id.isNotEmpty && a.id == b.id) out.add(const SameId());
   if (a.sharesTitleWith(b)) out.add(const SameTitle());
-  if (a.text.isNotEmpty && a.text == b.text) out.add(const SameText());
+  final bool sameRawText = a.hasSameRawText(b);
+  final bool sameText = sameRawText || a.text == b.text;
+  if (sameText && a.text.isNotEmpty) out.add(const SameText());
   if (a.lines.isNotEmpty && b.lines.isNotEmpty) {
-    final aligned = alignLines(a, b);
+    final ({List<double> a, List<double> b}) aligned = alignLines(a, b);
     out.add(SharedLines._(aligned.a, aligned.b, a, b));
   }
-  if (a.chords == b.chords) out.add(SameChords(none: a.chords.isEmpty));
+  final bool sameRawChords = a.hasSameRawChords(b);
+  final bool sameChords = sameRawChords || a.chords == b.chords;
+  if (sameChords) out.add(SameChords(none: a.chords.isEmpty));
   if (a.hasChords && b.hasChords) {
-    final m = matchChordPairs(a.chordPairsSet, b.chordPairsSet);
+    final ({double similarity, int shift}) m = matchChordPairs(a.chordPairsSet, b.chordPairsSet);
     // matchChordPairs mówi, o ile przesunąć tę, żeby wyszła tamta.
-    final up = (12 - m.shift) % 12;
+    final int up = (12 - m.shift) % 12;
     out.add(ChordsMatch(m.similarity, up > 6 ? up - 12 : up));
   }
   if (a.meter.length >= 2 && b.meter.length >= 2) {
     out.add(MeterMatch(meterSimilarity(a.meter, b.meter)));
   }
   if (a.youtubeId.isNotEmpty && a.youtubeId == b.youtubeId) out.add(const SameRecording());
-  final inText = a.text == b.text && a.textLayout != b.textLayout;
-  final inChords = a.chords == b.chords && a.chordsLayout != b.chordsLayout;
+  final bool inText = !sameRawText && sameText && a.textLayout != b.textLayout;
+  final bool inChords = !sameRawChords && sameChords && a.chordsLayout != b.chordsLayout;
   if (inText || inChords) out.add(LayoutDiff(inText: inText, inChords: inChords));
   final diff = [
     for (final e in a.metadata.entries)
