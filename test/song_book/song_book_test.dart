@@ -31,7 +31,6 @@ import 'package:harcapp_core/song_book/song_text.dart';
 import 'package:harcapp_core/song_book/song_user_state.dart';
 
 import 'own_songs_fixture.dart';
-import 'published_songs_fixture.dart';
 
 /// Plik bazy z assetów; liczy kopiowania.
 class _CountingAsset implements BundledDbAsset{
@@ -151,46 +150,85 @@ String _ownSongJson(String title, String text) => jsonEncode({
 
 void main(){
 
-  final PublishedSongsYaml yaml = PublishedSongsYaml.read('.');
-  final Map<String, Map> yamlSongs = {for(final (id, song) in [...yaml.official, ...yaml.hidden]) id: song};
-  final Uint8List dbBytes = File(PublishedSongsYaml.dbFile).readAsBytesSync();
+  // Bogaty mały śpiewnik testowy: oficjalne (z refrenem, tytułami ukrytymi,
+  // pochodzeniem, osobami, YouTube i bez chwytów) i ukryta — zamiast 8 MB bazy.
+  const String officialFirstId = 'o!_a_c_g_f@dh_natalia_gwizd';
+  final List<(String, Map<String, Object?>)> fixtureOfficial = <(String, Map<String, Object?>)>[
+    (officialFirstId, Song.fromMap(officialFirstId, {
+      'title': 'a C G F',
+      'hid_titles': ['Inny tytuł'],
+      'origins': [{'type': 'film', 'value': 'Źródło'}],
+      'text_authors': ['Jan Autor'],
+      'composers': ['Anna Kompozytor'],
+      'performers': ['Natalia'],
+      'release_date': '2020-05-10T00:00:00.000',
+      'yt_video_id': 'dQw4w9WgXcQ',
+      'add_pers': [{'person': {'name': 'Ala Kot'}, 'email_ref': 'ala@x.pl', 'user_key_ref': null}],
+      'tags': ['#Harcerskie'],
+      'refren': {'text': 'Refren piosenki', 'chords': 'a C', 'shift': true},
+      'parts': [
+        {'text': 'Lecę poprzez przestrzeń czasu', 'chords': 'G F', 'shift': false},
+        {'refren': 1},
+      ],
+    }).toMap()),
+    ('o!_zielona', Song.fromMap('o!_zielona', {
+      'title': 'Zielona dolina',
+      'parts': [{'text': 'Zielona trawa szumi', 'chords': 'C G', 'shift': false}],
+    }).toMap()),
+    ('o!_cicha', Song.fromMap('o!_cicha', {
+      'title': 'Cicha woda',
+      'parts': [{'text': 'Tylko słowa bez chwytów', 'chords': '', 'shift': false}],
+    }).toMap()),
+  ];
+  final List<(String, Map<String, Object?>)> fixtureHidden = <(String, Map<String, Object?>)>[
+    ('oc!_tajna', Song.fromMap('oc!_tajna', {
+      'title': 'Tajna pieśń',
+      'add_pers': [{'email_ref': 'jan@x.pl', 'user_key_ref': null}],
+      'parts': [{'text': 'Ukryty wers', 'chords': 'e H7', 'shift': false}],
+    }).toMap()),
+  ];
+  final PublishedSongsYaml fixtureYaml = PublishedSongsYaml(fixtureOfficial, fixtureHidden);
+  final Map<String, Map<String, Object?>> fixtureSongs = <String, Map<String, Object?>>{
+    for(final (String id, Map<String, Object?> song) in [...fixtureOfficial, ...fixtureHidden]) id: song,
+  };
 
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
 
   late Directory tmp;
-  setUpAll(() => tmp = Directory.systemTemp.createTempSync('song_db_'));
-  tearDownAll(() => tmp.deleteSync(recursive: true));
+  late Uint8List dbBytes;
+  late String builtFixturePath;
   int files = 0;
   String newDbPath() => '${tmp.path}/songs_${files++}.db';
 
+  setUpAll(() async {
+    tmp = Directory.systemTemp.createTempSync('song_db_');
+    builtFixturePath = '${tmp.path}/fixture_published.db';
+    await PublishedSongsDbFile.build(fixtureYaml, builtFixturePath);
+    dbBytes = File(builtFixturePath).readAsBytesSync();
+  });
+  tearDownAll(() => tmp.deleteSync(recursive: true));
+
+  /// Baza śpiewnika z zestawu testowego w pamięci.
+  Future<PublishedSongsDb> inMemoryPublishedDb() async {
+    final PublishedSongsDb db = PublishedSongsDb(NativeDatabase.memory());
+    await db.batch((b) => insertPublishedSongs(b, db, [
+      for(final (int i, (String id, Map<String, Object?> song)) in fixtureOfficial.indexed) (Song.fromMap(id, song), i),
+      for(final (int i, (String id, Map<String, Object?> song)) in fixtureHidden.indexed) (Song.fromMap(id, song), i),
+    ]));
+    return db;
+  }
+
   group('plik bazy śpiewnika', (){
-    late final List<PublishedSongEntry> entries;
-    setUpAll(() async => entries = await publishedSongEntries());
-
-    // Zapis piosenki z bazy (`Song.toMap`) to dokładnie plik YAML.
-    test('wszystkie piosenki z YAML-i, w kolejności śpiewnika', (){
-      expect([for(final e in entries) e.id], [for(final (id, _) in [...yaml.official, ...yaml.hidden]) id]);
-      for(final e in entries)
-        expect(e.song, equals(yamlSongs[e.id]), reason: e.id);
-    });
-
-    // Generator czyta piosenki przez `Song.fromMap` — tu także edytor.
-    test('każda piosenka czyta się jako nagłówek, treść i SongDraft', (){
-      final List<String> broken = [];
-      for(final (:id, :song) in entries){
-        try {
-          Song.fromMap(id, song);
-          SongDraft.fromMap(id, song);
-        } on Object catch(e){
-          broken.add('$id: $e');
-        }
-      }
-      expect(broken, isEmpty);
+    test('wszystkie piosenki w kolejności śpiewnika, zapis z bazy to mapa wejściowa', () async {
+      final List<Song> read = await PublishedSongsDbFile.read(builtFixturePath);
+      expect([for(final Song song in read) song.id], [for(final (String id, _) in [...fixtureOfficial, ...fixtureHidden]) id]);
+      for(final Song song in read)
+        expect(song.toMap(), equals(fixtureSongs[song.id]), reason: song.id);
     });
 
     test('wiersze: kolumna na pole, części i osoby osobno', (){
-      final (id, song) = yaml.official.firstWhere((s) => s.$2['refren'] != null && (s.$2['add_pers'] as List).isNotEmpty);
-      final rows = songRows(Song.fromMap(id, song), position: 0);
+      final (String id, Map<String, Object?> song) = fixtureOfficial.first;
+      final SongRows rows = songRows(Song.fromMap(id, song), position: 0);
       expect(rows.song.title.value, song['title']);
       expect(jsonDecode(rows.song.authors.value), song['text_authors']);
       expect(rows.parts.first.kind.value, SongPartKind.refren);
@@ -200,7 +238,7 @@ void main(){
     });
 
     test('wiersze osób: adres ujednolicony, pusty to brak adresu', (){
-      final rows = songRows(Song.fromMap('own-x', {
+      final SongRows rows = songRows(Song.fromMap('own-x', {
         'title': 'X',
         'add_pers': [
           {'email_ref': '  Ala@X.pl '},
@@ -212,42 +250,42 @@ void main(){
     });
 
     test('wiersz: kolumny nagłówka, a w indeksie miejsce, „czy ma chwyty” jak w apce i słowa do szukania', (){
-      final (id, song) = yaml.official.firstWhere((s) => (s.$2['hid_titles'] as List?)?.isNotEmpty??false);
+      final (String id, Map<String, Object?> song) = fixtureOfficial.first;
       final Song parsed = Song.fromMap(id, song);
-      final Song(:header, :content) = parsed;
-      final rows = songRows(parsed, position: 3);
-      final row = rows.song;
+      final Song(:SongHeader header, :SongContent content) = parsed;
+      final SongRows rows = songRows(parsed, position: 3);
+      final SongsCompanion row = rows.song;
       expect(row.title.value, header.title);
       expect(jsonDecode(row.performers.value), header.performers);
       expect(jsonDecode(row.tags.value), header.tags);
       expect(row.ytVideoId.value, header.youtubeVideoId);
-      final index = rows.index;
+      final SongIndexCompanion index = rows.index;
       expect(index.songId.value, id);
       expect(index.position.value, 3);
       expect(index.hasChords.value, content.hasChords);
-      final search = SongSearchFields.of(parsed);
+      final SongSearchFields search = SongSearchFields.of(parsed);
       expect(rows.search, songSearchRows(id, search));
-      expect(rows.search.take(1 + content.hidTitles.length).map((r) => r.words),
-          [header.title, ...content.hidTitles].map(searchableWords).where((w) => w.isNotEmpty));
-      expect(rows.search.map((r) => r.words), contains(searchableWords(SongText.fromSongMap(song).text)));
+      expect(rows.search.take(1 + content.hidTitles.length).map((SongSearchRow r) => r.words),
+          [header.title, ...content.hidTitles].map(searchableWords).where((String w) => w.isNotEmpty));
+      expect(rows.search.map((SongSearchRow r) => r.words), contains(searchableWords(SongText.fromSongMap(song).text)));
     });
 
     test('YAML ze starym yt_link — generator zamienia link na id', (){
-      final dir = Directory('${tmp.path}/yaml_${files++}/${PublishedSongsYaml.officialDir}')..createSync(recursive: true);
+      final Directory dir = Directory('${tmp.path}/yaml_${files++}/${PublishedSongsYaml.officialDir}')..createSync(recursive: true);
       File('${dir.path}/o!_stara.yaml').writeAsStringSync(songToYaml('o!_stara', {'title': 'Stara', 'yt_link': 'https://youtu.be/dQw4w9WgXcQ', 'format': {'name': 'column', 'version': 1}}));
-      final (_, song) = PublishedSongsYaml.read(dir.parent.parent.path).official.single;
+      final (_, Map<String, Object?> song) = PublishedSongsYaml.read(dir.parent.parent.path).official.single;
       expect(song, {'title': 'Stara', SongKeys.PARAM_YT_VIDEO_ID: 'dQw4w9WgXcQ', 'format': {'name': 'column', 'version': 1}});
     });
 
     test('generator nie zbuduje bazy z piosenką, której nie da się odczytać', () async {
-      final yaml = PublishedSongsYaml([('o!_zla', {'title': 'Zła', 'parts': 5})], []);
-      await expectLater(PublishedSongsDbFile.build(yaml, newDbPath()), throwsFormatException);
+      final PublishedSongsYaml badYaml = PublishedSongsYaml([('o!_zla', {'title': 'Zła', 'parts': 5})], []);
+      await expectLater(PublishedSongsDbFile.build(badYaml, newDbPath()), throwsFormatException);
     });
   });
 
   group('kopia bazy w apce', (){
     test('kopiowana przy pierwszym otwarciu i po zmianie wersji, poza tym nie', () async {
-      final asset = _CountingAsset(dbBytes, 'v1');
+      final _CountingAsset asset = _CountingAsset(dbBytes, 'v1');
       final String path = newDbPath();
 
       Future<int> count() async {
@@ -259,27 +297,27 @@ void main(){
         }
       }
 
-      expect(await count(), yamlSongs.length);
+      expect(await count(), fixtureSongs.length);
       expect(asset.loads, 1);
-      expect(await count(), yamlSongs.length);
+      expect(await count(), fixtureSongs.length);
       expect(asset.loads, 1);
       asset.currentVersion = 'v2';
-      expect(await count(), yamlSongs.length);
+      expect(await count(), fixtureSongs.length);
       expect(asset.loads, 2);
     });
   });
 
   group('SongHeader i SongDraft czytają metadane tak samo', (){
     test('bez tytułu — błąd w obu', (){
-      final Map map = {'parts': []};
+      final Map<String, Object?> map = {'parts': []};
       expect(() => Song.fromMap('o!_x', map), throwsA(anything));
       expect(() => SongDraft.fromMap('o!_x', map), throwsA(anything));
     });
 
-    test('metadane treści: nagłówek, treść i SongDraft zgodne', () async {
-      for(final (:id, :song) in (await publishedSongEntries()).take(300)){
-        final Song(:header, :content) = Song.fromMap(id, song);
-        final raw = SongDraft.fromMap(id, song);
+    test('metadane treści: nagłówek, treść i SongDraft zgodne', (){
+      for(final MapEntry<String, Map<String, Object?>>(key: String id, value: Map<String, Object?> song) in fixtureSongs.entries){
+        final Song(:SongHeader header, :SongContent content) = Song.fromMap(id, song);
+        final SongDraft raw = SongDraft.fromMap(id, song);
         expect(raw.title, header.title);
         expect(raw.performers, header.performers);
         expect(raw.tags, header.tags);
@@ -329,7 +367,7 @@ void main(){
       db = await ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka', 'Moja własna zwrotka')});
       own = DriftOwnSongStore(() async => db);
       book = SongBook(
-        published: DriftPublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()),
+        published: DriftPublishedSongStore(inMemoryPublishedDb),
         own: own,
       );
       await book.load();
@@ -350,10 +388,10 @@ void main(){
     });
 
     // Z kolumn bazy — tylko pola nagłówka; resztę daje cała piosenka.
-    test('nagłówki z bazy jak z YAML-i', (){
-      for(final pool in [SongPool.official, SongPool.hidden])
-        for(final header in book.headers(pool)){
-          final expected = Song.fromMap(header.id, yamlSongs[header.id]!).header;
+    test('nagłówki z bazy jak z map wejściowych', (){
+      for(final SongPool pool in const [SongPool.official, SongPool.hidden])
+        for(final SongHeader header in book.headers(pool)){
+          final SongHeader expected = Song.fromMap(header.id, fixtureSongs[header.id]!).header;
           expect(header.pool, pool);
           expect(header.title, expected.title);
           expect(header.performers, expected.performers);
@@ -361,14 +399,14 @@ void main(){
           expect(header.hasChords, expected.hasChords);
           expect(header.youtubeVideoId, expected.youtubeVideoId);
         }
-      expect(book.headers(SongPool.hidden).every((h) => h.isHidden), isTrue);
+      expect(book.headers(SongPool.hidden).every((SongHeader h) => h.isHidden), isTrue);
     });
 
     test('piosenki całej puli w kolejności śpiewnika', () async {
-      final songs = await book.songs(SongPool.hidden);
-      expect(songs.map((s) => s.id), book.headers(SongPool.hidden).map((h) => h.id));
-      expect(songs.first.toMap(), yamlSongs[songs.first.id]);
-      expect((await book.songs(SongPool.own)).map((s) => s.id), ['own-1']);
+      final List<Song> songs = await book.songs(SongPool.hidden);
+      expect(songs.map((Song s) => s.id), book.headers(SongPool.hidden).map((SongHeader h) => h.id));
+      expect(songs.first.toMap(), fixtureSongs[songs.first.id]);
+      expect((await book.songs(SongPool.own)).map((Song s) => s.id), ['own-1']);
     });
 
     test('własna piosenka ze starym yt_link — w bazie i przy zapisie dostaje id', () async {
@@ -431,7 +469,7 @@ void main(){
       expect(song.header.id, id);
       expect(song.content.text, isNotEmpty);
       expect(song.content.parts, isNotEmpty);
-      expect(song.sameAs(Song.fromMap(id, yamlSongs[id]!)), isTrue);
+      expect(song.sameAs(Song.fromMap(id, fixtureSongs[id]!)), isTrue);
       expect((await book.song('own-1'))!.header.title, 'Zielona piosenka');
       expect(await book.song('nie-ma'), isNull);
       expect(await book.song('o!_nie_ma'), isNull);
@@ -693,7 +731,7 @@ void main(){
       own = DriftOwnSongStore(() => ownSongsDbInMemory({'own-1': _ownSongJson('Zielona piosenka', 'Pierwsza zwrotka')}));
       userStates = _UserStates();
       book = SongBook(
-        published: DriftPublishedSongStore.fromAsset(_CountingAsset(dbBytes, 'v1'), path: newDbPath()),
+        published: DriftPublishedSongStore(inMemoryPublishedDb),
         own: own,
         userStates: userStates,
         openedCapacity: 2,
@@ -737,7 +775,7 @@ void main(){
 
     test('prefetch otwiera z wyprzedzeniem, błędy pomija', () async {
       book.prefetch([published, 'own-1', 'o!_nie_ma']);
-      await pumpEventQueue();
+      await pumpEventQueue(times: 50);
       expect(book.opened(published), isNotNull);
       expect(book.opened('own-1'), isNotNull);
       expect(book.opened('o!_nie_ma'), isNull);

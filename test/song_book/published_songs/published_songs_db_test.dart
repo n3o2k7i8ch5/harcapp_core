@@ -54,11 +54,14 @@ void main(){
   int files = 0;
   String newDbPath() => '${tmp.path}/songs_${files++}.db';
 
-  /// Baza z [official] i [hidden] otwarta tak, jak w apce.
+  /// Baza z [official] i [hidden] w pamięci — szybka dla testów zapytań i FTS5.
   Future<DriftPublishedSongStore> storeOf(List<(String, Map<String, Object?>)> official, [List<(String, Map<String, Object?>)> hidden = const []]) async {
-    final String path = newDbPath();
-    await PublishedSongsDbFile.build(PublishedSongsYaml(official, hidden), path);
-    final store = DriftPublishedSongStore.fromAsset(_Asset(File(path).readAsBytesSync()), path: newDbPath());
+    final PublishedSongsDb db = PublishedSongsDb(NativeDatabase.memory());
+    await db.batch((Batch b) => insertPublishedSongs(b, db, [
+      for(final (int i, (String id, Map<String, Object?> song)) in official.indexed) (Song.fromMap(id, song), i),
+      for(final (int i, (String id, Map<String, Object?> song)) in hidden.indexed) (Song.fromMap(id, song), i),
+    ]));
+    final DriftPublishedSongStore store = DriftPublishedSongStore(() async => db);
     await store.load();
     addTearDown(store.close);
     return store;
@@ -293,12 +296,14 @@ void main(){
     });
 
     test('fraza prosto z klawiatury: składnia FTS5 nie przejdzie', () async {
-      final String path = newDbPath();
-      await PublishedSongsDbFile.build(PublishedSongsYaml(official, hidden), path);
-      final db = await openPublishedSongsDb(_Asset(File(path).readAsBytesSync()), path: newDbPath());
+      final PublishedSongsDb db = PublishedSongsDb(NativeDatabase.memory());
       addTearDown(db.close);
+      await db.batch((Batch b) => insertPublishedSongs(b, db, [
+        for(final (int i, (String id, Map<String, Object?> song)) in official.indexed) (Song.fromMap(id, song), i),
+        for(final (int i, (String id, Map<String, Object?> song)) in hidden.indexed) (Song.fromMap(id, song), i),
+      ]));
       Future<Map<String, SongSearchMatch>> raw(String phrase) =>
-          searchSongIndex(db.songTables, phrase, pools: {SongPool.official, SongPool.hidden});
+          searchSongIndex(db.songTables, phrase, pools: const {SongPool.official, SongPool.hidden});
       Map<String, SongSearchMatch> inMemory(String phrase) => {
         for(final MapEntry(:key, :value) in fields.entries)
           if(value.match(searchableWords(phrase)) case final m?) key: m,
@@ -483,11 +488,13 @@ void main(){
         (await db.customSelect('SELECT count(*) AS n FROM song_search WHERE song_id = ?', variables: [Variable(songId)]).getSingle()).read<int>('n');
 
     test('klucze obce włączone przy każdym otwarciu — także kopii w apce', () async {
-      final db = PublishedSongsDb(NativeDatabase.memory());
+      final PublishedSongsDb db = PublishedSongsDb(NativeDatabase.memory());
       addTearDown(db.close);
       expect((await db.customSelect('PRAGMA foreign_keys').getSingle()).data.values.single, 1);
 
-      final appDb = await openPublishedSongsDb(_Asset(File(PublishedSongsYaml.dbFile).readAsBytesSync()), path: newDbPath());
+      final String builtPath = newDbPath();
+      await PublishedSongsDbFile.build(PublishedSongsYaml([('o!_x', _song('X'))], const []), builtPath);
+      final PublishedSongsDb appDb = await openPublishedSongsDb(_Asset(File(builtPath).readAsBytesSync()), path: newDbPath());
       addTearDown(appDb.close);
       expect((await appDb.customSelect('PRAGMA foreign_keys').getSingle()).data.values.single, 1);
     });
