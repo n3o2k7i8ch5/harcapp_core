@@ -1,0 +1,148 @@
+id: o!_spotkanie_w_porcie@jacek_kaczmarski
+title: Spotkanie w porcie
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+  - (tłumaczenie utworu W. Wysockiego)
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1976-08-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0drR7ZojdNk"
+add_pers:
+  - person:
+      name: Dh. Zdzisław
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zdzich@hanasiewicz.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A ja na to Ja w niebo ślę rakiety
+    Bez wysiłku wielkich rzek zawracam bieg!
+    Żal mi ciebie, lecz niestety
+    Również trudny kunszt baletu
+    Najlepiej ja posiadłem na planecie tej!
+  chords: |-
+    E A
+    E A A7
+    D
+    A
+    E7 A
+  shift: true
+parts:
+  - text: |-
+      W Amsterdamie statek nasz na wyładunku był
+      Człowiek do roboty nie miał nic więc w porcie pił
+      Piję po obcemu nie rozumiem nudzę się
+      Kiedy jakiś czarny siada koło mnie
+
+      America mówi do mnie zrozumiałem
+      Rozejrzałem się i mówię Sowietskij Sojuz
+      Soviet Union on się cieszy ja do pełna mu nalałem
+      Jak raz swoich nie było więc był pełny luz
+
+      Po ichniemu nie rozumiem on po ludzku też
+      Lecz jest wódka więc jest tłumacz przy niej
+      Mów co chcesz
+      Postawiłem po sto gram niech Negr widzi że gest mam
+      Jemu przecież w Ameryce ciężko jest
+
+      On tymczasem mówi Stany Zjednoczone
+      To największe państwo z wszystkich świata państw
+      W bankach złota ma zasoby niezliczone
+      Chcesz z nim zacząć to już nie masz żadnych szans
+    chords: |-
+      A
+      A E7
+      A D
+      A E7 A
+
+      D A
+      E7 A A7
+      D A
+      A E7 A
+
+      A
+      A
+      E7
+      A D
+      A E7 A
+
+      E7 A
+      E7 A
+      E7 A
+      E7 A
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Przyszło potem po gram dwieście do rozmowy chęć
+      Wyjaśniłem mu, że jest ofiarą klasowych spięć
+      Lecz Murzyna marynarski umysł
+      Wciąż w ciemnościach trwał
+      I na światły wywód mój odpowiedź dał
+    chords: |-
+
+      A
+      A E7
+      A
+      D
+      A E7 A
+    shift: false
+  - text: |-
+
+      U nas jest na głowę po dwa samochody
+      Zbudowaliśmy największy świata gmach
+      Nasza demokracja daje nam swobody
+      Których oczekuje cały świat we łzach
+    chords: |-
+
+      E7 A
+      E7 A
+      E7 A
+      E7 A
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Szybko nabierała tempa ta wymiana zdań
+      Ale nie chciał Negr zrozumieć, co jest dobre dlań
+      Postawiłem po gram trzysta, myślę Teraz zgodzi się
+      Ale on, choć ledwie mówi, jednak mówi, że
+
+
+      Ja posiadam wielki kanion Colorado
+      Delfinów język też rozszyfrowałem ja
+      U mnie Niagara jest, największy z wodospadów
+      I gwiazd pięćdziesiąt moja flaga ma
+    chords: |-
+      A
+      A E7
+      A D
+      A E7 A
+
+
+      E7 A
+      E7 A
+      E7 A
+      E7 A
+      E A
+    shift: false
+  - refren: 1

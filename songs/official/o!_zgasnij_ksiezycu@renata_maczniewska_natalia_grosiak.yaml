@@ -1,0 +1,82 @@
+id: o!_zgasnij_ksiezycu@renata_maczniewska&natalia_grosiak
+title: Zgaśnij Księżycu
+hid_titles: []
+text_authors:
+  - Andrzej Bursa
+composers: []
+performers:
+  - Renata Mączniewska
+  - Natalia Grosiak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: i7z-Hk0tyJc
+add_pers:
+  - person:
+      name: sam. Patrycja Dudzińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dudzinska.patrycjaa@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: dudzinska.patrycjaa@gmail.com
+  contribution_date: "2025-10-28T18:12:07.049"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Księżyc srebrne buduje mosty
+    Księżyc płacze zielonymi łzami
+    Księżyc jest tylko dla dorosłych
+    Zasłoń okno zasłoń okno mamo
+  chords: |-
+    C G
+    d a
+    C G
+    d a
+  shift: true
+parts:
+  - text: |-
+      Z misiem w rączkach zasnęło dziecko
+      Miasto milczy jak tajemnica
+      Przyczajony za oknem zdradziecko
+      Zgaśnij, zgaśnij, zgaśnij księżycu
+    chords: |-
+      C G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Z wież wysokich przez liście szpalerów
+      Na dorosłych zstępuje księżyc
+      Synek ma trzy latka dopiero
+      Jemu jeszcze nie wolno tęsknić
+    chords: |-
+      C G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze będą burzliwe noce
+      Srebrne miasta i dużo goryczy
+      Wstań mamusiu zasłoń okno kocem
+      Zgaśnij, zgaśnij, zgaśnij księżycu
+    chords: |-
+      C G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1

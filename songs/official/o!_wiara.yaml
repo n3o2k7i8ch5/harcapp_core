@@ -1,0 +1,64 @@
+id: o!_wiara
+title: Wiara
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kchLzdguy9Q
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mam jeszcze dosyć wiary
+    W siebie, i w ciebie, i w nas
+    Wziąłem ją z mojej gitary
+    Tego nauczył mnie czas
+  chords: |-
+    C G
+    F C
+    C G
+    F C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Teraz popłynę powietrzem
+      Światłem opadłym z gwiazd
+      Dni ponazywam odeszłe
+      Z naszych podniebnych lat
+    chords: |-
+      C G
+      F C
+      C G
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Ty ze swej drogi nie wracaj
+      Choćby dogonił cię krzyk
+      Słowa nic przecież nie znaczą
+      To tylko umarł "nikt"
+    chords: |-
+      C G
+      F C
+      C G
+      F C
+    shift: false
+  - refren: 1

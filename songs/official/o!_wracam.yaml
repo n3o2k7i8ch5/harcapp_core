@@ -1,0 +1,102 @@
+id: o!_wracam
+title: Wracam
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Lasery
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eioU-RxZvVE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zostanę dzisiaj tu
+    Nie potrzebuję słów
+
+    Wracam do domu
+    Dom to tam, gdzie jesteś Ty
+    To takie proste
+    Tylko tam chcę teraz być
+    Zostanę dzisiaj tu
+    Nie potrzebuję słów
+  chords: |-
+    h G D
+    h G D
+
+    h G
+    D A
+    h G
+    D A
+    h G D
+    h G D
+  shift: true
+parts:
+  - text: |-
+      Droga zostaje w tyle
+      I światła miasta
+      Wyłączam się na chwilę
+      Do siebie wracam
+    chords: |-
+      D G
+      D A
+      D G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie byłaś, gdy nie było
+      Wokół nikogo?
+      Nie mów mi tego nigdy
+      Bądź dla mnie sobą
+    chords: |-
+      D G
+      D A
+      D G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Znasz mnie tak
+      Jak nikt inny nie zna
+      Już nie będzie tak
+      Łatwo przestać
+      Za późno
+      Za późno
+      Za późno
+
+      Za późno
+      Za późno
+      Za późno
+    chords: |-
+      h G
+      D A
+      h G
+      D A
+      h G
+      D A
+      h G
+      D A
+      h G
+      D A
+      h G
+      D A
+    shift: false

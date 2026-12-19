@@ -1,0 +1,98 @@
+id: o!_zanim_zrozumiesz_ona_ma_sile
+title: Zanim zrozumiesz (Ona ma siłę)
+hid_titles: []
+text_authors:
+  - Anita Lipnicka
+composers: []
+performers:
+  - Varius Manx
+release_date: "1994-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: oIq5X_Z0gO8
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ona ma siłę
+    Nie wiesz jak wielką
+    Będzie spadać długo
+    Potem wstanie lekko
+  chords: |-
+    G a e D
+    G a e D
+    G a e D
+    e D a
+    e D a
+  shift: true
+parts:
+  - text: |-
+      Zanim powiesz jej, że
+      To był ostatni raz
+      Zanim dzień spłoszy srebrnego ptaka nocy
+      Rozkołysz, rozkołysz, rozkołysz
+      Jeszcze raz
+    chords: |-
+      e D a
+      e D a
+      e D a
+      C
+      e D a
+      e D a
+    shift: false
+  - text: |-
+      Zanim ukradniesz jej
+      Ostatni kolor ze snu
+      Zanim, gdy na chwilę zamknie oczy, znikniesz
+      Zabierz jej, zabierz jej, zabierz jej
+      Z ręki nóż
+    chords: |-
+      e D a
+      e D a
+      e D a
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zanim zrozumiesz, jak
+      Bardzo kochałeś ją
+      Zanim pobiegniesz kupić czerwone wino
+      Ona zapomni, zapomni już
+      Świat twych rąk
+    chords: |-
+      e D a
+      e D a
+      e D a
+      C
+      e D a
+      e D a
+    shift: false
+  - text: |-
+      Zanim będziesz próbował
+      Odkupić ją za słowa
+      Zobaczysz, jak na drugim brzegu rzeki
+      Spokojnie, spokojnie, spokojnie
+      Stoi z nim
+    chords: |-
+      e D a
+      e D a
+      e D a
+      C
+    shift: false
+  - refren: 1

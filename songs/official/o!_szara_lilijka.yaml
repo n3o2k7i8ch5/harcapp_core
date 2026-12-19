@@ -1,0 +1,76 @@
+id: o!_szara_lilijka
+title: Szara lilijka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WbsXhGj_zNQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Załóż mundur i przypnij lilijkę
+    Czapkę na bakier włóż
+    W szeregu stań wśród harcerzy
+    I razem z nami w świat rusz
+  chords: |-
+    a d
+    G C E
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Gdy zakochasz się w szarej lilijce
+      I w świetlanym harcerskim krzyżu
+      Kiedy olśni Cię blask ogniska
+      Radę jedną Ci dam
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Razem z nami będziesz wędrował
+      Po Łysicy i Świętym Krzyżu
+      Poznasz urok Gór Świętokrzyskich
+      Które powiedzą Ci tak
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy po latach będziesz wspominał
+      Stare dzieje z harcerskiej drużyny
+      Swemu dziecku, co dorastać zaczyna
+      Radę jedną mu dasz
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1

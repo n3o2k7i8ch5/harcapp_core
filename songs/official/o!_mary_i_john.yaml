@@ -1,0 +1,114 @@
+id: o!_mary_i_john
+title: Mary i John
+hid_titles: []
+text_authors:
+  - Autor nieznany
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maria Łakoma HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maria.lakoma@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    O, Mary i John
+    Jak oni się kochają
+    Nie ma w całym Ohio
+    Pary jak Mary i John
+  chords: |-
+    C
+    F C
+    G C
+    G C
+  shift: true
+parts:
+  - text: |-
+      Przybył z prerii do miasta
+      Żeby leczyć odciski
+      Mary w sznyku przy barze
+      Nalewała mu whisky
+      Spojrzał na nią i westchnął
+      Jej wypadło coś z rąk
+      No a w mieście rozeszło się w krąg
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy ją drugi raz ujrzał
+      Schwytał konia na lasso
+      Mary stała przed szynkiem
+      Jadła bułkę z kiełbasą
+      On powiedział - smacznego
+      Ona jemu - oh, sute
+      I już wszyscy wiedzieli na mur
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Johny musiał wyjeżdżać
+      Więc napoil mustanga
+      Jeszcze fajkę wykurzył
+      I odśpiewał dwa tanga
+      Jeszcze wstąpił do szynku
+      Jeszcze wypił swój rum
+      No, a w mieście dopiero był szum
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      John wyjechał na prerię
+      I nie myślał o Mary
+      Mary wyszła zaś za mąż
+      I dziś córki ma cztery
+      Najdziwniejsze, że im to
+      Ani przeszło przez myśl
+      Że w piosence się śpiewa do dziś
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F G
+    shift: false
+  - refren: 1

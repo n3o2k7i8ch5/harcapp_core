@@ -1,0 +1,94 @@
+id: o!_szesc_blota_stop@spiety
+title: Sześć błota stóp
+hid_titles: []
+text_authors:
+  - Spięty
+composers:
+  - Spięty
+performers:
+  - Spięty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KWgc7Ik-bIk
+add_pers:
+  - person:
+      name: Marek Bojarum | 64 ODSH "Cień"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marekbojarun2009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Sześć błota stóp
+    Sześć błota stóp
+  chords: |-
+    e
+    e
+  shift: true
+parts:
+  - text: |-
+      Uderz w bęben już bo nadszedł mój czas
+      Wrzućcie mnie do wody na wieczną wachtę trza
+      Tam gdzie
+    chords: |-
+      e
+      h e
+      H7
+    shift: false
+  - text: |-
+      Sześć błota stóp sześć błota stóp
+      Dziewięć sążni wody i sześć błota stóp
+    chords: |-
+      e
+      h e
+    shift: false
+  - text: |-
+      Ściągnijcie flagę w dół uszyjcie worek mi
+      Dwie kule przy nogach ostatni ścieg bez krwi
+      No i
+    chords: |-
+      e
+      h e
+      H7
+    shift: false
+  - text: |-
+      Sześć błota stóp sześć błota stóp
+      Dziewięć sążni wody i sześć błota stóp
+    chords: |-
+      e
+      h e
+    shift: false
+  - text: |-
+      Na wachcie więcej już nie ujrzycie chyba mnie
+      Kończę ziemską podróż do Hilo dotrę wnet
+      Tam gdzie
+    chords: |-
+      e
+      h e
+      H7
+    shift: false
+  - text: |-
+      Sześć błota stóp sześć błota stóp
+      Dziewięć sążni wody i sześć błota stóp
+    chords: |-
+      e
+      h e
+    shift: false
+  - text: |-
+      A ląd daleko jest przed wami setki mil
+      A mnie pozostało do lądu kilka chwil
+      No i
+    chords: |-
+      e
+      h e
+      H7
+    shift: false

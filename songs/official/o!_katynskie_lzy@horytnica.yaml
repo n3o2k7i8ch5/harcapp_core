@@ -1,0 +1,86 @@
+id: o!_katynskie_lzy@horytnica
+title: Katyńskie Łzy
+hid_titles: []
+text_authors:
+  - Horytnica
+composers:
+  - Horytnica
+performers:
+  - Horytnica
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2_2UJvq-6kQ"
+add_pers:
+  - person:
+      name: Jakub Kruczkowski
+      rankHarc: ZhpCwik
+      rankInstr: null
+      druzyna: "128. WDHS"
+      srodowisko:
+        hufiecSlug: warszawa_zoliborz
+        custom: Warszawa Żoliborz
+      comment: null
+    email_ref: jfkruczkowski@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: jfkruczkowski@gmail.com
+  contribution_date: "2026-06-28T15:34:17.995"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak jeden za drugim podawał swe nazawisko
+    Ostatnie to słowa w ich życiu
+    Ostatnie pytanie, ostatnia odpowiedź
+    I jedna kula, to wszystko
+  chords: |-
+    a F G a
+    a C
+    F G a
+    a
+  shift: true
+parts:
+  - text: |-
+      Te czasy minęły, odeszły gdzieś w dal
+      Nie było nas wtedy, na świecie
+      Gdy nasi rodacy walczyli za kraj
+      Wierzyli że nam, będzie lepiej
+    chords: |-
+      a G a
+      a G a
+      a G a
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie było im dane odejść z honorem
+      Jak na żołnierza przystało
+      Czy niebo płakało w te wiosenne dni...?
+      Las szumiał ,a doły kopano
+    chords: |-
+      a G a
+      a G a
+      a G a
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      A w doły, jak kamień w wodę, wrzucano
+      Bezgłośnym hukiem spadając
+      Przez chwile szybując i niknąc wśród ciał
+      Wśród swoich najbliższych kompanów
+    chords: |-
+      a G a
+      a G a
+      a G a
+      a G a
+    shift: false
+  - refren: 1

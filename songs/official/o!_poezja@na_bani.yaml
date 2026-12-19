@@ -1,0 +1,142 @@
+id: o!_poezja@na_bani
+title: Poezja
+hid_titles: []
+text_authors:
+  - Bolesław Leśmian
+  - Władysław Broniewski
+composers: []
+performers:
+  - Na Bani
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_W5FhOhAw0c"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ty przychodzisz jak noc majowa
+      Biała noc, uśpiona w jaśminie
+      I jaśminem pachną Twoje słowa
+      I księżycem sen srebrny płynie
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Płyniesz cicha przez noce bezsenne
+      Cichą nocą, tak liście szeleszczą
+      Szepcesz sny, szepcesz słowa tajemne
+      W słowach cichych skąpana jak w deszczu
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      To za mało! Za mało! Za mało
+      Twoje słowa tumanią i kłamią
+      Piersiom żywych daj oddech zapału
+      Wiew szeroki i skrzydła do ramion
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Nam te słowa ciche nie starczą
+      Marne słowa. I błahe. I zimne
+      Ty masz werbel nam zagrać do marszu
+      Smagać słowem! Bić pieśnią! Wznieść hymnem
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Jest gdzieś radość ludzka, zwyczajna
+      Jest gdzieś jasne i piękne życie
+      Powszedniego chleba słów daj nam
+      I stań przy nas, i rozkaz - bić się
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Niepotrzebne nam białe westalki
+      Noc nie zdławi świętego ognia
+      Bądź jak sztandar rozwiany wśród walki
+      Bądź jak w wichrze wzniesiona pochodnią
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Odmień, odmień nam słowa na wargach
+      Naucz śpiewać płomienniej i prościej
+      Niech nas miłość ogromna potarga
+      Więcej bólu i więcej radości
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Jeśli w pięści potrzebna ci harfa
+      Jeśli harfa ma zakląć pioruny
+      Rozkaż żyły na struny wyszarpać
+      I naciągać, i trącać jak struny
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Trzeba pieśnią bić aż do śmierci
+      Trzeba głuszyć w ciemnościach syk węży
+      Jest gdzieś życie piękniejsze od nędzy
+      I jest miłość. I ona zwycięży
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Wtenczas daj nam, poezjo, najprostsze
+      Ze słów prostych i z cichych- najcichsze
+      A umarłych w wieczności rozpostrzyj
+      Jak chorągwie podarte na wichrze
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false

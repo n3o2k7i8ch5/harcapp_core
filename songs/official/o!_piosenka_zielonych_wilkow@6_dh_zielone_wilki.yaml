@@ -1,0 +1,80 @@
+id: o!_piosenka_zielonych_wilkow@6_dh_zielone_wilki
+title: Piosenka Zielonych Wilków
+hid_titles: []
+text_authors:
+  - phm. Henryk Talwik
+composers:
+  - phm. Henryk Talwik
+performers:
+  - "6 DH Zielone Wilki"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Hanna Kujawska (6 DSH Wataha)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.kujawska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wilki są zielone, każdy o tym wie
+    Jeśli chcesz pomarzyć z nami zapraszamy Cię
+    Kiedy ciemna nocą księżyc w pełni lśni
+    Wycie wilków budzi grozę, to wyjemy My!
+  chords: |-
+    C G F G
+    C G F G
+    F C E a
+    F C G C
+  shift: true
+parts:
+  - text: |-
+      W ogień zapatrzeni gdy wieczór tuż tuż
+      Las zielony dookoła spać się kładzie już
+      Czasem przemknie cicho za drzewami cień
+      Czy już wiesz kto nocą czuwa a bawi się w dzień?
+    chords: |-
+      C e F G
+      C a F G
+      F C e a
+      F C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Czyjeś czujne oczy podpatruja nas
+      Lecz nad kręgiem ognia czuwa niezawodna straż
+      Jeśli szukasz ciepła, żar ogrzeje Cię
+      I zobaczysz jak kolory wnet zmieniają się
+    chords: |-
+      C e F G
+      C a F G
+      F C e a
+      F C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy drużynowy opowiada nam
+      My oczami wyobraźni z nim jesteśmy tam
+      Gdzie gitary struny w ognia blasku lśnią
+      A przyboczna pięknie śpiewa więc my razem z nią
+    chords: |-
+      C e F G
+      C a F G
+      F C e a
+      F C D G
+    shift: false
+  - refren: 1

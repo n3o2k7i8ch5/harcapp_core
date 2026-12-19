@@ -1,0 +1,85 @@
+id: o!_tu_mi_dobrze
+title: Tu mi dobrze
+hid_titles: []
+text_authors:
+  - Olga Drahonowska-Małkowska
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Katarzyna Białas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: katarzyna.bialas2010@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie trza mi tu świata, nie
+    Ani towarzyszy
+    Park mi co dzień pieśń swą śle
+    Której wiatr nie słyszy
+    Za mną gwarzą smugi łąk
+    Wód odległe zdroje
+    Tu gdzie spojrzę
+    Tak moje, moje!
+  chords: |-
+    a F
+    C G
+    a F
+    d G
+    a F
+    C G
+    a F
+    d G
+  shift: true
+parts:
+  - text: |-
+      Tu mi dobrze, tu mój świat
+      Tu ja marzę, roję
+      Tutaj każde drzewo, kwiat
+      Ptaszę wszystko moje
+      Tu mi dobrze, tu do snów
+      Wicher mnie kołysze
+      Drzewa nucą pieśń bez słów
+      Staw coś szepce, dysze
+
+      Tu się lubię w letnią noc
+      Poić kwiatów wonią
+      Gdy nad głową gwizdek moc
+      Wkrąg słowiki dzwonią
+      Wtedy tylko jeden Bóg
+      Widzi mnie wśród cieni
+      Księżyc kładzie u mych nóg
+      Tkankę swych promieni
+    chords: |-
+      a F
+      C G
+      a F
+      d G
+      a F
+      C G
+      a F
+      d G
+
+      a F
+      C G
+      a F
+      d G
+      a F
+      C G
+      a F
+      d G
+    shift: false
+  - refren: 1

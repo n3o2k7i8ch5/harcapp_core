@@ -1,0 +1,127 @@
+id: o!_pilot_josef_františek@elektryczne_gitary
+title: Pilot Josef František
+hid_titles: []
+text_authors:
+  - Jakub Sienkiewicz
+composers:
+  - Jakub Sienkiewicz
+performers:
+  - Elektryczne Gitary
+release_date: "2016-04-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: QVusYRGVr1U
+add_pers:
+  - person:
+      name: Michał Janas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nad Anglią bitwa, Londyn się smaży
+    A ja w dożynki bawię się na plaży
+  chords: |-
+    F G a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Byłem trochę nienormalny
+      Zawsze mieli kłopot ze mną
+      Po dobroci i służbowo
+      Wszystko nadaremno
+
+      Wreszcie jeden Urbanowicz
+      Ujął rzecz najprościej
+      Strzelaj, lataj, twoja sprawa
+      Jesteś tutaj gościem
+    chords: |-
+      a
+      C
+      D
+      E
+
+      a
+      C
+      D
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Służyć w czeskim dywizjonie
+      Nie miałem ochoty
+      Polak jestem - polski lotnik!
+      Frantiek - no co ty!
+
+      Tylko taki rozdwojony
+      Tu szwabskie maszyny
+      A tam dalej w cichym hrabstwie
+      Przepiękne dziewczyny
+    chords: |-
+      a
+      C
+      D
+      E
+
+      a
+      C
+      D
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Miałem w końcu spore lobby
+      Bo to zaraźliwe hobby
+      Znowu lecę, no i dobra
+      Tylko wrócić mam na obiad
+    chords: |-
+      D a
+      D a
+      F G a
+      F G a
+    shift: false
+  - text: |-
+      W czas nalotów sam do schronu
+      Pędziłem najszybciej
+      A gdy podrywałem koła
+      Wszystkie lęki nikły
+
+      Długo tak się nie da ziemi
+      Nie dotykać wcale
+      Więc wyrżnąłem przed pannami
+      Salto mortale
+    chords: |-
+      a
+      C
+      D
+      E
+
+      a
+      C
+      D
+      E
+    shift: false
+  - text: |-
+      W głowie demony bak już pusty
+      Kark przetrącony w polu kapusty
+      W głowie demony bak już pusty
+      Kark przetrącony w polu kapusty
+    chords: |-
+      F G a
+      F G a
+      F G a
+      F G a
+    shift: false

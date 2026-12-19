@@ -1,0 +1,101 @@
+id: o!_california_dreaming@the_mamas_and_papas
+title: California Dreaming
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The Mamas And Papas
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: N-aK6JnyFmk
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:46:08.540"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      All the leaves are brown (all the leaves are brown)
+      And the sky is gray (and the sky is gray)
+      I've been for a walk (I've been for a walk)
+      On a winter's day (on a winter's day)
+    chords: |-
+      a G F G
+      G E
+      C E a F
+      F E
+    shift: false
+  - text: |-
+      I'd be safe and warm (I'd be safe and warm)
+      If I was in LA (if I was in LA)
+      California dreamin' (California dreamin')
+      On such a winter's day
+    chords: |-
+      a G F G
+      G E
+      a G F G
+      E
+    shift: false
+  - text: |-
+      Stopped into a church
+      I passed along the way
+      Well, I got down on my knees (got down on my knees)
+      And I pretend to pray (I pretend to pray)
+    chords: |-
+      a G F G
+      G E
+      C E a F
+      F E
+    shift: false
+  - text: |-
+      You know the preacher like the cold (preacher like the cold)
+      He knows I'm gonna stay (knows I'm gonna stay)
+      California dreamin' (California dreamin')
+      On such a winter's day
+    chords: |-
+      a G F G
+      G E
+      a G F G
+      E
+    shift: false
+  - text: |-
+      All the leaves are brown (all the leaves are brown)
+      And the sky is gray (and the sky is gray)
+      I've been for a walk (I've been for a walk)
+      On a winter's day (on a winter's day)
+    chords: |-
+      a G F G
+      G E
+      C E a F
+      F E
+    shift: false
+  - text: |-
+      If I didn't tell her (if I didn't tell her)
+      I could leave today (I could leave today)
+      California dreamin' (California dreamin')
+      On such a winter's day (California dreamin')
+      On such a winter's day (California dreamin')
+      On such a winter's day
+    chords: |-
+      a G F G
+      G E
+      a G F G
+      a G F G
+      a G F G
+      E
+    shift: false

@@ -1,0 +1,121 @@
+id: o!_ostatnia_melodia@gaz_do_dechy
+title: Ostatnia melodia
+hid_titles: []
+text_authors:
+  - Jakub Pieciun
+composers:
+  - Bartosz Kisielewski
+  - Antoni Nyczak
+performers:
+  - Gaz do Dechy
+release_date: "2026-08-07T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Bartosz Kisielewski
+      rankHarc: ZhpWywiadowca
+      rankInstr: null
+      druzyna: "89.WDS \"W drogę\""
+      srodowisko:
+        hufiecSlug: wroclaw_polnoc
+      comment: null
+    email_ref: bartolok2020@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: bartolok2020@gmail.com
+  contribution_date: "2026-09-08T19:32:20.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Humorystyczne"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nasz przyjaciel zdradził nas
+    Teraz nie możemy grać
+    Cały obóz spowił cień
+    Boże co za smutny dzień
+  chords: |-
+    a
+    C
+    e
+    D
+  shift: true
+parts:
+  - text: |-
+      W smutnym smętnym podobozie
+      Na uboczu namiot stał
+      I w wiatr słał prostą melodie
+      Aby nie zgasł serca blask
+      I w niektórych sercach chłód
+      Nie mógł słuchać ciepłych nut
+      I w niektórych sercach jad
+      Krzyczał wściekły gdy kwitł świat
+    chords: |-
+      d e
+      a C
+      d e
+      a C
+      d e
+      a C
+      d e
+      a C G
+    shift: false
+  - refren: 2
+  - text: |-
+      Dłoń wysunął Adam zimną
+      W onej dzierżąc krzepko żelka
+      Spoglądając w dal jak widmo
+      Krzywą miną się uśmiechał
+      I dobity targ już został
+      Wyrok zapadł głucha śmierć
+      Choć to rzecz jest niepodobna
+      Zamilkł w pustkę znany śpiew
+    chords: |-
+      d e
+      a C
+      d e
+      a C
+      d e
+      a C
+      d e
+      a C G
+    shift: false
+  - refren: 2
+  - text: |-
+      A gdy ciemna noc nastała
+      Mgła spowiła blady obóz
+      Ciemna postać coś trzymała
+      I zmierzała do namiotu
+      I w niektórych sercach chłód
+      Nie mógł słuchać ciepłych nut
+      I w niektórych sercach jad
+      Krzyczał wściekły gdy kwitł świat
+    chords: |-
+      d e
+      a C
+      d e
+      a C
+      d e
+      a C
+      d e
+      a C G
+    shift: false
+  - refren: 2
+  - text: |-
+      W smutnym smętnym podobozie
+      Na uboczu namiot stał
+      Wiatr zamilknął w nocną porę
+      Tam już dawno nie ma nas
+    chords: |-
+      d e
+      a C
+      d e
+      a C G
+    shift: false
+  - refren: 3

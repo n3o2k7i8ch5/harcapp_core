@@ -1,0 +1,98 @@
+id: o!_sciernisco
+title: Ściernisco
+hid_titles: []
+text_authors:
+  - Rafał Golec, Olga Golec
+composers: []
+performers:
+  - Golec Uorkiestra
+release_date: "2000-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "6XzGmdXbZmU"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tu na razie jest ściernisko
+    Ale będzie San Francisco
+    A tam gdzie to kretowisko
+    Będzie stał mój bank
+  chords: |-
+    c Gis
+    Dis B
+    c D
+    G c
+  shift: true
+parts:
+  - text: |-
+      Pole pole łyse pole
+      Ale mam już plan
+      Pomalutku bez pośpiechu
+      Wszystko zrobię sam
+    chords: |-
+      c Gis
+      Dis B
+      c Gis
+      Dis B
+    shift: false
+  - text: |-
+      Nad makietą się męczyłem
+      Ładnych parę lat
+      Ale za to zwiedzać cudo
+      Będzie cały świat
+    chords: |-
+      c Gis
+      Dis B
+      c Gis
+      Dis B
+    shift: false
+  - refren: 1
+  - text: |-
+      Do roboty mam smykałkę
+      Krzepę mam jak wół
+      Sam pociągnę wóz pustaków
+      Choćby był bez kół
+    chords: |-
+      c Gis
+      Dis B
+      c Gis
+      Dis B
+    shift: false
+  - text: |-
+      Już wyciąłem wszystkie krzaki
+      Teraz zwożę żwir
+      Mam to w nosie że sąsiedzi
+      Mówią o mnie świr
+    chords: |-
+      c Gis
+      Dis B
+      c Gis
+      Dis B
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja nie jestem w ciemię bity
+      Budowlankę znam
+      I samemu burmistrzowi
+      Wstęgę przeciąć dam
+    chords: |-
+      c Gis
+      Dis B
+      c Gis
+      Dis B
+    shift: false

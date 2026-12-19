@@ -1,0 +1,59 @@
+id: o!_hidden_in_the_sand@tally_hall
+title: Hidden in the sand
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Tally Hall
+release_date: "2005-11-15T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EOFA9kPQ_uU
+add_pers:
+  - person:
+      name: Liliana Mirota
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lilianokotek@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      We were playing in the sand
+      And you found a little band
+      You told me you fell in love with it
+      Hadn't gone as I planned
+    chords: |-
+      Fis F6 Fis
+      Fis F6 Fis
+      B
+      b Fis F6 Fis
+    shift: false
+  - text: |-
+      When you had to bid adieu
+      Said you'd never love anew
+      I wondered if I could hold it
+      And fall in love with it too
+    chords: |-
+      Fis F6 Fis
+      Fis F6 Fis
+      B
+      b Fis F6 Fis
+    shift: false
+  - text: |-
+      You told me to buy a pony
+      But all I wanted was you
+    chords: |-
+      B
+      b Fis
+    shift: false

@@ -1,0 +1,99 @@
+id: o!_pieski_male_dwa
+title: Pieski małe dwa
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: b0iMFXrR-uw
+add_pers:
+  - person:
+      name: Kornel Dąbkowski (0,5 drużyna wędrownicza "Włóczykije" Hufiec Trzcianka)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rener17011973@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pieski małe dwa chciały przejść się chwilkę
+      Nie wiedziały jak, przeszły jedną milkę
+      I znalazły coś, taką dużą białą kość
+      Si bon, si bon tralalalala
+      Si bon, si bon tralalalala
+    chords: |-
+      G e a D7
+      G e a D7
+      G e a D7
+      G e a D7
+      G e a D7
+    shift: false
+  - text: |-
+      Pieski małe dwa chciały przejść przez rzeczkę
+      Nie wiedziały jak, znalazły kładeczkę
+      I choć była zła, przeszły po niej pieski dwa
+      Si bon, si bon tralalalala
+    chords: |-
+      G e a D7
+      G e a D7
+      G e a D7
+      G e a D7
+    shift: false
+  - text: |-
+      Pieski małe dwa poszły więc na łąkę
+      Znalazły tam czerwoną biedronkę
+      A biedronka ta dożo czarnych kropek ma
+      Si bon, si bon tralalalala
+    chords: |-
+      G e a D7
+      G e a D7
+      G e a D7
+      G e a D7
+    shift: false
+  - text: |-
+      Pieski małe dwa bardzo się zdziwiły
+      O biedronkę tę omal się nie biły
+      Bo każdy z nich chciał, żeby ją dla siebie miał
+      Si bon, si bon tralalalala
+    chords: |-
+      G e a D7
+      G e a D7
+      G e a D7
+      G e a D7
+    shift: false
+  - text: |-
+      Kiedy weszli w gąszcz, to się okazało
+      Że to zwykły chrząszcz, dwóch piesków się dało
+      Nabrać na jej wdzięk, z dwóch serc słychać cichy jęk
+      Si bon, si bon tralalalala
+    chords: |-
+      G e a D7
+      G e a D7
+      G e a D7
+      G e a D7
+    shift: false
+  - text: |-
+      Pieski małe dwa wróciły do domu
+      O przygodzie swej nie mówiąc nikomu
+      Wlazły w budę swą, teraz sobie smacznie śpią
+      Si bon, si bon tralalalala
+      Si bon, si bon tralalalala
+    chords: |-
+      G e a D7
+      G e a D7
+      G e a D7
+      G e a D7
+      G e a D7
+    shift: false

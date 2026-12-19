@@ -1,0 +1,83 @@
+id: o!_alexander
+title: Alexander
+hid_titles: []
+text_authors:
+  - Artur Rojek
+composers: []
+performers:
+  - Myslovitz
+release_date: "1999-10-22T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: J7RstGW-JOc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Więc lepiej mnie zabij, wyrzuć z pamięci
+    Lepiej odejdź, pozwól mi odejść
+    Lepiej zapomnij, pozwól zapomnieć
+    Lepiej daj mi następną szansę
+  chords: |-
+    e C
+    G D
+    e C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Już, nie będę z Tobą kłócił się
+      I tak nigdy nie mam racji
+      Wydawać by się mogło, że
+      Jesteśmy źle dobrani
+      Najgorsze jest jednak to
+      Twoje rozczarowanie
+      Więc zapomniałem ci powiedzieć, że
+      Jestem zakochany
+    chords: |-
+      e C
+      G
+      e C
+      G
+      e C
+      G
+      e C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiem, potrzebujesz tego czego ja
+      Nigdy mogę Ci nie dać
+      Nie dlatego że nie chcę Ci dać
+      A dlatego że sam tego nie mam
+      Najgorsze jest jednak to
+      Twoje rozczarowanie
+      Wiem zapomniałem Ci powiedzieć, że
+      Jestem zakochany
+    chords: |-
+      e C
+      G
+      e C
+      G
+      e C
+      G
+      e C
+      G
+    shift: false
+  - refren: 1

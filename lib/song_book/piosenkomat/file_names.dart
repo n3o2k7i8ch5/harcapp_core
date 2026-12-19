@@ -3,9 +3,9 @@
 /// po jednej stronie rozjeżdża przegląd po cichu.
 library;
 
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
+import 'package:harcapp_core/song_book/hrcpsng_file.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 /// Co piosenkomat wypluł do przeglądu.
 String candidatesFileName(SubmissionKind kind) =>
@@ -15,7 +15,7 @@ String candidatesFileName(SubmissionKind kind) =>
 String reviewedFileName(SubmissionKind kind) =>
     'reviewed-${kind.id}.$kSongFileExtension';
 
-/// Po `review --push`: bez śladu piosenkomatu, gotowe do wklejenia w `all_songs`.
+/// Po `review --push`: bez śladu piosenkomatu, gotowe do importu do śpiewnika (`tool/published_songs.dart import`).
 String finalFileName(SubmissionKind kind) =>
     'final-${kind.id}.$kSongFileExtension';
 
@@ -27,7 +27,7 @@ String finalFileName(SubmissionKind kind) =>
 ///
 /// Rodzaj czytamy z samych piosenek, nie z zapamiętanego „co wczytano”: ślad
 /// jedzie z piosenką i wraca w pliku, więc nie ma stanu do rozjechania.
-String suggestedSaveFileName(List<SongRaw> songs) {
+String suggestedSaveFileName(List<SongDraft> songs) {
   final kind = piosenkomatReviewKind(songs);
   if (kind != null) return reviewedFileName(kind);
   return '${songs.length}_songs.$kSongFileExtension';
@@ -35,7 +35,7 @@ String suggestedSaveFileName(List<SongRaw> songs) {
 
 /// Rodzaj paczki z przeglądu, albo `null`, gdy to nie paczka z przeglądu:
 /// piosenka bez śladu piosenkomatu, wymieszane rodzaje albo pusto.
-SubmissionKind? piosenkomatReviewKind(List<SongRaw> songs) {
+SubmissionKind? piosenkomatReviewKind(List<SongDraft> songs) {
   if (songs.isEmpty) return null;
   SubmissionKind? kind;
   for (final song in songs) {

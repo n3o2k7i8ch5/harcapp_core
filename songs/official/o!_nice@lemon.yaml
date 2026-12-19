@@ -1,0 +1,139 @@
+id: o!_nice@lemon
+title: Nice
+hid_titles: []
+text_authors:
+  - Igor Herbut
+  - Małgorzata Dacko
+composers:
+  - Igor Herbut
+  - Piotr Walicki
+performers:
+  - LemON
+release_date: "2013-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: WderG_DxTvo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zrozumiałem - by żyć
+    Musisz chwytać dzień
+    Wstań by biec, bo istnieć
+    Nie znaczy żyć
+    Weź się w garść
+    Ten dzień jest twoim dniem
+    A wierzę, że będzie
+    Dla każdego z nas piękno
+    W naszych sercach
+  chords: |-
+    F a
+    G
+    F a
+    G
+    F C
+    a G
+    F C
+    a G
+    G
+  shift: true
+parts:
+  - text: |-
+      Gdybyś powiedziała mi
+      Że kiedyś będą tutaj wszyscy
+      Nigdy bym nie zwątpił w to co mam
+      Gdybym dostrzegł cię u mego boku
+      W mojej bitwie wcześniej
+      Wtedy czułbym, że nie jestem sam
+      Przerzuć kartkę
+      Zaryzykuj, bądź dziwakiem
+      Nie idź ścieżką
+      Własną depcz, otwórz głowę
+      Zanim powiesz, zrozum, bądź
+      Nigdy nie burz, buduj, twórz
+      Smakuj, milcz, myśl i czuj
+    chords: |-
+      F
+      F
+      a
+      F
+      F
+      a
+      F
+      F
+      a
+      a
+      F
+      a
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdybym nie był sobą
+      Gdybym w mojej bitwie miał kogoś -
+      Czy bym wtedy zwątpił i wciąż stał?
+      Gdyby każda strata mogła zysk dać
+      I na mojej drodze
+      Gdyby każdy kolec różę miał
+      Konotując miejsce słów
+      Migawki zobacz
+      Jest ryzyko
+      Oswojenia nadal
+      Zbędna mowa, nowa krótko skrzydła
+      Miękkość kości, kielich
+      Ból, łapacz snów
+    chords: |-
+      F
+      F
+      a
+      F
+      F
+      a
+      F
+      F
+      a
+      a
+      F
+      a
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Potrafimy kochać i marzyć
+      Dlatego wszyscy jesteśmy zwycięzcami
+      Tak wiele serc, wiele słów
+      Wiele snów jest w nas
+      Tak wiele łez, wiele chwil
+      Jest w nas
+      Tak wiele serc, wiele słów
+      Wiele snów jest w nas
+      Tak wiele ciepła jest w nas
+      Jest w nas
+    chords: |-
+      F
+      a
+      F
+      a
+      F
+      a G
+      F
+      a
+      F
+      a G
+    shift: false
+  - refren: 1

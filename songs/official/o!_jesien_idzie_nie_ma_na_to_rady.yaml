@@ -1,0 +1,87 @@
+id: o!_jesien_idzie_nie_ma_na_to_rady
+title: Jesień idzie (nie ma na to rady)
+hid_titles: []
+text_authors:
+  - Andrzej Waligórski
+composers:
+  - Aleksander Grotowski
+performers:
+  - Olek Grotowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2je4MvNfMH0"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Raz staruszek, spacerując w lesie
+      Ujrzał listek przywiędły i blady
+      I pomyślał - Znowu idzie jesień
+      Jesień idzie, nie ma na to rady!
+
+      I podreptał do chaty po dróżce
+      I powiedział, stanąwszy przed chatą
+      Swojej żonie, tak samo staruszce
+      Jesień idzie, nie ma rady na to!
+    chords: |-
+      e A e A
+      e A H7
+      e A e A
+      C h e A
+
+      C D G e
+      C D G e
+      C D G e
+      C h e
+    shift: false
+  - text: |-
+      Zaś staruszka zmartwiła się szczerze
+      Zamachała rękomi obiema
+      Musisz zacząć chodzić w pulowerze
+      Jesień idzie, rady na to nie ma!
+
+      Może zrobić się chłodno już jutro
+      Lub pojutrze, a może za tydzień
+      Trzeba będzie wyjąć z kufra futro
+      Nie ma rady. Jesień, jesień idzie!
+    chords: |-
+      e A e A
+      e A H7
+      e A e A
+      C h e A
+
+      C D G e
+      C D G e
+      C D G e
+      C h e
+    shift: false
+  - text: |-
+      A był sierpień, pogoda prześliczna
+      Wszystko w złocie trwało i w zieleni
+      Prócz staruszków nikt chyba nie myślał
+      O mającej nastąpić jesieni
+
+      Ale cóż, oni żyli najdłużej
+      Mieli swoje staruszkowie zasady
+      I wiedzieli, że prędzej czy później
+      Jesień przyjdzie, nie ma na to rady
+    chords: |-
+      e A e A
+      e A H7
+      e A e A
+      C h e A
+
+      C D G e
+      C D G e
+      C D G e
+      C h e
+    shift: false

@@ -1,0 +1,123 @@
+id: o!_pan_mowi_do_mnie
+title: Pan mówi do mnie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Pem6zu3ZvH0
+add_pers:
+  - person:
+      name: Witold Basiura
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: witold.basiura@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Otom Ja, wszędzie słyszę Go dokoła
+    W poświstach wichru, w drzew poważnym szumie
+    Łąk ukwieconych w pogodnej zadumie
+    Otom Ja, każdy kamień do mnie woła
+    I każdy kamień jest przymierza skrzynią
+    A świat dokoła cały jest świątynią
+  chords: |-
+    G F
+    C G
+    F C G
+    G F
+    C G
+    F C G
+  shift: true
+parts:
+  - text: |-
+      Pan mówi do mnie chociaż nie na górze
+      W anielskich chórów przepysznym orszaku
+      I w jakimś dziwnym gorejącym krzaku
+      Pan mówi do nie wszędzie tam w purpurze
+      Słońca co w dali stroi ludzkie role
+      W odległych blasków świętą aureolę
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+    shift: false
+  - text: |-
+      Pan mówi do mnie szmerem górskich zdrojów
+      Rozgwarem ptasim wśród leśnych ustroni
+      Czasem uściskiem mocnych bratnich dłoni
+      Lub głosem własnych serca niepokojów
+      Czasem przez oczy patrzy na mnie dzieci
+      Z ziemi, z gwiazd, mlecznych dróg
+      Głos Jego leci
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak jak Mojżesz przed ognistym krzakiem
+      Zdjął swe obuwie ażeby w pokorze
+      Uczcić to miejsce w którym Słowo Boże
+      Z takim cudownym złączyło się znakiem
+      Tak I ja teraz w tej świątyni Pana
+      Czuję, że muszę upaść na kolana
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+    shift: false
+  - text: |-
+      Bo taka świętość idzie ku mnie z ziemi
+      Góry, wąwozy, dolin mroczne skręty
+      Wszystko się zdaje wołać Święty, Święty
+      Jak by tu kroczył Bóg z anioły swemi
+      I nie śmiem oczu wznieść gdzie gorejąca
+      Promiennym blaskiem lśni monstrancja słońca
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Taka się cichość rodzi niezmierzona
+      W duszy przygasa wszystko, bóle, znoje
+      Rozległych myśli próżne niepokoje
+      Wolne na światem wyciągam ramiona
+      I nad żywota się unoszę ciemnią
+      I słyszę Boga głos znów lecz już we mnie
+    chords: |-
+      C F
+      C F
+      C F
+      C F
+      C F
+      C F
+    shift: false

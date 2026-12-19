@@ -1,0 +1,144 @@
+id: o!_supermoce@meskie_granie_orkiestra_2023
+title: Supermoce
+hid_titles: []
+text_authors:
+  - Igo
+  - Mrozu
+  - Vito Bambino
+composers:
+  - Igo
+  - Mrozu
+  - Vito Bambino
+  - Kuba Galiński
+performers:
+  - Męskie granie orkiestra 2023
+release_date: "2023-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: pKqVj-ermPY
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mam supermoce
+    I gwarantuję nieprzespane noce
+    Bo ze mną można w ogień i z powrotem
+    Awantura, lecą szyby z okien
+    Lecą szyby z okien
+
+    Masz super moce
+    Ty gwarantujesz nieprzespane noce
+    Rozpalasz mnie tak jakbyś była słońcem
+    Tu trzeba wzywać 998
+    998
+  chords: |-
+    a G
+    d F G a G
+    d F G a G
+    d F G a
+    G d
+
+    a G
+    d F G a G
+    d F G a G
+    d F G a
+    G d
+  shift: true
+parts:
+  - text: |-
+      Mam super moce
+      Mam, mam super moce
+    chords: ""
+    shift: false
+  - text: |-
+      Nie, nie ugasi mnie nikt
+      Gdy ogień sięga pod sufit
+      Bo zamiast w język się gryźć
+      Wolałem płomienie wpuścić (aaa)
+    chords: |-
+      a F d
+      a F d
+      a F d
+      a F d
+    shift: false
+  - text: |-
+      Nocą tak jak kocur
+      Wskoczę na Twój dach
+      Przejdę wszystkich bossów
+      Jak wytrawny gracz
+      Nie grubej skóry uszyty mam frak
+      Chcesz burzyć ze mną mury, daj znać
+    chords: |-
+      a C
+      F d
+      a C
+      F d
+      a F d
+      a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Robię dym, znasz mnie
+      Jak iskry lecą to na poważnie
+      I teraz Ty zaczniesz
+      Kroki trzeba stawiać odważnie
+    chords: |-
+      a d
+      a d
+      a d
+      a d
+    shift: false
+  - text: |-
+      Nocą tak jak kocur
+      Wskoczę na Twój dach
+      Przejdę wszystkich bossów
+      Jak wytrawny gracz
+      Chcesz burzyć ze mną mury, daj znać
+    chords: |-
+      a C
+      F d
+      a C
+      F d
+      a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Zgoda czy bunt?
+      Co robimy, powiedz słowa czy ruch?
+      Ja wolę czyny, czyli teraz i tu
+      Zatańczymy, wbijaj ze mną na groove
+      Kiedy wbijam na osiedle
+    chords: |-
+      F
+      a d
+      a F
+      a d
+      a
+    shift: false
+  - text: |-
+      Mam supermoce, dzwoń pod 998
+      Mam supermoce, dzwoń pod 998
+      Mam supermoce, dzwoń pod 998
+      Mam supermoce, mam, mam supermoce
+    chords: |-
+      a
+      a
+      a
+      a
+    shift: false
+  - refren: 1

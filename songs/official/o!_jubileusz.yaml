@@ -1,0 +1,63 @@
+id: o!_jubileusz
+title: Jubileusz
+hid_titles: []
+text_authors:
+  - Krzysztof Myszkowski
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nie udaję, kogoś kim nie byłem i nie będę
+      Nie potrafię, nie próbuję, nawet nie chcę
+      Wiem kim jestem, skąd przybyłem, dokąd zmierzam
+      Własnym tropem tak od lat jak kończy pies
+    chords: |-
+      G e
+      G e
+      a D
+      e h e
+    shift: false
+  - text: |-
+      Jubileusz jest dodatkiem do człowieka
+      Umożliwia orientację w położeniu
+      Na zakładce czasu, w brudnopisie życia
+      Ponaglając przymus przemian nie bez strat
+    chords: |-
+      G e
+      G e
+      a D
+      e h e
+    shift: false
+  - text: |-
+      Jubileusz jest dodatkiem do człowieka
+      Ożywiając strumień zdarzeń w biegu rzek
+      Umysł płata figle fikcji pozwalając wciąż
+      Śnić na jawie o potędze prawdy sny
+    chords: |-
+      G e
+      G e
+      a D
+      e h e
+    shift: false
+  - text: |-
+      Nie udaję, kogoś kim nie byłem i nie będę
+      Nie potrafię, nie próbuję, nawet nie chcę
+      Wiem kim jestem, skąd przybyłem, dokąd zmierzam
+      Jednym śladem tak od lat jak wierny pies
+    chords: |-
+      G e
+      G e
+      a D
+      e h e
+    shift: false

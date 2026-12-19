@@ -1,0 +1,137 @@
+id: o!_klapeczki@grupa_na_swoim
+title: Klapeczki
+hid_titles: []
+text_authors:
+  - Arkadiusz Piechowski
+composers:
+  - Arkadiusz Piechowski
+performers:
+  - Grupa na Swoim
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: t6XhvznwrY8
+add_pers:
+  - person:
+      name: Marcin Kowalicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: "5 DH \"Twierdza\""
+      srodowisko:
+        custom: Hufiec Ziemi Dzierżoniowskiej ZHP
+      comment: null
+    email_ref: kowalickimarcin13@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kowalickimarcin13@gmail.com
+  contribution_date: "2026-06-28T13:38:51.239"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Klapeczkami, klapeczkami, klap klap klap
+    Klapeczkami, klapeczkami, klap klap klap
+    Klapeczkami, klapeczkami, klap klap klap
+    Klapeczkami klapu klapu klap
+  chords: |-
+    C F
+    G C
+    a F
+    G C G C
+  shift: true
+parts:
+  - text: |-
+      Dziś musiałem bladym świtem dziarsko wstać
+      O dziesiątej zjeść śniadanie mniam mniam mniam
+      I gdy słonko już w zenicie wyjść na szlak
+      Klapeczkami klapeczkami klap klap klap
+      Z Palenicy trzy godzinki trzeba iść
+      By nad Morskim Okiem selfie pstryk, pstryk, pstryk
+      I w nagrodę małe piwko albo lód
+      Hej klapeczki nieście mnie do chmur
+    chords: |-
+      C F
+      G C
+      a F
+      G C G C
+      C F
+      G C
+      a F
+      G C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Moczę nogi, a tu w górze widok łał
+      Pomysł nagle mi do głowy wpadł
+      Może zwiedzić sobie jeszcze Czarny Staw
+      To na mapie przecież blisko tak
+      Ciągle tylko mnie nurtuje jak to jest
+      Bliżej słońca coraz zimniej dziwna rzecz
+      Choć po stopach już mnie szczypie halny wiatr
+      Klapeczkami klapu klapu klap
+    chords: |-
+      C F
+      G C
+      a F
+      G C G C
+      C F
+      G C
+      a F
+      G C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Pod koszulką gęsią skórkę mam
+      A na wąsach mam sopelki małe dwa
+      Stąd na Rysy przecież bardzo blisko jest
+      Grzechem byłoby zawrócić się!
+      Choć na buli prószy sobie biały śnieg
+      Jestem twardy i nie poddam łatwo się
+      Choć na pomoc krzyczą stopy kłapiąc tak
+      Klapeczkami klapu klapu klap
+    chords: |-
+      C F
+      G C
+      a F
+      G C G C
+      C F
+      G C
+      a F
+      G C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      - Halo, halo, Pan ratownik, halo, czy Pan mnie słyszy?
+      - Halo
+      - Halo, Pan ratownik?
+      - Tak, słucham
+      - Halo! Czy Pan mnie słyszy?
+      - Tak, słyszę
+      - Chciałem zamówić kursik na Rysy
+      - Kursik na Rysy? Proszę pana, to chyba jakieś żarty!
+      Mamy tu ważniejsze przypadki
+      - Jak to macie ważniejsze przypadki?
+      Panie, panie
+      - Tak, słucham
+      - Ja płacę podatki! Ja tu żądam Panie!
+      Nie proszę! Panie, bądź Pan Polak i przyleć śmigłowcem
+      Cóż ważniejszego masz Pan do roboty?
+      - Proszę pana, blokuje pan linię, proszę się rozłączyć!
+      - Panie kochany, mnie zimno w stopy!
+    chords: ""
+    shift: false
+  - text: |-
+      Klapu klapu klapu klapu klap klap klap
+      Dwa klepeczki z dwóch klepeczek tutaj mam
+      W głowie jeszcze trzymam sobie klepki dwie
+      Ale piąta gdzieś podziała się
+    chords: |-
+      C F
+      G C
+      a F
+    shift: true

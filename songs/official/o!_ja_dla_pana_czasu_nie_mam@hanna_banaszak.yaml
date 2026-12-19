@@ -1,0 +1,141 @@
+id: o!_ja_dla_pana_czasu_nie_mam@hanna_banaszak
+title: Ja dla pana czasu nie mam
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Hanna Banaszak
+release_date: "1991-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: AC5G02-hBUU
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ja dla Pana czasu nie mam
+    Skąd bym miała brać ten czas
+    Co ucieka i tak
+    Trudno go okiełznać?
+    I już wyczerpany temat
+    Nie, nie będzie pary z nas
+    Chociaż para z nas
+    By może była niezła
+    Zapisany mam terminarz
+    Jakby go obsypał mak
+    Tak, tak, tak jakby go obsypał mak
+    Nawet żeby pójść do kina
+    Też mi często czasu brak
+    Tak, tak, tak, też mi często
+    Czasu brak, brak, brak
+  chords: |-
+    C6 H7 H7+ A7 d7
+    B7 e7 a7
+    F7+ fis C a7
+    d7 G7 C
+    C6 H7 H7+ A7
+    d7 B7 e7 a7
+    F7+ fis C
+    a7 d7 G7 C
+    g7 C7
+    F7+ F6
+    g7 C7 F6
+    a7 D7
+    G7+ G6
+    a7 D7
+    G7
+  shift: true
+parts:
+  - text: |-
+      Pan mi się raczej podoba
+      Nie mogę powiedzieć, owszem
+      Jak już nie „Mister Europa”
+      To pewno „Mister Mazowsze”
+      W dodatku Pan jest niegłupi
+      A co do inteligencji
+      To na niej lubię się skupić
+      W mężczyźnie chyba najwięcej
+      Ale co to, to raczej nie
+      Bo jest taka sprawa
+      Że ja
+    chords: |-
+      F
+      d6 E7
+      a
+      g7 C7
+      F7+
+      B9
+      e a
+      a H7
+      e e7+ e7 A9
+      d7 g6
+      d7 G7 C dis d7 G7
+    shift: false
+  - refren: 1
+  - text: |-
+      No, trudno, musi Pan zrozumieć
+      Może inne znajdą czas
+      Bo ja nie
+      Więc wie Pan, w sumie
+      To nie będzie pary z nas
+      Nie będzie pary z nas
+    chords: |-
+      G7 C6 H7 H7+ A7
+      d7 e7 a7
+      F7+ fis
+      C a7 d7
+      G7 e7 A7
+      D9 G7 C
+    shift: false
+  - text: |-
+      I noce też mam zajęte
+      Przeważnie ślęczę do świtu
+      Myślę, te myśli zawzięte
+      Jestem myślącą kobitą
+      I sypiać muszę czasami
+      A czasem to znowu, wie Pan
+      Przyniesie skądciś salami
+      I noc mi zarwie ten Szczepan
+      Szczepan to zresztą jakby nikt
+      Ot, posiedział, zarwał, znikł
+      Więc
+    chords: |-
+      F
+      d6 E7
+      a
+      g7 C7
+      F7+
+      B9
+      e a
+      a H7
+      e e7+ e7 A9
+      d7 g6
+      d7 G7 C dis d7 G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo zapełniony mam sowicie
+      W kalendarzu każdy dzień
+      Chyba że na całe życie
+      Pan by chciał się wpisać weń
+      W kalendarz mój
+      Na każdą noc, na każdy dzień!
+    chords: |-
+      G7 C6 H7 H7+ A7
+      d7 B7 e7 a7
+      C7 F7+ fis C a7
+      d7 G e7 A7
+      D9
+      d7 G7 C
+    shift: false

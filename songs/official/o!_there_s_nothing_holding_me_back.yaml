@@ -1,0 +1,115 @@
+id: o!_there's_nothing_holding_me_back
+title: There's nothing holding me back
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Shawn Mendes
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Nastka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oh, Ive been shaking
+    I love it when you go crazy
+    You take all my inhibitions
+    Baby, theres nothing holdin me back
+    You take me places that tear up my reputation
+    Manipulate my decisions
+    Baby, theres nothing holdin me back
+    Theres nothing holdin me back
+    Theres nothing holdin me back
+  chords: |-
+    F
+    a
+    G
+    G
+    F a
+    G
+    F a G
+    F a G
+    F a G
+  shift: true
+parts:
+  - text: |-
+      I wanna follow where she goes
+      I think about her and she knows it
+      I wanna let her take control
+      Cause everytime that she gets close, yeah
+
+      She pulls me in enough to keep me guessing
+      And maybe I should stop and start confessing
+      Confessing, yeah
+    chords: |-
+      F a
+      G
+      F a
+      G
+
+      F a G
+      F a G
+      F a G
+    shift: false
+  - refren: 1
+  - text: |-
+      She says that shes never afraid
+      Just picture everybody naked
+      She really doesnt like to wait
+      Not really into hesitation
+
+      Pulls me in enough to keep me guessing, whoa
+      And maybe I should stop and start confessing
+      Confessing, yeah
+    chords: |-
+      F a
+      G
+      F a
+      G
+
+      F a G
+      F a G
+      F a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Cause if we lost our minds
+      And we took it way too far
+      I know wed be alright, I know we would be alright
+      If you were by my side and we stumbled in the dark
+      I know wed be alright, I know we would be alright
+      Cause if we lost our minds
+      And we took it way too far
+      I know wed be alright, I know we would be alright
+      If you were by my side and we stumbled in the dark
+      I know wed be alright, we would be alright
+    chords: |-
+      F
+      a
+      G
+      F
+      a
+      G
+      F
+      a
+      G
+      F a G
+    shift: false
+  - refren: 1

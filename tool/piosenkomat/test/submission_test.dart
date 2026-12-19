@@ -9,7 +9,6 @@ import 'package:harcapp_core/values/people/models.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email.dart';
 import 'package:piosenkomat/decide.dart';
 import 'package:piosenkomat/classify.dart';
-import 'package:piosenkomat/hrcpsng.dart';
 import 'package:piosenkomat/model.dart';
 import 'package:piosenkomat/people.dart';
 import 'package:piosenkomat/similarity.dart';
@@ -17,8 +16,8 @@ import 'package:test/test.dart';
 
 import 'helpers.dart';
 
-Classified _classify(String eml, {SongBook? book, String id = 'm1'}) =>
-    classify(msgFrom(eml, id: id), book: book ?? SongBook.empty);
+Classified _classify(String eml, {SongbookIndex? book, String id = 'm1'}) =>
+    classify(msgFrom(eml, id: id), book: book ?? SongbookIndex.empty);
 
 void main() {
   test('.eml z załącznikiem przechodzi cały przebieg', () {
@@ -28,7 +27,7 @@ void main() {
     expect(m.submissionAttachment, isNotNull);
     expect(m.subject, contains('[hrcpsng/app]'));
 
-    final c = classify(m, book: SongBook.empty);
+    final c = classify(m, book: SongbookIndex.empty);
     expect(c.destination, Destination.candidate);
     expect(c.submission.shape, ContribEmailShape.file);
     expect(c.submission.appVersion, '2.4.1');
@@ -46,7 +45,7 @@ void main() {
     // Np. zacytowany stary mejl: przy pliku treść jest wyłącznie dla człowieka.
     final mail = submissionEmail(
       submissions: [
-        SongSubmission(kind: SubmissionKind.correction, correctionTarget: 'o!_barka', song: sampleSong(title: 'Barka')),
+        SongSubmission(kind: SubmissionKind.correction, correctionTarget: 'o!_barka', song: sampleSong(title: 'Barka').toSong()),
       ],
       userMessage: '### Propozycja poprawki:\n```\nstary tekst z cytatu\n```',
     );
@@ -59,7 +58,7 @@ void main() {
         kind: SubmissionKind.correction,
         correctionTarget: 'o!_barka',
         correctionMessage: 'poprawiony refren',
-        song: sampleSong(title: 'Barka'),
+        song: sampleSong(title: 'Barka').toSong(),
       ),
     ]);
     // Temat da się zmienić w kliencie; plik rozstrzyga i tak.
@@ -119,9 +118,9 @@ void main() {
 
   test('kilka zgłoszeń w pliku: nic nie wchodzi, mejl do ręcznego ogarnięcia', () {
     final mail = submissionEmail(submissions: [
-      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Pierwsza')),
-      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Druga')),
-      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Trzecia')),
+      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Pierwsza').toSong()),
+      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Druga').toSong()),
+      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Trzecia').toSong()),
     ]);
     final c = _classify(mail.eml);
     expect(c.destination, Destination.multipleSongs);
@@ -135,8 +134,8 @@ void main() {
   test('kilka zgłoszeń, pierwsze identyczne z apką — i tak nie odrzut', () {
     final w = sampleSong(title: 'W apce');
     final mail = submissionEmail(submissions: [
-      SongSubmission(kind: SubmissionKind.newSong, song: w),
-      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Nowa')),
+      SongSubmission(kind: SubmissionKind.newSong, song: w.toSong()),
+      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Nowa').toSong()),
     ]);
     final c = classify(msgFrom(mail.eml), book: bookWith([sampleSong(title: 'W apce')]));
     expect(c.destination, Destination.multipleSongs);
@@ -145,13 +144,13 @@ void main() {
 
   test('piosenki z takiego mejla nie są punktem odniesienia w paczce', () {
     final multi = submissionEmail(submissions: [
-      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Barka')),
-      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Inna')),
+      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Barka').toSong()),
+      SongSubmission(kind: SubmissionKind.newSong, song: sampleSong(title: 'Inna').toSong()),
     ]);
     final single = submissionEmail(song: sampleSong(title: 'Barka'));
     final out = classifyBatch(
         [msgFrom(multi.eml, id: 'multi'), msgFrom(single.eml, id: 'single')],
-        book: SongBook.empty);
+        book: SongbookIndex.empty);
     final byId = {for (final c in out) c.message.id: c};
     expect(byId['multi']!.destination, Destination.multipleSongs);
     expect(byId['single']!.isClean, isTrue,
@@ -168,7 +167,7 @@ void main() {
           person: Person(name: 'Ewa Nieobecna'),
           emails: [],
         ),
-        song: song,
+        song: song.toSong(),
       ),
     ]);
     final c = _classify(mail.eml);
@@ -205,7 +204,7 @@ void main() {
       const ContributorRef(person: Person(name: 'Ola Testowa')),
     ];
     final mail = submissionEmail(submissions: [
-      SongSubmission(kind: SubmissionKind.newSong, song: song),
+      SongSubmission(kind: SubmissionKind.newSong, song: song.toSong()),
     ]);
     final c = _classify(mail.eml);
     expect(issuesOf(c), contains(SongIssue.severalContributors));
@@ -237,7 +236,7 @@ void main() {
     final oldEml = await completeEmail(song: stara);
     final oldBody = oldEml.substring(oldEml.indexOf('\n\n') + 2);
     final mail = composeSongSubmissionEmail(
-      submissions: [SongSubmission(kind: SubmissionKind.newSong, song: nowa)],
+      submissions: [SongSubmission(kind: SubmissionKind.newSong, song: nowa.toSong())],
       origin: SubmissionOrigin.appAndroid,
       acceptedRulesVersion: 'v05.10.2025',
     );
@@ -246,7 +245,7 @@ void main() {
           subject: mail.subject,
           body: oldBody,
           attachments: {
-            'song_stara.hrcpsng': encodeHrcpsng([stara]),
+            'song_stara.hrcpsng': oldAppSongAttachment(stara.id, stara.toMap()),
             mail.fileName: submissionFile,
           },
         );
@@ -255,7 +254,7 @@ void main() {
     expect(m.songAttachment, isNotNull, reason: 'stary załącznik też ma być widziany');
     expect(m.submissionAttachment, isNotNull);
 
-    final c = classify(m, book: SongBook.empty);
+    final c = classify(m, book: SongbookIndex.empty);
     expect(c.title, 'Nowa');
     expect(c.submission.shape, ContribEmailShape.file);
 
@@ -263,7 +262,7 @@ void main() {
     // wolno po cichu z niej skorzystać: dane mogą się różnić.
     final broken = classify(
       msgFrom(emlWith(mail.fileContent.replaceFirst('Nowa', 'Nowaa')), id: 'm2'),
-      book: SongBook.empty,
+      book: SongbookIndex.empty,
     );
     expect(broken.destination, Destination.rejectCorruptedFile);
     expect(issuesOf(broken), isEmpty);
@@ -273,7 +272,7 @@ void main() {
     // Gmail składa tak: `multipart/mixed` wokół `multipart/alternative`,
     // treść quoted-printable, temat złamany w połowie, załącznik w base64.
     final file = composeSongSubmissionEmail(
-      submissions: [SongSubmission(kind: SubmissionKind.newSong, song: sampleSong())],
+      submissions: [SongSubmission(kind: SubmissionKind.newSong, song: sampleSong().toSong())],
       origin: SubmissionOrigin.appAndroid,
       acceptedRulesVersion: 'v05.10.2025',
     ).fileContent;
@@ -316,7 +315,7 @@ void main() {
     expect(m.body, isNot(contains('<div>')), reason: 'treść bierzemy z text/plain');
     expect(m.submissionAttachment, file);
 
-    final c = classify(m, book: SongBook.empty);
+    final c = classify(m, book: SongbookIndex.empty);
     expect(c.destination, Destination.candidate);
     expect(c.submission.userMessage, 'Zapomniałem dodać: refren dwa razy.');
   });

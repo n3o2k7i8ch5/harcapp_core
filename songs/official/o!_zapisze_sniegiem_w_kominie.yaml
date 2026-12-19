@@ -1,0 +1,84 @@
+id: o!_zapisze_sniegiem_w_kominie
+title: Zapiszę śniegiem w kominie
+hid_titles: []
+text_authors:
+  - Robert Kasprzycki
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "67ItgpSy5cM"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zapiszę śniegiem w kominie
+    Zaplotę z dymu warkoczyk
+    I zanim zima z gór spłynie wrócę
+    Zapiszę śniegiem w kominie
+    Warkoczyk z dymu zaplotę
+    I zanim zima z gór spłynie wrócę
+    I będę z powrotem
+  chords: |-
+    C G
+    a e
+    F C G
+    F G
+    C a
+    F C G
+    F C
+  shift: true
+parts:
+  - text: |-
+      A jeśli zabraknie na koncie pieniędzy
+      I w kącie zagnieździ się bieda
+      Po rozum do głowy pobiegnę niech powie
+      Co sprzedać by siebie - nie sprzedać
+    chords: |-
+      C G F C
+      C G F
+      C G F C
+      C G F
+    shift: false
+  - refren: 1
+  - text: |-
+      A jeśli nie znajdę w swej głowie rozumu
+      To paszport odnajdę w szufladzie
+      Zapytam go może, on pewnie pomoże
+      Poradzi jak sobie poradzić
+    chords: |-
+      C G F C
+      C G F
+      C G F C
+      C G F
+    shift: false
+  - refren: 1
+  - text: |-
+      A jeśli zabraknie ci w sercu nadziei
+      Bo powrót jest zawsze daleko
+      Przypomnij te słowa, zaśpiewaj od nowa
+      Bym wiedział, że ktoś na mnie czeka
+    chords: |-
+      C G F C
+      C G F
+      C G F C
+      C G F
+    shift: false
+  - refren: 1

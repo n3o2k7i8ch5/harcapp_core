@@ -1,0 +1,96 @@
+id: o!_mowie_ci_ze@tilt
+title: Mówię Ci, że
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Tilt
+release_date: "1986-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "4cgSqCyoj1A"
+add_pers:
+  - person:
+      name: Kinga Boruta
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kinga.boruta.8@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mówię ci, że
+    Mówię ci, że
+    Mówię ci, że
+    Jedyne wyjście to obudzić się
+  chords: |-
+    e h C
+    e h C
+    e h C
+    e h C e h C
+  shift: true
+parts:
+  - text: |-
+      Mówisz o pokoju
+      Czy ty nie widzisz, że
+      Są tacy, którzy chcą
+      Żebyśmy pozabijali się?
+      Zebym ja zabił Ciebie
+      Żebyś ty zabiła mnie
+      Żebyśmy żyli w strachu
+      Całe noce i całe dnie
+
+      Mówisz o miłości
+      Czy ty nie widzisz, że
+      Są tacy, którzy chcą
+      Żebyśmy nienawidzili się?
+      I mówisz o wolności
+      Przecież musisz wiedzieć, że
+      Każdy z nas jest niewolnikiem
+      Czy tego chcesz, czy nie
+    chords: |-
+      e h C
+      e h C
+      e h C
+      e h C
+      e h C
+      e h C
+      e h C
+      e h C
+
+      e h C
+      e h C
+      e h C
+      e h C
+      e h C
+      e h C
+      e h C
+      e h C
+    shift: false
+  - text: ""
+    chords: A G Fis C
+    shift: false
+  - refren: 2
+  - text: |-
+      Mówisz o pokoju
+      Czy ty nie widzisz, że
+      Są tacy, którzy chcą
+      Żebyśmy pozabijali się?
+    chords: |-
+      e h C
+      e h C
+      e h C
+      e h C
+    shift: false
+  - text: ""
+    chords: A G Fis C
+    shift: false

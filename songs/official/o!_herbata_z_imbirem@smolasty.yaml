@@ -1,0 +1,88 @@
+id: o!_herbata_z_imbirem@smolasty
+title: Herbata z imbirem
+hid_titles: []
+text_authors:
+  - Smolasty
+composers: []
+performers:
+  - Smolasty
+release_date: "2023-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ilrcgrZlWas
+add_pers:
+  - person:
+      name: Mateusz Świeboda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: etykik0@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Może się zakochałem, a może jestem świrem
+    Lecz wiedz, że działasz na mnie jak herbata
+    Z imbirem
+    Trochę słodka i ostra, lecz cały czas ją pije
+    Bo rozpala serducho, gdy z zimna ledwo bije
+    I mogę, mogę pić, pić, pić, pić, pić ją
+    Cały czas, o tak
+    I mogę, mogę pić, pić, pić, pić, pić ją
+    Cały czas, o tak
+  chords: |-
+    F
+    a
+    e
+    F
+    a e
+    F
+    a e
+    F
+    a e
+  shift: true
+parts:
+  - text: |-
+      W ten chłodny czas Wam opowiema baśń
+      O chłopcu, Co pił za lepszy czas
+      Lecz pewnej nocy został sam, ot tak, yeah
+      W tym dziwnym świecie ciężko nam
+      Tak wiele Was, a tak niewiele dam
+      Lecz może jedna wyleczy z ran, właśnie tak
+    chords: |-
+      F a
+      e F
+      F a e F
+      F a
+      e F
+      F a e
+    shift: false
+  - refren: 1
+  - text: |-
+      W ten chłodny czas, pewien problem mam
+      Czy te intencje to nie żart
+      Bo nie chcę znów przyjąć kilku strzał
+      Prosto tam, yeah
+      Już chciałbym trochę serca skraść
+      A ona nadal zimna jak głaz
+      Może stopnieje chociaż kra, oby tak
+    chords: |-
+      F a
+      e F
+      F a
+      e F
+      F a
+      e F
+      F a e
+    shift: false
+  - refren: 1

@@ -1,0 +1,159 @@
+id: o!_nie_wiem_jak@lukasz_lyczek_lyczkowski
+title: Nie wiem jak
+hid_titles: []
+text_authors:
+  - Łukasz  "Łyczek" Łyczkowski
+composers: []
+performers:
+  - Łukasz "Łyczek" Łyczkowski
+  - "5 rano"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: x6V_c7FepYk
+add_pers:
+  - person:
+      name: Pvnk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zwamiciul@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mówią mi weź się w końcu
+    Zmień
+    Wybierz światło, a nie cień
+    Zostaw sny i zacznij żyć
+    A ja nie wiem jak
+    Nie wiem jak
+  chords: |-
+    F a
+    F
+    a F a
+    F a
+    F
+    a
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      d7 C G
+      a G C
+    shift: true
+  - text: |-
+      Ile straconych lat
+      Zmarnowanych na sen
+      Wspomnień których tak żal
+      Pogubionych we mgle
+    chords: |-
+      d7 C G
+      a G C
+      d7 C G
+      a G C
+    shift: false
+  - text: |-
+      Wiem, wybrałem to sam
+      Diabeł śmiał się do łez
+      Zapatrzony w los tych
+      Których zabrał nam wieczny sen
+    chords: |-
+      d7 C G
+      a G C
+      d7 C G
+      a G C
+    shift: false
+  - text: |-
+      Ja - aktorem za dnia
+      Ja straceńcem co noc
+      Ja aniołem wśród was
+      Brudnym od waszych kłamstw
+    chords: |-
+      d C G
+      a G C
+      d C G
+      a G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Po co dałeś mi czuć
+      Duszę niespokojną co noc
+      I tę wiarę , że ja
+      Jestem wybrańcem gwiazd
+    chords: |-
+      d7 C G
+      a G C
+      d C G
+      a C G
+    shift: false
+  - text: |-
+      Ja nie potrafię jak ty
+      Móc wybaczać im strach
+      Który zasiali mi
+      Zanim zostawili jak psa
+    chords: |-
+      d C G
+      a G C
+      d7 C G
+      a G C
+    shift: false
+  - text: |-
+      Z demonami sprzed lat
+      Co dzień muszę się bić
+      Wymazując co noc
+      To co zrobili mi
+    chords: |-
+      d7 C G
+      a G C
+      d7 C G
+      a G C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Mówią mi weź się w końcu
+      Zmień
+      Wybierz światło, a nie cień
+      Zostaw sny i zacznij żyć
+      A ja nie wiem jak
+      Nie!
+    chords: |-
+      G h
+      G
+      h G
+      G
+      h
+      G
+    shift: true
+  - text: |-
+      Nie ja nie jestem święty, nie
+      Znam swe winy, znam swój grzech
+      Mamo, tak przepraszam cię
+      Za te wszystkie łzy
+      Za te wszystkie łzy
+      Za te wszystkie noce
+      Gdy tak czekałaś w oknie by
+      Móc upewnić się, że ja
+      W końcu umiem żyć
+      Umiem żyć
+    chords: |-
+      F a F
+      d C G
+      a F
+      F a
+      F a
+      F a
+      C F
+      C a
+      F
+      F
+    shift: false

@@ -1,0 +1,80 @@
+id: o!_onim
+title: Onim
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WbsXhGj_zNQ
+add_pers:
+  - person:
+      name: Nadia Stolar
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stolar.nadia14@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tęsknie i tęsknie
+    Zawsze i wszędzie
+    Tylko przy tobie
+    W spokoju żyć mogę
+  chords: |-
+    f
+    c
+    g
+    d
+  shift: true
+parts:
+  - text: |-
+      Każdy ma swój
+      Magicznych wspomnień pokój
+      Na wieczne lata
+      Trzymany w zaświatach
+      I na zawsze zapamiętam
+      Tą chwilę przy tobie
+      Chociaż nie wiem już do końca
+      Czy dam radę sobie
+    chords: |-
+      g
+      c
+      e
+      d
+      g
+      c
+      e
+      d
+    shift: false
+  - refren: 2
+  - text: |-
+      Pamiętam jak
+      Spotkaliśmy się
+      Ten pierwszy raz
+      Dobrze wspominam
+      Chociaż już nie wróci
+      Przez co boli
+      W serce mocno
+      I wołam o pomoc
+    chords: |-
+      g
+      c
+      e
+      d
+      g
+      c
+      a
+      d
+    shift: false
+  - refren: 1

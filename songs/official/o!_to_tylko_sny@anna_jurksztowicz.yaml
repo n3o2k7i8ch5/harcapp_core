@@ -1,0 +1,99 @@
+id: o!_to_tylko_sny@anna_jurksztowicz
+title: To tylko sny
+hid_titles: []
+text_authors:
+  - Robert Brutter
+  - Maciej Strzembosz
+composers:
+  - Radzimir Dębski
+performers:
+  - Anna Jurksztowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: v3O9JYRKYI0
+add_pers:
+  - person:
+      name: Łucja Prabucka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lucja4815@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ludowe"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To tylko sny, szalone sny
+    Są tutaj jak wszędzie
+    I tylko ja, i tylko ty
+    Modlimy się o szczęście
+
+    Pomiędzy wójtem a plebanem
+    Stara wojna wiecznie trwa
+    Sama budzę się nad ranem
+    Serce nie śpi, trzeba wstać
+
+    To tylko sny, szalone sny
+    Są tutaj jak wszędzie
+    I tylko ja, i tylko ty
+    Modlimy się o szczęście
+
+    Znów pobiegłam na kres świata
+    Może dalej, czyli tu
+    A tutaj życie - sen wariata
+    Wreszcie życie jak ze snu
+
+    To tylko sny, szalone sny
+    Są tutaj jak wszędzie
+    I tylko ja, i tylko ty
+    Modlimy się o szczęście
+
+    To tylko sny, szalone sny
+    Są tutaj jak wszędzie
+    I tylko ja, i tylko ty
+    Modlimy się o szczęście
+  chords: |-
+    B C
+    G F
+    B C
+    G F
+    D
+    G
+    G
+    F
+    F D
+    D
+    B C
+    G F
+    B C
+    G F
+    D
+    G
+    G
+    F
+    F D
+    D
+    B C
+    G F
+    B C
+    G F
+    D
+    B C
+    G F
+    B C
+    G F
+    D
+    G
+  shift: true
+parts:
+  - refren: 1

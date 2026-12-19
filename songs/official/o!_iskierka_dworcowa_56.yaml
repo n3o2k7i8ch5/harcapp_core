@@ -1,0 +1,80 @@
+id: o!_iskierka_dworcowa_56
+title: Iskierka
+hid_titles: []
+text_authors:
+  - T. Ulanowska
+composers: []
+performers:
+  - Dworcowa 56
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: d-AAJ6h564o
+add_pers:
+  - person:
+      name: pwd. Jadwiga Bilińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A jednak widzę dziś nasz jeden wspólny dom
+    Wzniesiony z woli serc i ciężkiej pracy ludzkich rąk
+    Nad nami wznosi się lecz aby sięgnął chmur
+    To co ważne przyjdzie nam pod górę nieść
+  chords: |-
+    C G
+    a F
+    C G
+    a F
+  shift: true
+parts:
+  - text: |-
+      Iskierka mała braterska myśl
+      Nie jeden umarł za nią
+      Nie jeden pięknie dla niej żył
+      Umiała rozpalić ogień naszych serc
+      Przy którym teraz inni grzeją się
+      A mówili przecież nie trwa wiecznie nic
+      Po stu latach pozostanie po nas tylko pył
+    chords: |-
+      C G
+      a
+      F
+      C G
+      a F
+      F a
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy w kręgu złączysz dłonie
+      I ogień w nas zapłonie
+      Gdy księżyc jasnym sierpem nas obejmie
+      Gdy przypomnisz sobie tych
+      Co przecierali szlak na szczyt
+      I patrząc w górę tak zaśpiewasz im
+      Że mówili przecież nie trwa wiecznie nic
+      Po stu latach pozostanie po nas tylko pył
+    chords: |-
+      C
+      G
+      a F
+      C G
+      a F
+      F a
+      F G
+    shift: false
+  - refren: 1

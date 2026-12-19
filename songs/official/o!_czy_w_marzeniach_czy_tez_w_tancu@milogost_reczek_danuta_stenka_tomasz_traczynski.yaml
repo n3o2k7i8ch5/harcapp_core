@@ -1,0 +1,117 @@
+id: o!_czy_w_marzeniach_czy_tez_w_tancu@milogost_reczek&danuta_stenka&tomasz_traczynski
+title: Czy w marzeniach, czy też w tańcu
+hid_titles:
+  - Jak wytresować smoka
+text_authors:
+  - Wilibald „Wili” Michałowski
+composers:
+  - John Powell
+performers:
+  - Miłogost Reczek
+  - Danuta Stenka
+  - Tomasz Traczyński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: oCarTO74w0I
+add_pers:
+  - person:
+      name: Izabela Moskal
+      rankHarc: ZhpHOd
+      rankInstr: null
+      druzyna: "5 Krośnieńska Drużyna Harcerek \"Shenandu\""
+      srodowisko:
+        hufiecSlug: krosno
+      comment: null
+    email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: izabela.moskal.5@gmail.com
+  contribution_date: "2026-09-23T07:09:31.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Żeglować mogę w sztormie też
+      Nie czując wcale lęku
+      I fali życia dam się nieść
+      Gdy dasz swą rękę mi
+    chords: |-
+      C G C
+      C G C
+      C G C
+      F G a
+    shift: false
+  - text: |-
+      I słońca żar, i wielki mróz
+      Wędrówki mej nie przerwie
+      Gdy serce mi obiecasz już
+      I kochać wiecznie będziesz
+    chords: |-
+      F C
+      F C G
+      F C G a
+      a F G
+    shift: false
+  - text: |-
+      Najdroższy, ukochany mój
+      Jest wielka moc w twych słowach
+      Nie w głowie wielkie czyny mi
+      Kiedy tonę w twych ramionach
+    chords: |-
+      C G C
+      C G C
+      C G C
+      G F C
+    shift: false
+  - text: |-
+      Pierścieni złotych dam ci trzos
+      Zaśpiewam przy ognisku
+      Nie spadnie z twojej głowy włos
+      Gdy będziesz przy mnie blisko
+    chords: |-
+      C G C
+      C G C
+      C G C
+      G F a
+    shift: false
+  - text: |-
+      Pierścieni złotych nie chcę mieć
+      O serenady nie dbam też
+      Chcę twoją dłoń czuć w dłoni swej
+      Chcę żebyś była przy mnie
+    chords: |-
+      F C
+      F C
+      F C
+      F C G
+    shift: false
+  - text: |-
+      By tulić i całować cię
+      Czy w marzeniach, czy też w tańcu
+      Na smutne i radosne dnie
+      Twą miłość w sobie zamknąć
+    chords: |-
+      D A D
+      D A D
+      D A D
+      A G D
+    shift: false
+  - text: |-
+      Żeglować mogę w sztormie też
+      Nie czując wcale lęku
+      I fali życia dam się nieść
+      Gdy dasz swą rękę mi
+    chords: |-
+      D A D
+      D A D
+      D A D
+      A G D
+    shift: false

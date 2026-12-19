@@ -1,0 +1,91 @@
+id: o!_skora@aya_rl
+title: Skóra
+hid_titles: []
+text_authors:
+  - Paweł Kukiz
+composers:
+  - Igor Czerniawski
+performers:
+  - Aya RL
+release_date: "1985-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "1cFzJUX99Ck"
+add_pers:
+  - person:
+      name: dh.Katarzyna Trześniowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kasiat.trzesniowska@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kasiat.trzesniowska@gmail.com
+  contribution_date: "2026-03-09T21:15:12.279"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tam tam tam tararara tam tam
+    Tam tam tam tararara tam tam
+    Tam tam tam tararara tam tam
+    Tam tam tam tararara tam tam
+  chords: |-
+    F G C F
+    F G C F
+    F G C F
+    F G C F
+  shift: true
+parts:
+  - text: |-
+      Stoję na ulicy z nią, stoję twarzą w twarz
+      Ktoś przechodzi, trąca łokciem, wzrokiem pluje w nas
+      Szeptem mówię - mała patrz, cywilizowany świat
+
+      Potem obejmuję ją, odpływamy w dal
+      Nie dochodzi obcy głos, wolno płynie czas
+      Odpływamy w otchłań gwiazd, mała zanuć to co ja
+    chords: |-
+      C C F C
+      C C F C
+      a e G a e G
+
+      C C F C
+      C C F C
+      a e G a e G
+    shift: false
+  - refren: 1
+  - text: |-
+      Stoję na ulicy z nią, śmiechy wkoło nas
+      Ktoś przechodzi, trąca łokciem, pluje Małej w twarz
+      Głośno mówię - mała patrz, cywilizowany świat
+
+      Potem mu przestawiam nos, upadł, ale wstał
+      Dookoła głosów sto - ten w skórze to drań
+      Padam, dzisiaj byłem sam, mała zanuć to co ja
+    chords: |-
+      C C F C
+      C C F C
+      a e G a e G
+
+      C C F C
+      C C F C
+      a e G a e G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wtedy obejmuję ją, odpływamy w dal
+      Nie dochodzi obcy głos, wolno płynie czas
+      Odpływamy w otchłań gwiazd, mała nuci to co ja
+    chords: |-
+      C C F C
+      C C F C
+      a e G a e G
+    shift: false
+  - refren: 2

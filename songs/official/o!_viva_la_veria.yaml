@@ -1,0 +1,74 @@
+id: o!_viva_la_veria
+title: Viva la veria
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Hanna Kęska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanusia.keska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Viva la veria
+    Viva la plassa
+    Viva la elusion
+    Viva la veria
+    Elos amore
+    Esse nikam ma kam
+
+    Bene laka
+    Bene laka
+    Viva la elusion
+    Viva la veria
+    Elos amore
+    Esse nikam ma kam
+  chords: |-
+    a
+    a
+    F a
+    F
+    a
+    E a
+
+    F
+    a
+    F a
+    F
+    a
+    E a
+  shift: true
+parts:
+  - refren: 1
+  - text: ""
+    chords: |-
+      G
+      C
+      E
+      a
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      G
+      C
+      E
+      a
+    shift: false

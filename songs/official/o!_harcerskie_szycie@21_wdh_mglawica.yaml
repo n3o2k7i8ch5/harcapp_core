@@ -1,0 +1,106 @@
+id: o!_harcerskie_szycie@21_wdh_mglawica
+title: Harcerskie (s)zycie
+hid_titles:
+  - Harcerskie szycie
+  - Harcerskie życie
+text_authors:
+  - "21. WDH Mgławica"
+composers:
+  - Piosenka na melodię "Hiszpańskie dziewczyny"
+performers:
+  - "21. WDH Mgławica"
+release_date: "2024-04-06T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wioleta Woźniak-Tarnowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wioleta.wozniak-tarnowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I smak Twojej kuchni kochana ciociu
+    W noc ciemną i złą nam będzie się śnił
+    Leniwie popłyną znów warty godziny
+    Wspomnienie podchodów przysporzy nam sił
+  chords: |-
+    d F a
+    d F C
+    F C d
+    d a d
+  shift: true
+parts:
+  - text: |-
+      Witamy dziś nasz kochany hufiec
+      Witamy dziś tę scenę ze snów
+      Ku pierwszemu miejscu już ruszać nam pora
+      Lecz za rok na pewno wrócimy tu znów!
+    chords: |-
+      d F a
+      d F C
+      F C d
+      d a d
+    shift: false
+  - refren: 1
+  - text: |-
+      Niedługo ujrzymy znów w dali nasz Lgiń
+      I obok namiotów przejdziemy wzdłuż
+      I ten dym z ogniska unoszący się w górę
+      Pakować plecaki najwyższy czas już!
+    chords: |-
+      d F a
+      d F C
+      F C d
+      d a d
+    shift: false
+  - refren: 1
+  - text: |-
+      Już wiemy, że Lgiń trzeba doceniać
+      Pogorzelica pokazała to nam
+      Gdzie robaki w zupie mogłeś tam znaleźć
+      Tylko złe wspomnienia z tym miejscem mam!
+    chords: |-
+      d F a
+      d F C
+      F C d
+      d a d
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo w Lginiu istnieją magiczne rzeczy
+      A młodzi harcerze szukają ich
+      To między innymi młotek dla leworęcznych
+      Lub robienie fazy zagubią ich dziś
+    chords: |-
+      d F a
+      d F C
+      F C d
+      d a d
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy wartownicy znów zasypiają
+      To niespodzianki czekają zaś
+      Budzisz się rano, a w namiocie kajak
+      Lub zapach toitoia przywita nas!
+    chords: |-
+      d F a
+      d F C
+      F C d
+      d a d
+    shift: false
+  - refren: 1

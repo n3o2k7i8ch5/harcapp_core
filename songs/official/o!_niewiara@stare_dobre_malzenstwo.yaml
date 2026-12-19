@@ -1,0 +1,95 @@
+id: o!_niewiara@stare_dobre_malzenstwo
+title: Niewiara
+hid_titles: []
+text_authors:
+  - Bolesław Leśmian
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fscEz0q8g1M
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Już nic nie widzę, zasypiam już
+      W ciszy i w grozie
+      Znika mi słońce w załomach wzgórz
+      Bóg znika, w brzozie
+    chords: |-
+      D C D C
+      D C
+      D C D C
+      D C
+    shift: false
+  - text: |-
+      Ginie mi z oczu umowny kwiat
+      W chwiejnej dolinie
+      Gdzie się podziewa ten cały świat
+      Gdy z oczu ginie?
+      Gdy z oczu ginie?
+      Gdy z oczu ginie?
+    chords: |-
+      D C D C
+      D C
+      D C D C
+      D C
+      D C
+      D C
+    shift: false
+  - text: |-
+      Czy korzystając z tego, żem zwarł
+      Rzęsy na mgnienie
+      Znużony dreszczem i łzami czar
+      Znicestwia w cienie?
+      Znicestwia w cienie?
+      Znicestwia w cienie?
+    chords: |-
+      C D
+      C
+      G D C
+      C G
+      C G
+      C D
+    shift: true
+  - text: |-
+      Czy wypoczywa od barw i złud
+      Popod snu bramą
+      Wznosząc boleśnie w wieczność i w chłód
+      Twarz nie tę samą?
+      Twarz nie tę samą?
+      Twarz nie tę samą?
+    chords: |-
+      D C D C
+      D C
+      D C D C
+      D C
+      D C
+      D C
+    shift: false
+  - text: |-
+      Nie, nie! Przy tobie, jak dawniej, trwa
+      Śmiertelny, bujny
+      Jest tu, gdzie zgroza, niewiara twa
+      I sen twój czujny
+      I sen twój czujny
+      I sen twój czujny
+    chords: |-
+      C D
+      C
+      G D C
+      C G
+      C G
+      C D
+    shift: true

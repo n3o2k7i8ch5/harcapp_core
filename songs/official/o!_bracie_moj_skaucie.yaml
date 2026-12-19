@@ -1,0 +1,87 @@
+id: o!_bracie_moj_skaucie
+title: Bracie, mój skaucie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0VzqOlB_HBA"
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gdzie strumyk deszczowy
+    W czas błyskawic lotu
+    Tak huczy stukając
+    O szyby namiotu
+    Gdzie deszcz do snu druhów
+    I druhny usypia
+    W tę noc, która ciemna
+    I w dziwnym stylu cicha
+  chords: |-
+    G
+    e
+    C
+    d
+    G
+    e
+    C
+    d
+  shift: true
+parts:
+  - text: |-
+      Bracie
+      Mój skaucie
+      Ślady twych wędrówek
+      Poznać chcę
+      Choć często
+      Zatarte
+      Brnę z nimi we mgle
+      Ale chcę
+    chords: |-
+      G
+      e
+      C
+      d
+      G
+      e
+      C
+      d
+    shift: false
+  - text: |-
+      Choć niespodzianek
+      Na trasie jest moc
+      I znaków z lat przeszłych
+      I dobrych, i złych
+      Ja cieszę się, że natura
+      Obdarza mnie
+      I dniem, i nocą
+      I deszczem
+    chords: |-
+      G
+      e
+      C
+      d
+      G
+      e
+      C
+      d
+    shift: false
+  - refren: 1

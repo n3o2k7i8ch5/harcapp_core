@@ -1,0 +1,111 @@
+id: o!_zostan
+title: Zostań
+hid_titles: []
+text_authors:
+  - Kortez
+composers: []
+performers:
+  - Kortez
+release_date: "2015-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: bi_huIZikkM
+add_pers:
+  - person:
+      name: Mateusz Kobylarek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zostań, jak nikt mnie znasz
+      Przecież dobrze wiesz
+      Boję się być sam
+    chords: |-
+      a C
+      G
+      G
+    shift: false
+  - text: |-
+      Zostań, do rana raz
+      Może zwykły dzień
+      Nic nie zmieni w nas
+    chords: |-
+      a C
+      G
+      G
+    shift: false
+  - text: |-
+      Zostań, choć nie stać mnie
+      Na to wszystko
+      Co mi możesz dać
+    chords: |-
+      a C
+      G
+      G
+    shift: false
+  - text: |-
+      Zostań, kiedyś przyjdzie czas
+      Na pytania
+      I to co teraz wciąż
+      Jeszcze przerasta nas
+    chords: |-
+      a C
+      G
+      G
+      G
+    shift: false
+  - text: |-
+      Zostań, nie szukaj już
+      Gdzieś daleko
+      Tego co masz tu
+    chords: |-
+      a C
+      G
+      G
+    shift: false
+  - text: |-
+      Zostań, bez zbędnych słów
+      Tak jak teraz
+      Cierpliwie obok bądź
+      Po prostu dzień po dniu
+    chords: |-
+      a C
+      G
+      G
+      G
+    shift: false
+  - text: |-
+      Zostań
+
+      Zostań
+    chords: |-
+      a
+      C
+      G
+    shift: false
+  - text: |-
+      Zostań, nie powiem ci
+      Że to miłość
+      Choć jesteś wszystkim
+      Czego w życiu trzeba mi
+    chords: |-
+      a C
+      G
+      G
+      G
+    shift: false

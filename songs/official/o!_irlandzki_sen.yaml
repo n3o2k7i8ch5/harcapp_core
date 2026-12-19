@@ -1,0 +1,98 @@
+id: o!_irlandzki_sen
+title: Irlandzki sen
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: l2iF_3oFDvk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ach śnij mi się śnij irlandzki śnie
+    Całego porwij mnie ach porwij mnie
+    A od morza wiatr niech niesie mnie gdzieś
+    W irlandzki zielony sen
+  chords: |-
+    a G
+    F G a
+    a G
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Tylko konia osiodłać i przez wrzosowiska
+      Tam gdzie elfy i czarownice
+      A przydrożne kamienie imiona celtycke
+      Dumnie noszą jak tajemnice
+    chords: |-
+      a
+      G a
+      a G
+      F G a
+    shift: false
+  - text: |-
+      Tylko konia osiodłać i przez wrzosowiska
+      Myślą z samym ścigać się Bogiem
+      Czarne myśli powkładać jak drwa do ogniska
+      Gdy noc chmurna zastąpi ci drogę
+    chords: |-
+      a
+      G a
+      a G
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tylko konia osiodłać i przez wrzosowiska
+      Nad leśnego ruczaju kryształem
+      Woda moc ma czarowną, koń siły odzyska
+      Nad bezdrożem przeleci jak strzała
+    chords: |-
+      a
+      G a
+      a G
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tylko konia osiodłać i przez wrzosowiska
+      Jak przez miłość do rudej dziewczyny
+      Kiedy w dali zabłyśnie nadzieja jak iskra
+      Spadła gwiazda czy wioska w dolinie
+    chords: |-
+      a
+      G a
+      a G
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      W końcu konia przywiązać i do drzwi zapukać
+      Ucałować te włosy jak płomień
+      I w modlitwie dziękczynnej spokoju poszukać
+      I w ciemności popłakać jak człowiek
+    chords: |-
+      a
+      G a
+      a G
+      F G a
+    shift: false
+  - refren: 1

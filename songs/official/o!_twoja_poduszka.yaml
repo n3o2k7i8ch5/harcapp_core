@@ -1,0 +1,82 @@
+id: o!_twoja_poduszka
+title: Twoja poduszka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "85zj6iHFsXs"
+add_pers:
+  - person:
+      name: Krystian Bulanda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krystian.bulanda@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I nawet gwiazdki mówią Tobie już dobranoc
+    I letni deszcz szumiący gdzieś za oknem
+    A Ty mówisz opowiadaj mi baśnie, opowiadaj
+    Jeszcze trochę, proszę, jeszcze trochę
+  chords: |-
+    C D G e
+    C D G e
+    C D G e
+    C D G e
+  shift: true
+parts:
+  - text: |-
+      Twoja poduszka chce już spać
+      Twoje oczy i uśmiechy
+      Twoje usta i oddechy
+      Chcą już spać
+      Chcą już spać
+    chords: |-
+      G C D G
+      G C
+      D G
+      D G
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      I cały świat ogarnął mrok
+      Kołysankę szumią drzewa
+      Rybka w stawie też już ziewa
+      Chce iść spać
+      Chce iść spać
+    chords: |-
+      G C D G
+      G C
+      D G
+      D G
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy wstanie nowy dzień
+      Uśmiech będzie na Twej twarzy
+      Promyk szczęścia Cię rozmarzy
+      Idź już spać
+      Idź już spać
+    chords: |-
+      G C D G
+      G C
+      D G
+      D G
+      D G
+    shift: false
+  - refren: 1

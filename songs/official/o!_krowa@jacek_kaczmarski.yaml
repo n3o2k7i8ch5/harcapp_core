@@ -1,0 +1,168 @@
+id: o!_krowa@jacek_kaczmarski
+title: Krowa
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3-JT7QWp5ts"
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2025-11-13T19:32:04.589"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Gdzieś na wiosnę front już przeszedł
+      Chłopcy poszli w trop mnie w lesie
+      Chłop rannego znalazł i się ulitował
+      Młody był i niebogaty
+      Trochę traw coś na kształt chaty
+      A w oborze jedna zabiedzona krowa
+    chords: |-
+      a
+      a
+      A7 d
+      d
+      a
+      E7 a
+    shift: false
+  - text: |-
+      Leżę w słomie liżę rany
+      Wtem chłop wpada zastrachany
+      Idą Ruskie woła ale od zachodu
+      Cóżeś taki niespokojny
+      Może to już koniec wojny
+      Albo władzę przysyłają dla narodu
+    chords: |-
+      a
+      a
+      A7 d
+      d
+      a
+      E7 a
+    shift: false
+  - text: |-
+      Podchodzimy na skraj lasu
+      A tam Ruskie krowy pasą
+      Stado z tysiąc sztuk dorodne zdrowe mleczne
+      Skoro trawę żre pod strażą
+      Znać do Rosji je prowadzą
+      Spod Poznania więc zdobyczne poniemieckie
+    chords: |-
+      a
+      a
+      A7 d
+      d
+      a
+      E7 a
+    shift: false
+  - text: |-
+      Słuchaj mówię coś tak czuję
+      Że tu sobie pohandlujesz
+      Idź po bimber coś go za oborą schował
+      Ruski nie zje a wypije
+      A to bydło jest niczyje
+      Przecież przyda się w oborze druga krowa
+    chords: |-
+      a
+      a
+      A7 d
+      d
+      a
+      E7 a
+    shift: false
+  - text: |-
+      Idzie chłop i mowa krótka
+      Wódka krowa krowa wódka
+      Ale strażnik z karabinem niet powiada
+      Jak się krowy nie doliczą
+      To pod mur postawią z niczym
+      Nam się czisło czyli liczba musi zgadzać
+    chords: |-
+      a
+      a
+      A7 d
+      d
+      a
+      E7 a
+    shift: false
+  - text: |-
+      Chłop pomyślał i zaradził
+      Chudą krowę przyprowadził
+      Dodał bimber i zamienił ją na tłustą
+      Mało ryczy mleko daje
+      Chłop się cieszy a ja wzajem
+      Żeśmy krową świnię podłożyli Ruskom
+    chords: |-
+      a
+      a
+      A7 d
+      d
+      a
+      E7 a
+    shift: false
+  - text: |-
+      Jeszcze dobrze nie strzeźwieli
+      Do zagrody przylecieli
+      Krowę w łańcuch mnie na muszkę chłop pobity
+      Tak napili się za darmo
+      Odzyskali własność armii
+      I wykryli na dodatek schron bandyty
+    chords: |-
+      a
+      a
+      A7 d
+      d
+      a
+      E7 a
+    shift: false
+  - text: |-
+      Dziesięć lat ich kraj zwiedzałem
+      W jedenasty rok na stałe
+      Powróciłem tu gdzie z nimi handlowałem
+      Chłopu poszło nie tak gładko
+      Żyje ponoć pod Kamczatką
+      W każdym razie już go więcej nie widziałem
+    chords: |-
+      a
+      a
+      A7 d
+      d
+      a
+      E7 a
+    shift: false
+  - text: |-
+      Nasza krowa jakby zgadła
+      Co ją czeka szybko padła
+      Nim przegnali ją na tamtą Bugu stronę
+      Pogrzeb miała uroczysty
+      W ziemi bliskiej bo ojczystej
+      Leżą kości jej starannie ogryzione
+    chords: |-
+      a
+      a
+      A7 d
+      d
+      a
+      E7 a
+    shift: false

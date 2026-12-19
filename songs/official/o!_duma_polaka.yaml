@@ -1,0 +1,144 @@
+id: o!_duma_polaka
+title: Duma Polaka
+hid_titles: []
+text_authors:
+  - Czarna Przemyska 13
+composers:
+  - Czarna Przemyska 13
+performers:
+  - Czarna Przemyska 13
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GA-udgjZgvg
+add_pers:
+  - person:
+      name: dh. Tomasz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Powstańcie z kurhanów Kresowi rycerze
+    I wznieście ku niebu sztandary
+    Niech boska potęga wciąż jeszcze nas strzeże
+    Niech grają zwycięstwa fanfary
+
+    Ojczyzna to ziemia, jej ludzie i mowa
+    Wytrwałość i pamięć o przodkach
+    Historia, tradycja, duma narodowa!
+    To nasza wspaniała jest Polska!
+  chords: |-
+    C D G e
+    C D e
+    C D G e
+    C D G
+
+    C D G e
+    C D e
+    C D G e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Historii nie da się oszukać
+      Ani napisać jej od nowa
+      Wpisana w dzieje jest narodu
+      Nie zmienią jej kłamliwe słowa
+    chords: |-
+      e D e
+      C D e
+      C H7 e
+      C D G
+    shift: false
+  - text: |-
+      O pamięć przodków trzeba walczyć
+      O ich ofiarę i czyn zbrojny
+      Tego domaga się dziś naród
+      Od wielu wieków bogobojny
+    chords: |-
+      e D e
+      C D e
+      C H7 e
+      C D G
+    shift: false
+  - text: |-
+      O naszą ziemię, godło, barwy
+      Wolną Ojczyznę, polską mowę
+      Przez wieki walczył polski żołnierz
+      Na polu chwały dając głowę
+    chords: |-
+      e D e
+      C D e
+      C D G e
+      C D G
+    shift: false
+  - text: |-
+      Dziś pamiętamy te zwycięstwa
+      Porażki, klęski i powstania
+      Dumni jesteśmy z naszych przodków
+      Z ich siły wiary i wytrwania
+    chords: |-
+      e D e
+      C D e
+      C D G e
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzisiaj niech duma nas rozpiera
+      Z czynu zbrojnego Orląt naszych
+      Niech pieśni, wiersze i okrzyki
+      Z mocą się wzniosą z gardeł waszych
+    chords: |-
+      e D e
+      C D e
+      C H7 e
+      C D G
+    shift: false
+  - text: |-
+      Uczcijmy godnie dzieło przodków
+      Ogłośmy światu dumę naszą
+      Z dokonań Piastów, Jagiellonów
+      Z walki o wolność również waszą
+    chords: |-
+      e D e
+      C D e
+      C H7 e
+      C D G
+    shift: false
+  - text: |-
+      Niech czyn zbrojny Piłsudzkiego
+      Praca Dmowskiego i Witosa
+      Dziś będą nam przykładem
+      Troski o wielkie dobro wspólnych losów
+    chords: |-
+      e D e
+      C D e
+      C H7 e
+      C D G
+    shift: false
+  - text: |-
+      Wiary nam trzeba i nadziei
+      Że wielkie dzieło przodków naszych
+      Mimo zakrętów i zamieci
+      Na zawsze przetrwa w serach waszych
+    chords: |-
+      e D e
+      C D e
+      C H7 e
+      C D G
+    shift: false
+  - refren: 1

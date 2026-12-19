@@ -1,0 +1,58 @@
+id: o!_po_ten_ksiezyc_zloty@breakout
+title: Po ten księżyc złoty
+hid_titles: []
+text_authors: []
+composers:
+  - Breakout
+performers:
+  - Breakout
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: V9iOWm0ffFw
+add_pers:
+  - person:
+      name: Antoni Koszniec
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: antonikoszniec@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: antonikoszniec@gmail.com
+  contribution_date: "2026-07-27T07:04:57.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Ballady"
+  - "#Ludowe"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Noc
+      Lecz porzucić muszę cię
+      Po ten księżyc muszę iść
+      Złoty księżyc który lśni
+    chords: |-
+      a
+      a
+      a E
+      E a
+    shift: false
+  - text: |-
+      Poczekaj miły!
+      Ja do ciebie przecież wrócę
+      I do nóg ci ksieżyc rzucę
+      Złoty księżyc z naszych snów
+    chords: |-
+      d
+      d a
+      a E
+      E a
+    shift: false

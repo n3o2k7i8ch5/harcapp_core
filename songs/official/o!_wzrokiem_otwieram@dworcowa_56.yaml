@@ -1,0 +1,99 @@
+id: o!_wzrokiem_otwieram@dworcowa_56
+title: Wzrokiem otwieram
+hid_titles: []
+text_authors: []
+composers:
+  - Tomasz Stefański
+performers:
+  - Dworcowa 56
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5Mt62n25Gi0"
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Otwórzmy oczy
+    Niech ten błękit z zielenią się połączy
+    Codzienne życie zostawmy
+    Marząc o kolejnym świcie
+
+    Otwórzmy oczy
+    Niech ten błękit z zielenią się połączy
+    Codzienne życie zostawmy
+    Marząc o kolejnym świcie
+    Zostawmy, marząc o kolejnym świcie
+  chords: |-
+    F C
+    G a
+    F C
+    G a
+
+    F C
+    G a
+    F C
+    G a
+    G F C
+  shift: true
+parts:
+  - text: |-
+      Wzrokiem otwieram kolory życia
+      Te najaśniejsze oddam dla ciebie
+      Byś wraz ze słońcem poranek witał
+      Z symfonią duszy przy wspólnym śpiewie
+    chords: |-
+      C G
+      F a G
+      C G
+      F C
+    shift: false
+  - text: |-
+      Pod naszym oknem rozłożę zieleń
+      Zaspane rzęsy nakropię rosą
+      Otwórz ramiona przytul do siebie
+      Chcę biegać z Tobą po trawie boso
+    chords: |-
+      C G
+      F a G
+      C G
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Złociste włosy otulą skronie
+      A lazur oczu przeszyje ciało
+      I delikatnie chwycę za dłonie
+      Tak by pobudzić twoją ospałość
+
+      Róż pocałunków usta nasączy
+      A mleczne lico czerwień odkryje
+      Zatem otwieraj natychmiast oczy
+      Serce zobaczy jak tobą żyję
+    chords: |-
+      C G
+      F a G
+      C G
+      F C
+
+      C G
+      F a G
+      C G
+      F C
+    shift: false
+  - refren: 1

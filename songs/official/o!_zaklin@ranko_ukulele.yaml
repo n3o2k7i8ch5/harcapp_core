@@ -1,0 +1,96 @@
+id: o!_zaklin@ranko_ukulele
+title: Żaklin
+hid_titles: []
+text_authors:
+  - Ranko
+composers: []
+performers:
+  - Ranko Ukulele
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EOxKo3Nn7Ps
+add_pers:
+  - person:
+      name: Krzysztof Kaniewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzyskani@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Żaklin to moja alpaka
+    Trochę przypomina twojego chłopaka
+    Coś w sposobie w jaki chodzi
+    Jak spokojnie żuje trawę
+    Jednym głośnym rykiem psuje nam zabawę
+    Nie sądzę by to było czegoś oznaką
+    Poza tym że Twój chłopak
+    Chyba także jest alpaką
+    Zupełnie jak Żaklin
+  chords: |-
+    G C
+    E7
+    F
+    G7
+    C E7
+    F G7 C
+    E7
+    F
+    G7 C
+  shift: true
+parts:
+  - text: |-
+      Ma bardzo długie rzęsy, takie piękne oczy
+      Coś takiego w sobie, że nikt nie przeoczy
+      Jak drepta po trawniku z głową uniesioną dumnie
+      Roztacza w okół siebie aurę, której nikt nie umie
+      Odczytać, ani do końca zrozumieć, choćby chciał
+      Bo to przecież trzeba umieć
+      Pojąć coś tak dostojnego, niczym francuski film
+      Więc pozwól, że przedstawię Ci Żaklin
+    chords: |-
+      C E7
+      F G7
+      C E7
+      F G7
+      C E7
+      F G7
+      C E7
+      F G7 F
+    shift: false
+  - refren: 1
+  - text: |-
+      On też ma długie rzęsy takie piękne oczy
+      Więc rozumiem nie oceniam, ze mogłaś przeoczyć
+      Ten malutki szczegół, że na czterech nogach chodzi
+      Lecz naprawdę, czy kogoś to obchodzi
+      Że Twój chłopak jest alpaką, gorzej jakby był rasistą
+      Lub czymś gorszym, recydywistą lub basistą
+      A tak proszę, alpaka bardzo miła
+      I z rodziną też zawsze będzie się lubiła
+      Zupełnie jak Żaklin
+    chords: |-
+      C E7
+      F G7
+      C E7
+      F G7
+      C E7
+      F G7
+      C
+      E7 F G7
+      F
+    shift: false
+  - refren: 1

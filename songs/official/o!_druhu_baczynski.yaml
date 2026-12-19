@@ -1,0 +1,115 @@
+id: o!_druhu_baczynski
+title: Druhu Baczyński
+hid_titles: []
+text_authors:
+  - Tomasz Błaszczyk
+composers:
+  - Tomasz Błaszczyk
+performers: []
+release_date: "2025-10-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Patrycy Tubacki-Błaszczyk
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "25 DH Buki"
+      srodowisko:
+        hufiecSlug: gniezno
+      comment: null
+    email_ref: patrycy.tb@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: patrycy.tb@gmail.com
+  contribution_date: "2026-07-29T20:37:10.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Humorystyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Druhu Krzysztofie, Druhu Kamilu
+      Co powiesz na tę piosenkę?
+      My tu Druhowi Podharcmistrzowi
+      Składamy piosenkę w podzięce
+    chords: |-
+      e a
+      C e
+      e a
+      C G C
+    shift: false
+  - text: |-
+      Druhu Emilu, Druhu Patronie
+      Krzyski i Janie Bugaju!
+      Młody poeto i patrioto
+      Zrobiłeś tyle dla kraju
+    chords: |-
+      e a
+      C e
+      e a
+      C G C
+    shift: false
+  - text: |-
+      Żołnieżu wierny spod Parasola
+      Kolego Zośki i Alka
+      Z Rudym w drużynie - pamięć nie zginie
+      Vivat Pomarańczarnia!
+    chords: |-
+      F C
+      e a
+      e a
+      C G C
+    shift: false
+  - text: |-
+      Kule i wiersze, wojna i miłość
+      Jak słowem karmić nadzieję?
+      Teksty w Płomieniach, Strzałach i Drodze
+      - Spójrz, nad Warszawą dnieje
+    chords: |-
+      e a
+      C e
+      e a
+      C G C
+    shift: false
+  - text: |-
+      Drogi Patronie naszego Szczepu
+      Płomieni co w sercach grają!
+      Nasi harcerze ku twej pamięci
+      Piosenkę tobie śpiewają!
+    chords: |-
+      e a
+      C e
+      e a
+      C G C
+    shift: false
+  - text: |-
+      Druhu Krzysztofie, Druhu Kamilu
+      Co powiesz na tę piosenkę?
+      My tu Druhowi Podharcmistrzowi
+      Składamy piosenkę w podzięce
+    chords: |-
+      F C
+      e a
+      e a
+      C G C
+    shift: false
+  - text: |-
+      Drogi Patronie naszego Szczepu
+      Płomieni co w sercach grają!
+      Nasi harcerze ku twej pamięci
+      Piosenkę tobie śpiewają!
+    chords: |-
+      F C
+      e a
+      e a
+      C G C
+    shift: false

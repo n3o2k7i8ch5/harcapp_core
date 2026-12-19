@@ -1,0 +1,77 @@
+id: o!_raz_na_walcu
+title: Raz na walcu
+hid_titles: []
+text_authors:
+  - Marek Andrzejewski
+composers: []
+performers:
+  - Marek Andrzejewski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fUisaeacpvk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Raz na walcu, raz pod walcem
+    Życie polega na walce
+    Na walce lub na wyścigu
+    Raz pod dźwigiem, raz na dźwigu
+  chords: |-
+    A
+    E
+    D A
+    E A
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Żeby płaszczyć i rozgniatać
+      Walec świetnie się nadaje
+      Kto na walec się nie wdrapał
+      Ten już nijak nie odstaje
+    chords: |-
+      E
+      A E A
+      A
+      A E D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Kto pod walcem ten przeminie
+      W mieście, w cieście, w jednym placku
+      Ciasno więc jest przy drabinie
+      I miejsc nie ma już w kabinie
+    chords: |-
+      E
+      A E A
+      A
+      A E D A
+    shift: false
+  - refren: 1
+  - text: |-
+      	Raz pod walcem, raz na walcu
+      	Życie polega na szmalcu
+      	Na szmalcu lub na etacie
+      	Raz na stracie raz w senacie
+    chords: |-
+      E
+      A E A
+      A
+      A E D A
+    shift: false

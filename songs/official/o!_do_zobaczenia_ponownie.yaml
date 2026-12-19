@@ -1,0 +1,74 @@
+id: o!_do_zobaczenia_ponownie
+title: Do zobaczenia ponownie
+hid_titles: []
+text_authors:
+  - Kornel Dąbkowski
+composers:
+  - Kornel Dąbkowski
+performers: []
+release_date: "2025-08-26T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: rener17011973@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak blisko a tak daleko
+    Mkniemy po orbicie nieba
+    Niebawem, niebawem
+    Tak blisko a tak daleko
+  chords: |-
+    h A
+    A E
+    h A
+    A E
+  shift: true
+parts:
+  - text: |-
+      Chcieliśmy jak gwiazdy
+      Na gwieździstym niebie
+      Być jak najbliżej siebie, nieopodal
+      Lecz nie na zawsze, tak będzie
+      Każdy spadnie i opuści nas
+    chords: |-
+      h A
+      E e
+      h A E e
+      h A E e
+      h A E e
+    shift: false
+  - refren: 1
+  - text: |-
+      Będziemy płakać nad rozlanym mlekiem
+      Lecz nie zapomnimy
+      Skąd my się wywodzimy
+      Lecz będziemy blisko niedaleko
+    chords: |-
+      h A E e
+      h A
+      E e
+      h A E e
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy spadniemy spełnimy życzenia
+      Nasze życie dobiegnie końca i
+      Znów będziemy razem
+      Aż do końca świata
+    chords: |-
+      h A E e
+      h A
+      E e
+      h A E e
+    shift: false
+  - refren: 1

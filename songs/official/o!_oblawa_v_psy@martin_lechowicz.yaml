@@ -1,0 +1,135 @@
+id: o!_oblawa_v_psy@martin_lechowicz
+title: Obława V (Psy)
+hid_titles: []
+text_authors:
+  - Martin Lechowicz
+composers:
+  - Martin Lechowicz
+performers:
+  - Martin Lechowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xfe0PqFikvE
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nikt broni nie wymierzy i nie podniesie pałki
+    Po dzikich wolnych wilkach zostały tylko sny
+    Nie krzykną już obława nie będzie żadnej walki
+    Bo nie ma więcej wilków zostały tylko psy
+  chords: |-
+    C D G e
+    C D G
+    C G a
+    C D C D e
+  shift: true
+parts:
+  - text: |-
+      Żyć w lasach nie musimy nikt na nas nie poluje
+      Prowadzą nas na smyczy i śledzą każdy ruch
+      Bo mądry pies nie warczy bo mądry pies waruje
+      Bo wie że za to zawsze mieć będzie pełny brzuch
+
+      Bo mądry pies nie warczy bo mądry pies waruje
+      Bo wie że za to zawsze mieć będzie pełny brzuch
+    chords: |-
+      e e G D
+      e e G D
+      a G a e
+      C a C D e
+
+      a G a e
+      C a C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdego dnia wstajemy by nową stoczyć walkę
+      By jeszcze bezpieczniejsze wygodne życie wieść
+      I o to byśmy mogli dla siebie mieć wersalkę
+      I o to byśmy częściej kiełbasę mogli jeść
+
+      I o to byśmy mogli dla siebie mieć wersalkę
+      I o to byśmy częściej kiełbasę mogli jeść
+    chords: |-
+      e e G D
+      e e G D
+      a G a e
+      C a C D e
+
+      a G a e
+      C a C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      I nie ma na nas obław nikt z nami nie chce walczyć
+      I nikt nas się nie boi choć mamy jeszcze kły!
+      I dławi nas bezsilność zew krwi nam w gardle charczy
+      Bo sami wiemy żeśmy tylko domowe psy
+
+      I dławi nas bezsilność zew krwi nam w gardle charczy
+      Bo sami wiemy żeśmy tylko domowe psy
+    chords: |-
+      e e G D
+      e e G D
+      a G a e
+      C a C D e
+
+      a G a e
+      C a C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      I gdy mi powiedzieli o starym mądrym wilku
+      Co odgryzł swoją łapę by z sideł wyrwać się
+      Słyszałem go jak krzyczy choć dawno temu żył tu
+      Że tam jest moje miejsce gdzie serce woła mnie
+
+      Słyszałem go jak krzyczy choć dawno temu żył tu
+      Że tam jest moje miejsce gdzie serce woła mnie
+    chords: |-
+      e e G D
+      e e G D
+      a G a e
+      C a C D e
+
+      a G a e
+      C a C D e
+    shift: false
+  - text: |-
+      Ze snu się przebudzimy gdy wezwie serca zew
+      Łańcuchy przegryziemy i wyrąbiemy drzwi
+      I w lasy pobiegniemy i zawrze w żyłach krew
+      Bo kiedy braknie wilków wilkami będą psy
+
+      Ze snu się przebudzimy gdy wezwie serca zew
+      Łańcuchy przegryziemy i wyrąbiemy drzwi
+      I w lasy pobiegniemy i zawrze w żyłach krew
+      Bo kiedy braknie wilków wilkami będą psy
+    chords: |-
+      C D G e
+      C D G e D
+      C G a
+      C D C D e
+
+      C D G e
+      C D G e D
+      C G a
+      C D C D e
+    shift: true

@@ -1,0 +1,144 @@
+id: o!_xiezyca_czas@pawel_czekalski_aldaron
+title: Xiężyca czas
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Paweł Czekalski (Aldaron)
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ra645imOG8c
+add_pers:
+  - person:
+      name: Mikołaj Kurpias
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mikkurp@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Za kolejnym końcem drogi, widać nowe końce
+    Czasem w najciemniejszą noc też
+    Świeci tak jak Słońce
+    Czasem trzeba przegrać, żeby u kresu zwyciężyć
+    Często i w upalne dni się gapi na nas Xiężyc
+
+    Gdy zatoczysz pełne koło idą nowe questy
+    Często ktoś z nas nie chce być tym
+    Kim jest, no a jest tym
+    Płynie życie rzeką wartko i szeroko
+    Czasem do patrzenia na coś nie wystarczy oko
+
+    Czasem na odkrytym świecie znajdziesz nowe lądy
+    Często wcale tego nie chcesz
+    A wydajesz sądy
+    Czasem musisz być osobą, która cię pocieszy
+    Często z odkrywaniem rzeczy nie trzeba się spieszyć
+  chords: |-
+    D A
+    e
+    G
+    D A
+    e G
+
+    D A
+    e
+    G
+    D A
+    e G
+
+    D A
+    e
+    G
+    D A
+    e G D A
+  shift: true
+parts:
+  - text: |-
+      Xiężyca czas
+      I oczekiwania
+      Tu się stanie co ma stać się
+      Jest tak jak nam się wydaje
+      Przy ogniu kadzidło
+      Ludzie jak postaci z bajek
+      Mieszają się zwyczaje
+      Nad czajem ponad kraje
+
+      Tajemnica do odkrycia
+      Bardzo różne ma oblicza
+      Gdy słowa coraz prostsze
+      Tylko sercem się zachwycać
+      Na ciebie Siostro liczę
+      Ciebie Bracie też w to wliczam
+      Do tego, co jest sensem
+      Mojego tutaj bycia
+    chords: |-
+      h
+      e
+      G
+      A
+      h
+      e
+      G
+      A
+
+      h
+      e
+      G
+      A
+      h
+      e
+      G
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Aż Słońca czas czekanie
+      Aż tu świt się stanie
+      Światłem świeżym malowanie
+      Drzewa, paproć jak ornament
+      Ja w tym, ty w tym, by w tym wytrwać
+      Co się stanie
+      A skąd mam wiedzieć, kiedy ścieżek
+      Coraz większe poplątanie
+
+      Wioska w trakcie rozwoju
+      To jest już wspólne działanie
+      Działa wiedza, sprzedać nie da
+      Tylko rozdać i odwiedzać
+      Rejony wiedzy nowe, wiesz coś
+      To to nosisz w sobie
+      Tak naprawdę poznaj prawdę, że
+      Tak właśnie żyć ma człowiek
+    chords: |-
+      h
+      e
+      G
+      A
+      h
+      e
+      G
+      A
+
+      h
+      e
+      G
+      A
+      h
+      e
+      G
+      A
+    shift: false
+  - refren: 1

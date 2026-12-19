@@ -1,0 +1,79 @@
+id: o!_jaki_byl_ten_dzien
+title: Jaki był ten dzień
+hid_titles: []
+text_authors:
+  - Andrzej Sobczak
+composers: []
+performers:
+  - Turbo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YOWQRmHr8Ds
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jaki był ten dzień, co darował co wziął
+    Czy mnie wyniósł pod niebo, czy rzucił na dno
+    Jaki był ten dzień, czy coś zmienił, czy nie
+    Czy był tylko nadzieją na dobre i złe
+  chords: |-
+    d B C a
+    B F g A
+    d B C a
+    B F g A
+  shift: true
+parts:
+  - text: |-
+      Późno już, otwiera się noc
+      Sen podchodzi do drzwi na palcach jak kot
+      Nadchodzi czas ucieczki na aut
+      Gdy kolejny mój dzień wspomnieniem się stał
+    chords: |-
+      d B C a
+      B F g A
+      d B C a
+      B F g A
+    shift: false
+  - refren: 1
+  - text: |-
+      Łagodny mrok osłania mi twarz
+      Jakby przeczuł, że chcę być sobą choć raz
+      Nie skarżę się, że mam to co mam
+      Że przegrałem coś znowu i znów jestem sam
+    chords: |-
+      d B C a
+      B F g A
+      d B C a
+      B F g A
+    shift: false
+  - refren: 1
+  - text: |-
+      Miliony gwiazd ze snu budzi cię
+      Swe promienie ci ślą więc chciej przyjąć je
+      Miniony dzień złóż u nieba wrót
+      Niech popłynie melodia z księżycowych nut
+    chords: |-
+      d B C a
+      B F g A
+      d B C a
+      B F g A
+    shift: false
+  - refren: 1

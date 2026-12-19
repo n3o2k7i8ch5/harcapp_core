@@ -1,0 +1,97 @@
+id: o!_stolen_dance@milky_chance
+title: Stolen Dance
+hid_titles: []
+text_authors:
+  - Klemens Rehbein
+composers:
+  - Klemens Rehbein
+performers:
+  - Milky Chance
+release_date: "2013-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: iX-QaNzd-0Y
+add_pers:
+  - person:
+      name: Hanna Oleszowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko:
+        orgSlug: zhr
+      comment: null
+    email_ref: holeszowska@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: holeszowska@gmail.com
+  contribution_date: "2026-08-21T11:41:42.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    And I want you
+    We can bring it on the floor
+    You've never danced like this before
+    We don't talk about it
+    Dancin' on, doin' the boogie all night long
+    Stoned in paradise
+    Shouldn't talk about it
+
+    Shouldn't talk about it
+  chords: |-
+    F c
+    E a
+    G
+    F c
+    E a
+    G
+    F c
+
+    G
+  shift: true
+parts:
+  - text: |-
+      I want you by my side
+      So that I never feel alone again
+      They've always been so kind
+      But now they've brought you away from me
+      I hope they didn't get your mind
+      Your heart is too strong, anyway
+      We need to fetch back the time
+      They have stolen from us
+    chords: |-
+      A F g
+      C e
+      A F g
+      C e
+      A F g
+      C e
+      A F g
+      C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Coldest winter for me
+      No sun is shining anymore
+      The only thing I feel is pain
+      Caused by absence of you
+      Suspense is controlling my mind
+      I cannot find the way out of here
+
+      I want you by my side
+      So that I never feel alone again
+    chords: |-
+      A F g
+      C e
+      A F g
+      C e
+      A f g
+      C e
+
+      A f g
+      C e
+    shift: false

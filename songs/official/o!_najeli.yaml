@@ -1,0 +1,102 @@
+id: o!_najeli
+title: Najeli
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7l7Fhe5EZiE"
+add_pers:
+  - person:
+      name: phm. Jadwiga Bilińska sam.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Gdy mówię - Meksyk
+      To jesteś Ty - Najeli
+      Gdy myślę - Cancun
+      Najpierw Ty się zjawiasz
+    chords: |-
+      a
+      G a G
+      a
+      G a G
+    shift: false
+  - text: |-
+      Do Tulum przybywasz
+      Na morskich falach
+      Córko wodza Majów
+      A może córo bogów
+    chords: |-
+      F
+      G a
+      F
+      G a
+    shift: true
+  - text: |-
+      Gdy się uśmiechasz
+      To laguna śpiewa
+      A kiedy tańczysz
+      Meksyk w ogniu staje
+    chords: |-
+      a
+      G a G
+      a
+      G a G
+    shift: false
+  - text: |-
+      Rosyjski generał
+      Kiedy Cię zobaczył
+      Szklankę wódki haustem
+      Wypił przy barze
+    chords: |-
+      F
+      G a
+      F
+      G a
+    shift: true
+  - text: |-
+      Wojna w powietrzu
+      Wisiała już prawie
+      Lecz żołdakowi
+      Bardziej wisiały medale
+    chords: |-
+      a
+      G a G
+      a
+      G a G
+    shift: false
+  - text: |-
+      Powoli tequilę
+      Jak słońce sączyłem
+      A wiatr na piasku
+      Pisał wciąż twe boskie imię
+    chords: |-
+      F
+      G a
+      F
+      G a
+    shift: true
+  - text: |-
+      Najeli, Najeli
+      Najeli, Najeli
+    chords: |-
+      a
+      G a
+    shift: false

@@ -1,0 +1,79 @@
+id: o!_3_sursum_corda@3_pwdh
+title: "3 Sursum Corda"
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - "3 PWDH"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Karolina Nowak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: karolinanowakelk@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Już teraz wiem zaufać czas
+    Bo ogniska już dogasa blask
+    Zaufać mam
+  chords: |-
+    h G
+    D a
+    h G D a
+  shift: true
+parts:
+  - text: |-
+      3 Sursum Corda to pigółka na zło
+      Po niej smutek znika i pojawia się
+      Uśmiech na twarzy mej bo dzisiaj zbiórka jest
+      I przyjaciół krąg już pojawia się
+    chords: |-
+      h G D a
+      h G D a
+      h G D a
+      h G D a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy przyboczni są musztra pojawia się
+      Oni wiedzą że my lubimy to
+      Chociaż często marudzimy
+      To i tak bardzo kochają nas
+      Bez nas nie potrafią żyć o nie
+      Nie potrafią żyć
+    chords: |-
+      h G D a
+      h G D a
+      h G
+      D a
+      h G D a
+      h G
+      D a
+    shift: false
+  - refren: 1
+  - text: |-
+      Na opartowskim polu lubimy bawić się
+      Zaufać czas, zaufać czas
+      Tam zawsze humor mamy bardzo doskonały
+      Zaufać czas, zaufać czas
+    chords: |-
+      h G D a
+      h G D a
+      h G D a
+      h G D a
+    shift: false

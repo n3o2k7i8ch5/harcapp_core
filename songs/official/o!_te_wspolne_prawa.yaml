@@ -1,0 +1,82 @@
+id: o!_te_wspolne_prawa
+title: Te wspólne prawa
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: w3Zv1x6cQZI
+add_pers:
+  - person:
+      name: Marcela Szyndler
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marcelina.szyndler@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To wspólne prawa łącza nas
+    Płomienie ognisk światło gwiazd
+    Oddechy wiatru ukrytego gdzieś wśród drzew
+    Wspomnienia przeminionych dni
+    Służba pełniona wedle sił
+    Więzy przyjaźni które wciąż hartuje cza
+  chords: |-
+    e a
+    e
+    H7 e
+    a
+    e
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Cichutkim krokiem idzie noc
+      Mrokiem otacza ognia krąg
+      Zapachem ziemi wonią traw
+      Upaja się wieczorny wiatr
+    chords: |-
+      e H7 e
+      C H7 G
+      a H7 e
+      C H7 e
+    shift: true
+  - refren: 1
+  - text: |-
+      Ognisko płonie sypie skry
+      Snuje się w dal błękitny dym
+      Płynie ku niebu rzewna pieśń
+      Gdzieś w kręgu ognia wódz nasz jest
+    chords: |-
+      e H7 e
+      C H7 G
+      a H7 e
+      C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Czuwaj druhu ciemna noc
+      Braterskim gestem splećmy krąg
+      Niech dreszczem iskier zadrży mrok
+      Czuwaj druhu ciemna noc
+    chords: |-
+      e H7 e
+      C H7 G
+      a H7 e
+      C H7 e
+    shift: false
+  - refren: 1

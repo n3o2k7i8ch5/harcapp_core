@@ -1,0 +1,78 @@
+id: o!_wiosenne_malowanie
+title: Wiosenne malowanie
+hid_titles: []
+text_authors:
+  - B. Koptas
+composers: []
+performers:
+  - Pod Strzechą
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wnSayHwtihY
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Takie wiosenne malowanie
+    Dobieram słowa, bo treści wciąż brak
+    Takie wiosenne malowanie
+    Choć nieraz tak mało barwny jest nasz świat
+  chords: |-
+    D A G A
+    D A G A
+    D A G A
+    D A G A
+  shift: true
+parts:
+  - text: |-
+      Na świstku kartki białej napiszę jakiś wiersz
+      Może piosenkę z niego zrobię?
+      Melodii jej poszukam w szumie zielonych drzew
+      A potem ją zaśpiewam tobie
+    chords: |-
+      D A G A
+      D A G
+      D A G A
+      D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Przy ogniu gdy zasiądę, usłyszę iskier śmiech
+      Zobaczę ich szalony taniec
+      I ziemia się zakręci, gdy brzegiem wody biec
+      Będę, gdy ranne słońce wstanie
+    chords: |-
+      D A G A
+      D A G
+      D A G A
+      D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      A nocą, kiedy gwiazdy Wóz Wielki stworzą mi
+      Gdy księżyc w chmurach znowu błyśnie
+      To tak jak on na niebie mnie w głowie pomysł tkwi
+      Żeby się wybrać znów do Ciebie
+    chords: |-
+      D A G A
+      D A G
+      D A G A
+      D A G
+    shift: false
+  - refren: 1

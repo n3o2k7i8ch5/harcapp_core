@@ -1,0 +1,100 @@
+id: o!_house_of_the_rising_sun@the_animals
+title: House of the rising sun
+hid_titles: []
+text_authors:
+  - Alan Price
+composers:
+  - Alan Price
+performers:
+  - the Animals
+release_date: "1964-06-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4-43lLKaqBQ"
+add_pers:
+  - person:
+      name: Jakub Klepacz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.klepacz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      There is a house in New Orleans
+      They call The Rising Sun
+      And it's been the ruin of many a poor boy
+      And God, I know I'm one
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a E
+    shift: false
+  - text: |-
+      My mother was a tailor
+      She sewed my new blue jeans
+      My father was a gamblin' man
+      Down in New Orleans
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a E
+    shift: false
+  - text: |-
+      Now the only thing a gambler needs
+      Is a suitcase and a trunk
+      And the only time he's satisfied
+      Is when he's on a trump
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a E
+    shift: false
+  - text: |-
+      Oh mother, tell your children
+      Not to do what I have done
+      Spend your lives in sin and misery
+      In the house of The Rising Sun
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a E
+    shift: false
+  - text: |-
+      Well, I got one foot on the platform
+      The other foot on the train
+      I'm goin' back to New Orleans
+      To wear that ball and chain
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a E
+    shift: false
+  - text: |-
+      Well, there is a house in New Orleans
+      They call The Rising Sun
+      And it's been the ruin of many a poor boy
+      And God, I know I'm one
+    chords: |-
+      a C D F
+      a C E
+      a C D F
+      a E a E
+    shift: false

@@ -1,0 +1,48 @@
+id: o!_wolanie_do_kogos_na_swiecie@mikroklimat
+title: Wołanie do kogoś na świecie
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers:
+  - Stanisław Szczyciński
+performers:
+  - Mikroklimat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Bc7zJqEHLhs
+add_pers:
+  - person:
+      name: Michał Kustosik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mkustosik@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jeśli ty dasz mi trochę
+      Ja dam ci dużo
+
+      Jeśli ty dasz mi dużo
+      Ja dam ci więcej
+
+      Jeśli ty dasz mi wszystko
+      Ja dam ci wszystko
+    chords: |-
+      G
+      C G
+
+      G e
+      C D
+
+      G e
+      C D G
+    shift: false

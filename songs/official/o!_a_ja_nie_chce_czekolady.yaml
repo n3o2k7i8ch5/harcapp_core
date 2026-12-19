@@ -1,0 +1,86 @@
+id: o!_a_ja_nie_chce_czekolady
+title: A ja nie chcę czekolady
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ohyOy906s_A
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A ja nie chcę czekolady
+    Chcę, by miłość dał mi ktoś
+    Żeby zabrał mnie od mamy
+    Bo słodyczy mam już dość
+  chords: |-
+    C
+    C G
+    G
+    G C
+  shift: true
+parts:
+  - text: |-
+      Pochodzę z domu z zasadami
+      Nigdy nie miałam rendez vous
+      Na spacer zawsze z rodzicami
+      Chodziłam z nimi tam i tu
+    chords: |-
+      C
+      G
+      G
+      C
+    shift: false
+  - text: |-
+      O pójściu samej nie ma mowy
+      O flircie ani mi się śni
+      Codziennie tort czekoladowy
+      Mama na deser daje mi
+    chords: |-
+      C
+      G
+      G
+      C
+    shift: false
+  - refren: 2
+  - text: |-
+      Raz były moje urodziny
+      Ech, nie zapomnę tego dnia
+      Zebrał się cały krąg rodzinny
+      I każdy dla mnie prezent miał
+    chords: |-
+      C
+      G
+      G
+      C
+    shift: false
+  - text: |-
+      Prezentów się zebrało wiele
+      Czekoladowy cały stos
+      A ja się tak zdenerwowałam
+      I wołam tak na cały głos
+    chords: |-
+      C
+      G
+      G
+      C
+    shift: false
+  - refren: 2

@@ -1,0 +1,72 @@
+id: o!_z_podworka@stare_dobre_malzenstwo
+title: Z podwórka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XyFGVFjQbZM
+add_pers:
+  - person:
+      name: Jakub Strączyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: qbastraczynski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Orzech starzeje się po włosku
+      Jest twardy lecz jednak do zgryzienia
+      Zielone krople jego oczu
+      Już mało mają do patrzenia
+    chords: |-
+      D fis G A
+      h H7 G A
+      h A G fis
+      G A D
+    shift: false
+  - text: |-
+      Sąsiadka mruga do mnie często
+      To tik co został jej z małżeństwa
+      A mąż wesoły patrzy na kalendarz
+      Już wkrótce przyjdą znowu święta
+    chords: |-
+      D fis G A
+      h H7 G A
+      h A G fis
+      G A D
+    shift: false
+  - text: |-
+      Wisi też dywan co latać zapomniał
+      Prezent od teściów wierny pies
+      Sierść mu się jeży już niegęsta
+      Rzadkim wzruszeniom szkoda łez
+    chords: |-
+      D fis G A
+      h H7 G A
+      h A G fis
+      G A D
+    shift: false
+  - text: |-
+      Tu trzeba twardo jak ten orzech
+      Niech nie pomyślą nic sąsiedzi
+      Z dywanu lecą chmury kurzu
+      To może w nim złe licho siedzi
+    chords: |-
+      D fis G A
+      h H7 G A
+      h A G fis
+      G A D
+    shift: false

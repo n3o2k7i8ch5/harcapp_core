@@ -1,0 +1,60 @@
+id: o!_zbuduj_mi_dom
+title: Zbuduj mi Dom
+hid_titles: []
+text_authors:
+  - Maja Sowińska
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: msKHAaBVW2M
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zbuduj mi Dom, zbuduj mi Dom
+    Zbuduj mi Dom, zbuduj mi Dom
+    Zbuduj mi Dom w chwale Twej
+  chords: |-
+    a
+    F
+    C G
+  shift: true
+parts:
+  - text: |-
+      Po szklanym morzu będę przechadzać się
+      I patrzeć, patrzeć w ogniste oczy Twe
+    chords: |-
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo dzisiaj, i jutro, i pojutrze
+      Jeszcze trzeba mi, trzeba mi w drodze być
+    chords: |-
+      a F
+      C G
+    shift: false
+  - text: |-
+      Więc
+      Zbuduj mi Dom, zbuduj mi Dom
+      Zbuduj mi Dom, zbuduj mi Dom
+      Zbuduj mi Dom w chwale Twej
+      (tylko w Tobie zamelduję się)
+    chords: |-
+
+      a
+      F
+      C G
+    shift: false
+  - refren: 1

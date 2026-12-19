@@ -1,0 +1,135 @@
+id: oc!_wielki_wyscig@animetobiasz
+title: Wielki Wyścig
+hid_titles: []
+text_authors:
+  - Animetobiasz
+composers:
+  - ImakeFunnyLevel
+performers:
+  - Animetobiasz
+release_date: "2026-02-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: F-MY452wp7Q
+add_pers:
+  - person:
+      name: Tobiasz Anime
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: animetobiasz@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: animetobiasz@gmail.com
+  contribution_date: "2026-03-10T00:12:11.655"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To wyścig plemników
+    Ja biegnę po wygraną
+    Między gumą a losem
+    Cienka linia
+    Cienka ściana
+    Jeden zły otwór i nagle robi się ślisko
+    Zabezbieczenie trzyma nas blisko
+    Brak ryzyko
+
+    To wyścig plemniku
+    Aż po ostatni błysk
+    Każdy ruch to szansa
+    Każdy ruch to trysk
+    Między będzie a nie będzie cienka brama
+    Kam do celu
+    Albo spadam sam jak plama (hey!)
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Start po gwizdku
+      Ciało drży
+      Każdy ruch to sprint na szczyt
+      Jeden cel
+      Ten śliski próg
+      A tu znak zły otwór wróć!
+    chords: ""
+    shift: false
+  - text: |-
+      Ja mały kam
+      Wielki plan
+      Pośród milionów robię slalom tam i z powrotem
+      Guma błyska
+      Jakby śmiała się ze mnie
+      Zabezbieczenie jak mur w pełnej zbroi
+      Nie pęknie
+
+      Zły otwór przede mną
+      Ciemny żart natury
+      Skręt o milimetr i lecę prosto w chmury
+      Wszyscy krzyczą w głowie lewa
+      Prawa
+      Teraz!
+      Każdy chce wygraną
+      Ale ktoś odpaść musi zaraz
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Ona śmieje się oczami
+      On już myśli start
+      Ręka szuka drogi
+      Jakby znała każdy znak
+      Guma szepcze z folii dzisiaj ściskam los
+      Zabezbieczenie stoi między nimi jak głos rozsądku
+
+      Ja pod prąd
+      Po powierzchniach
+      Co się ślizgają
+      Wszyscy wokół robią bąble
+      Znikają
+      Zły otwór miga z boku jak fałszywy cel
+      Skręcam w prawo i znów ślepy tunel
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Raz
+      Dwa
+      Trzy korytarz
+      Dym
+      Czy to ta droga
+      Czy kolejny film?
+      Guma napina się
+      Jak finał sceny
+      Zabezbieczenie mówi dzisiaj wrócisz w pamięci
+      Nie w geny (ha!)
+    chords: ""
+    shift: false
+  - text: |-
+      To wyścig plemniku
+      Ja biegnę po wygraną
+      Między gumą a losem
+      Cienka linia
+      Cienka ściana
+      Jeden zły otwór i nagle robi się ślisko
+      Zabezbieczenie trzyma nas blisko
+      Brak ryzyko
+
+      To wyścig plemniku
+      I choć nie ma fajerwerków
+      Ten kam wylądował tylko w morzu śmieszków
+      Bo zadziałał plan
+      Rozsądne zabezbieczenie
+      Trysk śmiechu w tle a świat zostaje bez przedłużenia
+    chords: ""
+    shift: false

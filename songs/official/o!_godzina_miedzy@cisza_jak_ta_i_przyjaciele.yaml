@@ -1,0 +1,90 @@
+id: o!_godzina_miedzy@cisza_jak_ta_i_przyjaciele
+title: Godzina między
+hid_titles: []
+text_authors:
+  - Jacek Podsiadło
+composers:
+  - Paweł Grabara
+performers:
+  - Cisza Jak Ta i Przyjaciele
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sHtmnBSFhi8
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Słońce w głowę zachodzi, jak co dzień
+    Co też będzie ze światem po zmroku
+    Wieczór czyha w ogrodzie jak złodziej
+    I wiatr wietrzy w gałęziach niepokój
+  chords: |-
+    h
+    h
+    A
+    h
+  shift: true
+parts:
+  - refren: 1
+  - text: ""
+    chords: h D A G Fis
+    shift: false
+  - text: |-
+      Cieniom też wydłużyły się gęby h
+      Ale słońce gra jeszcze na listkach D
+      A widnokrąg niech wbije w nie zęby A
+      Mruga okiem, jak jaki artysta G Fis
+
+      Jeszcze śmieją się wierzby płaczące
+      I topole żonglują wróblami
+      Słowik ma nowy koncept na koncert
+      Choć zdawało się przedtem, że zamilkł
+
+      Jeszcze śmieją się wierzby płaczące
+      I topole żonglują wróblami
+      Słowik ma nowy koncept na koncert
+      Choć zdawało się przedtem, że zamilkł
+
+      Czapla siwa na boki się kiwa
+      W lustrze wody poprawia makijaż
+      Aż mi trudno te chwile nazywać
+      Taka dziwna ich pora niczyja
+    chords: |-
+      h
+      D
+      A
+      G Fis
+
+      h
+      D
+      A
+      G Fis
+
+      h
+      D
+      A
+      G Fis
+
+      h
+      D
+      A
+      G Fis
+    shift: false
+  - refren: 1

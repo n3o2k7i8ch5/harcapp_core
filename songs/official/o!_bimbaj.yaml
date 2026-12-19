@@ -1,0 +1,83 @@
+id: o!_bimbaj
+title: Bimbaj
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Karolina Bąbol
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: karolinababolzhr@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bimbaj to, bimbaj na potęgę
+    Rzuć w pioruny tę mordęgę
+    Rzuć pióro, zamknij księgę
+    Przestań wreszcie kwękać raz
+    Choć z nami na włóczęgę
+    Choć z nami na łazęgę
+    Choć z nami na włóczęgę
+    Ruszaj z nami póki czas
+  chords: |-
+    C
+    G
+    a
+    E a
+    C
+    G
+    a
+    E a
+  shift: true
+parts:
+  - text: |-
+      Gdy ci zbrzydnie życie szare
+      I uczelni mury stare
+      Gdy dziewczyna kosza da
+      Gdy cię chłopak za nic ma
+    chords: |-
+      C
+      G
+      a
+      E a
+    shift: false
+  - text: |-
+      Gdy cie znudzi jazgot miasta
+      Gdy ci krzesło w plecy wrasta
+      Gdy kłopotów masz już dość
+      Gdy cię na świat bierze złość
+    chords: |-
+      C
+      G
+      a
+      E a
+    shift: false
+  - text: |-
+      Tam idziemy, gdzie nas nie ma
+      Gdzie się z niebem łączy ziemia
+      Tam gdzie horyzontu kres
+      Tam nasz cel wędrówki jest
+    chords: |-
+      C
+      G
+      a
+      E a
+    shift: false

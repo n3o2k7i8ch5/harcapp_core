@@ -1,0 +1,204 @@
+id: o!_ballada_o_lysym_sterniku
+title: Ballada o łysym sterniku
+hid_titles: []
+text_authors:
+  - Radosław Jóźwiak
+composers:
+  - Radosław Jóźwiak
+performers:
+  - Stara Kuźnia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: IwPoY0uv8JA
+add_pers:
+  - person:
+      name: Druch Stefan Kryczka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dalej, chłopcy, ciągnąć fały
+    Pod nadzorem łysej pały
+    Ciągnij, choćbyś padł na pysk
+    Gdy nad Tobą jaja błysk
+
+    Brać się, chłopcy, brać do pracy
+    Pod nadzorem wrednej glacy
+    Może znajdzie się na dnie
+    Typ, co gąbką czesze się
+  chords: |-
+    G D
+    G D
+    e h
+    a H7 e
+
+    G D
+    G D
+    e h
+    a H7 e
+  shift: true
+parts:
+  - text: |-
+      Posłuchajcie opowieści
+      - Hej, heja, ho!
+      Co ładunek grozy mieści
+      - Hej, heja, ho!
+      Której strasznym bohaterem
+      - Hej, heja, ho!
+      Jest, stojący tam za sterem
+      Bardzo wredny łysy typ
+      Co ma w szachu cały ship
+    chords: |-
+      e D e
+      e D e
+      e D G D
+      e D e
+      e D e
+      e D e
+      e D G D
+      C G
+      a H7 e
+    shift: false
+  - text: |-
+      Dalej, chłopcy, ciągnąć fały
+      Pod nadzorem łysej pały
+      Ciągnij, choćbyś padł na pysk
+      Gdy nad Tobą jaja błysk
+
+      Brać się, chłopcy, brać do pracy
+      Pod nadzorem wrednej glacy
+      Może znajdzie się na dnie
+      Typ, co gąbką czesze się
+    chords: |-
+      G D
+      G D
+      e h
+      a H7 e
+
+      G D
+      G D
+      e h
+      a H7 e
+    shift: true
+  - text: |-
+      W porcie, gdzieś na Bliskim Wschodzie
+      Gdzie łysina nie jest w modzie
+      Powiedziały cud hurysy
+      Jaki brzydki jest ten łysy
+      Choćby górę złota dał
+      Nie skorzysta z naszych ciał
+    chords: |-
+      e D e
+      e D G D
+      e D e
+      e D G D
+      C G
+      a H7 e
+    shift: false
+  - text: |-
+      Dalej, chłopcy, ciągnąć fały
+      Pod nadzorem łysej pały
+      Ciągnij, choćbyś padł na pysk
+      Gdy nad Tobą jaja błysk
+
+      Brać się, chłopcy, brać do pracy
+      Pod nadzorem wrednej glacy
+      Może znajdzie się na dnie
+      Typ, co gąbką czesze się
+    chords: |-
+      G D
+      G D
+      e h
+      a H7 e
+
+      G D
+      G D
+      e h
+      a H7 e
+    shift: true
+  - text: |-
+      Tak okrutny bywa los
+      Mu nie spadnie z głowy włos
+      Z desperacji więc matrosy
+      Wyrywają sobie włosy
+      Bo ten widok takich glac
+      Męczy bardziej niźli kac
+    chords: |-
+      e D e
+      e D G D
+      e D e
+      e D G D
+      C G
+      a H7 e
+    shift: false
+  - text: |-
+      Dalej, chłopcy, ciągnąć fały
+      Pod nadzorem łysej pały
+      Ciągnij, choćbyś padł na pysk
+      Gdy nad Tobą jaja błysk
+
+      Brać się, chłopcy, brać do pracy
+      Pod nadzorem wrednej glacy
+      Może znajdzie się na dnie
+      Typ, co gąbką czesze się
+    chords: |-
+      G D
+      G D
+      e h
+      a H7 e
+
+      G D
+      G D
+      e h
+      a H7 e
+    shift: true
+  - text: |-
+      Kiedyś, jakiś inny bryg
+      Na dnie morza zniknął w mig
+      Bo te blaski łysej pały
+      Mu latarnią się wydały
+      I gdy kurs swój zmienić chciał
+      To roztrzaskał się wśród skał
+    chords: |-
+      e D e
+      e D G D
+      e D e
+      e D G D
+      C G
+      a H7 e
+    shift: false
+  - text: |-
+      Dalej, chłopcy, ciągnąć fały
+      Pod nadzorem łysej pały
+      Ciągnij, choćbyś padł na pysk
+      Gdy nad Tobą jaja błysk
+
+      Brać się, chłopcy, brać do pracy
+      Pod nadzorem wrednej glacy
+      Może znajdzie się na dnie
+      Typ, co gąbką czesze się
+    chords: |-
+      G D
+      G D
+      e h
+      a H7 e
+
+      G D
+      G D
+      e h
+      a H7 e
+    shift: true

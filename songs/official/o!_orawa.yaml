@@ -1,0 +1,77 @@
+id: o!_orawa
+title: Orawa
+hid_titles: []
+text_authors:
+  - Andrzej Wierzbicki
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mqHybQdpONg
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Orawo, wiatrem malowany dach
+    Ciupagami wysrebrzony na smrekowych pniach
+    Orawo, wiatrem malowany dom
+    Gdzie zbójnickie śpiewogrania po kolebach śpią
+  chords: |-
+    F C d E
+    C G H7 E
+    F C d E
+    F H7 E
+  shift: true
+parts:
+  - text: |-
+      Z mego okna widać chmury na skalistych grzędach
+      Przetrę szybę ciepłą dłonią, razem z nimi siędę
+      I będą mi grały wiatry na organach turni
+      Kiedy pójdę zbójnikować nad dachami równin
+    chords: |-
+      a C d E
+      a C d E
+      F C d E
+      a C d E a
+    shift: false
+  - text: |-
+      Z mego okna widać potok - doliną, doliną
+      Dumnych smreków las szeroki, mgły w kosodrzewinach
+      I będą mi grały wiatry w zaklętych kolebach
+      Noc krzesanym się roztańczy - po niebach, po niebach
+    chords: |-
+      a C d E
+      a C d E
+      F C d E
+      a C d E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Z mego okna widać chmury na skalistych grzędach
+      Przetrę szybę ciepłą dłonią, razem z nimi siędę
+      I będą mi grały wiatry na organach turni
+      Moje życie tylko w górach, nad dachami równin
+    chords: |-
+      a C d E
+      a C d E
+      F C d E
+      a C d E a
+    shift: false
+  - refren: 1

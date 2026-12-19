@@ -1,0 +1,72 @@
+id: o!_obozowe_tango
+title: Obozowe tango
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wgC8eQxTLOw
+add_pers:
+  - person:
+      name: Olga Jajko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olgajajko2004@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I choć nas dzieli
+    Namiot komendy, warta i noc
+    Nie zapominaj ja mam cieplejszy koc
+    Tę leśną serenadę śpiewam dla Ciebię
+    Obozowe tango, które znów połączy nas
+  chords: |-
+    G
+    a E
+    E7 a
+    a d
+    a E E7 a
+  shift: true
+parts:
+  - text: |-
+      Obozowe tango śpiewam dla ciebie
+      Wiatr je niesie, las kołysze do snu dziewczę me
+      Śpij moja kochana i czekaj na mnie
+      A gdy się nasz obóz skończy, los połączy nas
+    chords: |-
+      a d
+      a E E7 a
+      a d
+      a E E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy pamiętasz druhno jak przy ognisku
+      W ciemnym lesie na polanie
+      Spotkaliśmy się
+      Las nam szumiał rzewnie
+      Byłaś tak blisko
+      Serca nasze z żarem iskier
+      Połączyły się
+    chords: |-
+      a d
+      a E
+      E7 a
+      a
+      d
+      a E
+      E7 a
+    shift: false
+  - refren: 1

@@ -1,0 +1,152 @@
+id: o!_polnoc_juz_byla
+title: Północ już była
+hid_titles: []
+text_authors:
+  - Krakowski Zakon Karmelitan
+composers:
+  - ks. Michał Marcin Mioduszewski
+performers: []
+release_date: "1767-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: IlENsrTtS5k
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Północ już była, gdy się zjawiła
+      Nad bliską doliną jasna łuna
+      Którą zoczywszy i zobaczywszy
+      Krzyknął mocno Wojtek na Szymona
+
+      Szymonie, kochany
+      Znak to nie widziany
+      Że całe niebo czerwone!
+    chords: |-
+      D
+      G D A D
+      D
+      G D A D
+
+      A
+      A
+      D G D A D
+    shift: false
+  - text: |-
+      Na braci zawołaj, niechaj wstawają
+      Kuba i Mikołaj niech wypędzają
+      Barany i capy
+      Owce, kozły, skopy
+      Zamknione
+    chords: |-
+      D A
+      D A
+      D G
+      D G
+      D A D
+    shift: true
+  - text: |-
+      Na te wołania z smacznego spania
+      Porwał się Stach z Grześkiem i spadł z broga
+      Maciek truchleje, od strachu mdleje
+      Woła Uciekajcie, ach, dla Boga!
+
+      Grześko żebro złamał
+      Stach na nogę chromał
+      Bo ją w kolanie wywinął
+    chords: |-
+      D
+      G D A D
+      D
+      G D A D
+
+      A
+      A
+      D G D A D
+    shift: false
+  - text: |-
+      Oj oj oj oj dla Boga ! - Pawełek wola
+      Uciekajcie prędko gore stodoła
+      Pogorzały szopy
+      I pszeniczne snopy
+      Jan zginął
+    chords: |-
+      D A
+      D A
+      D G
+      D G
+      D A D
+    shift: true
+  - text: |-
+      Leżąc w stodole, patrząc na pole
+      Ujrzał Bartosz stary Anioły
+      Które wdzięcznymi głosami swymi
+      Okrzyknęły ziemskie padoły
+
+      Na niebie niech chwała
+      Bogu będzie trwała
+      A ludziom pokój na ziemi!
+    chords: |-
+      D
+      G D A D
+      D
+      G D A D
+
+      A
+      A
+      D G D A D
+    shift: false
+  - text: |-
+      Pasterze wstawajcie, witajcie Pana
+      Pokłon Mu oddajcie, wziąwszy barana
+      Skocznie mu zagrajcie
+      Głosy zaśpiewajcie
+      Zgodnemi
+    chords: |-
+      D A
+      D A
+      D G
+      D G
+      D A D
+    shift: true
+  - text: |-
+      Więc ich tamuje i perswaduje
+      Bartos jako stary w te słowa
+      Czego krzyczycie, gwałty czynicie
+      Nie gore, lecz to jest rzecz nowa
+
+      Bóg się na świat rodzi
+      Witać go się godzi
+      Pójdźmyż do niego z daramil
+    chords: |-
+      D
+      G D A D
+      D
+      G D A D
+
+      A
+      A
+      D G D A D
+    shift: false
+  - text: |-
+      Weź Kuba jędyka, ty Wojtku cielę
+      Ja mu poduszeczkę z puchu uścielę
+      Grześko zagra w dudki
+      By skakał malutki
+      Wzraz z nami
+    chords: |-
+      D A
+      D A
+      D G
+      D G
+      D A D
+    shift: true

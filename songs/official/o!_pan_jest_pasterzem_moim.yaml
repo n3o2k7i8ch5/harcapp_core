@@ -1,0 +1,36 @@
+id: o!_pan_jest_pasterzem_moim
+title: Pan jest pasterzem moim
+hid_titles: []
+text_authors:
+  - Autor Psalmu 23
+composers: []
+performers: []
+release_date: "1995-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "_Qkd5y_tzKk"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pan jest pasterzem moim
+      Niczego mi nie braknie
+      Na niwach zielonych pasie mnie
+      Nad wody spokojne prowadzi mnie
+      Na niwach zielonych pasie mnie
+      Nad wody spokojne prowadzi mnie
+    chords: |-
+      h e h
+      G A D
+      G A D h
+      e h fis h
+      G A D h
+      e h fis h
+    shift: false

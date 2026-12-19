@@ -1,0 +1,95 @@
+id: o!_bez_slow
+title: Bez słów
+hid_titles: []
+text_authors:
+  - Wojciech Bellon
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: q2ylmcNHDMQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A tam w mech odziany kamień
+    Tam zaduma w wiatru graniu
+    Tam powietrze ma inny smak
+    Porzuć kroków rytm na bruku
+    Spróbuj - znajdziesz, jeśli szukać
+    Zechcesz, nowy świat, własny świat
+  chords: |-
+    C G
+    C G
+    C G D
+    C G
+    C G
+    C G D
+  shift: true
+parts:
+  - text: |-
+      Chodzą ulicami ludzie
+      Maj przechodzą, lipiec, grudzień
+      Zagubieni wśród ulic bram
+      Przemarznięte grzeją dłonie
+      Dokądś pędzą, za czymś gonią
+      I budują wciąż domki z kart
+    chords: |-
+      G D
+      e h
+      C G D
+      G D
+      e h
+      C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Płyną ludzie miastem szarzy
+      Pozbawieni złudzeń, marzeń
+      Omijają wciąż główny nurt
+      Kryją się w swych norach krecich
+      I śnic nawet o karecie
+      Co lśni złotem nie potrafią już
+    chords: |-
+      G D
+      e h
+      C G D
+      G D
+      e h
+      C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Żyją ludzie, asfalt depczą
+      Nikt nie krzyknie - każdy szepcze
+      Drzwi zamknięte, zaklepany krąg
+      Tylko czasem kropla z oczu
+      Po policzku w dół się stoczy
+      I to dziwne drżenie rąk
+    chords: |-
+      G D
+      e h
+      C G D
+      G D
+      e h
+      C G D
+    shift: false
+  - refren: 1

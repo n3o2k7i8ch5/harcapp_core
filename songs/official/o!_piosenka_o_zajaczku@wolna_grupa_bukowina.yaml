@@ -1,0 +1,97 @@
+id: o!_piosenka_o_zajaczku@wolna_grupa_bukowina
+title: Piosenka o zajączku
+hid_titles: []
+text_authors:
+  - Wojciech Bellon
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TwCQbfhCtcI
+add_pers:
+  - person:
+      name: Maciej W.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciejwnuk12@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: maciejwnuk12@gmail.com
+  contribution_date: "2026-07-28T09:00:51.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bledną kolory i płynie płynie
+    Rzeka po szarej łące
+    I płynie płynie nie realniejąc
+    Rzeką zielony zajączek
+  chords: |-
+    D F
+    C G
+    D F
+    C e
+
+    G F C G
+  shift: true
+parts:
+  - text: |-
+      Mam mało czasu tak mało jak piachu
+      W dziecięcej garści nad rzeką
+      Zwieram powieki zatrzymać obraz
+      Co z moich wspomnień ucieka
+    chords: |-
+      G F C G
+      D A G
+      G F C G
+      D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Biegnę wciąż biegnę przed siebie w siebie
+      Tęczę rozgarniam rękami
+      Letnim upałem wytrzeć do sucha
+      Spotniałą wilgotną pamięć
+    chords: |-
+      G F C G
+      D A G
+      G F C G
+      D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Rzeki jaszczurka na trawie się wije
+      Słońce się chyli zrudziałe
+      Wieczną zieloność zachować w oczach
+      Tak wiele pragnę tak mało
+    chords: |-
+      G F C G
+      D A G
+      G F C G
+      D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Bledną wspomnienia i płynie rzeka
+      Bez końca i bez początku
+      Nasyć me oczy kolorem rosy
+      I drzwi mi otwórz zajączku
+    chords: |-
+      G F C G
+      D A G
+      G F C G
+      D A G
+
+      G F C G
+    shift: false

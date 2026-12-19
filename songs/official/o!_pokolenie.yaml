@@ -1,0 +1,126 @@
+id: o!_pokolenie
+title: Pokolenie
+hid_titles: []
+text_authors:
+  - Jacek Cygan
+composers: []
+performers:
+  - Kombi
+release_date: "2004-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: h7ES_rO9bFM
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Każde pokolenie ma własny czas
+    Każde pokolenie chce zmienić świat
+    Każde pokolenie odejdzie w cień
+    A nasze nie
+  chords: |-
+    F C
+    F a
+    F C
+    G
+  shift: true
+parts:
+  - text: |-
+      Rodzisz się, to znak
+      Kocha Cię ten świat
+      Barwy dnia, Twój krzyk
+      I barwy nocy
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      Masz już parę lat
+      Czujesz w co się gra
+      Dobro, zło i śmiech
+      Prosto w oczy
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      W bramie łyk jak skok
+      Kumple są, jest noc
+      Ona jest o krok
+      Już dorosłeś
+    chords: |-
+      F a
+      F a
+      F a
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Okres burz, Twój bunt
+      Wolność ma jej biust
+      Rzucasz dom, by dom
+      Swój założyć
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      Dziecka płacz przez sen
+      Gorzki smak jej łez
+      I ta myśl by to
+      Godnie przeżyć
+    chords: |-
+      F a
+      F a
+      F a
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Droga na sam szczyt
+      A tam nie ma nic
+      Tylko ślady po
+      Pokoleniach
+    chords: |-
+      F a
+      F a
+      F a
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      	Każde pokolenie ma własny głos
+      	Każde pokolenie chce wierzyć w coś
+      	Każde pokolenie rozwieje się
+      	A nasze nie
+
+      Nasze nie
+    chords: |-
+      F C
+      F a
+      F C
+      G
+    shift: false
+  - refren: 1

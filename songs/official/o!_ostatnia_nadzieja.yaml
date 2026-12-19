@@ -1,0 +1,116 @@
+id: o!_ostatnia_nadzieja
+title: Ostatnia nadzieja
+hid_titles: []
+text_authors:
+  - sanah
+  - Dawid Podsiadło
+composers:
+  - sanah
+  - Jakub Galiński
+performers:
+  - sanah
+  - Dawid Podsiadło
+release_date: "2022-04-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5Iwy_xeJi7c"
+add_pers:
+  - person:
+      name: Marek Lewańczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marek.lewanczyk@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wszystko to co mam
+    Wszystko to co mam
+    To ta nadzieja, że życie mnie poskleja
+    Dziś odchodzę sam
+    Dziś odchodzę sam
+    Już nie zawrócę
+    To wszystko dziś porzucę
+    Ja się zarzekam, uciekam
+    Dość mam przeznaczenia
+    Po co zwlekać, czekać
+    Gdy się nic nie zmienia
+    Moja mama, mówiła
+    Ostatnia umiera nadzieja
+  chords: |-
+    C
+    D
+    e G
+    C
+    D
+    e
+    e G
+    C
+    D
+    e
+    G
+    C
+    D
+  shift: true
+parts:
+  - text: |-
+      Miał pod nosem czarny wąs
+      Rozdawał koniaki
+      Liczył na drobniaki
+      Ten błagający wzrok
+      Chciałby uciec stąd
+      Biegł
+      A wszystko to co miał
+      To w kieszeni pyszny trunek
+      I jeden kierunek
+      By lecieć tam gdzie ptak
+      A śpiewał sobie tak
+    chords: |-
+      e
+      e C
+      C
+      C a
+      a e
+      e
+      e C
+      C
+      C
+      C a
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      Drżał jej we włosach piękny kwiat
+      Ze strachu, że go zmieni
+      Gdy się przestanie mienić
+      Więc prężył się jak kot
+      Gdy w lustro wbiła wzrok
+      Strzał
+      Lubiła trafiać tam
+      Skąd wypływała rzeka
+      Ta burgundowa rzeka
+      Lecz popełniła błąd
+      Zbyt wiele serc na stos
+    chords: |-
+      e
+      e C
+      C
+      C a
+      a e
+      e
+      e C
+      C
+      C
+      C a
+      a e
+    shift: false

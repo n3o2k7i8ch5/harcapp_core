@@ -1,0 +1,90 @@
+id: o!_kasjopeja@przewodniczka
+title: Kasjopeja
+hid_titles: []
+text_authors:
+  - Maja Górak
+composers:
+  - Genzie
+performers:
+  - Przewodniczka
+release_date: "2026-04-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Antoni Dębicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko:
+        orgSlug: zhp
+      comment: null
+    email_ref: antoni.debicki@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: antoni.debicki@zhp.pl
+  contribution_date: "2026-05-18T09:04:53.630"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Humorystyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kasjopejo
+    Królowo pięknych gwiazd
+    Kasjopejo
+    Nie zmącą noce dnia
+  chords: |-
+    e D C H7
+    e D e
+    e D C H7
+    e D e
+  shift: true
+parts:
+  - text: |-
+      O Kasjopei historia ta
+      Co z córką wdzięcznie tak
+      Chwaląc się że najjaśniej świecą
+      Zesłała na siebie cień
+      Gdyż morza bóg nie wytrzymał już
+      Tych kasjopejskich bzdur
+      By ratować lud przed potworem z mórz
+      Oddać córkę musiała mu
+    chords: |-
+      e G D e
+      e G
+      C e G D
+      e D e
+      e G D e
+      C e G D
+      e D e
+      e
+    shift: false
+  - refren: 2
+  - text: |-
+      Na nieboskłonie koło tych dwóch
+      Świeciło siedem gwiazd
+      Gdy jednej brakło reszta się zgubiła
+      Na firmamęcie w gwiazd
+      Lecz muszą znaleźć kierunek swój by wrócić na dobry szlak
+      Więc szukać będą po świecie daleko
+      I wrócą na dobry trakt
+    chords: |-
+      e G D e
+      e G
+      C e G D
+      e D e
+      e G D e
+      C e G D
+      e D e
+    shift: false
+  - refren: 2

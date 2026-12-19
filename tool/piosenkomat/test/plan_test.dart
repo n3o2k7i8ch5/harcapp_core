@@ -25,7 +25,7 @@ void main() {
           id: 'msg'),
       msgFrom(await completeEmail(isNew: false, song: sampleSong(title: 'Trzecia', lyrics: 'Zupelnie inna')),
           id: 'corr'),
-    ], book: SongBook.empty);
+    ], book: SongbookIndex.empty);
     final plan = RunPlan.fromClassified(items, id: 'test');
     // „dzięki” w odpowiedzi to dopisek autora — stąd `user-message`.
     final okLabels = [SongLabel.needsReview.label, SongLabel.userMessage.label, SongLabel.auto.label];

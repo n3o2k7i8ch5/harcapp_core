@@ -1,0 +1,70 @@
+id: o!_kliper@north_cape
+title: Kliper
+hid_titles: []
+text_authors:
+  - Mariusz Bartosik
+composers:
+  - Les Charbonniers de l'enfer
+performers:
+  - North Cape
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ymXm7mncHRg
+add_pers:
+  - person:
+      name: "⚜️Maja⚜️(1DH \"Róże Pustyni\" im. Obrońców Tobruku)"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mizerja.i.kotlet@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: mizerja.i.kotlet@gmail.com
+  contribution_date: "2026-03-09T23:35:58.748"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Refleksyjne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lecz widzę drogi kres w gęstniejącej nocy
+    Na horyzoncie latarni błysk
+    I portu nocny gwar wiatr niesie z lądu
+    Do końca rejsu już kilka mil (x2)
+  chords: |-
+    A E
+    fis Gis
+    A E
+    fis Gis cis
+  shift: true
+parts:
+  - text: |-
+      Kolejnej wachty długie godziny
+      Kolejna fala na pokład się pcha
+      Kolejny zwrot na wiatr, ciąganie liny
+      I trzeba wejść na kolejny maszt
+    chords: |-
+      cis E
+      fis Gis cis
+      cis E
+      fis Gis cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Kilka miesięcy bez widoku lądu
+      Pustynia morza, sztorm nas w ciszę śle
+      Raz krwawe róże rwać, raz stawiać żagle
+      To wielki kliper z czasem ściga się (ściga się)
+    chords: |-
+      cis E
+      fis Gis cis
+      cis E
+      fis Gis cis
+    shift: false
+  - refren: 2

@@ -1,0 +1,105 @@
+id: o!_szara_muszelka@jerzy_porebski
+title: Szara muszelka
+hid_titles: []
+text_authors:
+  - Jerzy Porębski
+composers:
+  - Jerzy Porębski
+performers:
+  - Jerzy Porębski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: d9cwmdoBEpg
+add_pers:
+  - person:
+      name: Mietek Michalik
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: mimich@onet.pl
+    user_key_ref: null
+contributor_data:
+  email: mimich@onet.pl
+  contribution_date: "2026-08-15T20:00:32.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Przywiozłem Ci z morza krzyż szczerozłoty
+      Z południowego nieba
+      Złotą kotwicę z raf koralowych
+      I tylko serca mi trzeba
+    chords: |-
+      C h7 E7
+      a G
+      D7 G
+      D7 G7
+    shift: false
+  - text: |-
+      Przywiozłem Ci z morza szarą muszelkę
+      Taką zupełnie niedużą
+      Niech Ci zastąpi dobra wszelkie
+      Kiedy się cienie wydłużą
+    chords: |-
+      C h7 E7
+      a G
+      D7 G
+      D7 G7
+    shift: false
+  - text: |-
+      Niech Ci zastąpi szaloną miłość
+      W czasie miesięcy rozstania
+      Gdy w rejs wyruszysz w Ocean Samotny
+      I dość będziesz miała czekania
+    chords: |-
+      H7 e
+      E7 a
+      F C
+      G7 C
+    shift: false
+  - text: |-
+      Gdy kiedyś z tego rejsu wrócisz
+      Wcześniej niż my z połowów
+      Utracę Wiarę Nadzieję Miłość
+      Niczyim będę znowu
+    chords: |-
+      C h7 E7
+      a G
+      D7 G
+      D7 G7
+    shift: false
+  - text: |-
+      Przywiozłem Ci z morza złote zarzewie
+      Jak nigdy dotąd nikomu
+      By zmarzłe wielkim morzem serce
+      Ogrzewać w naszym domu
+    chords: |-
+      H7 e
+      E7 a
+      F C
+      G7 C
+    shift: false
+  - text: |-
+      Przywiozłem Ci z morza złote zarzewie
+      Jak nigdy żadnej kobiecie
+      Bo jesteś dla mojego okrętu
+      Jedynym portem na świecie
+      Bo jesteś dla mojego okrętu
+      Jedynym portem na świecie
+    chords: |-
+      H7 e
+      E7 a
+      F C
+      G7 C
+      F C
+      G7 C
+    shift: false

@@ -1,0 +1,107 @@
+id: o!_piosenka_dla_dzieci
+title: Piosenka dla dzieci
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Oleksii Ovchynnikov
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dobroslaovch@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej, dzieci! Wy nie wiecie, jak jest fanie na wojnie
+    Kto nie był na wojnie, ten tego nie pojmie
+    Bo wojna, bo wojna - wiadomo to przecież
+    Zabawą w sam raz jest dla dzieci
+  chords: |-
+    a D a
+    C D
+    a D a
+    a G a
+  shift: true
+parts:
+  - text: |-
+      Mężczyźni piją miętę i palą nargile
+      A dzieci pobiegły pobawić się chwilę
+      Mają proce-a w kolo kamieni dość leży
+      Będą je ciskać w stronę żołnierzy
+    chords: |-
+      a D a
+      C D
+      a D A
+      a G A
+    shift: false
+  - text: |-
+      A te, co powrócą, i będą już krwawić
+      Mężczyźni nauczą jak lepiej się bawić
+      Jak nędzą powszednią już przestać się smucić
+      W tłumie szarpiąc leciutko za drucik
+    chords: |-
+      a D A
+      C D
+      a D A
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      A tym, co powrócą, piach z włosów wytrzepią
+      Mężczyźni dłoń ścisną, ramiona poklepią
+      I tylko tej rany nie dojrzą mężczyźni
+      Która nigdy się już nie zabliźni
+    chords: |-
+      a D a
+      C D
+      a D a
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo, dzieci, wy o świeci nie wiecie zbyt wiele
+      Nie wiecie, kto wrogiem jest, kto przyjacielem
+      Dorośli oświecą was prędko, bo przecie
+      Muszą zdążyć nim dorośniecie
+    chords: |-
+      h E h
+      D E
+      h E h
+      h A h
+    shift: false
+  - text: |-
+      Dziś szansę Wam dali by ginąć za młodu
+      Dla sprawy, dla kraju, dla dobra narodu
+      Lecz gdy dorośniecie już na nic, to pewne
+      Nie będziecie krajowi potrzebne
+    chords: |-
+      h E h
+      D E
+      h E h
+      h A h
+    shift: false
+  - text: |-
+      Hej, dzieci! Wy nie wiecie, jak jest fanie na wojnie
+      Kto nie był na wojnie, ten tego nie pojmie
+      Kto poszedł ten często nie wraca zwyczajnie
+      Tak bardzo na wojnie jest fajnie x3
+    chords: |-
+      h E h
+      D E
+      h E h
+      h A h
+    shift: true

@@ -1,0 +1,96 @@
+id: o!_jak_dlugo_w_sercach_naszych
+title: Jak długo w sercach naszych
+hid_titles:
+  - Zwycięży Orzeł Biały
+text_authors:
+  - Konstanty Krumłowski
+composers:
+  - Władysław Piątkiewicz
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Lh4jBlQIq8w
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Stać będzie kraj nasz cały
+    Stać będzie Piastów gród
+    Zwycięży Orzeł Biały
+    Zwycięży polski lud
+  chords: |-
+    C F
+    d G7 C
+    A7 d
+    G7 C
+  shift: true
+parts:
+  - text: |-
+      Jak długo w sercach naszych
+      Choć kropla polskiej krwi
+      Jak długo w sercach naszych
+      Ojczysta miłość tkwi
+    chords: |-
+      C d
+      G7 C
+      C d
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak długo na Wawelu
+      Brzmi zygmuntowski dzwon
+      Jak długo z gór karpackich
+      Rozbrzmiewa polski ton
+    chords: |-
+      C d
+      G7 C
+      C d
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak długo Wisła wody
+      Na Bałtyk będzie słać
+      Tak długo polskie grody
+      Nad Wisłą będą stać
+    chords: |-
+      C d
+      G7 C
+      C d
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      O, wznieś się Orle Biały
+      O, Boże, spraw ten cud
+      Zwycięstwo polskiej sławy
+      Ogląda polski lud
+    chords: |-
+      C d
+      G7 C
+      C d
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak długo nasza wiara
+      Rozgrzewa polską krew
+      Tak długo Polska cała
+      Bo Polak to jak lew
+    chords: |-
+      C d
+      G7 C
+      C d
+      G7 C
+    shift: false
+  - refren: 1

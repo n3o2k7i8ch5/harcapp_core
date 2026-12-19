@@ -1,0 +1,97 @@
+id: o!_autobuografia_jolki_jolki
+title: Autobuografia Jolki Jolki
+hid_titles: []
+text_authors:
+  - Kabaret OT.TO
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_cOHv3aViog"
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jolka, Jolka pamiętasz
+      Poróżniła nas, za jej Poly Raksy twarz
+      Każdy by się zabić dał
+      W pewną letnią noc
+      Gdzieś na dach wyniosłem koc
+      I dostałem to, com chciał
+      Zamiast nowej pary dżins
+    chords: |-
+      e G D
+      e
+      C D
+      e
+      e
+      C D
+      C D
+    shift: false
+  - text: |-
+      Ojciec, Bóg wie gdzie
+      Narzeczoną miał kiedyś jak sen
+      Z autobusem Arabów zdradziła go
+      Silnik rzęził ostatkiem sił
+    chords: |-
+      e
+      G D C
+      G D e
+      G D e
+    shift: false
+  - text: |-
+      Emigrowałem z objęć twych nad ranem
+      Dzień mnie wyganiał, nocą znów wracałem
+      I było nas trzech, w każdym z nas inna krew
+      Ale jeden przyświecał nam cel
+      Alpagi łyk i dyskusje po świt
+      Czarodziejka gorzałka tańczyła w nas
+      Meta była o dwa kroki stąd Raz, dwa
+    chords: |-
+      a G a G
+      a G C D
+      C D
+      G C
+      C D
+      G D e
+      G D C
+    shift: false
+  - text: |-
+      Miałem 10 lat, plażą szły zakonnice
+      I poznałem co to seks
+      Dziecko spało za ścianą, w wyrku na wznak, byłem sam
+      Słuchaj mnie tam, pokonałem się sam
+      Oto wyśnił się wielki mój sen
+      Są wciąż różne koło mnie, nie budzę się sam
+      Każdy z nas ich 500 miał
+      W hotelu fan mówi na taśmie mam
+      Takie rzeczy, że jeszcze mi wstyd
+      Otwieram drzwi i nie mówię już
+      Jolka, Jolka pamiętasz? Bo ja ni cholery!
+    chords: |-
+      e G
+      C D
+      G D C e
+      C D
+      G C
+      G D e
+      C D
+      C D
+      G C
+      a F
+      G D e
+    shift: false

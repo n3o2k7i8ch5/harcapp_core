@@ -1,0 +1,136 @@
+id: o!_kolysanka_dla_chlopakow
+title: Kołysanka dla chłopaków
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kuba Nycz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1oITqtIc43s"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ty chamie i egoisto
+    Do dupy jest wszystko
+    A Ty nic nie potrafisz
+    Dla mnie zrobić
+    Myślisz tylko o sobie
+    Ja tu płaczę a Tobie
+    Nawet nic się nie chce
+    Dla mnie zrobić
+  chords: |-
+    d
+    F
+    C
+    G
+    d
+    F
+    C
+    G
+  shift: true
+parts:
+  - text: |-
+      Chłopaki muszą przepraszać dziewczyny
+      Za czyny w których nie ma grama ich winy
+      Za to, że są z nimi w biedzie w dostatku
+      Dostaną po ryju bukietem kwiatków
+    chords: |-
+      C
+      G
+      d
+      B
+    shift: false
+  - text: |-
+      I na nic laurki i restauracje
+      Bilety do kina i inne atrakcje
+      Te litry benzyny, gówno obchodzą
+      Dziewczyny
+    chords: |-
+      C
+      G
+      d
+      B
+    shift: false
+  - refren: 1
+  - text: |-
+      Chłopaki dziewczyny chcą kochać wiecznie
+      Bo czują, że tak będzie w życiu bezpieczniej
+      I jak by nie było
+      Dziewczynom będzie miło
+    chords: |-
+      C
+      G
+      d
+      B
+    shift: false
+  - text: |-
+      Chłopaki muszą leczyć dziewczyny
+      Z problemów, bez sensu i bez przyczyny
+      A na końcu
+      Na końcu sami są winni
+    chords: |-
+      C
+      G
+      d
+      B
+    shift: false
+  - refren: 1
+  - text: |-
+      	Oszz Ty chamie i egoisto
+      	Do dupy jest wszystko
+      	A Ty nic nie potrafisz
+      	Dla mnie zrobić
+      	Bo myślisz tylko o sobie
+      	Ja tu płaczę a Tobie
+      	Nawet nic się nie chce
+      	Dla mnie zrobić
+    chords: |-
+      d
+      F
+      C
+      G
+      d
+      F
+      C
+      G
+    shift: false
+  - text: |-
+      Bo dobry chłopak ma być jak papier
+      Przyjmować wszystko na klatę jak klakier
+      A słowa dziewczyny zamieniać w czyny
+      I milczeć
+    chords: |-
+      C
+      G
+      d
+      B
+    shift: false
+  - text: |-
+      Powiedział ktoś kiedyś mądre zdanie
+      Że każdy dobry uczynek zostanie
+      Dwa razy
+      Ukarany
+    chords: |-
+      C
+      G
+      d
+      B
+    shift: false
+  - refren: 1

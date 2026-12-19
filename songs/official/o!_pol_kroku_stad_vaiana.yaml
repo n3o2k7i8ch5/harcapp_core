@@ -1,0 +1,170 @@
+id: o!_pol_kroku_stad_vaiana
+title: Pół kroku stąd
+hid_titles: []
+text_authors:
+  - Michał Wojnarowski
+composers: []
+performers:
+  - Natalia Nykiel
+release_date: "2016-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: De2xsb7hNFY
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Patrzę w wodę
+      I te fale na brzegu
+      Odkąd sięgam pamięcią
+      Nie wiem sama czemu tak
+      Żal mi
+      Ale widać tak być musi
+      Nowy dzień mnie słońcem kusi
+      Jak oprzeć się mam, no jak
+    chords: |-
+      E
+      H
+      cis
+      A
+      E
+      H
+      cis
+      A
+    shift: false
+  - text: |-
+      Każda z nowych dróg
+      Każdy świeży ślad
+      Każdej ścieżki łuk
+      Wiodą znowu w świat
+      Który z marzeń znam
+      Który jest gdzieś tam
+      Tam gdzie pragnę być
+    chords: |-
+      cis
+      cis
+      H
+      H
+      E
+      E
+      A
+    shift: false
+  - text: |-
+      	Gdzie się niebo i morze chcą zejść
+      	Coś woła
+      	Daleko stąd
+      	Marzenia są
+      	Jeśli łódź moją pchał będzie wiatr
+      	I mnie wesprze
+      	Te sny za mgłą
+      	Zdołam znaleźć wcale nie tak daleko stąd
+    chords: |-
+      E
+      H
+      cis
+      A
+      E
+      H
+      cis
+      A
+    shift: false
+  - text: |-
+      	Ooo
+      	Ooo
+      	Ooo
+      	Ooo
+    chords: |-
+      E
+      H
+      cis
+      A
+    shift: false
+  - text: |-
+      Ja znam
+      Wszystkich ludzi na tej wyspie
+      Robią swoje na tej wyspie
+      Czy im dobrze jest, czy źle
+      Znam tu
+      Wszystkich ludzi na tej wyspie
+      Tu jest ład na tej wyspie
+      Czy będzie dobrze tu i mnie
+    chords: |-
+      E
+      H
+      cis
+      A
+      E
+      H
+      cis
+      A
+    shift: false
+  - text: |-
+      Mogę wzorem być
+      Ludziom siłę dać
+      Jakby nigdy nic
+      Swoją rolę grać
+      Lecz ten głos jak zbyć
+      Kiedy szepcze tak
+      Czemu gnębi mnie
+    chords: |-
+      cis
+      cis
+      H
+      H
+      E
+      E
+      A
+    shift: false
+  - text: |-
+      	Widzę światło na wodzie co lśni
+      	Jak ogień
+      	Daleko stąd
+      	Marzenia są
+      	Dobrze wiem, że to światło woła mnie
+      	Woła w drogę
+      	Chcę znaleźć je
+      	Za horyzont biec, dość siły mieć
+    chords: |-
+      E
+      H
+      cis
+      A
+      E
+      H
+      cis
+      A
+    shift: false
+  - text: |-
+      Gdzie się niebo i morze chcą zejść
+      Coś woła
+      Daleko stąd
+      Marzenia są
+      Jeśli łódź moją pchał będzie wiatr
+      I mnie wesprze
+      Pół kroku stąd
+      Marzenia są
+    chords: |-
+      F
+      C
+      d
+      B
+      F
+      C
+      d
+      B
+    shift: false

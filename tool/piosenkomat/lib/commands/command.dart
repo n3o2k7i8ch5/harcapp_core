@@ -68,7 +68,7 @@ abstract class PiosenkomatCommand extends Command<int> {
   void addForceFlag(String help) => argParser.addFlag('force', negatable: false, help: help);
 
   /// Tylko komendy, które porównują ze śpiewnikiem.
-  void addSongsDbOption() => argParser.addOption('songs-db', help: 'Ścieżka do all_songs.hrcpsng');
+  void addSongsDbOption() => argParser.addOption('songs-db', help: 'Ścieżka do pliku bazy śpiewnika (assets/songs/published_songs.db)');
 
   /// Bez `--push` komenda kończy na liście: mówi, co zrobiłoby `--push`.
   /// `true` = to był dry-run, dalej nie idziemy.
@@ -87,12 +87,12 @@ abstract class PiosenkomatCommand extends Command<int> {
     return limit;
   }
 
-  SongBook loadSongBook() {
+  Future<SongbookIndex> loadSongBook() async {
     final path = switch (args['songs-db'] as String?) {
       final db? => userPath(db),
       null => defaultSongsDbPath(),
     };
-    final book = loadBook(path);
+    final book = await loadBook(path);
     stdout.writeln('Śpiewnik: $path (${plural(book.songs.length, 'tytuł', 'tytuły', 'tytułów')})');
     return book;
   }
@@ -101,7 +101,8 @@ abstract class PiosenkomatCommand extends Command<int> {
   /// i `finalize`. Nie ma takiego → [Stop]. Bez `out/run/` rozstrzyga Gmail
   /// ([current]), jak w `status`: przebieg otwarty gdzie indziej to co innego
   /// niż brak przebiegu — `scan --push` by przy nim stanął, więc nie ma po co
-  /// do niego odsyłać.
+  /// do niego odsyłać. Z `--push` przepisuje własne pliki przebiegu sprzed
+  /// zipa ([RunDir.upgradeLegacyFiles]).
   RunPlan pushedRun(Map<String, Set<String>> current) {
     if (!runDir.exists) {
       final open = openVerdicts(current);
@@ -111,6 +112,7 @@ abstract class PiosenkomatCommand extends Command<int> {
     }
     final plan = runDir.readRunPlan();
     if (plan.pushedAt == null) throw Stop(interruptedMessage(plan));
+    if (push) runDir.upgradeLegacyFiles();
     return plan;
   }
 }
@@ -128,7 +130,7 @@ String interruptedMessage(RunPlan plan) => 'scan --push przebiegu ${plan.id} zos
 /// Ścieżka podana przez użytkownika. Narzędzie działa w `tool/piosenkomat/`,
 /// a względna liczy się od katalogu, w którym wpisał `./piosenkomat` — ten
 /// przychodzi w `PIOSENKOMAT_CWD` ([cwd] w testach). Bez niego — jak jest.
-/// Domyślne ścieżki (`secrets/`, szukanie `all_songs`) są względem narzędzia
+/// Domyślne ścieżki (`secrets/`, szukanie `published_songs`) są względem narzędzia
 /// i tędy nie idą.
 String userPath(String path, {String? cwd}) {
   final base = cwd ?? Platform.environment['PIOSENKOMAT_CWD'];

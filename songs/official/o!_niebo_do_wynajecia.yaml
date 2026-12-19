@@ -1,0 +1,80 @@
+id: o!_niebo_do_wynajecia
+title: Niebo do wynajęcia
+hid_titles: []
+text_authors:
+  - Robert Kasprzycki
+composers: []
+performers:
+  - Robert Kasprzycki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OIuX6MsDv5I
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Niebo do wynajęcia
+    Niebo z widokiem na raj
+    Tam gdzie spokój jest święty
+    No i święci są pańscy
+    Szklanką ciepłej herbaty
+    Poczęstuje Cię Pan
+  chords: |-
+    D h e
+    D h e
+    D h e
+    D h e
+    D h e
+    D h e
+  shift: true
+parts:
+  - text: |-
+      Na tablicy ogłoszeń pod hasłem lokale
+      Przeczytałem przedwczoraj ogłoszenie ciekawe
+      Na tablicy ogłoszeń fioletowym flamastrem
+      Ktoś nabazgrał słów kilka, dziwna była ich treść
+    chords: |-
+      e
+      e
+      a
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Pomyślałem "to świetnie" takie niebo na ziemi
+      Grzechów nikt nie przelicza, nikt nie szpera w szufladzie
+      Pomyślałem "to świetnie" i spojrzałem na adres
+      Lecz deszcz rozmył litery i już nie wiem gdzie jest
+    chords: |-
+      e
+      e
+      a
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy wróciłem do domu gdzie się błękit z betonem
+      Splata w Babel wysoki sięgający do chmur
+      Zaparzyłem herbatę w swym pokoju nad światem
+      Myśląc "nic nie straciłem, pewnie tak jest i tam"
+    chords: |-
+      e
+      e
+      a
+      e
+    shift: false
+  - refren: 1

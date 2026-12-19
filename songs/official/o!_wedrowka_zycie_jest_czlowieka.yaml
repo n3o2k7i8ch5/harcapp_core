@@ -1,0 +1,110 @@
+id: o!_wedrowka_zycie_jest_czlowieka
+title: Wędrówką życie jest człowieka
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mEPE7QFIobk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To nic! To nic! To nic
+    Dopóki sił
+    Jednak iść! Przecież iść
+    Będę iść
+    To nic! To nic! To nic
+    Dopóki sił
+    Będę szedł! Będę biegł
+    Nie dam się
+  chords: |-
+    C G D
+    C
+    G D
+    e
+    C G D
+    C
+    G D
+    e
+  shift: true
+parts:
+  - text: |-
+      Wędrówką jedną życie jest człowieka
+      Idzie wciąż
+      Dalej wciąż
+      Dokąd? Skąd?
+      Dokąd? Skąd?
+      Dokąd? Skąd?
+
+      Jak zjawa senna życie jest człowieka
+      Zjawia się
+      Dotknąć chcesz
+      Lecz ucieka?
+      Lecz ucieka
+      Lecz ucieka
+    chords: |-
+      e G
+      D
+      e
+      G
+      D
+      e
+
+      e G
+      D
+      e
+      G
+      D
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wędrówką jedną życie jest człowieka
+      Idzie tam
+      Idzie tu
+      Brak mu tchu?
+      Brak mu tchu
+      Brak mu tchu
+
+      Jak chmura zwiewna życie jest człowieka
+      Płynie wzwyż
+      Płynie w niż
+      Śmierć go czeka?
+      Śmierć go czeka
+      Śmierć go czeka
+    chords: |-
+      e G
+      D
+      e
+      G
+      D
+      e
+
+      e G
+      D
+      e
+      G
+      D
+      e
+    shift: false
+  - refren: 1

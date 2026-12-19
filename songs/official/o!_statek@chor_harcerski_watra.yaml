@@ -1,0 +1,60 @@
+id: o!_statek@chor_harcerski_watra
+title: Statek
+hid_titles: []
+text_authors:
+  - Wanda Chotomska
+composers: []
+performers:
+  - Chór Harcerski Watra
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4Apf-dDdS6M"
+add_pers:
+  - person:
+      name: Marcel Rychter
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: m.rychter@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Przez najgłębsza oceany
+      W brzygach słonej morskiej piany
+      W rejs daleki, dziśwyrusza statek nasz
+      Ile wody jest pod nami, tyle nieba nad żaglami
+      Bo do nieba
+      Aż do nieba sięga maszt
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - text: |-
+      Jasna gwiazda drogę wskażę
+      Żaglw będą pełne marzeń
+      Zamówimy u Neptuna dobry wiatr
+      W bryzgach słonej morskiej piany
+      Pokonamy oceany
+      Odkryjemy, odkryjemy nowy świat
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false

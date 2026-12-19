@@ -1,0 +1,67 @@
+id: o!_ruszac_czas
+title: Ruszać czas
+hid_titles: []
+text_authors:
+  - J.R.R. Tolkien
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Michał Zając
+      rankHarc: null
+      rankInstr: null
+      druzyna: "1 Włodawska Drużyna Harcerzy „Delta”"
+      srodowisko:
+        hufiecSlug: poleski_swit_harcerzy
+      comment: null
+    email_ref: michalzajac1605@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: michalzajac1605@gmail.com
+  contribution_date: "2026-09-20T09:38:10.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Czterem kątom starym ''Bywajcie!'' mówimy
+      I choćby się zdarzył nagły atak zimy
+      Wyruszać nam trzeba, choć pod czernią nieba
+      Bo góry i rzeki pokonać musimy!
+    chords: |-
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+    shift: false
+  - text: |-
+      Do Rivendell droga, gdzie Elfowie żyją
+      A piękne polany pod mgłami się kryją
+      Po błocie, po piachu pójdziemy bez strachu
+      Gdzie dalej ruszymy jest wiedzą niczyją
+    chords: |-
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+    shift: false
+  - text: |-
+      Niepokój na obiad, trwoga na śniadanie
+      Noclegi pod niebem na trawy tapczanie
+      A trudów i biedy kres nastanie wtedy
+      Gdy misja skończona, spełnione zadanie
+    chords: |-
+      a F C G
+      a F C G
+      a F C G
+      a F C G
+    shift: false

@@ -1,0 +1,103 @@
+id: o!_oprocz_blekitnego_nieba
+title: Oprócz błękitnego nieba
+hid_titles: []
+text_authors:
+  - Marek Jackowski
+composers: []
+performers:
+  - Golden Life
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: SzXcjAqbw1o
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oprócz błękitnego nieba
+    Nic mi dzisiaj nie potrzeba
+  chords: |-
+    C D e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Kiedy jestem sam
+      Przyjaciele są daleko, daleko
+      Ode mnie, ode mnie
+      Gdy mam wreszcie czas dla siebie
+
+      Kiedy sobie wspominam
+      Dawne dobre czasy
+      Czuję się jakoś dziwnie
+      Dzisiaj noc jest czarniejsza
+    chords: |-
+      e D
+      H7 C
+      D
+      H7 e
+
+      e D
+      H7 C
+      e D
+      H7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie są wszystkie dziewczęta
+      Które kiedyś tak bardzo, tak bardzo kochałem
+      Kto z przyjaciół pamięta
+      Ile razy dla nich przegrałem
+
+      W gardle zaschło mi
+      I butelka zupełnie, zupełnie
+      Już pusta, już pusta
+      Nikt do drzwi już dzisiaj nie zastuka
+    chords: |-
+      e D
+      H7 C
+      D
+      H7 e
+
+      e D
+      H7 C
+      e D
+      H7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Oprócz drogi szerokiej
+      Oprócz góry wysokiej
+      Oprócz kawałka chleba
+      Oprócz błękitu nieba
+      Oprócz słońca złotego
+      Oprócz wiatru mocnego
+      Oprócz góry wysokiej
+      Oprócz drogi szerokiej
+    chords: |-
+      C D
+      e
+      C D
+      e
+      C D
+      e
+      C D
+      e
+    shift: false
+  - refren: 1

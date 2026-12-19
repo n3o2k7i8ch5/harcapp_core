@@ -13,31 +13,30 @@ import '../model/strum_plan.dart';
 import 'fretboard.dart';
 import 'hold_hint.dart';
 
-/// A [Fretboard] that sounds: a finger slid across the strings plays each
-/// string it crosses, a tap plays the whole chord, a hold picks it string by
-/// string. A chord with several fingerings shows them side by side, with dots
-/// over the board to move between them. Its strings light up whenever they
-/// sound, whatever plays them (a chord tile, a progression).
+/// [Fretboard], który brzmi: palec przesunięty po strunach gra każdą
+/// przekroczoną strunę, stuknięcie gra cały akord, przytrzymanie gra go
+/// struna po strunie. Akord z kilkoma palcowaniami pokazuje je obok siebie,
+/// z kropkami nad gryfem do przełączania. Struny świecą, gdy tylko brzmią,
+/// niezależnie od tego, co je gra (kafelek akordu, progresja).
 class PlayableFretboard extends StatefulWidget {
-  /// A comfortable height of the neck.
   static const double defaultHeight = 144;
 
   final double height;
   final InstrumentType instrument;
 
-  /// The fingerings of the chord; empty when there is no chord to show.
+  /// Palcowania akordu; pusta lista, gdy nie ma akordu do pokazania.
   final List<Chord> variants;
   final int variant;
   final void Function(int variant)? onVariantChanged;
 
-  /// Square and edge to edge, without margins: for a fretboard that fills the
-  /// width of a dialog.
+  /// Kwadratowy i od krawędzi do krawędzi, bez marginesów: dla gryfu, który
+  /// wypełnia szerokość okna dialogowego.
   final bool flush;
 
-  /// What plays it; the app's chord sound by default.
+  /// Co go gra; domyślnie dźwięk akordów aplikacji.
   final ChordSound? sound;
 
-  /// Shown after a tap; by default that a hold picks the strings.
+  /// Pokazywane po stuknięciu; domyślnie: przytrzymanie gra struny po kolei.
   final void Function(BuildContext context) tapHint;
 
   const PlayableFretboard({
@@ -57,20 +56,18 @@ class PlayableFretboard extends StatefulWidget {
 }
 
 class _PlayableFretboardState extends State<PlayableFretboard> {
-  /// How long a string glows once hit.
   static const Duration _glow = Duration(milliseconds: 180);
 
   ChordSound get _sound => widget.sound ?? ChordSound.instance;
 
-  /// What each fingering sounds like.
   List<ChordVoicing> _voicings = const [];
 
-  /// The recordings of the chord shown, kept loaded.
   SampleLease? _lease;
 
-  /// The strings glowing, with the chord each was hit in: a string glows only
-  /// while the board shows that chord. A string is hit as the chord's sound
-  /// plays, which may be just before the board has turned to it.
+  /// Świecące struny, z akordem, w którym każda została uderzona: struna
+  /// świeci tylko wtedy, gdy gryf pokazuje ten akord. Struna jest uderzana,
+  /// gdy gra dźwięk akordu, co może być tuż przed tym, jak gryf się do niego
+  /// przełączy.
   final Map<int, ChordVoicing> _lit = {};
   final Map<int, Timer> _glowTimers = {};
   StreamSubscription<StringHit>? _hits;
@@ -82,7 +79,6 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
 
   int get _index => _clamped(widget.variants, widget.variant);
 
-  /// The chord shown, null when there is none.
   ChordVoicing? get _voicing => _voicings.isEmpty ? null : _voicings[_index];
 
   void _updateVoicings() {
@@ -93,14 +89,14 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
     _holdShown();
   }
 
-  /// Keeps the recordings of the chord shown loaded: a touch plays at once.
+  /// Trzyma nagrania pokazanego akordu załadowane: dotyk gra od razu.
   void _holdShown() {
     final old = _lease;
     _lease = switch (_voicing) {
       null => null,
       final shown => _sound.hold(shown),
     };
-    // Let go after taking the new ones: what both share stays loaded.
+    // Puść po wzięciu nowych: to, co oba mają wspólne, zostaje załadowane.
     old?.release();
   }
 
@@ -139,7 +135,7 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
       _holdShown();
 
     if (!sameChords) {
-      // Another chord: show its fingering at once, no sliding.
+      // Inny akord: pokaż jego palcowanie od razu, bez przesuwania.
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted && _pages.hasClients) _pages.jumpToPage(_index);
       });
@@ -166,7 +162,6 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
     });
   }
 
-  /// The strings of [voicing] glowing now.
   Set<int> _litOf(ChordVoicing voicing) => {
     for (final MapEntry(key: string, value: hitIn) in _lit.entries)
       if (hitIn == voicing) string,
@@ -207,7 +202,7 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
       onStringStrummed: current && voicing != null ? _pluck : null,
     );
     if (!current) return board;
-    // A tap plays the whole chord, a hold picks it string by string.
+    // Stuknięcie gra cały akord, przytrzymanie gra go struna po strunie.
     return GestureDetector(
       behavior: HitTestBehavior.translucent,
       onTapDown: (_) => _sound.player.warmUp(),
@@ -221,8 +216,8 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
   Widget build(BuildContext context) {
     final count = widget.variants.length;
 
-    // The fingerings sit side by side; the dots on the board show which one is
-    // shown and move between them.
+    // Palcowania leżą obok siebie; kropki na gryfie pokazują, które jest
+    // pokazane, i przełączają między nimi.
     return Stack(
       children: [
         SizedBox(
@@ -230,8 +225,8 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
           child: PageView.builder(
             controller: _pages,
             clipBehavior: Clip.none,
-            // Moved by the arrows and dots only: a finger across the board
-            // plays its strings.
+            // Przesuwane tylko strzałkami i kropkami: palec przesunięty po
+            // gryfie gra jego struny.
             physics: const NeverScrollableScrollPhysics(),
             itemCount: count == 0 ? 1 : count,
             itemBuilder:
@@ -257,13 +252,13 @@ class _PlayableFretboardState extends State<PlayableFretboard> {
   }
 }
 
-/// Dots over the fretboard, one per fingering of the chord.
+/// Kropki nad gryfem, po jednej na palcowanie akordu.
 class _VariantDots extends StatelessWidget {
   final int count;
   final int index;
   final void Function(int index) onSelect;
 
-  /// Moves by one fingering, around the ends: -1 back, 1 forward.
+  /// Przesuwa o jedno palcowanie, w kółko: -1 wstecz, 1 naprzód.
   final void Function(int by) onStep;
 
   const _VariantDots({

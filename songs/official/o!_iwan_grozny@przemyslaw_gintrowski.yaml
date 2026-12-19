@@ -1,0 +1,136 @@
+id: o!_iwan_grozny@przemyslaw_gintrowski
+title: Iwan Groźny
+hid_titles: []
+text_authors:
+  - Jerzy Czech
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Przemysław Gintrowski
+release_date: "1991-02-27T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8w-dTv8pqiY"
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data:
+  email: maciek.pawlica@outlook.com
+  contribution_date: "2026-10-05T00:00:00.000"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Sława naszemu prawosławnemu carowi
+    Ojczulkowi naszemu
+    Iwan Wasiliczowi
+  chords: |-
+    a F a
+    F a
+    E7 a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      To nie z gór biegną krwawe strumyki
+      Nie słoneczko krasne w niebie świeci
+      To ścinają carskie opryczniki
+      Toporami główki naszych dzieci
+    chords: |-
+      a
+      H0
+      a
+      E7
+    shift: false
+  - text: |-
+      Bojarskich duszyczek nie starczyło
+      Naszych chłopskich, rabskich, trzeba było
+      Sławnie sobie, ojczulku, poczynasz
+      Sławnie nam, biedakom, główki ścinasz
+    chords: |-
+      a
+      H0
+      a
+      E7
+    shift: false
+  - text: |-
+      Skórę darłeś, języki rwałeś
+      Na paliki ostre nawlekałeś
+      Żywym ogniem ciałeczko paliłeś
+      Własną raczkę, carską, męczyłeś
+    chords: |-
+      a
+      H0
+      a
+      E7
+    shift: false
+  - text: |-
+      I bojarom, panom, na sromotę
+      Sobie, carze Iwanie, na ochotę
+      Hej, bojarskie córy, krasawice
+      Pohańbiłeś panny-łabędzice
+    chords: |-
+      a
+      H0
+      a
+      E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Potem, carze, udałych chłopców
+      Synków naszych, dobrych mołodców
+      Nie policzyć ilu zatraciłeś
+      Na wojenkę okrutną pędziłesś
+    chords: |-
+      a
+      H0
+      a
+      E7
+    shift: false
+  - text: |-
+      Tam za ciebie, groźny carze, wojowali
+      Główki bujne dzielnie nadstawiali
+      Ty nam za to zacnie dziękowałeś
+      Jeszcze gorzej gnębić kazałeś
+    chords: |-
+      a
+      H0
+      a
+      E7
+    shift: false
+  - text: |-
+      A kto tobie służył najofiarniej
+      Tak i potem ginął jak najmarniej
+      A za krew i łzy, i naszą nędzę
+      My cię wielbić będziem jeszcze więcej
+    chords: |-
+      a
+      H0
+      a
+      E7
+    shift: false
+  - text: |-
+      Ciebie, wielki gasudarze, sławimy
+      Hej, sokole jasny, miłujemy
+      Wiecznie ciebie sławić, kochać będziemy
+      Bo nie kochać to się boimy
+    chords: |-
+      a
+      H0
+      a
+      E7
+    shift: false
+  - refren: 1

@@ -1,0 +1,99 @@
+id: o!_odrobine_szczescia_w_milosci@irena_santor
+title: Odrobinę szczęścia w miłości
+hid_titles: []
+origins:
+  - type: film
+    value: Co mój mąż robi w nocy
+text_authors:
+  - Emanuel Schlechter
+composers:
+  - Jerzy Petersburski
+performers:
+  - Irena Santor
+release_date: "1966-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: QHYf4666Yxc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Odrobinę szczęścia w miłości
+    Odrobinę serca czyjegoś
+    Jedną małą chwilę radości
+    Przy boku kochanego
+    Stanąć z nim na ślubnym kobiercu
+    Nawet łzami zalać się
+    Potem stanąć sercem przy sercu
+    I usłyszeć: „Kocham cię”
+  chords: |-
+    F
+    C
+    C7
+    F C7
+    F
+    F7 g
+    B F D7
+    g7 C7 F
+  shift: true
+parts:
+  - text: |-
+      O czym marzy dziewczyna
+      Gdy dorastać zaczyna
+      Kiedy z pączka zamienia się w kwiat
+      Kiedy śpi, gdy się ocknie
+      Za czym tęskni najmocniej
+      Czego chce, aby dał jej świat?
+    chords: |-
+      d C
+      B F
+      d C F A7
+      d C
+      B F
+      d G7 C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Każda odda z ochotą
+      Nawet srebro i złoto
+      I brylanty, i wszystko, co ma
+      Bez namysłu, najszczerzej
+      Niech ktoś wszystko zabierze
+      W zamian za to niech tylko da
+    chords: |-
+      d C
+      B F
+      d C F A7
+      d C
+      B F
+      d G7 C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Stanąć z nim na ślubnym kobiercu
+      Nawet łzami zalać się
+      Potem stanąć sercem przy sercu
+      I usłyszeć: „Kocham cię”
+      I usłyszeć: „Kocham cię”
+    chords: |-
+      Fis
+      Fis7 gis
+      H Fis Dis7
+      gis7 Cis7 Fis
+      gis7 Cis7 Fis
+    shift: false

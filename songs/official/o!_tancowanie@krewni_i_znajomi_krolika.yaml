@@ -1,0 +1,101 @@
+id: o!_tancowanie@krewni_i_znajomi_krolika
+title: Tańcowanie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Krewni i znajomi królika
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rCcBj_PpR0k
+add_pers:
+  - person:
+      name: Jakub Michalski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michalski.jakub@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I Tańcz, tańcz, tańcz z nami i ty
+    Tańcz z nami bracie, by wióry szły
+    Wypij aż do dna za przygody złe
+    Tańcz z nami bracie i nie przejmuj się
+  chords: |-
+    D
+    D A
+    D
+    A D
+  shift: true
+parts:
+  - text: |-
+      Kiedy forsy nie masz, kiedy głowa cię boli
+      Kiedy żona hetera płynąć w rejs nie pozwól
+      Kiedy dzieci płaczą i jest bardzo źle
+      Tańcz z nami bracie i nie przejmuj się
+    chords: |-
+      D
+      A
+      D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy wiatr ucichnie, płynąć nie ma nadziei
+      Wtedy z bracią żeglarską diabeł hula na kei
+      Beczki piwa z knajpy czart wytacza dwie
+      A pijany żeglarz zaraz tańczyć chce
+    chords: |-
+      D
+      A
+      D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tańczą rybki w morzu i dziewuszki na plaży
+      Cała knajpa tańczy z pijaniutkim żeglarzem
+      Patrz na stole tańczą białe myszki dwie
+      Skaczą sobie miło i nie przejmują się
+    chords: |-
+      D
+      A
+      D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tańczy Jimmy i Johnny, i Maggie nieśmiała
+      Skacze sobie wesoło kompanija nasza cała
+      Słodki Kubuś z nami także skakać chce
+      Lecz nóżki poplątał i na keję legł
+    chords: |-
+      D
+      A
+      D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tańczy jedna nóżka frywolna i zgrabna
+      Za nią druga podskoczy wesoła i powabna
+      Na koniec brzuszek wytacza się
+      Tylko główka nie chce z nią jest bardzo źle
+    chords: |-
+      D
+      A
+      D
+      A D
+    shift: false
+  - refren: 2

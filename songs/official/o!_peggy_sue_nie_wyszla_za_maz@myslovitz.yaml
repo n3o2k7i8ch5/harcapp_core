@@ -1,0 +1,85 @@
+id: o!_peggy_sue_nie_wyszla_za_maz@myslovitz
+title: Peggy Sue nie wyszła za mąż
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Myslovitz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GNWiQDovDnM
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:47:24.006"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Aaaa
+    Peggy Sue nie wyszła za mąż
+    Aaaa
+    Peggy Sue już nie mieszka tu
+    Więc bądź i przyjdź
+    I pozwól na to bym mógł z tobą być
+    Więc bądź i przyjdź
+    I pozwól na to bym mógł z tobą być
+  chords: |-
+    C a
+    e F
+    C a
+    e F
+    C G
+    F
+    C G
+    F
+  shift: true
+parts:
+  - text: |-
+      Nawet gdybym upadł tak nisko
+      Że prawie w szaleństwo
+      Nawet gdyby moje miejsce było ciągle
+      Na zewnątrz
+    chords: |-
+      h G D
+      fis e G
+      h G D fis
+      e G
+    shift: false
+  - text: |-
+      Nawet gdybym miał być prosty
+      Jak dębowe krzesło
+      Tylko wtedy dam sobie radę
+      Kiedy ty będziesz ze mną
+    chords: |-
+      h G D
+      fis e G
+      h G D
+      fis e G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nawet gdybym ślepy chciał
+      Podążać w ciemności
+      Tylko wtedy wyjdę do słońca
+      Kiedy ty będziesz ze mną tak naprawdę do końca
+    chords: |-
+      h G D
+      fis e G
+      h G D
+      fis e G
+    shift: false
+  - refren: 1

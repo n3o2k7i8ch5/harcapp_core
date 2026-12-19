@@ -1,0 +1,93 @@
+id: o!_list_do_boga
+title: List do Boga
+hid_titles: []
+text_authors:
+  - Maciej Kucharski
+composers: []
+performers:
+  - Maciej Kucharski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FVdxFkqdykg
+add_pers:
+  - person:
+      name: dh Wojciech Zielinski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    U mnie wszystko jak dawniej
+    Tylko jeden samobójca więcej
+    Tylko jedna znów rodzina rozbita
+    Tylko życie pędzi coraz prędzej
+    Gdzieś obok rozbił się samolot
+    Trochę dalej trzęsła się ziemia
+
+    Kiedy patrzę na to wszystko
+    Tak, jak dziś
+  chords: |-
+    G D
+    C G
+    e D
+    C D
+    G D
+    C e
+
+    C
+    D
+  shift: true
+parts:
+  - text: |-
+      Drogi Boże piszę chociaż kilka słów
+      Innym razem napiszę więcej
+      Na początku życzę Ci wszystkiego dobrego
+      I pozdrawiam Cię najgoręcej
+      Tak się jakoś złożyło, że nie miałam okazji
+      Podziękować za list coś mi przysłał
+      Miałam wiele pracy, miałam wiele nauki
+      Także piszę dopiero dzisiaj
+    chords: |-
+      G D
+      C G
+      e D
+      C D
+      G D
+      C G
+      e D
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak w ogóle to przepraszam Cię bardzo
+      Za to, że tak długo milczałam
+      Lecz dopiero dzisiaj zaczynam rozumieć
+      Biblię, którą mi przysłałeś
+      Wczoraj odszedł ode mnie przyjaciel
+      Z którym tak wiele mnie łączyło
+      I dopiero dzisiaj zaczynam doceniać
+      Czym jest życie i prawdziwa miłość
+    chords: |-
+      G D
+      C G
+      e D
+      C D
+      G D
+      C G
+      e D
+      C D
+    shift: false
+  - refren: 1

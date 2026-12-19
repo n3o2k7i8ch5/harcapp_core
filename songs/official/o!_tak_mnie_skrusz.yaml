@@ -1,0 +1,43 @@
+id: o!_tak_mnie_skrusz
+title: Tak mnie skrusz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HCd8L05y4Y8
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tak mnie skrusz
+      Tak mnie złam
+      Tak mnie wypal Panie
+      Byś został tylko Ty
+      Byś został tylko Ty
+      Naprawdę Ty
+    chords: |-
+      h
+      h
+      D
+      e
+      h
+      Fis
+    shift: false

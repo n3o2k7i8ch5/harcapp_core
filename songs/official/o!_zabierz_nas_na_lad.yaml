@@ -1,0 +1,119 @@
+id: o!_zabierz_nas_na_lad
+title: Zabierz nas na ląd
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jaśmina Różycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kontrabasistka5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zabierz nas na ląd
+    Pomóż znaleźć cichy port
+    Tak daleko jest dom
+    Wręgi łamie sztorm
+    Zabierz nas na ląd
+  chords: |-
+    a F
+    e a
+    a
+    F
+    e a
+  shift: true
+parts:
+  - text: |-
+      Gdy rzuciłem swój wór na zamarznięty dek
+      Był styczniowy, mroźny dzień
+      W wachcie było nas trzech ja, Tom i Jack -
+      Dwóch do lin, jeden na ster
+      Dmuchnęło z North-East na George's Bank
+      I czas zaczął szybciej biec
+      Motor warknął raz, potem całkiem zgasł
+      I wtedy zaczęło się
+    chords: |-
+      a d
+      e a
+      a d
+      e a
+      a d
+      e a
+      a d
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jack klął jak szewc, cisnął korbą i rzekł
+      Co do diabła z tą maszyną?
+      Ile zdrowia przez Ciebie straciłem, nikt nie wie
+      Doprowadzisz nas do ruiny
+      Coraz mocniej dmucha, łódź steru nie słucha
+      Hej, spróbujmy jeszcze raz!
+      A dryf zwiększał się i wiedziałem, że
+      Obraca nas burtą do fal
+    chords: |-
+      a d
+      e a
+      a d
+      e a
+      a d
+      e a
+      a d
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tom chwycił za topór, ciął fały i szoty
+      A gdy nagle trafił w reling
+      Splunął w morze i zbladł, twarz miał bledszą niż grad
+      Co pokład już zaścielił
+      Jeszcze raz resztką sił, do wiatru na parę chwil
+      Tak niewiele brakowało
+      I pamiętam, że chciałem modlić się
+      O więcej wody przed tą czarną skałą
+    chords: |-
+      a d
+      e a
+      a d
+      e a
+      a d
+      e a
+      a d
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jack z wiatrem i prądem sztormować chciał
+      W szalejącej otchłani
+      Łódź leżała na burcie, fala zakryła nas
+      I czułem, że koniec z nami
+      Przez kilka chwil widziałem zgniły kil
+      I zwoje lin w spienionej wodzie
+      Nie mogłem zrobić nic i w głowie ta myśl
+      Obym się nigdy nie urodził
+    chords: |-
+      a d
+      e a
+      a d
+      e a
+      a d
+      e a
+      a d
+      e a
+    shift: false

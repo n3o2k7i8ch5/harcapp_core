@@ -1,0 +1,98 @@
+id: o!_czas
+title: Czas
+hid_titles: []
+text_authors:
+  - Maciej Sługała
+composers: []
+performers:
+  - Krążek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bEN4D-_Ds-4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czas płynie wciąż tak jak wąż poplątany ogon
+    Dnia minionego mgłą ktoś wypatruje nocą gwiazd
+    Zimny śmiech wiatru gwizd, szary przedsmak świtu
+    Jest nie ma nic, chwil minionych już nie złapiesz
+  chords: |-
+    e
+    C
+    D
+    e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Spójrz! Oto twego życia tajemnicza księga
+      Pisana piórem gwiazd, atramentem tęczy
+      W ozdobnych kartach zatrzymany czas
+      Burzowe chmury słoneczny blask
+      Świat znany i nie znany
+    chords: |-
+      e D e
+      C D e
+      C
+      D
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Patrz! W pajęczynie zawiązane twoje progi
+      Poplątane wiatrem, pomylone mrokiem
+      W zaułku gąszczy spłaszczona myśl
+      Iluzja, przepaść, wątła nić
+      Ostrożnie stawiaj kroki
+    chords: |-
+      e D e
+      C D e
+      C
+      D
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Spójrz! W starym kotle kipi wywar z twoich marzeń
+      Pragnienie, żądza, potrzeba władzy
+      W kipieli, wiary namiętności błysk
+      W oparach jarzy się tęsknoty krzyk
+      Obejrzyj się za siebie
+    chords: |-
+      e D e
+      C D e
+      C
+      D
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiedz! Ja znam wszystkie twoje tajemnice
+      Układam Twoje myśli niczego nie ukryjesz
+      To moja dłoń układa Twój szlak
+      Pod nogi piasek czy w plecy wiatr
+      Bez mnie nic nie znaczysz
+    chords: |-
+      e D e
+      C D e
+      C
+      D
+      e
+    shift: false
+  - refren: 1

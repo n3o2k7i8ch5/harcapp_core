@@ -1,0 +1,87 @@
+id: o!_iskra_z_ogniska_wspomnienia
+title: Iskra z Ogniska (Wspomnienia)
+hid_titles: []
+text_authors:
+  - Z. Badura
+composers:
+  - J. Hentel
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rEX1L5QteeY
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Pieczony ziemniak, iskra z ogniska
+    I jakiś chłopak, który siedział blisko
+    Pieczony ziemniak, mundurowy Krąg
+    Jesienny chłodny wiatr i ciepło naszych rąk
+  chords: |-
+    a E7
+    a H7 E7
+    d G7 C
+    A7 d G C a d G
+  shift: true
+parts:
+  - text: |-
+      Wspomnienia to do siebie mają
+      Że zawsze, chcesz czy nie chcesz, wracają
+      I bywa, że koń stary się wzruszy, wzruszy
+      Gdy wieje jesienny wiatr
+    chords: |-
+      C a F G
+      C a F G
+      C C7 F f
+      C G7 C
+    shift: false
+  - text: |-
+      Mówicie romantyzm - głupota
+      A może to po prostu tęsknota
+      Wiatr wieje i serce się kruszy, kruszy
+      A w głowie już inny świat
+    chords: |-
+      C a F G
+      C a F G
+      C C7 F f
+      C G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      I płynie tak też łezka za łezką
+      I robi się tak jakoś niebiesko
+      Tak tkliwie, żarliwie o zmierzchu, zmierzchu
+      Gdy wieje jesienny wiatr
+    chords: |-
+      C a F G
+      C a F G
+      C C7 F f
+      C G7 C
+    shift: false
+  - text: |-
+      Mówicie romantyzm - głupota
+      A może to po prostu tęsknota
+      Za chwilą, co dawno już przeszła, znikła
+      I wraca, gdy wieje wiatr
+    chords: |-
+      C a F G
+      C a F G
+      C C7 F f
+      C G7 C
+    shift: false

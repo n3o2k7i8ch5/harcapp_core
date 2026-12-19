@@ -1,0 +1,49 @@
+id: o!_raduje_sie_dusza_ma
+title: Raduje się dusza ma
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NLyjCCa2ILY
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Raduje się dusza ma wielbi Pana swego
+      Będę Ci śpiewał z całej siły
+      Sławić Cię będę za twe dzieła
+      Będę Ci śpiewał z całej siły
+    chords: |-
+      e
+      H7
+      e
+      H7
+    shift: false
+  - text: |-
+      Błogosławić będę Twoje imie
+      Jest miłosierny Pan zastępów
+      Moc Jego ramienia nad swym ludem
+      Pan, mój zbawca!
+    chords: |-
+      G
+      D
+      e
+      H7
+    shift: false

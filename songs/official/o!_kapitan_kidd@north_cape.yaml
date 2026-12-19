@@ -1,0 +1,110 @@
+id: o!_kapitan_kidd@north_cape
+title: Kapitan Kidd
+hid_titles: []
+text_authors: []
+composers:
+  - Krzysztof Karwasz
+performers:
+  - North Cape
+release_date: "2016-01-12T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: "8-P2IAQKP0g"
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Me imię William Kidd
+    Już czeka stryk, czeka stryk
+    Królewski korsarz William Kidd. Czeka stryk!
+    Me imię William Kidd
+    Zbrodni ogrom mych to mit
+    Powróciłem, choć w Londynie czeka stryk
+  chords: |-
+    d C d
+    F C
+    d C d F C
+    d C d
+    F C B
+    d a d C d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Mój ojciec uczył mnie
+      Jak nie znaleźć się na dnie
+      Lecz los okrutny zabrał go rodzinie mej
+      Choć Biblię w rękę moją kładł
+      Morza urok na mnie padł
+      I marynarzem stałem się, choć czeka stryk
+    chords: |-
+      d C d
+      F C
+      d a d
+      d C d
+      F C
+      d a G a d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Kanonier William Moore
+      Pierwszy trafił na mój sznur
+      Bo przeciw mnie ośmielił się on wzniecić bunt
+      Choć dobrym strzelcem William był
+      Pod salingiem będzie gnił
+      Buntownik każdy skończy tak. Już czeka stryk
+    chords: |-
+      d C d
+      F C
+      d a d
+      d C d
+      F C
+      d a G a d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Raz, gdy było ze mną źle
+      Obiecałem sobie, że
+      Mądrości drogą odtąd pójdę po kres dni
+      Lecz mój korsarski podły fach
+      Zabił wnet o duszę strach
+      I potępienie czeka mnie, bo czeka stryk
+    chords: |-
+      d C d
+      F C
+      d a d
+      d C d
+      F C
+      d a G a d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      To egzekucyjny dok
+      Zaraz mnie ogarnie mrok
+      Bo na mą szyję kat założy gruby sznur
+      Więc dzisiaj ostrzec ciebie chcę
+      Byś za przykład nie brał mnie
+      Mądrości drogą zawsze szedł, bo czeka stryk
+    chords: |-
+      d C d
+      F C
+      d a d
+      d C d
+      F C
+      d a G a d C d
+    shift: false
+  - refren: 2

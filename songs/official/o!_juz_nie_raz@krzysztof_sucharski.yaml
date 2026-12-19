@@ -1,0 +1,76 @@
+id: o!_juz_nie_raz@krzysztof_sucharski
+title: Już nie raz
+hid_titles: []
+text_authors:
+  - Krzysztof Sucharski (Muzyczne Alfy)
+composers:
+  - Krzysztof Sucharski
+performers:
+  - Krzysztof Sucharski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Krzysztof Sucharski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztofsucharski75@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Idę drogą życia swego
+    Nie patrzę wstecz
+    Nie patrzę co było
+  chords: |-
+    e G
+    C
+    a
+  shift: true
+parts:
+  - text: |-
+      Wielu już mi mówiło
+      Nic z tego nie będzie
+      Po co ciągnąć to
+      Z początku nie było nic
+      Potem same podium
+      I rozstania czas
+    chords: |-
+      e G
+      C
+      a
+      e G
+      C
+      a
+    shift: false
+  - refren: 2
+  - text: |-
+      Niby jestem jeszcze młody
+      Ale potrafię
+      Realizować marzenia swe
+      Pogubiłem wszystkie listy od ciebie
+      Nie przeczytam ich
+      A ty nie wysłuhasz mych
+    chords: |-
+      e G
+      C
+      a
+      e G
+      C
+      a
+    shift: false
+  - refren: 2

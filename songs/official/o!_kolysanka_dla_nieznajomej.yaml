@@ -1,0 +1,129 @@
+id: o!_kolysanka_dla_nieznajomej
+title: Kołysanka dla nieznajomej
+hid_titles: []
+text_authors:
+  - Bogdan Olewicz
+composers: []
+performers:
+  - Perfect
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qKeYmd7EK9k
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kochaj mnie
+    Kochaj mnie
+    Kochaj mnie nieprzytomnie
+    Jak zapalniczka płomień
+    Jak sucha studnia wodę
+
+    Kochaj mnie namiętnie tak
+    Jakby świat się skończyć miał
+  chords: |-
+    C G7 a7 G C
+    C G7 a7 G C
+    C G7 a7
+    e
+    F G
+
+    F G a F
+    G C
+  shift: true
+parts:
+  - text: |-
+      Gdy nie bawi cię już
+      Świat zabawek mechanicznych
+      Kiedy dręczy cię ból
+      Niefizyczny
+
+      Zamiast słuchać bzdur
+      Głupich telefonicznych wróżek
+      Zza siedmiu mórz
+      Spytaj siebie czego pragniesz
+      Dlaczego kłamiesz, że miałaś wszystko
+    chords: |-
+      C a
+      F
+      C a
+      F
+
+      C
+      a e
+      F C
+      F G a
+      F G
+    shift: false
+  - text: |-
+      Gdy udając że śpisz
+      W głowie tropisz bajki z gazet
+      Kiedy nie chcesz już śnić
+      Cudzych marzeń
+
+      Bosa do mnie przyjdź
+      I od progu bezwstydnie powiedz mi
+      Czego chcesz
+      Słuchaj jak dwa serca biją
+      Co ludzie myślą, to nieistotne
+    chords: |-
+      C a
+      F
+      C a
+      F
+
+      C
+      a e
+      F C
+      F G a
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Swoje miejsce znajdź
+      I nie pytaj czy taki układ ma jakiś sens
+      Słuchaj co twe ciało mówi
+      W miłosnej studni już nie utoniesz
+    chords: |-
+      C
+      a e F C
+      F G a
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      	Kochaj mnie
+      	Kochaj mnie
+      	Kochaj mnie nieprzytomnie
+      	Jak księżyc w oknie śmiej się i płacz
+      	Na linie nad przepaścią tańcz
+
+      	Aż w jedną krótką chwilę
+      	Pojmiesz po co żyjesz
+    chords: |-
+      C G7 a7 G C
+      C G7 a7 G C
+      C G7 a7
+      e F
+      G a F
+
+      G a
+      F G
+    shift: false

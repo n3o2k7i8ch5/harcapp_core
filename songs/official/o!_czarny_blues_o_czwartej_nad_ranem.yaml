@@ -1,0 +1,113 @@
+id: o!_czarny_blues_o_czwartej_nad_ranem
+title: Czarny blues o czwartej nad ranem
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nfp-DRAUN8E
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czwarta nad ranem
+    Może sen przyjdzie
+    Może mnie odwiedzisz
+    Czwarta nad ranem
+    Może sen przyjdzie
+    Może mnie odwiedzisz
+  chords: |-
+    A
+    cis
+    D A
+    E
+    fis
+    D E A
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Czemu cię nie ma na odległość ręki
+      Czemu mówimy do siebie listami
+      Gdy ci to śpiewam - u mnie pełnia lata
+      Gdy to usłyszysz - będzie środek zimy
+      Czemu się budzę o czwartej nad ranem
+      I włosy twoje próbuję ugłaskać
+      Lecz nigdzie nie ma twoich włosów
+      Jest tylko blada nocna lampka
+      Łysa śpiewaczka
+
+      Śpiewamy bluesa, bo czwarta nad ranem
+      Tak cicho, żeby nie zbudzić sąsiadów
+      Czajnik z gwizdkiem świruje na gazie
+      Myślałby kto, że rodem z Manhattanu
+    chords: |-
+      A E
+      fis cis
+      D A
+      D E
+      A E
+      fis cis
+      D A
+      D E
+      fis
+
+      A E
+      fis cis
+      D A
+      D E
+    shift: false
+  - refren: 1
+  - text: |-
+      Herbata czarna myśli rozjaśnia
+      A list twój sam się czyta
+      Że można go śpiewać za oknem mruczą bluesa
+      Topole z Krupniczej
+      I jeszcze strażak wszedł na solo
+      Ten z Mariackiej Wieży
+      Jego trąbka jak księżyc biegnie nad topolą
+      Nigdzie się jej nie spieszy
+
+      	Już piąta
+      	Może sen przyjdzie
+      	Może mnie odwiedzisz
+      	Już piąta
+      	Może sen przyjdzie
+      	Może mnie odwiedzisz
+    chords: |-
+      A E
+      fis cis
+      D A
+      D E
+      A E
+      fis cis
+      D A
+      D E
+
+      A
+      cis
+      D A
+      E
+      fis
+      D E A
+    shift: false

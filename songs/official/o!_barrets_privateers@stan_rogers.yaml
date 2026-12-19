@@ -1,0 +1,155 @@
+id: o!_barrets_privateers@stan_rogers
+title: Barret's Privateers
+hid_titles: []
+text_authors:
+  - Stan Rogers
+composers:
+  - Stan Rogers
+performers:
+  - Stan Rogers
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: y9ZwQ_aX_QI
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ballady"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    God damn them all, I was told
+    We'd cruise the seas for American gold
+    We'd fire no guns, shed no tears
+    Now I'm a broken man on a Halifax pier
+    The last of Barrett's privateers
+  chords: |-
+    G C F
+    C F C F
+    G C G F
+    C F C F
+    G C
+  shift: true
+parts:
+  - text: |-
+      Oh, the year was 1778
+      How I wish I was in Sherbrooke now
+      A letter of marque came from the king
+      To the scummiest vessel I've ever seen
+    chords: |-
+      C G C
+      F C G
+      C G C
+      G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Oh, Elcid Barrett cried the town
+      How I wish I was in Sherbrooke now
+      For twenty brave men, all fishermen, who
+      Would make for him the Antelope's crew
+    chords: |-
+      C G C
+      F C G
+      C G C
+      G F
+    shift: false
+  - refren: 1
+  - text: |-
+      The Antelope sloop was a sickening sight
+      How I wish I was in Sherbrooke now
+      She'd a list to the port and her sails in rags
+      And the cook in the scuppers with the staggers
+      And jags
+    chords: |-
+      C G C
+      F C G
+      C G C
+      G F
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      On the King's birthday, we put to sea
+      How I wish I was in Sherbrooke now
+      We were ninety-one days to Montego Bay
+      Pumping like madmen all the way
+    chords: |-
+      C G C
+      F C G
+      C G C
+      G F
+    shift: false
+  - refren: 1
+  - text: |-
+      On the ninety-sixth day, we sailed again
+      How I wish I was in Sherbrooke now
+      When a bloody great Yankee hove in sight
+      With our cracked four pounders, we made to fight
+    chords: |-
+      C G C
+      F C G
+      C G C
+      G F
+    shift: false
+  - refren: 1
+  - text: |-
+      The Yankee lay low down with gold
+      How I wish I was in Sherbrooke now
+      She was broad and fat and loose in the stays
+      But to catch her took the Antelope two whole days
+    chords: |-
+      C G C
+      F C G
+      C G C
+      G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Then at length, we stood two cables away
+      How I wish I was in Sherbrooke now
+      Our cracked four pounders made an awful din
+      But with one fat ball, the Yank stove us in
+    chords: |-
+      C G C
+      F C G
+      C G C
+      G F
+    shift: false
+  - refren: 1
+  - text: |-
+      The Antelope shook and pitched on her side
+      How I wish I was in Sherbrooke now
+      Barrett was smashed like a bowl of eggs
+      And the main truck carried off both me legs
+    chords: |-
+      C G C
+      F C G
+      C G C
+      G F
+    shift: false
+  - refren: 1
+  - text: |-
+      So here I lay in my twenty-third year
+      How I wish I was in Sherbrooke now
+      It's been six years since we sailed away
+      And I just made Halifax yesterday
+    chords: |-
+      C G C
+      F C G
+      C G C
+      G F
+    shift: false
+  - refren: 1

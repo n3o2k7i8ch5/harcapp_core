@@ -1,0 +1,55 @@
+id: o!_liscie_figowe@steeped
+title: Liście figowe
+hid_titles: []
+text_authors:
+  - Maciej Łomanowski
+  - Kacper Kukier
+  - Sara Kukier
+composers: []
+performers:
+  - Steeped
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xUu-R1Cx7co
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie będę zakrywać się
+    Obnażmy mój ból i grzech
+    Nie będę zakrywać się - prześwietl mnie
+  chords: |-
+    a G
+    d e
+    a G d e
+  shift: true
+parts:
+  - text: |-
+      Dziś przychodzisz z przebaczeniem
+      Patrzmy na moje niewystarczenie
+      Dziś przychodzisz z przebaczeniem
+    chords: |-
+      a G
+      d e
+      a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiem, że wzrusza Cię kościół ułomny
+      Który zrywa swoje liście figowe
+      Wiem, że wzrusza Cię kościół odważny
+      Który wie, że ma rany i blizny
+    chords: |-
+      a G
+      d e
+      a G
+      d e
+    shift: false
+  - refren: 1

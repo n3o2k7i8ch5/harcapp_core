@@ -1,0 +1,89 @@
+id: o!_niech_twoj_duch_wypelni_miejsce_to
+title: Niech Twój Duch wypełni miejsce to
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kochamy Cię, nigdy nie przejdzie nam
+    Nie ma życia bez Ciebie Jezu
+    Kochamy Cię, nie będziemy mieć dość
+    To wszystko dla Ciebie, Jezu
+  chords: |-
+    C F
+    a F
+    C F
+    a F
+  shift: true
+parts:
+  - text: |-
+      Kiedy wchodzisz do pokoju wszystko się zmienia
+      Ciemność musi odejść wobec światła, które masz
+      Kiedy wchodzisz do pokoju każde serce płonie
+      Nic nie jest bardziej ważne niż to
+      By usiąść u Twych stóp i wielbić Cię
+    chords: |-
+      C F
+      a F
+      C F
+      a
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy wchodzisz do pokoju, choroby znikają
+      Każda trudna sytuacja nie istnieje już
+      Kiedy wchodzisz do pokoju, martwi ożywają
+      Bo w każdym Twoim geście jest zmartwychwstania cud
+    chords: |-
+      C F
+      a F
+      C F
+      a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyjdź Duchu i dotknij to, co jest w nas
+      Dajemy Ci zgodę i serca swe
+      Pragniemy, pragniemy
+    chords: |-
+      C
+      F
+      a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo nie ma drugiego takiego jak Ty
+      Nie ma drugiego takiego jak Ty
+      Nie ma drugiego takiego jak Ty
+      (tylko jeden jest)
+    chords: |-
+      C
+      F
+      a
+      F
+    shift: false
+  - text: |-
+      Jesteś piękny jak jaspis
+      Jesteś piękny jak krwawnik
+      Tron Twój otacza tęcza jak szmaragd
+    chords: |-
+      C
+      F
+      a F
+    shift: false

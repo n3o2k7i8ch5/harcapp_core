@@ -1,0 +1,150 @@
+id: o!_jutro@lemon
+title: Jutro
+hid_titles: []
+text_authors:
+  - Małgorzata Dacko
+  - Igor Herbut
+composers:
+  - Igor Herbut
+  - Piotr Rubik
+performers:
+  - LemON
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: M7Sfgc73-sQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie będę myśleć dziś
+    I na jutro to zostawię
+    Ty jesteś moją muzą
+    Moją ciszą, moją
+    Nie będę myśleć dziś
+    Jesteś moją jutrznią
+  chords: |-
+    d
+    B F
+    d
+    B F
+    d
+    B F
+  shift: true
+parts:
+  - text: |-
+      Żadnego końca świata
+      Dziś nie będzie!
+      Bo w Tokio jest już jutro
+      Wciąż waham się
+      Wciąż chcę cię mieć, chcę
+      Chcę pewność absolutną
+      Gdy zechcesz iść, to nie patrz w dal
+      Zrób jeden krok do przodu
+      Bo ten nasz świat
+      Jest pełen wad
+      I jest pełen gniewu
+    chords: |-
+      F
+      a
+      B7
+      F
+      a
+      B7
+      F
+      a B7
+      F
+      a
+      B7
+    shift: false
+  - refren: 1
+  - text: |-
+      Chcesz cofnij się
+      O jeden dzień
+      Na East Village nadal wczoraj
+      Wciąż wierzę
+      Że nie zdarzy się
+      Nie zdarzy nam się nic złego
+      Ucieknij ciosom
+      To w przód, to w tył
+      Jakbyś była wiatrem
+      Nie zasnę dziś
+      Przez całą noc
+      Demonom będę grał kołysankę
+    chords: |-
+      F
+      a
+      B7
+      F
+      a
+      B7
+      F
+      a
+      B7
+      F
+      a
+      B7
+    shift: false
+  - text: |-
+      Nie będę myśleć dziś
+      I na jutro to zostawię
+      Ty jesteś moją muzą
+      Moją ciszą, moją
+      Nie będę myśleć dziś
+      I na jutro to zostawię
+      Ty jesteś moją muzą
+      Jesteś moją jutrznią
+    chords: |-
+      d
+      B F
+      d
+      B F
+      d
+      B F
+      d
+      B F
+    shift: false
+  - text: |-
+      Choć dłonie drżą
+      Podnoszę miecz
+      Pewność jest dla
+      Tych, co myślą mniej
+    chords: |-
+      F
+      a
+      F
+      a B
+    shift: false
+  - text: |-
+      Nie będę myśleć dziś
+      I na jutro to zostawię
+      Ty jesteś moją muzą
+      Moją ciszą, moją
+      Nie będę myśleć dziś
+      I na jutro to zostawię
+      Ty jesteś moją muzą
+      Jesteś moją jutrznią
+    chords: |-
+      d
+      B F
+      d
+      B F
+      d
+      B F
+      d
+      B F
+    shift: false

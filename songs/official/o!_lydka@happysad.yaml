@@ -1,0 +1,143 @@
+id: o!_lydka@happysad
+title: Łydka
+hid_titles: []
+text_authors:
+  - Kuba Kawalec
+composers: []
+performers:
+  - happysad
+release_date: "2005-01-13T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: mDRXULGgh-A
+add_pers:
+  - person:
+      name: wyw. Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janberg7272@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nie puszczę cię
+      Nigdzie sama stąd nie pójdziesz
+      Zostaniesz tu
+      Ja będę czekał, aż uśniesz
+      Będę czekał, aż uśniesz
+      Będę czekał, aż uśniesz
+    chords: |-
+      h A D
+      D Fis h
+      h A D
+      D A h
+      D A h
+      D A h
+    shift: false
+  - text: |-
+      Ale to nie wszystko
+      Wyspowiadasz się
+      Jeszcze przed snem chcę cię mieć czystą
+      Wyspowiadasz się
+      Jeszcze przed snem chcę cię mieć czystą
+    chords: |-
+      Fis h
+      D A h
+      D A h
+      D A h
+      D A h
+    shift: false
+  - text: |-
+      Ale to nie wszystko
+      Wydrylujesz śliną mnie
+      Otoczysz sprężystą łydką
+      Wydrylujesz śliną mnie
+      Otoczysz sprężystą łydką
+    chords: |-
+      Fis h
+      D A h
+      D A h
+      D A h
+      D A h
+    shift: false
+  - text: |-
+      Ale to nie wszystko
+      Upadniemy razem tak
+      Jak jeszcze nigdy nisko
+      Upadniemy razem tak
+      Jak jeszcze nigdy nisko
+    chords: |-
+      Fis h
+      D A h
+      D A h
+      D A h
+      D A h
+    shift: false
+  - text: |-
+      Ale to nie wszystko
+      Bo zanim zgasną resztki dnia
+      Zanim anioły się przyśnią
+      Zanim nasze ciała wyschną
+    chords: |-
+      Fis h
+      D A h
+      D A h
+      D A h
+    shift: false
+  - text: |-
+      Powtórzymy wszystko
+      Wszystko
+      I tak
+    chords: |-
+      Fis h
+      Fis
+      h
+    shift: false
+  - text: |-
+      Wyspowiadasz się
+      Jeszcze przed snem chcę cię mieć czystą
+      Wydrylujesz śliną mnie
+      Otoczysz sprężystą łydką
+    chords: |-
+      Fis h
+      D A h
+      D A h
+      D A h
+    shift: false
+  - text: |-
+      Upadniemy razem tak
+      Jak jeszcze nigdy nisko
+      Upadniemy razem tak
+      Jak jeszcze nigdy nisko
+    chords: |-
+      Fis h
+      D A h
+      D A h
+      D A h
+    shift: false
+  - text: |-
+      Nie puszczę cię
+      Nigdzie sama stąd nie pójdziesz
+      Zostaniesz tu
+      Ja będę czekał, aż uśniesz
+      Będę czekał, aż uśniesz
+      Będę czekał, aż uśniesz
+      Będę czekał, aż uśniesz
+    chords: |-
+      h A D
+      D Fis h
+      h A D
+      D A h
+      D A h
+      D A h
+      D A h
+    shift: false

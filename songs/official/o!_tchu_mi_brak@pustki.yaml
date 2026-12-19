@@ -1,0 +1,116 @@
+id: o!_tchu_mi_brak@pustki
+title: Tchu mi brak
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Pustki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PfTqeKk1XjQ
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tchu mi brak tchu mi braknie
+    Tchu mi brak tchu mi braknie
+
+    Aaa
+    Aaa
+  chords: |-
+    E H
+    E H
+
+    fis
+    A
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      E H
+      fis A
+      H cis
+    shift: false
+  - text: |-
+      Nowy rok zima minie
+      Kto pod lodem został
+      A kto dalej będzie biegł
+      Ciepły front napływa już
+      I światła więcej w głowie
+    chords: |-
+      E
+      E
+      H
+      fis A
+      H cis
+    shift: false
+  - text: |-
+      Nowy rok wiosna
+      Będzie od nowa znów
+      Stawiamy kruchy domek z kart
+      Może teraz uda się
+      I tylko tchu mi brak
+    chords: |-
+      E
+      E
+      H
+      fis A
+      H cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Nowy rok i jesień
+      Komputery znów zawieszą się
+      I będzie krach
+      Spadnie wszystko
+      Spadnie wszytko jeszcze raz
+    chords: |-
+      E
+      E
+      H
+      fis A
+      H cis
+    shift: false
+  - text: |-
+      Nowy rok zima jest
+      Kamień leży aż go kiedyś
+      Będę siłę wtoczyć miał
+      Może wtedy uda się
+      A teraz tchu mi brak
+    chords: |-
+      E
+      E
+      H
+      fis A
+      H cis
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      E H
+      fis A
+      H cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Nowy rok i jesień
+      Komputery znów zawieszą się
+      I będzie krach
+      Spadnie wszystko
+      Spadnie wszytko jeszcze raz
+    chords: |-
+      E
+      E
+      H
+      fis A
+      H cis
+    shift: false

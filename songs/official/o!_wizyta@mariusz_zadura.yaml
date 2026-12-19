@@ -1,0 +1,107 @@
+id: o!_wizyta@mariusz_zadura
+title: Wizyta
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Mariusz Zadura
+performers:
+  - Mariusz Zadura
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: rFaRuZJjoQ4
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Są takie noce, kiedy strach do gardła skacze
+      Listopadowy, mroczny jak piekielna czeluść
+      Gdy przed północą ktoś do drzwi mych zakołacze
+      I cichym głosem żebrze „otwórz przyjacielu”
+      Wstaję ze snu wyrwany, lampa ręce parzy
+      Myśląc już, że to tylko wicher drzwiami miota
+      Lecz zza okiennic słyszę „wpuść nas gospodarzu”
+      A gdy przekręcę zamek wchodzą krokiem kota
+    chords: |-
+      a e
+      a e
+      d e
+      d E
+      a e
+      a e
+      d e
+      d E
+    shift: false
+  - text: |-
+      Ci co zniknęli nagle by nie wrócić więcej
+      Zabrani w środku nocy bez jednego słowa
+      Chowają w głąb rękawów bez paznokci ręce
+      W więziennych czapkach na przedwcześnie siwych głowach
+    chords: |-
+      F e a
+      F G d E
+      F e a
+      F G a
+    shift: false
+  - text: |-
+      Wchodzą siadają wkoło, proszą podać wódki
+      Gdy drżącą ręką leję, dziękują skinieniem
+      I chwilę siedzą cicho zapijając smutki
+      Choć dobrze wiem, że każdy z nich jest tylko cieniem
+      A gdy wybije wreszcie północ zegar stary
+      Tak jak przybyli chyłkiem znikają w ciemności
+      I już po chwili nie wiem czy to były mary
+      Czy rzeczywiście miałem dzisiaj takich gości
+    chords: |-
+      a e
+      a e
+      d e
+      d E
+      a e
+      a e
+      d e
+      d E
+    shift: false
+  - text: |-
+      Tych co zniknęli nagle, by nie wrócić więcej
+      Zabrani w środku nocy bez jednego słowa
+      Chowając w głąb rękawów bez paznokci ręce
+      W więziennych czapkach na przedwcześnie siwych głowach
+    chords: |-
+      F e a
+      F G d E
+      F e a
+      F G a
+    shift: false
+  - text: |-
+      Błąkają się bez celu po ojczystej ziemi
+      Co choć przyjęła ciała, nie chce przyjąć duszy
+      Rozdartej bezlitośnie rękami bratniemi
+      Za jedną i tą samą mazowiecką gruszę
+    chords: |-
+      F e a
+      F G d E
+      F e a
+      F G a
+    shift: false
+  - text: |-
+      I tak się będą błąkać i do serc kołatać
+      I polskie niepokoić nocami sumienie
+      Dopóki brat się waży podnieść dłoń na brata
+      I żyje na tej ziemi kainowe plemię
+    chords: |-
+      F e a
+      F G d E
+      F e a
+      F G a
+    shift: false

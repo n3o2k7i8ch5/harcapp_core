@@ -1,0 +1,166 @@
+id: o!_przyczynek_do_legendy_o_sw_jerzym
+title: Przyczynek do legendy o Św. Jerzym
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lJtJ4lRzCGU
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Święty Jerzy! Święty Jerzy!
+    Smok bezzębną paszczę szczerzy
+    Chociaż już się nic mu nie śni
+    Zabić gada los ci każe
+    Żebyś trafił na ołtarze
+    Ale to nie koniec pieśni!
+  chords: |-
+    F d
+    g C
+    F d B C F
+    F d
+    g C
+    F d B C d
+  shift: true
+parts:
+  - text: |-
+      Zabił święty Jerzy smoka
+      W płaszcz z atłasu wytarł miecz
+      Czarna zdobi go posoka
+      Smocza śmierć rycerska rzecz
+      Odrąbanym skrzydłem gadzim
+      Mąż opędza się od much
+      Dowód tryumfu w sakwę wsadził
+      Komplet świeżych smoczych kłów
+    chords: |-
+      B C d
+      B C A
+      B F d
+      g B A
+      g a d
+      Dis F B
+      c g
+      A7 C D7 g
+    shift: false
+  - refren: 1
+  - text: |-
+      Zasłużoną karmił sławą
+      Smokobójcę wdzięczny lud
+      I podziwiał sakwę krwawą
+      Z której snuł się smoczy smród
+      Rycerz pocił się w purpurach
+      Wśród koronowanych głów
+      I nie było trubadura
+      Co nie śpiewałby tych słów
+    chords: |-
+      B C d
+      B C A
+      B F d
+      g B A
+      g a d
+      Dis F B
+      c g
+      A7 C D7 g
+    shift: false
+  - text: |-
+      Święty Jerzy! Święty Jerzy!
+      Gadzi zewłok w prochu leży
+      Dla robactwa żer i pleśni
+      Zabić smoka los ci kazał
+      Byś się znalazł na ołtarzach
+      Ale to nie koniec pieśni!
+    chords: |-
+      F d
+      g C
+      F d B C F
+      F d
+      g C
+      F d B C d
+    shift: false
+  - text: |-
+      Wszędzie swą postawił stopę
+      Wszędzie dowiózł gadzi swąd
+      Pokrył świat swym świętym tropem
+      Aż posiwiał, schudł i zwiądł
+      A z rozprutej sakwy ronił
+      Krok po kroku kieł za kłem
+      I odrastał smoczy pomiot
+      Z tryumfu dobra drwiąc nad złem
+    chords: |-
+      B C d
+      B C A
+      B F d
+      g B A
+      g a d
+      Dis F B
+      c g
+      A7 C D7 g
+    shift: false
+  - text: |-
+      Święty Jerzy! Święty Jerzy!
+      Święty sen ci się należy
+      Wymęczyli cię współcześni!
+      Bo uprawiać smokobicie
+      Łatwiej, niźli walczyć z życiem
+      Ale to nie koniec pieśni!
+    chords: |-
+      F d
+      g C
+      F d B C F
+      F d
+      g C
+      F d B C d
+    shift: false
+  - text: |-
+      Umarł rycerz, a w Kościele
+      Rozprawiano parę lat
+      Jak podzielić jego szkielet
+      Bo relikwii żąda świat
+      Smoków się wyraja mrowie
+      Za to świętych nigdy dość!
+      Sprawiedliwie! ktoś podpowie
+      Mit za mit! I kość za kość!
+    chords: |-
+      B C d
+      B C A
+      B F d
+      g B A
+      g a d
+      Dis F B
+      c g
+      A7 C D7 g
+    shift: false
+  - text: |-
+      Święty Jerzy! Święty Jerzy!
+      Liczą kości buchalterzy
+      Ile w nich się wiary zmieści
+      Niepisany sen twym szczątkom
+      Musisz zacząć od początku
+      I nie będzie końca pieśni
+    chords: |-
+      F d
+      g C
+      F d B C F
+      F d
+      g C
+      F d B C d
+    shift: false

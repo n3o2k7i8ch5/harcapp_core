@@ -1,0 +1,150 @@
+id: o!_pana_rejowe_gadanie@jacek_kaczmarski
+title: Pana Rejowe gadanie
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Zc6LsQlj0po
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nie pożywa, jak chciałby, nawet człek poczciwy
+      Nie poziera na krówki swoje ni gąsięta
+      Nierad słonku, że świeci, miesiącowi krzywy
+      Ledwie czoło wygładzi w Betlejemskie Święta
+      Gorzko miód mu smakuje, gorzko słowa w uściech
+      Nie pośpiewa przy lutniej, chyba gorzkie żale
+      Ni mu szukać się zachce radości w rozpuście
+      Żonka milczy i drobiazg nie świergoli wcale
+    chords: |-
+      a E a E
+      a E a E a
+      a E a E
+      a E a E a
+      d a d a
+      G C H E
+      d C d a
+      F a E a
+    shift: false
+  - text: |-
+      Skąd pogodę wziąć ducha?
+      Skrzynie puste, sień głucha
+      Cnoty grosza nie rodzą
+      Jeszcze w spaniu przeszkodzą
+      Świat każdego pobodzie
+      Kto z poduszką w niezgodzie
+    chords: |-
+      E
+      a
+      G
+      C A
+      d
+      E a E a
+    shift: true
+  - text: |-
+      Niecnotliwie, a syto pożywać też sztuka
+      Mało znać Makiawela, wiedzieć, co się dzieje
+      Niepoczciwa u ludzi kosztuje nauka
+      Szyja zmięknie w terminie, a dusza stwardnieje
+      Skryją szlachetne serce pozłacane blaszki
+      Nos się z wiatrem znać będzie jak kurek na dachu
+      Zamiast szczerych przyjaciół śliskie złodziejaszki
+      Za prawdziwe kochanie uległość ze strachu
+    chords: |-
+      a E a E
+      a E a E a
+      a E a E
+      a E a E a
+      d a d a
+      G C H E
+      d C d a
+      F a E a
+    shift: false
+  - text: |-
+      Skąd pogodę wziąć ducha?
+      Ludzka zawiść nie mucha
+      Ni wywczasem jest władza
+      Jeszcze w spaniu przeszkadza
+      Świat takiego pobodzie
+      Kto z poduszką w niezgodzie
+    chords: |-
+      E
+      a
+      G
+      C A
+      d
+      E a E a
+    shift: true
+  - text: |-
+      Przecz narzekać, że Stwórca człeczych krzywd nie płaci?
+      Bóg nie szlachcic pijany, co złociszem błyska
+      Nie jest cnotą ni hańbą wstyd z podartych gaci
+      Ani ból zasługa, ani świat kołyska
+      Sprawiedliwość niebieska od królewskiej inna
+      To cierpieniem nagrodzi, to bogactwem stoczy
+      Opatrzności wyroki, jak po deszczu rynna
+      Kto jeno w niebo patrzy tego i zamoczy
+    chords: |-
+      a E a E
+      a E a E a
+      a E a E
+      a E a E a
+      d a d a
+      G C H E
+      d C d a
+      F a E a
+    shift: false
+  - text: |-
+      Szczęście oka jest mgnienie
+      Człowiek mądre cierpienie
+      Dobry sen sobie mości
+      Kto nie kocha się w złości
+      A i żyć będzie słodziej
+      Kto z poduszką jest w zgodzie
+    chords: |-
+      E
+      a
+      G
+      C A
+      d
+      E a E a
+    shift: true
+  - text: |-
+      Szczęście oka jest mgnienie
+      Człowiek mądre cierpienie
+      Dobry sen sobie mości
+      Kto nie kocha się w złości
+      A i żyć będzie słodziej
+      Kto z poduszką jest w zgodzie
+    chords: |-
+      E
+      a
+      G
+      C A
+      d
+      E a E a
+    shift: true

@@ -1,0 +1,135 @@
+id: oc!_d_i_a_b_l_e@dawid_podsiadlo
+title: D I A B L E
+hid_titles: []
+text_authors:
+  - Jakub Galinski
+  - Dawid Podsiadło
+composers: []
+performers:
+  - Dawid Podsiadło
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: L4QxmPMplYc
+add_pers:
+  - person:
+      name: pwd. Oliwia Majda HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwia.majda@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W głowie szum, szumi mi
+    Zieleń traw robi dym
+    Zero snów, mam blue screen
+    Carousel, trochę mdli
+    W głowie tylko jedno zdanie
+    Zjadłbym Ciebie na śniadanie
+
+    Zawołaj mnie jeszcze i schroń
+    Z rąk mnie nie wypuszczaj więcej
+    Przeszłość potraktuj jak błąd
+    Diable, weź mnie w swoje ręce
+
+    Wołaj mnie jeszcze i schroń
+    Z rąk mnie nie wypuszczaj więcej
+    Przeszłość potraktuj jak błąd
+    Diable, weź mnie w swoje ręce
+  chords: |-
+    d
+    F
+    a
+    e
+    d F
+    G
+
+    a F D
+    G
+    a F D
+    G
+
+    a F D
+    G
+    a F D
+    G
+  shift: true
+parts:
+  - text: |-
+      Jeśli miałbym z Tobą być
+      No to raczej bym już był
+      Nie przyjmowałbym wymówek
+      Nie przejmowałbym się nim
+
+      Czego chcesz diable?
+      Przychodzisz tak nagle
+
+      A ja tańczę drugi dzień
+      Mam swój kwadratowy metr
+      Nie prosiłaś mnie do tańca
+      Ale popatrz na ten dance
+
+      Rusza Cię, diable
+      Więc bierz ten parkiet
+    chords: |-
+      a
+      F
+      d
+      G
+
+      a F
+      d G
+
+      a
+      F
+      d
+      G
+
+      a F
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli w nocy Ci się sni
+      Że znów zdobywamy szczyt
+      To nie chowaj się po kątach
+      Tylko w końcu do mnie przyjdź
+
+      Mów co chcesz, diable
+      Przychodzi tak nagle
+
+      A ja tańczę czwarty dzień
+      Mam już kwadratowy łeb
+      Nie prosiłem Cię do tańca
+      Ale skoro jesteś, wejdź
+
+      Rusza Cię, diable
+      Więc może mnie skradniesz
+    chords: |-
+      a
+      F
+      d
+      G
+
+      a F
+      d G
+
+      a
+      F
+      d
+      G
+
+      a F
+      d G
+    shift: false
+  - refren: 1

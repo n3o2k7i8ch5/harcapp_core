@@ -1,0 +1,98 @@
+id: o!_na_do_widzenia@jacek_zasacki
+title: Na do widzenia
+hid_titles: []
+text_authors:
+  - Robert Kasprzycki
+composers:
+  - Robert Kasprzycki
+performers:
+  - Jacek Zasacki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_Z1leVdQIGc"
+add_pers:
+  - person:
+      name: Kamil Brola
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kamil.brola14@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie zabieraj mi - na do widzenia
+    Tamtych kilku chwil nie zamieniaj
+  chords: |-
+    G D A h
+    G D A h
+  shift: true
+parts:
+  - text: |-
+      Już nie wyjdziemy ztego ogrodu
+      Klamka zapadła w głęboki sen
+      Nic już nie widzę z wysokich schodów
+      Schodzi do ciebie niebieski cień
+    chords: |-
+      h G D A
+      h G D A
+      h G D A
+      h G D A
+    shift: false
+  - text: |-
+      Nigdy nie mogłem sobie przypomnieć
+      Tego co jeszcze nie stato się
+      Tego co we mnie zostanie po mnie
+      Zanim powieki przysypie śnieg
+    chords: |-
+      h G D A
+      h G D A
+      h G D A
+      h G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli naprawdę kiedyś nadejdziesz
+      Panie obłoków - góra- ptaków i szkła
+      Zabierz mi wszystko co tylko zechcesz
+      Zabierz mi wszystko niewiele mam
+    chords: |-
+      h G D A
+      h G D A
+      h G D A
+      h G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ten który pierwszy rzucit kamieniem
+      Nie był bez winy pamiętam smak
+      Kolor ucieczki przed własnym cieniem
+      Pamiętam teraz czego mi brak
+    chords: |-
+      h G D A
+      h G D A
+      h G D A
+      h G D A
+    shift: false
+  - text: |-
+      Więc nie zabieraj mi na do widzenia
+      Tamtych kilku chwil nie zamieniaj
+      Może będę z nich, mógł zbudować
+      Catkiem inny świat inne stowa
+    chords: |-
+      h G D A
+      h G D A
+      h G D A
+      h G D A
+    shift: false
+  - refren: 1

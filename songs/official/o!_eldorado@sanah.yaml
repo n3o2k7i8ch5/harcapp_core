@@ -1,0 +1,182 @@
+id: o!_eldorado@sanah
+title: Eldorado
+hid_titles: []
+text_authors:
+  - sanah
+  - Daria Zawiałow
+composers:
+  - sanah
+performers:
+  - sanah
+  - Daria Zawiałow
+release_date: "2022-04-07T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nN2eZos7HN0
+add_pers:
+  - person:
+      name: Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wszyscy złotą autostradą
+    Chcą do Eldorado
+    A w tobie ma Warszawo mój dom
+    Ach tak, Boston, Kolorado
+    Chcą do Eldorado
+    A w tobie ma Warszawo mój dom
+
+    Wszyscy złotą autostradą
+    Chcą do Eldorado
+    A w tobie ma Warszawo mój dom
+    Ach tak, Boston, Kolorado
+    Chcą do Eldorado
+    A w tobie ma Warszawo mój dom
+  chords: |-
+    h D
+    fis
+    A
+    h D
+    fis
+    A
+
+    h D
+    fis
+    A
+    h D
+    fis
+    A fis
+  shift: true
+parts:
+  - text: |-
+      Mnie wywiało daleko
+      Nie ma wad
+      A to pech
+      Tu miód jest i mleko
+      Nie mój świat
+      Żyto lej
+      Lekce sobie ważyłam
+      Tęsknotę
+      W każdy dzień
+      Gdzieś za siódmą rzeką
+      We łzach
+      Znajdziesz mnie
+    chords: |-
+      fis h
+      D
+      fis
+      fis h
+      D
+      fis
+      fis h
+      D
+      fis
+      fis h
+      D
+      fis
+    shift: false
+  - text: |-
+      Dopisuje pogoda
+      Miła woń
+      Jak we śnie
+      Kusi woda sodowa
+      Ale dom
+      Woła mnie
+    chords: |-
+      fis h
+      D
+      fis
+      fis h
+      D
+      fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Oczy były różowe
+      Drogi blask
+      Świecił im
+      Zachęcały mnie zorze
+      Mostem nad
+      Rzeką East
+      Utopiłam się w tańcu
+      Nie ma fal
+      Mówił mi
+      Jednak czuję, że w końcu
+      Nadwiślańskie
+      Wrócą dni
+
+      Mokotowskie
+      Moje sny
+    chords: |-
+      fis h
+      D
+      fis
+      fis h
+      D
+      fis
+      fis h
+      D
+      fis
+      fis h
+      D
+      fis
+
+      D
+      fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Wla, Saskerland
+      Chcemy zobaczyć wiślany brzeg
+      Joli Bord, Merymont
+      Chcemy zobaczyć wiślany brzeg
+      Wla, Saskerland
+      Chcemy zobaczyć wiślany brzeg
+      Joli Bord, Merymont
+      Chcemy zobaczyć wiślany brzeg
+    chords: |-
+      E fis
+      h D
+      E fis
+      h D
+      E fis
+      h D
+      E fis
+      h D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wszyscy
+      Chcemy zobaczyć wiślany brzeg
+      Wszyscy
+      Chcemy zobaczyć wiślany brzeg
+
+      Wszyscy
+      Chcemy zobaczyć wiślany brzeg
+      Wszyscy
+      Chcemy zobaczyć wiślany brzeg
+    chords: |-
+      h D fis
+      A
+      h D fis
+      A
+
+      h D fis
+      A
+      h D fis
+      A fis
+    shift: false

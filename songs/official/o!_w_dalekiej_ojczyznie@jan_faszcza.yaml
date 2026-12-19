@@ -1,0 +1,122 @@
+id: o!_w_dalekiej_ojczyznie@jan_faszcza
+title: W Dalekiej Ojczyźnie
+hid_titles: []
+text_authors:
+  - Jan Faszcza HO
+composers:
+  - Jan Faszcza
+performers:
+  - Jan Faszcza
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: S7LW5zvxyCs
+add_pers:
+  - person:
+      name: H.O. Jan Faszcza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: faszczajan@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Znajdziesz się na froncie z karabinem w dłoni
+    Stracisz przyjaciela gdy wolno pynie czas
+    A gdy znów upadniesz na słabe kolana
+    Nie zapomnę was
+  chords: |-
+    a E
+    a E
+    a d
+    a E a
+  shift: true
+parts:
+  - text: |-
+      Gdzieś za morzem w dalekiej ojczyźnie
+      Siedzi chłopiec z bajki
+      A że świat jest idealny
+      Bezmyślne zbiera kwiaty
+      Ani strachu ani bólu
+      Chłopcze ja ci życzę
+      Ale kiedy Ty dorośniesz
+      Inne będzie życię
+    chords: |-
+      a e
+      F C E7
+      a e
+      F C E7
+      a e
+      F C E7
+      a e
+      F C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzieś na łącę w dalekiej Ojczyźnie
+      Zbiera dziewczę różę
+      Śpiewa, tańczy, te dla taty
+      Muszą być te duże
+      Ojciec dzielny jest bohater
+      Walczy dla Ojczyzny
+      Lecz nieszczęście szybko trafia
+      Na tym polu bitwy
+    chords: |-
+      a e
+      F C E7
+      a e
+      F C E7
+      a e
+      F C E7
+      a e
+      F C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      W miastach i wioskach na mojej Ojczyźnie
+      Będę walczył dzielnie
+      Już cię może nie zobaczę
+      Moje ulubienie
+      Dam na mundur białą różę
+      Pamiętając ciebie
+      A jeżeli już nie wrócę
+      Spotkamy się w niebię
+    chords: |-
+      a e
+      F C E7
+      a e
+      F C E7
+      a e
+      F C E7
+      a e
+      F C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Pola i łąki na mojej Ojczyźnie
+      Zakwitły makami
+      Pamiętając bohaterów
+      Którzy tam upadli
+      Poraniony naród stoi
+      To jest znak odwagi
+      'Jeszcze Polska nie zgineła'
+      Tak będzie wiekami
+    chords: |-
+      a e
+      F C E7
+      a e
+      F C E7
+      a e
+      F C E7
+      a e
+      F C E7
+    shift: false
+  - refren: 1

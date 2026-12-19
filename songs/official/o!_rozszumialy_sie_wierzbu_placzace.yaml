@@ -1,0 +1,87 @@
+id: o!_rozszumialy_sie_wierzbu_placzace
+title: Rozszumiały się wierzbu płaczące
+hid_titles: []
+text_authors:
+  - Roman Ślęzak
+composers:
+  - Wasyl Agapkin
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: o-wadsd77tI
+add_pers:
+  - person:
+      name: Ćw. Robert Liszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: liszewskir25@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie szumcie wierzby nam
+    Z żalu, co serce rwie
+    Nie płacz, dziewczyno ma
+    Bo w partyzantce nie jest źle
+    Do tańca grają nam
+    Granaty, visów szczęk
+    Śmierć kosi niby łan
+    Lecz my nie znamy, co to lęk
+  chords: |-
+    a E
+    E7 a
+    A7 d
+    E a
+    a E
+    E7 a
+    A7 d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Rozszumiały się wierzby płaczące
+      Rozpłakała się dziewczyna w głos
+      Od łez oczy podniosła błyszczące
+      Na żołnierski, na twardy, życia los
+    chords: |-
+      a E
+      a
+      d a
+      E E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Błoto, deszcz, czy słoneczna spiekota
+      Zawsze słychać miarowy, równy krok
+      Maszeruje ta leśna piechota
+      Na ustach śpiew, spokojna twarz, pogodny wzrok
+    chords: |-
+      a E
+      a
+      d a
+      E E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      I choć droga się nasza nie kończy
+      Choć nie wiemy, gdzie wędrówki kres
+      Ale pewni jesteśmy zwycięstwa
+      Bo przelano już tyle krwi i łez
+    chords: |-
+      a E
+      a
+      d a
+      E E7 a
+    shift: false

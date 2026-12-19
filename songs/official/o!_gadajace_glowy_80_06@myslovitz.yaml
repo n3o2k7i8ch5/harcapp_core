@@ -1,0 +1,114 @@
+id: o!_gadajace_glowy_80_06@myslovitz
+title: gadające głowy 80-06
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Myslovitz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jNe40kOu7kM
+add_pers:
+  - person:
+      name: Patrycja Tarczyńska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pa.tarczyn@op.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I co byś chciał?
+    Kim jesteś teraz powiedz mi
+    I co byś chciał?
+    A co tu najważniejsze jest
+  chords: |-
+    C e
+    a F G
+    C e
+    a F G
+  shift: true
+parts:
+  - text: |-
+      Ja nie bardzo wiem kim jestem sam
+      A ja trochę inny niż ten świat
+      Chciałbym chyba nie chcę nic
+      Ja malować konie i
+      Samochodem białym być
+    chords: |-
+      F C
+      F C
+      F
+      C G
+      d
+    shift: false
+  - text: |-
+      Marzycielem wolnym, nie mam wad
+      Ja właściwie nikim, to będzie trwać
+      Być człowiekiem znaleźć chcę
+      Uratować życie raz
+      Tylko dziś i mocno stać
+    chords: |-
+      a C
+      a C
+      a
+      C G
+      d
+    shift: false
+  - text: |-
+      Ja jak wszyscy jestem taki sam
+      Wszystko mam i chciałbym
+      Zmienić coś lecz nie wiem co
+    chords: |-
+      a e
+      F
+      f C
+    shift: false
+  - refren: 1
+  - text: |-
+      Dwie powieści dzieci to co mam
+      Ja chemikiem piję parę lat
+      I właściwie jest ok
+      Wiem na pewno nie chcę nic
+      Sprawiedliwy świecie przyjdź
+    chords: |-
+      a C
+      a C
+      a
+      C G
+      d
+    shift: false
+  - text: |-
+      Są wspomnienia na marzeniach kurz
+      Mam sto lat i chciałbym
+      Tylko trochę dłużej żyć
+    chords: |-
+      a e
+      F
+      f C
+    shift: false
+  - refren: 1
+  - text: |-
+      Dobrze że spotkałem tyłu ich
+      Wyjątkowych zwykłych tak jak ja
+      I opowiedzieli mi
+      Że bez marzeń pragnień tych
+      Życie wtedy tacie sens
+    chords: |-
+      F C
+      F C
+      F
+      C G
+      d
+    shift: false

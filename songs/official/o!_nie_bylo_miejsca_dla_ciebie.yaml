@@ -1,0 +1,118 @@
+id: o!_nie_bylo_miejsca_dla_ciebie
+title: Nie było miejsca dla ciebie
+hid_titles: []
+text_authors:
+  - ks. Stanisław Jeż (Jezuita)
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: y7pEn4R3cqg
+add_pers:
+  - person:
+      name: wyw. Maciej Batko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciut2007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Kolędy"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nie było miejsca dla Ciebie
+      W Betlejem w żadnej gospodzie
+      I narodziłeś się, Jezu
+      W stajni, w ubóstwie i chłodzie
+    chords: |-
+      d A7
+      A7 d
+      d A7
+      A7 d
+    shift: false
+  - text: |-
+      Nie było miejsca, choć zszedłeś
+      Jako Zbawiciel na Ziemię
+      By wyrwać z czarta niewoli
+      Nieszczęsne Adama plemię
+    chords: |-
+      d C
+      A7 d
+      d A7
+      A7 d
+    shift: true
+  - text: |-
+      Gdy lisy mają swe nory
+      I ptaki swoje gniazdeczka
+      Dla Ciebie brakło gospody
+      Tyś musiał szukać żłóbeczka
+    chords: |-
+      d A7
+      A7 d
+      d A7
+      A7 d
+    shift: false
+  - text: |-
+      A czemuż, Jezu, na świecie
+      Tyle łez, jęków, katuszy
+      Bo nie ma miejsca dla Ciebie
+      W niejednej człowieczej duszy
+    chords: |-
+      d C
+      A7 d
+      d A7
+      A7 d
+    shift: true
+  - text: |-
+      Nie było miejsca, choć chciałeś
+      Ludzkość przytulić do łona
+      I podać z krzyża grzesznikom
+      Zbawcze, skrwawione ramiona
+    chords: |-
+      d A7
+      A7 d
+      d A7
+      A7 d
+    shift: false
+  - text: |-
+      Nie było miejsca, choć szedłeś
+      Ogień miłości zapalić
+      I przez swą mękę najdroższą
+      Świat od zagłady ocalić
+    chords: |-
+      d C
+      A7 d
+      d A7
+      A7 d
+    shift: true
+  - text: |-
+      Nie było miejsca, choć chciałeś
+      Wszystkim otworzyć swe serce
+      I kres położyć miłośnie
+      Ludzkiej nędzy, poniewierce
+    chords: |-
+      d A7
+      A7 d
+      d A7
+      A7 d
+    shift: false
+  - text: |-
+      A dzisiaj, czemu wśród ludzi
+      Tyle łez, jęku, katuszy
+      Bo nie ma miejsca dla Ciebie
+      W niejednej człowieczej duszy
+    chords: |-
+      d C
+      A7 d
+      d A7
+      A7 d
+    shift: true

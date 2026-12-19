@@ -1,0 +1,49 @@
+id: o!_przychodzisz_panie
+title: Przychodzisz Panie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wat9EQyN-2k
+add_pers:
+  - person:
+      name: Paweł Kusibab
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Przychodzisz Panie
+    Mimo drzwi zamkniętych
+    Jezu Zmartwychwstały
+    Ze śladami męki
+    Ty jesteś z nami
+    Poślij do nas Ducha
+    Panie Nasz i Boże
+    Uzdrów nasze życie
+  chords: |-
+    F
+    C A7
+    d B
+    A B
+    F
+    C A7
+    d A
+    B C d
+  shift: true
+parts:
+  - refren: 1

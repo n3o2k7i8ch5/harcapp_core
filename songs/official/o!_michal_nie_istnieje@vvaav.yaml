@@ -1,0 +1,113 @@
+id: o!_michal_nie_istnieje@vvaav
+title: Michał nie istnieje
+hid_titles: []
+text_authors:
+  - Vvaav
+composers:
+  - Vvaav
+performers:
+  - Vvaav
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TahsOlV-B5g
+add_pers:
+  - person:
+      name: Adam Dębski
+      rankHarc: ZhrCwik
+      rankInstr: null
+      druzyna: "4 Łańcucka Druzyna Harcerzy \"Karacena\" im. 10 PSK"
+      srodowisko:
+        orgSlug: zhr
+      comment: null
+    email_ref: adamdebski2010@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: adamdebski2010@gmail.com
+  contribution_date: "2026-09-20T17:12:11.212"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Stokrotki już od dawna śpią
+    Zamknęły swoje płatki
+    A ja przyglądam gwiazdom się
+    Z tej niewygodnej ławki
+    I gadam do Michała wciąż
+    Co wciąż się że mnie śmieje
+    I wszystko ok gdyby nie to
+    Że Michał nie istnieje
+  chords: |-
+    C
+    C
+    e
+    e
+    a
+    a
+    F
+    F C
+  shift: true
+parts:
+  - text: |-
+      Otwarte oczy
+      Dziwna to była noc
+      Biłem pluszaka
+      Co powiesił się nad łóżkiem
+      Walcząc z myślami
+      Tak okrutnymi wciąż
+      Zacząłem płakać
+      W już itak mokrą poduszkę
+    chords: |-
+      C
+      C
+      e
+      e
+      a
+      a
+      F
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      I było by dobrze jakbym przestałbym gadać z duchami
+      I nie wlókł się już tyle późnymi porami
+      Nie boje już ich się
+      Znam ich a oni mnie
+      I pije Jakub do Michała
+      I czekam aż się deszcz rozpada
+      Bo cieplejsza kropla deszczu jest
+      Niźli myć się wciąż w prysznicu łez
+    chords: |-
+      C
+      e
+      a
+      F
+      C
+      e
+      a
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Na drzewach widać po zimie
+      Odrastające liście
+      A ja czekam cierpliwie wciąż
+      Aż moja klątwa pryśnie
+      I błąkam znów z Michałem się
+      Przez ciemne leśne knieje
+      I wszystko ok gdyby nie to
+      Że Michał nie istnieje
+    chords: |-
+      C
+      C
+      e
+      e
+      a
+      a
+      F
+      F
+    shift: false
+  - refren: 1

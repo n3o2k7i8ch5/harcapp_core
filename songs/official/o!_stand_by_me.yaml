@@ -1,0 +1,113 @@
+id: o!_stand_by_me
+title: Stand by me
+hid_titles: []
+text_authors:
+  - Ben E. King
+  - Jerry Leiber
+  - Mike Stoller
+composers: []
+performers:
+  - Ben E. King
+release_date: "1961-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: hwZNL7QVJjE
+add_pers:
+  - person:
+      name: dh. Katarzyna Trześniowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kasiat.trzesniowska@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kasiat.trzesniowska@gmail.com
+  contribution_date: "2026-03-09T20:57:12.142"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      When the night has come
+      And the land is dark
+      And the moon is the only light we'll see
+      No, I won't be afraid
+      Oh, I won't be afraid
+      Just as long as you stand
+      Stand by me
+    chords: |-
+      G G
+      e e
+      C D
+      G G
+      e e
+      C D
+      G G
+    shift: false
+  - text: |-
+      So darlin', darlin', stand by me
+      Oh, stand by me
+      Oh, stand
+      Stand by me, stand by me
+    chords: |-
+      G G
+      e e
+      C D
+      G G
+    shift: false
+  - text: |-
+      If the sky that we look upon
+      Should tumble and fall
+      Or the mountain should crumble to the sea
+      I won't cry, I won't cry
+      No, I won't shed a tear
+      Just as long as you stand
+      Stand by me
+    chords: |-
+      G G
+      e e
+      C D
+      G G
+      e e
+      C D
+      G G
+    shift: false
+  - text: |-
+      And darlin', darlin', stand by me
+      Oh, stand by me
+      Oh, stand now
+      Stand by me, stand by me
+    chords: |-
+      G G
+      e e
+      C D
+      G G
+    shift: false
+  - text: |-
+      And darlin', darlin', stand by me
+      Oh, stand by me
+      Oh, stand now
+      Stand by me, stand by me
+    chords: |-
+      G G
+      e e
+      C D
+      G G
+    shift: false
+  - text: |-
+      Whenever you're in trouble won't you stand by me
+      Oh, stand by me
+      Won't you stand by me
+      Oh stand, stand by me
+    chords: |-
+      G G
+      e e
+      C D
+      G G
+    shift: false

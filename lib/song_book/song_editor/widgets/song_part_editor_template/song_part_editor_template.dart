@@ -2,23 +2,23 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:harcapp_core/chords/model/chords_text.dart';
+import 'package:harcapp_core/chords/widgets/text_field_fit_chords.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_widgets/animated_child_slider.dart';
 import 'package:harcapp_core/comm_widgets/app_button.dart';
 import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/comm_widgets/app_scaffold.dart';
-import 'package:harcapp_core/comm_widgets/chord_shifter.dart';
 import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/comm_widgets/text_field_fit.dart';
-import 'package:harcapp_core/comm_widgets/text_field_fit_chords.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:linked_scroll_controller/linked_scroll_controller.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:provider/provider.dart';
 
 import '../../common.dart';
-import '../../song_raw.dart';
+import '../../song_draft.dart';
 import 'errors.dart';
 import '../../providers.dart';
 import 'providers.dart';
@@ -32,8 +32,8 @@ class SongPartEditorTemplate extends StatefulWidget{
   final bool? initShifted;
   final bool isRefren;
 
-  final void Function(String, int)? onTextChanged;
-  final void Function(String, int)? onChordsChanged;
+  final void Function(String)? onTextChanged;
+  final void Function(String)? onChordsChanged;
   final void Function(bool)? onShiftedChanged;
 
   final Widget Function(BuildContext, SongPartEditorTemplateState)? topBuilder;
@@ -73,8 +73,8 @@ class SongPartEditorTemplateState extends State<SongPartEditorTemplate>{
 
   bool get isRefren => widget.isRefren;
 
-  void Function(String, int)? get onTextChanged => widget.onTextChanged;
-  void Function(String, int)? get onChordsChanged => widget.onChordsChanged;
+  void Function(String)? get onTextChanged => widget.onTextChanged;
+  void Function(String)? get onChordsChanged => widget.onChordsChanged;
   void Function(bool)? get onShiftedChanged => widget.onShiftedChanged;
 
   //late bool showErrBar;
@@ -131,14 +131,14 @@ class SongPartEditorTemplateState extends State<SongPartEditorTemplate>{
                             child: SongTextWidget(
                                 isRefren: isRefren,
                                 scrollController: textScrollController,
-                                onChanged: (text, errCount) => onTextChanged?.call(text, errCount)
+                                onChanged: (text) => onTextChanged?.call(text)
                             )
                         ),
 
                         SongChordsWidget(
                             isRefren: isRefren,
                             scrollController: chordsScrollController,
-                            onChanged: (text, errCount) => onChordsChanged?.call(text, errCount)
+                            onChanged: (text) => onChordsChanged?.call(text)
                         )
 
                       ],
@@ -172,7 +172,7 @@ class SongTextWidget extends StatefulWidget{
   
   final bool isRefren;
   final ScrollController scrollController;
-  final void Function(String, int)? onChanged;
+  final void Function(String)? onChanged;
 
   const SongTextWidget({
     required this.isRefren,
@@ -195,8 +195,8 @@ class _SongTextWidgetState extends State<SongTextWidget>{
 
   void onChanged(){
     TextProvider.notify_(context);
-    int errorCount = handleAllErrors(context);
-    widget.onChanged?.call(textController.text, errorCount);
+    handleAllErrors(context);
+    widget.onChanged?.call(textController.text);
   }
 
   @override
@@ -212,7 +212,7 @@ class _SongTextWidgetState extends State<SongTextWidget>{
       if(!mounted)
         return;
 
-      textController.text = SongRaw.correctPartText(textController.text);
+      textController.text = SongDraft.correctPartText(textController.text);
     });
 
     textController.addListener(onChanged);
@@ -270,7 +270,7 @@ class SongChordsWidget extends StatefulWidget{
 
   final bool isRefren;
   final ScrollController scrollController;
-  final void Function(String, int)? onChanged;
+  final void Function(String)? onChanged;
 
   SongChordsWidget({
     required this.isRefren,
@@ -288,13 +288,13 @@ class _SongChordsWidgetState extends State<SongChordsWidget>{
   bool get isRefren => widget.isRefren;
   ScrollController get scrollController => widget.scrollController;
   late TextEditingController chordsController;
-  void Function(String, int)? get onChanged => widget.onChanged;
+  void Function(String)? get onChanged => widget.onChanged;
 
   void _onChanged(){
     // The line count and the stripes follow the number of chord lines.
     ChordsProvider.notify_(context);
-    int errorCount = handleAllErrors(context);
-    onChanged?.call(chordsController.text, errorCount);
+    handleAllErrors(context);
+    onChanged?.call(chordsController.text);
   }
 
   late FocusNode focusNode;
@@ -312,7 +312,7 @@ class _SongChordsWidgetState extends State<SongChordsWidget>{
       if(!mounted)
         return;
 
-      chordsController.text = SongRaw.correctPartChords(chordsController.text);
+      chordsController.text = SongDraft.correctPartChords(chordsController.text);
     });
 
     chordsController.addListener(_onChanged);
@@ -397,7 +397,6 @@ class _EditorFieldCard<T extends SongEditError> extends StatelessWidget{
 class ButtonsWidget extends StatelessWidget{
 
   final void Function()? onCheckPressed;
-  final void Function(String, int)? onChordsChanged;
   final void Function()? onAlertTap;
 
   /// Whether the list of errors is shown, which [onAlertTap] switches. When
@@ -406,7 +405,7 @@ class ButtonsWidget extends StatelessWidget{
 
   final bool isRefren;
 
-  const ButtonsWidget({required this.isRefren, this.onCheckPressed, this.onChordsChanged, this.onAlertTap, this.errorsShown});
+  const ButtonsWidget({required this.isRefren, this.onCheckPressed, this.onAlertTap, this.errorsShown});
 
   @override
   Widget build(BuildContext context) => Row(
@@ -558,14 +557,7 @@ class _CountPill extends StatelessWidget{
 void _shiftChords(BuildContext context, {required bool down}) {
   ChordsProvider provider = ChordsProvider.of(context);
 
-  ChordShifter cs = ChordShifter(provider.chords, 0);
-  if (down) {
-    cs.down();
-  } else {
-    cs.up();
-  }
-
-  String chords = cs.getText(true);
+  String chords = transposeChords(provider.chords, down ? -1 : 1);
   provider.controller.text = chords;
   provider.chords = chords;
 

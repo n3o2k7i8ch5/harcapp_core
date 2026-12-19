@@ -1,0 +1,91 @@
+id: o!_modlitwa_bieszczadnika@helena_myszkal
+title: Modlitwa Bieszczadnika
+hid_titles: []
+text_authors:
+  - Robert Myszkal
+composers:
+  - Robert Myszkal
+performers:
+  - Helena Myszkal
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YZflP9NfFME
+add_pers:
+  - person:
+      name: pwd. Pola Marcinkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Czasem kiedy sił
+      I zdrowia mi brakuje
+      Gdy wszystko wokół pędzi
+      Na przepaści skraj
+      Ty mi Panie pozwól dalej
+      Po szlakach wędrować
+      Ty mi Panie jeszcze
+      Trochę czasu daj
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+      F C
+      d a
+      C
+      G C
+    shift: false
+  - text: |-
+      Pozwól Panie stąpać boso
+      Wśród łanów połonin
+      Pozwól wdychać zapach ziół
+      I leśnych traw
+      Pozwól Panie by mnie
+      Nigdy nie dogonił
+      Zapatrzony w modę
+      I pieniądze świat
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+      F C
+      d a
+      C
+      G C
+    shift: false
+  - text: |-
+      Gdy mój czas nadejdzie kiedyś
+      O mój Panie
+      Ty nie szukaj mi noclegów
+      U Twych rajskich bram
+      Bo Niebieskich Połoninach
+      Pozwól mi wędrować Panie
+      Bo starych przyjaciół z Bieszczad
+      Spotkam właśnie tam
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+      F C
+      d a
+      C
+      G C
+    shift: false

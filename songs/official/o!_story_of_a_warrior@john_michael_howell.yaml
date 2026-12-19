@@ -1,0 +1,109 @@
+id: o!_story_of_a_warrior@john_michael_howell
+title: Story of a warrior
+hid_titles: []
+text_authors:
+  - John Michael Howell
+  - Zac Lawson
+  - Cooper Hill
+composers:
+  - John Michael Howell
+performers:
+  - John Michael Howell
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9RlTl4FFeZU"
+add_pers:
+  - person:
+      name: Rafał Rzepa
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rzeparafal4@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: rzeparafal4@gmail.com
+  contribution_date: "2026-07-24T21:29:23.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Angielski"
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I'll tell you the
+    Story of a warrior
+    Who fought the fight of love
+    With every wound he wore
+    He raised his sword and
+    Marched through tears and blood
+    And through his foes left him broken
+    He arose with a hope inside his heart
+    Right through the scars
+    Now they tell the story of a warrior
+    Who fought the fight
+    Who fought the fight of love
+  chords: |-
+
+    F a
+    C e
+    F
+    a
+    C E7
+    F
+    a C
+    e
+    F a
+    C
+    E7 a
+  shift: true
+parts:
+  - text: |-
+      I heard of a man
+      A legend of old
+      Who searched for a heart
+      He could hold
+      All through the land
+      His story was told
+      Passed down through all
+      The lonely souls
+      So if you want to hear
+      Lend your ear and
+    chords: |-
+      a
+      d
+      G
+      E7
+      a
+      d
+      G
+      E7 d
+      d
+      E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Through fire and rain
+      His heart set ablaze
+      No matter the pain
+      He set his soul on fire
+      Held his head up higher
+      When you hear his name, they'll say
+    chords: |-
+      a
+      d
+      G
+      G a
+      a d
+      d E7
+    shift: false
+  - refren: 1

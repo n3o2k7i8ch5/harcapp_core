@@ -1,0 +1,76 @@
+id: o!_przemijanie
+title: Przemijanie
+hid_titles: []
+text_authors:
+  - Bogusław Nowicki
+composers: []
+performers:
+  - J. Dzierżak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: p2TtWseJlPs
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tyle dni minęło, tyle marzeń
+    Tylu ludzi przeszło, tyle zdarzeń
+    Tyle marzeń sennych się nie spełniło
+    Tyle dobrych gwiazd ubyło
+  chords: |-
+    C G a e
+    C G a e
+    C G a e
+    C G a
+  shift: true
+parts:
+  - text: |-
+      Dzień kolejny minął
+      Dzień co nic nie przyniósł
+      Jeszcze się nie skończył
+      A już nowy wyrósł
+    chords: |-
+      a G a
+      C G a e
+      C G a e
+      C G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tyle słów powiedział
+      Słów, co nic nie znaczą
+      Może kogoś uraził
+      Czyjeś oczy płaczą
+    chords: |-
+      a G a
+      C G a e
+      C G a e
+      C G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Znowu czasu mijanie
+      Znowu minął dzień
+      Komu przyniósł radość
+      Komu smutek - wiem
+    chords: |-
+      a G a
+      C G a e
+      C G a e
+      C G a
+    shift: false

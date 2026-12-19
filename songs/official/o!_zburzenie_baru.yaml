@@ -1,0 +1,134 @@
+id: o!_zburzenie_baru
+title: Zburzenie baru
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Słodki całus od Buby
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Q2xFAhFYE3U
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Póki jeszcze czas gitary
+    Niech gitara wasza płacze
+    Wyłazi spod czapy wolności kosmyk
+    I to bardzo niepokoi władzę
+    Do dachów przedmieścia wam
+    Biją wszystkie jesienne gawrony
+    Chociaż czasem rozbity kimbol
+    I wrak gościa usuwają z drogi
+    Na razie w środku placowej uciechy
+    Miasto wam jeszcze jak piwo postawię
+    I wzniosę zdrowie czap waszych
+    Uszanuję zaułki kulawe
+  chords: |-
+    H
+    A
+    cis
+    A
+    H
+    A
+    cis
+    A
+    H
+    A
+    cis
+    A cis A
+  shift: true
+parts:
+  - text: |-
+      Mały i żółty jak chińska dżonka
+      Wkrótce zburzą bar Na Stawach
+      Już cumuje nad nim jak krążownik
+      Wielki biurowiec w urzędowych sprawach
+
+      Wkrótce zburzą ludzi z baru
+      Zburzą ich czapy zuchwałe
+      Nieba runie stary gołębnik
+      I będą poematy przesłuchane
+
+      Kiedy runie Na Stawach bar
+      Grube kufle jak cheruby uniosą Bar Wierszy
+      Czarna życia toczyła się platforma
+      Twardy duszy formował się krawężnik
+    chords: |-
+      E A
+      A E A
+      E A
+      A E A
+
+      E
+      A
+      E
+      A E
+
+      E
+      A E
+      E A
+      A E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Żałobne piwo dają w barze Na Stawach
+      W żeberkach już piszczą rekwije
+      Bar jak beczek piramida runie
+      Pod gruzami grzebiąc kariatydę
+
+      I rozumiem Madonnę placu
+      Z sercem przebitym kuchennym nożem
+      I rozumiem przyjaciele wasze
+      Na dnie kufla dusze stracone
+    chords: |-
+      E A
+      A E A
+      E A
+      A E A
+
+      E
+      A
+      E
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Do twarzy przedmieścia całej w bliznach
+      Dziś goście nie chcą się przyznać
+      Tam władza jeździ z rózgą gumową
+      Frajerów zbiera elektrowóz
+
+      Ja rozumiem wasz stracony świat
+      Do czap piętrowych przyjaźni nie taję
+      Ja rozumiem niebo cale w szwach
+      Powiązaną drutem gitarę
+    chords: |-
+      E A
+      A E A
+      E A
+      A E A
+
+      E
+      A
+      E
+      A E
+    shift: false
+  - refren: 1

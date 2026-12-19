@@ -1,0 +1,49 @@
+id: o!_sluchaj_izraelu@2tm23
+title: Słuchaj Izraelu
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - "2Tm2,3"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vQRjUBh_oKQ
+add_pers:
+  - person:
+      name: Szymon Barczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.barczyk@zhp.net.pl
+    user_key_ref: null
+  - email_ref: szymon.barczyk@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jedyny Pan
+      Prawdziwy Bóg
+      Wszystko co mam
+      Oddaję Mu
+      On jedynym Panem jest
+      SH'MA ISRAEL
+    chords: |-
+      a D
+      G C
+      a D
+      G C
+      a D G C
+      F G
+    shift: false
+  - text: ""
+    chords: d e F G
+    shift: false

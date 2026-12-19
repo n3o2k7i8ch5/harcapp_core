@@ -1,0 +1,98 @@
+id: oc!_jesienna_deprecha
+title: Jesienna Deprecha
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kury
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YTxqaHrXgHQ
+add_pers:
+  - person:
+      name: Marysia Ślugaj
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nutkiq@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Brazylijski serial
+    Już nie cieszy jak kiedyś
+    Nawet seks jest banalny
+    I nie cieszy mnie
+
+    Może jestem nienormalny
+    Za krótko byłem w wojsku
+    Może w lecie jakiś komar
+    Adidasa sprzeda mi
+  chords: |-
+    g
+    d
+    A
+    d
+
+    g
+    d
+    A
+    d
+  shift: true
+parts:
+  - text: |-
+      Mam znowu doła
+      Znów pragnę śmierci
+      Wracaj stare lęki
+      I nie mogę w nocy spać
+
+      Ból przemijania
+      Choroby, wojny, rozpacz
+      Wszystkie ciemne strony życia
+      Męczą mnie ach kurwa mać
+    chords: |-
+      d A
+      A7 d
+      g d
+      A d
+
+      d a
+      A7 d
+      g d
+      A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam znowu doła
+      Znów pragnę śmierci
+      Wszystkie formy samobója
+      Przed oczami stają mi
+
+
+      Sam już nie wiem co robić mam
+      Nie chcę palić znowu tłuczonego szkła
+      Mam już dość siedzenia pod kałuża
+      Ratuj mnie jesienny mały boże
+    chords: |-
+      d A
+      A7 d
+      g d
+      A d
+
+
+      d A
+      A7 d
+      g d
+      A d
+    shift: false
+  - refren: 1

@@ -1,0 +1,119 @@
+id: o!_wrocic_do_derry@sasiedzi
+title: Wrócić do Derry
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Sąsiedzi
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uE_07s6uROE
+add_pers:
+  - person:
+      name: Jan Kraszewski
+      rankHarc: ZhpHOc
+      rankInstr: null
+      druzyna: "50 TDSH \"Impeesa\""
+      srodowisko:
+        hufiecSlug: torun
+      comment: null
+    email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-07-13T08:46:51.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oh.... Chciałbym wrócić do Derry
+    Oh.... Chciałbym znowu być w Derry
+  chords: |-
+    G D e D e
+    G D e D e
+  shift: true
+parts:
+  - text: |-
+      Pański trzeci to rok, równy skazańczy krok
+      Chłodny poranek w miasteczku Derry
+      Pochód ponury nasz zmierza do portu skąd
+      Odplyniemy gdzie Austarlii brzegi
+      Draniom skrupułów brak, uciec stąd nie ma jak?
+      Każdy skuty w kajdanach ma dłonie
+      Wyrok surowy padł sędzia skazał nas
+      Za niewierność brytyjskiej koronie
+    chords: |-
+      e G
+      D A e
+      e G
+      D A e
+      e h
+      e h
+      e G
+      D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Stary Foyle żegna się z ziemią przodków bo wie
+      Że już nigdy w te strony nie wróci
+      O'Doherty przez sen szlocha prawie co noc
+      Przez łzy przywołując swą Lucy
+      Słońce pali nas tak, że oddechów nam brak
+      Dan O'Connor majaczy w gorączce
+      Sześćdziesięciu nas dziś zmierza do Botany Bay
+      Nie wiadomo jak wielu tam dotrze
+    chords: |-
+      e G
+      D A e
+      e G
+      D A e
+      e h
+      e h
+      e G
+      D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      W duszy skląłem ich tak na czym stoi ten świat
+      Statek tańczy jak oszalały
+      Znowu kolejny dzień, znów kajdany i smród
+      Czy któryś z nas wyjdzie stąd cały
+      Który tydzień to już mkniemy przez błękit mórz
+      Nie potrafię się tego doliczyć
+      Teraz 42 może zobaczy ląd
+      Lecz nie będzie to brzeg nasz rodzimy
+    chords: |-
+      e G
+      D A e
+      e G
+      D A e
+      e h
+      e h
+      e G
+      D A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Eh Van Diemen's Land to piekło dla tych
+      Co życie wieść muszą w niewoli
+      Klimat ciężki tu jest prawo stanowi broń
+      Panie jak możesz na to pozwolić
+      Kiedyś nadejdzie dzień, śmierć uwolni mnie
+      Zrzuce w końcu te ciężkie kajdany
+      Dołącze do tych co wolni już są
+      W naszym Derry się znowu spotkamy
+    chords: |-
+      e G
+      D A e
+      e G
+      D A e
+      e h
+      e h
+      e G
+      D A e
+    shift: false
+  - refren: 2

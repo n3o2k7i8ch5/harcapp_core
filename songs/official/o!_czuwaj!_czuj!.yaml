@@ -1,0 +1,65 @@
+id: o!_czuwaj!_czuj!
+title: Czuwaj! czuj!
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rqjVziyKAts
+add_pers:
+  - person:
+      name: Krystian Bulanda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krystian.bulanda@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Podaj swą dłoń
+    Naszą przyjaźń zawsze chroń
+    Wierzę w ten cud
+    Jedna ziemia, jeden lud
+  chords: |-
+    C G a e
+    F G C G
+    C G a e
+    F G C G
+  shift: true
+parts:
+  - text: |-
+      Wielu ludzi tylko jedna myśl
+      Jednym rytmem biją serca dziś
+      Dużo obcych, ale każdy brat
+      Tu połączył się harcerski świat
+    chords: |-
+      a G a G
+      a G a G
+      a G a G
+      a G a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeden człowiek chociaż wiele ras
+      Niechaj to nie różni nigdy nas
+      Ramię przy ramieniu ze mną stój
+      Hasło znasz od zawsze Czuwaj, czuj!
+    chords: |-
+      a G a G
+      a G a G
+      a G a G
+      a G a G
+    shift: false
+  - refren: 1

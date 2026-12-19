@@ -1,0 +1,102 @@
+id: o!_po_prostu_badz@maanam
+title: Po prostu bądź
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Maanam
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hIlJrDTv2kI
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:47:29.950"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Po prostu bądź, po prostu bądź i patrz
+    Po prostu bądź, po prostu bądź i patrz
+  chords: |-
+    G h A D A
+    G h A D A
+  shift: true
+parts:
+  - text: |-
+      Kto kocha naprawdę
+      Będzie kochać zawsze
+      Gniew zamieni w kochanie
+      A zdradę w niepamięć
+    chords: |-
+      D B
+      A D
+      D B
+      A D
+    shift: false
+  - text: |-
+      Nie oceniaj mnie
+      Ani dobrze ani źle
+    chords: |-
+      e D A
+      e D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak dziecko unieś mnie wysoko
+      Jak dziecko mnie do łóżka kładź
+    chords: |-
+      D B
+      A D
+    shift: false
+  - text: |-
+      Rano zjedz ze mną śniadanie
+      Rano zjedz ze mną śniadanie
+    chords: |-
+      e D A
+      e D A
+    shift: false
+  - refren: 1
+  - text: |-
+      W zuchwałej chwili pożądania
+      Nadałam tobie takie imię
+      Że znajdę cię na końcu świata
+      I już się z tobą nie rozminę
+    chords: |-
+      G D A
+      G D A
+      G D A D
+      h A
+    shift: false
+  - text: |-
+      Po prostu bądź, po prostu bądź
+      Po prostu bądź, po prostu bądź
+    chords: |-
+      G h A D A
+      G h A D A
+    shift: false
+  - text: |-
+      Kto kocha naprawdę
+      Będzie kochać zawsze
+      Gniew zamieni w kochanie
+      A zdradę w niepamięć
+    chords: |-
+      D B
+      A D
+      D B
+      A D
+    shift: false
+  - refren: 1

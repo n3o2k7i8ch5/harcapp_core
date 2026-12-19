@@ -1,0 +1,97 @@
+id: o!_sanctus
+title: Sanctus
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WQtcPR4fTlo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Święty chleb - chleba łamanie
+    Święta sól - solą witanie
+    Święta cisza, święty śpiew
+    Znojny łomot prawych serc
+
+    Słupy oczu zapatrzonych
+    Bicie powiek zadziwionych
+    Święty ruch i drobne stopy
+    Święta święta święta - ziemia co nas nosi
+  chords: |-
+    C D G
+    C D G
+    C D e
+    C D
+
+    C D G
+    C D G
+    C D e
+    C D
+  shift: true
+parts:
+  - text: |-
+      	Święty święty święty - blask kłujący oczy
+      	Święta święta święta - ziemia co nas nosi
+    chords: |-
+      e h C D
+      e h C e
+    shift: false
+  - text: |-
+      Święty kurz na drodze
+      Święty kij przy nodze
+      Święte krople potu
+      Święty kamień w polu
+      Przysiądź na nim, panie
+      Święty promyk rosy
+      Święte wędrowanie
+    chords: |-
+      e
+      C
+      D
+      e
+      C
+      D
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Słońce i ludny niebieski zwierzyniec
+      Baran, Lew, Skorpion i Ryby sferyczne
+      Droga Mleczna, Obłok Magellana
+      Meteory, Gwiazda Przedporanna
+      Saturn i Saturna dziwów wieniec
+      Trzy pierścienie i księżyców dziewięć
+      Neptun, Pluton, Uran, Mars, Merkury
+      Jowisz
+    chords: |-
+      e C
+      D e
+      e C
+      D
+      e C
+      D e
+      e C
+      D
+    shift: false
+  - refren: 1

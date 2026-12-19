@@ -1,0 +1,73 @@
+id: o!_jego_milosc@tgd
+title: Jego miłość
+hid_titles: []
+text_authors:
+  - TGD
+composers:
+  - TGD
+performers:
+  - TGD
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PgkEZHwqiW0
+add_pers:
+  - person:
+      name: Szymon Landorf
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.landorf@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bóg w łasce swej do nas zniżył się
+    Pozostawił chwałę nieba
+    Jezus wycierpiał każdy trud
+    Żebyś żył i już się nie bał
+  chords: |-
+    e h
+    C G D
+    e h
+    C a
+  shift: true
+parts:
+  - text: |-
+      Jego miłość zakrywa grzech
+      Ona nie pamięta złego
+      Jego krew - największy dar
+      Dla każdego
+
+      Jego imię - potężna moc
+      Jezus drogą, prawdą, życiem
+      Emmanuel, Bóg pośród nas, Odkupiciel
+    chords: |-
+      e h
+      C G D
+      e h
+      C a
+
+      e h
+      C G D
+      e h C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tylko Tobie należy się
+      Tylko Tobie należy się cześć
+      Tylko Tobie będziemy się kłaniać
+      Jezu!
+    chords: |-
+      e
+      h
+      C
+      G D
+    shift: false

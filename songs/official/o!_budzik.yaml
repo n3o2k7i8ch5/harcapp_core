@@ -1,0 +1,74 @@
+id: o!_budzik
+title: Budzik
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Gabriela Sawicka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bibi.sawicka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie zapomnij nakręcić budzika
+    Bo wstajemy tak wcześnie jak ranek
+    Niech Ci każdy sen dziś przypomina
+    Że już jutro ruszamy w nieznane
+  chords: |-
+    e d H7 e
+    e d G e
+    a D G e
+    a H7 e
+  shift: true
+parts:
+  - text: |-
+      Masz już dosyć i miasta i tramwajów i spalin
+      Chciałbyś wyrwać się wyżej schować w dziurze jak kret
+      Więc wzlatujesz marzeniem nad kłopoty i żale
+      W świat, gdzie problem wczorajszy wzbudza śmiech
+    chords: |-
+      e D H7 e
+      e D G a
+      a D G e
+      a H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      A na szlaku wiadomo, nie ma czasu na troski
+      Kiedy plecak uparcie wciąż do ziemi przygniata
+      Ale mimo plecaka i namiotu na grzbiecie
+      Właśnie teraz poczujesz smak lata
+    chords: |-
+      e D H7 e
+      e D G a
+      a D G e
+      a H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      A jeśli z nienacka ktoś Ci stanie na drodze
+      I pomyślisz, że właśnie go szukałeś po świecie
+      Ukryj popłoch we wzroku, wszystko ma dobre strony
+      Nie ma to jak wędrówka w duecie
+    chords: |-
+      e D H7 e
+      e D G a
+      a D G e
+      a H7 e
+    shift: false

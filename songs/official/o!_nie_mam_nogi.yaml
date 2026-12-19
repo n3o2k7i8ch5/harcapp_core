@@ -1,0 +1,99 @@
+id: o!_nie_mam_nogi
+title: Nie mam nogi
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QyCJMc-Essc
+add_pers:
+  - person:
+      name: Piotr Bukowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.bukowski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej, hej, hej, hej, hej, hej
+    Inni mają jeszcze gorzej
+    Hej, hej, hej, hej, hej, hej
+    Inni mają jeszcze gorzej
+  chords: |-
+    C D
+    G
+    C D
+    G
+  shift: true
+parts:
+  - text: |-
+      Nie mam nogi, pożarli ją moi współtowarzysze
+      Jeszcze ich mlaskanie słyszę
+      Wyszliśmy w góry jeszcze za dni ciepłych
+      Dopadła nas zima zaskoczonych
+      Zjedliśmy wszystko co zjeść się dało
+      Nic nie zostało
+      Widoki na przyszłość są raczej nieciekawe
+      Zachciało się nam iść na wyprawę
+    chords: |-
+      a E
+      a
+      E
+      a
+      E
+      a
+      G
+      a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zawieja nie ustąpi, jest wręcz coraz większa
+      Co rusz nasza sytuacja gorsza
+      Tak losować będziemy kto kogo zje
+      Czekając, aż ratunek nadejdzie
+      Los padł na mnie, wtedy się opamiętałem
+      Zaoponowałem
+      Towarzysze napierali, w końcu za wygraną dali
+      Usiedli osowiali
+    chords: |-
+      a E
+      a
+      E
+      a
+      E
+      a
+      E
+      a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Minął dzień i drugi, my krańcowo bezsilni
+      Nie mają siły na mnie być źli
+      W końcu nie wytrzymali i nocy pewnej
+      Doczołgali do mnie się bliżej
+      Wyszła na jaw prawda, którą chciałem ukryć
+      Tej hańby nie da się zmyć
+      Przestałem o nich myśleć, taką naturę mam
+      Po prawdzie swoją nogę zjadłem sam
+    chords: |-
+      a E
+      a
+      E
+      a
+      E
+      a
+      E
+      a G
+    shift: false
+  - refren: 1

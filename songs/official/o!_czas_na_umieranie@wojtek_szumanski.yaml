@@ -1,0 +1,136 @@
+id: o!_czas_na_umieranie@wojtek_szumanski
+title: Czas na umieranie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wojtek Szumański
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nE_fHFQn7HY
+add_pers:
+  - person:
+      name: Igor Solecki
+      rankHarc: ZhrWywiadowca
+      rankInstr: null
+      druzyna: "58. (MDH) Cichociemni ps. Ponury"
+      srodowisko:
+        choragiewSlug: mazowiecka_harcerzy
+        custom: Rosa Venti
+      comment: null
+    email_ref: mrk282665@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: mrk282665@gmail.com
+  contribution_date: "2026-07-31T09:45:45.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Moja śmierć prędko mnie nie oswobodzi
+    Moja śmierć całe życie za mną chodzi
+    W tym powolnym umieraniu monotonnie płyną dni
+    Ciągle lepsze umieranie mi się śni
+  chords: |-
+    F C G
+    F C G
+    F C G a
+    F E a
+  shift: true
+parts:
+  - text: |-
+      To już czas
+      Czas na umieranie
+      Każde z nas
+      Nie wie kiedy się to stanie
+      Szybko lub bardzo powoli
+      Różny mamy styl
+      Umieramy
+      Od pierwszych naszych chwil
+      Czy mi żal?
+      Szczerze mnie to nie obchodzi
+      Będę trwał
+      Co innego mogę zrobić?
+      Bycie żywym to choroba która nie wyznacza dat
+      Masz przed sobą dzień albo sto lat
+    chords: |-
+      a
+      D E
+      a
+      D E
+      D
+      a
+      D
+      E a
+      a
+      D E
+      a
+      D E
+      D a
+      D E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy to już?
+      To normalnie czuć się dziwnie
+      Jestem zdrów
+      Albo może wprost przeciwnie
+      Całe ciało obolałe
+      Trochę martwi trochę nie
+      Może samo przejdzie mi kto wie?
+      A gdy los
+      Spotkam przy ostatnim kroku
+      Powiem wprost
+      Z błyskiem gorzkiej łezki w oku
+      Choć nie miałem znów tam wiele
+      Nie to że nie miałem nic
+      Ostatecznie sześć na dziesięć było żyć
+      Ostatecznie sześć na dziesięć było żyć
+    chords: |-
+      a
+      D E
+      a
+      D E
+      D
+      a
+      D
+      E a
+      a
+      D E
+      a
+      D E
+      D a
+      D E a
+      D E a
+    shift: false
+  - text: ""
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Chociaż każdy wdech i wydech
+      Nie-istotny jest dla świata
+      Chcę umierać bezboleśnie
+      W dobrym zdrowiu długie lata
+      Jeśli chcesz być wiecznie młody
+      Czeka cię rozczarowanie
+      Umieranie to jest życie
+      Życie to jest umieranie
+    chords: |-
+      D
+      a
+      D
+      E
+      D
+      a
+      D
+      E
+    shift: false
+  - refren: 1

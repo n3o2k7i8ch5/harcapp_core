@@ -1,0 +1,114 @@
+id: o!_jest_super
+title: Jest super
+hid_titles: []
+text_authors:
+  - T.Love
+composers: []
+performers:
+  - Zygmunt (Muniek) Staszczyk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kfH1hxvAN30
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jest super, jest super
+    Więc o co Ci chodzi?
+    Jest super, jest super
+    Więc o co Ci chodzi?
+
+    Więc o co Ci chodzi?
+    Jest super, jest super
+    Więc o co Ci chodzi?
+    Jest super
+  chords: |-
+    e C
+    a D
+    e C
+    a D
+
+    e C
+    a D
+    e C
+    a D
+  shift: true
+parts:
+  - text: |-
+      E mol, C dur, A mol, D dur
+      E mol, C dur, A mol, D dur
+
+      E mol, C dur, A mol, D dur
+      E mol, C dur, A mol, D dur
+    chords: |-
+      e C a D
+      e C a D
+
+      e C a D
+      e C a D
+    shift: false
+  - text: |-
+      Popatrz na wspaniałe autostrady
+      Na drogi, na których nie znajdziesz wybojów
+
+      Rosną nowe bloki i nie ma wypadków
+      W czystych szpitalach ludzie umierają rzadko
+    chords: |-
+      e C a D
+      e C a D
+
+      e C a D
+      e C a D
+    shift: false
+  - text: |-
+      Mamy ekstra rząd i super prezydenta
+      Ci wszyscy ludzie to wspaniali fachowcy
+
+      Ufam im i wiem, że wybrałem swoją przyszłość
+      Za rękę poprowadzą mnie do Europy
+    chords: |-
+      e C a D
+      e C a D
+
+      e C a D
+      e C a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Mamy tolerancję wobec innych upodobań
+      Kościół zaciekle broni najbiedniejszych
+
+      Bogaci są fajni i w miarę uczciwi
+      Policja surowo karze złych przestępców
+    chords: |-
+      e C a D
+      e C a D
+
+      e C a D
+      e C a D
+    shift: false
+  - text: |-
+      E mol, C dur, A mol, D dur
+      E mol, C dur, A mol, D dur
+    chords: |-
+      e C a D
+      e C a D
+    shift: false
+  - refren: 1

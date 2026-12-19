@@ -1,0 +1,135 @@
+id: o!_biale_golebie@stare_dobre_malzenstwo
+title: Białe gołębie
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PsZXIru-BV4
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      La la laj la la laj laj
+      La la la la la laj
+      La la laj la la laj laj
+      La la la la la laj
+    chords: |-
+      a e
+      D H7
+      a e
+      D H7 e
+    shift: true
+  - text: |-
+      Przyjeżdżasz jeszcze czasem
+      Bilet masz zniżkowy
+      I siadasz w końcu stołu
+      Do naszej zwykłej rozmowy
+    chords: |-
+      e D
+      H7 C
+      a H7
+      C D e
+    shift: false
+  - text: |-
+      Herbatę jak dawniej słodzisz
+      I pijesz raczej słabszą
+      Próbujesz coś powiedzieć
+      Lecz nie wiesz jak zacząć
+    chords: |-
+      e D
+      H7 C
+      a H7
+      C D e
+    shift: false
+  - text: |-
+      Papierosa znowu zapalam
+      Ty gasisz go smutnym wzrokiem
+      Dla ciebie zawsze będę
+      Małym niemądrym chłopcem
+    chords: |-
+      e D
+      H7 C
+      a H7
+      C D e
+    shift: false
+  - text: |-
+      A tu już wnuki moje dzieci
+      Proszą by opowiadać o tobie
+      Niebo z tobą ściągam im na ziemię
+      Lecz i tak nie wszystko opowiem
+    chords: |-
+      a e
+      D H7
+      a e
+      D H7 e
+    shift: true
+  - text: |-
+      A tu już wnuki moje dzieci
+      Proszą by opowiadać o tobie
+      Niebo z tobą ściągam im na ziemię
+      Lecz i tak nie wszystko opowiem
+    chords: |-
+      a e
+      D H7
+      a e
+      D H7 e
+    shift: true
+  - text: |-
+      Przyjeżdżaj więc jeszcze czasem
+      Niech będzie Bóg wyrozumiały
+      Przecież nie możesz tak na zawsze
+      Samych nas tutaj zostawić
+    chords: |-
+      e D
+      H7 C
+      a H7
+      C D e
+    shift: false
+  - text: |-
+      A pod wieczór niech białe gołębie
+      Przyfruną z drabiną strażacką
+      I niech prowadzą cię za ręce
+      Nad Kraków i wieżę Mariacką
+    chords: |-
+      a e
+      D H7
+      a e
+      D H7 e
+    shift: true
+  - text: |-
+      A pod wieczór niech białe gołębie
+      Przyfruną z drabiną strażacką
+      I niech prowadzą cię za ręce
+      Nad Kraków i wieżę Mariacką
+    chords: |-
+      a e
+      D H7
+      a e
+      D H7 e
+    shift: true
+  - text: |-
+      La la laj la la laj laj
+      La la la la la laj
+      La la laj la la laj laj
+      La la la la la laj
+    chords: |-
+      a e
+      D H7
+      a e
+      D H7 e
+    shift: true

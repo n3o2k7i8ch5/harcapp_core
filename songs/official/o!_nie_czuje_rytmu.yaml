@@ -1,0 +1,142 @@
+id: o!_nie_czuje_rytmu
+title: Nie czuję rytmu
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4Dv0SQly5rE"
+add_pers:
+  - email_ref: michalski.jakub@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo już nie czuję rytmu
+    Już nie czuję rytmu
+    Nie czuję rytmu
+    Nie czuję rytmu
+  chords: |-
+    E
+    G
+    A
+    E
+  shift: true
+parts:
+  - text: |-
+      Niby stracił Pan poczucie rytmu
+      A ja jednak inne zdanie mam
+      Stempel bum, książka tuff i już mamy niezły groove
+      Więc poczucie rytmu nadal pan ma
+    chords: |-
+      E
+      G
+      A
+      E
+    shift: false
+  - text: |-
+      Bladego pojęcia nie mam, o czym mówicie
+      Poczucie rytmu mam jak ten blat
+      Spotkało mnie w życiu nieszczęście
+      Nie chcę by usłyszał znów o mnie świat
+    chords: |-
+      E
+      G
+      A
+      E
+    shift: false
+  - text: |-
+      Całkiem miły mam tutaj etacik
+      I mogę czytać ile chcę
+      W koło same babcie, dywan stary i regały
+      To bibliotekarza życie jest!
+    chords: |-
+      A
+      E
+      A
+      B
+    shift: false
+  - refren: 1
+  - text: |-
+      Żartuje Pan, tak? To to jakiś żart?
+      Czy nie widzi pan, co tu dzieje się?
+      Odjazdowy bit wszystkich porywa w mig
+      Pana to zasługa w tym jest
+    chords: |-
+      E
+      G
+      A
+      E
+    shift: false
+  - text: |-
+      Wydaje mi się, że nie słuchałeś
+      Powtórzyć muszę jeszcze raz
+      Nie umiem grać i nie ma co się śmiać
+      Powtarzam wam, tracicie czas
+    chords: |-
+      E
+      G
+      A
+      E
+    shift: false
+  - text: |-
+      Nie chcę bluzek z moim zdjęciem
+      Na sam widok ich już mnie mdli
+      Choćby wzywał mnie tłum, to zostanę tu
+      Bo gwiazdą rocka nie chcę już być
+    chords: |-
+      A
+      E
+      A
+      B
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo nie czuję rytmu (Dla mnie właśnie to rytm)
+      Już nie czuję rytmu (Oni też czują rytm)
+      Nie czuję rytmu (Ale zapodajesz tak funkowy bicior)
+      Nie czuję rytmu
+    chords: |-
+      E
+      G
+      A
+      E
+    shift: false
+  - text: |-
+      Bo nie czuję rytmu (Ale czujesz bit)
+      Już nie czuję rytmu (Zobacz wszyscy łapią go w mig)
+      Nie czuję rytmu (Już pora porwać rockiem)
+      Nowe pokolenie (Nowe pokolenie)
+      Porwać rockiem nowe pokolenie
+      Bo już nie czuję rytmu
+      (Ach idź już może po ten zespół)
+    chords: |-
+      E
+      G
+      A
+      B
+      B
+      G E
+    shift: false
+  - text: |-
+      Grać znów umiem!
+      Grać znów umiem!
+      Grać znów umiem!
+      Grać znów umiem!
+      Hej! Znów czuję rytm!
+    chords: |-
+      B A
+      B A
+      B A
+      B A
+      E
+    shift: false

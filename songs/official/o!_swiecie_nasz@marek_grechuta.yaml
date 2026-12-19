@@ -1,0 +1,158 @@
+id: o!_swiecie_nasz@marek_grechuta
+title: Świecie nasz
+hid_titles: []
+text_authors:
+  - Marek Grechuta
+composers:
+  - Jan Kanty Pawluśkiewicz
+performers:
+  - Marek Grechuta
+release_date: "1971-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: fhw117j7LLg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pytać zawsze - dokąd, dokąd?
+      Gdzie jest prawda, ziemi sól
+      Pytać zawsze - jak zagubić
+      Smutek wszelki, płacz i ból
+      Chwytać myśli nagłe, jasne
+      Szukać tam, gdzie światła biel
+      W Twoich oczach dwa ogniki
+      Już zwiastują, znaczą cel
+      W Twoich oczach dwa ogniki
+      Już zwiastują, znaczą cel
+    chords: |-
+      a G
+      F e
+      a G
+      F e
+      a G
+      C G
+      a G
+      F e
+      a G
+      F e
+    shift: false
+  - text: |-
+      Świecie nasz, świecie nasz
+      Chcę być z Tobą w zmowie
+      Z blaskiem twym, siłą twą
+      Co mi dasz - odpowiedz!
+      Świecie nasz - daj nam
+      Daj nam wreszcie zgodę
+      Spokój daj - zgubę weź
+      Zabierz ją, odprowadź
+      Szukaj dróg, gdzie jasny dźwięk
+      Wśród ogni złych, co budzą lęk
+      Nie prowadź nas, powstrzymaj nas
+      Powstrzymaj nas w pogoni
+    chords: |-
+      h a
+      a e
+      G
+      G H4 H
+      h a
+      a e
+      G
+      G H4 H
+      h a
+      a e
+      G
+      G H4 H
+    shift: false
+  - text: |-
+      Świecie nasz - daj nam
+      Wiele jasnych dni!
+      Świecie nasz - daj nam
+      W jasnym dniu oczekiwanie!
+      Świecie nasz - daj
+      Ugasić ogień zły!
+      Świecie nasz - daj nam
+      Radość, której tak szukamy!
+      Świecie nasz - daj nam
+      Płomień, stal i dźwięk!
+      Świecie nasz - daj
+      Otworzyć wszystkie ciężkie bramy!
+      Świecie nasz - daj
+      Pokonać każdy lęk!
+      Świecie nasz - daj nam
+      Radość blasku i odmiany!
+      Świecie nasz - daj nam
+      Cień wysokich traw!
+      Świecie nasz - daj
+      Zagubić się wśród drzew poszumu!
+      Świecie nasz - daj nam
+      Ciszy czarny staw!
+      Świecie nasz - daj nam
+      Siłę krzyku, śpiewu, tłumu!
+      Świecie nasz - daj nam
+      Wiele jasnych dni!
+      Świecie nasz - daj nam
+      W jasnym dniu oczekiwanie!
+      Świecie nasz - daj
+      Ugasić ogień zły!
+      Świecie nasz
+    chords: |-
+      G D
+      e
+      h G
+      A7 D
+      G D
+      e
+      h G
+      A7 D
+      G D
+      e
+      h G
+      A7 D
+      G D
+      e
+      h G
+      A7 D
+      G D
+      e
+      h G
+      A7 D
+      G D
+      e
+      h G
+      A7 D
+      G D
+      e
+      h G
+      A7 D
+      G D
+      e
+      h G A7 D
+    shift: false
+  - text: |-
+      Świecie nasz, świecie nasz
+      Chcę być z Tobą w zmowie
+      Z blaskiem twym, siłą twą
+      Co mi dasz - odpowiedz!
+    chords: |-
+      h a
+      a e
+      G
+      G H4 H
+    shift: false

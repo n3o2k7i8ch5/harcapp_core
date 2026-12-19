@@ -1,0 +1,127 @@
+id: o!_feel_so_near@dougie_mclean
+title: Feel so near
+hid_titles: []
+text_authors:
+  - Dougie McLean
+composers:
+  - Dougie McLean
+performers:
+  - Dougie McLean
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bfAkg2NVu0s
+add_pers:
+  - person:
+      name: Agata Mońko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: agatamonko123@gmail.com
+    user_key_ref: null
+  - person:
+      name: Agata Mońko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: czainak@o2.pl
+    user_key_ref: null
+contributor_data:
+  email: czainak@o2.pl
+  contribution_date: "2026-07-27T21:44:54.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I feel so near to the howling of the winds
+    I feel so near to the crashing of the waves
+    I feel so near to the flowers in the fields
+    I feel so near
+  chords: |-
+    C F
+    C F
+    C a G F
+    C
+    F C F C
+  shift: true
+parts:
+  - text: |-
+
+      You'll find me sitting at this table
+      With my friend Fin and my friend John
+      My friend Murdaney tells us stories
+      Of things long gone, long gone
+
+      And we may take a glass together
+      The whisky makes it all so clear
+      It fires our dulled imaginations
+      And I feel so near, so near
+    chords: |-
+      C F C F
+      C F G
+      C F G
+      a e F
+      C G
+
+      C F G
+      C F G
+      a e F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      The old man looks out to the islands
+      He says this place is endless thin
+      There's no real distance here to mention
+      We might all fall in, all fall in
+
+      No distance to the spirits of the living
+      No distance to the spirits of the dead
+      And as he turned his eyes were shining
+      And he proudly said, proudly said
+    chords: |-
+      C F G
+      C F G
+      a e F
+      C G
+
+      C F G
+      C F G
+      a e F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      So we build our tower constructions
+      There to mark our place in time
+      We justify our great destructions
+      As on we climb, on we climb
+
+      Now the journey doesn't seem to matter
+      The destination's faded out
+      And gathering out along the headland
+      I hear the children shout, children shout
+    chords: |-
+      C F G
+      C F G
+      a e F
+      C G
+
+      C F G
+      C F G
+      a e F
+      C G
+    shift: false

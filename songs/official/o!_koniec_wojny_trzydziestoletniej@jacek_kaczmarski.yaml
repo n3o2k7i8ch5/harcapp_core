@@ -1,0 +1,156 @@
+id: o!_koniec_wojny_trzydziestoletniej@jacek_kaczmarski
+title: Koniec Wojny Trzydziestoletniej
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: "1991-12-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GEUIkQif-TY
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wydzieraliśmy oczy palcami Tak jest!
+      Przegryzaliśmy gardła zębami Tak jest!
+      Przez trzydzieści lat bez wytchnienia
+      Zabijaliśmy w sobie sumienia! Tak jest!
+    chords: |-
+      H e
+      H e
+      e
+      H e
+    shift: false
+  - text: |-
+      Zdobywaliśmy twierdze i miasta! Tak jest!
+      Wyżywaliśmy się na niewiastach! Tak jest!
+      Niemowlęta na halabardach
+      Poznały, co gniew i pogarda!
+      W wypełnionych ciałami okopach
+      Tak rodziła się Europa! Tak jest!
+    chords: |-
+      H e
+      H e
+      a
+      H
+      a
+      H e
+    shift: false
+  - text: |-
+      Stratowaną dziedziną Bawarów
+      Oddział wlecze się osobliwy
+      Maruderzy spod wszelkich sztandarów
+      Jeden bliźni drugiemu, bo żywy
+      Przy ognisku katolik z kalwinem
+      Z mrocznym gnostykiem i ateistą
+      Na plebanii zdobytym winem
+      Z zawodowym dzielą się sadystą
+    chords: |-
+      e
+      e a e
+      e H e
+      d a a6 H7
+      e
+      e a e
+      e H e
+      a d E4
+      E E7
+    shift: false
+  - text: |-
+      Pordzewiały im szczątki pancerzy
+      Dawne rany ropieją aż miło
+
+      Długo w noc się kłócą kto w co wierzy
+      I o co w tym wszystkim chodziło
+    chords: |-
+      a d6 a
+      a D G4 G
+      H7
+      e H e
+      d E4 E
+      a a6 H7
+    shift: false
+  - text: |-
+      O msze, o odpusty, o świętych! Tak jest!
+      O nadania! O sakramenty! Tak jest!
+      O szalbierstwa i nadużycia!
+      O wieczny spór o sens życia! Tak jest!
+    chords: |-
+      H e
+      H e
+      e
+      H e
+    shift: false
+  - text: |-
+      Jakiś mnich, zwisając z gałęzi
+      Patrzy na nich z wyrzutem i rzęzi
+    chords: |-
+      F7+ e7
+      F7+ H4 H7
+    shift: false
+  - text: |-
+      Zaprzestańcie wzajemnych podbojów
+      Korzystajcie z dobrodziejstw pokoju
+      Pochowajcie urazy i zwłoki
+      I dojrzyjcie do nowej epoki
+    chords: |-
+      e a6 e
+      e a e
+      D e
+      e a6 H4 H7
+    shift: false
+  - text: |-
+      Wydzieraliśmy oczy palcami Tak jest!
+      Przegryzaliśmy gardła zębami Tak jest!
+      Przez trzydzieści lat bez wytchnienia
+      Zabijaliśmy w sobie sumienia! Tak jest!
+    chords: |-
+      H e
+      H e
+      e
+      H e
+    shift: false
+  - text: |-
+      Teraz, gdy stygną stosy ofiarne
+      Chcesz, by to wszystko poszło na marne?
+    chords: |-
+      a
+      H
+      a h e
+    shift: false
+  - text: Tak jest
+    chords: ""
+    shift: false

@@ -1,0 +1,65 @@
+id: o!_hiszpania
+title: Hiszpania
+hid_titles: []
+text_authors:
+  - pwd. Patryk Olech HO
+composers:
+  - pwd. Patryk Olech HO
+performers: []
+release_date: "2021-07-10T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Patryk Olech
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: patryk.olech@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Pozdrowienia z gorącej Hiszpanii
+    Tyle wspomnień i marzeń latami
+    Nikt tu nie śpi całymi nocami
+  chords: |-
+    e G
+    e G
+    e G
+  shift: true
+parts:
+  - text: |-
+      Tyle wspomnień radosnych latami
+      Nie narzekasz na ich brak
+      A gdy przyjdzie ta magiczna pora
+      Powspominać możesz tak
+    chords: |-
+      C7 G D
+      C7 G D
+      C7 G D
+      C7 G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Żeby noc była jak ta moc
+      Połączonych razem gwiazd
+      I gdy siedzisz przy ognisku
+      Podśpiewywać możesz tak
+    chords: |-
+      C7 G D
+      C7 G D
+      C7 G D
+      C7 G D
+    shift: false
+  - refren: 2

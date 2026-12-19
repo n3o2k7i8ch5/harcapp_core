@@ -1,0 +1,103 @@
+id: o!_maciek_ja_tylko_zartowalem@kazik
+title: Maciek Ja Tylko Żartowałem
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kazik
+release_date: "1997-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "31ofD9KgBVI"
+add_pers:
+  - email_ref: zuzanna.relkowska@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Maciek ja tylko żartowałem
+    Maciek ja tylko żartowałem
+    Maciek ja tylko żartowałem
+    Maciek ja tylko żartowałem
+  chords: |-
+    D A
+    h fis
+    G fis
+    E A
+  shift: true
+parts:
+  - text: |-
+      Maciek, ja tylko żartowałem
+      Gdy tobie z sobą iść kazałem
+      Tam nie było żadnych pieniędzy
+      Była nędza, nic więcej
+    chords: |-
+      D A
+      h fis
+      G fis
+      E A
+    shift: false
+  - text: |-
+      Tyle razy o tym myślałem
+      Maciek, ja tylko żartowałem
+      Nie, nie, nie zwariowałem
+      Ani tym bardziej nie oszalałem
+    chords: |-
+      D A
+      h fis
+      G fis
+      E A
+    shift: false
+  - refren: 2
+  - text: |-
+      Maciek, ja tylko żartowałem
+      Nigdy ciebie nie kochałem
+      Kochałem setki innych facetów
+      Z tobą to jednak nie to
+    chords: |-
+      D A
+      h fis
+      G fis
+      E A
+    shift: false
+  - text: |-
+      Kręci się Ziemia wokół Słońca
+      Dostać można szału z gorąca
+      Maciek, ja tylko żartowałem
+      Nigdy z nikim jeszcze nie spałem
+    chords: |-
+      D A
+      h fis
+      G fis
+      E A
+    shift: false
+  - refren: 2
+  - text: |-
+      Maciek, ja tylko żartowałem
+      Gdy o tym opowiadałem
+      To wszystko nie ma sensu
+      Nie ma sensu kupować kredensu
+    chords: |-
+      D A
+      h fis
+      G fis
+      E A
+    shift: false
+  - text: |-
+      Ciągle słucham głosu twojego
+      Mają cię za mojego narzeczonego
+      Maciek, ja jeno żartowałem
+      Gdy tobie z sobą iść kazałem
+    chords: |-
+      D A
+      h fis
+      G fis
+      E A
+    shift: false
+  - refren: 2

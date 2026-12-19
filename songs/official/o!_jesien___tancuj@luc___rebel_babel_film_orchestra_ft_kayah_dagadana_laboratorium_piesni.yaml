@@ -1,0 +1,113 @@
+id: o!_jesien___tancuj@luc_&_rebel_babel_film_orchestra_ft_kayah_dagadana_laboratorium_piesni
+title: Jesień - Tańcuj
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - L.U.C. & Rebel Babel Film Orchestra ft. Kayah, Dagadana, Laboratorium Pieśni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: V8zSxz7Ie9c
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Weselne nowiny lecą już hen w świat
+    Tańcuj i szalej jak dziki jesienny wiatr
+    Za miłość, raz i dwa, za miłości kwiat
+    Za miłość wypij, brat, za miłość do dna
+
+    Hej, tańcuj z nami tu, podłoga na wióry
+    Hej, tańcuj z nami tu nogami do góry
+    Biegajże za mną, a ja dam ci słodki miód
+    Za biodra chwytaj mnie i całuj tak jak z nut
+
+    Weselne nowiny lecą już hen w świat
+    Tańcuj i szalej jak dziki jesienny wiatr
+    Za miłość, raz i dwa, za miłości kwiat
+    Za miłość wypij, brat, za miłość do dna
+
+    Hej, tańcuj z nami tu, podłoga na wióry
+    Hej, tańcuj z nami tu nogami do góry
+    Biegajże za mną, a ja dam ci słodki miód
+    Za biodra chwytaj mnie i całuj tak jak z nut
+  chords: |-
+    d g d
+    d g d
+    D g d
+    d g d
+
+    d g d
+    d g d
+    D g d
+    d g d
+
+    d g d
+    d g d
+    D g d
+    d g d
+
+    d g d
+    d g d
+    D g d
+    d g d
+  shift: true
+parts:
+  - text: |-
+      Wychodź, druheńko, wyjdź, na wesele czas
+      Będą tam grały nam skrzypice, bęben, bas
+      A kto się nie naje, a kto nie napije
+      Tego we dwa kije, na tego pomyje
+    chords: |-
+      d g d
+      d g d
+      D g d
+      d g d
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy dzień dopala się i przygasa w mrok
+      Kiedy przyjdzie ciemna noc, goście, goście w dom
+      Grajcie, grajcie, muzykanty, nam siarczysty rytm
+      Już ci kulosy do tańców, tańca aż po świt
+
+      Nie płacz, matko, nie płacz ja sobie radę dam
+      Byłaś mi jak anioł stróż, teraz jego mam
+      Kielichami w kielichy, hołopce w podłogę
+      Już ci dudni izba, chór, noga o nogę
+
+      Wszystkim bije ten sam rytm, nie stój ino rusz
+      Rwą się nogi, znowu łyk i wir samotnych dusz
+      Tańcuj, niech wiruje świat, zapomnij to co złe
+      Radujmy się teraz, Panie dzięki za ten dzień
+    chords: |-
+      d
+      d g A
+      d G A
+      d G A
+
+      d
+      d g A
+      d G A
+      d g d
+
+      d
+      d g A
+      d G A
+      d
+    shift: false
+  - refren: 1

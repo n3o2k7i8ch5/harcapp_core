@@ -1,0 +1,68 @@
+id: o!_knockin_on_heavens_door@guns_n_roses
+title: Knockin' On Heaven's Door
+hid_titles: []
+text_authors:
+  - Bob Dylan
+composers:
+  - Bob Dylan
+performers:
+  - Guns N' Roses
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: f8OHybVhQwc
+add_pers:
+  - person:
+      name: Sebastian Sobolewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: sebastian.sobolewski05@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Knock-knock-knockin' on heaven's door
+    Knock-knock-knockin' on heaven's door
+    Knock-knock-knockin' on heaven's door
+    Knock-knock-knockin' on heaven's door
+  chords: |-
+    G D a
+    G D C
+    G D a
+    G D C
+  shift: true
+parts:
+  - text: |-
+      Mama take this badge off of me
+      I can't use it anymore
+      It's getting dark, too dark to see
+      I feel I'm knockin' on heaven's door
+    chords: |-
+      G D a
+      G D C
+      G D a
+      G D C
+    shift: false
+  - refren: 1
+  - text: |-
+      Mama put my guns in the ground
+      I can't shoot them anymore
+      That long black cloud is comin' down
+      I feel I'm knockin' on heaven's door
+    chords: |-
+      G D a
+      G D C
+      G D a
+      G D C
+    shift: false
+  - refren: 1

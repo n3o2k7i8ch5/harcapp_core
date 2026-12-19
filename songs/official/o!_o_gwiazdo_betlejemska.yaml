@@ -1,0 +1,97 @@
+id: o!_o_gwiazdo_betlejemska
+title: O Gwiazdo Betlejemska
+hid_titles: []
+text_authors:
+  - ks. Zygmunt Odelgiewicz
+  - Alojzy Orszulok
+composers:
+  - ks. Zygmunt Odelgiewicz
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-6oiuzMX04Q"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      O, Gwiazdo Betlejemska
+      Zaświeć na niebie mym
+      Tak szukam cię wśród nocy
+      Tęsknię za światłem twym
+    chords: |-
+      C G C e
+      d G C
+      C G C e
+      d G C
+    shift: false
+  - text: |-
+      Zaprowadź do stajenki
+      Leży tam Boży syn
+      Bóg człowiek z Panny Świętej
+      Dany na odkup win
+    chords: |-
+      a E
+      a E
+      d G C e
+      F G C
+    shift: true
+  - text: |-
+      O nie masz Go już w szopce
+      Nie masz Go w żłóbku tam
+      Więc gdzie pójdziemy Chryste
+      Gdzie się ukryłeś nam?
+    chords: |-
+      C G C e
+      d G C
+      C G C e
+      d G C
+    shift: false
+  - text: |-
+      Pójdziemy przed ołtarze
+      Wzniecić miłości żar
+      I hołd Ci niski oddać
+      To jest nasz wszystek dar
+    chords: |-
+      a E
+      a E
+      d G C e
+      F G C
+    shift: true
+  - text: |-
+      Ja nie wiem o mój Panie
+      Któryś miał w żłobie tron
+      Czy dusza moja biedna
+      Milsza Ci jest niż on
+    chords: |-
+      C G C e
+      d G C
+      C G C e
+      d G C
+    shift: false
+  - text: |-
+      Ulituj się nade mną
+      Błagać Cię kornie śmiem
+      Gdyś stajnią nie pogardził
+      Nie gardź i sercem mym
+    chords: |-
+      a E
+      a E
+      d G C e
+      F G C
+    shift: true

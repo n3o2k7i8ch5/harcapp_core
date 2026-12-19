@@ -1,0 +1,102 @@
+id: o!_linoskoczek
+title: Linoskoczek
+hid_titles: []
+text_authors:
+  - Leszek Aleksander Moczulski
+composers:
+  - Jan Kanty Pawluśkiewicz
+performers:
+  - Anawa
+  - Andrzej Zaucha
+release_date: "1973-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: HrazWpivOb4
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak jak po fali
+    Tak jak po linie
+    Jak nad przepaścią idziesz drogą
+    Tak jak po fali
+    Tak jak po linie
+  chords: |-
+    C G
+    F C
+    C d F G
+    C G
+    F C
+  shift: true
+parts:
+  - text: |-
+      Niepewnie idziesz pochylony
+      Drogą co nigdzie nie prowadzi
+    chords: |-
+      C F C
+      C d F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie widzisz ziemi pod stopami
+      W powietrzu lekko zawieszony
+      Skupiony nad swym każdym ruchem
+      W niepewny obraz zapatrzony
+      Ostrożnie idziesz w dal bez celu
+      Ostrożnie swym tanecznym krokiem
+    chords: |-
+      C d F G
+      C d F G
+      C G F C G
+      C d F G
+      C G F C G
+      C d F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak łatwo serce wpada w gniew
+      Jak łatwo gniew przechodzi w żart
+      Jak łatwo widzisz w życiu cel
+      Jak łatwo stwierdzasz jego brak
+    chords: |-
+      C F C
+      C F C
+      C F C
+      d C G
+    shift: false
+  - text: |-
+      Jak linoskoczek
+      Zręcznie idziesz poprzez świat
+      Jak linoskoczek
+      Zawsze swym cyrkowym krokiem
+      Jak linoskoczek
+      Jak na linie zawieszonej
+      Jak linoskoczek
+      Zręcznie idziesz poprzez świat
+    chords: |-
+      C G
+      F G
+      C G
+      F G
+      C G
+      F G
+      C G
+      F G
+    shift: false
+  - refren: 2

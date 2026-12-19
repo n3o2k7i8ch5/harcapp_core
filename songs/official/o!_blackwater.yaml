@@ -1,0 +1,89 @@
+id: o!_blackwater
+title: Blackwater
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pQrAhGtst-0
+add_pers:
+  - person:
+      name: Arik S
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zerodekukill@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej ciągnij sieci hej
+    I siłę konia w rękach miej
+    Pokaż żeś whisky wart
+    Hej ciągnij Matt
+  chords: |-
+    D h
+    G A
+    D h
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Nad Blackwater dom mój stał
+      Nad tą rzeką pełnej skał
+      Kiedy miałem 10 lat
+      Powiedział ojciec mi Popłyniesz ze mną Matt
+    chords: |-
+      D A G D
+      D A G A D
+      D A h G
+      D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ciemno było, prawie noc
+      Owinięty w stary koc
+      Pchałem z ojcem naszą łódź
+      Jak wtedy bałem się, wiedział jedynie Bóg
+    chords: |-
+      D A G D
+      D A G A D
+      D A h G
+      D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Od tej pory każdy świt
+      Każdy dzień był dniem dla ryb
+      Sieci cięły ręce mi
+      Ja miałem 10 lat, a z oczu ciekły łzy
+    chords: |-
+      D A G D
+      D A G A D
+      D A h G
+      D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nad Blackwater minął czas
+      Nie zobaczysz w rzece gwiazd
+      Syn mój ma dwanaście lat
+      Nie tyra tak jak jay cóż zmienił się świat
+    chords: |-
+      D A G D
+      D A G A D
+      D A h G
+      D A D
+    shift: false
+  - refren: 1

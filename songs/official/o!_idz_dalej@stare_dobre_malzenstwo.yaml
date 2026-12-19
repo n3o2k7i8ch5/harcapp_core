@@ -1,0 +1,74 @@
+id: o!_idz_dalej@stare_dobre_malzenstwo
+title: Idź dalej
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: q5D69S5QkE0
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Czy wszystko już dla mnie stracone, skończone?
+      Wróżbiarzu, co czytasz z obłoków jak z ksiąg
+      Spójrz i przeczytaj, co pisze tam o mnie
+      Weź przebij, weź odsłoń mi nieco ten gąszcz!
+    chords: |-
+      h G
+      D A
+      D G D A
+      G A D
+    shift: true
+  - text: |-
+      Prawdziwy to gąszcz, kłębi gęściej się wciąż
+      Niewiele tam widzi proroczy mój wzrok
+      Krzyżują się drogi i gmatwa się czas
+      Co było i co jest, i co stanie się
+
+      Straszliwy to gąszcz, kłębi gęściej się wciąż
+      Kurzawa szaleje, dzień zbłądził i noc
+      Gdzieś gna tabun koni i pali się las
+      I dym się unosi, wciąż więcej go jest
+    chords: |-
+      h fis
+      G D A A7
+      h fis
+      G A D A A7
+
+      h fis
+      G D A A7
+      h fis
+      G A D A A7
+    shift: false
+  - text: |-
+      Nie widzę już nic, nic a nic, biało mi
+      Idź dalej niezłomnie, a mnie zostaw sny
+      Nic nie jest stracone, skończone też nie
+      Gdy droga przed tobą, a sam jesteś w tle
+    chords: |-
+      h G
+      D A
+      D G D A
+      G A D
+    shift: true

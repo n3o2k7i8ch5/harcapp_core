@@ -1,0 +1,91 @@
+id: o!_kilka_bledow_popelnionych_przez_dobrych_rodzicow
+title: Kilka błędów popełnionych przez dobrych rodziców
+hid_titles: []
+text_authors:
+  - Myslovitz
+composers:
+  - Myslovitz
+performers:
+  - Myslovitz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GDateYpl6Qs
+add_pers:
+  - person:
+      name: Norbert Sowa
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: norbert.sowa2010@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Co mam zrobić, co teraz zrobić, powiedz mi
+    Co mam zrobić dziś
+    Powiedz jak, co mam zrobić
+    Spróbuj naprawić chociaż coś
+    Chociaż teraz pomóż mi
+  chords: |-
+    D G a E
+    D G a
+    D G
+    a E
+    D G a
+  shift: true
+parts:
+  - text: |-
+
+      Jestem przez was przytłoczony, genetycznie obciążony
+      Czuję wielką słabość w sobie, dla nich jestem nikt
+      Czuję się jak ktoś przegrany, w tłumie ludzi niewidzialny
+      Chyba jestem niepotrzebny, jest mnie coraz mniej
+    chords: |-
+      h B
+      h B D G
+      h B D G
+      h B D G
+      h B D G
+    shift: false
+  - text: |-
+      Zawsze sobie golę głowę
+      Nie kupuję tylko biorę
+      Nie potrafię robić nic, tylko rzeczy złe
+      Nienawidzę bycia miłym
+      Bo uwielbiam budzić niechęć
+      Tak zostałem wychowany, a w zasadzie nie
+    chords: |-
+      h B
+      D G
+      h B D G
+      h B
+      D G
+      h B D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Przecież szedłem za przykładem jaki
+      Zawsze mi dawałeś
+      Tym jedynym i najlepszym - teraz wiem, że nie
+      Chciałbym stać się tak jak oni
+      - wszyscy młodzi, piękni, zdolni
+      Chociaż raz chciałbym spróbować -
+      Chyba nie da się
+    chords: |-
+      h B
+      D G
+      h B D G
+      h B
+      D G
+      h B
+      D G
+    shift: false
+  - refren: 1

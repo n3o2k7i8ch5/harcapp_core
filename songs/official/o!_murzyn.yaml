@@ -1,0 +1,122 @@
+id: o!_murzyn
+title: Murzyn
+hid_titles: []
+text_authors:
+  - Jan Brzechwa
+composers: []
+performers:
+  - Kinga Preis
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VHvTBERuk3w
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej! Łaki lu daj na, moloko, hawanana
+    Łaki lu di, Łaki lu daj na, mula mula nuela
+    Hej! Łaki lu daj na, moloko, hawanana
+    Łaki lu di, Łaki lu daj na, mula mula nuela
+  chords: |-
+    C G D e
+    C G D G
+    C G D e
+    C G D G
+  shift: true
+parts:
+  - text: |-
+      W Głownie na rynku stał czarny Murzyn
+      W czerwonym fraku, w cylindrze dużym
+      A miał do tego żółtą krawatkę
+      I pantalony obcisłe, w kratkę
+    chords: |-
+      e H
+      H e
+      e C
+      G D G
+    shift: false
+  - text: |-
+      Nikt takich czarnych nie widział tu lic
+      Szli tedy ludzie ze wszystkich ulic
+      Bowiem dziwiło ich niewymownie
+      Że nagle Murzyn zjawił się w Głownie
+    chords: |-
+      e H
+      H e
+      e C
+      G D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nawet aptekę zamknął aptekarz
+      Krzycząc na żonę: "Chodź! Czemu zwlekasz?"
+      I biegła młodzież z harcerskich drużyn
+      Żeby zobaczyć, co to za Murzyn
+    chords: |-
+      e H
+      H e
+      e C
+      G D G
+    shift: false
+  - text: |-
+      Trzej kolejarze wyszli z gospody
+      Bo jeszcze takiej nie znali mody
+      I rzekł z nich jeden, najbardziej krępy
+      "Pewno przyjechał cyrk na występy
+    chords: |-
+      e H
+      H e
+      e C
+      G D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Syn milicjanta przez okno darł się
+      Że tacy chyba żyją na Marsie
+      Wstyd było ojcu, że się tak syn drze
+      Widząc Murzyna w dużym cylindrze
+    chords: |-
+      e H
+      H e
+      e C
+      G D G
+    shift: false
+  - text: |-
+      A to się wszystko stało dlatego
+      Że Murzyn niegdyś był mym kolegą
+      I ustaliłem z nim nieodzownie
+      Że się spotkamy za pięć lat w Głownie
+    chords: |-
+      e H
+      H e
+      e C
+      G D G
+    shift: false
+  - text: |-
+      Pięć lat minęło. Murzyn z daleka
+      Przybył i na mnie na rynku czeka
+      A ja pociągiem jadę z Lublina
+      Żeby powitać w Głownie Murzyna
+    chords: |-
+      e H
+      H e
+      e C
+      G D G
+    shift: false

@@ -1,0 +1,109 @@
+id: o!_oj_siadaj_siadaj@orkiestra_sw_mikolaja
+title: Oj, siadaj, siadaj
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Orkiestra św. Mikołaja
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GcKHnLkK8LU
+add_pers:
+  - person:
+      name: Tadeusz K. Bracha 6 DSH Andromeda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ludowe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oj, siadaj, siadaj kochanie moje
+    Już tu nie pomoże płakanie twoje
+    Już płakanie nie pómoze
+    Bo już konie stoją w wozie
+    Siadaj kochanie
+    Siadaj kochanie
+  chords: |-
+    h F h
+    h F h
+    h
+    h
+    F
+    F
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Oj, zaraz, zaraz bede siadała
+      Jesce zem się z uojcem nie pozegnała
+      Do widzenia miły uojce
+      Com ci była do pómocy
+      Teraz nie bede
+      Teraz nie bede
+    chords: |-
+      h F h
+      h F h
+      h
+      h
+      F
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Oj, zaraz, zaraz bede siadała
+      Jesce zem się z matką nie pozegnała
+      Do widzenia miła matko
+      Coś mnie wychowała gładko
+      Teraz nie bedzies
+      Teraz nie bedzies
+    chords: |-
+      h F h
+      h F h
+      h
+      h
+      F
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Oj, zaraz, zaraz bede siadała
+      Jesce zem się z bratem nie pozegnała
+      Do widzenia miły bracie
+      Com ci była na zawadzie
+      Teraz nie bede
+      Teraz nie bede
+    chords: |-
+      h F h
+      h F h
+      h
+      h
+      F
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Oj, zaraz, zaraz bede siadała
+      Jesce zem się z domem nie pozegnała
+      Do widzenia węgły, ściany
+      I ty, piecu murowany
+      Bo ja już jadę
+      Bo ja już jadę
+    chords: |-
+      h F h
+      h F h
+      h
+      h
+      F
+      F
+    shift: false
+  - refren: 1

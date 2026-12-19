@@ -1,0 +1,83 @@
+id: o!_powroty_ii
+title: Powroty II
+hid_titles: []
+text_authors:
+  - Krzysztof Jurkiewicz
+composers: []
+performers:
+  - Smugglers
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VIF52b-ZLYs
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Drżysz jeszcze oczy zamglone
+    Zrobisz wszystko o co poproszę
+    Muszę wierzyć przecież mnie kochasz
+    Krótka chwila i wracasz
+    Krótka chwila i wracasz
+    Krótka chwila i wracasz na morze
+  chords: |-
+    G
+    A
+    h
+    G
+    A
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Boję się nieba w twoich oczach
+      Jeszcze drżysz ze zmęczenia i potu
+      Świat chcesz dzielić na białe i czarne
+      Miły, boję się twoich powrotów
+    chords: |-
+      D
+      G
+      A
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Boję się chmur nad twoim czołem
+      Kiedy ręce do krwi otarte
+      Dumnie kładziesz przede mną na stole
+      Miły, boję się twoich powrotów
+    chords: |-
+      D
+      G
+      A
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Boję się morza w twoich myślach
+      Kiedy jesteś do drogi już gotów
+      Leżysz przy mnie oczy otwarte
+      Miły, boję się twoich powrotów
+    chords: |-
+      D
+      G
+      A
+      G A D
+    shift: false
+  - refren: 1

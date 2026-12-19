@@ -1,0 +1,73 @@
+id: o!_popiol_czy_diament@mariusz_zadura
+title: Popiół czy diament?
+hid_titles: []
+text_authors:
+  - Cyprian Kamil Norwid
+  - Mariusz Zadura
+composers:
+  - Mariusz Zadura
+performers:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: gqvjkxJ7o6E
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Coraz to z ciebie jako z drzazgi smolnej
+    Wokoło lecą szmaty zapalone
+    Gorejąc nie wiesz czy stawasz się wolny
+    Czy to co twoje ma być zatracone
+    Czy popiół tylko zostanie i zamęt
+    Co idzie w przepaść z burzą - czy zostanie
+    Na dnie popiołu gwiaździsty dyjament
+    Wiekuistego zwycięstwa zaranie
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Jak długo jeszcze będziesz
+      Się skradał na palcach
+      Jak długo będziesz bał się
+      Swego cienia
+      Jak długo dusił w sobie
+      Moralnego kaca
+      W chwilach sam na sam z resztką
+      Własnego sumienia
+    chords: ""
+    shift: false
+  - text: |-
+      Jak długo będziesz wił się
+      Jak zwierzę w potrzasku
+      I nasłuchiwał kroków
+      Skulony pod drzwiami
+      Jak długo będziesz nudził się
+      O każdym brzasku
+      Z kieliszkiem rozlewanym
+      Drżącymi rękami
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Już dalej tak nie można
+      Nie masz na to zgody
+      Musisz się wziąć w garść wreszcie
+      Wytrzeźwieć na amen
+      Wlać na czerep rubaszny
+      Kubeł zimnej wody
+      I spalić się na popiół
+      Lub stopić na diament
+    chords: ""
+    shift: false
+  - refren: 1

@@ -6,13 +6,13 @@ import 'package:harcapp_core/chords/model/instrument.dart';
 import 'package:harcapp_core/comm_widgets/simple_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:harcapp_core/song_book/settings.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/displayed_song.dart';
 import 'package:provider/provider.dart';
 
 class HarcAppSongBook extends StatelessWidget{
 
   final Widget child;
-  final SongBookSettTempl settings;
+  final SongBookSettingsTemplate settings;
 
   const HarcAppSongBook(this.child, this.settings);
 
@@ -41,7 +41,7 @@ class ShowChordsProvider extends ChangeNotifier{
 
   static ShowChordsProvider of(BuildContext context) => Provider.of<ShowChordsProvider>(context, listen: false);
 
-  SongBookSettTempl settings;
+  SongBookSettingsTemplate settings;
   ShowChordsProvider(this.settings);
 
   bool get showChords => settings.showChords;
@@ -55,7 +55,7 @@ class ChordsTrailingProvider extends ChangeNotifier{
 
   static ChordsTrailingProvider of(BuildContext context) => Provider.of<ChordsTrailingProvider>(context, listen: false);
 
-  SongBookSettTempl settings;
+  SongBookSettingsTemplate settings;
   ChordsTrailingProvider(this.settings);
 
   bool get chordsTrailing => settings.chordsTrailing;
@@ -73,7 +73,7 @@ class ChordsDrawTypeProvider extends ChangeNotifier{
   static ChordsDrawTypeProvider of(BuildContext context) => Provider.of<ChordsDrawTypeProvider>(context, listen: false);
   static void notify_(BuildContext context) => of(context).notify();
 
-  SongBookSettTempl settings;
+  SongBookSettingsTemplate settings;
   ChordsDrawTypeProvider(this.settings);
 
   InstrumentType get chordsDrawType => settings.chordsDrawType;
@@ -89,7 +89,7 @@ class ChordsDrawShowProvider extends ChangeNotifier{
 
   static ChordsDrawShowProvider of(BuildContext context) => Provider.of<ChordsDrawShowProvider>(context, listen: false);
 
-  SongBookSettTempl settings;
+  SongBookSettingsTemplate settings;
   ChordsDrawShowProvider(this.settings);
 
   bool get chordsDrawShow => settings.chordsDrawShow;
@@ -106,6 +106,7 @@ class TextSizeProvider extends ChangeNotifier{
   static const double defFontSize = 18.0;
   /// Krok zmiany rozmiaru — przyciskami i przy dopasowaniu do szerokości.
   static const double fontSizeStep = 0.5;
+  static const double maxFontSize = 24.0;
   static const String songFontFamily = 'Roboto';
   static const double songLineHeight = 1.2;
 
@@ -128,53 +129,77 @@ class TextSizeProvider extends ChangeNotifier{
   late TextScaler _textScaler;
 
   double get value => _value[_maxWidth]!;
+  /// [value] albo `null`, gdy rozmiaru jeszcze nie policzono (przed [tryInit],
+  /// po [forgetSizes]).
+  double? get currentValue => _value.isEmpty? null: _value[_maxWidth];
+  /// Rozmiar wybrany ręcznie — od niego startuje [recalculate].
   set value(double val){
     _value[_maxWidth] = val;
+    _wantedValue[_maxWidth] = val;
     notifyListeners();
   }
 
   double get maxWidth => _maxWidth;
 
-  TextSizeProvider(SongCore song, TextScaler textScaler, {required bool chordsVisible, bool cacheSizes = true}){
+  TextSizeProvider(TextScaler textScaler, {bool cacheSizes = true}){
     _value = {};
     _wantedValue = {};
     _cacheSizes = cacheSizes;
     _textScaler = textScaler;
   }
 
-  void tryInit(SongCore song, double maxWidth, {required bool chordsVisible, bool force = false}){
+  void tryInit(DisplayedSong song, double maxWidth, {required bool chordsVisible, bool force = false}){
     _maxWidth = maxWidth;
     if(!force && _cacheSizes && _value.containsKey(_maxWidth)) return;
     _value[_maxWidth] = calculate(maxWidth, _textScaler, song, chordsVisible: chordsVisible);
     _wantedValue[_maxWidth] = _value[_maxWidth]!;
   }
 
-  void reinit(SongCore song, {required bool chordsVisible, double? screenWidth}){
+  /// Następne [tryInit] liczy rozmiary od nowa (np. po zmianie treści piosenki).
+  void forgetSizes(){
+    _value.clear();
+    _wantedValue.clear();
+  }
+
+  void reinit(DisplayedSong song, {required bool chordsVisible, double? screenWidth}){
     tryInit(song, screenWidth??_maxWidth, chordsVisible: chordsVisible, force: true);
     notifyListeners();
   }
 
-  bool up(double screenWidth, String text, String chords, String lineNum){
+  /// Przycisk `+`. Wybrany rozmiar zapamiętuje, żeby [recalculate] (np. po
+  /// transpozycji) od niego startował.
+  bool up(DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
     double scaleFactor = TextSizeProvider.fits(
-        screenWidth,
-        _textScaler,
-        text,
-        chords,
-        lineNum,
+        _maxWidth,
+        textScaler ?? _textScaler,
+        song.content.text,
+        chordsVisible?song.chords:null,
+        song.content.lineNumStr,
         _value[_maxWidth]! + fontSizeStep);
 
     bool changedSize = true;
     if(scaleFactor == 1){
-      if(_value[_maxWidth]! >= 24) changedSize = false;
+      if(_value[_maxWidth]! >= maxFontSize) changedSize = false;
       else _value[_maxWidth] = _value[_maxWidth]! + fontSizeStep;
     }else
       changedSize = false;
 
-    _wantedValue = _value;
+    _wantedValue[_maxWidth] = _value[_maxWidth]!;
     notifyListeners();
     return changedSize;
   }
 
+  /// Zmiana rozmiaru na czas jednego gestu (np. szczypania), od obecnego
+  /// rozmiaru. `null`, gdy rozmiaru jeszcze nie policzono.
+  TextSizeSession? startResize(DisplayedSong song, {required bool chordsVisible, TextScaler? textScaler}){
+    final double? current = currentValue;
+    if(current == null) return null;
+    return TextSizeSession._(this, song, current, chordsVisible, textScaler ?? _textScaler);
+  }
+
+  static double _snap(double size) => (size/fontSizeStep).round()*fontSizeStep;
+
+  /// Przycisk `-`. Jak [up].
   bool down(){
 
     bool changedSize = true;
@@ -183,18 +208,18 @@ class TextSizeProvider extends ChangeNotifier{
     else
       changedSize = false;
 
-    _wantedValue = _value;
+    _wantedValue[_maxWidth] = _value[_maxWidth]!;
     notifyListeners();
     return changedSize;
   }
 
-  double calculate(double maxWidth, TextScaler textScaler, SongCore song, {required bool chordsVisible, double initSize=defFontSize}){
-    double scale = fits(maxWidth, textScaler, song.text, chordsVisible?song.chords:null, song.lineNumStr, initSize);
+  double calculate(double maxWidth, TextScaler textScaler, DisplayedSong song, {required bool chordsVisible, double initSize=defFontSize}){
+    double scale = fits(maxWidth, textScaler, song.content.text, chordsVisible?song.chords:null, song.content.lineNumStr, initSize);
     return scale*initSize;
   }
 
   /// Liczy od szerokości kolumny z [tryInit], nie od szerokości ekranu.
-  double? recalculate(SongCore song, {required bool chordsVisible, double? fontSize, TextScaler? textScaler}){
+  double? recalculate(DisplayedSong song, {required bool chordsVisible, double? fontSize, TextScaler? textScaler}){
     final scaler = textScaler ?? _textScaler;
     _textScaler = scaler;
     _value[_maxWidth] = calculate(_maxWidth, scaler, song, chordsVisible: chordsVisible, initSize: fontSize??_wantedValue[_maxWidth]!);
@@ -277,13 +302,96 @@ class TextSizeProvider extends ChangeNotifier{
 
 }
 
+/// Zmiana rozmiaru na czas jednego gestu ([TextSizeProvider.startResize]):
+/// [set] można wołać co klatkę — pomiary szerokości zapamiętuje, każdy krok
+/// rozmiaru mierzony najwyżej raz.
+class TextSizeSession{
+
+  final TextSizeProvider _provider;
+  final DisplayedSong _song;
+  final bool _chordsVisible;
+  final TextScaler _textScaler;
+
+  /// Rozmiar na starcie gestu.
+  final double start;
+
+  /// Rozmiar, od którego liczone jest powiększanie (w górę nie mniej niż
+  /// on): ze startu albo ze zmiany z zewnątrz.
+  late double _base;
+  late double _maxWidth;
+  /// Największy sprawdzony rozmiar, który się mieści (nie mniejszy od [_base]).
+  late double _fitted;
+  /// Najmniejszy sprawdzony rozmiar, przy którym tekst się zawija.
+  double? _wraps;
+  /// Rozmiar w [TextSizeProvider] po ostatnim [set].
+  late double _current;
+
+  TextSizeSession._(this._provider, this._song, this.start, this._chordsVisible, this._textScaler){
+    _restart(start);
+  }
+
+  /// Czy rozmiar jest inny niż na starcie gestu.
+  bool get changed{
+    final double? now = _provider.currentValue;
+    return now != null && now != start;
+  }
+
+  /// Ustawia w [TextSizeProvider] rozmiar najbliższy [size]: co
+  /// [TextSizeProvider.fontSizeStep], od [Dimen.textSizeLimit] do
+  /// [TextSizeProvider.maxFontSize] i w górę nie dalej, niż mieści się na
+  /// szerokość (ale nie mniej niż rozmiar, od którego gest ruszył). Gdy
+  /// rozmiar lub szerokość zmieniły się z zewnątrz — liczy od nich. Zwraca,
+  /// czy rozmiar się zmienił.
+  bool set(double size){
+    final double? current = _provider.currentValue;
+    if(current == null) return false;
+    if(current != _current || _provider.maxWidth != _maxWidth) _restart(current);
+    final double target = _sizeFor(size);
+    if(target == _current) return false;
+    _provider.value = target;
+    _current = target;
+    return true;
+  }
+
+  void _restart(double size){
+    _base = size;
+    _current = size;
+    _fitted = size;
+    _wraps = null;
+    _maxWidth = _provider.maxWidth;
+  }
+
+  double _sizeFor(double size){
+    final double target = TextSizeProvider._snap(size).clamp(Dimen.textSizeLimit, TextSizeProvider.maxFontSize);
+    if(target <= _base) return target;
+    // W górę krok po kroku, od ostatniego sprawdzonego.
+    while(_wraps == null && _fitted < target){
+      final double next = (_fitted/TextSizeProvider.fontSizeStep).floor()*TextSizeProvider.fontSizeStep + TextSizeProvider.fontSizeStep;
+      if(next > target) break;
+      if(_wrapsAt(next)) _wraps = next;
+      else _fitted = next;
+    }
+    return min(target, _fitted);
+  }
+
+  bool _wrapsAt(double fontSize) => TextSizeProvider._lyricsWrap(
+    maxWidth: _maxWidth,
+    textScaler: _textScaler,
+    text: _song.content.text,
+    chords: _chordsVisible? _song.chords: null,
+    nums: _song.content.lineNumStr,
+    fontSize: fontSize,
+  );
+
+}
+
 class AutoscrollProvider extends ChangeNotifier{
 
   static AutoscrollProvider of(BuildContext context) => Provider.of<AutoscrollProvider>(context, listen: false);
 
   bool _isScrolling;
   late bool restart;
-  late SongBookSettTempl settings;
+  late SongBookSettingsTemplate settings;
   double? scrollExtent;
   double? scrollviewHeight;
   double? textWidgetTopOffset;
@@ -294,7 +402,7 @@ class AutoscrollProvider extends ChangeNotifier{
   FutureOr<void> Function()? onAutoscrollEnd;
 
   AutoscrollProvider(
-      SongBookSettTempl settings,
+      SongBookSettingsTemplate settings,
       { this.beforeAutoscrollStart,
         this.onAutoscrollStart,
         this.onAutoscrollEnd

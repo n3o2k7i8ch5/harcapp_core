@@ -1,0 +1,65 @@
+id: o!_piesn_pozegnalna
+title: Pieśń pożegnalna
+hid_titles: []
+text_authors:
+  - Jerzy Litwiniuk
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NdvfLxCmv7M
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kto raz przyjaźni poznał moc
+    Nie będzie trwonić słów
+    Przy innym ogniu, w inną noc
+    Do zobaczenia znów
+  chords: |-
+    D h G A
+    D D7 G
+    D h G A
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Ogniska już dogasa blask
+      Braterski splećmy krąg
+      W wieczornej ciszy, w świetle gwiazd
+      Ostatni uścisk rąk
+    chords: |-
+      D h G A
+      D D7 G
+      D h G A
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie zgaśnie tej przyjaźni żar
+      Co połączyła nas
+      Nie pozwolimy by ją starł
+      Nieubłagany czas
+    chords: |-
+      D h G A
+      D D7 G
+      D h G A
+      G A D
+    shift: false
+  - refren: 1

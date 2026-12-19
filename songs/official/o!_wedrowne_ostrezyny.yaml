@@ -1,0 +1,70 @@
+id: o!_wedrowne_ostrezyny
+title: Wędrowne Ostreżyny
+hid_titles: []
+text_authors:
+  - Hanna Erman
+  - Gabriela Stefaniak
+  - Michalina Bartczak
+composers: []
+performers: []
+release_date: "2024-08-02T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Hanna Erman
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bellahania511@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Przeróbki"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A przecież wiesz, że dla ciebie ostrężyna jest
+    A przecież wiesz, że dla ciebie nasza pomoc jest
+    A przecież wiesz, jak uparty bywa stary sęp
+    A przecież wiesz, że brzozowy dom, to jest twój dom
+  chords: |-
+    C G a d
+    C G a d
+    C G a d
+    C G a d
+  shift: true
+parts:
+  - text: |-
+      Gdzieś oskoła z brzozy kapie kiedy wstaje brzask
+      Sęp wtóruje nam swój bieszczadzki trakt
+      U ostrężyn dla każdego zawsze miejsce jest
+      Choć tam zostać chcesz wędro woła cie
+    chords: |-
+      a C
+      G d a
+      a C
+      G d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Lśni w oddali ostrężyna słyszysz sępów krzyk
+      Tu odpoczniesz dziś i nabierzesz sił
+      Ale jutro znów wyruszysz za krukami w ślad
+      Będziesz dalej szedł gdzie ostrężyn smak
+    chords: |-
+      a C
+      G d a
+      a C
+      G d a
+    shift: false
+  - refren: 1

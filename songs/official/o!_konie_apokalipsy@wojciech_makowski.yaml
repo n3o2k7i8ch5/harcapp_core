@@ -1,0 +1,108 @@
+id: o!_konie_apokalipsy@wojciech_makowski
+title: Konie Apokalipsy
+hid_titles: []
+text_authors:
+  - Wojciech Makowski
+composers: []
+performers:
+  - Wojciech Makowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ewo03GQGyM0
+add_pers:
+  - person:
+      name: Maja Lejawka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maja.lejawka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeden koń czarny jest tak, jak murzyn
+    Tak jak aksamit, jak chmura duży
+    Drugi koń biały jest tak, jak mleko
+    Jak śnieg ten koń, biega tak lekko
+    A trzeci koń to koń ze stali
+    Chrapy chrapliwe, oko się pal
+    A czwarty koń, to koń czerwony
+    I wszystkie spętane są
+    I powiązane są, i skrępowane są
+    I w warkoczyki mają te cztery ogony
+  chords: |-
+    a d
+    d E a
+    a G
+    d E a
+    a G
+    G E7 a
+    a G
+    a E7 a
+    a E7 a
+    a G E7 a
+  shift: true
+parts:
+  - text: |-
+      Gdzie nikt nie chodzi
+      Gdzie nic się nie rodzi
+      Gdzie tylko białe jabłonie
+      Stoi przy drodze na jednej nodze
+      Browar, a w nim cztery konie
+    chords: |-
+      a E a
+      a E a
+      d E7 a
+      a e a
+      d E7 a
+    shift: false
+  - text: |-
+      Gdy mnie kto goni
+      I pyta o konie
+      Co stoją w starym browarze
+      Mówię, że nie wiem, kiedyś się dowiem
+      Może się jeszcze okaże
+    chords: |-
+      a E a
+      a E a
+      d E7 a
+      a e a
+      d E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Pewnego razu
+      Ktoś wlał piwa do żłobu
+      Wypiły je cztery te konie
+      Pijane piwem leżą nieżywe
+      Jak spadłe płatki jabłoni
+    chords: |-
+      a E a
+      a E a
+      d E7 a
+      a e a
+      d E7 a
+    shift: false
+  - text: |-
+      I powstał strach i wielki krzyk
+      Może te konie zabiłem ja, a może ty
+      A może ta czarnowłosa, co w uszach ma klipsy
+      Bo konie te, to konie jeźdźców
+      Apokalipsy
+    chords: |-
+      a E a
+      a E a
+      d E7 a
+      a e a
+      d E7 a
+    shift: false

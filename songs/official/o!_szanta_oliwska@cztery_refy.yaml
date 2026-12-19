@@ -1,0 +1,110 @@
+id: o!_szanta_oliwska@cztery_refy
+title: szanta oliwska
+hid_titles: []
+text_authors:
+  - Cztery refy
+composers:
+  - Cztery refy
+performers:
+  - Cztery refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Rewerski 173 wdh "biała"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jarewerski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ma Anglia Nelsona i Francja Villeneuve'a
+    Medina-Sidonia w Hiszpanii żył
+    A kto dziś pamięta Arenda Dickmanna?
+    To polski admirał, co z Szwedem się bił
+  chords: |-
+    F B C
+    C7 F
+    B C
+    F B C F
+  shift: true
+parts:
+  - text: |-
+      Był wiek XVII, rok dwudziesty siódmy
+      Listopadowy wiatr zimny wiał
+      Była niedziela i słońce wstawało
+      Na Świętym Jerzym sygnałem był strzał
+    chords: |-
+      F B C
+      C7 F
+      F B C
+      F C C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Sześć szwedzkich okrętów na walkę ruszało
+      A każdy z nich większy od naszych dwóch
+      Choć siły nierówne bo dział było mało
+      To w polskich załogach bojowy był duch
+    chords: |-
+      F B C
+      C7 F
+      F B C
+      F C C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Huknęła salwa wiatr żagle złapały
+      Błysnęły armaty z burtowych furt
+      Dziewięć korabi do walki ruszało
+      Od strony półwyspu stał szwedzki wróg
+    chords: |-
+      F B C
+      C7 F
+      F B C
+      F C C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Błyskały armaty gwizdały kartacze
+      I z trzaskiem okręty zwarły się dwa
+      Wodnik przypuścił abordaż zuchwały
+      Pogrążył się szwedzki galeon wśród fal
+    chords: |-
+      F B C
+      C7 F
+      F B C
+      F C C F
+    shift: false
+  - refren: 1
+  - text: |-
+      Tigern i Solen okręty rozbite
+      A reszta Szwedów uciekła gdzieś w dal
+      Admirał Dickmann legł w boju zabity
+      Lecz flota spod Orła zwycięstwo swe ma
+    chords: |-
+      F B C
+      C7 F
+      F B C
+      F C C F
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: ""
+    shift: false
+  - refren: 1

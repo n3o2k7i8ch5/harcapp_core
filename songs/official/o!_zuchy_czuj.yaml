@@ -1,0 +1,92 @@
+id: o!_zuchy_czuj
+title: Zuchy czuj
+hid_titles: []
+text_authors:
+  - W. Heering
+composers:
+  - H. Heering
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2Hd1Emi6oKU"
+add_pers:
+  - person:
+      name: Mateusz Miklaszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.miklaszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zuchy czuj, zuchy czuj
+    Zuchy czuj, czuj, czuj
+    Zuchy czuj, zuchy czuj
+    Zuchy czuj, czuj, czuj
+    Gdy na zbiórce się spotkamy
+    Zaśpiewamy wszyscy wraz
+    Zuchy-czuj! Zuchy-czuj!
+    A odpowie dźwięcznym echem
+    Niebo, słońce, rzeka las
+    Zuchy czuj, zuchy czuj
+    Zuchy czuj, czuj, czuj!
+  chords: |-
+    C
+    d A d
+    G
+    C G C
+    F G
+    C A
+    d C
+    F G
+    C A
+    d G
+    C G C
+  shift: true
+parts:
+  - text: |-
+      Jeśli nie chcesz, by Ci smutno było wiecznie
+      Ale pragniesz życia swego znaleźć sens
+      Do gromady zuchów zapisz się koniecznie
+      I zaśpiewaj razem z nami refren ten
+    chords: |-
+      C A d
+      G C
+      C F
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      W domu każdy zuch pomaga swojej mamie
+      Zmiata, zmywa, uwijając się za dwóch
+      W pół godziny jest już wszystko posprzątane
+      Mama mówi - z Ciebie jest prawdziwy zuch!
+    chords: |-
+      C A d
+      G C
+      C F
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zuch, choć mały jest uczynny i odważny
+      Lubi pracę oraz dobrze uczy się
+      Umie śmiać się i potrafi być poważny
+      Jest pogodny nawet kiedy jest mu źle
+    chords: |-
+      C A d
+      G C
+      C F
+      G C
+    shift: false

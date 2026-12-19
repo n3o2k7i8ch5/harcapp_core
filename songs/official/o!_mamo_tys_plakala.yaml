@@ -1,0 +1,143 @@
+id: o!_mamo_tys_plakala
+title: Mamo tyś płakała
+hid_titles: []
+text_authors:
+  - sanah
+  - Igor Herbut
+composers:
+  - sanah
+performers:
+  - sanah
+  - Igor Herbut
+release_date: "2022-03-07T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gfqYpunru8I
+add_pers:
+  - person:
+      name: Hubert Janik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubert.janik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mamo tyś płakała, oczy tyś miała
+    Szerokie, czy Cię znowu skrzywdził ktoś?
+    Oni cios zadali ludzie ze stali
+    Patrzą ci w oczy gdy mówisz dość
+
+    Jak ja Cię obronię i po czyjej stronie
+    Stanąć mam dziś, gdy oczu wrogich sto?
+    Krzyk mój to za mało, zabierz mnie, mamo
+    Gdzieś tam daleko, daleko stąd
+  chords: |-
+    c f c
+    f c g c
+    c f c
+    f c g c
+
+    c f c
+    f c g c
+    c f c
+    f c g c
+  shift: true
+parts:
+  - text: |-
+      Mamo tyś płakała, oczy tyś miała
+      Szerokie, czy Cię znowu skrzywdził ktoś?
+      Oni cios zadali ludzie ze stali
+      Patrzą ci w oczy gdy mówisz dość
+    chords: |-
+      c f c
+      f c g c
+      c f c
+      f c g c
+    shift: true
+  - text: |-
+      Otul, otul
+      Me oczy jasne
+      Czekają, aż zasnę
+
+      Wołaj, wołaj
+      Wołaj do nieba
+      Cudu potrzeba
+    chords: |-
+      c f c
+      f
+      g
+
+      c f c
+      f
+      g
+    shift: false
+  - text: |-
+      Weź, co chcesz
+      Co, co, co tam chcesz
+      Wszystko bierz
+      Bierz, bierz i idź precz
+
+      I ten stres
+      I ten cały stres
+      Sobie weź
+      Dosyć już mam łez
+    chords: |-
+      c
+      c
+      f
+      f g
+
+      c
+      c
+      f
+      f g
+    shift: false
+  - refren: 1
+  - text: |-
+      Tęsknię, tęsknię
+      Za latami
+      Gdy podpowiadali
+
+      Dzisiaj, dzisiaj
+      Chcę krzyczeć z dala
+      A głos nie działa
+    chords: |-
+      c f c
+      f
+      g
+
+      c f c
+      f
+      g
+    shift: false
+  - text: |-
+      Weź, co chcesz
+      Co, co, co tam chcesz
+      Wszystko bierz
+      Bierz, bierz i idź precz
+
+      I ten stres
+      I ten cały stres
+      Sobie weź
+      Dosyć już mam łez
+    chords: |-
+      c
+      c
+      f
+      f g
+
+      c
+      c
+      f
+      f g
+    shift: false
+  - refren: 1

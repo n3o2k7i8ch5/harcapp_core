@@ -1,0 +1,102 @@
+id: o!_ballada_o_pizzy@szparagi
+title: Ballada o Pizzy
+hid_titles: []
+text_authors:
+  - Karolina Pielesiak
+  - Michał Nerwus
+  - Natalia Szymaniec
+composers:
+  - Michał Nerwus
+  - Jarek Buczek
+performers:
+  - Szparagi
+release_date: "2017-02-27T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: CiFpYg-wZkM
+add_pers:
+  - person:
+      name: Szymon Kamiński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.kaminski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie chcę żadnej rukoli
+    Dajcie mi pepperoni
+    Przez żołądek do serca
+    Nasza miłość jak cheddar
+    Ciągnie się aż do nieba
+    Przez żołądek do serca
+  chords: |-
+    a
+    F
+    C G
+    a
+    F
+    C G
+    C G
+  shift: true
+parts:
+  - text: |-
+      Ciągle myślę o Tobie
+      Ty w mojej głowie
+      Rozumiesz mnie bez słów
+      Wszędzie czuję Twój zapach
+      Mijają lata
+      A ja dalej czuję głód
+      Kawałek po kawałku
+      Jesteś moją układanką
+      Choć zimna o poranku
+      Nic tak nie smakuje jak Ty
+    chords: |-
+      a F
+      C
+      G
+      a F
+      C
+      G
+      F E
+      a G
+      F
+      E G
+    shift: true
+  - refren: 1
+  - text: |-
+      Jesteś warta każdej ceny
+      Wiem że nigdy się nie zmienisz
+      Nie zapomnisz o rocznicy
+      Przecież obchodzimy tylko Dzień Pizzy
+      Z Twoich ust nie padnie kłamstwo
+      Chcę Cię więcej z każdą warstwą
+      Nawet, gdy nie jestem w sosie
+      Ty nadrabiasz za nas dwoje
+      Kawałek po kawałku
+      Jesteś moją układanką
+      Choć zimna o poranku
+      Nic tak nie smakuje jak Ty
+    chords: |-
+      a
+      F
+      C
+      G
+      a
+      F
+      C
+      G
+      F E
+      a G
+      F E
+      G
+    shift: false
+  - refren: 1

@@ -1,0 +1,80 @@
+id: o!_wiklina
+title: Wiklina
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Qu6innvl2QY
+add_pers:
+  - person:
+      name: racuchy
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kocham.racuchy.pl@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lecz to nic naprzód idź, nie martw się
+    Jutro będzie lepiej wstanie nowy dzień
+    I choć czasem jest nie lekko
+    Przecież warto być harcerką
+    I choć czasem się nie wiedzie
+    Przecież warto być harcerzem
+  chords: |-
+    G C
+    d C G
+    d G
+    C a
+    d G
+    C a
+  shift: true
+parts:
+  - text: |-
+      Gorzko pachnie podmokła wiklina
+      Mgła, mgła, mgła
+      W krąg bezdroża, śladu drogi nie ma
+      Schyłek dnia
+    chords: |-
+      a d a
+      E a
+      a d G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Księżyc zszedł gwiazdy takie smutne
+      Noc, noc, noc
+      Chlupie woda w przemoczonym bucie
+      Jak na złość
+    chords: |-
+      a d a
+      E a
+      a d G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Krzyżu srebrny, przyjacielu mały
+      Mów, mów, mów
+      Gdzie twe cnoty, zniosłe ideały?
+      Posiał czas?
+    chords: |-
+      a d a
+      E a
+      a d G
+      d a
+    shift: false

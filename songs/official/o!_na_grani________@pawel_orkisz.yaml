@@ -1,0 +1,176 @@
+id: o!_na_grani_вершина@pawel_orkisz
+title: Na grani (Вершина)
+hid_titles: []
+text_authors:
+  - Włodzimierz Wysocki
+composers:
+  - Włodzimierz Wysocki
+performers:
+  - Paweł Orkisz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dtg89Y1rZ0I
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tu nie to, co w dole, tu klimat jak czort
+      Tu, jedna za drugą, lawiny się rwą
+      Na głowę spadają kamienie, kamienie i śnieg
+      I można ominąć, po drogach się snuć
+      Lecz my nie szukamy łatwych dróg
+      Bo nam - jak na wojnie - nikomu kłaniać się chce!
+    chords: |-
+      a
+      a
+      d G C A7
+      d
+      d a
+      E a A7
+    shift: false
+  - text: |-
+      I można ominąć, po drogach się snuć
+      Lecz my nie szukamy łatwych dróg
+      Bo nam - jak na wojnie - nikomu kłaniać się chce!
+    chords: |-
+      d
+      d a
+      E a
+    shift: true
+  - text: |-
+      Kto nie co grań, ryzyko i błąd
+      Kto nie próbował iść pod prąd
+      Choćby i nawet w dolinach sięgał do gwiazd
+      To nie napotka, chociażby pękł
+      Przez całe życie szczęśliwe swe
+      Dziesiątej części piękna tego co tam!
+    chords: |-
+      a
+      a
+      d G C A7
+      d
+      d a
+      E a A7
+    shift: false
+  - text: |-
+      To nie napotka, chociażby pękł
+      Przez całe życie szczęśliwe swe
+      Dziesiątej części piękna tego co tam!
+    chords: |-
+      d
+      d a
+      E a
+    shift: true
+  - text: |-
+      Choć nie ma róż, żałobnych pień
+      Niemarmurowy daje cień
+      Ten kamień, który wieczny spoczynek ci da
+      Lecz tutaj ogień płonie co dnia
+      Szmaragdy błyszczą w lody łzach
+      I płacze grań, ta niepokonana grań
+    chords: |-
+      a
+      a
+      d G C A7
+      d
+      d a
+      E a A7
+    shift: false
+  - text: |-
+      Lecz tutaj ogień płonie co dnia
+      Szmaragdy błyszczą w lody łzach
+      I płacze grań, ta niepokonana grań
+    chords: |-
+      d
+      d a
+      E a
+    shift: true
+  - text: |-
+      Niech zatem mówią..., niech mówią - cóż?! -
+      Nie, nikt na próżno nie ginie tu!
+      To lepsze niźli z przepicia, albo i stryk!
+      Następni przyjdą - będzie tak! -
+      Zamienią spokój na trud i grań
+      I przejdą szlak, choć nie przeszedłeś go ty
+    chords: |-
+      a
+      a
+      d G C A7
+      d
+      d a
+      E a A7
+    shift: false
+  - text: |-
+      Następni przyjdą - będzie tak! -
+      Zamienią spokój na trud i grań
+      I przejdą szlak, choć nie przeszedłeś go ty
+    chords: |-
+      d
+      d a
+      E a
+    shift: true
+  - text: |-
+      Pionowe ściany, no, nie gap się!
+      I losu nie przeklinaj też
+      Bo zawieźć może kamień, skała i lód
+      Lecz wbity hak, i siła rąk
+      I dłoń tamtego, który się wspiął
+      I żeby nie zawiodła lina się módl
+    chords: |-
+      a
+      a
+      d G C A7
+      d
+      d a
+      E a A7
+    shift: false
+  - text: |-
+      Lecz wbity hak, i siła rąk
+      I dłoń tamtego, który się wspiął
+      I żeby nie zawiodła lina się módl
+    chords: |-
+      d
+      d a
+      E a
+    shift: true
+  - text: |-
+      Rąbiemy stopnie. Ni kroku w tył!
+      Drżą naprężone liny żył
+      I serce gotowe po grani, po grani gnać
+      Szczęście i radość, śmiech i łzy
+      I tylko trochę zazdrościsz tym
+      Tym, którzy jeszcze przed sobą mają tę grań!
+    chords: |-
+      a
+      a
+      d G C A7
+      d
+      d a
+      E a A7
+    shift: false
+  - text: |-
+      Szczęście i radość, śmiech i łzy
+      I tylko trochę zazdrościsz tym
+      Tym, którzy jeszcze przed sobą mają tę grań!
+    chords: |-
+      d
+      d a
+      E a
+    shift: true

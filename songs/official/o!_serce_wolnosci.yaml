@@ -1,0 +1,140 @@
+id: o!_serce_wolnosci
+title: Serce wolności
+hid_titles: []
+text_authors:
+  - Witold Jan Mikołajczuk
+composers: []
+performers:
+  - Witek Muzyk Ulicy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UfEwcu9G6ig
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Pamiętaj, pamiętaj
+    Masz serce wolności
+    Pamiętaj, pamiętaj
+    Nie kupi Cię nikt
+  chords: |-
+    d a
+    d a
+    d a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Lecę chyba do Londynu
+      Do tych Brytyjczyków synów
+      Matka Polka już nie karmi
+      Nie mam za co żyć
+      Już trzydziestka mnie przegania
+      A ja ciągle bez mieszkania
+      Dobrze że lodówka pełna
+      To rodziców gest
+    chords: |-
+      a
+      F
+      G
+      a
+      a
+      F
+      G
+      a
+    shift: false
+  - text: |-
+      Koniec z końcem się nie widzi
+      Bo mamoną rządzą Żydzi
+      Nie chcem ale muszem jechać
+      Niech to wszystko szlag
+      Może funty zmienią kartę
+      Może cudem, jakimś fartem
+      Życie do mnie się uśmiechnie
+      I zawołam - hej
+    chords: |-
+      a
+      F
+      G
+      a
+      a
+      F
+      G
+      a
+    shift: false
+  - text: |-
+      Niewolnicy nowej ery
+      Wszyscy darmo wykształceni
+      Przed królową spodnie zdjęli
+      I jeszcze cieszą się
+      I złożyli broń bez walki
+      Tańczą jak w teatrze lalki
+      Lekkość życia to dewiza
+      Generacji tej
+    chords: |-
+      a
+      F
+      G
+      a
+      a
+      F
+      G
+      a
+    shift: false
+  - text: |-
+      Ja tu jednak wolę być
+      No bo funt nie zmienia nic
+      Na kolanach źle się myśli
+      Boli tylko garb
+      Ja tak nie chcę, nie potrafię
+      W żyłach płynie Lachów krew
+      Wszędzie trzeba żyć i walczyć
+      Nie, nie poddam się
+    chords: |-
+      a
+      F
+      G
+      a
+      a
+      F
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Już nie lecę do Londynu
+      Do tych Brytyjczyków synów
+      Co we wrześniu nie pomogli
+      A tu został gruz
+      Na tych gruzach budowali
+      Dziadek z babcią no i Stalin
+      Miasto które jak ten Feniks
+      Odrodziło się
+    chords: |-
+      a
+      F
+      G
+      a
+      a
+      F
+      G
+      a
+    shift: false
+  - refren: 2

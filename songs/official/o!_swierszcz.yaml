@@ -1,0 +1,101 @@
+id: o!_swierszcz
+title: Świerszcz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xmg3vTg-St8
+add_pers:
+  - person:
+      name: Piotr "Pietrucha" Ziembikiewicz HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wieczorny koncert stworzył świerszcz
+    Budząc znów wspomnień czas
+    I błyszcząc w księżycowej mgle
+    Szczyty gór, grzbiety fal
+    Nocy czas, nocy czas
+  chords: |-
+    fis h
+    G g D
+    fis h
+    G g D
+    e D
+  shift: true
+parts:
+  - text: |-
+      Kołysze nami ciepły wiatr
+      Kołysze nami ciepły wiatr
+      I coraz wolniej biegnie czas
+      I coraz wolniej biegnie czas
+      W sen już odpływa cały świat
+      W sen już odpływa cały świat
+      I tylko nie wiem co tak
+      I tylko nie wiem co tak gra
+    chords: |-
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+    shift: false
+  - refren: 1
+  - text: |-
+      My otuleni w wielki koc
+      My otuleni w wielki koc
+      I zapatrzeni w setki gwiazd
+      I zapatrzeni w setki gwiazd
+      Ogniska płomień topi noc
+      Ogniska płomień topi noc
+      I tylko nie wiem co tak
+      I tylko nie wiem co tak gra
+    chords: |-
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wróciły ptaki do swych gniazd
+      Wróciły ptaki do swych gniazd
+      Kwiaty zasnęły pośród traw
+      Kwiaty zasnęły pośród traw
+      Znudzony ciszą usnął las
+      Znudzony ciszą usnął las
+      I chyba wiem już co tak
+      I chyba wiem już co tak gra
+    chords: |-
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+      D e D
+    shift: false
+  - refren: 1

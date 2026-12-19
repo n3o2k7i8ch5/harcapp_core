@@ -1,0 +1,56 @@
+id: o!_tato
+title: Tato
+hid_titles: []
+text_authors:
+  - Justyna Chowaniak
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mt46V7IrxHw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      A kiedy już zabraknie czasu
+      Na bycie i milczenie z tobą, tato
+      Odnajdę wszystkie ważne słowa
+      Których tak się bałeś
+      Które chciałeś schować
+    chords: |-
+      G D
+      G h A
+      G D
+      A
+      h
+    shift: false
+  - text: |-
+      I będą żyły razem z nami
+      Na słodkich opowieściach z malinami
+      I nikt nie będzie więcej płakał
+      To, że ciebie nie ma
+      Tego nie oznacza
+    chords: |-
+      G D
+      G h A
+      G D
+      A
+      h
+    shift: false

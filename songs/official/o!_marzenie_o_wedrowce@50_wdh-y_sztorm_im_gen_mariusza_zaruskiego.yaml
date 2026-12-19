@@ -1,0 +1,107 @@
+id: o!_marzenie_o_wedrowce@50_wdh-y_sztorm_im_gen_mariusza_zaruskiego
+title: Marzenie o wędrówce
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - "50 WDH-y „Sztorm” im. gen. Mariusza Zaruskiego"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Oskar Sakowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: sakowiczoskar05@gmail.com
+    user_key_ref: "1434499"
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ale jak to? Tak trudno powiedzieć sobie dziś
+    Nadszedł czas Twój, by razem z nami iść!
+    Nic Cię tu nie trzyma w drzwiach staniesz gotów jak
+    Człowiek, który nie raz przygody poczuł smak!
+  chords: |-
+    E h D A
+    E h D A
+    E h D A
+    E h D A
+  shift: true
+parts:
+  - text: |-
+      Smagane wiatrem spienione fale
+      Zachodu słońca ostatni blask
+      W dziecięcej głowie snują się plany
+      By ruszyć kiedyś w szeroki świat
+
+      Spragnionym wzrokiem spoglądać w chmury
+      Zbłąkanych ptaków śledząc lot
+      Drogami błądzić zwykle bez celu
+      Bić się z myślami i równać krok
+    chords: |-
+      A G
+      D A
+      A G
+      D A
+
+      A G
+      D A
+      A G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Załóż więc prędko swe stare buty
+      A mundur do plecaka włóż
+      Masz z nim do przejścia całe życie
+      Dlatego chodź - nie zwklej już!
+
+      Czy to na morzu, w lasach, na polach
+      Gdy nie wiadomo jak jest źle
+      Każdy Ci tutaj dłoń swą poda
+      A wszelkie trudny znikną wnet
+    chords: |-
+      A G
+      D A
+      A G
+      D A
+
+      A G
+      D A
+      A G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy już plecak ciążyć ci zacznie
+      Buty na szlakach zetrą się
+      Mundur poznaczą liczne plamy
+      Nie przejmuj się i wyżej mierz
+
+      Nie zawsze ścieżka musi być łatwa
+      Usłana różami wśród wrzosowych pól
+      Nie zbłądzisz, gdy prowadzi Cię odwaga
+      Wszak tyle życie ma dla nas ról
+    chords: |-
+      A G
+      D A
+      A G
+      D A
+
+      A G
+      D A
+      A G
+      D A
+    shift: false
+  - refren: 1

@@ -1,0 +1,115 @@
+id: o!_wolne_ptaki@natalia_kukulska
+title: Wolne ptaki
+hid_titles: []
+text_authors:
+  - Anita Lipnicka
+composers:
+  - Kwiat Jabłoni
+performers:
+  - Natalia Kukulska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: S7wYYz99UAY
+add_pers:
+  - person:
+      name: Maciej Ładoś
+      rankHarc: null
+      rankInstr: Hm
+      druzyna: "8. PgDW Granat"
+      srodowisko:
+        hufiecSlug: krakow_podgorze
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: maciej.lados@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: maciej.lados@zhp.net.pl
+  contribution_date: "2026-06-28T14:46:09.321"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    O-ooo (ooo)
+    Zaufaj mi (ooo)
+    Zaufaj mi (ooo)
+    (Ooo, ooo, ooo, ooo)
+  chords: |-
+    h A D
+    h A D
+    h A D
+    h A D
+  shift: true
+parts:
+  - text: |-
+      Ja mam wiarę, ty masz szybki wóz
+      We dwoje łatwiej będzie nam
+      Zostawmy to i uciekajmy stąd
+      Póki mamy jeszcze czas
+      Póki młodość mieszka w nas
+    chords: |-
+      h A D
+      h A D
+      h A D
+      e A
+      e A
+    shift: false
+  - text: |-
+      Zaufaj mi, oni kupią cię
+      I staniesz się jednym z nich
+      Obojętność silne palce ma
+      Łatwo zgniata kruche sny
+      Czy naprawdę chcesz tak żyć?
+    chords: |-
+      h A D
+      h A D
+      h A D
+      e A
+      e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc zabierz mnie i uciekajmy stąd
+      Zostawmy wszystko tak jak jest
+      Za tamtym mostem śpią niebieskie dni
+      Bez pośpiechu rodzą się
+      Wolne ptaki naszych serc
+    chords: |-
+      h A D
+      h A D
+      h A D
+      e A
+      e A
+    shift: false
+  - text: |-
+      W złotych chmurach urządzimy dom
+      Zaprosimy do nas wiatr
+      W porannej rosie utopimy wstyd
+      Zatańczę nago pośród traw
+      Ty będziesz nosił mnie na rękach swych
+    chords: |-
+      h A D
+      h A D
+      h A D
+      e A
+      e A
+    shift: false
+  - text: |-
+      O-ooo, oooZaufaj mi (ooo, ooo, hej)
+      Bez pośpiechu rodzą się (hej)
+      Wolne ptaki naszych serc (hej)
+      Bez pośpiechu rodzą się (hej)
+      Wolne ptaki naszych serc (hej)
+    chords: |-
+      h A D
+      h A D
+      h A D
+      h A D
+      h A D
+    shift: false

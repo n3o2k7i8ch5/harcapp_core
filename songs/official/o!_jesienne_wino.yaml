@@ -1,0 +1,81 @@
+id: o!_jesienne_wino
+title: Jesienne wino
+hid_titles: []
+text_authors:
+  - Andrzej Koczewski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PUjDs11_xI0
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Usiądź razem ze mną, spróbuj mego wina
+    Z czereśni, wiśni, resztek lata
+    Choć jesień się zaczyna
+    Tyle tej jesieni jeszcze jest przed nami
+    Zdążysz wrócić do domu
+    Nim noc zawita nad drogami, hej
+  chords: |-
+    e G D G
+    a G
+    D C
+    e G D G
+    a G
+    D C e
+  shift: true
+parts:
+  - text: |-
+      Z brzękiem ostróg wjechałem do miasta
+      Pod jesień było, czas złotych liści nastał
+      W kieszeni worek srebra, czas do domu
+      Wtem za plecami woła głos
+    chords: |-
+      e D e D
+      e D G
+      a G D e
+      D C e D e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Słońce stało w zenicie, bił południowy żar
+      A w gardle kurz przebytych dróg
+      Co tam, spoczną chwilę, przecież nie zaszkodzi
+      Do przejścia niedaleką drogę jeszcze mam, a ona kusi
+    chords: |-
+      e D e D
+      e D G
+      a G D e
+      D C e D e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zbudziłem się w czerwieni zachodu
+      Pod starą karczmą, co rynek zamyka
+      Zabrała moje srebro, duszę i ostrogi
+      Zostało pragnienie i tępy głowy ból, i pamięć jej słów
+    chords: |-
+      e D e D
+      e D G
+      a G D e
+      D C e D e D
+    shift: false
+  - refren: 1

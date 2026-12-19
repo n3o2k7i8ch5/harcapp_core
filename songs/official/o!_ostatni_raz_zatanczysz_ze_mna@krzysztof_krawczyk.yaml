@@ -1,0 +1,83 @@
+id: o!_ostatni_raz_zatanczysz_ze_mna@krzysztof_krawczyk
+title: Ostatni raz zatańczysz ze mną
+hid_titles: []
+text_authors:
+  - Adam Jarek
+composers:
+  - Sławomir Sokołowski
+performers:
+  - Krzysztof Krawczyk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GoO-49M8y-o
+add_pers:
+  - person:
+      name: Ignacy Szymichowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: i.szymichowski@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zatańczysz ze mną jeszcze raz, ostatni raz
+    Nim skończy się ten bal
+    Nadziei iskra błyśnie w nas i zgaśnie w nas
+    Jak niepotrzebna łza
+  chords: |-
+    E7 a e
+    D H7 e
+    E7 a e
+    D H7 e
+  shift: true
+parts:
+  - text: |-
+      Kto zapomni - ty czy ja
+      Komu będzie kiedyś żal?
+      Nie pytaj, przecież wiesz
+      Bierz życie jakie jest
+      Już nie zmienisz teraz nic
+      Nie przewidział tego nikt
+      Że nasz niezwykły sen
+      Jak mgła rozpłynie się
+    chords: |-
+      e a
+      H e
+      E7 a
+      D G H
+      e a
+      H e
+      E7 a
+      H e
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć nam będzie siebie brak
+      Choć poznamy ciszy smak
+      Nie cofnie czasu nikt
+      Gdy w oczy zajrzy świt
+      Podzielimy świat na pół
+      Pogubimy resztki słów
+      I zanim minie dzień
+      Zapomnieć zdążysz mnie
+    chords: |-
+      e a
+      H e
+      E7 a
+      D G H
+      e a
+      H e
+      E7 a
+      H e
+    shift: false
+  - refren: 1

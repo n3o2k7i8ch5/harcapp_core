@@ -1,0 +1,67 @@
+id: o!_szara_piechota
+title: Szara piechota
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4Y3Oqzz8sx8"
+add_pers: []
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Maszerują strzelcy, maszerują
+    Karabiny błyszczą, szary strój
+    A przed nimi drzewce salutują
+    Bo za naszą Polskę idą w bój
+  chords: |-
+    a d a
+    E a E a
+    a d a
+    E a E a
+  shift: true
+parts:
+  - text: |-
+      Nie noszą lampasów, lecz szary ich strój
+      Nie noszą ni srebra, ni złota
+      Lecz w pierwszym szeregu podąża na bój
+      Piechota, ta szara piechota
+    chords: |-
+      a
+      d a
+      d a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo idą, a w słońcu kołysze się stal
+      Dziewczęta zerkają zza płota
+      A oczy ich dumnie utkwione są w dal
+      Piechota, ta szara piechota
+    chords: |-
+      a
+      d a
+      d a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie grają im surmy, nie huczy im róg
+      A śmierć im pod stopy się miota
+      Lecz w pierwszym szeregu podąża na bój
+      Piechota, ta szara piechota
+    chords: |-
+      a
+      d a
+      d a
+      E a
+    shift: false
+  - refren: 1

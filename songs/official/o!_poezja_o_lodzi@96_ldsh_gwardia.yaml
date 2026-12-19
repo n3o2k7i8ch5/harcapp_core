@@ -1,0 +1,81 @@
+id: o!_poezja_o_lodzi@96_ldsh_gwardia
+title: Poezja o Łodzi
+hid_titles: []
+text_authors:
+  - "96 ŁDSH \"Gwardia\""
+composers:
+  - na podstawie melodii "Poezja"
+performers:
+  - "96 ŁDSH \"Gwardia\""
+release_date: "2018-10-20T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jakub Klepacz
+      rankHarc: ZhpHRc
+      rankInstr: null
+      druzyna: "7. ŁDW „Chaos”"
+      srodowisko:
+        hufiecSlug: lodz_gorna
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: jakub.klepacz@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jakub.klepacz@zhp.net.pl
+  contribution_date: "2026-09-26T14:10:19.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Przeróbki"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ty przychodzisz jak noc sierpniowa
+      Biała noc krzykiem stłumiona
+      I jaśminem pachną twoje słowa
+      I gwizdkiem mecz się zaczyna
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Płyniesz cicha przez noce bezsenne
+      Żółtą łódką tak tramwaje piszczą
+      Fabryczny EC1 i pompa
+      A to wszystko robi Hanna Zdanowska
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Tu Bałuty, Bałuty, Bałuty
+      Twoje łupy na rynku i buty
+      Wielu zdolnych, a wszędzie budowa
+      Wiersz Tuwima i szkoła filmowa
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false
+  - text: |-
+      Jeśli zgubisz się kiedyś na Górnej
+      Autobus odjedzie za wcześnie
+      1705 dodać 200
+      Rewolucja jest w naszym mieście
+    chords: |-
+      h fis
+      G A
+      h fis
+      G A
+    shift: false

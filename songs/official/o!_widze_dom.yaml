@@ -1,0 +1,89 @@
+id: o!_widze_dom
+title: Widzę dom
+hid_titles: []
+text_authors:
+  - Kacper Kukier
+  - Olga Juraszus
+  - Zofia Muzalewska
+composers:
+  - Kacper Kukier
+  - Olga Juraszus
+  - Zofia Muzalewska
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HNWC_OUG3Yc
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Widzę dom, w nim otwarte drzwi
+      Ojciec czeka na mnie w nich
+      Woła mnie wiem, że mogę wejść
+      On opatrzy rany me
+      Wiele bitew za mną jest
+    chords: |-
+      G
+      e
+      G
+      e
+      C
+    shift: false
+  - text: |-
+      To czas by ucztować, w sercu mam pokój
+      Gdy wokół wojna, na oczach moich wrogów
+      Pan zastawia stół
+    chords: |-
+      G e
+      e C
+      C G
+    shift: false
+  - text: |-
+      Strach nie ma wstępu do tego domu
+      Oskarżyciele nie mają głosu
+      Pan sam pokonał moich wrogów
+    chords: |-
+      G
+      e
+      C G
+    shift: false
+  - text: |-
+      Strach nie ma wstępu do tego domu
+      Oskarżyciele nie mają głosu
+      Pan sam pokonał moich wrogów
+      (Będę dziękować memu Bogu)
+    chords: |-
+      G
+      e
+      C G
+      G
+    shift: false
+  - text: |-
+      Będę dziękować (Będę dziękować)
+      Będę dziękować (Będę dziękować)
+      Będę dziękować memu Bogu
+      (Będę dziękować memu Bogu)
+    chords: |-
+      G
+      C
+      G
+      C
+    shift: false
+  - text: |-
+      To czas by ucztować, w sercu mam pokój
+      Gdy wokół wojna, na oczach moich wrogów
+      Pan zastawia stół
+    chords: |-
+      G e
+      e C
+      C G
+    shift: false

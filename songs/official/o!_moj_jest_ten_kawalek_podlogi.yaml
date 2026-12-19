@@ -1,0 +1,74 @@
+id: o!_moj_jest_ten_kawalek_podlogi
+title: Mój jest ten kawałek podłogi
+hid_titles: []
+text_authors:
+  - Waldemar Miszczor
+composers: []
+performers:
+  - Mr Zoob
+release_date: "1986-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: lqbFWLKjlP4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mój jest ten kawałek podłogi
+    Nie mówcie mi co mam robić
+  chords: |-
+    D A h G
+    D A h G
+  shift: true
+parts:
+  - text: |-
+      Znowu ktoś mnie podgląda
+      Lekko skrobie do drzwi
+      Straszy okiem cyklopa
+      Radzi, gromi i drwi
+    chords: |-
+      h G A
+      h G A
+      h G A
+      h G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Meble już połamałem
+      Nowy ład zrobić chcę
+      Tynk ze ścian już zdrapałem
+      Zamurować czas drzwi
+    chords: |-
+      h G A
+      h G A
+      h G A
+      h G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wielkie dzieło skończyłem
+      Chłód do wyjścia mnie pcha
+      Prężę się i napinam
+      Lecz mur stoi jak stał
+    chords: |-
+      h G A
+      h G A
+      h G A
+      h G A
+    shift: false
+  - refren: 1

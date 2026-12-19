@@ -1,0 +1,121 @@
+id: o!_aby_bylo_lzej@za_burta
+title: Aby było lżej
+hid_titles: []
+text_authors:
+  - Grzegorz Janczak
+composers:
+  - Grzegorz Janczak
+performers:
+  - Za burtą
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jaśmina Różycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kontrabasistka5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Więc lej barmanie w kielich lej
+    Lej barmanie lej
+    Wypijmy jeszcze ten jeden raz
+    Aby było lżej
+  chords: |-
+    d F
+    B C d
+    B C a d
+    d C d
+  shift: true
+parts:
+  - text: |-
+      Wypływałem już w kolejny rejs
+      Pogoda była jak w snach
+      Z kei piękne dziewczę żegnało mnie
+      Zapłakane że aż strach
+      I mówię jej to ostatni raz
+      Ja wrócę choćby nie wiem co
+      A już po miesiącu wielki biały szkwał
+      Zaciągnął bryk na dno
+    chords: |-
+      d F
+      B C d
+      B C a d
+      d C d
+      d F
+      B C d
+      B C a d
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Dlaczego przeżyłem jeden Bóg to wie
+      Gdzieś na końcu morza prąd mnie niósł
+      A dryfując na łupinie w sercu pustych fal
+      Modliłem się o cud
+      I w pewien jasny dzień ujrzałem ją
+      Gdy ostatni płomień już się tlił
+      Tam na kei z białą różą czekała wciąż
+      Szukając żagli mych
+    chords: |-
+      d F
+      B C d
+      B C a d
+      d C d
+      d F
+      B C d
+      B C a d
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Otworzyłem oczy na jednej z dzikich plaż
+      Która wyspy samotnej wiła brzeg
+      I nie mogłem wtedy wiedzieć, że na 5 długich lat
+      Zostanę kamratem jej
+      Aż przyszedł czas gdy do wyspy bram
+      Przybił herbaciany ship
+      To był najpiękniejszy mego życia dzień
+      Gdy do domu powróciłem z nim
+    chords: |-
+      d F
+      B C d
+      B C a d
+      d C d
+      d F
+      B C d
+      B C a d
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy w porcie stanąłem na stary ląd
+      Mojej pani już nie było tam
+      Odeszła z innym w kraju dziką toń
+      A ja znów zostałem sam
+      Teraz w dawnej tawernie piję słodki rum
+      Krzyczę Barman polej jeszcze raz !!!
+      Patrzę w okno, piękne dziewczę żegna się
+      Tam na kei gdzie się mój zatrzymał czas
+    chords: |-
+      d F
+      B C d
+      B C a d
+      d C d
+      d F
+      B C d
+      B C a d
+      d C d
+    shift: false

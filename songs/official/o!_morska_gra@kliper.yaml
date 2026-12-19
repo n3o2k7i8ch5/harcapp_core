@@ -1,0 +1,80 @@
+id: o!_morska_gra@kliper
+title: Morska Gra
+hid_titles: []
+text_authors:
+  - Krzysztof Adamczyk
+composers:
+  - Traditional
+performers:
+  - kliper
+release_date: "2002-12-31T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: biqvQf-FZR0
+add_pers:
+  - person:
+      name: pwd. Piotr Krakowiak HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: epik2006@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Może w kości ty ze mną grasz
+    Nie rzucę szóstek i już mnie masz
+    Może w kości ty że mną grasz
+    Nie rzucę szóstek i już mnie masz
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Wiatr przewiewa duszę do dna
+      Wiatr przeszywa ciała do cna
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Fale przemoczą duszę na wskroś
+      Ciało zaleje wściekłości i złość
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Słońce wysusza o potędze sny
+      Na wargach słony smak losu i łzy
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Zmora znużenia w noc ogarnia mnie
+      Ster trzymać muszę choć prawie już śpię
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      W rękach mych ster i innych los
+      Sztormem morze zaś śmieje się w głos
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Lądu nie widać jak nie widać dna
+      I, kurs przeżycia zakryła mgła
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziub kroi fale jak ostry nóż
+      Do mej kobiety chce wrócić już
+    chords: ""
+    shift: false
+  - refren: 1

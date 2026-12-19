@@ -1,0 +1,66 @@
+id: o!_lisek_lakomczuszek@spiewajace_brzdace
+title: Lisek łakomczuszek
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Śpiewające Brzdące
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ct_4if6byN4
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oj, lisku, lisku wracaj już do lasu
+    Oj, lisku, lisku szkoda twego czasu
+    Oj, lisku, lisku kurki wciąż biegają
+    Oj, lisku, lisku sztuczki twoje znają
+  chords: |-
+    F C7
+    d C7 F C7
+    F C7
+    d C7 F C7
+  shift: true
+parts:
+  - text: |-
+      Idzie lisek do kurnika
+      Lisek łakomczuszek
+      Lisek łakomczuszek
+      Na śniadanko zjadłby kurkę
+      Bo ma pusty brzuszek
+      Bo ma pusty brzuszek
+    chords: |-
+      f C7 f
+      Cis C7
+      Cis C7
+      f C7 f
+      Cis C7
+      Cis C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Lisek jest spryciarzem wielkim
+      Chodzi pomalutku
+      Chodzi pomalutku
+      Może czasem do kurnika
+      Zajrzeć po cichutku
+      Zajrzeć po cichutku
+    chords: |-
+      f C7 f
+      Cis C7
+      Cis C7
+      f C7 f
+      Cis C7
+      Cis C7
+    shift: false
+  - refren: 1

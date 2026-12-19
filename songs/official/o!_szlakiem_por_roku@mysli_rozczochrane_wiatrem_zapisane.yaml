@@ -1,0 +1,126 @@
+id: o!_szlakiem_por_roku@mysli_rozczochrane_wiatrem_zapisane
+title: Szlakiem pór roku
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Myśli rozczochrane wiatrem zapisane
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fq8Fpo-UYR8
+add_pers:
+  - person:
+      name: Jan Kraszewski
+      rankHarc: ZhpHOc
+      rankInstr: null
+      druzyna: "50 TDSH \"Impeesa\""
+      srodowisko:
+        hufiecSlug: torun
+      comment: null
+    email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-06-28T15:07:35.596"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A szlak płynie
+    A szlak płynie
+    A szlak płynie
+    Choć zasnęły buki w stęsknionej dolinie
+  chords: |-
+    C D e
+    C D e
+    C D e
+    C7+ D e
+  shift: true
+parts:
+  - text: |-
+      Jest takie miejsce
+      Gdzie rumiany pierwiosnek
+      Budzi wiosny śpiew
+      Byliśmy tam wczoraj
+      Radosne echo roześmiało się
+    chords: |-
+      e a
+      D
+      e
+      e a
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Jest takie miejsce
+      Gdzie pył na ścieżce
+      Budzi lata śpiew
+      Byliśmy tam wczoraj
+      Kamyk przydrożny zapamiętał Cię
+    chords: |-
+      e a
+      D
+      e
+      e a
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Jest takie miejsce
+      Gdzie liści gwar
+      Budzi jesieni śpiew
+      Byliśmy tam wczoraj
+      Gdy kolory roztańczyły się
+    chords: |-
+      e a
+      D
+      e
+      e a
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Jest takie miejsce
+      Gdzie dym z kominów
+      Budzi zimy śpiew
+      Byliśmy tam wczoraj
+      Połonina otarła łzę
+    chords: |-
+      e a
+      D
+      e
+      e a
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Jest takie miejsce
+      Gdzie kroków szelest
+      Budzi Bieszczad śpiew
+      Wrócimy tam jeszcze
+      One czekają wszystkiemu wbrew
+
+      Bo szlak płynie
+      Bo szlak płynie
+      Bo szlak płynie
+      Chociaż zasną buki w stęsknionej dolinie
+    chords: |-
+      e a
+      D
+      e
+      e a
+      D e
+
+      C D e
+      C D e
+      C D e
+      C7+ D e
+    shift: false
+  - refren: 1

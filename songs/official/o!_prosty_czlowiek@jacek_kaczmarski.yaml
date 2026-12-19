@@ -1,0 +1,105 @@
+id: o!_prosty_czlowiek@jacek_kaczmarski
+title: Prosty Człowiek
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Zbigniew Łapiński
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1kDAFjNe2eM"
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ja prosty człowiek wierzę w słowo
+      Powiedzą wstań i idź to idę
+      Zarabiam ręką, a nie głową
+      Nie grzeszę pychą ani wstydem
+      Dla ludzi mam otwarte drzwi
+      Niewiele zabrać można mi
+      Ale jak ktoś mi da po pysku
+      Oddam z nawiązką ja nie Chrystus!
+    chords: |-
+      e
+      a H7
+      e
+      a H7
+      C G D
+      a H7
+      e a H7
+      B0 a H7 e
+    shift: false
+  - text: |-
+      Ja prosty człowiek mądrym ufam
+      Sprytnym nie wchodzę raczej w drogę
+      Mówię niewiele, chętniej słucham
+      Pojmuję to, co pojąć mogę
+      Dla głodnych talerz mam i stół
+      Z tego com zebrał oddam pół
+      Ale jak sięgnie ktoś po wszystko
+      Łapy przetrącę ja nie Chrystus!
+    chords: |-
+      e
+      a H7
+      e
+      a H7
+      C G D
+      a H7
+      e a H7
+      B0 a H7 e
+    shift: false
+  - text: |-
+      Ja prosty człowiek krwi oszczędzam
+      O byle co jej nie przeleję
+      Milsze mi życie niż śmierć nędzna
+      Za obietnice i nadzieje
+      Bliźniemu też użyczę krwi
+      Byle starczyło jeszcze mi
+      Lecz niechby ktoś mi kroplę wyssał
+      Z gardła wyszarpię ja nie Chrystus!
+    chords: |-
+      e
+      a H7
+      e
+      a H7
+      C G D
+      a H7
+      e a H7
+      B0 a H7 e
+    shift: false
+  - text: |-
+      Ja prosty człowiek cóż mi skarga?
+      Kadzą mi albo palcem grożą
+      Każdy swój krzyż przez życie targa
+      A jeszcze kamień mu dołożą
+      Dźwignę, to dobrze, nie to nie
+      Drżyjcie, gdy krew zaleje mnie!
+      Zaleje mnie!
+    chords: |-
+      e
+      a H
+      e
+      a H7
+      C G D
+      a H7
+      H7 e
+    shift: false

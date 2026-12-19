@@ -1,0 +1,164 @@
+id: o!_zbigniewowi_herbertowi@jacek_kaczmarski
+title: Zbigniewowi Herbertowi
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5-0SLnHof3A"
+add_pers:
+  - person:
+      name: pwd. Kacper Szymankiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.szymankiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hmm
+
+    Hmm
+  chords: |-
+    h c d c h
+    e
+    h c d c h
+    e
+  shift: true
+parts:
+  - text: |-
+      Oto oswajam śmierć
+      Szlifuję soczewkę pamięci
+      Akwarium ryb egzotycznych
+      Wzdętych okiem epoki
+      Kurz na skórze rąk
+      Sproszkowane diamenty
+      Dobrowolna cykuta
+      Kulturalny narkotyk
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+      a F
+      a F
+      e C
+      e C
+    shift: false
+  - text: |-
+      W wypukłym menisku łzy
+      Nieme twarze widać najostrzej
+      Powtarzają bezgłośnie
+      Swą nieustanną przestrogę
+      Krzyczy Marsjasz i Hamlet
+      Połyka powietrza ostrze
+      Fortynbras i Apollo
+      Z krwi każą spłukać podłogę
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+      a F
+      a F
+      e C
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Po spektaklu nad sceną
+      Chciałbym się jeszcze pohuśtać
+      Dialektyki sznur szorstki
+      Kusząco stęka na haku
+      Ale idealistom
+      Pisane łoże Prokrusta
+      Dostojna faza skargi
+      Pokora potęgi smaku
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+      a F
+      a F
+      e C
+      e C
+    shift: false
+  - text: |-
+      Przed śmiesznością męczeństwa
+      Broni ironii peryskop
+      System ukośnych luster
+      Zmyślna pułapka na światło
+      Lecz drzazga zła utkwi w oku
+      Gdyby się lustro rozprysło
+      A brukowcem pogardy
+      Rozbić je bardzo łatwo
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+      a F
+      a F
+      e C
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Oto potwierdza się to
+      Co wiedziałem nie chcąc uwierzyć
+      Neron czuje się nieźle
+      Nie słucha nikt Aureliusza
+      Z przesłuchiwanych aniołów
+      Ścieka jak ściekał wosk świeży
+      Przepowiadając przyszłość
+      Która nikogo nie wzrusza
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+      a F
+      a F
+      e C
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak więc oswajam śmierć
+      Carycę Czerń Miłosierną
+      Zastrzyk Wystrzał lub Gaz
+      Wybuch w Europy okopie
+      Pozostawiam po sobie
+      Moją przysięgę na wierność
+      Liniom dłoni składaną
+      Przez obcinany paznokieć
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+      a F
+      a F
+      e C
+      e C
+    shift: false
+  - refren: 1

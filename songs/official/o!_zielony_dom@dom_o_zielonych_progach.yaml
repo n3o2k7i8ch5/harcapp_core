@@ -1,0 +1,88 @@
+id: o!_zielony_dom@dom_o_zielonych_progach
+title: Zielony dom
+hid_titles: []
+text_authors:
+  - Wojtek Szymański
+composers:
+  - Wojtek Szymański
+performers:
+  - Dom o Zielonych Progach
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tkaanSR0Lio
+add_pers:
+  - person:
+      name: Marysia Pieczora
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mery_p871@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Więc leśny domie znowu jestem z tobą
+    Więc leśny domie znowu jestem tu
+    Więc leśny domie wróciłem do ciebie
+    I wierzę znów, i wierzę znów
+  chords: |-
+    A4 A4 G A4 F E4
+    A4 A4 G A4 F E4
+    A4 A4 G A4 F E4
+    F G A
+  shift: true
+parts:
+  - text: |-
+      Oddycham znowu zielonym lasem
+      Zagubionej ścieżki odnajduję ślad
+      Rzeka roztańczona wśród łąk się wije
+      Drzewa kołysze delikatny wiatr
+    chords: |-
+      A4 A4 G A4 F E4
+      A4 A4 G A4 F E4
+      g7 A7
+      d7 E4 E7
+    shift: false
+  - text: |-
+      Oddycham znowu zielonym lasem
+      Pośród drzew odbiciem lasu staje się
+      Do kory dębu tulę zmęczone serce
+      Z zielonej księgi czytam mowę drzew
+    chords: |-
+      A4 A4 G A4 F E4
+      A4 A4 G A4 F E4
+      g7 A7
+      d7 E4 E7
+    shift: false
+  - text: |-
+      Oddycham znowu zielonym lasem
+      Ptaki dzwonią radośnie donośnym głosem
+      I znów zaczynam u czystego źródła
+      Czytać i śpiewać swoją pieśń
+    chords: |-
+      A4 A4 G A4 F E4
+      A4 A4 G A4 F E4
+      g7 A7
+      d7 E4 E7
+    shift: false
+  - text: |-
+      Oddycham znowu zielonym lasem
+      Gdzie zielonooki mieszka sobie Bóg
+      I strzeże czujnie mojej mowy
+      Bym drogi nie zagubił już
+    chords: |-
+      A4 A4 G A4 F E4
+      A4 A4 G A4 F E4
+      g7 A7
+      d7 E4 E7
+    shift: false
+  - refren: 1

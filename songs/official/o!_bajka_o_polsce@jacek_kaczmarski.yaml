@@ -1,0 +1,64 @@
+id: o!_bajka_o_polsce@jacek_kaczmarski
+title: Bajka o Polsce
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "39sUrIv4_3c"
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Popatrz na Polskę zatopioną we śnie
+      Od gwiazd chronioną przez chmurne odmęty
+      Wygasłe domy suną bezszelestnie
+      Jak dnem do góry płynące okręty
+    chords: |-
+      a
+      d
+      G
+      C E
+    shift: false
+  - text: |-
+      Trudno uwierzyć wśród czarnych pejzaży
+      Że wewnątrz, w ostatnim powietrza pęcherzu
+      Leżą gorące ciała marynarzy
+      Co jeszcze w przystań ostatnią nie wierzą
+    chords: |-
+      a
+      d
+      G
+      C E
+    shift: false
+  - text: |-
+      Trudno uwierzyć wśród czarnych pejzaży
+      Że wewnątrz, w ostatnim powietrza pęcherzu
+      Leżą gorące ciała marynarzy
+      Co jeszcze w przystań ostatnią nie wierzą
+    chords: |-
+      a
+      d
+      G
+      E a
+    shift: false

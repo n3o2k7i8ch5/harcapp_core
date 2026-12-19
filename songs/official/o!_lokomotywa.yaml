@@ -1,0 +1,177 @@
+id: o!_lokomotywa
+title: Lokomotywa
+hid_titles: []
+text_authors:
+  - Julian Tuwim
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Puf jak gorąco!
+    Uf jak gorąco!
+    Puf jak gorąco!
+  chords: |-
+    a
+    C
+    G F
+  shift: true
+parts:
+  - text: |-
+      Stoi na stacji lokomotywa
+      Ciężka, ogromna i pot z niej spływa
+
+      Tłusta oliwa
+
+      Stoi i sapie, dyszy i dmucha
+      Żar z rozgrzanego jej brzucha bucha
+      Już ledwo sapie, już ledwo zipie
+      A jeszcze palacz węgiel w nią sypie
+    chords: |-
+      a
+      C
+      G
+      F
+
+      a
+      C
+      G
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Wagony do niej podoczepiali
+      Wielkie i ciężkie, z żelaza, stali
+      I pełno ludzi w każdym wagonie
+      A w jednym krowy, a w drugim konie
+
+      A w trzecim siedzą same grubasy
+      Siedzą i jedzą tłuste kiełbasy
+      A czwarty wagon pełen bananów
+      A w piątym stoi sześć fortepianów
+    chords: |-
+      a
+      C
+      G
+      F
+
+      a
+      C
+      G
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      W szóstym armata, o! jaka wielka
+      Pod każdym kołem żelazna belka
+      W siódmym dębowe stoły i szafy
+      W ósmym słoń, niedźwiedź i dwie żyrafy
+
+      W dziewiątym - same tuczone świnie
+      W dziesiątym - kufry, paki i skrzynie
+      A tych wagonów jest ze czterdzieści
+      Sam nie wiem, co się w nich jeszcze mieści
+
+      Lecz choćby przyszło tysiąc atletów
+      I każdy zjadłby tysiąc kotletów
+      I każdy nie wiem jak się natężał
+      To nie udźwigną - taki to ciężar
+    chords: |-
+      a
+      C
+      G
+      F
+
+      a
+      C
+      G
+      F
+
+      a
+      C
+      G
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Najpierw, powoli, jak żółw, ociężale
+      Ruszyła maszyna po szynach ospale
+      Szarpnęła wagony i ciągnie z mozołem
+      I kręci się, kręci się koło za kołem
+
+      I biegu przyspiesza, i gna coraz prędzej
+      I dudni, i stuka, łomoce i pędzi
+      A dokąd? A dokąd? A dokąd? Na wprost
+      Po torze, po torze, po torze, przez most
+
+      Przez góry, przez tunel, przez pola, przez las
+      I spieszy się, spieszy, by zdążyć na czas
+      Do taktu turkoce i puka, i stuka to
+      Tak to to, tak to to, tak to to, tak to to
+
+      Gładko tak, lekko tak toczy się w dal
+      Jak gdyby to była piłeczka, nie stal
+      Nie ciężka maszyna zziajana, zdyszana
+      Lecz fraszka, igraszka, zabawka blaszana
+    chords: |-
+      a
+      C
+      G
+      F
+
+      a
+      C
+      G
+      F
+
+      a
+      C
+      G
+      F
+
+      a
+      C
+      G
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      A skądże to, jakże to, czemu tak gna
+      A co to to, co to to, kto to tak pcha
+      Że pędzi, że wali, że bucha, buch-buch
+      To para gorąca wprawiła to w ruch
+
+      To para, co z kotła rurami do tłoków
+      A tłoki kołami ruszają z dwóch boków
+      I gnają, i pchają, i pociąg się toczy
+      Bo para te tłoki wciąż tłoczy i tłoczy
+    chords: |-
+      a
+      C
+      G
+      F
+
+      a
+      C
+      G
+      F
+    shift: false
+  - refren: 1

@@ -1,0 +1,102 @@
+id: o!_huba_buba
+title: Huba Buba
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bx_7LyOnD2U
+add_pers:
+  - person:
+      name: Weronika Matecka Hufiec ZHP Poznań-Jeżyce 31. JGZ „Bordowe Wilczęta"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.matecka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Huba buba, skubana
+    Huba buba, aribariba
+    Huba buba, skubana
+    Huba buba, aribariba
+  chords: |-
+    D G
+    C F G
+    D G
+    C F G
+  shift: true
+parts:
+  - text: |-
+      Hej chłopcy i dziewczęta, i dziewczęta
+      Niech każdy z was pamięta, z was pamięta
+      Że huba to jest grzyb co rośnie na pniu
+      I bubę to się tańczy na ten rytm
+    chords: |-
+      C F G
+      C F G
+      C F G
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej druhny i druhowie i druhowie
+      Niech każdy z was pamięta, z was pamięta
+      Że huba to jest grzyb co rośnie na pniu
+      I bubę to się tańczy na ten rytm
+    chords: |-
+      C F G
+      C F G
+      C F G
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej ciocie i wujowie, i wujowie
+      Niech każdy z was pamięta, z was pamięta
+      Że huba to jest grzyb co rośnie na pniu
+      I bubę to się tańczy na ten rytm
+    chords: |-
+      C F G
+      C F G
+      C F G
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej babcie i dziadkowie, i dziadkowie
+      Niech każdy z was pamięta, z was pamięta
+      Że huba to jest grzyb co rośnie na pniu
+      I bubę to się tańczy na ten rytm
+    chords: |-
+      C F G
+      C F G
+      C F G
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej krowy i cielęta, i cielęta
+      Niech każdy z was pamięta, z was pamięta
+      Że huba to jest grzyb co rośnie na pniu
+      I hubę to się tańczy na ten rytm
+    chords: |-
+      C F G
+      C F G
+      C F G
+      C F G
+    shift: false

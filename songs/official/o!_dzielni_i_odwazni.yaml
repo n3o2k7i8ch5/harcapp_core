@@ -1,0 +1,180 @@
+id: o!_dzielni_i_odwazni
+title: Dzielni i odważni
+hid_titles: []
+text_authors:
+  - pwd. Aleksandra Wojciechowska
+composers:
+  - pwd. Aleksandra Wojciechowska
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Aleksandra Wojciechowska
+      rankHarc: null
+      rankInstr: Pwd
+      druzyna: ""
+      srodowisko:
+        hufiecSlug: plock
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: aleksandra.wojciechowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dzielny jak lew
+    Odważny jak wilk
+    Znów przy ognisku zasiądziemy dziś
+    Połączy nas
+    Harcerska więź
+    A jutro ruszymy by zdobywać szczyt
+  chords: |-
+    a E7
+    a E7
+    a E7 F a
+    a E7
+    a E7
+    a E7 F a
+  shift: true
+parts:
+  - text: |-
+      Fortes znaczy być dzielnym
+      Fortes znaczy mieć cel
+      Drużynie masz być swej wierny
+      Rozwijać zawsze się chciej
+
+      Granat z zielenią się łączy
+      Każdy barwy swe ma
+      Gdy w kręgu razem staniemy
+      Harcerską przyjaźń wyczujesz w nas
+    chords: |-
+      F E a d
+      F e a
+      F E a d
+      F e a
+
+      F E a d
+      F e a
+      F E a d
+      F E a
+    shift: false
+  - refren: 1
+  - text: |-
+      202-ga początkiem historii
+      Jako pierwsza przetarła szlak
+      No a kiedy wstąpisz w jej progi
+      Każdy miło cie przywita tam
+
+      HS-ami się nazywają
+      Sami sobie szlak wyznaczają
+      Bo i znakiem rozpoznawczym jest róża lecz nie kwiat
+      Tylko róża co wyznacza wiatr
+    chords: |-
+      a e F d
+      a e a
+      a e F d
+      a e a
+
+      a e F d
+      a e a
+      a e F d
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Braterstwo to ich codzienność
+      Poznajcie naszą mazowiecką
+      Każdemu dobrze z oczu patrzy
+      Bo wilka ma tu w sobie każdy
+
+      Poznaliście właśnie nasze wilki
+      Oni nie czekają ani chwili
+      By do celu szybko iść i najlepiej krzyczeć win
+      Bo na drugim nigdy nie skończy się
+    chords: |-
+      a e F d
+      a e a
+      a e F d
+      a e a
+
+      a e F d
+      a e a
+      a e F d
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      20-sta to nasi harcerze
+      Dobrze radzą sobie w plenerze
+      Bardzo dobrze grają w chowanego
+      A wszystko to zasługa wędro
+
+      Lecz nie tylko w chowanego
+      Bo na prawach znają się, przyrzeczenie znają też
+      I w harcerstwie orientują się
+    chords: |-
+      a e F d
+      a e a
+      a e F d
+      a e a
+
+      a e F d
+      a e F d
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Młode zuchy do kręgu wkraczają
+      Swe horyzonty wciąż poszerzają
+      O kim mowa? To Odważne wilczki!
+      Z nimi zrozumiesz się nawet na migi
+
+      Czarne chusty, na piersi znak zucha
+      Zawsze przyświeca im pogoda ducha
+      Gdy zabawy mają mało, znowu nowe wymyślają
+      A później znowu problem usnąć mają
+    chords: |-
+      a e F d
+      a e a
+      a e F d
+      a e a
+
+      a e F d
+      a e a
+      a e F d
+      a e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Historia zatacza koło
+      Wszyscy mówią, że już nie mogą
+      Patrzeć, zwiedzać świat - a najlepiej to iść spać
+      Bo nowy dzień to kolejny nowy cel
+
+      Wędrownik jest podobny do zucha
+      Również chce zabawy ale słucha
+      Na jutro nowa gra, a ja znowu muszę stać
+      Aby młodszym umilić czas
+    chords: |-
+      a e F d
+      a e a
+      a e F d
+      a e a
+
+      a e F d
+      a e a
+      a e F d
+      a e a
+    shift: false
+  - refren: 2

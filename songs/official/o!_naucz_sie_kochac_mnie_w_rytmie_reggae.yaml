@@ -1,0 +1,80 @@
+id: o!_naucz_sie_kochac_mnie_w_rytmie_reggae
+title: Naucz się kochać mnie w rytmie reggae
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Filip Świderek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Naucz się kochać mnie w rytmie reggae
+    Naucz się kochać mnie w rytmie reggae
+    I kochaj mnie kochaj w rytmie reggae
+    Reggae weź z sobą szaleje za tobą
+  chords: |-
+    e h C D
+    e h C D
+    e h C D
+    e h C D
+  shift: true
+parts:
+  - text: |-
+      To było wtedy gdy cię poznałem
+      Od razu zrozumiałem, że coś nie tak
+      I chociaż w oczy patrzyłaś mi śmiało
+      Wiedziałem wtedy, że humor masz
+      Szalałem wtedy za rock and rollem
+      Na płyty wydawałem forsę całą
+      Kochałem rocka and rolla ciebie trochę
+      Lecz kiedyś w tańcu mi powiedziałaś
+    chords: |-
+      e h C D
+      e h C D
+      e h C D
+      e h C D
+      e h C D
+      e h C D
+      e h C D
+      e h C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zacząłem chodzić na dyskoteki
+      Prywatki, bale i randki wszystkie
+      Chodziłem wszędzie tam gdzie grali reggae
+      Dla ciebie tylko tak się nauczyłem
+      Lecz pewnej nocy, gdy słodko spałem
+      Poczułem nagle, że uwielbiam reggae
+      Chciałem powiedzieć ci jak bardzo cię kocham
+      Lecz ty już z innym tańczyłaś rocka
+    chords: |-
+      e h C D
+      e h C D
+      e h C D
+      e h C D
+      e h C D
+      e h C D
+      e h C D
+      e h C D
+    shift: false
+  - refren: 1

@@ -1,0 +1,119 @@
+id: o!_mgla_2
+title: Mgła 2
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr Turkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.turkowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To tylko mgła mgła mgła
+    Mgła mgła mgła
+    Mgła mgła mgła mgła mgła
+    To tylko mgła
+  chords: |-
+    a F E
+    a F E
+    a F E
+    a F E
+  shift: true
+parts:
+  - text: |-
+      Mgła okryła domy i ulice
+      Weszła między szpary, okiennice
+      Ja w mieszkaniu siedzę, a za oknem
+      Rzeczy dzisiaj dzieją się okropne
+      Tam na plantach, tuż obok cmentarza
+      Mąż żonie wrzątkiem gębę wyparza
+      Pójdę chyba tam ze swoja żoną
+      Ona także gębę ma niewyparzoną
+    chords: |-
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Patrzę a tu wampir za zakrętem
+      Dusi jakąś fajną babkę prętem
+      Taka kolej rzeczy już być musi
+      Wampir jedna babkę w roku musi zdusić
+      Czemu babkę do muru przypierasz?
+      Pytam grzecznie damskiego wampira
+      Czemu dzisiaj brudzisz swe paluszki?
+      Jak to czemu? Przecież dzisiaj są Zaduszki
+    chords: |-
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Jedna baba takiej drugiej babie
+      Wsadziła we mgle do torby grabie
+      Chyba także całkiem przypadkowo
+      Wsadziła jej do torby bombę atomową
+      Teraz zaś niejaki Pan Dracula
+      Babę z bombą w torbie gdzieś przytula
+      Dracul wiele kobiet ma w rezerwie
+      Lecz ta babka świetnie przecież go rozerwie
+    chords: |-
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+    shift: false
+  - refren: 1
+  - text: |-
+      W gęstym mroku, przy cmentarnej bramie
+      Kat straszliwie gościa kołem łamie
+      Kat nad gościem męczy się i poci
+      Gość wciąż dycha, czyżby kat robotę sknocił
+      Kat spocony śrubę wciąż dokręca
+      Już nad gościem nie ma sił się znęcać
+      Nagle w gęstym mroku słychać skargę gościa
+      Nie wiem czemu, cos mnie dzisiaj łamie w kościach
+    chords: |-
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+      a F E
+    shift: false
+  - refren: 1

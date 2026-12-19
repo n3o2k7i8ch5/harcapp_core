@@ -1,0 +1,144 @@
+id: o!_ballada_counter_strikeowa@martin_lechowicz
+title: Ballada Counter-Strike'owa
+hid_titles: []
+text_authors:
+  - Martin Lechowicz
+composers:
+  - Martin Lechowicz
+performers:
+  - Martin Lechowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8Lxn3JrUHWY"
+add_pers:
+  - person:
+      name: Tadeusz Konstanty Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo jedni wolą spać
+    A inni chlać po parkach
+    A my wolimy grać
+    Po nocach w Counter-Strike'a
+
+    Bo jedni wolą spać
+    A inni chlać po parkach
+    A my wolimy grać
+    Po nocach w Counter-Strike'a
+  chords: |-
+    G D
+    E A
+    G D
+    A D
+
+    G D
+    E A
+    G D
+    A D
+  shift: true
+parts:
+  - text: |-
+      Drogi wysoki sądzie
+      To była tylko gra
+      Co prawda byłem terrorystą
+      Ale na dedust2
+    chords: |-
+      D A
+      D A
+      G D
+      A D
+    shift: false
+  - text: |-
+      Ja wiem, że to z pozoru
+      Może wygląda źle
+      Ale te bomby i granaty
+      To były tylko w grze
+    chords: |-
+      D A
+      D A
+      G D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeden z nas miał M4
+      Reszta wzięła AK
+      Kupiliśmy jeszcze po granacie
+      I poszliśmy na A
+    chords: |-
+      D A
+      D A
+      G D
+      A D
+    shift: false
+  - text: |-
+      Ale tamci na długiej
+      Czekali z AWP
+      Dwóch z nas dostało po headshot'cie
+      Więc poszliśmy na B
+    chords: |-
+      D A
+      D A
+      G D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ten z paką trochę lamił
+      Bo pinga dwieście ma
+      W końcu pod drzwiami dostał z flasha
+      Więc pakę wziąłem ja
+    chords: |-
+      D A
+      D A
+      G D
+      A D
+    shift: false
+  - text: |-
+      I już ją miałem zasadzać
+      Czas prawie kończył się
+      I nagle słyszę, Stać! Policja!
+      I obudziłem się
+    chords: |-
+      D A
+      D A
+      G D
+      A D
+    shift: false
+  - text: |-
+      W ręce trzymam doniczkę
+      Przede mną jakiś gmach
+      To nie jest przestępstwo lunatykować
+      I wtykać doniczki w piach
+    chords: |-
+      D A
+      D A
+      G D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak mnie stamtąd zgarnęli
+      A gliniarz co mnie wiózł
+      Śmiał się, że prawie zasadziłem
+      Kwiatka na mapie de ZUS
+    chords: |-
+      D A
+      D A
+      G D
+      A D
+    shift: false

@@ -1,0 +1,86 @@
+id: o!_kilku_kumpli_kubus_puchatek
+title: Kilku kumpli
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Anna Jurksztowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OI9yi1uQWJw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kilku kumpli i patyk albo dwa
+    Powstanie dom w którym mieszkać się da
+    Kumpli weź patyk w garść potrafisz to
+    Wyrośnie dom choć nie było
+    Tu go
+  chords: |-
+    G C
+    D e
+    G C
+    D e
+    C G D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Okno będzie tu
+      A drzwi o tam
+      Postawimy nasz dom
+      To nie potrwa długo
+    chords: |-
+      e
+      D
+      e
+      D G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Skromny lub
+      Zupełnie nie
+      Tygrys może tu wpaść
+      A nawet Sowa
+    chords: |-
+      e
+      D
+      e
+      D G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kilku kumpli weź
+
+      Kilku kumpli weź
+
+      Kilku kumpli weź
+
+      Kilku kumpli weź
+    chords: |-
+      G C
+      D e
+      G C
+      D e
+      G C
+      D e
+      G C
+      D e
+    shift: false

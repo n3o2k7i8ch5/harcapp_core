@@ -1,0 +1,88 @@
+id: o!_barka
+title: Barka
+hid_titles: []
+text_authors:
+  - ks. Stanisław Szmidt
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JmCxwraaPRM
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    O Panie, to Ty na mnie spojrzałeś
+    Twoje usta dziś wyrzekły me imię
+    Swoją barkę pozostawiam na brzegu
+    Razem z Tobą nowy zacznę dziś łów
+  chords: |-
+    G D
+    A D
+    G D
+    A D
+  shift: true
+parts:
+  - text: |-
+      Pan kiedyś stanął nad brzegiem
+      Szukał ludzi gotowych pójść za Nim
+      By łowić serca
+      Słów Bożych prawdą
+    chords: |-
+      D A h
+      G A
+      D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Jestem ubogim człowiekiem
+      Moim skarbem są ręce gotowe
+      Do pracy z Tobą
+      I czyste serce
+    chords: |-
+      D A h
+      G A
+      D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ty, potrzebujesz mych dłoni
+      Mego serca młodego zapałem
+      Mych kropli potu
+      I samotności
+    chords: |-
+      D A h
+      G A
+      D
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziś wypłyniemy już razem
+      Łowić serca na morzach dusz ludzkich
+      Twej prawdy siecią
+      I słowem życia
+    chords: |-
+      D A h
+      G A
+      D
+      A D
+    shift: false

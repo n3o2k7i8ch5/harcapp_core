@@ -1,0 +1,90 @@
+id: o!_jakos_to_bedzie_anka@grupa_na_swoim
+title: Jakoś to będzie (Anka)
+hid_titles: []
+text_authors:
+  - Arkadiusz Piechowski
+composers:
+  - Arkadiusz Piechowski
+performers:
+  - Grupa na Swoim
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: b8B2-BLIRw0
+add_pers:
+  - person:
+      name: Marcin Kowalicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: "5. DH \"Twierdza\""
+      srodowisko:
+        hufiecSlug: ziemi_dzierzoniowskiej
+        hideChoragiew: true
+        hideOkreg: true
+        hideOrg: true
+      comment: null
+    email_ref: kowalickimarcin13@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kowalickimarcin13@gmail.com
+  contribution_date: "2026-05-20T15:36:10.917"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jakoś to będzie, Anka
+    Jakoś to będzie
+    Nawet najgłębsze rany zagoi czas
+    Jakoś to będzie, Anka
+    Jakoś to będzie
+    Jutro się będziesz z tego śmiać
+  chords: |-
+    G A
+    D
+    G A D
+    G A
+    h A G
+    D A D
+  shift: true
+parts:
+  - text: |-
+      Czarne chmury wiszą już od rana
+      Ty w ich cieniu kryjesz twarz
+      Wolę kiedy jesteś roześmiana
+      Czas przeczekać ciężki czas
+    chords: |-
+      D A h G
+      D A h G
+      D A h G
+      D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze wczoraj miałaś wielkie plany
+      Lecz reguły zmienił los
+      Proszę, nie mów, że już mecz przegrany
+      Teraz ciesz się samą grą
+    chords: |-
+      D A h G
+      D A h G
+      D A h G
+      D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy się życie mija z marzeniami
+      Coraz później chodzisz spać
+      Jestem, stoję tutaj zatroskany
+      Anka powiedz sobie tak
+    chords: |-
+      D A h G
+      D A h G
+      D A h G
+      D A D
+    shift: false
+  - refren: 1

@@ -1,0 +1,104 @@
+id: o!_kolysanka@andrzej_korycki
+title: Kołysanka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Andrzej Korycki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0lgFLkUBh5Q"
+add_pers:
+  - person:
+      name: Wiktoria Pinkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wiktoria.pinkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Już nie mów nic, daj nocy sen
+      Milczeniem śpiewaj kołysanki
+      Spokojną falą, falą pieść
+      Bo słów ci przecież nie wystarczy
+      Nie wystarczy słów
+      By morzu podarować wiersz
+      By morzu podarować wiersz
+      Ostatni wiersz, ostatni
+      Bo to jest nasz ostatni rejs
+      Bo to jest nasz ostatni rejs
+      Ostatni
+    chords: |-
+      G e
+      a D
+      G e
+      a D
+      H7 e
+      C
+      D
+      G C
+      a
+      H7
+      e D
+    shift: false
+  - text: |-
+      Już nie mów nic, daj usnąć już
+      Los światła swoje też pogasił
+      I tylko księżyc blaski wzniósł
+      Aby z wysoka uśpić wanty
+      Aby wanty uśpić
+      By morzu podarować wiersz
+      By morzu podarować wiersz
+      Ostatni wiersz, ostatni
+      Bo to jest nasz ostatni rejs
+      Bo to jest nasz ostatni rejs
+      Ostatni
+    chords: |-
+      G e
+      a D
+      G e
+      a D
+      H7 e
+      C
+      D
+      G C
+      a
+      H7
+      e D
+    shift: false
+  - text: |-
+      Już nie mów nic, ty stary wiesz
+      Że sen zbyt długo trwał nie będzie
+      A droga, którą trzeba przejść
+      Przez najtrudniejsze ścieżki wiedzie
+      Najtrudniejsze ścieżki
+      By morzu podarować wiersz
+      By morzu podarować wiersz
+      Ostatni wiersz, ostatni
+      Bo to jest nasz ostatni rejs
+      Bo to jest nasz ostatni rejs
+      Ostatni
+    chords: |-
+      G e
+      a D
+      G e
+      a D
+      H7 e
+      C
+      D
+      G C
+      a
+      H7
+      e D
+    shift: false

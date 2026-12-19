@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:path/path.dart' as p;
 
 import '../hrcpsng.dart';
@@ -16,7 +16,7 @@ import 'review.dart';
 class FinalizeCommand extends PiosenkomatCommand {
   FinalizeCommand(super.connectMailbox, super.root) {
     addSongsDbOption();
-    addForceFlag('Domknij mimo piosenek z final-*, których nie widać w all_songs');
+    addForceFlag('Domknij mimo piosenek z final-*, których nie widać w published_songs');
     addGmailOptions();
     addPushFlag('Oznacz „${SongLabel.added.label}” i przenieś przebieg do archive/ '
         '(bez tej flagi tylko lista)');
@@ -25,11 +25,11 @@ class FinalizeCommand extends PiosenkomatCommand {
   @override
   final name = 'finalize';
   @override
-  final description = 'Koniec przebiegu, po wklejeniu final-*.hrcpsng do all_songs: mejle '
+  final description = 'Koniec przebiegu, po dodaniu final-*.hrcpsng do śpiewnika: mejle '
       'z „${SongLabel.readyToAdd.label}” → „${SongLabel.added.label}” + przeczytane, a out/run/ → '
       'archive/<przebieg>/ z summary.md. Staje, gdy coś czeka na przegląd, przegląd jest '
       'nieaktualny (etykiety, final-* albo szkice nie zgadzają się z eksportem) albo piosenek '
-      'z final-* nie ma w all_songs. Odpowiedzi do autorów czekają dalej w szkicach — nie blokują.';
+      'z final-* nie ma w published_songs. Odpowiedzi do autorów czekają dalej w szkicach — nie blokują.';
 
   @override
   Future<int> execute() async {
@@ -64,12 +64,12 @@ class FinalizeCommand extends PiosenkomatCommand {
       finalizedAt: DateTime.now(),
     );
     final finals = [for (final result in results) ...result.finalFile().songs];
-    final missing = _notInAllSongs(loadSongBook(), finals);
+    final missing = _notInAllSongs(await loadSongBook(), finals);
     for (final m in missing) {
       stderr.writeln('  NIE MA W ALL_SONGS  $m');
     }
     if (missing.isNotEmpty && !force) {
-      throw const Stop('Wklej final-*.hrcpsng do all_songs i odpal ponownie (--force, jeśli świadomie inaczej).');
+      throw const Stop('Dodaj final-*.hrcpsng do śpiewnika (dart run tool/published_songs.dart import <plik>) i odpal ponownie (--force, jeśli świadomie inaczej).');
     }
 
     stdout
@@ -102,8 +102,8 @@ class FinalizeCommand extends PiosenkomatCommand {
 /// Piosenki z `final-*`, których nie ma w śpiewniku w tej postaci: brak id
 /// albo pod nim inna wersja. Poprawka ma już id poprawianej piosenki, więc
 /// liczy się dopiero jej nowa treść.
-List<String> _notInAllSongs(SongBook book, List<SongRaw> songs) => [
+List<String> _notInAllSongs(SongbookIndex book, List<SongDraft> songs) => [
       for (final s in songs)
-        if (book.matchTo(s.id, SongProfile(s)) case final m when m?.level != MatchLevel.identical)
+        if (book.matchTo(s.id, draftProfileOf(s)) case final m when m?.level != MatchLevel.identical)
           m == null ? '${s.id}  „${s.title}” — nie ma tego id' : '${s.id}  „${s.title}” — pod tym id inna wersja',
     ];

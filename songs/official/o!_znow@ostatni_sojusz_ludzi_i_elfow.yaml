@@ -1,0 +1,162 @@
+id: o!_znow@ostatni_sojusz_ludzi_i_elfow
+title: Znów
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Ostatni Sojusz Ludzi i Elfów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zSf0Eei5d-Q
+add_pers:
+  - person:
+      name: Echo Tyl
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: echomotyl@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: echomotyl@gmail.com
+  contribution_date: "2026-08-10T17:09:44.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Słońce już zaszło, coraz wcześniej już zmrok
+      Wieczny listopad i nad miastem ten smog
+      Sprawdzasz kalendarz, tak daleko do świąt
+      Ooooooo
+    chords: |-
+      C
+      G
+      a
+      F
+    shift: false
+  - text: |-
+      Znów mi się śniły głośne śmiechy wśród drzew
+      Kajaki, rzeka i piaszczysty jej brzeg
+      Górskie przestrzenie oraz port w Saint Tropez
+      Ooooooo
+    chords: |-
+      C
+      G
+      a
+      F
+    shift: false
+  - text: |-
+      Znów wędrujemy, wędrowników to pieśń
+      Druh Krzysztof Kamil B. dla nas napisał ten wiersz
+      Nie ma go z nami, ale wciąż z nami jest
+      Oooooooo
+    chords: |-
+      C
+      G
+      a
+      F
+    shift: false
+  - text: |-
+      Jeszcze noc, jeszcze dzień
+      Chwytaj plecak, pakuj się
+      Za sobą zostaw wszystko, co złe
+
+      Minie mrok, minie cień
+      Staniesz w słońcu pośród drzew
+      Tak niewiele trzeba by spełnił się sen
+    chords: |-
+      F C
+      G C
+      F C G C
+
+      F C
+      G C
+      F C G a
+    shift: false
+  - text: |-
+      Gdy za oknem wieczór szary
+      Pakuj plecak i gitary
+      Chociaż świat jest bardzo stary
+      Młody jesteś ty
+
+      Tak jak kiedyś TONY HALIK
+      Nie będziemy w miejscu stali
+      Widać wielki blask w oddali
+      Tam już wstaje świt
+    chords: |-
+      F C
+      G a
+      F C
+      G a
+
+      F C
+      G a
+      F C
+      G a
+    shift: false
+  - text: |-
+      Znów będzie wiosna stopnieje już śnieg
+      Spłyną do morza wszystkie wspomnienia złe
+      Zaczniesz od nowa co kiedyś skończyło się
+      Ooooooo
+
+      Znów będzie lato i obozów znów czas
+      Znów wyruszymy kolejny raz, w te same miejsca
+      Gdzie pozostał nasz ślad sprzed tylu lat
+    chords: |-
+      C
+      G
+      a
+      F
+
+      C
+      G a
+      F
+    shift: false
+  - text: |-
+      Jeszcze noc, jeszcze dzień
+      Chwytaj plecak, pakuj się
+      Za sobą zostaw wszystko, co złe
+
+      Minie mrok, minie cień
+      Staniesz w słońcu pośród drzew
+      Tak niewiele trzeba by spełnił się sen
+    chords: |-
+      F C
+      G C
+      F C G C
+
+      F C
+      G C
+      F C G a
+    shift: false
+  - text: |-
+      Gdy za oknem wieczór szary
+      Pakuj plecak i gitary
+      Chociaż świat jest bardzo stary
+      Młody jesteś ty
+
+      Tak jak kiedyś TONY HALIK
+      Nie będziemy w miejscu stali
+      Widać wielki blask w oddali
+      Tam już wstaje świt
+    chords: |-
+      F C
+      G a
+      F C
+      G a
+
+      F C
+      G a
+      F C
+      G a
+    shift: false

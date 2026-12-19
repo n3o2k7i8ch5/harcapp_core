@@ -1,0 +1,87 @@
+id: o!_dzielnica_zebrakow@jacek_kaczmarski
+title: Dzielnica żebraków
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Zbigniew Łapiński
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lWpA9G-tnJo
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W dzielnicy żebraków, pod murem klasztoru
+      Za zamkiem, gdzie miejskiej nie ujrzysz już straży
+      Aż huczy od gorzkich oskarżeń i sporów
+      Przeciwko Królowi Nędzarzy
+    chords: |-
+      e h
+      G A H H7
+      e D
+      a C h7 e
+    shift: false
+  - text: |-
+      Ma nędza swą godność, lecz nią się nie najesz
+      I więcej coś w ustach mieć chcesz, prócz nadziei
+      Wybrano więc króla, a on powiadają
+      Okazał się królem złodziei
+    chords: |-
+      e h
+      G A H H7
+      e D
+      a C h7 e
+    shift: false
+  - text: |-
+      I złodziej ma honor, choć głód cierpi rzadziej
+      Lecz inny to cech i się rządzi inaczej
+      Więc mówić się zwykło już głośno o zdradzie
+      Idei godności żebraczej
+    chords: |-
+      f c
+      Gis B C C7
+      f Dis
+      b Cis C c7 f
+    shift: false
+  - text: |-
+      A król wszak szlachetną miał myśl, by pogodzić
+      I jednych i drugich, choć w walkach zajadli
+      Lecz zanim spłodzoną ideę urodził
+      Złodzieje nędzarzy okradli
+    chords: |-
+      Cis f
+      H0 g C7
+      f Dis
+      b Cis c7 f
+    shift: false
+  - text: |-
+      Na burzach dziejowych w żebraczej dzielnicy
+      Ni klasztor, ni zamek właściwie nie straci
+      Bo koszt szlachetności wyliczą skarbnicy
+      A okradziony zapłaci
+    chords: |-
+      Cis f
+      H0 g C7
+      f Dis
+      b Cis c7 f
+    shift: false

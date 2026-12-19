@@ -1,0 +1,113 @@
+id: o!_bella_ciao_po_polsku
+title: Bella ciao (po polsku)
+hid_titles: []
+text_authors:
+  - OktawianArtist
+composers:
+  - tradycyjna melodia żydowskich migrantów z Galicji
+performers:
+  - OktawianArtist
+release_date: null
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: R-94Iu8VyRo
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Ludowe"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Powstańcze"
+  - "#Przeróbki"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pewnego ranka, gdy się zbudziłem
+      O bella ciao, bella ciao, bella ciao, ciao, ciao!
+      Pewnego ranka, gdy się zbudziłem
+      Wróg na granicy naszej stał
+    chords: |-
+      d
+      d D7
+      g d
+      A d
+    shift: false
+  - text: |-
+      Hej partyzancie, weź mnie ze sobą
+      O bella ciao, bella ciao, bella ciao, ciao, ciao!
+      Hej partyzancie, weź mnie ze sobą
+      Nim znajdą mnie wśród stosów ciał
+    chords: |-
+      d
+      d D7
+      g d
+      A d
+    shift: false
+  - text: |-
+      Jeśli mam umrzeć to jak partyzant
+      O bella ciao, bella ciao, bella ciao, ciao, ciao!
+      Jeśli mam umrzeć to jak partyzant
+      Ty pogrzeb sprawisz mi na schwał
+    chords: |-
+      d
+      d D7
+      g d
+      A d
+    shift: false
+  - text: |-
+      Znajdziesz mi miejsce w górach wysoko
+      O piękna pa, żegnaj ma, bella ciao, ciao, ciao!
+      Znajdziesz mi miejsce w górach wysoko
+      Kwiat na mym grobie będzie drżał
+    chords: |-
+      d
+      d D7
+      g d
+      A d
+    shift: false
+  - text: |-
+      Znajdziesz mi miejsce w górach wysoko
+      O bella ciao, bella ciao, bella ciao, ciao, ciao!
+      Znajdziesz mi miejsce w górach wysoko
+      Kwiat na mym grobie będzie drżał
+    chords: |-
+      d
+      d D7
+      g d
+      A d
+    shift: false
+  - text: |-
+      By ci co przejdą mogli powiedzieć
+      O bella ciao, bella ciao, bella ciao, ciao, ciao!
+      By ci co przejdą mogli powiedzieć
+      Życie jak kwiat ten piękne miał
+    chords: |-
+      d
+      d D7
+      g d
+      A d
+    shift: false
+  - text: |-
+      Ten kwiat należy do partyzanta
+      O bella ciao, bella ciao, bella ciao, ciao, ciao!
+      Ten kwiat należy do partyzanta
+      Co życie swe za wolność dał
+    chords: |-
+      d
+      d D7
+      g d
+      A d
+    shift: false

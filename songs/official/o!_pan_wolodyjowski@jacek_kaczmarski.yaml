@@ -1,0 +1,121 @@
+id: o!_pan_wolodyjowski@jacek_kaczmarski
+title: Pan Wołodyjowski
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pp7-xud4glA
+add_pers:
+  - person:
+      name: Kacper Ciesielski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: yorunokoibito@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Do nieba leci Mały Rycerz
+      Wybuchem rozerwany w strzępy
+      W Rzeczypospolitej granice
+      Tureckie kładą się zastępya
+    chords: |-
+      a E a
+      a G C
+      C d a
+      a E a
+    shift: false
+  - text: |-
+      Pęka imperium pełne swobód
+      Rozerwą je sąsiedzi rychło
+      Jak Basi rzekł, tak powie Bogu
+      Pan Michał swoje credo Nic to!
+    chords: |-
+      a E a E a E a G
+      C G C
+      F C d a
+      d E a
+    shift: true
+  - text: |-
+      Trzęsie się z płaczu pan Zagłoba
+      Nad symboliczną Polski trumną
+      I krwi nie woła - sam nad grobem
+      Bo umrzeć łatwo żyć jest trudno
+    chords: |-
+      a E a
+      a G C
+      C d a
+      a E a
+    shift: false
+  - text: |-
+      Więc szloch rycerskie ciśnie piersi
+      Kaja bohater się i nicpoń
+      Wobec tej niepojętej śmierci
+      O której Michał rzekł, że - Nic to!
+    chords: |-
+      a E a E a E a G
+      C G C
+      F C d a
+      d E a
+    shift: true
+  - text: |-
+      Lecz nic to - śmierć, czy nic to - życie
+      Potyczki, zwiady i miłostki
+      Do nieba leci Mały Rycerz
+      Do nieba jest najbliżej - z Polski
+    chords: |-
+      a E a
+      a G C
+      C d a
+      a E a
+    shift: false
+  - text: |-
+      Swoje odsłuchał i odsłużyła
+      Wiatraczkiem, sztychem, fintą płytką
+      I oto dzieło jego - w gruzy
+      Więc chyba rację miał że - Nic to!
+    chords: |-
+      a E a E a E a G
+      C G C
+      F C d a
+      d E a
+    shift: true
+  - text: |-
+      Nie znał mądrości swej żołnierzyk
+      Zajęty Baśką i szabelką
+      Nie wątpić, w sens ofiary wierzyć
+      Jest rzeczą łatwą - bywa w wielką
+    chords: |-
+      a E a
+      a G C
+      C d a
+      a E a
+    shift: false
+  - text: |-
+      Lecz potem, wbrew serc pokrzepieniua
+      Łzę cenić tylko na policzku
+      I na niebieskim, na sklepieniu
+      Wypisać krwią dewizę - Nic to!
+    chords: |-
+      a E a E a E a G
+      C G C
+      F C d a
+      d E a
+    shift: true

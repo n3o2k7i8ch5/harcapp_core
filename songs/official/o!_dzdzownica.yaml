@@ -1,0 +1,155 @@
+id: o!_dzdzownica
+title: Dżdżownica
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cR_YpBlJOeY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie umieraj /x3 dżdżownico
+    Nie umieraj /x3 dżdżownico
+  chords: |-
+    C G a F G
+    C G a F G
+  shift: true
+parts:
+  - text: |-
+      Leci bocian ponad lasem
+      Wymachuje swym... ogonem
+      Wymachuje swym ogonem
+      Bo zobaczył swoją żonę
+    chords: |-
+      C G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam na wieży widać trupa
+      Z okna mu wystaje... głowa
+      Z okna mu wystaje głowa
+      A dokładnie jej połowa
+    chords: |-
+      C G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzieś w Wenecji na gondoli
+      Młoda para się... kołysze
+      Młoda para się kołysze
+      Zakłócając nocną ciszę
+    chords: |-
+      C G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Na polanę wpadli zbóje
+      Po kolana mieli... miecze
+      Po kolana mieli miecze
+      Bo to było średniowiecze
+    chords: |-
+      C G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Przed bocianem leci mucha
+      Zaraz bocian ją wy... przedzi
+      Zaraz bocian ja wyprzedzi
+      Bo zlecieli się sąsiedzi
+    chords: |-
+      C G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Na kamieniu leży glista
+      Mówi, że ja boli... głowa
+      Mówi, że ją boli głowa
+      Bo to strefa atomowa
+    chords: |-
+      C G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Koloniści idą w grupie
+      Wychowawców mają... w domu
+      Wychowawców mają w domu
+      Niepotrzebni są nikomu
+    chords: |-
+      C G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Maryś, Maryś, moja Maryś
+      Maryś nie zamiataj izby
+      Bo po izbie lata mucha
+      Ona wpadnie ci do ucha
+    chords: |-
+      C G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jasiu się na lamie buja
+      Zosia ciągnie go za... nogę
+      Zosia ciągnie go za nogę
+      Chce go ściągnąć na podłogę
+    chords: |-
+      C G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Maryś bardzo głośno chlipie
+      Bo jej lekarz grzebie w... gębie
+      Bo jej lekarz grzebie w gębie
+      Ma ogromną dziurę w zębie
+    chords: |-
+      C G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1

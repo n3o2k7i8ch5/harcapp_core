@@ -1,0 +1,71 @@
+id: o!_paszczak
+title: Paszczak
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2VgdethSnoc"
+add_pers:
+  - person:
+      name: Zuzanna Radkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I wyśpiewam dla ciebie cały świat
+    I piosenkę te z filmu o Mapetach
+    I wierszyk ci powiem, siała baba mak
+    Tylko się przestań wreszcie na mnie gniewać
+  chords: |-
+    D G A
+    D G A
+    D G A
+    D G A
+  shift: true
+parts:
+  - text: |-
+      Narysuje dla ciebie Paszczaka
+      Brysia Brąbę i Rumburaka
+      A co, kurde a co
+      I nie będę się kłócił z Agnieszką
+      Podaruje jej książkę tą śmieszną
+      Bo wiem, że chciała ją mieć
+    chords: |-
+      D G D
+      D G D
+      A D G
+      D G D
+      D G D
+      A D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja pomogę ci w matematyce
+      I zadanie za ciebie wyliczę
+      A ty otrzyj już łzy
+      No i kurde się wreszcie uśmiechnij
+      Że płakała nie będziesz przyżeknij
+      Bo ja nie mam ci co więcej dać
+    chords: |-
+      D G D
+      D G D
+      A D G
+      D G D
+      D G D
+      A D G
+    shift: false

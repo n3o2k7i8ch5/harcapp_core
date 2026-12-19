@@ -1,0 +1,112 @@
+id: o!_dach@tabb_&_sound_n_grace
+title: Dach
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Tabb & Sound'n'Grace
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RtWKjcsXb44
+add_pers:
+  - person:
+      name: dh. Jagienka Kulczycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jagienkakulczycka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    O północy wejdźmy na dach
+    Żeby patrzeć w oczy gwiazd
+    Przecież nikt nie zobaczy
+    Jak nadzy szukamy ich nazw
+
+    O północy wjedźmy na dach
+    By pod gołym niebem spać
+    I niech każdy to widzi
+    Co znaczy szczęśliwym być tak
+  chords: |-
+    a F
+    C e
+    a
+    F C G
+
+    a F
+    C e
+    a
+    F C e
+  shift: true
+parts:
+  - text: |-
+      Gdy adrenaliny ogień
+      Gdy nie działa żaden mądry plan
+      Gdy w mojej głowie alarmowy stan
+
+      Rozbrajasz mnie pieszczotą
+      I cały ciężar rzucam w kąt
+      W sumie w życiu chodzi o to by go zdjąć
+    chords: |-
+      a F
+      C
+      C e
+
+      a F
+      C
+      C e
+    shift: false
+  - text: |-
+      Jesteś jak po maratonie wdech
+      Jak po awanturze dużej szept
+    chords: |-
+      G a F
+      G a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja wyciągam dłoń na zgodę
+      Gdzie tu sens by spierać z losem się
+      Dziś wybrać mogę dobrze mi czy złe
+
+      Tak to nie trudne słowo
+      Cały świat mam u swych stóp
+      Mało tego, ciebie obok kocham znów
+    chords: |-
+      a F
+      C
+      C e
+
+      a F
+      C
+      C e
+    shift: false
+  - text: |-
+      Jesteś jak po maratonie wdech
+      Jak po awanturze dużej szept
+    chords: |-
+      G a F
+      G a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Czujesz tę siłę co burzy parawany
+      Jesteś ty, jestem ja
+      Nic pomiędzy nami
+    chords: |-
+      F C e
+      F
+      G
+    shift: false
+  - refren: 1

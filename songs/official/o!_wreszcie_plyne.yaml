@@ -1,0 +1,121 @@
+id: o!_wreszcie_plyne
+title: Wreszcie płynę
+hid_titles: []
+text_authors:
+  - ETK Gdynia
+composers:
+  - ETK Gdynia
+performers:
+  - ETK Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lNfqW4VySVs
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: aadam.wieczorek@gmail.com
+  contribution_date: "2026-04-23T01:11:25.488"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Szanty"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wreszcie płynę - morska fala
+    Pianą moczy mi twarz
+    Rozwichrzone włosy na głowie
+    Pozdrawiają wiatr
+    Wreszcie płynę - znowu chmury
+    Zawadzają o maszt
+    A za rufą kilwater
+    Przeciwnym kursem gna
+  chords: |-
+    F G
+    C
+    F G
+    a
+    F G
+    C
+    F G
+    C
+  shift: true
+parts:
+  - text: |-
+      Za pół litra kumple załatwili mi rejs
+      Bo nie mogli patrzeć, jak marnuję się w domu
+      Jest wolne miejsce, chcesz - to bierz no i jedź
+      Ameryka, Atlantyk, trafia się mało komu
+
+      Jak jaki głupi - na kolanach do żony mej
+      Przybyłem żebrząc - na rejs wypuść mnie moja miła
+      A ona cudna w nieskończonej mądrości swej
+      Mówi Moja odmowa nic by tu nie zmieniła
+    chords: |-
+      C G
+      F C G
+      A e F C
+      F D G
+
+      C G
+      F C G
+      A e F C
+      F D G
+    shift: false
+  - refren: 1
+  - text: |-
+      W ciągu godziny galopem skompletowałem sprzęt
+      Napocić się nie musiałem - sprzęt miałem pod łóżkiem
+      Parę sztuk gaci, skarpet, koszula, ciepły sweter
+      Sztormiak, dżinsy i kalesony na nóżki
+
+      Jeszcze do sklepu po pęk zapasowych strun
+      Wszystko po to, by mieć czym uzbroić gitarę
+      Spakować worek - z żaglowego płótna jest on
+      Musi pomieścić wszystkie me graty i mały barek
+    chords: |-
+      C G
+      F C G
+      A e F C
+      F D G
+
+      C G
+      F C G
+      A e F C
+      F D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Z radością w oczach po trapie wchodziłem na ship
+      Gdy dotknąłem pokładu - nie ukrywałem wzruszenia
+      Ruszamy z rana - kiedy tylko nastanie świt
+      Nadeszła wreszcie pora ziścić swoje marzenia
+
+      Już stary wrzeszczy Singe lap i żagle staw!
+      Wszystkie szmaty poszybowały do nieba
+      A ja wpatrzony w horyzontu niebieską dal
+      Śpiewam w duszy, a może dusza wraz ze mną śpiewa
+    chords: |-
+      C G
+      F C G
+      A e F C
+      F D G
+
+      C G
+      F C G
+      A e F C
+      F D G
+    shift: false
+  - refren: 1

@@ -1,0 +1,79 @@
+id: o!_macierzanka
+title: Macierzanka
+hid_titles: []
+text_authors:
+  - Witold Szewczyk
+composers:
+  - Witold Szewczyk
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Mieti
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mimich@onet.pl
+    user_key_ref: null
+contributor_data:
+  email: mimich@onet.pl
+  contribution_date: "2026-03-10T00:47:55.147"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wędrujemy od wiosny do wiosny
+    W plecakach nosimy marzenia
+    Cieniem nas witają świerki i sosny
+    Wieczór przy ognisku, przytula nas ziemia
+  chords: |-
+    e A
+    fis h
+    G D
+    e A D
+  shift: true
+parts:
+  - text: |-
+      Gdy macierzanka rozwinie kwiaty swoje
+      Gdy polną miętą porośnie górski szlak
+      Pójdziemy w góry by z wiatrem toczyć boje
+      Gdzie barwna tęcza ozdabia górski szlak
+    chords: |-
+      D fis G A
+      D fis G A
+      D e A D
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      W źródlanej wodzie ujrzymy nasze twarze
+      Przydrożny kamień odpoczynek da
+      Maleńki kwiatek prawdziwe szczęście wskaże
+      I pieśnią przywita nas wysoki las
+    chords: |-
+      D fis G A
+      D fis G A
+      D e A D
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zbudzimy echo drzemiące w martwej skale
+      Zgasimy ogień by słońce mogło wstać
+      Poezja lasów zamieszka w nas na stale
+      Nie zmoże nas nieubłagany czas
+    chords: |-
+      D fis G A
+      D fis G A
+      D e A D
+      e A D
+    shift: false
+  - refren: 1

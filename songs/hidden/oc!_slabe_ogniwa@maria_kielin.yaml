@@ -1,0 +1,109 @@
+id: oc!_slabe_ogniwa@maria_kielin
+title: Słabe ogniwa
+hid_titles: []
+text_authors:
+  - Maria Kielin
+composers:
+  - Maria Kielin
+performers:
+  - Maria Kielin
+release_date: "2024-04-13T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maria Kielin
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Słabe ogniwa
+    Słabe ogniwa
+    Może nie jestem taka jaka być powinnam
+    Słabe ogniwa
+  chords: |-
+    a D G
+    a D G
+    a D G
+    a D G
+  shift: true
+parts:
+  - text: |-
+
+      Jestem jakaś inna mam słabsze ogniwa
+      Nie patrzę na świat jak być powinnam
+      Jestem jakaś inna mam słabszą pamięć
+      Nie pamiętam nigdy co i jak
+      Jestem jakaś inna czy to jest zła rzecz
+      Nie odpowiem sama sobie ty mi odpowiedz
+      Może jestem słabsza może jestem taka
+      Ale czemu jestem gorsza
+    chords: |-
+
+      a D
+      G e
+      a D
+      G e
+      a D
+      G e
+      a D
+      G e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wszystko to co w moje głowie jest
+      Większość moich wyobrażeń tam zostaję
+      Nie mówię wszystkiego co chce powiedzieć
+      Ograniczam się do parę nastu słów
+      Uczucia przelewam na papier
+      Wymazuje rzeczy wskazane
+      Czy emocje moje zostaną schowane
+      Kiedy mogę być sobą przy tobie
+    chords: |-
+      a D
+      G e
+      a D
+      G e
+      a D
+      G e
+      a D
+      G e
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy ty kiedyś powiesz mi
+      Że taka jaka jestem wystarczy
+      Muszę być idealna
+      Abym była kochana
+      Czy ja naprawdę muszę się zmieniać
+      Abym była chciana
+      Czy ja przetrwam w tym świecie
+    chords: |-
+      a D
+      G e
+      a D
+      G e
+      a D
+      G e
+      a D
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      G a D
+      G a D a G
+    shift: false

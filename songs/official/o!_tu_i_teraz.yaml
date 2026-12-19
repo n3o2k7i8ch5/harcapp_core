@@ -1,0 +1,87 @@
+id: o!_tu_i_teraz
+title: Tu i teraz
+hid_titles: []
+text_authors:
+  - Justyna Chowaniak
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jskHDCLXJQQ
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jesteśmy tu i teraz
+    Tu i teraz
+    Tu i teraz
+
+
+    Tu i teraz
+    Tu i teraz
+    Tu i teraz
+  chords: |-
+    e
+    h
+    C
+    H7 H
+
+    e
+    h
+    C
+    H7 H
+  shift: true
+parts:
+  - text: |-
+      To, że jesteś taki jak ja
+      I dokąd wracać nie masz, ale iść
+      Bo cały świat się modli o nas
+    chords: |-
+      e
+      h
+      C H7
+    shift: false
+  - text: |-
+      Mijają dni, a w kilka lat
+      Stopy zmieniła Ci ziemia, ale dziś
+      Jakbyś nowy czas zrozumieć miał
+    chords: |-
+      e
+      h
+      C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja wiem nie łatwo iść będzie nam
+      A deszcz po burzy się zbiera
+      Tak jak ja zostawiasz w snach cały niepokój
+
+      A szafy ciężkie i to co mam
+      Powoli woda zabiera
+      Dam Ci czas, i Ty mi daj
+    chords: |-
+      e
+      h
+      C H7
+
+      e
+      h
+      C H7
+    shift: false

@@ -1,0 +1,80 @@
+id: o!_spiewogranie
+title: Śpiewogranie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JD39A8eEaPw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nasze wędrowanie
+    Nasze harcowanie
+    Nasze śpiewogranie
+    Dziej się, dziej się, dziej
+    Jeszcze długa droga
+    Jeszcze ogień płonie
+    Jeszcze śpiewać mogę
+    Jeszcze serce chce
+  chords: |-
+    C G
+    C G
+    a F
+    F G
+    C G
+    C G
+    a F
+    F G
+  shift: true
+parts:
+  - text: |-
+      Jest, że lepiej już nie
+      Nie będzie, choć wiem
+      Że będzie jak jest
+      Jest, że serce chce bić
+      I bije, by żyć
+      I śpiewać się chce
+    chords: |-
+      C G C
+      G a
+      F G
+      C G C
+      G a
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Nam nie trzeba ni bram
+      Raju nie trzeba nam
+      Tam, gdzie śpiewam i gram
+      Nam żaden smutek na skroń
+      Tylko radość i dłoń
+      Przyjaźni to znak
+    chords: |-
+      C G C
+      G a
+      F G
+      C G C
+      G a
+      C G C
+    shift: false
+  - refren: 1

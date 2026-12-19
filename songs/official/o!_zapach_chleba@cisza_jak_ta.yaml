@@ -1,0 +1,158 @@
+id: o!_zapach_chleba@cisza_jak_ta
+title: Zapach chleba
+hid_titles: []
+text_authors:
+  - M. Borowiec
+composers:
+  - M. Borowiec
+performers:
+  - Cisza jak Ta
+release_date: "2004-06-30T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: LilWUpYTgYo
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Kolejna noc Wielkim Wozem wędruje
+      Ze szczytu Tarnicy można go złapać za koło
+      Księżyc granie gór cienką kreską maluje
+      Na złoto, zielono i czerwono
+    chords: |-
+      G C9 a7 D
+      G C9 a7 D
+      C D G e
+      C D G
+    shift: false
+  - text: |-
+      A góry się piętrzą i rosną do nieba
+      Bieszczadzkie baśnie nam szepczą do ucha
+      Zapachem połonin i pieczonego chleba
+      Śnić się będą, gdy znowu zapanuje plucha
+    chords: |-
+      C h e
+      C D G
+      C h e
+      C D e
+    shift: true
+  - text: |-
+      A góry się piętrzą i rosną do nieba
+      Bieszczadzkie baśnie nam szepczą do ucha
+      Zapachem połonin i pieczonego chleba
+      Śnić się będą, gdy znowu zapanuje plucha
+    chords: |-
+      C h e
+      C D G
+      C h e
+      C D G
+    shift: true
+  - text: |-
+      Kolejny bar i stół pełen piwa
+      Na ławach zasiadły upadłe anioły
+      W kuflach skrzydlatych zmęczenie odpływa
+      Splatają się pieśni z dźwiękami gitary
+    chords: |-
+      G C9 a7 D
+      G C9 a7 D
+      C D G e
+      C D G
+    shift: false
+  - text: |-
+      A góry się piętrzą i rosną do nieba
+      Bieszczadzkie baśnie nam szepczą do ucha
+      Zapachem połonin i pieczonego chleba
+      Śnić się będą, gdy znowu zapanuje plucha
+    chords: |-
+      C h e
+      C D G
+      C h e
+      C D e
+    shift: true
+  - text: |-
+      A góry się piętrzą i rosną do nieba
+      Bieszczadzkie baśnie nam szepczą do ucha
+      Zapachem połonin i pieczonego chleba
+      Śnić się będą, gdy znowu zapanuje plucha
+
+      (instrumental)
+    chords: |-
+      C h e
+      C D G
+      C h e
+      C D G
+
+      e a C h
+      a h C D
+    shift: true
+  - text: |-
+      Kolejny szlak pnie się krętą drogą
+      Warkoczem połonin, panien roześmianych
+      Deptany ciężką, ludzką nogą
+      Prowadzi nas do schronisk rajów obiecanych
+    chords: |-
+      G C9 a7 D
+      G C9 a7 D
+      C D G e
+      C D G
+    shift: false
+  - text: |-
+      A góry się piętrzą i rosną do nieba
+      Bieszczadzkie baśnie nam szepczą do ucha
+      Zapachem połonin i pieczonego chleba
+      Śnić się będą, gdy znowu zapanuje plucha
+    chords: |-
+      C h e
+      C D G
+      C h e
+      C D e
+    shift: true
+  - text: |-
+      A góry się piętrzą i rosną do nieba
+      Bieszczadzkie baśnie nam szepczą do ucha
+      Zapachem połonin i pieczonego chleba
+      Śnić się będą, gdy znowu zapanuje plucha
+    chords: |-
+      C h e
+      C D G
+      C h e
+      C D G
+    shift: true
+  - text: |-
+      A góry się piętrzą i rosną do nieba
+      Bieszczadzkie baśnie nam szepczą do ucha
+      Zapachem połonin i pieczonego chleba
+      Śnić się będą, gdy znowu zapanuje plucha
+    chords: |-
+      D cis fis
+      D E A
+      D cis fis
+      D E fis
+    shift: true
+  - text: |-
+      A góry się piętrzą i rosną do nieba
+      Bieszczadzkie baśnie nam szepczą do ucha
+      Zapachem połonin i pieczonego chleba
+      Śnić się będą, gdy znowu zapanuje plucha
+    chords: |-
+      D cis fis
+      D E A
+      D cis fis
+      D E A
+    shift: true

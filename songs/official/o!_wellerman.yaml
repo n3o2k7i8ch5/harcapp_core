@@ -1,0 +1,114 @@
+id: o!_wellerman
+title: Wellerman
+hid_titles: []
+text_authors:
+  - Nathan Evans
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qP-7GNoDJ5c
+add_pers:
+  - person:
+      name: dh Maciej Szolc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciekszolc12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Soon may the Wellerman come
+    To bring us sugar and tea and rum
+    One day, when the tonguin is done
+    Well take our leave and go
+  chords: |-
+    F C
+    d a
+    F C
+    E a
+  shift: true
+parts:
+  - text: |-
+      There once was a ship that put to sea
+      And the name of the ship was the Billy of Tea
+      The winds blew hard, her bow dipped down
+      O blow, my bully boys, blow
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      She had not been two weeks from shore
+      When down on her a right whale bore
+      The captain called all hands and swore
+      Hed take that whale in tow
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Before the boat had hit the water
+      The whales tail came up and caught her
+      All hands to the side, harpooned and fought her
+      When she dived down below
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      No line was cut, no whale was freed
+      The Captains mind was not of greed
+      But he belonged to the whalemans creed
+      She took the ship in tow
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      For forty days, or even more
+      The line went slack, then tight once more
+      All boats were lost (there were only four)
+      But still that whale did go
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      As far as Ive heard, the fights still on
+      The lines not cut and the whales not gone
+      The Wellerman makes his regular call
+      To encourage the Captain, crew, and all
+    chords: |-
+      a
+      d a
+      a
+      d a
+    shift: false
+  - refren: 1

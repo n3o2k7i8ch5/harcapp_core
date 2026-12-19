@@ -1,0 +1,126 @@
+id: o!_pol_na_pol
+title: Pół na pół
+hid_titles: []
+text_authors:
+  - Arek Sitarz
+  - Mrozu
+composers:
+  - Leon Krześniak
+  - Mrozu
+performers:
+  - Mrozu
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: msMa_93L_Es
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: hubertcc007@gmail.com
+  contribution_date: "2025-10-20T11:55:48.703"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Weźmiemy pół na pół
+    To, co jeszcze nam zostało z tych
+    Wielkich słów
+    Chodź, daj mi powód, żebym tęsknił
+    Nakarm do syta, słodko kłam
+    Ja nie zapytam
+    Weźmiemy pół na pół
+    Chodź
+  chords: |-
+    D h
+    f
+    D h
+    f
+    D h
+    f
+    D h
+    f
+  shift: true
+parts:
+  - text: |-
+      Jak ze szklaną kulą
+      Wiesz, kiedy wejść i czego chcę
+      Myślałem, że za późno
+      Zaklęcia ślesz, przemilczę treść
+
+      W rękach trzymasz mnie jak voodoo
+      I wiesz dobrze, kiedy ukłuć
+      Od obłędu do obłędu
+      Chcesz, to się poczęstuj
+      Może to zmieni coś
+    chords: |-
+      D h
+      f
+      D h
+      f
+
+      D h
+      f
+      D
+      h
+      f
+    shift: false
+  - refren: 1
+  - text: |-
+      Cisza jak przed burzą
+      W gorący dzień przyklejasz się
+      Błędy nas nie uczą
+      Więc lecą w tle powtórki Friends
+
+      Ja słucham cię jak voodoo
+      Przyjdzie dzień po nocy cudów
+      Od obłędu do obłędu
+      Chcesz, to się poczęstuj
+      Może to zmieni coś
+    chords: |-
+      D h
+      f
+      D h
+      f
+
+      D h
+      f
+      D
+      h
+      f
+    shift: false
+  - refren: 1
+  - text: |-
+      Nasze najlepsze dni i każdą noc bez snu
+      Nie musisz mówić nic, weźmiemy pół na pół
+      Nasze najlepsze dni i każdą noc bez snu
+      Lepiej nie mówić nic
+    chords: |-
+      D h
+      f
+      D h
+      f
+    shift: false
+  - refren: 1
+  - text: |-
+      Nakarm do syta, słodko kłam
+      Ja nie zapytam (Weźmiemy pół)
+      Nakarm do syta, słodko kłam
+      Ja nie zapytam. Weźmiemy pół na pół
+    chords: |-
+      D h
+      f
+      D h
+      f
+    shift: true

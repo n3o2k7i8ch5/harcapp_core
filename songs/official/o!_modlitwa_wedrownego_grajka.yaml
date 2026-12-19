@@ -1,0 +1,106 @@
+id: o!_modlitwa_wedrownego_grajka
+title: Modlitwa wędrownego grajka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LuXQsAmhXZM
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej! Panie Boże coś Wielkim
+    Gazdą nad gazdami
+    Po coś mi dał taką skrzynkę
+    Co jeno tumani i mami
+  chords: |-
+    C d
+    C d a7 d
+    C d
+    C d a7 d
+  shift: true
+parts:
+  - text: |-
+      Przy małej wiejskiej kapliczce
+      Stojącej wedle drogi
+      Ukląkł rzępoląc na skrzypkach
+      Wędrowny grajek ubogi
+
+      Od czasu do czasu grający
+      Bezzębne otwierał wargi
+      To przekomarzał się z Bogiem
+      To znowu się korzył bez skargi
+    chords: |-
+      d C
+      a7 d
+      d C
+      a7 d
+
+      d C
+      a7 d
+      d C
+      a7 d
+    shift: false
+  - refren: 2
+  - text: |-
+      Spraw to, ażebym na zawsze
+      Umiał dziękować Ci Panie
+      Że sobie rzępole jak mogę
+      Że daje li, na co mnie stanie
+
+      A jeszcze bardziej chroń mnie
+      I od najmniejszej zawiści
+      Że są na świecie grajkowie
+      Pełni szumniejszych myśli
+    chords: |-
+      d C
+      a7 d
+      d C
+      a7 d
+
+      d C
+      a7 d
+      d C
+      a7 d
+    shift: false
+  - refren: 2
+  - text: |-
+      I niechaj pomną w mym życiu
+      Czy w bliskim czy też dalekim
+      Żem człowiek jest, przede wszystkim
+      I niczym wicej jak człekiem
+
+      Spraw w końcu, by przy tej kapliczce
+      Obok tej wiejskiej drogi
+      Klękał i grał na skrzypkach
+      Wędrowny grajek ubogi
+    chords: |-
+      d C
+      a7 d
+      d C
+      a7 d
+
+      d C
+      a7 d
+      d C
+      a7 d
+    shift: false
+  - refren: 2

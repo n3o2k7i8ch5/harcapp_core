@@ -1,0 +1,104 @@
+id: o!_takie_tango@budka_suflera
+title: Takie tango
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Budka Suflera
+release_date: "1997-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "_4_p3FM88jA"
+add_pers:
+  - person:
+      name: Ćw. Robert Liszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: liszewskir25@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo do tanga trzeba dwojga
+    Zgodnych ciał i chętnych serc
+    Bo do tanga trzeba dwojga
+    Tak ten świat złożony jest
+  chords: |-
+    d A d C
+    d A7 d
+    d A d C
+    d A7 d
+  shift: true
+parts:
+  - text: |-
+      Na sali wielkiej i błyszczącej
+      Tak jak nocne Buenos Aires
+      Które nie chce spać
+      Orkiertra stroi instrumenty
+      Daje znak i zaraz zacznie
+      Nowe tango grać
+      Siedzimy obok obojętni
+      Wobec siebie jak turyści
+      Wystukując rytm
+      Nie będzie tanga między nami
+      Choćby nawet cud się ziścił
+      Nie pomoże nic
+
+      Chociaż płyną ostre nuty
+      W żyłach płonie krew
+      Nigdy żadne z nas do tańca
+      Nie poderwie się
+    chords: |-
+      d
+      B
+      A d
+      d
+      B
+      A d
+      d
+      B
+      A d
+      d
+      B
+      g A7 d
+
+      g
+      F C
+      g
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zaleje w końcu Buenos Aires
+      Noc tak gęsta jak atrament
+      A gdy przyjdzie brzask
+      Co było w naszych sercach kiedyś
+      Kiedyś jak świecący diament
+      Cały straci blask
+
+      I choć będą znowu grali
+      Bóg to jeden wie
+      Nigdy razem na tej sali
+      Nie spotkamy się
+    chords: |-
+      d
+      B
+      A d
+      d
+      B
+      g A7 d
+
+      g
+      F C
+      g
+      F C
+    shift: false
+  - refren: 2

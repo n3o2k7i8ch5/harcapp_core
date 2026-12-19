@@ -1,0 +1,74 @@
+id: o!_miec_czy_byc
+title: Mieć, czy być
+hid_titles: []
+text_authors:
+  - Jacek Kuderski
+  - Wojciech Kuderski
+  - Przemysław Myszor
+  - Wojciech Powaga
+  - Artur Rojek
+composers: []
+performers:
+  - Myslovitz
+release_date: "2006-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: VCnPe5bBnAU
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Już teraz wiem, wszystko trwa
+    Dopóki sam, tego chcesz
+    Wszystko trwa, sam dobrze wiesz
+    Że upadamy wtedy, gdy
+    Nasze życie przestaje być
+    Codziennym zdumieniem
+  chords: |-
+    a C G
+    D a C
+    G D
+    a C
+    G D
+    a C e
+  shift: true
+parts:
+  - text: |-
+      Strach przed lataniem i głód doświadczeń
+      Wstyd przed mówieniem sobie „nie wiem"
+      Ogromna siła wyobrażeń
+      To nie przypadek, że jesteśmy razem
+    chords: |-
+      e C G e
+      e C G D
+      e C G e
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kolejna strona: mieć czy być?
+      Czy Erich Fromm wiedział jak żyć?
+      W rzeczywistości ciągłej sprzedaży
+      Gdzie „być” przestaje cokolwiek znaczyć
+    chords: |-
+      e C G e
+      e C G D
+      e C G e
+      e C G D
+    shift: false
+  - refren: 1

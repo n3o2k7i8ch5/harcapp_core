@@ -1,0 +1,73 @@
+id: o!_biala_dama
+title: Biała Dama
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: lidia.lambor@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: lidia.lambor@gmail.com
+  contribution_date: "2026-07-12T15:45:16.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Ludowe"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tu straszy biała dama bardzo zła
+    Tu straszy biała dama człap, człap, człap
+    Tu straszy biała dama ucha-cha
+    Bardzo zła
+  chords: |-
+    C F G
+    C F G
+    C F G
+    C
+  shift: true
+parts:
+  - text: |-
+      Mówił mi kiedyś dziadek
+      Że od stu przeszło już lat
+      Do zamku nie wchodzi nawet
+      Najodważniejszy chwat
+    chords: |-
+      C F
+      C G
+      F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś pewien turysta
+      Śmiał się z przestrogi mej
+      Z kolegami wybrał się na zamek
+      Już o trzech turystów mniej
+    chords: |-
+      C F
+      C G
+      F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś sam chciałem sprawdzić
+      Co w zamku tym kryje się
+      Obudziłem się w szpitalnym łóżku
+      Powtarzając wciąż słowa te
+    chords: |-
+      C F
+      C G
+      F
+      G
+    shift: false
+  - refren: 1

@@ -1,0 +1,89 @@
+id: o!_hymn_iii_tysiaclecia@siewcy_lednicy
+title: Hymn III tysiąclecia
+hid_titles: []
+text_authors:
+  - Franciszek Karpiński
+composers:
+  - Jacek Sykulski
+performers:
+  - Siewcy Lednicy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1eTylTl9i-8"
+add_pers:
+  - person:
+      name: Witold Basiura
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: witold.basiura@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Otwórzcie bramy, co nietknione stały
+    Bramy wieczyste! Bo idzie Król chwały
+    Któż ten Król chwały? I Kto jest ten mężny?
+    Pan mocny w boju, i Bóg nasz potężny
+
+    Otwórzcie bramy, co nietknione stały
+    Otwórzcie bramy, bo idzie Król chwały
+    Któż ten Król chwały? Pan o cnoty dbały
+    On w te drzwi wnidzie, on jest Królem chwały
+  chords: |-
+    d C a d
+    d C a d
+    d C a d
+    d C a d
+
+    d C a d
+    d C a d
+    d7 C7 a7 d
+    d C a d
+  shift: true
+parts:
+  - text: |-
+      Pańska jest ziemia, i co jest na ziemi
+      Jej długi okrąg z mieszkańcami swymi
+      On ją na morzach utrzymuje stale
+      I miękkie wody chciał dać za grunt skale
+    chords: |-
+      d C a d
+      d C a d
+      d C a d
+      d C a d
+    shift: false
+  - refren: 1
+  - text: |-
+      Któż na twą górę może wstąpić, Panie?
+      Albo na miejscu poświęconym stanie?
+      Ten, który krzywdą rąk swych nie poszpeci
+      Ten, co ma serce czyste, Bożych dzieci
+    chords: |-
+      d C a d
+      d C a d
+      d C a d
+      d C a d
+    shift: false
+  - refren: 1
+  - text: |-
+      Kto dba o duszę, nie przysiągł kłamliwie
+      Z pańskiej litości pójdzie mu szczęśliwie
+      Oto jest rodzaj i taka rachuba
+      Tych, co chcą znaleźć twarz Boga Jakuba
+    chords: |-
+      d C a d
+      d C a d
+      d C a d
+      d C a d
+    shift: false
+  - refren: 1

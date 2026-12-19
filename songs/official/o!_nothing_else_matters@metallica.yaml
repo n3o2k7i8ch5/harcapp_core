@@ -1,0 +1,130 @@
+id: o!_nothing_else_matters@metallica
+title: Nothing else matters
+hid_titles: []
+text_authors:
+  - Metallica
+composers:
+  - Metallica
+performers:
+  - Metallica
+release_date: "1991-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: tAGnKpE4NCI
+add_pers:
+  - email_ref: marekbojarun220@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Never cared for what they do
+    Never cared for what they know
+    But I know
+  chords: |-
+    D C A
+    D C A
+    D e
+  shift: true
+parts:
+  - text: |-
+      So close, no matter how far
+      Couldn't be much more from the heart
+      Forever trusting who we are
+      And nothing else matters
+    chords: |-
+      e D C
+      e D C
+      e D C
+      G H7 e
+    shift: false
+  - text: |-
+      Never opened myself this way
+      Life is ours, we live it our way
+      All these words, I don't just say
+      And nothing else matters
+    chords: |-
+      e D C
+      e D C
+      e D C
+      G H7 e
+    shift: false
+  - text: |-
+      Trust I seek and I find in you
+      Every day for us something new
+      Open mind for a different view
+      And nothing else matters
+    chords: |-
+      e D C
+      e D C
+      e D C
+      G H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      So close, no matter how far
+      It couldn't be much more from the heart
+      Forever trusting who we are
+      And nothing else matters
+    chords: |-
+      e D C
+      e D C
+      e D C
+      G H7 e
+    shift: false
+  - text: ""
+    chords: C A
+    shift: false
+  - refren: 1
+  - text: |-
+      Never opened myself this way
+      Life is ours, we live it our way
+      All these words, I don't just say
+      And nothing else matters
+    chords: |-
+      e D C
+      e D C
+      e D C
+      G H7 e
+    shift: false
+  - text: |-
+      Trust I seek and I find in you
+      Every day for us something new
+      Open mind for a different view
+      And nothing else matters
+    chords: |-
+      e D C
+      e D C
+      e D C
+      G H7 e
+    shift: false
+  - text: |-
+      Never cared for what they say
+      Never cared for games they play
+      Never cared for what they do
+      Never cared for what they know
+      And I know, yeah, yeah
+    chords: |-
+      D C A
+      D C A
+      D C A
+      D C A
+      D e
+    shift: false
+  - text: |-
+      So close, no matter how far
+      Couldn't be much more from the heart
+      Forever trusting who we are
+      And nothing else matters
+    chords: |-
+      e D C
+      e D C
+      e D C
+      G H7 e
+    shift: false

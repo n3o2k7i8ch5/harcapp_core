@@ -1,0 +1,70 @@
+id: oc!_narcissistic_cannibal@korn
+title: Narcissistic Cannibal
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Korn
+release_date: "2011-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - email_ref: mateusz.stepniewski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    And you're so cynical, Narcissistic Cannibal!
+    Got to bring myself back from the dead!
+
+    Sometimes, I hate, the life, I made
+    Everything's wrong every time
+    Pushing on I can't escape
+    Everything that comes my way
+    Is haunting me taking its sweet time
+
+    Holding on I'm lost in a haze
+    Fighting life to the end of my days
+  chords: |-
+    h A G A
+    A Fis
+
+    h A G A
+    h A E
+    h A
+    G A
+    h A E
+
+    h A
+    h
+  shift: true
+parts:
+  - text: |-
+      Don't wanna be sly and defile you
+      Desecrate my mind and rely on you
+      I just wanna break this crown
+      But it's hard when I'm so run down
+    chords: |-
+      h A
+      h A
+      A h
+      A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Don't wanna be rude but I have to
+      Nothing's good about the hell you put me through
+      I just need to look around
+      See that life that has come unbound
+    chords: |-
+      h A
+      h A
+      A h
+      A G
+    shift: false
+  - refren: 1

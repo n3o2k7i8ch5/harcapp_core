@@ -1,0 +1,156 @@
+id: o!_skrzetuski_wielkopolanin@jacek_kowalski
+title: Skrzetuski Wielkopolanin
+hid_titles: []
+text_authors:
+  - Jacek Kowalski
+composers:
+  - Jacek Kowalski
+performers:
+  - Jacek Kowalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hoVdTYSNA5c
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+
+      Nad Zbarażem lśni ponurod
+      Niebo, które ogniem pryska
+      Rycerz temperuje pióro
+      Zębem z tatarskiego pyska
+      Piórem pisze w testamencie
+      By pochować go w Poznaniu
+      I obraca się na pięcie
+      I poświęca się zadaniu
+      O, Muzo Kartoflana!
+      Odetchnij tchem historii
+      Niech zabrzmi pieśń świetlana
+      O mężu spod Obornik
+      On to, on to gromił lud ruski
+      On to, on to zwał się Skrzetuski
+    chords: |-
+
+      G
+      F G A
+      G
+      d G g A
+      d G
+      F G7 A
+      F C d A7
+      g d A
+      F C
+      F C
+      C F
+      C F
+      d g F g A
+      d g F g d
+    shift: false
+  - text: |-
+      Szedł śród wrogów sam jak palec
+      I śród min przeciwpiechotnych
+      Raz się czołgał jak padalec
+      A raz skakał jak ptak błotny
+      Nie wywąchał go Krzywonos
+      Który z innych krew wysysał
+      Lecz królowi doniósł donos
+      I w Historii się zapisał
+      O, Muzo Kartoflana!
+      To chwila twa dziejowa
+      Niech zabrzmi pieśń świetlana
+      O mężu spod Rożnowa
+      On to, on to brnął przez lud ruski
+      On to, on to zwał się Skrzetuski
+    chords: |-
+      G
+      F G A
+      G
+      d G g A
+      d G
+      F G7 A
+      F C d A7
+      g d A
+      F C
+      F C
+      C F
+      C F
+      d g F g A
+      d g F g d
+    shift: false
+  - text: |-
+      Rzekł do króla Proszę króla
+      Bezhołowie nam dopieka
+      Tuhaj-Bej na haju hula
+      Nie szanując praw człowieka
+      Spraw, niech zdechnie pies poganin
+      Ruszaj bronić racji stanu
+      Słuchaj! bom Wielkopolanin
+      I nie lubię bałaganu!
+      Więc król się zdenerwował
+      I ruszył wnet na pogan
+      I wszystkich rozwalcował
+      Ten powtarzając slogan
+      Wstydź się, ludu tatarsko-ruski
+      Bo mi wszystko doniósł Skrzetuski!
+    chords: |-
+      G
+      F G A
+      G
+      d G g A
+      d G
+      F G7 A
+      F C d A7
+      g d A
+      F C
+      F C
+      C F
+      C F
+      d g F g A
+      d g F g d
+    shift: false
+  - text: |-
+      I tak Skrzetuskiego w cenę
+      Wzrosła sława wojownicza
+      Lecz, że żonę miał Helenę
+      To już wymysł Sienkiewicza
+      Miał wręcz kłopot z ożenieniem
+      Bo zeń kawał był furiata
+      Za co wyrok z zawieszeniem
+      Otrzymawszy, zszedł ze świata
+      Bóg duszę jego chwycił
+      A szwagier - oszczędności
+      Poznańscy karmelici
+      Dostali jego kości
+      Pogrzebali go bez nagrobka
+      No i na tym - koniec i kropka
+    chords: |-
+      G
+      F G A
+      G
+      d G g A
+      d G
+      F G7 A
+      F C d A7
+      g d A
+      F C
+      F C
+      C F
+      C F
+      d g F g A
+      d g F g d
+    shift: false

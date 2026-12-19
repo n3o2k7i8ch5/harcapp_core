@@ -1,0 +1,94 @@
+id: o!_hurt@johny_cash
+title: Hurt
+hid_titles: []
+text_authors:
+  - Trent Reznor
+composers:
+  - Johny Cash
+performers:
+  - Johny Cash
+release_date: "2002-03-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "8AHCfZTRGiI"
+add_pers:
+  - person:
+      name: Michał Janas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    What have I become My sweetest friend?
+    Everyone I knowGoes away in the end
+    And you could have it all My empire of dirt
+    I will let you down I will make you hurt
+  chords: |-
+    a7 F C G
+    a7 F C G
+    a7 F G G
+    a7 F G a
+  shift: true
+parts:
+  - text: |-
+
+      I hurt myself today
+      To see if I still feel
+      I focus on the pain
+      The only thing that's real
+      The needle tears a hole
+      The old familiar sting
+      Try to kill it all away
+      But I remember everything
+    chords: |-
+      a
+      C D a
+      C D a
+      C D a
+      C D a
+      C D a
+      C D a
+      C D a
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+
+      I wear this crown of thorns
+      Upon my liar's chair
+      Full of broken thoughts
+      I cannot repair
+      Beneath the stains of time
+      The feelings disappear
+      You are someone else
+      I am still right here
+    chords: |-
+      a
+      C D a
+      C D a
+      C D a
+      C D a
+      C D a
+      C D a
+      C D a
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      If I could start again A million miles away
+      I would keep myself I would find a way
+    chords: |-
+      a7 F G G
+      a7 F G
+    shift: false

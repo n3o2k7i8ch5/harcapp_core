@@ -1,0 +1,94 @@
+id: o!_rozowe_zachody_slonca@muzyczne_alfy
+title: Różowe zachody słońca
+hid_titles: []
+text_authors:
+  - Muzyczne Alfy
+composers:
+  - Muzyczne Alfy
+performers:
+  - Muzyczne Alfy
+release_date: "2024-04-13T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3wKp6JBAzuk"
+add_pers:
+  - person:
+      name: Krzysztof Sucharski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztofsucharski75@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wszystko lepiej wygląda w świetle
+    Różowego zachodu słońca
+    Gdy jesteśmy wszyscy razem
+    Na niebie piękne pejzarze
+  chords: |-
+    a G
+    C F
+    a G
+    C F
+  shift: true
+parts:
+  - text: |-
+      Każdy wie, że gdy nadejdzie chwila
+      Trudna, szara, nieszczęśliwa
+      Harcerski krąg samą ciszą
+      Wyleczy ran najgłębszą
+      Kiedy jesteśmy w pełnym gronie
+      Widzimy tyle najszczerszych uśmiechów
+      Każdy z nas po jednej stronie
+      Choć na drodze roi się od przeszkód
+    chords: |-
+      a
+      G
+      C
+      F
+      a
+      G
+      C
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Był kiedyś taki pan
+      Co mocno wierzył w nas
+      Choć dziś rozmawiać z nim nam nie dane
+      Bo taki plan miał swój czas
+      To wszystko co dzisiaj mamy
+      Jemu zawdzięczamy
+      Nie dostał nic w zamian od nas
+      A wielka szkoda
+    chords: |-
+      a
+      G
+      C
+      F
+      a
+      G
+      C
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Mówił zawsze gdzie potrzeba zmian
+      A dziś to niebo niczym wiatr
+
+      Na różowo namalował nam
+    chords: |-
+      a
+      G
+      C
+      F
+    shift: false
+  - refren: 1

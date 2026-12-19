@@ -1,0 +1,154 @@
+id: o!_zuzanna@maciej_zembaty
+title: Zuzanna
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Maciej Zembaty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W swe miejsce nad rzeką
+      Zabiera cię Zuzanna
+      Możesz słuchać plusku łodzi
+      Możesz zostać z nią do rana
+      Wiesz, że trochę źle ma w głowie
+      Lecz dlatego chcesz być tutaj
+      Proponuje ci herbatę
+      Oraz chińskie pomarańcze
+      I gdy właśnie chcesz powiedzieć
+      Że nie możesz jej pokochać
+      Zmienia twoją długość fali
+      I pozwala mówić rzece
+      Że się zawsze w niej kochałeś
+    chords: |-
+      E
+      E
+      fis
+      fis
+      E
+      E
+      gis
+      A
+      E
+      fis
+      E
+      fis
+      E
+    shift: false
+  - text: |-
+      I już chcesz z nią powędrować
+      Powędrować chcesz na oślep
+      Wiesz że ona ci zaufa
+      Bowiem ciała jej dotknąłeś
+      Myślą swą
+    chords: |-
+      gis
+      A
+      E
+      fis
+      E
+    shift: false
+  - text: |-
+      Pan Jezus był żeglarzem
+      Gdy przechadzał się po wodzie
+      Spędził lata na czuwaniu
+      W swej samotnej wieży z drewna
+      Gdy upewnił się że tylko
+      Mogą widzieć go tonący
+      Rzekł - Żeglować będą ludzie
+      Aż ich morze wyswobodzi
+      Lecz zwątpił zanim jeszcze
+      Otworzyły się niebiosa
+      Zdradzony niemal ludzki
+      Jak kamień zapadł Jezus
+      W mądrość swą
+    chords: |-
+      E
+      E
+      fis
+      fis
+      E
+      E
+      gis
+      A
+      E
+      fis
+      E
+      fis
+      E
+    shift: false
+  - text: |-
+      I już chcesz z nim powędrować
+      Powędrować chcesz na oślep
+      Myślisz - chyba mu zaufam
+      Bowiem dotknął twego ciała
+      Myślą swą
+    chords: |-
+      gis
+      A
+      E
+      fis
+      E
+    shift: false
+  - text: |-
+      Dziś Zuzanna za rękę
+      Prowadzi cię nad rzekę
+      Cała w piórach i w łachmanach
+      Z jakiejś Akcji Dobroczynnej
+      Słońce kapie złotym miodem
+      Na Madonnę tej Przystani
+      Pokazuje ci, jak patrzeć
+      Między śmieci, między kwiaty
+      Są tu dzieci o poranku
+      Bohaterzy w wodorostach
+      Wszyscy dążą do miłości
+      I podążać będą zawsze
+      Gdy Zuzanna trzyma lustro
+    chords: |-
+      E
+      E
+      fis
+      fis
+      E
+      E
+      gis
+      A
+      E
+      fis
+      E
+      fis
+      E
+    shift: false
+  - text: |-
+      I już chcesz z nią powędrować
+      Powędrować chcesz na oślep
+      Wiesz że można jej zaufać
+      Bo dotknęła twego ciała
+      Myślą swą
+    chords: |-
+      gis
+      A
+      E
+      fis
+      E
+    shift: false

@@ -1,0 +1,112 @@
+id: o!_trojkaty_i_kwadraty@dawid_podsiadlo
+title: Trójkąty i Kwadraty
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Dawid Podsiadło
+release_date: "2013-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Wg4A_d9F7xk
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:47:47.665"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jak para zmieniam stan
+    Unoszę się do chmur
+    Spadam kulami gradu
+    Topnieję u twych stóp
+  chords: |-
+    C D e G
+    C D e G
+    C D e G
+    C D e G
+  shift: true
+parts:
+  - text: |-
+      Stoję na drodze
+      Nie widzi mnie tu nikt
+      Po lewej stronie
+      Leży samotny kij
+      Podnoszę głowę
+      Nade mną rzędy chmur
+      Słońce, horyzont
+      Na sznurku ciągnie w dół
+    chords: |-
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+    shift: false
+  - text: |-
+      Wiszę nad ziemią
+      Centymetr albo dwa
+      Zazdrość, nienawiść
+      Jak mrówki błądzą wśród traw
+      Zamykam oczy
+      I liczę do trzynastu
+      Nim zajdzie słońce
+      Tęsknić za tobą będę znów
+    chords: |-
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+    shift: false
+  - refren: 1
+  - text: |-
+      Stoję na drodze
+      Nie widzi mnie tu nikt
+      Spuszczam ze smyczy
+      Każdą meczącą mnie myśl
+      Gwiazdy formują
+      Trójkąty i kwadraty
+      Dziś je w kieszeniach
+      Będę do ciebie niósł
+    chords: |-
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak para zmieniam stan
+      Unoszę się do chmur
+      Nic nie zatrzyma mnie
+      Powiedz tylko, że chcesz - będę twój
+    chords: |-
+      C D e G
+      C D e G
+      C D e G
+      C D e G
+    shift: false

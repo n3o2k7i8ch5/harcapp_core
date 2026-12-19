@@ -1,0 +1,111 @@
+id: o!_pola
+title: Pola
+hid_titles: []
+text_authors:
+  - Muniek Staszczyk
+composers: []
+performers:
+  - Muniek Staszczyk
+release_date: "2019-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: OuR1SxSNNOU
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A ty masz swoje troski
+    Twój świat nie jest boski
+    Na ulicach miast
+
+    Zakrywasz twarz
+    Jak wielu z nas
+
+    Jak wielu z nas
+  chords: |-
+    B
+    F
+    g
+    Dis
+    g
+    Dis
+    dis
+    dis
+  shift: true
+parts:
+  - text: |-
+      Pola błagam obudź się
+      Sen o potędze skończył się
+      W swojej iluzji nie możesz trwać tak długo
+    chords: |-
+      d
+      F
+      C d
+    shift: false
+  - text: |-
+      Spiker z łapanki wciska kit
+      Rozbudza narodowy mit
+      On nic nie znaczy jesienną jest szarugą
+    chords: |-
+      d
+      F
+      C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Pola musisz z kolan wstać
+      Bo tu już nie ma z czego brać
+      W pociagąch czujesz swąd domowej wojny
+    chords: |-
+      d
+      F
+      C d
+    shift: false
+  - text: |-
+      Chociaż nie jesteś najpiękniejsza
+      I na wybiegach masz gorsze miejsca
+      Na kontynencie czy jest ktoś tak samotny
+    chords: |-
+      d
+      F
+      C d
+    shift: false
+  - refren: 1
+  - text: |-
+      O pola oszukują cię
+      I ciągle używaja cię
+      I gwałcą cię
+      I modlą się do ciebie
+    chords: |-
+      d
+      F
+      C
+      d
+    shift: false
+  - text: |-
+      O pola nie daj się im
+      O pola nie daj się im
+      O pola nie
+      Dasz radę wierzę w ciebie
+    chords: |-
+      d
+      F
+      C
+      d
+    shift: false
+  - refren: 1

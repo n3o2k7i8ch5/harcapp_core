@@ -1,0 +1,119 @@
+id: o!_jezu_jak_sie_ciesze@klaus_mitffoch
+title: Jezu jak się cieszę
+hid_titles: []
+text_authors:
+  - Lech Janerka
+composers:
+  - Lech Janerka
+performers:
+  - Klaus Mitffoch
+release_date: "1983-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: pKsmkc4HGoM
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I pięknie jest
+    Nieskromnie bardzo jest
+  chords: |-
+    gis7
+    h7 fis7 a7
+  shift: true
+parts:
+  - text: |-
+      Jezu jak się cieszę
+      Z tych króciutkich wskrzeszeń
+      Kiedy pełną kieszeń znowu mam
+      Znowu mogę myśleć
+      Trochę jakby ściślej
+      I wymyślać śmiało nowy plan
+    chords: |-
+      e
+      fis7
+      a7 e
+      e
+      fis7
+      a7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy mija tak jak wszystko
+      Ta euforia kilkudniowa
+      Wstawać i pracować, i mieć
+      Nie bardzo mogę
+      Nie bardzo chcę
+      Wstawać i pracować, i mieć
+      Nie bardzo mogę
+      Nie bardzo chcę
+    chords: |-
+      e a7
+      h7 e
+      e a7
+      h7
+      e
+      e a7
+      h7
+      e
+    shift: false
+  - text: |-
+      Jezu jak ja lubię
+      Jak ja bardzo lubię
+      Chyba tak nie umie lubić nikt
+      Lubię się zaszywać
+      Lubię nadużywać
+      Szukam wciąż okazji
+      I je mam
+    chords: |-
+      e
+      fis7
+      a7 e
+      e
+      fis7
+      a7
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy mija tak jak wszystko
+      Wstawać i pracować, i mieć
+      Nie bardzo mogę
+      Nie bardzo chcę
+      Wstawać i pracować, i mieć
+      Nie bardzo mogę
+      Nie bardzo chcę
+    chords: |-
+      e a7
+      e a7
+      h7
+      e
+      e a7
+      h7
+      e
+    shift: false
+  - text: |-
+      Jezu jak się cieszę
+      Z tych króciutkich wskrzeszeń
+      Kiedy pełną kieszeń znowu mam
+      Znowu mogę myśleć
+      Trochę jakby ściślej
+      I wymyślać śmiało nowy plan
+    chords: |-
+      e
+      fis7
+      a7 e
+      e
+      fis7
+      a7 e
+    shift: false
+  - refren: 1

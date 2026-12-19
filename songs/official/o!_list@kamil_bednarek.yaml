@@ -1,0 +1,94 @@
+id: o!_list@kamil_bednarek
+title: List
+hid_titles:
+  - Przecież wiesz jak bardzo Ciebie kocham
+text_authors:
+  - Henryk Bednarek
+composers:
+  - Henryk Bednarek
+performers:
+  - Kamil Bednarek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RonC11o3oM4
+add_pers:
+  - person:
+      name: Oliwia Stańczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwia.stanczyk@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: oliwia.stanczyk@zhp.net.pl
+  contribution_date: "2026-04-23T01:04:33.424"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Przecież wiesz jak bardzo Ciebie Kocham
+    Dobrze wiesz
+    Nie zostawiaj mnie samego tutaj
+    Ja tak bardzo Kocham Cię
+  chords: |-
+    a
+    d
+    G
+    a
+  shift: true
+parts:
+  - text: |-
+      I znowu piszę długi list do Ciebie
+      Nie wiem czy przeczytasz go
+      Tak bardzo chciałbym móc uwierzyć w siebie
+      Zrozumieć własny los
+    chords: |-
+      a
+      d
+      G
+      a
+    shift: false
+  - text: |-
+      Puste słowa, które nic nie znaczą
+      Nie dla Ciebie są
+      A nasze serca niechaj nam wyznaczą
+      Wspólny dalszy los
+    chords: |-
+      a
+      d
+      G
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Znowu myślę o minionych chwilach
+      Które przeszły niczym wiatr
+      Pamiętam jak po nocach mi się śniłaś
+      Mówiłaś, że to żart
+    chords: |-
+      a
+      d
+      G
+      a
+    shift: false
+  - text: |-
+      Puste słowa, które nic nie znaczą
+      Nie dla Ciebie są
+      A nasze serca niechaj nam wyznaczą
+      Wspólny dalszy los
+    chords: |-
+      a
+      d
+      G
+      F
+    shift: false
+  - refren: 2

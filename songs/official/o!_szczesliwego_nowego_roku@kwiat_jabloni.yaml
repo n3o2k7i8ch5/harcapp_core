@@ -1,0 +1,141 @@
+id: o!_szczesliwego_nowego_roku@kwiat_jabloni
+title: Szczęśliwego nowego roku
+hid_titles: []
+text_authors:
+  - Kasia Sienkiewicz
+composers:
+  - Kasia Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: y-QglMfbB0U
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wszystko będzie wybaczone
+    Mogę ruszyć w każdą stronę
+    Wszystko będzie wybaczone
+    Mogę ruszyć
+
+    Wszystko będzie wybaczone
+    Mogę ruszyć w każdą stronę
+    Wszystko będzie wybaczone
+    Mogę ruszyć
+  chords: |-
+    A h7
+    fis7 E
+    A h7
+    fis7 E
+
+    A h7
+    fis7 E
+    A h7
+    fis7 E
+  shift: true
+parts:
+  - text: |-
+      Szczęśliwego Nowego Roku
+      Życzymy sobie dzisiaj
+      Uśmiechy mamy doczepione
+      Bo trudno rok kolejny witać
+      Gdy te poprzednie światem chwiały
+      I opuściły nas w nastroju
+      Że w wielkim niedowierzaniu
+      Życzmy sobie
+      Pokoju
+
+      Więc właśnie dzisiaj, chociaż na chwilę
+      Poczuć by się chciało, że
+    chords: |-
+      A h7
+      fis E
+      A h7
+      fis E
+      A h7
+      fis E
+      A h7
+      fis E
+      A h7 fis E
+
+      A h7
+      D E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wielkie banały, ale bym chciała
+      Iść pewnie sama przez miasto
+      I patrząc w oczy obcym ludziom
+      Myśli bez strachu wyrażać jasno
+
+      By łatwiej było w cokolwiek wierzyć
+      Nie trzeba było wątpić stale
+      W tym świecie granic i tylu wyznań
+      Móc podać rękę, zapomnieć żale
+
+      Tak chcielibyśmy mniej się przejmować
+      Mniej głupiej złości trzymać w głowach
+      Której najwięcej do samych siebie
+      Mamy, nie mogąc zacząć od nowa
+
+      Więc właśnie dzisiaj, chociaż na chwilę
+      Poczuć by się chciało, że
+    chords: |-
+      A h7
+      fis E
+      A h7
+      fis E
+
+      A h7
+      fis E
+      A h7
+      fis E
+
+      A h7
+      fis E
+      A h7
+      fis E
+
+      A h7
+      D E
+    shift: false
+  - refren: 1
+  - text: |-
+      Oby nie minęły z wiatrem
+      Me pragnienia nieodparte
+      Żyły w czynie, a nie w słowie
+      Tego właśnie życzę
+
+      Oby nie minęły z wiatrem
+      Me pragnienia nieodparte
+      Żyły w czynie, a nie w słowie
+      Tego właśnie życzę sobie
+    chords: |-
+      A h7
+      fis7 E
+      A h7
+      fis7 E
+
+      A h7
+      fis7 E
+      A h7
+      fis7 E
+    shift: false

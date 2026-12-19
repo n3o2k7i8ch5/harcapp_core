@@ -1,0 +1,90 @@
+id: o!_wedrowka_przez_samotnosc
+title: Wędrówka przez samotność
+hid_titles: []
+text_authors:
+  - Łukasz Stróżyk
+composers:
+  - Łukasz Stróżyk
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Łukasz Stróżyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lukaszstrozyk33@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wędrówka przez samotność
+    Cały czas otacza mnie
+    Moerzę się z nią ciągle
+    I nie mogę znaleźć się
+  chords: |-
+    B
+    F
+    A
+    d
+  shift: true
+parts:
+  - text: |-
+      Przychodzę do domu
+      I znów oglądam się
+      Że jestem znów samotny
+      A samotnemu ciągle źle
+    chords: |-
+      d
+      B
+      C
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zajadam swój smutek
+      Bo nie mogę tutaj żyć
+      Samotnemu jest znów ciężko
+      By kochanym być
+    chords: |-
+      d
+      B
+      C
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Siedzę znowu w domu
+      I nie wychodzę wcale
+      Bo nikt na mnie nie czeka
+      I za dużo już wytrwałem
+    chords: |-
+      d
+      B
+      C
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Widzę przez me okno
+      Jak kolega w piłkę gra
+      Nie chcę żyć już wcale
+      Więc uciekam w ciemny las
+    chords: |-
+      d
+      B
+      C
+      a
+    shift: false

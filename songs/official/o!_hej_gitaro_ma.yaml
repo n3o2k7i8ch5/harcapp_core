@@ -1,0 +1,111 @@
+id: o!_hej_gitaro_ma
+title: Hej, Gitaro Ma
+hid_titles: []
+text_authors:
+  - Julian Tuwim
+composers:
+  - Ryszard Wysocki
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UbudZIzvhSY
+add_pers:
+  - person:
+      name: Krzesimir Karbownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzesimir@karbownik.org
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej gitaro ma nie bądź na mnie zła
+    Zagraj jakąś skoczną melodyjkę
+    Grajmy póki czas póki życie trwa
+    Więc chłopaki przechylajmy szyjkę
+  chords: |-
+    C G
+    F C G7
+    C G
+    F C G
+  shift: true
+parts:
+  - text: |-
+      Kiedy siedzisz pod namiotem
+      I głód ci zagląda w oczy
+      Brać pospala się pokotem
+      A deszcz serce wodą moczy
+    chords: |-
+      C
+      G
+      F
+      C G
+    shift: false
+  - text: |-
+      Wtedy sięgasz po gitarę
+      I butelkę z rozgrzewaczem
+      Skoczną nutą budzisz wiarę
+      Serce ci z radości skacze
+    chords: |-
+      C
+      G
+      F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy rzuci cię dziewczyna
+      Mówiąc żeś ty nic nie warty
+      Albo minie cię fortuna
+      Przegrasz całą forsę w karty
+    chords: |-
+      C
+      G
+      F
+      C G
+    shift: false
+  - text: |-
+      I do domu późno wracasz
+      Ściągasz buty, płaszcz, koszulę
+      Potem tydzień leczysz kaca
+      Lecz pamiętaj o szczególe
+    chords: |-
+      C
+      G
+      F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy dożyjesz długich latek
+      I w fotelu na biegunach
+      Ktoś ci będzie mówił ,,Dziadek''
+      Ciebie zaś rozpiera duma
+    chords: |-
+      C
+      G
+      F
+      C G
+    shift: false
+  - text: |-
+      Kiedy siedząc przy herbatce
+      W miękkich kapciach i bonżurce
+      Serce tlyucze się jak w klatce
+      Gdy syn syna w struny tłucze
+    chords: |-
+      C
+      G
+      F
+      C G
+    shift: false
+  - refren: 1

@@ -1,0 +1,97 @@
+id: o!_skrzydlate_rece_@enej
+title: Skrzydlate ręce
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Enej
+release_date: "2012-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "30r0kS0YS-U"
+add_pers:
+  - person:
+      name: dh Maciej Szolc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciekszolc12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Raj którego nocą pragniesz tak
+    Jak ja to niebo to raj
+    Dalej, dalej proszę leć, proszę gnaj
+  chords: |-
+    C G a
+    d C
+    E a G
+  shift: true
+parts:
+  - text: |-
+      Urodził się sam dzisiaj nie wie gdzie
+      Nie widział słońca i nieba też
+      A ojciec mu wrogiem, mamy nie znał więc
+      Samotny ciągle witał nowy dzień
+      Dlaczego ja tak Boga pytał się
+      Naprawdę skrzydeł tych nie mogę mieć
+      Rozłożył ręce chyba tego chcę
+      I jego oczy mówią leć
+    chords: |-
+      a F
+      C E7
+      a F
+      C E7
+      a F
+      C E7
+      a F
+      C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Kolejny dzień kolejna taka noc
+      Kiedy pokochać go nie miał kto
+      A ile można modlić się o ląt
+      Który zapłonie kiedy chciałby on
+      Zalany łzami śniło mu się że
+      Że jego dusza już umie latać
+      Rozłożył ręce, chyba tego chcę
+      I jego oczy mówią leć
+    chords: |-
+      a F
+      C E7
+      a F
+      C E7
+      a F
+      C E7
+      a F
+      C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Zobacz chłopaku, za sen
+      Oddałeś życie a więc
+      Błagam cię leć, pora już na ciebie też
+      Skrzydlate ręce ma Bóg
+      Oddał je tobie za ból
+      Kłaniają się abyś je założył już
+      I poleciał gdzie ten wymarzony
+    chords: |-
+      d E
+      d E
+      d a E
+      d E
+      d E
+      F d
+      a G
+    shift: false
+  - refren: 1

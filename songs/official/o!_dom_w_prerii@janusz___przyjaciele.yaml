@@ -1,0 +1,103 @@
+id: o!_dom_w_prerii@janusz_&_przyjaciele
+title: Dom w Prerii
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Janusz & Przyjaciele
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eZlgq8_0uxI
+add_pers:
+  - person:
+      name: hm. Janusz Orluta
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janusz.orluta@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej w prerii mieć dom
+    Jeśli tu byłeś powrócisz tu znów
+    Powietrze tu czyste i niebo przejrzyste
+    I gniewnych nie słyszy się słów
+  chords: |-
+    C F C
+    C G7
+    C F
+    C G7 C F C
+  shift: true
+parts:
+  - text: |-
+      W pobliżu mej chaty rży mustang kosmaty
+      Rosomak wyrusza na łów
+      Powietrze tu czyste i niebo przejrzyste
+      I gniewnych nie słyszy się słów
+    chords: |-
+      C F
+      C G7
+      C F
+      C G7 C F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Podciągnij strzemiona, bo szałwia czerwona
+      Zakwitła od brzegu po brzeg
+      Nad stepów purpurą głos leci ku górom
+      I wraca od gór jako szept
+    chords: |-
+      C F
+      C G7
+      C F
+      C G7 C F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej wiatry wiejące i deszcze i słońce
+      I noce gorące od gwiazd
+      Ty trawo na stepie, nie oddałbym ciebie
+      Za żadne z pyszniących się miast
+    chords: |-
+      C F
+      C G7
+      C F
+      C G7 C F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapachnie świat dziki, zawabia kóliki
+      Zadudni coś, wyjdę na próg
+      Popatrzę czy łania po prerii ugania
+      Czy kopyt doleciał mnie stuk
+    chords: |-
+      C F
+      C G7
+      C F
+      C G7 C F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Wracając z gór Białych, przystańcie na skałach
+      Gdzie znajdzie oparcie Wasz koń
+      I oczy przysłońcie i na horyzoncie
+      Szukajcie gdzie stoi mój dom
+    chords: |-
+      C F
+      C G7
+      C F
+      C G7 C F C
+    shift: false
+  - refren: 1

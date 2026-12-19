@@ -1,0 +1,90 @@
+id: o!_mroweczka@lucja_talkowska
+title: Mróweczka
+hid_titles: []
+text_authors:
+  - Łucja Talkowska
+composers:
+  - Łucja Talkowska
+performers:
+  - Łucja Talkowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Ochotniczka Łucja Talkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lusitalkowska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Postawmy tu przedszkole
+    Jak się nie uda to zjem rukolę
+  chords: |-
+    F C
+    G a
+  shift: true
+parts:
+  - text: |-
+      Była sobie taka mróweczka
+      Spała jadła i dzikowała
+      Była sobie taka mróweczka
+      Która powiedziała tak
+    chords: |-
+      a G a
+      C G a
+      a G a
+      C G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Była sobie taka mróweczka
+      Budowała spała i budowała
+      Była sobie taka mróweczka
+      Która powiedziała tak
+    chords: |-
+      a G a
+      C G a
+      a G a
+      C G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Była sobie taka mróweczka
+      Która powiedziała tak
+      Była sobie taka mróweczka
+      Która powiedziała tak
+    chords: |-
+      a G a
+      C G a
+      a G a
+      C G a
+    shift: false
+  - text: |-
+      Ustawmy tu przedszkole
+      I postawmy znów na swoje
+      Poraz kolejny powiedziałam tak
+      By odpędzić ten kłębuszek zła
+      On jest mały jak ten człowiek który zasmucił cię
+      Obiecuję takie zło
+      Niespotka cię
+    chords: |-
+      F G
+      C a
+      F G
+      C a
+      F G
+      C a
+      F G
+      a
+    shift: false

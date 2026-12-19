@@ -1,0 +1,85 @@
+id: o!_czuwajcie
+title: Czuwajcie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FUsI9vgg-X4
+add_pers:
+  - person:
+      name: Olga Jajko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olgajajko2004@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Strzegli obrońcy murów swego miasta
+      Co dzień na murach przelewali krew
+      Stawali oko w oko z wrogiem swym i ze swą słabością
+      Wróg był okrutny, obiecał miastu rzeź
+    chords: |-
+      a G a
+      a G a
+      d E a
+      d E a
+    shift: false
+  - text: |-
+      Zbudź się harcerzu stań do stu kartaczy
+      Cóź ze to trzecia czuwania twego noc
+      Jeżeli nie chcesz na zabite swe dzieci patrzeć
+      Gotowy na odparcie wroga badź
+    chords: |-
+      a G a
+      a G a
+      d E a
+      d E a
+    shift: false
+  - text: |-
+      Czuwajcie w nocy, czuwajcie w dzień
+      Nie dajcie wrogom bram miasta przejść
+      Czuwajcie we dnie, czuwajcie w noc
+      W naszym czuwaniu tkwi wielka moc
+    chords: |-
+      a d E a
+      a d E a
+      a d E a
+      a d E a
+    shift: false
+  - text: |-
+      Dzisiaj patrząc na miasta stare mury
+      Szukasz w pamięci śladu krwawych dni
+      Myślisz że byłbyś tak dzielny jak żołnierz który
+      Bronił wolności i sam nie szczędził krwi
+    chords: |-
+      a G a
+      a G a
+      d E a
+      d E a
+    shift: false
+  - text: |-
+      Każdy ma swój warowny mur i miasto
+      Każdy z nas w coś wierzy czegoś chce
+      Broń mnie Boże bym którejś nocy nie zasnął
+      Gdy wróg pod murem mym przyczai się
+    chords: |-
+      a G a
+      a G a
+      d E a
+      d E a
+    shift: false

@@ -1,0 +1,125 @@
+id: o!_twoja_generacja@pidzama_porno
+title: Twoja Generacja
+hid_titles: []
+text_authors:
+  - Krzysztof Grabowski
+composers:
+  - Krzysztof Grabowski
+performers:
+  - Pidżama Porno
+release_date: "2000-04-05T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: io0LgE7fQ6k
+add_pers:
+  - person:
+      name: Michał Janas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rock n roll u marł
+    Rock jest martwy stary
+    Po co kończysz to piwo
+    Masz karabin zamiast gitary
+    Ja kieszenie pełne czereśni
+
+    Hej hej jak nazywa się twój bóg
+    Na imię ma Zgiełk Przypadek czy Przepaść
+    Hej twój bóg dziwny twór o twarzach stu
+    Monstrum z cybernetycznego nieba
+  chords: |-
+    D E
+    D E fis
+    D E
+    D E fis
+    A B
+
+    fis D A E
+    fis D A E
+    fis D A E
+    fis D A E
+  shift: true
+parts:
+  - text: |-
+      Jak ja nienawidzę Twojej generacji
+      Twoja generacja chora od przemocy
+      Twoja generacja przekleństwo fryzjerów
+      Speedy i tłuste oczy
+
+      Jak ja nienawidzę Twojej generacji
+      Zwykła nienawiść dymi wam z dyni
+      Młodzi policjanci młodzi kibice
+      Kretyni kontra kretyni
+    chords: |-
+      D E fis
+      D E fis
+      D E fis
+      D E fis
+
+      D E fis
+      D E fis
+      D E fis
+      D E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Raz dwa trzy cztery pięć sześć siedem osiem
+
+      Są takie miejsca na każdej mapie
+      Nie znajdę tu szczęścia nie szukam zwady
+      Chłopaki stąd zwykle idą do pierdla
+      Dziewczyny na autostrady
+
+      Za dużo się modlisz dużo czytasz wierszy
+      Na środku drogi i nie na szczycie
+      Nigdy ostatni i nigdy pierwszy
+      Hej to chyba śni ci się życie
+    chords: |-
+      A
+
+      D E fis
+      D E fis
+      D E fis
+      D E fis
+
+      D E fis
+      D E fis
+      D E fis
+      D E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wyjdę dziś z tobą baby na techno
+      Nie pójdę z tobą pod rękę po molo
+      Nigdy w życiu nie pokocham dziewczyny
+      Która słucha disco polo
+
+      Twoja ignorancja czy moja pycha
+      Sam już tego dobrze nie wiem
+      W nazwisku niesympatyczna ryba
+      Prześladuje mnie z bladym drzewem
+    chords: |-
+      D E fis
+      D E fis
+      D E fis
+      D E fis
+
+      D E fis
+      D E fis
+      D E fis
+      D E fis
+    shift: false
+  - refren: 1

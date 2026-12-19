@@ -1,0 +1,82 @@
+id: o!_korsarze_republiki@sasiedzi
+title: Korsarze Republiki
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Sąsiedzi
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yWJ92HNZNTQ
+add_pers:
+  - person:
+      name: Mateusz Parol
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.parol@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Trumnę, trumnę niesiemy przyjacielu
+    Kat ze stryczka odcina cię
+    Trumnę, trumnę niesiemy przyjacielu
+    Co nas czeka tu każdy wie
+  chords: |-
+    a G a
+    a e a
+    a G a
+    a e a
+  shift: true
+parts:
+  - text: |-
+      Był szkuner z Lorient i zwał się Amaranthe
+      Kapitan Le Vaillant korsarza patent miał
+      Był szkuner z Lorient i zwał się Amaranthe
+      Kapitan Le Vaillant korsarza patent miał
+      Dopadli nas Anglicy, dziś w cieniu szubienicy
+    chords: |-
+      a d a
+      a d a
+      a d a
+      a d a
+      d a d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Kapitan Amaranthe Antyle dobrze znał
+      Wzięliśmy pryzów sześć Anglicy wściekli się
+      Dziś nam szykują stryki - korsarzom Republiki!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Fortuna płocha jest i szkuner już na dnie
+      W konwoju okręt był i rozbił nas na pył
+      Skazańców tylko pięciu dziś czeka tu w zamknięciu
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Kanonier Pierre Mourat - on celne oko miał
+      Sędziego wyrok padł już nim się zajął kat
+      We czterech go niesiemy, my jutro zawiśniemy
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Ostatni wstaje świt, już się nie śmieje nikt
+      Rozpocznie wnet skazaniec szubieniczny taniec
+      Piractwa odkupienie śmierć przez powieszenie
+    chords: ""
+    shift: false

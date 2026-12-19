@@ -1,0 +1,110 @@
+id: o!_bracia@kliper
+title: Bracia
+hid_titles: []
+text_authors:
+  - Krzysztof Adamczyk
+composers:
+  - Krzysztof Adamczyk
+performers:
+  - Kliper
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: seIk86GfIl4
+add_pers:
+  - person:
+      name: Mateusz Parol
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.parol@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A przecież razem, pijali (pili) Po różnych knajpach
+    Dziewczyny rwali Jak jabłka z drzew
+    Lecz, kiedy na łajbie Zaczęli pracować
+    To jeden, drugiemu Ukręciłby łeb x2
+  chords: |-
+    F C d A
+    F C A
+    d A d C
+    d A d
+  shift: true
+parts:
+  - text: |-
+      Żyli dwaj bracia z jednej matki i ojca
+      Pod wspólnym dachem jedli rodzinny chleb
+      Lecz, kiedy na łajbie zaczęli pracować
+      To jeden, drugiemu ukręciłby łeb
+    chords: |-
+      d A d C
+      d A d
+      d A d C
+      d A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Graj bracie graj, w życie malowane
+      Życie zwariowane lepiej chcieć niż krótkie mieć
+      No no no tańcz na szczytach fal, wiatr zaproś na bal
+      Bo życie zwariowane lepiej mieć
+
+      W jednej komnacie sypiali nocami
+      W rodzinnym ogrodzie wsadzili sto róż
+      Lecz, kiedy na kliprze zaczęli pracować
+      To jeden, drugiemu w serce wsadziłby nóż
+    chords: |-
+      d A d C
+      d A d
+      d A d C
+      d C d
+
+      d A d C
+      d A d
+      d A d C
+      d C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Graj bracie graj, w życie malowane
+      Życie zwariowane lepiej chcieć niż krótkie mieć
+      No no no tańcz na szczytach fal, wiatr zaproś na bal
+      Bo życie zwariowane lepiej mieć
+
+      Aż piątego Maja o paczkę tabaki
+      Bijąc się na pięści, wypadli za burtę
+      No wiry ich wessały niczym dwie zapałki
+      A paczka zniknęła rwana morskim nurtem
+    chords: |-
+      d A d C
+      d A d
+      d A d C
+      d C d
+
+      d A d C
+      d A d
+      d A d C
+      d C d
+    shift: false
+  - text: |-
+      Falę zaniosły tabakę do brzegu
+      Gdzie znalazł ją rybak nieznany nikomu
+      A bracia w objęciu spoczęli na dnie
+      I nigdy już nie powrócą do domu
+    chords: |-
+      F C d A
+      F C A
+      d A d C
+      d A d
+    shift: false
+  - refren: 1

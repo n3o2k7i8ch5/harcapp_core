@@ -1,0 +1,118 @@
+id: o!_jeden_glos_krol_lew
+title: Jeden głos
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NMXAMNvuy44
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeden ród, jeden ród, jeden głos
+    Jeden ród, jeden ród, jeden głos
+  chords: |-
+    G C D
+    G C D
+  shift: true
+parts:
+  - text: |-
+      Żyję ładnych parę lat
+      Lecz przyznaję, że świat
+      Zdumiewa mnie
+      Czmycha zdobycz, którą już
+      W myślach zjadłem, więc cóż
+      Głód, żal i gniew
+
+      Ale wiedz, że gdy w kość
+      Da ci coś a może ktoś
+      Kiedy masz całkiem dość klniesz na los
+      Wokół siebie masz nas
+      Z dumnych grzyw wyrasta las
+      Z wielu nut, z wielu barw
+      Jeden głos
+    chords: |-
+      G D
+      e
+      C
+      G D
+      e
+      C
+
+      G C
+      D e
+      C D
+      G C
+      D e
+      C D
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tyle zadań czeka mnie
+      Jakże więc, kto to wie
+      Mam sobą być
+      Jakże serca słuchać, gdy
+      Odtąd mam zgodnie z tym
+      Porządkiem żyć
+
+      Jednym głosem od lat
+      Mówi ojciec mój i dziad
+      Ty też weszłaś już na ten most
+      Zgodny ryk, wspólny ton
+      To jest twój prawdziwy dom
+      Każdy lew zna ten zew
+      Jeden głos
+    chords: |-
+      G D
+      e
+      C
+      G D
+      e
+      C
+
+      G C
+      D e
+      C D
+      G C
+      D e
+      C D
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeden głos ja i ty
+      Ziemia, niebo, radość, łzy
+      Nie straszny nam jest żaden cios
+      Pomyśl więc co ci da
+      Mądrość i odwagę lwa
+      Z wielu stron, z wielu gwiazd
+      Jeden głos
+    chords: |-
+      G C
+      D e
+      C D
+      G C
+      D e
+      C D
+      G
+    shift: false
+  - refren: 1

@@ -1,0 +1,118 @@
+id: o!_dzien_i_noc@rachunek_sumienia
+title: Dzień i noc
+hid_titles:
+  - (W starym domu)
+text_authors:
+  - Jarosław Dudziński
+composers:
+  - Jarosław Dudziński
+performers:
+  - Rachunek Sumienia
+release_date: "1983-03-11T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: dc4V5hTVDqA
+add_pers:
+  - person:
+      name: Asia Pająk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pasiajak1@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dzień, dzień, dzień i noc bezsenna
+    Wciąż takie same
+    Dzień, dzień, dzień i noc wiosenna
+    Wierszem pisane
+
+    Łabadabadabadaj
+    Wciąż takie same
+    Łabadabadabadaj
+    Wierszem pisane
+  chords: |-
+    G h
+    C D
+    G h
+    C D G
+
+    h
+    C D G
+    h
+    C D G
+  shift: true
+parts:
+  - text: |-
+      W starym domu na poddaszu
+      Przesiąknięte deszczem, chłodem
+      Zegar swoją miarą czasu
+      Cicho nuci mi melodię
+
+      A ja chodzę, rymy składam
+      Puste ściany rozweselam
+      I przed lustrem twarzą siadam
+      Chcę odnaleźć przyjaciela
+    chords: |-
+      G h
+      C D
+      G h
+      C D
+
+      G h
+      C D
+      G h
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Idąc wolno w stronę marzeń
+      Niczym rozpalony malec
+      Gubię się wśród licznych zdarzeń
+      I zostaję sam jak palec
+
+      Pajęczynę pająk utkał
+      Kąt swój własny zadomowił
+      W okno wieczór już zastukał
+      Dzień odchodzi, noc nadchodzi
+    chords: |-
+      G h
+      C D
+      G h
+      C D
+
+      G h
+      C D
+      G h
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      W blasku świecy i jej cieple
+      Milkną gesty, słowa proste
+      Cienie osób - gorsze, lepsze
+      Nikną, że je trudno dostrzec
+
+      Tak rozkwitłe świeże myśli
+      W mej pamięci zapisuję
+      Już nie liczę godzin i dni
+      Zegar stanął - dzień się snuje
+    chords: |-
+      G h
+      C D
+      G h
+      C D
+
+      G h
+      C D
+      G h
+      C D
+    shift: false
+  - refren: 1

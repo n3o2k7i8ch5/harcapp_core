@@ -1,0 +1,112 @@
+id: o!_zamki_na_piasku
+title: Zamki na piasku
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers: []
+performers:
+  - Lady Pank
+release_date: "1983-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: lGZ1mdkF3Bo
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zamki na piasku
+    Gdy pełno w szkle
+    Poranna witaj zmiano
+    To życie twe
+  chords: |-
+    h G A
+    fis G
+    h G A
+    fis G
+  shift: true
+parts:
+  - text: |-
+      Jesteś idolem
+      Wielbi cię tłum
+      Gdzie się pojawisz słychać
+      Zdumionych głosów szum
+      W porannej prasie widzisz
+      Codziennie swoją twarz
+      Z możnymi tego świata
+      O wielkie stawki grasz
+    chords: |-
+      h G A
+      fis G
+      h G A
+      fis G
+      h G A
+      fis G
+      h G A
+      fis G
+    shift: false
+  - refren: 1
+  - text: |-
+      Idziesz ulicą
+      Uśmiechasz się
+      Skonstruowałeś bombę
+      Skondensowaną śmierć
+      Znasz datę i godzinę
+      Gdy świat się zacznie bać
+      Policja wszystkich krajów
+      Rysopis twój chce znać
+    chords: |-
+      h G A
+      fis G
+      h G A
+      fis G
+      h G A
+      fis G
+      h G A
+      fis G
+    shift: false
+  - refren: 1
+  - text: |-
+      Taśma kręci się
+      Ty stoisz przy niej
+      Jesteś pionkiem w grze
+      Kółkiem w maszynie
+      Żyjesz w zamkach pośród chmur
+      Na ich wieżach
+      Nie chcąc wiedzieć ani czuć
+      Dokąd zmierzasz
+    chords: |-
+      h G A
+      fis G
+      h G A
+      fis G
+      h G A
+      fis G
+      h G A
+      fis G
+    shift: false
+  - refren: 1
+  - text: |-
+
+      To życie twe
+
+      To życie twe
+    chords: |-
+      h G A
+      fis G
+      h G A
+      fis G
+    shift: false

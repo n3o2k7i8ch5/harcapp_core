@@ -1,0 +1,147 @@
+id: o!_nie_wroca_te_lata@irena_jarocka
+title: Nie wrócą te lata
+hid_titles: []
+text_authors:
+  - Janusz Kondratowicz
+composers:
+  - Leszek Bogdanowicz
+performers:
+  - Irena Jarocka
+release_date: "1974-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: xvMgACnE1cI
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak jak ja w dłoniach
+    Unieś swój czas
+    Tak jak ja nie
+    Oglądaj się wstecz
+    Tak jak ja zawsze
+    Jasną miej twarz
+    Zawsze wiedz, czego chcesz
+  chords: |-
+    f
+    B
+    Dis
+    c
+    f
+    B
+    Dis G
+  shift: true
+parts:
+  - text: |-
+      Nie wrócą te lata
+      Te lata szalone
+      Gdy świat mi dawałeś jak swój
+      Gdy każdym spojrzeniem
+      Wiązałeś nam dłonie
+      Niczego nie dzieląc na pół
+      Nie wrócą te lata
+      Za tylu pożegnań
+      Za tylu przyjaźni, tylu spraw
+      Nieważne już nawet
+      Gdzie został ten pejzaż
+      Ten pejzaż, którego nam dzisiaj brak
+      Nieważne już nawet
+      Gdzie został ten pejzaż
+      Ten pejzaż, którego dzisiaj brak
+    chords: |-
+      c
+      c
+      G7
+      G7
+      G7
+      c
+      c
+      c
+      C7 f
+      f
+      c
+      G7 c G7 c C7
+      f
+      c G7
+      G7 c
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wrócą te lata
+      Te lata szalone
+      Gdy dzień był tak krótki jak noc
+      Gdy sobą zdumieni
+      Jak woda i ogień
+      Byliśmy ja tobą, ty mną
+      Nie wrócą te lata
+      Jak listy z daleka
+      Nie żałuj niczego, nie licz strat
+      Rozkołysz jak kiedyś
+      Pół ziemi, pół nieba
+      Idź dalej, otwarty przed tobą świat
+      Rozkołysz jak kiedyś
+      Pół ziemi, pół nieba
+      Idź dalej, przed tobą cały świat
+    chords: |-
+      c
+      c
+      G7
+      G7
+      G7
+      c
+      c
+      c
+      C7 f
+      f
+      c
+      G7 c G7 c C7
+      f
+      c
+      G7 c
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wrócą te lata
+      Jak pamięć niewierna
+      Gdy wrócą wspomnieniem, cóż to da
+      Żyj chwilą, nim minie
+      Jedyna i piękna
+      Żyj chwilą, tak długo jak długo trwa
+      Żyj chwilą, nim minie
+      Jedyna i piękna
+      Żyj chwilą, dopóki jeszcze trwa
+    chords: |-
+      c
+      c
+      C7 f
+      f
+      c
+      G7 c G7 c C7
+      f
+      c
+      G7 c
+    shift: false
+  - text: |-
+      Na, na, na, na, na, na
+      Na, na, na, zawsze wiedz
+      Czego chcesz, tak jak ja
+    chords: |-
+      f B Dis c
+      f B Dis
+      G c
+    shift: false

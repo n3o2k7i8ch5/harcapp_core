@@ -1,0 +1,147 @@
+id: o!_the_times_they_are_a_changin@bob_dylan
+title: The Times They Are A-Changin'
+hid_titles: []
+text_authors:
+  - Bob Dylan
+composers:
+  - Bob Dylan
+performers:
+  - Bob Dylan
+release_date: "1964-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "90WD_ats6eE"
+add_pers:
+  - email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-05-17T19:47:07.431"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Come gather 'round people
+      Wherever you roam
+      And admit that the waters
+      Around you have grown
+      And accept it that soon
+      You'll be drenched to the bone
+      If your time to you is worth savin'
+      And you better start swimmin'
+      Or you'll sink like a stone
+      For the times they are a-changin'
+    chords: |-
+      G e
+      C G
+      G a
+      C D
+      G e
+      C G
+      G a
+      D
+      D
+      G C D G
+    shift: false
+  - text: |-
+      Come writers and critics
+      Who prophesize with your pen
+      And keep your eyes wide
+      The chance won't come again
+      And don't speak too soon
+      For the wheel's still in spin
+      And there's no tellin' who
+      That it's namin'
+      For the loser now
+      Will be later to win
+      For the times they are a-changin'
+    chords: |-
+      G e
+      C G
+      G a
+      C D
+      G e
+      C G
+      G a
+      D
+      D
+      D
+      G C D G
+    shift: false
+  - text: |-
+      Come senators, congressmen
+      Please heed the call
+      Don't stand in the doorway
+      Don't block up the hall
+      For he that gets hurt
+      Will be he who has stalled
+      The battle outside ragin'
+      Will soon shake your windows
+      And rattle your walls
+      For the times they are a-changin'
+    chords: |-
+      G e
+      C G
+      G a
+      C D
+      G e
+      C G
+      G a
+      D
+      D
+      G C D G
+    shift: false
+  - text: |-
+      Come mothers and fathers
+      Throughout the land
+      And don't criticize
+      What you can't understand
+      Your sons and your daughters
+      Are beyond your command
+      Your old road is rapidly agin'
+      Please get out of the new one
+      If you can't lend your hand
+      For the times they are a-changin'
+    chords: |-
+      G e
+      C G
+      G a
+      C D
+      G e
+      C G
+      G a
+      D
+      D
+      G C D G
+    shift: false
+  - text: |-
+      The line it is drawn
+      The curse it is cast
+      The slow one now
+      Will later be fast
+      As the present now
+      Will later be past
+      The order is rapidly fadin'
+      And the first one now
+      Will later be last
+      For the times they are a-changin'
+    chords: |-
+      G e
+      C G
+      G a
+      C D
+      G e
+      C G
+      G a
+      D
+      D
+      G C D G
+    shift: false

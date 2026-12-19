@@ -1,0 +1,77 @@
+id: o!_ojczyzno_ma
+title: Ojczyzno ma
+hid_titles: []
+text_authors:
+  - ks. Karol Dąbrowski
+composers:
+  - ks. Karol Dąbrowski
+performers: []
+release_date: "1981-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ji8X-h1u33g
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ojczyzno ma, tyle razy we krwi skąpana
+    Ach, jak wielka dziś twoja rana
+    Jakże długo cierpienie twe trwa!
+  chords: |-
+    d A7 g C Cis0 d
+    D7 g
+    A7 d
+  shift: true
+parts:
+  - text: |-
+      Tyle razy pragnęłaś wolności
+      Tyle razy gnębił cię kat
+      Ale zawsze czynił to obcy
+      A dziś brata zabija brat!
+    chords: |-
+      d A7
+      A7 d
+      d D7 g
+      d A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Biały orzeł znów skrępowany
+      Krwawy łańcuch zwisa u szpon
+      Ale wkrótce zostanie zerwany
+      Bo wolności wybija dzwon
+    chords: |-
+      d A7
+      A7 d
+      d D7 g
+      d A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      O Królowo Polskiej Korony
+      Wolność, pokój i miłość racz dać
+      By ten naród boleśnie gnębiony
+      Odtąd wiernie przy Tobie mógł trwać!
+    chords: |-
+      d A7
+      A7 d
+      d D7 g
+      d A7 d
+    shift: false
+  - text: |-
+      O Matko ma, Tyś królową polskiego narodu
+      Tyś wolnością w czasie niewoli
+      I nadzieją, gdy w sercach jej brak!
+    chords: |-
+      d A7 g C Cis0 d
+      D7 g
+      A7 d
+    shift: true

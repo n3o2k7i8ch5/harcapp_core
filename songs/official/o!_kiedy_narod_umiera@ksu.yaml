@@ -1,0 +1,90 @@
+id: o!_kiedy_narod_umiera@ksu
+title: Kiedy naród umiera
+hid_titles: []
+text_authors:
+  - Eugeniusz Olejarczyk
+composers: []
+performers:
+  - KSU
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: U1cKptcqVsw
+add_pers:
+  - email_ref: sznycel2011@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: sznycel2011@gmail.com
+  contribution_date: "2026-05-19T13:43:15.152"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zamknąłem oczy i czekam czy nadejdzie
+      Ten sen okrutny najgorszy mój wróg
+      Przekleństwo strasznych i tak długich nocy
+      Męcząca dniami wizja cierpienie i ból
+    chords: |-
+      e G D e
+      C D G a
+      e G D e
+      a G D e
+    shift: false
+  - text: |-
+      Widzę mój kraj i pola nieorane
+      Nie słyszę śmiechu dziecięcych ust
+      Snują się smutne istoty przegrane
+      Co zapomniały ojczystych słów
+    chords: |-
+      e G D e
+      C D G a
+      e G D e
+      a G D e
+    shift: false
+  - text: |-
+      Nie zapłonie nocą znicz bo nie widzi nikt
+      Że mój naród umiera
+      Nie zapłonie znicz i nie płacze nikt
+      Bez ofiary krwi mój naród umiera umiera
+    chords: |-
+      G a e C G
+      G a e
+      e G a e
+      C G a e
+    shift: true
+  - text: |-
+      I przebudzenie z okrutnym tyranem
+      Co znów zapyta jawa to czy sen
+      Czy tylko wizja zesłana przez szatana
+      Czy rzeczywistość realna już w dzień
+    chords: |-
+      e G D e
+      C D G a
+      e G D e
+      a G D e
+    shift: false
+  - text: |-
+      Wykłułem oczy by widzieć nie mogły
+      Wydarłem język bo z żalu chciał wyć
+      I obudziłem się mokry nad ranem
+      I tylko ciągle powraca ta myśl
+    chords: |-
+      e G D e
+      C D G a
+      e G D e
+      a G D e
+    shift: false
+  - text: |-
+      Nie zapłonie nocą znicz bo nie widzi nikt
+      Że mój naród umiera
+      Nie zapłonie znicz i nie płacze nikt
+      Bez ofiary krwi mój naród umiera umiera
+    chords: |-
+      G a e C G
+      G a e
+      e G a e
+      C G a e
+    shift: true

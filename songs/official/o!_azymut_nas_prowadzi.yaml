@@ -1,0 +1,66 @@
+id: o!_azymut_nas_prowadzi
+title: Azymut nas prowadzi
+hid_titles: []
+text_authors:
+  - Natalia Wojtyczka
+composers:
+  - Natalia Wojtyczka
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Natalia Wojtyczka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nataliawojtyczka00@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Azymut nas prowadzi przez burze i przez wiatr
+    Drużyna to nasz dom, to nasz wspólny brat
+    39 daje nam siłę, rozpala w nas silny żar
+    Harcerska przygoda wygląda właśnie tak
+  chords: |-
+    G D A h
+    G D A
+    G D A h
+    G D A
+  shift: true
+parts:
+  - text: |-
+      Przed nami droga, daleki wciąż cel
+      Idziemy razem, by zdobywać świat
+      W drużynie siła w drużynie jest moc
+      Wraz z azymutem wyruszamy w noc
+    chords: |-
+      D G A D
+      h G A
+      D G A D
+      h G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy płonie wielki ogień i ciszy nadchodzi czas
+      Śpiewamy wszyscy razem pośród jasnych gwiazd
+      Wspólna przygoda niesie nas daleko
+      Gdy jesteś w Azymucie w każdy dzień jest lekko
+    chords: |-
+      D G A D
+      h G A
+      D G A D
+      h G A
+    shift: false
+  - refren: 1

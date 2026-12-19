@@ -1,0 +1,71 @@
+id: o!_wyspa
+title: Wyspa
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Patrycja Binkiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: patrycja.binkiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Opowiem, opowiem to co ludzie nazywają snem
+      Miałam kiedyś swą przygodę palma z wyspą rosły w głowie mej
+      Dookoła był ocean i mieszkańca swego wyspa miała
+      Ja mieszkałam w swojej głowie
+      I na wyspie miałam z piasku mały pałac
+      I na wyspie miałam z piasku mały pałac
+    chords: |-
+      C D e
+      C D e
+      C D e
+      C D e
+      C D e
+      C D e
+    shift: false
+  - text: |-
+      Żyłem sobie spokojniutko, bo na wyspie byłem całkiem sam
+      Pomalutku w mym ogródku hodowałem najpiękniejszy kwiat
+      Wieczorami pod gwiazdami z mojej fajki buchał wolny dym
+      I żyliśmy zupełnie sami
+      Ja i fajka, jako trzeci księżyc był
+      Ja i fajka, jako trzeci księżyc był
+    chords: |-
+      C D e
+      C D e
+      C D e
+      C D e
+      C D e
+      C D e
+    shift: false
+  - text: |-
+      Żółty rogal patrzył z góry i zazdrośnie wciągał w nozdrza dym
+      Choć go czasem skryły chmury, księżyc nie przejmował już się tym
+      Dumny był i z tego słynął że Twardowski żył z nim parę lat
+      Jeszcze trochę wciągnął dymu
+      I się uśmiał, potem w dół na ziemię spadł
+      I się uśmiał, potem w dół na ziemię spadł
+    chords: |-
+      C D e
+      C D e
+      C D e
+      C D e
+      C D e
+      C D e
+    shift: false

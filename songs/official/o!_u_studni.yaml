@@ -1,0 +1,85 @@
+id: o!_u_studni
+title: U studni
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: T5Q1bspP7cE
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Spotkamy się kiedyś u studni
+      W koło będzie zielono
+      Nasze żony będą odświętne
+      Nawet wódkę wypić pozwolą
+    chords: |-
+      E A
+      E
+      E
+      A H
+    shift: false
+  - text: |-
+      Spotkamy się kiedyś u studni
+      Takiej zwykłej z kołowrotem
+      Woda w niej będzie chłodna
+      W świat uwierzymy z powrotem
+    chords: |-
+      E A
+      E
+      E
+      A H
+    shift: false
+  - text: |-
+      Spotkamy się u studni
+      Być może że na drugim świecie
+      Bóg przecież jest łaskawy
+      I pewnie da nam tę pociechę
+    chords: |-
+      A
+      H E
+      A
+      H E
+    shift: false
+  - text: |-
+      Spotkamy się kiedyś u studni
+      Z wiecznie żywą wodą
+      Bellona też zaprosimy
+      On przecież będzie polewał
+    chords: |-
+      E A
+      E
+      E
+      A H
+    shift: false
+  - text: |-
+      Spotkamy się u studni
+      I będziemy znów tacy młodzi
+      Nasze żony będą piękne
+      Nam wódka nie będzie szkodzić
+    chords: |-
+      A
+      H E
+      A
+      H E
+    shift: false

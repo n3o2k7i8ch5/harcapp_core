@@ -1,0 +1,96 @@
+id: o!_piec_glosow_z_kraju___protest@jacek_kaczmarski
+title: Pięć głosów z Kraju - Protest
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1989-10-20T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: T5WHOlHfSQs
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nie ja niszczyłem kraj, nie ja
+      Będę go teraz budował
+      A nawet gdybym - co to da
+      Nie dam się nabrać na słowa
+      Widziałem, jak mój ojciec żył
+      Co całe życie pracował
+      Aż umarł żyć nie mając sił
+      Nie było za co pochować
+      Aż umarł żyć nie mając sił
+      Nie było za co pochować
+    chords: |-
+      a
+      a E
+      E
+      E a
+      a
+      A7 d
+      d a
+      E a
+      d a
+      E a
+    shift: false
+  - text: |-
+      Do czynu niech się rwie, kto chce -
+      Syzyfów tutaj nie braknie
+      Więc nabierajcie ich, nie mnie
+      Na Polskę naszych pragnień
+      Moje pragnienia - moja rzecz
+      Nie w sercu mi się gnieżdżą
+      Mówcie mi - zostań, mówcie - precz
+      A ja i tak wyjeżdżam
+      Mówcie mi - zostań, mówcie - precz
+      A ja i tak wyjeżdżam
+    chords: |-
+      a
+      a E
+      E
+      E a
+      a
+      A7 d
+      d a
+      E a
+      d a
+      E a
+    shift: false
+  - text: |-
+      Na nogi stanę pracą rąk
+      Bez Boga i przypadku
+      A pomoc stamtąd ludziom stąd
+      - Odliczę od podatku
+      Na nogi stanę pracą rąk
+      Bez Boga i przypadku
+      A pomoc stamtąd ludziom stąd
+      - Odliczę od podatku
+    chords: |-
+      a
+      a E
+      E
+      E a
+      a
+      A7 d
+      d a
+      E a
+    shift: false

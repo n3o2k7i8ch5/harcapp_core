@@ -1,0 +1,109 @@
+id: o!_wyschniete_strumienie@jacek_kaczmarski
+title: Wyschnięte Strumienie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RAV33ivzczQ
+add_pers:
+  - person:
+      name: dh.Aleks L. (22 SPDO)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleks.lewandowski10@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W zardzewiałej ziemi chwasty i kamienie
+      W zardzewiałej ziemi wyschnięte strumienie
+      Zmarszczki dróg na próżno żłobionych przez wieki
+      Linie papilarne niespełnionej rzeki
+      Zmarszczki dróg na próżno żłobionych przez wieki
+      Linie papilarne niespełnionej rzeki
+
+      W zardzewiałej ziemi kości, sierść i zęby
+      Proch, co skrywa diament wypchnięty z jej głębin
+      A nad nią błękitne po chmurach wspomnienie
+      Rozedrgana spiekota, ulewne płomienie
+      A nad nią błękitne po chmurach wspomnienie
+      Rozedrgana spiekota, ulewne płomienie
+
+      Po tej zardzewiałej ziemi ludzie pokrzywdzeni
+      Zabłąkani w koleinach wyschniętych strumieni
+      Wydłubują strzępy sierści, kości i diamenty
+      Majacząc na słońcu, śniąc chłodne odmęty
+      Wydłubują strzępy sierści, kości i diamenty
+      Majacząc na słońcu, śniąc chłodne odmęty
+
+      Majaczące plemię spragnione krynicy
+      Zbrojne w kości przodków tłucze się i krzyczy
+      Wściekła kłótnia wstrząsa niebiosa hałasem
+      Czy Bóg czy rozsądek ma być ich kompasem?
+      Wściekła kłótnia wstrząsa niebiosa hałasem
+      Czy Bóg czy rozsądek ma być ich kompasem?
+
+      Tarararira! Tarirarira!
+      Taririrara! Taririrara!
+      Tararirarira! Tararirarira!
+      Tara! Tara! Tara!
+
+      Przez siebie uwielbieni i znienawidzeni
+      Depczą mylne szlaki wyschniętych strumieni
+      Z tą prawdą tak niemiłą i świętym i łotrom
+      Bóg sprawił, że wciąż idą
+      Rozsądek że dotrą!
+    chords: |-
+      a E7
+      E7 a
+      C G
+      E a
+      C G
+      E a F7
+
+      b F7
+      F7 b
+      Cis Gis
+      F b
+      Cis Gis
+      F b Fis7
+
+      h Fis7
+      Fis7 h
+      D A
+      Fis h
+      D A
+      Fis h G7
+
+      c G7
+      G7 c
+      Dis B
+      G c
+      Dis B
+      G c Gis7
+
+      cis Gis7
+      Gis7 cis
+      E H
+      Gis cis A7
+
+      d A7
+      A7 d
+      F C
+      A7
+      d A d
+    shift: false

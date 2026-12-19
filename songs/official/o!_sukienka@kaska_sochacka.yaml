@@ -1,0 +1,105 @@
+id: o!_sukienka@kaska_sochacka
+title: Sukienka
+hid_titles: []
+text_authors:
+  - Kaśka Sochacka
+composers:
+  - Kaśka Sochacka, Olek Świerkot
+performers:
+  - Kaśka Sochacka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2gBpiyO88OI"
+add_pers:
+  - person:
+      name: Alan Filas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alan.filas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Spójrz mam na sobie tą czarną sukienkę
+      Mówiłeś żebym wkładała ją częściej
+      Nie spuszczaj wzroku w oczy patrz
+      Nie będzie więcej żadnych kłamstw
+      Tak jak gwiazda spaliłam się zgasłam
+      Nie ma drugich szans
+    chords: |-
+      Gis cis
+      Gis cis
+      F
+      Gis
+      Dis
+      Dis
+    shift: false
+  - text: |-
+      Spójrz jaką szminkę na usta nałożyłam
+      Dokładnie taką jak krew w moich żyłach
+      Nie powiem dużo nie martw się
+      Nie będę krzyczeć niszczyć zdjęć
+      Tak jak gwiazda spaliłam się zgasłam
+      Jest mnie teraz mniej
+    chords: |-
+      Gis cis
+      Gis cis
+      F
+      Gis
+      Dis
+      Dis
+    shift: false
+  - text: |-
+      Masz nowy zapach na swojej koszuli
+      To bergamotka z dodatkiem paczuli
+      Wiem kto dokładnie taki ma
+      Na pewno to nie jestem ja
+      Spójrz jak gasnę już oczy mam czarne
+      Nie chce mi się śmiać
+    chords: |-
+      Gis cis
+      Gis cis
+      F
+      Gis
+      Dis
+      Dis
+    shift: false
+  - text: |-
+      Mów ile tylko chcesz
+      Przecież wysłucham cię
+      Chyba od dawna wiem
+      Po prostu już nie uda się
+      Nie zdarzy się już cud
+      Musisz zostawić klucz
+      Nic tutaj nie ma spójrz
+      I jeśli kiedyś przyjdzie dzień
+      I przyśni ci się jakiś sen
+      Proszę nie dzwoń nie próbuj
+      Bo właśnie wypaliłam się
+      Proszę nie dzwoń nie próbuj
+      Bo właśnie wypaliłam się
+    chords: |-
+      Gis
+      Gis
+      cis
+      cis
+      Gis
+      Gis
+      cis
+      F
+      Gis
+      Dis
+      Dis
+      Gis
+      cis
+    shift: false

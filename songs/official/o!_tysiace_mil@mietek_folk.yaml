@@ -1,0 +1,103 @@
+id: o!_tysiace_mil@mietek_folk
+title: Tysiące mil
+hid_titles: []
+text_authors:
+  - Krzysztof ("Symulant") Lebionko
+composers:
+  - Krzysztof ("Koń") Mikiciuk
+  - Krzysztof ("Symulant") Lebionko
+performers:
+  - Mietek Folk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iljMh3d0H8s
+add_pers:
+  - person:
+      name: Mateusz Parol
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.parol@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tysiące mil za sobą mam
+    I oceany dwa dziś między nami
+    Nie minie rok - ucichnie łoskot dział
+    Nadejdzie czas nadejdzie czas, znów się spotkamy
+  chords: |-
+    D e
+    D e
+    G A H7 e
+    D e
+  shift: true
+parts:
+  - text: |-
+      Irlandii brzeg porzucić przyszło dziś
+      - Porzucić przyszło dziś
+      Przez dzikie sztormy, przez oceany iść
+      - Przez oceany iść
+      Nieznane skarby zdobywać przyjdzie nam
+      - Zdobywać przyjdzie nam
+      Bogactwo, sława, czekają na nas tam
+      - Czekają na nas tam
+    chords: |-
+      e D e
+      G A e
+      e D e
+      G A e
+      e D e
+      G A e
+      e D e
+      G A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Pod czarną flagą pływałem wiele lat
+      - Pływałem wiele lat
+      Straszliwie imię poznał cały świat
+      - Poznał cały świat
+      Jak zdołam ręką mokrą tak od krwi
+      - Mokrą tak od krwi
+      Otworzyć kiedyś złote nieba drzwi
+      - Otworzyć nieba drzwi
+    chords: |-
+      e D e
+      G A e
+      e D e
+      G A e
+      e D e
+      G A e
+      e D e
+      G A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Kochana Irlandio, co dzień modlę się
+      - Co dzień modlę się
+      By kiedyś znowu ujrzeć łąki twe
+      - Ujrzeć łąki twe
+      Zmazać krzywdy, które czynię dziś
+      - Które czynię dziś
+      Z sercem czystym do nieba prosto iść
+      - Do nieba prosto iść
+    chords: |-
+      e D e
+      G A e
+      e D e
+      G A e
+      e D e
+      G A e
+      e D e
+      G A e
+    shift: false

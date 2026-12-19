@@ -1,0 +1,88 @@
+id: o!_sponad_kufla_piwa
+title: Sponad kufla piwa
+hid_titles: []
+text_authors:
+  - Tomasz Borkowski
+composers: []
+performers:
+  - Na Bani
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fWnDZy5kfis
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wieczór gdzieś tam z wiatrem ku nocy odpływa
+    Po kamieniach pną się myśli w nieskończoność
+    Ku lotom bez granic - sponad kufla piwa
+    Do bożych schronisk niepamięci drogą
+  chords: |-
+    A H cis gis
+    A H cis gis
+    A H cis gis
+    A H cis gis
+  shift: true
+parts:
+  - text: |-
+      Jak szczyty do wzięcia, kufle kudłate
+      Wynurzają się po sobie i piętrzą w oddali
+      Wspinają się słowa starym znanym szlakiem
+      Szlakiem dawno zdobytych już szklanic
+    chords: |-
+      E H fis A
+      E H fis A H
+      E H fis A
+      E H fis A H
+    shift: false
+  - text: |-
+      I wzrasta słono - słono potem okupiona
+      Wiatrem odarta z drzew Jaworzyna
+      Spojrzenie błądzi po szczytach zielonych
+      Gubi się w mgłą zasnutych dolinach
+    chords: |-
+      E H fis A
+      E H fis A H
+      E H fis A
+      E H fis A H
+    shift: false
+  - refren: 1
+  - text: |-
+      Przewala się po kątach mej pijanej duszy
+      Odchodzi i wraca, potyka i wstaje
+      Grzmot dawno przebrzmiałej, radocyńskiej burzy
+      I śmiech bez pamięci, i echa wołanie
+    chords: |-
+      E H fis A
+      E H fis A H
+      E H fis A
+      E H fis A H
+    shift: false
+  - text: |-
+      Z każdym łykiem lżejszy wzbijam się nad domy
+      Ponad sady dolin i cerkiewne głowy
+      W rozespanych wspomnieniach nieprzytomnie tonę
+      Między drogą z Komańczy a bramą Lackowej
+    chords: |-
+      E H fis A
+      E H fis A H
+      E H fis A
+      C D e
+    shift: false
+  - refren: 1

@@ -1,0 +1,100 @@
+id: o!_stalker@zbigniew_holdys
+title: Stalker
+hid_titles: []
+text_authors:
+  - Zbigniew Hołdys
+composers:
+  - Zbigniew Hołdys
+performers:
+  - Zbigniew Hołdys
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5XXQT8Tlfkw"
+add_pers:
+  - person:
+      name: Aleksandra Timm
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleksandra.timm@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Weź mnie we śnie ze mną bądź
+    Weź mnie we śnie ze mną bądź
+    Weź mnie we śnie ze mną bądź
+    We śnie weź mnie całą noc
+  chords: |-
+    G D a e G D a
+    G D a e G D a
+    G D a e G D a
+    G D a e G D a
+  shift: true
+parts:
+  - text: |-
+      Przepraszam cię za to że
+      Wywróciłem całe życie twe
+      I wybacz mi każdą rzecz
+      Którą kiedyś przeraziłem cię
+      Pamiętam jak
+      Przez ulicę z wielką gracją szłaś
+      Pamiętam jak
+      Na mój widok odwróciłaś twarz
+    chords: |-
+      a G
+      e D C
+      a G
+      e D C
+      a e
+      G D C
+      a e
+      G d c
+    shift: false
+  - refren: 1
+  - text: |-
+      Pamiętam dzień w muzeum
+      Tamta pani aż otarła łzy
+      Upadłem na linoleum
+      Serce czegoś odmówiło mi
+      A wtedy ty pochyliłaś się by pomóc mi
+      I wtedy ty
+      Powiedziałaś mi że muszę żyć
+    chords: |-
+      a G
+      e D C
+      a G
+      e D C
+      a e
+      G D C
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      A teraz chodź tu do mnie (ja muszę żyć)
+      Będę opowiadał czary ci
+      I tylko siądź koło mnie (ja muszę żyć)
+      Takich rzeczy nie usłyszał nikt
+      Zamienię cię
+      W koraliki które zawsze mam
+      I nie bój się
+      Nie zostawię cię w ciemnościach złych
+    chords: |-
+      a G
+      e D C
+      a G
+      e D C
+      a e
+      G C D
+      a e
+      G D C
+    shift: false

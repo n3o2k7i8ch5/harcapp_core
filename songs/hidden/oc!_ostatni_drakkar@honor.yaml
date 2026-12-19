@@ -1,0 +1,113 @@
+id: oc!_ostatni_drakkar@honor
+title: Ostatni Drakkar
+hid_titles: []
+text_authors:
+  - Honor
+composers:
+  - Honor
+performers:
+  - Honor
+release_date: "1998-04-21T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: FwXNG5kDvbY
+add_pers:
+  - person:
+      name: Olaf Milerowicz
+      rankHarc: ZhpMlodzik
+      rankInstr: null
+      druzyna: "173. WDH „Biała” im. Krzysztofa Kamila Baczyńskiego"
+      srodowisko:
+        hufiecSlug: warszawa_ochota
+        custom: "224"
+      comment: null
+    email_ref: milerowicz.olaf@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: milerowicz.olaf@gmail.com
+  contribution_date: "2026-06-28T13:44:00.633"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    On nie umarł za Ciebie
+    Lecz po to by Syjonu wiara zabiła nas
+    Bóg to Twoje sumienie
+    To nie semicki fetysz który nadstawia twarz
+  chords: |-
+    a G F d
+    F E
+    a G F d
+    F E
+  shift: true
+parts:
+  - text: |-
+      Zanim ostatni drakkar zniknął jak sen
+      A mgła spowiła wielką wodę
+      Na rozwścieczonym morzu piorunów trzask
+      Rozpoczął bitwę wśród ognistych fal
+    chords: |-
+      a G F d
+      a G F G
+      a G F d
+      a G F G
+    shift: false
+  - text: |-
+      Zanim przedwiecznych drzew dopełnił się czas
+      I Światowida odszedł cień zhańbiony
+      Krew i nienawiść wiodły przez śmierć
+      Chóralny jęk to ostatniej bitwy pieśń
+    chords: |-
+      a G F d
+      a G F G
+      a G F d
+      a G F G
+    shift: false
+  - text: |-
+      W oddali krzyż znak nieczystej krwi
+      Rozsiewał zguby jad na wszystkie strony
+      Niezagrożony na tysiące lat
+      Krwi dumnej rasy pogardy wskazał szlak
+    chords: |-
+      a G F d
+      a G F G
+      a G F d
+      a G F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy biały człowiek swoich wyparł się wiar
+      Krzyżowych wypraw bratobójczym tonem
+      Krzyk podpalonych stosów w objęciach dnia
+      Aryjskim bogom obwieścił śmierci czas
+    chords: |-
+      A G F d
+      a G F G
+      a G F d
+      a G F G
+    shift: false
+  - refren: 1
+  - text: |-
+      On nie umarł za Ciebie
+      Lecz po to by Syjonu wiara zabiła nas
+      Bóg to Twoje sumienie
+      To nie semicki fetysz który nadstawia twarz
+      Krzyż splamił Twój honor
+      Wiecznego wojownika kłamstwem zamienił w psa
+      Nie wybaczaj nikomu
+      Prawdziwa wiara krzyczy abyś bronił jej praw
+    chords: |-
+      a G F d
+      F E
+      a G F d
+      F E a
+      a G F d
+      F E a
+      a G F d
+      F E a
+    shift: false

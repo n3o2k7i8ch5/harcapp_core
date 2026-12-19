@@ -1,0 +1,142 @@
+id: o!_galacticos@mrozu
+title: Galácticos
+hid_titles: []
+text_authors:
+  - Arkadiusz Sitarz
+  - Mrozu
+composers:
+  - Kuba Galiński
+  - Mrozu
+performers:
+  - Mrozu
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8n3LaDrLV5I"
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: hubertcc007@gmail.com
+  contribution_date: "2025-10-28T17:59:14.120"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A my z osiedla familią
+    Będziemy grać jak Galácticos
+    Chcemy zarobić gazylion
+    Światem zakręcić i zniknąć
+    Znam te okolice jak własny cień
+    Kiedy w bloki lipiec zaczyna piec
+    W naszych żyłach buzuje krew
+    Galácticos
+  chords: |-
+    G e
+    h A
+    G e
+    h A
+    G e
+    h A
+    G e
+    h A
+  shift: true
+parts:
+  - text: |-
+      Rozbijamy bank
+      Chciał nam życie w ratach dać
+      Miasto lunapark
+      Duże dzieci wpadną w szał
+
+      Wchodzi zmiana nocna
+      Chować się po kątach
+      Wszystko w drobny mak
+      Mówią że nie wolno
+    chords: |-
+      e G h A
+      e G h A
+      e G h A
+      e G h A
+
+      e G h A
+      e G h A
+      e G h A
+      e G h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Mówią że to grzech
+      Mówią że nie wolno nam
+      Robić co się chce
+      Kiedy miasto idzie spać
+
+      Wchodzi zmiana nocna
+      Chować się po kątach
+      Wszystko w drobny mak
+      Mówią że nie wolno
+    chords: |-
+      e G h A
+      e G h A
+      e G h A
+      e G h A
+
+      e G h A
+      e G h A
+      e G h A
+      e G h A
+    shift: false
+  - refren: 1
+  - text: |-
+      A my z osiedla familią
+      (Uuuuuuuu)
+      (Uuuuuuuu)
+      (Uuuuuuuu)
+      Znam te okolice jak własny cień
+      Kidy w bloki lipiec zaczyna piec
+      W naszych żyłach buzuje krw
+      Galácticos
+    chords: |-
+      G e
+      h A
+      G e
+      h A
+      G e
+      h A
+      G e
+      h A
+    shift: true
+  - text: |-
+      Znam te okolice jak własny cień
+      Kiedy w bloki lipiec zaczyna piec
+      W naszych żyłach buzuje krew
+      Galácticos
+    chords: |-
+      G e
+      h A
+      G e
+      h A
+    shift: true
+  - text: |-
+      Znam te (Uuuuuuuu)
+      Kiedy (Uuuuuuuu)
+      Znam te (Uuuuuuuu)
+      Kiedy (Uuuuuuuu)
+      Galácticos
+    chords: |-
+      G e
+      h A
+      G e
+      h A
+    shift: true

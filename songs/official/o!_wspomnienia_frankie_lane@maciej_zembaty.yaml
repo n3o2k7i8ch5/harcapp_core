@@ -1,0 +1,141 @@
+id: o!_wspomnienia_frankie_lane@maciej_zembaty
+title: Wspomnienia (Frankie Lane)
+hid_titles: []
+text_authors:
+  - Leonard Cohen
+composers: []
+performers:
+  - Maciej Zembaty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LDyv1N8tEM0
+add_pers:
+  - person:
+      name: Dominika Czarniewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dominiczar@o2.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      ''Kanada, lata 50
+      Brudna, przepocona sala gimnastyczna
+      W jakiejś kanadyjskiej szkole
+      Dziewczęta tańczące ze sobą
+      Chłopcy trochę pijani
+      Podpierają drabinki gimnastyczne
+      W kieszeniach butelki taniego, owocowego wina
+      Po 21 centów, a może nawet po 19...''
+    chords: C a F G
+    shift: false
+  - text: |-
+      Frankie Lane właśnie
+      Śpiewał ''mmm, Jesabel''
+      Przypiąłem więc Żelazny Krzyż
+      Do piersi swej
+      Podszedłem, do najwyższej z dziewcząt
+      I najbardziej blond
+      Powiedziałem ''Jeszcze nie znasz mnie
+      I to twój wielki błąd!''
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      C E
+      a
+      C E
+      a
+    shift: false
+  - text: |-
+      A więc czy pokażesz mi
+      Powiedz, czy pokażesz mi
+      Gadaj, czy pokażesz mi
+      Swe nagie ciało?
+    chords: |-
+      F C
+      F C
+      F
+      C
+    shift: true
+  - text: |-
+      ''John sing, a ja w tym czasie
+      Skoncentruję się na czekającym mnie
+      W następnej zwrotce
+      Niełatwym zadaniu aktorskim
+      Otóż z tekstu wynika, że
+      Będę musiał wcielić się w postać
+      Niewinnej jasnowłosej kanadyjskiej nastolatki...''
+    chords: C a F G
+    shift: false
+  - text: |-
+      Chodź, odtańczymy
+      W najciemniejszy kąt
+      Tam może nie odepchnę
+      Twoich rąk
+      Wyraźnie czuję w twoim głosie
+      Wielki głód
+      Wszystkiego, czego dotknąć zechcesz
+      Będziesz mógł
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      C E
+      a
+      C E
+      a
+    shift: false
+  - text: |-
+      Lecz nie pokażę ci
+      Nigdy nie pokażę ci
+      Nie, ja nie pokażę ci
+      Nagiego ciała
+    chords: |-
+      F C
+      F C
+      F
+      C
+    shift: true
+  - text: |-
+      Tańczymy blisko - zespół zagrał
+      ''Star Dust''
+      Konfetti, serpentyny lecą
+      Prosto w nas
+      Szepnęła ''masz minutę
+      By zakochać się''
+      W tak uroczystej chwili
+      Muszę wierzyć, że
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      C E
+      a
+      C E
+      a
+    shift: false
+  - text: |-
+      Pokażesz jednak mi
+      Że pokażesz w końcu mi
+      Że pokażesz dzisiaj mi
+      Swe nagie ciało
+    chords: |-
+      F C
+      F C
+      F
+      C
+    shift: true

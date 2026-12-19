@@ -1,0 +1,105 @@
+id: o!_louie_louie@motorhead
+title: Louie Louie
+hid_titles: []
+text_authors:
+  - Richard Berry
+composers:
+  - Richard Berry
+performers:
+  - Motörhead
+release_date: "1957-04-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: M-C2-HamJx4
+add_pers:
+  - email_ref: baronyburdel@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Louie Louie, oh baby, we gotta go
+    Aye-aye-aye-aye-aye-aye
+    Louie Louie, oh baby, we gotta go
+  chords: |-
+    A D E D A D
+    E D
+    A D E D A D
+  shift: true
+parts:
+  - text: |-
+      Louie Louie, oh baby, we gotta go
+      Aye-aye-aye-aye-aye-aye
+      Louie Louie, oh baby, we gotta go
+    chords: |-
+      A D E D A D
+      A D
+      A D E D A D
+    shift: false
+  - text: |-
+      Y'know, my little girl, she's waiting for me
+      Sail a ship across the sea
+      On the ship you know I'm all alone
+      I wonder if I'll ever make it home
+    chords: |-
+      A D E D
+      A D E D
+      A D E D
+      A D E D
+    shift: false
+  - text: |-
+      Louie Louie, oh no, we gotta go
+      Aye-aye-aye-aye-aye-aye
+      Louie Louie, oh baby, we gotta go
+    chords: |-
+      A D E D A D
+      A D
+      A D E D A D
+    shift: false
+  - text: |-
+      Three nights and days I sailed the sea
+      I think of girls, oh constantly
+      On the ship, you know I dream that she's there
+      I smell the roses in her hair
+    chords: |-
+      A D E D
+      A D E D
+      A D E D
+      A D E D
+    shift: false
+  - text: |-
+      Louie Louie, oh baby, we gotta go
+      Aye-aye-aye-aye-aye-aye
+      Louie Louie, oh yeah, we've gotta go
+    chords: |-
+      A D E D A D
+      A D
+      A D E D A D
+    shift: false
+  - text: |-
+      I see the Jamaica moon above
+      I don't know when I'm gonna see my love
+      I know I'll hold her in my arms and then
+      I'll tell her that I'll never leave her again
+    chords: |-
+      A D E D
+      A D E D
+      A D E D
+      A D E D
+    shift: false
+  - text: |-
+      Louie Louie, a-cha-cha-cha-cha
+      Louie Lou
+      Oh, no, Louie Louie, oh baby, we gotta go
+      Hey, hey, hey, hey!
+    chords: |-
+      A D E D A D
+      A D
+      A D E D A D
+      E E E E
+    shift: false

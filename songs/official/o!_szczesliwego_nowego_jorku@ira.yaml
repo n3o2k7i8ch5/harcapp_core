@@ -1,0 +1,93 @@
+id: o!_szczesliwego_nowego_jorku@ira
+title: Szczęśliwego Nowego Jorku
+hid_titles: []
+text_authors:
+  - Marek Kościkiewicz
+composers:
+  - Marek Kościkiewicz
+performers:
+  - Ira
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kicWDADn4L4
+add_pers:
+  - person:
+      name: Paweł Szczygieł
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pawel.szczygiel@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: pawel.szczygiel@zhp.net.pl
+  contribution_date: "2026-03-09T23:45:45.572"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zdobyć świata szczyt
+    Albo przeżyć jeden dzień
+    Zapamiętać sny
+    I zrozumieć jeden z nich
+    Ten jeden najważniejszy
+    Wielki sen
+    Ten jeden opowiedzieć im
+  chords: |-
+    G
+    C F
+    G
+    C F
+    C F
+    G
+    C F
+  shift: true
+parts:
+  - text: |-
+      Zabrałeś razem z sobą
+      Tajemnice swe
+      Zgubiłeś gdzieś do życia chęć
+
+      Uciekać jest najłatwiej
+      Chociaż nie masz gdzie
+      Wszędzie pełno Twoich miejsc
+      Jeszcze jesteś z nami
+    chords: |-
+      D
+      A D
+      D A
+
+      D
+      A
+      E D A
+      E D
+    shift: false
+  - refren: 1
+  - text: |-
+      Słuchając opowieści
+      Których finał znasz
+      To jaką szansę miłość ma?
+
+      Utrzymaj jednak wiarę
+      I zachowaj twarz
+      Tyle mamy w sobie zła
+      Ile widzą inni
+    chords: |-
+      D
+      A D
+      D A
+
+      D
+      A
+      E D A
+      E D
+    shift: false
+  - refren: 3

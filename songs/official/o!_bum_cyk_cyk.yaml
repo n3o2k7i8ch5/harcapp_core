@@ -1,0 +1,76 @@
+id: o!_bum_cyk_cyk
+title: Bum cyk cyk
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GNy1AopHneg
+add_pers:
+  - person:
+      name: pwd. Dominik Kiereś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dominik.kieres@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bum cyk, cyk i rata rata
+    Nie ma to jak los pirata
+    Kto na drodze raz mu stanie
+    Z tego kasza na śniadanie
+  chords: |-
+    D
+    G A D
+    D
+    G A D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Kiedy pirat się obudzi
+      Myje rączki, ząbki, buzię
+      Z mlekiem pije szybko kawę
+      I wyrusza na wyprawę
+    chords: |-
+      D
+      D
+      e
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Na wyprawie tysiąc zdarzeń
+      Sztormy, bitwy, abordaże
+      Salwy z armat, pojedynki
+      Wory złota i łupów skrzynki
+    chords: |-
+      D
+      D
+      e
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecz przygoda znika sama
+      Gdy nad morzem staje mama
+      Piratowi palcem grozi
+      Znów łazienka cała w wodzie!
+    chords: |-
+      D
+      D
+      e
+      A
+    shift: false
+  - refren: 1

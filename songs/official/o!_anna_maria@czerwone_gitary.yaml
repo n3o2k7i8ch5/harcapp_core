@@ -1,0 +1,83 @@
+id: o!_anna_maria@czerwone_gitary
+title: Anna Maria
+hid_titles: []
+text_authors:
+  - Krzysztof Dzikowski
+composers:
+  - Seweryn Krajewski
+performers:
+  - Czerwone Gitary
+release_date: "1968-12-23T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Ynj0n8WpZ7Q
+add_pers:
+  - email_ref: u7666789314@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: u7666789314@gmail.com
+  contribution_date: "2026-05-19T11:54:37.117"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Anna Maria smutną ma twarz
+    Anna Maria wciąż patrzy w dal
+  chords: |-
+    C a F
+    C a G
+  shift: true
+parts:
+  - text: |-
+      Smutne oczy, piękne oczy
+      Smutne usta bez uśmiechu
+      Widzę co dzień ją z daleka
+      Stoi w oknie aż do zmierzchu
+    chords: |-
+      C e
+      a F G
+      C e
+      a F G
+    shift: false
+  - refren: 2
+  - text: |-
+      Tylko o niej ciągle myślę
+      I jednego tylko pragnę
+      Żeby chciała choć z daleka
+      Choć przez chwilę spojrzeć na mnie
+    chords: |-
+      C e
+      a F G
+      C e
+      a F G
+    shift: false
+  - refren: 2
+  - text: |-
+      Jakże chciałbym ujrzeć kiedyś
+      Swe odbicie w smutnych oczach
+      Jakże chciałbym móc uwierzyć
+      W to, że kiedyś mnie pokocha
+    chords: |-
+      C e
+      a F G
+      C e
+      a F G
+    shift: false
+  - refren: 2
+  - text: |-
+      Lat minionych, dni minionych
+      Żadne modły już nie cofną
+      Ten, na kogo ciągle czeka
+      Już nie przyjdzie pod jej okno
+    chords: |-
+      C e
+      a F G
+      C e
+      a F G
+    shift: false
+  - refren: 6

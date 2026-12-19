@@ -1,0 +1,128 @@
+id: o!_czarny_pyl@kwiat_jabloni
+title: Czarny pył
+hid_titles: []
+text_authors:
+  - Kwiat Jabłoni
+composers:
+  - Kwiat Jabłoni
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: D5NBUTcWcus
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W płucach czarny pył
+    Ile jeszcze będzie można żyć, ooo
+    Mocno przytul mnie
+    Bo jesteśmy sami, tacy sami
+    W tę bezchmurną noc
+    Mylę gwiazdy z satelitami
+  chords: |-
+    a7 G D
+    a e7 D
+    a G
+    D
+    a7 e7 D
+    D
+  shift: true
+parts:
+  - text: |-
+      Boję się, boję
+      Zobaczyłam za dużo i
+      Wolniej niż inni
+      Zbieram się z podłogi
+      W miejscu stoję, stoję
+      I ruszyć mi trudno
+      Bo idąc, zbyt często
+      Patrzę pod moje nogi
+
+      I zbieram ślimaki, przenoszę na trawnik
+      Nade mną chmury informacji
+      I wiem, że już nigdy nie będzie jak dawniej
+      Zgubiłam wszystko to, co zwyczajne
+    chords: |-
+      a e
+      D
+      a e
+      D
+      a e
+      D
+      a e
+      D
+
+      a e
+      D
+      a e
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Coraz gorzej widzę
+      I idę po omacku
+      Sądząc po cieniach
+      Na ścianie
+      Oczu nawet
+      Nie mrużąc
+      Przyjmuję każde
+      Każde, każde kolejne zdanie
+
+      Więc jak zatrzymać w sobie mam
+      Namiętności żywej stan
+      Kiedy szare niebo
+      Wszystkim jest, co dobrze znam
+    chords: |-
+      a e
+      D
+      a e
+      D
+      a e
+      D
+      a e
+      D
+
+      a e
+      D
+      a e
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Odkąd pamiętam
+      Czasy niepewne
+      Lecz te mi się zdają
+      Końca początkiem
+      Głowy brakuje
+      Mi jeszcze jednej
+      Bo choć nie chcę i tak
+      Płynę z prądem
+    chords: |-
+      F a
+      G D
+      F a
+      G D
+      F a
+      G D
+      F a
+      D
+    shift: false
+  - refren: 1

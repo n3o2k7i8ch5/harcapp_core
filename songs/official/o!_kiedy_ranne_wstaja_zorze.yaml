@@ -1,0 +1,96 @@
+id: o!_kiedy_ranne_wstaja_zorze
+title: Kiedy ranne wstają zorze
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Aleksander Bil
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bil.olek2010@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: bil.olek2010@gmail.com
+  contribution_date: "2026-03-09T20:00:50.042"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Kiedy ranne wstają zorze
+      Tobie ziemia, Tobie morze
+      Tobie śpiewa żywioł wszelki
+      Bądź pochwalon, Boże wielki!
+    chords: |-
+      D e
+      A7 D
+      D7 e
+      D A7 D
+    shift: false
+  - text: |-
+      A człowiek, który bez miary
+      Obsypany Twymi dary
+      Coś go stworzył i ocalił
+      A czemuż by Cię nie chwalił?
+    chords: |-
+      D e
+      A7 D
+      D7 e
+      D A7 D
+    shift: false
+  - text: |-
+      Ledwie oczy przetrzeć zdołam
+      Wnet do mego Pana wołam
+      Do mego Boga na niebie
+      I szukam Go koło siebie
+    chords: |-
+      D e
+      A7 D
+      D7 e
+      D A7 D
+    shift: false
+  - text: |-
+      Wielu snem śmierci upadli
+      Co się wczora spać pokładli
+      My się jeszcze obudzili
+      Byśmy Cię, Boże, chwalili
+    chords: |-
+      D e
+      A7 D
+      D7 e
+      D A7 D
+    shift: false
+  - text: |-
+      Boże w Trójcy niepojęty
+      Ojcze, Synu, Duchu Święty
+      Tobie chwałę oddajemy
+      Niech dla Ciebie dziś żyjemy
+    chords: |-
+      D e
+      A7 D
+      D7 e
+      D A7 D
+    shift: false
+  - text: |-
+      A za nocki dziękujemy
+      O szczęśliwy dzień prosimy
+      Byś nam zawsze błogosławił
+      A po śmierci duszę zbawił
+    chords: |-
+      D e
+      A7 D
+      D7 e
+      D A7 D
+    shift: false

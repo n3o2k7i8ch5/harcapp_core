@@ -1,0 +1,138 @@
+id: o!_w_kinie_w_lublinie_kochaj_mnie@brathanki
+title: W kinie, w Lublinie – kochaj mnie
+hid_titles: []
+text_authors:
+  - Zbigniew Książek
+composers:
+  - Brathanki
+performers:
+  - Brathanki
+release_date: "2001-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: kWRhdN2XusA
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W kinie, w Lublinie – kochaj mnie
+    W Kłaju, w tramwaju – kochaj mnie
+    Nie marudź, nie szlochaj
+    Ale z całej siły kochaj
+    W gminie, w Kętrzynie – kochaj mnie
+    W metrze i w swetrze – kochaj mnie
+    Czy miasto czy wiocha
+    Ty mnie z całej siły kochaj
+  chords: |-
+    G D
+    e Fis7
+    C G
+    a H7 e D
+    G D
+    e Fis7
+    C G
+    a H7 e
+  shift: true
+parts:
+  - text: |-
+      O świcie i o zmroku
+      O świcie i o zmroku
+      W południe, w nocy, o świcie
+      W Skarżysku i w Sanoku
+      W Skarżysku i w Sanoku
+      Ty mnie pokochaj nad życie
+    chords: |-
+      e
+      e
+      Fis7 H7 e
+      e
+      e
+      Fis7 H7 e
+    shift: false
+  - text: |-
+      W berecie, w czapce, chustce
+      W berecie, w czapce, chustce
+      W czapce od stryjka ze Lwowa
+      Na falochronie w Ustce
+      Na falochronie w Ustce
+      Ty mnie pokochaj od nowa
+    chords: |-
+      fis
+      fis
+      Gis7 Cis7 fis
+      fis
+      fis
+      Gis7 Cis7 fis
+    shift: false
+  - refren: 1
+  - text: |-
+      W radości no i w smutku
+      W radości no i w smutku
+      W radości z ciepłego lata
+      Na piasku plaży, w Gródku
+      Na piasku plaży, w Gródku
+      Kochaj mnie do końca świata
+    chords: |-
+      e
+      e
+      Fis7 H7 e
+      e
+      e
+      Fis7 H7 e
+    shift: false
+  - text: |-
+      W spokoju oraz w gniewie
+      W spokoju oraz w gniewie
+      W spokoju palmowych niedziel
+      W Marwałdzie i w Gętlewie
+      W Marwałdzie i w Gętlewie
+      Kochaj w bogactwie i w biedzie
+    chords: |-
+      fis
+      fis
+      Gis7 Cis7 fis
+      fis
+      fis
+      Gis7 Cis7 fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak młody ułan dzielnie
+      Jak młody ułan dzielnie
+      Jak wartki na wiosnę strumień
+      Na nartach wodnych w Mielnie
+      Na nartach wodnych w Mielnie
+      Kochaj najmocniej, jak umiesz
+    chords: |-
+      e
+      e
+      Fis7 H7 e
+      e
+      e
+      Fis7 H7 e
+    shift: false
+  - text: |-
+      Latem w przydrożnym rowie
+      Latem w przydrożnym rowie
+      Zimą na sankach i nartach
+      Najmocniej zaś w Krakowie
+      Najmocniej zaś w Krakowie
+      Kochaj, bom tego jest warta
+    chords: |-
+      fis
+      fis
+      Gis7 Cis7 fis
+      fis
+      fis
+      Gis7 Cis7 fis
+    shift: false
+  - refren: 1

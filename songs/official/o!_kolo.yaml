@@ -1,0 +1,73 @@
+id: o!_kolo
+title: Koło
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: e3l-1KcWTgs
+add_pers:
+  - person:
+      name: Maja Hajdacka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maja.hajdacka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeśli koło to wytrzyma
+    Wkrótce Panie, wkrótce już
+    Lepszy dom tam czeka na nią
+    W niebie, w niebie o Panie mój !
+  chords: |-
+    C C7
+    F C
+    C
+    C G C
+  shift: true
+parts:
+  - text: |-
+      Stałem długo przy mym oknie
+      Chmurny, chłodny to był dzień
+      Wtem karawan się wytoczył
+      Aby matkę mą zabrać hen !
+    chords: |-
+      C C7
+      F C
+      C
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Rzekłem do karawaniarza
+      Ruszaj wolno, nie śpiesz się
+      Przy tej pani, którą wieziesz
+      Dłużej wtedy będę szedł
+    chords: |-
+      C C7
+      F C
+      C
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Szedłem blisko, tuż za trumną
+      Dusząc dzielnie przypływ łez
+      Lecz nie mogłem ukryć bólu
+      Gdy musiała w grobie lec
+    chords: |-
+      C C7
+      F C
+      C
+      C G C
+    shift: false

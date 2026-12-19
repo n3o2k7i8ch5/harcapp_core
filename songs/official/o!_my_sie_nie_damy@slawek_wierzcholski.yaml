@@ -1,0 +1,97 @@
+id: o!_my_sie_nie_damy@slawek_wierzcholski
+title: My się nie damy
+hid_titles: []
+text_authors:
+  - Sławek Wierzcholski
+composers:
+  - Sławek Wierzcholski
+performers:
+  - Sławek Wierzcholski
+  - Nocna Zmiana Bluesa
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MIZX7o9bJ28
+add_pers:
+  - person:
+      name: Mieti
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mimich@onet.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czas nas nie dotyczy
+    Choć się śmieje z nas
+    Lecz my się nie damy
+    W nosie mamy czas!
+
+    Czas nas nie dotyczy
+    Choć się śmieje z nas
+    Lecz my się nie damy
+    W nosie mamy czas!
+  chords: |-
+    A
+    E
+    A
+    Fis H7
+
+    A
+    E
+    A
+    Fis H7
+  shift: true
+parts:
+  - text: |-
+      Rozważania, rozważania nad upływem czasu
+      Tak naprawdę nie dadzą nic
+      Najmądrzejsze głowy, życie poświęcamy
+      By bezsilnie w mur głową bić
+
+      Czasu nie zatrzymasz, oto cała prawda
+      Musisz więc pogodzić się z tym
+      Że wyjątków nie ma, będzie to co będzie
+      Minie czas, a ty miniesz z nim
+    chords: |-
+      E
+      A E
+      E
+      Fis H7
+
+      E
+      A E
+      E
+      Fis H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Niewątpliwie, niewątpliwie - bardzo to rozsądne
+      By na życie spoglądać tak
+      I z pokorą przyjąć, co nieuniknione
+      Co się musi niemal stać
+
+      Ale z drugiej strony, jakie to jest trudne
+      Wciąż rozważnym i mądrym być
+      Może czasem lepiej zrzucić marynarę
+      I zaśpiewać jak polny świr
+    chords: |-
+      E
+      A E
+      E
+      Fis H7
+
+      E
+      A E
+      E
+      Fis H7
+    shift: false
+  - refren: 1

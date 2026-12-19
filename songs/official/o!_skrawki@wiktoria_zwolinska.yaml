@@ -1,0 +1,74 @@
+id: o!_skrawki@wiktoria_zwolinska
+title: Skrawki
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wiktoria Zwolińska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: U7IireIZ94A
+add_pers:
+  - email_ref: maabuzfps@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Boli nas tak samo
+    Tak samo cholernie przykro
+    Nie da się już naprawić
+    Tego co już dawno znikło
+  chords: |-
+    F C
+    G a
+    F C
+    G a
+  shift: true
+parts:
+  - text: |-
+      Potargałeś mnie na skrawki
+      Odmieniłeś przez przypadki
+      Moje rany się nie goją
+      Posypujesz je wciąż solą
+
+      Serce w strzępy potargane
+      Słowa z błotem wymieszane
+      W śmieciach połamane róże
+      Wypaliłeś żar na skórze
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+
+      a F
+      C G
+      a F
+      C G
+    shift: true
+  - refren: 1
+  - text: |-
+      Nie potrafię się pozbierać
+      Potrzebuję ciebie teraz
+      Ja nie kontroluję tego
+      To pieprzony przerost ego
+      Przecież wiem, to nienormalne
+      Czuję się tak nieporadnie
+      Zaciśnij mi ręce na krtani
+      Bym więcej Cię już nie ranił
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1

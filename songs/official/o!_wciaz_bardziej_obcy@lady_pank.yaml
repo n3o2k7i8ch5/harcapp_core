@@ -1,0 +1,74 @@
+id: o!_wciaz_bardziej_obcy@lady_pank
+title: Wciąż bardziej obcy
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Lady Pank
+release_date: "1983-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: LCpXRKEZ0vI
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:47:52.790"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wciąż jestem obcy
+    Zupełnie obcy tu
+    Niby wróg
+
+    Wciąż jestem obcy
+    Wciąż bardziej obcy wam
+    I sobie sam
+  chords: |-
+    a7 e F G
+    a7 e
+    F G
+
+    a7 e F G
+    a7 e
+    F G
+  shift: true
+parts:
+  - text: |-
+      Są dni, kiedy mówię dość
+      Żyję chyba sobie sam na złość
+      Wciąż gram, śpiewam, jem i śpię
+      Tak naprawdę jednak nie ma mnie
+    chords: |-
+      a7 F G
+      a7 F G
+      a7 F G
+      a7 F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ktoś znów wczoraj mówił mi
+      Trzeba przecież kochać coś, by żyć
+      Mieć gdzieś, jakiś własny ląd
+      Choćby o te dziesięć godzin stąd
+    chords: |-
+      a7 F G
+      a7 F G
+      a7 F G
+      a7 F G
+    shift: false
+  - refren: 1

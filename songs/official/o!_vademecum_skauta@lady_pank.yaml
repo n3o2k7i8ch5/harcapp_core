@@ -1,0 +1,72 @@
+id: o!_vademecum_skauta@lady_pank
+title: Vademecum Skauta
+hid_titles: []
+text_authors:
+  - Lady Pank
+composers:
+  - Lady Pank
+performers:
+  - Lady Pank
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vA8amDf9EsA
+add_pers:
+  - person:
+      name: Wiktoria Łukasik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wiktoria.lukasik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Szanuj czas i pieniądz
+    Zęby myj, zbieraj złom
+    Dobry bądź dla zwierząt
+    One też kochać ciebie chcą
+  chords: h e D A
+  shift: true
+parts:
+  - text: |-
+      Nie pamiętam od kiedy
+      Tak mnie nagle pokochał świat
+      Wyciągając wciąż z biedy
+      Całą masą bezcennych rad
+      Ciągle ktoś mnie poucza
+      Z różnych ambon i z różnych stron
+      Stale w uszach mi buczy
+      Jednostajny, piskliwy ton
+    chords: h e D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Noś garnitur w niedzielę
+      Nie rwij jabłek z nie swoich drzew
+      Bądź pokorny jak cielę
+      Wygrasz więcej, gdy myślisz mniej
+    chords: h e D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie ma dnia bez nauki od rana
+      Nie ma szansy ucieczki na aut
+      Trzeba łykać to masło maślane
+      Honorowo jak skaut
+    chords: D A h G
+    shift: false
+  - text: |-
+      Ciągle gdzieś tam się biedzą
+      Zawsze chętni, by pianę bić
+      Tacy, co lepiej wiedzą
+      Jak wypada poprawnie żyć
+    chords: h e D A
+    shift: false
+  - refren: 1

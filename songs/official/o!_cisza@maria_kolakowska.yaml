@@ -1,0 +1,113 @@
+id: o!_cisza@maria_kolakowska
+title: Cisza
+hid_titles: []
+text_authors:
+  - Maria Kołakowska
+composers: []
+performers:
+  - Maria Kołakowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maciej Kołakowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mkolakowski@op.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: ""
+    chords: |-
+      C G
+      a E
+    shift: false
+  - text: |-
+      O czym tu myśleć - i co napisać
+      Gdy wokół ścieli się taka cisza
+      Na drzewie nawet nie drgnęły liście
+      Niby pogoda, a jakoś mgliście
+    chords: |-
+      C G
+      a E
+      C G
+      a E
+    shift: false
+  - text: |-
+      Myśli też krążą jakieś powolne
+      I nie dostrzegasz, że kwiaty polne
+      Z wdziękiem urody patrzą na ciebie
+      Ty nic nie widzisz, wpatrzony w siebie
+    chords: |-
+      F G
+      a E
+      F G
+      a E
+    shift: false
+  - text: ""
+    chords: |-
+      C G
+      a E
+    shift: false
+  - text: |-
+      I smutno jakoś robi się w sercu
+      Chociaż dzień letni w miesiącu czerwcu
+      Myśli wciąż krążą takie nijakie
+      Jakby to wszystko było nie takie
+    chords: |-
+      C G
+      a E
+      C G
+      a E
+    shift: false
+  - text: |-
+      Nie widzisz szczęścia, które wplątane
+      W cale twe życie w darze ci dane
+      Od wschodów słońca jasnych promieni
+      Aż do zachodu, gdy w noc się zmieni
+    chords: |-
+      F G
+      a E
+      F G
+      a E
+    shift: false
+  - text: ""
+    chords: |-
+      C G
+      a E
+    shift: false
+  - text: |-
+      To nic, że listek nie drgnie na drzewie
+      Że bicie serca czujesz u siebie
+      Bo taką ciszą skruszysz sumienie
+      I zło odrzucisz, co w tobie drzemie
+    chords: |-
+      C G
+      a E
+      C G
+      a E
+    shift: false
+  - text: |-
+      A wtedy wszystko stanie się inne
+      Wspomnisz szczęśliwe lata dziecinne
+      I świat zobaczysz w innym kolorze
+      I westchnień tylko, dzięki Ci Boże
+    chords: |-
+      F G
+      a E
+      F G
+      a E
+    shift: false

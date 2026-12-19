@@ -1,0 +1,101 @@
+id: o!_przez_twe_oczy_zielone@akcent
+title: Przez Twe oczy zielone
+hid_titles: []
+text_authors:
+  - Akcent
+composers:
+  - Akcent
+performers:
+  - Akcent
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: cxtnot8lY4U
+add_pers:
+  - person:
+      name: Sławomir Milewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: slawomir.milewski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Przez Twe oczy, te oczy zielone - oszalałem!
+    Gwiazdy chyba Twym oczom oddały cały blask
+    A ja serce miłości spragnione Ci oddałem
+    Tak zakochać, zakochać się można tylko raz!
+  chords: |-
+    a d
+    G C e
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Odkąd zobaczyłem Ciebie
+      Nie mogę jeść, nie mogę spać
+      Jak do tego doszło, nie wiem?
+      Miłość o sobie dała znać
+    chords: |-
+      a d
+      G C e
+      a d
+      E a
+    shift: false
+  - text: |-
+      Co poradzić mogę na to
+      Że miłość przyszła właśnie dziś
+      Że w sercu mym jest lato
+      A w moich myślach jesteś Ty?
+    chords: |-
+      a d
+      G C e
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      W mych ramionach Cię ukryję
+      U stóp Ci złożę cały świat!
+      Serce me dla Ciebie bije
+      I czeka na Twój mały znak
+    chords: |-
+      a d
+      G C e
+      a d
+      E a
+    shift: false
+  - text: |-
+      Jeden uśmiech Twój wystarczy
+      I moje serce gubi rytm
+      O Twą miłość będę walczył
+      O miłość walczyć to nie wstyd!
+    chords: |-
+      a d
+      G C e
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez Twe oczy, te oczy zielone - oszalałem!
+      Gwiazdy chyba Twym oczom oddały cały blask
+      A ja serce miłości spragnione Ci oddałem
+      Tak zakochać, zakochać się można tylko raz!
+    chords: |-
+      h e
+      A D fis
+      h e
+      Fis h
+    shift: true

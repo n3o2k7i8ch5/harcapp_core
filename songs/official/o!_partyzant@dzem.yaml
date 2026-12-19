@@ -1,0 +1,148 @@
+id: o!_partyzant@dzem
+title: Partyzant
+hid_titles: []
+text_authors:
+  - Maciej Balcar
+composers:
+  - Zbigniew Szczerbiński
+performers:
+  - Dżem
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9w-D8LNyomQ"
+add_pers:
+  - person:
+      name: Paweł Szczygieł
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pawel.szczygiel@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak walczę ze złem
+    A zło rośnie we mnie z każdym dniem!
+    Jaki w tym sens
+    Gdy zabijam?
+    Czuję się lżej, coraz mnie mniej
+    A zło rośnie we mnie z każdym dniem!
+    Jaki w tym sens?
+    Jaki sens?
+  chords: |-
+    d G
+    e A d
+    G
+    A
+    d G
+    e A d
+    G
+    A
+  shift: true
+parts:
+  - text: |-
+      Kryję twarz za zasłoną rąk
+      Gdybym mógł pewnie uciekłbym stąd
+      Ciągle myślę, gdzie był błąd
+      Gdzie był mój błąd?
+    chords: |-
+      d F
+      C d
+      d F
+      A
+    shift: false
+  - text: |-
+      W koło grzmią kanonady bomb
+      A mój dom parę kroków stąd
+      Paru ludzi jeszcze wczoraj ja
+      Dziś zostałem całkiem sam
+    chords: |-
+      d F
+      C d
+      d F
+      A
+    shift: false
+  - text: |-
+      Czy los przesądzony jest
+      Czy zgubiony jestem już?
+      Mój los, zły los
+    chords: |-
+      G F
+      C G
+      F
+    shift: false
+  - text: |-
+      Bronię tego miejszca jak lew
+      Za tych co przelali tu krew
+      Jeszcze dzień, może wytrwam tu dwa
+      Może dwa?
+    chords: |-
+      d F
+      C d
+      d F
+      A
+    shift: false
+  - text: |-
+      Boże Mój czemu bawią się tak?
+      W imię czego niszczą mój świat!
+      I nadzieję na następny dzień
+      I wiarę... i wiarę w sens!
+    chords: |-
+      d F
+      C d
+      d F
+      A A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Tu niedawno stał mój dom
+      Wszystko kwitło po horyzont
+      A spokoju nie zakłucał nikt
+      Nie zakłucał nikt
+    chords: |-
+      d F
+      C d
+      d F
+      A
+    shift: false
+  - text: |-
+      Odkąd ktoś kilometry w głąb
+      Znalazł ropę, kazał zwijać się stąd
+      Wziąłem broń, broniąc tego co mam
+      Stałem się złym partyzantem
+      Którego ściga prawy świat!
+    chords: |-
+      d F
+      C d
+      d F
+      A
+      A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy los przesądzony jest
+      Czy zgubiony jestem już?
+      Mój los, zły los
+      Czy to przesądzone jest
+      Czy zgubiony jestem już?
+      Mój los, zły los
+    chords: |-
+      G F
+      C G
+      F
+      G F
+      C G
+      F
+    shift: false
+  - refren: 1

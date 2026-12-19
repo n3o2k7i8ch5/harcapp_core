@@ -1,0 +1,117 @@
+id: o!_z_miloscia
+title: Z miłością
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GfCNRmCv2f4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Miłości się uczę
+      Jak pierwszych kroków
+      Bo ona jest wieczna
+      I niesie nam spokój
+    chords: |-
+      G
+      D e
+      C
+      G D
+    shift: false
+  - text: |-
+      	Z miłością się budzę
+      	Zawsze w stronę światła
+      	A ona wciąż cierpliwa
+      	Choć nigdy nie jest łatwa
+    chords: |-
+      C h
+      C e
+      G
+      D C
+    shift: false
+  - text: |-
+      Z miłością się zmawiam
+      Nie ja pierwszy
+      Bo miłość choć krucha
+      Jednak zwycięży
+    chords: |-
+      G
+      D e
+      C
+      G D
+    shift: false
+  - text: |-
+      	Z miłością się zmawiam
+      	Jak pszczoła z miodem
+      	I niosę bukiet wierszy
+      	Ja mały śmieszny człowiek
+    chords: |-
+      C h
+      C e
+      G
+      D C
+    shift: false
+  - text: |-
+      Z miłością się zmawiam
+      Przeciw śmierci
+      Na ten czas życia
+      Czas kaleki
+    chords: |-
+      G
+      D e
+      C
+      G D
+    shift: false
+  - text: |-
+      	Krwią z serdecznego palca
+      	List piszę przeciw śmierci
+      	I zawieram życiowy mój
+      	Pakt o nieagresji
+    chords: |-
+      C h
+      C e
+      G
+      D C
+    shift: false
+  - text: |-
+      Z miłością się zmawiam
+      Na złe i dobre
+      I choć wkoło śmierć
+      Inaczej nie mogłem
+    chords: |-
+      G
+      D e
+      C
+      G D
+    shift: false
+  - text: |-
+      	Z miłością się zmawiam
+      	Wciąż przeciw śmierci
+      	Ja mały śmieszny człowiek
+      	Z bukietem polnych wierszy
+    chords: |-
+      C h
+      C e
+      G
+      D C
+    shift: false

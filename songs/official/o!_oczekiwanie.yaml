@@ -1,0 +1,74 @@
+id: o!_oczekiwanie
+title: Oczekiwanie
+hid_titles: []
+text_authors:
+  - P. Frankowicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DaMKVFQUkoY
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Przy kominku ciepły płomień
+    Ciągle lato przypomina
+    Spójrz za oknem, jak w zamieci
+    Tańczy z mrozem bała zima
+  chords: |-
+    d g A d C
+    F g A7 D
+    g A7 d B
+    g A d
+  shift: true
+parts:
+  - text: |-
+      Jest sroga zima, a o lecie już myślę nieśmiało
+      Kiedy z wiatrem i złotą kulą słońca
+      Znów wyruszę na włóczęgę wspaniałą
+      Gorące lato, mała ważka nad wodą szybuje
+      Senne żaby leniwie drzemią w stawie
+      Polny konik swe skrzypce szykuje
+    chords: |-
+      d d7 g
+      g A7 d
+      A A7
+      d d7 g
+      g A7 d
+      A A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Zielone liście gdzieniegdzie pożółkły na drzewach
+      Jesień idąc rozpina babie lato
+      Twoja buzia jest cała w złotych piegach
+      Ale jest zima, mróz trzaska i rysuje figury
+      Byle jeszcze dotrwać tak do lata
+      A potem opuścić szare miejskie mury
+    chords: |-
+      d d7 g
+      g A7 d
+      A A7
+      d d7 g
+      g A7 d
+      A A7
+    shift: false
+  - refren: 1

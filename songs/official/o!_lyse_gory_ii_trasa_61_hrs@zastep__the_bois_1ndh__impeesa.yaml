@@ -1,0 +1,94 @@
+id: o!_lyse_gory_ii_trasa_61_hrs@zastep_“the_bois_1ndh_“impeesa
+title: Łyse góry (II trasa 61 HRŚ)
+hid_titles: []
+text_authors:
+  - Zastęp “The Bois” 1NDH “Impeesa”
+composers:
+  - Golec uOrkiestra
+performers:
+  - Zastęp “The Bois” 1NDH “Impeesa”
+release_date: "2019-06-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maksymilian Weran
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maksymilian.weran@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zdobędziemy szczyty wszystkie
+    To są góry Świętokrzyskie
+    Inne trasy sercu bliskie
+    To najlepszy rajd
+  chords: |-
+    a G E
+    F G C E E7
+    a H7
+    E a
+  shift: true
+parts:
+  - text: |-
+      Góry góry
+      Łyse góry
+      A ja mam tu rajd
+      W szklanym domu
+      Na polanie
+      Stoi obóz nasz
+    chords: |-
+      a
+      F
+      C E
+      a
+      F
+      C E
+    shift: false
+  - text: |-
+      Co dzień rano wyruszamy
+      Drogi nie zna nikt
+      Ale szlaki drugiej trasy
+      Prechodzimy w mig
+    chords: |-
+      a F
+      C E
+      a F
+      C E
+    shift: false
+  - refren: 1
+  - text: |-
+      Pola, góry, łąki, lasy
+      Dużo tego jest
+      Możesz piękno w tym zobaczyć
+      Jeśli tylko chcesz
+    chords: |-
+      a F
+      C E
+      a F
+      C E
+    shift: false
+  - text: |-
+      A wieczorem
+      Kiedy słońce zgaśnie
+      Kończąc dzień
+      Usiądziemy przy ognisku
+      Rozpoczniemy śpiew!
+    chords: |-
+      a
+      F C
+      E
+      a F
+      C E
+    shift: false
+  - refren: 1

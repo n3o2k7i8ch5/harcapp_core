@@ -1,0 +1,63 @@
+id: o!_bede_tanczyl_przed_twym_tronem@gospel_joy
+title: Będę tańczył przed twym tronem
+hid_titles: []
+text_authors:
+  - Jacek Cygan
+composers:
+  - Łukasz piotrowski
+performers:
+  - Gospel Joy
+release_date: "2002-12-07T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: omXAQniG4Uk
+add_pers:
+  - person:
+      name: Tymoteusz Jaworski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tymekjaworski36@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Będę tańczył przed Twoim tronem
+    I oddam Tobie chwałę
+    I nic już nie zamknie mi ust
+    Żaden mur i żadna ściana
+    Największa nawet tama już nie
+    Nie zatrzyma mnie już
+  chords: |-
+    D
+    A
+    h G D A
+    D
+    A
+    h G D A
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Ziemia, którą mi dajesz nie jest fikcją ani bajką
+      Wolność, którą mam w Tobie jest prawdziwa
+    chords: |-
+      D G A D G A
+      D G A D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Większy, większy jest we mnie Ten, który mnie umacnia!
+      Żaden Goliat nie może z nim równać się!
+    chords: |-
+      D G A D G A
+      D G A D G A
+    shift: false
+  - refren: 1

@@ -1,0 +1,69 @@
+id: o!_fratres@maja_slowinska
+title: Fratres
+hid_titles: []
+text_authors:
+  - Maja Słowińska
+composers:
+  - Maja Słowińska
+performers:
+  - Maja Słowińska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maja Słowińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: slowinska.maja1@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W sercu ideały, w głowie czasem bzdury
+    Lecz zawsze rozweselą każdy kąt ponury
+    Choć buty mają ciężkie i plecaki nie lekkie
+    To zawędrują wszędzie gdzie serce poniesie
+  chords: |-
+    C G
+    a F
+    C G
+    a F
+  shift: true
+parts:
+  - text: ""
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Przypadkiem się poznali, pewnie tak chciał los
+      To on im proponuje pomysłów wielki stos
+      Nie zawsze będzie z górki, przeszkody wszędzie są
+      Lecz tylko oni razem przezwyciężą zło
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Osobno nie jest łatwo, więc połączyli siły
+      Dzisiaj działają razem i zdobywają szczyty
+      Blisko są ze sobą, jedna wielka rodzina
+      Fratres nasza drużyna przygodę rozpoczyna!
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - refren: 1

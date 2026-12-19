@@ -1,0 +1,93 @@
+id: o!_ida_ida_lesni@janusz_zakrzenski
+title: Idą, idą leśni
+hid_titles: []
+text_authors:
+  - Jerzy Jurandot
+composers:
+  - Jerzy Wasowski
+performers:
+  - Janusz Zakrzeński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HguiKozLkXE
+add_pers:
+  - person:
+      name: dh Abraham Prager
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: abraham.p@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Idą, idą leśni, kompas mając z gwiazd
+    Nikt nie słyszy pieśni, tylko jeden las
+    Idą, idą leśni, drogę leśnym daj
+    Tam gdzie my jesteśmy, tam jest wolny kraj
+  chords: |-
+    a E E7
+    E a
+    a A7 d
+    a E E7
+  shift: true
+parts:
+  - text: |-
+      Nie ma nikt na świecie domu jak my mamy
+      Zielony jest w lecie, zimą śnieżnobiały
+      Dach mamy z gałęzi, z mchu miękkiego łóżko
+      Lampą jest nam księżyc ponad leśną dróżką
+    chords: |-
+      a E E7
+      E a
+      a A7 d
+      a E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Górą chmurka płynie, ptak po niebie tańczy
+      Dołem przez gęstwinę idą partyzanci
+      Drapieżniki leśne, wilków złych watacha
+      Żandarm wejść tu nie śmie i SS ma stracha
+    chords: |-
+      a E E7
+      E a
+      a A7 d
+      a E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wiadomo nigdy, gdzie i skąd spadniemy
+      Mścić niemieckie krzywdy wobec polskiej ziemi
+      Hej, daleka droga, broń ugniata ramię
+      Kule są dla wroga, a ostatnia dla mnie
+    chords: |-
+      a E E7
+      E a
+      a A7 d
+      a E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie martw się dziewczyno, trzeba mieć nadzieję
+      Wszak nie wszyscy giną, może ocaleję
+      Jak to będzie ładnie wrócić do twej wioski
+      Gdy ostatni padnie żołdak hitlerowski
+    chords: |-
+      a E E7
+      E a
+      a A7 d
+      a E E7
+    shift: false
+  - refren: 1

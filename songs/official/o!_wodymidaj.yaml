@@ -1,0 +1,174 @@
+id: o!_wodymidaj
+title: Wodymidaj
+hid_titles:
+  - Kasia Sienkiewicz
+text_authors:
+  - Jacek Sienkiewicz
+composers:
+  - Jacek Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: "2020-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: InME0wn4Fnw
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Więc przez płonący las przeprowadź mnie
+    Niech z nieba spadnie na mnie wielki deszcz
+    I przez płonący las przeprowadź mnie
+    Jak wielka rzeka wpłyń, uratuj mnie
+  chords: |-
+    B C d
+    B C d
+    B C d
+    B C d
+  shift: true
+parts:
+  - text: |-
+      Wrzuceni są w świat
+      I wrzuceni są w siebie
+      Oo oo wszyscy pod niebem
+    chords: |-
+      d
+      d
+      F C d
+    shift: false
+  - text: |-
+      Czy będziesz żył tak jak pan
+      Lub gdzieś pod płotem i sam
+      Oo oo tego nie wiesz
+    chords: |-
+      d
+      d
+      F C d
+    shift: false
+  - text: |-
+      Czy będziesz żył pośród gór
+      Czy może miast wielkich mur zasłoni
+      Je ee wrzuceni w siebie
+    chords: |-
+      d
+      d
+      F C d
+    shift: false
+  - text: |-
+      Jak wielki pożar jest świat
+      Co wiecznie trawić się ma
+      Od nieba aż aż po ziemię
+    chords: |-
+      d
+      d
+      F C d
+    shift: false
+  - refren: 1
+  - text: |-
+      I wciąż poznają ten świat
+      Poznają gwiazdy i ziemię
+      Oo oo wszyscy pod niebem
+    chords: |-
+      d
+      d
+      F C d
+    shift: false
+  - text: |-
+      Czy poznasz świat lejąc łzy
+      Lub w zgodzie z nim będziesz żyć
+      Zależy tylko od ciebie
+    chords: |-
+      d
+      d
+      F C d
+    shift: false
+  - text: |-
+      Czy będziesz stąpać po dnie
+      Lub z głową w chmurach we śnie
+      Aa aaa Wrzuceni w siebie
+    chords: |-
+      d
+      d
+      F C d
+    shift: false
+  - text: |-
+      Choć wiecznie płonie ten świat
+      To w sercu wierzę, że ja
+      Aa aaa Już się nie zmienię
+    chords: |-
+      d
+      d
+      F C a
+    shift: false
+  - refren: 2
+  - text: |-
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+    chords: |-
+      d
+      d
+      F
+      g
+    shift: false
+  - text: |-
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+    chords: |-
+      d
+      d
+      F
+      g
+    shift: false
+  - text: |-
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+    chords: |-
+      d
+      d
+      F
+      g
+    shift: false
+  - text: |-
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+    chords: |-
+      d
+      d
+      F
+      g
+    shift: false
+  - text: |-
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+      Wody mi daj, wody mi daj
+    chords: |-
+      d
+      d
+      F
+      g
+    shift: false
+  - refren: 1

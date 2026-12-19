@@ -1,0 +1,80 @@
+id: o!_droga_dluga_jest@akurat
+title: Droga długa jest
+hid_titles: []
+text_authors:
+  - Piotr Wróbel
+composers: []
+performers:
+  - Akurat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yhzpuvoI2eA
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+  - person:
+      name: Nina Gacek
+      rankHarc: ZhpOchotniczka
+      rankInstr: null
+      druzyna: "32. DSH „Przeszczep hydrauliczny”"
+      srodowisko:
+        hufiecSlug: krzeszowice
+      comment: null
+    email_ref: nina.gacek@icloud.com
+    user_key_ref: null
+contributor_data:
+  email: nina.gacek@icloud.com
+  contribution_date: "2026-09-05T09:59:20.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      A droga długa jest
+      Niewidaomo czy ma kres
+      A droga długa jest
+      Co dalej za zakrętem jest
+      Kamieni mnóstwo
+      Pod kamieniami leży szkło
+      Szło by się długo
+      Gdyby nie to szkło ty by się szło
+      To by się szło, to by się szło
+      Gdyby nie to szkło
+    chords: |-
+      d
+      d
+      d
+      d
+      d
+      d
+      d
+      d
+      d
+      d
+    shift: false
+  - text: |-
+      Choć droga jest bez końca
+      Pozornie bez znaczenia
+      Mniemam że mam powody
+      By drogi swej nie zmieniać
+      Nie zmieniać, nie zmieniać
+      Nie zmieniać
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+      d F
+      C G
+    shift: true

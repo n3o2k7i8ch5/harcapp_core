@@ -1,0 +1,136 @@
+id: o!_konwalie_bzy_albo_pet
+title: Konwalie, bzy albo pet
+hid_titles: []
+text_authors:
+  - Jan Nowicki
+composers:
+  - Jan Kanty Pawluśkiewicz
+performers:
+  - Grzegorz Turnau
+  - Jan Nowicki
+  - Jan Kanty Pawluśkiewicz
+  - Elżbieta Towarnicka
+release_date: "2000-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: "2P4dlvDHnyE"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wpadnij Pan choć na pół papierosa
+    Na uśmiech, słowo, brzęknięcie, szept
+    My tu żyjemy proszę Pana
+    Jak te konwalie, jak bzy albo pet
+  chords: |-
+    A h E
+    A h E
+    fis Cis fis Cis
+    A D E
+  shift: true
+parts:
+  - text: |-
+      Daty, daty
+      Kolejne daty
+      Jakby nie można inaczej
+    chords: |-
+      fis cis
+      fis cis
+      fis H cis H
+    shift: false
+  - text: |-
+      Czas w brzuchu martwego konia
+      Puchnąc mruczy coś
+      Ziemia! Ziemia
+      Wrzeszczy pijany grabarz
+      Ziemia! Ziemia
+      I zasypuje nią gniazdo bocianie
+      Z Tobą w środku
+      Ziemia! Ziemia
+      Ale głupcy
+      Mimo to
+      Czekają
+      Na ten czerwiec i także następny
+    chords: |-
+      fis Cis fis
+      fis Cis fis
+      A H
+      fis h
+      cis
+      A H cis
+      fis Cis cis
+      cis
+      fis cis
+      fis cis
+      fis
+      A H A c Cis cis
+    shift: false
+  - refren: 2
+  - text: |-
+      Na Błoniach mlecze
+      Raz żółte, raz białe
+      Taki majowy szmonces
+    chords: |-
+      fis cis
+      fis cis
+      fis cis
+    shift: false
+  - text: |-
+      W Niebie bezzębne anioły - wiem
+      Mielą żarnami dziąseł
+      Przetrawioną wcześniej na Ziemi
+      Rzadką papkę
+      Rzadką papkę - ludzkich miłości
+    chords: |-
+      fis cis fis cis
+      fis cis fis
+      fis h fis h
+      cis
+      A h fis Cis
+    shift: false
+  - text: |-
+      Wpadnij Pan nocą, wieczorem z rana
+      Na najkrótszy z krótkich milczący szept
+      Bo my umieramy trochę bez Pana
+      Jak te konwalie, jak bzy, albo pet
+    chords: |-
+      A h E
+      A h E
+      fis Cis fis Cis
+      A D E
+    shift: true
+  - text: |-
+      Wpadnij Pan nocą, wieczorem z rana
+      Na najkrótszy z krótkich milczący szept
+      Bo my umieramy trochę bez Pana
+      Jak te konwalie, jak bzy, albo pet
+    chords: |-
+      A h E
+      A h E
+      fis Cis fis Cis
+      A D E
+    shift: true
+  - text: Halo! Halo
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: Halo! Halo! Halo!
+    chords: ""
+    shift: false
+  - refren: 1

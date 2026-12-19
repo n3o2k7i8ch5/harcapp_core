@@ -8,7 +8,7 @@ import 'package:flutter_material_design_icons/flutter_material_design_icons.dart
 import 'package:provider/provider.dart';
 
 import '../providers.dart';
-import '../song_raw.dart';
+import '../song_draft.dart';
 
 class AddButtonsWidget extends StatelessWidget{
 
@@ -46,7 +46,7 @@ class AddButtonsWidget extends StatelessWidget{
               radius: AppCard.bigRadius,
               padding: EdgeInsets.all(Dimen.iconMarg),
               onTap: currItemProv.hasRefren?(){
-                currItemProv.addPart(SongPart.from(currItemProv.song.refrenPart.element));
+                currItemProv.addPart(SongPart.repeat(currItemProv.song.refrenPart));
                 onPressed?.call();
               }:null,
               child: Row(

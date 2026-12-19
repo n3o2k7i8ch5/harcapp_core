@@ -1,0 +1,94 @@
+id: o!_ludzkie_gadanie@maryla_rodowicz
+title: Ludzkie gadanie
+hid_titles: []
+text_authors:
+  - Agnieszka Osiecka
+composers: []
+performers:
+  - Maryla Rodowicz
+  - Seweryn Krajewski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DuRpycB3gYs
+add_pers:
+  - person:
+      name: Mieti
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mimich@onet.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gadu, gadu, gadu, gadu, gadu, gadu nocą
+    Baju, baju, baju, baju, baju, baju w dzień
+  chords: |-
+    C7 H7 e
+    C7 H7 e
+  shift: true
+parts:
+  - text: |-
+      Gdzie diabeł dobranoc mówi do ciotki
+      Gdzie w cichej niezgodzie przyszło nam żyć
+      Na piecu gdzieś mieszkają plotki
+      Wychodzą na świat, gdy chce im się pić
+
+      Niewiele im trzeba - żywią się nami
+      Szczęśliwą miłością, płaczem i snem
+      Zwyczajnie - ot, przychodzą drzwiami
+      Pospieszne jak dym i lotne jak cień
+    chords: |-
+      e7 a7
+      D7 G G7
+      C a7
+      H7 e
+
+      e7 a7
+      D7 G G7
+      C a7
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie wdowa do wdówki mówi kochana
+      Gdzie kot w rękawiczkach czeka na mysz
+      Gdzie każdy ptak zna swego pana
+      Tam wiedzą, co jesz, co pijesz, z kim śpisz
+
+      Gdy noc na miasteczko spada jak sowa
+      Splatają się ręce takich jak my
+      I strzeże nas księżyca owal
+      By żaden zły wilk nie pukał do drzwi
+
+      A potem siadamy tuż przy kominku
+      I długo gadamy, że to, że sio
+      Tak samo jak ten tłum na rynku, jak ten tłum
+      Pleciemy - co, kto, kto kiedy, gdzie kto
+    chords: |-
+      e7 a7
+      D7 G G7
+      C a7
+      H7 e
+
+      e7 a7
+      D7 G G7
+      C a7
+      H7 e
+
+      e7 a7
+      D7 G G7
+      C a7
+      H7 e
+    shift: false
+  - refren: 1

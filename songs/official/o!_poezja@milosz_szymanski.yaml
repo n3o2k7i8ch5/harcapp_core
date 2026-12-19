@@ -1,0 +1,77 @@
+id: o!_poezja@milosz_szymanski
+title: Poezja
+hid_titles:
+  - Spokojna Chwila
+text_authors:
+  - Miłosz Szymański
+composers:
+  - Miłosz Szymański
+performers:
+  - Miłosz Szymański
+release_date: "2025-10-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: "9PT0P6y-t9w"
+add_pers:
+  - person:
+      name: Miłosz Szymański
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: miloszszymanski38@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: miloszszymanski38@gmail.com
+  contribution_date: "2025-11-13T19:42:11.205"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+
+    Spokojna chwila
+    Jak morza brzeg
+    Tam gdzie myśli płyną
+    Gdzie czas jest jak lek
+    Spokojna chwila
+    Jak ptaków lot
+    Zatrzymaj ją
+    Bo to życia splot
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+
+      Szeptem wiatr opowiada sny
+      W gałęziach drzew
+      Tam cicho trwa
+      Blask księżyca jak złote łzy
+      A serce w sobie ciszę ma
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+
+      W kroplach rosy poranek śpi
+      W zapachu trawy tli się dzień
+      W każdej chwili skrywa się rytm
+      Co łagodzi duszy cichy cień
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Bridge
+      W zgiełku świata odnajdź ten ton
+      Co w sercu gra jak cichy dzwon
+      Niech echo niesie spokój w dal
+      Bo w prostocie kryje się czas
+    chords: ""
+    shift: false
+  - refren: 2

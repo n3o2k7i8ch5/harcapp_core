@@ -1,0 +1,82 @@
+id: o!_kropki_kreski
+title: Kropki kreski
+hid_titles: []
+text_authors:
+  - Monika Brodka
+composers: []
+performers:
+  - Monika Brodka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4F63zjEOXHU"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To początek, wschód słońc
+    I drżenie w kącikach ust
+    Wielkie oczy ma strach
+    Palcem pogrożę mu
+  chords: |-
+    C
+    G e D
+    C
+    G e D
+  shift: true
+parts:
+  - text: |-
+      Wszystkie na ciele znaki
+      Zapis bezcennych chwil
+      Jak z pamiętnika kartki
+      Kropek i kresek szyfr
+      Mapa wspomnień i krętych dróg
+      Szkielet utwardza mi
+      W klatce z kości mięsień wiotki
+      Pulsuje, przyspiesza rytm
+    chords: |-
+      G
+      D
+      G
+      D
+      C G
+      D
+      C G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Na topografii ciała
+      Niezamieszkały ląd
+      Konturem oddzielam teren
+      Gruntuję, dobieram tło
+      Permanentnym tuszem bądź
+      W czerwieni do twarzy mi
+      Bez szablonu i bez wzoru
+      Namiętnie i aż do krwi
+    chords: |-
+      G
+      D
+      G
+      D
+      C G
+      D
+      C G
+      D
+    shift: false
+  - refren: 1

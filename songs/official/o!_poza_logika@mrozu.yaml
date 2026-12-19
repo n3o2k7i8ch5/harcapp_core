@@ -1,0 +1,104 @@
+id: o!_poza_logika@mrozu
+title: Poza Logiką
+hid_titles: []
+text_authors:
+  - Mrozu
+composers:
+  - Mrozu
+performers:
+  - Mrozu
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Oj1_DilIbHY
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nigdy nie kieruj się tylko logiką
+    Metafizyką wypełnij dzień
+    A gdy rozsądku głos gdzieś zaginie to
+    Większe ryzyko czasem ma sens
+    Nie uznajemy granic
+  chords: |-
+    fis E
+    A D
+    fis E
+    A D
+    fis E
+  shift: true
+parts:
+  - text: |-
+      Obalmy mit i kult przyziemnych spraw
+      Zamiast tak tkwić coś zrób i dokonaj zmian
+      Chcesz poznać wzór odpowiedź znać
+      Aby odkryć tajemnice którą skrywa ten świat
+    chords: |-
+      fis E A
+      fis E A
+      D
+      Cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Następni w kolejce po wolność i szczęście
+      Zostańmy tacy sami
+      A referencje niech czyny nie słowa
+      Wystawią nam
+    chords: |-
+      A D
+      fis E
+      Cis
+      fis
+    shift: false
+  - text: |-
+      Nie musisz śnić by żyć wedle własnych praw
+      Przełącz na tryb by zmysł poprowadził sam
+      To ten sam wzór odpowiedź znasz
+      Znów próbujesz to wykrzyczeć
+      Bo chcesz zmienić ten świat
+    chords: |-
+      fis E A
+      fis E A
+      D
+      Cis
+      Cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Następni w kolejce po wolność i szczęście
+      Zostańmy tacy sami
+      A referencje niech czyny nie słowa
+      Wystawią nam
+    chords: |-
+      A D
+      fis E
+      Cis
+      fis
+    shift: false
+  - refren: 1
+  - text: |-
+
+
+      A referencje niech czyny nie słowa
+      Wystawią nam
+    chords: |-
+      A D
+      fis E
+      Cis
+      fis
+    shift: false

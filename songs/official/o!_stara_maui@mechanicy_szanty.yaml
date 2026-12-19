@@ -1,0 +1,164 @@
+id: o!_stara_maui@mechanicy_szanty
+title: Stara Maui
+hid_titles: []
+text_authors:
+  - Henryk "Szkot" Czekała
+composers: []
+performers:
+  - Mechanicy Szanty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dXImbUMGv-8
+add_pers:
+  - person:
+      name: Kacper Wietrzykowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.wietrzykowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Płyńmy w dół, do Starej Maui, już czas
+    Płyńmy w dół, do Starej Maui
+    Arktyki blask już pożegnac czas
+    Płyńmy w dół, do Starej Maui
+  chords: |-
+    C F C A7
+    d A
+    d A d C
+    B A7 d
+  shift: true
+parts:
+  - text: |-
+      Mozolny, twardy i trudny jest
+      Nasz wielorybniczy znój
+      Lecz nie wystraszy nas sztormów ryk
+      I nie zleknie groza burz
+      Dziś powrotnym kursem wracamy już
+      Rejsu chyba to ostatnie dni
+      I w sercu każdy już chyba ma
+      Piękne panny ze Starej Maui
+    chords: |-
+      d A d C
+      d A7 d
+      d A d C
+      d A7 d
+      F c A7
+      a A7
+      d A d C
+      B A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Z północnym sztormem już płynąć czas
+      Wśród lodowych, groźnych gór
+      I dobrze wiemy, ze nadszedł czas
+      Ujrzeć niebo z tropikalnych chmur
+      Dziesięć długich miesięcy zostało gdzieś
+      Wśród piekielnej, kamczackiej mgły
+      Żegnamy już Arktyki blask
+      I płyniemy do Starej Maui
+    chords: |-
+      d A d C
+      d A7 d
+      d A d C
+      d A7 d
+      F c A7
+      a A7
+      d A d C
+      B A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Za sobą mamy już Diamond Head
+      No i groźne, stare Oahu
+      Tam maszty i pokład na długo skuł
+      Wszechobecny, groźny lód
+      Jak odrażająca i straszna jest
+      Biel Arktyki, tego nie wie nikt
+      Za sobą mamy już setki mil
+      Czas wziąć kurs do Starej Maui
+    chords: |-
+      d A d C
+      d A7 d
+      d A d C
+      d A7 d
+      F c A7
+      a A7
+      d A d C
+      B A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Lody za rufa zostały gdzieś
+      Ciepła bryza w żagle dmie
+      Że piękne dziewczyny czekają już
+      Na nasz powrót - każdy wie
+      Czarne oczy wypatrują nas
+      Chciałby każdy szybko być wśród nich
+      Więc szybko łajbo nam się tocz
+      Tam do dziewczyn, do Starej Maui
+    chords: |-
+      d A d C
+      d A7 d
+      d A d C
+      d A7 d
+      F c A7
+      a A7
+      d A d C
+      B A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Harpuny już odłożyć czas
+      Starczy, dość już wielorybiej krwi
+      Już pełne beczki tranu masz
+      Płynne złoto sprzedasz w mig
+      Za swój żywot psi, za trud i znój
+      Kiedyś w Niebe dostaniesz złoty tron
+      O dzięki Ci, Boże, że każdy mógł
+      Wrócic do rodzinnych stron
+    chords: |-
+      d A d C
+      d A7 d
+      d A d C
+      d A7 d
+      F c A7
+      a A7
+      d A d C
+      B A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Kotwica mocno już trzyma dno
+      Wreszcie ujrzysz ukochany dom
+      Przed nami główki portu już
+      I kościelny słychać dzwon
+      A na lądze uciech nas czeka sto
+      Wnet zobaczysz dziatki swe
+      Na spacer weźmiesz żone swą
+      I zapomnisz wszystkie chwile złe
+    chords: |-
+      d A d C
+      d A7 d
+      d A d C
+      d A7 d
+      F c A7
+      a A7
+      d A d C
+      B A7 d
+    shift: false
+  - refren: 1

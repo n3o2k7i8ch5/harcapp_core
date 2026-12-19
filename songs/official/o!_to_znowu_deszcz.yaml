@@ -1,0 +1,88 @@
+id: o!_to_znowu_deszcz
+title: To znowu deszcz
+hid_titles: []
+text_authors:
+  - Andrzej Starzec
+composers:
+  - Andrzej Starzec
+performers:
+  - Andrzej Starzec
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5PDfJ8aUaBk"
+add_pers:
+  - person:
+      name: Gustaw Bajcar
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gustaw.bajcar2@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To znowu deszcz w bieszczadach dudni
+    Wystukuje znany rytm
+    To znowu deszcz w bieszczadach dudni
+    Kiedy skończy nie wie nikt
+    Kiedy skończy nie wie nikt
+  chords: |-
+    D G
+    D A D
+    D G
+    D A D
+    D A D
+  shift: true
+parts:
+  - text: |-
+      Powitały nas bieszczady słońcem
+      Tak przygrzało że aż strach
+      Aż tu nagle przed tygodnia końcem
+      Zachmurzony nieba dach
+      Zachmurzony nieba dach
+    chords: |-
+      D G
+      D A D
+      D G
+      D A D
+      D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Po tygodniu bracie masz już dosyć
+      Dosyć masz deszczowych dni
+      Teraz wiesz dlaczego w nocy
+      Morze słońca ci się śni
+      Morze słońca ci się śni
+    chords: |-
+      D G
+      D A D
+      D G
+      D A D
+      D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Żadne prośby i prognozy nie pomogą
+      Bo w bieszczadach już tak jest
+      Kiedy biesy wstają lewą nogą
+      Zawsze zamawiają deszcz
+      Zawsze zamawiają deszcz
+    chords: |-
+      D G
+      D A D
+      D G
+      D A D
+      D A D
+    shift: false
+  - refren: 1

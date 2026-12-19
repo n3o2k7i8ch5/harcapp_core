@@ -1,0 +1,131 @@
+id: o!_pilem_w_spale_spalem_w_pile
+title: Piłem w Spale, spałem w Pile
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers: []
+performers:
+  - Artur Andrus
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: faHwAc4N00U
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Piłem w Spale, spałem w Pile
+    I to jak na razie tyle
+    Hej, o hej
+    Znak szczególny mam na ciele
+    Wytatuowany jeleń
+    Hej, o hej
+    On ma rogi gdzie ja mięśnie
+    Jak ja schudnę, to on wklęśnie
+    Hej, o hej
+    Piłem w Spale, spałem w Pile
+    I to jak na razie tyle
+    Hej, o hej
+  chords: |-
+    h
+    h
+    Fis7
+    Fis7
+    Fis7
+    h
+    h
+    h
+    Fis7
+    Fis7
+    Fis7
+    h
+  shift: true
+parts:
+  - text: |-
+      Idą sobie polną drogą
+      Tacy, którzy dużo mogą
+      Trąbka im do marszu gra
+      Dyrektory i prezesy
+      Łase to to na sukcesy
+      A tymczasem ja
+    chords: |-
+      h
+      h
+      Fis7
+      Fis7
+      Fis7
+      h
+    shift: false
+  - refren: 1
+  - text: |-
+      Na co mnie tam do cholery
+      Te zaszczyty, te ordery
+      Rauty, gale itp
+      Mnie do szczęścia nie potrzeba
+      Ani igrzysk, ani chleba
+      Ważne tylko, że
+    chords: |-
+      h
+      h
+      Fis7
+      Fis7
+      Fis7
+      h
+    shift: false
+  - refren: 1
+  - text: |-
+      A najgorsi to są młodzi
+      Świat przez młodych na psy schodzi
+      Żadnych marzeń, tylko pic
+      Syn studiuje medycynę
+      Martwię się tym moim synem
+      Nie osiągnął nic
+    chords: |-
+      h
+      h
+      Fis7
+      Fis7
+      Fis7
+      h
+    shift: false
+  - text: |-
+      	Nie pił w Spale, nie spał w Pile
+      	Życia już zmarnował tyle
+      	Hej, o hej
+      	Dobrze że choć na kolanie
+      	Ma tatuowaną łanię
+      	Hej, o hej
+      	Jak przykucnie to jest hiena
+      	Jednak coś zostaje w genach
+      	Hej, o hej
+      	W czasie studiów jego matka
+      	Hienę miała na łopatkach
+      	Hej, o hej, o hej o hej
+    chords: |-
+      h
+      h
+      Fis7
+      Fis7
+      Fis7
+      h
+
+
+      Fis7
+      Fis7
+      Fis7
+      h
+    shift: false

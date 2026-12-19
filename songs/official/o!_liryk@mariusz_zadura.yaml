@@ -1,0 +1,76 @@
+id: o!_liryk@mariusz_zadura
+title: Liryk
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Mariusz Zadura
+performers:
+  - Mariusz Zadura
+release_date: null
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wiatrem niesiony po polach, po miedzach
+      Po łąkach zielonych
+      I śpiewem skowronka uśpiony
+      Opada na łany pszeniczne lipiec
+      Co w ręku ma skrzypce
+    chords: ""
+    shift: false
+  - text: |-
+      Lato gorącą swą ręką przykrywa
+      Południe niedzielne
+      W czas znoju, w czas żniwa
+      I maki czerwone
+      W pszenicy krwi krople
+      I chabry, od łez oczy mokre
+    chords: ""
+    shift: false
+  - text: |-
+      Niosłem cię wtedy byś stóp nie raniła
+      A wkoło nas klękał łan zboża
+      Patrzyłaś jak kłosy pokornie się chylą
+      Pamiętasz jak dobrze nam wtedy było
+    chords: ""
+    shift: false
+  - text: |-
+      Powietrze zastygło gorące i parne
+      Wiatr chmury naganiał
+      Od dżdżu całkiem czarne
+      Czekając na pierwszy błysk
+      Ognia na niebie
+      Staliśmy zapatrzeni w siebie
+    chords: ""
+    shift: false
+  - text: |-
+      Potem wracaliśmy długo, pamiętam
+      Włosy twe mokre i krople na rzęsach
+      Przed nami rozwarła się tęczowa brama
+      Sen jawą się stał, a snem jawa
+    chords: ""
+    shift: false
+  - text: |-
+      Dzisiaj już nie masz
+      Tych blasków w swych oczach
+      I srebra nitkami
+      Wiatr przeplótł twe włosy
+      Czy słyszysz śmiech dzieci
+      Bawiących się obok
+      I szept mój, że dobrze mi z tobą
+    chords: ""
+    shift: false

@@ -1,0 +1,92 @@
+id: o!_mamy_jeszcze_czas
+title: Mamy jeszcze czas
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Sekcja muzyczna kołłątajowskiej kuźni prawdziwych mężczyzn
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uuD0rbLTIqM
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mamy jeszcze czas
+    Mamy go dość
+    Mamy go wciąż
+    Mamy jeszcze wciąż czas by dorosnąć
+    Póki co pozwól jeszcze mi
+    Jeszcze trochę być
+    Jeszcze jakiś czas
+    Daj mi być małym chłopcem
+  chords: |-
+    A
+    E
+    cis
+    H
+    A
+    E
+    cis
+    H
+  shift: true
+parts:
+  - text: |-
+      Jeszcze wczoraj przed zapadnięciem zmroku
+      Przyglądaliśmy się długim cieniom kotów
+      Jeszcze wczoraj mogliśmy się spotkać tam
+      Gdzie osiedla zamieniają się w bezdroża
+
+      Maluję twarz wkładam pióropusz
+      Wojennych barw kolory nie ochronią nas
+      Napisam łuk strzelam na oślep
+      I czekaj
+    chords: |-
+      A E
+      cis H
+      A E
+      cis H
+
+      A
+      E
+      cis
+      H
+    shift: false
+  - refren: 1
+  - text: |-
+      Rozstawiamy maszt na najstarszej z szaf
+      Obieramy kurs tam gdzie powieje wiatr
+      Będziemy łupić kraść nie damy się tym falom
+      Najgorsi piraci grozimy białą flagą
+
+      Modlimy się normalnie u nas to naturalne
+      Chociaż to nie pierwszy raz nie było przez to fajnie
+      Zasłaniamy oczy biegnąc z górki na oślep
+      W podarte nogawki znów zachodzi słońce
+    chords: |-
+      A E
+      cis H
+      A E
+      cis H
+
+      A
+      E
+      cis
+      H
+    shift: false
+  - refren: 1

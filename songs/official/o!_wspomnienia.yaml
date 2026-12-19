@@ -1,0 +1,87 @@
+id: o!_wspomnienia
+title: Wspomnienia
+hid_titles: []
+text_authors:
+  - sam. Maria Przybylska
+composers:
+  - sam. Maria Przybylska
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maria Przybylska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maria.przybylska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tylko wrócić znów do tamtych stron
+    Szerokich łąk
+    Zamknąć oczy
+    I poczuć ciepło ognia na twarzy
+    Usłyszeć znów przyjaciół głos
+    I związać krąg
+    I obiecać sobie że znów
+    Spotkamy się tu za rok
+  chords: |-
+    G D h
+    C
+    G
+    D h C
+    G D h
+    C
+    G D e
+    G
+  shift: true
+parts:
+  - text: |-
+      Słońce zaszło dzień się kończy
+      Rozpala się ognisko
+      Czeka nas kolejny świt i nowa wędrówka
+      Nic jednak nie trwa wiecznie
+      A chwila umyka szybko
+      Gdy rozstania przyjdzie czas
+      Przez myśl wspomnienia przejdą
+    chords: |-
+      G D
+      h C
+      G D C
+      G D
+      h C
+      G D
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      W snach ciągle wracam tam
+      Do zielonego lasu
+      Pełnego ukojenia i harcerskich ideałów
+      Patrzę znów na stare zdjęcia
+      W głowie mam już lato
+      Ciepłe noce, ognia blask
+      I myśl zaledwie jedną
+    chords: |-
+      G D
+      h C
+      G D C
+      G D
+      h C
+      G D
+      C
+    shift: false

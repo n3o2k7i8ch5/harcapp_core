@@ -1,0 +1,123 @@
+id: o!_ballada_o_poczatku_harcerstwa
+title: Ballada o początku harcerstwa
+hid_titles: []
+text_authors:
+  - Victoria Troczyńska
+  - Michał Smulik
+  - Julia Włodarczyk
+  - Maja Palusińska
+composers: []
+performers: []
+release_date: "2026-03-27T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: rakvica9@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: rakvica9@gmail.com
+  contribution_date: "2026-05-19T12:10:13.840"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czuwaj, czuwaj niesie wiatr
+    Braterski znak przez cały świat
+    Od pierwszych dni aż po trudny czas
+    Harcerstwo w sercach rośnie w nas
+  chords: |-
+    G D
+    e C
+    G D
+    e C
+  shift: true
+parts:
+  - text: |-
+      W cichej nocy, gdy świat spał jeszcze
+      Iskra się tliła gdzieś w młodych sercach
+      Bratnie ogniska, znak lilijki
+      Rodziły się harcerskie ścieżki
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Z Anglii wieści przyszły do nas
+      Skauting niesie Baden-Powell
+      A w polskiej ziemi, pod zaborami
+      Duch wolności budzi młodych
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Lwów i Kraków, Warszawa śpiewa
+      Powstają drużyn pierwsze drzewa
+      Małkowski niesie płomień dalej
+      By Polska w sercach nie zginęła
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy przyszła wojna świat zapłonął
+      Harcerz nie cofnął się przed drogą
+      Służba Ojczyźnie, trud i wiara
+      Wiodły ich przez bitew żary
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Niepodległości nadszedł ranek
+      Spełnił się dawny wielki zamiar
+      Harcerz buduje kraj od nowa
+      W pracy, nauce i w rozmowach
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecz znów nad światem cień się zbiera
+      Druga wojna w drzwi uderza
+      Harcerz gotowy wierny, dzielny
+      By służyć Polsce aż do końca
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - text: |-
+      Czuwaj, czuwaj niesie wiatr
+      Braterski znak przez cały świat
+      Choć mrok nadchodzi, trwa nasz głos
+      Harcerstwo niesie światło w nocy
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+    shift: false

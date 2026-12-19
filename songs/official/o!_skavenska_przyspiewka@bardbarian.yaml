@@ -1,0 +1,99 @@
+id: o!_skavenska_przyspiewka@bardbarian
+title: Skaveńska Przyśpiewka
+hid_titles: []
+text_authors:
+  - Bardbarian
+composers:
+  - Bardbarian
+performers:
+  - Bardbarian
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: o-nJseDxKQg
+add_pers:
+  - person:
+      name: Tadeusz Konstanty Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Może nie jesteśmy silni
+      Może mamy rdzawą broń
+      Lecz to nas się bać powinni
+      Gdy poczują szamba woń
+    chords: |-
+      a
+      a G
+      G
+      a
+    shift: false
+  - text: |-
+      Wielki Szczur nas poprowadzi
+      Wygryziemy ludzkie wszy
+      Wrzucaj spaczeń już do kadzi (tak, tak, już wrzucam)
+      Bo rogaty będzie zły
+    chords: |-
+      a
+      G
+      G
+      a
+    shift: false
+  - text: |-
+      Wyjdźmy z kanałów, wyjdźmy ze ścieków
+      Tak, tak, tak, tak, spaczeń szkodzi dla człowieków
+      Trzeba ich wybić - jednego po drugim
+      A tych mniej silnych wyszkolić na sługi
+    chords: |-
+      a F
+      G a
+      a F
+      G a
+    shift: false
+  - text: |-
+      Wkrótce już czas! Rada Trzynastu
+      Zagrozi każdemu ludzkiemu miastu!
+      Upadną mury! Upadną wały!
+      Wszystko zaleją skaveńskie oddziały
+    chords: |-
+      a F
+      G a
+      a F
+      G a
+    shift: false
+  - text: |-
+      Mogą uciekać, mogą się bronić
+      Do tfu, tfu Sigmara swoje łzy ronić
+      Lecz gdy wejdziemy ponad kanały
+      Szybko zlejemy te łyse pały
+    chords: |-
+      a F
+      G a
+      a F
+      G a
+    shift: false
+  - text: |-
+      Wkrótce już czas! Rada Trzynastu
+      Zagrozi każdemu ludzkiemu miastu!
+      Upadną mury! Upadną wały!
+      Wszystko zaleją skaveńskie oddziały
+      I przyjdzie znów, nasz Pan
+    chords: |-
+      a F
+      G a
+      a F
+      G a
+      a F a
+    shift: false

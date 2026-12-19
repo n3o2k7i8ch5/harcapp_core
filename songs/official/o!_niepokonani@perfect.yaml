@@ -1,0 +1,96 @@
+id: o!_niepokonani@perfect
+title: Niepokonani
+hid_titles: []
+text_authors:
+  - Bogdan Olewicz
+composers:
+  - Andrzej Nowicki
+performers:
+  - Perfect
+release_date: "1997-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: HZ8qBioPlHE
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Gdy emocje już opadną
+      Jak po wielkiej bitwie kurz
+      Gdy nie można mocą żadną
+      Wykrzyczanych cofnąć słów
+      Czy w milczeniu białych haniebnych flag
+      Zejść z barykady
+      Czy podobnym być do skały
+      Posypując solą ból
+      Jak posąg pychy samotnie stać
+    chords: |-
+      h A G
+      fis h
+      h A G
+      fis h
+      D h e A
+      G e
+      h A E
+      e
+      fis h
+    shift: false
+  - text: |-
+      Gdy ktoś, kto mi jest światełkiem
+      Gaśnie nagle w biały dzień
+      Gdy na drodze za zakrętem
+      Przeznaczenie spotka mnie
+      Czy w bezsilnej złości łykając żal
+      Dać się powalić
+      Czy się każdą chwilą bawić
+      Aż do końca wierząc, że
+      Los inny mi pisany jest
+    chords: |-
+      h A G
+      fis h
+      h A G
+      fis h
+      D h e A
+      G e
+      h A E
+      e
+      fis H
+    shift: false
+  - text: |-
+      Płyniemy przez wielki Babilon
+      Dopóki miłość nie złowi nas
+      W korowodzie zmysłów możemy trwać
+      Niepokonani
+      Nim się ogień w nas wypali
+      Nim ocean naszych snów
+      Łyżeczką się odmierzyć da
+    chords: |-
+      E H
+      E Fis
+      D h e A
+      G
+      h A E
+      e
+      Fis h
+    shift: false
+  - text: |-
+      Trzeba wiedzieć, kiedy ze sceny zejść
+      Niepokonanym
+      Wśród tandety lśniąc jak diament
+      Być zagadką, której nikt
+      Nie zdąży zgadnąć nim minie czas
+    chords: |-
+      D h e A
+      G
+      h A E
+      e
+      Fis h
+    shift: false

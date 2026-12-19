@@ -1,0 +1,143 @@
+id: o!_kraken@piranie
+title: Kraken
+hid_titles: []
+text_authors:
+  - Piotr Frątczak
+composers: []
+performers:
+  - Piranie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Kuba Lyszka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kubalyszka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kraken
+    Morski potwór
+    Wprost z Otchłani
+    Łupie łajby jak skorupy!
+
+    Neptun
+    Królu morza
+    Życie daruj!
+    Wszak i tak duszę nasze
+    Są Twoje
+  chords: |-
+    d
+    F
+    C
+    B A
+
+    d
+    F
+    C
+    B C
+    a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Młodym byłem żeglarzem
+      Doświadczenia nie miałem
+      W jednym porcie od urodzenia gnił
+      Życia więc użyć chciałem
+
+      Wypłynąłem z New Jersey
+      Lecz w kierunku nieznanym
+      Ledwo ruszylim, po dwóch dniach dziwny
+      Szmer nas budzi nad ranem
+    chords: |-
+      d F
+      A d
+      C B
+      A
+
+      d F
+      A d
+      C B
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Osiem ogromnych macek
+      Każda jak okręt wielką
+      Rozkruszyła nasz ship na połowy
+      Gdy trafiła nas jedna!
+
+      Nowe oblicze strachu
+      Wprost nam się ukazało
+      Gdy w nas ciął zębiskami, wielu z nas
+      Zmysły już postradało
+    chords: |-
+      d F
+      A d
+      C B
+      A
+
+      d F
+      A d
+      C B
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nagle nastał cisza
+      Ciemniść świat ogarnęła -
+      Sam znalazłem się nie wiadomo gdzie -
+      Zjawa się rozpłynęła
+
+      Gdy otwarłem już oczy
+      Dookoła rozejrzałem -
+      Ani okrętu, ani załogi
+      Więcej już nie ujrzałem
+    chords: |-
+      d F
+      A d
+      C B
+      A
+
+      d F
+      A d
+      C B
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz jestem już stary
+      Lecz po morzach wciąż pływam
+      Lata mijają, a ja znów
+      Takich bestii już nie spotykam
+
+      Czasem mi się wydaje
+      Że to sen lub legenda
+      Jednak gdzieś tam w czeluści podwodnej
+      Ciągle tkwi, stara menda!
+    chords: |-
+      d F
+      A d
+      C B
+      A
+
+      d F
+      A d
+      C B
+      A
+    shift: false
+  - refren: 1

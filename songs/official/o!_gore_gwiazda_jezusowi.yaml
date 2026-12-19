@@ -1,0 +1,112 @@
+id: o!_gore_gwiazda_jezusowi
+title: Gore gwiazda Jezusowi
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mEtw39_XU4I
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hejże ino dyna dyna
+    Narodził się Bóg dziecina
+    W Betlejem
+    W Betlejem
+  chords: |-
+    C G
+    C G7
+    C d
+    a E
+  shift: true
+parts:
+  - text: |-
+      Gore gwiazda Jezusowi
+      W obłoku, w obłoku
+      Józef z Panną asystują
+      Przy boku, przy boku
+    chords: |-
+      a C
+      d E7
+      a C
+      d E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Wół i osioł w parze służą
+      Przy żłobie, przy żłobie
+      Huczą, buczą delikatnej
+      Osobie, osobie
+    chords: |-
+      a C
+      d E7
+      a C
+      d E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Pastuszkowie z podarunki
+      Przybiegli, przybiegli
+      W koło szopę o północy
+      Obiegli, obiegli
+    chords: |-
+      a C
+      d E7
+      a C
+      d E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Anioł Pański sam ogłosił
+      Te dziwy, te dziwy
+      Których oni nie słyszeli
+      Jak żywi, jak żywi
+    chords: |-
+      a C
+      d E7
+      a C
+      d E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Anioł Pański kuranciki
+      Wycina, wycina
+      Stąd pociecha dla człowieka
+      Jedyna, jedyna
+    chords: |-
+      a C
+      d E7
+      a C
+      d E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Już Maryja Jezuleńka
+      Powiła, powiła
+      Stąd wesele i pociecha
+      Jedyna, jedyna
+    chords: |-
+      a C
+      d E7
+      a C
+      d E7
+    shift: false
+  - refren: 1

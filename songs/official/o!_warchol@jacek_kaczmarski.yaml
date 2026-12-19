@@ -1,0 +1,188 @@
+id: o!_warchol@jacek_kaczmarski
+title: Warchoł
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eGL3rWVZFPo
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Sprawa ze mną jak kraj ten stara
+    I jak zwykle on byle jaka
+    Nie zrobili ze mnie janczara
+    Nie uczynią też i dworaka
+
+    Wychwalali zasługi i cnoty
+    Podsycali pochlebstwem wady
+    A ja służyć nie mam ochoty
+    Warchołowi nikt nie da rady
+  chords: |-
+    C F C G
+    C F C G
+    C F C d
+    a G a d a G
+
+    C F C G
+    C F C G
+    C F C d
+    a G a d a G
+  shift: true
+parts:
+  - text: |-
+      Warchoł krzyczą Nie zaprzeczam
+      Tylko własnym prawom ufam
+      Wolna wola jest człowiecza
+      Pergaminów nie posłucha
+    chords: |-
+      A
+      A E4 E
+      A
+      A E A
+    shift: false
+  - text: |-
+      Boska ręka w tym czy diabła
+      Szpetnie to czy właśnie pięknie
+      Wola moja jest jak szabla
+      Nagniesz ją za mocno pęknie
+    chords: |-
+      a
+      a E4 E
+      a
+      a E a
+    shift: false
+  - text: |-
+      A niewprawną puścisz dłonią
+      W pysk odbije stali siła
+      Tak się naucz robić bronią
+      By naturą swą służyła
+    chords: |-
+      F a
+      F a
+      B
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Lubię tany pełne dzbany
+      Sute stoły i tapczany
+      Płeć nadobną niesurową
+      I od święta Boże Słowo
+    chords: |-
+      A
+      A E4 E
+      A
+      A E A
+    shift: false
+  - text: |-
+      Lecz ni ksiądz, ni okowita
+      Piekłem straszy, niebem nęci
+      Ani żadna mnie kobita
+      Wokół palca nie okręci
+    chords: |-
+      a
+      a E4 E
+      a
+      a E a
+    shift: false
+  - text: |-
+      Mój ból głowy, moja skrucha
+      Moje kiszki, moja franca
+      Moja wreszcie groza ducha
+      Gdy Kostucha rwie do tańca!
+    chords: |-
+      F a
+      F a
+      B
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Jakbym ja był człowiek z wosku
+      W rękach wodzów, niewiast, klechów
+      Mógłbym ich zostawić troskom
+      Cały ciężar moich grzechów
+    chords: |-
+      A
+      A E4 E
+      A
+      A E A
+    shift: false
+  - text: |-
+      Ale znam tych stróżów mienia
+      Sędziów sumień, prawdy zakon
+      Spekulantów odkupienia
+      Bo znam siebie - jako tako
+    chords: |-
+      a
+      a E4 E
+      a
+      a E a
+    shift: false
+  - text: |-
+      Ulepiony i pokłuty
+      Niepotrzebny będę więcej
+      Rzucą w ogień dla pokuty
+      I umyją po mnie ręce
+    chords: |-
+      F a
+      F a
+      B
+      E
+    shift: false
+  - text: |-
+      Sprawa ze mną - jak kraj ten stara
+      I jak zwykle on - byle jaka
+      Nie zrobili ze mnie janczara
+      Nie uczynią też i dworaka
+    chords: |-
+      C F C G
+      C F C G
+      C F C d
+      a G a d a G
+    shift: true
+  - text: |-
+      Zły? - być może. Dobry? - a czemu?
+      Nie tak wiele znów pychy we mnie
+      Dajcie żyć po swojemu - grzesznemu
+      A i świętym żyć będzie przyjemniej!
+    chords: |-
+      C F C G
+      C F C G
+      C F C d
+      a G a d a G
+    shift: true
+  - text: |-
+      Zły? - być może. Dobry? - a czemu?
+      Nie tak wiele znów pychy we mnie
+      Dajcie żyć po swojemu - grzesznemu
+      A i świętym żyć będzie przyjemniej!
+    chords: |-
+      C F C G
+      C F C G
+      C F C d
+      a E a
+    shift: true

@@ -1,0 +1,96 @@
+id: o!_przez_zamiecie_i_burze
+title: Przez zamiecie i burze
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2MwsYrAm60Q"
+add_pers:
+  - person:
+      name: Piotr Turowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.turowski@zhp.net.pl
+    user_key_ref: null
+  - person:
+      name: Klaudia Skupień
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: klaudia.skupien@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Przez zamiecie i burze
+      Przejdę w szarym mundurze
+      Tylko stopień się zmieni i sznur
+      Na rękawie zagości
+      Kilka nowych sprawności
+      A w podeszwach przybędzie nam dziur
+    chords: |-
+      a
+      C
+      d G C E
+      d
+      a
+      E a
+    shift: false
+  - text: |-
+      Czas podkładkę podłoży
+      Złote liście pomnoży
+      Tylko krzyż pozostanie ten sam
+      Zżółkną w naszej kronice
+      Śnieżnobiałe stronice
+      Fotografie wyłuska ktoś z ram
+    chords: |-
+      a
+      C
+      d G C E
+      d
+      a
+      E a
+    shift: false
+  - text: |-
+      Bluza w słońcu spłowieje
+      Popiół z ognisk wywieje
+      Wtórujący w piosence nam wiatr
+      Plam na mapie zabraknie
+      Barwa chusty wyblaknie
+      Wśród wędrówek od morza do Tatr
+    chords: |-
+      a
+      C
+      d G C E
+      d
+      a
+      E a
+    shift: false
+  - text: |-
+      Za lat pięć albo dziesięć
+      Lub za trzydziestolecie
+      Za ćwierć wieku a może za pół
+      Posiekany przez deszcze
+      Ciągle trwać będzie jeszcze
+      Nasz proporzec, odwieczny nasz druh
+    chords: |-
+      a
+      C
+      d G C E
+      d
+      a
+      E a
+    shift: false

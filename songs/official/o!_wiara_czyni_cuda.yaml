@@ -1,0 +1,93 @@
+id: o!_wiara_czyni_cuda
+title: Wiara czyni cuda
+hid_titles: []
+text_authors:
+  - Piotr Nazaruk
+composers:
+  - Piotr Nazaruk
+performers:
+  - TGD
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QXyGFGxJ9BY
+add_pers:
+  - person:
+      name: Maja Zajączkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: m.zajaczkowska@zhr.pl
+    user_key_ref: null
+contributor_data:
+  email: m.zajaczkowska@zhr.pl
+  contribution_date: "2026-03-09T20:45:25.237"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kto nie boi się wierzyć, że się uda
+    Kto wie, kto wie że wiara czyni cuda
+    Kto nie boi się wierzyć, że się uda
+    Ja nie, ja wierzę wiara czyni cuda
+  chords: |-
+    a F
+    C G
+    a F
+    C G
+  shift: true
+parts:
+  - text: |-
+      Choć mam wiele pytań nie będę wróżyć z kart
+      Info zodiakalne to mało śmieszny żart
+      Kiedy patrzę w górę nie ważny układ gwiazd
+      Bo tam trochę wyżej jest najpiękniejsze z miast
+      A w nim ten co przyszłość zna
+    chords: |-
+      a F G C
+      a F G C
+      a F G C
+      a F G E
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Życia na loterii jeszcze nie wygrał nikt
+      Żadne amulety nie dadzą szczęścia mi
+      Zamiast trzymać kciuki wykonam inny gest
+      Wzniosę ręce w górę bo wiem że w niebie jest
+      Moja pomoc szczęście me
+    chords: |-
+      a F G C
+      a F G C
+      a F G C
+      a F G E
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Za horyzontem przyzwyczajeń znajdę drogę
+      Gdzie możliwości moich kres tam jego początek
+      Trudno jest uwierzyć trudno nie wierzyć w nic
+      Wszyscy mają rację czy nie ma racji nikt
+      Tylko jedna wiara i tylko jeden Bóg
+      Wiele drogowskazów tylko jedna droga
+      Wiele drogowskazów lecz nie ma wielu dróg
+    chords: |-
+      E a F
+      d G C G
+      a F G C
+      a F G C
+      a F G C
+      a F G E
+      E
+    shift: false
+  - refren: 2

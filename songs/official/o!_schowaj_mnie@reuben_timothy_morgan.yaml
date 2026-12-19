@@ -1,0 +1,80 @@
+id: o!_schowaj_mnie@reuben_timothy_morgan
+title: Schowaj mnie
+hid_titles: []
+text_authors:
+  - Reuben Timothy Morgan
+composers:
+  - Reuben Timothy Morgan
+performers:
+  - Reuben Timothy Morgan
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Kmq3hXbnYkk
+add_pers:
+  - person:
+      name: Maja Zajączkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: m.zajaczkowska@zhr.pl
+    user_key_ref: null
+  - person:
+      name: Aleksander Bil
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bil.olek2010@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: m.zajaczkowska@zhr.pl
+  contribution_date: "2026-03-09T20:40:57.956"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kiedy fale mórz chcą porwać mnie
+    Z Tobą wzniosę się, podniesiesz mnie
+    Panie Królem Tyś spienionych wód
+    Ja ufam Ci, Ty jesteś Bóg
+  chords: |-
+    F G C
+    F G a
+    F G C
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Schowaj mnie
+      Pod skrzydła Swe
+      Ukryj mnie
+      W silnej dłoni Swej
+    chords: |-
+      C G a
+      F D G
+      C G a
+      F D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Odpocznę dziś
+      W ramionach Twych
+      Dusza ma
+      W Tobie będzie trwać
+    chords: |-
+      C G a
+      F D G
+      C G a
+      F D G
+    shift: false
+  - refren: 1

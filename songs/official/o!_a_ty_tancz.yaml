@@ -1,0 +1,85 @@
+id: o!_a_ty_tancz
+title: A ty tańcz
+hid_titles: []
+text_authors:
+  - Roman Fons
+composers: []
+performers:
+  - Dom o Zielonych Progach
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Kf9JWUlJM54
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A ty tańcz moja zasłono
+    I ty, papierowy lampionie
+    I tańcz moja koszulo
+    Wietrze owiewaj me dłonie
+  chords: |-
+    D C
+    G D
+    D C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Zawitał czar poezji
+      Z właścicielem słów i wierszy
+      Rozlano pierwsze butelki
+      Z wina źródła pociechy
+
+      Marek cichutko zaśpiewa
+      O wiośnie w oknach swej strzechy
+      Rozpoczął się bal poetów
+      W mym pokoju gości wielu
+    chords: |-
+      D C
+      G D
+      D C
+      G D
+
+      D C
+      G D
+      D C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak gołębie lecące
+      Jak łabędzie po jeziorze płynące
+      Falą łodzie bujane
+      Mały człowiek w kołysce się śmieje
+
+      Tabun kolorowych wozów
+      Na łące się zatrzymał
+      Kare konie skubią trawę
+      Motyle ganiają się
+    chords: |-
+      D C
+      G D
+      D C
+      G D
+
+      D C
+      G D
+      D C
+      G D
+    shift: false
+  - refren: 1

@@ -1,0 +1,137 @@
+id: o!_belisarius
+title: Belisarius
+hid_titles: []
+text_authors:
+  - Farya Fariji
+composers:
+  - Farya Fariji
+performers:
+  - Farya Fariji
+release_date: "2022-02-22T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: B_JY76xXrVM
+add_pers:
+  - person:
+      name: Rafał Antonicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rafalantonicki@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: rafalantonicki@gmail.com
+  contribution_date: "2025-09-29T08:57:58.949"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Historyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gladius Romae imperio sum
+    Ubi'st nostrum imperium?
+    Ne plora, mater Roma
+    Denou florebis
+
+    Civis Romanus sum
+    Sed sine imperio sum
+    Sanguine barbarrum
+    Renata erit Roma!
+  chords: |-
+    a
+    d
+    a
+    G a
+
+    a
+    d
+    a
+    G a
+  shift: true
+parts:
+  - text: |-
+      Gladius Romae sum
+      Belisarius!
+    chords: |-
+      G
+      a
+    shift: true
+  - refren: 1
+  - text: |-
+      Arenae Africanae
+      Cum sanguis Vandalorum rubrae factae sunt
+      Plora Gelimer, Rex sine regno
+      Gladius Romae sum
+      Belisarius!
+    chords: |-
+      a d a
+      a G a
+      a d a
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Horti Italiae lacrims Gothics fertiles facti sunt
+      Horti Italiae lacrims Gothics fertiles facti sunt
+      Plorate, Gothici, barbari
+      Gladius Romae sum
+      Belisarius!
+    chords: |-
+      a d G
+      a d G
+      a d
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Montes, Lazicae
+      Cum sanguis Sassanidarum, rubri factae sunt!
+      Montes, Lazicae
+      Cum sanguis Sassanidarum, rubri factae sunt!
+      Vade, Chosroe, mortalis anime!
+      Gladius Romae sum
+      Belisarius!
+    chords: |-
+      a d a
+      a d G
+      a d a
+      a d G
+      a d a
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Urbi ferro flammaque minatus est
+      Memento, Totila, Romam antiquam esse
+      Si rex bonus es tu, ne nele reginam nostram
+      Gladius Romae sum
+      Belisarius!
+    chords: |-
+      a d a
+      a d G
+      a d a G
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Glacies Danuvii
+      Sanguine Hunnorum rubrae factae sunt
+      Vade, Zabergan, Attila non es tu
+      Gladius Romae sum
+      Belisarius!
+    chords: |-
+      a
+      a d G
+      a d a
+      G
+      a
+    shift: false
+  - refren: 1

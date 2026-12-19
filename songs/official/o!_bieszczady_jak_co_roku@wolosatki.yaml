@@ -1,0 +1,81 @@
+id: o!_bieszczady_jak_co_roku@wolosatki
+title: Bieszczady jak co roku
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dHMt3UMMjW8
+add_pers:
+  - person:
+      name: dh. Jowita Buczyńska 23 ZDH “Zorza"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jowitabuczynska947@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Połoniny wzywają mnie
+    Na swe rude grzbiety
+    Mam czas, tu wędrować chcę
+    Tylko lato kończy się niestety
+  chords: |-
+    G D G D e E
+    a E a
+    D G H7 e E
+    a H e D
+  shift: true
+parts:
+  - text: |-
+      Bieszczady jak co roku
+      Witają raz deszczem, raz słońcem
+      Wracam tu z łezką w oku
+      Jak zwykle przed lata końcem
+      W Bieszczadach jak co roku
+      Spotykam krzywe cerkwie mchem pokryte
+      Stoją jak staruszki przygarbione
+      W cieniu lasu pod Otrytem
+    chords: |-
+      g g7 H7 g6
+      C D
+      H7 e
+      a H7
+      e e7 E7 e6
+      A7 D G
+      a H7 e D
+      a H7 e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Bieszczadach jak co roku
+      Snuję wspomnienia z babim latem
+      Przy ognisku grzeję ręcę
+      Wsłuchany w las nad Wołosatem
+      Bieszczady jak co roku
+      Otula poranna mgła o świcie
+      Z ogniska strzela jeszcze płomień
+      Na nowo w las wstępuje życie
+    chords: |-
+      g g7 H7 g6
+      C D
+      H7 e
+      a H7
+      e e7 E7 e6
+      A7 D G
+      a H7 e D
+      a H7 e D
+    shift: false
+  - refren: 1

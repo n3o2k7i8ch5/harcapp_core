@@ -1,0 +1,128 @@
+id: o!_swieze_powietrze@harcband
+title: Świeże Powietrze
+hid_titles: []
+text_authors:
+  - Sebastian Sugalski
+composers:
+  - Sebastian Sugalski
+performers:
+  - HarcBand
+release_date: "2019-05-10T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Sebastian Sugalski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: sugalski29@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo ja chcę oddychać świeżym powietrzem
+    Z ludźmi, którzy nadają tak jak ja (tak samo odbierają)
+    Chwytaj ten dzień, których masz sporo przed sobą
+    Odwróć się spójrz, ilu nas jest z Tobą
+  chords: |-
+    D A cis fis E
+    D A cis cis7
+    D A cis fis E
+    D E A
+  shift: true
+parts:
+  - text: |-
+      Mam 20 lat i jestem
+      Ledwo po maturze
+      Praca, granie muzyki
+      Studia i ambicje duże
+
+      Lata najmłodsze
+      Spędziłem pod namiotem
+      Silnym bądź, obal mur
+      A zostaniesz czarnym kotem
+
+      Lecz to koniec dobrych czasów
+      Wiem, że nie ma co się łudzić
+      Muszę wnet wyjechać z lasu
+      Do miasta rosnąć na ludzi
+
+      A kiedy spuści mnie ze smyczy
+      Ten okropny czas
+      Przełknę wszystkie łzy goryczy
+      I wrócę tu do was
+    chords: |-
+      D
+      A
+      fis
+      E
+
+      D
+      A
+      fis
+      E
+
+      D
+      A
+      fis
+      E
+
+      D
+      A
+      fis
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Kilka lat mineło
+      A ja nie zauważyłem
+      Tego, jak do tego
+      Się przyzwyczaiłem
+
+      Dawno nie widziałem
+      Żadnego harcerza
+      Wokół mnie nie ma ich
+      Sam w to nie dowierzam
+
+      I choć w moim sercu popiół
+      Pod nim żar goreje stale
+      Z wami dawno mnie nie było
+      Lecz nie zapomniałem wcale
+
+      A więc siedźcie sobie w mieście
+      Przy tej kawie oraz cieście
+      Czeka na mnie las szeroki
+      Tam kieruję swoje kroki
+    chords: |-
+      D
+      A
+      fis
+      E
+
+      D
+      A
+      fis
+      E
+
+      D
+      A
+      fis
+      E
+
+      D
+      A
+      fis
+      E
+    shift: false
+  - refren: 1

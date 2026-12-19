@@ -1,0 +1,97 @@
+id: o!_chce_sie_poklonic@andrzej_wierzbicki
+title: Chcę się pokłonić
+hid_titles: []
+text_authors:
+  - Andrzej Wierzbicki
+composers: []
+performers:
+  - Andrzej Wierzbicki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vtRtUIpRbhc
+add_pers:
+  - email_ref: szymon.padok@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: szymon.padok@zhp.pl
+  contribution_date: "2026-05-19T12:28:14.233"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A górom chcę się pokłonić
+    Że mnie przyjęły jak syna
+    Że dały spojrzeć za siebie
+
+    I na ściany domu Beskid mi się kładzie
+    Prawosławnym krzyżem
+    I wchodzi w oczodoły okien
+    Zgarbiony leśny Jerzy
+    I na ściany domu Beskid mi się kładzie
+    Prawosławnym krzyżem
+    I wchodzi w oczodoły okien
+    Zgarbiony leśny Jerzy
+    Zgarbiony leśny Jerzy
+  chords: |-
+    a H7
+    a H7
+    a H7
+
+    e D
+    G H7
+    G D
+    e A
+    e D
+    G H7
+    G D
+    e A
+    e A
+  shift: true
+parts:
+  - text: |-
+      Chcę się pokłonić drodze
+      Tej szarej, polnej, przewodniej
+      Która mnie w świat prowadziła
+      Dajcie mi wyjść na drogę
+      Chcę się pokłonić polu
+      Co rdzawe, białe, zielone
+      Szarość mych dróg ukrywało
+      Dajcie mi biec przez pole
+    chords: |-
+      e D
+      C G D
+      F e
+      F H7
+      e D
+      C G D
+      F e
+      F H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Chcę się pokłonić przełęczom
+      Co port dawały bezpieczny
+      W mym żeglowaniu wysokim
+      W nieba morzu bezkresnym
+      Chcę się pokłonić jesieniom
+      Za ich pastusze granie
+      Dzwonów poranne brzmienie
+      Oczarowanie
+    chords: |-
+      e D
+      C G D
+      F e
+      F H7
+      e D
+      C G D
+      F e
+      F H7
+    shift: false
+  - refren: 1

@@ -1,0 +1,100 @@
+id: o!_ale_to_juz_bylo
+title: Ale to już było
+hid_titles: []
+text_authors:
+  - Sikorowski Andrzej
+composers: []
+performers:
+  - Maryla Rodowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fNU2Q7_s8TU
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ale to już było
+    I nie wróci więcej
+    I choć tyle się zdarzyło
+    To do przodu wciąż wyrywa
+    Głupie serce
+
+    Ale to już było
+    Znikło gdzieś za nami
+    Choć w papierach lat przybyło
+    To naprawdę wciąż jesteśmy
+    Tacy sami
+  chords: |-
+    F G
+    C
+    e
+    F
+    C
+
+    F G
+    C
+    e
+    F
+    C
+  shift: true
+parts:
+  - text: |-
+      Z wielu pieców się jadło chleb
+      Bo od lat przyglądam się światu
+      Nieraz rano zabolał łeb
+      I mówili zmiana klimatu
+
+      Czasem trafił się wielki raut
+      Albo feta proletariatu
+      Czasem podróż w najlepszym z aut
+      Częściej szare drogi powiatu
+    chords: |-
+      C G C
+      F G
+      C G C
+      F G
+
+      e d
+      F G
+      e d
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Na regale kolekcja płyt
+      I wywiadów pełne gazety
+      Za oknami kolejny świt
+      I w sypialni dzieci oddechy
+
+      One lecą drogą do gwiazd
+      Przez niebieski ocean nieba
+      Ale przecież za jakiś czas
+      Będą mogły same zaśpiewać
+    chords: |-
+      C G C
+      F G
+      C G C
+      F G
+
+      e d
+      F G
+      e d
+      F G
+    shift: false
+  - refren: 1

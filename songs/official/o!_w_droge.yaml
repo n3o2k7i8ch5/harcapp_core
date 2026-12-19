@@ -1,0 +1,133 @@
+id: o!_w_droge
+title: W drogę
+hid_titles: []
+text_authors:
+  - Marcin Lenc
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HTKyyXalQ3Y
+add_pers:
+  - person:
+      name: Tosia Klepacka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: antonina.klepacka@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W drogę, w drogę
+    Jakoś wybrać się nie mogę
+    W domu po prostu kocham być
+    Leżeć w wannie
+    To jest coś jak w san raz dla mnie
+    O rajdach raczej wolę śnić
+  chords: |-
+    G
+    H7 E7
+    A D G
+    G
+    H7 E7
+    A D G
+  shift: true
+parts:
+  - text: |-
+      Chciałbym zaśpiewać piosenkę turystyczną
+      Taką co zabrzmi jak rajdowy hit
+      Zwłaszcza, że z domu rzadko wychodzę
+      A pragnę by mój hit owiał mit
+
+      W górach jak wiecie nigdy nie byłem
+      I nie wybieram się tam wcale
+      W domu mam ciepło, windo i miło
+      A w górach zewieja stale
+    chords: |-
+      G D7
+      G E7
+      C A7 G E7
+      C D7
+
+      G D7
+      G E7
+      C A7 G E7
+      C D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie lubię myśleć o Mazurach
+      Wobec nich nie mam żadnych planów
+      W domu mam wanne z ciepłą wodą
+      I nie ma nad nią stad komarów
+
+      I nie chce słyszeć o Mikołajkach
+      Bo tam się równierz nie wybieram
+      Kolega wrócił powiedział jak było
+      Te bestie skuły mu ryło
+    chords: |-
+      G D7
+      G E7
+      C A7 G E7
+      C D7
+
+      G D7
+      G E7
+      C A7 G E7
+      C D7
+    shift: false
+  - refren: 1
+  - text: |-
+      W temacie lasu mam swoje zdanie
+      I pewnie szybko go nie zmienię
+      Owszem las lubię niesłychanie
+      Lecz w lesie za dużo jest cienia
+
+      Morze nie dla mnie bo mnie wkurza
+      Za zimne i oełno w nim soli
+      Woda na kaca mi nie służy
+      Dzień mi się potem dłuży
+    chords: |-
+      G D7
+      G E7
+      G A7 G E7
+      C D7
+
+      G D7
+      G E7
+      G A7 G E7
+      C D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak leżąc w wannie nucę piosenkę
+      Przebojem będzie bez wątpienia
+      Hit turystyczny każdą Panienkę
+      Nawet blondynkę w bestie zmienia
+
+      A gdy ucichną echa owacji
+      I zgasną flesze reporterów
+      Zbiorę się w sobie i w ubikacji
+      Napiszę hit dla raperów
+    chords: |-
+      G D7
+      G E7
+      G A7 G E7
+      G D7
+
+      G D7
+      G E7
+      G A7 G E7
+      G D7
+    shift: false
+  - refren: 1

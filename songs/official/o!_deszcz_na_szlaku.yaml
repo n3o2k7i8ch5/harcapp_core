@@ -1,0 +1,82 @@
+id: o!_deszcz_na_szlaku
+title: Deszcz na szlaku
+hid_titles: []
+text_authors:
+  - Bogusław Adamek
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FVMoI4p2WL8
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lato już odeszło, zatrzasnęło drzwi za sobą
+    W taki dzień deszczowy nie wiesz, co masz zrobić z sobą
+    Lato już odeszło i zabrało dni słoneczne
+    Czy ten deszcz na szlaku
+    Czy ten deszcz trwał będzie wiecznie?
+    Deszcz, deszcz, deszcz, deszcz, deszcz
+  chords: |-
+    G C D G D
+    G C D H7
+    G C D G D
+    G C
+    D H7
+    e
+  shift: true
+parts:
+  - text: |-
+      Jesień dopadła mnie na szlaku
+      Skusiła wiatry róż szkarłatem
+      Wygnała resztki letnich ptaków
+      Już czas na pożegnanie z latem
+    chords: |-
+      e D
+      C H7
+      e D
+      C D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Potoki wody z nieba płyną
+      W domach zamknięte drzwi i okna
+      Powiedz mi, czyją to jest winą
+      Że trawa dzisiaj taka mokra
+    chords: |-
+      e D
+      C H7
+      e D
+      C D7
+    shift: false
+  - refren: 1
+  - text: |-
+      A ja wesoły i pogodny
+      Śmieję się w nos szalonej damie
+      I chociaż świat jest pełen wody
+      To mnie to przecież nie załamie
+    chords: |-
+      e D
+      C H7
+      e D
+      C D7
+    shift: false
+  - refren: 1

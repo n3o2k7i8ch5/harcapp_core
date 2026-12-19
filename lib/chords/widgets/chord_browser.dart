@@ -7,34 +7,32 @@ import 'package:harcapp_core/values/dimen.dart';
 
 import '../audio/chord_sound.dart';
 import '../model/chord_lookup.dart';
-import '../model/chord_name.dart';
+import '../model/chord_notation.dart';
 import '../model/instrument.dart';
 import 'chord_draw_bar.dart';
 import 'chord_tile.dart';
 import 'hold_hint.dart';
 
-/// Every chord there is for [instrument], to pick one: the twelve roots,
-/// then the chosen root as major (top row) and minor (bottom row) — plain,
-/// seventh, sixth...
+/// Wybór spośród akordów, jakie są dla [instrument]: dwanaście prym, a pod
+/// nimi akordy wybranej prymy, dur (górny rząd) i moll (dolny) — zwykły,
+/// septymowy, sekstowy…
 ///
-/// A chord tapped plays itself and is told to [onSelected]; a root tapped
-/// opens its chords and picks its plain major. Which chord is marked is up
-/// to whoever uses it ([selected]); the root shown is its own, following
-/// the chord marked. Its height changes with the root and the instrument:
-/// whoever uses it animates that, if they want to.
+/// Stuknięty akord gra i trafia do [onSelected]; stuknięta pryma pokazuje
+/// swoje akordy i wybiera zwykły dur. Zaznaczony akord ustala wywołujący
+/// ([selected]), a pokazana pryma idzie za nim. Wysokość zmienia się z prymą
+/// i instrumentem; animuje ją wywołujący, jeśli chce.
 class ChordBrowser extends StatefulWidget {
   final InstrumentType instrument;
 
-  /// The chord marked; null for none.
+  /// Zaznaczony akord; null, gdy żaden.
   final String? selected;
 
   final ValueChanged<String> onSelected;
 
-  /// The colour of the roots not chosen: by default the background's, to
-  /// stand out on a card.
+  /// Kolor niewybranych prym: domyślnie tła, żeby wyróżniały się na karcie.
   final Color? rootColor;
 
-  /// What the chords play on, by default [ChordSound.instance].
+  /// Na czym grają akordy, domyślnie [ChordSound.instance].
   final ChordSound? sound;
 
   const ChordBrowser({
@@ -50,11 +48,11 @@ class ChordBrowser extends StatefulWidget {
   State<ChordBrowser> createState() => _ChordBrowserState();
 }
 
-/// The root of [chordName], as [chordRoots] spells it; null if it is not a
-/// chord.
+/// Pryma [chordName], tak jak zapisuje ją [chordRoots]; null, jeśli to nie
+/// akord.
 String? _rootOf(String chordName) {
-  final pitchClass = rootPitchClass(chordName);
-  return pitchClass == null ? null : chordRootName(pitchClass);
+  final symbol = ChordSymbol.tryParseSimplified(chordName);
+  return symbol == null ? null : chordRootName(symbol.rootPitchClass);
 }
 
 class _ChordBrowserState extends State<ChordBrowser> {
@@ -65,7 +63,7 @@ class _ChordBrowserState extends State<ChordBrowser> {
   @override
   void didUpdateWidget(ChordBrowser oldWidget) {
     super.didUpdateWidget(oldWidget);
-    // A chord marked from elsewhere brings its root.
+    // Akord zaznaczony z zewnątrz przełącza też prymę.
     final selected = widget.selected;
     if (selected != null && selected != oldWidget.selected)
       _root = _rootOf(selected) ?? _root;
@@ -91,8 +89,8 @@ class _ChordBrowserState extends State<ChordBrowser> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        // One margin everywhere: around the roots, between them and the
-        // chords, between the chords (each has it on its right and below).
+        // Jeden margines wszędzie: wokół prym, między nimi a akordami, między
+        // akordami (każdy ma go po prawej i na dole).
         Padding(
           padding: const EdgeInsets.fromLTRB(
             Dimen.defMarg,
@@ -127,8 +125,7 @@ class _ChordBrowserState extends State<ChordBrowser> {
     );
   }
 
-  /// One diagram of the rows: [chordName], empty when the instrument has
-  /// none.
+  /// Jeden diagram rzędów: [chordName], pusty, gdy instrument go nie ma.
   Widget _cell(String chordName) {
     final variants = chordVariants(chordName, widget.instrument);
     return Padding(
@@ -154,14 +151,14 @@ class _ChordBrowserState extends State<ChordBrowser> {
   }
 }
 
-/// Black or white, whichever reads on [background].
+/// Czarny lub biały, zależnie od tego, co czytelne na [background].
 Color _onColor(Color background) =>
     ThemeData.estimateBrightnessForColor(background) == Brightness.dark
         ? Colors.white
         : Colors.black;
 
-/// The twelve roots as small text buttons: two rows of six where there is
-/// room, three rows of four on a narrow screen.
+/// Dwanaście prym jako małe przyciski tekstowe: dwa rzędy po sześć, gdy jest
+/// miejsce, trzy rzędy po cztery na wąskim ekranie.
 class _RootsGrid extends StatelessWidget {
   static const double tileHeight = 42;
   static const double narrowWidth = 360 - 2 * Dimen.defMarg;

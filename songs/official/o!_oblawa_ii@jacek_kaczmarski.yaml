@@ -1,0 +1,157 @@
+id: o!_oblawa_ii@jacek_kaczmarski
+title: Obława II
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kgAhw68mHkg
+add_pers:
+  - person:
+      name: Kacper Ciesielski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: yorunokoibito@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Obce lasy przemierzam, serce szarpie mi krtańe
+      Nie ze strachu - z wściekłości, z rozpaczye
+      Ślad po wilczych gromadach mchy pokryły i darńa
+      Niedobitki los cierpią sobaczya
+      Z gąszczu żaden kudłaty pysk nie wyjrzy na krok
+      W ślepiach obłęd, lęk, chciwość lub zdrada
+      Na otwartych przestrzeniach dawno znikł wilczy tropa
+      Wilk wie dobrze czym pachnie zagłada
+    chords: |-
+      e C H7 e
+      e C H7 e
+      a C E7 a
+      a C E7 a
+      H7 C
+      H7 C H7
+      a
+      a C H7
+    shift: false
+  - text: |-
+      Słyszę wciąż i uszom nie wierzę
+      Lecz potwierdza co krok wszystko mi
+      Zwierzem jesteś i żyjesz jak zwierzę
+      Lecz nie wilki, nie wilki już wy!
+    chords: |-
+      e a
+      Fis H7
+      e a
+      C H7 e
+    shift: true
+  - text: |-
+      Myśli brat, że bezpieczny, skoro schronił się w las
+      Lecz go ściga nie Bóg - ściga człowieke
+      Śmigieł świst nad głowami, grad pocisków i wrzaska
+      Co wyrywa źrenice spod powieka
+      Strzelców twarze pijane w drzew koronach znad luf
+      Wrzący deszcz wystrzelonych ładunków
+      To już nie polowanie, nie obława, nie łówa
+      To planowe niszczenie gatunku!
+    chords: |-
+      e C H7 e
+      e C H7 e
+      a C E7 a
+      a C E7 a
+      H7 C
+      H7 C H7
+      a
+      a C H7
+    shift: false
+  - text: |-
+      Z rąk w mundurach, z helikopterówe
+      Maszynowa broń wbija we łby
+      Czarne kule i wrzask oficerówe
+      Wy nie wilki, nie wilki już wy!
+    chords: |-
+      e a
+      Fis H7
+      e a
+      C H7 e
+    shift: true
+  - text: |-
+      Kto nie popadł w szaleństwo, kto nie poszedł
+      Pod strzałe
+      Jeszcze biegnie klucząc po norache
+      Lecz już nie ma kryjówek, które miał, które znała
+      Wszędzie wściekła wywęszy go sforaa
+      I pomyśleć, że kiedyś ją traktował jak łup
+      Który niewart wilczych był kłów
+      Dziś krewniaka swym panom zawloką do stópa
+      Lub rozszarpią na rozkaz bez słów
+    chords: |-
+      e C H7
+      e
+      e C H7 e
+      a C E7 a
+      a C E7 a
+      H7 C
+      H7 C H7
+      a
+      a C H7
+    shift: false
+  - text: |-
+      Bo kto biegnie - zginie dziś w biegu
+      A kto stanął - padnie gdzie stał
+      Krwią w panice piszemy na śniegu
+      My nie wilki, my mięso na strzał!
+    chords: |-
+      e a
+      Fis H7
+      e a
+      C H7 e
+    shift: true
+  - text: |-
+      Ten skowycze trafiony, tamten skomli na wznake
+      Cóż ja sam nic tu zrobić nie mogę
+      Niech się zdarzy co musi się zdarzyć i tak
+      Kiedy pocisk zabiegnie mi drogę
+      Starą ranę na karku rozszarpuje do krwi
+      Ale póki wilk krwawi - wilk żyw
+      Więc to jeszcze nie śmierć śmierć ostrzejsze ma kły
+      Nie mój tryumf, lecz zwycięstwo - nie ich!
+    chords: |-
+      e C H7 e
+      e C H7 e
+      a C E7 a
+      a C E7 a
+      H7 c
+      H7 c H7
+      a
+      a C H7
+    shift: false
+  - text: |-
+      Na nic skowyt we wrzawie i skarga
+      Póki w żyłach starczy mi krwi
+      Pierwszy bratu skoczę do gardła
+      Gdy zawyje - Nie wilki już my!
+    chords: |-
+      e a
+      Fis H7
+      e a
+      C H7 e
+    shift: true

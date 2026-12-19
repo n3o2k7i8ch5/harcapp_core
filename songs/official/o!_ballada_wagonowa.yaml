@@ -1,0 +1,176 @@
+id: o!_ballada_wagonowa
+title: Ballada wagonowa
+hid_titles: []
+text_authors:
+  - Agnieszka Osiecka
+composers:
+  - Andrzej Zieliński
+performers:
+  - Maryla Rodowicz i Jej Gitarzyści
+release_date: "1970-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: CUt59PK6ofs
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pamiętam, był ogromny mróz
+
+      Od Cheetaway do Syracuse
+
+      Pamiętam, był ogromny mróz
+
+      Od Cheetaway do Syracuse
+    chords: |-
+      A D E A
+      D A D A
+      E H E
+      A E A D
+      E fis
+      fis D
+      A E A
+      D A D A
+    shift: false
+  - text: |-
+      Sam diabeł szepnął Wietrze, wiej
+
+      Od Syracuse do Cheetaway!
+
+      Sam diabeł szepnął Wietrze, wiej!
+
+      Od Syracuse do Cheetaway
+    chords: |-
+      A D E A
+      D A D A
+      E H E
+      A E A D
+      E fis
+      fis D
+      A E A
+      D A D A
+    shift: false
+  - text: |-
+      Trzech pasażerów pociąg wiózł
+
+      Od Cheetaway do Syracuse
+
+      Trzech pasażerów pociąg wiózł
+
+      Od Cheetaway do Syracuse
+    chords: |-
+      A D E A
+      D A D A
+      E H E
+      A E A D
+      E fis
+      fis D
+      A E A
+      D A D A
+    shift: false
+  - text: |-
+      W moim przedziale wszyscy trzej
+
+      Ten z Syracuse, ten z Cheetaway
+
+      W moim przedziale wszyscy trzej
+
+      Ten z Syracuse, ten z Cheetaway
+    chords: |-
+      A D E A
+      D A D A
+      E H E
+      A E A D
+      E fis
+      fis D
+      A E A
+      D A D A
+    shift: false
+  - text: |-
+      Ten trzeci to był, na mój gust
+
+      Nie z Cheetaway, nie z Syracus
+
+      Ten trzeci to był, na mój gust
+
+      Nie z Cheetaway, nie z Syracuse
+    chords: |-
+      A D E A
+      D A D A
+      E H E
+      A E A D
+      E fis
+      fis D
+      A E A
+      D A D A
+    shift: false
+  - text: |-
+      Mój cudzoziemcze, zostać chciej
+
+      Gdzieś w Syracuse lub Cheetaway
+
+      Mój cudzoziemcze, zostać chciej
+
+      Gdzieś w Syracuse lub Cheetaway
+    chords: |-
+      A D E A
+      D A D A
+      E H E
+      A E A D
+      E fis
+      fis D
+      A E A
+      D A D A
+    shift: false
+  - text: |-
+      Zatęsknisz jeszcze do mych ust
+
+      Do Cheetaway, do Syracuse
+
+      Zatęsknisz jeszcze do mych ust
+
+      Do Cheetaway, do Syracuse
+    chords: |-
+      A D E A
+      D A D A
+      E H E
+      A E A D
+      E fis
+      fis D
+      A E A
+      D A D A
+    shift: false
+  - text: |-
+      Wesele będzie, hejże hej
+
+      Od Syracuse do Cheetaway
+
+      Wesele będzie hejże hej
+
+      Od Syracuse do Cheetaway
+    chords: |-
+      E Fis H
+      E H E H
+      Fis Cis Fis
+      H Fis H E
+      Fis gis
+      gis E
+      H Fis H
+      H E H E H E
+    shift: false

@@ -1,0 +1,109 @@
+id: o!_obietnica
+title: Obietnica
+hid_titles: []
+text_authors:
+  - Anna Jakubowska, Piotr Wojewódzki
+composers:
+  - "-"
+performers:
+  - "-"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: D1jtrATc9Uk
+add_pers:
+  - person:
+      name: Zofia Fabrowska HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zofia.fabrowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Póki jeszcze nas na to stać
+    Nie przestańmy się kochać i śmiać
+    Póki można inaczej, to nie dajmy się rozpaczy
+    Bo ta rozpacz wniknie w nas
+    Może nam w ramiona wpaść
+    A jej uścisk jest jak
+    Pętla szubienicy
+  chords: |-
+    C D G
+    e C
+    D G e
+    C D
+    G e
+    C D
+    e
+  shift: true
+parts:
+  - text: |-
+      Kiedy serce zamarznie jak nos
+      Gdy nie chroni przed mrozem nasz dom
+      Nie zapomnij o strunach
+      To na pewno się uda, to na pewno się uda!
+      Ja zatańczę a ty śpiewaj
+      Śpiewaj, niech zaszumią w koło drzewa
+      Niech nasz dom przypomni sobie
+      Kiedy życiem tchnął, kiedy życiem tchnął
+    chords: |-
+      e
+      C
+      D
+      C D e C D e
+      e
+      C
+      D
+      C D e C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Śmiej się ze mną i tańcz
+      Póki zima za oknem i wiatr
+      Póki wiatr lodów nie przemiecie
+      Myśl ze mną o lecie, myśl ze mną o lecie
+      Ja zaśpiewam a ty tańcz
+      Niechaj zima trwa
+      Niech iskierka w ogniu gra
+      A my szukajmy dnia, my szukajmy dnia
+    chords: |-
+      e
+      C
+      D
+      C D e C D e
+      e
+      C
+      D
+      C D e C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Bawię się z tobą w chowanego
+      Twarz masz jedną, wciąż zmęczoną
+      Chowam ci się znów za kwiatek
+      Będziesz moją żoną (będę twoją żoną)
+      Przeczekamy srogie zimy
+      Zimy, wiosny i jesienie
+      Latem wracać będę wciąż
+      Ja, twój mąż Ty, mój mąż
+    chords: |-
+      e
+      C
+      D
+      C D e C D e
+      e
+      C
+      D
+      C D e C D e
+    shift: false
+  - refren: 1

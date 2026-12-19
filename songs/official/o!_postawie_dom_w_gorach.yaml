@@ -1,0 +1,102 @@
+id: o!_postawie_dom_w_gorach
+title: Postawię dom w górach
+hid_titles: []
+text_authors:
+  - Arkadiusz Piechowski
+composers:
+  - Arkadiusz Piechowski
+performers:
+  - Grupa na Swoim
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: F0xpfpk5vc0
+add_pers:
+  - person:
+      name: Małgorzata Kloc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: malgorzata.kloc@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wezmę siekierkę postawię dom w górach
+    A potem siądę na ławkę
+    Jutrzejszą pogodę wyczytam w chmurach
+    Spokojnie pytając fajkę
+  chords: |-
+    D A
+    h fis
+    G D
+    G A
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Papier do xero nagle się skończył
+      I światło muszę wyłączyć
+      W drukarce nie ma czarnego tuszu
+      Szkodzę akcjonariuszkom !
+      Spóźnienie minut 5 z odsetkami
+      Odrobię noc ze świętami
+      On ciągle dzwoni ja nie odbieram
+      Wolnego mi się zachciewa
+    chords: |-
+      D A
+      h fis
+      G D
+      G A
+      D A
+      h fis
+      G D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      On nie ten kolor tutaj zamawiał
+      Lecz kolor morza po burzy!
+      Tak, proszę panie ta kurtka oddycha
+      I pani długo posłuży
+      Człowiek w krawacie ludzi szanuje
+      Bez krawata nie pasuje!
+      Mało się stojąc w progu uśmiecha
+      Klienci będą uciekać
+    chords: |-
+      D A
+      h fis
+      G D
+      G A
+      D A
+      h fis
+      G D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze się muszę trochę pomęczyć
+      Jeśli marzenia chcę spełnić
+      Słoik na półce zupełnię groszem
+      A potem się stąd wyniosę
+      Zacisnę jeszcze po cichu zęby
+      Jeszcze się muszę przemęczyć
+      Za kilka lat na plecy tobołek
+      I na południe pojadę
+    chords: |-
+      D A
+      h fis
+      G D
+      G A
+      D A
+      h fis
+      G D
+      G A
+    shift: false
+  - refren: 1

@@ -1,0 +1,80 @@
+id: o!_chlebie_najcichszy
+title: Chlebie najcichszy
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YCZ2JWsnvww
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Chlebie najcichszy
+    Otul mnie swym milczeniem
+    Ukryj mnie w Twojej bieli
+    Wchłoń moją ciemność
+  chords: |-
+    G D
+    C D
+    G D
+    a e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Przemień mnie w siebie
+      Bym jak Ty stał się chlebem
+      Przemień mnie w siebie
+      Bym jak Ty stał się chlebem
+      Pobłogosław mnie, połam
+      Rozdaj łaknącym braciom
+      Pobłogosław mnie, połam
+      Rozdaj łaknącym braciom
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      A ułomki chleba
+      Które zostaną
+      A ułomki chleba
+      Które zostaną
+      Rozdaj tym
+      Którzy nie wierzą w swój głód
+      Rozdaj tym
+      Którzy nie wierzą w swój głód
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false

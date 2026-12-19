@@ -1,0 +1,84 @@
+id: o!_corka_grabarza@grupa_pana_antka&big_dance
+title: Córka Grabarza
+hid_titles: []
+text_authors:
+  - Mariusz Gabrych
+composers:
+  - Mariusz Gabrych
+performers:
+  - Grupa pana Antka
+  - Big Dance
+release_date: "1973-07-22T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WaEXFYW0n9Q
+add_pers:
+  - person:
+      name: Wojciech Poniewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: "5 Wodna Drużyna Harcerska"
+      srodowisko:
+        custom: Hufiec ZHP Szamotuły
+      comment: null
+    email_ref: wojtek.poniewski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czemu ty dręczysz mnie, córko grabarza?
+    Świeże kwiaty wciąż przynosisz do mnie tu
+    Przestań już dręczyć mnie i nie powtarzaj
+    Jak twój ojciec sypał ziemię na mój grób
+  chords: |-
+    a d
+    G a E
+    a d
+    G a E
+  shift: true
+parts:
+  - text: |-
+      Jak tu ciemno, jak tu głucho, jak ponuro
+      Z każdej strony zwały ziemi gniotą mnie
+      Czemu ty stoisz tu, stoisz nade mną
+      I dlaczego tak okrutnie śmiejesz się?
+    chords: |-
+      a d
+      G a E
+      a d
+      G a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Biała suknia, czarny włos, nie uwierzę
+      Że przychodzisz tu co ranek, budzisz mnie
+      Przestań już dręczyć mnie i nie powtarzaj
+      Lepiej odejdź stąd i spokój mi daj
+    chords: |-
+      a d
+      G a E
+      a d
+      G a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Bystrym okiem pragniesz przebić twardą ziemię
+      Chcesz zobaczyć, czy wygodnie w trumnie mi
+      Błagam cię, odejdź stąd, odejdź ode mnie
+      Nie zakłócaj mi spokoju chociaż ty
+    chords: |-
+      a d
+      G a E
+      a d
+      G a E
+    shift: false
+  - refren: 2

@@ -1,0 +1,137 @@
+id: o!_mleczna_droga@sanah
+title: Mleczna droga
+hid_titles: []
+text_authors:
+  - Zuzanna Grabowska
+composers:
+  - Zuzanna Grabowska
+  - Thomas Martin Leithead-Docherty
+  - Edward Leithead-Docherty
+performers:
+  - Sanah
+release_date: "2024-06-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NP5B2SLfeKg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mój statek spotkał brzeg
+    Krawędzie świata witają mnie
+    Tych tysiące gwiazd
+    To dla mnie za mało
+    Nadniebny kończę rejs
+    Planety nucą pożegnalną pieśń
+    Mogą komety spaść
+    Wciąż będzie za mało
+    Chcę jak rakieta znów się wzbić
+    Dodaję enty bis
+    A może właśnie dziś
+    Powiem sobie dość
+  chords: |-
+    A
+    D E fis
+    D A
+    E
+    D A
+    D E fis
+    D A
+    E
+    D fis
+    D fis
+    D fis
+    E A
+  shift: true
+parts:
+  - text: |-
+      Stój, znów się zdarzył cud
+      Myślę, to wystarczy mi
+      Spójrz, świetliste zorze
+      W drodze do domu będą lśnić
+    chords: |-
+      A
+      fis E D
+      A
+      fis E D
+    shift: false
+  - refren: 1
+  - text: |-
+      Łoł, cóż za piękny lot
+      A w tej galaktyce miał swój koszt
+      Ojoj, czy to moje życie?
+      Dziś w mej muzyce bije dzwon
+    chords: |-
+      A
+      fis E D
+      A
+      fis E D
+    shift: false
+  - text: |-
+      Mój statek spotkał brzeg
+      Krawędzie świata witają mnie
+      Tych tysiące gwiazd
+      To dla mnie za mało
+      Nadniebny kończę rejs
+      Planety nucą pożegnalną pieśń
+      Mogą komety spaść
+      Wciąż będzie za mało
+      Chcę jak rakieta znów się wzbić
+      Dodaję enty bis
+      A może właśnie dziś
+      Powiem sobie
+    chords: |-
+      A
+      D E fis
+      D A
+      E
+      D A
+      D E fis
+      D A
+      E
+      D fis
+      D fis
+      D fis
+      E
+    shift: false
+  - text: |-
+      Choć mnie mdli, w oczach szkli
+      I leżę na
+      Kuchennej podłodze
+      Chodź na deal, proszę daj mi
+      Jeszcze parę chwil
+      Na mlecznej drodze
+      Choć mnie mdli, w oczach szkli
+      I leżę na
+      Kuchennej podłodze
+      Chodź na deal, proszę daj mi
+      Jeszcze parę chwil
+      Na mlecznej drodze
+    chords: |-
+      D h
+      fis
+      E
+      D h
+      fis
+      E
+      D h
+      fis
+      E
+      D h
+      fis
+      E
+    shift: false
+  - refren: 1

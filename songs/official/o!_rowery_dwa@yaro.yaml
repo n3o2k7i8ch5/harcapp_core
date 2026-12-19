@@ -1,0 +1,110 @@
+id: o!_rowery_dwa@yaro
+title: Rowery Dwa
+hid_titles: []
+text_authors:
+  - Yaro
+composers:
+  - Yaro
+performers:
+  - Yaro
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WJ5JYqRtQFQ
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Uaha rowery dwa
+    Uaha górale (rozjechane)
+    Uaha rowery dwa
+    Uaha na polu stały
+    Uaha rowery dwa
+    Uaha górale (rozjechane)
+    Uaha rowery dwa
+    Uaha na polu chwały
+  chords: |-
+    e a
+    Fis7 H7
+    e a
+    Fis7 H7
+    e a
+    Fis7 H7
+    e a
+    Fis7 H7
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jadę swawolnie z góry na rowerze
+      Jestem podniecony, czuję się jak zwierzę
+      Z boku towarzysz - raźno pedałuje
+      Bieg zredukował, siły nie żałuje
+      Patrzę - na łące pasą się jałówki
+      Jędrne jałówki na zboczu Gubałówki
+      Koleś zahamował, zajechał mi drogę
+      Znowu przez kobiety z gleby wstać nie mogę
+    chords: |-
+      e a
+      Fis7 H7
+      e a
+      Fis7 H7
+      e a
+      Fis7 H7
+      e a
+      Fis7 H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Dalej, na bike'u - tym razem pod górę
+      O - o! Wjechaliśmy przednim kołem w dziurę
+      Koleś utlenioną wyjął z apteczki
+      Krótka dezynfekcja zranionej kosteczki
+      Nasze pojazdy nieźle uszkodzone
+      Kto da nam speed'a większego niż one
+      Sprawa wymaga wypicia dwóch browców
+      Nie ma? Nie! Co to dla fachowców
+    chords: |-
+      e a
+      Fis7 H7
+      e a
+      Fis7 H7
+      e a
+      Fis7 H7
+      e a
+      Fis7 H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Witam ponownie - jest niewymownie
+      W górze ptaszki kwilą cudownie
+      Rower zrobiony, wszystko na cacy
+      Znowu jedziemy - jesteśmy kozacy
+      Nowe rogi w naszych kierowniczkach
+      Spięły się niestety z rogami byczka
+      Bracia do broni, bracia do broni
+      Szybko uciekać, bo bydło nas goni!
+    chords: |-
+      e a
+      Fis7 H7
+      e a
+      Fis7 H7
+      e a
+      Fis7 H7
+      e a
+      Fis7 H7
+    shift: false
+  - refren: 2

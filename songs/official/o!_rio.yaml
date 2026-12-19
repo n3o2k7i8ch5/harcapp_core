@@ -1,0 +1,105 @@
+id: o!_rio
+title: Rio
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: F_U6M8EEGBQ
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W Rio de Janeiro zimno
+      Ze stu owiec w kocu zimno mi no
+      Gdy wychylę nogę z wrzątku - zimno
+      Gdy się w nocy pocę potem zimno
+      Gdy cię nikt nie lubi - przykro
+      Albo jak Ty kogoś też Ci zimno
+      Kto w piwnicy liczy monet milion
+      To mu w tym milionie będzie zimno
+    chords: |-
+      A
+      A
+      A
+      A E A
+      A
+      A
+      A
+      A E A
+    shift: false
+  - text: |-
+      I gdyby tak w podwójnych porcjach
+      Nas pakowali od początku do końca
+      I nie musielibyśmy szukać siebie
+      I zamarzać psia kość w lecie
+    chords: |-
+      D E A
+      D E A
+      D E cis
+      D E A
+    shift: false
+  - text: |-
+      Na parkiecie w parze ciepło
+      Pośród grillowanych warzyw też to
+      Gdy się ciała dwa ze sobą zczepią
+      To w tej sumie sumarum na pewno
+      Gdy mi mówisz miło ciepło
+      Albo jak odwrotnie tobie wiem to
+      Gdy mi rękę zlepisz swoją ręką
+      Oprócz lepko to nam będzie ciepło
+    chords: |-
+      A
+      A
+      A
+      A E A
+      A
+      A
+      A
+      A E A
+    shift: false
+  - text: |-
+      I gdyby tak w podwójnych porcjach
+      Nas pakowali od początku do końca
+      I nie musielibyśmy szukać siebie
+      I zamarzać
+
+      I gdyby tak w podwójnych porcjach
+      Nas pakowali od początku do końca
+      I nie musielibyśmy szukać siebie
+      I zamarzać
+      I zamarzać
+      I zamarzać
+      I zamarzać psia kość w lecie
+    chords: |-
+      D E A
+      D E A
+      D E cis
+      D E
+
+      D E A
+      D E A
+      D E cis
+      D E
+      D E
+      D E
+      D E A
+    shift: false

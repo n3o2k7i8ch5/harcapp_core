@@ -1,0 +1,95 @@
+id: o!_hej_w_dzien_narodzenia
+title: Hej, w dzień narodzenia
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: z6ylIxZU3GQ
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Hej w dzień narodzenia Syna Jedynego
+      Ojca Przedwiecznego, Boga prawdziwego
+      Wesoło śpiewajmy, chwałę Bogu dajmy
+      Hej kolęda, kolęda
+    chords: |-
+      D A7 D
+      D A7 D
+      G D A7
+      D G D
+    shift: false
+  - text: |-
+      Panna porodziła niebieskie Dzieciątko
+      W żłobie położyła małe Pacholątko
+      Pasterze śpiewają, na multankach grają
+      Hej, kolęda, kolęda
+    chords: |-
+      D A7 D
+      D A7 D
+      G D A7
+      D G D
+    shift: false
+  - text: |-
+      Skoro pastuszkowie o tym usłyszeli
+      Zaraz do Betlejem czym prędzej bieżeli
+      Witając Dzieciątko, małe Pacholątko
+      Hej, kolęda, kolęda
+    chords: |-
+      D A7 D
+      D A7 D
+      G D A7
+      D G D
+    shift: false
+  - text: |-
+      Jeden z gardła krzyczy, że oglądał Pana
+      Drugi wyskakuje, wziąwszy wiązkę siana
+      Do szopy przychodzą, ku Dzieciątku godzą
+      Hej, kolęda, kolęda
+    chords: |-
+      D A7 D
+      D A7 D
+      G D A7
+      D G D
+    shift: false
+  - text: |-
+      Kuba nieboraczek nierychło przybieżał
+      Śpieszno ni tak ni siak, wszystkiego odbieżał
+      Panu nie miał co dać, kazali mu śpiewać
+      Hej kolęda! Kolęda
+    chords: |-
+      D A7 D
+      D A7 D
+      G D A7
+      D G D
+    shift: false
+  - text: |-
+      I tak wszyscy społem wokoło stanęli
+      Panu maleńkiemu wesoło krzyknęli
+      Funda, funda, funda, tota ritibunda
+      Hej, kolęda, kolęda
+    chords: |-
+      D A7 D
+      D A7 D
+      G D A7
+      D G D
+    shift: false

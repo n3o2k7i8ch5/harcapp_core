@@ -1,0 +1,77 @@
+id: o!_i_am_just_a_fish@kenjis_weird_stories
+title: I am just a fish
+hid_titles: []
+text_authors:
+  - Kenji’s wierd stories
+composers:
+  - Surf Course
+performers:
+  - Kenji's Weird Stories
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1goAp0XmhZQ"
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Don't kill me
+      Just help me swim away
+      From everyone, I need a place to stay
+      Where I can cover up my face
+    chords: |-
+      A
+      Fis
+      A
+      Fis
+    shift: false
+  - text: |-
+      Don't cry, I am just a fish!
+      I am just a fish!
+      I am just a fish!
+      I am just a fish!
+    chords: |-
+      D
+      A
+      D
+      A
+    shift: false
+  - text: |-
+      My mouth is filled with hooks I bite
+      Black holes, cover up my eyes
+      I dream of you, almost every night
+      Hopefully, I'll swim away this time!
+    chords: |-
+      A Fis
+      A
+      Fis
+      D
+    shift: false
+  - text: |-
+      I'll swim away this time!
+      I'll swim away this time!
+      I'll swim away this time!
+    chords: |-
+      A
+      D
+      A
+    shift: false

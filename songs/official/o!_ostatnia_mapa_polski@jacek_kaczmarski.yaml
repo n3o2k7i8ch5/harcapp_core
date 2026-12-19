@@ -1,0 +1,101 @@
+id: o!_ostatnia_mapa_polski@jacek_kaczmarski
+title: Ostatnia mapa Polski
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1983-04-27T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DRicixy6JzM
+add_pers:
+  - person:
+      name: Szymon Opłocki-Niemiec (ZHP)                            Hufiec Warszawa Mokotów im. Szarych Szeregów                            Szczep 156 i 414 WDHiZ
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.oplocki.niemiec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zbłąkany pocisk w namiot sztabu trafił rano
+      I spadł na stół zasłany obrusami map
+      Pergaminowy popiół czyjąś krwią schlapany
+      Zamiast jedynej mapy kraju ujrzał sztab
+    chords: |-
+      e D e
+      e D G
+      D
+      C D e
+    shift: false
+  - text: |-
+      Pędzi Naczelnik wśród wiwatujących czapek
+      Stolica dobrych parę staj, a wróg tuż, tuż
+      Kraj zalał Moskal, teraz diabli wzięli mapę!
+      Może naprawdę Bóg zapomniał o nas już?!
+    chords: |-
+      e D e
+      e D G
+      Fis H
+      C a H
+    shift: false
+  - text: |-
+      Wpada na Zamek, w rozbiegane korytarze
+      Pakuje kufry ktoś, papiery pali ktoś
+      Wiernopoddańcze listy piszą dygnitarze
+      O łaskę prosząc w skrusze Jej Cesarską Mość
+    chords: |-
+      C
+      a
+      F
+      H
+    shift: true
+  - text: |-
+      -Wasza Wysokość ma ostatnią mapę kraju!-
+      Woła Naczelnik i królowi bęc do stóp!
+      Napiera wróg, a na nią w sztabie tam czekają!
+      Bez niej masakra i dla wszystkich wspólny grób!
+    chords: |-
+      e D e
+      e D G
+      D
+      C h e
+    shift: false
+  - text: |-
+      -Ostatniej mapy nie dam kłuć chorągiewkami-
+      Co oznaczają wojska, których nie mam już!
+      Rzekł król i Polskę zwinął w rulon, a pergamin
+      Jak muszla schował w sobie szum Jej obu mórz
+    chords: |-
+      e D e
+      e D G
+      D
+      C h e
+    shift: false
+  - text: |-
+      Więc z niczym wybiegł wódz, o gniew wołając boży
+      A król, wsłuchany w znikający tupot nóg
+      Pomiędzy osobiste rzeczy mapę włożył
+      Do sakwojaża na ostatnią ze swych dróg
+    chords: |-
+      e D e
+      e D G
+      Fis H
+      C D e
+    shift: true

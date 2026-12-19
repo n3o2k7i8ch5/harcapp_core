@@ -1,0 +1,112 @@
+id: o!_wszystko_mi_mowi_ze_mnie_ktos_pokochal@skaldowie
+title: Wszystko mi mówi że mnie ktoś pokochał
+hid_titles:
+  - Ktoś mnie pokochał
+text_authors:
+  - Wojciech Młynarski
+composers:
+  - Andrzej Zieliński
+performers:
+  - Skaldowie
+release_date: "1968-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "_21HqYAL_Ns"
+add_pers:
+  - person:
+      name: Mikołaj Łukasik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mikiriki2017@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ktoś mnie pokochał świat nagle zawirował bo
+      Ktoś mnie pokochał na dobre i na złe
+      Bezchmurne niebo znów mam nad głowa
+      Bo ktoś pokochał mnie
+    chords: |-
+      D G A
+      D G A
+      D G
+      A h
+      A G A
+    shift: false
+  - text: |-
+      Ktoś mnie pokochał niech wszyscy ludzie wiedzą to
+      Ktoś mnie pokochał na dobre i na złe
+      Ktoś mnie pokochał ze snu mnie zbudził
+      Ktoś kto pokochał mnie
+    chords: |-
+      D G A
+      D G A
+      D G
+      A h
+      A G A
+    shift: false
+  - text: |-
+      Lampa nad progiem i krzesło i drzwi
+      Wszystko mi mówi że mnie ktoś pokochał
+      Woda i ogień powtarza wciąż mi
+      Że mnie ktoś pokochał dziś
+    chords: |-
+      e A e A
+      D G A D
+      G A fis h
+      G A
+    shift: false
+  - text: |-
+      Pukajcie ze mną w niemalowane drewno bo
+      Czasami szczęście trwa tylko chwilę dwie
+      Pukajcie ze mną bo wiem na pewno
+      Że ktoś pokochał mnie
+    chords: |-
+      D G A
+      D G A
+      D G
+      A h
+      A G A
+    shift: false
+  - text: |-
+      Lampa nad progiem i krzesło i drzwi
+      Wszystko mi mówi że mnie ktoś pokochał
+      Woda i ogień powtarza wciąż mi
+      Że mnie ktoś pokochał dziś
+    chords: |-
+      e A e A
+      D G A D
+      G A fis h
+      G A
+    shift: false
+  - text: |-
+      Pukajcie ze mną w niemalowane drewno bo
+      Czasami szczęście trwa tylko chwilę dwie
+      Pukajcie ze mną bo wiem na pewno
+      Że ktoś pokochał mnie
+    chords: |-
+      D G A
+      D G A
+      D G
+      A h
+      A G A
+    shift: false
+  - text: |-
+      Pokochał mnie
+      Pokochał mnie
+      Pokochał mnie
+    chords: |-
+      h A G A
+      h A G A
+      h A G A
+    shift: false

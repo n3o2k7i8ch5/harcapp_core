@@ -1,0 +1,114 @@
+id: o!_milosc_rosnie_wokol_nas
+title: Miłość rośnie wokół nas
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DrXSXYfYV0o
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Czuję, co się święci
+      Opętał ich zły duch
+      Dam głowę, że w tym naszym trio
+      Zostanie tylko dwóch
+
+      Ta noc karesom sprzyja
+      Miłosny tchnęła czar
+      W tej sytuacji romantycznej
+      Co będzie strach się bać
+    chords: |-
+      F C
+      F C
+      F a
+      F G
+
+      F C
+      F C
+      F a
+      F G
+    shift: false
+  - text: |-
+      Miłość rośnie wokół nas
+      W spokojną jasną noc
+      Nareszcie świat zaczyna w zgodzie żyć
+      Magiczną czując moc
+    chords: |-
+      C G a F
+      C F G
+      F C a G F
+      F d G
+    shift: true
+  - text: |-
+      Jak mam jej wyznać miłość
+      Jak wytłumaczyć mam
+      Kim jestem, co się stało? Nie wiem
+      Co robić nie wiem sam
+
+      Jest tak zamknięty w sobie
+      Lecz nie uwierzę, że
+      Nie będzie królem skoro ma
+      Królewski ton i gest
+    chords: |-
+      F C
+      F C
+      F a
+      F G
+
+      F C
+      F C
+      F a
+      F G
+    shift: false
+  - text: |-
+      Miłość rośnie wokół nas
+      W spokojną jasną noc
+      Nareszcie świat zaczyna w zgodzie żyć
+      Magiczną czując moc
+    chords: |-
+      C G a F
+      C F G
+      F C a G F
+      F d G
+    shift: true
+  - text: |-
+      Miłość rośnie wokół nas
+      Jej zapach jest tuż tuż
+      Kochać to pokonać troski swe
+      Przetrwać posród burz
+    chords: |-
+      D A h G
+      D G A
+      G D h A G
+      G A D
+    shift: true
+  - text: |-
+      Jeżeli on zakocha się
+      Nasze sielskie dni
+      Odchodzą w dal i nie ma rady
+      Już po nim, czas na łzy
+    chords: |-
+      D A h G
+      D G A
+      G D h A G
+      G A D
+    shift: false

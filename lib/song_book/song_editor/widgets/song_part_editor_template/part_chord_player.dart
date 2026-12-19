@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
-import 'package:harcapp_core/chords/model/chord_lookup.dart';
+import 'package:harcapp_core/chords/model/chords_text.dart';
 import 'package:harcapp_core/chords/model/instrument.dart';
 import 'package:harcapp_core/chords/widgets/chord_browser.dart';
 import 'package:harcapp_core/chords/widgets/chord_player/chord_player.dart';

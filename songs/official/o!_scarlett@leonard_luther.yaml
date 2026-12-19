@@ -1,0 +1,122 @@
+id: o!_scarlett@leonard_luther
+title: Scarlett
+hid_titles: []
+text_authors:
+  - Leonard Luther
+composers:
+  - Leonard Luther
+performers:
+  - Leonard Luther
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_5GuXqky0V4"
+add_pers:
+  - person:
+      name: Patryk Grabowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: patryk.grabowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Scarlett, czemu słowa takie zimne
+    Jakby w gardle okruch lodu stał?
+    Scarlett, wojna nie jest dla dziewczynek
+    Które nie potrafią grać va banque
+  chords: |-
+    G D
+    A C D D
+    G D
+    a C D D
+  shift: true
+parts:
+  - text: |-
+      Tysiąc osiemset sześćdziesiąty pierwszy
+      W Atlancie szał tysięcy młodych nóg
+      Generał Lee podniósł w górę rękę
+      Jankesom śmierć - tak nam dopomóż Bóg
+    chords: |-
+      G D G G
+      e C D
+      G D e C
+      G C D
+    shift: false
+  - text: |-
+      Na dworcu tłok, sztandary i kobiety
+      Pociągi pełne chłopców żądnych krwi
+      W kwietniowym słońcu błyszczą epolety
+      Wiwat południe! Wiwat stary Lee!
+    chords: |-
+      G D G G
+      e C D
+      G D e C
+      G C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tysiąc osiemset sześćdziesiąty drugi
+      Jesienne słońce w epoletach lśni
+      Generał Lee dochodzi do Missouri
+      Do Pensylwanii wkracza stary Lee
+    chords: |-
+      G D G G
+      e C D
+      G D e C
+      G C D
+    shift: false
+  - text: |-
+      Artyleryjski ogień wkrótce zdławi
+      Jankeskie szczury w górach Tenesse
+      Zwycięstwa Bóg Atlancie błogosławi
+      Wiwat południe! Wiwat stary Lee!
+    chords: |-
+      G D G G
+      e C D
+      G D e C
+      G C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tysiąc osiemset sześćdziesiąty czwarty
+      W krwi południowej tonie miasta bruk
+      Jankeskie psy nie wejdą do Atlanty
+      Jankesom śmierć- tak nim dopomóż Bóg
+    chords: |-
+      G D G G
+      e C D
+      G D e C
+      G C D
+    shift: false
+  - text: |-
+      Płonie Atlanta w ogniu oszalałym
+      Sztandar obłażą wygłodzone wszy
+      Armia opuszcza miasto osłupiałe
+      Znak krzyża szablą kreśli stary Lee
+    chords: |-
+      G D G G
+      e C D
+      G D e C
+      G C D
+    shift: false
+  - text: |-
+      Scarlett, czemu słowa takie zimne
+      Jakby w gardle okruch lodu stał?
+      Scarlett, wojna nie jest dla dziewczynek
+      Które nie potrafią grać va banque
+    chords: |-
+      G D
+      A C D D
+      G D
+      a C D D
+    shift: true

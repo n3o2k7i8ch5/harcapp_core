@@ -1,0 +1,80 @@
+id: o!_rzeka
+title: Rzeka
+hid_titles: []
+text_authors:
+  - W. Jarociński
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8-1q80-m-yo"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    O, dobra rzeko
+    O mądra wodo
+    Wiedziałaś gdzie stopy znużone prowadzić
+    Gdy sił już było brak
+    Brak
+  chords: |-
+    C F7 C F7
+    C F7 e a
+    F e a
+    F e d7 G
+    C F7 C F7
+  shift: true
+parts:
+  - text: |-
+      Wsłuchany w twą cichą piosenkę
+      Wyszedłem na brzeg pierwszy raz
+      Wiedziałem już rzeko, ze kocham cię rzeko
+      Że odtąd pójdę z tobą
+    chords: |-
+      C F7 C F7
+      C F7 e e7
+      F e7 a
+      F e d7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wieże miast, łuny świateł
+      Ich oczy zszarzałe nie raz
+      Witały mnie pustką, żegnały milczeniem
+      Gdym stał się twoim nurtem
+    chords: |-
+      C F7 C F7
+      C F7 e e7
+      F e7 a
+      F e d7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Po dziś dzień z tobą rzeko
+      Gdzież począł, gdzie kres dał ci Bóg
+      Ach życia mi braknie, by szlak twój przemierzyć
+      By poznać twą melodię
+    chords: |-
+      C F7 C F7
+      C F7 e e7
+      F e7 a
+      F e d7 G
+    shift: false
+  - refren: 1

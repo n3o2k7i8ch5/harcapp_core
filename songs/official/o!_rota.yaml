@@ -1,0 +1,71 @@
+id: o!_rota
+title: Rota
+hid_titles: []
+text_authors:
+  - Maria Konopnicka
+composers: []
+performers:
+  - Feliks Nowowiejski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8EcFSGfOD18"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak nam dopomóż Bóg
+    Tak nam dopomóż Bóg
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Nie rzucim ziemi skąd nasz ród
+      Nie damy pogrześć mowy
+      Polski my naród, polski lud
+      Królewski szczep Piastowy
+      Nie damy, by nas gnębił wróg
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Do krwi ostatniej kropli z żył
+      Bronić będziemy ducha
+      Aż się rozpadnie w proch i w pył
+      Krzyżacka zawierucha
+      Twierdzą nam będzie każdy próg
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie będzie Niemiec pluł nam w twarz
+      Ni dzieci nam germanił
+      Orężny wstanie hufiec nasz
+      Duch będzie nam hetmanił
+      Pójdziem, gdy zabrzmi złoty róg
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie damy miana Polski zgnieść
+      Nie pójdziem żywo w trumnę
+      W Ojczyzny imię, na jej cześć
+      Podnosi czoła dumne
+      Odzyska ziemi dziadów wnuk
+    chords: ""
+    shift: false
+  - refren: 1

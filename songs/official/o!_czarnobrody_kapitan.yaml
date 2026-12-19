@@ -1,0 +1,107 @@
+id: o!_czarnobrody_kapitan
+title: Czarnobrody kapitan
+hid_titles: []
+text_authors:
+  - Krzysztof Lebionko, Piotr Kowalewicz
+composers: []
+performers:
+  - Mietek Folk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mOWuh6XQ9NQ
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo Kapitan nasz szalony był
+    Mówiono, że z diabłem ma pakt
+    Gdy w warkocz zaplatał brodę swą
+    Drżał przed nim cały świat
+  chords: |-
+    d C d
+    B C d
+    d C d
+    B C d
+  shift: true
+parts:
+  - text: |-
+      Czarnobrody nasz Kapitan był
+      A zwał się Edward Teach
+      W 16-tym roku do nas przyszedł, by
+      Z diabłem i z nami pić
+
+      Potężna postać, dziki wzrok
+      Hiszpanom śmiał się w twarz
+      Rabował statki. Nim minął rok
+      Dziesiąty pryz był już nasz
+    chords: |-
+      d C d
+      B C d
+      d C d
+      B C d
+
+      d C d
+      B C d
+      d C d
+      B C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapragnął zrobić na statku piekło
+      Pod pokład spędził nas
+      W trującym dymie prochu i siarki
+      Wytrzymał najdłużej z nas
+
+      Na Karaibach z nami był
+      Marynarz - nie znał go nikt
+      Nie gadał z nami, ze Starym pił
+      Mówiono, że to sam Zły
+    chords: |-
+      d C d
+      B C d
+      d C d
+      B C d
+
+      d C d
+      B C d
+      d C d
+      B C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Spotswood ogłosił nagrodę za nasz bryg
+      Złoto za naszą śmierć
+      Więc żywy dziś nie wyjdzie nikt
+      Kto Teacha pragnł mieć
+
+      Zadano mu dwadzieścia ran
+      Na pokład ciężko padł
+      Dziś odwróconą losu kartę
+      W piekle z Czartami gra
+    chords: |-
+      d C d
+      B C d
+      d C d
+      B C d
+
+      d C d
+      B C d
+      d C d
+      B C d
+    shift: false
+  - refren: 1

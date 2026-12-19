@@ -1,0 +1,110 @@
+id: o!_juz
+title: Już
+hid_titles: []
+text_authors:
+  - Adam Nowak
+composers: []
+performers:
+  - Raz Dwa Trzy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeśli spotkasz tych których znałeś idź
+    Mieni się wśród gwiazd obietnicy blask
+  chords: |-
+    F E7
+    F E7
+  shift: true
+parts:
+  - text: |-
+      Już nie powiesz dobrych snów
+      Twych słów
+      W niebie nie potrzeba już
+    chords: |-
+      a F
+      d
+      G a
+    shift: false
+  - text: |-
+      Bądź dniem nocą przy mnie bądź
+      Jak duch
+      Jak czarodziej dobrych snów
+    chords: |-
+      a F
+      d
+      G a
+    shift: false
+  - text: |-
+      Czas niech płynie poprzez nas
+      Kto zgasł
+      Temu nie potrzebny czas
+    chords: |-
+      a F
+      d
+      G a
+    shift: false
+  - text: |-
+      Głos Twój ciepły ucichł głos
+      Już noc
+      Niebu nie potrzebna noc
+    chords: |-
+      a F
+      d
+      G a
+    shift: false
+  - text: |-
+      Łzy niech płyną wyschną łzy
+      Więc wiesz
+      W niebie nie potrzeba łez
+    chords: |-
+      a F
+      d
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Weź na drogę dobrych chwil
+      Kto wie
+      Co tam w niebie dadzą ci
+    chords: |-
+      a F
+      d
+      G a
+    shift: false
+  - text: |-
+      Próg przekroczyć nieba próg
+      Byś mógł
+      Pukaj aż uchylą wrót
+    chords: |-
+      a F
+      d
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Graj aniele ciszy graj
+      Twych strun
+      Niechaj dotknie smutek mój
+    chords: |-
+      a F
+      d
+      G a
+    shift: false
+  - text: |-
+      Śpij o wschodzie Słońce drży
+      To nic
+      Już nadchodzi chłodny świt
+    chords: |-
+      a F
+      d
+      G a
+    shift: false

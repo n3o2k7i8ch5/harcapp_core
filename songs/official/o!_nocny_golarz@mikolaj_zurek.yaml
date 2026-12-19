@@ -1,0 +1,119 @@
+id: o!_nocny_golarz@mikolaj_zurek
+title: Nocny Golarz
+hid_titles: []
+text_authors:
+  - Mikołaj Żurek
+  - Maciej Ruszkowski
+composers:
+  - Mikołaj Żurek
+  - Maciej Ruszkowski
+performers:
+  - Mikołaj Żurek
+  - Maciej Ruszkowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Julia Marciniak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: juliamarcinka08@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Uuuuu
+    Uuuuuuuuuu
+    Wahahaha whahaha
+    Whhahaha whahahha
+  chords: |-
+    a F E
+    a F E
+    a F
+    F E
+  shift: true
+parts:
+  - text: |-
+      Nocny Golarz wstaje z rana
+      Cały obóz na kolanach
+      Golarz zgolił w nocy Brumbę
+      Teraz tańczy mroczną rumbę
+    chords: |-
+      a F E
+      a F E
+      a F E
+      a F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Dla golarza już południe
+      Macza w błocie brzytwy brudne
+      Chce, by było zakażenie
+      To u niego jest dziś w cenie
+    chords: |-
+      a F E
+      a F E
+      a F E
+      a F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Cały obóz łka z wieczora
+      Bo na Tadzia przyszła pora
+      Golarz stoi już przy pryczy
+      Przerażony Tadzik krzyczy! (Aaaaa!)
+    chords: |-
+      a F E
+      a F E
+      a F E
+      a F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Myślisz, że ja mówię żartem
+      Obstaw dzisiaj w nocy wartę
+      Gdy się księżyc w chmurach schowa
+      Nocny Golarz już na łowach
+    chords: |-
+      a F E
+      a F E
+      a F E
+      a F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Uciekajcie, dzieci, szybko!
+      Nocny Golarz biegnie z brzytwą!
+      Zrobi swój piekielny trik
+      Słychać będzie tylko krzyk!
+      (Aaa!)
+    chords: |-
+      a F E
+      a F E
+      a F E
+      a F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Morał z tej historii taki
+      Lepiej gólcie się chłopaki
+      Jeśli brody swej nie zetniesz
+      Golarz zrobi to, lecz szpetnie
+    chords: |-
+      a F E
+      a F E
+      a F E
+      a F E
+    shift: false
+  - refren: 1

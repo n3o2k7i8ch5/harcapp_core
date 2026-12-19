@@ -1,0 +1,109 @@
+id: o!_brzydala
+title: Brzydala
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3vurIbJo3sY"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A ja wolę brzydala
+    Co brzydki jest jak noc
+    Byle mnie zadowalał
+    W tym sensie mhm... no
+    A ja wolę brzydala
+    Co krzywy ma nos
+    Bardzo ładna z nas para
+    Wystarczy fotoszop
+  chords: |-
+    D
+    A D
+    D
+    A D
+    G
+    D A D
+    G
+    D A D
+  shift: true
+parts:
+  - text: |-
+      Bo taki piękny chłopak
+      Co wszystko piękne ma
+      I wpada w żeńskie oka
+      Jest jak cieknący kran
+      A taki brzydki brzydal
+      Co nikt nie widzi go
+      To pod skorupką skrywa
+      Skarby dla swojej squaw
+    chords: |-
+      C
+      G
+      D
+      G
+      C
+      G
+      D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      A ciocia będzie się złościć
+      Że z takim byle czym
+      Że nie pasuje miłości
+      Że rudzi ludzie źli
+      A ja mam ciocie w dupie
+      Że tak wyrażę się
+      Ja tam brzydali lubię
+      A oni lubią mnie
+    chords: |-
+      C
+      G
+      D
+      G
+      C
+      G
+      D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze na koniec dodam
+      By o brzydali dbać
+      By dbać o tę urodę
+      Nie próbować zmieniać
+      Bo jak brzydala ciśniesz
+      Żeby był jak Brad Pitt
+      Czarowność jego pryśnie
+      A tak nie może być
+    chords: |-
+      C
+      G
+      D
+      G
+      C
+      G
+      D
+      G A
+    shift: false
+  - refren: 1

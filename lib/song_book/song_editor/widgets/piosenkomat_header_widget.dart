@@ -7,7 +7,7 @@ import 'package:harcapp_core/comm_widgets/app_card.dart';
 import 'package:harcapp_core/comm_widgets/dialog/alert_dialog.dart';
 import 'package:harcapp_core/comm_widgets/dialog/app_dialog.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/values/dimen.dart';
 import 'package:provider/provider.dart';
 
@@ -51,7 +51,7 @@ class _PiosenkomatHeaderWidgetState extends State<PiosenkomatHeaderWidget>{
   /// Do której piosenki należy kontroler. Po **obiekcie** piosenki, nie po id
   /// wątku: wątek bywa `null` (plik ręcznie edytowany, sprzed id), a dwie
   /// takie piosenki pod rząd dzieliłyby jedno pole i jeden tekst.
-  SongRaw? _boundSong;
+  SongDraft? _boundSong;
 
   @override
   void dispose(){
@@ -64,7 +64,7 @@ class _PiosenkomatHeaderWidgetState extends State<PiosenkomatHeaderWidget>{
   /// kontrolera, czyli „setState w trakcie budowania”, a pole z rdzenia liczy
   /// widoczność pływającej etykiety raz, w `initState` — ze starym kontrolerem
   /// etykieta zostałaby nad pustym polem. Klucz na piosence wymusza świeży stan.
-  void _rebind(SongRaw song, PiosenkomatData data){
+  void _rebind(SongDraft song, PiosenkomatData data){
     if(_controller != null && identical(song, _boundSong)) return;
     _boundSong = song;
     final previous = _controller;

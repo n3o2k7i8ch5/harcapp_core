@@ -1,0 +1,127 @@
+id: o!_self_aware@temper_city
+title: Self Aware
+hid_titles: []
+text_authors:
+  - Eytan Peled
+composers:
+  - Chen Kordova
+  - Aviv Barenholtz
+  - Eytan Peled
+performers:
+  - Temper City
+release_date: "2026-02-15T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EKH274Cz7Xs
+add_pers:
+  - person:
+      name: wojtek.poniewski@zhp.pl
+      rankHarc: ZhpWywiadowca
+      rankInstr: null
+      druzyna: "5 Wodna DH"
+      srodowisko:
+        hufiecSlug: szamotuly
+        custom: Wodniacy
+      comment: null
+    email_ref: wojtek.poniewski@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: wojtek.poniewski@gmail.com
+  contribution_date: "2026-06-28T15:27:32.293"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I wish that I could lie
+    But my mind gets in the way
+    I know you think that I'm
+    Always way too self aware
+    Oh we could never
+    Be together
+    But it's nice to play pretend
+    I wish that I could lie
+    But I'm way too self aware
+  chords: |-
+    C a e
+    D C
+    a e
+    D C
+    a
+    e
+    D C
+    a e
+    D
+  shift: true
+parts:
+  - text: |-
+      No smoke without fire
+      No silence if there's no sound
+      One way or another
+      You're going to put me out
+      Drinks flowing like water
+      Too drunk to turn off the light
+      Stay under the covers
+      Who knows how we'll end the night
+      Just don't hang your hopes on me
+      I want to feel something
+      God you look so pretty when you tell me
+      That you love me
+    chords: |-
+      e
+      G
+      C
+      a
+      e
+      G
+      C
+      a
+      e
+      G
+      C a
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Mood swings like the weather
+      Body's Under pressure
+      Oh I love the way you're using your
+      Imagination
+      Laws of attraction
+      Put em into practice
+      Just don't hang your hopes on me
+      I want to feel something
+      God you look so pretty when you tell me
+      That you love me
+    chords: |-
+      e
+      G
+      G
+      C
+      C
+      a
+      e
+      G
+      C a
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Just don't hang your hopes on me
+      I want to feel something
+      God you look so pretty when you tell me
+      That you love me
+    chords: |-
+      C a
+      e D
+      C a e
+      D a
+    shift: false
+  - refren: 1

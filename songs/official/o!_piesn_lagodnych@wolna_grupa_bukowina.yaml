@@ -1,0 +1,105 @@
+id: o!_piesn_lagodnych@wolna_grupa_bukowina
+title: Pieśń Łagodnych
+hid_titles: []
+text_authors:
+  - Wojciech Bellon
+composers:
+  - Wojciech Jarociński
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1_XnY4-qTP8"
+add_pers:
+  - person:
+      name: Franciszek Falenta
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.falenta@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+
+      Ile światłem prowadzeni
+      Dróg powietrza przejść zdołamy?
+      W ilu rzekach zanurzymy stopy?
+      Ile w nas zdumienia jeszcze?
+      Ile złudzeń niestraconych?
+      Światów ile nieodkrytych wokół?
+      Światów ile nieodkrytych wokół?
+    chords: |-
+      G6 G6 G6 G6
+      G G7+
+      C7+ Cis7
+      G d0 E7 E7
+      C7+ A9
+      G d0
+      a7 D4 D fis H7
+      a7 D4 D G
+    shift: false
+  - text: |-
+      Zadajemy te pytania
+      Głosem ptasim
+      Niech prowadzą nas
+      Bez odpowiedzi nawet
+      Niech się wznoszą, niech się wznoszą
+      Aż zabłysną tęczą
+      Do krainy łagodności bramą
+    chords: |-
+      a7 D4 D
+      G G7+
+      a7 D4 D
+      G G7+
+      C7+ cis7
+      G fis H7
+      C7+ G a7
+      h7 a7 h7 G
+    shift: false
+  - text: |-
+      Białych plam poszukiwacze
+      Wszędzie w sobie, poza sobą
+      Odkrywamy karty niezwyczajne
+      Oto morza falowanie
+      Statek ze szkarłatnym żaglem
+      Oto splot płomienia życiodajny
+      Oto splot płomienia życiodajny
+    chords: |-
+      G G7+
+      C7+ cis7
+      G d0 E7 E7
+      C7+ A9
+      G d0
+      a7 D4 D fis H7
+      a7 D4 D G
+    shift: false
+  - text: |-
+      Niech zakwita, niech oczyszcza
+      Niech kształt nada
+      Temu co w nas tkwi gdzieś
+      Na dnie samym
+      Niech się wznosi, niech się wznosi
+      Aż zabłyśnie tęczą
+      Do krainy łagodności bramą
+    chords: |-
+      a7 D4 D
+      G G7+
+      a7 D4 D
+      G G7+
+      C7+ cis7
+      G fis H7
+      C7+ G a7
+      h7 a7 h7 G
+    shift: false

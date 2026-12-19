@@ -1,0 +1,62 @@
+id: o!_kazdy_harcerz_64_hrs
+title: Każdy harcerz (64 HRŚ)
+hid_titles:
+  - Piosenka patrolu “Wilcza demencja” z 64 HRŚ
+text_authors:
+  - zastęp “The Bois” 1NDH “Impeesa”
+composers:
+  - Aqua
+performers: []
+release_date: "2022-06-03T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maksymilian Weran
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maksymilian.weran@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Każdy harcerz idzie z nami
+    My tu nie jesteśmy sami
+  chords: |-
+    G C a
+    G C a
+  shift: true
+parts:
+  - text: |-
+      Bawimy się tu fest
+      To druga trasa jest
+      Śpimy w namiotach
+      Na zielonych stokach
+    chords: |-
+      a F
+      G C
+      a F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Pogoda jest jak jest
+      My nie boimy się
+      Idziemy dalej
+      Przy ognisku szalej
+    chords: |-
+      a F
+      G C
+      a F
+      G
+    shift: false
+  - refren: 1

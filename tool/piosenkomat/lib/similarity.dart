@@ -4,23 +4,26 @@
 /// najbliższe zgłoszenie w paczce.
 library;
 
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
 export 'package:harcapp_core/song_book/similarity/similarity.dart';
 
 /// Trafienie **w apce**: piosenka ze śpiewnika i dowody.
-typedef AppMatch = SongMatch<SongRaw>;
+typedef AppMatch = SongMatch<Song>;
+
+/// Odcisk zgłoszenia — szkicu, który może się jeszcze zmienić (np. przejąć
+/// pochodzenie z poprawianej piosenki), więc liczony z jego bieżącego stanu.
+SongSimilarityProfile draftProfileOf(SongDraft song) => SongSimilarityProfile.of(song.asEntered());
 
 /// Najbliższe **inne zgłoszenie (inny wątek)** w tej paczce: trafienie jak
 /// z indeksu — [song] tamtego zgłoszenia, dowody, poziom — plus fakty
 /// o paczce.
-class BatchMatch extends SongMatch<SongRaw> {
+class BatchMatch extends SongMatch<SongDraft> {
   /// Wątek drugiego zgłoszenia — do [detail]. Zgłoszenie to wątek, więc
   /// i tu, jak w planie i podsumowaniu, stoi id wątku.
   final String threadId;
-  /// Tytuł tamtego zgłoszenia: piosenki albo, gdy pusty, tematu mejla.
-  final String title;
   /// `false`: TO zgłoszenie jest starszą kopią identycznego [threadId] —
   /// wyparte, odpada. Fakt o porównaniu, nie o zgłoszeniu.
   final bool isNewestInBatch;
@@ -33,15 +36,17 @@ class BatchMatch extends SongMatch<SongRaw> {
   /// liczy też ukryte, bo tak porównujemy z apką.
   final bool sameMainTitle;
 
+  /// [title] to tytuł tamtego zgłoszenia: piosenki albo, gdy pusty, tematu
+  /// mejla.
   BatchMatch({
     required super.song,
+    required super.title,
     required super.similarities,
     required this.threadId,
-    required this.title,
     this.isNewestInBatch = true,
     this.correctionTarget,
     this.sameMainTitle = false,
-  }) : super(source: MatchSource.batch);
+  }) : super(id: song.id, source: MatchSource.batch);
 
   /// Z id wątku zamiast „w paczce” — po nim znajdziesz tamto zgłoszenie
   /// w raporcie i w planie.
@@ -49,9 +54,10 @@ class BatchMatch extends SongMatch<SongRaw> {
   String get detail => '„$title” [$threadId]: ${similaritiesText(similarities)}';
 }
 
-/// Piosenki już w apce.
-class SongBook extends SongIndex<SongRaw> {
-  SongBook(super.songs);
+/// Piosenki już w apce — z parsera, nie szkice: klasyfikacja czyta
+/// z nich jeszcze pochodzenie ([SongContent.origins]).
+class SongbookIndex extends SimilarityIndex<Song> {
+  SongbookIndex(super.entries);
 
-  static final SongBook empty = SongBook(const []);
+  static final SongbookIndex empty = SongbookIndex(const []);
 }

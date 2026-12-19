@@ -1,0 +1,74 @@
+id: o!_piosenka_jezdzcow_smokow
+title: Piosenka Jeźdźców Smoków
+hid_titles: []
+text_authors:
+  - "6. Gromada Zuchowa \"Jeźdźcy Smoków\" Hufiec ZHP Chodzież"
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd Gabriel Poznański HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gabriel.poznanski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mój wesoły smok
+    Nie odstąpi mnie na krok
+    A moja gromada
+    Mi zawsze pomaga
+
+    Mój wesoły smok
+    Nie odstąpi mnie na krok
+    A moja gromada
+    Mi zawsze pomaga
+  chords: |-
+    C G
+    a D
+    C G
+    D
+
+    C G
+    a D
+    C G
+    D
+  shift: true
+parts:
+  - text: |-
+      Gdy słońce na niebie
+      I ktoś jest w potrzebie -
+      Przybędzie dobry zuch
+      I pomoże mu za dwóch
+    chords: |-
+      C G
+      a e
+      C G
+      a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy słońce świeci
+      I cieszy wszystkie dzieci
+      My, Jeźdźcy Smoków
+      Jesteśmy przy ich boku
+    chords: |-
+      C G
+      a e
+      C G
+      a D
+    shift: false
+  - refren: 1

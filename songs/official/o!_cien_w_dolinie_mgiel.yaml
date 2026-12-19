@@ -1,0 +1,72 @@
+id: o!_cien_w_dolinie_mgiel
+title: Cień w dolinie mgieł
+hid_titles: []
+text_authors:
+  - Wilki
+composers:
+  - Wilki
+performers:
+  - Wilki
+release_date: "1993-10-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7-GVnmHh470"
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data:
+  email: maciek.pawlica@outlook.com
+  contribution_date: "2025-12-22T13:46:04.896"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jak jeden cień w dolinie mgieł
+    Jak jeden cień w dolinie mgieł
+    Jak jeden cień w dolinie mgieł
+    Jeden cień w dolinie mgieł
+  chords: |-
+    fis E A
+    fis E A
+    fis E A
+    fis E A
+  shift: true
+parts:
+  - text: |-
+      Mamy armie dwie co strzegą naszych snów
+      Mamy siebie i budzi nas ciągle strach
+      Nie umiemy już budować swego domu
+      Nie czekamy już na nic
+    chords: |-
+      fis E A
+      fis E A
+      fis E A
+      fis E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy przyjdzie dzień i zbudzi nasze ręce
+      Kiedyś może wszystko zmieni się
+      Wędrujemy tak przez puste korytarze
+      Wędrujemy tak dzisiaj wszyscy
+    chords: |-
+      fis E A
+      fis E A
+      fis E A
+      fis E A
+    shift: false
+  - refren: 2

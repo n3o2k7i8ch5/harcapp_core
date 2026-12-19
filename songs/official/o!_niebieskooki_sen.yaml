@@ -1,0 +1,79 @@
+id: o!_niebieskooki_sen
+title: Niebieskooki sen
+hid_titles: []
+text_authors:
+  - Krzysztof Jurkiewicz
+composers: []
+performers:
+  - Słodki całus od Buby
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5cAB1oEiF74"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wieczór nadchodzi mgłą znad potoków
+    Na góry kładzie się cień
+    Jak każdej nocy śnił będę dziś
+    Mój niebieskooki sen
+  chords: |-
+    a e F C
+    d7 G
+    C
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Przed takim deszczem, miła, nie warto się chronić
+      Zawsze cię znajdzie, zawsze cię w końcu dogoni
+      Znów bez powodu góry się płaczem zaniosły
+      O takim deszczu śpiewać będziemy do wiosny
+    chords: |-
+      C F G
+      C F G
+      a e F C d7 G
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Przed takim słońcem, miła, nie warto się chronić
+      Zawsze cię znajdzie, zawsze cię w końcu dogoni
+      Chmury rozproszy, blaskiem rozjaśni nam oczy
+      O takim słońcu marzyć będziemy do wiosny
+    chords: |-
+      C F G
+      C F G
+      a e F C d7 G
+      C F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Przed przeznaczeniem, miła, nie warto się chronić
+      Zawsze cię znajdzie, zawsze cię w końcu dogoni
+      Wiatr od połonin miękko zaplata ci włosy
+      Podejdź tu bliżej, nie każ mi czekać do wiosny
+    chords: |-
+      C F G
+      C F G
+      a e F C d7 G
+      C F G
+    shift: false
+  - refren: 1

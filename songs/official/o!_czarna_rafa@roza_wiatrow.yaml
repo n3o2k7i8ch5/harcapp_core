@@ -1,0 +1,114 @@
+id: o!_czarna_rafa@roza_wiatrow
+title: Czarna Rafa
+hid_titles: []
+text_authors:
+  - Piotr Onyszczuk
+composers: []
+performers:
+  - Róża Wiatrów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UC_Oawc8MZg
+add_pers:
+  - person:
+      name: Kamil Gałczyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kams.galczynski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej do żagli chłopcy wraz
+    Hej tam ster lewo na burt
+    Widmo śmierci bliskie było
+    Lecz łaskawy był nam Bóg
+  chords: |-
+    e D e
+    e D e
+    G D
+    C H7 e
+  shift: true
+parts:
+  - text: |-
+      Kiedy szliśmy do Australii
+      Była ciemna głucha noc
+      Krzyż południa znaczył drogę
+      Nagle ciszę przeszył głos
+    chords: |-
+      e D e
+      e D e
+      G D
+      C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam na kursie coś się czerni
+      Sterczą z morza ostre kły
+      Stary pobladł gdy to ujrzał
+      Lecz nie stracił zimnej krwi
+    chords: |-
+      e D e
+      e D e
+      G D
+      C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdy sprężał się jak mógł
+      I choć handszpak spływał krwią
+      Nikt z nas siły nie żałował
+      Okręt wolno robił zwrot
+    chords: |-
+      e D e
+      e D e
+      G D
+      C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze tylko kilka chwil
+      Jeszcze tylko rumby trzy
+      Jak od rufy nie powieje
+      Ominiemy rafy kły
+    chords: |-
+      e D e
+      e D e
+      G D
+      C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Okręt wrócił na swój kurs
+      Rafy cień za rufą znikł
+      Wszyscy chłopcy legli w kojach
+      Ale zasnąć nie mógł nikt
+    chords: |-
+      e D e
+      e D e
+      G D
+      C H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzisiaj grozę tamtych chwil
+      Czasem widzę w moim śnie
+      I dziękuję za to Panu
+      Że nie zległem gdzieś na dnie
+    chords: |-
+      e D e
+      e D e
+      G D
+      C H7 e
+    shift: false
+  - refren: 1

@@ -1,0 +1,174 @@
+id: o!_tato_chodz_pojedzmy_w_gory@grupa_na_swoim
+title: tato, chodź pojedźmy w góry
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - grupa na swoim
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8rkh2s9-lG4"
+add_pers:
+  - person:
+      name: Tomasz Kotowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomasz.kotowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jedno dziś marzenie mam
+    Że za kilka cichych lat
+    Stanie znów w naszych drzwiach
+    Niespodzianka krzyknie w głos
+    Mam śpiwory, namiot, koc
+    Trzeba wykorzystać to
+    Tato, chodź pojedźmy w góry
+    Mamę namówimy też
+    Znów będziemy patrzeć w chmury
+    Ty ułożysz jakiś wiersz
+    Pochodzimy tak jak kiedyś
+    Może znów nas zmoczy desz
+    Tato chodź pojedźmy w góry
+    Tato chodź pojedźmy w góry
+    Jedźmy w góry jeszcze dziś
+    Jedźmy w góry jeszcze dziś
+    Jedźmy w góry jeszcze dziś
+    Jedźmy w góry jeszcze dziś
+  chords: |-
+    C
+    C
+    G D
+    C
+    C
+    G D
+    G C
+    G D
+    G C
+    G D
+    e C
+    G D
+    C
+    C
+    G C
+    G D
+    G C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Lubię po drzwi się zakradać
+      I uchylać lekko je
+      Podsłuchiwać ten beztroski
+      Przy zabawie dzieci śmiech
+      Kiedyś córuś moja mała
+      Z innym gościem zniknie mi
+      A stylista wręcz artysta
+      Warkocz zmieni w modny fryz
+      Teraz noszę na barana
+      Gdy w jej oczach dojże łzy
+      Chociaż lekarz mi zabronił
+      Że kręgosłup pęknie mi
+      Kiedy kiedyś po troszeczku
+      Zacznie żyć daleko gdzieś
+      W szafie będę miał poduszkę
+      Z której teraz wdycha sen
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Lubię po drzwi się zakradać
+      I uchylać lekko je
+      Podsłuchiwać ten beztroski
+      Przy zabawie dzieci śmiech
+      Synek z żelaźniaków korek
+      Gigantyczny stworzył dziś
+      Potem w piłkarzyki bardzo
+      Tęgie lanie sprawił mi
+      Kiedyś się przestanie skarżyć
+      Że go komar ugryzł w nos
+      Nie poprosi bym na sankach
+      Do przedszkola zawiózł go
+      Kiedyś zniknie po troszeczku
+      Z czegoś pewnie zacznie żyć
+      Pośród dziewczyn będzie szukać
+      Tej o której w nocy śni
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tato, chodź pojedźmy w góry
+      Mamę namówimy też
+      Nie daj długo się namawiać
+      Nie narzekaj na swój wiek
+      Pochodzimy tak jak kiedyś
+      Przecież nie musimy biec
+      Jeśli bedą za wysoko
+      Jeśli bedą za wysoko
+      Jeśli bedą za wysoko
+      Jeśli bedą za wysoko
+      Z dołu obejrzymy je
+      Z dołu obejrzymy je
+      Z dołu obejrzymy je
+      Z dołu obejrzymy je
+    chords: |-
+      A D
+      A E
+      A D
+      A E
+      A D
+      A E
+      D
+      D
+      D
+      D
+      A D
+      A E
+      A D
+      A E
+    shift: false

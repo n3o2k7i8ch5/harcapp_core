@@ -1,0 +1,112 @@
+id: o!_panie_nasz_przyjdz_jak_wiatr@hillsong_worship
+title: Panie nasz przyjdź jak wiatr
+hid_titles: []
+text_authors:
+  - Matt Crocker
+  - Ben Fielding
+  - Brooke Ligertwood
+  - David Ware
+composers:
+  - Matt Crocker
+  - Ben Fielding
+  - Brooke Ligertwood
+  - David Ware
+performers:
+  - Hillsong Worship
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-Ip1FKloXMs"
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jak świeży powiew
+    Jak zapach nieba
+    Duchu Święty, przyjdź
+    Duchu Święty, przyjdź
+    Potrzebujemy Twej obecności
+    Duchu Święty, przyjdź
+    Duchu Święty, przyjdź
+  chords: |-
+    F
+    a
+    C
+    G
+    F
+    a
+    C G
+  shift: true
+parts:
+  - text: |-
+      Panie nasz przyjdź jak wiatr
+      Ogień swój ześlij nam
+      Duchu Święty dotknij naszych serc
+    chords: |-
+      F C
+      G
+      F C G
+    shift: false
+  - text: |-
+      Gdy żałujemy naszych win
+      Przebudzenia żar się tli
+      Oddech Twój niech rozpali nas
+    chords: |-
+      F C
+      G
+      F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech w sercach płonie bojaźń Twa
+      Oczyszcza je każdego dnia
+      Ogień Twój niech umacnia nas
+    chords: |-
+      F C
+      G
+      F C G
+    shift: false
+  - text: |-
+      My Twój kościół chcemy nieść
+      Światu wokół światło Twe
+      Przyjdź Królestwo Twe modlimy się
+    chords: |-
+      F C
+      G
+      F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Duchu Święty przyjdź (Duchu Święty przyjdź)
+      Duchu Święty przyjdź (Duchu Święty przyjdź)
+      Duchu Święty przyjdź (Duchu Święty przyjdź)
+      Duchu Święty przyjdź
+    chords: ""
+    shift: false
+  - text: |-
+      Niech popłynie pieśń
+      Z rozpalonych serc
+      Słychać już jak wiatr
+      Wieje, wieje wieje
+      Niech uwielbi Cię
+      Twoich dzieci śpiew
+      Słychać już jak wiatr
+      Wieje, wieje wieje
+    chords: |-
+      F
+      a
+      C
+      G
+      F
+      a
+      C
+      G
+    shift: false
+  - refren: 1

@@ -1,0 +1,103 @@
+id: o!_czuje_sie_jak@dezydery
+title: Czuję się jak
+hid_titles: []
+text_authors:
+  - dezydery
+composers:
+  - dezydery
+performers:
+  - dezydery
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "63yxvI6tQJs"
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Krok za krokiem czuję jak
+    Pod stopą tracę grunt
+    Czy to tak miała wyglądać ta zabawa
+    Krok za krokiem dzień za dniem
+    Przez życie idę równo
+    Gdy wciągasz mnie w swój świat za szkłem to czuję się jak
+
+    Wciąż czuję się jak
+    Wciąż czuję się jak
+    Wciąż czuję się jak
+    Wciąż czuję się jak
+  chords: |-
+    C
+    D
+    h C
+    C
+    h
+    A D
+
+    G
+    C
+    G
+    C
+  shift: true
+parts:
+  - text: |-
+      Ludzie mówią piękne słowa
+      Nie potrafiłbym nic dodać
+      Ludzie mają piękne życia
+      Nie mają nic do ukrycia
+      Widzę cię
+      Twoje rzeczy i szczęście
+      Jak mieszczą się w mojej ręce
+      Czy jest więcej
+    chords: |-
+      G
+      G a C
+      G
+      G D C
+      G
+      G
+      D C
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Ludzie mają piękne twarze
+      Nie mają przykrych zdarzeń
+      Ludzie zawsze uśmiechnięci
+      Gdy mi brakuje chęci
+      Widzę cię
+      Twoje rzeczy i szczęście
+      Jak mieszczą się w mojej ręce
+      Czy jest więcej
+    chords: |-
+      G
+      G a C
+      G
+      D C
+      G
+      G
+      D C
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Ile serc potrzeba by pompować twoją krew
+      Ile serc potrzeba by pompować twoją krew
+    chords: |-
+      e C G
+      e C G
+    shift: false
+  - refren: 1

@@ -1,0 +1,78 @@
+id: o!_piosenka_chruptakowska
+title: Piosenka Chruptakowska
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jerzy Żołna
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kamil12356544@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Chrupu chrupu chrupu chrap chrap chrap
+    To Chruptaki wchodzą w nasze sny
+    Pastelową kredką tworzą świat
+    Z pajęczyny, siwej mgły
+  chords: |-
+    C a
+    d G
+    C a
+    d G
+  shift: true
+parts:
+  - text: |-
+      Było cicho i niebiesko
+      Tylko czasem wiatr gdzieś wiał
+      Słońce poszło swoją ścieżką
+      Sosna spała i świerk spał
+      Nagle w lesie coś chrupnęło
+      Aż zabrakło drzewom tchu
+      Wśród paproci coś świsnęło
+      W zielonej poduszce z mchu
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Sny trafiły do harcerzy
+      Co śmiać lubią się i grać
+      Których humor proszę wierzyć
+      Świat pozwala w ręce brać
+      Kilka nutek w takt obcasów
+      Śmiechu co osuszy łzy
+      I Chruptaki prosto z lasu
+      Do poduszek weszły w mig
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1

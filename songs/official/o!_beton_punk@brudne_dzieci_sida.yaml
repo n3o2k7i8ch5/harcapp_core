@@ -1,0 +1,93 @@
+id: o!_beton_punk@brudne_dzieci_sida
+title: Beton Punk
+hid_titles: []
+text_authors:
+  - Brudne Dzieci Sida
+composers:
+  - Brudne Dzieci Sida
+performers:
+  - Brudne Dzieci Sida
+release_date: "2005-01-16T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: TtzHs1vv9aA
+add_pers:
+  - email_ref: maksymilian.jedrusiak@zhr.pl
+    user_key_ref: null
+contributor_data:
+  email: maksymilian.jedrusiak@zhr.pl
+  contribution_date: "2026-08-04T01:12:03.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Beton Beton Beton punk
+    Beton Beton Beton punk
+    Beton Beton Beton punk
+    Beton Beton punk
+  chords: |-
+    E D A
+    E D A
+    E D A
+    E D A
+  shift: true
+parts:
+  - text: |-
+      Opowiem wam o jednym punku
+      Co bardzo dziwną ksywę ma
+      W Krakowie mówią na niego Beton
+      Ma glany skórę i jest punk
+      Skąd taka ksywa zaraz opowiem
+      Kto mi powiedział nie powiem wam
+      Pewnego razu tak się przyżąchał
+      Że zaklejony do betoniarki wlazł
+    chords: |-
+      E A
+      D A
+      E A
+      D A
+      E A
+      D A
+      E A
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      A jego kumpel co też przyżąchał
+      I też miał glany powiedział fuck
+      Wlazł do kabiny wajchę przekręcił
+      Maszynę puścił w ruch to jest fakt
+    chords: |-
+      E A
+      D A
+      E A
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Po paru chwilach ktoś się skapował
+      Że w betoniarce ktoś krzyczy AAAA
+      Maszyna stop wychodzi człowiek
+      Na całym ciele beton ma
+      Ledwo się biedak na nogach trzyma
+      Cały się trzęsie i krzyczy tak
+      Nie jestem beton nie jestem beton
+      Ja jestem człowiek pada na wznak
+    chords: |-
+      E A
+      D A
+      E A
+      D A
+      E A
+      D A
+      E A
+      D A
+    shift: false

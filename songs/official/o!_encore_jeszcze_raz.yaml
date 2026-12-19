@@ -1,0 +1,151 @@
+id: o!_encore_jeszcze_raz
+title: Encore, jeszcze raz
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+  - Przemysław Gintrowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nKoqGkB9l3A
+add_pers:
+  - person:
+      name: Kacper Ciesielski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: yorunokoibito@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: yorunokoibito@gmail.com
+  contribution_date: "2025-12-22T13:50:48.691"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na drzwi się nie oglądaj, nasienie sobacze
+    Gdzie w śniegach nocny wilka trop i zaspy po pas
+    Skacz, jak ci każę, będę patrzył jak skaczesz!
+    Encore, encore, jeszcze raz!
+    Skacz, jak ci każę, będę patrzył jak skaczesz!
+    Encore, encore, jeszcze raz!
+  chords: |-
+    d a
+    E7 a A7
+    d a
+    E7 a A7
+    d a
+    E7 a
+  shift: true
+parts:
+  - text: |-
+      Mam wszystko, czego może chcieć uczciwy człowiek
+      Światopogląd, wykształcenie, młodość, zdrowie
+      Rodzinę, która kocha mnie, dwie, trzy kobiety
+      Gitarę, psa i oficerskie epolety!
+      To wszystko miało cel, i otom jest u celu
+      Na straży pól bezkresnych strażnik (jeden z wielu)
+      Przy lampie leżę, drzwi zamknięte, płomień drga
+      A ja przez szpadę uczę skakać swego psa!
+    chords: |-
+      a d a
+      a d C
+      F a
+      E7 F E7
+      a d a
+      a d C
+      F a
+      E7 F E7
+      F E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Za oknem posterunku nic nie dzieje się
+      Czego bym umiał dopilnować, albo nie
+      Dali tu stertę starych futer i człowieka
+      Ażeby był i nie wiadomo na co czekał!
+      Więc przypuszczenia snuję, liczę sęki w ścianach
+      Czasem przekłuję końcem szpady karakana
+      W oku mam błysk! (Od knota co się w lampie żarzy)
+      Czerwony odcisk dłoni na podpartej twarzy!
+    chords: |-
+      a d a
+      a d C
+      F a
+      E7 F E7
+      a d a
+      a d C
+      F a
+      E7 F E7
+      F E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak, jest gdzieś świat, obce języki, lecz nie tu
+      Tu z ust dobywam głos, by rzucić rozkaz psu!
+      Są konstelacje gwiazd i nieprzebyte drogi
+      Ja krokiem izbę mierzę, gdy zdrętwieją nogi!
+      I wtedy szczeka pies na ostróg moich brzęk
+      Ze ściany rezonuje mu gitary dźwięk
+      Ze wspomnień pieśni, które znam, tka wątek wróżb
+      Jak gdybym kiedyś swoje życie przeżył już
+    chords: |-
+      a d a
+      a d C
+      F a
+      E7 F E7
+      a d a
+      a d C
+      F a
+      E7 F E7
+      F E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc jem i śpię, pies śledzi wszystkie moje ruchy
+      Gdy piję, powiem czasem coś, on wtedy słucha
+      I widzę w oknie, zamiast zimy, lampę, psa
+      I oficera, który pije tak jak ja!
+      Nic nie ma za tą ścianą z wielkich ciemnych belek
+      Nad stropem nazbyt niskim, by skorzystać z szelek!
+      Nic we mnie, prócz do świata żalu dziecięcego
+      Tu nikt nie widzi, więc się wstydzić nie mam czego!
+    chords: |-
+      a d a
+      a d C
+      F a
+      E7 F E7
+      a d a
+      a d C
+      F a
+      E7 F E7
+      F E7
+    shift: false
+  - text: |-
+      Oczami za mną nie wódź, nasienie sobacze!
+      Gdy piję w towarzystwie alkoholowych zmor!
+      I nie liż mnie po rękach, gdy biję cię i płaczę!
+      Jeszcze raz! Jeszcze raz! Encore!
+      I nie liż mnie po rękach, gdy biję cię i płaczę!
+      Jeszcze raz! Encore!
+    chords: |-
+      d a
+      E7 a A7
+      d a
+      E7 a A7
+      d a
+      E7 a
+    shift: true

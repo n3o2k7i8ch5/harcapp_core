@@ -1,0 +1,131 @@
+id: o!_upadek_zwiazku_radzieckiego@jacek_kaczmarski
+title: Upadek związku radzieckiego
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7tsVVzQ0g0Y"
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Korab klasztoru po Wigrach żegluje
+      Nucą na drutach jaskółki beztroskie
+      Syn żyłkę plącze okoń haczyk czuje
+      Za widnokręgiem ma miejsce pucz w Moskwie
+    chords: |-
+      a
+      a d6 a
+      B
+      F0 E7 E
+    shift: false
+  - text: |-
+      Pompka pod stopą warczy, ponton rośnie
+      Kaczka gderliwie poszukuje kacząt
+      Pokrzywa maki obrasta miłośnie
+      Świat wyczekuje, co zrobi Gorbaczow
+    chords: |-
+      a
+      a d6 a
+      B
+      F0 E7 E
+    shift: false
+  - text: |-
+      Grzyby z robaków czyści gospodyni
+      Łeb kurczakowi gospodarz ucina
+      Na myśl o uczcie kot się w koprze ślini
+      Cała nadzieja w postawie Jelcyna
+    chords: |-
+      Cis0 d
+      Cis0 a A7
+      d a
+      E A7 E A7 E A7 E A7
+    shift: true
+  - text: |-
+      Marsz po zakupy wśród trzcin tną komary
+      W sklepie jest szkocka whisky nie ma jajek
+      Szeleszczą ptasim rejwachem szuwary
+      Kreml obejmuje wyblakły Janajew
+    chords: |-
+      a
+      a d6 a
+      B
+      F0 E7 E
+    shift: false
+  - text: |-
+      Kluski w kociołku nad ogniem bulgocą
+      W dymnym zapachu wirują owady
+      Chłopiec z latarką łowi raki nocą
+      Mieszkańcy Moskwy wznoszą barykady
+    chords: |-
+      a
+      a d6 a
+      B
+      F0 E7 E
+    shift: false
+  - text: |-
+      Na szarym płocie jaskrawe ręczniki
+      Suszą się w słońcu po pysznej kąpieli
+      Za lasem śpiewy dźwięki pijatyki
+      Czołgiści strzelać do ludzi nie chcieli
+    chords: |-
+      Cis0 d
+      Cis0 a A7
+      d a
+      E A7 E A7 E A7 E A7
+    shift: true
+  - text: |-
+      Wód mrok przecina błyszczek na szczupaka
+      Dudni łabędzi lot nad samą wodą
+      Księżyc siwieje w łysinie rybaka
+      Pucz się załamał pod sąd winnych wiodą
+    chords: |-
+      a
+      a d6 a
+      B
+      F0 E7 E
+    shift: false
+  - text: |-
+      Z wygasłych ognisk pełzną strużki dymu
+      Syn się przytula do mnie całym ciałkiem
+      Jelcyn tryumfuje, Gorbi wraca z Krymu
+      W łeb sobie strzela minister z marszałkiem
+    chords: |-
+      a
+      a d6 a
+      B
+      F0 E7 E
+    shift: false
+  - text: |-
+      Dni siedem szybko nad jeziorem zbiegło
+      Łabędź gniazd strzeże i szczupak poluje
+      Za miedzą Litwa ma swą niepodległość
+      I ja się jakoś niepodległy czuję
+    chords: |-
+      Cis0 d
+      Dis0 E
+      d a
+      E a
+    shift: true

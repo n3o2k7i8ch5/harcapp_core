@@ -1,0 +1,87 @@
+id: o!_psalm_23
+title: Psalm 23
+hid_titles:
+  - O panie tyś moim pasterzem
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Klementyna Marwicz (ZHR, pomarańczarnia)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kemarwicz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Pasterzem moim jest Pan
+    I nie brak mi niczego
+  chords: |-
+    F C
+    C G C C
+  shift: true
+parts:
+  - text: |-
+      O panie tyś moim pasterzem
+      Tak dobrym że nic mi nie braknie
+      Do źródeł wód żywych mnie wiedziesz
+      Prostymi ścieżkami prowadzisz
+    chords: |-
+      C G C
+      d G7 C G
+      C G C
+      d G7 C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Chodź idę przez ciemną dolinę
+      Niczego nie muszę się trwożyć
+      Bo pasterz mój zawsze jest przy mnie
+      W obronie mej stanąć gotowy
+    chords: |-
+      C G C
+      d G7 C G
+      C G C
+      d G7 C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Do stołu swojego zaprasza
+      Na oczach mych wrogów to czyni
+      Olejkom mą głowę namaszcza
+      A kielich napełnia po brzegi
+    chords: |-
+      C G C
+      d G7 C G
+      C G C
+      d G7 C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Twą łaską i dobroć podążą
+      W ślad za mną po dzień mój ostatni
+      Aż dojdę o panie do domu
+      By z tobą zamieszkać na zawsze
+    chords: |-
+      C G C
+      d G7 C G
+      C G C
+      d G7 C C7
+    shift: false
+  - refren: 1

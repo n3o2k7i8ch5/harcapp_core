@@ -1,0 +1,218 @@
+id: o!_reduta
+title: Reduta
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+composers:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+performers:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: giefwXhz0QE
+add_pers:
+  - person:
+      name: Kacper Widz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Znów świt jak szary kocur
+      Chyłkiem nadbiegł z mroku
+      Rozgadały się ptaki
+      Za ziemianki progiem
+
+      A my z wbitym pod czaszkę
+      Że w tył ani kroku
+      Walczymy od tygodnia
+      Z niewidzialnym wrogiem
+
+      A my z wbitym pod czaszkę
+      Że w tył ani kroku
+      Walczymy od tygodnia
+      Z niewidzialnym wrogiem
+    chords: |-
+      fis h
+      h fis
+      fis h
+      D Cis
+
+      h Cis
+      fis h
+      fis Cis
+      fis Fis
+
+      h Cis
+      fis h
+      fis Cis
+      Cis fis
+    shift: false
+  - text: |-
+      Pułkownik na inspekcję
+      Dojechać nie może
+      Porucznik z kapitanem
+      Zniknęli bez śladu
+
+      Nawet sierżant się poczuł
+      Wczoraj dużo gorzej
+      I do szpitala zabrał
+      Pół żarcia ze składu
+
+      Nawet sierżant się poczuł
+      Wczoraj dużo gorzej
+      I do szpitala zabrał
+      Pół żarcia ze składu
+    chords: |-
+      fis h
+      h fis
+      fis h
+      D Cis
+
+      h Cis
+      fis h
+      fis Cis
+      fis Fis
+
+      h Cis
+      fis h
+      fis Cis
+      fis Fis
+    shift: false
+  - text: |-
+      Najstarszy z nas trzy belki
+      Przyszyte ma dumnie
+      I nie wie nawet
+      Jak się włącza radiostację
+
+      Prysnęlibyśmy dawno
+      Z tego miejsca tłumnie
+      Ale w sądzie polowym
+      Tylko kat ma rację
+
+      Prysnęlibyśmy dawno
+      Z tego miejsca tłumnie
+      Ale w sądzie polowym
+      Tylko kat ma rację
+    chords: |-
+      A E
+      h fis
+      A E
+      h Cis
+
+      D A
+      h fis
+      fis Cis
+      fis Fis
+
+      h Cis
+      fis h
+      fis Cis
+      Cis Fis
+    shift: true
+  - text: |-
+      Wreszcie łącznik z dowództwa
+      Przywlókł się rowerem
+      Przywożąc świeży rozkaz
+      Wytrwać aż do końca!
+
+      Lecz odjeżdżając wołał
+      Wiejcie stąd w cholerę!
+      Gdy nagle na zachodzie
+      Rozkwitły dwa słońca
+
+      Lecz odjeżdżając, wołał
+      Wiejcie stąd w cholerę!
+      Gdy nagle na zachodzie
+      Rozkwitły dwa słońca
+    chords: |-
+      fis h
+      h fis
+      fis h
+      D Cis
+
+      h Cis
+      fis h
+      fis Cis
+      fis Fis
+
+      h Cis
+      fis h
+      fis Cis
+      Cis fis
+    shift: false
+  - text: |-
+      Licznik Geigera zawył
+      W namiocie komendy
+      A my, oślepli błyskiem
+      Zamarliśmy w strachu
+
+      Nie wierząc, że to koniec
+      Żołnierskiej legendy
+      O nas, dzielnych obrońcach
+      Stu hektarów piachu
+
+      Nie wierząc, że to koniec
+      Żołnierskiej legendy
+      O nas, dzielnych obrońcach
+      Stu hektarów piachu
+    chords: |-
+      A E
+      h fis
+      A E
+      h Cis
+
+      D A
+      h fis
+      fis Cis
+      fis Fis
+
+      h Cis
+      fis h
+      fis Cis
+      Cis fis
+    shift: true
+  - text: |-
+      Od wczoraj sam zostałem
+      Nie żyją już wszyscy
+      Umieram, pisząc, że
+      Słodko jest ginąć za Patrię
+
+      By męstwo nasze mogli
+      Sławić historycy
+      A nad grobem herosów
+      Grzmieć salwy armatnie
+
+      By męstwo nasze mogli
+      Sławić historycy
+      A nad grobem herosów
+      Grzmieć salwy armatnie
+    chords: |-
+      fis h
+      h fis
+      fis h
+      D Cis
+
+      h Cis
+      fis h
+      fis Cis
+      fis Fis
+
+      h Cis
+      fis h
+      fis Cis
+      Cis fis
+    shift: false

@@ -1,0 +1,148 @@
+id: o!_kniazia_jaremy_nawrocenie@jacek_kaczmarski
+title: Kniazia Jaremy nawrócenie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: drENp1_Ivho
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Drży ze strachu czerń kozacza
+      Dęba stają osełedce
+      Kniaź Jarema się nawraca
+      Prawosławnej wiary nie chce
+      Złe przeczucie piersi dusi
+      Chłopom Popy i Ikony
+      A on Pan udzielny Rusi
+      Księstwo zbliża do Korony
+    chords: |-
+      H e H e
+      H e D
+      G D G D
+      a H e
+      H a H a H
+      a H
+      C D G C G
+      a H e
+    shift: false
+  - text: |-
+      Jęczą głośno ruskie pany
+      Zajrzyj w duszę swą Władyko
+      Wszak oddajesz wszystko za nic
+      I nas gubisz polityką
+      Oczywista próśb daremność
+      Kniaź noc całą leżał krzyżem
+      Kto mnie kocha pójdzie ze mną
+      Lub na palik go naniżę
+    chords: |-
+      H e H e
+      H e D
+      G D G D
+      a H e
+      H a H a H
+      a H
+      C D G C G
+      a H e
+    shift: false
+  - text: |-
+      Lat dwadzieścia duch w nim drzemał
+      Aż go rzymski Krzyż oświecił
+      Kniaź Jarema Kniaź Jarema
+      Bogu krwawą Ruś poleci
+    chords: |-
+      a
+      F C
+      e a
+      C D e
+    shift: false
+  - text: |-
+
+      - Nie dostaniesz się w pokorze
+      Na królewskie przedpokoje
+      Stanie w ogniu Zaporoże
+      Pójdzie w dym dziedzictwo twoje!
+      - Przed dziedzictwem chcę ojczyzny
+      Przed ojczyzną chcę zbawieniaa
+      Niech za chrystusowe blizny
+      Idą w ogień pokolenia!
+    chords: |-
+
+      H e H e
+      H e D
+      G D G D
+      a H e
+      H a H a H
+      H a
+      C D G C G
+      a H e
+    shift: false
+  - text: |-
+      Lat dwadzieścia duch w nim drzemał
+      Aż go rzymski Krzyż oświecił
+      Kniaź Jarema Kniaź Jarema
+      Dusz żarłoczny żar roznieci
+    chords: |-
+      a
+      F C
+      e a
+      C D e
+    shift: false
+  - text: |-
+      Krew dla ciebie nie zaszczyty
+      Wzgarda dla ruskiego księcia
+      My dla Rzeczypospolitej
+      Jak paznokcie do przycięcia
+      Zechce przyciąć to się sparzy
+      Bo ja krzyżem się zasłonię
+      Doczekają koroniarze
+      Wiśniowieckich na swym tronie
+    chords: |-
+      H e H e
+      H e D
+      G D G D
+      a H e
+      H a H a H
+      a H
+      C D G C G
+      a H e
+    shift: false
+  - text: |-
+      Ku serc pokrzepieniu temat
+      Leży w krypcie szkłem przykryty
+      Kniaź Jarema Kniaź Jarema
+      Ojciec dzieci na pal wbitych
+
+
+      Kniaź Jarema Kniaź Jarema
+      Neofita bo polityk
+    chords: |-
+      a
+      F C
+      e a
+      C D e
+
+
+      e a
+      C D e
+    shift: false

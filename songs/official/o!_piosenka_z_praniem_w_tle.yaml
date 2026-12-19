@@ -1,0 +1,86 @@
+id: o!_piosenka_z_praniem_w_tle
+title: Piosenka z praniem w tle
+hid_titles: []
+text_authors:
+  - Piotr Bukartyk
+composers: []
+performers:
+  - Piotr Bukartyk
+release_date: "2012-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: xx9lwX7pzx0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Skoro jest, jak jest
+    To co tu zmieniać?
+    A jak nie, to nie i do widzenia
+    I tak do znudzenia
+    Dni na przemian, lepsze, słabsze
+    Ciekawe kogo widzisz, gdy na mnie patrzysz
+  chords: |-
+    D G A
+    D
+    G A D
+    G
+    A D
+    G A D
+  shift: true
+parts:
+  - refren: 2
+  - text: |-
+      Ja się nie kłócę, to ty się kłócisz
+      I co wyjdziesz i nie wrócisz?		
+      Szerokiej drogi, pa, pa kochanie
+      Aha, przed piątą odbierz pranie
+    chords: |-
+      C D
+      C D
+      C D
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Więcej ma noga tu nie postanie
+      A potem myślę niosąc to pranie
+      Że myślisz zostań, choć mówisz idź
+      Bo tak już jest, bo tak ma być
+      Tak ma być
+      Tak ma być
+
+      	I tak do znudzenia
+      	Dni na przemian, lepsze, słabsze
+      	Ciekawe kogo widzisz, gdy na mnie patrzysz
+      	Ciekawe kogo widzisz, gdy na mnie patrzysz
+      	Ciekawe kogo widzisz, gdy na mnie patrzysz
+    chords: |-
+      C D
+      C D
+      C D
+      G A D
+      G A D
+      G A D
+
+      G
+      A D
+      G A D
+      G A D
+      G A D
+    shift: false

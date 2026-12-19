@@ -1,0 +1,111 @@
+id: o!_rozbite_oddzialy@jacek_kaczmarski
+title: Rozbite Oddziały
+hid_titles:
+  - Piosenka drużyny 176PDW
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Сусанин (ludowy utwór rosyjski)
+performers:
+  - Jacek Kaczmarski
+release_date: "1987-05-22T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_G85LqHvvBo"
+add_pers:
+  - person:
+      name: Bruno Walerych
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bruno.walerych@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Po klęsce - nie pierwszej, podnosząc przyłbice
+      Przechodzą, jak we śnie, ostatnie granice
+      Przez cło przemycają swój okrzyk bojowy
+      I kulę ostatnią, co w ustach się schowa
+    chords: |-
+      h Fis h H7
+      e h Fis h
+      h Fis h H7
+      e h Fis h
+    shift: false
+  - text: |-
+      Przy stołach współczucia nurzają się w winie
+      I obcym śpiewają o Tej, co nie zginie
+      Przy stołach współczucia nurzają się w winie
+      I obcym śpiewają o Tej, co nie zginie
+    chords: |-
+      e D A D
+      e h Fis h
+      e D A D
+      e h Fis h
+    shift: true
+  - text: |-
+      Swą krew ocaloną oddają za darmo
+      Każdemu, kto zechce połączyć ich z armią
+      Farbują mundury, wędrują przez kraje
+      I czasem strzelają do siebie nawzajem
+    chords: |-
+      h Fis h H7
+      e h Fis h
+      h Fis h H7
+      e h Fis h
+    shift: false
+  - text: |-
+      Pod każdym sztandarem byle nie białym
+      Szukają zwycięstwa - rozbite oddziały
+      Pod każdym sztandarem byle nie białym
+      Szukają zwycięstwa - rozbite oddziały
+    chords: |-
+      e D A D
+      e h Fis h
+      e D A D
+      e h Fis h
+    shift: true
+  - text: |-
+      Przychodzą po zmierzchu do kobiet im obcych
+      A tam, kędy przejdą - urodzą się chłopcy
+      Gdy wrócą, przygnani kolejną zawieją
+      Zobaczą, że synów swych nie rozumieją
+    chords: |-
+      h Fis h H7
+      e h Fis h
+      h Fis h H7
+      e h Fis h
+    shift: false
+  - text: |-
+      Spisują więc dla nich noc w noc pamiętniki
+      Nieprzetłumaczalne na obce języki
+      Spisują więc dla nich noc w noc pamiętniki
+      Nieprzetłumaczalne na obce języki
+    chords: |-
+      e D A D
+      e h Fis h
+      e D A D
+      e h Fis h
+    shift: true
+  - text: |-
+      I cierpią, gdy śmieje się z nich świat zwycięski
+      Niepomni, że mądry nie śmieje się z klęski
+      I cierpią, gdy śmieje się z nich świat zwycięski
+      Niepomni, że mądry nie śmieje się z klęski
+    chords: |-
+      e D A D
+      e h Fis h
+      e D A D
+      e h Fis h
+    shift: true

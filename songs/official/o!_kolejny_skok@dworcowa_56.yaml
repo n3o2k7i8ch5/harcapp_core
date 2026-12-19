@@ -1,0 +1,56 @@
+id: o!_kolejny_skok@dworcowa_56
+title: Kolejny skok
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - dworcowa 56
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WOf9uplPBXg
+add_pers:
+  - person:
+      name: Ola Galij
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleksandra.galij@zhp.net
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Kolejny skok, znów jestem jak ptak
+      Opuszcza mnie lęk przed pustką bez dna
+      Szybować tak chce, pod niebem bez chmur
+      Ta cisza to raj, znalazłem ją tu
+    chords: |-
+      D A h G
+      D A h G
+      D A h G
+      D A h G
+    shift: false
+  - text: |-
+      Kolejny raz wybrałem się tam
+      A obok mnie tłum, już nie jestem sam
+      Bo oni jak ja kochają ten świat
+      Ten świat co jest wart bez wojen i wad
+    chords: |-
+      D A h G
+      D A h G
+      D A h G
+      D A h G
+    shift: false
+  - text: |-
+      Szalony pęd upaja mnie jak
+      Narkotyk co tkwi w mych myślach i snach
+    chords: |-
+      D A h G
+      D A h G
+    shift: false

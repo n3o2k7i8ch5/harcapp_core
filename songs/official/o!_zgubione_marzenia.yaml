@@ -1,0 +1,82 @@
+id: o!_zgubione_marzenia
+title: Zgubione marzenia
+hid_titles: []
+text_authors:
+  - Elżbieta Żołnierz
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: viZon4Y-ZHY
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: Zgubione marzenia, zgubione marzenia
+  chords: G h C D
+  shift: true
+parts:
+  - text: |-
+      Kiedyś, gdy byłeś mały, łódki z kory strugałeś
+      Gdzie dziś są, czy odnajdziesz je?
+      Może wpadły do morza, albo z prądem wciąż płyną
+      Płyną wciąż, a ty nie wiesz gdzie
+    chords: |-
+      G h C D
+      G h C D
+      G h C D
+      G h C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś, gdy byłeś mały, to podwórka śpiewały
+      Gdzie dziś są, czy odnajdziesz je?
+      Czemu znikły zabawki, gdzie odeszli koledzy
+      Szukać chcesz, ale nie wiesz gdzie
+    chords: |-
+      G h C D
+      G h C D
+      G h C D
+      G h C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś, któregoś lata, było takie ognisko
+      Ciepła krąg i gitary dźwięk
+      Potem przyszły jesienie, zimy ślady zatarły
+      Ścichła pieśń, czy odnajdziesz ją?
+    chords: |-
+      G h C D
+      G h C D
+      G h C D
+      G h C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Weźmiesz swój stary plecak, powędrujesz do słońca
+      Nocą dasz pięciolinii znak
+      Zajdziesz starych dróg ślady
+      Węgle czyjegoś ogniska, wróci śpiew, wróci taki sam
+    chords: |-
+      G h C D
+      G h C D
+      G h C D
+      G h C D
+    shift: false
+  - refren: 1

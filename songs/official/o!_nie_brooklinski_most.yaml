@@ -1,0 +1,87 @@
+id: o!_nie_brooklinski_most
+title: Nie brookliński most
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Qk_yD-uAOsg
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Rozdzierający
+      Jak tygrysa pazur
+      Antylopy plecy
+      Jest smutek człowieczy
+
+      Nie brookliński most
+      Ale przemienić
+      W jasny, nowy dzień
+      Najsmutniejszą noc
+      To jest dopiero coś
+    chords: |-
+      d
+      C
+      d
+      C d
+
+      C d
+      C
+      d
+      C d
+      C d
+    shift: false
+  - text: |-
+      Przerażający
+      Jak ozdoba świata
+      Co w malignie bredzi
+      Jest obłęd człowieczy
+
+      Nie brookliński most
+      Lecz na drugą stronę
+      Głową przebić się
+      Przez obłędu los
+      To jest dopiero coś
+    chords: |-
+      d
+      C
+      d
+      C d
+
+      C d
+      C
+      d
+      C d
+      C d
+    shift: false
+  - text: |-
+      Będziemy smucić się starannie
+      Będziemy szaleć nienagannie
+      Będziemy naprzód niesłychanie
+      Ku polanie
+    chords: |-
+      C d
+      C d
+      C d
+      C d
+    shift: false

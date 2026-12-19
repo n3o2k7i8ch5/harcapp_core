@@ -1,0 +1,87 @@
+id: o!_morze_noca@marta_sliwa
+title: Morze nocą
+hid_titles: []
+text_authors:
+  - Marta Śliwa
+composers:
+  - Marta Śliwa
+performers:
+  - Marta Śliwa
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: music.HjXVeThZgYc
+add_pers:
+  - person:
+      name: Oskaro
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oskarpauch2@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A w tawernie portowej
+    Słychać krzyk wśród muzyki
+    Ktoś dostał nożem. W kącie harce, swawole
+    Los się toczy- kości pędzą po stole
+  chords: |-
+    e D C D
+    e D C H7
+    G D e h
+    C C C D E
+  shift: true
+parts:
+  - text: |-
+      Morze nocą czarne po horyzont
+      Ciemne lustro strojniś gwiazd
+      Morze nocą to tajemnica
+      Falujący oddech miast
+    chords: |-
+      e C G
+      a C e
+      e C G
+      a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Morze nocą sztormem targane
+      Ostateczny drogi kres
+      Porty nocą- życia poplątane
+      Kształty, które giną we mgle
+    chords: |-
+      e C G
+      a C e
+      e C G
+      a C G
+    shift: false
+  - text: |-
+      Rankiem morze falą karbowane
+      Pastelowy słodki sen
+      Śpią demony w nocy wywołane
+      Brzmi dziękczynnych westchnień szept
+    chords: |-
+      e C G
+      a C e
+      e C G
+      a C G
+    shift: false
+  - text: |-
+      A w tawernie portowej
+      Barman, grabarz po społem
+      Rannych wynieśli. w kącie szczury i śmieci
+      Wokół cisza. Kości leżą pod stołem
+    chords: |-
+      e D C D
+      e D C H7
+      G D e h
+      C C C D E
+    shift: true

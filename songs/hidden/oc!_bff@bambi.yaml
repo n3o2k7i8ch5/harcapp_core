@@ -1,0 +1,156 @@
+id: oc!_bff@bambi
+title: BFF
+hid_titles: []
+text_authors:
+  - bambi, Young Leosia
+composers:
+  - atutowy
+performers:
+  - bambi
+  - Young Leosia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: U_FirAt6UKg
+add_pers:
+  - person:
+      name: pwd Weronika Wicher HO (ZHP)  Hufiec Ziemi Gliwickiej  1 KDH im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tu nie mam nic, dlatego dalej biegnę
+    Chodź ze mną, cho-cho-chodź ze mną
+    Może w efekcie znajdziemy lepsze miejsce
+    Chodź ze mną, cho-cho-chodź ze mną
+
+    Rzucę wszystko, żeby znaleźć szczęście
+    Chodź ze mną, cho-cho-chodź ze mną
+    Tu nie mam nic, tylko połamane serce
+    Chodź ze mną, cho-cho-chodź ze mną
+
+    Tu nie mam nic dlatego dalej biegnę
+    Chodź ze mną, cho-cho-chodź ze mną
+    Tu nie mam nic, tylko połamane serce
+    Chodź ze mną, cho-cho-chodź ze mną
+  chords: |-
+    fis cis
+    D
+    fis cis
+    D
+
+    fis cis
+    D E
+    fis cis
+    D E
+
+    fis cis
+    D E
+    fis cis
+    D E
+  shift: true
+parts:
+  - text: |-
+      Miałeś być na zawsze, na mały palec
+      A zmieniłeś o mnie zdanie tak szybko
+      Nadal wspominam każde odpierdalanie
+      To był fake i teraz jest mi tak przykro
+      Nasz wspólny obraz dalej wisi na ścianie
+      Patrzę na niego, przypomina mi się wszystko
+      Filmy z melanżu dawno poszły w niepamięć
+      Miałam tak dużo a zostawiam Ciebie dziś, bo
+    chords: |-
+      fis cis
+      D E
+      fis cis
+      D E
+      fis cis
+      D E
+      fis cis
+      D E
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój różowy dom, obok twój błękitny
+      Na jednym osiedlu
+      Twój zabawkowy wóz i nocny fastfood
+      Nocne tripy po ciemku
+      Jakiś bekowy film i setki playlist
+      Wspólnie śpiewanych wersów
+      Ale nie ma cię dziś
+      Widać miało tak być
+      Chyba nie miało to sensu, bo
+    chords: |-
+      fis cis
+      D E
+      fis cis
+      D E
+      fis cis
+      D E
+      fis
+      cis
+      D E
+    shift: false
+  - text: |-
+      Tu nie mam nic, dlatego dalej biegnę
+      Chodź ze mną, cho-cho-chodź ze mną
+      Może w efekcie znajdziemy lepsze miejsce
+      Chodź ze mną, cho-cho-chodź ze mną
+
+      Rzucę wszystko, żeby znaleźć szczęście
+      Chodź ze mną, cho-cho-chodź ze mną
+      Tu nie mam nic, tylko połamane serce
+      Chodź ze mną, cho-cho-chodź ze mną
+
+      Chodź ze mną, cho-cho-chodź ze mną
+      Chodź ze mną, cho-cho-chodź ze mną
+      Chodź ze mną, cho-cho-chodź ze mną
+      Cho-cho-cho-cho-cho-cho
+
+      Tu nie mam nic, dlatego dalej biegnę
+      Chodź ze mną, cho-cho-chodź ze mną
+      Może w efekcie znajdziemy lepsze miejsce
+      Chodź ze mną, cho-cho-chodź ze mną
+
+      Rzucę wszystko, żeby znaleźć szczęście
+      Chodź ze mną, cho-cho-chodź ze mną
+      Tu nie mam nic, tylko połamane serce
+      Chodź ze mną, cho-cho-chodź ze mną
+    chords: |-
+      fis cis
+      D
+      fis cis
+      D
+
+      fis cis
+      D E
+      fis cis
+      D E
+
+      D
+      E
+      h
+      D E
+
+      fis cis
+      D
+      fis cis
+      D
+
+      fis cis
+      D E
+      fis cis
+      D E
+    shift: false

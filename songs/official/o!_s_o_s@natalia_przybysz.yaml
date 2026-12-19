@@ -1,0 +1,105 @@
+id: o!_s_o_s@natalia_przybysz
+title: S.O.S.
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Natalia Przybysz
+release_date: "2017-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: A1_1mz7JA10
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ratunku! Ratunku!
+    Na pomoc ginącej miłości
+    Nim zamrze w niej puls pocałunków
+    I tętno ustanie zazdrości
+    Ratunku! Ratunku!
+    Na pomoc ginącej miłości
+    Nim zbraknie jej głosu i łez
+    S.O.S.! S.O.S.!
+  chords: |-
+    a a7+
+    a7 D7
+    d E7 F
+    d E7
+    a a7+
+    a7 D7
+    d E7 F
+    d E7
+  shift: true
+parts:
+  - text: |-
+      Nasza miłość jest słaba i głodna
+      Nasza miłość ma lęk miłowania
+      Nasza miłość tak niegdyś dorodna
+      Gdy podniebny jej rydwan nas niósł
+      Ta orlica, ta lwica, ta łania
+      Niedościgła, zachłanna i lotna
+      Dziś gorącym uściskom się wzbrania
+      Pocałunki nie nęcą jej ust
+    chords: |-
+      a a7+
+      a E
+      a G
+      D d
+      a a7+
+      a E
+      a G
+      D d
+    shift: false
+  - refren: 1
+  - text: |-
+      Cztery razy na każdą minutę
+      Wysyłamy sygnały rozpaczy
+      Nasza miłość ma oczy zasnute
+      Jak jeziora gdy zetnie je lód
+      Może ktoś nas usłyszy, zobaczy?
+      Na zbawienny pośpieszy ratunek
+      Naszą miłość nakarmi, opatrzy
+      Do szczęśliwych zawiedzie ją wrót?
+    chords: |-
+      a a7+
+      a E
+      a G
+      D d
+      a a7+
+      a E
+      a G
+      D d
+    shift: false
+  - refren: 1
+  - text: |-
+      Może anioł usłyszy nas możny
+      Który czułość czuł do anielicy
+      Może jakiś pustelnik pobożny
+      Który w życiu nie zawsze sam był
+      Może Pan Bóg, co w tej okolicy
+      Jako pielgrzym strudzony jął krążyć
+      Naszą miłość wybawi z martwicy
+      Wybawioną przywróci do sił
+    chords: |-
+      a a7+
+      a E
+      a G
+      D d
+      a a7+
+      a E
+      a G
+      D d
+    shift: false
+  - refren: 1

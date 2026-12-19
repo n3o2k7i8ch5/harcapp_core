@@ -1,0 +1,90 @@
+id: o!_krowa
+title: Krowa
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Karol Maliński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: karol.malinski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Śpiewamy mu piosenki słowa
+    Jest mokry las, jest mokra krowa
+    Jest mokry człek, co idzie przez ten las
+    By mokra krowa nie uwiodła nas
+  chords: |-
+    E
+    G
+    D
+    A
+  shift: true
+parts:
+  - text: |-
+      Kiedy jesień deszczem nam zacina
+      Gdy kałuże swa kipielą straszą nas
+      Kiedy już na progu stoi zima
+      My na rajd ruszamy w ciemny, mokry las
+    chords: |-
+      E
+      G
+      D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nasz pociąg stanął na malutkiej stacji
+      Konduktor rzucił do nas pełen irytacji
+      Chyba źle w głowach macie i nie po kolei
+      Tutaj nic nie znajdziecie
+      Choć byście bardzo chcieli!
+    chords: |-
+      E
+      G
+      D
+      A
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wchodzimy dziarskim krokiem między drzewa
+      Brzoza, baobab, nad nimi lata mewa
+      Na stawie cupnął wieloryb, w koncie karmią kondora
+      Doktor rzucił kaftan -zimno, taka to już roku pora
+    chords: |-
+      E
+      G
+      D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Śpiewamy mu piosenki słowa
+      Jest mokry las, jest mokra świnia
+      Jest mokry człek, co idzie przez ten las
+      By mokra świnia nie uwiodła nas
+    chords: |-
+      E
+      G
+      D
+      A
+    shift: false

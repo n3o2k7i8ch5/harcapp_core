@@ -1,0 +1,99 @@
+id: o!_spiewy@irena_salwowska
+title: Śpiewy
+hid_titles: []
+text_authors:
+  - Irena Salwowska
+composers:
+  - Irena Salwowska
+performers:
+  - Irena Salwowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Cji8OAvvOIk
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: emilia.witkowska@zhp.net.pl
+  contribution_date: "2026-01-15T10:39:00.902"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Idź tam, gdzie słyszysz śpiew
+    Tam dobre serca mają
+    Źli ludzie, uwierz mi
+    Ci nigdy nie śpiewają
+  chords: |-
+    G D
+    C G
+    G D
+    C D G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Gdy na głowę spadnie Ci
+      Tysiące ludzkich spraw
+      Kiedy z nieba kapie deszcz
+      W oczy sypnie piachem wiatr
+      Wykorzystaj każdą kroplę
+      By napoić marzeń łyk
+      A wiatr to wieje po to
+      Byś rozwinął skrzydła i
+    chords: |-
+      G D
+      C G
+      G D
+      C G
+      G D
+      C G
+      G D
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy Ci krzywdę zrobi ktoś
+      To przebacz mu jak bratu
+      Wybierz drogę wśród kamieni
+      Potem będziesz szedł wśród kwiatów
+      Bo pod górę lepiej iść
+      Niż się staczać, a więc czekaj
+      Nadejdą dobre dni
+      To możemy Wam obiecać
+    chords: |-
+      G D
+      C G
+      G D
+      C D G
+      G D
+      C G
+      G D
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Złym ludziom marzną dusze wśród zimnych słów
+      W pięść zaciśnięte serca, zimne jak lód
+      Odporne są na siłę tych kilku nut
+      Nie krzyżuj z nimi swoich dróg
+    chords: |-
+      e C G
+      e C G
+      e h
+      C G
+    shift: false
+  - refren: 1

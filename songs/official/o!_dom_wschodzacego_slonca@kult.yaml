@@ -1,0 +1,54 @@
+id: o!_dom_wschodzacego_slonca@kult
+title: Dom wschodzącego słońca
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kult
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JA0JALVGlZU
+add_pers:
+  - email_ref: emiwarszajlo@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W ciemnej tej celi na zgniłym posłaniu
+      Młody gitfunfel kopyrta
+      Pikawa mu stawa w tem wolnym konaniu
+      To młody gitfunfel kopyrta
+    chords: |-
+      a C d F
+      a C E
+      a C d F
+      a E a
+    shift: false
+  - text: |-
+      Przy jego tem koju gitsiorka przycupła
+      Młodemu gitowi nawija
+      Ty wrócisz do funfli, ty wrócisz do zgredki
+      Gdy tylko zakwitną nagietki
+    chords: |-
+      a C d F
+      a C E
+      a C d F
+      a E a
+    shift: false
+  - text: |-
+      Nad ranem znaleźli młodego gitowca
+      Złożyli go w cimnej mogile
+      A gity, jak stali, się wszystkie chlastali
+      To młody gitfunfel kopyrtnął
+    chords: |-
+      a C d F
+      a E a
+      a C d F
+      a C E
+    shift: false

@@ -1,0 +1,171 @@
+id: o!_drobnostka_vaiana
+title: Drobnostka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Igor Kwiatkowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "50WbO2nrraE"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Hej, kotku, weź nie martw się
+      Bo wielkość zawsze peszy, co tu kryć
+      I nie wiesz, co czuć teraz masz - to słodkie, mała!
+      Nie zmieniają się nic ludzie, nic a nic
+    chords: |-
+      C F
+      F C
+      C F
+      F C
+    shift: false
+  - text: |-
+      Nie bój się, tak, śmiało chodź
+      To naprawdę ja, to Maui - mam tę moc
+      I to żaden pic, ten fryz, ten bic
+      No i jeszcze ten ruchomy cyc
+    chords: |-
+      C F
+      F C
+      C F
+      F G
+    shift: false
+  - text: |-
+      Co mam powiedzieć, prócz
+      Drobnostka!
+      Ten ocean, słońce, świat
+      Hej, jest okej, jest okej
+      Drobnostka!
+      Bo jestem zwykły półbóg, łata brat
+      Hej!
+    chords: |-
+      a F
+      C
+      E a
+      a F
+      C
+      E a
+    shift: false
+  - text: |-
+      Kto kciuki dwa miał by unieść świat
+      Gdy byłaś takie dzidzi? - no ja!
+      W chłodną noc, no kto
+      Po ogień zszedł na piekła dno?
+      Uśmiechnij się weź, no
+    chords: |-
+      C F
+      F C
+      C F
+      F C
+    shift: false
+  - text: |-
+      Oo, raz to na lasso za twarz
+      Drobnostka
+      Złapałem słońce w letni czas
+      Wiatr ogarnąłem wam też
+      Drobnostka!
+      By w żagle dął i wiał wśród drzew
+    chords: |-
+      C F
+
+      F C
+      C F
+
+      F C
+    shift: false
+  - text: |-
+      I co mam powiedzieć, prócz
+      Drobnostka!
+      Za te wyspy złowione z mórz dna?
+      Nie dziękuj mi, gdyż to był pryszcz
+      Drobnostka! Ha!
+      To właśnie cały ja, ten typ tak ma!
+      Drobnostka! Drobnostka!
+      Lecz i niemała rzecz
+    chords: |-
+      a F
+      C
+      E a
+      a F
+      C
+      E a
+      F C
+    shift: true
+  - text: |-
+      Wiesz
+      Mogę tak gadać i gadać
+      Aż w końcu wyjaśnię ci cały ten entourage
+      Po wodę, trawę, grunt
+      Maui to stworzył i robił to w punkt
+      Ryba nie piła? No to ją w piach
+      Z tego kokosy, że och i że ach
+      Jaki morał, jaka nauczka stąd?
+      Kto ze mną zadrze, popełnia ogromny błąd!
+    chords: |-
+      C
+      C
+      C
+      C
+      C
+      C
+      C
+      C
+      C
+    shift: false
+  - text: |-
+      Tu tatuaż, tu dziara, tam sznyt
+      Są jak mapa wygranych stu bitw
+      Gdzie ja nie byłem i co nie zrobiłem
+      Zobacz, jak zły mały Maui zasuwa aż miło
+    chords: |-
+      a
+      F
+      C
+      G
+    shift: false
+  - text: |-
+      Tak albo siak, to jest fakt
+      Drobnostka!
+      Oto świat cudów z moich rąk
+      Hej, jest okej, jest okej
+      Drobnostka!
+      Lecz, jakby rzec, to ja już zmykam stąd!
+    chords: |-
+      a F
+      C
+      E a
+      a F
+      C
+      E a
+      F C
+    shift: true
+  - text: |-
+      Teraz to ty mi mów
+      Drobnostka
+      Bo łódkę ci muszę wziąć
+      Popłynąć chcę w dal i w dal
+      Drobnostka
+      Niestety, wpław nie umiem, no bo skąd?
+      Drobnostka, drobnostka
+      I dzięki!
+    chords: |-
+      a F
+      C
+      E a
+      a F
+      C
+      E a
+      F C
+    shift: false

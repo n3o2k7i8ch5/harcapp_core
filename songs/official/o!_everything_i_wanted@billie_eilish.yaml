@@ -1,0 +1,145 @@
+id: o!_everything_i_wanted@billie_eilish
+title: Everything I Wanted
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Billie Eilish
+release_date: "2019-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: EgBJmlPo8Xw
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:46:21.387"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    And you say, As long as I'm here
+    No one can hurt you
+    Don't wanna lie here
+    But you can learn to
+    If I could change
+    The way that you see yourself
+    You wouldn't wonder why you hear
+    They don't deserve you
+  chords: |-
+    D E
+    cis D
+    D E
+    cis D
+    D E
+    cis D
+    D E
+    cis
+  shift: true
+parts:
+  - text: |-
+      I had a dream
+      I got everything I wanted
+      Not what you'd think
+      And if I'm being honest
+      It might've been a nightmare
+      To anyone who might care
+    chords: |-
+      D7+ E
+      cis D7+
+      D7+ E
+      cis D7+
+      D7+
+      E cis D7+
+    shift: false
+  - text: |-
+      Thought I could fly (fly)
+      So I stepped off the Golden, mm
+      Nobody cried (cried, cried, cried, cried)
+      Nobody even noticed
+      I saw them standing right there
+      Kinda thought they might care (might care, might care)
+    chords: |-
+      D7+ E
+      cis D7+
+      D7+ E
+      cis D7+
+      D7+
+      E cis D7+
+    shift: false
+  - text: |-
+      I had a dream
+      I got everything I wanted
+      But when I wake up, I see
+      You with me
+    chords: |-
+      D7+ E
+      cis D7+
+      D7+ E
+      cis D7+
+    shift: false
+  - refren: 1
+  - text: |-
+      I tried to scream
+      But my head was underwater
+      They called me weak
+      Like I'm not just somebody's daughter
+    chords: |-
+      D7+ E
+      cis D7+
+      D7+ E
+      cis D7+
+    shift: false
+  - text: |-
+      Coulda been a nightmare
+      But it felt like they were right there
+    chords: |-
+      D7+
+      E cis D7+
+    shift: false
+  - text: |-
+      And it feels like yesterday was a year ago
+      But I don't wanna let anybody know
+      'Cause everybody wants something from me now
+      And I don't wanna let 'em down
+    chords: |-
+      D7+ E
+      cis D7+
+      D7+ E
+      cis D7+
+    shift: false
+  - text: |-
+      I had a dream
+      I got everything I wanted
+      But when I wake up, I see
+      You with me
+    chords: |-
+      D7+ E
+      cis D7+
+      D7+ E
+      cis D7+
+    shift: false
+  - refren: 1
+  - text: |-
+      If I knew it all then would I do it again?
+      Would I do it again?
+      If they knew what they said would go straight to my head
+      What would they say instead?
+    chords: |-
+      D7+ E
+      ciss
+      D7+ E cis
+      D7+
+    shift: false

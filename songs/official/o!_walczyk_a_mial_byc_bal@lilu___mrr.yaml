@@ -1,0 +1,135 @@
+id: o!_walczyk_a_mial_byc_bal@lilu_&_mrr
+title: Walczyk (A miał być bal)
+hid_titles: []
+text_authors:
+  - Lilu i Maleo Reggae Rockers
+composers:
+  - Dariusz Malejonek i Maleo Reggae Rockers
+performers:
+  - Lilu & MRR
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yRRJIclyNU0
+add_pers:
+  - person:
+      name: Amelia Kalicka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: amelkal678@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A wokół nie ma, nie ma nic
+    W oczach gruzy, wojna, łzy
+    Nadal i nie ma, nie ma nic
+    W głowie wciąż strach i głos wciąż drży
+    Nie ma, nie ma nic
+    Na rękach krew, na ustach krzyk
+    Nie ma, nie ma nic
+    W sercu nie ma nic
+  chords: |-
+    a F
+    d E
+    a F
+    d E
+    a F
+    d E
+    a F
+    d E7
+  shift: true
+parts:
+  - text: |-
+      A miał być bal
+      Miały być kwiaty
+      Zwiewne sukienki, lekkie trzewiki
+      I walce sprzed laty
+      Miał być też chłopak
+      Nic nie mów babci
+      Przystojny Heniek, ten dzielny żołnierz
+      Z orzełkiem na czapce
+      Miała być miłość
+      Spacery nad rzeką
+      Czułe wyznania i zapewnienia
+      Że on tu poczeka
+      Miały być światła w oknach
+      Łóżko i świeża szynka
+      A jestem sama, już Danka
+      Chociaż tam w lesie jeszcze Inka
+    chords: |-
+      a
+      F
+      d
+      E
+      a
+      F
+      d
+      E
+      a
+      F
+      d
+      E
+      a
+      F
+      d
+      E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy widziałam matkę
+      Już po gestapo w lazarecie
+      Myślałam, że nie zasnę
+      Była ta złota polska jesień
+      Kiedy widziałam matkę
+      Kiedy mówiła Dziecko, nic to
+      To nie wiedziałam
+      Że właśnie patrzę w przyszłość
+
+      I nadal oczy dumne
+      Nie dam poznać, że się boję
+      Lepiej ja jedna umrę
+      A tam w nich ogień wciąż niech gore
+      Kilkaset kul od domu
+      Chociaż na polskiej ziemi stoję
+      Jeżeli umiesz pomóc Boże
+      Daj mi tylko podporę
+      To siedemnasta wiosna
+      Przykro umierać, a czas zasnąć
+      Krzyczę Niech żyje Polska
+      Niech żyje major Łupaszko
+      I tylko oczy zamknij
+      I tak mój wzrok już sięga nieba
+      Powiedzcie mojej babci
+      Że zachowałam się jak trzeba
+    chords: ""
+    shift: false
+  - text: |-
+      A miał być bal
+      Miały być kwiaty
+      Zwiewne sukienki, lekkie trzewiki
+      I walce sprzed laty
+      Miała być miłość
+      Spacery nad rzeką
+      Czułe wyznania i zapewnienia
+      Że on tu poczeka
+    chords: |-
+      a
+      F
+      d
+      E
+      a
+      F
+      d
+      E7
+    shift: false
+  - refren: 1

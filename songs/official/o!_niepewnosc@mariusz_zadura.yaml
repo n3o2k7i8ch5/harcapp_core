@@ -1,0 +1,112 @@
+id: o!_niepewnosc@mariusz_zadura
+title: Niepewność
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Mariusz Zadura
+performers:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: SXWDjB8B9jY
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ten dzień na zawsze w oczach mam
+      Kiedy stanąłem pierwszy raz
+      W szeregu takich jak ja sam
+      Chłopaków po dwadzieścia lat
+      Dowódca rzucił prosto w twarz
+      Pytania to nie wasza rzecz!
+      Ojczyzna każe - Naprzód marsz!
+      Zdrajcom i tchórzom kula w łeb
+    chords: |-
+      a e
+      a e
+      F G a D
+      F G a e
+      a e
+      a e
+      F G a D
+      F G a e
+    shift: false
+  - text: |-
+      W ustach pochodu rudy kurz
+      Od strachu oszalałą pierś
+      I pewność, że nie wrócę już
+      Zabrałem z sobą niosąc śmierć
+      W pogardzie miałem życie wnet
+      Cudze czy własne - jeden chłam
+      Najstarsze prawo: wet za wet
+      Zabij, gdy nie chcesz zginąć sam
+    chords: |-
+      F G a
+      F G a
+      F G a D
+      F G a e
+      a e
+      a e
+      F G a D
+      F G a e
+    shift: false
+  - text: |-
+      Lecz los łaskawy dla mnie był
+      Wróciłem, choć bez obu rąk
+      Pluton przyjaciół w ziemi gnił
+      Ja jeden zobaczyłem dom
+      Lecz nigdy nie dość dużo krwi
+      Dusz inżynierom, psia ich mać
+      Wnet za rachunki cudzych krzywd
+      Poszedł swe życie oddać brat
+    chords: |-
+      a e
+      a e
+      F G a D
+      F G a e
+      a e
+      a e
+      F G a D
+      F G a e
+    shift: false
+  - text: |-
+      I znów pochodu rudy kurz
+      Od strachu oszalałą pierś
+      I pewność, że nie wróci już
+      Zabrał ze sobą niosąc śmierć
+      W pogardzie cudze życie wnet
+      Tak jak i swoje własne miał
+      Najstarsze prawo: wet za wet
+      Zabij, gdy nie chcesz zginąć sam
+    chords: |-
+      F G a
+      F G a
+      F G a D
+      F G a e
+      a e
+      a e
+      F G a D
+      F G a e
+    shift: false
+  - text: |-
+      I choć pokoju trąby dmą
+      Od Waszyngtonu aż po Krym
+      Czekam aż w hełm przywdzieje skroń
+      Jedyny mego brata syn
+    chords: |-
+      a e
+      a e
+      F G a D
+      F G a e
+    shift: false

@@ -1,0 +1,105 @@
+id: o!_the_nights@avicii
+title: The Nights
+hid_titles: []
+text_authors:
+  - Tim Bergling
+  - Nicholas Furlong
+  - Gabriel Benjamin
+  - Jordan Suecof
+  - John Feldmann
+composers: []
+performers:
+  - Avicii
+release_date: "2014-11-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UtF6Jej8yb4
+add_pers: []
+contributor_data:
+  email: izabela.moskal.5@gmail.com
+  contribution_date: "2025-12-22T13:40:37.176"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    One day, my father, he told me
+    Son, don't let it slip away
+    When I was just a kid, I heard him say
+    When you get older
+    Your wild heart will live for younger days
+    Think of me if ever you're afraid
+
+    He said
+    One day, you'll leave this world behind
+    So live a life you will remember
+    My father told me when I was just a child
+    These are the nights that never die
+    My father told me
+  chords: |-
+    a F
+    F C
+    G a
+    a F
+    F C
+    G
+
+    G
+    F C
+    C G a
+    a F C
+    C G a
+    a
+    F C G a
+  shift: true
+parts:
+  - text: |-
+      Once upon a younger year
+      When all our shadows disappeared
+      The animals inside came out to play
+      Went face to face with all our fears
+      Learned our lessons through the tears
+      Made memories we knew would never fade
+    chords: |-
+      a
+      a
+      G a
+      a
+      a
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      When thunderclouds start pouring down
+      Light a fire they can't put out
+      Carve your name into those shining stars
+      He said, Go venture far beyond the shores
+      Don't forsake this life of yours
+      I'll guide you home no matter where you are
+    chords: |-
+      a
+      a
+      G a
+      a
+      a
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      These are the nights that never die
+      My father told me
+
+
+      My father told me
+    chords: |-
+      C G a
+      a
+      F C G a
+      F C G a
+      a
+    shift: false

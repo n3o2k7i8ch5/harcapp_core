@@ -1,0 +1,82 @@
+id: o!_dywizjon_303@szczep_im_dywizjonu_303
+title: Dywizjon 303
+hid_titles: []
+text_authors:
+  - Szczep im. Dywizjonu 303
+composers: []
+performers:
+  - Szczep im. Dywizjonu 303
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Marika Pluta
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marika.pluta30@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A dziś to właśnie my!
+    Nasz szczep Dywizjon 303
+    To my, to my, to my
+    Dywizjon 303!
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      W powietrze wyruszamy
+      I my i samoloty
+      My kul się nie lękamy
+      Umiemy robić zwroty
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Brytyjskie wyspy całe
+      Zwiedzili oni z góry
+      Londynu domy małe
+      Wydały im się z góry
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie tylko tu Polacy
+      Czy Czesi, czy Anglicy
+      Odważni byli tacy
+      Bronili swej stolicy
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć ranni byli czasem
+      Czy lekko Czy też ciężko
+      To nigdy nie splamili
+      Honoru swego klęską
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      My o nich pamiętamy
+      Słyszymy w radio, w szkole
+      Z uznaniem podkreślamy
+      Ich tak doniosłą rolę
+    chords: ""
+    shift: false

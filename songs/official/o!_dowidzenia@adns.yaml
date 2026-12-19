@@ -1,0 +1,198 @@
+id: o!_dowidzenia@adns
+title: Dowidzenia
+hid_titles: []
+text_authors:
+  - A.D. N.S
+composers: []
+performers:
+  - A.D.N.S
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Nadia Stolar
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stolar.nadia14@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Skąd ja to znam
+    Stąd ja to czuję
+    Skąd życie mam
+    Skąd świat stworzony
+    Intelekt wrodzony
+    Skąd ja to mam...?
+    Odkąd jestem sam
+  chords: |-
+    D
+    E
+    g
+    G
+    D
+    E
+    g
+  shift: true
+parts:
+  - text: |-
+      By zrozumieć świat
+      Trzeba trochę lat
+      A nawet i więcej
+      By żyć jak najlepiej
+      Wspominać to z wiekiem
+      I na drodze krętej
+      Odnaleźć swój ślad
+      Tam gdzie jestem tego wart
+    chords: |-
+      D
+      E
+      g
+      G
+      D
+      E
+      g
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      To mnie dobija
+      Wewnętrznie zabija
+      Chyba dosyć mam
+
+      Zmienić ten kadr
+      Odmienić przez czas
+      Zakończyć do dobrze
+      Gdzieś za parę lat
+
+      Nikt nie zauważy
+      Mej drętwiącej twarzy
+      Poźrud czarnych wad
+    chords: |-
+      D
+      E
+      g
+
+      G
+      D
+      E
+      g
+
+      G
+      D
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      To czas na mnie
+      I nieustannie
+      Przerywa mi ktoś
+      Powiedzieć coś
+      Coś wartościowego
+      I ważniejszego
+      Ode mnie
+
+      I poraz ostatni
+      Żyjąc w męczarni
+      Powiem wam
+      Nienawidzę WAS
+    chords: |-
+      D
+      E
+      g
+      G
+      D
+      E
+      g
+
+      G
+      D
+      E
+      g
+    shift: false
+  - refren: 1
+  - text: |-
+      Nieznajomy
+      Przez internet piszący
+      Co razem z wami
+      Gadał godzinami
+      Najlepszy ciekawy
+      I niepowtarzalny
+      To byłem ja
+      Chociaż nie wiem sam
+
+      To było miłe
+      Chociaż na żywo to tak nie było
+      Tylko byłem ja, i wyobraźnia
+    chords: |-
+      D
+      E
+      g
+      G
+      D
+      E
+      g
+      G
+
+      D
+      E
+      g
+    shift: false
+  - refren: 1
+  - text: |-
+      Czas to zakończyć
+      Chwytam coś do dłoni
+      Żegnam z wami się
+      Chociaż i nie
+      Nie pożegnam się
+      Bo nie chce icch widzieć
+      Nawet w niebie
+      I nawet z nieba
+      Przy okazji tak
+      Tylko na koniec powiem
+      Że-
+      NIE NAWIDZE WAaaaS
+      Nienawidzę waaas
+      Nienawidzę waaas
+
+      Aa boli.. ale chciałem
+      I dostałem więc dziękuję
+      A teraz czas, wszystko pozmieniać
+      I anioł mnie zabiera
+      Na niebieski raj
+    chords: |-
+      D
+      E
+      g
+      G
+      D
+      E
+      g
+      G
+      D
+      E
+      g
+      G
+      D
+      E
+
+      D
+      E
+      g
+      G
+      D
+    shift: false
+  - refren: 1

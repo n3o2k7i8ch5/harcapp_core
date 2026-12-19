@@ -1,0 +1,146 @@
+id: o!_praca_spawacza_mnie_przeistacza@t_raperzy_znad_wisly
+title: Praca spawacza mnie przeistacza
+hid_titles: []
+text_authors:
+  - Sławomir Szczęśniak
+composers:
+  - Sławomir Szczęśniak
+performers:
+  - T-Raperzy znad Wisły
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: i2hd2EeJLyQ
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo dla mnie, nie wiedzieć czemu
+    Wolność ma zapach acetylenu
+    Powstałe z karbidu gazy
+    Doprowadzają mnie do ekstazy
+    Mistyczny łuk elektryczny
+    Działa jak napój energetyczny
+    Spawanie to takie danie
+    Które smakować mi nie przestanie
+  chords: |-
+    a C
+    G D
+    a C
+    G D
+    a C
+    G D
+    a C
+    G D
+  shift: true
+parts:
+  - text: |-
+
+      Spawanie. Łączenie głównie metali
+      Poprzez łączenie stopionych elementów
+      Z dodawaniem, lub bez dodawania spoiwa
+      Wyróżniamy spawanie elektryczne, gazowe
+      Elektrożużlowe, termitowe, laserowe
+    chords: e C a D
+    shift: true
+  - text: |-
+      Praca spawacza mnie przeistacza
+      Z piórka na wietrze w lodołamacza
+      Gdy ściskam w dłoni pręt spawalniczy
+      Wtedy nie umiem myśleć o niczym
+      Jak tylko trwale łączyć metale
+      Spawam na oślep w obłędnym szale
+      Stale, żelaza, chromy, tytany
+      Ten dar od niebios został mi dany
+    chords: |-
+      e C
+      a D
+      e C
+      a D
+      e C
+      a D
+      e C
+      a D
+    shift: false
+  - text: |-
+      Na miejsce pracy wybrałem stocznie
+      Lecz przyszło stocznie rzucić niezwłocznie
+      A to za sprawą niewinnej wpadki
+      Gdy zespawałem ze sobą statki
+      Wpadka znalazła miejsce w papierach
+      Więc umów ze mną nikt nie zawiera
+      I ludzi dobrych teraz wciąż proszę
+      Bym mógł zespawać coś choć za grosze
+    chords: |-
+      e C
+      a D
+      e C
+      a D
+      e C
+      a D
+      e C
+      a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy spod spawarki iskier kaskady
+      Lecą jak gwiazdy, to nie ma rady
+      Spawam, czy trzeba, czy też nie trzeba
+      Na stałe stale ze sobą zgrzewam
+      A gdy już wszystko wokół pospawam
+      Wtedy usiądę i wzrok napawam
+      Bo nic tak nerwów moich nie koi
+      Jak widok spawu kochani moi
+    chords: |-
+      e C
+      a D
+      e C
+      a D
+      e C
+      a D
+      e C
+      a D
+    shift: false
+  - text: |-
+      Lecz moje spawy źródłem zabawy
+      Nie są niestety dla mojej baby
+      Która, mój panie, wprost nie jest w stanie
+      Pojąć, jak bliskie jest mi spawanie
+      Każdy, kto tworzył, wie o czym mowa
+      Postęp ludzkości musi kosztować
+      Że zaspawałem w windzie jej matkę
+      Nazwałbym właśnie twórczym wypadkiem
+    chords: |-
+      e C
+      a D
+      e C
+      a D
+      e C
+      a D
+      e C
+      a D
+    shift: false
+  - refren: 2
+  - text: |-
+      Spawanie. Łączenie głównie metali
+      Poprzez łączenie stopionych elementów
+      Z dodawaniem, lub bez dodawania spoiwa
+      Wyróżniamy spawanie elektryczne, gazowe
+      Elektrożużlowe, termitowe, laserowe
+    chords: e C a D
+    shift: true

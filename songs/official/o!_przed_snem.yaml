@@ -1,0 +1,58 @@
+id: o!_przed_snem
+title: Przed snem
+hid_titles: []
+text_authors:
+  - Jan Krzysztof Kelus
+composers: []
+performers:
+  - Akurat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wjYU6ma4-lc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Gdzieś ludzie są w więzieniach
+      Gdzieś jest inny świat
+      Ptaki do Tybetu lecą
+      Przez przełącz Windy Gap
+      Chińska do zup przyprawa
+      Słoiczek Tiananmen
+      I dwoje się spotyka
+      Rozmawiają przed snem
+      Przed snem
+      Przed snem
+      Przed snem
+      Przed snem
+    chords: |-
+      cis fis cis fis
+      D A E
+      cis fis cis fis
+      D A E
+      cis fis cis fis
+      D A E
+      cis fis cis fis
+      D A E
+      h
+      fis
+      D
+      E
+    shift: false

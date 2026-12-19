@@ -1,0 +1,117 @@
+id: o!_kiedy_mnie_juz_nie_bedzie@seweryn_krajewski
+title: Kiedy mnie już nie będzie
+hid_titles: []
+text_authors:
+  - Agnieszka Osiecka
+composers:
+  - Seweryn Krajewski
+performers:
+  - Seweryn Krajewski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: F7EgSUjIwPc
+add_pers:
+  - person:
+      name: Mieti
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mimich@onet.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A mnie oszukuj mile
+    Uśmiechem, słowem, gestem
+    Dopóki jestem, dopóki jestem
+    A mnie oszukuj mile
+    Uśmiechem, słowem, gestem
+    Dopóki jestem, dopóki jestem
+  chords: |-
+    d7 G7
+    C7+ F7+
+    h7 E7 a7
+    d7 G7
+    C7+ F7+
+    h7 B7 a7
+  shift: true
+parts:
+  - text: |-
+      Siądź z tamtym mężczyzną, twarzą w twarz
+      Kiedy mnie już nie będzie
+      Spalcie w kominie
+      Moje buty i płaszcz
+      Zróbcie sobie miejsce
+    chords: |-
+      a D
+      d7 e7 a7
+      d7 G7
+      C7+ F7+
+      fis H E
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziel z tamtym mężczyzną, chleb na pół
+      Kiedy mnie już nie będzie
+      Kupcie firanki
+      Jakąś lampę i stół
+      Zróbcie sobie miejsce
+    chords: |-
+      a D
+      d7 e7 a7
+      d7 G7
+      C7+ F7+
+      fis H E
+    shift: false
+  - text: |-
+      A mnie zabawiaj smutnie
+      Uśmiechem, słowem, gestem
+      Dopóki jestem, dopóki jestem
+      A mnie zabawiaj smutnie
+      Uśmiechem, słowem, gestem
+      Dopóki jestem, dopóki jestem
+    chords: |-
+      d7 G7
+      C7+ F7+
+      h7 E7 a7
+      d7 G7
+      C7+ F7+
+      h7 B7 a7
+    shift: false
+  - text: |-
+      Płyń z tamtym mężczyzną w górę rzek
+      Kiedy mnie już nie będzie
+      Znajdźcie polanę
+      Smukłą sosnę i brzeg
+      Zróbcie sobie miejsce
+    chords: |-
+      a D
+      d7 e7 a7
+      d7 G7
+      C7+ F7+
+      fis H E
+    shift: false
+  - text: |-
+      A mnie wspominaj wdzięcznie
+      Że mało tak się śniłem
+      A przecież byłem, no przecież byłem
+      A mnie wspominaj wdzięcznie
+      Że mało tak się śniłem
+      A przecież byłem, no przecież byłem
+    chords: |-
+      d7 G7
+      C7+ F7+
+      h7 E7
+      d7 G7
+      C7+ F7+
+      h7 B7 a7
+    shift: false

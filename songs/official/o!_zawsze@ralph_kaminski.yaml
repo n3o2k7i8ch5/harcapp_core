@@ -1,0 +1,86 @@
+id: o!_zawsze@ralph_kaminski
+title: Zawsze
+hid_titles: []
+text_authors:
+  - Rafał Kamiński
+composers:
+  - Rafał Kamiński
+performers:
+  - Ralph Kaminski
+release_date: "2015-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: uBX3MrOrgrE
+add_pers:
+  - person:
+      name: pwd Weronika Wicher HO (ZHP)  Hufiec Ziemi Gliwickiej  1 KDH im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mimo to zawsze, zawsze będę cię kochał
+    Chociaż ranisz, zabijasz słowami
+    I pewnie nigdy nie będzie tak samo
+    To nie chce, nie chce cię stracić
+  chords: |-
+    Gis c
+    Gis c
+    Cis f
+    Cis f
+  shift: true
+parts:
+  - text: |-
+      Czuję, że to wszystko kończy się
+      Chmury wciąż nad nami kłębią i zbierają się
+      I pada bardzo mocny deszcz
+      Twoich słów - co nigdy nie powinny
+      Paść paść (ooo... uuu...)
+    chords: |-
+      a E
+      a E
+      d E
+      a E
+      G D F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Serce, rozum ciągle biją się
+      Ile mogę znieść wciąż pytam, zastanawiam się
+      I twoje ślady na sobie ciągle mam
+      Wszystkich chwil co wiecznie, wiecznie miały
+      Trwać, trwać
+    chords: |-
+      a E
+      a E
+      d E
+      a E
+      G D F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Chociaż wiem, że wiatr będzie tak samo wiać
+      Niebo gwiazd od lat lśni tak samo
+    chords: |-
+      Dis Gis Dis
+      Dis Gis Dis
+    shift: false
+  - refren: 1
+  - text: |-
+      (Outro)
+      Nie trać mnie (chociaż wiatr będzie tak samo)
+      Nie trać mnie ( niebo gwiazd lśni tak samo)
+      Nie trać mnie
+    chords: ""
+    shift: false

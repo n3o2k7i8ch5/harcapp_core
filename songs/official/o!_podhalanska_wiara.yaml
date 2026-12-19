@@ -1,0 +1,119 @@
+id: o!_podhalanska_wiara
+title: Podhalańska Wiara
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Hugo Hanusa (ZHR) im. K.K. Baczyńskiego
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanusahugo@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Baczność!
+    Spoza gór i chmur
+    Z szumem orlich piór
+    Hej! Echo z dalekich tatr-
+    Pozdrowienia od stron ojczystych
+    Niesie Góralom wiatr!
+    Baczność!
+    Spoza gór i chmur
+    Z szumem orlich piór
+    Hej! Echo z dalekich tatr-
+    Pozdrowienia od stron ojczystych
+    Niesie Góralom wiatr!
+  chords: |-
+    C
+    G
+    d
+    E
+    a C
+    E a G
+    C
+    G
+    d
+    E
+    a C
+    E a E a
+  shift: true
+parts:
+  - text: |-
+      Podhalańska idzie wiara
+      Z piosenką na ustach w świat
+      Ogniem błyszczy oczu para
+      I usta jak róży kwiat
+    chords: |-
+      a C
+      E a
+      a C
+      E a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej, Górale hej juhasy
+      Hej serce się do was rwie
+      Porzuculu swe szałasy
+      I pikne dziewczęta swe
+    chords: |-
+      a C
+      E a
+      a C
+      E a G
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy znowu przyjdzie pora
+      Wracać do rodzinnych stron
+      To na wierchach swych zanucimy
+      Wesołej piosnki ton
+    chords: |-
+      a C
+      E a
+      a C
+      E a G
+    shift: false
+  - text: |-
+      Spocznij!
+      Wśród rodzinnych strzech
+      Zabrzmi swojski śpiew
+      Hej! We wsi się zrobi ruch
+      Bo we wszysztkich rej powiedzie
+      Hej! Dzielny z Podhala ród
+
+      Spocznij!
+      Wśród rodzinnych strzech
+      Zabrzmi swojski śpiew
+      Hej! We wsi się zrobi ruch
+      Bo we wszysztkich rej powiedzie
+      Hej! Dzielny z Podhala ród
+    chords: |-
+      C
+      G
+      d
+      E
+      a C
+      E a G
+
+      C
+      G
+      d
+      E
+      a C
+      E a E a
+    shift: false

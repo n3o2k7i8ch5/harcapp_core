@@ -1,0 +1,76 @@
+id: o!_za_naszym_domem
+title: Za naszym domem
+hid_titles: []
+text_authors:
+  - W. Jarosz
+composers: []
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xsWrRbKN4UY
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Za naszym domem zapłonęły sady
+    W kalendarzach wrzesień, znów przybyło lat
+    I w twoich włosach zostawiła ślady
+    Kolorowa jesień ogarniając świat
+  chords: |-
+    a G C d
+    a E a E
+    a G C d
+    a E F E
+  shift: true
+parts:
+  - text: |-
+      Pospadały z drzew kasztany gubi liści klon
+      Odleciały już bociany do cieplejszych stron
+      Przeciągają się wieczory coraz krótsze dni
+      I tylko dłużej nam się śni
+    chords: |-
+      a e
+      d a e
+      a e
+      F d E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapraszają nas ogrody, echem woła las
+      To dojrzałych jabłek pora grzybobrania czas
+      Gdy rozpalą się ogniska, nad ramiona drzew
+      Popłynie z dymem wspólny śpiew
+    chords: |-
+      a e
+      d a e
+      a e
+      F d E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Słońce coraz niżej kroczy, woda z chłodu drży
+      Wiatr wymiata prosto w oczy pozostałość mgły
+      Tylko rzeka nieustannie niepokojąc nas
+      Przemijający płynie czas
+    chords: |-
+      a e
+      d a e
+      a e
+      F d E E7
+    shift: false
+  - refren: 1

@@ -1,0 +1,81 @@
+id: o!_noc_w_bacowce
+title: Noc w bacówce
+hid_titles: []
+text_authors:
+  - W. Buchcic
+composers: []
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DMxokb8YuqY
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I dziury w tym niebie
+    Wiatrem łatane
+    W bacówce tylko my sami
+    I nic nie mówimy
+    Tylko dotyk ręki
+    By nie psuć chwil
+    Co przed nami
+  chords: |-
+    e
+    A7 D
+    C7 Fis h7 H7
+    e
+    Fis h7
+    G7
+    Fis h7
+  shift: true
+parts:
+  - text: |-
+      Dorwały nas deszczem
+      Przegoniły wiatrem
+      I zdały na siebie
+      W przygodnym nam domu
+      Miejsca nie zagrzały
+      W tym górskim niby niebie
+    chords: |-
+      h7
+      G7 Fis
+      h e Fis
+      h7
+      G7
+      Fis h7 H7
+    shift: false
+  - refren: 1
+  - text: |-
+      A mrok — sprzymierzeniec
+      Przygarnął mi Ciebie
+      Ciepło — twoje ręce
+      Ech, stara bacówko
+      Niebo w nas się rodzi
+      Przyjaźń, czy coś więcej?
+    chords: |-
+      h7
+      G7 Fis
+      h e Fis
+      h7
+      G7
+      Fis h7 H7
+    shift: false
+  - refren: 1

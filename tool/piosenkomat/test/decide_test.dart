@@ -1,6 +1,6 @@
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
 import 'package:piosenkomat/decide.dart';
 import 'package:piosenkomat/model.dart';
@@ -24,11 +24,11 @@ List<String> _lines(String text) => text.split('\n');
 
 /// Piosenka w apce, z którą porównujemy. Inne id niż zgłoszenie — wspólne id
 /// to osobny dowód.
-SongRaw _inApp({String id = 'o!_ognisko', String title = 'Płonie ognisko', String lyrics = _a}) =>
+SongDraft _inApp({String id = 'o!_ognisko', String title = 'Płonie ognisko', String lyrics = _a}) =>
     sampleSong(id: id, title: title, lyrics: lyrics);
 
 /// Piosenka zgłoszona.
-SongRaw _sent({
+SongDraft _sent({
   String title = 'Płonie ognisko',
   String lyrics = _a,
   String chordsText = 'a d e\na d e',
@@ -41,16 +41,18 @@ SongRaw _sent({
 
 const _fromLyrics = '\u0000z tekstu';
 
-AppMatch _match(SongRaw sent, SongRaw app) =>
-    SongMatch(song: app, similarities: compare(SongProfile(sent), SongProfile(app)));
+AppMatch _match(SongDraft sent, SongDraft app) {
+  final song = app.asEntered();
+  return SongMatch.of(draftProfileOf(sent), song, SongSimilarityProfile.of(song));
+}
 
 /// Zgłoszenie z samych faktów. Domyślnie: nowa piosenka od znanego nadawcy,
 /// ze zgodą, bez dopisku i bez niczego podobnego w apce.
 Submission _facts({
   SubmissionKind kind = SubmissionKind.newSong,
-  SongRaw? song,
+  SongDraft? song,
   bool noSong = false,
-  SongRaw? app,
+  SongDraft? app,
   String? declared,
   IdLookup? lookup,
   List<String> candidates = const [],
@@ -71,7 +73,7 @@ Submission _facts({
     kind: kind,
     title: s?.title ?? 'Nowa piosenka',
     song: s,
-    profile: s == null ? null : SongProfile(s),
+    profile: s == null ? null : draftProfileOf(s),
     appMatch: s == null || app == null ? null : _match(s, app),
     declaredCorrectionTarget: declared,
     declaredTargetLookup: lookup,
@@ -95,7 +97,7 @@ BatchMatch _partner(Submission s, {bool newest = true, bool sameMainTitle = true
     song: other,
     threadId: 'inne',
     title: other.title,
-    similarities: compare(s.profile!, SongProfile(other)),
+    similarities: compare(s.profile!, draftProfileOf(other)),
     isNewestInBatch: newest,
     correctionTarget: correctionTarget,
     sameMainTitle: sameMainTitle,
@@ -245,7 +247,7 @@ List<_Row> _table() {
 
 void main() {
   group('przygotowane poziomy — na nich stoi tabela', () {
-    MatchLevel? level(SongRaw sent, SongRaw app) => _match(sent, app).level;
+    MatchLevel? level(SongDraft sent, SongDraft app) => _match(sent, app).level;
     test('każdy wiersz porównuje z apką na zamierzonym poziomie', () {
       expect(level(_sent(), _inApp(id: 'o!_inna')), MatchLevel.identical);
       expect(level(_sent(chordsText: 'C G a\nC G a'), _inApp()), MatchLevel.sameSong);

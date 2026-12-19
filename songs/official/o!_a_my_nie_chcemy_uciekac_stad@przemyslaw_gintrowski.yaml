@@ -1,0 +1,120 @@
+id: o!_a_my_nie_chcemy_uciekac_stad@przemyslaw_gintrowski
+title: A my nie chcemy uciekać stąd
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Przemysław Gintrowski
+release_date: "1980-03-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: R-7cWBBUedg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Stanął w ogniu nasz wielki dom
+      Dym w korytarzach kręci sznury
+      Jest głęboka naprawdę czarna noc
+      Z piwnic płonące uciekają szczury
+    chords: |-
+      d
+      d
+      d
+      d
+    shift: false
+  - text: |-
+      Krzyczę przez okno, czoło w szybę wgniatam
+      Haustem powietrza robię w żarze wyłom
+      Ten, co mnie słyszy, ma mnie za wariata
+      Woła: "Co jeszcze świrze Ci się śniło?"
+    chords: |-
+      A B
+      C d
+      A B
+      C d
+    shift: false
+  - text: |-
+      Więc chwytam kraty rozgrzane do białości
+      Twarz swoją widzę, twarz w przekleństwach
+      A obok sąsiad patrzy z ciekawością
+      Jak płonie na nim kaftan bezpieczeństwa
+    chords: |-
+      d B
+      C d
+      d B
+      C d
+    shift: false
+  - text: |-
+      Dym w dziurce od klucza, a drzwi bez klamek
+      Pękają tynki wzdłuż spoconej ściany
+      Wsuwam swój język w rozpalony zamek
+      Śmieje się za mną ktoś jak obłąkany
+    chords: |-
+      A B
+      C d
+      A B
+      C d
+    shift: false
+  - text: |-
+      Lecz większość śpi nadal, przez sen się uśmiecha
+      A kto się zbudzi nie wierzy w przebudzenie
+      Krzyk w wytłumionych salach nie zna echa
+      Na rusztach łóżek milczy przerażenie
+    chords: |-
+      d a C d
+      d B a d
+      d a C d
+      d B a d
+    shift: false
+  - text: |-
+      Ci przywiązani dymem materaców
+      Przepowiadają życia swego słowa
+      Nam pod nogami żarzą się posadzki
+      Deszcz iskier czerwony osiada na głowach
+    chords: |-
+      d a C d
+      d B a d
+      d a C d
+      d B a d
+    shift: false
+  - text: |-
+      Dym coraz gęstszy, obcy ktoś się wdziera
+      A my wciśnięci w najdalszy sali kąt
+      Tędy! - wrzeszczy - Niech Was jasna cholera
+      A my nie chcemy uciekać stąd
+    chords: |-
+      d a C d
+      d B a d
+      d a C d
+      d B a d
+    shift: false
+  - text: |-
+      A my nie chcemy uciekać stąd
+      Krzyczymy w szale wściekłości i pokory
+      Stanął w ogniu nasz wielki dom
+      Dom dla psychicznie i nerwowo chorych
+    chords: |-
+      d a C d
+      d B a d
+      d a C d
+      d B a d
+    shift: false

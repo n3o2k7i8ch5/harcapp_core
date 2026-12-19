@@ -1,0 +1,98 @@
+id: o!_80_lat@muzyczne_alfy
+title: "80 lat"
+hid_titles: []
+text_authors:
+  - Muzyczne Alfy
+composers:
+  - Muzyczne Alfy
+performers:
+  - Muzyczne Alfy
+release_date: "2025-04-18T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Krzysztof Sucharski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztofsucharski75@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    80 lat harcerstwa
+    80 lat harcerstwa
+    80 lat harcerstwa
+    Na dolnym Śląsku
+  chords: |-
+    C G
+    F C
+    C G
+    F C
+  shift: true
+parts:
+  - text: |-
+      Długą drogę przebyliśmy
+      Aby być razem
+      Harcerstwo silne jak skała czy drzewo
+      Spotkane gdzieś pod lasem
+      Pierwsze przyrzeczenie było
+      Dawno tam składane
+      80 lat minęło
+      Od pierwszego ogniska naszego
+    chords: |-
+      F C
+      G a
+      F C
+      G C
+      F C
+      G a
+      F C
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      W górach i dolinach pod niebem szerokim
+      Uczymy się żyć
+      Jak pomagać innym nieś chętna pomoc bliźnim
+      Jak harcerzem być
+      Idziemy górami czasami pod reglami
+      Ale i tak spotkamy się
+      Z harcerskiego szlaku nie zejdziemy nigdy
+      Zostaniemy tu na wieki
+    chords: |-
+      F C
+      G a
+      F C
+      G C
+      F C
+      G a
+      F C
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Stefan Mirowski bohaterem
+      Naszej Dolnośląskiej chorągwi
+      Dziękujemy za te wspólne 80 lat
+      Harcerskiej drogi
+    chords: |-
+      F C
+      G a
+      F C
+      G C
+    shift: false

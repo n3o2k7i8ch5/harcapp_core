@@ -1,0 +1,105 @@
+id: o!_ballada_o_krzyzowcu
+title: Ballada o krzyżowcu
+hid_titles: []
+text_authors:
+  - Stanisław Wawrykiewicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tbuWwIz6k8k
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wolniej, wolniej, wstrzymaj konia
+      Dokąd pędzisz w stal odziany?
+      Pewnie tam, gdzie błyszczą w dali
+      Jeruzalem białe ściany
+      Pewnie myślisz, że w świątyni
+      Zniewolony Pan twój czeka
+      Abyś przyszedł Go ocalić
+      Abyś przyszedł doń z daleka
+    chords: |-
+      e
+      A
+      C
+      D
+      e
+      A
+      C
+      D
+    shift: false
+  - text: |-
+      Wolniej, wolniej, wstrzymaj konia
+      Byłem dzisiaj w Jeruzalem
+      Przemierzałem puste sale
+      Pana swego nie widziałem
+      Pan opuścił święte miasto
+      Przed minutą, przed godziną
+      W chłodnym gaju na pustyni
+      Z Mahometem pije wino
+    chords: |-
+      e
+      A
+      C
+      D
+      e
+      A
+      C
+      D
+    shift: false
+  - text: |-
+      Wolniej, wolniej, wstrzymaj konia
+      Chcesz oblegać Jeruzalem?
+      Strzegą go wysokie wieże
+      Strzegą go Mahometanie
+      Pan opuścił święte miasto
+      Na nic poświęcenie twoje
+      Po co niszczyć białe wieże
+      Po co ludzi niepokoić
+    chords: |-
+      e
+      A
+      C
+      D
+      e
+      A
+      C
+      D
+    shift: false
+  - text: |-
+      Wolniej, wolniej, wstrzymaj konia
+      Porzuć walkę niepotrzebną
+      Porzuć miecz i włócznię swoją i
+      Jedź ze mną i jedź ze mną
+      Bo gdy szlakiem ku północy
+      Podążają hufce ludne
+      Ja podnoszę dumnie głowę
+      I odjeżdżam na południe
+    chords: |-
+      e
+      A
+      C
+      D
+      e
+      A
+      C
+      D
+    shift: false

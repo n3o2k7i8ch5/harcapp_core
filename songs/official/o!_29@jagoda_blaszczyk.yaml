@@ -1,0 +1,81 @@
+id: o!_29@jagoda_blaszczyk
+title: "29"
+hid_titles: []
+text_authors:
+  - Jagoda Błaszczyk
+composers: []
+performers:
+  - Jagoda Błaszczyk
+release_date: "2023-06-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jagoda Błaszczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: blaszczykjagoda25@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej 29
+    Jestem w 29
+    Bo 29 jest najlepsze
+    Poszłam tam i nie żałuje
+    29 jest wspaniałe
+  chords: |-
+    a
+    d
+    E a
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Do 29 czy 27
+      Może do 20
+      Do której drużyny
+      Mam pójść no gdzie mam pójść
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak ja nie chcę przechodzić
+      Z 29 do 17
+      Tutaj jest mi bardzo dobrze
+      I to się nie zmieni
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam jedno marzenie
+      Żeby zostać kadrą
+      Zostać kadrą 29
+      Bo tu jest wspaniale
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1

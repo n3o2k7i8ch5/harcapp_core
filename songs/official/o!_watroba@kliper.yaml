@@ -1,0 +1,91 @@
+id: o!_watroba@kliper
+title: Wątroba
+hid_titles: []
+text_authors:
+  - Krzysztof Adamczyk
+composers:
+  - Krzysztof Adamczyk
+performers:
+  - Kliper
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: l49r2R4dd6k
+add_pers:
+  - person:
+      name: Mateusz Parol
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.parol@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To po rumie, winie, dżinie
+    Zwiewnie się po morzu płynie
+    Słodko w tył, fajnie na wznak
+    Lekko tak, jak wolny ptak
+  chords: |-
+    G A b
+    G A b
+    G A b
+    G A b
+  shift: true
+parts:
+  - text: |-
+      Dziś bolała mnie wątroba
+      Żółcią plując dała znak
+      Ta codzienna, mórz choroba
+      Trapi marynarską brać
+    chords: |-
+      b
+      b A b
+      b A b
+      D A b
+    shift: false
+  - refren: 1
+  - text: |-
+      Znów popiłem i wątroba
+      Nie dawała rano wstać
+      Bosman krzyczał to choroba
+      Nie będziesz już więcej chlać
+    chords: |-
+      b
+      b A b
+      b A b
+      D A b
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyjaciółka ma wątroba
+      Gdy nie buja może wstać
+      Lecz wymaga po dwóch dobach
+      Znów do gardła trunku wlać
+    chords: |-
+      b
+      b A b
+      b A b
+      D A b
+    shift: false
+  - refren: 1
+  - text: |-
+      Już nie boli mnie wątroba
+      Chłonę oceanu smak
+      Mały łyczek nie choroba
+      Pije lecz nie jestem wrak
+    chords: |-
+      b
+      b A b
+      b A b
+      D A b
+    shift: false
+  - refren: 1

@@ -1,0 +1,90 @@
+id: o!_w_pojemniku_na_smietniku
+title: W pojemniku na śmietniku
+hid_titles: []
+text_authors:
+  - Maciej Zembaty
+composers: []
+performers:
+  - Krystyna Sienkiewicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W pojemniku na śmietniku
+    Szperam nieraz całą noc
+    W pojemniku smakołyków
+    Można znaleźć całą moc
+  chords: |-
+    D
+    e
+    A7
+    D
+  shift: true
+parts:
+  - text: |-
+      Późną nocą, gdy wszyscy śpią już smacznie
+      Ja z namiotu się wymykam po cichutku
+      Z pojemnikiem woreczkiem i latarką
+      By w śmietniku pogrzebać aż do skutku
+    chords: |-
+      D e
+      A7 D
+      D e
+      A7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tu pomidor, tam jakaś sucha bułka
+      Pudełeczko, w którym jeszcze jest sardynka
+      Głowa śledzia, kalafior, pół ogórka
+      Na sam widok człowiekowi cieknie ślinka
+    chords: |-
+      D e
+      A7 D
+      D e
+      A7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój woreczek powoli się zapełnia
+      Jeszcze chwila będzie trudno go udźwignąć
+      Muszę znaleźć jeszcze trochę serka
+      Bo ja lubię żółty serek ponad wszystko
+    chords: |-
+      D e
+      A7 D
+      D e
+      A7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Późno już trzeba wracać do śpiwora
+      Bo wróbelek po cichutku już zawodzi
+      Z tej piosenki wynika już taki morał
+      Że harcerzom coraz lepiej się powodzi
+    chords: |-
+      D e
+      A7 D
+      D e
+      A7 D
+    shift: false
+  - refren: 1

@@ -1,0 +1,120 @@
+id: o!_dwie_skaly@jacek_kaczmarski
+title: Dwie skały
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1998-10-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qsBma7jJsOI
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Po sztormach, burzach, nawałnicach, szkwałach
+      Na dwóch bliźniaczych zamieszkałem skałach
+      Trzymam się obu w ciszy i zawiei -
+      Skały rozpaczy i skały nadziei
+    chords: |-
+      a F0 a F0
+      a F0 a
+      G C
+      d H E
+    shift: false
+  - text: |-
+      Obie prastare i obie rzeźbione
+      Siłą żywiołów nieświadomych znaczeń
+      Skałą rozpaczy nadzieje stracone
+      Skałą nadziei przetrwane rozpacze
+    chords: |-
+      a F0 a F0
+      a F0 a
+      C G C
+      H E a
+    shift: true
+  - text: |-
+      Po sztormach, burzach, nawałnicach, szkwałach
+      Na dwóch bliźniaczych zamieszkałem skałach
+      Od świtu do zmierzchu, od zmierzchu do świtu
+      Na skale grozy i skale zachwytu
+    chords: |-
+      a F0 a F0
+      a F0 a
+      G C
+      d H E
+    shift: false
+  - text: |-
+      Obie potężne i obie wspaniałe
+      Wbrew horyzontom posągowe pozy
+      Na skale grozy zachwyty zwietrzałe
+      W skale zachwytu ciemna ruda groz
+    chords: |-
+      a F0 a F0
+      a F0 a
+      C G C
+      H E a
+    shift: true
+  - text: |-
+      Po sztormach, burzach, nawałnicach, szkwałach
+      Na dwóch bliźniaczych zamieszkałem skałach
+      Czekały na mnie przecież od początku
+      Skała szaleństwa i skała rozsądku
+    chords: |-
+      a F0 a F0
+      a F0 a
+      G C
+      d H E
+    shift: false
+  - text: |-
+      Obie lekarstwem przeciw nudzie ducha
+      Obie modlitwy godne i przekleństwa
+      W skale szaleństwa rozsądku grań krucha
+      W skale rozsądku jaskinie szaleństwa
+    chords: |-
+      a F0 a F0
+      a F0 a
+      C G C
+      H E a F7
+    shift: true
+  - text: |-
+      Po sztormach, burzach, nawałnicach, szkwałach
+      Na dwóch bliźniaczych zamieszkałem skałach
+      Jedna dla drugiej lustrem i wyrzutem
+      A przecież z jednej energii wyklute
+    chords: |-
+      b Fis0 b Fis0
+      b Fis0 b
+      Gis Cis
+      dis C F
+    shift: false
+  - text: |-
+      Łączy je w głębiach niewidoczny korzeń
+      Którym na trwałe w sedno bytu wbite
+      Tam, gdzie rozsądek rozpaczą i grozą
+      Nadzieja szaleństwem, szaleństwo zachwytem
+    chords: |-
+      b Fis0 b Fis0
+      b Fis0 b
+      Cis Gis Cis
+      C F b Fis b
+    shift: false

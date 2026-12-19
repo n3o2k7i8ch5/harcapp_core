@@ -1,0 +1,42 @@
+id: o!_wstaje_dzien
+title: Wstaje dzień
+hid_titles: []
+text_authors:
+  - Olga Drahonowsko-Małkowska
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wojciech Kita
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtix912@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wstaje dzień
+      Blaski zórz
+      Sponad gór
+      Sponad pól
+      Sponad mórz
+      Płoszą cień
+      Zbudź się już
+      Bóg jest tuż
+      Bóg jest tuż
+    chords: ""
+    shift: false

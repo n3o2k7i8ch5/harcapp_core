@@ -1,0 +1,100 @@
+id: o!_bitwa
+title: Bitwa
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Mechanicy Szanty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nso6Vhg0p9k
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ciepła krew poleje się strugami
+    Wygra ten, kto utrzyma ship
+    W huku dział ktoś przykryje się falami
+    Jak da Bóg, ocalimy bryg
+  chords: |-
+    G D e h
+    C D e
+    G D e h
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Okręt nasz wpłynął w mgłę i fregaty dwie
+      Popłynęły naszym kursem by nie zgubić się
+      Potem szkwał wypchnął nas poza mleczny pas
+      I nikt wtedy nie przypuszczał, że fregaty śmierć nam niosą
+    chords: |-
+      e D C a
+      e D G H7
+      e D C a
+      e D G H7
+    shift: false
+  - text: |-
+      Nagły huk w uszach grał i już atak trwał
+      To fregaty uzbrojone rzędem w setkę dział
+      Czarny dym spowił nas, przyszedł śmierci czas
+      Krzyk i lament mych kamratów, przerywany ogniem katów
+    chords: |-
+      e D C a
+      e D G H7
+      e D C a
+      e D G H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Pocisk nasz trafił w maszt, usłyszałem trzask
+      To sterburtę rozwaliła jedna z naszych salw
+      "Żagiel staw" krzyknął ktoś, znów piratów złość
+      Bo od rufy nam powiało, a fregatom w mordę wiało
+    chords: |-
+      e D C a
+      e D G H7
+      e D C a
+      e D G H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Z fregat dwóch tylko ta pierwsza w pogoń szła
+      Wnet abordaż rozpoczęli, gdy dopadli nas
+      Szyper ich dziury dwie zrobił w swoim dnie
+      Nie pomogło to psubratom, reszta z rei zwisa za to
+    chords: |-
+      e D C a
+      e D G H7
+      e D C a
+      e D G H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Po dziś dzień tamtą mgłę i fregaty dwie
+      Kiedy noc zamyka oczy, widzę w moim śnie
+      Tamci, co śpią na dnie, uśmiechają się
+      Że ich straszną śmierć pomścili bracia, którzy zwyciężyli
+    chords: |-
+      e D C a
+      e D G H7
+      e D C a
+      e D G H7
+    shift: false
+  - refren: 1

@@ -1,0 +1,97 @@
+id: o!_fifi_hollywood@daria_zawialow
+title: Fifi Hollywood
+hid_titles: []
+text_authors:
+  - Daria Zawiałow
+composers:
+  - Daria Zawiałow
+  - Bartosz Dziedzic
+performers:
+  - Daria Zawiałow
+  - Bartosz Dziedzic
+release_date: "2023-05-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dhVNVdi8aJI
+add_pers:
+  - person:
+      name: Kurson
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: antoni.kurek@mokotow.zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zostawiłam ból wczoraj w Hollywood
+    Zniknął jak cień, zniknął jak cień
+    Zanurzyłam ból i patrzyłam jak topi się
+    Na dnie
+
+    Zostawiłam ból wczoraj w Hollywood
+    Najwyraźniej, najwyraźniej
+    Gwiazdy zderzą się przed oczami już nowy sen
+    Jak ten
+  chords: |-
+    fis E
+    D h
+    fis E
+    D h
+
+    fis E
+    D h
+    fis E
+    D h
+  shift: true
+parts:
+  - text: |-
+      To był ładny dzień słońce, wiosna i bez
+      Gdy płakałam
+      Piłam pink, pink gin
+      W tle ocean lśnił
+      Zostawiłeś mi niedokończony rytm
+      Więc tańczyłam
+      Trudno tańczyć gdy
+      Serce traci beat
+      Masz nowy crush
+      Patrzę jak traci z tobą czas
+    chords: |-
+      A
+      e
+      D
+      A
+      A
+      e
+      D
+      A
+      fis E
+      D h
+    shift: false
+  - refren: 1
+  - text: |-
+      T-shirt Sonic Youth, słońce wzeszło i już
+      Go nie było
+      To był dla mnie cios
+      Spałam w nim co noc
+      Dzisiaj pędzę, gnam, przekroczyłam dwieście dwa
+      Mijam szereg chudych palm, fioletowy zachód miast
+      Nie kojarzą cię
+      Ja chyba też
+    chords: |-
+      A
+      e
+      D
+      A
+      A
+      e
+      D
+      A
+    shift: false
+  - refren: 1

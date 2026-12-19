@@ -1,0 +1,168 @@
+id: o!_1980@koniec_swiata
+title: "1980"
+hid_titles: []
+text_authors:
+  - Jacek Stęszewski
+composers:
+  - Koniec Świata
+performers:
+  - Koniec Świata
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "07hM0Qo_b4s"
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "1. KDHS „Świt”"
+      srodowisko:
+        hufiecSlug: podkrakowski
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T14:24:34.990"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bije nam zaklęty dzwon
+    W święconej wodzie palce brudnych rąk
+    Bliżej podszedł pod nasz próg
+    Zimny od śmierci duch
+  chords: |-
+    C D
+    e G C
+    D e
+    G C
+  shift: true
+parts:
+  - text: |-
+      Milczą jak zaklęte oszronione szyby
+      Myjemy się w śniegu naszej własnej zimy
+      Smołą plują w niebo szerokie kominy
+      Na Dalekim Wschodzie ludzie żyją wciąż na niby
+    chords: |-
+      C D
+      e G
+      C D
+      e G
+    shift: false
+  - text: |-
+      Dopóki księżyc świeci, dopóty nie spadnie
+      Wszystko, co się rodzi, żyje i umiera nagle
+      Od zmierzchu do świtu, od świtu do mroku
+      Jakiś sąsiad dziś nam umarł naprzeciwko w bloku
+    chords: |-
+      C D
+      e G
+      C D
+      e G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiosna już kolejna zbiera swoje żniwa
+      Trzymamy się mocniej siebie, by móc to wytrzymać
+      Dwudziestą ósmą wiosnę bierzemy na barki
+      Wypadają nam włosy oraz z kalendarza kartki
+    chords: |-
+      C D
+      e G
+      C D
+      e G
+    shift: false
+  - text: |-
+      Na zakrętach smutku, w biegu tych wydarzeń
+      Jak mogliśmy się tak szybko po prostu zestarzeć
+      Każdy tylko gorzko sam siebie przeklina
+      Zestarzałem się po cichu, trudno to wytrzymać jest
+    chords: |-
+      C D
+      e G
+      C D
+      e G
+    shift: false
+  - text: |-
+      Tarzają się ptaki w lipcowym błękicie
+      Zapachniało wakacjami, zapachniało życiem
+      Przeszły letnie błyskawice, pioruny i burze
+      Diabeł Bogu się spowiada z mym Aniołem Stróżem
+    chords: |-
+      C D
+      e G
+      C D
+      e G
+    shift: false
+  - text: |-
+      Kąpiemy się w ściekach swojej własnej rzeki
+      Słychać tylko śmiech studentów z okien biblioteki
+      Ci po ekonomii, po prawie i stosunkach
+      Nikt dziś nie pracuje po wyuczonych kierunkach
+    chords: |-
+      C D
+      e G
+      C D
+      e G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapalamy świece na dziadach i pradziadach
+      Zimnym kocem nas otula jesień listopada
+      Coraz bardziej wszystko to w kręgosłup się wrzyna
+      Ktoś w tej chwili kończy żywot, a ktoś go zaczyna
+    chords: |-
+      C D
+      e G
+      C D
+      e G
+    shift: false
+  - text: |-
+      Kolędy i święta, łamanie opłatkiem
+      Kogoś tylko znów zabrakło przy stole przypadkiem
+      Wracają na święta nasi emigranci
+      Przylatują samoloty z Niemiec, Anglii oraz Francji
+    chords: |-
+      C D
+      e G
+      C D
+      e G
+    shift: false
+  - text: |-
+      Wyuczono nas zachowań, jak jeść, co wypada
+      Jak zachować się przy stole na obcych obiadach
+      Tak trudno to wszystko okiem jest oświecić
+      W tym codziennym bałaganie niepotrzebnych rzeczy
+    chords: |-
+      C D
+      e G
+      C D
+      e G
+    shift: false
+  - text: |-
+      Niektórzy z nas życiem już zmęczeni
+      Jak staliśmy razem tak leżymy podzieleni
+      Jedni poszli w prawo lub zostali w miejscu
+      Drudzy całkiem w lewo, inni zaś stanęli w przejściu
+    chords: |-
+      C D
+      e G
+      C D
+      e G
+    shift: false
+  - text: |-
+      Czasem tylko zerkamy za siebie ukradkiem
+      I to, co nas bardzo boli, żyje w nas najbardziej, wiem
+    chords: |-
+      C D
+      e G
+    shift: false
+  - refren: 1

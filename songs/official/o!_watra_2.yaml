@@ -1,0 +1,76 @@
+id: o!_watra_2
+title: Watra 2
+hid_titles: []
+text_authors:
+  - "34 DH \"Watra\""
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wojtek Wałach
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtek.w.2008@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Droga moja, wyboista, przeszkód na niej stoi wiele
+    Iść pomagam innym ludziom, a mnie moi przyjaciele
+    Gwiazdy świecą po to aby do nich biec
+    Więc choć stopy do krwi zdarte nie poddaję się
+  chords: |-
+    F G C
+    F G C
+    F G C
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Mam w sercu coś co przyniosłem z gór
+      Zielone wspomnienia lasów cichy szum
+      Gdybyś kiedyś szukał to odnajdziesz tam
+      Iskry trzaskające, ognia mocny żar
+    chords: |-
+      C F G C
+      C F G C
+      C F G C
+      C F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie jestem sam, to na pewno wiem
+      W górach Watra płonie, w sercach innych też
+      Kiedy przyjdzie pora to pewien jestem że
+      Z drużyną przy ogniu znów spotkamy się
+    chords: |-
+      C F G C
+      C F G C
+      C F G C
+      C F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Mam w sercu coś co znalazłem tu
+      Ogniem wypalone, zdobyte przez trud
+      Wszystkie co mi drogie jest zaklęte w nim
+      Mały, niepozorny, mój harcerski krzyż
+    chords: |-
+      C F G C
+      C F G C
+      C F G C
+      C F G C
+    shift: false
+  - refren: 1

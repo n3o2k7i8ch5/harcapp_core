@@ -1,0 +1,110 @@
+id: o!_tylko_dla_orlow
+title: Tylko dla orłów
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers:
+  - Romuald Lipko
+performers:
+  - Budka Suflera
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yl4EZlLT2lk
+add_pers:
+  - person:
+      name: Morfeusz Dorimi
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateuszk.stepniewski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wyżej wyżej ponad siebie wzleć
+    Pospolitość z ramion swoich zrzuć
+    Wyżej wyżej przełamując lęk
+    Poczuj się jak Ikar mógł się czuć
+
+    Tylko śmiałym sprzyja ten świat
+    Dla odważnych nagroda jest
+    Ten po sobie zostawi ślad
+    Kto wyzwania nie obawia się
+
+    Leć wysoko unieś serca żar
+    Tylko orły mają taki dar
+    Tylko orły kiedy w locie mkną
+    Do wieczności przejść gotowe są
+  chords: |-
+    F C G d
+    F C
+    F C G d
+    F A
+
+    d B F C
+    d B F C
+    d B F C
+    G A
+
+    d B F C
+    d B F C
+    d B F C
+    G A
+  shift: true
+parts:
+  - text: |-
+      Zawsze mierz wysoko
+      Ponad miarę mierz
+      Cele i zamiary
+      Świata nie zmieniali
+      Dobrze chyba wiesz
+      Ludzie małej wiary
+    chords: |-
+      d
+      d
+      F C d
+      d
+      d
+      F C d
+    shift: false
+  - text: |-
+      Siegaj tam gdzie dotąd
+      Nawet nie próbował nikt
+      Tam gdzie nikt nie sięgał
+      Z wielkich czynów rosną
+      Ponad lichy ziemski byt
+      Duma i potęga
+    chords: |-
+      d
+      d
+      F C d
+      d
+      d
+      F C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Strzeż się małych ludzi
+      Ich codziennych blag
+      Tych co nic nie mogą
+      Odkryj w sobie siłę
+      Bądź jak prorok bądź jak mag
+      Idź i wskazuj drogę
+    chords: |-
+      d
+      d
+      F C d
+      d
+      d
+      F C d
+    shift: false
+  - refren: 1

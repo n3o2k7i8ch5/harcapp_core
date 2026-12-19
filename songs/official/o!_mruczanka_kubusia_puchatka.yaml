@@ -1,0 +1,218 @@
+id: o!_mruczanka_kubusia_puchatka
+title: Mruczanka Kubusia Puchatka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: "2008-02-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Grzegorz Duży
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciej.grzelazka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mruczanka mrucznaka mruczanka na na na na na
+    I mruczanka mru i mruczanka każdego dnia
+    Mruczanka mrucznaka mruczanka na na na na na
+    I mru i mru i mru i jeszcze raz
+  chords: |-
+    C a d G
+    C a d G
+    C C7 F G
+    C C7 F G
+  shift: true
+parts:
+  - text: |-
+      Kubuś Puchatek to miś malutki
+      Nie palił Sportów, nie pijał wódki
+      Jedną miał wadę wśród zalet tylu
+      O męskim ciągle śnił sex-appealu
+
+      Był miś Puchatek mała świntusia
+      Że w poniedziałek - to zaraz musiał
+      Brał za telefon co stał pod krzaczkiem
+      Wołał Prosiaczka i... żył z Prosiaczkiem
+
+      Wtorek zaś misio miał cały z głowy
+      Los podarował mu obiekt nowy
+      Sam Kłapołuchy przyszedł do niego
+      Weź raz biednego ... Kłapołuchego
+
+      W środę zaś Kubuś głodnym był misiem
+      Rankiem z Królikiem, wieczorem z Krzysiem
+      I z tego właśnie oto powodu
+      Nie zdążył nawet ...zjeść słoika miodu
+
+      W czwartek zaś myślał był skrobiąc misę
+      W jakiej pozycji można z Tygrysem
+      I gdy się wreszcie był zdecydował
+      Wziął był Tygrysa i... zdeflorował
+
+      Piątek - był za to całkiem fatalny
+      Bo się ten Tygrys zrobił nachalny
+      Kubuś miął dosyć, a Tygrys hardziej
+      Że to Tygrysy ...lubią najbardziej
+
+      W sobotę chęć miął na bezeceństwo
+      Więc, z braku laku, wziął i Maleństwo
+      A potem jeszcze troszkę z innymi
+      Z krewnymi troszkę ... i z znajomymi
+
+      Jak opowiadał jakiś podleco
+      To z Kangurzycą miał też co-nieco
+      Lecz to są plotki z zazdrości brane
+      Nie był Puchatek ... erotomanem
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kubuś Puchatek to miś malutki
+      Nie palił Sportów, nie pijał wódki
+      Jedną miał wadę wśród zalet tylu
+      O męskim ciągle śnił sex-appealu
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Był miś Puchatek mała świntusia
+      Że w poniedziałek - to zaraz musiał
+      Brał za telefon co stał pod krzaczkiem
+      Wołał Prosiaczka i... żył z Prosiaczkiem
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wtorek zaś misio miał cały z głowy
+      Los podarował mu obiekt nowy
+      Sam Kłapołuchy przyszedł do niego
+      Weź raz biednego ... Kłapołuchego
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+    shift: false
+  - refren: 1
+  - text: |-
+      W środę zaś Kubuś głodnym był misiem
+      Rankiem z Królikiem, wieczorem z Krzysiem
+      I z tego właśnie oto powodu
+      Nie zdążył nawet ...zjeść słoika miodu
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+    shift: false
+  - refren: 1
+  - text: |-
+      W czwartek zaś myślał był skrobiąc misę
+      W jakiej pozycji można z Tygrysem
+      I gdy się wreszcie był zdecydował
+      Wziął był Tygrysa i... zdeflorował
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Piątek - był za to całkiem fatalny
+      Bo się ten Tygrys zrobił nachalny
+      Kubuś miął dosyć, a Tygrys hardziej
+      Że to Tygrysy ...lubią najbardziej
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+    shift: false
+  - refren: 1
+  - text: |-
+      W sobotę chęć miął na bezeceństwo
+      Więc, z braku laku, wziął i Maleństwo
+      A potem jeszcze troszkę z innymi
+      Z krewnymi troszkę ... i z znajomymi
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak opowiadał jakiś podleco
+      To z Kangurzycą miał też co-nieco
+      Lecz to są plotki z zazdrości brane
+      Nie był Puchatek ... erotomanem
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F G
+      C C7 F G
+    shift: false
+  - refren: 1

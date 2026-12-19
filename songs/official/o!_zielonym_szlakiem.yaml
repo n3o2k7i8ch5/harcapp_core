@@ -1,0 +1,89 @@
+id: o!_zielonym_szlakiem
+title: Zielonym szlakiem
+hid_titles: []
+text_authors:
+  - HO Nina Brodowska pion. Antonina Miecznikowska pwd. Natalia Rytel
+  - phm. Julia Sało pwd. Joanna Zubek
+composers:
+  - Jan Wojtalik
+  - pion. Antonina Miecznikowska
+performers:
+  - Szczep 234 WDHiZ
+release_date: "2026-01-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Joanna Zubek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: joanna.zubek@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: joanna.zubek@zhp.net.pl
+  contribution_date: "2026-03-09T20:44:40.328"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na rozdrożu czeka znak
+    Wybierz ten zielony szlak
+    I daleko nim zajdziesz
+    Czego szukasz, to znajdziesz
+    I nie bój się tej drogi
+    Pewnie stawiaj swe kroki
+  chords: |-
+    G h
+    A Fis
+
+
+    D e
+    e A h
+  shift: true
+parts:
+  - text: |-
+      Zielony wiosną las
+      Zielony spokój spoza miast
+      Spójrz, gdzie mchem obrósł głaz
+      Na ciebie przyszedł czas
+    chords: |-
+      h G
+      e A
+      h G
+      e A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Zielony pagon masz
+      Zielony płomień który znasz
+      Więc zasiądź obok nas
+      Na ciebie przyszedł czas
+    chords: |-
+      h G
+      e A
+      h G
+      e A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Zielony sznur masz dziś
+      Zielonym szlakiem zaczniesz iść
+      Usłyszysz jeszcze raz
+      Na ciebie przyszedł czas
+    chords: |-
+      h G
+      e A
+      h G
+      e A h
+    shift: false
+  - refren: 1

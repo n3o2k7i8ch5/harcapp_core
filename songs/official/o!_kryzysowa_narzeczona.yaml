@@ -1,0 +1,97 @@
+id: o!_kryzysowa_narzeczona
+title: Kryzysowa narzeczona
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers: []
+performers:
+  - Lady Pank
+release_date: "1983-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: SPnEpzUy2V4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mogłaś być już na dnie, a nie byłaś
+    Nigdy nie dowiesz się, co straciłaś
+  chords: |-
+    d B C
+    d B C
+  shift: true
+parts:
+  - text: |-
+      Mogłaś moją być kryzysową narzeczoną
+      Razem ze mną pić, to co nam tu nawarzono
+      Mogłaś moją być przy zgłuszonym odbiorniku
+      Aż po blady świt słuchać nowin i uderzać w gaz
+    chords: |-
+      a F G
+      a F G
+      a F G
+      a F G a
+    shift: false
+  - text: |-
+      Nie jeden raz
+      Nie jeden raz
+      Nie jeden raz
+    chords: |-
+      C
+      a
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Mogłaś moją być kryzysową narzeczoną
+      Po malutku żyć, tak jak nam tu naznaczono
+      Mogłaś moją być jakoś ze mną przebiedować
+      Zamiast życzyć mi na pocztówce nie wiadomo skąd
+    chords: |-
+      a F G
+      a F G
+      a F G
+      a F G a
+    shift: false
+  - text: |-
+      Wesołych świąt
+      Wesołych świąt
+      Wesołych świąt
+    chords: |-
+      C
+      a
+      C
+    shift: false
+  - refren: 2
+  - text: |-
+      Mogłaś moją być
+      Zamiast życzyć mi
+    chords: |-
+      a F G
+      a F G
+    shift: false
+  - text: |-
+      Wesołych świąt
+      Wesołych świąt
+      Wesołych świąt
+    chords: |-
+      C
+      a
+      C
+    shift: false
+  - refren: 2

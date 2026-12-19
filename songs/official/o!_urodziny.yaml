@@ -1,0 +1,113 @@
+id: o!_urodziny
+title: Urodziny
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers:
+  - Krzysztof Myszkowski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VyW0U969_yE
+add_pers:
+  - person:
+      name: Stanisław Wojciechowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stasiu2w2@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dzisiaj są moje urodziny
+      Które obchodzę bez rodziny
+      Daleko, wysoko, wśród manowców
+      W pokoiku na wieży hangaru dla szybowców
+    chords: |-
+      G C G
+      G C D
+      C G D
+      C D G
+    shift: false
+  - text: |-
+      Zupełnie to nieźle jest mi
+      Organki mi służą do gry
+
+      Na twarzy obecność łzy
+      Już wart nie zagryzam do krwi
+    chords: |-
+      C G D
+      a C G
+
+      C G D
+      a C G
+    shift: false
+  - text: |-
+      Niech żyje ziemia!
+      Niech żyje niebo!
+      I ty, co rodzisz się, żyj!
+
+      Niech żyje ziemia!
+      Niech żyje niebo!
+      I ty - pomiędzy tym - żyj!
+    chords: |-
+      C D
+      C D
+      C G D
+
+      C D
+      C D
+      C G D
+    shift: false
+  - text: |-
+      Jutro raniutko jak ten szczygieł
+      Wstanę, umyję się zagwiżdżę
+      I zejdę w doliny zaludnione
+      Roboty poszukać i wdzięcznej narzeczonej
+    chords: |-
+      G C G
+      G C D
+      C G D
+      C D G
+    shift: false
+  - text: |-
+      Jak los będę pukać do drzwi
+      Aż wreszcie otworzysz mi ty
+
+      I powiesz Miły mój, witaj mi!
+      Tęskniłam tysiąc nocy i dni!
+    chords: |-
+      C G D
+      a C G
+
+      C G D
+      a C G
+    shift: false
+  - text: |-
+      Niech żyje ziemia!
+      Niech żyje niebo!
+      I ty, co tęsknisz, żyj!
+
+      Niech żyje ziemia!
+      Niech żyje niebo!
+      Będziemy razem żyć!
+    chords: |-
+      C D
+      C D
+      C G D
+
+      C D
+      C D
+      C G D
+    shift: false

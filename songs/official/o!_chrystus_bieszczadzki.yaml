@@ -1,0 +1,110 @@
+id: o!_chrystus_bieszczadzki
+title: Chrystus bieszczadzki
+hid_titles: []
+text_authors:
+  - Kamil Patora
+composers:
+  - Michał Łangowski
+performers:
+  - Cisza jak ta
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: J. Siudmak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wskaż nam Panie drogę po Bieszczadzkich szlakach
+    Zagubionym - bądź echem w strumieniach i ptakach
+    I światłem w ciemności, jak twój księżyc blady
+    Gdzie umilkły cerkwie i zdziczały sady
+  chords: |-
+    D h A
+    G A D
+    D h A
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Siedzisz na swym pniaczku jak bieszczadzki gazda
+      Błogosławisz ptakom wracającym do gniazda
+      Tym, co przyszli do Ciebie bo z serca chcieli
+      I tym co wśród pożogi odejść stąd musieli
+    chords: |-
+      h A
+      G D A
+      h A
+      G A
+    shift: false
+  - text: |-
+      Wskaż nam Panie drogę po Bieszczadzkich szlakach
+      Zagubionym - bądź echem w strumieniach i ptakach
+      I światłem w ciemności, jak twój księżyc blady
+      Gdzie umilkły cerkwie i zdziczały sady
+    chords: |-
+      D h A
+      G A D
+      D h A
+      G A D
+    shift: true
+  - text: |-
+      Zieleń skryła blizny - zostały wspomnienia
+      W sercach został smak tamtego cierpienia
+      Znad tych samych ognisk inne pieśni płyną
+      Gnane ciepłym wiatrem do wzgórz nad Soliną
+    chords: |-
+      h A
+      G D A
+      h A
+      G A
+    shift: false
+  - text: |-
+      Wskaż nam Panie drogę po Bieszczadzkich szlakach
+      Zagubionym - bądź echem w strumieniach i ptakach
+      I światłem w ciemności, jak twój księżyc blady
+      Gdzie umilkły cerkwie i zdziczały sady
+    chords: |-
+      D h A
+      G A D
+      D h A
+      G A D
+    shift: true
+  - text: |-
+      Tym, co zeszli ze szlaku by prawem zwyczaju
+      Podziękować Tobie za przedsionek raju
+      Za ptasie koncerty o porannym brzasku
+      I za lipcowe noce przy księżyca blasku
+    chords: |-
+      cis H
+      A E H
+      cis H
+      A H
+    shift: false
+  - text: |-
+      Wskaż nam Panie drogę po Bieszczadzkich szlakach
+      Zagubionym - bądź echem w strumieniach i ptakach
+      I światłem w ciemności, jak twój księżyc blady
+      Gdzie umilkły cerkwie i zdziczały sady
+    chords: |-
+      E cis H
+      A H E
+      E cis H
+      A H E
+    shift: false

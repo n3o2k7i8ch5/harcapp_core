@@ -1,0 +1,89 @@
+id: o!_piosenka_o_mojej_warszawie
+title: Piosenka o mojej Warszawie
+hid_titles: []
+text_authors:
+  - Albert Harris
+composers: []
+performers:
+  - Mieczysław Fogg
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: beityqDT4_Y
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jak uśmiech dziewczyny kochanej
+      Jak wiosny budzącej się wiew
+      Jak świergot jaskółek nad ranem
+      Młodzieńcze uczucia nieznane
+      Jak rosa błyszcząca na trawie
+      Miłości rodzącej się zew
+      Tak serce raduje piosenki tej śpiew
+      Piosenki o mojej Warszawie
+    chords: |-
+      Gis c
+      Gis Dis
+      b Dis
+      Cis Gis
+      Gis c
+      Gis Dis
+      b Dis
+      Cis Gis
+    shift: false
+  - text: |-
+      Jak pragnąłbym krokiem beztroskim
+      Przemierzyć przestrzeni Twej szmat
+      Bez celu się przejść Marszałkowską
+      Na Wisłę napatrzeć się z mostu
+      Dziewiątką pojechać w Aleje
+      Krakowskim się wpleść w Nowy Świat
+      I ujrzeć, jak dawniej za młodych mych lat
+      Jak do mnie, Warszawo, się śmiejesz
+    chords: |-
+      Gis c
+      Gis Dis
+      b Dis
+      Cis Gis
+      Gis c
+      Gis Dis
+      b Dis
+      Cis Gis
+    shift: false
+  - text: |-
+      Ja wiem, żeś Ty dzisiaj nie taka
+      Że krwawe przeżywasz dziś dni
+      Że rozpacz i ból Cię przygniata
+      Że muszę nad Tobą zapłakać
+      Lecz taką, jak żyjesz w pamięci
+      Przywrócę ofiarą swej krwi
+      I wierz mi, Warszawo, prócz piosnki i łzy
+      Jam gotów Ci życie poświęcić
+    chords: |-
+      Gis c
+      Gis Dis
+      b Dis
+      Cis Gis
+      Gis c
+      Gis Dis
+      b Dis
+      Cis Gis
+    shift: false

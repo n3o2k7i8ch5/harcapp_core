@@ -1,0 +1,57 @@
+id: o!_twoja_milosc_jak_cieply_deszcz
+title: Twoja miłość jak ciepły deszcz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3y6Qv4l0R00"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jesteś blisko mnie
+      A tęsknię za Duchem Twym
+      Kocham kroki Twe
+      I wiem jak pukasz do drzwi
+      Przychodzisz jak ciepły wiatr
+      Otwieram się i czuję znów, że
+    chords: |-
+      h e
+      A E
+      h e
+      A E
+      G A E
+      G A C Fis
+    shift: false
+  - text: |-
+      Twoja miłość, jak ciepły deszcz
+      Twoja miłość, jak morze gwiazd za dnia
+      Twoja miłość sprawia, że
+      Nieskończenie dobry Święty Duch
+      Ogarnia mnie
+    chords: |-
+      h e Fis
+      h G A D
+      D A
+      h
+      G A h
+    shift: true

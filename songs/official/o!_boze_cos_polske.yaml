@@ -1,0 +1,80 @@
+id: o!_boze_cos_polske
+title: Boże, coś Polskę
+hid_titles: []
+text_authors:
+  - Alojzy Feliński
+  - Antoni Gorecki
+composers: []
+performers: []
+release_date: "1816-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: EfUBcFy_Cm4
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Przed Twe ołtarze zanosim błaganie
+    Ojczyznę wolną pobłogosław, Panie
+  chords: |-
+    C7 F G7 C
+    a F C A7 d G C
+  shift: true
+parts:
+  - text: |-
+      Boże, coś Polskę przez tak liczne wieki
+      Otaczał blaskiem potęgi i chwały
+      Coś ją osłaniał tarczą swej opieki
+      Od nieszczęść, które pognębić ją miały
+    chords: |-
+      C A7 d
+      G7 d G7 C
+      C A7 d
+      G7 d G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Ty, któryś potem tknięty jej upadkiem
+      Wspierał walczących za najświętszą sprawę
+      I chcąc świat cały mieć jej męstwa świadkiem
+      W nieszczęściach samych pomnażał jej sławę
+    chords: |-
+      C A7 d
+      G7 d G7 C
+      C A7 d
+      G7 d G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Boże najświętszy! Przez Twe wielkie cudy
+      Oddalaj od nas klęski, mordy boju
+      Połącz wolności węzłem Twoje ludy
+      Pod jedno berło Anioła pokoju
+    chords: |-
+      C A7 d
+      G7 d G7 C
+      C A7 d
+      G7 d G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Boże, którego ramię sprawiedliwe
+      Żelazne berła władców świata kruszy
+      Skrusz naszych wrogów zamiary szkodliwe
+      Obudź nadzieję w każdej polskiej duszy!
+    chords: |-
+      C A7 d
+      G7 d G7 C
+      C A7 d
+      G7 d G7 C
+    shift: false
+  - refren: 1

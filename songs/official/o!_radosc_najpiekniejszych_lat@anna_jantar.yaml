@@ -1,0 +1,139 @@
+id: o!_radosc_najpiekniejszych_lat@anna_jantar
+title: Radość najpiękniejszych lat
+hid_titles: []
+text_authors:
+  - Janusz Kondratowicz
+  - Wojciech Jagielski
+composers:
+  - Jarosław Kukulski
+performers:
+  - Anna Jantar
+release_date: "1977-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: De2fGXOQ-MA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To, co mam (to, co mam)
+    To radość najpiękniejszych lat
+    To, co mam (to, co mam)
+    To serce, które jeszcze
+    Na wszystko stać
+    To, co mam (to, co mam)
+    To młodość, której nie potrafię kryć
+    To wiara, że naprawdę
+    Umiem żyć, umiem żyć
+  chords: |-
+    D
+    e7
+    A4 A A7
+    D7+
+    A A7
+    D
+    H7 e
+    g6 D7+ G7+
+    A9 A D B7
+  shift: true
+parts:
+  - text: |-
+      To już przedmieścia gorzki smak
+      Autobus rusza w krótki rejs
+      Zdyszana biegnę z żartu w żart
+      Z podróży w podróż
+      Z wiersza w wiersz
+      I kocham, pragnę, tracę tak
+      Jakby się chwilą stawał rok
+      Jak gdyby świat
+      Wymykał mi się z rąk
+    chords: |-
+      D D7+ fis7
+      G e
+      e g6
+      g6
+      A G A
+      D D7+ H7
+      e
+      G D
+      e7 A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Już jesień i latawców klucz
+      A w kinach tyle pustych miejsc
+      Z niedawnych zdarzeń ścieram kurz
+      Babiego lata
+      Wątłą sieć
+      Jestem wiatrem, śpiewam wiatr
+      Jestem łąką, trawy źdźbłem
+      Jak biały jacht
+      W nieznany płynę dzień
+    chords: |-
+      Dis Dis7+ g7
+      Gis f
+      f gis6
+      gis6
+      B Gis B
+      Dis Dis7+ C7
+      f
+      Gis Dis
+      f7 B7
+    shift: false
+  - text: |-
+      To, co mam (to, co mam)
+      To radość najpiękniejszych lat
+      To, co mam (to, co mam)
+      To serce, które jeszcze
+      Na wszystko stać
+      To, co mam (to, co mam)
+      To młodość, której nie potrafię kryć
+      To wiara, że naprawdę
+      Umiem żyć, umiem żyć
+    chords: |-
+      Dis
+      f7
+      B4 B B7
+      Dis7+
+      B B7
+      Dis
+      C7 f
+      gis6 Dis7+ Gis7+
+      B9 B Dis H7
+    shift: false
+  - text: |-
+      To, co mam (to, co mam)
+      To radość najpiękniejszych lat
+      To, co mam (to, co mam)
+      To serce, które jeszcze
+      Na wszystko stać
+      To, co mam (to, co mam)
+      To młodość, której nie potrafię kryć
+      To wiara, że naprawdę
+      Umiem żyć, umiem żyć
+    chords: |-
+      E
+      fis7
+      H7
+      E7+
+      H H7
+      E
+      Cis7 fis
+      a6 E7+ A7+
+      H7 E fis7 a6 E
+    shift: false

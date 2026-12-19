@@ -1,0 +1,102 @@
+id: o!_kasandra@jacek_kaczmarski
+title: Kasandra
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gQLrC8vcl98
+add_pers:
+  - person:
+      name: Kacper Ciesielski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: yorunokoibito@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nic się nie kończy prostym tak lub nie
+      I nie na darmo giną wojownicy
+      Dlatego mówię - to początek końca
+      A lud pijany wspina się na mury
+      Bo pustką zieją szańce barbarzyńców
+    chords: |-
+      e
+      e
+      a
+      a
+      e H7
+    shift: false
+  - text: |-
+      Strzeżcie się tryumfu jest pułapką losu
+      I nic nie znaczą wrogów naszych hołdy
+      Jeden jest ogień którym płoną stosy
+      Miecz o dwóch ostrzach trzyma tępy żołdak
+    chords: |-
+      e
+      e
+      a
+      e H7
+    shift: false
+  - text: |-
+      Ja wam nie bronię radości
+      Bo losu nie zmienią wam wróżby
+      Ale pomyślcie o własnej słabości
+      Zamiast o tryumfie nad ludźmi
+    chords: |-
+      H C
+      a G
+      a e
+      h e
+    shift: true
+  - text: |-
+      O straszne święto co poprzedza zgon
+      Szczęśliwe miasto pod rządami Priama
+      Rynki świątynie freski poematy
+      Zbezcześci zabłocony but Achaja
+      Ślepota dzieci twych otwiera bramy
+    chords: |-
+      e
+      e
+      a
+      a
+      e H7
+    shift: false
+  - text: |-
+      Już mrówcza fala toczy się po polu
+      Gdzie niewzruszenie tkwi Czerwony Koń
+      Ach jakbym chciała być jak oni być jak oni
+      Ach jak mi ciąży to co czuję to co wiem
+    chords: |-
+      e
+      e
+      a G C G C
+      a G C G C H
+    shift: false
+  - text: |-
+      Bawcie się pijcie dzieci
+      Jak się bawić i pić potraficie
+      Są ludy co dojrzały do śmierci
+      Z rąk ludów niedojrzałych do życia
+    chords: |-
+      H C
+      a G
+      a e
+      h e
+    shift: true

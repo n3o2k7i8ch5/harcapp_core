@@ -1,0 +1,186 @@
+id: o!_smerfny_raj@smerfne_hity
+title: Smerfny raj
+hid_titles: []
+text_authors:
+  - Wiesław Tupaczewski
+  - Ryszard Makowski
+composers:
+  - Coolio
+performers:
+  - Smerfne hity
+release_date: "1998-10-05T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MmSihUYmH54
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: emilia.witkowska@zhp.net.pl
+  contribution_date: "2026-01-15T10:40:19.937"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#DlaDzieci"
+  - "#Popularne"
+  - "#Przeróbki"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tam, gdzie jest ciągle maj
+    Gdzie jest przyjaźń
+    Tam jest smerfów raj
+
+    Tam, gdzie jest ciągle maj
+    Gdzie jest przyjaźń
+    Tam jest smerfów raj
+
+    Tam, gdzie jest ciągle maj
+    Gdzie jest przyjaźń
+    Tam jest smerfów raj
+
+    Tam, gdzie jest ciągle maj
+    Gdzie jest przyjaźń
+    Tam jest smerfów raj
+  chords: |-
+    gis f
+    G
+    c
+
+    gis f
+    G
+    c
+
+    gis f
+    G
+    c
+
+    gis f
+    G
+    c
+  shift: true
+parts:
+  - text: |-
+      Czy ty wiesz, kto to jest
+      Jest niebieski, ma gest
+      I uwielbia mieć przygody
+      Kocha ciągle bawić się
+
+      To jest smerf, kolego
+      Twój przyjaciel, a nie wróg
+      On do ciebie śpiewa teraz
+      Popatrz na mnie, jestem tu
+
+      Czy myślałeś kiedyś, skąd takie smerfy są
+      Czy się rodzą, czy przychodzą? No skąd się biorą, skąd?
+      No i gdzie jest ich dom, czy daleko to stąd?
+      Jak tam dotrzeć, jak ich znaleźć, jakie są naprawdę?
+
+      Ja przygody lubię wiesz, czy jest słońce, czy deszcz
+      Od wieczora do rana, od świtu po zmierzch
+      Co przydarzy mi się dziś, niecierpliwie czeka
+      I założę się, że wszystko dobrze skończy się jak zwykle
+    chords: |-
+      gis
+      f
+      G
+      c
+
+      gis
+      f
+      G
+      c
+
+      gis f
+      G c
+      gis f
+      G c
+
+      gis f
+      G c
+      gis f
+      G c
+    shift: false
+  - refren: 1
+  - text: |-
+      Przeróżne sytuacje, rozmaite kombinacje
+      Raz Maruda robi cuda, a raz Siłacz - maruda
+      A raz Kucharz niechcący zje pączki
+      Smerfetka struga kije, a Pracuś za to śpi
+
+      Popatrz, Ważniak ma, popatrz, jaką minę ma
+      Jakby książek ze sto pobił encyklopedią
+      Papa Smerf ma czas, pomaga wszystkim nam
+      Ciągle czuwa, godzi kuchnię, właściwie jest wszędzie
+
+      Tak nam płynie czas, tu w krainie obok was
+      Dzień za dniem, sen za snem, nic nie starzejemy się
+      Dzień za dniem, sen za snem, rok po roku itd
+      Sam byś tak nie chciał, no proszę przyznaj się
+
+      Smerfy mają dziś dobry humor i
+      Jutro będą też dobry humor mieć
+    chords: |-
+      gis f
+      G c
+      gis f
+      G c
+
+      gis f
+      G c
+      gis f
+      G c
+
+      gis f
+      G c
+      gis f
+      G c
+
+      gis f
+      G c
+    shift: false
+  - refren: 1
+  - text: |-
+      Rześki czy zaspany? Śpiący czy ubrany?
+      Miły czy niemiły? Mały czy niemały?
+
+      Każdy może przyjść i zamieszkać wraz
+      Jeśli wyobraźnia mu pozwoli stać się jednym z nas
+
+      Pomyśl, czy ten Ważniak, mora, czy Maruda, może Śpioch
+      No bo raczej nie Pracuś, ani Papa Smerf, no kto
+      A może ten, a może ta
+      A może on, a może raczej jednak tylko ja
+    chords: |-
+      gis f
+      G c
+
+      gis f
+      G c
+
+      gis f
+      G c
+      gis f
+      G c
+    shift: false
+  - refren: 1
+  - text: |-
+      Smerfy mają dziś dobry humor i
+      Jutro będą też dobry humor mieć
+      Smerfy mają dziś dobry humor i
+      Jutro będą też dobry humor mieć
+    chords: |-
+      gis f
+      G c
+      gis f
+      G c
+    shift: false

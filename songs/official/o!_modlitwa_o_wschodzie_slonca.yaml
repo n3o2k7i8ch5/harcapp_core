@@ -1,0 +1,62 @@
+id: o!_modlitwa_o_wschodzie_slonca
+title: Modlitwa o wschodzie słońca
+hid_titles: []
+text_authors:
+  - Nataniel Tenenbaum
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TJdlIIku8OA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Każdy twój wyrok przyjmę twardy
+      Przed mocą twoją się ukorzę
+      Ale chroń mnie Panie od pogardy
+      Od nienawiści strzeż mnie Boże
+    chords: |-
+      C F C F
+      C G C G
+      C F C F
+      C G C G
+    shift: false
+  - text: |-
+      Wszak tyś jest niezmierzone dobro
+      Którego nie wyrażą słowa
+      Więc mnie od nienawiści obroń
+      I od pogardy mnie zachowaj
+    chords: |-
+      D G D G
+      D A D A
+      D G D G
+      D A D A
+    shift: false
+  - text: |-
+      Co postanowisz niech się ziścić
+      Niechaj się wola twoja stanie
+      Ale zbaw mnie od nienawiści
+      Ocal mnie od pogardy Panie
+    chords: |-
+      E A E A
+      E H E H
+      E A E A
+      E H E H
+    shift: false

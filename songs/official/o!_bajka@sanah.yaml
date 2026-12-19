@@ -1,0 +1,164 @@
+id: o!_bajka@sanah
+title: Bajka
+hid_titles: []
+text_authors:
+  - K. K. Baczyński
+composers: []
+performers:
+  - sanah
+release_date: "2022-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: fwF8bAcTmsc
+add_pers:
+  - person:
+      name: Karolina Mroczko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: luskam1234@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gwiazdy były nisko jak gołębie
+    Ludzie smutni nachylali twarz
+    I szukali gwiazd prawdziwych w głębi
+    Z tym uśmiechem, który chyba znasz
+    Gwiazdy były nisko jak gołębie
+    Ludzie smutni nachylali twarz
+    I szukali gwiazd prawdziwych w głębi
+    Z tym uśmiechem, który chyba znasz
+
+    Aż wyrosły krzepkie i jasne
+    Jakby wody przezroczysty płaszcz
+    Więc patrzyli jak na serca własne
+    Z tym uśmiechem, który chyba znasz
+    Aż wyrosły krzepkie i jasne
+    Jakby wody przezroczysty płaszcz
+    Więc patrzyli jak na serca własne
+    Z tym uśmiechem, który chyba znasz
+  chords: |-
+    e
+    a
+    C
+    H7
+    e
+    a
+    C
+    H7
+
+    e
+    h
+    C
+    H7
+    e
+    h
+    C
+    H7
+  shift: true
+parts:
+  - text: |-
+      Ludzie prości i zbrojni, więc smutni
+      Wchodzili na okręty omszałe
+      Niebo grało podobne do lutni
+      Srebrnej chyba i kwiatem pachniało
+      Od uliczek rzeźbionych w cieniu
+      Szła procesja, czy biały świt
+      I świergotał jak ptak na ramieniu
+      Żywot mądry rosnących lip
+    chords: |-
+      e
+      h
+      C
+      H7
+      e
+      h
+      C
+      H7
+    shift: false
+  - text: ""
+    chords: e h C H7
+    shift: false
+  - text: |-
+      Potem morza dzieliły się, tarły
+      Szorstką skórą, bokiem o bok
+      Coś wchodziło, a potem marło
+      Nie odgadnąć, przez dzień czy rok
+    chords: |-
+      e
+      h
+      C
+      H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Potem lądy się otwarły jak rany
+      Góry mrucząc prowadziły pod obłok
+      Więc rzucali w fale nieba kamień
+      Żeby zmierzyć głębię nieba pod sobą
+      I na wiatrów rozłożystych wydmach
+      Siali drzewek młodziutkich las
+      I marzyli złotych dębów widma
+      Z tym uśmiechem, który chyba znasz
+    chords: |-
+      e
+      h
+      C
+      H7
+      e
+      h
+      C
+      H7
+    shift: false
+  - refren: 1
+  - text: |-
+      No i stolarz schylił z wolna głowę
+      I wyciosał przez czas niedługi
+      Dla nich wonne trumny dębowe
+      A dla synów drewniane maczugi
+      Więc odeszli, śpiewał obcy czas
+      Więc odeszli, przez powietrza białe smugi
+      Z tym uśmiechem, który dobrze znasz
+    chords: |-
+      e
+      h
+      e
+      h
+      e
+      h e
+      h H7
+    shift: false
+  - text: |-
+      Gwiazdy były nisko jak gołębie
+      Ludzie smutni nachylali twarz
+      I szukali gwiazd prawdziwych w głębi
+      Z tym uśmiechem, który chyba znasz
+      Gwiazdy były nisko jak gołębie
+      Ludzie smutni nachylali twarz
+      I szukali gwiazd prawdziwych w głębi
+      Z tym uśmiechem, który chyba znasz
+    chords: |-
+      e
+      a
+      C
+      H7
+      e
+      a
+      C
+      H7
+    shift: false
+  - text: ""
+    chords: |-
+      e h C H7
+      e h C H7
+    shift: false

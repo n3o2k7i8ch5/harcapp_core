@@ -1,0 +1,84 @@
+id: o!_lato_lato
+title: Lato, lato
+hid_titles: []
+text_authors:
+  - Ludwik Jerzy Kern
+composers: []
+performers:
+  - Halina Kunicka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jiyTZ6JRWQE
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Już za parę dni, za dni parę
+    Weźmiesz plecak swój i gitarę
+    Pożegnania kilka słów
+    Pitagoras bądźcie zdrów
+    Do widzenia wam canto, cantare
+  chords: |-
+    C G7 C
+    e F G
+    F e
+    d C
+    a G G7 C
+  shift: true
+parts:
+  - text: |-
+      Lato, lato, lato czeka
+      Razem z latem czeka rzeka
+      Razem z rzeką czeka las
+      A tam ciągle nie ma nas
+      Lato, lato, nie płacz czasem
+      Czekaj z rzeką, czekaj z lasem
+      W lesie schowaj dla nas chłodny cień
+      Przyjedziemy lada dzień
+    chords: |-
+      C A7 d
+      G7 C
+      C F A7
+      d D7 G G7
+      C A7 d
+      G7 C
+      F H7 C A7
+      d D7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Lato, lato, mieszka w drzewach
+      Lato, lato, w ptakach śpiewa
+      Słońcu każe odkryć twarz
+      Lato, lato, jak się masz?
+      Lato, lato, dam ci różę
+      Lato, lato, zostań dłużej
+      Zamiast się po krajach włóczyć stu
+      Lato, lato, zostań tu
+    chords: |-
+      C A7 d
+      G7 C
+      C F A7
+      d D7 G G7
+      C A7 d
+      G7 C
+      F H7 C A7
+      d D7 G
+    shift: false
+  - refren: 1

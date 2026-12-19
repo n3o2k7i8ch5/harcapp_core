@@ -1,0 +1,103 @@
+id: o!_zwierciadlo@trzech_synow_wojtasa
+title: Zwierciadło
+hid_titles: []
+text_authors:
+  - Wojciech Golis
+  - Maciej Golis
+  - Bartosz Karczmarczyk
+  - Piotr Smierzchała
+composers:
+  - Maciej Golis
+  - Wojciech Golis
+  - Bartosz Karczmarczyk
+  - Piotr Smierzchała
+performers:
+  - Trzech Synów Wojtasa
+release_date: "2026-08-05T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wojciech Golis, 22 Ożarowski Szczep "Chabry"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojciech.golis@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: wojciech.golis@zhp.net.pl
+  contribution_date: "2026-08-18T10:47:01.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gdzie księżyc jedynym towarzyszem
+    Gdy w zimnej wodzie odbijają się
+    Trudy dnia i gęsty las nocnych myśli
+    Pozwalasz im odpłynąć
+  chords: |-
+    c Gis
+    Dis B
+    c Gis Dis
+    B
+  shift: true
+parts:
+  - text: |-
+      Zatrzymaj się na chwilę, zamknij oczy
+      Zrozumiesz wtedy, że jesteś taki sam jak ja
+      Przekażę Ci wszystkie swoje ideały
+      Te które otrzymałem kiedy byłem właśnie tam
+    chords: |-
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B c
+    shift: false
+  - refren: 1
+  - text: |-
+      Słyszałem grozę mgły na połoninie
+      Spojrzałem w wielkie oczy tak stare jak świat
+      Na karku swym poczułem oddech przygody
+      Na nowej drodze także
+      Przyjdzie spotkać ci swój strach
+    chords: |-
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B
+      c
+      Gis Dis B
+    shift: false
+  - refren: 1
+  - text: |-
+      Wspólnie siądziemy w cieniu sosny limby
+      Wiatr z grzmotem wody się miesza, na igłach siada
+      Pradawna mądrość drzewa w kroplach się łączy
+      Gdy czoło twoje skropi wtedy już zrozumiesz to
+    chords: |-
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B c
+    shift: false
+  - refren: 1
+  - text: |-
+      Zasmakowałeś poezji w kropli zamkniętej
+      Odpowiedzi na pytania znaleźć musisz sam
+      ''Czy warto walczyć wątpiąc w swoje zwycięstwo?
+      I czyż warci są życia ci którym doń siły brak?''
+    chords: |-
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B
+      c Gis Dis B c
+    shift: false

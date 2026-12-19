@@ -1,0 +1,81 @@
+id: o!_a_ja_kocham_cie_jeszcze
+title: A ja kocham cię jeszcze
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: K26RFLlZ3IY
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kto odmłodzi pusty las
+    Kto z chmur słońce oswobodzi
+    Kto mi zwróci ciepło dnia
+    Kto samotność wynagrodzi
+  chords: |-
+    F G a
+    F G a
+    F G a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Jesień już liście z drzew postrącała
+      Już błotem czarnym ziemia się klei
+      Lata horyzont zniknął już dawno
+      A ja kocham Cię jeszcze
+      Po naszych ścieżkach nikt już nie chodzi
+      Liście zielenią oczu nie pieszczą
+      I złota plaża nie jest już złota
+      A ja kocham Cię jeszcze
+    chords: |-
+      a d G a
+      a d G A
+      d G
+      d a
+      a d G a
+      a d G A
+      d G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niebo nad miastem w chmurach już tonie
+      Jakby je przykrył ktoś białym płaszczem
+      Skowronki dawno już odleciały
+      A ja kocham Cię jeszcze
+      W wieczór jesienny pusto za oknem
+      Po szybach płyną smutne łzy deszczu
+      Wiatr się zabawia liśćmi w kałuży
+      A ja kocham Cię jeszcze
+    chords: |-
+      a d G a
+      a d G A
+      d G
+      d a
+      a d G a
+      a d G A
+      d G
+      d a
+    shift: false
+  - refren: 1

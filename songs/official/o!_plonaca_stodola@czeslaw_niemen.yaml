@@ -1,0 +1,107 @@
+id: o!_plonaca_stodola@czeslaw_niemen
+title: Płonąca stodoła
+hid_titles: []
+text_authors:
+  - Marta Bellan
+composers:
+  - Czesław Niemen
+performers:
+  - Czesław niemen
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jpxbojoCbS4
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Mówią płonie stodoła płonie aż strach
+      Aż kurzy się z niej
+      Trzeszczy wszystko dokoła ściany i dach
+      Gorąco że hej
+      Pobiegnij tam do niej szkoda czasu bo
+      Stodoła płonie, a w niej ludzie jacyś są
+      Sołtys chyba już zwołał prawie pół wsi
+      Pomagaj i ty
+      Płonie stodoła, alarm trwa
+      Jesteśmy już na dnie
+      Dlaczego właśnie ja miałbym brać w dudy miech?
+    chords: |-
+      A G A G A
+      G A
+      A G A G A
+      G A
+      D
+      D
+      A G A G A
+      G A
+      E
+      E D A
+      A G A G A
+      G A
+    shift: false
+  - text: |-
+      Chwytam wiadro więc w dłonie biegnę co tchu
+      I widzę tam co
+      Płoną oczy i skronie, bawi się tu
+      Par chyba ze sto
+      To sołtys swoją córkę za mąż dzisiaj dał
+      Do żonki pali się pan młody - chłop na schwał
+      Zbrakło miejsca w mieszkaniu, ojciec i teść
+      Ugościć chciał wieś
+      W swojej stodole zrobił bal
+      Tańczyłem i ja
+      Tak mogą płonąć stodoły każdego dnia
+    chords: |-
+      A G A G A
+      G A
+      A G A G A
+      G A
+      D
+      D
+      A G A G A
+      G A
+      E
+      E D A
+      A G A G A
+      G A
+    shift: false
+  - text: |-
+      Mówią płonie stodoła płonie aż strach
+      Aż kurzy się z niej
+      Trzeszczy wszystko dokoła ściany i dach
+      Gorąco, że hej
+      To sołtys swoją córkę za mąż dzisiaj dał
+      Do żonki pali się pan młody - chłop na schwał
+      Zbrakło miejsca w mieszkaniu, ojciec i teść
+      Ugościć chciał wieś
+      W swojej stodole zrobił bal
+      Tańczyłem i ja
+      Tak mogą płonąć stodoły każdego dnia
+    chords: |-
+      A G A G A
+      G A
+      A G A G A
+      G A
+      D
+      D
+      A G A G A
+      G A
+      E
+      E D A
+      A G A G A
+      G A
+    shift: false

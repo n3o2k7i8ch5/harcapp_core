@@ -1,0 +1,83 @@
+id: o!_piosenka_zauroczonego
+title: Piosenka zauroczonego
+hid_titles: []
+text_authors:
+  - Józef Baran
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: D1VB1FZOiWQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ciągnie mnie do ciebie
+    Ciągnie mnie do ciebie
+    Ciągnie mnie do ciebie
+    Ciągnie mnie do ciebie
+  chords: |-
+    a G
+    a G
+    a G
+    F E C a
+  shift: true
+parts:
+  - text: |-
+      Ciągnie mnie do ciebie
+      Jak mnicha do nieba
+      Cygana do skrzypiec
+      Głodnego do chleba
+      Jak pijaka do szklanki
+      Do miodu niedźwiedzia
+      Na oślep na pal licho
+      Ciągnie mnie do ciebie
+    chords: |-
+      a
+      a
+      e
+      e
+      a
+      a
+      e
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak wędrowca do drogi
+      Karciarza do kart
+      Na złe i na dobre
+      I na Bóg wie jak
+      I jak wszyscy diabli
+      I wszyscy anieli
+      Co się w twoich oczach
+      Tak na mnie zawzięli
+    chords: |-
+      a
+      a
+      e
+      e
+      a
+      a
+      e
+      e
+    shift: false
+  - refren: 1

@@ -1,0 +1,113 @@
+id: o!_kobiety_jak_te_kwiaty
+title: Kobiety jak te kwiaty
+hid_titles: []
+text_authors:
+  - Piotr Bukartyk
+composers: []
+performers:
+  - Piotr Bukartyk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3rX_S9eoV7I"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kobiety jak te kwiaty, kto żonaty ten wie
+    Powąchać tak, dotykać nie
+    Minęła pora godowa
+    Teraz tylko boli głowa
+
+    Kobiety jak te kwiaty, nie podniecaj się
+    Powąchać tak, dotykać nie
+    Gdy przyjdzie wiosna
+    Przyjmij ten cios na klatę
+    Jeszcze gorzej będzie latem
+  chords: |-
+    F
+    a
+    G
+    a
+
+    F
+    a
+    G
+    a
+  shift: true
+parts:
+  - text: |-
+      Sobota rano spać nie możesz
+      Wstaniesz, kapcie włożysz
+      Potem się golisz tylko dla niej
+      I do łóżka śniadanie
+      Przynosisz jej z porannym słonkiem
+      Po to by małżonkę
+      Namówić na co nieco małe
+      "No chyba zwariowałeś"
+    chords: |-
+      C
+      G
+      a
+      F
+      C
+      G
+      a
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Ona ogląda się za tymi
+      No wiesz, lepiej ubranymi
+      Bo to prawdopodobnie geje
+      Tak, taką masz nadzieję
+      Wydasz ostatnie zaskórniaki
+      Bo chcesz nadrobić braki
+      A ona wzrusza ramionami
+      Więc przykro ci czasami
+    chords: |-
+      C
+      G
+      a
+      F
+      C
+      G
+      a
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Syn przed maturą, kawał chłopa
+      Znów zabrał ci laptopa
+      Że niby chodzi tu o szkołę
+      A nie o baby gołe
+      Raz go nakryłeś z taką małą
+      Dżizus, co za ciało
+      Mówi: "I tak się z nią ożenię"
+      Znów skacze ci ciśnienie
+    chords: |-
+      C
+      G
+      a
+      F
+      C
+      G
+      a
+      F
+    shift: false
+  - refren: 1

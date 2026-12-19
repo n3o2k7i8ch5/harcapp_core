@@ -1,0 +1,114 @@
+id: o!_na_wlasnosc@monika_kowalczyk
+title: Na własność
+hid_titles: []
+text_authors:
+  - Monika Kowalczuk
+composers: []
+performers:
+  - Monika Kowalczyk
+release_date: "2015-02-21T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4g-72wIwLgQ"
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Chciałbyś mieć na własność
+    Na własność życie swe
+    A musisz wiedzieć
+    Że dzielić trzeba je
+    Z kimś, kto pragnie
+    Byś oddalił przeciwności
+    Których życie pełne jest
+    Lecz jest piękne też
+    Kiedy nie brak w nim miłości
+  chords: |-
+    h D
+    G A
+    h D
+    G A
+    h A
+    E D
+    e
+    D
+    A
+  shift: true
+parts:
+  - text: |-
+      Życie to nie kolorowa krowa
+      Pysznego mleka dać ci
+      Zawsze gotowa
+      Życie to nie kura samograjka
+      Znosząca złote jajka
+      Jak nam przykazują w bajkach
+    chords: |-
+      h A
+      E
+      E
+      h A
+      E
+      E
+    shift: false
+  - text: |-
+      Życie nie jest takie, jakie w kinie
+      Prezentuje piękny chłopiec
+      Swojej pięknej dziewczynie
+      Życie nie jest pozą gwiazd twych marzeń
+      Którym poza kamerami
+      Łzy rujnują makijaże
+      Nie... nie
+    chords: |-
+      h A
+      E
+      E
+      h A
+      E
+      E
+      G h
+    shift: false
+  - refren: 1
+  - text: |-
+      Życie nie głaszcze, nie tuli
+      Nie zawsze daje
+      Widownię, co klaszcze
+      Życie każe czasem się przeliczać
+      Bo nie każda brzydka żaba
+      Ma się zmienić w królewicza
+      Nie... nie
+    chords: |-
+      h A
+      E
+      E
+      h A
+      E
+      E
+      G h
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy dałeś, czy dałeś komuś siebie?
+      Czy dałeś, czy dałeś komuś siebie?
+      Czy dałeś, czy dałeś, czy dałeś komuś siebie?
+      To wie tylko ten jedyny, co jest w niebie
+    chords: |-
+      h A E
+      h A E
+      h A E
+      G A E
+    shift: false
+  - refren: 1

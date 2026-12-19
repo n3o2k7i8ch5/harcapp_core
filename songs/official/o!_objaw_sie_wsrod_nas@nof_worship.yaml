@@ -1,0 +1,59 @@
+id: o!_objaw_sie_wsrod_nas@nof_worship
+title: Objaw się wśród nas
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - NOF Worship
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Cqg_YMegG1s
+add_pers:
+  - person:
+      name: Szymon Landorf
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.landorf@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Yahweh, Rafa, Elohim
+    Shaddai, Jireh, Adonaj
+    Objawiaj się wśród nas
+  chords: |-
+    C D h
+    e C D
+    e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Twa chwała w miejscu tym unosi się
+      Niezwykła wiara wzbudzana jest
+      Panie czyń co tylko chcesz
+    chords: |-
+      e D
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy wielbisz, On manifestuje się
+      Kiedy wołasz, On manifestuje się
+      Kiedy szukasz, On manifestuje się
+    chords: |-
+      e D
+      C
+      D
+    shift: false
+  - refren: 1

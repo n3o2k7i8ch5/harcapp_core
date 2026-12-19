@@ -1,0 +1,98 @@
+id: o!_ach_ten_lek@kabaret_starszych_panow
+title: Ach, ten lęk
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Barbara Krafftówna
+  - Bronisław Pawlik
+release_date: "1966-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Yacaz4lbRq8
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A wy z nas, proszę was
+    Się nie śmiejcie
+    Inny czas, inny czas
+    Proszę was
+    A wy z nas, proszę was
+    Się nie śmiejcie
+    Inny czas, inny czas
+    Zrozumiejcie!
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Ach, ten lęk, żeński lęk
+      Co mną władnie
+      Przez twój wdzięk, męski wdzięk
+      Niech przepadnie!
+      Z twoich żył do mych żył
+      Przelej burzę
+      Nie mam sił, nie mam sił
+      Bać się dłużej!
+    chords: ""
+    shift: false
+  - text: |-
+      Ach! Ach! Ach! Ach!
+      Ona nie ma sił!
+    chords: ""
+    shift: false
+  - text: |-
+      Nieś mnie gdzieś, albo weź
+      I na miejscu uczyń to Waterloo
+      Mój zwycięzco!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      W czynu stal, w czynu stal
+      Nim uderzę
+      Jakiś żal, rzewny żal
+      Za czymś bierze
+      Może za lic twych panieńskim pąsem
+      Który na zawsz ja z nich już strącę
+    chords: ""
+    shift: false
+  - text: |-
+      Ach! Ach! Ach! Ach!
+      On go strąci mi!
+    chords: ""
+    shift: false
+  - text: |-
+      No i to, właśnie to
+      Tak mnie cofa
+      Żem ja pro-, żem ja pro-
+      Żem ja profan
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Tyle trwóg, miły Bóg
+      To katorga!
+      Ciężki próg to dla nóg
+      Naszych czworga!
+      Lżejszym go czyni to minimalnie
+      Że przekroczy się chociaż legalnie
+      Ach! Ach! Ach! Ach!
+      Niebywały strach!
+      Lecz choć rzeczy te nie idą prosto
+      Nikt nie przeczy, że będzie potomstwo
+    chords: ""
+    shift: false
+  - refren: 1

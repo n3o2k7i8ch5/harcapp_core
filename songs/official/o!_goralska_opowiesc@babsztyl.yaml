@@ -1,0 +1,101 @@
+id: o!_goralska_opowiesc@babsztyl
+title: Góralska opowieść
+hid_titles: []
+text_authors:
+  - Paweł Kasperczyk
+composers:
+  - Paweł Kasperczyk
+performers:
+  - Babsztyl
+release_date: null
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: zHzjGYbpgXw
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Góry moje, wierchy moje, otwórzcie swe ramiona
+    Niech na miękkim z mchu posłaniu
+    Cichuteńko skonam
+    Ojcze mój, halny wietrze powiej ku północy
+    Ciepłą, drżącą swoją ręką
+    Zamknij zgasłe oczy
+    Bym mógł w ziemię wrosnąć, strzelić potem
+    Do słońca smreczyną
+    I na zawsze szumieć już, nad moją dziedziną
+  chords: |-
+    D D7 e e7
+    G
+    D
+    D D7 e e7
+    G
+    D
+    e
+    G D
+    e G D
+  shift: true
+parts:
+  - text: |-
+      Kiedy góral umiera, to góry w żalu sine
+      Pochylają nad nim głowy, jak nad swoim synem
+      Las w oddali szumi mu odwieczną pieśń bukową
+      A on długo sposobi się przed najdalszą drogą
+    chords: |-
+      D D7
+      G D
+      e G D
+      e G D
+    shift: false
+  - text: |-
+      Kiedy góral umiera, to nikt nad nim nie płacze
+      Siedzi, czeka aż kostucha w okno zakołacze
+      Oczy jeszcze raz podniesie wysoko do nieba
+      By pożegnać góry swoje, by im coś zaśpiewać
+    chords: |-
+      D D7
+      G D
+      e G D
+      e G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy góral umiera, to dzwony mu nie grają
+      Cicho wspina się pod bramę góralskiego raju
+      Tylko strumień na kamieniach żałobną nutę składa
+      Tylko nocka chmurnooka górom opowiada
+    chords: |-
+      D D7
+      G D
+      e G D
+      e G D
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy góral już umrze, nikt nie układa baśni
+      Tylko w niebie roziskrzonym mała gwiazdka gaśnie
+      Ziemia twardą, szorstką ręką tuli go do siebie
+      By na zawsze już mógł zostać pod góralskim niebem
+    chords: |-
+      D D7
+      G D
+      e G D
+      e G D
+    shift: false
+  - refren: 1

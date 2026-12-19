@@ -1,0 +1,85 @@
+id: o!_juz_lipa_roztula@20_sgz_odwazne_lwy
+title: Już Lipa Roztula
+hid_titles: []
+text_authors:
+  - Maria Konopnicka
+composers:
+  - Roman Bergner
+performers:
+  - "20 SGZ \"Odważne Lwy\""
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Li1gNoDwhFI
+add_pers:
+  - person:
+      name: Bruno Walerych
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bruno.walerych@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      1. Już lipa roztula słoneczny swój puch
+      A dalej tam z ula na pracę na ruch!
+      Ref. A dalej tam z ula na pole na znój
+      Piastowe my pszczoły, piastowy my rój!
+    chords: |-
+      C e F G7 C
+      d7 C D7 G
+      C e F E7 a
+      d G e a d G7 C
+    shift: false
+  - text: |-
+      2. Ta stara pasieka na plon czeka nasz
+      My lecim od wieka z łąk kwietnych i pasz
+      Ref. My lecim od wieka i trud niesiem swój
+      Piastowe my pszczoły, piastowy my rój!
+    chords: |-
+      C e F G7 C
+      d7 C D7 G
+      C e F E7 a
+      d G e a d G7 C
+    shift: false
+  - text: |-
+      3. I brzęczy, i radzi złocisty nasz więc
+      Jak bożej czeladzi pracować, jak lec
+      Ref. Jak bożej czeladzi w ten bratni iść znój
+      Piastowe my pszczoły, piastowy my rój
+    chords: |-
+      C e F G7 C
+      d7 C D7 G
+      C e F E7 a
+      d G e a d G7 C
+    shift: false
+  - text: |-
+      4. Nas budzi świt mglisty, a spędza nas noc
+      Gdy z lipy ojczystej żar bierzem i moc
+      Ref. Moc życia, żar czynu na mir i na bój
+      Piastowe my pszczoły, piastowy my rój!
+    chords: |-
+      C e F G7 C
+      d7 C D7 G
+      C e F E7 a
+      d G e a d G7 C
+    shift: false
+  - text: |-
+      5. I w kropli my miodu niesiemy w nasz ul
+      Prastarą woń rodu, co wiedzie się z pól
+      Ref. i słodycz my pieśni sączymy w serc zdrój
+      Piastowe my pszczoły, piastowy my rój!
+    chords: |-
+      C e F G7 C
+      d7 C D7 G
+      C e F E7 a
+      d G e a d G7 C
+    shift: false

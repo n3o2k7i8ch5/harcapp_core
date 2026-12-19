@@ -1,0 +1,110 @@
+id: o!_kolysanka_sekrety_morza
+title: Kołysanka (Sekrety Morza)
+hid_titles: []
+text_authors:
+  - Vanille
+composers:
+  - Bruno Coulais
+performers:
+  - Laura „Amianka” Posemkiewicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7LFg0mM8ezg"
+add_pers: []
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Chodź, proszę, ze mną tam
+    Gdzie złoty księżyc skrzy
+    W pierwszych promieniach dnia
+    Pożeglujmy
+
+    Chodź proszę ze mną tam
+    Gdzie się niebem staje toń
+    Śledźmy obłoków lot
+    I nućmy piosenkę fal
+  chords: |-
+    F C
+    G
+    F C
+    G
+
+    e F C
+    G
+    F C
+    G C
+  shift: true
+parts:
+  - text: |-
+      Cicho, mój skarbie
+      Oczka zmruż i śpij
+      Zatańcz wśród fal
+      Na dno mórz płyń
+      Moc jaśnieje gwiazd
+      Ze snu się budzi wiatr
+      Szepce nam treść piosenek z dawnych lat
+    chords: |-
+      C a
+      G a
+      C a
+      G
+      C a
+      G F
+      C a G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy poszłam wczoraj spać
+      Słyszałam słodki ton
+      Widziałam biały blask
+      I osób w tańcu sto
+      Zamki w piaskach plaż
+      Gniazda w koronach drzew
+      Nie płacz spotkamy jeszcze się
+    chords: |-
+      C a
+      G a
+      C a
+      G
+      C a
+      G F
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech płynie
+      Płynie
+      Płynie
+      Płynie
+    chords: |-
+      F
+      C
+      C
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy poszłam wczoraj spać
+      Słyszałam słodki ton
+      Widziałam biały blask
+      I osób w tańcu sto
+      Zamki w piaskach plaż
+      Gniazda w koronach drzew
+      Nie płacz spotkamy jeszcze się
+    chords: |-
+      C a
+      G a
+      C a
+      G
+      C a
+      G F
+      C G C
+    shift: false
+  - refren: 1

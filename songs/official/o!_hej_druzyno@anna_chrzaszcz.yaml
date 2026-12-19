@@ -1,0 +1,79 @@
+id: o!_hej_druzyno@anna_chrzaszcz
+title: Hej drużyno!
+hid_titles: []
+text_authors:
+  - Anna Chrząszcz
+composers:
+  - Anna Chrząszcz
+performers:
+  - Anna Chrząszcz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "16j6m1LPFcE"
+add_pers: []
+contributor_data:
+  email: anna.chrzaszcz@zhp.pl
+  contribution_date: "2025-09-28T19:31:20.905"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej drużyno hej drużyno
+    Ruszaj już
+    Czas nas goni goni czas
+    U stóp wasz świat
+    Gdy zabije ostatni dzwon
+    Gotowa bądź
+    Na odchodne krzyknij czuwaj
+  chords: |-
+    C a
+    F G
+    C a
+    F G
+    C a
+    F G
+    a F C
+  shift: true
+parts:
+  - text: |-
+      W cieniu lasu na skraju
+      Gdzie harcerza dom
+      Brzmi dziś pieśń silna
+      Silna jak dzwon
+      Przez świat ku przygodzie
+      Zawsze gotowi
+      Do walk, do służby są
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Harcerska rodzina
+      Niech braterstwo trwa
+      Skrzydła nadziei niosą
+      Niosą nas w dal
+      Nowe dni nowe wyzwania
+      Do góry wzrok
+      Taki jest harcerski szlak
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F C
+    shift: false
+  - refren: 1

@@ -1,0 +1,98 @@
+id: o!_niepokoj
+title: Niepokój
+hid_titles: []
+text_authors:
+  - Józef Baran
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zxcLnJzUTSA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Twoje oczy
+    Rozwarte szeroko rozstaniem
+    Oddalają się i serce za nimi podąża
+    Oglądając się i raz po raz za siebie
+    Oglądając się za siebie
+  chords: |-
+    B A7
+    d
+    B A7 d
+    B A7 d
+    B A7 d
+  shift: true
+parts:
+  - text: |-
+      Mosty które
+      Pod osłoną nocy
+      Przerzucamy do siebie
+      Porywa świt
+      Trwa potop jutrzenki
+      Po obu brzegach bezradnie biegamy
+      Ręce do siebie wyciągamy
+    chords: |-
+      d
+      B
+      A7
+      B A7
+      d
+      B A7
+      B A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez niebo przebiega
+      Dreszcz niepokoju
+      Rozstępuje się świat
+      Na dwie połowy
+      I coraz mniejsza
+      Staje się włosów chmura
+      Kasztanowa
+    chords: |-
+      d
+      B
+      A7
+      B A7
+      d
+      B A7
+      B A7
+    shift: false
+  - refren: 1
+  - text: |-
+      I twoja ręka
+      Wyrwana z mojej
+      Do stacji
+      Zbliżają się
+      Robotnicy dnia powszedniego
+      O twarzach przeraźliwie
+      Trzeźwych
+    chords: |-
+      d
+      B
+      A7
+      B A7
+      d
+      B A7
+      B A7
+    shift: false
+  - refren: 1

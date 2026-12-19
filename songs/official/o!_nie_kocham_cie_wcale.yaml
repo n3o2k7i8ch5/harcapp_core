@@ -1,0 +1,113 @@
+id: o!_nie_kocham_cie_wcale
+title: Nie kocham cię wcale
+hid_titles: []
+text_authors:
+  - Mateusz Marek
+composers: []
+performers:
+  - Sekcja muzyczna kołątajowskiej kuźni prawdziwych mężczyzn z Olą
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qAcfURgal7Y
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie, nie kocham Cię wcale
+    Nie, nie kocham Cię wcale
+    Nie, nie kocham Cię wcale
+    Nie, nie kocham Cię wcale
+  chords: |-
+    a F
+    C G
+    a F
+    C G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      W tym roku wiosna przyszła jakby za wcześnie
+      W tym roku zima nie skończyła się jeszcze
+      W tym roku widziałem więcej niż mogłem
+      I w tym roku poezja zdziałała więcej niż zdziałać miała
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      W tym roku pączki na drzewach zakwitły już w tłusty czwartek
+      W tym roku słowa płynęły szybciej niż myśli mogły nadążyć
+      W tym roku wszystko nie było zbyt wiele warte
+      I w tym roku, w tym roku, w tym roku, w tym roku
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      To była tylko zabawa i przesadza w dodatku
+      Każdy ma swoją półkę na które ucieka ukradkiem
+      Nie będę tego żałował jak sam nie wiem czego
+      Najlepiej będzie jak nie zapamiętasz nic z tego
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      Bo gdy stałaś na chodniku i padał deszcz
+      Krople odbijały się od plastikowych łez
+      To nie przeminęło z wiatrem to przyniósł wiatr wiosenny zimą
+      Ja zachowałem się jak idiota, a ty nie byłaś tą dziewczyną bo
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      To było jakoś teraz, nie pamiętam tego jeszcze
+      Stałem spokojnie, choć nerwowo wciągałem powietrze
+      To był ten zapach, zapach słodkiej wiosny zimą
+      Ja zachowałem się jak idiota, a ty nie byłaś tą dziewczyną bo
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Noc była pikantna jak meksykańskie chili
+      Nie mogłem oprzeć się pokusie tej ulotnej chwili
+      I chociaż maleńka bawiłem się wspaniale
+      To nie zmienia faktu, że nie kocham Cię wcale
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1

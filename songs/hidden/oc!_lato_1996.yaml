@@ -1,0 +1,99 @@
+id: oc!_lato_1996
+title: Lato 1996
+hid_titles: []
+text_authors:
+  - Natalia Grosiak
+composers: []
+performers:
+  - Mikromusic
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lRxE444kklo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Plamy po wiśniach pod paznokciami
+      Piegi na spalonych słońcem ramionach
+      Podkolanówki wiszące na płocie
+      Szepty i piski, burze hormonów
+    chords: |-
+      c Dis
+      B F
+      c Dis
+      B F
+    shift: false
+  - text: |-
+      Z zimnej piwnicy kompot wiśniowy
+      W głowie się kręci po pierwszym łyku
+      Gwiazdy, komary się dzielą i mnożą
+      Spadają w lustro rozgrzanej wody
+    chords: |-
+      c Dis
+      B F
+      c Dis
+      B F
+    shift: false
+  - text: |-
+      Dłonie wtopione w suche pokrzywy
+      Boso na drzazgach na kruchym pomoście
+      Pożarci żywcem przez łakome roje
+      Toniemy łatwo w sobie
+    chords: |-
+      c Dis
+      B F
+      c Dis
+      B F
+    shift: false
+  - text: |-
+      Dłonie tam, gdzie jeszcze
+      Nikt nie dotykał mnie
+      Nikt nie dotykał mnie
+      Słodycze w ustach
+      Pod galaktykami
+      Pod galaktykami
+    chords: |-
+      c
+      c
+      c
+      c
+      c
+      c
+    shift: false
+  - text: |-
+      Z zimnej piwnicy kompot wiśniowy
+      W głowie się kręci po pierwszym łyku
+      Gwiazdy, komary się dzielą i mnożą
+      Spadają w lustro rozgrzanej wody
+    chords: |-
+      c Dis
+      B F
+      c Dis
+      B F
+    shift: false
+  - text: |-
+      Dłonie wtopione w suche pokrzywy
+      Boso na drzazgach na kruchym pomoście
+      Pożarci żywcem przez łakome roje
+      Toniemy łatwo w sobie
+    chords: |-
+      c Dis
+      B F
+      c Dis
+      B F
+    shift: false

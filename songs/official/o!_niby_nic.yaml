@@ -1,0 +1,107 @@
+id: o!_niby_nic
+title: Niby nic
+hid_titles: []
+text_authors:
+  - Kortez
+composers: []
+performers:
+  - Kortez
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ieJLfwXACCo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Niby nic takiego, w mieście pusta droga
+      Nocne loty, wódka w bramie, w końcu nikt nie woła
+      Łajzy, półbogowie, żaden sobie już nie ufa
+      Ma na myśli budę i spuszcza je z łańcucha
+    chords: |-
+      E H
+      cis A
+      E H
+      cis A
+    shift: false
+  - text: |-
+      	Niby nic takiego, jedna noc
+      	Niby nic wielkiego, jedna noc
+      	Niby nic ważnego, jedna noc
+      	Niby nic, a jednak... Niby nic, a jednak
+    chords: |-
+      E H
+      cis A
+      E H
+      cis A
+    shift: false
+  - text: |-
+      Miasto śpi, ulic styk, jedna z klisz, świata strych
+      Niby nic, jeden dzień, niby nic, a jednak
+
+      A jednak
+    chords: |-
+      E H
+      cis A
+      E H
+      cis A
+    shift: false
+  - text: |-
+      Niby nic takiego, dzień jak w negatywie
+      Gęsia skórka, miękki łuk twój, ja spode łba łypię
+      Gdy cię gryzę w szyję, Ty udajesz że nie boli
+      Zasypiamy kiedy budzą się żurawie domy
+    chords: |-
+      E H
+      cis A
+      E H
+      cis A
+    shift: false
+  - text: |-
+      	Niby nic takiego, jeden dzień
+      	Niby nic wielkiego, jeden dzień
+      	Niby nic ważnego, jeden dzień
+      	Niby nic, a jednak... Niby nic, a jednak
+    chords: |-
+      E H
+      cis A
+      E H
+      cis A
+    shift: false
+  - text: |-
+      Niby nic, jedna noc... niby nic takiego
+      Niby nic, jeden dzień... niby nic a jednak
+
+      A jednak
+    chords: |-
+      E H
+      cis A
+      E H
+      cis A
+    shift: false
+  - text: |-
+      	Niby nic takiego, niby nic
+      	I niby nic wielkiego, niby nic
+      	Niby nic ważnego, niby nic
+      	Niby nic, a jednak, niby nic, a jednak
+    chords: |-
+      E H
+      cis A
+      E H
+      cis A
+    shift: false

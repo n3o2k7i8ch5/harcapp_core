@@ -1,0 +1,128 @@
+id: o!_stacja_warszawa
+title: Stacja Warszawa
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers: []
+performers:
+  - Lady Pank
+release_date: "2004-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "4DZGoeCJB_Y"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wszystko byłoby inne
+    Gdybyś tu była, ja wiem
+    Nie tak trudne i dziwne
+    Gdybyś tu była, ja wiem
+  chords: |-
+    G a
+    C G F
+    G a
+    C G F
+  shift: true
+parts:
+  - text: |-
+      W moich snach wciąż Warszawa
+      Pełna ulic, placów, drzew
+      Rzadko słyszysz tu brawa
+      Częściej to drwiący śmiech
+    chords: |-
+      a F
+      G C
+      a F
+      G C
+    shift: false
+  - text: |-
+      Twarze w metrze są obce
+      Bo i po co się znać
+      To kosztuje zbyt drogo
+      Lepiej jechać i spać
+    chords: |-
+      a F
+      G C
+      a F
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Noce są zawsze długie
+      A za dnia ciągły szum
+      Mało kto to zrozumie
+      Dokąd gna zdyszany tłum
+    chords: |-
+      a F
+      G C
+      a F
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli miłość coś znaczy
+      To musi dać znak
+      Kiedyś też to zobaczysz
+      Powiesz mi tak
+      Zniknie Warszawa
+      Tak jawa, jak sen
+      Życie to nie zabawa
+      Dobrze to wiem
+    chords: |-
+      C
+      G
+      C
+      F G
+      C
+      G
+      C
+      F G
+    shift: false
+  - text: |-
+      W moich snach wciąż Warszawa
+      I do grosza wciąż grosz
+      Ktoś mi mówi: to sprawa
+      A ja chcę uciec stąd
+    chords: |-
+      a F
+      G C
+      a F
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli miłość coś znaczy
+      To musi dać znak
+      Kiedyś też to zobaczysz
+      Powiesz mi tak
+      Zniknie Warszawa
+      Tak jawa, jak sen
+      Życie to nie zabawa
+      Dobrze to wiem
+    chords: |-
+      a
+      G
+      C
+      F G
+      a
+      G
+      C
+      F G
+    shift: false

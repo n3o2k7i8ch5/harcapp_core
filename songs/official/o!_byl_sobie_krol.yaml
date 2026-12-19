@@ -1,0 +1,105 @@
+id: o!_byl_sobie_krol
+title: Był sobie król
+hid_titles: []
+text_authors:
+  - Joanna Porazińska
+composers: []
+performers:
+  - Maryla Rodowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "747Sz_d6DsQ"
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Już księżyc zgasł, zapadła noc
+      Sen zmorzył mą laleczkę
+      Więc oczka zmróż i uśnij już
+      Opowiem ci bajeczkę
+      Więc oczka zmróż i uśnij już
+      Opowiem ci bajeczkę
+    chords: |-
+      a
+      A d
+      d a
+      E a A
+      d a
+      E a
+    shift: false
+  - text: |-
+      Był sobie król, był sobie paź
+      I była też królewna
+      Żyli wśród mórz, nie znali burz
+      Rzecz najzupełniej pewna
+      Żyli wśród mórz, nie znali burz
+      Rzecz najzupełniej pewna
+    chords: |-
+      a
+      A d
+      d a
+      E a A
+      d a
+      E a
+    shift: false
+  - text: |-
+      Kochał ją król, kochał ją paź
+      Królewską tę dziewoje
+      I ona też kochała ich
+      Kochali się we troje
+      I ona też kochała ich
+      Kochali się we troje
+    chords: |-
+      a
+      A d
+      d a
+      E a A
+      d a
+      E a
+    shift: false
+  - text: |-
+      Tragiczny los, okrutna śmierć
+      W udziale im przypadła
+      Króla zjadł kot, pazia zjadł pies
+      Królewnę myszka zjadła
+      Króla zjadł kot, pazia zjadł pies
+      Królewnę myszka zjadła
+    chords: |-
+      a
+      A d
+      d a
+      E a A
+      d a
+      E a
+    shift: false
+  - text: |-
+      Lecz żeby ci nie było żal
+      Dziecino ma kochana
+      Z cukru był król, z piernika paź
+      Królewna z marcepana
+      Z cukru był król, z piernika paź
+      Królewna z marcepana
+    chords: |-
+      a
+      A d
+      d a
+      E a A
+      d a
+      E a
+    shift: false

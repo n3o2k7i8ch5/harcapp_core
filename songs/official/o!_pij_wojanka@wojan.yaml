@@ -1,0 +1,145 @@
+id: o!_pij_wojanka@wojan
+title: Pij Wojanka
+hid_titles: []
+text_authors:
+  - Wojan
+composers:
+  - Wojan
+performers:
+  - Wojan
+release_date: "2025-08-15T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UBtCejQ62fk
+add_pers:
+  - person:
+      name: Tomek Górecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomekgorecki26@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kiedy pusta szklanka
+    Nalej mi Wojanka
+    Nalej nalej nalej nalej
+    Potem nalej drugi raz nam
+    Kiedy pusta szklanka
+    Nalej mi Wojanka
+    Nalej nalej nalej nalej
+    Potem nalej drugi raz nam
+
+    Pij wojanka
+    Do białego ranka
+    Pij wojanka
+    Do białgo ranka
+    Pij wojanka
+    Do białego ranka
+    Kto z nami nie wypije
+    Na wioskę nie wbije
+  chords: |-
+    a
+    e
+    G
+    D
+    a
+    e
+    G
+    D
+
+    a
+    e
+    G
+    D
+    a
+    e
+    G
+    D
+  shift: true
+parts:
+  - text: |-
+      Mmm, ale bym się napił wojanka
+
+      Pij Wojanka
+      Do białego ranka
+      Pij Wojanka
+      Do białego ranka
+      Pij Wojanka
+      Do białego ranka
+      Kto z nami nie wypije na wioskę nie wbije
+    chords: |-
+      d
+
+      a
+      e
+      G
+      D
+      a
+      e
+      G D
+    shift: false
+  - text: |-
+      Koszonej trawy czuje zapach
+      Niebo jakieś bardziej niebieskie
+      Wojanek to smak tego lata
+      Smak na lato jest w każdym mieście
+      I wychodzę z domu na powietrze
+      Taka to pogoda, że głośnik wezmę
+      Jakieś fajne miejsce
+      Moi przyjaciele
+      Nie potrzeba nic więcej!
+    chords: |-
+      a e
+      G D
+      a e
+      G D
+      a e
+      G D
+      a e
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Lato bez wojanków to nie lato
+      Dzwoni do mnie tato mówię mu el papo
+      Brrrr brrrrrr patapim, wojanka tu pij
+      Albo jesteś sigma, albo ni.. albo ni
+    chords: |-
+      a e
+      G D
+      a e
+      G D
+    shift: false
+  - text: |-
+      Pij wojanka, do białego ranka
+      Pij wojanka, do białego ranka
+      Pij wojanka, do białego ranka
+      Kto z nami nie wypije, na wioskę nie wbije
+    chords: |-
+      a e
+      G D
+      a e
+      G D
+    shift: false
+  - text: |-
+      Brrrr brrrrrr patapim, wojanka tu pij
+      Albo jesteś sigma, albo ni.. albo ni
+      Brrrr brrrrrr patapim, wojanka tu pij
+      Albo jesteś sigma, albo ni.. albo ni
+    chords: |-
+      a e
+      G D
+      a e
+      G D
+    shift: false

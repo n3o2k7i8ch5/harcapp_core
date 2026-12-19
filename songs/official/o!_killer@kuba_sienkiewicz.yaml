@@ -1,0 +1,149 @@
+id: o!_killer@kuba_sienkiewicz
+title: Killer
+hid_titles: []
+text_authors:
+  - Kuba Sienkiewicz
+composers:
+  - Kuba Sienkiewicz
+performers:
+  - Kuba Sienkiewicz
+release_date: "1997-04-07T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: MVLtDBVAu9I
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Już tylko Kiler
+    O sobie tylko tyle
+    Wiem co za ile
+    Nie muszę dbać o bilet
+
+    Mam wszystko w tyle
+    Są czasem takie chwile
+    Że się nie mylę
+    Choć wcale nie wiem ile
+  chords: |-
+    h
+    fis e
+    A h
+    fis e A
+
+    h
+    fis e
+    A h
+    fis e
+  shift: true
+parts:
+  - text: |-
+      To co się dzieje
+      Naprawdę nie istnieje
+      Więc nie warto mieć niczego
+      Tylko karmić zmysły
+    chords: |-
+      D
+      D
+      e A
+      D
+    shift: true
+  - text: |-
+      Będzie co ma być
+      Już wiem, że stąd nie zwieję
+      Poczekam i popatrzę
+      Nie cofnę kijem Wisły
+    chords: |-
+      D
+      D
+      e A
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie kiwnąłem nawet palcem
+      By się znaleźć w takiej walce
+      Teraz w pace swe ostatnie
+      Resztki imidżu tracę
+    chords: |-
+      G D
+      A
+      G D
+      A
+    shift: false
+  - text: ""
+    chords: |-
+      G D A
+      G D A
+    shift: false
+  - text: |-
+      Co się ze mną dzieje
+      Naprawdę nie istnieję
+      Więc nie warto tak się bronić
+      Tylko lecieć z wiatrem
+    chords: |-
+      D
+      D
+      e A
+      D
+    shift: true
+  - text: |-
+      Poczekam popatrzę
+      Zrozumiem więcej
+      I wtedy wreszcie sam
+      Też włączę się do akcji
+    chords: |-
+      D
+      D
+      e A
+      D
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      G D A
+      G D A
+    shift: false
+  - text: |-
+      Już tylko Kiler
+      Podniosłem bilę
+      Wracam za chwilę
+      Nie dbam o bagaż
+      Nie dbam o bilet
+      Już tylko Kiler
+      Mówię oooo
+      Mam wszystko w tyle
+      Wiem co za ile
+      Może się mylę
+      To chyba thriller
+      Ajajjaj jajajajaja
+      Już tylko Kiler
+    chords: |-
+      h
+      fis
+      e
+      A
+      h
+      fis
+      e A
+      h
+      fis
+      e A
+      h
+      fis e A
+      h
+    shift: true

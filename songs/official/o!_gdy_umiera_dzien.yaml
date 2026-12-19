@@ -1,0 +1,101 @@
+id: o!_gdy_umiera_dzien
+title: Gdy umiera dzień
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Maciej Silski
+release_date: "2007-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ndBUqdm0Rww
+add_pers:
+  - person:
+      name: Alan Filas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alan.filas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Obudź się
+    Leży tu gdzieś
+    Suknia jak mgła
+    Nożem słońca zerwana
+    Tańcz
+    Chcę widzieć jak
+    Pieści Cię wiatr
+    Włosami gra
+
+    Tańcz
+    Ja będę stał
+    Wbity w Twój cień
+    Jak posąg kamienny
+    Gdy umiera dzień
+    Upij i więź
+    Nie zostawiaj, bo utonę w nim
+  chords: |-
+    c
+    G
+    e
+    D
+    c
+    G
+    e
+    D
+
+    a
+    e
+    D
+    e
+    a
+    e
+    D e c
+  shift: true
+parts:
+  - text: |-
+      Portowy zgiełk, głowa pęka na pół
+      Fałszywy jęk świata bez bohaterów
+      Gniewne jak morze to miasto, co śpi
+      Pilnuj mnie, utonę w nim
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - text: |-
+      Wieczorny szept kusi jak świeża krew
+      Znajomy szept błaga o nieśmiertelność
+      Kiedy niewiele już mam pewnych dróg
+      Wiele dziś może się stać
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Pusta jak wór głowa pęka na pół
+      Suche na wiór słowa pachną udręką
+      Wczorajszy dzień przykrył prawdę jak kurz
+      Gdyby tak cofnąć czas
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1

@@ -1,0 +1,79 @@
+id: o!_walczyk
+title: Walczyk
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags:
+  - "#Ballada"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nasza miłość już się skończyła
+    I wygasła jak złota skra
+    Ty mnie nie kochasz, a ja wciąż Ciebie
+    I w pamięci Twój obraz mam
+  chords: |-
+    e a
+    H7 e
+    e a
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Gdy radośnie powita nas dzień
+      Kiedy splotą się stęsknione dłonie
+      Wtedy chandrę na humor mi zmień
+      I ucałuj me usta i skronie
+    chords: |-
+      e a
+      H7 e
+      e a
+      H7 e
+    shift: false
+  - text: |-
+      Kiedy z pąka rozwinie się kwiat
+      I rozkwitną przepiękne kasztany
+      Zacznij wierzyć, że cudny jest świat
+      Kiedy kochasz i jesteś kochany
+    chords: |-
+      e a
+      H7 e
+      e a
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze tyle potrzeba, by dać
+      Tyle szczęśćia, radości, wzruszenia
+      W miejscu dzisiaj nie można już stać
+      Trzeba spełniać najskrytsze marzenia
+    chords: |-
+      e a
+      H7 e
+      e a
+      H7 e
+    shift: false
+  - text: |-
+      Zechciej ze mną od dzisiaj tak biec
+      Dzielić moje radości i smutki
+      Jeszcze tylko to chciałem Ci rzec
+      Jaka szkoda że czas taki krótki
+    chords: |-
+      e a
+      H7 e
+      e a
+      H7 e
+    shift: false
+  - refren: 1

@@ -1,0 +1,75 @@
+id: o!_za_przelecza
+title: Za przełęczą
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Kordian Latocha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: latochakordian@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W starej chacie malowany piec
+    Już niedługo będziesz z niego jeść
+    Za przełęczą tkany zbożem dom
+    A cel drogi krętej tak daleko stąd
+  chords: |-
+    C D e
+    C D e
+    C D e
+    C D e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Czy pamiętasz wędrowcze, gdy idąc tam
+      Skromne chabry wyrzekły słowa
+      Skąd przychodzisz, dopokad gnasz
+      Wita cię noc majowa
+    chords: |-
+      e h
+      C G D
+      e h
+      C D e
+    shift: false
+  - text: |-
+      Czy pamiętasz, kiedy ślady złożyłeś
+      W dłoni lata rosy pełnej
+      Miarowej melodii kroków nie porzuciłeś
+      Na zawiłej drodze zawsze wiernej
+    chords: |-
+      e h
+      C G D
+      e h
+      C D e
+    shift: false
+  - text: |-
+      Czy zachowasz w pamięci gdy pójdziesz tam
+      Gdzie ogarnia tylko mgła bezsenna
+      Gdy smętny wiatr ci odpowie w imieniu traw
+      Żegna cię noc jesienna
+    chords: |-
+      e h
+      C G D
+      e h
+      C D e
+    shift: false

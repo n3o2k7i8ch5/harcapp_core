@@ -1,0 +1,64 @@
+id: o!_sierpien
+title: Sierpień
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fNWB_6CkzKE
+add_pers:
+  - person:
+      name: Marcela Szyndler
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marcelina.szyndler@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gwiezdna panna patrzy z nieba jak święta
+    Księżyc pachnie niczym bochen przecięty
+    Niebo skrzy się brylantami jak pierścień
+    Szczęście staje się chlebem- chleb szczęściem
+  chords: |-
+    C G
+    H7 e
+    C G
+    e H7
+  shift: true
+parts:
+  - text: |-
+      Szepczą auta zakochane w asfaltach
+      W sadach się drzewa na palcach
+      Mewy żagle między niebem a wodą
+      Pług i brona pod sierpniową pogodą
+    chords: |-
+      e a
+      D G H7
+      e a
+      D G H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Zmrok wyrasta namiotami na brzegach
+      Idę nocą roślin polem w szeregach
+      Noc gwiazdami sieje ziemię na okół
+      Ziemia wzdycha odpoczynkiem po roku
+    chords: |-
+      e a
+      D G H7
+      e a
+      D G H7
+    shift: false

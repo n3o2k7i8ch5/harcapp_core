@@ -1,0 +1,111 @@
+id: o!_riptide
+title: Riptide
+hid_titles: []
+text_authors:
+  - James Keogh
+composers: []
+performers:
+  - Vance Joy
+release_date: "2013-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: uJ_1HMAGb4k
+add_pers: []
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lady, running down to the riptide
+    Taken away to the dark side
+    I wanna be your left hand man
+    I love you when you're singing that song and
+    I got a lump in my throat because
+    You're gonna sing the words wrong
+  chords: |-
+    a G C
+    C a
+    G C
+    a G C
+    C a
+    G C
+  shift: true
+parts:
+  - text: |-
+      I was scared of dentists and the dark
+      I was scared of pretty girls and starting conversations
+      Oh, all my friends are turning green
+      You're the magician's assistant in their dreams
+
+      Oh
+      Oh and they come unstuck
+    chords: |-
+      a G C
+      a G C
+      a G C
+      a G C
+
+      a G C
+      a G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Is this movie that I think you'll like
+      This guy decides to quit his job and heads to New York City
+      This cowboy's running from himself
+      And she's been living on the highest shelf
+
+      Oh
+      Oh and they come unstuck
+    chords: |-
+      a G C
+      a G C
+      a G C
+      a G C
+
+      a G C
+      a G C
+    shift: false
+  - refren: 1
+  - text: |-
+      I just wanna, I just wanna know
+      If you're gonna, if you're gonna stay
+      I just gotta, I just gotta know
+      I can't have it, I can't have it any other way
+
+      I swear she's destined for the screen
+      Closest thing to Michelle Pfeiffer that you've ever seen, oh
+    chords: |-
+      a a G G
+      C C F F
+      a a G G
+      C C F
+
+      a G C
+      a G C
+    shift: false
+  - refren: 2
+  - text: |-
+      Oh lady, running down to the riptide
+      Taken away to the dark side
+      I wanna be your left hand man
+      I love you when you're singing that song and
+      I got a lump in my throat 'cause
+      You're gonna sing the words wrong
+      I got a lump in my throat because
+      You're gonna sing the words wrong
+    chords: |-
+      a G C
+      C a
+      G C
+      a G C
+      C a
+      G C
+      C a
+      G C
+    shift: false

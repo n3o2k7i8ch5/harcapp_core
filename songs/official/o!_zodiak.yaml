@@ -1,0 +1,79 @@
+id: o!_zodiak
+title: Zodiak (Tylko chcieć)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr "Pietrucha" Ziembikiewicz HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tylko chcieć będziesz miał słońca co dnia
+    Tylko chcieć rozjaśnisz każdy mrok
+    Tylko chcieć Twój cały będzie zodiak
+    Tylko chcieć a szczęście masz o krok
+    Kolory tęczy i złoto zbóż
+    Srebro księżyca i zapach róż
+    Dla Ciebie wszytko
+  chords: |-
+    e D
+    e D G
+    a e
+    C D e
+    Fis e
+    Fis e
+    H7
+  shift: true
+parts:
+  - text: |-
+      Że spadnie z nieba to co chcesz
+      Mylisz się bracie i na pewno
+      Nie czekaj cudów przecież wiesz
+      Życie ucieka a masz jedno
+    chords: |-
+      e Fis
+      H7 e
+      e Fis
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pójdziesz naprzód nawet krok
+      Gdy stoisz w miejscu to na pewno
+      I już bez cudów przecież wiesz
+      Życie ucieka a masz jedno
+    chords: |-
+      e Fis
+      H7 e
+      e Fis
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie czekaj jutra dzisiaj już
+      Obudź się bracie kwiaty wiedną
+      I już bez cudów przecież wiesz
+      Życie ucieka a masz jedno
+    chords: |-
+      e Fis
+      H7 e
+      e Fis
+      H7 e
+    shift: false

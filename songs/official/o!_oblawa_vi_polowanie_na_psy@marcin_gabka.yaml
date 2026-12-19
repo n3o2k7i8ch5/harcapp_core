@@ -1,0 +1,151 @@
+id: o!_oblawa_vi_polowanie_na_psy@marcin_gabka
+title: Obława VI (Polowanie na Psy)
+hid_titles: []
+text_authors:
+  - Marcin Gąbka
+composers:
+  - Marcin Gąbka
+performers:
+  - Marcin Gąbka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: j66dciF_b7U
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Choć już ustała krwawa rzeź
+    Choć nastał pokój i minęły obław dni
+    Wciąż mówią wróg w watasze jest
+    Nie chowaj kłów i idź zarzynać gończe psy!
+  chords: |-
+    e H7 e
+    a C G
+    a e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Obławy już ustały, zakończono łówe
+      I nadszedł wolnych wilków upragniony czas
+      Teraz to ja zarzynam resztki gończych psów
+      Aby ze zła oczyścić mój ojczysty las
+
+      Myśliwy wreszcie sprzymierzeńcem mym chce być
+      Swe błędy pojął i uronił żalu łzy
+      Zrozumiał, że wilk musi dziko w puszczy żyć
+      I rusza ze mną pozarzynać gończe psy
+    chords: |-
+      a e
+      C a
+      C
+      C H7
+
+      e a e
+      C a
+      C D e
+      a C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Pies bratem wilka, a wilk wszakże bratem psa
+      I nie jest łatwo nam odróżnić kto jest kto
+      Lecz dobry człowiek przecież oko wprawne ma
+      On dobrze wie, pod którym futrem tli się zło
+
+      Dlatego on wskazuje, kogo ścigać mam
+      I w czyim gardle mam zatopić ostre kły
+      On spina konia, ja na wilczych łapach gnam
+      Ruszamy razem pozarzynać gończe psy
+    chords: |-
+      a e
+      C a
+      C
+      C H7
+
+      e a e
+      C a
+      C D e
+      a C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Niektórzy twierdzą, że w ogóle nie ma psów
+      A polowanie to jedynie złudna gra
+      Na takich także nie żałuję swoich kłów
+      Bo kto nie trzyma z nami, śmierdzi nam na psa
+
+      Nie można ufać wilkom, bowiem każdy z nas
+      Może być psem podstępnym, żądnym naszej krwi
+      Dlatego kły mam obnażone cały czas
+      Ruszamy aby pozarzynać gończe psy
+    chords: |-
+      a e
+      C a
+      C
+      C H7
+
+      e a e
+      C a
+      C D e
+      a C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak sumiennie usuwałem całe zło
+      Aż z mej watahy nie ocalał prawie nikt
+      Wtem człowiek na mnie wskazał, krzycząc bierzcie go!
+      I z przerażeniem błąd mój zrozumiałem w mig
+
+      Uciekłem z trudem, wyzbywając się czczych złud
+      I do księżyca wyłem, roniąc gorzkie łzy
+      My, wolne wilki wyrżnęliśmy własny ród
+      Kiedy nas zamieniono w tresowane psy!
+    chords: |-
+      a e
+      C a
+      C
+      C H7
+
+      e a e
+      C a
+      C D e
+      a C H7
+    shift: false
+  - text: |-
+      I znów nastała krwawa rzeź
+      Znów minął pokój i nadeszły obław dni
+      Wilk znów ścigany w lasach jest
+      Bo dał się poszczuć na fałszywe gończe psy
+
+      Gdy chcesz zakończyć krwawą rzeź
+      By nastał pokój i minęły obław dni
+      Pamiętaj kto twym wrogiem jest
+      Myśliwy, a nie nędzne, tresowane psy!
+    chords: |-
+      e H7 e
+      a C G
+      a e
+      C D e
+
+      e H7 e
+      a C G
+      a e
+      C D e
+    shift: true

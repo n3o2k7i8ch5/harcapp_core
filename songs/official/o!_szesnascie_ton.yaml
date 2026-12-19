@@ -1,0 +1,91 @@
+id: o!_szesnascie_ton
+title: Szesnaście ton
+hid_titles:
+  - "16 ton"
+text_authors:
+  - Merle Travis
+composers: []
+performers:
+  - Merle Travis
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Q3vncCcFwlU
+add_pers:
+  - person:
+      name: Martyna Kacperska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Co dzień szesnaście ton
+    I co z tego mam?
+    Tym więcej mam długów
+    Im więcej mam lat
+    Nie wołaj święty Piotrze
+    Ja nie mogę przyjść
+    Bo duszę swoją oddałem za dług
+  chords: |-
+    e H7
+    e H7
+    e H7
+    e H7
+    e e7
+    a a7
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Ktoś mówił, że z gliny ulepił mnie Pan
+      A przecież się składam z kości i krwi
+      Kości i krwi i jarzma na kark
+      I pary rąk, pary silnych rąk
+    chords: |-
+      e H7 e H7
+      e H7 e H7
+      e e7 a a7
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy matka mnie rodziła pochmurny był świt
+      Podniosłem więc szuflę, poszedłem pod szyb
+      Nadzorca mi rzekł - nie zbawi cię Pan
+      Załaduj co dzień po szesnaście ton
+    chords: |-
+      e H7 e H7
+      e H7 e H7
+      e e7 a a7
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Czort może dałby radę, a, może i nie
+      Szesnastu tonom podołać co dzień
+      Szesnaście ton, szesnaście jak drut
+      Co dzień nie da rady nawet we dwóch
+    chords: |-
+      e H7 e H7
+      e H7 e H7
+      e e7 a a7
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy kiedy mnie spotkasz, lepiej z drogi mi zejdź
+      Bo byli już tacy, nie pytaj gdzie są
+      Nie pytaj gdzie są, bo zawsze jest ktoś
+      Nie ten, to ów, co urządzi cię
+    chords: ""
+    shift: false

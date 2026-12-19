@@ -1,0 +1,113 @@
+id: o!_ciagnik
+title: Ciągnik
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Blenders
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eP5wNDeGqLk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zawsze chciałem mieć takie coś
+    Właśnie po to, by wozić ją
+    Zawsze chciałem mieć takie coś
+    Właśnie po to, by wozić ją
+  chords: |-
+    Fis H Fis H
+    Fis H Fis H
+    Fis H Fis H
+    Fis H Fis H
+  shift: true
+parts:
+  - text: |-
+      Ciągnik
+      Kupiłem czarny ciągnik
+      Kupiłem czarny ciągnik
+      Kupiłem czarny ciągnik
+      Kupiłem czarny ciągnik
+      Kupiłem czarny ciągnik
+      Kupiłem czarny ciągnik
+      Kupiłem czarny ciągnik
+      Kupiłem czarny
+      Alufelgi, ciemne szyby
+    chords: |-
+      Gis
+      Gis c
+      c Gis
+      Gis c
+      c Gis
+      Gis c
+      c Gis
+      Gis c
+      c
+      Cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Czterysta
+      Pojemność dwa czterysta
+      Pojemność dwa czterysta
+      Pojemność dwa czterysta
+      Pojemność dwa czterysta
+      Pojemność dwa czterysta
+      Pojemność dwa czterysta
+      Pojemność dwa czterysta
+      Pojemność dwa
+      Siedem jeden ma do setki
+    chords: |-
+      Gis
+      Gis c
+      c Gis
+      Gis c
+      c Gis
+      Gis c
+      c Gis
+      Gis c
+      c
+      Cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie jest to zwykły Ursus, mamy skórę i komputer
+      Klimatyzę, serwo, wiatrak, szyber, kółko z futer
+      Piskacz piszczy, aż oponki się topią
+      A ty miła sprawdź czy ma niezłego kopa
+    chords: |-
+      Gis c
+      c Gis
+      Gis c
+      c Gis
+    shift: false
+  - text: |-
+      Zabiorę cię do siebie
+      Zabiorę cię do siebie
+      Zabiorę cię do siebie
+      Zabiorę cię do siebie
+      I w oborze obok niego
+    chords: |-
+      Gis
+      c
+      Gis
+      c
+      Cis
+    shift: false
+  - refren: 1

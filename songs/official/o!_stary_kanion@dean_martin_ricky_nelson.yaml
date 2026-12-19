@@ -1,0 +1,66 @@
+id: o!_stary_kanion@dean_martin_ricky_nelson
+title: Stary kanion
+hid_titles:
+  - Zasnął już stary kanion
+text_authors:
+  - Dimitri Tiomkin
+composers: []
+performers:
+  - Dean Martin, Ricky Nelson
+release_date: "1959-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maria Łakoma
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marialakom@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zasnął już stary kanion
+      Snuje się mgła jak dym
+      Czujnie śpi trzech kompanów
+      Moja strzelba i ja z koniem mym
+    chords: |-
+      D A
+      D G
+      D A
+      D G
+    shift: false
+  - text: |-
+      Zmienię znów swe sombrero
+      Dawno już w mieście tym
+      Znane jest cóż dopiero
+      Moja strzelba i ja z koniem mym
+    chords: |-
+      D A
+      D G
+      D A
+      D G
+    shift: false
+  - text: |-
+      Pójdę tam, gdzie Nevada
+      Gdybym chciał, wróciłbym
+      Pójdą za mną moje stada
+      Moja strzelba i ja z koniem mym
+    chords: |-
+      D A
+      D G
+      D A
+      D G
+    shift: false

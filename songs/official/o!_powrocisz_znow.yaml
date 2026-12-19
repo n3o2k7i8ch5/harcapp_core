@@ -1,0 +1,88 @@
+id: o!_powrocisz_znow
+title: Powrócisz znów
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: x-b_HIIR8bA
+add_pers:
+  - person:
+      name: Kacper Smółka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.smolka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I śpiewał pieśni, które wlatywały w serca
+    Jak ptaki by w nich zagnieździć się
+    Jak w drzewach zaplątane słowa oraz dźwięki
+    W pamięci twej już na zawsze są
+  chords: |-
+    C G a F
+    C G a F
+    C G a F
+    C G a F
+  shift: true
+parts:
+  - text: |-
+      Powrócisz znów
+      Do tych jezior, lasów, łąk zielonych
+      Do miejsca gdzie
+      Kiedyś obóz stał
+      Powrócisz, by
+      Wspomnieć te magiczne wspólne chwile
+      Kiedy twoj druh
+      Na gitarze grał
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Powrócisz tam
+      Gdzie spędziłeś swe najlepsze lata-
+      Beztroskie jak
+      Nigdy w życiu już
+      Zanucisz sam
+      Tę melodię, którą wciąż pamiętasz
+      Ale twój druh
+      Nie zaśpiewa znów
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - text: |-
+      Tych pieśni, które wszystkim wlatywały w serca
+      Jak ptaki by w nich zagnieździć się
+      Jak w drzewach zaplątane słowa oraz dźwięki
+      W pamięci twej już na zawsze są
+    chords: |-
+      C G a F
+      C G a F
+      C G a F
+      C G a F
+    shift: false

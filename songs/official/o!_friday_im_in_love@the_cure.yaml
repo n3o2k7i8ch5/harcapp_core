@@ -1,0 +1,136 @@
+id: o!_friday_im_in_love@the_cure
+title: Friday I'm In Love
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The Cure
+release_date: "1992-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: mGgMZpGYiy8
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:46:26.887"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Saturday, wait
+    And Sunday always comes too late
+    But Friday, never hesitate
+  chords: |-
+    G A
+    h G
+    D A
+  shift: true
+parts:
+  - text: |-
+      I don't care if Monday's blue
+      Tuesday's grey and Wednesday too
+      Thursday, I don't care about you
+      It's Friday, I'm in love
+    chords: |-
+      D G
+      D A
+      h G
+      D A
+    shift: false
+  - text: |-
+      Monday you can fall apart
+      Tuesday, Wednesday break my heart
+      Oh, Thursday doesn't even start
+      It's Friday, I'm in love
+    chords: |-
+      D G
+      D A
+      h G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      I don't care if Monday's black
+      Tuesday, Wednesday, heart attack
+      Thursday, never looking back
+      It's Friday, I'm in love
+    chords: |-
+      D G
+      D A
+      h G
+      D A
+    shift: false
+  - text: |-
+      Monday you can hold your head
+      Tuesday, Wednesday, stay in bed
+      Or Thursday watch the walls instead
+      It's Friday, I'm in love
+    chords: |-
+      D G
+      D A
+      h G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Dressed up to the eyes
+      It's a wonderful surprise
+      To see your shoes and your spirits rise
+      Throw out your frown
+      And just smile at the sound
+      Sleek as a shriek, spinning 'round and 'round
+      Always take a big bite
+      It's such a gorgeous sight
+      To see you eat in the middle of the night
+      You can never get enough
+      Enough of this stuff
+      It's Friday, I'm in love
+    chords: |-
+      h C
+      D
+      A h
+      C
+      D
+      A h
+      C
+      D
+      A h
+      C
+      D
+      D
+    shift: false
+  - text: |-
+      I don't care if Monday's blue
+      Tuesday's grey and Wednesday too
+      Thursday, I don't care about you
+      It's Friday, I'm in love
+    chords: |-
+      D G
+      D A
+      h G
+      D A
+    shift: false
+  - text: |-
+      Monday you can fall apart
+      Tuesday, Wednesday, break my heart
+      Thursday doesn't even start
+      It's Friday, I'm in love
+    chords: |-
+      D G
+      D A
+      h G
+      D A
+    shift: false

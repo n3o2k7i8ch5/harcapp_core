@@ -1,0 +1,122 @@
+id: o!_pod_szczesliwym_dorszem@wlasny_port
+title: Pod szczęśliwym dorszem
+hid_titles: []
+text_authors:
+  - Rafał Ordak
+composers: []
+performers:
+  - Własny Port
+release_date: "2021-12-15T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: H8N8Ek7cwaQ
+add_pers:
+  - person:
+      name: Wiktor Kowalczuk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: vect0428m66@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    (ooo) Pod szczęśliwym dorszem
+    (ooo) Pokład chwieje się
+    (ooo) Pod szczęśliwym dorszem
+    (ooo) Na morzu czy na lądzie trzymaj ster
+  chords: |-
+    D G A
+    D G A
+    D G A
+    D G A D
+  shift: true
+parts:
+  - text: |-
+      Mój ojciec miał fantazję
+      Na kuter matkę wziął
+      Choć morze było gładkie
+      To łajbą targał sztorm
+      Choć połów poszedł marnie
+      Ciągnęli dzielnie sieć
+      Po trzech kwartałach z hakiem
+      Ja pojawiłem się
+    chords: |-
+      D
+      G D
+      G D
+      A
+      D
+      G D
+      G D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój ojciec miał raz kaprys
+      Na flądry wybrać się
+      Posadził mnie do steru
+      I kazał równo jedź
+      Nie duży wtedy byłem
+      Coś jak żonaty śledź
+      Wjechałem na mieliznę
+      A połów poszedł precz
+    chords: |-
+      D
+      G D
+      G D
+      A
+      D
+      G D
+      G D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Miał ojciec kiedyś kryzys
+      Na grzyby poszedł hen
+      Mnie zaś wysłał w morze
+      Bym fachu uczył się
+      Tragedia się nie stała
+      Do dziś przecieka bok
+      Ta skała co tam stała
+      Od zawsze wrasta w dno
+    chords: |-
+      D
+      G D
+      G D
+      A
+      D
+      G D
+      G D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój ojciec miał charakter
+      Gdy z życiem żegnał się
+      On z Bogiem szedł w zaparte
+      I wciąż targował się
+      Ja dam synowi kuter
+      A Ty mu prowadź sieć
+      Będziemy patrzyć z góry
+      Jak mu w życiu wiedzie się
+    chords: |-
+      D
+      G D
+      G D
+      A
+      D
+      G D
+      G D
+      A
+    shift: false
+  - refren: 1

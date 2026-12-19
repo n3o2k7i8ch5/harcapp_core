@@ -1,0 +1,116 @@
+id: o!_niebieska_piosenka
+title: Niebieska piosenka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Grzegorz Tomczak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NDKKRUXJw9o
+add_pers:
+  - person:
+      name: Kajetan Ruszkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Kto to wstawi się za nami
+      U Pana co drogami
+      Krętymi każe, każe iść
+      Kto nas usprawiedliwi
+      Gdy pan się będzie dziwił
+      Że to już właśnie, my
+    chords: |-
+      C G
+      a e
+      F C F G
+      C G
+      a e
+      F C F G
+    shift: false
+  - text: |-
+      Ja wstawię się za tobą
+      I z podniesioną głową
+      Dziękował będę, że
+      Pan dał mi właśnie ciebie
+      W radości i w potrzebie
+      Na dobre i na złe
+    chords: |-
+      C G
+      a e
+      F C F G
+      C G
+      a e
+      F C F G
+    shift: false
+  - text: |-
+      A Ty choć powiedz słowo
+      Że zawsze byłem z Tobą
+      Bo chciałem tak i już
+      I razem chleb jedliśmy
+      I równym krokiem szliśmy
+      Wśród wichrów, pośród burz
+    chords: |-
+      C G
+      a e
+      F C F G
+      C G
+      a e
+      F C F G
+    shift: false
+  - text: |-
+      Ty wciąż mnie ratowałaś
+      Za rękę mnie trzymałaś
+      Gdy z drogi chciałem zejść
+      A ja otuchy krople
+      Gdy oczy miałaś mokre
+      Nie raz musiałem nieść
+    chords: |-
+      C G
+      a e
+      F C F G
+      C G
+      a e
+      F C F G
+    shift: false
+  - text: |-
+      I tak będziemy stali
+      Aż w tej niebieskiej sali
+      Do tańca zaczną grać
+      Ja wtedy z pierwszym taktem
+      Poproszę Cię i raptem
+      Zaczniemy wirować wolniutko walcować
+    chords: |-
+      D A
+      h fis
+      G D G A
+      D A
+      h fis
+      G D G A
+    shift: false
+  - text: |-
+      I kręcąc się kręcić na palcach na pięcie
+      Troszeczkę bezmyślnie jak wiosną przebiśnieg
+      Ty nie co szalonaz cóż, żona to żona
+      I w mojej twa ręka niebieska Piosenka
+      Za serca nas chwyta niebieska muzyka
+    chords: |-
+      D A h fis
+      G D G A
+      D A h fis
+      G D G A
+      D A h fis
+    shift: false

@@ -1,0 +1,117 @@
+id: o!_razem_w_slonce_hymn_wedrownikow@4_dw_olimp_im_jana_bytnara_rudego_w_bochni
+title: Razem w Słońce (Hymn wędrowników)
+hid_titles: []
+text_authors:
+  - pwd. Katarzyna Jędrzejczyk HO
+composers:
+  - pwd. Katarzyna Jędrzejczyk HO
+performers:
+  - "4 DW \"Olimp\" im. Jana Bytnara \"Rudego\" w Bochni"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: katarzyna.jedrzejczyk@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zawsze sobą bądź
+    Nie poddawaj się
+    Nie zwlekaj, czas ucieka
+    Z nami spleć już krąg
+    Biegnij razem w Słońce
+    I z nami bądź w ZHP
+  chords: |-
+    C
+    G
+    a F G
+    C
+    G
+    F G C
+    C9
+  shift: true
+parts:
+  - text: |-
+      Jesteś sam, żyjesz w sobie
+      Jednak zmieniłbyś coś
+      Lecz pomysłów znów brakuje ci
+      Pomysł mam - załatwione
+      Zaraz zjawi się ktoś
+      Kto do marzeń otworzy ci drzwi
+    chords: |-
+      C
+      F G
+      C F G
+      a
+      F G
+      C G C
+      C9
+    shift: false
+  - text: |-
+      On podpowie, co robić
+      Lecz nie powie ci wprost
+      Poda cel, da wskazówki i chęć
+      Taki ktoś jest tuż obok
+      Cicha, pomocna dłoń -
+      To wędrownik, do niego więc pędź
+    chords: |-
+      C
+      F G
+      C F G
+      a
+      F G
+      C G C
+      C9
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli chcesz czegoś mocno
+      Nie poddawaj się tak
+      Chęci to pierwszy sukcesu krok
+      Lepiej wykrzycz to głośno
+      Niech usłyszy cię świat
+      I już taki bądź przez cały rok
+    chords: |-
+      C
+      F G
+      C F G
+      a
+      F G
+      C G C
+      C9
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli nie masz już siły
+      Czasu ciągle ci brak
+      I wędrówce powtarzasz wciąż NIE
+      Wstrzymaj się, zrównaj krok
+      Wróć do marzeń i znów
+      Z wielką siłą realizuj je
+    chords: |-
+      C
+      F G
+      C F G
+      a
+      F G
+      C G C
+      C9
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy problem masz, pamiętaj, że
+      Ta trudność to sól życia jest!
+    chords: |-
+      Gis C
+      Gis C
+      G
+    shift: false
+  - refren: 2

@@ -1,9 +1,10 @@
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:path/path.dart' as p;
 
 import '../hrcpsng.dart';
@@ -29,7 +30,7 @@ class ReviewCommand extends PiosenkomatCommand {
   final description = 'Po przeglądzie na stronie: piosenka w reviewed-* → „${SongLabel.readyToAdd.label}”, '
       'skasowana albo ze zgaszonym przełącznikiem → „${SongLabel.rejectedAfterReview.label}” '
       '(z odpowiedzią do autora — „${SongLabel.replyReviewNote.label}”). Składa final-*.hrcpsng '
-      'do wklejenia w all_songs i people.dart, zakłada szkice z tekstem do autora. Wolno powtarzać. '
+      'do dodania do śpiewnika i people.dart, zakłada szkice z tekstem do autora. Wolno powtarzać. '
       'Z kandydatów można wywalać i edytować, nie dodawać: obca piosenka, zły rodzaj albo '
       'sprzeczne kopie → STOP.';
 
@@ -62,7 +63,7 @@ class ReviewCommand extends PiosenkomatCommand {
     // `final-*` i osoby z tego samego przeglądu, co etykiety.
     final otherEmails = otherEmailsBySender(plan);
     final sources = <ContributorSource>[];
-    final finals = <SubmissionKind, String>{};
+    final finals = <SubmissionKind, Uint8List>{};
     for (final result in results) {
       sources.addAll(contributorSourcesOf(result.acceptedSongs, otherEmailsBySender: otherEmails));
       final file = result.finalFile();
@@ -74,7 +75,7 @@ class ReviewCommand extends PiosenkomatCommand {
     final threads = replyThreadsOf(plan, labelsAfter(current, changes), notes);
     if (push) {
       for (final e in finals.entries) {
-        writeText(run.finalSongs(e.key), e.value);
+        writeBytes(run.finalSongs(e.key), e.value);
       }
       _writePeople(run, collectPeople(sources));
       await mailbox.ensureToolLabels();
@@ -84,7 +85,7 @@ class ReviewCommand extends PiosenkomatCommand {
     await syncDrafts(mailbox, threads, push: push, written: written);
     if (push) run.writeDrafts(written);
     if (dryRun('przestawi etykiety, zapisze final-* i people.dart i założy szkice')) return 0;
-    stdout.writeln('\nDalej: wklej final-*.hrcpsng do all_songs, potem ./piosenkomat finalize --push. '
+    stdout.writeln('\nDalej: dodaj final-*.hrcpsng do śpiewnika (w harcapp_core: dart run tool/published_songs.dart import <plik>), potem ./piosenkomat finalize --push. '
         'Odpowiedzi do autorów: ./piosenkomat reply --push, kiedy przejrzysz szkice.');
     return 0;
   }
@@ -153,9 +154,8 @@ Future<List<String>> staleReview(Mailbox mailbox, RunDir run, RunPlan plan, List
     if (applicableChanges(reviewLabelChanges(results, plan, current).changes, current).isNotEmpty)
       'etykiety w Gmailu',
     for (final r in results)
-      if (File(run.finalSongs(r.kind)) case final file
-          when !file.existsSync() || file.readAsStringSync() != r.finalFile().content)
-        p.basename(file.path),
+      if (!hrcpsngHasSameSongs(run.finalSongs(r.kind), r.finalFile().content))
+        p.basename(run.finalSongs(r.kind)),
     if (draftChanges(drafts) > 0) 'szkice odpowiedzi',
   ];
 }
@@ -221,7 +221,7 @@ void _printStop(ReviewResult result, SubmissionKind kind) {
 void _printFinal(
   RunDir run,
   ReviewResult result,
-  List<SongRaw> songs,
+  List<SongDraft> songs,
   List<Replacement> replacements,
 ) {
   stdout.writeln('${result.kind.groupName}: '
@@ -255,6 +255,6 @@ void _writePeople(RunDir run, PeopleReport people) {
   }
   if (people.newContributors.isNotEmpty) {
     stdout.writeln('Doklej nowe do lib/values/people/data.dart, '
-        'zanim wkleisz piosenki do all_songs.');
+        'zanim dodasz piosenki do śpiewnika.');
   }
 }

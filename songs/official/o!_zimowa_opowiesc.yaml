@@ -1,0 +1,69 @@
+id: o!_zimowa_opowiesc
+title: Zimowa opowieść
+hid_titles: []
+text_authors:
+  - Beata Strzecha
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pLTJfDDVaj4
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wróci z lata wspomnień parę
+    Gdy przy ogniu będziesz zimne dłonie grzał
+    Czasem pamięć sięgnie trochę dalej
+    Do przyjaciół - paru przecież jeszcze masz
+    La la la la la
+    La la la la la
+  chords: |-
+    G a
+    F C G
+    a F C a
+    F a F C
+    C F G
+    C F G
+  shift: true
+parts:
+  - text: |-
+      A w górach znowu zima, znowu pada śnieg
+      Cały las rozszumiał się muzyką wiatru
+      Pod butami skrzypi, w kieszeniach ręce dwie
+      A na ziemi blask jak od paciorków babci
+    chords: |-
+      C F G C
+      F C G
+      C F G C
+      F a F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Choinka w rogu świeci, zastawiony stół
+      Może ktoś przyniesie dziś podarki
+      Świętami wypełniony cały pokój już
+      Przez szybę pierwsza gwiazdka mruga zza firanki
+    chords: |-
+      C F G C
+      F C G
+      C F G C
+      F a F G C
+    shift: false
+  - refren: 1

@@ -1,0 +1,87 @@
+id: o!_nocna_piosenka_o_miescie@wolna_grupa_bukowina
+title: Nocna piosenka o mieście
+hid_titles: []
+text_authors:
+  - Wojciech Bellon
+composers:
+  - Wojciech Bellon
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: arrlzicgKMs
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W mieście jak ryby tramwaje
+      A miasto jak studnia bez dna
+      A niebo jak żuraw a niebo jak żuraw
+      Schyla się nocą i świtem i powstaje
+      Nad rybną studnią bez dna
+    chords: |-
+      C G
+      F a G
+      C G G7 a
+      C d
+      E a
+    shift: false
+  - text: |-
+      Zaułków lipcem sparzonych
+      Wyciszyć nie może zmrok
+      Zasiedli na ławkach zasiedli na ławkach
+      Ludzie co twarze dniem umęczone
+      Pod lipiec kładą i zmrok
+      Pod lipiec kładą i zmrok
+    chords: |-
+      A7 F
+      G F C
+      E7 a
+      F C
+      G C
+      G a
+    shift: false
+  - text: |-
+      Nie śpię bo spotkać chcę w mieście
+      Tę ciszę co gęsta jak noc
+      Rozmawiać z krokami swoimi krokami
+      I oto idę miastu na przeciw
+      Choć wokół cisza i noc
+    chords: |-
+      C G
+      F a G
+      C G G7 a
+      C d
+      E a
+    shift: false
+  - text: |-
+      Czekam aż neon przytłumi
+      Rozmytą latarnię dnia
+      Odnajdą się cienie odnajdą się cienie
+      I ludźmi ulice zatłumią
+      Czekam na przyjście dnia
+      Czekam na przyjście dnia
+    chords: |-
+      A7 F
+      G F C
+      E7 a
+      F C
+      G C
+      G a
+    shift: false

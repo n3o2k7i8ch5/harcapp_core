@@ -1,0 +1,155 @@
+id: o!_odpocznijmy
+title: Odpocznijmy
+hid_titles: []
+text_authors:
+  - Jakub Kawalec
+composers: []
+performers:
+  - happysad
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "83HVjfyoX7E"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Odpocznijmy
+    Połóżmy się
+    Zapomnijmy
+    Odpocznijmy
+    Połóżmy się
+    Zapomnijmy
+  chords: |-
+    e D
+    e D
+    e D
+    e D
+    e D
+    e D
+  shift: true
+parts:
+  - text: |-
+      Powoli przyzwyczajam się
+      Do swej nieobecności
+      Powoli przyzwyczajam się
+      Do swej obojętności i tak
+      Czasem sobie myślę, że
+      Oj, lepiej byłoby gdyby nie było mnie
+      A może nie?
+      A może właśnie mylę się?
+      I tak sobie myślę, że
+      Wszystko czego pragnę, czego chce
+      Spala się
+      Zanim wyciągnę po to ręce
+      Spala się
+      Wszystko czego pragnę, czego chce
+      Spala się
+      Zanim wyciągnę po to ręce
+      Spala się
+      Zanim wyciągnę po to ręce
+      Spala się
+      Zanim wyciągnę po to ręce
+      Spala się
+      Zanim wyciągnę po to ręce
+      Spala się
+      Zanim wyciągnę po to ręce
+      To tylko jedno tylko proszę Cię
+    chords: |-
+      h e
+      h e
+      h e
+      h e
+      h e
+      h e
+      h e
+      h e
+      h
+      e
+      h
+      e
+      h
+      e
+      h
+      e
+      h
+      e
+      h
+      e
+      h
+      e
+      h
+      e
+      G a h
+    shift: false
+  - refren: 1
+  - text: |-
+      Powoli przyzwyczajam się
+      Do swej nieobecności
+      Powoli przyzwyczajam się
+      Do Twej bezradności i tak
+      Czasem sobie myślę, że
+      Lepiej byłoby gdyby nie było Cię
+      A może nie?
+      A może właśnie mylę się?
+      I tak sobie myślę, że
+      Wszystko czego pragniesz, czego chcesz
+      Spala się
+      Zanim wyciągniesz po to ręce
+      Spala się
+      Wszystko czego pragniesz, czego chcesz
+      Spala się
+      Zanim wyciągniesz po to ręce
+      Spala się
+      Zanim wyciągniesz po to ręce
+      Spala się
+      Zanim wyciągniesz po to ręce
+      Spala się
+      Zanim wyciągniesz po to ręce
+      Spala się
+      Zanim wyciągniesz po to ręce
+      To tylko jedno tylko proszę Cię
+    chords: |-
+      h e
+      h e
+      h e
+      h e
+      h e
+      h e
+      h e
+      h e
+      h
+      e
+      h
+      e
+      h
+      e
+      h
+      e
+      h
+      e
+      h
+      e
+      h
+      e
+      h
+      e
+      G a h
+    shift: false
+  - refren: 2

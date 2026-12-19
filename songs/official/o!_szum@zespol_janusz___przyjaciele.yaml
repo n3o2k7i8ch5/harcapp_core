@@ -1,0 +1,92 @@
+id: o!_szum@zespol_janusz_&_przyjaciele
+title: Szum
+hid_titles: []
+text_authors:
+  - Beata Pichula
+composers:
+  - Marcin Pisarek
+performers:
+  - Zespół Janusz & Przyjaciele
+release_date: "2022-10-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5YWXwPgJuc8"
+add_pers:
+  - person:
+      name: hm. Janusz Orluta HR , Krąg Instruktorski "Amfibia"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janusz.orluta@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Chodź do mnie miły w wiatru zaśpiewie
+      Przysiądź tuż obok w łopocie żagli
+      Gdzie nas poniesie gdzie ukolebie
+      Nie myśl dziś o tym poddaj się fali
+      Gdzie nas poniesie gdzie ukolebie
+      Nie myśl dziś o tym poddaj się fali
+    chords: |-
+      A fis h7 E7
+      A fis h7 E7
+      D E7 A fis
+      D E A A7
+      D E7 Cis7 Fis7
+      H E A
+    shift: false
+  - text: |-
+      Która spokojnie jachtem kołysze
+      Rozmawia z wantą własnym językiem
+      Chcesz czegoś więcej dostaniesz proszę
+      Szantę w kubryku graną czajnikiem
+      Chcesz czegoś więcej dostaniesz proszę
+      Szantę w kubryku graną czajnikiem
+    chords: |-
+      A fis h7 E7
+      A fis h7 E7
+      D E7 A fis
+      D E A A7
+      D E7 Cis7 Fis7
+      H E A
+    shift: false
+  - text: |-
+      Słońce się kładzie za horyzontem
+      Skąpane niebo w złocistej toni
+      Niesie się z brzegów wieczorny koncert
+      Księżyc nad masztem wysoko stoi
+      Niesie się z brzegów wieczorny koncert
+      Księżyc nad masztem wysoko stoi
+    chords: |-
+      A fis h7 E7
+      A fis h7 E7
+      D E7 A fis
+      D E A A7
+      D E7 Cis7 Fis7
+      H E A
+    shift: false
+  - text: |-
+      Z gwiazdami wiedzie długie dysputy
+      Gdy na pokładzie senność zapada
+      Woda leciutko czepia się burty
+      Szumi cichutko w marzenia wkrada
+      Woda leciutko czepia się burty
+      Szumi cichutko w marzenia wkrada
+    chords: |-
+      A fis h7 E7
+      A fis h7 E7
+      D E7 A fis
+      D E A A7
+      D E7 Cis7 Fis7
+      H E A
+    shift: false

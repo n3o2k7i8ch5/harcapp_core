@@ -1,0 +1,75 @@
+id: o!_zapach_ladu
+title: Zapach lądu
+hid_titles: []
+text_authors:
+  - Sławomir Klupś
+composers: []
+performers:
+  - Atlantyda
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: l-YS1cUIV30
+add_pers:
+  - person:
+      name: dh Wojciech Zielinski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Trawą i kwiatami zawsze pachnie ląd
+    Kiedy łodzie pełne tłustych ryb obierają kurs na dom
+    Tam stęsknione nasze serca uspokoją bicie swe
+    Zanim pożegnania łzy wypełnią oczy twe
+  chords: |-
+    D G D
+    D e A7
+    G D A
+    G D A D
+  shift: true
+parts:
+  - text: |-
+      Mój ojciec rybakiem był przez tyle długich lat
+      Nim słońce rozproszyło mrok, na łodzi ruszał w świat
+      Jego światem było morze, które kochał, póki żył
+      Dziś na połów starą łajbą pływa jego syn
+    chords: |-
+      D G D
+      D e A7
+      G D A
+      G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy z portu wypływa łódź, na wodzie kreśląc ślad
+      Przygody duch porywa mnie, kołysze w żaglach wiatr
+      Błąkam się w nieznanych krajach, gdzie fantazja wiedzie mnie
+      Zimne krople słonej fali odpędzają sen
+    chords: |-
+      D G D
+      D e A7
+      G D A
+      G D A D
+    shift: false
+  - text: |-
+      Przed dziobem już widać brzeg, mój dom, otwarte drzwi
+      Tam w progu ktoś powita mnie, co myślio mnie dziś
+      Kiedyś, kiedy będę stary, syn popłynie łajbą mą
+      Tu na niego będzie czekał nasz stęskniony dom
+    chords: |-
+      D G D
+      D e A7
+      G D A
+      G D A D
+    shift: false

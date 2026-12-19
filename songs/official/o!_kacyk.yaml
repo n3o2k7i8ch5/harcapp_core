@@ -1,0 +1,97 @@
+id: o!_kacyk
+title: Kacyk (Papuas)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wzniesiona w górę ręka kacyka
+    I gra muzyka, i gra muzyka
+    Pijana ziemia z spod nóg umyka
+    Papuas żonie usta zatyka
+    -tyka -tyka -tyka -a tyka tyka
+    -tyka -tyka -tyka -a tyka tyka
+  chords: |-
+    D
+    fis
+    e
+    A
+    D fis
+    e A
+  shift: true
+parts:
+  - text: |-
+      Za górami, za lasami, żyła ludzi ciemna rasa
+      Choć uboga była, urządziła raz wesele Papuasa
+
+      I znów głos tam-tanów pójdzie w ruch
+      Gości już weselny tłum
+      Tańczy bingo na golasa	
+      I znów zapanuje pełen luz
+      Z bębnów płynie boski blues
+      W końcu to wesele Papuasa
+    chords: |-
+      D fis e A
+      D fis e A
+
+      D fis
+      e
+      A
+      D fis
+      e
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Już czas - krwiożerczy instynkt płonie w nas
+      Na białych zapolujmy wraz
+      Dla jadłospisu to okrasa
+      Więc dziś jest na stole pełno mis
+      Znowu na tydzień kryzys prysł
+      W końcu to wesele Papuasa
+    chords: |-
+      D fis
+      e
+      A
+      D fis
+      e
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Już świt i szaman z panną młodą znikł
+      Powietrze przeszył głośny ryk
+      Wtem groźnie błysnął ostry błysk
+      I znów głos tam-tamów pójdzie w ruch
+      Nadciągnie wojowników tłum
+      Zaludni się wojenna trasa
+    chords: |-
+      D fis
+      e
+      A
+      D fis
+      e
+      A
+    shift: false
+  - refren: 1

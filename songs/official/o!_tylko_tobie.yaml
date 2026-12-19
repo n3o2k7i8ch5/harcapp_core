@@ -1,0 +1,87 @@
+id: o!_tylko_tobie
+title: Tylko Tobie
+hid_titles: []
+text_authors:
+  - Tadeusz Krok
+composers:
+  - Tadeusz Krok
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr Turkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.turkowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tylko tobie, dobrze to wiesz
+      Tylko Tobie i tylko dla Ciebie
+      Pierwszy rumieniec, pierwszy wiersz
+      Pierwsze ukradkiem spojrzenie
+      Pierwszy rumieniec, pierwszy wiersz
+      Pierwsze ukradkiem spojrzenie
+    chords: |-
+      G
+      a G
+      e h
+      C D G
+      e h
+      C D G
+    shift: false
+  - text: |-
+      Siedem gór, siedem rzek
+      Siedem czarnych oceanów -
+      Wszędzie dojdę, jeśli tylko chcesz
+      Wszędzie dla ciebie zostanę
+      Wszędzie dojdę, jeśli tylko chcesz
+      Wszędzie dla ciebie zostanę
+    chords: |-
+      G
+      a G
+      e h
+      C D G
+      e h
+      C D G
+    shift: false
+  - text: |-
+      I tylko nie zapomnij, że zawsze będzie lato
+      I sierpień płaczący gwiazdami
+      I zawsze będę czekał na pierwszą, która spadnie
+      I zawsze zdążę z marzeniami
+    chords: |-
+      a
+      e
+      C G
+      h D h D G C G
+    shift: false
+  - text: |-
+      Pierwszy raz - to raz ostatni
+      Tak już jest i dobrze to wiesz
+      Lecz przed nami, jeszcze przed nami
+      Największa miłość, najcięższy grzech
+      Lecz przed nami, jeszcze przed nami
+      Największa miłość, najcięższy grzech
+    chords: |-
+      G
+      a G
+      e h
+      C D G
+      e h
+      C D G
+    shift: false

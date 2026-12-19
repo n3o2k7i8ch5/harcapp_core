@@ -1,0 +1,85 @@
+id: o!_carpe_diem_chwytaj_dzien
+title: Carpe Diem (Chwytaj Dzień)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: "2008-01-17T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: "3 Szczep Harcerski \"Kontrast\""
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maja.mackowiak@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: maja.mackowiak@zhp.net.pl
+  contribution_date: "2025-10-20T12:19:27.986"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Chwytaj dzień tak szybko przemija
+    Uchodzi bezpowrotnie
+    Pamiętaj że zawsze jest czas
+    By zakochać się
+  chords: |-
+    h G A D
+    h G A
+    h G A D
+    h G A
+  shift: true
+parts:
+  - text: |-
+      Spytałem kiedyś kumpla
+      Co przy barze stał
+      Dlaczego świat się zmienia ?
+      Upływa szybko czas
+      A on z uśmiechem
+      Odpowiedział tylko że
+      Człowieku to jest życie
+      A więc Carpe Diem
+    chords: |-
+      D h
+      G D
+      D h
+      G D
+      D h
+      G D
+      h G
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      A może by tak uciec
+      Raz na jakiś czas
+      Spakować wszystko w plecak
+      I pożegnać was
+      A może wrócę i z uśmiechem
+      Powiem że
+      Człowieku to jest życie
+      A więc Carpe Ciem
+    chords: |-
+      D h
+      G D
+      D h
+      G D
+      D h
+      G D
+      h G
+      A D
+    shift: false
+  - refren: 1

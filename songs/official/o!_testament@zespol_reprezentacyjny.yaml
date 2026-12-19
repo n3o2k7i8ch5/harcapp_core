@@ -1,0 +1,170 @@
+id: o!_testament@zespol_reprezentacyjny
+title: Testament
+hid_titles: []
+text_authors:
+  - Georges Brassens
+  - sł. pol. Jarosław Gugała
+composers:
+  - Georges Brassens
+performers:
+  - Zespół Reprezentacyjny
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HlVC7OZRc_c
+add_pers:
+  - person:
+      name: Mateusz Moczydłowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mmoczydlowski4@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Smutny jak czarna chmura będę
+      Gdy wezwie mnie do siebie Pan
+      Czas byś przekonał się nareszcie
+      Czy rzeczywiście jestem tam
+      Tu palec Boży wskaże niebo
+      I drogę, którą trzeba iść
+      Kto wie czy stoi jeszcze drzewo
+      Z którego trumnę zrobią mi?
+      Kto wie czy stoi jeszcze drzewo
+      Z którego trumnę zrobią mi?
+    chords: |-
+      D D7
+      G A A7 D
+      D D7
+      G A A7 D
+      G D
+      h A
+      D G A
+      h A7 D
+      D G A
+      h A7 D
+    shift: false
+  - text: |-
+      Lecz nim w grobowcu się wymoszczę
+      Zapalę fajkę jeszcze raz
+      I pewnie będzie korcić troszkę
+      By na wagary z trumny zwiać
+      Co z tego, że się będzie gniewać
+      Cały żałobny orszak mój?
+      Pogrzeb to fraszka - gorsza bieda
+      Gdy się na własny spóźnisz ślub
+      Pogrzeb to fraszka - gorsza bieda
+      Gdy się na własny spóźnisz ślub
+    chords: |-
+      D D7
+      G A A7 D
+      D D7
+      G A A7 D
+      G D
+      h A
+      D G A
+      h A7 D
+      D G A
+      h A7 D
+    shift: false
+  - text: |-
+      Więc zanim chór anielski wzmocnię
+      I nim zasiedlę obłok swój
+      Chcę jeszcze przedtem stracić głowę
+      I jeszcze raz choć wpaść pod stół
+      Powiedzieć komu Kocham Ciebie
+      Ściskając w dłoniach swych jej dłoń
+      Z płatków oskubać chryzantemę -
+      Kocha, nie kocha całą noc
+      Z płatków oskubać chryzantemę -
+      Kocha, nie kocha całą noc
+    chords: |-
+      D D7
+      G A A7 D
+      D D7
+      G A A7 D
+      G D
+      h A
+      D G A
+      h A7 D
+      D G A
+      h A7 D
+    shift: false
+  - text: |-
+      Niech sprawi Bóg, by wdowa po mnie
+      Ból wielki w sercu czuła swym
+      By nie musiała gryźć cebuli
+      Chcąc miłość swą okazać mi
+      A potem męża mych wymiarów
+      Niech Bóg mej żone raczy dać
+      By z moich koszul i krawatów
+      Pożytek jeszcze jakiś miał
+      By z moich koszul i krawatów
+      Pożytek jeszcze jakiś miał
+    chords: |-
+      D D7
+      G A A7 D
+      D D7
+      G A A7 D
+      G D
+      h A
+      D G A
+      h A7 D
+      D G A
+      h A7 D
+    shift: false
+  - text: |-
+      Niech będzie panem mojej żony
+      Oddaję mu też cały dom
+      Lecz niech go ręka Boska broni
+      Gdy źle miał będzie z nim mój kot
+      Bo chociaż mściwy ja nie jestem
+      Wie o tym dobrze każdy tu
+      Lecz jeśli kotu krzywdę zrobi
+      To trup, mogiła, trumna, grób
+      Lecz jeśli kotu krzywdę zrobi
+      To trup, mogiła, trumna, grób
+    chords: |-
+      D D7
+      G A A7 D
+      D D7
+      G A A7 D
+      G D
+      h A
+      D G A
+      h A7 D
+      D G A
+      h A7 D
+    shift: false
+  - text: |-
+      I na tym kończę mój testament
+      Jeszcze ostatnia wola ma
+      Zamknięte, bowiem już umarłem -
+      Niech na mych drzwiach ktoś napis da
+      I jeszcze tylko pocieszenie
+      Że z bólem zębów koniec już -
+      I się pogrążę w zapomnienie
+      Ludzkiego losu wspólny grób
+      I się pogrążę w zapomnienie
+      Ludzkiego losu wspólny grób
+    chords: |-
+      D D7
+      G A A7 D
+      D D7
+      G A A7 D
+      G D
+      h A
+      D G A
+      h A7 D
+      D G A
+      h A7 D
+    shift: false

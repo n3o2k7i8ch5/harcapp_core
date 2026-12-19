@@ -1,0 +1,75 @@
+id: o!_wystarczy_twoj_usmiech@syberia_tdw&michal_godlewski
+title: Wystarczy twój uśmiech
+hid_titles: []
+text_authors:
+  - Michał Godlewski
+composers:
+  - Łukasz Kiełczewski (Kiełas)
+performers:
+  - Syberia TDW
+  - Michał Godlewski
+release_date: "2020-01-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3QFIQMykVw4"
+add_pers:
+  - person:
+      name: Remigiusz Ajchsztet
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ajchsztet.r@gmail.com
+    user_key_ref: null
+  - person:
+      name: Remigiusz Ajchsztet
+      rankHarc: ZhpWywiadowca
+      rankInstr: null
+      druzyna: "27 Harcerska Dróżyna Wodna"
+      srodowisko:
+        custom: Hufiec ziemi mikołowskiej im. bohaterów powstań śląskich
+      comment: null
+    email_ref: remekajchajch@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: remekajchajch@gmail.com
+  contribution_date: "2026-08-11T07:43:16.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wystarczy twój uśmiech
+      Dasz mi nim wszystko
+      Nie chce by to co poczułem prysło
+      Wystarczy twój uśmiech
+      Dasz mi nim wszystko
+      Nie chce by to co poczułem prysło
+    chords: ""
+    shift: false
+  - text: |-
+      Wierze w tą przyszłość nie raz nie wyszło
+      Serce waleczne problemy wieczne
+      Przyszłość nie raz nie wyszło
+    chords: ""
+    shift: false
+  - text: |-
+      Wystarczy twój uśmiech
+      Dasz mi nim wszystko
+      Nie chce by to co poczułem prysło
+      Wystarczy twój uśmiech
+    chords: ""
+    shift: false
+  - text: |-
+      Wystarczy twój mały uśmiech
+      Ty dasz mi nim wszystko co chce
+      Wszystko
+      Nie chce by to prysło
+    chords: ""
+    shift: false

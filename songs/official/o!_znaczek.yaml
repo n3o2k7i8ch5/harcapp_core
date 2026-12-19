@@ -1,0 +1,86 @@
+id: o!_znaczek
+title: Znaczek
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Marcelina Szyndler
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko:
+        hufiecSlug: nysa
+      comment: null
+    email_ref: marcelina.szyndler@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: marcelina.szyndler@gmail.com
+  contribution_date: "2026-09-20T17:11:26.887"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Znaczek mi zabrał znaczek
+    Zuchowy słoneczko i ptaszek
+    Podstępem wydarł najdroższą rzecz
+    Dziewczynka płacze - uczucia przecz
+  chords: |-
+    a F E
+    a F E
+    a F E
+    a F E a
+  shift: true
+parts:
+  - text: |-
+
+      List z przed roku z półki mi spadł
+      A w kopercie widzę - ach
+      Dobrze wiedział czego chciał
+      Byłam dzieckiem - stało się
+    chords: |-
+
+      a F E a
+      a F E a
+      a F E a
+      G F E
+    shift: false
+  - refren: 1
+  - text: |-
+      List z przed roku z półki mi spadł
+      A w kopercie widzę - ach
+      Kochanie wytrwaj proszę
+      Powróce i uniosę
+      Przeminą zmierzchy burze
+      Urwiemy się na dłużej
+      Poznam cię z moim tatą
+      Być razem całe lato
+      Zdałem do piątej
+      Do piątej a
+      Zdałem do piątej
+      Do piątej a
+    chords: |-
+      a F E a
+      a F E a
+      G
+      F
+      G
+      F
+      G
+      F
+      G
+      F
+      G
+      F
+    shift: false
+  - refren: 1

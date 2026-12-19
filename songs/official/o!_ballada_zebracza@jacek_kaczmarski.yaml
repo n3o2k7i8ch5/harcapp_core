@@ -1,0 +1,147 @@
+id: o!_ballada_zebracza@jacek_kaczmarski
+title: Ballada żebracza
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EODgeIigxlQ
+add_pers:
+  - person:
+      name: Aleks L.(22 SPDO)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleks.lewandowski10@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: aleks.lewandowski10@gmail.com
+  contribution_date: "2025-10-28T17:57:08.547"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Ballady"
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dajcie mi proszę co łaska
+    Żebrak,też człowiek do diaska!
+    Śpiewać już nie mam siły
+    Żarty mi się skończyły
+  chords: |-
+    a G a
+    a G a
+    d E7 a
+    F E7 a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Siedzę na placu Zamkowym
+      Z tym, co na plecach zostało
+      Sięgam po rozum do głowy
+      Lecz rozum by żyć - to za mało!
+      Tłuką o pierś resztki serca
+      Serce nadzieją frymarczy
+      Lecz - może jestem oszczerca
+      Serce - by żyć - nie wystarczy!
+    chords: |-
+      a E
+      E7 a
+      A7 d
+      H7 E
+      a E
+      E7 a
+      A7 d
+      H7 E
+    shift: false
+  - refren: 1
+  - text: |-
+      Mówią mi - wstań i zapracuj!
+      Raz jeszcze zakasz rękawy
+      Albo zabieraj się z placu
+      Bo szpecisz piękno Warszawy
+      Tu zagraniczni turyści
+      Widzieć chcą cud odbudowy
+      A ty wrażenia im niszczysz
+      Żebrząc na placu Zamkowym
+    chords: |-
+      a E
+      E7 a
+      A7 d
+      H7 E
+      a E
+      E7 a
+      A7 d
+      H7 E
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdybym łez trochę miał jeszcze
+      To bym nad sobą zapłakał
+      Kto dziś pamięta w tym mieście
+      Że to ja budowałem barbakan!
+      Człowiek bez daty urodzin
+      Człowiek bez dnia swych imienin -
+      Życie oddałem urodzie
+      Renesansowych kamienic
+    chords: |-
+      a E
+      E7 a
+      A7 d
+      H7 E
+      a E
+      E7 a
+      A7 d
+      H7 E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nigdy nikomu nie znany
+      Po łokcie w glinie i w piachu
+      Ryłem, jak kret tresowany
+      Tunel na Trasie Wschód-Zachód
+      Jakby mi było za mało
+      Pracy do grobowej deski
+      Póki sił jeszcze starczało
+      Stawiałem Zamek Królewski
+    chords: |-
+      a E
+      E7 a
+      A7 d
+      H7 E
+      a E
+      E7 a
+      A7 d
+      H7 E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie mówcie więc, że coś niszczę
+      Nie mówcie mi, że coś szpecę
+      Bo moje ręce są czystsze
+      Niż wasze myśli i serca
+      Tkwić chcę tu duszą i ciałem
+      Spróbujcie mi to odebrać!
+      To miasto - ja zbudowałem
+      By mieć na starość gdzie żebrać
+    chords: |-
+      a E
+      E7 a
+      A7 d
+      H7 E
+      a E
+      E7 a
+      A7 d
+      H7 E a
+    shift: false
+  - refren: 1

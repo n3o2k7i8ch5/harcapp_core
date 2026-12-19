@@ -1,0 +1,106 @@
+id: o!_makumba
+title: Makumba
+hid_titles: []
+text_authors:
+  - Krzysztof Skiba
+composers: []
+performers:
+  - Big Cyc
+release_date: "1996-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: EAexp0w3H3c
+add_pers:
+  - person:
+      name: ćw. Kacper Kordek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Makumba, makumba, Makumba -ska
+    Polska - Afryka, Afryka - Polska
+    Makumba, Makumba, Makumba -ska
+  chords: |-
+    G A
+    D h
+    G A
+    Fis A Gis G
+  shift: true
+parts:
+  - text: |-
+      Mój ojciec Makumba być królem wioski
+      Ja mieszkać w Afryka, przyjechać do Polski
+      Żeby studiować w Waszym pięknym kraju
+      Skinheadzi mi tu jednak żyć nie dają
+      Ja uczyć się ciężko Waszego języka
+      I dostać w zęby, gdy iść po ulicach
+      Polacy rasiści, każdy to powie
+      I nikt tu nie lubić czarny człowiek
+    chords: |-
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja chcieć uciekać, szykować do drogi
+      Lecz poznać dziewczyna, co ma piękne nogi
+      Ja pałać uczuciem i pałać szalenie
+      I tak się Makumba zakochać w Helenie
+      My szybko wziąść ślub i mieć dużo dzieci
+      Rodzice z Afryka posyłać prezenty
+      Ja ciągle studiować i uczyć do rana
+      Hela się cieszyć z naszego mieszkania
+    chords: |-
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja dużo pracować i wiele potrafić
+      Polska teściowa się o mnie martwić
+      Ona się ciągle modlić do Boga
+      "Boże jedyny, Makumbę zachowaj"
+
+      Ja kończyć studia i robić kariera
+      My mieć samochód i bulteriera
+      Ja mieszkać tu długo i nie wiedzieć czemu
+      Nie chcą mnie przyjać do KPN-u
+    chords: |-
+      D G A
+      D G A
+      D G A
+      D G A
+
+      D G A
+      D G A
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: ""
+    shift: false

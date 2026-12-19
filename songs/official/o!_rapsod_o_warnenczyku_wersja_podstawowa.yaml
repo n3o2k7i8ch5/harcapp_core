@@ -1,0 +1,224 @@
+id: o!_rapsod_o_warnenczyku_wersja_podstawowa
+title: Rapsod o Warneńczyku (wersja podstawowa)
+hid_titles:
+  - Ballada o Warneńczyku
+text_authors:
+  - Aleksander Grotowski
+composers:
+  - Aleksander Grotowski
+performers:
+  - Aleksander Grotowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3SLhiC0wRAo"
+add_pers:
+  - person:
+      name: Ignacy Wojtczak (ZHR)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: wojtczaki009@gmail.com
+  contribution_date: "2025-09-29T08:59:36.496"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Lśni chorągiew pozłocista
+      Chrzęści zbroja szmelcowana
+      Jedzie, jedzie król Władysław
+      By pokonać Bisurmana
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      Po wąwozach grzmią cykady
+      Koń królewski raźno parska
+      Dzielny Węgier Jan Hunyady
+      Sprawdza szyki klnąc z madziarska
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      Nad wzgórzami wstają zorze
+      Wojsko w marszu rumor czyni
+      O już widać czarne morze
+      Rzecze Legat Cezarini
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      I ruszają gromić pogan
+      W sile szesnastu tysięcy
+      A ich okrzyk, tak potężny
+      Niczym stary dzwon co dźwięczy
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      Król naprędce je śniadanie
+      Jan Hunyady wszedł z łoskotem
+      Nawalili wenecjanie
+      Wycofują swoją flotę
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      Król odstawił kubek z winem
+      Błysk mu strzelił spod powieki
+      Wyruszamy za godzinę
+      A Wenecji wstyd na wieki
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      Wszędzie ruch i gwar panował
+      Rycerze wsiedli na konie
+      Każdy na śmierć się gotował
+      W pożegnaniu wznieśli dłonie
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      Jeszcze Warna w dali drzemie
+      Jeszcze nisko stoi słońce
+      A pancerni strzemię w strzemię
+      A pancerni koncerz w koncerz
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      A pancerni kopia w kopię
+      Ku piaszczystym patrzą brzegom
+      No to cześć- daj pyska chłopie
+      Rzecze król do Hunyadego
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      I trzasnęły jednym trzaskiem
+      Setki przyłbic zatrzaśniętych
+      I błysnęły jednym blaskiem
+      Setki mieczy wyszarpniętych
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      I zadrżała ziemia święta
+      I huknęły dzwony w mieście
+      I ruszyli najpierw stępa
+      Potem kłusem, cwałem wreszcie
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      Poszła świetna polska jazda
+      Poszli Węgrzy niczym diabli
+      Jak stalowa ostra drzazga
+      Jak błyszczące ostrze szabli
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      I widziano jak lecieli
+      Pędem wielkim i szalonym
+      I widziano jak tonęli
+      W morzu Turków niezmierzonym
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      Po czym z piórem siadł nad kartką
+      Mnich uczony stary skryba
+      Warto było czy nie warto
+      Odwrót byłby lepszy chyba
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      Chrzanił zacny zjadacz chleba
+      Czas nad nami wartko goni
+      I tak kiedyś umrzeć trzeba
+      To już lepiej tak jak oni
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      Zresztą koniec dzieło wieńczy
+      Mnich w klasztorze kipnął marnie
+      A szalony król Warneńczyk
+      Ma grobowiec w pięknej Warnie
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false
+  - text: |-
+      I szanują go Bułgarzy
+      I nas dzięki niemu cenią
+      Więc na czarnomorskiej plaży
+      Kłaniam się królewskim cieniom
+    chords: |-
+      a G a
+      C G C
+      d a
+      C G a
+    shift: false

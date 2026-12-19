@@ -1,0 +1,88 @@
+id: o!_druhno
+title: Druhno
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ty druhno ze mną bądź
+    Przez gorzkie śmiej się łzy
+    Ty z całym światem bądź
+    Druhno na ty
+  chords: |-
+    G C
+    a
+    d
+    G
+  shift: true
+parts:
+  - text: |-
+      Już rozpaliło się ognisko
+      I w górę buchnął ognia żar
+      Ty siedziałeś przy mnie blisko
+      I szeptałeś mi tak
+    chords: |-
+      G C
+      a
+      d
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Potem były spacery
+      Wieczorami i we dnie
+      Ty wpatrując się we mnie
+      Powtarzałeś mi tak
+    chords: |-
+      G C
+      a
+      d
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      A pod koniec obozu
+      Przyszła chwila rozstania
+      Ty żegnając się ze mną
+      Powtarzałeś mi tak
+    chords: |-
+      G C
+      a
+      d
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      A na drugim obozie
+      Miałeś druhu inną
+      Nie patrzyłeś już na mnie
+      I nie szeptałeś mi tak
+    chords: |-
+      G C
+      a
+      d
+      G
+    shift: false
+  - refren: 1

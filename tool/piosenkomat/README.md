@@ -102,7 +102,10 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    `out/run/`:
    - `report.txt`, `plan.json`, `drafts.json` (co narzędzie wpisało do szkiców),
    - `candidates-new.hrcpsng`, `candidates-correction.hrcpsng` — o ile coś do nich
-     poszło,
+     poszło (`.hrcpsng` to zip z YAML-ami piosenek, jak w śpiewniku; pliki
+     przebiegu sprzed zipa — jeden JSON — też się wczytują, a własne
+     `candidates-*` i `final-*` przepisuje na zip `review --push`
+     i `finalize --push`),
    - puste `reviewed-*.hrcpsng` — miejsca na eksport po przeglądzie.
    ####
 2. **Przegląd na stronie.**  
@@ -131,19 +134,20 @@ krok, mówi w każdej chwili `./piosenkomat status`.
    *(ręcznie)*  
    ####
    `out/run/people.dart` doklejasz na koniec `lib/values/people/data.dart` →
-   [Osoby dodające](#osoby-dodające), potem `final-*.hrcpsng` wklejasz do
-   `assets/songs/all_songs.hrcpsng` i commitujesz. Poprawki podmieniasz po id —
-   listę „podmień” wypisuje `review`. Piosenka `oc!_…` leży w `final-*`
-   w sekcji `conf` i tam też wklejasz ją w `all_songs` — apka szuka jej tylko tam. `all_songs` nie może mieć zdublowanego
-   id: taki się nie wczyta (`scan`, `finalize`, strona) — dostajesz listę id
-   do naprawienia, a test `all_songs_test` nie przejdzie przed commitem.
+   [Osoby dodające](#osoby-dodające), potem w korzeniu `harcapp_core`
+   `dart run tool/published_songs.dart import out/run/final-*.hrcpsng` — piosenki
+   trafiają jako pliki YAML do `songs/official` (`oc!_…` do `songs/hidden`),
+   a plik bazy `assets/songs/published_songs.db` generuje się od nowa. Poprawki
+   podmieniają plik o tym samym id — listę „podmień” wypisuje `review`. Oba
+   pliki to jeden import: błąd w którymkolwiek → nic nie zapisane.
+   Commitujesz YAML-e razem z wygenerowanym plikiem.
    ####
 5. **Domknięcie.**  
    `./piosenkomat finalize --push`
    ####
    Sprawdza, że nic nie czeka na przegląd, przegląd jest aktualny (etykiety,
    `final-*` i szkice zgadzają się z eksportem), a piosenki z `final-*` **są**
-   w `all_songs` (inaczej STOP). Wtedy `ready-to-add` + `auto`
+   w `published_songs` (inaczej STOP). Wtedy `ready-to-add` + `auto`
    → `added`, przeczytane, a `out/run/` → `archive/<przebieg>/` z `summary.md`.
    Od tej chwili wolno kolejny `scan --push` → [Domknięcie i
    archiwum](#domknięcie-finalize-i-archiwum).
@@ -171,7 +175,7 @@ etykiety, szkice bez Twojego tekstu i `out/run/`. Mejle wracają do kolejki.
 
 Flagi:
 - `review --force` pomija bezpieczniki (pusty eksport, odrzucona ponad połowa);
-- `finalize --force` domyka mimo piosenek z `final-*`, których nie widać w `all_songs`;
+- `finalize --force` domyka mimo piosenek z `final-*`, których nie widać w `published_songs`;
 - `unlabel --all` bierze całą skrzynkę, nie tylko otwarty przebieg — także mejle
   z domkniętych; `unlabel --force` zdejmuje też z `added` i kasuje `out/run/`
   z eksportami z przeglądu;
@@ -179,7 +183,7 @@ Flagi:
   czekających na autora (`reopen`).
 
 Ścieżki: `--songs-db PLIK` (`scan`, `finalize`, `explain`; domyślnie
-`assets/songs/all_songs.hrcpsng` szukany w górę katalogów), `--credentials PLIK`
+`assets/songs/published_songs.db` szukany w górę katalogów), `--credentials PLIK`
 i `--token PLIK` (komendy łączące się z Gmailem; domyślnie
 `secrets/credentials.json` i `secrets/gmail_token.json`). Ścieżka względna —
 tu i w `explain` — liczy się od katalogu, w którym odpalasz `./piosenkomat`,
@@ -200,7 +204,7 @@ tylko nasza wysłana wiadomość.
 
 Dwa przebiegi naraz to dwa komplety plików kandydatów i dwa przeglądy, które się
 nie widzą: duplikat z pierwszej paczki nie wyjdzie w drugiej, dopóki pierwsza nie
-jest w `all_songs`. Dlatego `scan --push` rusza tylko, gdy **nic** nie jest otwarte.
+jest w `published_songs`. Dlatego `scan --push` rusza tylko, gdy **nic** nie jest otwarte.
 
 **Otwarty** jest przebieg, gdy:
 - istnieje `out/run/`, albo
@@ -213,7 +217,7 @@ i `finalize` mówią, ile mejli czeka, zamiast odsyłać do `scan --push`. Domyk
 tam, gdzie jest, albo cofasz: `./piosenkomat unlabel --push` zdejmuje etykiety
 automatu z wątków z otwartym
 werdyktem, a domknięte sprawy zostawia. Te wątki wracają do kolejki, a piosenka
-wklejona już do `all_songs` wyjdzie przy kolejnym `scan` jako „już w apce” albo
+wklejona już do `published_songs` wyjdzie przy kolejnym `scan` jako „już w apce” albo
 z uwagą, że jest do niej podobna.
 
 **Przerwany `scan --push`** nie zostawia połowy przebiegu. Katalog powstaje obok
@@ -278,7 +282,7 @@ song/
   wątku**, i bez zgłoszeń ze strony (`[hrcpsng/web]` w temacie) — te odpadają
   już w query, więc nie zajmują miejsc w `-n`. Innych mejli narzędzie nie czyta
   i nie etykietuje.
-- **Zgłoszenie = wątek.** Reprezentantem jest najnowsza wiadomość z własnym kodem
+- **Zgłoszenie = wątek.** Reprezentantem jest najnowsza wiadomość z własnym JSON-em
   piosenki (nie z cytatu) od nadawcy ≠ skrzynka HarcApp; gdy takiej nie ma poza
   pierwszą — pierwsza. Pozostałe wiadomości to dopiski. Etykiety idą na cały wątek.
 - `song/auto` zawsze towarzyszy jednej etykiecie stanu. Twoje decyzje to te bez `auto`.
@@ -383,7 +387,7 @@ poprawki tej samej piosenki → `same-target-in-batch`, ten sam tytuł główny 
 `same-title-in-batch`, poza tym `similar-text-in-batch`. **W paczce „ten sam
 tytuł” to tytuł główny** —
 wspólny tytuł ukryty łapie dopiero tekst (z apką `hid_titles` liczą się jak tytuł). Duplikat
-z innego przebiegu wyjdzie dopiero, gdy pierwsza wersja będzie w `all_songs`.
+z innego przebiegu wyjdzie dopiero, gdy pierwsza wersja będzie w `published_songs`.
 
 ### Uwagi
 
@@ -415,23 +419,38 @@ autora, więc brak chwytów czy YouTube blokuje w każdej wersji apki.
 
 ### Pole `piosenkomat`
 
-Wszystko jedzie w polu `piosenkomat` piosenki (obok `tags`, ale to nie tagi —
-tagi widzi użytkownik apki):
+Wszystko jedzie w polu `piosenkomat` w YAML-u piosenki (obok `tags`, ale to nie
+tagi — tagi widzi użytkownik apki):
 
-```json
-"piosenkomat": {
-  "format": 1,
-  "kind": "correction", "old_app": true, "sent_at": "…",
-  "app_version": "2.4.1",
-  "sender": "jan@example.com", "sender_is_contributor": false,
-  "conversation": [{"text": "…", "at": "…"}, {"text": "…", "ours": true}],
-  "correction_message": "…",
-  "correction_target": "o!_plonie_ognisko", "correction_target_guessed": true,
-  "thread_id": "17a6…", "run": "run-…",
-  "issues": [{"issue": "no-consent"}, {"issue": "guessed-correction-target", "detail": "…"}],
-  "rejected": true, "review_note": "…"
-}
+```yaml
+piosenkomat:
+  format: 1
+  kind: correction
+  old_app: true
+  sent_at: "…"
+  app_version: 2.4.1
+  sender: jan@example.com
+  sender_is_contributor: false
+  conversation:
+    - text: …
+      at: "…"
+    - text: …
+      ours: true
+  correction_message: …
+  correction_target: o!_plonie_ognisko
+  correction_target_guessed: true
+  thread_id: 17a6…
+  run: run-…
+  issues:
+    - issue: no-consent
+    - issue: guessed-correction-target
+      detail: …
+  rejected: true
+  review_note: …
 ```
+
+Import do śpiewnika (`tool/published_songs.dart import`) plik z tym polem
+odrzuca — do śpiewnika idzie `final-*`, nie `reviewed-*`.
 
 **`format`** to wersja samego śladu — kontraktu między narzędziem a stroną.
 Ślad jedzie tam i z powrotem (narzędzie → `candidates-*` → edytor →
@@ -467,13 +486,13 @@ Deklaracja liczy się tylko w poprawce (piosenka przerobiona z cudzej i wysłana
 jako nowa też pamięta pierwowzór — to nie deklaracja) i tylko wtedy, gdy wskazane
 id **jest** w śpiewniku; inaczej to brak celu (`no-target-in-app`), nie cel.
 
-Oba pola nigdy nie jadą do `all_songs.hrcpsng`: `toApiJsonMap` wypuszcza je tylko
+Oba pola nigdy nie jadą do śpiewnika: `SongDraft.toMap` wypuszcza je tylko
 na życzenie narzędzia, a `review --push` zdejmuje je w `final-*` — razem z pamięcią
 o pierwowzorze w samej piosence (`based_on_song_id`).
 
 **Pochodzenie** („Z bajki: Shrek”, „Przeróbka: …”; `origins` w JSON-ie piosenki)
 poprawka bez własnego bierze z piosenki, którą poprawia: apka sprzed tej zmiany
-wysyła piosenkę bez niego, a podmiana w `all_songs` by je skasowała. Dzieje się to
+wysyła piosenkę bez niego, a podmiana w `published_songs` by je skasowała. Dzieje się to
 w `scan`, przed porównaniem z apką — brak pochodzenia nie udaje zmiany. W przeglądzie
 pochodzenie widać, więc da się je jeszcze zmienić albo usunąć.
 
@@ -515,14 +534,14 @@ Nowa piosenka rozbita na stronie na dwie wchodzi cała. **Bezpieczniki**
 (`--force` przechodzi): eksport bez żadnej piosenki, odrzucona ponad połowa.
 
 **`final-*`** to `reviewed-*` bez pola `piosenkomat`. Przy poprawkach `review`
-ustawia `id = correction_target` — apka referencjonuje piosenki po `lclId`
+ustawia `id = correction_target` — apka referencjonuje piosenki po `id`
 (ulubione, albumy, oceny), więc poprawiony tytuł nie może zmienić id — i wypisuje
 listę „co podmienić”. Cel zgadnięty dostaje w tej liście dopisek, bo podmiana po
 złym id kosztuje cudzą piosenkę.
 
 ## Domknięcie (`finalize`) i archiwum
 
-`finalize --push` kończy przebieg, kiedy piosenki są już w `all_songs`. Staje, gdy:
+`finalize --push` kończy przebieg, kiedy piosenki są już w `published_songs`. Staje, gdy:
 - coś czeka na przegląd (`needs-review` od automatu),
 - brakuje eksportu albo przegląd ma STOP; bezpieczników `review` (pusty
   eksport, odrzucona ponad połowa) `finalize` już nie sprawdza — przeszły albo
@@ -533,7 +552,7 @@ złym id kosztuje cudzą piosenkę.
   Szkic nieruszony w Gmailu, a z innym tekstem niż na stronie, zatrzymuje
   domknięcie: po archiwizacji nie przeliczyłby go już nikt, a `reply --push`
   wysłałby stary tekst. Szkic poprawiony w Gmailu jest Twój i nie przeszkadza,
-- piosenek z `final-*` nie ma w `all_songs` w tej samej postaci (brak id albo pod
+- piosenek z `final-*` nie ma w `published_songs` w tej samej postaci (brak id albo pod
   nim inna wersja) — `--force`, jeśli świadomie inaczej.
 
 Potem mejle z `ready-to-add` + `auto` dostają `added` i są przeczytane (Twoje
@@ -680,9 +699,10 @@ W komentarzach na końcu pliku:
 
 ## Dev
 
-Parser ciągnie `SongRaw`, a ten Fluttera, więc `dart run` nie działa. `./piosenkomat`
-odpala pod spodem `flutter test test/cli_harness.dart`, stąd prefiks `Shell:`
-w wyjściu. Testy: `flutter test` w `tool/piosenkomat`.
+Narzędzie to czysty Dart: `./piosenkomat` odpala pod spodem `dart run
+bin/piosenkomat.dart` (Dart z Fluttera — `harcapp_core` zależy od Fluttera,
+choć to, czego używa narzędzie, go nie importuje). Testy: `dart test`
+w `tool/piosenkomat`.
 
 Komendy łączą się ze skrzynką przez `Mailbox` (`mailbox.dart`); `GmailMailbox`
 to prawdziwy Gmail, a testy podstawiają `FakeMailbox` (`test/fake_mailbox.dart`)

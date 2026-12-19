@@ -1,0 +1,79 @@
+id: o!_wiatr_gnie_sieroce_smreki@cisza_jak_ta_i_przyjaciele
+title: Wiatr gnie sieroce smreki
+hid_titles: []
+text_authors:
+  - Jan Kasprowicz
+composers:
+  - Dariusz Kowalewski
+performers:
+  - Cisza Jak Ta i Przyjaciele
+release_date: "2002-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: pETu1pJqkYc
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wiatr gnie sieroce smreki
+    Mgławica deszczem prószy
+    Hej, góry! zaklęte góry!
+    Tęsknico mojej duszy!
+  chords: |-
+    G D
+    G D
+    e D
+    G D e
+  shift: true
+parts:
+  - text: |-
+      Wiatr gnie sieroce smreki
+      W okna mi deszczem siecze
+      Cicho się moja dusza
+      Po mgławych drogach wlecze
+    chords: |-
+      e D
+      C D
+      e D
+      G D e
+    shift: false
+  - text: |-
+      Ku turniom płynie krzesanym
+      Ku ścieżkom nad przepaściami
+      Gdzie widmo bożych tajemnic
+      Zmaga się w szumach z nami
+    chords: |-
+      e D
+      C D
+      e D
+      G D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ku wierchom dąży strzelistym
+      Spowitym w słoneczne złota
+      Gdzie o bezbrzeżnych przestrzeniach
+      Samotna śni tęsknota
+    chords: |-
+      e D
+      C D
+      e D
+      G D e
+    shift: false
+  - refren: 1

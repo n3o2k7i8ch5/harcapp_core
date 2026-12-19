@@ -12,46 +12,46 @@ import '../model/instrument.dart';
 import 'finger_dot.dart';
 import 'string_strum_detector.dart';
 
-/// How many frets a diagram shows.
 const int _fretsShown = 4;
 
-/// The chord's name and the fret numbers, engraved on the wood.
+/// Nazwa akordu i numery progów, wyryte w drewnie.
 const Color _onWood = Color(0xFFD2BFAE);
 
-/// A chord's diagram as a neck of the instrument: strings across, frets down,
-/// the fingers in dots, the strings the chord does not play faded. Draw it
-/// with [Fretboard.new], which shifts the chord to the frets it is played at.
+/// Diagram akordu jako gryf instrumentu: struny w poprzek, progi w dół,
+/// palce jako kropki, struny, których akord nie gra, wyblakłe. Rysuj go
+/// przez [Fretboard.new], który przesuwa akord na progi, na których się go gra.
 class Fretboard extends StatelessWidget {
-  /// The whole height of a neck whose strings take [height]: with the fret
-  /// numbers under them, and the margin unless [flush].
+  /// Cała wysokość gryfu, którego struny zajmują [height]: z numerami
+  /// progów pod nimi i marginesem, chyba że [flush].
   static double totalHeight(double height, {bool flush = false}) =>
       height + belowStrings(flush: flush);
 
-  /// How much of a neck lies under its strings: the fret numbers, and the
-  /// margin unless [flush].
+  /// Ile gryfu leży pod jego strunami: numery progów i margines, chyba że
+  /// [flush].
   static double belowStrings({bool flush = false}) =>
       fretRulerHeight + (flush ? 0 : _boardMargin.bottom);
 
   final double height;
   final InstrumentType instrument;
 
-  /// The chord as drawn: its first pressed fret in the first column.
+  /// Akord tak, jak narysowany: jego pierwszy wciśnięty próg w pierwszej
+  /// kolumnie.
   final Chord chord;
 
-  /// The number of the fret in the first column.
+  /// Numer progu w pierwszej kolumnie.
   final int firstFret;
 
-  /// Per string, in the order of [Chord.strings]: true when it is not played.
+  /// Na strunę, w kolejności [Chord.strings]: true, gdy nie jest grana.
   final List<bool> mutedStrings;
 
-  /// Strings drawn as sounding right now.
+  /// Struny rysowane jako brzmiące w tej chwili.
   final Set<int> litStrings;
 
-  /// Called for each string the finger crosses, with a velocity 0..1.
+  /// Wołane dla każdej struny, przez którą przechodzi palec, z siłą 0..1.
   final void Function(int string, double velocity)? onStringStrummed;
 
-  /// Square and edge to edge, without margins or shadow: for a neck that
-  /// fills the width of what holds it.
+  /// Kwadratowy i od krawędzi do krawędzi, bez marginesów i cienia: dla gryfu,
+  /// który wypełnia szerokość tego, co go trzyma.
   final bool flush;
 
   const Fretboard._({
@@ -66,7 +66,7 @@ class Fretboard extends StatelessWidget {
     super.key,
   });
 
-  /// A neck of [instrument] with [chord] on it (an empty one without).
+  /// Gryf [instrument] z akordem [chord] (pusty, gdy go brak).
   factory Fretboard({
     required double height,
     required InstrumentType instrument,
@@ -96,7 +96,7 @@ class Fretboard extends StatelessWidget {
 
   int get _stringCount => instrument.stringCount;
 
-  /// The strings, from the top of the neck down: the last of the chord first.
+  /// Struny, od góry gryfu w dół: ostatnia struna akordu pierwsza.
   Widget _stringRow(int row, double rowHeight) {
     final s = _stringCount - 1 - row;
     return Stack(
@@ -104,7 +104,7 @@ class Fretboard extends StatelessWidget {
         _FretString(
           rowHeight: rowHeight,
           thickness: (row + 1).toDouble(),
-          // The wound bass strings are gold, the rest steel.
+          // Owinięte struny basowe są złote, reszta stalowa.
           wound: s < instrument.woundStrings,
           lit: litStrings.contains(s),
           muted: mutedStrings[s],
@@ -131,7 +131,7 @@ class Fretboard extends StatelessWidget {
     );
   }
 
-  /// The index finger laid across all the strings at the barre's fret.
+  /// Palec wskazujący ułożony na wszystkich strunach w progu barré.
   Widget get _barre => Padding(
     padding: const EdgeInsets.symmetric(horizontal: _neckMargin),
     child: SizedBox(
@@ -156,7 +156,7 @@ class Fretboard extends StatelessWidget {
     ),
   );
 
-  /// The chord's name, turned along the neck: always whole.
+  /// Nazwa akordu, obrócona wzdłuż gryfu: zawsze cała.
   Widget get _name => Positioned(
     bottom: 6,
     right: 8,
@@ -172,8 +172,8 @@ class Fretboard extends StatelessWidget {
             textAlign: TextAlign.start,
             style: const AppTextStyle(
               fontSize: 72.0,
-              // Solid, with a dark edge: it must not melt into the pearl dots
-              // under it.
+              // Pełny, z ciemnym brzegiem: nie może zlewać się z perłowymi
+              // kropkami pod nim.
               color: _onWood,
               fontWeight: weightBold,
             ).copyWith(
@@ -211,8 +211,8 @@ class Fretboard extends StatelessWidget {
         ),
         child: CustomPaint(
           painter: const _WoodGrainPainter(),
-          // The strings run across the whole neck; the frets keep a margin at
-          // both sides and reach its top and bottom edge.
+          // Struny biegną przez cały gryf; progi zachowują margines po
+          // obu stronach i sięgają jego górnej i dolnej krawędzi.
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -242,7 +242,7 @@ class Fretboard extends StatelessWidget {
                       ),
                     ),
 
-                    // Pearl dots on the frets a real neck marks.
+                    // Perłowe kropki na progach, które zaznacza prawdziwy gryf.
                     Positioned.fill(
                       child: Padding(
                         padding: const EdgeInsets.symmetric(
@@ -257,7 +257,7 @@ class Fretboard extends StatelessWidget {
                       ),
                     ),
 
-                    // The last fret, so the strings run from fret to fret.
+                    // Ostatni próg, żeby struny biegły od progu do progu.
                     const Positioned(
                       top: 0,
                       bottom: 0,
@@ -265,7 +265,7 @@ class Fretboard extends StatelessWidget {
                       child: _FretWire(),
                     ),
 
-                    // Under the strings and fingers.
+                    // Pod strunami i palcami.
                     _name,
 
                     Column(
@@ -289,16 +289,16 @@ class Fretboard extends StatelessWidget {
   }
 }
 
-/// The margin around a neck that is not [Fretboard.flush].
+/// Margines wokół gryfu, który nie jest [Fretboard.flush].
 const EdgeInsets _boardMargin = EdgeInsets.only(
   left: AppCard.normMargVal,
   right: AppCard.normMargVal,
   bottom: AppCard.normMargVal,
 );
 
-/// One string of the neck: bass strings golden and wound, treble ones
-/// silver, with a soft shadow on the wood. A string that is hit glows and
-/// vibrates for a moment, the swing fading away.
+/// Jedna struna gryfu: basowe złote i owinięte, wysokie srebrne, z miękkim
+/// cieniem na drewnie. Uderzona struna świeci i przez chwilę drga, a drganie
+/// wygasa.
 class _FretString extends StatefulWidget {
   final double rowHeight;
   final double thickness;
@@ -374,7 +374,7 @@ class _StringPainter extends CustomPainter {
     final t = swing.value;
     final moving = swing.isAnimating;
 
-    // Fixed at both ends, swinging in between, the swing dying down.
+    // Zamocowana na obu końcach, drga pośrodku, drganie wygasa.
     final amplitude = moving ? 3.2 * pow(1 - t, 2) : 0.0;
     final path = Path()..moveTo(0, y);
     if (amplitude < .05)
@@ -385,7 +385,7 @@ class _StringPainter extends CustomPainter {
         path.lineTo(x, y + amplitude * phase * sin(pi * x / size.width));
     }
 
-    // The shadow on the wood.
+    // Cień na drewnie.
     canvas.drawPath(
       path.shift(const Offset(0, 3)),
       Paint()
@@ -427,7 +427,7 @@ class _StringPainter extends CustomPainter {
     );
 
     if (!muted || lit) {
-      // Round, not flat: a bright streak along the top, a shade below.
+      // Okrągła, nie płaska: jasny pasek wzdłuż góry, cień poniżej.
       canvas.drawPath(
         path.shift(Offset(0, -thickness * .22)),
         Paint()
@@ -445,8 +445,9 @@ class _StringPainter extends CustomPainter {
       );
     }
 
-    // The winding of a gold string: each coil a slanted, bulging band, dark
-    // on one side and lit on the other, so it reads as a wire wrapped round.
+    // Owinięcie złotej struny: każdy zwój to skośne, wypukłe pasmo, ciemne
+    // z jednej strony i rozjaśnione z drugiej, tak że wygląda jak owinięty
+    // drut.
     if (wound && !muted) {
       final step = 2.4 + thickness * .75;
       final slant = thickness * .55;
@@ -485,13 +486,13 @@ class _StringPainter extends CustomPainter {
       old.muted != muted;
 }
 
-/// The margin of the frets from the sides of the neck.
+/// Margines progów od boków gryfu.
 const double _neckMargin = Dimen.defMarg / 2;
 
-/// Height of the strip under the strings that numbers the frets.
+/// Wysokość pasa pod strunami, który numeruje progi.
 const double fretRulerHeight = 18;
 
-/// The numbers of the four frets shown, under the strings.
+/// Numery czterech pokazanych progów, pod strunami.
 class _FretRuler extends StatelessWidget {
   final int firstFret;
 
@@ -529,7 +530,7 @@ class _FretRuler extends StatelessWidget {
 const Color _woodLight = Color(0xFF8A624B);
 const Color _woodDark = Color(0xFF5E4031);
 
-/// A metal fret: lit along its middle, with a soft shadow on the wood.
+/// Metalowy próg: rozjaśniony pośrodku, z miękkim cieniem na drewnie.
 class _FretWire extends StatelessWidget {
   const _FretWire();
 
@@ -547,7 +548,7 @@ class _FretWire extends StatelessWidget {
   );
 }
 
-/// Faint grain of the wood: long, slightly wavy lines along the neck.
+/// Delikatny rysunek drewna: długie, lekko faliste linie wzdłuż gryfu.
 class _WoodGrainPainter extends CustomPainter {
   const _WoodGrainPainter();
 
@@ -579,8 +580,8 @@ class _WoodGrainPainter extends CustomPainter {
   bool shouldRepaint(_WoodGrainPainter oldDelegate) => false;
 }
 
-/// Pearl dots in the middle of frets 3, 5, 7, 9 (and two on 12), as on a real
-/// neck. [firstFret] is the number of the first of the frets shown.
+/// Perłowe kropki pośrodku progów 3, 5, 7, 9 (i dwie na 12), jak na prawdziwym
+/// gryfie. [firstFret] to numer pierwszego z pokazanych progów.
 class _InlayPainter extends CustomPainter {
   static const _single = {3, 5, 7, 9, 15, 17, 19, 21};
   static const _double = {12, 24};

@@ -1,0 +1,74 @@
+id: o!_piosenka_bez_tytulu_jeszcze_sie_tyle_stanie
+title: Piosenka bez tytułu (Jeszcze się tyle stanie)
+hid_titles: []
+text_authors:
+  - Waldemar Chyliński
+composers:
+  - Adam Drąg
+performers:
+  - Adam Drąg
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "55E1TGOD0wQ"
+add_pers:
+  - person:
+      name: pwd. Zofia Fabrowska HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zofia.fabrowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeszcze się tyle stanie
+    Jeszcze się tyle zmieni
+    Rosną nam nowe twarze do słońca
+  chords: |-
+    H7 e
+    H7 e
+    C G H7
+  shift: true
+parts:
+  - text: |-
+      Popatrz, niebo się kłania
+      Niebo różowe
+      Wiatrem sypane w kolorze
+      Słońce przychodzi
+      Jak gość najlepszy
+      Wiatr się umila na wietrzyk
+    chords: |-
+      e G
+      a H7
+      C G H7
+      e G
+      a H7
+      C G H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Popatrz, drzewo się czesze
+      Drzewo olbrzymie
+      Gałęźmi po niebie wiatr pisze
+      Rzeka się śmieje
+      Dobrą nowiną
+      Wszystkie żale odpłyną
+    chords: |-
+      e G
+      a H7
+      C G H7
+      e G
+      a H7
+      C G H7
+    shift: false
+  - refren: 1

@@ -1,0 +1,99 @@
+id: oc!_piwo_wino@grupa_na_swoim
+title: Piwo wino
+hid_titles: []
+text_authors:
+  - Arkadiusz Piechowski
+composers:
+  - Arkadiusz Piechowski
+performers:
+  - Grupa na Swoim
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: K0GwJVEPtzs
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Piwo wino whiskey gin whiskey gin whiskey gin
+    Piwo wino whiskey gin wino whiskey gin
+  chords: |-
+    C F G C
+    C F G C
+  shift: true
+parts:
+  - text: |-
+      Do pociągu już wsiadamy raz dwa trzy cztery
+      Jadę w góry z kolegami z kolegami hej
+      Każdy z nas ma wielką torbę raz dwa trzy cztery
+      A w tej torbie leży sobie wino whiskey gin
+    chords: |-
+      C F G
+      C F G C
+      C F G
+      C F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Arek ciężko podróż znosi raz dwa trzy cztery
+      I o pomoc bardzo prosi bardzo prosi hej
+      Już wyciągam ze swej teczki raz dwa trzy cztery
+      Tak jak lekarz lek z apteczki wino whiskey gin
+    chords: |-
+      C F G
+      C F G C
+      C F G
+      C F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Pan konduktor się wyłonił raz dwa trzy cztery
+      Bileciki do kontroli szybko dajcie hej
+      Zanim każdy bilet wyjmie raz dwa trzy cztery
+      Już konduktor z nami pije wino whiskey gin
+    chords: |-
+      C F G
+      C F G C
+      C F G
+      C F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Tuż za ścianą jakieś śmiechy raz dwa trzy cztery
+      Przedział bardzo jest kobiecy jest kobiecy hej
+      Pan konduktor wstał zalotnie raz dwa trzy cztery
+      Nie możemy pić samotnie wino whiskey gin
+    chords: |-
+      C F G
+      C F G C
+      C F G
+      C F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdy jakoś w góry zmierza raz dwa trzy cztery
+      Samochodem na rowerach albo w rolkach hej
+      My wolimy pociągami raz dwa trzy cztery
+      Z dziewczynami popijamy wino whiskey gin
+    chords: |-
+      C F G
+      C F G C
+      C F G
+      C F G C
+    shift: false
+  - refren: 1

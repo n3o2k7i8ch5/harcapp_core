@@ -1,0 +1,102 @@
+id: o!_niebieskooka@czerwone_gitary
+title: Niebieskooka
+hid_titles: []
+text_authors:
+  - Roman Sadowski
+composers:
+  - Henryk Klejne
+performers:
+  - Czerwone Gitary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hd7FcVcIVpA
+add_pers:
+  - email_ref: u7666789314@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: u7666789314@gmail.com
+  contribution_date: "2026-05-19T11:53:27.517"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Przyjdę do Ciebie niebieskooka
+      Przyjdę do Ciebie gdy będzie świt
+      Żeby się ubić błękitem chabrów
+      Żeby zrozumieć błękitne sny
+    chords: |-
+      a d G7
+      a d G
+      a d G7
+      a d G
+    shift: false
+  - text: |-
+      Bo moje oczy są granatowe
+      Bo w moich oczach jest jeszcze cień
+      Które mi kiedyś dziad mój zostawił
+      Gdy rozstrzelany był każdy dzień
+    chords: |-
+      F G C
+      F G C
+      F G C
+      e7 d a
+    shift: true
+  - text: |-
+      Przyjdę do Ciebie nie biesko oka
+      Przyję do ciebie w rozkwicie dnia
+      Żeby popatrzeć w zwierciadło nieba
+      Żeby dosięgnąć błękitu dna
+    chords: |-
+      a d G7
+      a d G
+      a d G7
+      a d G
+    shift: false
+  - text: |-
+      Bo moje oczy są granatowe
+      Bo w moich oczach jest ciemność drzew
+      Którą mi kiedyś dziad mój zostawił
+      Gdy musiał nosić w plecaku gniew
+    chords: |-
+      F G C
+      F G C
+      F G C
+      e7 d a
+    shift: false
+  - text: |-
+      Przyjdę do Ciebie niebieskooka
+      Przyjdę do Ciebie w pogodny czas
+      Żeby zrozumieć że tam wysoko
+      Może być miliard zwyczajnych gwiazd
+    chords: |-
+      a d G7
+      a d G
+      a d G7
+      a d G
+    shift: false
+  - text: |-
+      Bo moje oczy są granatowe
+      Bo w moich oczach jest ciemność drzew
+      Którą mi kiedyś dziad mój zostawił
+      Bym nie znał co znaczy lęk
+    chords: |-
+      F G C
+      F G C
+      F G C
+      e7 d a
+    shift: false
+  - text: |-
+      Bo moje oczy są granatowe
+      Bo w moich oczach jest ciemność drzew
+      Którą mi kiedyś dziad mój zostawił
+      Bym nie znał co znaczy lęk
+    chords: |-
+      F G C
+      F G C
+      F G C
+      e7 d a
+    shift: false

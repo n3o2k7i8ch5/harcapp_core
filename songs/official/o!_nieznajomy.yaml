@@ -1,0 +1,124 @@
+id: o!_nieznajomy
+title: Nieznajomy
+hid_titles: []
+text_authors:
+  - Dawid Podsiadło
+composers: []
+performers:
+  - Dawid Podsiadło
+release_date: "2013-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: g4UDeQTjMYk
+add_pers:
+  - person:
+      name: Maciej Batko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciut2007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Witaj nieznajomy
+      Pytanie do ciebie mam
+      Czy zdążę jeszcze wrócić
+      Drogi już dawno zasypał czas
+    chords: |-
+      B F g
+      B F g
+      B F g
+      B F g
+    shift: false
+  - text: |-
+      Za oknem cisza
+      Najcichsza jaką znam
+      Taka przed burzą
+      Co zrywa dach
+    chords: |-
+      Dis
+      F g
+      Dis
+      F g
+    shift: false
+  - text: ""
+    chords: |-
+      B F g
+      B F g
+      B F g
+      B F g
+    shift: false
+  - text: |-
+      Witaj nieznajomy
+      Nawet nie wiem jak na imię masz
+      Patrzę na ciebie i myślę
+      Czy to ja za kilka lat
+    chords: |-
+      B F g
+      B F g
+      B F g
+      B F g
+    shift: false
+  - text: |-
+      Za oknem szarość wchodzi w czerń
+      Ty wciąż nie mówisz do mnie nic
+      Na tym pustkowiu mieszka śmierć
+      Czy to tylko część mojego snu?
+      Powiedz mi
+    chords: |-
+      Dis F g
+      Dis F g
+      Dis F g
+      Dis F
+      g
+    shift: false
+  - text: |-
+      Ściany się burzą, szyby pękają na raz
+      Lecę w dół przez błędy wszystkich lat
+      Widzę wyraźnie pełne rozczarowań twarze
+      A w oczach ból i gniew uśpionych zdarzeń
+    chords: |-
+      Dis F g
+      Dis F g
+      Dis F g
+      Dis F g
+    shift: false
+  - text: |-
+      Kłamałem więcej niż kiedykolwiek chciałbym przyznać
+      A moich żyłach płynęła krew zimniejsza niż stal
+      Dlatego dzisiaj jestem całkiem sam
+      Mój nieznajomy, czy widzisz to co ja?
+    chords: |-
+      Dis F g
+      Dis F g
+      Dis F g
+      Dis F g
+    shift: false
+  - text: |-
+      Jak to możliwe, że ktokolwiek ufał mi?
+      Pozornie szczery, lecz nigdy tak jak dziś
+      To samo miejsce, ten sam zmęczony strach
+      Wśród tłumu ludzi odbijam się od dna
+    chords: |-
+      Dis F g
+      Dis F g
+      Dis F g
+      Dis F g
+    shift: false
+  - text: |-
+      Żegnaj nieznajomy
+      Już nie chce twoich rad
+    chords: |-
+      B F g
+      B F g
+    shift: false

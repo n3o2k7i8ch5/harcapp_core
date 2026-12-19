@@ -1,0 +1,101 @@
+id: o!_ostatnia_warta@yugopolis__maciej_malenczuk
+title: Ostatnia warta
+hid_titles: []
+text_authors:
+  - pwd. Bartosz Ziółkowski HR
+composers:
+  - Momčilo "Bajaga" Bajagić
+performers:
+  - Yugopolis & Maciej Maleńczuk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: z-2mO3KTVHg
+add_pers:
+  - person:
+      name: pwd. Bartosz Ziółkowski HR
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bartosz.ziolkowski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: bartosz.ziolkowski@zhp.net.pl
+  contribution_date: "2026-03-09T19:58:58.991"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#Przeróbki"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tylko noc, noc, noc, płoną światła lamp
+    Moja latarka teren przeczesuje
+    Owo światło to jak ja dobrze znam
+    Nigdy nie gaśnie bo ja zawsze obserwuję
+
+    Nie wiem czy wierzę wam czy nie wierzę
+    Wierzę wam czy nie wierzę
+  chords: |-
+    a G C
+    F E
+    a G C
+    F E
+
+    a G C F E
+    a G C F E
+  shift: true
+parts:
+  - text: |-
+      Boli mnie głowa i nie mogę spać
+      Chociaż dokoła wszyscy już posnęli
+      Nie mogę leżeć a nie mogę wstać
+      Mija ostatnia warta w tej wartowni
+    chords: |-
+      a G C
+      F E
+      a G C
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ostatni kwadrans zaraz będę spać
+      Ale na razie ciągle jestem tutaj
+      Nie mogę leżeć a nie mogę spać
+      Bo ta wiewiórka czegoś w chruście szuka
+    chords: |-
+      a G C
+      F E
+      a G C
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Boli mnie głowa i nie mogę spać
+      Chociaż dokoła wszyscy już posnęli
+      Nie mogę leżeć a nie mogę wstać
+      Parę lat służby darmo oboźny wziął mi
+    chords: |-
+      a G C
+      F E
+      a G C
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy przyjdzie świt stanę u tych bram
+      Się pożegnałem bez ostrzeżenia
+      Nie wiem czy jest ktoś tam
+      Nie ma znaczenia koniec wartowania
+    chords: |-
+      a G C
+      F E
+      a G C
+      F E
+    shift: false
+  - refren: 1

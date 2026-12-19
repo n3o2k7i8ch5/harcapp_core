@@ -1,0 +1,143 @@
+id: o!_zdjecia@normalsi
+title: Zdjęcia
+hid_titles: []
+text_authors:
+  - Piotr Pachulski
+  - Arek Pachulski
+composers: []
+performers:
+  - Normalsi
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: u-gdd2iwyKI
+add_pers:
+  - person:
+      name: Jakub Dębicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.debicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Los jak negatyw
+    Na rysie rysa
+    Było nie było
+    Zużyta klisza
+  chords: |-
+    G
+    D C
+    G
+    D C
+  shift: true
+parts:
+  - text: |-
+      Tu idę tam stoję
+      Tu stoję tam idę
+      Od zdjęcia do zdjęcia
+      Poruszam się chciwie
+    chords: |-
+      G C
+      G D
+      G C
+      G D
+    shift: false
+  - text: |-
+      Tu białe tam czarne
+      U diabła w kołysce
+      W alei cmentarnej
+      Bezczelnie bezmyślnie
+    chords: |-
+      G C
+      G D
+      G C
+      G D
+    shift: false
+  - text: |-
+      Tu czarne tam białe
+      Tu z głową na barze
+      Tam suknia kobiety
+      Przed jakimś ołtarzem
+    chords: |-
+      G C
+      G D
+      G C
+      G D
+    shift: false
+  - text: |-
+      Odchodzę zostaję
+      Coś mówię utykam
+      Włos siwy wyrywam
+      Jak kartkę z dziennika
+    chords: |-
+      G C
+      G D
+      G C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tu idę tam stoję
+      Tu stoję tam idę
+      Sam jeden we dwoje
+      Prawdziwie fałszywie
+    chords: |-
+      G C
+      G D
+      G C
+      G D
+    shift: false
+  - text: |-
+      Tu jestem nie jestem
+      Coś czuję nie czuję
+      Wyrzucam coś z siebie
+      Coś biorę za swoje
+    chords: |-
+      G D
+      G C
+      G D
+      G C
+    shift: false
+  - text: |-
+      Z urodzin z rodziną
+      Zbliżenia ujęcia
+      Na ścianach i w sercach
+      Już widać pęknięcia
+    chords: |-
+      G C
+      G D
+      G C
+      G D
+    shift: false
+  - text: |-
+      Z nadzieją z niewiarą
+      Przyciągam odpycham
+      I robię co mogę
+      By przetrwać lecz zdycham
+    chords: |-
+      G C
+      G D
+      G C
+      G D
+    shift: false
+  - refren: 2
+  - text: |-
+      Tu patrzę wciąż nie wiem
+      Iść z Bogiem bez Boga
+      Ta izba jak dusza
+      Podłoga i trwoga
+    chords: |-
+      G C
+      G D
+      G C
+      G D
+    shift: false
+  - refren: 2

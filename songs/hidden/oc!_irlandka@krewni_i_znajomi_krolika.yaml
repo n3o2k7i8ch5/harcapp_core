@@ -1,0 +1,111 @@
+id: oc!_irlandka@krewni_i_znajomi_krolika
+title: Irlandka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Krewni i Znajomi Królika
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EPmaeomCLM4
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Piękny, dumny, niezdobyty
+    Wdzięk Irlandki z Belfast City
+    Szturm i opór, i raz, dwa, trzy -
+    Do sypialni wciąż zamknięte drzwi
+  chords: |-
+    G D
+    G D
+    G C
+    G D G
+  shift: true
+parts:
+  - text: |-
+      Powiedz Miła, gdzie Twój dom
+      Czy bracia Twoi też tam są?
+      Czy dasz mi to, co chcesz mi dać
+      Gdy tata z mamą pójdą spać?
+    chords: |-
+      G C
+      D G
+      G C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Chodziłem za nią cały dzień
+      Jak wierny pies w londyńskiej mgle
+      Jej nóżki dwie to istny cud
+      Lecz strzeże ich irlandzkich ud
+    chords: |-
+      G C
+      D G
+      G C
+      D G
+    shift: false
+  - text: |-
+      Najpiękniejsza w całym mieście
+      Kiedy nie dla mnie piękniejsza jeszcze
+      Zwiewna jak irlandzka mgła
+      Irlandzki urok w sobie ma
+    chords: |-
+      G C
+      D G
+      G C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Niejeden z nią zwiedziłem bar
+      A w każdym barze czekał brat
+      I taki z tego miałem zysk
+      Że tęgo oberwałem w pysk
+    chords: |-
+      G C
+      D G
+      G C
+      D G
+    shift: false
+  - text: |-
+      Barów w porcie ze trzydzieści
+      Rano na pokład mnie przynieśli
+      Ilu tu braci trzeba mieć
+      By honoru jednej siostry strzec?
+    chords: |-
+      G C
+      D G
+      G C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Złamane serce, zmięty frak
+      W pobitą gębę wieje wiatr
+      Jednego durnia będzie mniej
+      Gdy zacznie się następny rejs
+    chords: |-
+      G C
+      D G
+      G C
+      D G
+    shift: false
+  - refren: 1

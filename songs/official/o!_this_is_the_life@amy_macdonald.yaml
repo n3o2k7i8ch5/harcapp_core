@@ -1,0 +1,91 @@
+id: o!_this_is_the_life@amy_macdonald
+title: This is the life
+hid_titles: []
+text_authors:
+  - Amy Macdonald
+composers:
+  - Amy Macdonald
+performers:
+  - Amy Macdonald
+release_date: "2007-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: iRYvuS9OxdA
+add_pers:
+  - email_ref: zdrenka.jerzyk@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    And you singing the songs thinking this is the life
+    And you wake up in the morning
+    And your head feels twice the size
+    Where you gonna go, where you gonna go
+    Where you gonna sleep tonight?
+    And you singing the songs thinking this is the life
+    And you wake up in the morning
+    And your head feels twice the size
+    Where you gonna go, where you gonna go
+    Where you gonna sleep tonight?
+    Where you gonna sleep tonight?
+  chords: |-
+    a
+    F
+    F
+    C
+    C e
+    a
+    F
+    F
+    C
+    C
+    e
+  shift: true
+parts:
+  - text: |-
+      Oh, the wind whistles down
+      The cold dark street tonight
+      And the people, they were dancing
+      To the music vibe
+      And the boys chase the girls
+      With the curls in their hair
+      While the shocked too many just sit way over there
+      And the songs get louder each one better than before
+    chords: |-
+      a
+      F
+      C
+      e
+      a
+      a
+      F
+      C e
+    shift: false
+  - refren: 1
+  - text: |-
+      So you're heading down the road
+      In your taxi for four
+      And you're waiting outside Jimmy's front door
+      But nobody's in, and nobody's home till four
+      So you're sitting there with nothing to do
+      Talking about Robert Ragger and his one leg crew
+      And where you gonna go
+      Where you gonna sleep tonight
+    chords: |-
+      a
+      a
+      F
+      C e
+      a
+      F
+      C
+      C e
+    shift: false
+  - refren: 1

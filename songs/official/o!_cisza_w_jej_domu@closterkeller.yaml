@@ -1,0 +1,84 @@
+id: o!_cisza_w_jej_domu@closterkeller
+title: Cisza w jej domu
+hid_titles: []
+text_authors:
+  - Anja Orthodox
+composers: []
+performers:
+  - Closterkeller
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "77_oEMD3qek"
+add_pers:
+  - email_ref: juliamaciag8310@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: juliamaciag8310@gmail.com
+  contribution_date: "2026-05-19T13:47:30.037"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Sama! Oczy zamknięte a dusza płonie
+    Wieje wiatr
+    Ty na morzu nikt nie wie że toniesz
+    Jesteś sama! Gdy rozpada się świat
+    Wiara kończy się
+    Czujesz jak czas usypia Twój gniew
+    A Ty walczysz, walczysz z tym snem
+  chords: |-
+    e
+    C
+    a D
+    e
+    e
+    C
+    a D
+  shift: true
+parts:
+  - text: |-
+      Cisza cisza w domu jej przyczajona
+      Na palcach skrada się jak wróg
+      Niechciana nieproszona
+      A jego nie ma
+      Dzieci jak anioły śpią zapomniane
+      A samotność łączy wieczór ciszą swą
+      I poranek
+      To co wie i czego jeszcze nie wie
+      Czai się w milczącego łóżka
+      Chłodzie sennym
+      I usypia w oczekiwaniu beznadziejnym
+    chords: |-
+      e
+      e
+      e
+      e C
+      C
+      C
+      C e
+      e
+      e
+      C
+      C a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Niewysłany stygnie list ona płacze
+      Jej miłość niepotrzebna już
+      Gdy szaleństwo w jego oczach
+      Znów biec mu każe
+      Na oślep na śmierć
+      Za bóstwem fałszywym zwodniczym mirażem
+    chords: |-
+      e
+      e
+      e
+      e
+      e C
+      a D
+    shift: false
+  - refren: 1

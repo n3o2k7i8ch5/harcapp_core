@@ -1,0 +1,82 @@
+id: o!_ballada_ziem_zachodnich
+title: Ballada Ziem Zachodnich
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CVGkQCd5wfQ
+add_pers:
+  - person:
+      name: Marcela Szyndler
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marcelina.szyndler@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Patriotyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Gdy nad obozem gaśnie dzień
+      I gdy zapłoną stosy watr
+      Namioty objął nocy cień
+      I pieśń odwieczną śpiewa wiatr
+      Odwieczną śpiewa wiatr
+    chords: |-
+      d a d
+      d F G d
+      g d
+      g d
+      a d
+    shift: false
+  - text: |-
+      Prowadzi ją w daleki świat
+      Ponad prastary Piasta gród
+      Do miast opolskich wsi i chat
+      Gdzie żyje wiecznie polski ród
+      Gdzie żyje polski ród
+    chords: |-
+      d a d
+      d F G d
+      g d
+      g d
+      a d
+    shift: false
+  - text: |-
+      Opolska Ziemio, kraju nasz
+      Ślub wspólny dziś składamy Ci
+      Że będziem wieczną trzymać straż
+      Po wszystkie swego życia dni
+      Po wszystkie życia dni
+    chords: |-
+      d a d
+      d F G d
+      g d
+      g d
+      a d
+    shift: false
+  - text: |-
+      I nie pozwolim, aby wróg
+      Zbezcześcił znowu ziemie Twe
+      Spłacając Ci wdzięczności dług
+      Oddamy w dani życie swe
+      Oddamy życie swe
+    chords: |-
+      d a d
+      d F G d
+      g d
+      g d
+      a d
+    shift: false

@@ -1,0 +1,145 @@
+id: o!_cisza_i_wiatr
+title: Cisza i wiatr
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Myslovitz
+  - Artur Rojek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eBiVHQ09SRE
+add_pers:
+  - person:
+      name: dh Kornel Gołębiewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kornelg2001@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Że cisza i wiatr
+    Słońce i radość
+    Deszcz na Twych skroniach
+    Cóż więcej mógłbyś chcieć?
+    Gdy czas kończy się
+    Nic się nie stało
+    Nic się nie stało
+    Kolejny idzie dzień
+  chords: |-
+    A E
+    h
+    fis
+    E A
+    E
+    h
+    D
+    E A
+  shift: true
+parts:
+  - text: |-
+      Oddech weź
+      Już najgorsze jest za Tobą
+      W końcu gdzieś
+      Będzie lepiej, daję słowo
+      Nie bój się
+      Uwierz w siebie, masz już wszystko
+      Poczuj więc
+      Że przed Tobą cała przyszłość
+      Przecież wiesz
+    chords: |-
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Biegnij tam
+      Zostaw wszystkie dawne troski
+      Życie trwa
+      Sam już zresztą mówisz o tym
+      Cały świat
+      Już nie musisz o nic prosić
+      To Twój czas
+      Najważniejsza jest ta miłość
+      Którą masz
+    chords: |-
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć czasem brak ci tchu
+      Pewności jakby mniej
+      Nie zatrzymuj się
+      Masz jedno życie, więc
+    chords: |-
+      h fis
+      E h
+      fis
+      E A
+    shift: false
+  - text: |-
+      Słońce i radość
+      Deszcz na twych skroniach
+      Cóż więcej mógłbyś chcieć?
+      Cóż więcej mógłbyś chcieć?
+    chords: |-
+      E h
+      fis
+      E D
+      A
+    shift: false
+  - text: |-
+      Czas kończy się
+      Nic się nie stało
+      Nic się nie stało
+      Kolejny idzie dzień
+      Kolejny dzień
+    chords: |-
+      E
+      h
+      D
+      E A E
+      h
+    shift: false
+  - text: |-
+      Deszcz na twych skroniach
+      Cóż więcej mógłbyś chcieć?
+      Czas kończy się
+      Nic się nie stało
+      Nic się nie stało
+      Kolejny idzie dzień
+    chords: |-
+      fis
+      E A
+      E
+      h
+      D
+      E A
+    shift: false

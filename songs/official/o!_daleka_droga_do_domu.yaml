@@ -1,0 +1,90 @@
+id: o!_daleka_droga_do_domu
+title: Daleka droga do domu
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Coma
+release_date: "2006-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: BE8nyNVeSmA
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ile jeszcze we mnie wiary
+    Ile jeszcze we mnie samym sił
+    Na nowe dni, ile szans
+    Ile jeszcze we mnie wiary
+    Ile jeszcze we mnie samym sił
+    By dalej żyć w taki czas
+  chords: |-
+    c
+    Gis Dis
+    E Dis
+    c
+    Gis Dis
+    E Dis
+  shift: true
+parts:
+  - text: |-
+      Pierwszy podmuch wiosny
+      Budzi lęk
+      Porcja ciepłych złudzeń
+      Przenika do serc
+      Ptaki oszalałe
+      Fruną z drzew
+      Mocniej czuję każdy
+      Mały smak i żal
+      Każdy strach i gniew
+    chords: |-
+      gis
+      Fis
+      gis
+      Fis
+      gis
+      E Dis
+      gis
+      E Dis
+      E Dis
+    shift: false
+  - refren: 1
+  - text: |-
+      Obezwładniająca
+      Siła dnia
+      Siła, z jaką w miastach
+      Odradza się maj
+      Chciałoby się zacząć
+      Jeszcze raz
+      Chciałoby odnaleźć
+      Zmarnowany czas
+      Utracony blask
+    chords: |-
+      gis
+      Fis
+      gis
+      Fis
+      gis
+      E Dis
+      gis
+      E Dis
+      E Dis
+    shift: false
+  - refren: 1

@@ -1,0 +1,138 @@
+id: o!_chmurki@kabanos
+title: Chmurki
+hid_titles: []
+text_authors:
+  - Zenek
+composers: []
+performers:
+  - Kabanos
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nBpLxTYUT5E
+add_pers:
+  - person:
+      name: pwd. Michał Dyderski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.dyderski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na niebie chmurki
+    Noszą białe mundurki
+    Dla Ciebie złapię jedną
+    Wszystkim krowom miny zrzedną
+    Puszyste chmurki
+    Zabiorą nas daleko
+    Zaufaj mi kochanie
+    Nic Ci się ze mną nie stanie
+  chords: |-
+    a C
+    G E
+    C E
+    a G
+    a C
+    G E
+    C E
+    a G
+  shift: true
+parts:
+  - text: |-
+      Gadałem z wiatrem
+      Powiedział że nie ma nic przeciwko temu
+      Abyśmy wzbili się razem w powietrze
+      I na golasa polatali po niebie
+      Także nie ma sprawy
+
+      Spotkałem słońce
+      Było cholernie gorące
+      Ale załatwiłem
+      Że obleje promienistym uśmiechem całe Twe jestestwo
+      I już Cię nigdy nie oparzy
+    chords: |-
+      a C
+      G E
+      a C
+      G
+      E
+
+
+      a C
+      G E
+      a C
+      G
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      A jakbyś sobie życzyła
+      To mogę kupić Ci pluszową owieczkę
+
+      Wszedłem w trawę
+      Trochę się z nią namęczyłem
+      Ale zgodziła się ubijać ścieżkę
+      Gdziekolwiek byśmy chcieli zawędrować
+      Także droga wolna
+
+      A no i biłem się z myślami
+      Chciały mnie poróżnić z Tobą
+      Więc wyjąłem pięści z portek
+      Jak przylutowałem raz i drugi
+      To do dzisiaj się nie mogą pozbierać
+      Bo nie mają z czego
+    chords: |-
+      a E
+      C E
+
+      a C
+      G E
+      a C
+      G E
+
+
+      a C
+      G
+      E
+      a C
+      G
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      A jakbyś sobie życzyła to mogę pomiziać Cię po pleckach
+
+      Przybliż się do mnie i
+      Weź mnie za rękę
+      Weź mnie za rękę zatańczymy sobie pięknie
+      Złap mnie za nogę a Ci wskaże Twoją drogę
+      Skieruj me ucho tam gdzie bije Twe serducho
+      Gdy je wysłucham powiem Ci co powiedziało mi
+    chords: |-
+      a E C E
+
+      a C d E
+      a C d E
+      a F C G
+      d F E
+      a F C G
+      d F E a C
+    shift: false
+  - refren: 1
+  - text: |-
+      A jakbyś sobie życzyła
+      To wejdę do jeziora i nazbieram Ci nenufarów
+      Jaki to jest problem
+    chords: a E C E
+    shift: false

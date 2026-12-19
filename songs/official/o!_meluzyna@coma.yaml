@@ -1,0 +1,98 @@
+id: o!_meluzyna@coma
+title: Meluzyna
+hid_titles: []
+text_authors:
+  - Małgorzata Ostrowska
+composers:
+  - Małgorzata Ostrowska
+performers:
+  - Coma
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CXeVgusVc40
+add_pers:
+  - person:
+      name: pwd. Bartosz Książek HR
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bartosz.ksiazek@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Meluzyno Meluzyno
+    Porzuć płonne swe nadzieje
+    Odpłyń własną limuzyną
+    Świat się śmieje, świat się śmieje
+    Ale miłość moi mili
+    Jest nieczuła na mądrości
+    I dla jednej wspólnej chwili
+    Zapomina o śmieszności
+  chords: |-
+    C
+    a
+    e
+    F G
+    C
+    a
+    e
+    F G
+  shift: true
+parts:
+  - text: |-
+      Piękna pani Meluzyna
+      Pokochała Pustoraka
+      Tak opowieść się zaczyna
+      Jaka taka, jaka taka
+    chords: |-
+      C
+      a
+      e
+      F G
+    shift: false
+  - text: |-
+      To co dzieje się na lądzie
+      To pod wodą też się zdarza
+      Oto refren tej piosenki
+      Który często się powtarza
+    chords: |-
+      C
+      a
+      e
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój kochany Pustoraku
+      Uwierz w miłość przyjmij dary
+      Coś dla duszy coś dla smaku
+      Czary mary, czary mary
+    chords: |-
+      C
+      a
+      e
+      F G
+    shift: false
+  - text: |-
+      Ale pan Pustorak stary
+      Co po dnie skalistym kroczy
+      Nie dał nabrać się na czary
+      Nie te oczy, nie te oczy
+    chords: |-
+      C
+      a
+      e
+      F G
+    shift: false
+  - refren: 1

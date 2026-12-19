@@ -1,0 +1,153 @@
+id: o!_krolowa_nadbaltyckich_raf@artur_andrus
+title: Królowa nadbałtyckich raf
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers:
+  - Artur Andrus
+performers:
+  - Artur Andrus
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7_FEeB9bidg"
+add_pers:
+  - person:
+      name: Joanna Omachel
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jaonna.omachel@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Spójrzże na mnie, ejże
+    No weźże, płyńże do mnie wpław
+    Ja ci się obejrzę
+    Królowo nadbałtyckich raf!
+  chords: |-
+    F d
+    g C
+    F d
+    g C
+  shift: true
+parts:
+  - text: |-
+      Słodycz jego ust
+      Smakowała w tańcu
+      Trochę gniótł ją w biust
+      Gruby, złoty łańcuch
+      On jej obiecał gwiazdkę z nieba
+      Że zestrzeli sztuczny kwiat
+      Że po sezonie sprzeda kebab
+      I że wyruszą razem w świat
+    chords: |-
+      F d
+      g C
+      F d
+      g C
+      F d
+      g gis
+      a d
+      g C C7
+    shift: false
+  - refren: 2
+  - text: |-
+      Ona mu co dnia
+      Muszli sznur nawleka
+      Mówi mu, że ma
+      Odlotowy siekacz
+      Że kilogramów parę zgubi
+      Że pieniędzy będzie dość
+      I że jej mąż go też polubi
+      Bo w sumie to w porządku gość
+    chords: |-
+      F d
+      g C
+      F d
+      g C
+      F d
+      g gis
+      a d
+      g C C7
+    shift: false
+  - refren: 2
+  - text: |-
+      Chociaż trochę żal
+      Skończy się jak zwykle
+      On odjedzie w dal
+      Czarnym motocyklem
+      Jeszcze go kiedyś spotka w windzie
+      I bez emocji da mu w twarz
+      Bo przecież wie, że on gdzie indziej
+      Na setkach innych polskich plaż
+    chords: |-
+      F d
+      g C
+      F d
+      g C
+      F d
+      g gis
+      a d
+      g C C7
+    shift: false
+  - text: |-
+      Spójrzże na mnie ejże
+      No weźże płyńże do mnie w pław
+      Ja ci się obejrzę
+      Królowo podkarpackich raf!
+    chords: |-
+      F d
+      g C
+      F d
+      g C
+    shift: true
+  - text: |-
+      Spójrzże na mnie ejże
+      No weźże płyńże do mnie w pław
+      Ja ci się obejrzę
+      Królowo świętokrzyskich raf
+    chords: |-
+      F d
+      g C
+      F d
+      g C
+    shift: true
+  - text: |-
+      Ja ci się obejrzę
+      Królowo mazowieckich raf
+    chords: |-
+      F d
+      g C
+    shift: true
+  - text: |-
+      Ja ci się obejrzę
+      Królowo warmijsko-mazurskich raf
+    chords: |-
+      F d
+      g C
+    shift: true
+  - text: |-
+      Ja ci się obejrzę
+      Królowo górnośląskich raf
+    chords: |-
+      F g
+      d C
+    shift: true
+  - text: |-
+      Ja ci się obejrzę
+      Królowo białowieskich raf
+    chords: |-
+      F d
+      g C
+    shift: true

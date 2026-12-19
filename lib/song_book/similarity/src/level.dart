@@ -21,7 +21,7 @@ const double kVariantLines = 0.5;
 const double kMinLinesWeight = 40;
 
 /// Wniosek z dowodów. Kolejność to siła trafienia — po niej sortuje
-/// `SongIndex.matches`.
+/// `SimilarityIndex.matches`.
 ///
 /// Opisy są od strony piosenki, **którą sprawdzamy** (pierwszej w
 /// [compare]): „„Barka” w apce: ta sama piosenka, dopisane zwrotki” znaczy,

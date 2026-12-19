@@ -1,0 +1,99 @@
+id: o!_tango_triste
+title: Tango Triste
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ezzn0d2cY3c
+add_pers:
+  - person:
+      name: Mikołaj Górecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mikolaj.gorecki.pl@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      To było tak, jak zaćmienie słońca w sercu
+      Przestała nagle widzieć mnie
+      To było tak, jak trzęsienie ziemi w Peru
+      Przestała naraz słyszeć mnie
+
+      To było tak, jak o latarnię morską
+      Rozbija się wędrowny ptak
+      W najgłębszą ciemność strącił mnie
+      Największy blask
+    chords: |-
+      d C d
+      F C A
+      F C d A
+      d A7 d
+
+      d C d
+      F C A
+      F C d A
+      d A7 d
+    shift: false
+  - text: |-
+      Tango - żałobny śpiew jak po szarańczy
+      Tango - to smutna myśl, którą się tańczy
+      Z kulą u nogi przeklętej pamięci
+      Z nożem, co w plecach aż do rękojeści
+      Z obłędem, co w oczach się nie mieści
+    chords: |-
+      d C d
+      F C F
+      C
+      d
+      A7 d
+    shift: true
+  - text: |-
+      Niech będzie tak, że zaćmienie zawsze będzie
+      Nie wyjdzie słońce dla mnie już
+      Niech będzie tak, że trzęsienie ziemi wszędzie
+      Zaginął wszędzie po mnie słuch
+
+      Niech będzie tak, bo ja nie żyję wcale
+      Bo duchem ptaka stał się ptak
+      W najgłębszej nocy tańczę
+      Do czarnego dnia
+    chords: |-
+      d C d
+      F C A
+      F C d A
+      d A7 d
+
+      d C d
+      F C A
+      F C d A
+      d A7 d
+    shift: false
+  - text: |-
+      Tango - żałobny śpiew jak po szarańczy
+      Tango - to smutna myśl, którą się tańczy
+      Z kulą u nogi przeklętej pamięci
+      Z nożem, co w plecach aż do rękojeści
+      Z obłędem, co w oczach się nie mieści
+    chords: |-
+      d C d
+      F C F
+      C
+      d
+      A7 d
+    shift: true

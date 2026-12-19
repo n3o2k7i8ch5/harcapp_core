@@ -1,0 +1,87 @@
+id: o!_piosenka_dla_corki@maciej_pietrzyk
+title: Piosenka dla córki
+hid_titles: []
+text_authors:
+  - Maciej Pietrzyk
+composers:
+  - Maciej Pietrzyk
+performers:
+  - Maciej Pietrzyk
+release_date: "1980-08-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: Agata Majewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: agattam2004@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nie mam teraz czasu dla ciebie
+      Nie widziała cię długo matka
+      Jeszcze trochę poczekaj dorośnij
+      Opowiemy ci o tych wypadkach
+    chords: |-
+      d
+      a
+      d
+      a
+    shift: false
+  - text: |-
+      O tych dniach pełnych nadziei
+      Pełnych rozmów i sporów gorących
+      O tych nocach kiepsko przespanych
+      Naszych sercach mocno bijących
+    chords: |-
+      F
+      F
+      C A
+      d a
+    shift: false
+  - text: |-
+      O tych ludziach którzy poczuli
+      Że są teraz właśnie u siebie
+      Solidarnie walczą o dzisiaj
+      I o jutro także dla ciebie
+    chords: |-
+      d
+      a
+      d
+      a
+    shift: false
+  - text: |-
+      Więc się nie smuć i czekaj cierpliwie
+      Aż powrócisz w nasze objęcia
+      W naszym domu który nie istniał
+      Bo w nim brak było prawdziwego szczęścia
+      Bo w nim brak było prawdziwego szczęścia
+    chords: |-
+      F
+      C F
+      C
+      d a
+      F
+    shift: false
+  - text: |-
+      Nanana na na
+      Nanana na na
+      Nanana na na
+      Nanana na na
+    chords: |-
+      F
+      C
+      d a
+      d
+    shift: false

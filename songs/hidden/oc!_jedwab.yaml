@@ -1,0 +1,273 @@
+id: oc!_jedwab
+title: Jedwab
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Róże Europy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: G_Lsdk88AYM
+add_pers:
+  - person:
+      name: Grzegorz Zawadzki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lubię jej farbowane rzęsy
+    Piegi i policzki blade
+    Lubię kiedy miękko ląduje
+    Ona zmysłowo na mojej twarzy
+  chords: |-
+    C D
+    e G
+    C D
+    E G
+  shift: true
+parts:
+  - text: |-
+      Ofiaruję
+      Mojej dziewczynie
+      Z kwiatów
+      Holandii utkany
+
+      Szlafrok
+      W którym utonie
+      Całkiem niezły
+      Posiłek jaki
+    chords: |-
+      a
+      D
+      C
+      G D
+
+      a
+      D
+      C
+      G D
+    shift: false
+  - text: |-
+      Konsumuje
+      Lubieżnie co wieczór
+      W ciepłych
+      Dekoracjach pokoju
+
+      Przy świecach
+      I przy koniaku
+      A nad sobą
+      Mam jej loki
+    chords: |-
+      a
+      D
+      C
+      G D
+
+      a
+      D
+      C
+      G D
+    shift: false
+  - text: |-
+      Tak, tylko ona
+      Jak jedwab
+    chords: |-
+      a D
+      C G
+    shift: true
+  - text: |-
+      Ofiaruję
+      Mojej dziewczynie
+      Wszystkie kwiaty
+      Holandii
+
+      Jeśli będzie
+      Trzeba ukradnę
+      W nocy
+      Przy księżycowej pełni
+    chords: |-
+      a
+      D
+      C
+      G D
+
+      a
+      D
+      C
+      G D
+    shift: false
+  - text: |-
+      A potem
+      Wycisnę z nich soki
+      Przyprawię
+      Kalifornijskim winem
+
+      I zanurzę się
+      Z moją dziewczyną
+      Po kolana
+      Po pas, po szyję
+    chords: |-
+      a
+      D
+      C
+      G D
+
+      a
+      D
+      C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak, tylko ona
+      Jak jedwab
+    chords: |-
+      a D
+      C G
+    shift: true
+  - text: |-
+      Ofiaruję
+      Mojej dziewczynie
+      Holandii
+      Morskie owoce
+
+      Wraz z nimi
+      Podejrzane przygody
+      Bez pieniędzy
+      Dzikie podróże
+    chords: |-
+      a
+      D
+      C
+      G D
+
+      a
+      D
+      C
+      G D
+    shift: false
+  - text: |-
+      Skrawek wszystkich
+      Tajemnych wycieczek
+      Sam w słowa
+      Dobieram doskonale
+
+      Resztę stanowi
+      Moja dziewczyna
+      Tylko ona
+      Jest jak jedwab
+    chords: |-
+      a
+      D
+      C
+      G D
+
+      a
+      D
+      C
+      G D
+    shift: false
+  - refren: 2
+  - text: |-
+      Tak, tylko ona
+      Jak jedwab
+    chords: |-
+      a D
+      C G
+    shift: true
+  - text: |-
+      Ofiaruję
+      Mojej dziewczynie
+      Rodzynki
+      Krewetki, mandarynki
+
+      Palcami obejmę jej skronie
+      Gdy na stole płonie węgierski puchar
+      Duży, w polewie czekoladowej
+      W nim orzechy mrożone
+    chords: |-
+      a
+      D
+      C
+      G D
+
+      a
+      D
+      C
+      G D
+    shift: false
+  - text: |-
+      Jesienna niepogoda
+      A my na przekór tej sytuacji
+      Idziemy bezwiednie, zjadamy jagody
+      One narzeczone bitej śmietany
+
+      Jak gdyby nigdy nic
+      Ponieważ kiedy spotkają się nasze dłonie
+      Ja się nie boję, ty się nie boisz
+      Ono się nie boi
+
+      Popołudnie próbuje nas gonić
+      Jamy szybciej szczęśliwi w pogoni
+      Moja dziewczyna, tak tylko ona
+      Jak jedwab jest, nieskażona
+    chords: |-
+      a
+      D
+      C
+      G D
+
+      a
+      D
+      C
+      G D
+
+      a
+      D
+      C
+      G D
+    shift: false
+  - refren: 2
+  - text: |-
+      Tak, tylko ona
+      Jak jedwab
+    chords: |-
+      a D
+      C G
+    shift: true
+  - text: |-
+      Tak, tylko ona
+      Jak jedwab
+    chords: |-
+      a D
+      C G
+    shift: true
+  - text: |-
+      Tak, tylko ona
+      Jak jedwab
+    chords: |-
+      a D
+      C G
+    shift: true
+  - text: |-
+      Tak, tylko ona
+      Jak jedwab
+    chords: |-
+      a D
+      C G
+    shift: true

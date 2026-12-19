@@ -1,0 +1,168 @@
+id: o!_pierestrojka_w_kgb@jacek_kaczmarski
+title: Pierestrojka w KGB
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W bezokiennych korytarzach
+      Śniedź na nieruchomych klamkach
+      W ciszy, co jak krzyk przeraża
+      Śpi Matka Łubianka
+
+      Utraciła wszystkie dzieci
+      Więźniów, katów, dygnitarzy
+      Tylko gdzieś w kotłowni świeci
+      Ogień w prostej twarzy
+    chords: |-
+      D
+      D
+      h
+      G A7 D
+
+      D
+      D
+      h
+      G A7 D
+    shift: false
+  - text: |-
+      Pochylony nad płomieniem
+      Kaszląc, bo się komin zatkał
+      Lejtnant Wania ze skupieniem
+      Pali tajne akta
+    chords: |-
+      G D
+      G D
+      G D
+      h A7 D
+    shift: true
+  - text: |-
+      Z dymem idą protokoły
+      Win dowody i wyroki
+      Nazwy Magadanów, Kołym
+      Cały kraj szeroki
+
+      W niebyt nieba przesłuchania
+      Ulatują w jasnym żarze
+      I uważać musi Wania
+      Żeby się nie sparzyć
+    chords: |-
+      D
+      D
+      h
+      G A7 D
+
+      D
+      D
+      h
+      G A7 D
+    shift: false
+  - text: |-
+      Iskier beztroska feeria
+      Dziarsko losy ludzkie pali
+      Ach, gdybyż to widział Beria!
+      Gdybyż widział Stalin!
+    chords: |-
+      G D
+      G D
+      G D
+      h A7 D
+    shift: true
+  - text: |-
+      Tyle pracy w dym i popiół
+      Tyle krwi i atramentu!
+      Dobrze, Wania, żeś se popił
+      Żeby nie czuć wstrętu
+
+      Dłonie w sadzy drą z mozołem
+      Skoroszyty i bruliony
+      Dobrze, Wania, że łyknąłeś
+      Bobyś był wzruszony
+    chords: |-
+      D
+      D
+      h
+      G A7 D
+
+      D
+      D
+      h
+      G A7 D
+    shift: false
+  - text: |-
+      Jak kazali, to kazali
+      Ogień w oczach Wani błyska
+      Kiedy się historię spali
+      Karta będzie czysta
+    chords: |-
+      G D
+      G D
+      G D
+      h A7 D
+    shift: true
+  - text: |-
+      Czy to żal za gardło chwyta
+      Oddanego swemu dziełu?
+      Czy z Urzędu zrobią szpital
+      Czy może muzeum?
+
+      Będą tu przyjmować gości
+      Lub pacjentów w czystych łóżkach
+      I zapomni o przeszłości
+      Łubianka Matuszka
+    chords: |-
+      D
+      D
+      h
+      G A7 D
+
+      D
+      D
+      h
+      G A7 D
+    shift: false
+  - text: |-
+      W ciemnym niebie gwiazdy świecą
+      Mrok Matuszki duszę wymiótł
+      Wani łzy po twarzy lecą
+
+      W ciemnym niebie gwiazdy świecą
+      Mrok Matuszki duszę wymiótł
+      Wani łzy po twarzy lecą
+      Ale to od dymu
+    chords: |-
+      G D
+      G D
+      G D A7
+
+      G d
+      G d
+      G d
+      D A D
+    shift: true

@@ -1,0 +1,104 @@
+id: o!_przewrocilo_sie_niech_lezy@elektryczne_gitary
+title: Przewróciło się niech leży
+hid_titles: []
+text_authors:
+  - Kuba Sienkiewicz
+composers:
+  - Kuba Sienkiewicz
+performers:
+  - Elektryczne Gitary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nzlDYKR5otM
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Przewróciło się niech leży
+      Cały luksus polega na tym
+      Że nie muszę go podnosić
+      Będę się potykał czasem
+      Będę się czasem potykał
+      Ale nie muszę sprzątać
+    chords: |-
+      G
+      G e
+      C
+      C G
+      C G D
+      D G
+    shift: false
+  - text: |-
+      Zapuściłem się to zdrowo
+      Coraz wyżej piętrzą się graty
+      Kiedyś wszystko poukładam
+      Teraz się położę na tym
+      To mi się wreszcie należy
+      Więc się położę na tym
+    chords: |-
+      G
+      G e
+      C
+      C G
+      C G D
+      D G
+    shift: false
+  - text: |-
+      Coś wylało się nie szkodzi
+      Zanim stęchnie to długo jeszcze
+      Ja w tym czasie trochę pośpię
+      Tym bezruchem się napieszczę
+      Napieszczę się tym bezruchem
+      Potem otworzę okna
+    chords: |-
+      G
+      G e
+      C
+      C G
+      C G D
+      D G
+    shift: false
+  - text: |-
+      W kątach miejsce dla odpadków
+      Bo w te kąty nikt nie zagląda
+      Łatwiej tak i całkiem znośnie
+      Może czasem coś wyrośnie
+      Może ktoś zwróci uwagę
+      Ale kiedyś się wezmę
+    chords: |-
+      G
+      G e
+      C
+      C G
+      C G D
+      D G
+    shift: false
+  - text: |-
+      Zapuściłem się to zdrowo
+      Cały luksus polega na tym
+      Łatwiej tak i całkiem słusznie
+      Może czasem coś wybuchnie
+      Będę się czasem potykał
+      Ale kiedyś się wezmę
+    chords: |-
+      G
+      G e
+      C
+      C G
+      C G D
+      D G
+    shift: false

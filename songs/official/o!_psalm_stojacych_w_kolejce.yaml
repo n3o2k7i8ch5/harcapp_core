@@ -1,0 +1,81 @@
+id: o!_psalm_stojacych_w_kolejce
+title: Psalm stojących w kolejce
+hid_titles: []
+text_authors:
+  - Ernest Bryll
+composers: []
+performers:
+  - Krystyna Prońko
+release_date: "1980-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: aU-3t8Wav7U
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bądź jak kamień, stój wytrzymaj
+    Kiedyś te kamienie drgną
+    I polecą jak lawina
+    Przez noc
+    Przez noc
+    Przez noc
+  chords: |-
+    d a
+    F C
+    d a
+    H7
+    E7
+    a
+  shift: true
+parts:
+  - text: |-
+      Za czym kolejka ta stoi?
+      Po szarość
+      Po szarość
+      Po szarość
+      Na co w kolejce tej czekasz?
+      Na starość
+      Na starość
+      Na starość
+      Co kupisz, gdy dojdziesz?
+      Zmęczenie
+      Zmęczenie
+      Zmęczenie
+      Co przyniesiesz do domu?
+      Kamienne
+      Zwątpienie
+      Zwątpienie
+    chords: |-
+      a d a
+      C
+      G
+      a
+      a d a
+      C
+      G
+      a
+      a d a
+      C
+      G
+      a
+      a d a
+      C
+      G
+      a
+    shift: false
+  - refren: 2

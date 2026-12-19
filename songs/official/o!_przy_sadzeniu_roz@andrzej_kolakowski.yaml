@@ -1,0 +1,77 @@
+id: o!_przy_sadzeniu_roz@andrzej_kolakowski
+title: Przy sadzeniu róż
+hid_titles: []
+text_authors:
+  - Seweryn Goszczyński
+composers: []
+performers:
+  - Andrzej Kołakowski
+  - Anna Kołakowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wUhjBBmrV0I
+add_pers:
+  - person:
+      name: Maksym Kawula
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maksym.kawula@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Sadźmy, przyjacielu, róże!
+      Długo jeszcze, długo światu
+      Szumieć będą śnieżne burze
+      Sadźmy je przyszłemu latu!
+    chords: |-
+      e e
+      a e
+      a6 e
+      H7 e
+    shift: false
+  - text: |-
+      My, wygnańcy stron rodzinnych
+      Może już nie ujrzym kwiatu
+      A więc sadźmy je dla innych
+      Szczęśliwszemu sadźmy światu!
+    chords: |-
+      e e
+      a e
+      a6 e
+      H7 e
+    shift: false
+  - text: |-
+      Jakże los nasz piękny, wzniosły!
+      Gdzie idziemy same głogi
+      Gdzieśmy przeszli róże wzrosły
+      Więc nie schodźmy z naszej drogi!
+    chords: |-
+      e e
+      a e
+      a6 e
+      H7 e
+    shift: false
+  - text: |-
+      Idźmy, szczepmy! Gdy to znuży
+      Świat wiecznego wypocznienia
+      Da nam milszy kwiat od róży
+      Łzy wdzięczności i spomnienia
+    chords: |-
+      e e
+      a e
+      a6 e
+      H7 e
+    shift: false

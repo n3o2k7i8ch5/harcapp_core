@@ -1,0 +1,91 @@
+id: o!_900_pioniorek@8_dsh_feniksy_z_przysieka
+title: "900 pioniorek"
+hid_titles: []
+text_authors:
+  - "8 DSH Feniksy z Przysieka"
+composers:
+  - "8 DSH Feniksy z Przysieka"
+performers:
+  - "8 DSH Feniksy z Przysieka"
+release_date: "2026-07-22T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Alicja Leciak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: leciakalicja@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: leciakalicja@gmail.com
+  contribution_date: "2026-07-30T20:58:04.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tyle już minęło dni
+      A z pionierki nadal nic
+      Żaden druch nie pomógł nam tu
+    chords: |-
+      a C
+      d a
+      a F a
+    shift: false
+  - text: |-
+      Kucharz który karmi mnie
+      Ma składników chyba sto
+      Stukot garów słychać na sto mill
+    chords: |-
+      a C
+      d a
+      a F a
+    shift: false
+  - text: |-
+      Oddam wszystko to co mam
+      Oddam wam podwieczorek swój
+      Ale jednak nie dostałam go
+    chords: |-
+      a C
+      d a
+      a F a
+    shift: false
+  - text: |-
+      Kiedy kadra powie nie
+      Posłuchamy zawsze się
+      A druch Tomek pisał nam ten tekst
+    chords: |-
+      a C
+      d a
+      a F a
+    shift: false
+  - text: |-
+      Już na placu widać ją
+      Już na placu widać go
+      W ręku trzyma szyszkę nie swoją
+    chords: |-
+      a C
+      d a
+      a F a
+    shift: false
+  - text: |-
+      Gdyby PARDON dał ją jej
+      Byśmy mieli wesele
+      Jeszcze będą mieli na to szanse
+    chords: |-
+      F C
+      d a
+      C E a
+    shift: false

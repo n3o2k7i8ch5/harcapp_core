@@ -1,0 +1,110 @@
+id: o!_nocnym_pociagiem_az_do_konca_swiata@myslovitz
+title: Nocnym pociagiem aż do końca świata
+hid_titles: []
+text_authors:
+  - Jacek Kuderski
+  - Wojciech Kuderski
+  - Wojciech Powaga
+  - Przemysław Myszor
+  - Artur Rojek
+composers:
+  - Jacek Kuderski
+  - Wojciech Kuderski
+  - Wojciech Powaga
+  - Przemysław Myszor
+  - Artur Rojek
+performers:
+  - Myslovitz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2LXj04N6wlg"
+add_pers:
+  - person:
+      name: Oliwia Stańczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwia.stanczyk@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: oliwia.stanczyk@zhp.net.pl
+  contribution_date: "2026-04-23T01:06:34.272"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lecz czasem dziwny głos
+    Przed siebie każe biec
+    I na powietrze wyjść, gdy pada deszcz
+    Przed siebie ciągle biec
+    Do ostatniego tchu
+    Nie wracaj nigdy już
+  chords: |-
+    C G
+    e
+    F C
+    G
+    e
+    F
+  shift: true
+parts:
+  - text: |-
+      Komputera szmer i ekranu blask
+      Tu realny świat nie ma żadnych szans
+      Czy to dziki seks czy to w piłkę gra
+      Tutaj przecież ma dużo lepszy smak niż tam
+    chords: |-
+      a C F
+      d e a
+      a C F
+      d e a
+    shift: false
+  - text: |-
+      W internecie flirt hasło ''Biały Miś''
+      Bez wysiłku tak możesz być kim chcesz
+      Biały proszek dziś znów pomoże żyć
+      Nie ma jutra i nie będzie jutro też
+    chords: |-
+      a C F
+      d e a
+      a C F
+      d e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wciąż gadżetów stos zmieniasz życie swe
+      Powiedz tylko co chciałbyś zrobić z nim
+      Gdy zamienisz już rzeczywistość w sen
+      Nie odnajdziesz się, nie znajdzie Ciebie nikt
+    chords: |-
+      a C F
+      d e a
+      a C F
+      d e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecz czasem jakiś głos
+      Przed siebie każe biec
+      I na powietrze wyjść, gdy pada deszcz
+      Przed siebie ciągle biec
+      Aż do utraty tchu
+      Nie wracaj nigdy tu
+    chords: |-
+      C G
+      e
+      F C
+      G
+      e
+      F
+    shift: true

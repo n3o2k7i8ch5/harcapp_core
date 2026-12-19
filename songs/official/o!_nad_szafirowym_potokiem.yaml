@@ -1,0 +1,66 @@
+id: o!_nad_szafirowym_potokiem
+title: Nad szafirowym potokiem
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Ewa Bystrzyńska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A ja gram, a ja gram
+    Pieśń swoją codzienną
+    Jak letni song
+    Ta pieśń, ta pieśń
+    Jest moją jawą senną
+    Dla was stworzyłam ją
+  chords: |-
+    F G
+    C a
+    F G a
+    F G
+    C a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Rosy w porannym słońcu błyszczą złotem
+      Tęczą pokryty horyzont
+      Lasy i góry mówią mi dzień dobry
+      Nad szafirowym potokiem
+    chords: |-
+      a D a
+      F G a
+      a D a
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzwonki kaczeńców rozkwitają wokół
+      Poezja przenika do ich wnętrza
+      Nie wiem czy będę jeszcze w przyszłym roku
+      Nad szafirowym potokiem
+    chords: |-
+      a D a
+      F G a
+      a D a
+      F G a
+    shift: false
+  - refren: 1

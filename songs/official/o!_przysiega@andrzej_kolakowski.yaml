@@ -1,0 +1,85 @@
+id: o!_przysiega@andrzej_kolakowski
+title: Przysięga
+hid_titles: []
+text_authors:
+  - Andrzej Kołakowski
+composers:
+  - Andrzej Kołakowski
+performers:
+  - Andrzej Kołakowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: klmHYu4BaAQ
+add_pers: []
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lecz przysięgaliśmy na orła i na krzyż
+    Na dwa kolory, te najświętsze w Polsce barwy
+    Na czystą biel i na gorącą czerwień krwi
+    Na wolność żywych i na wieczną chwałę zmarłych
+  chords: |-
+    a G a
+    a G a
+    C G C
+    E E7 a
+  shift: true
+parts:
+  - text: |-
+      Trudno jest wytrwać, gdy wszystko zdaje się stracone
+      Trudno jest marzyć, gdy marzenia Twoje depczą
+      Trudno jest stać gdy chcą Cię rzucić na kolana
+      Marzyć o słońcu gdy wokoło strugi deszczu
+    chords: |-
+      a D
+      a D
+      C G
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Trudno zwyciężać gdy w zwycięstwo Twe nie wierzą
+      Trudno jest walczyć, gdy poległo już tak wielu
+      Trudno jest ciągle na zamiary siły mierzyć
+      Ostatnią kulą jak opłatkiem się podzielić
+    chords: |-
+      a D
+      a D
+      C G
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Trudno się czasem z Twoją wolą zgodzić Panie
+      I stać spokojnie gdy ofiarne płoną stosy
+      Ale swój los przyrzekaliśmy rzucić na nie
+      By swoje życie jak przeszkodę móc przeskoczyć
+    chords: |-
+      a D
+      a D
+      C G
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      I zwyciężymy, gdy zwycięstwo dasz nam Panie
+      Przyjmiemy klęskę, jeśli taka Twoja wola
+      Tylko daj, w godzinie próby nam wytrwanie
+      Gdy upadniemy zawsze pozwól powstać z kolan
+    chords: |-
+      a D
+      a D
+      C G
+      E7 a
+    shift: false
+  - refren: 1

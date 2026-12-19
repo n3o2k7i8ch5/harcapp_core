@@ -1,0 +1,82 @@
+id: o!_na_jednej_z_dzikich_plaz
+title: Na jednej z dzikich plaż
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Rotary
+release_date: "1996-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: vSv6w4tyQXs
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lubiła tańczyć
+    Pełna radości tak
+    Ciągle goniła wiatr
+    Spragniona życia wciąż
+    Zawsze gubiła coś
+    Nie chciała nic
+    Nie rozumiałem
+    Kiedy mówiła mi
+    "Dzisiaj ostatni raz
+    Zatańczmy proszę tak
+    Jak gdyby umarł czas"
+    Mówiła mi
+  chords: |-
+    F
+    G
+    e a
+    F
+    G
+    e a
+    F
+    G
+    e a
+    F
+    G
+    e a
+  shift: true
+parts:
+  - text: |-
+      Samochód w deszczu stał
+      Radio przestało grać
+      Dotknąłem kolan Twych
+      Nie liczyliśmy gwiazd
+    chords: |-
+      C a
+      C a
+      C a
+      C a
+    shift: false
+  - refren: 1
+  - text: |-
+      Mieliśmy wiecznie trwać
+      Na jednej z dzikich plaż
+      Chciałem ze wszystkich sił
+      Pozostać z Tobą tam
+    chords: |-
+      C a
+      C a
+      C a
+      C a
+    shift: false
+  - refren: 1

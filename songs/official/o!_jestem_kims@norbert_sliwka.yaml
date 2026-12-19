@@ -1,0 +1,159 @@
+id: o!_jestem_kims@norbert_sliwka
+title: Jestem kimś
+hid_titles: []
+text_authors:
+  - Janusz Onufrowicz
+composers:
+  - John Rzeznik
+performers:
+  - Norbert Śliwka
+release_date: "2002-11-29T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HjXw0uxhCkw
+add_pers:
+  - email_ref: mateusz.stepniewski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo ja chcę nareszcie zacząć żyć
+    Pełną piersią, z całych sił
+    Chcę być wolny
+    I znać szczęścia smak
+  chords: |-
+    G C2 G
+    C2 G
+    C2
+    e7 D C2
+  shift: true
+parts:
+  - text: |-
+
+
+
+
+      Świat jest zagadką tak jak ja
+      Każda chwila jest jak skarb
+      A marzenia
+      To wszystko, co mam
+
+      A mów sobie zdrów przez cały czas
+      Ja nie słucham cię i tak
+      I nie będę
+      Tym kim chciałbyś ty, żebym był
+      Uwierz mi
+    chords: |-
+      G C2
+      G C2
+      G C2
+
+      G C2 G
+      C2 G
+      C2
+      e7 D C2
+
+      G C2 G
+      C2 G
+      C2
+      e7 D C2
+      G
+    shift: false
+  - text: |-
+      I Nie jestem chłopcem, mówię wam
+      Lecz mężczyzną, honor mam
+      Więc nie można
+      Tak pomiatać mną
+
+      No jak mam się uczyć, jeśli nikt
+      Nie pokarze mi tu nic?
+      Więc w marzenia
+      Uciekam stąd
+    chords: |-
+      G C2 G
+      C2 G
+      C2
+      e7 D C2
+
+      G C2 G
+      C G
+      C2
+      e7 D C2
+    shift: false
+  - refren: 1
+  - text: |-
+      Co dzień każda chwila zmienia mnie
+      A świat za mną w tyle jest
+      Jestem sobą
+      I jestem kimś
+    chords: |-
+      G C2 G
+      C2 G
+      C2
+      e7 D C2
+    shift: true
+  - text: |-
+      Ja wciąż mogę zdobyć to, co chcę
+      Czego ty nie możesz mieć
+      Teraz znasz mnie
+      Lecz nie boję się
+
+      Co ty możesz wiedzieć o mnie? nic
+      Czy potrafisz pomóc mi?
+      Jestem sobą
+      Tak długo jak wiem kim chcę być
+    chords: |-
+      G C2 G
+      C2 G
+      C2
+      e7 D C2
+
+      G C2 G
+      C2 G
+      C2
+      e7 D C2
+    shift: false
+  - text: |-
+      No przestańcie wreszcie truć
+      Dosyć już pustych słów
+      Ludzie mówią i kłamią
+      A życie podobno to sen
+      A ja wierzę w marzenia
+      Że to, czego pragnę ma sens
+    chords: |-
+      C2 D e7
+      C2 D e7
+      C2
+      D e7
+      C2 D e7
+      D C2
+    shift: false
+  - refren: 1
+  - text: |-
+      I nie mówcie, że nie zmieniam się
+      Taki sam wasz każdy dzień
+      Jestem sobą
+      I jestem kimś
+      Jestem tu
+      I jestem kimś
+      Jestem kimś
+      Jestem kimś
+    chords: |-
+      G C2 G
+      C2 G
+      C2
+      e7 D C2
+      C2
+      e7 D G
+      e7 D G
+      e7 D G
+    shift: true

@@ -1,0 +1,113 @@
+id: o!_orzel_bialy
+title: Orzeł Biały
+hid_titles: []
+text_authors:
+  - Roman Kołakowski
+composers: []
+performers:
+  - Natalia Sikora
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_q4bXUqYc8E"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ile Orłów sprzedano zbyt tanio?
+    Ile Orłów sprzedano zbyt drogo
+    Cena prawdą umarłych zostanie
+    Żywi z bólu rozliczyć się mogą
+  chords: |-
+    e a e
+    e h e
+    e a e
+    e h e
+  shift: true
+parts:
+  - text: |-
+      Na ulicy w powstańczej Warszawie
+      Sprzedawano blaszane Orzełki
+      Zanim dziecko Virtuti dostanie
+      Niech Orzełkiem na czapce się cieszy
+    chords: |-
+      e a e
+      e h e
+      e a e
+      e h e
+    shift: false
+  - text: |-
+      Nie chciał nikt żeby dzieci walczyły
+      Nie chciał nikt by co dnia umierały
+      Lecz powstrzymać ich nikt nie miał siły
+      Same sobie broń zdobyć umiały
+    chords: |-
+      e a e
+      e h e
+      e a e
+      e h e
+    shift: false
+  - refren: 1
+  - text: |-
+      Na powstańczej kronice zostały
+      Zdjęcia chłopca co poległ na Ciepłej
+      Jedenaście miał lat Orzeł Biały
+      A nazywał się Wojtuś Zaleski
+    chords: |-
+      e a e
+      e h e
+      e a e
+      e h e
+    shift: false
+  - text: |-
+      W Chrobrym dwa każdy Orła doceniał
+      Umiał przejść wszystkie linie niemieckie
+      Wyprowadził bez strat z okrążenia
+      Grupę "Grzesia" - znał drogi bezpieczne
+    chords: |-
+      e a e
+      e h e
+      e a e
+      e h e
+    shift: false
+  - refren: 1
+  - text: |-
+      Potem poległ i Tygrys i Magik
+      I tysiące z tych co nie walczyły
+      Umierały też dzieci Warszawy
+      Które Matki szaleńczo chroniły
+    chords: |-
+      e a e
+      e h e
+      e a e
+      e h e
+    shift: false
+  - text: |-
+      Orzeł Biały miał grób na Ceglanej
+      W bramie była Maryi figurka
+      Krzyż Virtuti przyznany zostanie
+      Wszystkim Dzieciom z Naszego Podwórka
+    chords: |-
+      e a e
+      e h e
+      e a e
+      e h e
+    shift: false
+  - refren: 1

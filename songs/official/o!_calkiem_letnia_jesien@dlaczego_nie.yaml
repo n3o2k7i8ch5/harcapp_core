@@ -1,0 +1,94 @@
+id: o!_calkiem_letnia_jesien@dlaczego_nie
+title: Całkiem letnia jesień
+hid_titles: []
+text_authors:
+  - Karol Nowacki
+composers:
+  - Karol Nowacki
+performers:
+  - "\"Dlaczego Nie\""
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ctOHutTaGlo
+add_pers:
+  - person:
+      name: Jakub Klepacz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.klepacz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Został we mnie świeży ślad
+      Dobrych myśli jasny kwiat
+      Z tej jesiennej całkiem ciepłej nocy
+      Pierwszy raz spóźniłem się
+      Na ostatni letni dzień
+      Czasem można się na amen zauroczyć
+    chords: |-
+      D A h
+      G A D
+      A G
+      D A h
+      G A D
+      A G
+    shift: false
+  - text: |-
+      Nie żałuję żadnej z chwil
+      Tak nam przyszło teraz żyć
+      Na rozdrożach naszych planet
+      Nie ukrywaj swoich łez
+      Chociaż czasem ciężko jest
+      Przecież jeszcze chcemy marzyć
+    chords: |-
+      G A
+      A h
+      h G
+      G A
+      A h
+      h G
+    shift: true
+  - text: |-
+      Z szafy przywlókł się już płaszcz
+      Znów na szyi gości szal
+      I przemarznięte dłonie chowam po kieszeniach
+      W górach wnet zapadnie zmierzch
+      Chciałbym w tobie schronić się
+      Jak ptak co się chroni w koronie drzewa
+    chords: |-
+      D A h
+      G A D
+      A G
+      D A h
+      G A D
+      A G
+    shift: false
+  - text: |-
+      I w tej ciszy tuż po zmroku
+      Kiedy pieśni nuci spokój
+      Nad stygnącą z mlekiem kawą
+      Całą znów zanurzam duszę
+      W twoje oczy pełne wzruszeń
+      Niebo tańczy razem z nami
+    chords: |-
+      G A
+      A h
+      h G
+      G A
+      A h
+      h G
+    shift: true

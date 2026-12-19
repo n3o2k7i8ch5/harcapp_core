@@ -1,0 +1,193 @@
+id: o!_rapsod_o_pulkowniku_kuli_lisie
+title: Rapsod o pułkowniku Kuli-Lisie
+hid_titles: []
+text_authors:
+  - Adam Kowalski
+composers:
+  - Adam Kowalski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rDHLAoVORYU
+add_pers:
+  - person:
+      name: Grzegorz Gibadło
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: grzegorz.gibadlo@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: kpt.dolar@gmail.com
+  contribution_date: "2025-12-23T23:14:32.086"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Gdy ruszył na wojenkę
+      Miał siedemnaście lat
+      A serce gorejące
+      A lica miał jak kwiat
+      Chłopięcą jeszcze duszę
+      I młode ramię miał
+      Gdy w krwawej zawierusze
+      Szedł szukać mąk i chwał
+      Chłopięcą jeszcze dusze
+      I młode ramię miał
+      Gdy w krwawej zawierusze
+      Szedł szukać mąk i chwał
+    chords: |-
+      d
+      A d
+      d
+      A d
+      C F
+      g A
+      d g
+      d A d
+      C F
+      g A
+      d g
+      d A d
+    shift: false
+  - text: |-
+      Lecz śmiał się śmierci w oczy
+      A z trudów wszystkich kpił
+      Parł naprzód, jak huragan
+      I bił i bił i bił
+      A chłopcy z nim na boje
+      Szli z pieśnią, jak na bal
+      Bo z dzielnym Komendantem
+      I na śmierć iść nie żal
+      A chłopcy z nim na boje
+      Szli z pieśnią, jak na bal
+      Bo z dzielnym Komendantem
+      I na śmierć iść nie żal
+    chords: |-
+      d
+      A d
+      d
+      A d
+      C F
+      g A
+      d g
+      d A d
+      C F
+      g A
+      d g
+      d A d
+    shift: false
+  - text: |-
+      Nie trwożył się moskiewskich
+      Bagnetów, lanc, ni dział
+      Docierał zawsze z wiarą
+      Tam, dokąd dotrzeć chciał
+      Gdy szedł zaś w bój ostatni
+      Miał lat dwadzieścia dwa
+      A sławę bohatera
+      A moc i dumę lwa
+      Gdy szedł zaś w bój ostatni
+      Miał lat dwadzieścia dwa
+      A sławę bohatera
+      A moc i dumę lwa
+    chords: |-
+      d
+      A d
+      d
+      A d
+      C F
+      g d
+      d g
+      d A d
+      C F
+      g A
+      d g
+      d A d
+    shift: false
+  - text: |-
+      Świsnęła mała kula
+      I grób wyryła mu
+      Bohaterowi łoże
+      Posłanie wieczne lwu
+      Rycerski pędził żywot
+      Rycerski znalazł zgon
+      Armaty mu dzwoniły
+      A nie żałobny dzwon
+      Rycerski pędził żywot
+      Rycerski znalazł zgon
+      Armaty mu dzwoniły
+      A nie żałobny dzwon
+    chords: |-
+      d
+      A d
+      d
+      A d
+      C F
+      g A
+      d g
+      d A d
+      C F
+      g A
+      d g
+      d A d
+    shift: false
+  - text: |-
+      Chorągwie się skłoniły
+      Nad grobem, na czci znak
+      A stara brać żołnierska
+      Jak dzieci, łkała tak
+      Sam nawet Wódz Naczelny
+      Łzy w dobrych oczach miał
+      Ukochanemu chłopcu
+      Na trumnę order dał
+      Sam nawet Wódz Naczelny
+      Łzy w dobrych oczach miał
+      Ukochanemu chłopcu
+      Na trumnę order dał
+    chords: |-
+      d
+      A d
+      d
+      A d
+      C F
+      g A
+      d g
+      d A d
+      C F
+      g A
+      d g
+      d A d
+    shift: false
+  - text: |-
+      A wiecie wy żołnierze
+      Kto miał tak piękny zgon
+      Kto tak Ojczyźnie służył
+      Czy wiecie, kto był On?
+      Otwórzcie złotą księgę
+      Gdzie bohaterów spis
+      Na czele w niej widnieje
+      Pułkownik Kula-Lis
+      Otwórzcie złotą księgę
+      Gdzie bohaterów spis
+      Na czele w niej widnieje
+      Pułkownik Kula-Lis
+    chords: |-
+      d
+      A d
+      d
+      A d
+      C F
+      g A
+      d g
+      d A d
+      C F
+      g A
+      d g
+      d A d
+    shift: false

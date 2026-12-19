@@ -1,0 +1,158 @@
+id: o!_panowie_szarmanccy@basia_beuth
+title: Panowie Szarmanccy
+hid_titles: []
+text_authors:
+  - Basia Beuth
+composers:
+  - Basia Beuth
+  - Paweł Kaliciński
+  - Łukasz Chomiak
+performers:
+  - Basia Beuth
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OoV9MU8ChGk
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: emilia.witkowska@zhp.net.pl
+  contribution_date: "2026-01-15T10:43:45.947"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ja to mogę wytłumaczyć z wielką chęcią
+      Czemu się tego mężczyzny tyle szuka
+      Od granicy do stolicy jest deficyt
+      Kiedy być mężczyzną to niełatwa sztuka
+      Bo niełatwo taką siłę mieć na wodzy
+      To wymaga cierpliwości niezmierzonej
+      By maleńką delikatność zamknąć w wielkiej, męskiej dłoni
+      I w kieszeni tylko nosić swą koronę
+    chords: |-
+      D G A
+      D G A
+      h E
+      G A
+      D G A
+      D G A
+      h E
+      G A
+    shift: false
+  - text: |-
+      A wszyscy ci panowie szarmanccy
+      Wszyscy ci w sztruksowych marynarkach
+      Co całują w rękę mamy i babcie
+      Co czekają na mnie bez zegarka
+      Wszyscy ci panowie prawdziwi
+      Z charakterem ze stali
+      Gdzieś się schowali
+      Gdzieś się schowali
+      Gdzieś się schowali
+    chords: |-
+      h E
+      G D
+      h E
+      G D
+      h E
+      G D
+      h
+      E
+      G D E A
+    shift: true
+  - text: |-
+      Trzeba jasno to powiedzieć i wyraźnie
+      Że mężczyzna dla kobiety musi pachnieć
+      Znam ten zapach więc go kiedyś w końcu znajdę
+      Ale chodzi jeszcze o to żeby pachniał tylko dla mnie
+      Wyjątkowo do mnie mówił i szczególnie na mnie patrzył
+      Bo to na kobietę sposób niebanalny
+      No a czasu wcale mieć nie musi dużo
+      Byle tylko zawsze znalazł czas specjalny
+    chords: |-
+      D G A
+      D G A
+      h E
+      G A
+      D G A
+      D G A
+      h E
+      G A
+    shift: false
+  - text: |-
+      A większość tych panów szarmanckich
+      Tych w sztruksowych marynarkach
+      Co całują w rękę mamy i babcie
+      Co czekają na mnie bez zegarka
+      Większość tych rycerzy których
+      Spotykam tylko od święta
+      Jest już zajęta
+      Jest już zajęta
+      No jest już zajęta!
+    chords: |-
+      h E
+      G D
+      h E
+      G D
+      h E
+      G D
+      h
+      E
+      G D E A
+    shift: true
+  - text: |-
+      Więc oglądać mogę mecze
+      I po sklepach chodzić rzadko
+      Kwiaty przyjmę tanie i kawę niedrogą
+      Byle tylko w rytm moich piosenek
+      Raz na jakiś czas... Tupnął nogą
+      Żeby tylko chociaż trochę wiedział czego chce
+      Żeby tak znaczyło tak, a nie znaczyło nie
+      Żeby dążył i w dążeniu trwał
+      Wcale niekoniecznie dużo miał
+    chords: |-
+      D
+      G A
+      D G A
+      h E
+      G A
+      D G A
+      D G A
+      h E
+      G A
+    shift: false
+  - text: |-
+      Jednego z tych panów szarmanckich
+      Tych w sztruksowych marynarkach
+      Co całują w rękę mamy i babcie
+      Co czekają na mnie bez zegarka
+      Jednego z tych tłumów pod oknem
+      Dzisiaj czy jutro wieczorem
+      Kiedyś wybiorę
+      W końcu wybiorę
+      Na pewno wybiorę
+    chords: |-
+      h E
+      G D
+      h E
+      G D
+      h E
+      G D
+      h
+      E
+      G D E A
+    shift: true

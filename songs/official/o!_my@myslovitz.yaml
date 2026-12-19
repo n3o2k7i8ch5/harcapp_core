@@ -1,0 +1,100 @@
+id: o!_my@myslovitz
+title: My
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Myslovitz
+release_date: "1999-10-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: u5sHldnP6NU
+add_pers:
+  - person:
+      name: Mateusz Olszanski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz@olszanski.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ja, twardy lód
+      Zimnem głaszczę Twoją dłoń
+      Ja, tak prosto w twarz
+      Kłamię Cię każdego dnia
+    chords: |-
+      a e
+      e F0
+      a e
+      e F0
+    shift: false
+  - text: |-
+      Ale Ty, Ty mnie dobrze znasz
+      Wszystko o mnie wiesz
+      Wiem, wybaczasz mi
+      Że wszystko przeze mnie
+    chords: |-
+      C e
+      e a
+      a F0
+      e
+    shift: false
+  - text: |-
+      Ja, jeden z was
+      Uśmiech skrada się przez twarz
+      Ja, namiętnie gram
+      Wiesz, inaczej nie mam szans
+    chords: |-
+      a e
+      e F0
+      a e
+      e F0
+    shift: false
+  - text: |-
+      Ty, Ty mnie dobrze znasz
+      Wszystko o mnie wiesz
+      Wiem, wybaczasz mi
+      Że wszystko przeze mnie
+      Ty najlepsza jaką znam
+      Nie trzeba wierszy nam
+      Nie muszę się już bać
+      Że wszystko przeze mnie
+    chords: |-
+      C e
+      e a
+      a F0
+      e
+      C e
+      e a
+      a F0
+      e
+    shift: false
+  - text: |-
+      Ty, Ty mnie dobrze znasz
+      Wszystko o mnie wiesz
+      Wiem, wybaczasz mi
+      Że wszystko przeze mnie
+      Ty najlepsza jaką znam
+      Twój długi czarny płaszcz
+      I padał deszcz, padał deszcz
+    chords: |-
+      C e
+      e a
+      a F0
+      e
+      C e
+      e a
+      a F0
+    shift: false

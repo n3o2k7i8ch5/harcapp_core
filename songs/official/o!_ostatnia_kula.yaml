@@ -1,0 +1,81 @@
+id: o!_ostatnia_kula
+title: Ostatnia kula (Historia Roja)
+hid_titles: []
+text_authors:
+  - Lech Makowiecki
+composers: []
+performers:
+  - Lech Makowiecki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: heg818V5UEk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Za to, że wolnym chciałem być, ścigają mnie jak sfora psów
+    Ci, co na smyczy wolą żyć i nie podniosą nigdy głów
+    Moja wolności, nie znał cię żaden niewolnik żaden pies
+    Dla nich obroża zwykła rzecz, dla mojej szyi pętlą jest
+    Dla mej wolności... mojej wolności
+  chords: |-
+    a F C G
+    a F C G
+    a F C G
+    a d C G
+    a d E
+  shift: true
+parts:
+  - text: |-
+      Zapadam w ciemność i las to moje życie to mój dom
+      Przyjaciel księżyc w porę zgasł, mateczka noc okryła mgłą
+      Już nie mam, dokąd uciec stąd, a nogi nie chcą nosić mnie
+      Domyka się obławy krąg do rana sam wykrwawię się
+    chords: |-
+      a d C E
+      a d C E
+      a d C E
+      a d C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tylu przyjaciół przeszło już na drugą stronę w lepszy świat
+      Garbate krzyże pokrył kusz, w dziurawych hełmach gwiżdże wiatr
+      Szukali światła w mroczne dni, przed bogiem tylko chyląc kark
+      Pośród klęczących dumnie szli, w pogardzie mając każdy targ
+    chords: |-
+      a d C E
+      a d C E
+      a d C E
+      a d C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wstaje świt opada mgła, nadchodzi nowy piękny dzień
+      Moja wolności przy mnie trwaj, najbardziej teraz kocham Cię
+      Ostatni nabój krzyża znak, burzy się krew szczęknęła broń
+      Wybaczcie, jeśli coś nie tak, przez chwilę lufa chłodzi skroń
+    chords: |-
+      a d C E
+      a d C E
+      a d C E
+      a d C G
+    shift: false
+  - refren: 1

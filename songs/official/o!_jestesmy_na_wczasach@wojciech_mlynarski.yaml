@@ -1,0 +1,243 @@
+id: o!_jestesmy_na_wczasach@wojciech_mlynarski
+title: Jesteśmy na wczasach
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wojciech Młynarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RRfiddT5-aM
+add_pers:
+  - person:
+      name: pwd. Dominika Hochmańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dominika.hochmanska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jesteśmy na wczasach
+    W tych góralskich lasach
+    W promieniach słonecznych
+    Opalamy się
+    Orkiestra przygrywa
+    Skocznego begina
+    To nie twoja wina
+    Że podrywam cię
+  chords: |-
+    F
+    F
+    g C
+    F C
+    F
+    F
+    g C
+    F C
+  shift: true
+parts:
+  - text: |-
+      Za oknami noc
+      W górach śniegu moc
+      Okrywa wszystko
+      Czort jedyny wie
+      Co rzuciło mnie w to uzdrowisko
+      Na parkiecie szum
+      Wczasowiczów tłum
+      Spleciony gęsto
+      Siedzę tutaj sam
+      A przed sobą mam
+      Orkiestrę męską
+    chords: |-
+      d
+      d
+      E
+      g
+      A d
+      D
+      D
+      g
+      E
+      E
+      A
+    shift: false
+  - text: |-
+      Typ, co szarpie bas
+      Wie, że nadszedł czas
+      Gdy w kimś na bańce
+      Czuła struna drgnie
+      I rozpoczną się
+      Góralskie tańce
+      Jest górala wart
+      Taniec, gdy masz fart
+      Gdy dziewczę kwili
+      Z basem typ to wie
+      Więc uśmiecha się
+      I już po chwili
+    chords: |-
+      d
+      d
+      E
+      g
+      A
+      d
+      D
+      D
+      g
+      E
+      E
+      A
+    shift: false
+  - text: |-
+      Dla sympatycznej panny Krysi
+      Z turnusu trzeciego
+      Od sympatycznego
+      Pana Waldka
+      Pucio-pucio!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Ta panna Krysia, panna Krysia
+      Królowała na turnusach nie od dzisiaj
+      A każdego roku, właśnie o tej porze
+      Przyjeżdżała tu do pensjonatu Orzeł
+      Kuracjuszy rozmarzony wzrok
+      Śledził wciąż jej każdy gest i krok
+    chords: |-
+      d
+      d
+      E
+      A
+      d
+      B A
+    shift: false
+  - text: |-
+      Za oknami noc
+      W górach śniegu moc
+      Na drzewach wisi
+      Czort jedyny wie
+      Że basista też się kocha w Krysi
+      Wie jedyny czort
+      Co kosztuje to
+      By wciąż od nowa
+      Brać kontrabas i
+      Tłumiąc pożar krwi
+      Tak anonsować
+    chords: |-
+      d
+      d
+      E
+      g
+      A d
+      D
+      D
+      g
+      E
+      E
+      A
+    shift: false
+  - text: |-
+      Dla sympatycznej panny Krysi
+      Z turnusu trzeciego
+      Od sympatycznego oczywiście niewątpliwie
+      Pana Mietka
+      Pucio-pucio!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      A panna Krysia, panna Krysia
+      Z panem Mietkiem
+      Co się tuż przed chwilą przysiadł
+      Przemierzała wzdłuż i wszerz
+      Parkietu przestrzeń
+      Ale nigdy nie spojrzała ku orkiestrze
+      Skąd basisty rozmarzony wzrok
+      Śledził wciąż jej każdy gest i krok
+    chords: |-
+      d
+      d
+      d
+      E
+      E
+      A7
+      d
+      B A7
+    shift: false
+  - text: |-
+      Za oknami noc
+      W górach śniegu moc
+      Okrywa wszystko
+      Cały turnus śpi
+      A wśród innych śni i nasz basista
+      Że dokoła szum
+      Na parkiecie tłum
+      Przy czołach czoła
+      A on rzuca bas
+      I ma w oczach blask
+      I głośno woła
+    chords: |-
+      d
+      d
+      E
+      g
+      A d
+      D
+      D
+      g
+      E
+      E
+      A
+    shift: false
+  - text: |-
+      SPOKÓJ ORKIESTRA!!!
+      Teraz dla sympatycznej panny Krysi
+      Z turnusu trzeciego... ode mnie
+      Panno Krysiu! Kocham panią! Wszystko
+
+      Ha ha ha ha ha ha ha ha!!!
+    chords: ""
+    shift: false
+  - text: |-
+      Co to się działo
+      Co się działo
+      Uzdrowiska pół ze śmiechu
+      Sie skręcało
+      I skręciło by do końca
+      Biednych ludzi
+      Gdyby wreszcie się basista
+      Nie obudził
+      Bo miewamy często głupie sny
+      Ale potem się budzimy i
+    chords: |-
+      d
+      d
+      d
+      d
+      E
+      A
+      A
+      d
+      d
+      B A7
+    shift: false
+  - text: |-
+      Dla sympatycznej panny Krysi
+      Z turnusu trzeciego
+      Od sympatycznego, niewątpliwie
+      Pana Waldka
+      Pucio-pucio!
+    chords: ""
+    shift: false
+  - refren: 1

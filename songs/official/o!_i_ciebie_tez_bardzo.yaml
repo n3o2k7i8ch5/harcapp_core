@@ -1,0 +1,124 @@
+id: o!_i_ciebie_tez_bardzo
+title: I Ciebie też, bardzo
+hid_titles: []
+text_authors:
+  - Daria Zawiałow
+  - Dawid Podsiadło
+  - Vito Bambino
+composers:
+  - Bartosz Dziedzic
+  - Aleksander Krzyżanowski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZTYSAl9Npqw
+add_pers:
+  - person:
+      name: Artur Rusa
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Otwieram oczy, idę
+      Widzę na jeden metr
+      Skoszona trawa, nudny dzień
+      Chyba po drodze minę
+      Stary znajomy brzeg
+      Za chwilę mamy spotkać się
+
+      Podaj rękę, szybko podaj
+      Nie dam rady w kilku słowach, wiesz
+      Szkoda czasu, noc niemłoda
+      Musisz wiedzieć, że ja ciebie też
+    chords: |-
+      C
+      e
+      C e
+      C
+      e
+      C e
+
+      F
+      F C C
+      F
+      F a G
+    shift: false
+  - text: |-
+      Wiem, że nie chce się już dłużej bać
+      Nie chcę tańczyć do melodii, którą znam
+      Jestem wolny, już mnie porwał wiatr
+      Daleko, gdzie mleko rozlewa się wśród gwiazd
+    chords: |-
+      d G
+      a G F
+      d G
+      a G F
+    shift: true
+  - text: |-
+      Weszłam na jedną chwilę
+      Zostałam kilka lat
+      Strachy trzymały mnie za kark
+      Otwieram oczy, idę
+      Przede mną stoisz ty
+      Zielona trawa, dobre dni
+
+      Podam rękę, szybko podam
+      Nie martw się, noc jeszcze młoda jest
+      Szkoda czasu, mi nie szkoda
+      Musisz wiedzieć, że ja ciebie też
+    chords: |-
+      C
+      e
+      C e
+      C
+      e
+      C e
+
+      F
+      F C C
+      F
+      F a G
+    shift: false
+  - text: |-
+      I Ciebie też, bardzo
+      I Ciebie też, bardzo
+      I Ciebie też, bardzo
+      I Ciebie też, bardzo
+    chords: |-
+      d G
+      a G F
+      d G
+      a G F
+    shift: true
+  - text: |-
+      Wiem, że nie chcesz się już dłużej bać
+      Nie chcę tańczyć do melodii, którą znam
+      Jestem wolny, już mnie porwał wiatr
+      Daleko, gdzie mleko rozlewa się
+
+      Wiem, że nie chcesz się już dłużej bać
+      Nie chcę tańczyć do melodii, którą znam
+      Jestem wolny, już mnie porwał wiatr
+      Daleko, gdzie mleko rozlewa się wśród gwiazd
+    chords: |-
+      d G
+      a G F
+      d G
+      a G F
+
+      d G
+      a G F
+      d G
+      a G F
+    shift: true

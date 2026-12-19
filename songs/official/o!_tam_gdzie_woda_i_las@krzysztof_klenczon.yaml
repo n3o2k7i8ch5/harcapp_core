@@ -1,0 +1,117 @@
+id: o!_tam_gdzie_woda_i_las@krzysztof_klenczon
+title: Tam Gdzie Woda I Las
+hid_titles: []
+text_authors:
+  - Krzysztof Klenczon
+composers: []
+performers:
+  - Krzysztof Klenczon
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5C2d_p6JneM"
+add_pers:
+  - person:
+      name: Witold Basiura
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: witold.basiura@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tam gdzie woda i las
+      Tam gdzie płynął nam czas
+      Tam gdzie żagle i my
+      Tam gdzie wiatr tam i ty
+      Tam chcę wracać już dziś
+      Rękę daj Przytul się
+      Powiedz mi Kocham cię
+      Powiedz mi Kocham cię
+    chords: |-
+      a G a
+      a G a
+      C G a
+      a G a
+      a G a
+      C G a
+      a G a
+      a G a
+    shift: false
+  - text: |-
+      Tam Gdzie snuje się mgła
+      Złoty kłos zieleń traw
+      Gdzie wspomnienia mych lat
+      Mazowiecki wie szlak
+      Gdzie kochałem cię tak
+      Gdzie wspomnienia mych lat
+      Mazowiecki wie szlak
+      Gdzie kochałem cię tak
+    chords: |-
+      a e a
+      a G a
+      C G a
+      d a
+      F E a
+      C G a
+      d a
+      F E a
+    shift: false
+  - text: |-
+      Tam gdzie bałtyk się lśni
+      Tam gdzie plaża już śpi
+      Tam gdzie morze jak sen
+      Tam gdzie piasek jak len
+      Nie zatrzyma mnie nikt
+      Tam gdzie fale i my
+      Tam gdzie wiatr tam i ty
+      Tam chcę wracać już dziś
+    chords: |-
+      a e a
+      a G a
+      C G a
+      d a
+      F E a
+      C G a
+      d a
+      F E a
+    shift: false
+  - text: |-
+
+      Tam gdzie morze jak sen
+      Tam gdzie piasek jak len
+      Nie zatrzyma mnie nikt
+    chords: |-
+
+      C G a
+      d a
+      F E a
+    shift: false
+  - text: |-
+      Tam gdzie gór w niebie kres
+      Gdzie w pieczarach śpi bies
+      Biegnie serce na szczyt
+      Ponad grań ponad mgły
+      Wzbija się lotna myśl
+      Biegnie serce na szczyt
+      Ponad grań ponad mgły
+      Wzbija się lotna myśl
+    chords: |-
+      h fis h
+      h A h
+      D A h
+      e h
+      G Fis h
+      D A h
+      e h
+      G Fis h
+    shift: false

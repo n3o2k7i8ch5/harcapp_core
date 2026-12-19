@@ -1,0 +1,88 @@
+id: o!_juz_na_starcie
+title: Już na starcie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maria Grzywacz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marysia.grzywacz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Odwiedzimy szczyty i stanice
+    Odkryjemy jeszcze coś, małe coś
+    Przemierzymy całe okolice
+    Choć pogoda robi nam na złość
+  chords: |-
+    G D C e
+    G D C e
+    G D C e
+    G D C e
+  shift: true
+parts:
+  - text: |-
+      Już na starcie pewnie stoisz
+      Szlak przed tobą wije się
+      Choć czekają cię kłopoty
+      Ruszaj z nami jak co dzień
+    chords: |-
+      G D C e
+      G D C e
+      G D C e
+      G D C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Jutro pójdę jeszcze dalej
+      Może dojrzę drogi kres
+      W drodze spotkam się z druhami
+      Których łączy wspólny cel
+    chords: |-
+      G D C e
+      G D C e
+      G D C e
+      G D C e
+    shift: false
+  - refren: 1
+  - text: |-
+      A wieczorem przy ognisku
+      Wśród przyjaciół dobrze być
+      Kiedy przejdziesz wszystkie szlaki
+      Będziesz wiedział jak masz żyć
+    chords: |-
+      G D C e
+      G D C e
+      G D C e
+      G D C e
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy skończy się przygoda
+      I wędrówki wspólnej czas
+      Niech panuje wieczna zgoda
+      Kiedy wiatr rozwieje nas
+    chords: |-
+      G D C e
+      G D C e
+      G D C e
+      G D C e
+    shift: false
+  - refren: 1

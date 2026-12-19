@@ -1,0 +1,85 @@
+id: o!_kolysanka_dla_misiakow
+title: Kołysanka dla misiaków
+hid_titles: []
+text_authors:
+  - Martyna Jakubowicz
+composers: []
+performers:
+  - Martyna Jakubowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: t0UzdmiYoZY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Już dobrze, dobrze już
+    Już dobrze, dobrze już
+  chords: |-
+    C G D
+    C G D
+  shift: true
+parts:
+  - text: |-
+      W tym pokoju bardzo cicho dziś
+      Po trzech dniach nareszcie śpisz
+      Gdzieś za drzwiami został ból
+      Całych siebie chcemy dać
+      Kilku ludzi dobrze nas zna
+      Tylko czasem słabnie nam puls
+    chords: |-
+      D
+      D7
+      G D
+      D
+      D7
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Może trzeba upaść na twarz
+      Swoje rzeczy ubogiemu dać
+      I zacząć malować bez farb
+      Przeklinamy dzień za dniem
+      Spisz bo życie Twoje nie jest snem
+      Taki ciężar tylko zgina ci kark
+    chords: |-
+      D
+      D7
+      G D
+      D
+      D7
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      W kącie siedzi anioł stróż
+      Strzeże naszych ciał i dusz
+      Za godzinę muszę wyjść
+      Przyjdź po bliskość moich ust
+      Chcę Ci dać trochę wiary w cud
+      Puki możesz moje wino pij
+    chords: |-
+      D
+      D7
+      G D
+      D
+      D7
+      G D
+    shift: false
+  - refren: 1

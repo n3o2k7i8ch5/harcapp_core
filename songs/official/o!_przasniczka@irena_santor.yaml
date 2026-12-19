@@ -1,0 +1,101 @@
+id: o!_przasniczka@irena_santor
+title: Prząśniczka
+hid_titles: []
+text_authors:
+  - Stanisław Moniuszko
+composers:
+  - Stanisław Moniuszko
+performers:
+  - Irena Santor
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pu7NabsKLYY
+add_pers:
+  - person:
+      name: Jan Jarecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.jarecki@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ludowe"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kręć się kręć wrzeciono
+    Wić się tobie wić
+    Ta pamięta lepiej
+    Czyjej dłuższa nić
+  chords: |-
+    C F
+    C F
+    d D
+    g A d
+  shift: true
+parts:
+  - text: |-
+      U prząśniczki siedzą
+      Jak anioł dzieweczki
+      Przędą sobie przędą
+      Cieniutkie niteczki
+    chords: |-
+      d g
+      d
+      A d
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Poszedł do Królewca
+      Młodzieniec z wiciną
+      Łzami się zalewał
+      Żegnając z dziewczyną
+    chords: |-
+      d
+      g d
+      A d
+      A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Gładko idzie przędza
+      Wesołej dziewczynie
+      Pamiętała trzy dni
+      O wiernym chłopczynie
+    chords: |-
+      d
+      g d
+      A d
+      A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Inny się młodzieniec
+      Podsuwa z ubocza
+      I innemu rada
+      Dziewczyna ochocza
+    chords: |-
+      d
+      g d
+      A d
+      A d
+    shift: false
+  - text: |-
+      Kręć się, kręć wrzeciono
+      Prysła wątła nić
+      Wstydem dziewczę płonie
+      Wstydź się Dziewczę, wstydź
+    chords: |-
+      C F
+      C F
+      D D g
+      A D
+    shift: false

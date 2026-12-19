@@ -1,0 +1,72 @@
+id: o!_zlote_serca@zwiazek_druzyn_zlota_osemka_w_slawkowie
+title: Złote Serca
+hid_titles: []
+text_authors:
+  - hm. Wojciech Godecki HR
+composers:
+  - hm. Wojciech Godecki HR
+performers:
+  - Związek Drużyn "Złota Ósemka" w Sławkowie
+release_date: "2014-04-03T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3TnGYTYSMjs"
+add_pers:
+  - person:
+      name: Wojciech Godecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojciech.godecki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bratnie słowo sobie dajem
+    Że pomagać będziem wzajem
+    Serc Harcerskich nie brakuje
+    Zło nas nigdy nie zatruje
+    Pomoc bliźnim nie dla chwały
+    Takie są te ideały
+  chords: |-
+    a F
+    G C E7
+    a F
+    G C E7
+    a F
+    G a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Kroczę ścieżką przez siebie obraną
+      Tą okrytą krwią i chwałą
+      Złote serca, złote czyny
+      Naszych przodków i rodziny
+      Krzyż harcerski na piersi noszę
+      I jak miecz go w sercu wznoszę
+      I nie oddam go nikomu
+      Z nim się czuje wszędzie jak w domu
+    chords: |-
+      a F
+      G C E7
+      a F
+      G C E7
+      a F
+      G C E7
+      a f
+      G C E7
+    shift: false
+  - refren: 2

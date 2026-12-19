@@ -1,0 +1,90 @@
+id: o!_bez_konca
+title: Bez końca
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Artur Rojek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qvFZnn-EYQU
+add_pers:
+  - person:
+      name: Alan Filas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alan.filas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gasisz we mnie wojny
+    I przykładasz lód
+    Bierzesz mnie na rękę
+    Gdy porywa nurt
+    I możemy milczeć
+    Tak normalnie milczeć
+    Jak poranny śnieg, jak biały dym
+    Aż ukoi
+    I możemy milczeć
+    Tak normalnie milczeć
+    Jak poranny śnieg, jak biały dym
+    Aż ukoi
+  chords: |-
+    B d
+    C
+    B d
+    C
+    C B
+    B d
+    D F B
+    B d
+    d B
+    B d
+    d F B
+    B d
+  shift: true
+parts:
+  - text: |-
+      Jak się trzymać w pionie kiedy wieje
+      Jak zatańczyć, gdy się pali grunt
+      Dziki wschód
+      Walczę by przez chwile poczuć siebie
+      Walnij mnie w głowę, gdzie jest skrót
+      Padam I wiem ze ty
+    chords: |-
+      d
+      F
+      F
+      d
+      F
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz, skąd u ciebie taki spokój?
+      Gdy zapałkę znów ci gasi deszcz
+      Tak na raz
+      Ja wciąż na to szczeka, ja na to warczę
+      Ratuj, nie wiem jak omijać czerń
+      Przeżyć dzień
+    chords: |-
+      d
+      F
+      F
+      d
+      F
+      F
+    shift: false
+  - refren: 1

@@ -1,0 +1,109 @@
+id: o!_oriona_pas
+title: Oriona pas
+hid_titles: []
+text_authors:
+  - Szymon Podgórny
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Szymon Podgórny
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.podgorny@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Już w drogę czas, w drogę czas
+    Oświetla ją
+    Milionem gwiazd
+    W drogę czas, w drogę czas
+    Oświetla nas
+    Oriona Pas
+  chords: |-
+    G C
+    e
+    a
+    G C
+    e
+    a
+  shift: true
+parts:
+  - text: |-
+      Choć noc zapadła, ciemna tak
+      To ja nie boję się
+      Spoglądam w niebo raz po raz
+      I wtedy widzę że
+      Na niebie kilka złotych gwiazd
+      Obserwuję mnie
+      I mruga na mnie cały czas
+      Bo to
+      Oriona pas
+    chords: |-
+      a d
+      e a
+      d
+      e
+      a d
+      e a
+      d
+      e
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez gęsty las przedzieram się
+      Nie patrzę nigdy wstecz
+      Choć mnóstwo cieni goni mnie
+      Ja mam przy sobie miecz
+      Na niebie Orion tarczą swą
+      Ochrania ciągle nas
+      Rozświetlił sobą cały las
+      Bo to
+      Oriona pas
+    chords: |-
+      a d
+      e a
+      d
+      e
+      a d
+      e a
+      d
+      e
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy dzień nadchodzi błogi tak
+      To troski łapią mnie
+      Bo brak mi czegoś cały czas
+      I pusto mi i źle
+      Nie mogę się doczekać gdy
+      Nadejdzie nocny świat
+      I światła gwiazd zobaczę blask
+      Bo to
+      Oriona pas
+    chords: |-
+      a d
+      e a
+      d
+      e
+      a d
+      e a
+      d
+      e
+      a
+    shift: false
+  - refren: 1

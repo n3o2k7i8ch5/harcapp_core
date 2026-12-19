@@ -1,0 +1,144 @@
+id: o!_droga_do_rio@stasiek_wielanek
+title: Droga do Rio
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Stasiek Wielanek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3W33Uwhb11U"
+add_pers:
+  - person:
+      name: Damian Białas
+      rankHarc: null
+      rankInstr: null
+      druzyna: "64 Dw Caligo"
+      srodowisko:
+        hufiecSlug: szczecin
+      comment: null
+    email_ref: damqsiedem@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: damqsiedem@gmail.com
+  contribution_date: "2026-09-20T17:16:52.123"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#DlaDzieci"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Daleka jest droga do Rio
+    I długa jest droga do Rio
+    Przez lasy i góry, dziękuję za kury
+    Adiós, adiós, adiós
+  chords: |-
+    a
+    E
+    d a
+    E a
+  shift: true
+parts:
+  - text: |-
+      Czarny łysy Pedro na lokomotywę wsiadł
+      Spuścił parę i hamulec sprawdził jeszcze raz
+      Żona dała mu na drogę kur pieczonych sześć
+      Bo Pedro na lokomotywie lubił kury jeść
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeden gwizdek, drugi gwizdek, potem jeszcze trzy
+      Wszystkie okna są otwarte, a zamknięte drzwi
+      Pociąg ruszył jak szalony i po szynach mknie
+      A Pedro na lokomotywie pierwszą kurę je
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Manuela jedzie z mężem, który w kącie śpi
+      A przystojny Don Paolo siedzi vis-a-vis
+      Cóż za oczy ma to bydlę jak latarnie dwie
+      A Pedro na lokomotywie drugą kurę je
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeden gwizdek, drugi gwizdek, potem jeszcze dwa
+      Don Paolo od pomadki ślad na ustach ma
+      Manueli mąż się zbudził i przygląda się
+      A Pedro na lokomotywie trzecią kurę je
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ktoś w przedziale na gitarze rumba negro gra
+      A za oknem widać kaktus, potem jeszcze dwa
+      Pod kaktusem siedzi małpa i opala się
+      A Pedro na lokomotywie czwartą kurę je
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeden zakręt, drugi zakręt, potem jeszcze trzy
+      Manuela rozbawiona, zaś mężulek zły
+      Kokietuje Don Paula i oko mu śle
+      A Pedro na lokomotywie piątą kurę je
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam za drogą widzę rzekę, a na rzece łódź
+      A parowóz dymi po to, żeby było czuć
+      Sucha trawa koło torów zapaliła się
+      A Pedro na lokomotywie szóstą kurę je
+    chords: |-
+      a
+      a E
+      E
+      E a
+    shift: false
+  - text: |-
+      Daleka jest droga do Rio
+      I Długa jest droga do Rio
+      Przez lasy i góry skończyły się kury
+      Adiós, adiós, adiós
+      Przez lasy i góry skończyły się kury
+      Adiós, adiós, adiós
+    chords: |-
+      a
+      E
+      d a
+      E a
+      d a
+      E a
+    shift: false

@@ -1,0 +1,145 @@
+id: o!_tanczace_eurydyki@anna_german
+title: Tańczące Eurydyki
+hid_titles: []
+text_authors:
+  - Ewa Rzemieniecka
+  - Aleksander Wojciechowski
+composers:
+  - Katarzyna Gärtner
+performers:
+  - Anna German
+release_date: "1964-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kto ma takie dziwne oczy?
+    Eurydyka, Eurydyka!
+    Kto ma takie dziwne usta?
+    Eurydyka, Eurydyka!
+  chords: |-
+    E7 H7 E7
+    a6
+    Fis7 G7 Fis7
+    a a6 H7
+  shift: true
+parts:
+  - text: |-
+      W kawiarence na rogu
+      Każdej nocy jest koncert
+      Zatrzymajcie się w progu
+      Eurydyki tańczące
+      Zanim świt pierwszy promień
+      Rzuci smugą na ściany
+      Niech was tulą w ramionach
+      Orfeusze pijani
+    chords: |-
+      e
+      h
+      e
+      h
+      e
+      D
+      C
+      H7 e6
+    shift: false
+  - text: |-
+      Płyną gwiazdy jak stulecia
+      Noc kotary mgły rozwiesza
+      Na tańczące Eurydyki
+      Koronkowy rzuca szal
+      Rzeka śpiewa pod mostami
+      Tańczy krzywy cień latarni
+      O rozwarte drzwi kawiarni
+      Grzbiet ociera czarny kot
+    chords: |-
+      a7 D7 G7+ h7
+      a7 Fis H7 e e7
+      a a6 H7 F7 e7
+      a a6 H7 Dis7 e6
+      a7 D7 G7+ h7
+      a7 Fis7 H7 e e7
+      a a6 H7 F7 e7
+      a Fis7 H7 e6
+    shift: false
+  - refren: 1
+  - text: |-
+      Już niedługo na widnokrąg
+      Świt różowy wpełznie wolno
+      Mgły rozwieją się jak przędza
+      Zbledną światła, pryśnie czar
+    chords: |-
+      a7 D7 G7+ E7
+      a7 Fis7 H7 e e7
+      a a6 H7 F7 e7
+      a Fis7 H7 Dis7 e
+    shift: false
+  - text: |-
+      Wiatr się zerwał w zaułkach
+      Trąca drzewa jak struny
+      Czy to śpiewa Orfeo
+      Czy to drzewa tak szumią?
+      Na wystawę w drogerii
+      Czarny kot cicho wraca
+      Zanim kogut zapieje
+      Musi wtopić się w zapach
+    chords: |-
+      e
+      h
+      e
+      h
+      e
+      D
+      C
+      H7 e6
+    shift: false
+  - text: |-
+      Rzeka szemrze pod mostami
+      Znikł już szary cień latarni
+      Wchodzą ludzie do kawiarni
+      Na ulicy zwykły gwar
+      A wiatr tańczy ulicami
+      Wiatr kołuje jak pijany
+      I rozwiesza na gałęziach
+      Z pajęczyny tkany szal
+    chords: |-
+      a7 D7 G7+ h7
+      a7 Fis H7 e e7
+      a a6 H7 F7 e7
+      a a6 H7 Dis7 e6
+      a7 D7 G7+ h7
+      a7 Fis H7 e e7
+      a a6 H7 F7 e7
+      a Fis7 H7 e6
+    shift: false
+  - refren: 1
+  - text: |-
+      A wiatr tańczy ulicami
+      Wiatr kołuje jak pijany
+      Mgły rozwiały się jak przędza
+      Został tylko, został tylko
+      Czarny kot
+    chords: |-
+      a7 D7 G7+ E7
+      a7 Fis7 H7 e e7
+      a a6 H7 F7 e7
+      a a6 H7
+      e e7 e F7 e
+    shift: false

@@ -1,0 +1,66 @@
+id: o!_jesienna_prosba
+title: Jesienna prośba
+hid_titles: []
+text_authors:
+  - B. Zalewski
+composers: []
+performers:
+  - Pelton
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: oFcxENAInFg
+add_pers: []
+contributor_data: null
+tags:
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ja was kocham moje góry
+    A że miłość nie rdzewieje
+    To gdy Pan mnie wezwie w chmury
+    Powiem mu: "Ja wolę w knieje"
+    Powiem mu: "Ja wolę w knieje"
+  chords: |-
+    G D
+    a G D
+    G D
+    C D e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Przyszła do mnie od Podola
+      Zamieszkała w zżółkłym lesie
+      Przegoniła wiatr po polach
+      Spadła deszczem ku mnie jesień
+      A na niebie w szarych chmurach
+      Słońce w warkocz splotło włosy
+      Tutaj nie ma już nikogo
+      Pozostały wspomnień głosy
+    chords: |-
+      e D e D
+      e D G D
+      e D e D
+      C D e D
+      e D e D
+      e D G D
+      e D e D
+      C D e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tu mieszkają myśli moje
+      Wątpliwości i marzenia
+      Ocal Panie w łasce swojej
+      Wszystko to od zapomnienia
+    chords: |-
+      e D e D
+      e D G D
+      e D e D
+      C D e D
+    shift: false
+  - refren: 2

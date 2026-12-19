@@ -1,0 +1,87 @@
+id: o!_chory_na_wyobraznie
+title: Chory na wyobraźnię
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers: []
+performers:
+  - Mariusz Zadura
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: M4iUxI4jrAw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Idę tam, gdzie bezmiar błękitu
+    Światłocienie cyprysów przy drodze
+    Feerią barw każdy ranek rozkwita
+    Chociaż wiem, że do celu nie dojdę
+  chords: |-
+    d g A7 d
+    d g A7 d
+    B F B F
+    g A7
+  shift: true
+parts:
+  - text: |-
+      Dawno już w mieście drwił z niego każdy
+      Pośmiewiskiem był ludziom na co dzień
+      Ot, wariat chory na wyobraźnię
+      Wiecznie w drodze, spóźniony przechodzień
+
+      Dokąd idziesz pytali go bliscy
+      Z tego bracie to trzeba się leczyć
+      A on brał tekturową walizkę
+      I wychodził swym obrazom naprzeciw, mówiąc
+    chords: |-
+      d g
+      d g
+      B F B F
+      g A7
+
+      d g
+      d g
+      B F B F
+      g A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy malował, świat milkł jak zaklęty
+      Kurczył się w skrawek płótna na ramach
+      A on pieścił je jak pierś kobiety
+      W siedmiobarwnych tęcz kreskach i plamach
+
+      Kiedy skończył, wpatrywał się w ciszę
+      By natchnieniem nasycić znów duszę
+      A gdy już dał się marszandom wykpić
+      Pił noc całą, by z brzaskiem wyruszyć, mówiąc
+    chords: |-
+      d g
+      d g
+      B F B F
+      g A7
+
+      d g
+      d g
+      B F B F
+      g A7
+    shift: false
+  - refren: 1

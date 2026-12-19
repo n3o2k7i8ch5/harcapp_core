@@ -1,0 +1,95 @@
+id: o!_bedziesz_moja_pania@marek_grechuta
+title: Będziesz moją panią
+hid_titles:
+  - Marzenie
+text_authors:
+  - Marek Grechuta
+composers:
+  - Marek Grechuta
+performers:
+  - Marek Grechuta
+release_date: "1970-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: XWgehPzY-rE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I Ty, właśnie Ty, będziesz moją damą
+    I Ty, tylko Ty, będziesz moją panią
+  chords: |-
+    f c f G c C7
+    f c f G c
+  shift: true
+parts:
+  - text: |-
+      Będziesz zbierać kwiaty
+      Będziesz się uśmiechać
+      Będziesz liczyć gwiazdy
+      Będziesz na mnie czekać
+    chords: |-
+      C G C G
+      C G C G
+      C G C G
+      C G C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Będą Ci grały skrzypce lipowe
+      Będą śpiewały jarzębinowe
+      Drzewa, liście, ptaki wszystkie
+    chords: |-
+      Gis Dis
+      f c
+      G7 Dis f G7
+    shift: false
+  - text: |-
+      Będę z Tobą tańczyć
+      Bajki opowiadać
+      Słońce z pomarańczy
+      W Twoje dłonie składać
+    chords: |-
+      C G C G
+      C G C G
+      C G C G
+      C G C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Będą Ci grały nocą sierpniową
+      Wiatry strojone barwą słońca
+      Będą śpiewały, śpiewały bez końca
+    chords: |-
+      Gis Dis
+      f c
+      G7 Dis f G7
+    shift: false
+  - text: |-
+      Będziesz miała imię
+      Jak wiosenna róża
+      Będziesz miała miłość
+      Jak jesienna burza
+    chords: |-
+      C G C G
+      C G C G
+      C G C G
+      C G C C7
+    shift: false
+  - refren: 1

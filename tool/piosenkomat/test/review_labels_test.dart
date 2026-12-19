@@ -1,5 +1,5 @@
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:piosenkomat/classify.dart';
 import 'package:piosenkomat/model.dart';
 import 'package:piosenkomat/plan.dart';
@@ -13,23 +13,23 @@ const _new = SubmissionKind.newSong;
 
 /// Stan po `scan`: „Czysta” bez zarzutu (`ready-to-add`), „Bez YT” do
 /// przeglądu (`needs-review`).
-Future<(RunPlan, List<SongRaw>)> _scan() async {
+Future<(RunPlan, List<SongDraft>)> _scan() async {
   final items = classifyBatch([
     msgFrom(await completeEmail(song: sampleSong(title: 'Czysta', lyrics: 'Zupelnie inne slowa tutaj')), id: 'ok'),
     msgFrom(await completeEmail(song: sampleSong(title: 'Bez YT', yt: null, lyrics: 'Wlazl kotek na plotek')), id: 'yt'),
-  ], book: SongBook.empty);
+  ], book: SongbookIndex.empty);
   expect(items.first.isClean, isTrue);
   expect(items.last.labels, contains(SongLabel.needsReview.label));
   return (RunPlan.fromClassified(items, id: 'test'), [for (final c in items) c.song!]);
 }
 
-Future<(RunPlan, List<SongRaw>, List<ReviewCandidate>)> _candidates() async {
+Future<(RunPlan, List<SongDraft>, List<ReviewCandidate>)> _candidates() async {
   final (plan, songs) = await _scan();
   return (plan, songs, collectCandidates(plan, roundTrip(songs), _new));
 }
 
 Map<String, LabelChange> _changes(
-        RunPlan plan, List<SongRaw> reviewed, List<ReviewCandidate> candidates) =>
+        RunPlan plan, List<SongDraft> reviewed, List<ReviewCandidate> candidates) =>
     reviewLabelChanges(
       [reviewDiff(kind: _new, candidates: candidates, reviewed: reviewed)],
       plan,

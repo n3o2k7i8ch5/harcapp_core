@@ -1,0 +1,87 @@
+id: o!_piosenka_ksiezycowa@varius_manx
+title: Piosenka księżycowa
+hid_titles:
+  - Kiedyś znajdę dla nas dom
+text_authors:
+  - Anita Lipnicka
+composers:
+  - Robert Janson
+performers:
+  - Varius Manx
+release_date: "1994-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: guJ25FxCwmY
+add_pers:
+  - person:
+      name: Oliwia Stańczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwia.stanczyk@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: oliwia.stanczyk@zhp.net.pl
+  contribution_date: "2026-04-23T01:06:26.572"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kiedyś znajdę dla nas dom
+    Z wielkim oknem na świat
+    Znowu zaczniesz ufać mi
+    Nie pozwolę Ci się bać
+
+    Kiedyś wszystkie czarne dni
+    Obrócimy w dobry żart
+    Znowu będziesz ufał mi
+    Teraz śpij
+  chords: |-
+    d e F
+    G d
+    e F
+    G d
+
+    e F
+    G d
+    e F
+    G d a
+    E7 F G
+  shift: true
+parts:
+  - text: |-
+      Śpisz pięknie tak, po kątach cisza gra
+      Szkoda słów, resztę dopowie Księżyc
+      Śpisz, staram się oddychać szeptem
+      Pościel jeszcze pachnie
+      Ogniem naszych ciał
+    chords: |-
+      a E7 F G
+      d e
+      a E7 F
+      G
+      F e a a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiem, dobrze wiem, potrafię ranić tak jak nikt
+      Przykro mi. Nie wiem, co robić, gdy płaczesz
+      Już nie śmiejesz się jak kiedyś
+      Wszystko jest inaczej
+      Kolejny raz proszę Cię o ostatnia szansę
+    chords: |-
+      a E7 F G
+      d e
+      a E7 F
+      G
+      F e a a
+    shift: false
+  - refren: 1

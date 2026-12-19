@@ -1,0 +1,89 @@
+id: o!_kultura@zielone_zabki
+title: Kultura
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Zielone Żabki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Asia Pająk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: joanna.pajak@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A kultura tu podobno jest
+    Świadczy o tym nasz wspaniały dom kultury
+    Nawet z jego okien płynie nieraz jazz
+    To dlaczego jest jak jest, nie rozumiem
+  chords: |-
+    C F
+    C G
+    C F
+    C G
+  shift: true
+parts:
+  - text: |-
+      W moim mieście dzieci
+      Na uliczh grają w badmintona
+      Starsi, młodsi piją wino
+      W bramach albo swoich domach
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Knajpy pełne są młodzieńców
+      Może twórczych, może zdolnych
+      Ich ambicje giną w kuflach
+      Bo za dużo tu chwil wolnych
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Będzie festyn na dzień dziecka
+      Są konkursy literackie
+      A nasz sąsiad z piwnicy wygonił
+      Bo nasza muzyka jest wariacka
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie ma, nie ma tu kultury
+      Nie ma, nie ma tu kultury
+      Nie ma, nie ma tu kultury
+      Nie ma, nie ma tu kultury
+    chords: |-
+      C F
+      C G
+      C F
+      C G
+    shift: false
+  - refren: 1

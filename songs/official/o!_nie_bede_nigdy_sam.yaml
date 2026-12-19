@@ -1,0 +1,118 @@
+id: o!_nie_bede_nigdy_sam
+title: Nie będę nigdy sam
+hid_titles: []
+text_authors:
+  - Michał Łangowski
+composers:
+  - Andrzej Gniady
+performers:
+  - Ciszaki i Dzieciaki
+release_date: "2017-12-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: "3bjYhvXXWTE"
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+  - person:
+      name: pwd. Klaudia Parniewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: klaudia.parniewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ja wiem, że nie będę nigdy sam
+    Dobre anioły wokół siebie mam
+  chords: |-
+    F G
+    a F G
+  shift: true
+parts:
+  - text: |-
+      Czasem w życiu
+      Trochę trudniej jest wędrować
+      Wielkie plany do szuflady trzeba chować
+      Jest nadzieja, która marzeń nie ostudzi
+      I jest wiara wiara w dobrych ludzi
+    chords: |-
+      C
+      G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Bądź jak kwiat
+      Jak wszystkie kwiaty tego świata
+      Popatrz na mnie, jak na siostrę, jak na brata
+      Daj mi swą siłę, weź moją miłość
+      Razem przejdziemy przez losu zawiłość
+    chords: |-
+      C
+      G
+      a F G
+      C G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jest we mnie pokój
+      Jest we mnie wiara
+      A rok po roku, muszę walczyć i się starać
+      Uwierz we mnie, podaj rękę
+      Uśmiechnij się, i zaśpiewaj tę piosenkę
+    chords: |-
+      D
+      A
+      h G A
+      D A
+      h G A
+    shift: false
+  - text: |-
+      Ja wiem, że nie będę nigdy sam
+      Dobre anioły wokół siebie mam
+    chords: |-
+      G A
+      h G A
+    shift: true
+  - text: |-
+      Nie pozwól życia
+      Po prostu przeżyć
+      Podaj dłoń, oddam uśmiech, będę wierzyć
+      Że to co na mnie w życiu czeka
+      To miłość i wsparcie drugiego człowieka
+    chords: |-
+      E
+      H
+      cis A H
+      E H
+      cis A H
+    shift: false
+  - text: |-
+      Ja wiem, że nie będę nigdy sam
+      Dobre anioły wokół siebie mam
+    chords: |-
+      A H
+      cis A H
+    shift: true

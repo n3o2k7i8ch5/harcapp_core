@@ -1,0 +1,79 @@
+id: o!_sztorm
+title: Sztorm
+hid_titles: []
+text_authors:
+  - Piotr Kowalewicz, Krzysztof Lebionko, Piotr Kowalewicz, Waldemar Krasowski
+composers: []
+performers:
+  - Mietek Folk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Nge1Faz5424
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ciągle mrok i deszcz, i wiatr
+    I modlitwy do Neptuna o ratunek
+    Ciągle praca pomp
+    Niepotrzebny trud
+    Stary wrak na morza pójdzie dno
+  chords: |-
+    a h e
+    a h G
+    a G
+    h G D
+    e a h e
+  shift: true
+parts:
+  - text: |-
+      To był sztorm, wiało chyba ze sto dni
+      Wiatr nas gnał, szarpał żagle jak zły pies
+      Wachtę swą miał przy kole stary Bill
+      Tylko fali cios go poniósł w morza mrok
+    chords: |-
+      e h
+      a G D
+      e h
+      a G h e
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyszła noc, szare chmury nisko szły
+      W dole gdzieś przy ładowni przeciek był
+      Brakło sił, aby pompy wprawić w ruch
+      A kapitan głośno krzyczał "Trzymać kurs!"
+    chords: |-
+      e h
+      a G D
+      e h
+      a G h e
+    shift: false
+  - refren: 1
+  - text: |-
+      Siedem dni wściekle rzucał nami sztorm
+      Fali ryk, słona woda biła w twarz
+      Wstawał świt, wyszło słońce spoza chmur
+      Bryg do góry uniósł dziób, dzielnie pruł
+    chords: |-
+      e h
+      a G D
+      e h
+      a G h e
+    shift: false
+  - refren: 1

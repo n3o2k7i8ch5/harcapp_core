@@ -1,0 +1,134 @@
+id: o!_ikar@jacek_kaczmarski
+title: Ikar
+hid_titles: []
+text_authors: []
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jaśmina Różycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rozyckajasmina@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Synu mój nie leć za wysoko
+    Gonił go nikły ojca głos
+    Nie ufaj skrzydłom tak głęboko
+    To przecież tylko pióra i wosk!
+  chords: |-
+    E a
+    d C
+    E a
+    d E
+  shift: true
+parts:
+  - text: |-
+      Nazywał się Ikar
+      Na słonecznej Krecie
+      Spokojnie z ojcem swym żył
+      Aż kiedyś w powietrze
+      Pierwszy na świecie
+      Ptasim lotem się wzbił
+
+      Wspaniałe skrzydła
+      Wielkie i białe
+      Zmontował z wosku i piór
+      I przypiął do ramion
+      Poleciał śmiało
+      I zniknął wraz z nimi wśród chmur
+    chords: |-
+      a
+      C
+      C G
+      F
+      a
+      E a
+
+      a
+      C
+      C G
+      F
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecz Ikar nie słuchał
+      W swój lot zapatrzony
+      I w górę wciąż wzbijał się tak
+      Że wzniósł się nad deszcze
+      Śnieg, burze i gromy
+      Gdzie żaden nie był jeszcze ptak
+
+      Lecz tu żar słoneczny
+      Co w dole na Krecie
+      Rozgrzewał, uwalniał od trosk
+      Oślepił go, spalił
+      Mu skórę na grzbiecie
+      Zjadł pióra i stopił wosk
+    chords: |-
+      a
+      C
+      C G
+      F
+      a
+      E a
+
+      a
+      C
+      C G
+      F
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      I runął w dół Ikar
+      Powietrze tnąc ciałem
+      Przez deszcze, burze i grad
+      I tak pozbawiony
+      Swych skrzydeł wspaniałych
+      Na ziemię wzgardzoną spadł
+
+      Lecz między ludźmi
+      Co pną się do góry
+      Myśląc, że starczy im sił
+      Wśród tych, co w tej walce
+      Stracili swą skórę
+      Ikar pierwszy był
+    chords: |-
+      a
+      C
+      C G
+      F
+      a
+      E a
+
+      a
+      C
+      C G
+      F
+      a
+      E a
+    shift: false
+  - refren: 1

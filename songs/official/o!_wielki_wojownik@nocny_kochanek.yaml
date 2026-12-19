@@ -1,0 +1,92 @@
+id: o!_wielki_wojownik@nocny_kochanek
+title: Wielki Wojownik
+hid_titles: []
+text_authors:
+  - Nocny kochanek
+composers:
+  - Nocny kochanek
+performers:
+  - Nocny kochanek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-WQKfo-sAZk"
+add_pers:
+  - person:
+      name: Michał Pieniążek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: "4michalpieniazek@gmail.com"
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oooo
+    Wielki wojownik - ogień i stal
+    Oooo
+    Wielki wojownik - płomień i żar
+    Oooo
+    Wielki wojownik - stoi we krwi
+    Oooo
+    Wojownik - zabija smoki jak zły
+  chords: |-
+    d F C a
+    d F C a C
+    d F C a
+    d F C a C
+    d F C a
+    d F C a C
+    d F C a
+    B C
+  shift: true
+parts:
+  - text: |-
+      Na skraju lasu w dziczy żyłem
+      Z brzozy wykułem swój miecz
+      Pomstę w mym sercu wyryłem
+      Na Andrzeju co porwał Cię
+      Ciało swe średnio wyrzeźbiłem
+      Możesz nazywać mnie tru
+      Mięśnie olejem nabłyszczyłem
+      Świecą się jak jajca psu
+    chords: |-
+      d B C
+      d F C
+      d B C
+      a B C
+      d B C
+      d F C
+      d B C
+      a B C
+    shift: false
+  - refren: 1
+  - text: |-
+      Elfy i trole mnie prowadzą
+      Nigdy nie cofam się wstecz
+      Dziewice ciało me muskają
+      Gdy z pochwy wyciągam miecz
+      Kiedyś z Andrzejem już walczyłem
+      Siły dodawał mi las
+      Gdy w walce ucho swe straciłem
+      Potem wyrosły mi dwa
+    chords: |-
+      d B C
+      d F C
+      d B C
+      a B C
+      d B C
+      d F C
+      d B C
+      a B C
+    shift: false
+  - refren: 2

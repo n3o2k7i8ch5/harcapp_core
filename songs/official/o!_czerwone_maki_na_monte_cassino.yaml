@@ -1,0 +1,105 @@
+id: o!_czerwone_maki_na_monte_cassino
+title: Czerwone maki na Monte Cassino
+hid_titles: []
+text_authors:
+  - Feliks Konarski (II korpus Polskich Sił Zbrojnych)
+composers:
+  - Alfred Schutz
+performers: []
+release_date: "1944-05-18T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Iab33qfDW-g
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czerwone maki na Monte Cassino
+    Zamiast rosy piły polską krew
+    Po tych makach szedł żołnierz i ginął
+    Lecz od śmierci silniejszy był gniew
+    Przejdą lata i wieki przeminą
+    Pozostaną ślady dawnych dni
+    I wszystkie maki na Monte Cassino
+    Czerwieńsze będą
+    Bo z polskiej wzrosną krwi
+  chords: |-
+    a
+    a A7 d
+    G C
+    E7 a
+    a
+    a A7 d
+    F a
+    H
+    E7 a
+  shift: true
+parts:
+  - text: |-
+      Czy widzisz te gruzy na szczycie?
+      Tam wróg twój się kryje jak szczur!
+      Musicie, musicie, musicie
+      Za kark wziąć i strącić go z chmur!
+      I poszli szaleni, zażarci
+      I poszli zabijać i mścić
+      I poszli, jak zwykle uparci
+      Jak zawsze - za honor się bić
+    chords: |-
+      A
+      A h
+      h E
+      E7 A
+      A
+      A7 D
+      D A
+      H7 E
+    shift: false
+  - refren: 1
+  - text: |-
+      Runęli przez ogień, straceńcy
+      Niejeden z nich dostał i padł
+      Jak ci z Samosierry szaleńcy
+      Jak ci spod Racławic z przed lat
+      Runęli impetem szalonym
+      I doszli. I udał się szturm
+      I sztandar swój biało czerwony
+      Zatknęli na gruzach wśród chmur
+    chords: |-
+      A
+      A h
+      h E
+      E7 A
+      A
+      A7 D
+      D A
+      H7 E
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy widzisz ten rząd białych krzyży?
+      Tam Polak z honorem brał ślub
+      Idź naprzód, im dalej, im wyżej
+      Tym więcej ich znajdziesz u stóp
+      Ta ziemia do Polski należy
+      Choć Polska daleko jest stąd
+      Bo wolność krzyżami się mierzy
+      Historia ten jeden ma błąd
+    chords: |-
+      A
+      A h
+      h E
+      E7 A
+      A
+      A7 D
+      D A
+      H7 E
+    shift: false
+  - refren: 1

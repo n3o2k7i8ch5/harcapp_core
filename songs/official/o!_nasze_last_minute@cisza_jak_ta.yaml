@@ -1,0 +1,79 @@
+id: o!_nasze_last_minute@cisza_jak_ta
+title: Nasze Last Minute
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Cisza Jak Ta
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mQX49cRtGUA
+add_pers:
+  - person:
+      name: Szczurowa 123WDS
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tosia.karmanska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A ja chciałam zobaczyć już dzisiaj
+    Jak świt się pod nocy dom skrada
+    Tak przynajmniej wydaje mi się
+    Przecież nigdy nie byłam w Bieszczadach
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      To co, lecimy?
+      Już bilety zabukowane
+      Opalimy się trochę przed zimą
+      Jak ja lubię odfrunąć w nieznane
+
+      Złoty Trójkąt, nurkowe safari
+      Dep. from Warsaw, October 5
+      Pamukkale, Dalyan, Marmaris
+      Sol Beach Hotel, all inclusive
+    chords: ""
+    shift: false
+  - refren: 2
+  - text: |-
+      Mówisz, że udało się wszystko
+      Po mistrzowsku zorganizować
+      Jeszcze tydzień, dwa i walizki
+      Będzie można zacząć pakować
+
+      Zamiast piwa Bitter Campari
+      Wyspy Braci, Dedalus Reef
+      Pamukkale, Dalyan , Marmaris
+      Sol Beach Hotel, all inclusive
+    chords: ""
+    shift: false
+  - refren: 2
+  - text: |-
+      A ja oczy otwieram i widzę
+      Jak przez trawy, przez połoniny
+      Z mgieł otrząsnął się i do nas idzie
+      Świt w Wetlinie, nasze last minute
+    chords: ""
+    shift: true
+  - text: |-
+      A ja oczy otwieram i widzę
+      Jak przez trawy, przez połoniny
+      Z mgieł otrząsnął się i do nas idzie
+      Świt w Wetlinie, nasze last minute
+    chords: ""
+    shift: true

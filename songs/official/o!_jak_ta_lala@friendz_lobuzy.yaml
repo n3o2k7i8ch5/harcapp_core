@@ -1,0 +1,169 @@
+id: o!_jak_ta_lala@friendz&lobuzy
+title: Jak Ta LALA
+hid_titles: []
+text_authors:
+  - FRIENDZ
+composers:
+  - FRIENDZ
+performers:
+  - FRIENDZ
+  - Łobuzy
+release_date: "2025-10-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wfxDHBgYFm0
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: hubertcc007@gmail.com
+  contribution_date: "2025-12-22T13:34:02.825"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie ma drugiej takiej, co by mnie jarała
+    Jak ta lala, jak, jak ta lala
+    Nie ma drugiej takiej, śpiewa cała sala
+    Jak ta lala, jak, jak ta lala
+  chords: |-
+    c f G c
+    c Gis c Gis
+    c f G c
+    c Gis c Gis
+  shift: true
+parts:
+  - text: |-
+
+
+
+      Welcome to the Grunwald
+      (patataj, patataj, patataj, patataj)
+      (patataj, patataj, patataj, patataj)
+      (patataj, patataj, patataj, patataj)
+      (patataj, patataj, patataj, patataj)
+    chords: |-
+      c
+      f Gis G
+      c
+      f Gis G
+      c
+      f Gis G
+      c
+      f Gis G
+    shift: false
+  - text: |-
+      Lubię kiedy księżniczki mi machają z wieżyczki
+      Rzucam na nie zaklęcie i polewam eliksir
+      Hokus pokus, czary mary
+      Twoja stara - to twój stary
+
+      Lubię kiedy panienki wsiadają do BM-ki
+      Ale za nie nie ręczę, bo bym nie miał już ręki
+      Tego kwiatu jest pół światu
+      A trzy-czwarte chu
+    chords: |-
+      c Gis G c
+      c Gis G c
+      c Gis G c
+      c Gis G c
+
+      c Gis G c
+      c Gis G c
+      c Gis G c
+      c Gis G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+    chords: |-
+      c
+      Gis G
+      c
+      c
+      c
+      Gis G
+      c
+      c
+    shift: true
+  - text: |-
+      Rzeki przepłynąłem, góry pokonałem
+      Skrzynki otwierałem - konia wydropałem
+      I na tym wierzchowcu wjeżdżam pełnym gazem
+      Wpuszczaj mnie do domu, bo wrócę z nakazem
+    chords: |-
+      c G
+      c Gis
+      c G
+      c Gis
+    shift: false
+  - text: |-
+      Prokuratura, ri-ra-ra
+      Prokuratura, ri-ra-ra
+      Prokuratura, prokuratura
+      Prokuratura, ri-ra-ra
+    chords: |-
+      c
+      c Gis
+      c
+      c Gis
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+    chords: |-
+      c
+      Gis G
+      c
+      c
+      c
+      Gis G
+      c
+      c
+    shift: true
+  - refren: 2
+  - text: |-
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Nie ma, nie ma, nie ma, nie ma
+      Jak ta lala
+      Jak, jak ta lala
+    chords: |-
+      c
+      Gis G
+      c
+      c
+      c
+      Gis G
+      c Gis
+      c Gis
+    shift: true

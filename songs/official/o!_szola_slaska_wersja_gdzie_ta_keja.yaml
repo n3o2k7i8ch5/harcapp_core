@@ -1,0 +1,87 @@
+id: o!_szola_slaska_wersja_gdzie_ta_keja
+title: Szola (śląska wersja "Gdzie ta keja")
+hid_titles: []
+text_authors:
+  - Adam Miera
+  - Dawid Zając
+  - Aleksandra Sosna
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: dh Maciej Szolc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciekszolc12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kaj ta szola, przi nij tyn dziad, stary dziad
+    Kaj tyn sztajger wysklinany w snach
+    Kaj te wszystkie szlagry z dawnych lat
+    Kaj tyn arbaj, uciaprany tak
+
+    Kaj ta szola, przi nij tyn dziad, stary dziad
+    Kaj tyn sztajger wysklinany w snach
+    W każdym miejscu metan, zbiyro się
+    Yno kaj on je, no kaj on je
+  chords: |-
+    a E a
+    C G C
+    A7 d
+    a E a
+
+    a E a
+    C G C
+    A7 d
+    a E a
+  shift: true
+parts:
+  - text: |-
+      Keby kiedyś ktoś zapytoł chopie czy mosz czas
+      Potrzebuja do roboty, jakoś nowo twarz
+      Chwałowicie poziom 600 i chodniki trzi
+      Szychta na rok, dwa, trzi lata - to powiedzioł bych
+    chords: |-
+      a E a
+      C G C
+      A7 d
+      a E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Kajś na zoli w starym szranku, leży ostry noż
+      Stary arbaj wystrzympiony, dycho siwy luft
+      W kilofie szpica zaruściała, lecz karbitka mom
+      Biera stary miech na plecy i ku ścianie gnom
+    chords: |-
+      a E a
+      C G C
+      A7 d
+      a E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Prziszły lata na pynzyji, ptoki puścić czas
+      Na zegrodce matiz stoi, szkoda że na gaz
+      Zaokrąglyły się marzenia, glaca prziszła na łep
+      A on dalij myśli o załodze co na dole je
+    chords: |-
+      a E a
+      C G C
+      A7 d
+      a E a
+    shift: false
+  - refren: 1

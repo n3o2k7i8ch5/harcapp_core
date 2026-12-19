@@ -1,0 +1,153 @@
+id: o!_gdzie_jestescie_rudy_alku_zosko
+title: Gdzie jesteście Rudy, Alku, Zośko
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TeoUFXvT5z8
+add_pers:
+  - person:
+      name: Gaja Turecka
+      rankHarc: null
+      rankInstr: null
+      druzyna: "71. WDH Iter"
+      srodowisko:
+        hufiecSlug: warszawa_praga_pn
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: u7666789314@gmail.com
+    user_key_ref: null
+  - person:
+      name: Gaja Turecka
+      rankHarc: null
+      rankInstr: null
+      druzyna: "71. WDH Iter"
+      srodowisko:
+        hufiecSlug: warszawa_praga_pn
+      comment: null
+    email_ref: gaja.turecka@icloud.com
+    user_key_ref: null
+contributor_data:
+  email: gaja.turecka@icloud.com
+  contribution_date: "2026-07-12T13:38:10.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gdzie jesteście
+    Rudy, Alku, Zośko?
+    Gdzie jesteście
+    Gdzie Twe dzieci Polsko?
+  chords: |-
+    a
+    a d
+    G
+    G a
+  shift: true
+parts:
+  - text: |-
+
+
+      O czym marzyłeś druhu młody
+      Depcząc stopami granie Tatr?
+      Jakie marzenia i przygody
+      Wyśpiewał Ci tatrzański wiatr?
+      Jak piłeś radość kroplą rosy
+      Jak ogarniałeś sercem świat?
+      I jak na przyszłe swoje losy
+      Rzuciłeś czynu trwały ślad?
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+      a d
+      E a
+      a d
+      G a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie jesteście
+      Rudy, Alku, Zośko?
+      Gdzie jesteście
+      Gdzie Twe dzieci Polsko?
+    chords: |-
+      a
+      a d
+      G
+      E a
+    shift: true
+  - text: |-
+      O czym marzyłeś druhu młody
+      Gdy z nagła pękł twych marzeń świat?
+      Jakie tęsknoty w chwili trwogi
+      Rozwiał okrutny dziejów wiatr?
+      Jak wybrnąłeś z toni wojny
+      I jak uciekłeś od swych snów?
+      Jak stało się że tak spokojny
+      Uciekłeś aby wrócić znów?
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+      a d
+      G a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie jesteście
+      Rudy, Alku, Zośko?
+      Gdzie jesteście?
+      Na twych szańcach Polsko
+    chords: |-
+      a
+      a d
+      G
+      E a
+    shift: true
+  - text: |-
+      O czym dziś myślisz druhu młody
+      Stojąc gdzie krzyży białych ślad?
+      O czym dziś myślisz i co chciałbyś
+      Zachować w sercu z tamtych lat?
+      Jak to się dzieje, że pamiętasz
+      Jak to się dzieje, że ich znasz?
+      A może Tobie o nich śpiewa
+      Odwieczne pieśni echo Tatr?
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+      a d
+      G a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie jesteście
+      Rudy, Alku, Zośko?
+      Gdzie jesteście?
+      Zawsze z tobą Polsko
+    chords: |-
+      a
+      a d
+      G
+      E a
+    shift: true

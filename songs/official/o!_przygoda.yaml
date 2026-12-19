@@ -1,0 +1,62 @@
+id: o!_przygoda
+title: Przygoda
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Hanna Czajkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.czajkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Przygodo, przygodo w lesie i nad wodą (nad wodą)
+    Po górach połazić i paszczę rozdziawić
+    I paszczę... aaa
+  chords: |-
+    F G C a
+    F G C
+    a
+  shift: true
+parts:
+  - text: |-
+      Przez błota i jeziora, gdzie wolno płynie woda
+      Gdzie nie ma spalin aut i szos
+      Wali zielona zaraza, na byle co nie zważa
+      I śpiewa od czasu do czasu tak
+    chords: |-
+      a E a F G
+      a E a E
+      a E a F G
+      a E a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ktoś mrugnął nas okiem, wziął żabę pod rękę
+      I poszli razem z nami na szlak
+      A wszystkie leśne stwory , te ładne i potwory
+      Śpiewają z nami refren ten
+    chords: |-
+      a E a F G
+      a E a E
+      a E a F G
+      a E a E
+    shift: false
+  - refren: 1

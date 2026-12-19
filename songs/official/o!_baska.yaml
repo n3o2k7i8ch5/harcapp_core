@@ -1,0 +1,90 @@
+id: o!_baska
+title: Baśka
+hid_titles: []
+text_authors:
+  - Robert Gawliński
+composers: []
+performers:
+  - Wilki
+release_date: "2002-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: SCIvOsw0O-M
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Piękne jak okręt
+    Pod pełnymi żaglami
+    Jak konie w galopie
+    Jak niebo nad nami
+  chords: |-
+    C G
+    a e
+    C G
+    a e
+  shift: true
+parts:
+  - text: |-
+      Baśka miała fajny biust
+      Ania styl, a Zośka coś co lubię
+      Ela całowała cudnie
+      Nawet tuż po swoim ślubie
+
+      Z Kaśką można było konie kraść
+      Chociaż wiem, że chciała przeżyć ze mną
+      Swój pierwszy raz
+      Magda zło, Jolka mnie zagłaskałaby na śmierć
+      A Agnieszka zdradzała mnie
+    chords: |-
+      G a
+      C G
+      G a
+      C G
+
+      G a
+      C
+      G
+      G a
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Karolina w Hollywood
+      Z Aśką nigdy nie było tak samo
+      Ewelina zimna jak lód
+      Więc na noc umówiłem się z Alą
+
+      Wszystko mógłbym Izie dać
+      Tak jak Oli, ale one wcale
+      Nie chciały brać
+      Małgorzata, jeden grzech
+      Aż onieśmielała mnie
+      A Monika była okej
+    chords: |-
+      G a
+      C G
+      G a
+      C G
+
+      G a
+      C
+      G
+      G a
+      C G
+    shift: false
+  - refren: 1

@@ -1,0 +1,127 @@
+id: o!_kaziu_zakochaj_sie@kabaret_starszych_panow
+title: Kaziu, zakochaj się
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Zofia Kucówna
+  - Jeremi Przybora
+  - Jerzy Wasowski
+release_date: "1963-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "10D4-3wqvKg"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: Pa pa pararidididam
+  chords: B7+ C7 a7 d7 g7 C7
+  shift: true
+parts:
+  - text: |-
+      Już wiosna podrosła
+      I bzami tchnie
+      Kaziu, Kaziu
+      Kaziu zakochaj się
+      Bez rosy po nocy
+      I listek schnie
+      Kaziu, (proszę?) zakochaj się
+      Zawsze sam wciąż bez dam
+      Jak to pojąć mam
+      Uroczej Iwonce N
+      Odebrałeś sen
+      Jak pąki Iwonki
+      Jagody dwie
+      Kaziu, (słucham) zakochaj się
+    chords: |-
+      F g7
+      a7 d7
+      B7+
+      F0 F7 d7
+      B7+ A9
+      d7 G7
+      F C7 F7+
+      c7 F
+      B7+ c7 d7
+      g7 G7
+      C7 Cis7 C7
+      F g7
+      a7 d7
+      G7 C7 F
+    shift: false
+  - refren: 1
+  - text: |-
+      Już lato swym kwiatom
+      Motylki śle
+      Kaziu, Kaziu
+      Kaziu zakochaj się
+      Spójrz drżące na łące
+      Sylwetki te
+      Kaziu, (jestem) no gdzie Ty gdzie
+      Zawsze sam wciąż bez dam
+      Jak to pojąć mam
+      W prześlicznej Małgosi F
+      Wrze dla Ciebie krew
+      Małgosię na oślep
+      Brać każdy chce
+      Kaziu, (tak, jestem) zakochaj się
+    chords: |-
+      F g7
+      a7 d7
+      B7+
+      F0 F7 d7
+      B7+ A9
+      d7 G7
+      F C7 F7+
+      c7 F
+      B7+ c7 d7
+      g7 G7
+      C7 Cis7 C7
+      F g7
+      a7 d7
+      G7 C7 F
+    shift: false
+  - refren: 1
+  - text: |-
+      Już jesień łzy niesie
+      Teresie B
+      Kaziu, Kaziu
+      Kaziu z Teresą źle
+      Już zima się ima
+      Wzorków na szkle
+      Kaziu, (ja uważam) zakochaj się
+      No a ja, czyżbym ja
+      Była taka zła
+      I wdzięk mam i własny dach
+      Domek cały w bzach
+      Do twarzy mi marzyć
+      Przed domkiem w bzie
+      Kaziu, (jestem) Ty kochasz mnie
+    chords: |-
+      F g7
+      a7 d7
+      B7+
+      F0 F7 d7
+      B7+ A9
+      d7 G7
+      F C7 F7+
+      c7 F
+      B7+ c7 d7
+      g7 G7
+      C7 Cis7 C7
+      F g7
+      a7 d7
+      G7 C7 F
+    shift: false

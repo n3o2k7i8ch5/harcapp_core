@@ -1,0 +1,61 @@
+id: o!_zobaczcie_tylko@maja_sowinska
+title: Zobaczcie tylko
+hid_titles: []
+text_authors:
+  - Ashley Prior
+composers: []
+performers:
+  - Maja Sowińska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zobaczcie tylko jaki On jest
+      Tysiące innych nie mogą równać się
+      Zobaczcie tylko jaki On jest
+      Najdroższy
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - text: |-
+      Pociągnij mnie do Siebie (do Siebie)
+      Pociągnij mnie, bo ja
+      Muszę Twoja być, całkiem Twoja być
+    chords: |-
+      e C G D
+      e C
+      G D
+    shift: false
+  - text: |-
+      Zobaczcie tylko jaki On jest
+      Tysiące innych nie mogą równać się
+      Zobaczcie tylko jaki On jest
+      Najdroższy
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - text: |-
+      Bo para oblubieńców to Ty i ja
+      Serce zdobyłam Twe, a moje Ty masz
+    chords: |-
+      e C
+      G D
+    shift: false

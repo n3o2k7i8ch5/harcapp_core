@@ -1,0 +1,120 @@
+id: o!_nic_nie_moze_przeciez_wiecznie_trwac@anna_jantar
+title: Nic nie może przecież wiecznie trwać
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Anna Jantar
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LBmUBMnuU2k
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:47:16.762"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nic nie może przecież wiecznie trwać
+    Co zesłał los, trzeba będzie stracić
+    Nic nie może przecież wiecznie trwać
+    Za miłość też przyjdzie kiedyś nam zapłacić!
+  chords: |-
+    Dis Gis B Dis
+    Gis B
+    Dis Gis B Dis
+    Gis B c
+  shift: true
+parts:
+  - text: |-
+      Znajomy adres
+      Te same schody
+      I nagły przestrach u drzwi
+      A może to, wszystko się śni?
+    chords: |-
+      g
+      g
+      B Dis
+      c G F B
+    shift: false
+  - text: |-
+      Zwyczajne kwiaty
+      Na parapecie
+      Po kątach też zwykły kurz
+      A jeśli to, przepadło już?
+    chords: |-
+      g
+      g
+      B Dis
+      c G
+    shift: false
+  - text: |-
+      Lęk
+      Głuchy lęk
+      Na dnie
+      Skryty gdzieś
+    chords: |-
+      c
+      G
+      Dis
+      B
+    shift: false
+  - text: |-
+      Wtedy dziwisz się, że tak kocham nieprzytomnie
+      Jakby zaraz świat miał się skończyć?
+      Kiedy pytasz mnie, czemu rzucam się jak w ogień
+      Wprost w ramiona Twe, myślę sobie!
+    chords: |-
+      B
+      B Dis B
+      B
+      B Dis B
+    shift: false
+  - refren: 1
+  - text: |-
+      I tylko cisza
+      I nasze ręce
+      I myśl koląca, jak cierń
+      A jeśli tak, naprawdę jest?
+    chords: |-
+      g
+      g
+      B Dis
+      c G
+    shift: false
+  - text: |-
+      Wtedy dziwisz się, że tak kocham nieprzytomnie
+      Jakby zaraz świat miał się skończyć?
+      Kiedy pytasz mnie, czemu rzucam się jak w ogień
+      Wprost w ramiona Twe, myślę sobie!
+    chords: |-
+      B
+      B Dis B
+      B
+      B Dis B
+    shift: false
+  - text: |-
+      Nic nie może przecież wiecznie trwać
+      Co zesłał los, trzeba będzie stracić
+      Nic nie może przecież wiecznie trwać
+      Za miłość też przyjdzie nam zapłacić
+    chords: |-
+      Dis Gis B Dis
+      Gis B
+      Dis Gis B Dis
+      Gis B c
+    shift: false

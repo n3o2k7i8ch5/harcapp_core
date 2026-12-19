@@ -1,0 +1,112 @@
+id: o!_burza@kwiat_jabloni
+title: Burza
+hid_titles: []
+text_authors:
+  - Jacek Sienkiewicz
+composers:
+  - Kwiat Jabłoni
+performers:
+  - Kwiat Jabłoni
+release_date: "2024-10-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: d4Kj5HX77m0
+add_pers:
+  - person:
+      name: Michał Cholewczyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michalcholewczynski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo chcę być Twoją burzą
+    Chcę być Twoim małym trzęsieniem ziemi
+    Chcę żeby było trudno
+    Chcę się o Ciebie potknąć, coś zmienić
+    Słońce wstaje a ja jeszcze nie chcę spać
+    Ściany pękają, pękają w nas
+  chords: |-
+    g
+    F B
+    g
+    F B
+    c B
+    c B F
+  shift: true
+parts:
+  - text: |-
+      Zazwyczaj mam tak, że boję się zmian
+      Boję się tego, co mi los przyniesie
+      Zamykam drzwi, nie ma sensu się bić
+      Nie chcę wystawiać się na to, co będzie
+      Za dużo ludzi, za dużo już mam
+      Nie wiem gdzie widzę się za dziesięć lat i czy będę
+      Wolałbym, żeby zatrzymał się świat
+      Zdejmuję zegar i wyciągam baterie
+    chords: |-
+      g
+      B
+      g
+      B
+      g
+      B
+      g
+      B
+    shift: false
+  - text: |-
+      Ale gdy jesteś obok mnie
+      Robi się jaśniej, robi mi się lżej
+    chords: |-
+      c B
+      c F
+    shift: false
+  - refren: 2
+  - text: |-
+      Mam takie dni, że nie umiem tu być
+      Co chwilę patrzę dookoła nerwowo
+      Wiem, że naprawdę nie stanie się nic
+      A jednak czuję, że coś wisi nad głową
+      Czemu horyzont nadal ani drgnie
+      Ty jesteś 300 kilometrów stąd
+      Czemu choć wiem, że jest wszystko okej
+      Czuję, że samym byciem popełniam błąd
+    chords: |-
+      g
+      B
+      g
+      B
+      g
+      B
+      g
+      B
+    shift: false
+  - text: |-
+      Ale gdy jesteś obok mnie
+      Robi się jaśniej, robi mi się lżej
+    chords: |-
+      c B
+      c F
+    shift: false
+  - refren: 2
+  - text: |-
+      Bo chcę być twoją burzą
+      Chcę, żeby było trudno
+      Bo chcę być twoją burzą
+      Chcę, żeby było trudno
+    chords: |-
+      g B
+      g B
+      g B
+      g B
+    shift: false

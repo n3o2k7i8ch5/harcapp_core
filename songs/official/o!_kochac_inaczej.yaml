@@ -1,0 +1,118 @@
+id: o!_kochac_inaczej
+title: Kochać inaczej
+hid_titles: []
+text_authors:
+  - Marek Kościkiewicz
+composers: []
+performers:
+  - De Mono
+release_date: "1989-02-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PElie5a5q_Y
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A kiedy przyjdzie na Ciebie czas
+    A przyjdzie czas na Ciebie
+    Porwie Cię wtedy wysoko tak
+    Do góry Cię uniesie
+
+    A kiedy przyjdzie na Ciebie czas
+    A przyjdzie czas na Ciebie
+    Porwie Cię wtedy wysoko tak
+    Do góry Cię uniesie
+
+    Lecz nagle możesz zacząć spadać w dół
+    To już nie to samo
+  chords: |-
+    C G F
+    F
+    C G F
+    F
+
+    C G F
+    F
+    C G F
+    F
+
+    F a
+    D a D
+  shift: true
+parts:
+  - text: |-
+      Kochać to nie znaczy
+      Zawsze to samo
+      Można kochać tak lekko
+      Można kochać bez granic
+      Kochać, żeby wszędzie
+      I zawsze być razem
+      Wierzyć, że jest dobrze
+      Gdy jesteśmy sami
+    chords: |-
+      a
+      D a
+      a
+      D a
+      a
+      D a
+      a
+      D a
+    shift: false
+  - text: |-
+      Kochać to nie znaczy
+      Zawsze to samo
+      Kiedy jesteś daleko
+      Kochasz przecież inaczej
+      A kiedy pragniesz tak mocno
+      Żebyś nie żałował
+      Kiedy jesteś daleko
+      Możesz wszystko stracić
+    chords: |-
+      a
+      D a
+      a
+      D a
+      a
+      D a
+      a
+      D a
+    shift: false
+  - refren: 1
+  - text: |-
+      Kochać to nie znaczy
+      Zawsze to samo
+      Trzeba stale uważać
+      Żeby kogoś nie zranić
+      Nie tak łatwo jest kochać
+      Nie tak łatwo być razem
+      Kiedy wszystko najlepsze
+      Dawno już za nami
+    chords: |-
+      a
+      D a
+      a
+      D a
+      a
+      D a
+      a
+      D a
+    shift: false
+  - refren: 1

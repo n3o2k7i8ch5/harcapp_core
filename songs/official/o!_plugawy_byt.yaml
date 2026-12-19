@@ -1,0 +1,115 @@
+id: o!_plugawy_byt
+title: Plugawy byt
+hid_titles: []
+text_authors:
+  - Michał Zieleń
+composers:
+  - Michał Zieleń
+performers:
+  - Michał Zieleń
+release_date: "2017-11-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GURe3dQDAbg
+add_pers:
+  - person:
+      name: Zuzanna
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzanna.sobczyk@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gnaj do szmat, liny brać - stary krzyknął tylko raz
+    Bo nie lubił on powtarzać się (o nie nie nie)
+    Lepiej spełnij rozkaz ten, nie wychylaj mocno się
+    Bo gdzieś w toni oceany możesz zlec
+  chords: |-
+    e C D
+    D A
+    C D e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Gnał nas wiatr, szybko tak
+      Krypa pruła poprzez świat
+      Wicher dął ile tylko w płucach siły miał
+
+      Ciągle ten plugawy sztorm
+      A gdzieś w głowie ciepły dom
+      Mieni się, lecz nagle słyszysz okropny wrzask
+    chords: |-
+      e C
+      D A
+      C D e
+
+      e C
+      D A
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Bosman z batem przy nas stał
+      Chlasnął raz - radochę miał
+      Nie do końca chyba zdrowy całkiem był
+
+      Jego ten piekielny śmiech
+      Poprzez burzy głośny dźwięk
+      Do dziś w koi że snu błogiego wyrywa cię
+    chords: |-
+      e C
+      D A
+      C D e
+
+      e C
+      D A
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Miałem kumpla kiedyś co
+      Pokory nie miał ani grosz
+      Już drugiego dnia wyróżnienie u nas miał
+
+      Szorował pokład, gary zmył
+      Wezwanie padło - wstać nie miał sił
+      Jego głową do dziś na ponurym maszcie tkwi
+    chords: |-
+      e C
+      D A
+      C D e
+
+      e C
+      D A
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Chociaż ręce krwawią już
+      Sól się wżera niczym nóż
+      Nic nie zdziałasz stary, lepiej pochyl kark
+
+      Statek widmo tak go zwą
+      No bo gdy opuszczasz port
+      Wszyscy wiedzą, żeś stracony już
+    chords: |-
+      e C
+      D A
+      C D e
+
+      e C
+      D A
+      C D e
+    shift: false
+  - refren: 2

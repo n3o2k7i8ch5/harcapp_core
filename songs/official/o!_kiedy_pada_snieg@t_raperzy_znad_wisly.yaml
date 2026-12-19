@@ -1,0 +1,116 @@
+id: o!_kiedy_pada_snieg@t_raperzy_znad_wisly
+title: Kiedy pada śnieg
+hid_titles: []
+text_authors:
+  - Sławomir Szczęśniak
+composers:
+  - Sławomir Szczęśniak
+performers:
+  - T-Raperzy Znad Wisły
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yAN5o4fROTE
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Kiedy pada śnieg, śnieg, śnieg
+      Kiedy pada śnieg, śnieg, śnieg
+      Kiedy pada śnieg, śnieg, śnieg
+      Kiedy pada śnieg, śnieg, śnieg
+    chords: |-
+      C
+      a
+      C
+      a
+    shift: true
+  - text: |-
+      Kiedy pada śnieg, miliony serc
+      Mój radosny śpiew grzeje jak piec
+      Mój radosny śpiew wyzwala śmiech
+    chords: |-
+      C
+      a
+      F G
+    shift: false
+  - text: |-
+      Kiedy pada śnieg, śnieg, śnieg
+      Kiedy pada śnieg, śnieg, śnieg
+    chords: |-
+      C
+      a
+    shift: true
+  - text: |-
+      Kiedy pada śnieg, to nawet stróż
+      Tę radosną pieśń powtarza już
+      Tę radosną pieśń na ustach nieś
+    chords: |-
+      C
+      a
+      F G
+    shift: false
+  - text: |-
+      Kiedy pada śnieg, śnieg, śnieg
+      Kiedy pada śnieg, śnieg, śnieg
+      Kiedy pada
+    chords: |-
+      C
+      a
+    shift: true
+  - text: |-
+      Ciężka jest praca stróża, gdy śnieżek prószy
+      Lecz nie bądź smutny stróżu, gdyż (gdyż, gdyż)
+      Choć pensja jest nieduża, do góry uszy
+      Po niżu zawsze idzie wyż
+    chords: |-
+      F G C a
+      F G C
+      F G C a
+      F G C
+    shift: false
+  - text: |-
+      Śnieg, Śnieg
+      Kiedy pada śnieg, śnieg, śnieg
+    chords: |-
+
+      a
+    shift: true
+  - text: |-
+      Kiedy pada śnieg, to nawet mi
+      Ciepło w nogi jest, choć mróz skrzypi
+      Ciepło w nogi jest bo piosnka ta
+      Wszystkich rozgrzewa
+    chords: |-
+      C
+      a
+      F G
+      C
+    shift: false
+  - text: |-
+      Śnieg, Śnieg
+      Kiedy pada śnieg, śnieg, śnieg
+    chords: |-
+
+      a
+    shift: true
+  - text: |-
+      Ciepło w nogi jest bo piosnka ta
+      Wszystkich rozgrzewa
+    chords: |-
+      F G
+      C
+    shift: false

@@ -1,0 +1,90 @@
+id: o!_nieprzemakalni_i@sztywny_pal_azji
+title: Nieprzemakalni I
+hid_titles: []
+text_authors:
+  - Jarosław Kisiński
+composers:
+  - Leszek Nowak
+performers:
+  - Sztywny Pal Azji
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: oxfMlom-lKI
+add_pers:
+  - person:
+      name: Belka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bluebelkap@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nie straszne nam wichry i burze
+      Niegroźne nam deszcze ulewne
+      Nie pochłoną nas bagna, kałuże
+      Nasze peleryny są pewne
+    chords: |-
+      G D C
+      G D C
+      G D C
+      G D C
+    shift: false
+  - text: |-
+      Jesteśmy nieprzemakalni
+      Jesteśmy normalni
+      Jesteśmy nieprzemakalni
+      Jesteśmy normalni
+      Jesteśmy nieprzemakalni
+      Jesteśmy normalni
+      Jesteśmy nieprzemakalni
+      Jesteśmy normalni
+    chords: |-
+      G D
+      C
+      G D
+      C
+      G D
+      C
+      G D
+      C
+    shift: false
+  - text: |-
+      Nie straszne nam lata płynące
+      Nie groźne nam mowy wylewne
+      Nie skuszą nas prawdy mylące
+      Nasze peleryny, peleryny są pewne
+    chords: |-
+      G D C
+      G D C
+      G D C
+      G D C
+    shift: false
+  - text: |-
+      Jesteśmy nieprzemakalni
+      Jesteśmy normalni
+      Jesteśmy nieprzemakalni
+      Jesteśmy normalni
+      Jesteśmy nieprzemakalni
+      Jesteśmy normalni
+      Jesteśmy nieprzemakalni
+      Jesteśmy normalni
+    chords: |-
+      G D
+      C
+      G D
+      C
+      G D
+      C
+      G D
+      C
+    shift: false

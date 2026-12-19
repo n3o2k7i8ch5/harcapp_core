@@ -1,0 +1,94 @@
+id: o!_z_deszczu_slow_kaluze_dzwiekow@basia_beuth
+title: Z deszczu słów kałuże dźwięków
+hid_titles: []
+text_authors:
+  - Basia Beuth
+composers: []
+performers:
+  - Basia Beuth
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9RRfH-u_LJs"
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Z deszczu słów kałuże dźwięków
+    Z deszczu dźwięków słów kałuże
+    Słowa wypływają ze mnie
+    A ja w dźwiękach je zanurzam
+  chords: |-
+    D A
+    h G
+    D A
+    h G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Łatwo tęskni się za słońcem
+      Kiedy deszcz nam buty moczy
+      Deszcz się lubi tylko kiedy
+      Słońce razi prosto w oczy
+    chords: |-
+      h
+      G A
+      h
+      G A
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nowy blask się w oczach rodzi
+      I historia całkiem nowa
+      Kiedy dla zwykłego życia
+      Znajdzie się niezwykłe słowa
+    chords: |-
+      h
+      G A
+      h
+      G A
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      W miejskim słońcu na wieżowcach
+      Widać dumny cień dachowca
+      Taki kot najlepiej wie jak
+      Na krawędzi żyje się
+    chords: |-
+      h
+      G A
+      h
+      G A
+    shift: false
+  - text: |-
+      Wierzę w deszcze w mojej głowie
+      Słów strumienie prosto z nieba
+      Bo na zawołanie kapią
+      Właśnie wtedy kiedy trzeba
+    chords: |-
+      h
+      G A
+      h
+      G A
+      G A
+    shift: false
+  - refren: 1

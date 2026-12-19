@@ -1,0 +1,128 @@
+id: o!_abordaz
+title: Abordaż
+hid_titles: []
+text_authors:
+  - Radosław Jóźwiak
+composers: []
+performers:
+  - Stara Kuźnia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZmTzCLKvUzw
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I znów abordaż, znowu, hej
+    Anglików lej po łbie
+    Choć Angol setkę armat ma
+    My nie boimy się
+    Więc szpadą tnij, nie przejmuj się
+    Niech spada łeb po łbie
+    Dalej, hej, a nie obejrzysz się
+    A on będzie już na dnie
+  chords: |-
+    C
+    a
+    F C
+    G
+    F
+    a G
+    a
+    G a
+  shift: true
+parts:
+  - text: |-
+      Na statek zaciągnąłem się
+      Gdym dzieckiem jeszcze był
+      Żeglować chciałem pośród mórz
+      Do końca moich dni
+      A okręt najpierw piekłem był
+      Lecz niebem mi się stał
+      Na topie trupią głowę i
+      Dwa piszczele miał
+    chords: |-
+      a
+      G a
+      a
+      G a
+      F C
+      F G
+      a
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Piratem wkrótce stałem się
+      I pokochałem to
+      Parszywy to był los
+      Lecz tam znalazłem zemstę swą
+      Bo ojciec mój korsarzem był
+      Z angielskich zginął rąk
+      Za moją sprawą Angol zły
+      Piekielnych zazna mąk
+    chords: |-
+      a
+      G a
+      a
+      G a
+      F C
+      F G
+      a
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Kolejny Anglik spotkał nas
+      I był to jego błąd
+      Kanonier już wymierzył cel
+      I szybko tli się lont
+      Trafiamy go i tonie już
+      Strzaskane maszt i ster
+      Rekinów szare ciała wkrąg
+      Dostaną dziś swój żer
+    chords: |-
+      a
+      G a
+      a
+      G a
+      F C
+      F G
+      a
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niejeden raz, gdy szedłem w bój
+      Widziałem śmierci twarz
+      Mówiła mi: "Odważnyś jest
+      Lecz kiedyś głowę dasz."
+      Ja mówię: "Ej, nie boję się
+      Że życie Tobie dam
+      Lecz wpierw ostatni Anglii syn
+      Do piekieł trafi bram."
+    chords: |-
+      a
+      G a
+      a
+      G a
+      F C
+      F G
+      a
+      G a
+    shift: false

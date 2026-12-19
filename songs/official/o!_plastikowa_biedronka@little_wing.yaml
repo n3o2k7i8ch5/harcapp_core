@@ -1,0 +1,125 @@
+id: o!_plastikowa_biedronka@little_wing
+title: Plastikowa biedronka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Little Wing
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: idv6nTncqhg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Plastikowa Biedronko
+    Ty moja kochana
+    Zostań moją żonką
+    Błagam Cię na kolanach
+  chords: |-
+    G D
+    e C
+    G D
+    G
+  shift: true
+parts:
+  - text: |-
+      Gdy Cię pierwszy raz ujrzałem
+      Wielkim tirem zajechałem
+      Ja się w Tobie zakochałem
+      Lecz Ty na mnie
+      Lecz Ty na mnie nie spojrzałaś
+    chords: |-
+      G D
+      e C
+      G D
+      e
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy Cię drugi raz ujrzałem
+      Na sklepowej półce stałaś
+      Ja się w Tobie zakochałem
+      Lecz Ty na mnie
+      Lecz Ty na mnie nie spojrzałaś
+    chords: |-
+      G D
+      e C
+      G D
+      e
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja Ci miłość swą wyznałem
+      Ty z Szympansem mnie zdradziłaś
+      Ja Ci wtedy pokazałem
+      Jaka jest
+      Jaka jest Pingwina siła
+    chords: |-
+      G D
+      e C
+      G D
+      e
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja gumowy pingwin kocham
+      Ty mi się nie odwzajemniasz
+      Gdy nas ekspedientka brała
+      Odstawiła
+      Odstawiła na ten stelaż
+    chords: |-
+      G D
+      e C
+      G D
+      e
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy wreszcie nas kupili
+      I do domu nas zawieźli
+      To Ty na mnie spoglądałaś
+      I się we mnie
+      I się we mnie zakochałaś
+    chords: |-
+      G D
+      e C
+      G D
+      e
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      To już koniec tej piosenki
+      Mój Ty widzu ukochany
+      Jeśli Ci się spodobała
+      To zaśpiewaj
+      To zaśpiewaj razem z nami
+    chords: |-
+      G D
+      e C
+      G D
+      e
+      C G
+    shift: false
+  - refren: 1

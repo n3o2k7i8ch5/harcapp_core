@@ -1,0 +1,116 @@
+id: o!_na_znojna_walke
+title: Na znojną walkę
+hid_titles:
+  - Przebojem iść
+  - Przełamać los
+text_authors:
+  - Henryk Rasiewicz
+composers:
+  - Franciszek Grodziewicz
+performers: []
+release_date: "1943-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: dWGaPpdPh2Y
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Na znojną walkę, krwawy bój z wrogami
+      Każdego z nas sumienia wezwał głos
+      Przebojem iść, a los iść musi z nami
+      A jeśli nie, to przełamiemy go
+      Przebojem iść, a los iść musi z nami
+      A jeśli nie, to przełamiemy go
+    chords: |-
+      d A
+      A7 d
+      g Dis d
+      d E7 d
+      g d
+      E7 A7 d
+    shift: false
+  - text: |-
+      Życie lub śmierć rozdziela nam przypadek
+      Najwyższym prawem, nam żołnierska cześć
+      Granatów huk, bojowych wypraw ślady
+      Twardego życia, twardą tworzy pieśń
+      Granatów huk, bojowych wypraw ślady
+      Twardego życia, twardą tworzy pieśń
+    chords: |-
+      d A
+      A7 d
+      g Dis d
+      d E7 d
+      g d
+      E7 A7 d
+    shift: false
+  - text: |-
+      Bo nasza pieśń nie pachnie rozmarynem
+      Nie ma w niej dziewcząt, ni pachnących ust
+      Jak nasze życie pachnie krwią i dymem
+      Pieszczotą rąk karabinowy spust
+      Jak nasze życie pachnie krwią i dymem
+      Pieszczotą rąk karabinowy spust
+    chords: |-
+      d A
+      A7 d
+      g Dis d
+      d E7 d
+      g d
+      E7 A7 d
+    shift: false
+  - text: |-
+      Bo nasza pieśń nie brzęczy łańcuchami
+      Kipi w niej bunt, nasz sprawiedliwy gniew
+      Ten przeciw nam, który nie idzie z nami
+      Jak wyrok groźny jemu jest nasz śpiew!
+      Ten przeciw nam, który nie idzie z nami
+      Jak wyrok groźny jemu jest nasz śpiew!
+    chords: |-
+      d A
+      A7 d
+      g Dis d
+      d E7 d
+      g d
+      E7 A7 d
+    shift: false
+  - text: |-
+      Naszą muzyką cekaemów bicie
+      Nocne ataki nam rozrywką są
+      Choć wrogi pocisk przetnie czyjeś życie
+      Kto pozostanie wywalczy wolność swą
+      Choć wrogi pocisk przetnie czyjeś życie
+      Kto pozostanie wywalczy wolność swą
+    chords: |-
+      d A
+      A7 d
+      g Dis d
+      d E7 d
+      g d
+      E7 A7 d
+    shift: false
+  - text: |-
+      Dość mamy mąk, skończyła się cierpliwość
+      Dość pełnych więzień i spalonych miast
+      Mścicielska pięść wymierzy sprawiedliwość
+      A naszą pieśń podniesie aż do gwiazd
+      Mścicielska pięść wymierzy sprawiedliwość
+      A naszą pieśń podniesie aż do gwiazd
+    chords: |-
+      d A
+      A7 d
+      g Dis d
+      d E7 d
+      g d
+      E7 A7 d
+    shift: false

@@ -1,0 +1,89 @@
+id: o!_umowilem_sie_z_nia_na_dziewiata@eugeniusz_bodo
+title: Umówiłem się z nią na dziewiątą
+hid_titles:
+  - Umówiłem się z nią na 9-tą
+origins:
+  - type: film
+    value: Piętro wyżej
+text_authors:
+  - Emanuel Schlechter
+composers:
+  - Henryk Wars
+performers:
+  - Eugeniusz Bodo
+release_date: "1937-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: TRRXsziRErs
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Umówiłem się z nią na dziewiątą
+    Tak mi do niej tęskno już
+    Zaraz wezmę od szefa akonto
+    Kupię jej bukiecik róż
+    Potem kino, cukiernia i spacer
+    W księżycową jasną noc
+    I będziemy szczęśliwi, weseli
+    Aż przyjdzie północ i nas rozdzieli
+    I umówię się z nią na dziewiątą
+    Na dziewiątą, tak jak dziś
+  chords: |-
+    C
+    G
+    G
+    C
+    C
+    C7 F
+    F C
+    G C C7
+    F C
+    G C G C
+  shift: true
+parts:
+  - text: |-
+      Ósma cztery jakaś płyta
+      Ósma dziewięć ktoś coś czyta
+      To nieważne
+      Najważniejsza dziś jest ona
+      Pierwsza - siódma, trzecia, piąta
+      Ktoś mi wszystko dziś poplątał
+      Ale jedno, jedno wiem
+    chords: |-
+      C F
+      C
+      d
+      G F C
+      C F
+      C
+      d G G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak ten czas powoli leci
+      Pierwsza druga, w pół do trzeciej
+      Do dziewiątej jeszcze
+      Tyle, tyle godzin
+      Gdyby można zrobić czary
+      Ponapędzać te zegary
+      By dziewiąta była już
+    chords: |-
+      C F
+      C
+      d
+      G F C
+      C F
+      C
+      d G G7
+    shift: false
+  - refren: 1

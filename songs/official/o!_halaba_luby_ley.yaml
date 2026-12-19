@@ -1,0 +1,74 @@
+id: o!_halaba_luby_ley
+title: Halaba luby ley
+hid_titles: []
+text_authors:
+  - Janusz Sikorski
+  - Marek Siurawski
+composers: []
+performers:
+  - Andrzej Korycki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GVCxc6dI5BA
+add_pers:
+  - person:
+      name: Mikołaj Soboń
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mikolaj.sobon@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nad morzem stał mej matki dom
+      Halaba-luby-ley, halaba-luby-loby-ley
+      Lubili chłopcy odwiedzać ją
+      Halaba-luby-ley, halaba-luby-ley
+    chords: |-
+      a C
+      F C F a
+      a C
+      E7 a E7 a
+    shift: false
+  - text: |-
+      Najczęściej młody Shallow Brown
+      Halaba-luby-ley, halaba-luby-loby-ley
+      Po nocach mą matkę do miasta brał
+      Halaba-luby-ley, halaba-luby-ley
+    chords: |-
+      a C
+      F C F a
+      a C
+      E7 a E7 a
+    shift: false
+  - text: |-
+      Gdy ojciec wrócił ech na ląd
+      Halaba-luby-ley, halaba-luby-loby-ley
+      Zimny i pusty zastał dom
+      Halaba-luby-ley, halaba-luby-ley
+    chords: |-
+      a C
+      F C F a
+      a C
+      E7 a E7 a
+    shift: false
+  - text: |-
+      Do portu włókien się tak jak cień
+      Halaba-luby-ley, halaba-luby-loby-ley
+      A matka wróciła na drugi dzień
+      Halaba-luby-ley, halaba-luby-ley
+    chords: |-
+      a C
+      F C F a
+      a C
+      E7 a E7 a
+    shift: false

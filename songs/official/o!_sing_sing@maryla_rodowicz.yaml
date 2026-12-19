@@ -1,0 +1,112 @@
+id: o!_sing_sing@maryla_rodowicz
+title: Sing-Sing
+hid_titles: []
+text_authors:
+  - Agnieszka Osiecka
+composers:
+  - Jacek Mikuła
+performers:
+  - Maryla Rodowicz
+release_date: "1976-05-11T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: QgHhOXjHv_w
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czy ja nie jestem lepsza niż
+    Cała reszta pań, cały babski wyż
+    Gdy mnie widzisz, czemu wołasz SOS
+    Na mój widok SOS, SOS
+  chords: |-
+    G D C a
+    G D C a
+    G D C a
+    D7 D a
+  shift: true
+parts:
+  - text: |-
+      Sing - Sing nazywają go
+      Bo ma w oczach coś takiego samo zło
+      Nie hoduje zbóż, ma w kieszeni nóż
+      A ja nie wiem po co
+    chords: |-
+      a
+      C G D a
+      C G D
+      D7 a
+    shift: false
+  - text: |-
+      Sing - Sing pokochałam go
+      Popłynęłam jak za lordem aż na dno
+      Cały dzień by spał, nocą w karty grał
+      A ja nie wiem o co
+    chords: |-
+      a
+      C G D a
+      C G D
+      D7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Sing - Sing ma koleżków trzech
+      Takich spotkać na ulicy to jest pech
+      Zbyt nerwowi są, grzeszą kiedy śpią
+      A ja nie wiem po co
+    chords: |-
+      a
+      C G D a
+      C G D
+      D7 a
+    shift: false
+  - text: |-
+      Sing - Sing czasem prosi mnie
+      Bym schowała to czy tamto gdzieś na dnie
+      Wezmę grosz czy dwa, on pretensje ma
+      A ja nie wiem o co
+    chords: |-
+      a
+      C G D a
+      C G D
+      D7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Sing - Sing nagle w oczach schudł
+      I wyczuwam w jego głosie jakiś chłód
+      Słabo w karty gra, może kogoś ma
+      A ja nie wiem po co
+    chords: |-
+      a
+      C G D a
+      C G D
+      D7 a
+    shift: false
+  - text: |-
+      Sing - Sing skowroneczku mój
+      Gdzie się podział nienaganny urok twój
+      Co też ci się śni, o co chodzi ci
+      Powiedz, powiedz o co
+    chords: |-
+      a
+      C G D a
+      C G D
+      D7 a
+    shift: false
+  - refren: 1

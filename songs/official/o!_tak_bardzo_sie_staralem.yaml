@@ -1,0 +1,89 @@
+id: o!_tak_bardzo_sie_staralem
+title: Tak bardzo się starałem
+hid_titles: []
+text_authors:
+  - Dzikowski Krzysztof
+composers: []
+performers:
+  - Czerwone Gitary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1MgNbIO3vP0"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak bardzo się starałem
+    A ty teraz nie chcesz mnie
+    Dla ciebie tak cierpiałem
+    Powiedz mi, dlaczego nie chcesz mnie?
+  chords: |-
+    F e
+    d G C
+    F e
+    d G
+  shift: true
+parts:
+  - text: |-
+      Kto za tobą w szkole ganiał
+      Do piórnika żaby wkładał
+      Kto, no powiedz, kto?
+      Kto na ławce wyciął serce
+      I podpisał: "głupiej Elce"
+      Kto, no powiedz, kto?
+    chords: |-
+      C
+      C
+      d G7 C
+      C
+      C
+      d G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kto dla ciebie nosił brodę
+      Spodnie w kratkę włożył modne
+      Kto, no powiedz, kto?
+      Kto Tuwima wiersz przepisał
+      Jako własny tobie wysłał
+      Kto, no powiedz, kto?
+    chords: |-
+      C
+      C
+      d G7 C
+      C
+      C
+      d G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja dla ciebie byłem gotów
+      Kilo wiśni zjeść z pestkami
+      Ja, tak tylko ja
+      Teraz kiedy cię spotykam
+      Mówisz mi, że się nie znamy
+      Czy to ładnie tak?
+    chords: |-
+      C
+      C
+      d G7 C
+      C
+      C
+      d G7 C
+    shift: false

@@ -1,0 +1,86 @@
+id: o!_ludzie_z_lodu
+title: Ludzie z lodu
+hid_titles: []
+text_authors:
+  - Agata Trafalska
+composers: []
+performers:
+  - Kortez
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LdPwFoo3tXE
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zobacz, tysiące ludzi z lodu
+      Siedzi na schodach
+      I w miejskim słońcu iskrzy się
+    chords: |-
+      a C
+      G
+      G E
+    shift: false
+  - text: |-
+      Widok, zapiera mi dech
+      Trudno
+      Obojętnie przejść
+    chords: |-
+      a C
+      G
+      G E
+    shift: false
+  - text: |-
+      Tłum, gapi się
+      Chce mieć
+      Choć kilka zdjęć
+    chords: |-
+      a C
+      G
+      G E
+    shift: false
+  - text: |-
+      Zobacz, topnieją ludzie z lodu
+      Tracą rysy
+      Powoli w słońcu garbią się
+    chords: |-
+      a C
+      G
+      G E
+    shift: false
+  - text: |-
+      Stań, do końca patrz
+      Nie zobaczysz
+      Ich drugi raz
+    chords: |-
+      a C
+      G
+      G E
+    shift: false
+  - text: |-
+      Topią się
+      Tracą treść
+      Giną, dzielą
+      Rozpływają się
+    chords: |-
+      a
+      C
+      G
+      E
+    shift: false

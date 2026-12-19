@@ -1,0 +1,77 @@
+id: o!_sztuka_latania@lady_pank
+title: Sztuka latania
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Lady Pank
+release_date: "1985-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: eJzJoCB-tJo
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:47:35.061"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ostatni krzyk, łabędzia nuta
+    I dalej nic w teatrze lalek
+    Ogólnie mówiąc - life is brutal
+    Poza tym wszystko doskonale
+  chords: |-
+    gis E Fis
+    gis E Fis
+    gis E Fis
+    gis E Fis
+  shift: true
+parts:
+  - text: |-
+      Prosisz mnie znowu, który to już twój list?
+      By ci odpisać, jeśli tylko bym mógł
+      Jakie postępy poczyniłem na dziś
+      W sztuce latania, najtrudniejszej ze sztuk
+    chords: |-
+      gis E Fis
+      gis E Fis
+      gis E Fis
+      gis E Fis
+    shift: false
+  - text: |-
+      Co rano windą wjeżdżam prawie na dach
+      Jest tu w osiedlu taki najwyższy blok
+      Codziennie myślę, patrząc z niego na świat
+      Co będzie, kiedy wreszcie zrobię ten krok
+    chords: |-
+      gis E Fis
+      gis E Fis
+      gis E Fis
+      gis E Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Wczoraj skoczyłem, miałem skrzydła jak ptak
+      Raz jeden w życiu każdy chyba to czuł
+      Ktoś nagle krzyknął Tak to każdy by chciał!
+      Coś pochwyciło i ściągnęło mnie w dół
+    chords: |-
+      gis E Fis
+      gis E Fis
+      gis E Fis
+      gis E Fis
+    shift: false
+  - refren: 1

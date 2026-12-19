@@ -1,0 +1,143 @@
+id: o!_marysia@kabanos
+title: Marysia
+hid_titles: []
+text_authors:
+  - Zenek
+composers:
+  - Zenek
+performers:
+  - Kabanos
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mtUwsMZptlw
+add_pers:
+  - person:
+      name: Arik S
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zerodekukill@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Budzi się dzień
+      Jest tak smutno i pięknie
+      Róża kwitnie i więdnie
+      Rozstroiłaś całkiem mnie, zgubiłem się
+      Kolejny raz
+      Boję się że cię zobaczę
+      Niebo śmieje się i płacze
+      Proszę opuść znowu mnie, bo spalę się
+    chords: |-
+      e
+      a G
+      a G
+      H7 e
+      e
+      a G
+      a G
+      H7 e
+    shift: false
+  - text: |-
+      Hej Marysia, chciałbym uwolnić się
+      Jesteś snem, a ten już nie spełni się
+      I hej Marysia, wiem że wybrałaś mnie
+      Ale krew we mnie wzbiera kiedy widzę cię
+    chords: |-
+      e G D G
+      a G e D
+      e G D G
+      a G e D
+    shift: false
+  - text: |-
+      Nie mogę spać
+      Znowu widzę cię w lustrze
+      W twoich oczach jest uśmiech
+      A na twarzy ślady twych nieżywych łez
+      Nie ma już sił
+      Twe spojrzenia i słowa
+      Szarpią serce me od nowi
+      Rozstroiłaś całkiem mnie, zgubiłem się
+    chords: |-
+      e
+      a G
+      a G
+      H7 e
+      e
+      a G
+      a G
+      H7 e
+    shift: false
+  - text: |-
+      Hej Marysia, proszę uwolnij mnie
+      Jesteś snem, a ten w koszmar zmienia się
+      I hej Marysia, wiem że zależy ci
+      Ale ja nie mogę już o tobie śnić
+    chords: |-
+      e G D G
+      a G e D
+      e G D G
+      a G e D
+    shift: false
+  - text: |-
+      Kolejny dzień
+      Jest tak smutno i pięknie
+      Róża kwitnie i więdnie
+      Twoje dłonie zimne tak, jak obcy świat
+      Ostatni raz
+      Pożegnałem cię w lustrze
+      Zniknął z twych oczu uśmiech
+      Proszę opuść znowu mnie
+    chords: |-
+      e
+      a G
+      a G
+      H7 e
+      e
+      a G
+      a G
+      H7 e
+    shift: false
+  - text: |-
+      Hej Marysia, musisz uwolnić się
+      Niech ktoś po drugiej stronie opatuli cię
+      I hej Marysia więcej już nie bój się
+      Nieważne gdzie jesteś, miłość znajdzie cię
+    chords: |-
+      e G D G
+      a G e D
+      e G D G
+      a G e D
+    shift: false
+  - text: |-
+      I hej Marysia
+      Czuję że żadna
+      Kropla krwi we mnie nie zapomni o tobie
+      I hej Marysia
+      Wciąż jesteś blisko
+      Póki oddycham jesteś żywa tak
+      Nie może rozdzielić nas żaden świat
+      Nikt nie rozumie jak mi ciebie brak
+    chords: |-
+      e G
+      D e
+      a G e D
+      e G
+      D e
+      a G e D
+      a G e D
+      a G D e
+    shift: false

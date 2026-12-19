@@ -1,0 +1,86 @@
+id: o!_bieszczadzki_blues
+title: Bieszczadzki blues
+hid_titles: []
+text_authors:
+  - Wiesław Buchcic
+composers: []
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7hwXsmNRlJA"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To jest bieszczadzki blues
+    Śpiewany w deszczochronie
+    To jest bieszczadzki blues
+    Tak smutny jak kropel senny plusk
+    Kiedy słońce twarz pokaże
+    To i blues się nam rozmarzy
+    Teraz smutny jest
+    Bo ciągle pada deszcz
+  chords: |-
+    G7
+    D D7
+    G
+    D
+    G g
+    D Cis7 C7 H7
+    E
+    A7 D G7 D
+  shift: true
+parts:
+  - text: |-
+      Stary góral zapowiadał pięć tygodni ekstra lampy
+      W telewizji to powtórzył jeden gość
+      Więc chłopaki swe plecaki spakowali i pognali
+      Na bieszczadzki rajd, bo miasta mieli dość
+    chords: |-
+      D D7 G
+      D H7
+      E A
+      G A7 D D7
+    shift: false
+  - refren: 1
+  - text: |-
+      W autobusie w Lutowiskach ścisk, że nie ma czym oddychać
+      Jeszcze chwila i ruszymy znów na szlak
+      Połoniny jak dziewczyny pozdrawiają i czekają
+      A tu słychać grzmot, lać zaczyna, niech to szlag
+    chords: |-
+      D D7 G
+      D H7
+      E A
+      G A7 D D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Żeby chociaż kapuśniaczek, albo jakaś zwykła mżawka
+      A tu istny potop z nieba leje się
+      Rajdu szkoda, w butach woda, czas się dłuży, my w kałuży
+      By nie zwariować zaśpiewajmy więc
+    chords: |-
+      D D7 G
+      D H7
+      E A
+      G A7 D D7
+    shift: false
+  - refren: 1

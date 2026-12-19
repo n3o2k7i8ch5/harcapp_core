@@ -1,0 +1,64 @@
+id: o!_do_szopy_hej_pasterze
+title: Do szopy hej pasterze
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: L5exrp6D-pY
+add_pers:
+  - person:
+      name: Agnieszka Radecka-Kubicka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: irja@interia.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Śpiewajcie Aniołowie
+    Pasterze, grajcie Mu
+    Kłaniajcie się Królowie
+    Nie zbudźcie go ze snu
+  chords: |-
+    D A
+    G D
+    D e
+    A7 D
+  shift: true
+parts:
+  - text: |-
+      Do szopy, hej pasterze
+      Do Szopy, bo tam cud!
+      Syn Boży w żłobie leży
+      By zbawić ludzki ród
+    chords: |-
+      D A
+      A7 D
+      D A
+      A7 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Padnijmy na kolana
+      To Dziecię to nasz Bóg
+      Witajmy swego Pana
+      Wdzięczności złóżmy dług
+    chords: |-
+      D A
+      A7 D
+      D A
+      A7 D
+    shift: false
+  - refren: 1

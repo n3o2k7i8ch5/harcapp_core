@@ -1,0 +1,81 @@
+id: o!_jubileuszowa_choragiew_dolnoslaska
+title: Jubileuszowa Chorągiew Dolnośląska
+hid_titles: []
+text_authors:
+  - Michał Pastuszak
+composers:
+  - Michał Pastuszak
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Szymon Klimuntowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: klimuntowskiszymon@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    80 lat wciąż otwarci na świat
+    Harcerską trzymamy wartę
+    Każdy człowiek to brat
+    Więc bez murów i krat
+    Historii piszemy kartę
+  chords: |-
+    C G C
+    F G
+    C
+    G C
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Choć nietrudno się w tym życiu pogubić
+      Bo drogowskazów często zbyt wiele
+      My stoimy na straży ideałów i marzeń
+      Prawo harcerskie nam ścieżką i celem
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć żadną miarą nie da się zmierzyć
+      Jak długą drogę przebyliśmy razem
+      Zawsze czuwa nad nami druh Stefan Mirowski
+      Gdziekolwiek postawimy swą bazę
+    chords: |-
+      C F C
+      F G C
+      d G C a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Przed nami jeszcze zadanie niejedno
+      Któremu sprostać damy radę na pewno
+      Bo nic nie jest nam straszne gdy razem siadamy
+      A po środku iskrzy się drewno
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      W ogień spojrzymy jak w oko bliźniego
+      Ktoś zanuci cicho pieśń obrzędową
+      I wszyscy pojmiemy, że tylko przyjaźń się liczy
+      Służba i bratnie słowo
+    chords: ""
+    shift: false
+  - refren: 1

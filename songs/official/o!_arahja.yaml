@@ -1,0 +1,139 @@
+id: o!_arahja
+title: Arahja
+hid_titles: []
+text_authors:
+  - Kazik Staszewski
+composers: []
+performers:
+  - Kult
+release_date: "1988-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "04AyD2oCu28"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Mój dom murem podzielony
+      Podzielone murem schody
+      Po lewej stronie łazienka
+      Po prawej stronie kuchenka
+    chords: |-
+      d
+      a
+      E
+      a A A7
+    shift: false
+  - text: |-
+      Mój dom murem podzielony
+      Podzielone murem schody
+      Po lewej stronie łazienka
+      Po prawej
+    chords: |-
+      d
+      a
+      E
+      a A A7
+    shift: false
+  - text: |-
+      Moje ciało murem podzielone
+      Dziesięć palców na lewą stronę
+      Drugie dziesięć na prawą stronę
+      Głowy równa część na każdą stronę
+    chords: |-
+      d
+      a
+      E
+      a A A7
+    shift: false
+  - text: |-
+      Moje ciało murem podzielone
+      Dziesięć palców na lewą stronę
+      Drugie dziesięć na prawą stronę
+      Głowy równa część na każdą stronę
+    chords: |-
+      d
+      a
+      E
+      a A A7
+    shift: false
+  - text: |-
+      Moja ulica murem podzielona
+      Świeci neonami prawa strona
+      Lewa strona cała wygaszona
+      Zza zasłony obserwuję obie strony
+    chords: |-
+      d
+      a
+      E
+      a A A7
+    shift: false
+  - text: |-
+      Moja ulica murem podzielona
+      Świeci neonami prawa strona
+      Lewa strona cała wygaszona
+      Zza zasłony obserwuję obie strony
+    chords: |-
+      d
+      a
+      E
+      a A A7
+    shift: false
+  - text: |-
+      Lewa strona nigdy się nie budzi
+      Prawa strona nigdy nie zasypia
+      Lewa strona nigdy się nie budzi
+      Prawa strona nigdy nie zasypia
+    chords: |-
+      d
+      a
+      E
+      a A A7
+    shift: false
+  - text: |-
+      Lewa strona nigdy się nie budzi
+      Prawa strona nigdy nie zasypia
+      Lewa strona nigdy się nie budzi
+      Prawa strona nigdy nie zasypia
+    chords: |-
+      d
+      a
+      E
+      a A A7
+    shift: false
+  - text: |-
+      Lewa strona nigdy się nie budzi
+      Prawa strona nigdy nie zasypia
+      Lewa strona nigdy się nie budzi
+      Prawa strona nigdy nie zasypia
+    chords: |-
+      d
+      a
+      E
+      a A A7
+    shift: false
+  - text: |-
+      Lewa strona nigdy się nie budzi
+      Prawa strona nigdy nie zasypia
+      Lewa strona nigdy się nie budzi
+      Prawa strona nigdy nie zasypia, nigdy
+    chords: |-
+      d
+      a
+      E
+      a A A7
+    shift: false

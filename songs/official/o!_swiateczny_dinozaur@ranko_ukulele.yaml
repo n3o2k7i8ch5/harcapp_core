@@ -1,0 +1,106 @@
+id: o!_swiateczny_dinozaur@ranko_ukulele
+title: Świąteczny dinozaur
+hid_titles: []
+text_authors:
+  - Ranko ukulele
+composers:
+  - Ranko ukulele
+performers:
+  - Ranko ukulele
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kFuSFfy8p4A
+add_pers:
+  - email_ref: adamantonimalinowski@outlook.com
+    user_key_ref: null
+contributor_data:
+  email: adamantonimalinowski@gmail.com
+  contribution_date: "2026-05-19T10:38:08.678"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#DlaDzieci"
+  - "#Kolędy"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Znów wiligilijną kolację pożarł mi
+    Świąteczny dinozaur
+    Teraz leży z głową w puszcze z piernikami
+    Bo nie sięga krótkimi łapkami
+
+    Marzył żeby zostać reniferem
+    Więc wysłali go za saniami rowerem
+    Trochę mi go żal, lecz tego właśnie chciał
+    Mój świąteczny dinozaur
+  chords: |-
+    G
+    e
+    C
+    D
+
+    G
+    e
+    C
+    D
+  shift: true
+parts:
+  - text: |-
+      Po czym można stwierdzić że
+      Coś jest świąteczne
+      A co innego nie
+      Czy są kryteria jakieś gdzie nie każdy się załapie?
+
+      Czy trzeba dobrze wyglądać na tle śniegu?
+      Czy za saniami gotowym być do biegu?
+      Śniegu mało przez globalne ocieplenie
+      Dla niego to żadne pocieszenie
+    chords: |-
+      G
+      e
+      C
+      D
+
+      G
+      e
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Podobno są podejrzenia
+      Ze po drodze kogoś zjadł, bez ostrzeżenia
+      Nic mu nie udowodniono
+      Lecz na świątecznych kartkach wystąpić zabroniono
+
+      Chciał rozdawać prezenty i śpiewać kolędy
+      Lecz mówią że ma zbyt straszne zęby
+      Więc jedzie wciąż kilka metrów za saniami
+      Dinozaur na rowerze, pochlipując czasami
+    chords: |-
+      G
+      e
+      C
+      D
+
+      G
+      e
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciał być częścią bożego narodzenia
+      Zjadł już wszystko co było do zjedzenia
+      Więc by rozweselic go odrobinkę
+      Przebraliśmy go za choinkę
+    chords: |-
+      e
+      G
+      C
+      D
+    shift: false
+  - refren: 1

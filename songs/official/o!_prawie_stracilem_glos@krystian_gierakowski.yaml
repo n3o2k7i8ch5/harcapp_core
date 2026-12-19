@@ -1,0 +1,121 @@
+id: o!_prawie_stracilem_glos@krystian_gierakowski
+title: Prawie straciłem głos
+hid_titles: []
+text_authors:
+  - Krystian Gierakowski
+composers:
+  - Krystian Gierakowski
+performers:
+  - Krystian Gierakowski
+release_date: "2024-07-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: o4BNE6Qn7M0
+add_pers:
+  - person:
+      name: Grzegorz Gibadło
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gg.gibadło@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Miałem trochę dość, czekając na nią
+    Prawie straciłem głos
+    No to, czego oni chcą? Zostanę na rok
+    I wybuduję dom
+    A palę za sobą mosty
+    Bo nie pozwolę nikomu go rozbić
+    Nie ma tutaj miejsca dla takich jak Ty
+    Bo przez takich jak on, prawie straciłem głos
+  chords: |-
+    b D
+    A E
+    b D
+    A E
+    b
+    D A E
+    b D A E
+    b D A E
+  shift: true
+parts:
+  - text: |-
+      Ciągle żyję w strachu
+      I to jeszcze z czasów, kiedy spałem na przystanku
+      A kąpałem się w hotelach, w sumie po całej Polsce
+      Robiąc za DJ'a i na pierwszej trasie Rockstar (ble)
+      Całe życie w trasie
+      Chyba się zobaczymy, chociaż nie zapiąłem pasów
+      Przemierzyłem całą drogę, która nie była prosta
+      Gotowy na Polskę, niech się przygotuje Polska
+    chords: |-
+      b D
+      A E
+      b D
+      A E
+      b D
+      A E
+      b D
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ale na szczęście nie głowę
+      Te rany są wygojone
+      A najlepsze, że jeszcze nie brałem ślubu
+      Bo te prrfumy na jej bluzie już dawno wywietrzały
+      Dostałem w łeb od taty, gdy broniłem przed nim mamy
+      Wtedy stary mnie nauczył, by nie nosić okularów
+      Miałem dziesięć przeprowadzek
+      Krzyczałem do dziesięciu szafek
+      Zapytaj sąsiadów albo zapytaj sąsiadek
+      Ciekawe, co o mnie myśli?
+      Pewnie, że to jakiś typ, który się dopiero rozstał
+      Czemu on tak krzyczy?
+      Po to, żeby usłyszała cała Polska
+    chords: |-
+      b D
+      A E
+      b D
+      A E
+      b D
+      A E
+      b
+      D
+      A E
+      b D
+      A E
+      b D
+      A E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ale na szczęście nie głowę
+      Bo to musi bardzo boleć
+
+      Platynowe płyty wypełniają cały pokoj
+
+      No i przy tym wszystkim zostałem ojcem roku
+      Bo się wychowałem sam, w końcu wypłaciłem alimenty
+      Teraz mogę to odespać
+      Wybacz, ale potrzebuję przerwy
+    chords: |-
+      b D
+      A
+
+      E b
+
+      D A E
+      b D A E
+      b
+      D A E
+    shift: false
+  - refren: 1

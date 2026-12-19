@@ -1,0 +1,109 @@
+id: o!_spowiedz_lotra@lukasz_podsiadlo
+title: Spowiedź łotra
+hid_titles: []
+text_authors:
+  - Łukasz Podsiadło
+composers:
+  - Łukasz Podsiadło
+performers:
+  - Łukasz Podsiadło
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FczPch7madk
+add_pers:
+  - person:
+      name: Mateusz Parol
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.parol@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Okręt fortuny na morzu świata
+    Złoto, zdrada, topór kata
+    Czarnej flagi krwawy znak
+    Morskich łotrów diabelski szlak
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Okręt ojca wracamy w rodzinne strony
+      Wtem czarna flaga, załoga do broni
+      Blade lico siostry sztylet w mej dłoni
+      Kapitan warknął tak jej nie obronisz
+      Huk dział, błysk stali, charkot agonii
+      Łeb rozbity sztylet wypada z dłoni
+      W pętach prowadzą ona już czeka
+      Złoto za dzieci bogatego człowieka x2
+      Niewola na morzu, dni wolno mijały
+      Piękna łotrzyca wierciła oczami
+      Okrutny śmiech, okup w jej ręce
+      Zostajesz z nami, ojcu pęka serce
+      Zostałem z włóczęgami morskimi łotrami
+      Siostra odpłynęła żegnając mnie łzami
+      Diablica prym wiodła, jej staranie
+      Sprawiły, wnet zapomniałem rozstanie
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Ma dusza i ciało hartu nabrały
+      Zasługi śniadolicej były niemałe
+      Pierwsze gardło rozprułem w podłej tawernie
+      W rabunkach niecna stawała wiernie
+      Panny dostatnie, oczy strwożone
+      Dla złota okupu były więzione
+      I biada gdy żądze paliły skronie
+      Za burtę spadały odrąbane dłonie x2
+      A dziewki urody snopa słomy
+      Na uciechy z wrzaskiem były wleczone
+      Krew i rum zmieszana, tańczy, płonie
+      Głowy harde, każda w fortuny koronie
+      Rankiem Hiszpan wpływa w nasze szpony
+      Kasztel rufy pada cichnie szczęk broni
+      W środku ona, krew dudni w skroni
+      Żywy zdrój piękna wśród plugawej toni
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Spojrzenie bez lęku pali jak ogień
+      Wzroku oderwać już nie mogę
+      Trzymam straż, wstępu bronię
+      Diablica oznajmi losu kolej
+      Kolor deszczu w oczach, usta blade
+      Decyzja zapadła dłoń na szpadzie
+      Łódź już czeka do eskorty staję
+      Patrzę jak brankę w niewolę sprzedaje x2
+      W ukrytej zatoce moja pieśń stali
+      Dwa trupy krwawe, dwaj pozostali
+      Mistrzem kamratów szpady i noża
+      Kończę resztę, trupy do morza
+      Zdumiony żar w jej oczach płonie
+      Nie wierzy, dziękuje, ściska me dłonie
+      Alarm w porcie, statek piracki!
+      Okręt wojenny rusza do akcji
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Wnet zrękowiny i ślubne tańce
+      Słowa przysięgi mojej wybrance
+      Rodzina miłej przyjęła jak swego
+      Blizny przeszłości ukryły złego
+      Choć okręt diablicy przepadł z załogą
+      Bywają noce zatrute trwogą
+      Czy rankiem oczy w kolorze deszczu
+      Uśmiechem złym zbudzą mnie ze snu
+    chords: ""
+    shift: false

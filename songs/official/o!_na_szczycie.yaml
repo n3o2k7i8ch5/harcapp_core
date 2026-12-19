@@ -1,0 +1,132 @@
+id: o!_na_szczycie
+title: Na szczycie
+hid_titles: []
+text_authors:
+  - Tomasz Iwanca
+composers:
+  - Tomasz Iwanca
+performers:
+  - GrubSon
+release_date: "2009-10-26T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6BnT_wkuMBA"
+add_pers:
+  - person:
+      name: Jakub Młyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kubamlynski4@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jestem tego pewny
+    W głębi duszy o tym wiem
+    Że gdzieś na szczycie góry
+    Wszyscy razem spotkamy się
+    Mimo świata który
+    Kocha i rani nas dzień w dzień
+    Gdzieś na szczycie góry
+    Wszyscy razem spotkamy się
+  chords: |-
+    cis gis A
+    H
+    cis gis A
+    H
+    cis gis A
+    H
+    cis gis A
+    H
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Się porobiło czeka to też nas
+      Ziemia, coraz więcej pragnie ciała ludzkich mas
+      Nikt nam nie powiedział, jak długo będziemy żyć
+      Do jakich rozmiarów ciągnęła się będzie życia nić
+      Nikt nam nie powiedział, kiedy mamy się pożegnać
+      I ile mamy czekać aby znowu się pojednać
+      Ramię w ramię nawzajem siebie wspierać
+      Rodzimy się by żyć, żyjemy by umierać
+
+      Aniele śmierci proszę powiedz mi
+      Czemu w stosunku do nas jesteś obojętny
+      Najlepsze są dla ciebie młode ofiary
+      Nigdy nic Ci nie zrobiły a traktujesz je jak psy
+      Zobacz! Ile miłości w każdym człowieku
+      Nie jeden by chciał przeżyć choć pół wieku
+      Nie jednemu od wielu lat najbliższych ziomów brak
+      Ciężko pogodzić się z tym, ale mimo tego ja i tak
+    chords: |-
+      cis gis
+      A H
+      cis gis
+      A H
+      cis gis
+      A H
+      cis gis
+      A H
+
+      cis gis
+      A H
+      cis gis
+      A H
+      cis gis
+      A H
+      cis gis
+      A H
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzieś daleko i bardzo wysoko
+      Gdzie zwykły śmiertelnik nie stąpa tam nogą
+      Gdzie spokój, harmonia i natury zew
+      Gdzie słychać szum drzew i ptaków śpiew
+      Wschód słońca pada na twarz
+      Wypełnia twą duszę, którą ciągle masz
+      Wydaje się tobie że te uczucie już znasz, ale
+      Ono wcale nie jest ci znane
+
+      Chociaż było pisane i pisane też jest nam
+      Tak że wszyscy się spotkamy, więc nie będziesz już sam
+      Spotkasz ludzi których tak bardzo kochałeś
+      Choć lata nie widziałeś nadal kochać nie przestałeś
+      Teraz leżysz na plecach spoglądasz na błękitne
+      Niebo serce dotyka serca
+      Nie ma szczęścia, nie ma pecha
+      Nikt się nie złości, nikt nie docieka
+      Człowiek obok człowieka z nurtem płyną jak rzeka
+      Połączeni w jedną całość na samym szczycie góry Mekka
+    chords: |-
+      cis gis
+      A H
+      cis gis
+      A H
+      cis gis
+      A H
+      cis gis
+      A H
+
+      cis gis
+      A H
+      cis gis
+      A H
+      cis gis
+      A H
+      cis gis
+      A H
+      cis gis
+      A H
+    shift: false
+  - refren: 3

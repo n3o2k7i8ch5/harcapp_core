@@ -1,0 +1,134 @@
+id: o!_kariera_nikodema_dyzmy@jacek_kaczmarski
+title: Kariera Nikodema Dyzmy
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ct0RA5mBis4
+add_pers:
+  - person:
+      name: dh
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleks.lewandowski10@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: aleks.lewandowski10@gmail.com
+  contribution_date: "2025-09-27T13:46:29.176"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Historyczne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Więc śmiech piskliwy we mnie wzbiera
+    Na widok pychy i charyzmy
+    Na waszą miarę to kariera!
+    Kariera Nikodema Dyzmy!
+  chords: |-
+    E A
+    E fis
+    A E D A
+    D E7 A
+  shift: true
+parts:
+  - text: |-
+      Mój śmiech histerii i pogardy
+      Do waszych uszu nie dociera
+      To on jest dzielny, mądry, twardy
+      Ja tylko wariat, degenerat
+      On jest sól ziemi i kość z kości
+      Nosiciel nieobjętych dążeń
+      A ja w monoklu śmieć ludzkości
+      Zdeklasowany, chory książę
+    chords: |-
+      A
+      A
+      h
+      E
+      fis
+      D
+      h
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      W pas się kłaniają ministrowie
+      U stóp byłego fordansera
+      Wyrokiem jest cokolwiek powie
+      Nikim jest kogo sponiewiera
+      Kocha go moja piękna siostra
+      Wszyscy się boją go lokaje
+      Nie widać więc, gdy budzi postrach
+      Czego i gdzie mu nie dostaje
+    chords: |-
+      A
+      A
+      h
+      E
+      fis
+      D
+      h
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Odrzucił tych, po których wspiął się
+      Lecz sami sobie winni teraz
+      Gdy w swoim wszechwiedzącym dąsie
+      Mało pozycji mu premiera!
+      Rzecznicy salonowej tłuszczy
+      Unoszą brwi To wielki człowiek!
+      Ja krzyczę Cham to! Cham griaduszczij!
+      - Lecz przecież mam nierówno w głowie
+    chords: |-
+      A
+      A
+      h
+      E
+      fis
+      D
+      h
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nikodem! Mąż opatrznościowy!
+      Bez wad charakter, bez rozterek!
+      Oto Polaka portret nowy!
+      Tylko mu w ręce dać siekierę!
+      Lecz zmilczę. Ma nade mną władzę
+      I zapowiedział mi to w porę
+      Że jeśli go w czymkolwiek zdradzę
+      Natychmiast wyśle mnie do Tworek!
+    chords: |-
+      A
+      A
+      h
+      E
+      fis
+      D
+      h
+      A
+    shift: false
+  - text: |-
+      Więc śmiech płaczliwy we mnie wzbiera
+      Na widok pychy i charyzmy
+      Na waszą miarę to kariera!
+      Kariera Nikodema Dyzmy!
+    chords: |-
+      E A
+      E fis
+      A E D A
+      D E7 A
+    shift: false

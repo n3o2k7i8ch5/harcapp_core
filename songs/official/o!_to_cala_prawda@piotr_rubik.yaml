@@ -1,0 +1,154 @@
+id: o!_to_cala_prawda@piotr_rubik
+title: To cała prawda
+hid_titles: []
+text_authors:
+  - Roman Kołakowski
+composers:
+  - Piotr Rubik
+performers:
+  - Piotr Rubik
+release_date: "2007-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Xw7dHi-JWSs
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Masz prawo kochać, masz prawo śnić
+    Masz prawo śpiewać, masz prawo żyć
+    Masz prawo marzyć teraz i tu
+    Na przekór kłamstwu, na przekór złu
+  chords: |-
+    G h C
+    G h C D
+    a F C G
+    a F C E
+  shift: true
+parts:
+  - text: |-
+      Tych czarnych krzeseł rząd
+      Pustych jak słowa, co tylko dzielą
+      Łatwo wydany sąd
+      To on, to on, to on robi błąd
+      Tam nie odkryty ląd
+      Możesz go zdobyć sam z wiolonczelą
+      To niedaleko stąd
+      Pod prąd, pod prąd, pod prąd
+    chords: |-
+      G d a
+      G d a e
+      G d a
+      G F D A
+      G d a
+      G d a e
+      G d a
+      G F D
+    shift: false
+  - refren: 1
+  - text: |-
+      Masz prawo milczeć
+      A przeciwko tobie może być
+      Użyte każde dobre słowo
+      Masz prawo milczeć
+      A przeciwko tobie może być
+      Użyty każdy czuły gest
+      Masz prawo milczeć
+      Przyznaj się sam sobie
+      Prawdy nieodkryte ciążą wyjątkowo
+      Masz prawo milczeć
+      Spójrz na szale obie –
+      Tu są śmieszne mity
+      A tam, tam miłość jest
+      Tak, tak, tam miłość jest
+    chords: |-
+      a
+      a
+      a
+      a
+      a
+      a
+      C
+      C
+      C
+      C
+      C
+      C
+      G d a
+      G d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie czekaj wbity w kąt
+      (Nie czekaj, nie)
+      Niech cię prowadzą wiara z nadzieją
+      Odkryj miłości ląd
+      Pod prąd, pod prąd, pod prąd
+    chords: |-
+      G d a
+      a
+      G d a e
+      G d a
+      G F D
+    shift: false
+  - text: |-
+      Tak, to prawda
+      To cała prawda i tylko prawda
+      Mówię prawdę, wyznaję prawdę
+      Wierzcie lub nie
+      Boli zniewaga, chwieje się waga
+      Wraca odwaga
+      Wiem, kto nieprawdę
+      W jedyną prawdę zamienić chce
+      A moja prawda jak struna drga
+      Radośnie woła lub cicho łka
+    chords: |-
+      a E
+      a d a
+      E a
+      d
+      C G d a
+      E
+      a E
+      a d
+      E a d a
+      E a E a
+    shift: false
+  - text: |-
+      Masz prawo kochać, masz prawo śnić
+      Masz prawo śpiewać, masz prawo żyć
+      Masz prawo marzyć teraz i tu
+      Na przekór kłamstwu, na przekór złu
+    chords: |-
+      G h C
+      G h C D
+      a F C G
+      a F C G
+    shift: false
+  - text: |-
+      Masz prawo kochać, masz prawo śnić
+      Masz prawo śpiewać, masz prawo żyć
+      Masz prawo marzyć teraz i tu
+      Na przekór kłamstwu, na przekór złu
+      Na przekór złu
+    chords: |-
+      A cis D
+      A cis D E
+      h G D A
+      h G D Fis
+      h e h
+    shift: false

@@ -1,0 +1,95 @@
+id: o!_ludzie_niepowszedni@perfect
+title: Ludzie niepowszedni
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Perfect
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Eo2mv2j9IDI
+add_pers:
+  - person:
+      name: Kacper Mięsowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.miesowicz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ludzie niepowszedni
+    Pchają ten świat pół kroku wprzód
+    Ludzie niepowszedni
+    Nieraz przywalą głową o bruk
+
+    Ludzie niepowszedni
+    Dwóch takich samych nie ma, bo nie!
+    Ludzie niepowszedni
+    Bez nich by świat nudził się
+  chords: |-
+    G C G a7
+    F C F G
+    G C G a7
+    F C F G
+
+    G C G a7
+    F C F G
+    G C G a7
+    F C F G
+  shift: true
+parts:
+  - text: |-
+      Pod wiatr zawsze na wspak
+      Inaczej niż ty i ja!
+      Nie tak biegnie ich szlak
+      Nie tak się ma, jak nasz
+
+      Tacy są, tacy chcą po swojemu być
+      Życie. jest piękne zbyt, by normalnie żyć
+      Raz pijani zwykłym dniem
+      A czasem wprost z nieziemskich sfer
+    chords: |-
+      a G C D2
+      F7+ G a7 D2
+      a G C D2
+      F7+ G F7+
+
+      C G a7 F7+
+      C D2 F7+ C
+      a G F7+
+      a G F7+
+    shift: false
+  - refren: 1
+  - text: |-
+      I coż, że w ogniu słów
+      Pomyli się noc i dzień
+      Niech trwa chwila co ma
+      Magię i moc, i wdzięk!
+
+      Tacy są, tacy chcą po swojemu być
+      Życie jest piękne zbyt, by normalnie żyć
+      Raz pijani zwykłym dniem
+      A czasem wprost z nieziemskich sfer
+    chords: |-
+      a G C D2
+      F7+ G a7 D2
+      a G C D2
+      F7+ G F7+
+
+      C G a7 F7+
+      C D2 F7+ C
+      a G F7+
+      a G F7+
+    shift: false
+  - refren: 1

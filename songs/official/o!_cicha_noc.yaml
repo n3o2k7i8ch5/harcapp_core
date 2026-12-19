@@ -1,0 +1,90 @@
+id: o!_cicha_noc
+title: Cicha noc
+hid_titles: []
+text_authors:
+  - Piotr Maszyński
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-csfzTI2qhQ"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Cicha noc, święta noc
+      Pokój niesie ludziom wszem
+      A u żłóbka Matka Święta
+      Czuwa sama uśmiechnięta
+      Nad Dzieciątka snem
+      Nad Dzieciątka snem
+    chords: |-
+      G
+      a D7 G G7
+      C G
+      C G
+      a D G
+      G D G
+    shift: false
+  - text: |-
+      Cicha noc, święta noc
+      Pastuszkowie od swych trzód
+      Biegną wielce zadziweni
+      Za Anielskim głosem pieni
+      Gdzie się spełnił cud
+      Gdzie się spełnił cud
+    chords: |-
+      G
+      a D7 G G7
+      C G
+      C G
+      a D G
+      G D G
+    shift: false
+  - text: |-
+      Cicha noc, święta noc
+      Narodzony Boży Syn
+      Pan Wielkiego Majestatu
+      Niesie dziś całemu światu
+      Odkupienie win
+      Odkupienie win
+    chords: |-
+      G
+      a D7 G G7
+      C G
+      C G
+      a D G
+      G D G
+    shift: false
+  - text: |-
+      Cicha noc, święta noc
+      Jakiż w Tobie dzisiaj cud
+      W Betlejem dziecina święta
+      Wznosi w górę swe rączęta
+      Błogosławi lud
+      Błogosławi lud
+    chords: |-
+      G
+      a D7 G G7
+      C G
+      C G
+      a D G
+      G D G
+    shift: false

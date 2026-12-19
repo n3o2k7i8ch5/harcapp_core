@@ -1,0 +1,67 @@
+id: o!_juz_rozpalilo_sie_ognisko
+title: Już rozpaliło się ognisko
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: w0f-0-oY040
+add_pers:
+  - person:
+      name: pion. Małgorzata Kloc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: malgorzata.kloc@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Już rozpaliło się ognisko
+      Dając nam dobrej wróżby znak
+      Siedliśmy wszyscy przy nim blisko
+      Bo w całej Polsce siedzą tak
+      Siedzą harcerze przy płomieniach
+      Ciepły blask ognia skupia ich
+      Wszystko, co złe, to szuka cienia
+      Do światła dobro garnie się
+    chords: |-
+      C
+      G G7
+      G
+      G7 C
+      F
+      G
+      C
+      G C
+    shift: false
+  - text: |-
+      Mówiłeś, druhu komendancie
+      Że zaufanie do nas masz
+      Że wierzysz w nasze szczere chęci
+      Wszak ty harcerskie serca znasz
+      Warunki tylko warunkami
+      Od dawna już słyszymy to
+      Lecz my jesteśmy harcerzami
+      I zwyciężymy wszelkie zło
+    chords: |-
+      C
+      G G7
+      G
+      G7 C
+      F
+      G
+      C
+      G C
+    shift: false

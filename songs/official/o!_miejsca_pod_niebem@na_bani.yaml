@@ -1,0 +1,106 @@
+id: o!_miejsca_pod_niebem@na_bani
+title: Miejsca pod niebem
+hid_titles: []
+text_authors:
+  - Tom Borkowski
+composers:
+  - Agnieszka Rybak
+performers:
+  - Na Bani
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rBUx352V9LU
+add_pers:
+  - person:
+      name: Agata
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aga.kopyto28@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wracam do nich z mojego miasta
+    Które stamtąd po trzykroć dalekie
+    Które z innego świata wyrasta
+    Chociaż na końcu tej samej rzeki
+  chords: |-
+    gis A
+    fis A H
+    gis fis
+    A a H
+  shift: true
+parts:
+  - text: |-
+
+
+      Kontury dachów pod gasnącym niebem
+      Niebem którego niebawem nie będzie
+      Życie tam ledwo w zarysie dostrzegam
+      Niebacznie mijając je w pędzie
+    chords: |-
+      E H A a E
+
+      cis gis
+      fis A H
+      cis gis
+      fis A H
+    shift: false
+  - text: |-
+      Miasteczka, gdzie zaczynam podróże
+      Mieściny, w których kończy się droga
+      Gdzie nigdy nie przystaję na dłużej
+      Zapomniane przez ludzi, nie Boga
+    chords: |-
+      E A
+      fis A H
+      cis gis
+      fis A H
+    shift: false
+  - refren: 1
+  - text: |-
+      Przy sennym rynku pod samym niebem
+      Przelotnie tylko odkrywam wzrokiem
+      Ulice, o których niczego nie wiem
+      Domy, którym nie zajrzę do okien
+    chords: |-
+      cis gis
+      fis A H
+      cis gis
+      fis A H
+    shift: false
+  - text: |-
+      W chwili pomiędzy mną a górami
+      Minąłem ludzi, których nie poznamfis
+      Nie zdarzy się pewnie nic między nami
+      Niewidzialni dla siebie przechodnie
+    chords: |-
+      E A
+      fis A H
+      cis gis
+      fis A H
+    shift: false
+  - refren: 1
+  - text: |-
+      A jednak wracam i w górę płynę
+      I nagle góry do morza schodzą
+      Od hal do fal wiatr dmuchać zaczyna
+      A mnie do nieba tędy po drodze
+    chords: |-
+      gis A
+      fis A H
+      cis gis
+      A a H
+    shift: false

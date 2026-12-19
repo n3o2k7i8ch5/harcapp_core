@@ -1,0 +1,93 @@
+id: o!_nowa_wieza_babel
+title: Nowa Wieża Babel
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers:
+  - Romuald Lipko
+performers:
+  - Budka Suflera
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-J1W_-EhDck"
+add_pers:
+  - person:
+      name: Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Świat się wokół nas wciąż mniejszy staje
+      Kontynenty na odległość dłoni są
+      Samoloty jak z dziecinnych bajek
+      Ponad głową coraz szybciej niebo tną
+    chords: |-
+      a
+      C G
+      a
+      C G
+    shift: false
+  - text: |-
+      Ludzie wciąż wędrują wielkim, głośnym stadem
+      Z pomieszania mowy słychać jeden głos
+      Zbudowano drugą, większą Wieżę Babel
+      Kto pamięta tamtej, pierwszej wieży los?
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: false
+  - text: |-
+      Świat się kurczy jak przekłuty balon
+      Człowiek też maleje szybko razem z nim
+      Przerażony swą niewielką skalą
+      Coraz bardziej samotnieje w tłumie tym
+    chords: |-
+      a
+      C G
+      a
+      C G
+    shift: false
+  - text: |-
+      Stąd ucieczki nieprzytomne pustą drogą
+      Jakby gdzieś coś za zakrętem było tam
+      I te wiersze napisane dla nikogo
+      I te płótna pełne nostalgicznych plam
+    chords: |-
+      d a
+      C G
+      d a
+      C G
+    shift: false
+  - text: |-
+      Wieża Babel, Piękny, choć nieludzki ląd
+      Coraz dalej, Czy to postęp, czy to błąd?
+      Coraz dalej, coraz trudniej uciec stąd
+    chords: |-
+      a C G
+      a C G
+      C G a
+    shift: false
+  - text: |-
+      Wieża Babel, Piękny, choć nieludzki ląd
+      Coraz dalej, Czy to postęp, czy to błąd?
+      Coraz dalej, coraz trudniej uciec stąd
+    chords: |-
+      a C G
+      a C G
+      C G a
+    shift: false

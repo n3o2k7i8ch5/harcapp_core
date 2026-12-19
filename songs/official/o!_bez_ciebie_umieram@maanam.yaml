@@ -1,0 +1,79 @@
+id: o!_bez_ciebie_umieram@maanam
+title: Bez ciebie umieram
+hid_titles: []
+text_authors:
+  - Maanam
+composers:
+  - Maanam
+performers:
+  - Maanam
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: d4iOUNEAhoM
+add_pers:
+  - person:
+      name: Hanna Kucińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.kucinska@vp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wiem, że czekasz, że stoisz
+      Boisz się, że nie przyjdę, że to był tylko żart
+      Nie, nie żartuję, bardzo tęsknię i czuję
+      Że bez Ciebie umieram, powietrza mi brak
+      Nie, nie żartuję, bardzo tęsknię i czuję
+      Że bez Ciebie umieram, powietrza mi brak
+
+      Nieuchwytny, ulotny jak cień
+      Przez blask i oczu mgnienie
+      Idę, nie idę, idę, biegnę
+      Kochany biegnę do Ciebie
+      Idę, nie idę, idę, biegnę
+      Kochany biegnę do Ciebie
+
+      Biegnę, a serce mi drży
+      Drży, jak schwytany ptak
+      Mówisz kocham, kocham cię
+      Kochaj, kochaj, kochaj mnie
+      La la la la la la la
+
+      Mówisz kocham, kocham cię
+      Kochaj, kochaj, kochaj mnie
+      La la la laj la la laj
+    chords: |-
+      E fis E
+      E fis H
+      H A
+      E fis H
+      H A
+      E fis H
+
+      E fis E
+      E fis H
+      H A
+      E fis H
+      H A
+      E fis H
+
+      E fis E
+      E fis H
+      H
+      A
+      E fis H
+
+      H
+      A
+      E fis H
+    shift: false

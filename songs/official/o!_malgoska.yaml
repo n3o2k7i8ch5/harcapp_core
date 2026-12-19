@@ -1,0 +1,148 @@
+id: o!_malgoska
+title: Małgośka
+hid_titles: []
+text_authors:
+  - Maryla Rodowicz
+composers: []
+performers:
+  - Maryla Rodowicz
+release_date: "1973-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: TjRpORufCpg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Małgośka – mówią mi
+    On niewart jednej łzy
+    On nie jest wart jednej łzy
+    Małgośka – kochaj nas
+    Na smutki przyjdzie czas
+    Zaśpiewaj raz, zatańcz raz
+
+    Małgośka – tańcz i pij
+    A z niego sobie kpij
+    A z niego kpij sobie, kpij
+    Jak wróci, powiedz: nie
+    Niech idzie tam gdzie chce
+    Hej, głupia ty, głupia ty, głupia ty
+  chords: |-
+    C
+    a
+    C G
+    a
+    F
+    a D7
+
+    C
+    a
+    C G
+    a
+    F
+    a D7 a
+  shift: true
+parts:
+  - text: |-
+      To był maj
+      Pachniała Saska Kępa
+      Szalonym zielonym bzem
+      To był maj
+      Gotowa była ta sukienka
+      I noc się stawała dniem
+
+      Już zapisani byliśmy w urzędzie
+      Białe koszule na sznurze schły
+      Nie wiedziałam
+      Co ze mną będzie
+      Gdy tamtą dziewczynę
+      Pod rękę ujrzałam z nim
+    chords: |-
+      a
+      a
+      a
+      F
+      F
+      F a
+
+      E
+      a
+      F
+      a
+      D7
+      G d7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jesień już
+      Już palą chwasty w sadach
+      I pachnie zielony dym
+      Jesień już
+      Gdy zajrzę do sąsiada
+      Pytają mnie, czy jestem z kim
+
+      Widziałam biały ślub, idą święta
+      Nie słyszałam z daleka słów
+      Może rosną
+      Im już pisklęta
+      A suknia tej młodej
+      Uszyta jest z moich snów
+    chords: |-
+      a
+      a
+      a
+      F
+      F
+      F a
+
+      E
+      a
+      F
+      a
+      D7
+      G d7 G
+    shift: false
+  - text: |-
+      	Małgośka – mówią mi
+      	On niewart jednej łzy
+      	Oj głupia ty, głupia ty
+      	Małgośka – wróżą z kart
+      	On nie jest grosza wart
+      	A weź go czart, weź go czart
+
+      	Małgośka – tańcz i pij
+      	A z niego sobie kpij
+      	A z niego kpij sobie, kpij
+      	Jak wróci, powiedz: nie
+      	Niech zginie gdzieś na dnie
+      	Hej, głupia ty, głupia ty, głupia ty
+    chords: |-
+      C
+      a
+      C G
+      a
+      F
+      a D7
+
+      C
+      a
+      C G
+      a
+      F
+      a D7 a
+    shift: false

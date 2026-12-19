@@ -1,0 +1,86 @@
+id: o!_wszyscy_bylismy_harcerzami@wszyscy_bylismy_harcerzami
+title: Wszyscy Byliśmy Harcerzami
+hid_titles: []
+text_authors:
+  - Wszyscy Byliśmy Harcerzami
+composers:
+  - Wszyscy Byliśmy Harcerzami
+performers:
+  - Wszyscy Byliśmy Harcerzami
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VraSB4Ia4Qg
+add_pers:
+  - person:
+      name: Bober 10 Kaliska Wodna Drużyna Harcerska "huragan"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zaśpiewaj z nami, dawaj z nami
+    Wszyscy byliśmy harcerzami
+  chords: |-
+    C D
+    C D
+  shift: true
+parts:
+  - text: |-
+      Ognisko, lilijka, struganie kijka
+      Obóz, namioty i pierwsze tęsknoty
+      Proporzec, warta, pałatka zdarta
+      Służba, ojczyzna I na skroni blizna
+    chords: |-
+      G D
+      e C D
+      G D
+      e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Finka przy pasie, noce w szałasie
+      Biwak, rozkazy I ochrona bazy
+      Pierwsze sprawności, morze radości
+      Na warte pora I druhenka Ola
+    chords: |-
+      G D
+      e C D
+      G D
+      e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć lato było z komarami
+      I tak byliśmy harcerzami
+      Zaśpiewaj z nami, dawaj z nami
+      Wszyscy byliśmy harcerzami
+    chords: |-
+      C D
+      C D
+      C D
+      C D
+    shift: false
+  - text: |-
+      Byłeś tam z nami, śpiewaj z nami
+      Wszyscy byliśmy harcerzami
+      Choć lato było z komarami
+      I tak byliśmy harcerzami
+    chords: |-
+      C D
+      C D
+      C D
+      C D
+    shift: false

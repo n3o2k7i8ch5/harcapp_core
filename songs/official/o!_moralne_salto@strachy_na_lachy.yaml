@@ -1,0 +1,161 @@
+id: o!_moralne_salto@strachy_na_lachy
+title: Moralne Salto
+hid_titles: []
+text_authors:
+  - Krzysztof Grabowski
+composers:
+  - Strachy na Lachy
+performers:
+  - Strachy na Lachy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iMMFFi9FlN0
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "1. KDHS „Świt”"
+      srodowisko:
+        hufiecSlug: podkrakowski
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T15:03:52.196"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Snów dziwnych jej pięć
+    Jak palców jest pięć u dłoni każdej
+    Ściera swój uśmiech ze starych zdjęć
+    Jego uśmiechu część
+    Głodne oczy nakarmi
+    Dobrze wie już, że My
+    Się nie dzieli przez trzy
+    Z młodszymi koleżankami
+    Jeśli już ktoś dziś puka w jej drzwi
+    To z całych sił tylko przeciąg
+    Przeciąg trzaska złudzeniami
+    Przeciąg trzaska złudzeniami
+  chords: |-
+    G D e
+    e C h7 e
+    G D e
+    e C
+    h7 e
+    G D e
+    e C
+    h7 e
+    G D e
+    e C h7 e
+    G D e
+    e C h7 e
+  shift: true
+parts:
+  - text: |-
+      Z krucyfiksu co noc
+      Patrzy się na nią
+      Kiedy składa na pół
+      Sukienkę tanią
+      Nie powie nic kiedy znów
+      Włoży ją rano
+      Wszystko już o niej wie
+      Tani stróż anioł
+    chords: |-
+      e h7 e
+      h7 e
+      e h7 C
+      h7 e
+      e h7 e
+      h7 e
+      e h7 C
+      h7 e
+    shift: false
+  - text: |-
+      Drugi rok stoi tam
+      Za firanką
+      Nie wybaczy mu, że
+      On poszedł z tamtą
+      Wylało się na stół
+      Moralne salto
+      Smutna historia ta
+      Z dominantą
+    chords: |-
+      e h7 e
+      h7 e
+      e h7 C
+      h7 e
+      e h7 e
+      h7 e
+      e h7 C
+      h7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Mocniej wtuli się w koc
+      W czarnej godzinie
+      Nie policzy tych łez
+      Zostały w kinie
+      Pożegna ją dym ze świec
+      Popiół w kominie
+      Z krzyża zszedł dziś w tę noc
+      Nie będzie przy niej
+    chords: |-
+      e h7 e
+      h7 e
+      e h7 C
+      h7 e
+      e h7 e
+      h7 e
+      e h7 C
+      h7 e
+    shift: false
+  - text: |-
+      Ona coraz śmielszą ma chęć
+      I w kuchni palnik z gazem
+      Sama sobie wydaje się tłem
+      I życie jej puszcza się płazem
+      Ona przeklina ten dzień
+      I siebie przed ołtarzem
+      Nie pytaj mnie skąd o tym wiem
+      Opowiem ci o tym innym razem
+    chords: |-
+      e h7 e
+      h7 e
+      e h7 C
+      h7 e
+      e h7 e
+      h7 e
+      e h7 C
+      h7 e
+    shift: false
+  - text: |-
+      Nie fajnie jej z tym
+      Nie pytaj czy jej fajnie
+      Nie fajnie jej z tym
+      Nie pytaj czy jej fajnie
+      Nie fajnie jej z tym
+      Nie pytaj czy jej fajnie
+      Nie fajnie jej z tym
+      Nie pytaj czy jej fajnie
+    chords: |-
+      G D e
+      G D e
+      G D e
+      G D e
+      G D e
+      G D e
+      G D e
+      G D e h
+    shift: false

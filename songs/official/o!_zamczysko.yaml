@@ -1,0 +1,94 @@
+id: o!_zamczysko
+title: Zamczysko
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Kinga Szafrańska
+      rankHarc: ZhpHRd
+      rankInstr: Pwd
+      druzyna: "132 KDH \"Na Przełaj\""
+      srodowisko:
+        hufiecSlug: piastow
+        hideChoragiew: true
+        hideOrg: true
+      comment: null
+    email_ref: kinga.szafranska@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: kinga.szafranska@zhp.net.pl
+  contribution_date: "2026-10-02T13:24:11.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W mieście gdzie mieszkał król
+    Teraz jest już pusto
+    Na szczycie pośród gór
+    Stało wielkie zamczysko
+    Z czarnego konia zszedł
+    I pięścią w drzwi uderzył
+    Otwarły wrota się
+    Zobaczył nie uwierzył
+  chords: |-
+    D A
+    h G
+    D A
+    h G
+    D A
+    h G
+    D A
+    h G
+  shift: true
+parts:
+  - text: |-
+      Gdzieś w starym kraju
+      Tam gdzieś jest taki zamek
+      Gdzie w złocie wszystko jest
+      I życie jest wspaniałe
+      Szukali tego zamku
+      Rycerze i złoczyńcy
+      By do sakwy wrzucić coś
+      Ijuż jest żywot inny
+    chords: |-
+      D A
+      h G
+      D A
+      h G
+      D A
+      h G
+      D A
+      h G
+    shift: false
+  - refren: 1
+  - text: |-
+      Leżały stosy ciał
+      Pomarli wszyscy z głodu
+      Bo król kaprys miał
+      By złotem dwór obłożyć
+      Teraz nie ma już go
+      I nie ma wszystkich innych
+      Którzy wraz z nim
+      Budowali ten świat inny
+    chords: |-
+      D A
+      h G
+      D A
+      h G
+      D A
+      h G
+      D A
+      h G
+    shift: false
+  - refren: 1

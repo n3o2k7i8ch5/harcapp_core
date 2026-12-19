@@ -1,0 +1,136 @@
+id: o!_bezpowrotnie
+title: Bezpowrotnie
+hid_titles: []
+text_authors:
+  - Maria Michalska
+composers: []
+performers:
+  - Na Bani
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rlolYCI8nVc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Głową chmury nie przebijesz
+    Nie podskoczysz zbyt wysoko
+    Nie powrócisz, skąd przybyłeś
+    Tęsknie patrzysz ku obłokom
+    Tu masz swoje miejsce w świecie
+    Tu wybudowałeś dom
+    Tam cię nikt nie wpuści
+    Przecież one śpią
+  chords: |-
+    cis
+    cis
+    A
+    A
+    A H
+    cis
+    A H
+    cis
+  shift: true
+parts:
+  - text: |-
+      W niebie czas nie istnieje
+      A wszystkie anioły są wolne
+      Mogą żyć tylko dla siebie
+      Dlatego sypiają spokojnie
+      Co który, gdy zapadnie
+      Na miłość z nieznanej przyczyny
+      W nagłym ataku euforii
+      Podcina sobie skrzydła
+      I rzuca się głową w dół
+      W wir ludzkich namiętności
+      A gdy uderza o bruk
+      Budzi się nagle z miłości
+    chords: |-
+      cis
+      A
+      cis
+      A
+      gis
+      A
+      gis
+      A gis
+      cis
+      A
+      gis
+      A gis
+    shift: false
+  - refren: 1
+  - text: |-
+      Na ziemi życie upływa
+      Płynąc od troski do troski
+      Wąwozy zmarszczek wymywa
+      Wspomnienie dawnej wolności
+      Dopiero nagi, bezbronny
+      Do skóry odarty z piór
+      Umiesz odczuwać szczęście
+      Lecz wiesz też czym jest ból
+      A blizny na plecach bolą
+      Zwłaszcza gdy przyjdzie noc
+      Wiercisz się dzieląc na dwoje
+      Jeden zbyt mały koc
+    chords: |-
+      cis
+      A
+      cis
+      A
+      gis
+      A
+      gis
+      A gis
+      cis
+      A
+      gis
+      A gis
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy starość pokryje
+      Białym puchem twe skronie
+      Odzyskasz swoją wolność
+      Choć już nie tęsknisz do niej
+    chords: |-
+      cis
+      A
+      gis
+      A
+    shift: false
+  - text: |-
+      	Wolność i samotność tylko
+      	Zaczynają się inaczej
+      	Obie stają ością w gardle
+      	To odwieczna wojna znaczeń
+      	Tu masz swoje miejsce w domu
+      	Tu na ciebie czekam ja
+      	Porzuć sny i ocal to
+      	Co jeszcze trwa
+    chords: |-
+      cis
+      cis
+      A
+      A
+      A H
+      cis
+      A H
+      cis
+    shift: false

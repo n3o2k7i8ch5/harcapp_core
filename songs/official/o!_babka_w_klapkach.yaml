@@ -1,0 +1,141 @@
+id: o!_babka_w_klapkach
+title: Babka w klapkach
+hid_titles: []
+text_authors:
+  - Wiesław Buchcic, Ryszard Pomorski
+composers: []
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5ARa2Mr1vKE"
+add_pers:
+  - person:
+      name: Piotr "Pietrucha" Ziembikiewicz HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wszystko pakowaliśmy nocą
+      Picie, apteczkę z pomocą
+      Suchy prowiant, coś na głowę
+      Telefony komórkowe
+
+      Plastry i jałową watkę
+      Do okularów szmatkę
+      Placek mamy ze śliwkami
+      Wszystko mamy więc ruszamy
+
+      A tuż obok jakaś babka
+      Na Tarnicę wchodzi w klapkach
+      W grzęzawisku tam w zawilcach
+      Utknął facet w gumofilcach
+    chords: |-
+      C G
+      C G
+      a E
+      F G
+
+      C G
+      C G
+      a E
+      F G C
+
+      G C
+      F G C
+      F G a F
+      C G C
+    shift: false
+  - text: |-
+      Cóż przyroda wokół dzika
+      No więc mamy przewodnika
+      Ma być bezpiecznie i ślicznie
+      Nakręcamy się lirycznie
+
+      Nie schodzimy więc ze szlaku
+      Spożywamy na biwaku
+      Podziwiamy gór tych cuda
+      I chłoniemy co się uda
+
+      Za zakrętem koło brzózek
+      Rodzina pcha z dzieckiem wózek
+      "Szczęść wam Boże" ktoś nas wita
+      Setka zakonnic w habitach
+    chords: |-
+      C G
+      C G
+      a E
+      F G
+
+      C G
+      C G
+      a E
+      F G C
+
+      G C
+      F G C
+      F G a F
+      C G C
+    shift: false
+  - text: |-
+      Wyruszamy - świt już blisko
+      Srebrzy rosą wrzosowisko
+      Przez sen potok gada cicho
+      W gąszczach się schowało licho
+
+      Ćmy zasnęły, bo za chwilę
+      Będą budzić się motyle
+      No więc wyruszamy w góry
+      Prężną stopą deptać chmury
+
+      A tuż obok jakaś babka
+      Na Tarnicę wchodzi w klapkach
+      W grzęzawisku tam w zawilcach
+      Utknął facet w gumofilcach
+
+      Za zakrętem koło brzózek
+      Rodzina pcha z dzieckiem wózek
+      "Szczęść wam Boże" ktoś nas wita
+      Setka zakonnic w habitach
+
+      Wyżej babcie dwie samotnie
+      Na górę niosą paralotnie
+      Kuriozum, szczęka opada
+      Tak wędruje lud w Bieszczadach
+    chords: |-
+      D A
+      D A
+      h Fis
+      G A
+
+      D A
+      D A
+      h Fis
+      G A D
+
+      A D
+      G A D
+      G A h G
+      D A D
+
+      A D
+      G A D
+      G A h G
+      D A D
+
+      A D
+      G A D D7
+      G Fis h G
+      D A D
+    shift: false

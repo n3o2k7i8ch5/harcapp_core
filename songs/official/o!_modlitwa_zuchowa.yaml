@@ -1,0 +1,51 @@
+id: o!_modlitwa_zuchowa
+title: Modlitwa Zuchowa
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UwlMbaAytQ8
+add_pers:
+  - person:
+      name: Ksawery Tworkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ksawery.tworkowski@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Panie Boże, miej mnie
+      W swojej opiece zawsze
+      Kiedy bawię się, śpiewam
+      Nawet wtedy kiedy klaszczę
+      Pomóż mi być dobrym zuchem
+      Pomóż dobrze służyć Polsce
+      Wiem, że niełatwa to jest rzecz
+      Ale obiecuję że
+
+      Postaram się
+    chords: |-
+      D G
+      A D
+      D G
+      A
+      G A
+      D h
+      G A
+      D h
+      G
+      A
+    shift: false

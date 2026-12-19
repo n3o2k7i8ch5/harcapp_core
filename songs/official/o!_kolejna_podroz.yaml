@@ -1,0 +1,100 @@
+id: o!_kolejna_podroz
+title: Kolejna podróż
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vEbJaHg3Jaw
+add_pers:
+  - person:
+      name: Aga Dudek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: agucia.d@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kolejna podróż
+    W kolejny świat
+    W łupince orzecha
+    Jak za dawnych lat
+  chords: |-
+    F G a e
+    F G a e
+    F G a e
+    F G a e
+  shift: true
+parts:
+  - text: |-
+      Jaki dziwaczny to jest stan
+      Sam siebie nie poznaję
+      Mijam błyszczące szczyty chmur
+      Dalekie zwiedzam kraje
+      A nade mną muzyki dźwięk
+      Wyplata krajobrazy
+      W nowym wymiarze przechadzam się
+      I nie wiem co się zdarzy
+    chords: |-
+      a G e
+      a G e a e
+      a G e
+      a G e a e
+      a G e
+      a G e a e
+      a G e
+      a G e a e
+    shift: false
+  - refren: 1
+  - text: |-
+      Na bok odkładam każdą gazetę
+      W ogóle ich nie czytam
+      O to co w świecie dzieje się
+      Sąsiada zapytam
+      Może odpowie na to mi
+      Że wszystko to już było
+      A ja wesoło odpowiem mu
+      Co mi się przydarzyło
+    chords: |-
+      a G e
+      a G e a e
+      a G e
+      a G e a e
+      a G e
+      a G e a e
+      a G e
+      a G e a e
+    shift: false
+  - text: |-
+      Nadzieja wzbiera jak wielka rzeka
+      Co zaprzecza granicom
+      Szepcze, że raj jest gdzieś nie daleko
+      I tak upływa jej życie
+      A nade mną muzyki dźwięk
+      Wyplata krajobrazy
+      W nowym wymiarze przechadzam się
+      Nic miłego się nie zdarzy
+    chords: |-
+      a G e
+      a G e a e
+      a G e
+      a G e a e
+      a G e
+      a G e a e
+      a G e
+      a G e a e
+    shift: false

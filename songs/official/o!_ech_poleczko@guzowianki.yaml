@@ -1,0 +1,126 @@
+id: o!_ech_poleczko@guzowianki
+title: Ech poleczko
+hid_titles: []
+text_authors:
+  - Marek Mioduszewski
+composers:
+  - Wioleta Fijałkowska
+performers:
+  - Guzowianki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zYrTYopOZws
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ludowe"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Siedzi Zosia na ganeczku
+      A kapela za wsią gra
+      By potańczyć przy staweczku
+      Matuś jej nie puściła
+      Jak tu usłuchać mateczki
+      Kiedy tam muzyka gra
+      Serce rwie się do poleczki
+      Ale matuś będzie zła
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false
+  - text: |-
+      Słonko w stawie spać się kładzie
+      Lecz muzyka dalej gra
+      Nie usiedzi nikt na ławie
+      I Zosieńka nad staw gna
+      Proszą chłopcy panieneczki
+      Tańczyć do białego dnia
+      Serce rwie się do poleczki
+      Niech tam matuś będzie zła
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false
+  - text: |-
+      Porwał Zosię chłopiec w tany
+      Już podoba jej się świat
+      Chłopiec miły i udany
+      Każdy patrzy na nich rad
+      Gdy warkocze i wstążeczki
+      Tu wirują tak, że ach
+      Serce rwie się do poleczki
+      Niech tam matuś będzie zła
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false
+  - text: |-
+      Niech matula mnie obije
+      Niech się gniewa, co mi tam
+      Kiedy tańczę, wiem, że żyję
+      Póki mi kapela gra
+      Ta muzyka światem kręci
+      Choćbyś nie chciał, ruszysz w tan
+      Serce rwie się do poleczki
+      Niech tam matuś będzie zła
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false
+  - text: |-
+      Ech, poleczko, ty poleczko
+      Twoje nutki cały świat
+      Opromienią jak słoneczko
+      Co mu przecie każdy rad
+      Leć poleczko do mateczki
+      Niech usłyszy raz i dwa
+      Stuknie serce w rytm poleczki
+      Już nie będzie na mnie zła
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false

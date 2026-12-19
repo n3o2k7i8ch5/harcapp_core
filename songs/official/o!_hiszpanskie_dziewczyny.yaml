@@ -1,0 +1,90 @@
+id: o!_hiszpanskie_dziewczyny
+title: Hiszpańskie dziewczyny
+hid_titles: []
+text_authors:
+  - Andrzej Mendygrał
+composers: []
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0Rdg6GUv-wQ"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I smak waszych ust, hiszpańskie dziewczyny
+    W noc ciemną i złą nam będzie się śnił
+    Leniwie popłyną znów rejsu godziny
+    Wspomnienie ust waszych przysporzy nam sił
+  chords: |-
+    e G D
+    e G D
+    C D e
+    C h7 e
+  shift: true
+parts:
+  - text: |-
+      Żegnajcie nam dziś hiszpańskie dziewczyny
+      Żegnajcie nam dziś marzenia ze snów
+      Ku brzegom angielskim już ruszać nam pora
+      Lecz kiedyś na pewno wrócimy tu znów
+    chords: |-
+      e C h7
+      e G D
+      C D e
+      C h7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Niedługo ujrzymy znów w dali Cap Deadman
+      I głowę baranią sterczącą wśród wzgórz
+      I statki stojące na redzie przy Plymouth
+      Klarować kotwicę najwyższy czas już
+    chords: |-
+      e C h7
+      e G D
+      C D e
+      C h7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      A potem znów żagle na masztach rozkwitną
+      Kurs szyper wyznaczy do Portland i Wight
+      I znów stara łajba potoczy się ciężko
+      Przez fale w kierunku na Beachie Fairlie Land
+    chords: |-
+      e C h7
+      e G D
+      C D e
+      C h7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Zabłysną nam bielą skał zęby pod Dover
+      I znów noc w kubryku, wśród legend i bajd
+      Powoli i znojnie tak płynie nam życie
+      Na wodach i w portach South Foreland Light
+    chords: |-
+      e C h7
+      e G D
+      C D e
+      C h7 e
+    shift: false
+  - refren: 1

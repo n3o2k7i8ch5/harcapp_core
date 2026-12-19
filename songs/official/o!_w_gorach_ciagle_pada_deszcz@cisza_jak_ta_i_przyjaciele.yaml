@@ -1,0 +1,97 @@
+id: o!_w_gorach_ciagle_pada_deszcz@cisza_jak_ta_i_przyjaciele
+title: W górach ciągle pada deszcz
+hid_titles: []
+text_authors:
+  - Janusz Kurowski
+composers:
+  - Janusz Kurowski
+performers:
+  - Cisza Jak Ta i Przyjaciele
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xbdTjCIZsfk
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tam w górach ciągle pada deszcz
+    Strumienie płyną wciąż uparcie
+    Tam w górach ciągle deszczu śpiew
+    Deszczu śpiew
+
+    Tam w górach ciągle pada deszcz
+    I chmury stoją wciąż na warcie
+    Tam w górach cięgle deszczu śpiew
+    Deszczu śpiew
+  chords: |-
+    G D C G
+    h e
+    C D
+    G
+
+    G D C G
+    h e
+    C D
+    G
+  shift: true
+parts:
+  - text: |-
+      Po połoninach chodzą ludzie
+      Swe dumne głowy noszą w chmurach
+      Marzą o nowym Bożym cudzie
+      Czy by ich nie poniosła która
+
+      I są strumienie lustrem nieba
+      W groźne oblicze zapatrzone
+      Im się przejmować nie potrzeba
+      I mogą płynąć w każdą stronę
+    chords: |-
+      G C G
+      a C G
+      G C G
+      a C G
+
+      G D C G
+      a C G
+      G D C G
+      a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Po połoninach chodzą święci
+      Są zagubieni w ludzkim tłumie
+      Kto twarzy deszczem nigdy nie chrzcił
+      Ten ich wędrówki nie zrozumie
+
+      I są ikony lustrem nieba
+      I dziwny ogień w oczach płonie
+      Bo święci żyją pośród ludzi
+      Po tej i tamtej świata stronie
+    chords: |-
+      G C G
+      a C G
+      G C G
+      a C G
+
+      G D C G
+      a C G
+      G D C G
+      a C G
+    shift: false
+  - refren: 1

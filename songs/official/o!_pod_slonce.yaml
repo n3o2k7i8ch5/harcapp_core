@@ -1,0 +1,100 @@
+id: o!_pod_slonce
+title: Pod słońce
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Zgórmysyny
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zLYqckWg-fM
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Biec pod słońce, kochać mocniej
+    Chłonąć każdy dzień
+    Przed horyzontem znaleźć spokój
+    Pod koronami drzew
+    Spocząć na chwilę i znów szczęście nieść
+    Wiedzieć, że żyję, cieszyć się
+  chords: |-
+    D fis
+    G A
+    D fis
+    G A
+    D h
+    E A
+  shift: true
+parts:
+  - text: |-
+      Z różowym świtem
+      Pierwszy w światło stawiam krok
+      Zórz horyzontem
+      Napełniam duszę mą
+      Senne marzenia
+      Zostawiam za siną siatką mgieł
+      Witam świat
+      Wiem, czego chcę
+    chords: |-
+      G C
+      D
+      G C
+      D
+      G A
+      D h
+      E
+      A4 A
+    shift: false
+  - refren: 1
+  - text: |-
+      Radości beztroskiej zdroje
+      Wyplotę z promieni przędz
+      Duszy żagiel wypełnię
+      Wśród ciepłych wiatru tchnień
+      Nadziei korzenie
+      Wsadzę w wiary żyzny grunt
+      By jutro znów
+      By jutro znów
+    chords: |-
+      G C
+      D
+      G C
+      D
+      G A
+      D h
+      E
+      A4 A
+    shift: false
+  - refren: 1
+  - text: |-
+      Aż zmrok zmęczenia kołdrą otuli mnie
+      Z kalejdoskopu przeszłych dni
+      Na nowo życia czytam treść
+      Z lekkością ptaka frunę
+      Pod snów tęczy szczyt
+      By jutro na jawie spełnić największy z nich
+    chords: |-
+      fis h
+      A
+      D
+      G Fis
+      h G
+      E A
+    shift: false

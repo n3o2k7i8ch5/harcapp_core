@@ -1,0 +1,63 @@
+id: o!_franciszku_pokaz_mi_droge_twa
+title: Franciszku pokaż mi drogę Twą
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Anna Rajewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: anna.rajewska14@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Franciszku , pokaż mi drogę Twą
+    Naucz mnie wiernie kroczyć nią
+    Jak kochać? Jak kochanym być?
+    Prócz Boga już nie pragnąć nic
+  chords: |-
+    G C D
+    G C D
+    e h e
+    G C D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Wien nie będę jak Ty umiał do ptaków gadać
+      Wiem nie będę umiał Willa poskromić też
+      Nawet Teig nie pragnę, nawet tego nie szukam
+      Ja o jedno proszę pokaż mi jak mam żyć
+    chords: |-
+      G C G
+      G C D
+      G C G
+      G C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz jak można Boga w modlitwie spotkać
+      Powiedz jak jego słowem na co dzień żyć
+      Naucz twojej prostory I twego zachwytu
+      Bym radował się z Bogiem szczęście swe znalazł w nim
+    chords: |-
+      G C G
+      G C D
+      G C G
+      G C D
+    shift: false

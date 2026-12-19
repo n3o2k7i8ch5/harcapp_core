@@ -1,0 +1,141 @@
+id: o!_szanta_do_aniola_stroza@stare_dzwony
+title: Szanta do anioła stróża
+hid_titles: []
+text_authors:
+  - Janusz Sikorski
+composers:
+  - Janusz Sikorski
+performers:
+  - Stare Dzwony
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Y6AKrcu_hRQ
+add_pers:
+  - person:
+      name: Alicja Jeznacka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alicja.jeznacka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Religijne"
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Aniele - stróżu mój
+      Gdy wiatr mnie na morze wywieje
+      Ty zawsze przy mnie stój
+      I rano, i we dnie, i w noc
+      I zawsze, gdy piany ścianą
+      Ocean splunie mi w nos
+    chords: |-
+      G E7
+      a7
+      D
+      G E7
+      a7
+      D
+    shift: false
+  - text: |-
+      Trochę będziesz się musiał namoczyć
+      Trochę nałatać burt
+      A wiem, nie masz nawet kaloszy
+      I tyle wypadło Ci piór
+
+      Trochę pewnie zgrabieją Ci ręce
+      Kiedy sztorm ześle Pan Bóg
+      Powiesz - Stary, gdzie masz tą butelkę
+      No tę, w której trzymasz rum?
+    chords: |-
+      C
+      G E7
+      a7
+      D
+
+      C
+      G E7
+      a7
+      D
+    shift: true
+  - text: |-
+      Aniele - dobrze wiesz
+      Dla Ciebie też kubek naleję
+      A potem pójdziemy coś zjeść
+      I tylko przeżyjmy ten sztorm
+      A potem na jakąś chwilkę
+      Zajdziemy na pobliski ląd
+    chords: |-
+      G E7
+      a7
+      D
+      G E7
+      a7
+      D
+    shift: false
+  - text: |-
+      Tam zdrowo się pewnie zaprószysz
+      I po butelkach paru
+      Dasz wychodne mej duszy
+      Z jakąś dziewczyną z baru
+
+      Tylko zróbmy to całkiem spokojnie
+      Bo po co ma wiedzieć Twój szef
+      Że, owszem, bogobojnie
+      A jednak musiałem Cię nieść
+    chords: |-
+      C
+      G E7
+      a7
+      D
+
+      C
+      G E7
+      a7
+      D
+    shift: true
+  - text: |-
+      Aniele - wspominaj mnie
+      Gdy Bóg mi już miękko pościele
+      Na kamienistym dnie
+      Aniele - dobrze wiem
+      Że wpadniesz tu kiedyś w niedzielę
+      Lub w jakiś inny dzień
+    chords: |-
+      G E7
+      a7
+      D
+      G E7
+      a7
+      D
+    shift: false
+  - text: |-
+      Napomknij tam komuś o mnie
+      Po znajomości starej
+      I weź dla nas obu wychodne
+      Do tamtej dziewczyny z baru
+
+      Sam pewnie też się zaprószysz
+      I zaśniesz pod powałą
+      A rano będzie nas suszyć
+      Zupełnie, jak dawniej bywało
+    chords: |-
+      C
+      G E7
+      a7
+      D
+
+      C
+      G E7
+      a7
+      D
+    shift: true

@@ -1,0 +1,107 @@
+id: o!_meteopata
+title: Meteopata
+hid_titles: []
+text_authors:
+  - Jagoda Ciszewska
+composers: []
+performers:
+  - Hawiarska Koliba
+  - HamaK
+release_date: "2024-03-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qNPDrAeZWWU
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: emilia.witkowska@zhp.net.pl
+  contribution_date: "2026-04-23T00:06:05.592"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Meteopatą muszę być
+    Nie ma sensu dłużej się z tym kryć
+    Meteopata zimny drań
+    Tylko pogoda wpływa nań
+  chords: |-
+    fis h
+    E fis
+    fis h
+    E fis
+  shift: true
+parts:
+  - text: |-
+
+
+      Kiedy pada deszcz tracę wszystkie siły
+      Nic na to nie poradzę, że jestem niemiły
+      Gdy wygląda słońce, radosnym się staję
+      Wtedy za darmo uśmiechy rozdaję
+    chords: |-
+      fis h E fis
+
+      fis h
+      E fis
+      fis h
+      E fis
+    shift: false
+  - refren: 2
+  - text: |-
+      Burza, piorun, grzmot, z moich oczu błyski
+      Lepiej nie podchodźcie, bo obiję pyski
+      Ale kiedy wiatr chmury rozgoni
+      Tęcza na niebie, a serce jak na dłoni
+    chords: |-
+      fis h
+      E fis
+      fis h
+      E fis
+    shift: false
+  - refren: 2
+  - text: |-
+      Tak naprawdę jestem strasznie wrażliwy
+      Odwagi mi brak, by odrzucić wpływy
+      Pogody, natury nurty zmienne
+      Które niczemu nie są wierne
+    chords: |-
+      fis h
+      E fis
+      fis h
+      E fis
+    shift: false
+  - text: |-
+      Meteopatą nie chcę być
+      Pogoda niech nie mówi jak mam żyć
+      Meteopata już nie ja
+      Dajcie mi szansę odnajdę siebie sam
+    chords: |-
+      fis h
+      E fis
+      fis h
+      E fis
+    shift: true
+  - text: |-
+      Meteopatą nie chcę być
+      Pogoda niech nie mówi jak mam żyć
+      Meteopata już nie ja
+      Dajcie mi szansę odnajdę siebie sam
+    chords: |-
+      fis h
+      E fis
+      fis h
+      E fis
+    shift: true

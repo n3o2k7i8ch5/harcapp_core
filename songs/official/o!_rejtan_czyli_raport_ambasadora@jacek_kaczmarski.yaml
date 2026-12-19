@@ -1,0 +1,200 @@
+id: o!_rejtan_czyli_raport_ambasadora@jacek_kaczmarski
+title: Rejtan, czyli raport ambasadora
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1980-03-23T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: YwUrloFrCb4
+add_pers:
+  - person:
+      name: Szymon Opłocki-Niemiec (ZHP)                            Hufiec Warszawa Mokotów im. Szarych Szeregów                            Szczep 156 i 414 WDHiZ
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.oplocki.niemiec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wasze wieliczestwo, na wstępie śpieszę donieść
+      Akt podpisany i po naszej myśli brzmi
+      Zgodnie z układem wyłom w Litwie i Koronie
+      Stał się dziś faktem, czemu nie zaprzeczy nikt
+    chords: |-
+      a E
+      a E
+      a E
+      a E A7
+    shift: false
+  - text: |-
+      Muszę tu wspomnieć jednak o gorszącej scenie
+      Której wspomnienie budzi we mnie żal i wstręt
+      Zwłaszcza że miała ona miejsce w polskim sejmie
+      Gdy podpisanie paktów miało skończyć się
+    chords: |-
+      d E
+      d E
+      d E
+      d E a E
+    shift: false
+  - text: |-
+      Niejaki Rejtan, zresztą poseł z Nowogrodu
+      Co w jakiś sposób jego krok tłumaczy mi
+      Z szaleństwem w oczach wszerz wyciągnął się na progu
+      I nie chciał puścić posłów w uchylone drzwi
+    chords: |-
+      a E
+      a E
+      a E
+      a E A7
+    shift: false
+  - text: |-
+      Koszulę z piersi zdarł, zupełnie jak w teatrze
+      Polacy czuły naród dali nabrać się
+      Niektórzy w krzyk, że już nie mogą na to patrzeć
+      Inni zdobyli się na litościwą łzę
+    chords: |-
+      d E
+      d E
+      d E
+      d E a E
+    shift: false
+  - text: |-
+      Tyle hałasu trudno sobie wyobrazić!
+      Wzniesione ręce, z głów powyrywany kłak
+      Ksiądz Prymas siedział bokiem, nie widziałem twarzy
+      Evidemment, nie było mu to wszystko w smak
+    chords: |-
+      a E
+      a E
+      a E
+      a E A7
+    shift: false
+  - text: |-
+      Ponińskij wezwał straż to łajdak jakich mało
+      Do dalszych spraw polecam z czystym sercem go
+      Branickij twarz przy wszystkich dłońmi zakrył całą
+      Szczęsnyj-Potockij był zupełnie comme il faut
+    chords: |-
+      d g d
+      d g d
+      d E
+      d E a E
+    shift: false
+  - text: |-
+      I tylko jeden szlachcic stary wyszedł z sali
+      Przewrócił krzesło i rozsypał monet stos
+      A co dziwniejsze, jak mi potem powiadali
+      To też Potockij! (Ale całkiem autre chose)
+    chords: |-
+      a E
+      a E
+      a E
+      a E A7
+    shift: false
+  - text: |-
+      Tak propos, jedna z dwóch dam mi przydzielonych
+      Z niesmakiem odwróciła się wołając Fu!
+      Niech ekscelencja spojrzy jaki owłosiony!
+      (Co było zresztą szczerą prawdą, entre nous)
+    chords: |-
+      d E
+      d E
+      d E
+      d E a E
+    shift: false
+  - text: |-
+      Wszyscy krzyczeli, nie pojąłem ani słowa
+      Autorytetu władza nie ma tu za grosz
+      I bez gwarancji nadal dwór ten finansować
+      To może znaczyć dla nas zbyt wysoki koszt
+    chords: |-
+      a E
+      a E
+      a E
+      a E A7
+    shift: false
+  - text: |-
+      Tuż obok loży, gdzie wśród dam zająłem miejsce
+      Szaleniec jakiś (niezamożny, sądząc z szat)
+      Trójbarwną wstążkę w czapce wzniósł i szablę w pięści
+      Zachodnich myśli wpływu niewątpliwy ślad!
+    chords: |-
+      a E
+      a E
+      a E a
+      d E a A7
+    shift: false
+  - text: |-
+      Tak, przy okazji portret Waszej Wysokości
+      Tam wisi, gdzie powiesić poleciłem go
+      Lecz z zachowania tam obecnych można wnosić
+      Że się nie cieszy wcale należytą czcią
+    chords: |-
+      d E
+      d E
+      d E
+      d E a E
+    shift: false
+  - text: |-
+      Król, przykro mówić, też nie umiał się zachować
+      Choć nadal jest lojalny, mogę stwierdzić to
+      Wszystko, co mógł to ręce do kieszeni schować
+      Kiedy ten mnisi lis Kołłątaj judził go
+    chords: |-
+      a E
+      a E
+      a E
+      a E A7
+    shift: false
+  - text: |-
+      W tym zamieszaniu spadły pisma i układy
+      Zdrajcy! krzyczano, lecz do kogo, trudno rzec
+      Polityk przecież w ogóle nie zna słowa zdrada
+      A politycznych obyczajów trzeba strzec
+    chords: |-
+      d E
+      d E
+      d E
+      d E a E
+    shift: false
+  - text: |-
+      Skłócony naród, król niepewny, szlachta dzika
+      Sympatie zmienia wraz z nastrojem raz po raz
+      Rozgrywka z nimi to nie żadna polityka
+      To wychowanie dzieci, biorąc rzecz en masse
+    chords: |-
+      a
+      E7
+      a E
+      a E
+    shift: false
+  - text: |-
+      Dlatego radzę nim ochłoną ze zdumienia
+      Tą drogą dalej iść, nie grozi niczym to
+      Wygrać, co da się wygrać! Rzecz nie bez znaczenia
+      Zanim nastąpi europejskie qui pro quo!
+    chords: |-
+      d E
+      d E
+      d E
+      d E a E
+    shift: false

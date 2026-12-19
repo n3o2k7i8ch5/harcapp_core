@@ -1,0 +1,118 @@
+id: o!_niepozegnanie@pawel_aldaron_czekalski
+title: Niepożegnanie
+hid_titles: []
+text_authors:
+  - Paweł "Aldaron" Czekalski
+composers:
+  - Paweł "Aldaron" Czekalski
+performers:
+  - Paweł "Aldaron' Czekalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: IvFJ0dGx2yU
+add_pers:
+  - email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+  - person:
+      name: Michał Rabiasz
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: "50 TDW \"Lobo's\""
+      srodowisko:
+        hufiecSlug: torun
+        custom: "50STDHiGZ\"VirgoSilva\""
+      comment: null
+    email_ref: starmichu@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: starmichu@gmail.com
+  contribution_date: "2026-07-26T20:14:18.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Po raz ostani zdołałem uwierzyć
+    Że władzę nad tym jakąś mam
+    Przychodzą w nocy a rano się leży
+    By nie zacząć dnia
+    Nieuwolnienie, niepożegnanie
+    Więc znowu mnie masz
+    Zwlekaj się z wyra i zrób se śniadanie
+    Radę dasz
+  chords: |-
+    h A G
+    G
+    h A G
+    G
+    h A G
+    G
+    h A G
+    G
+  shift: true
+parts:
+  - text: |-
+      A widzisz, mówiłem Ci, że już widziałem
+      To wcześniej w melodii czy w tekście, słyszałem
+      Na mieście a także i w takim kontekście
+      W zwierzeniach przyjaciół - bolało mnie wierzcie
+      A może sto razy już o tym słyszałeś
+      Scenariusz, co zrobisz, gdy przyjdzie już miałeś
+      I przyszło, tak wyszło Więc takie to wszystko
+      Naprawdę, to lecisz a krawędź jest blisko
+    chords: |-
+      D A
+      G
+      D A
+      G
+      D A
+      G
+      D A
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      A widzisz, mówiłem ci, że już widziałem to wcześniej
+      Jest wszędzie nie widzieć to śmieszne
+      I takie to rzeczy ja o tym słyszałem
+      Że chciałem, że chciałem Na maxa chciałem
+      Gdy przyszło, tak wyszło, wywróciło wszystko
+      Za silne ognisko, by oprzeć się błyskom
+      I prysło oczekiwanie, bo to dawanie
+      I tylko dawanie, na maxa dawanie
+    chords: |-
+      D A
+      G
+      D A
+      G
+      D A
+      G
+      D A
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wstałem znów dzisiaj ze zgarbionym plecem
+      I nura w działanie, zanim się rozlecę
+      Z rozkminek nie sklecę, już więcej się nie da
+      W kominek się gapię i dokładam drzewa
+      I patrzę się w siebie i liczę płomienie
+      A wiosna coś długo zamula pod ściegiem
+      Choć temat zczajony już we wszystkie strony
+      Wciąż proszę o więcej. W dłoni trzymam serce
+    chords: |-
+      D A
+      G
+      D A
+      G
+      D A
+      G
+      D A
+      G
+    shift: false
+  - refren: 1

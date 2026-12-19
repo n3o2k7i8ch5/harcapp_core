@@ -1,0 +1,102 @@
+id: o!_by_cos_zostalo_z_tych_dni@irena_jarocka
+title: By coś zostało z tych dni
+hid_titles: []
+text_authors:
+  - Wojciech Młynarski
+composers:
+  - Wojciech Trzciński
+performers:
+  - Irena Jarocka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "83QThNHStjU"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak żyć, żyć, by coś zostało
+    Z tych dni, dni
+    Kiedy się miało
+    W ramionach cały świat
+    Gdy przy mnie byłeś ty
+    I chwile, nawet najbłahsze, pamiętać
+    Tak, by na zawsze zostało
+    Coś z tych dni
+    Zostało coś z tych dni
+  chords: |-
+    D
+    h
+    h
+    e7 A7 h E7
+    A4 A7 D
+    D h
+    e7
+    A7 h E7
+    A4 A7 D Fis7 h
+  shift: true
+parts:
+  - text: |-
+      Znów noc, noc, pani szalona
+      Wiruje wokół nas
+      Znów świat, świat wzięłam w ramiona
+      Przystanął w miejscu czas
+      Znowu walc we władanie swe
+      Porwał ciebie i mnie
+      A ja w twe oczy wpatrzona
+      Jednego tylko chcę
+    chords: |-
+      h
+      h
+      Fis7
+      h
+      H7 e
+      A7 D Fis7
+      h h7+ h7 h6
+      e Fis7 h A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc chodź, chodź ze mną pomarzyć
+      Odszukać pomóż mi
+      Ten czas, czas, co równoważy
+      Szaro przeżyte dni
+      Jedna chwila wystarczy nam
+      Ocal ją, niechaj trwa
+      Kto wie, co jutro się zdarzy
+      Więc spróbuj tak jak ja
+    chords: |-
+      h
+      Fis7
+      Fis7
+      h
+      H7 e A7
+      D Fis7
+      h h7+ h7 h6
+      e Fis7 h A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Na, na, na, na, na, na
+      Zostało coś z tych dni
+      Zostało coś z tych dni
+    chords: |-
+      Dis c
+      f7 B7 c7 F7
+      B9 B7 Dis Cis Gis Dis
+    shift: false

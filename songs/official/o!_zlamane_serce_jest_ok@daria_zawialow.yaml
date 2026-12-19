@@ -1,0 +1,121 @@
+id: o!_zlamane_serce_jest_ok@daria_zawialow
+title: Złamane serce jest OK
+hid_titles: []
+text_authors:
+  - Daria Zawiałow
+composers:
+  - Daria Zawiałow
+performers:
+  - Daria Zawiałow
+  - Bartosz Dziedzic
+release_date: "2023-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: LnNTD1BBe88
+add_pers:
+  - person:
+      name: pwd Weronika Wicher HO (ZHP)  Hufiec Ziemi Gliwickiej  1 KDH im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A ja będę się śmiać
+    Wsiądę w samolot Asia Air
+    Polecę na zachodni brzeg
+
+    A ja cała we łzach
+    Zadzwonię w lipcu powiem, że
+    Złamane serce jest OK
+  chords: |-
+    C a
+    G
+    h
+
+    C a
+    G
+    h
+  shift: true
+parts:
+  - text: |-
+      Skasowałam Poloneza
+      Obok kina w mur
+      Na mieście zobaczyłam jak
+      Beztrosko trzyma Cię za rękę
+      Jechałam dwieście
+
+      Wyczołgałam się spod auta
+      W Lunie grali Drive
+      Kupiłam bilet, colę i
+      Patrzyłam jak się całujecie
+      Tam gdzie my wcześniej
+
+      Mieliśmy zwiedzać Paryż
+      Tam gubić się
+      Teraz to z nią mule jesz
+
+      Może jej pokaż Wietnam
+      Bo w Nowy Rok
+      Zamknęli Wam nasze PHO
+    chords: |-
+      e D e D
+      e D e D
+      e D e
+      D G A
+      e D
+
+      e D e D
+      e D e D
+      e D e
+      D G A
+      e D
+
+      e D
+      e D
+      G a e D
+
+      e D
+      e D
+      G a e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Na billboardach w tym miesiącu
+      Błyszczy Twoja twarz
+      Nie dzwoń, bo znów rozbijam się
+      Nie odebrane telefony, tryb samolotowy
+
+      Miałeś mnie wziąć na Stroks'ów
+      Krzyczałabym
+      Pod sceną z nią krzyczysz dziś
+
+      Wiem, że Cię w końcu rzuci
+      Napiszsz mi
+      Nie chcę bez Ciebie już żyć
+    chords: |-
+      e h
+      C a
+      e h
+      C a
+
+      e D
+      e D
+      G a e D
+
+      e D
+      e D
+      G a e D
+    shift: false
+  - refren: 2

@@ -1,0 +1,86 @@
+id: o!_jak_dobrze_mi
+title: Jak dobrze mi
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MxrEPyCrEI8
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jak dobrze mi
+    Przed siebie iść
+    Mieć dla siebie swoje dni
+  chords: |-
+    D e
+    G
+    Fis h
+  shift: true
+parts:
+  - text: |-
+      Lasów wonnych smak, pola pełne zbóż
+      Gdzieś zaśpiewał ptak, a to wieczór już
+    chords: |-
+      D e G D
+      D e G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Rozbij namiot tu, gdzie słowika śpiew
+      Śpiewa Ci do snu nawet szelest drzew
+    chords: |-
+      D e G D
+      D e G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzieś ogniska blask, złotych iskier moc
+      Już zasypia las, Ty i Twoja noc
+    chords: |-
+      D e G D
+      D e G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dźwięków słychać sto - to włóczęgi śpiew
+      Echo słucha go, słucha każdy krzew
+    chords: |-
+      D e G D
+      D e G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Już minęła noc, w drogę ruszać czas
+      Więc zapakuj koc i przywitaj las
+    chords: |-
+      D e G D
+      D e G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Lasów wonnych smak, pola pełne zbóż
+      Znów zaśpiewał ptak, ten włóczęgi stróż
+    chords: |-
+      D e G D
+      D e G D
+    shift: false
+  - refren: 1

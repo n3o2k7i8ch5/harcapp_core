@@ -1,0 +1,106 @@
+id: o!_przez_mgly_widze_wyspe
+title: Przez mgły widzę wyspę
+hid_titles: []
+text_authors:
+  - Michał "Shergar" Tronina
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: v6A2n74hS-8
+add_pers:
+  - person:
+      name: pwd. Michał Dyderski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.dyderski6@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Przez mgły widzę wyspę, jak z dziecinnych snów
+      Jakże chciałbym zobaczyć ją znów
+      Te wieże strzeliste wśród chmur nikną gdzieś
+      Skąd boska dochodzi mnie pieśń
+    chords: |-
+      d C
+      d A d
+      d C
+      d A d
+    shift: false
+  - text: |-
+      Głos harfy nadaje jej czcigodny ton
+      Donośny jak kościelny dzwon
+      Do słońca modlitwy śle kapłanki głos
+      Gdy rosa opada na wrzos
+    chords: |-
+      d C
+      d A d
+      d C
+      d A d
+    shift: false
+  - text: |-
+      Każdego poranka, gdy Słońce znów lśni
+      To magia uderza do drzwi
+      Jej moc wszechobecna wciąż otacza nas
+      Gdy słońca przyświeca nam blask
+    chords: |-
+      d C
+      d A d
+      d C
+      d A d
+    shift: false
+  - text: |-
+      Po zmroku do duchów zwracamy się
+      Cóż mogą powiedzieć, któż wie?
+      Czy prawdę poznamy, przyszłości swej ślad
+      Czy tylko odpowie nam wiatr?
+    chords: |-
+      d C
+      d A d
+      d C
+      d A d
+    shift: false
+  - text: |-
+      Na żaglach marzenia popłynę znów sam
+      Gdzie źródło swej magii mam
+      Tam strzegą mej mocy, przed każdym kto żyw
+      Zwycięzcy pradawnych bitw
+    chords: |-
+      d C
+      d A d
+      d C
+      d A d
+    shift: false
+  - text: |-
+      I tylko w pamięci mej wciąż będzie tkwić
+      Szum drzew, ptaków śpiew, życia nić
+      Nadzieję płomienną mam w sercu swym
+      By ujrzeć Avalon przez mgły
+    chords: |-
+      d C
+      d A d
+      d C
+      d A d
+    shift: false
+  - text: |-
+      Przez mgły widzę wyspę jak z dziecinnych snów
+      Jakże chciałbym zobaczyć ją znów
+    chords: |-
+      d C
+      d A d
+    shift: false
+  - text: ""
+    chords: ""
+    shift: false

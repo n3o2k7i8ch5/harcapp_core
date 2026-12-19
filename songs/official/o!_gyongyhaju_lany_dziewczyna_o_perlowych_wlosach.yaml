@@ -1,0 +1,122 @@
+id: o!_gyongyhaju_lany_dziewczyna_o_perlowych_wlosach
+title: Gyöngyhajú lány (Dziewczyna o perłowych włosach)
+hid_titles: []
+text_authors:
+  - Anna Adamis
+composers: []
+performers:
+  - Omega
+release_date: "1969-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "6Z0JVH6e8O0"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Igen, jött egy gyöngyhajú lány
+    Álmodtam, vagy igaz talán
+    Így lett a föld, az ég
+    Zöld meg kék, mint rég
+  chords: |-
+    F C
+    g d
+    F C
+    g d
+  shift: true
+parts:
+  - text: |-
+      Egyszer a nap
+      Úgy elfáradt
+      Elaludt mély
+      Zöld tó ölén
+      Az embereknek
+      Fájt a sötét
+      Ô megsajnált
+      Eljött közénk
+    chords: |-
+      d C
+      g d
+      d C
+      g d
+      d C
+      g d
+      d C
+      g d
+    shift: false
+  - refren: 1
+  - text: |-
+      A hajnal kelt
+      Õ hazament
+      Kék hegy mögé
+      Virág közé
+      Kis kék elefánt
+      Mesét mesélt
+      Szép gyöngyhaján
+      Alszik a fény
+    chords: |-
+      d C
+      g d
+      d C
+      g d
+      d C
+      g d
+      d C
+      g d
+    shift: false
+  - refren: 1
+  - text: |-
+      Mikor nagyon
+      Egyedül vagy
+      Lehull hozzád
+      Egy kis csillag
+      Hófehér gyöngyök
+      Vezessenek
+      Mint jó vándort
+      Fehér kövek
+    chords: |-
+      d C
+      g d
+      d C
+      g d
+      d C
+      g d
+      d C
+      g d
+    shift: false
+  - text: |-
+      	Igen, ébredj, gyöngyhajú lány
+      	Álmodtam, vagy igaz talán
+      	Ránk vár gyöngye mögött
+      	Ég és föld között
+
+      	Igen, hív, egy gyöngyhajú lány
+      	Álmodtam, vagy igaz talán
+      	Rám vár gyöngye mögött
+      	Ég és föld között
+    chords: |-
+      F C
+      g d
+      F C
+      g d
+
+      F C
+      g d
+      F C
+      g d
+    shift: false

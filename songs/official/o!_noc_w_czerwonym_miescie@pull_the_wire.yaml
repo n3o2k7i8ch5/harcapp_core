@@ -1,0 +1,107 @@
+id: o!_noc_w_czerwonym_miescie@pull_the_wire
+title: Noc w czerwonym mieście
+hid_titles: []
+text_authors:
+  - Pull The Wire
+composers:
+  - Pull The Wire
+performers:
+  - Pull The Wire
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: N5tsecwVN_E
+add_pers:
+  - person:
+      name: Matvii Maslovskyi
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: matvijmaslovski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nasze Czerwone Miasto
+    Nie pozwala zasnąć
+    Wciąga w przepaść rozdeptaną
+    Codziennością taką samą
+
+    Narkotycznie odurzony
+    Znowu nie widzę granic
+    Między piekłem a tym co
+    Ciągle jeszcze przed nami
+  chords: |-
+    d F C
+    G d
+    F C
+    G a
+
+    F C
+    G a
+    F C
+    G a
+  shift: true
+parts:
+  - text: |-
+      Znów sam przeciw sobie
+      Frustracja w mieście fabryk lnu
+      Odrzuć strach i poczuj wolność
+      Wolność wyrwie cię ze snu
+      Noc zakryła płaszczem
+      Niebo zbrukane krwią
+      Chodnikiem płyną rzeki świateł
+      Tańczą cienie, oczy lśnią
+      Sznur latarni się zapętla
+      Zaciska szyję
+      Moje lęki, moje fobie
+      Teraz tym żyję
+    chords: |-
+      a F
+      C G a
+      F C
+      G a
+      F
+      C G a
+      F C
+      G a
+      F C
+      G
+      a F C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasami gubię się
+      Czasami brak mi wiary w sens
+      Ciągłej walki z tą czerwienią
+      Rdzawych murów, martwiej ziemi
+      Samotność grozi śmiercią
+      Ostrza w ciemnych bramach
+      Miłość lekiem na samotność
+      Nawet miłość nieudana
+      Potłuczone szkło znów w pięściach
+      Z krwią uchodzi gniew i strach
+      Znów sam przeciw sobie
+      Jak za starych lat
+    chords: |-
+      F
+      C G a
+      F C
+      G a
+      F C
+      G a
+      F C
+      G a
+      F C
+      G a
+      F
+      C G
+    shift: false
+  - refren: 1

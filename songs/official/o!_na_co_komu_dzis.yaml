@@ -1,0 +1,98 @@
+id: o!_na_co_komu_dzis
+title: Na co komu dziś
+hid_titles: []
+text_authors:
+  - Bogdan Olewicz
+composers: []
+performers:
+  - Lady Pank
+release_date: "1994-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: uEA600ocvHY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na co komu dziś wczorajsza miłość
+    Na co komu dziś wczorajszy sen
+    Po co dalej pić to samo piwo
+    Kiedy czujesz, że uleciał gaz
+  chords: |-
+    a G C F
+    a G C F
+    a G C F
+    a G C F
+  shift: true
+parts:
+  - text: |-
+      Stała pod ścianą sącząc kakao
+      Kapela cięła walca na sześć
+      Spytałem skromnie: czy pójdziesz do mnie?
+      Kiwnęła głową zgadzając się
+    chords: |-
+      F a C G
+      F a C G
+      F a C G
+      F a C G
+    shift: false
+  - text: |-
+      	Trzeba zawsze żyć biegnącą chwilą
+      	Na co komu dziś wczorajszy dzień
+    chords: |-
+      a G C F
+      a G C F
+    shift: false
+  - text: |-
+      Topiłem smutki w butelce wódki
+      Obok Japończyk do lustra pił
+      Pytam żółtego: "powiedz dlaczego
+      Też jesteś smutny?" On na to mi
+    chords: |-
+      F a C G
+      F a C G
+      F a C G
+      F a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciałem być sobą za wielką wodą
+      Na czekoladę poczułem chęć
+      Była namiętna, bardzo nieletnia
+      I dobrze znała refrenu sens
+    chords: |-
+      F a C G
+      F a C G
+      F a C G
+      F a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Spotkałem narzeczoną
+      Taką ze szkolnych lat
+      Próbowaliśmy mocno
+      By taniec naszych ciał
+      Rozgrzała jakaś iskra
+    chords: |-
+      F
+      F
+      F
+      F
+      F G a
+    shift: false
+  - refren: 1

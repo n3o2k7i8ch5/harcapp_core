@@ -1,0 +1,77 @@
+id: o!_zyczenia_powrotu@ekt_gdynia
+title: Życzenia Powrotu
+hid_titles: []
+text_authors:
+  - Ireneusz Wójcicki
+composers:
+  - Jan Wydra
+performers:
+  - EKT-Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Franek Michalski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.michalski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Płyń, Stary, płyń, niech wiatry Ci sprzyjają
+    Od sztormów złych niech chroni dobry Bóg
+    Nocą, prócz gwiazd, niech szlak Twój oświetlają
+    Życzenia, byś powrócił do nas znów
+  chords: |-
+    D G A D
+    G D E A
+    D G A D
+    G D A D
+  shift: true
+parts:
+  - text: |-
+      My staliśmy na brzegu, a on odpływał stąd
+      Przestrzenie są dla niego, a nam pozostał ląd
+      Czy tak po prostu musi być? - powtarzał razy sto
+      Wierzyliśmy, że wróci, wszak nam obiecał to!
+    chords: |-
+      D G A D
+      D G A
+      h G A D
+      G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy rok już z górą minął, wiadomość przyszła, że
+      Ten okręt, którym płynął, na morza leży dnie
+      Lecz nikt z nas w to nie wierzy - honoru słowo dam!
+      Bo on na pewno przeżył - wszak tak obiecał nam
+    chords: |-
+      D G A D
+      D G A
+      h G A D
+      G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Będziemy stać na kei, choćby i przez lat sto
+      Nie zabraknie nam nadziei, że znów ujrzymy go
+      I w tawernianym dymie opowieść będzie snuł
+      A potem znów wypłynie, my zostaniemy tu
+    chords: |-
+      D G A D
+      D G A
+      h G A D
+      G D A D
+    shift: false
+  - refren: 1

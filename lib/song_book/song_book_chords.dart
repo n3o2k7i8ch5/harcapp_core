@@ -5,17 +5,17 @@ import 'package:harcapp_core/comm_widgets/smooth_size.dart';
 import 'package:provider/provider.dart';
 
 import 'providers.dart';
-import 'song_core.dart';
+import 'displayed_song.dart';
 import 'widgets/song_text_and_chords_widget.dart';
 
-/// The chord player with the song book's settings: the instrument chosen
-/// there, which a switch in the player changes for the whole song book, and
-/// with a [song], its words and chords under the player on demand.
+/// Odtwarzacz chwytów z ustawieniami śpiewnika: instrument jest wspólny dla
+/// całego śpiewnika (zmiana przełącznikiem w odtwarzaczu obowiązuje wszędzie).
+/// Z [song] pod odtwarzaczem można pokazać słowa i chwyty piosenki.
 Future<void> showSongBookChordPlayer(
   BuildContext context,
   List<String> names, {
   String? selected,
-  SongCore? song,
+  DisplayedSong? song,
 }) {
   final instrument = ChordsDrawTypeProvider.of(context);
   return showChordPlayer(
@@ -45,7 +45,7 @@ class SongBookInstrumentButton extends StatelessWidget {
 /// The song's words and chords, or the button that shows them. It takes the
 /// room it is given and scrolls in it.
 class _SongText extends StatefulWidget {
-  final SongCore song;
+  final DisplayedSong song;
 
   const _SongText(this.song);
 
@@ -62,7 +62,7 @@ class _SongTextState extends State<_SongText> {
     child:
         _showing
             ? SongTextAndChordsWidget(
-              text: widget.song.text,
+              text: widget.song.content.text,
               chords: widget.song.chords,
               chordsTrailing:
                   Provider.of<ChordsTrailingProvider>(context).chordsTrailing,

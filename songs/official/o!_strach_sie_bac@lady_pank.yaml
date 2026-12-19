@@ -1,0 +1,95 @@
+id: o!_strach_sie_bac@lady_pank
+title: Strach się bać
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers:
+  - Jan Borysewicz
+performers:
+  - Lady Pank
+release_date: "2007-05-04T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: hryBkZFmK1M
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Strach się bać, yeah, yeah
+    Normalnie strach się bać, yeah, yeah
+    Nie ma jak, yeah, yeah
+    Przed demokracją zwiać, yeah, yeah
+  chords: |-
+    Gis Cis b Dis
+    Gis Cis b Dis
+    Gis Cis b Dis
+    Gis Cis b Dis
+  shift: true
+parts:
+  - text: |-
+      Ta demokracja to piękny stan
+      Bo w niej się każdy czuje jak pan
+      Bo w niej się każdy czuje jak gość
+      Póki go hołotą nie nazwie ktoś
+      A wolność słowa też piękna rzecz
+      I możesz krzyczeć, co zechcesz lecz
+      Lecz jest poza tym dobro i zło
+      Prokurator wytłumaczy ci to
+      Prokurator wytłumaczy ci to
+    chords: |-
+      f Cis Gis Dis
+      f Cis Gis Dis
+      f Cis Gis Dis
+      Cis f Dis
+      f Cis Gis Dis
+      f Cis Gis Dis
+      f Cis Gis Dis
+      Cis f Dis
+      Cis f Dis
+    shift: false
+  - refren: 1
+  - text: |-
+      Ta demokracja to tęcza barw
+      Coś dla motyli nigdy dla larw
+      I tylko mały kryje się cierń
+      W tej palecie dominuje czerń
+      Wolne wybory chyba to znasz
+      Co cztery lata do urny gnasz
+      Aż ze zdziwienia mięknie ci dziób
+      Wrzucasz kartkę i wybierasz drób
+      Wrzucasz kartkę i wybierasz drób
+    chords: |-
+      f Cis Gis Dis
+      f Cis Gis Dis
+      f Cis Gis Dis
+      Cis f Dis
+      f Cis Gis Dis
+      f Cis Gis Dis
+      f Cis Gis Dis
+      Cis f Dis
+      Cis f Dis
+    shift: false
+  - refren: 2
+  - text: |-
+      Prokurator wytłumaczy ci to
+      Prokurator wytłumaczy ci to
+    chords: |-
+      Cis f Dis
+      Cis f Dis
+    shift: false
+  - refren: 1

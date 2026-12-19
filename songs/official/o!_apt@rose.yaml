@@ -1,0 +1,227 @@
+id: o!_apt@rose
+title: APT
+hid_titles: []
+text_authors:
+  - Rosé
+  - Bruno Mars
+composers:
+  - Rosé
+  - Bruno Mars
+performers:
+  - Rosé
+  - Bruno Mars
+release_date: "2024-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ekr2nIex040
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Don't you want me like I want you, baby?
+    Don't you need me like I need you now?
+    Sleep tomorrow, but tonight go crazy
+    All you gotta do is just meet me at the
+  chords: |-
+    G A
+    c D
+    G A
+    c
+  shift: true
+parts:
+  - text: |-
+      Chaeyeongiga joahaneun random game
+      Random game
+      Game start
+    chords: ""
+    shift: false
+  - text: |-
+      Apt Apt
+      Apt Apt
+      Apt Apt
+      Uh, uh-huh, uh-huh
+
+      Apt Apt
+      Apt Apt
+      Apt Apt
+      Uh, uh-huh, uh-huh
+    chords: |-
+      c
+      c
+      c
+      c A
+
+      c
+      c
+      c
+      c A
+    shift: true
+  - text: |-
+      Kissy face, kissy face
+      Sent to your phone, but
+      I'm tryna kiss your lips for real
+      (uh-huh, uh-huh)
+      Red hearts, red hearts
+      That's what I'm on, yeah
+      Come give me somethin'
+      I can feel, oh-oh-oh
+    chords: |-
+      c
+      c A
+      c
+      c A
+      c
+      c A
+      c
+      c A
+    shift: false
+  - refren: 1
+  - text: |-
+      Apt Apt
+      Apt Apt
+      Apt Apt
+      Uh, uh-huh, uh-huh
+
+      Apt Apt
+      Apt Apt
+      Apt Apt
+      Uh, uh-huh, uh-huh
+    chords: |-
+      c
+      c
+      c
+      c A
+
+      c
+      c
+      c
+      c A
+    shift: true
+  - text: |-
+      Its whatever, its whatever
+      It's whatever you like (Woo)
+      Turn this apateu into a club
+      (Uh-huh, uh-huh)
+      Im talkin' drink, dance, smoke
+      Freak, party all night (Come on)
+      Geonbae, geonbae, girl, whats
+      Up? Oh-oh, oh
+    chords: |-
+      c
+      c A
+      c
+      c A
+      c
+      c A
+      c
+      c A
+    shift: false
+  - refren: 1
+  - text: |-
+      Apt Apt
+      Apt Apt
+      Apt Apt
+      Uh, uh-huh, uh-huh
+
+      Apt Apt
+      Apt Apt
+      Apt Apt
+      Uh, uh-huh, uh-huh
+    chords: |-
+      G
+      A
+      c
+      D
+
+      G
+      A
+      c
+      D
+    shift: true
+  - text: |-
+      Hey, so now you know the game
+      Are you ready?
+      'Cause I'm comin' to get ya
+      Get ya, get ya
+
+      Hold on, hold on
+      I'm on my way
+      Yeah, yeah, yeah, yeah, yeah
+      I'm on my way
+      Hold on, hold on
+      I'm on my way
+      Yeah, yeah, yeah, yeah, yeah
+      I'm on my way
+    chords: |-
+      F7
+      F7
+      F7
+      F7
+
+      c A
+      D B
+      c A
+      D B
+      c A
+      D B
+      c A
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Apt Apt
+      Apt Apt
+      Apt Apt
+      Just meet me at the
+
+      Apt Apt
+      Apt Apt
+      Apt Apt
+      Just meet me at the
+    chords: |-
+      G
+      A
+      c
+      D
+
+      G
+      A
+      c
+      D
+    shift: true
+  - text: |-
+      Apt Apt
+      Apt Apt
+      Apt Apt
+      Just meet me at the
+
+      Apt Apt
+      Apt Apt
+      Apt Apt
+      Uh, uh-huh, uh-huh
+    chords: |-
+      G
+      A
+      c
+      D
+
+      G
+      A
+      c
+      D
+    shift: true

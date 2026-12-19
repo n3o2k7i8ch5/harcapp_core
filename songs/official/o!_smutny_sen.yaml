@@ -1,0 +1,101 @@
+id: o!_smutny_sen
+title: Smutny Sen
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Hugo Hanusa (ZHR) 44KDH im. K. K. Baczyńskiego
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanusahugo@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Możesz iść, dokąd cię poniesie wzrok
+      Możesz mieć najróżniejszych przygód sto
+      Możesz iść i nie wracać nigdy już
+      Znaleźć gdzieś wśród zielonych wzgórz
+      Taki kąt jak tu
+    chords: |-
+      a E
+      E7 a
+      a d
+      G C
+      E
+    shift: false
+  - text: |-
+      Może gdzieś, tam ktoś
+      Przy ognisku da ci siąść
+      Poda dłoń i uśmiechnie czule się
+      Ale już nie odnajdziesz nigdy jej
+      Nawet we śnie, tak jak w tym smutnym śnie
+    chords: |-
+      a
+      E
+      E a
+      a d
+      a E a
+    shift: false
+  - text: |-
+      La la la
+      Wśród zielonych wzgórz taki kąt jak tu
+    chords: |-
+      d G C a d G
+      C E
+    shift: false
+  - text: |-
+      Może gdzieś, tam ktoś
+      Przy ognisku da ci siąść
+      Poda dłoń i uśmiechnie czule się
+      Ale już nie odnajdziesz nigdy jej
+      Nawet we śnie, tak jak w tym smutnym śnie
+    chords: |-
+      a
+      E
+      E a
+      a d
+      a E a
+    shift: false
+  - text: |-
+      Możesz świat cały obejść jeśli chcesz
+      Wdłuż i wszerz lecz pamiętaj o tym że
+      Taki sam będzie zawsze każdy dzień
+      Obraz jej czy to w noc czy w dzień
+      Z tobą wciąż jak cień
+    chords: |-
+      a E
+      E7 a
+      a d
+      G C
+      E
+    shift: false
+  - text: |-
+      Będzie szedł krok w krok
+      Rankiem i w wieczorny zmrok
+      W każdy dzień towarzyszyć będzie ci
+      Smutny sen, wieczny życia twego cień
+      Nawet w śnie tak jak w tym smutnym snie
+    chords: |-
+      a
+      E
+      E a
+      a d
+      a E a
+    shift: false
+  - text: La la la
+    chords: d G C a d G
+    shift: false

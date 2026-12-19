@@ -1,0 +1,186 @@
+id: o!_nienawidzisz@huskie&aleksandra_myszor
+title: Nienawidzisz
+hid_titles: []
+text_authors:
+  - huskie
+  - Aleksandra Myszor
+composers:
+  - huskie
+  - Aleksandra Myszor
+performers:
+  - huskie
+  - Aleksandra Myszor
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: C6kM2h_vlPI
+add_pers:
+  - person:
+      name: Magdalena Dubiela
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: magdalena.dubiela@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: magdalena.dubiela@zhp.pl
+  contribution_date: "2025-12-23T23:10:24.710"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wreszcie
+      Wyszły chmury
+      Zaraz spadnie deszcz
+
+
+      Jeszcze
+      Chwile temu susza
+      Bałam się
+    chords: |-
+      C
+      e
+      G D
+
+
+      C
+      e
+      G D
+    shift: false
+  - text: |-
+      No przyznaj
+      Się do tego
+      Że nie kochasz mnie
+
+      Wyznaj
+      To, co dusisz w sobie
+      Krzyk przez sen
+    chords: |-
+      C
+      e
+      G D
+
+      C
+      e
+      G D
+    shift: false
+  - text: |-
+      Powiedz, że mnie nienawidzisz
+      Wolisz siedzieć w ciszy
+      Wiem
+
+      Powiedz, to nie z twojej winy
+      Mogliśmy być inny
+      Lecz
+    chords: |-
+      C e
+      G
+      D
+
+      C e
+      G
+      D
+    shift: false
+  - text: |-
+      Wyszło
+      Tak jak wyszło i
+      Nie patrzę w tył
+
+      To wszystko
+      Rozpłynęło się
+      Twój czar już prysł
+    chords: |-
+      C
+      e
+      G D
+
+      C
+      e
+      G D
+    shift: false
+  - text: |-
+      Było za dobrze
+      Martwiłam się
+      Nie grało coś
+
+      Doceń
+      Wiedziałam, nim
+      Zrobiłeś krok
+    chords: |-
+      C
+      e
+      G D
+
+      C
+      e
+      G D
+    shift: false
+  - text: |-
+      Powiedz, że mnie nienawidzisz
+      Wolisz siedzieć w ciszy
+      Wiem
+
+      Powiedz, to nie twoja wina
+      Że to ja zaczynam
+      Więc
+    chords: |-
+      C e
+      G
+      D
+
+      C e
+      G
+      D
+    shift: false
+  - text: |-
+      Poskarż się, że znów zaczynam
+      Przecież dobrze widać
+      Tylko ja nie widze
+      Znowu
+
+      Powiedz, to nie twoja wina
+      Nie mogłeś się powstrzymać
+      Znowu
+    chords: |-
+      C e
+      G
+      D
+      D
+
+      C e
+      G
+      D
+    shift: false
+  - text: |-
+      Powiedz, wreszcie wszystko wyrzuć
+      Wysyp mi na głowę
+      Ulżyj
+      Sobie
+
+      Powiedz, nic się nie zdarzyło
+      Sama tego chciałam
+      Było
+      Miło
+
+      Było
+    chords: |-
+      C e
+      G
+      D
+      D
+
+      C e
+      G
+      D
+      D
+
+      C
+    shift: false

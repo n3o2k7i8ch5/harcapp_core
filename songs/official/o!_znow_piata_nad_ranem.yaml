@@ -1,0 +1,131 @@
+id: o!_znow_piata_nad_ranem
+title: Znów piąta nad ranem
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jSKssu7YQO0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      A ja
+      A ja bez ciebie
+      Jakby bez ręki
+      Jak niebo bezchmurne
+      Które traci błękit
+
+      A ja
+      A ja bez ciebie
+      Niczym nad przepaścią
+      I choć gwiazdy liczę
+      Trudno będzie zasnąć
+    chords: |-
+      G C G C
+      G C D C
+      G D
+      G
+      C D
+
+      G C G C
+      G C D C
+      G D
+      C
+      D G
+    shift: false
+  - text: |-
+      A ja
+      A ja bez ciebie
+      Jak pień powalony
+      I jeszcze słyszę tylko
+      Ziemi straszny skowyt
+
+      A ja
+      A ja bez ciebie
+      Jak księżyc bez nocy
+      I nikt snu nie zsyła
+      Na zmęczone oczy
+    chords: |-
+      G C G C
+      G C D C
+      G D
+      G
+      C D
+
+      G C G C
+      G C D C
+      G D
+      C
+      D G
+    shift: false
+  - text: |-
+      A ja
+      A ja bez ciebie
+      Jak wiadro bez wody
+      Jak śliwka bez pestki
+      Bez poręczy schody
+
+      A ja
+      A ja bez ciebie
+      Niczym kwiat bez rosy
+      Listy twe są czarne
+      Zwłaszcza po północy
+    chords: |-
+      G C G C
+      G C D C
+      G D
+      G
+      C D
+
+      G C G C
+      G C D C
+      G D
+      C
+      D G
+    shift: false
+  - text: |-
+      A ja
+      A ja bez ciebie
+      Jak drzewo bez liści
+      Jednak znów nie zasnę
+      Już mi się nie przyśnisz
+
+      A ty
+      A ty beze mnie?
+      Co się jutro stanie
+      Sen przyjść nie chce miła
+      Znów piąta nad ranem
+    chords: |-
+      G C G C
+      G C D C
+      G D
+      G
+      C D
+
+      G C G C
+      G C D C
+      G D
+      C
+      D G
+    shift: false

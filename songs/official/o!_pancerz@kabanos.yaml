@@ -1,0 +1,148 @@
+id: o!_pancerz@kabanos
+title: Pancerz
+hid_titles: []
+text_authors:
+  - Zenek
+composers:
+  - Zenek
+performers:
+  - Kabanos
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PeQTw6ZUOIo
+add_pers:
+  - person:
+      name: Arik S
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zerodekukill@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gdy chce mnie pożreć niedźwiedź
+    Z tobą nie boję się
+    Pod twym pancerzem zasnę
+    Nic mi nie stanie się
+  chords: |-
+    C F
+    C d
+    C F
+    C d
+  shift: true
+parts:
+  - text: |-
+      Proszę
+      Przykryj mnie kocykiem
+      Znowu zabolało
+      Tylko przed twym sercem
+      Odkryję swą krzywdę
+      Tylko ty zrozumiesz
+      Potrzebuję ciebie
+      Schowaj mnie przed światem
+      Pod pancerzem swym
+    chords: |-
+      d
+      e
+      F
+      e
+      d
+      e
+      F
+      e
+      d
+    shift: false
+  - text: |-
+      Proszę pomóż teraz mi, abym nabrał sił
+      Abym znów przekonał się i zaufał ci
+      Tylko ty naprawdę wiesz kim ja jestem, i
+      Klucze masz do mego serca zatrzaśniętych drzwi
+    chords: |-
+      d e F
+      F e d
+      d e F
+      F e d
+    shift: false
+  - refren: 1
+  - text: |-
+      Proszę
+      Przytul mnie do siebie
+      Potrzebuję ciepła
+      Bardzo ci dziękuję
+      Za to że trwasz przy mnie
+      Wstyd mi tobie wyznać
+      Ile dla mnie znaczysz
+      Nie chcę ciebie stracić
+      Ty dopełniasz mnie
+    chords: |-
+      d
+      e
+      F
+      e
+      d
+      e
+      F
+      e
+      d
+    shift: false
+  - text: |-
+      I niewielu to zrozumie, ja to dobrze wiem
+      Bo dla biednych smutnych misiów tyś jest obca rzecz
+      Sam już nigdy nie odgadnę, jak to dzieje się
+      Że wystarczy być kochanym aby nie bać się!
+    chords: |-
+      d e F
+      F e d
+      d e F
+      F e d
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy cię nie ma
+      Pustkę czuję
+      Miłości, ciebie potrzebuję
+      Pachną kwiaty
+      Szumią drzewa
+      Miłości, za to ci dziękuję!
+    chords: |-
+      d
+      F
+      G A
+      d
+      F
+      G A
+    shift: false
+  - text: |-
+      Nawet przed sobą ciężko przyznać się
+      Że bez miłości świat by pożarł mnie
+      I choć tak silny wam wydaję się
+      Miłości, zawsze potrzebuję cię
+    chords: |-
+      d F
+      G a
+      d F
+      G a
+    shift: false
+  - text: |-
+      Gdy chce mnie pożreć niedźwiedź
+      Z tobą nie boję się
+      Pod twym pancerzem zasnę
+      Silny obudzę się
+    chords: |-
+      C F
+      C d
+      C F
+      C d
+    shift: true

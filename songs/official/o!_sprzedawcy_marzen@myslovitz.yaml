@@ -1,0 +1,110 @@
+id: o!_sprzedawcy_marzen@myslovitz
+title: Sprzedawcy marzeń
+hid_titles: []
+text_authors:
+  - Myslovitz
+composers:
+  - Myslovitz
+performers:
+  - Myslovitz
+release_date: "2002-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Kwiatkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: j.kwiat06@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie mogę zrobić nic
+    Sterowany jestem wciąż
+    Nie musisz starać się
+    Przecież jesteś też jak ja
+  chords: |-
+    G
+    e A fis
+    G
+    e A fis
+  shift: true
+parts:
+  - text: |-
+      Jaki piękny jest ten świat
+      Tylko czarne, białe
+      To jest proste, widzę - wiem
+      Już tu siedzę jakiś czas
+      Lubię dużo wiedzieć
+      I nie wzrusza mnie już nic
+    chords: |-
+      h D
+      h G
+      h D fis
+      h D
+      h G
+      h D fis
+
+      h D
+      h D
+      h D
+      fis G
+    shift: false
+  - text: |-
+      Ty widzisz we mnie coś
+      Nie ma ideału
+      A miłość ślepa jest
+      I chyba nie wiesz
+      Że telewizja kłamie
+      Nie wszystko możesz mieć
+    chords: |-
+      h D
+      h G
+      h D fis
+      h D
+      h G
+      h D fis
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedzieć coś bym chciał
+      Mam pustkę w głowie
+      Zgubiłem znowu się
+      I nie chce mi się nic
+      Jestem już zmęczony
+      To nie był dobry dzień
+    chords: |-
+      h D
+      h G
+      h D fis G
+      h D
+      h G
+      h D fis G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie mogę zrobić nic
+      Sterowany jestem wciąż
+    chords: |-
+      G
+      e A fis
+
+      G e a fis
+      h D h D h D fis G
+      h D h D h D fis G
+      h D h D h D fis G
+      h D h D h D fis G
+    shift: false

@@ -1,0 +1,83 @@
+id: o!_hej_zeglujze_zeglarzu@maryla_rodowicz
+title: Hej, żeglujże żeglarzu
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Maryla Rodowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CWE2USHzbBM
+add_pers:
+  - person:
+      name: Krzysiek Rodzinka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.rodzinka2007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej, żeglujże, żeglarzu
+    Całą nockę po morzu
+    Hej, żeglujże, hej, żeglujże
+    Całą nockę po morzu
+  chords: |-
+    A e h
+    G fis h
+    Fis h A
+    D G fis h
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jakże ja mam żeglować
+      Gdy na świecie ciemna noc
+      Zapal drzazgę albo dwie
+      Przyżeglujże Ty do mnie
+      Żeglarzu, hej! Żeglarzu, hej!
+    chords: |-
+      G Fis h
+      A D
+      Fis h A D
+      e D e
+      G Fis D G Fis h
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy burza sroży się
+      Kiedy wicher żagle rwie
+      Gdy bezdenny kipi nurt
+      Bałtyk huczy wokół burt
+      Żeglarzu, hej! Żeglarzu, hej!
+    chords: |-
+      G Fis h
+      A D
+      Fis h A D
+      e D e
+      G Fis D G Fis h
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy bezdenny kipi nurt
+      Bałtyk huczy wokół burt
+      Mężne serce, silna dłoń
+      Pokonują morską toń
+      Żeglarzu, hej! Żeglarzu, hej!
+    chords: |-
+      G Fis h
+      A D
+      Fis h A D
+      e D e
+      G Fis D G Fis h
+    shift: false
+  - refren: 1

@@ -1,0 +1,136 @@
+id: o!_siedem_grzechow_glownych
+title: Siedem grzechów głównych
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski i Przemysław Glintrowski
+composers: []
+performers:
+  - Kaczmarski, Gintrowski, Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GQGymatU9Ww
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wielkich upadków więcej widzieliśmy niż wzlotów
+      Byliśmy oczywiście na uczcie Baltazara
+      Uczyliśmy się mowy zwycięskich Wizygotów
+      Na służbie ostatniego przepiwszy żołd Cezara
+    chords: |-
+      fis G A G fis
+      fis G A G fis
+      fis G A G fis
+      fis G A G fis
+    shift: false
+  - text: |-
+      Przeżyliśmy Rolanda, by świadczyć śmierć Karola
+      Pozostałościom mocarstw nie oczekiwać łaski
+      Razem z Ludwikiem Świętym widząc się w aureolach
+      Wyrzygiwaliśmy krew w jerozolimskie piaski
+    chords: |-
+      fis G A G fis
+      fis G A G fis
+      fis G A G fis
+      fis G A G fis
+    shift: false
+  - text: |-
+      Co było wszechpotężne – zdaje się niedorzeczne
+      Gdzie słodka woń Arabii? Gdzie tajemniczy Syjam?
+      Religie tysiącletnie też nie są dla nas wieczne
+      I demokracja kwitnie, dojrzewa i przemija
+    chords: |-
+      fis G A G fis
+      fis G A G fis
+      fis G A G fis
+      fis G A G fis
+    shift: false
+  - text: |-
+      A nas wiedzie siedem demonów, co nami się karmią
+      Na przedzie pycha podąża z tańczącą latarnią
+      Chciwość wczepiła się w siodło i grzebie po sakwach
+      Broi pod zbroją lubieżność, pokusa niełatwa
+      Bandzioch domaga się płynów i straw do przesytu
+      Wabi rozkoszne lenistwo do łóż z aksamitu
+      Gniew zrywa ze snu i groźbą na oślep wywija
+      A zazdrość nie wie, co sen i po cichu zabija
+    chords: |-
+      G D e
+      G D a C e
+      G D a C e
+      C G a
+      G D a C e
+      G D a
+      C G a
+      G D a C e
+    shift: false
+  - text: |-
+      Tak zbrojni w moce, na które nie ma lekarstwa
+      Stawiamy nadal i obalamy mocarstwa
+    chords: |-
+      G D e
+      G D e
+    shift: false
+  - text: |-
+      Każdemu więc z imperiów bezsprzecznie zasłużeni
+      My – ludzie pióra, miecza lub zajęczego lęku
+      Jesteśmy grabarzami swych własnych dzieł stworzenia
+      Zajęczym lękiem niszcząc je, mieczem lub piosenką
+    chords: |-
+      e fis G A e
+      G A h A h
+      D C h C a
+      C h a h G
+    shift: false
+  - text: |-
+      Samotnie wędrujemy po dawnych bitew szlakach
+      Którymi dzisiaj rządzi chwast, kamień lub jaszczurka
+      Wierzchowiec się potyka, bo ciąży mu kulbaki
+      I jeździec w pełnej zbroi błądzący po pagórkach
+    chords: |-
+      fis G A G fis
+      fis G A G fis
+      fis G A G fis
+      fis G A G fis
+    shift: false
+  - text: |-
+      I wiedzie nas siedem demonów, co nami się karmią
+      Na przedzie pycha podąża z tańczącą latarnią
+      Chciwość wczepiła się w siodło i grzebie po sakwach
+      Broi pod zbroją lubieżność, pokusa niełatwa
+      Bandzioch domaga się płynów i straw do przesytu
+      Wabi rozkoszne lenistwo do łóż z aksamitu
+      Gniew zrywa ze snu i groźbą na oślep wywija
+      A zazdrość nie wie, co sen i po cichu zabija
+    chords: |-
+      G D e
+      G D a C e
+      G D a C e
+      C G a
+      G D a C e
+      G D a
+      C G a
+      G D a C e
+    shift: false
+  - text: |-
+      Tak zbrojni w moce, na które nie ma lekarstwa
+      Będziemy nadal stawiać i zwalać mocarstwa
+    chords: |-
+      C G a
+      G D e
+    shift: false

@@ -1,0 +1,122 @@
+id: o!_lec_muzyczko@golec_uorkiestra
+title: Leć muzyczko
+hid_titles:
+  - Leć muzyczko do niebiańskiej krainy
+text_authors:
+  - Olga Golec
+  - Rafał Golec
+composers:
+  - Łukasz Golec
+  - Paweł Golec
+  - Rafał Golec
+performers:
+  - Golec uOrkiestra
+release_date: "2005-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: LfDxzkn_wlY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Leć muzyczko do niebiańskiej krainy
+    Powiedz Bogu, że Go za to wielbimy
+  chords: |-
+    d E a G C
+    d E a E a
+  shift: true
+parts:
+  - text: |-
+      Z gniazda, co przetrwało próby czas
+      W którym ran jest tyle, ilu nas
+      Wzbił się w niebo niczym Biały Orzeł
+      Urzeczony blaskiem gwiazd
+      Tak jak strumień co wypływa z gór
+      Niosąc wodę dla spragnionych pól
+      Swoim słowem nas do Miasta wiedzie
+      Gdzie anielski śpiewa chór
+    chords: |-
+      C
+      a
+      F
+      C G
+      C
+      a
+      F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      On Ducha w podarte żagle tchnął
+      W dniach niedoli pod opiekę wziął
+      Swą Ojczyznę jak łupinkę kruchą
+      Na szerokie wody pchnął
+      Dostrzegając w nas wolności głód
+      Mocą Boga Ojca sprawił cud
+      Suchą stopą przez „czerwone morze”
+      Przeprowadził polski lud
+    chords: |-
+      C
+      a
+      F
+      C G
+      C
+      a
+      F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tuląc w swych ramionach życia dar
+      Mową roztaczając Prawdy czar
+      Doł sie poznać jako śwarny baca
+      Strzegąc stada pośród hal
+    chords: |-
+      D
+      h
+      G
+      D A
+    shift: false
+  - text: |-
+      Leć muzyczko do niebiańskiej krainy
+      Powiedz Bogu, że Go za to wielbimy
+      Wielbimy, wielbimy
+    chords: |-
+      e Fis h A D
+      e Fis h A D
+      h Fis h
+    shift: false
+  - text: |-
+      Dni znikają tak jak biały dym
+      Co przed laty uniósł się nad Rzym
+      Chociaż rzeka czasu rwie do przodu
+      On jest z nami a my z Nim
+    chords: |-
+      D
+      h
+      G
+      D A
+    shift: false
+  - text: |-
+      Leć muzyczko do niebiańskiej krainy
+      Powiedz Bogu, że Go za to wielbimy
+    chords: |-
+      e Fis h A D
+      e Fis h A D
+    shift: false

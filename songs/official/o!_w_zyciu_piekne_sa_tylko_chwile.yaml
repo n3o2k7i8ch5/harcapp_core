@@ -1,0 +1,90 @@
+id: o!_w_zyciu_piekne_sa_tylko_chwile
+title: W życiu piękne są tylko chwile
+hid_titles: []
+text_authors:
+  - Ryszard Riedel
+composers: []
+performers:
+  - Dżem
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jtId9VxbOPg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W życiu piękne są tylko chwile
+    W życiu piękne są tylko chwile
+  chords: |-
+    G e D
+    G e D
+  shift: true
+parts:
+  - text: |-
+      Kiedy byłem mały
+      Zawsze chciałem dojść
+      Na koniec świata
+      Kiedy byłem mały
+      Pytałem gdzie i czy
+      W ogóle kończy się ten świat
+      Ooo
+    chords: |-
+      e
+      a
+      e
+      a
+      e
+      a e
+      a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy byłem mały
+      Pytałem co to życie
+      Co to życie mamo
+      Widzisz życie to ja i Ty
+      Ten ptak, to drzewo i kwiat
+      Odpowiadała mi
+    chords: |-
+      e
+      a e
+      e a
+      e
+      a
+      e a
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz jestem duży
+      I wiem
+      Że w życiu piękne są tylko chwile
+      Dlatego czasem warto żyć
+
+      Dlatego czasem warto żyć
+    chords: |-
+      e
+      a
+      e a
+      e
+      a
+      e a
+      D
+    shift: false
+  - refren: 1

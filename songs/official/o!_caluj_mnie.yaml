@@ -1,0 +1,93 @@
+id: o!_caluj_mnie
+title: Całuj Mnie
+hid_titles: []
+text_authors:
+  - Baciary
+composers:
+  - Baciary
+performers:
+  - Baciary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: B7Dm_j2VsYM
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: hubertcc007@gmail.com
+  contribution_date: "2025-10-20T11:54:38.496"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Ludowe"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kochaj mnie kochaj mnie do rana
+    Kochaj mnie a potem zmiana
+    Całuj mnie całuj mnie gorąco
+    Całuj mnie na stojąco na leżąco
+
+    Całuj mnie całuj mnie do rana
+    Całuj mnie a potem zmiana
+    Kochaj mnie kochaj mnie gorąco
+    Kochaj mnie na stojąco na leżąco
+  chords: |-
+    G
+    D
+    e
+    C D
+
+    G
+    D
+    e
+    C D
+  shift: true
+parts:
+  - text: |-
+      Błyszczą gwiazdy nad głowami
+      Chłopcy chodzą z dziewczynami
+      Nastolatki i weterani
+      Wszyscy chcą być kochani
+    chords: |-
+      G
+      e
+      A
+      D D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzie nie spojrzysz jakieś ruchy
+      Jakieś zjawy jakieś duchy
+      Księżyc patrzy i nie wierzy
+      W koło pełno jest młodzieży
+    chords: |-
+      G
+      e
+      A
+      D D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy ruszam na podboje
+      Świat piękniejszy jest we dwoje
+      Nie stój tak więc uderz w gaz
+      Zrób to jeszcze chociaż raz
+    chords: |-
+      G
+      e
+      A
+      D D7
+    shift: false
+  - refren: 2

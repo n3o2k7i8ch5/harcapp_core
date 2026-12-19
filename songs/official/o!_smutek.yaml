@@ -1,0 +1,120 @@
+id: o!_smutek
+title: Smutek
+hid_titles: []
+text_authors:
+  - Krzysztof Jurkiewicz
+composers: []
+performers:
+  - Słodki całus od Buby
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XFMsBbDv6W0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Taka jesteś dzisiaj śliczna, nawet z papierosem
+      Gdy uwodzicielsko patrzysz poprzez tytoniowy dym
+      Taka jesteś dzisiaj śliczna, lecz nie pytaj proszę
+      Skąd w piosenkach moich takie gorzkie łzy
+    chords: |-
+      D G D
+      G A D
+      D G D
+      G A D
+    shift: false
+  - text: |-
+      	Gdy naprawdę przyjdzie smutek
+      	Zaraz pojmiesz wszystko
+      	Jest jak step bezkresny tak
+      	Że tylko do księżyca wyć
+      	A ja nawet jeszcze nie zacząłem
+      	Śpiewać po rosyjsku
+      	Jeszcze nie zacząłem wódki
+      	Szklanką pić
+    chords: |-
+      G
+      D
+      h
+      E7 A
+      D
+      G D
+      G A
+      D
+    shift: false
+  - text: |-
+      Taka jesteś dzisiaj dobra, serca tak wielkiego
+      Żeby smutek mój ukoić, zaraz ofiarujesz się
+      Jak sanitariuszka- wiesz- z powstania warszawskiego
+      Każdą z setki moich ran opatrzyć chcesz
+    chords: |-
+      D G D
+      G A D
+      D G D
+      G A D
+    shift: false
+  - text: |-
+      	A mój smutek jest jak noc
+      	Skąpana w samotności
+      	Jak niesiona wiatrem w ciemność
+      	Wątła pajęczyny nić
+      	A ja nawet jeszcze nie zacząłem
+      	Śpiewać o miłości
+      	Nie zacząłem wątpić w to
+      	Że warto żyć
+    chords: |-
+      G
+      D
+      h
+      E7 A
+      D
+      G D
+      G A
+      D
+    shift: false
+  - text: |-
+      Taka jesteś dzisiaj mądra, tak rozumiesz wszystko
+      Zda się łapiesz w locie każdą niewypowiedzianą myśl
+      Taka jesteś dzisiaj mądra- lepiej odejdź szybko
+      By nie rozczarował cię deszczowy świt
+    chords: |-
+      D G D
+      G A D
+      D G D
+      G A D
+    shift: false
+  - text: |-
+      	Smutku który we mnie płonie
+      	Ugasić się nie da
+      	Jest jak torfowisko, co się będzie wiecznie
+      	Pod powierzchnią tlić
+      	A ja nawet jeszcze nie zacząłem
+      	Tak naprawdę śpiewać
+      	Tak naprawdę nie zacząłem
+      	Sobą być
+    chords: |-
+      G
+      D
+      h
+      E7 A
+      D
+      G D
+      G A
+      D
+    shift: false

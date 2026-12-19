@@ -1,0 +1,96 @@
+id: o!_kora@harlem
+title: Kora
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Harlem
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: v4_OSekl50g
+add_pers:
+  - person:
+      name: Zuzanna Nawrot
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzannanawrot5c@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Prowadzi mnie od lat niewidzialna siła
+    Która nadaje sens i każe trwać
+    Niewiele mam, tak mało, a przecież tyle
+    Dlatego wiem, co chciał powiedzieć wiatr
+  chords: |-
+    A E fis D
+    A E D
+    A E fis D
+    A E fis D
+  shift: true
+parts:
+  - text: |-
+      Rozmawiałem z korą drzewa, ona drzewo dobrze zna
+      Powiedziała cicho dotknij ręką nieba
+      Wyciągnąłem w górę ręce, niebo dało ciepły deszcz
+      Zwariowałem, jakby deszczu było trzeba
+      Zapytałem kiedyś wróżkę, czy mi nie zabraknie sił
+      Nie zabraknie tylko dotknij ręką nieba
+      Rozrzuciła karty wkoło, ja wybrałem jedną z nich
+      Skąd wiedziałem, że tej jednej tylko trzeba
+    chords: |-
+      A E
+      D A
+      A E
+      D A
+      A E
+      D A
+      A E
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Policzyłem kiedyś wszystko co mi dało dobry znak
+      Pod stopami jeszcze mocniej czułem ziemię
+      Wyciągnąłem w górę ręce, padał boski, dobry deszcz
+      Już wiedziałem, nigdy więcej się nie zmienię
+    chords: |-
+      A E
+      D A
+      A E
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdy rok i każdy dzień ma jakiś sens
+      Każdy śmiech i cichy płacz nie dziwią mnie
+      Rzeki szum, kamienia szept, rozumiem już
+      Bez słów, bez żadnych zbędnych słów
+    chords: |-
+      A E
+      D A
+      A E
+      D A
+    shift: false
+  - text: |-
+      Prowadzi nas od lat niewidzialna siła
+      Która nadaje sens i każe trwać
+      Niewiele mam, tak mało, a przecież tyle
+      Dlatego wiem, co chciał powiedzieć wiatr
+    chords: |-
+      A E fis D
+      A E D
+      A E fis D
+      A E fis D
+    shift: true

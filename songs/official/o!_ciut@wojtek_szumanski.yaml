@@ -1,0 +1,95 @@
+id: o!_ciut@wojtek_szumanski
+title: Ciut
+hid_titles: []
+text_authors:
+  - Wojtek Szumański
+composers:
+  - Wojtek Szumański
+performers:
+  - Wojtek Szumański
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KcPD4FtGNYM
+add_pers:
+  - email_ref: mkustosik@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Więc codziennie będę śpiewał Ci jak z nut
+    Jeśli się zakochasz we mnie choćby ciut
+    No i przyznam nieskromnie chyba pasujesz do mnie
+    Więc zakochaj się we mnie choćby ciut!
+  chords: |-
+    F7+ G
+    F7+ G
+    F7+ C G C
+    F7+ G
+  shift: true
+parts:
+  - text: Kopodaster na V próg lub Gitalela
+    chords: ""
+    shift: false
+  - text: |-
+      Wiem, że dziwne może to wydawać się
+      No bo ja nie znam Ciebie, a Ty mnie!
+      Lecz samotnie sobie stałaś
+      No i mi się spodobałaś
+      Więc podejdę myślę sobie czemu nie?
+    chords: |-
+      C F7+
+      C G
+      C F7+
+      G C
+      F7+ G
+    shift: false
+  - text: |-
+      Nie myśl sobie, że ze mną coś nie tak
+      Lub co gorsza że mi piątej klepki brak!
+      Bo od razu wpadłaś w oko
+      Pomyślałem Jesteś spoko
+      No to jak tu nie zagadać no jak?
+    chords: |-
+      C F7+
+      C G
+      C F7+
+      G C
+      F7+ G
+    shift: false
+  - refren: 1
+  - text: |-
+      Spodobałaś mi się tak, że hej!
+      Bo wyglądasz nawet więcej niż okej
+      Dla Ciebie przeniósłbym góry
+      Choć mam gębę nie w tamburyn
+      Za to wnętrze mam piękne że ojej
+    chords: |-
+      C F7+
+      C G
+      C F7+
+      G C
+      F7+ G
+    shift: false
+  - text: |-
+      Jeśli szukasz kogoś kto Ci szczęście da
+      Jakby co, to zgłaszam się ja!
+      Nie ma nad czym się rozwodzić
+      Dobra chcesz ze mną chodzić
+      Proszę proszę proszę powiedz że no ba!
+    chords: |-
+      C F7+
+      C G
+      C F7+
+      G C
+      F7+ G
+    shift: false
+  - refren: 1

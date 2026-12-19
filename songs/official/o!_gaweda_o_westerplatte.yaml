@@ -1,0 +1,77 @@
+id: o!_gaweda_o_westerplatte
+title: Gawęda o Westerplatte
+hid_titles: []
+text_authors:
+  - Rafał Murawski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: piotr.kwapien@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Każdy z nas ma swoje Westerplatte
+    Wymiar zarań do wypełnienia
+    Słuszną sprawę, o którą trzeba walczyć
+    I nieodzowny obowiązek
+    Jakiś system prawd i wartości
+    Które musi utrzymać i obronić
+    Dla siebie i dla innych
+    Dla siebie i dla innych
+  chords: |-
+    F G
+    a e G
+    F G
+    a e G
+    F G
+    a e G
+    F G
+    a e G
+  shift: true
+parts:
+  - text: |-
+      Samotny półwysep pośród rzeszy nienawidzących
+      Wojskowa składnica na skrawku Polskiego Gdańska
+      Dwie setki oczu patrzące w zamglone jutro
+      Które przyniosło potężną salwę i strach
+    chords: |-
+      a d e a
+      a d e a
+      a F G a
+      a F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Krew szybciej krąży, żołnierze zajmują pozycję
+      Pada rozkaz majora, strzelać, wytrzymać, odeprzeć
+      Okrążeni przez wroga, w poyężne wciśnięci kleszcze
+      O nich w radiu się mówi Westerplatte broni się jeszcze
+    chords: |-
+      a d e a
+      a d e a
+      a F G a
+      a F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Siedem dni znoju, o sześć więcej niż miało być
+      Nie sztuką umierać, dla ojczyzny trzeba też żyć
+      Wielu zginęło, nie na marne to była śmierć
+      Każdy człowiek pamięta, przekazuje przesłaną wieść
+    chords: |-
+      a d e a
+      a d e a
+      a F G a
+      a F G a
+    shift: false
+  - refren: 1

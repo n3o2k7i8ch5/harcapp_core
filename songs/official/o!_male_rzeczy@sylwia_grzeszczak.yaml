@@ -1,0 +1,155 @@
+id: o!_male_rzeczy@sylwia_grzeszczak
+title: Małe rzeczy
+hid_titles: []
+text_authors:
+  - Marcin Piotrowski
+composers:
+  - Sylwia Grzeszczak
+performers:
+  - Sylwia Grzeszczak
+release_date: "2011-06-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "87Q5PEjmrCU"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Budujemy nasz dom na piasku
+    Cena nie gra roli dziś
+    Kupiliśmy prawie wszystko
+    Ale wciąż nie mamy nic
+    Chcę pozbierać znowu myśli
+    Słyszeć bicie naszych serc
+    Widzieć, ile szczęścia w sobie
+    Kryje każda mała rzecz
+    Cieszmy się z małych rzeczy
+    Bo wzór na szczęście
+    W nich zapisany jest
+  chords: |-
+    G
+    D
+    e
+    C
+    G
+    D
+    e
+    C
+    G D
+    e
+    C
+  shift: true
+parts:
+  - text: |-
+      Żadne z nas już nie pamięta
+      Jak beztrosko biegły dni
+      Wiele nam nie było trzeba
+      Ja i ty, i długo nic
+      Nie zadawaliśmy pytań
+      Nie prowadziliśmy gier
+      Dziś kalkulujemy wszystko
+      Nie ma w tym szaleństwa, wiem
+      Co z tym możemy zrobić?
+    chords: |-
+      G
+      D
+      e
+      C
+      G
+      D
+      e
+      C
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Między nami znów zaiskrzy
+      Odnajdziemy blask i wdzięk
+      Zakończymy smutny shopping
+      Sztucznych, galerianych szczęść
+      I będzie jak dawniej
+      Przestańmy się spieszyć
+      Zacznijmy od nowa
+      Od tych małych rzeczy
+    chords: |-
+      G
+      D
+      e
+      C
+      G
+      D
+      e
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      I będzie jak dawniej
+      Przestańmy się spieszyć
+      Zacznijmy od nowa
+      Od tych małych rzeczy
+      I będzie jak dawniej
+      Przestańmy się spieszyć
+      Zacznijmy od nowa
+      Od tych małych rzeczy
+    chords: |-
+      G
+      D
+      e
+      C
+      G
+      D
+      e
+      C
+    shift: false
+  - text: |-
+      Budujemy nasz dom na piasku
+      Cena nie gra roli dziś
+      Kupiliśmy prawie wszystko
+      Ale wciąż nie mamy nic
+      Chcę pozbierać znowu myśli
+      Słyszeć bicie naszych serc
+      Widzieć, ile szczęścia w sobie
+      Kryje każda mała rzecz
+      Cieszmy się z małych rzeczy
+      Bo wzór na szczęście
+      W nich zapisany jest
+      Cieszmy się z małych rzeczy
+      Bo wzór na szczęście
+      W nich zapisany jest
+      Cieszmy się z małych rzeczy
+      Bo wzór na szczęście
+      W nich zapisany jest
+    chords: |-
+      G
+      D
+      e
+      C
+      G
+      D
+      e
+      C
+      G D
+      e
+      C
+      G D
+      e
+      C
+      G D
+      e
+      C
+    shift: false

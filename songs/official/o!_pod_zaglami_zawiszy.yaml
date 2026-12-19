@@ -1,0 +1,79 @@
+id: o!_pod_zaglami_zawiszy
+title: Pod żaglami Zawiszy
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ysi5uPMy2zY
+add_pers:
+  - person:
+      name: Robert Liszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: liszewskir25@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: robert.liszewski@zhp.net.pl
+  contribution_date: "2026-01-15T11:20:32.690"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Pod żaglami Zawiszy
+    Życie płynie jak w bajce
+    Czy to w sztormie, czy w ciszy
+    Czy w noc ciemną, dzień jasny
+  chords: |-
+    G G7
+    G7 C
+    C D G
+    D7 G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Kiedy grot ma dwa refy
+      Fala pokład zalewa
+      To załoga Zawiszy
+      Czuje wtedy, że pływa
+    chords: |-
+      G G7
+      G7 C
+      C D G
+      D7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Białe żagle na masztach
+      To jest widok mocarny
+      W sercu radość i siła
+      To Zawisza nasz Czarny
+    chords: |-
+      G G7
+      G7 C
+      C D G
+      D7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc popłyńmy raz jeszcze
+      W tę dal siną bez końca
+      Aby użyć swobody
+      Wiatru, morza i słońca
+    chords: |-
+      G G7
+      G7 C
+      C D G
+      D7 G
+    shift: false

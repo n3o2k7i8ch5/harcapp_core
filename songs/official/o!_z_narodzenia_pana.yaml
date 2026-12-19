@@ -1,0 +1,95 @@
+id: o!_z_narodzenia_pana
+title: Z narodzenia Pana
+hid_titles: []
+text_authors:
+  - ks. Michał Mioduszewski
+composers: []
+performers: []
+release_date: "1842-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Pp4ueur37yY
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Z narodzenia Pana dzień dziś wesoły
+      Wyśpiewują chwałę Bogu żywioły
+      Radość ludzi wszędzie słynie
+      Anioł budzi przy dolinie
+      Pasterzów, co paśli pod borem woły
+    chords: |-
+      D G A D
+      D G A D
+      D G
+      D G
+      D G A D
+    shift: false
+  - text: |-
+      Wypada wśród nocy ogień z obłoku
+      Dumają pasterze w takim widoku
+      Każdy pyta co się dzieje
+      Czy nie świta? Czy nie dnieje
+      Skąd tu łuna bije, tak miła oku
+    chords: |-
+      D G A D
+      D G A D
+      D G
+      D G
+      D G A D
+    shift: false
+  - text: |-
+      Ale gdy anielskie głosy słyszeli
+      Zaraz do Betlejem prosto bieżeli
+      Tam witali w żłobie Pana
+      Poklękali na kolana
+      I oddali dary, co z sobą wzięli
+    chords: |-
+      D G A D
+      D G A D
+      D G
+      D G
+      D G A D
+    shift: false
+  - text: |-
+      Odchodzą z Betlejem pełni wesela
+      Że już Bóg wysłuchał próśb Izraela
+      Gdy tej nocy to widzieli
+      Co prorocy widzieć chcieli
+      W ciele ludzkim Boga i Zbawiciela
+    chords: |-
+      D G A D
+      D G A D
+      D G
+      D G
+      D G A D
+    shift: false
+  - text: |-
+      I my z pastuszkami dziś się radujmy
+      Chwałę z Aniołami wraz wyśpiewujmy
+      Bo ten Jezus z nieba dany
+      Weźmie nas między niebiany
+      Tylko Go z całego serca miłujmy
+    chords: |-
+      D G A D
+      D G A D
+      D G
+      D G
+      D G A D
+    shift: false

@@ -1,0 +1,127 @@
+id: o!_just_like_heaven@the_cure
+title: Just Like Heaven
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The Cure
+release_date: "1987-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: n3nPiBai66M
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:46:54.394"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    You
+    Soft and only
+    You
+    Lost and lonely
+    You
+    Strange as angels
+    Dancing in the deepest oceans
+    Twisting in the water
+    You're just like a dream
+    You're just like a dream
+  chords: |-
+    e
+    F
+    e
+    F
+    e
+    F
+    C
+    C
+    G D
+    a C
+  shift: true
+parts:
+  - text: |-
+      Show me, show me, show me how you do that trick
+      The one that makes me scream, she said
+      The one that makes me laugh, she said
+      And threw her arms around my neck
+      Show me how you do it
+      And I promise you, I promise that
+      I'll run away with you
+      I'll run away with you
+    chords: |-
+      G D
+      a C
+      G D
+      a C
+      G D
+      a C
+      G D
+      a C
+    shift: false
+  - text: |-
+      Spinning on that dizzy edge
+      Kissed her face and kissed her head
+      Dreamed of all the different ways
+      I had to make her glow
+      Why are you so far away?, she said
+      Why won't you ever know that I'm in love with you
+      That I'm in love with you?
+    chords: |-
+      G D
+      a C
+      G D
+      a C
+      G D a
+      C G D
+      a C
+    shift: false
+  - refren: 1
+  - text: |-
+      Daylight licked me into shape
+      I must've been asleep for days
+      And moving lips to breathe her name
+      I opened up my eyes
+      And found myself alone, alone
+      Alone above a raging sea
+      That stole the only girl I loved
+      And drowned her deep inside of me
+    chords: |-
+      G D
+      a C
+      G D
+      a C
+      G D
+      a C
+      G D
+      a C
+    shift: false
+  - text: |-
+      You
+      Soft and lonely
+      You
+      Lost and lonely
+      You
+      Just like heaven
+    chords: |-
+      e
+      F
+      e
+      F
+      e
+      F C
+    shift: false

@@ -1,0 +1,86 @@
+id: o!_wedruja_ludzie
+title: Wędrują ludzie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: oH3ziXexXBc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wędrują ludzie z plecakiem uśmiechów
+    Z balastem smutków i oddechów
+    I nie chcą spocząć nawet na chwilę
+    Bo tak się boją że coś ich ominie
+  chords: |-
+    E H
+    cis A
+    E H
+    cis A
+  shift: true
+parts:
+  - text: |-
+      Z wiarą w sercu
+      Z nadzieją u boku
+      Co dzień od rana
+      Byle do przodu
+    chords: |-
+      E A
+      E A
+      cis H
+      A
+    shift: false
+  - text: |-
+      W huku czy w ciszy
+      W burzy czy w słońcu
+      Krok po kroku
+      Ciągle ku końcu
+    chords: |-
+      E A
+      E A
+      cis H
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Z wiarą w sercu
+      Z nadzieją u boku
+      Dążą do celu
+      Krok po kroku
+    chords: |-
+      E A
+      E A
+      cis H
+      A
+    shift: false
+  - text: |-
+      Wędrują ku szczęściu
+      Daleko od złości
+      Szukają wiary
+      Nadziei, miłości
+    chords: |-
+      E A
+      E A
+      cis H
+      A
+    shift: false
+  - refren: 1

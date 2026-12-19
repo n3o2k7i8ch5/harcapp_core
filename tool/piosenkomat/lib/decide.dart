@@ -5,7 +5,7 @@ library;
 
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
 
 import 'model.dart';
@@ -183,10 +183,10 @@ Decision decide(Submission s, {BatchMatch? batch}) {
     // Zadeklarowany cel jest w śpiewniku — dokładnie albo, jako domysł, bez
     // `@wykonawca`. `buildSubmission` celuje wtedy [appMatch] w tę piosenkę.
     final inApp = declaredLookup == IdLookup.exact || declaredLookup == IdLookup.withoutPerformer;
-    final id = inApp ? appMatch?.song.id : null;
+    final id = inApp ? appMatch?.id : null;
     return id == null ? null : (id: id, guessed: declaredLookup == IdLookup.withoutPerformer);
   }
-  return appMatch != null && canGuessCorrectionTarget(appMatch) ? (id: appMatch.song.id, guessed: true) : null;
+  return appMatch != null && canGuessCorrectionTarget(appMatch) ? (id: appMatch.id, guessed: true) : null;
 }
 
 /// Reguła: czy na [m] wolno wskazać poprawkę, która **nie powiedziała**,
@@ -211,13 +211,13 @@ bool _closeToTarget(MatchLevel? level) => level == MatchLevel.sameSong || level 
 /// od celu i po czym to widać.
 String _targetDetail(AppMatch app) {
   final evidence = similaritiesText(app.similarities);
-  return '„${app.song.title}” w apce: ${app.level?.text ?? 'treść niepodobna'}'
+  return '„${app.title}” w apce: ${app.level?.text ?? 'treść niepodobna'}'
       '${evidence.isEmpty ? '' : ' ($evidence)'}';
 }
 
 /// Ile linijek tekstu zostało bez chwytów — bez tego „brak chwytów” nie mówi,
 /// czy brakuje wszystkiego, czy jednej zwrotki.
-String _chordsDetail(SongRaw song) {
+String _chordsDetail(SongDraft song) {
   final lines = song.text.split('\n').where((l) => l.trim().isNotEmpty).length;
   return 'linijek tekstu: $lines, chwytów: brak';
 }

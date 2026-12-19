@@ -1,0 +1,149 @@
+id: o!_jesli_chcecie_gdzies_przenosic_to_w_bieszczady@artur_andrus
+title: Jeśli chcecie gdzieś przenosić, to w Bieszczady
+hid_titles: []
+text_authors:
+  - Artur Andrus
+composers:
+  - Pod Budą
+performers:
+  - Artur Andrus
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Maciej Przybysz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciej.przybysz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeśli chcecie gdzieś przenosić to w Bieszczady
+    Bo to idealne miejsce dla stolicy
+    Komuniści z ludowcami mogą wchodzić tu w układy -
+    W razie czego mają blisko do granicy
+
+    Tu najlepszy, najżyczliwszy żyje naród
+    I nieprawda, że tu bieda, głód i nędza
+    Na mieszkańca nam przypada samej ziemi 6 hektarów
+    Tona drewna, niedźwiedź i dwie trzecie księdza
+  chords: |-
+    a D G
+    C D G G7
+    C E7 a c
+    G D G
+
+    a D G
+    C D G G7
+    C E7 a c
+    G D G
+  shift: true
+parts:
+  - text: |-
+      Warszawiacy śpiewają o Wiśle
+      Ci z Olsztyna śpiewają o Łynie
+      Ci z Katowic o ciężkim przemyśle
+      A ja śpiewam o mojej Solinie
+    chords: |-
+      G
+      C
+      a
+      G C D
+    shift: false
+  - text: |-
+      Tutaj wszystko ładniejsze i lepsze -
+      W porównaniu na przykład z Krakowem
+      Czystsza woda i czystsze powietrze
+      Choć pod Jasłem są pola naftowe
+    chords: |-
+      G
+      C
+      a
+      G C D
+    shift: false
+  - text: |-
+      Wielkie nieba, co za wrzawa?
+      Chcą przenosić, ale gdzie?
+      Olsztyn, Kraków, czy Warszawa?
+      A ja jednak myślę, że
+    chords: |-
+      C G D G
+      C D G
+      C G C
+      G C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Spoglądają krakowscy poeci
+      Na warszawskich poetów z wysoka
+      Lecz przypomnę, panowie, że przecież
+      Już przed wami był Grzegorz z Sanoka
+    chords: |-
+      G
+      C
+      a
+      G C D
+    shift: false
+  - text: |-
+      Po tych ścieżkach pan Szwejk spacerował
+      Był Jagiełło z małżonką i świtą
+      Przebywała tu Bona królowa
+      Oraz Gierek z Josipem Broz Tito
+    chords: |-
+      G
+      C
+      a
+      G C D
+    shift: false
+  - text: |-
+      Wiatr się tłucze po Tarnicy
+      Otulonej płaszczem gwiazd
+      Ale wróćmy do stolicy
+      I powtórzmy jeszcze raz
+    chords: |-
+      C G D G
+      C D G
+      C G C
+      G C D
+    shift: false
+  - text: |-
+      Jeśli przenieść, to w Bieszczady, bo, panowie
+      Każdy z was odnajdzie tutaj coś swojskiego
+      Jak przed laty w gęstym lesie stoją dacze wArłamowie
+      A w Jabłonkach stoi pomnik Świerczewskiego
+
+      Tu najlepszy, najżyczliwszy żyje naród
+      I nieprawda, że tu bieda, głód i nędza
+      Na mieszkańca tu przypada czarnej ziemi 6 hektarów
+      Tona drewna, niedźwiedź i dwie trzecie księdza
+      Jeśli przenieść tę stolicę, to w Bieszczady
+      Gdzie po połoninach diabeł owce gna
+      Prosi o to, na Mazowszu zamieszkałe przez przypadek
+      Dziecko Bieszczad - podpisany Artur A
+    chords: |-
+      a D G
+      C D G G7
+      C E7 A C
+      G D G
+
+      a D G
+      C D G G7
+      C E7 A C
+      G D G
+      a D G
+      C D G G7
+      C E7 A C
+      G D G
+    shift: false

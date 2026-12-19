@@ -1,0 +1,95 @@
+id: o!_nowa
+title: Nowa
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Słodki Całus od Buby
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: SoD-Qy5zcME
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie zostawaj w raju do jesieni
+    I nie próbuj wracać na wiosnę
+    Drzewa bez liści nie dają cienia
+    Anioły w swetrach nie są ulotne
+    A przecież kręcą się światy
+    Gdzieś w końcu musi być lato
+  chords: |-
+    D G D
+    D G A
+    h G
+    h G
+    D G D
+    G A D
+  shift: true
+parts:
+  - text: |-
+      I znowu nadzy i ona tuż obok
+      Spojrzałem na wszystkie tamte noce
+      Przykryj się choć prześcieradłem
+      Ja się już chyba nie zmienię
+      Już dawno było za późno
+      Zupełnie spokojny poszedłem
+    chords: |-
+      D A D
+      G A
+      h fis
+      G A
+      D G D
+      G A D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Szukałem tamtych miejsc do znużenia
+      Aż wychodziłem dziury w butach
+      A kiedy w końcu znalazłem
+      Brudne ulice, oblazłe ściany
+      Nie były już nawet wspomnieniem
+      A wszyscy ludzie obcy
+      Zupełnie spokojny poszedłem
+    chords: |-
+      D A D
+      G A
+      h fis
+      G A
+      D G D
+      G A D
+      G A D A
+    shift: false
+  - refren: 1
+  - text: |-
+      I znowu jesień i pora się ruszyć
+      Pudełka pełne czarno-białych
+      Zdjęć, myśli, słów i twarzy ludzkich
+      Gdzie ciebie znowu w światy goni?
+      Tak szczerze mówiąc, to nie wiem
+      Zupełnie spokojny poszedłem
+    chords: |-
+      D A D
+      G A
+      h fis
+      G A
+      D G D
+      G A D A
+    shift: false
+  - refren: 1

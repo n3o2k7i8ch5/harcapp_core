@@ -1,0 +1,74 @@
+id: o!_bilans
+title: Bilans
+hid_titles: []
+text_authors:
+  - Michał Zieleń
+composers:
+  - Michał Zieleń
+performers:
+  - Michał Zieleń
+release_date: "2023-05-06T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: msAC4bnsPWY
+add_pers:
+  - person:
+      name: Kacper Tomczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: celnysnajper@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Byle zamknąć swoje oczy
+    I przeczekać chwile złe
+    Aby potem je otworzyć
+    Ujrzeć nowy, lepszy dzień
+    Byle zamknąć swaje oczy
+    I przeczekać chwile złe
+    Aby potem je otworzyć
+    Ujrzeć nowy, lepszy dzień
+  chords: |-
+    d a
+    C G
+    d a
+    C G
+    d a
+    C G
+    d a
+    C G
+  shift: true
+parts:
+  - text: |-
+      Liczę dni, godziny życia
+      Straty, zyski, bilans dnia
+      Tyle dróg jest do przebycia
+      Byle odbić się od dna
+    chords: |-
+      F a d d9 C
+      G
+      F a d d9 C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapamiętać go na długo
+      Zanim ogień w sercu zgaśnie
+      Minąć się z półcienia smugą
+      I szczęśliwszym być już zawsze
+    chords: |-
+      F a d d9 C
+      G
+      F a d d9 C
+      G
+    shift: false
+  - refren: 1

@@ -1,0 +1,176 @@
+id: o!_hej_strzelcy_wraz
+title: Hej, strzelcy wraz
+hid_titles: []
+text_authors:
+  - Władysław Ludwik Anczyc
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dr5e6gN062o
+add_pers: []
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej trąb, hej trąb
+    Strzelecka trąbko w dal
+    A kłuj, a rąb
+    I w łeb lub serce pal
+  chords: |-
+    C G
+    C
+    C
+    G C
+  shift: true
+parts:
+  - text: |-
+      Hej strzelcy wraz
+      Nad nami orzeł biały
+      A przeciw nam
+      Śmiertelny stoi wróg
+      Wnet z naszych strzelb
+      Piorunne zagrzmią strzały
+      A lotem kul
+      Kieruje Zbawca Bóg
+      Więc gotuj broń
+      I kule bij głęboko
+      O ojców grób
+      Bagnetem poostrz stał
+      Na odgłos trąb twój
+      Sztuciec bierz na oko
+      Hej baczność! Cel
+      I w łeb lub serce pal
+    chords: |-
+      C
+      C
+      G
+      D7 G7
+      C
+      C
+      G
+      D7 G7
+      G7 G
+      G7 G
+      C
+      C G
+      C
+      C
+      G
+      D7 G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Wzrósł liściem bór
+      Więc górą wiara strzelcy
+      Masz w ręku broń
+      A w piersiach święty żar
+      Hej, Moskwa tu
+      A nuże tu wisielcy
+      Od naszych kul
+      Nie schroni kniaź, ni car
+      Raz przecie już
+      Zabrzmiały trąbek dźwięki
+      Lśni polska broń
+      Jak złotych kłosów fal
+      Dziś spłacim łzy
+      Sióstr, matek i wdów jęki
+      Hej baczność! Cel
+      I w łeb lub serce pal
+    chords: |-
+      C
+      C
+      G
+      D7 G7
+      C
+      C
+      G
+      D7 G7
+      G7 G
+      G7 G
+      C
+      C G
+      C
+      C
+      G
+      D7 G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Chcesz zdurzyć nas
+      Oszukać chcesz nas czule
+      Plujem ci w twarz
+      Za morze twoich łask
+      Amnestją twą
+      Owiniem nasze kule
+      Odpowiedź da
+      Huk armat, kurków trzask
+      Do Azji precz
+      Potomku Dżengishana
+      Tam naród twój
+      Tam ziemia carskich gal
+      Przez ciebie krwią
+      Ziemia nasza zlana
+      Hej baczność! Cel
+      I w łeb lub serce pal
+    chords: |-
+      C
+      C
+      G
+      D7 G7
+      C
+      C
+      G
+      D7 G7
+      G7 G
+      G7 G
+      C
+      C G
+      C
+      C
+      G
+      D7 G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Do Azji precz
+      Tyranie, tam siej mordy
+      Tam ziemia twa
+      Tam panuj, tam twa śmierć
+      Tu Polska jest
+      Tu zginiesz i twe hordy
+      Lub naród w pień
+      Wymorduj, wysiecz, zgnieć
+      O Boże nasz
+      O Matko z Jasnej Góry
+      Wysłuchaj nas
+      Niech korna łza i żal
+      Przebłaga Cię
+      Niewoli zerwij sznury
+      Hej, baczność! Cel
+      I w łeb lub serce pal
+    chords: |-
+      C
+      C
+      G
+      D7 G7
+      C
+      C
+      G
+      D7 G7
+      G7 G
+      G7 G
+      C
+      C G
+      C
+      C
+      G
+      D7 G7
+    shift: false
+  - refren: 1

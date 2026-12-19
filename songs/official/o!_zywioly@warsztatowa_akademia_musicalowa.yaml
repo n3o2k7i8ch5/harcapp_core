@@ -1,0 +1,113 @@
+id: o!_zywioly@warsztatowa_akademia_musicalowa
+title: Żywioły
+hid_titles: []
+text_authors:
+  - Marta Jakubowska
+composers:
+  - Warsztatowa akademia musicalowa
+performers:
+  - Warsztatowa akademia musicalowa
+release_date: "2017-02-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: LGeUX6GYBoE
+add_pers:
+  - person:
+      name: Florian Pelec
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: florian.pelec@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bądź wiatrem co siłę ma
+    By wzbudzić sztorm wśród fal
+    Bądź słońcem co roznieca żar
+    I dzieli noc od dnia
+
+    Bądź kropelką deszczu co gra
+    Pośród spragnionych traw
+    Niech źródło życia trwa
+  chords: |-
+    C
+    D e G
+    C
+    D e G
+
+    C
+    D e G
+    C D
+  shift: true
+parts:
+  - text: |-
+      Co chwilę gdzieś dzieje się cud
+      Gdy z ziarna wyrasta krzak
+      Co domem staje się dla
+      Ptasich stad
+    chords: |-
+      e D
+      G C
+      e D
+      C
+    shift: false
+  - text: |-
+      Jabłoni kwitnący pąk
+      Co zapachnie wśród pól
+      I będzie pokarmem dla pszczół
+      Znów stanie się cud
+    chords: |-
+      e D
+      G C
+      e D
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Cud życia zatacza swój krąg
+      Gdy zgaśnie jedna z gwiazd
+      Ktoś nowy pojawi się znów
+      W ramionach mam
+    chords: |-
+      e D
+      G C
+      e D
+      C
+    shift: false
+  - text: |-
+      Jak czterech żywiołów moc
+      Niepojęty jest świat
+      Na ziemi czy pośród mórz
+      Znów cud ma się stać
+    chords: |-
+      e D
+      G C
+      e D
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Helaije (helaije) x2
+      Helaaije (helaaije)
+
+      Helaije (helaije) x2
+      Helaaije (helaaije)
+    chords: |-
+      C D e G
+      C D
+
+      C D e G
+      C D
+    shift: true
+  - refren: 1

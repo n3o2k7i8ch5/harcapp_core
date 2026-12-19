@@ -1,0 +1,149 @@
+id: o!_psalm_kochania@piotr_rubik
+title: Psalm kochania
+hid_titles: []
+text_authors:
+  - Zbigniew Książek
+composers:
+  - Piotr Rubik
+performers:
+  - Piotr Rubik
+release_date: "2006-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "64OecGjUN0k"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W gazetach pytano
+    Jakże można tak kochać
+    Jakże można tak kochać
+    O dziewiątej rano
+    W gazetach pytano
+    Jakże można tak kochać
+    Jakże można tak kochać
+    O dziewiątej rano
+  chords: |-
+    D G
+    G a
+    C
+    C G
+    D G
+    G a
+    C
+    C G
+  shift: true
+parts:
+  - text: |-
+      Za ogień, co kuli się w piecu
+      I za świerszcze nad ranem
+      Za gwiazdy, gdy w kałużach świecą
+      Kochaj mnie, kochaj mnie kochany
+      Za serce, co przez płotki skacze
+      I za tańce do rana
+      Za świat, który z tobą zobaczę
+      Kochaj mnie, kochaj mnie kochana
+    chords: |-
+      e a e
+      e C e
+      G D e
+      G D e
+      e a e
+      e C e
+      G D e
+      G D e C
+    shift: false
+  - refren: 1
+  - text: |-
+      Za lato i kompot z agrestu
+      I za śnieg w Zakopanem
+      I za to, że wciąż obok jestem
+      Kochaj mnie, kochaj mnie kochany
+      Kochaj mnie, kochaj mnie kochany
+    chords: |-
+      e a e
+      e C e
+      G D e
+      G D e
+      G D e C
+    shift: false
+  - text: |-
+      Wszechmogący Panie
+      Jakże można tak kochać
+      Jakże można tak kochać
+      Dzieląc się kochaniem
+      Wszechmogący Panie
+      Jakże można tak kochać
+      Jakże można tak kochać
+      Dzieląc się kochaniem
+    chords: |-
+      D G
+      G a
+      C
+      C G
+      D G
+      G a
+      C
+      C G
+    shift: false
+  - text: |-
+      Za kwiatek z bibuły wycięty
+      I za tort z marcepanem
+      Za narty i obrazek święty
+      Kochaj mnie, kochaj mnie kochana
+      Kochaj mnie, kochaj mnie kochana
+      Kochaj mnie, kochaj mnie
+      Kochaj mnie, kochaj mnie
+      Kochana
+      Tak kochana
+      Tak kochana
+    chords: |-
+      f b f
+      f Cis f
+      Gis Dis f
+      Gis Dis f
+      Gis Dis f Cis
+      Cis
+      Cis
+      Cis
+      Cis
+      Cis
+    shift: false
+  - text: |-
+      Największym odkryciem
+      To że można tak kochać
+      To że można tak kochać
+      Przez caluśkie życie
+      Największym odkryciem
+      To że można tak kochać
+      To że można tak kochać
+      Przez caluśkie życie
+      Całe życie
+      Całe życie
+    chords: |-
+      Dis Gis
+      Gis b
+      Cis
+      Cis Gis
+      Dis Gis
+      Gis b
+      Cis
+      Cis Gis
+      Gis
+      Gis
+    shift: false

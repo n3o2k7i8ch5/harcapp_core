@@ -1,0 +1,159 @@
+id: o!_najlepsze_przede_mna@luc_ft_sarsa_gutek_dj_feel_x
+title: Najlepsze przede mną
+hid_titles: []
+text_authors:
+  - L.U.C. Sarsa, Gutek, Paweł Smakulski
+composers:
+  - L.U.C. Robert Cichy DJ FEEL-X
+performers:
+  - L.U.C. ft. Sarsa, Gutek, DJ FEEL-X
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: J9ll0BAxB8s
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Prosta nauka co ma moc tajemną
+    Odnajdziesz Graala jako miłość wzajemną
+    Pozytywne słowa nawet kiedy ciemno
+    Powiedz to głośno Najlepsze przed mną!
+
+    Czasem trzeba żyć od nowa, szanse mam niejedną
+    Wiara i na dnie butelki znajdzie suche drewno
+    Pozytywne słowa nawet kiedy ciemno
+    Pomyśl to głośno - Najlepsze przede mną!
+  chords: |-
+    d F
+    C g
+    d F
+    C g
+
+    d F
+    C g
+    d F
+    C g
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Mówią nam że jedno życie mamy
+      Ale odradzamy się tu więcej niż raz
+      Tutaj stałe tylko zmiany
+      W komplikacjach to to życie ma czarny pas
+
+      Każdy tu statek życia w oceanie płatek
+      Z portu naszych matek po nieznane lądy brother
+      Burze łamią maszty wichry strzępią żagli krawędź
+      Każdy swoim gratem płynie po swój szczęścia pakiet
+      Gdy L.U.C gra ten bit machaj głową jak muppet
+      Wszyscy gramy w jednym filmie
+      Pozdro dla twych klatek
+      Jako dodatek sen napisy każdy inną mapę
+      Dostał nie ma biletów razem lecimy na gapę
+      Damy radę glebę niech zalicza sobie kwiatek
+      Latem palec wystający z januszowych klapek
+      Bitem ślemy zatem drewno wiary na wypadek
+      Bólu przy pokonywaniu przełomowych kładek
+      Czy mam kawior i szampana czy suchy opłatek
+      Kładę się wygodnie jak ten winyl na napęd
+      I nakierowuję swoje myśli na mych marzeń mapę
+      Słowami zaklinam świat to pewne jak podatek
+    chords: |-
+      d F
+      C g
+      d F
+      C g
+
+      d F
+      C g
+      d F
+      C g
+      d F
+      C
+      g
+      d F
+      C g
+      d F
+      C g
+      d F
+      C g
+      d F
+      C g
+      d F
+      C g
+    shift: false
+  - refren: 2
+  - text: |-
+      Gdy L.U.C gra ten bit
+      Uruchamia przekaz
+      Jak ten winyl
+      Ma moc tajemną
+      Pozytywne słowa
+      Powiedz to głośno
+      Najlepsze przede mną
+
+      Wiary i miłości jak wody światu trzeba
+      Radio dobrych wiadomości uruchamia przekaz
+      Pogoda myśli i to do nieba czeka
+      Smutek okalecza dobre słowa to apteka
+      Szara codzienność frustruje i nęka
+      Mów głośno o marzeniach tyle tu piękna
+      Choć szczęście nie odbiera lub linia zajęta
+      Jutro jest dziś w moich myślach i rękach
+
+      Zastanawiam się co wieczór nad przeszłości tłem
+      Zastanawiam się codziennie co mam w sercu na dnie
+      Podobno to ludzie definiują mnie
+      A ja wciąż chce znaleźć wolność chcę
+      Ja wciąż chce znaleźć wolność chcę
+    chords: |-
+      d
+      F
+      C
+      g
+      d F
+      C
+      g
+
+      d F
+      C g
+      d F
+      C g
+      d F
+      C g
+      d F
+      C g
+
+      d F
+      C g
+      d F
+      C g
+      d F C g
+    shift: false
+  - refren: 1
+  - text: |-
+      Miłość szczęśliwa to Supernova
+      Pewnie Stephen Hawking
+      Potwierdziłby te słowa
+    chords: |-
+      d F
+      C
+      g
+    shift: false

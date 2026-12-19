@@ -1,0 +1,68 @@
+id: o!_szach_i_mat
+title: Szach i Mat
+hid_titles: []
+text_authors:
+  - pwd. Wojciech Ruszała
+  - phm. Anna Piasecka-Grzegorek
+composers:
+  - phm. Anna Piasecka-Grzegorek
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie wróż z kart, bądź jak brat
+    Maluj deszczem, idź pod wiatr
+    Otul dłońmi cały świat
+    Wygraj siebie - szach! i mat!
+  chords: |-
+    D A
+    G D
+    h fis
+    G D
+  shift: true
+parts:
+  - text: |-
+      Zanim wybierzesz na życie sposób
+      Usłyszysz szepty tysiąca osób
+      Wsłuchaj się w siebie i wybierz szlak
+      Na którym znajdziesz znak
+    chords: |-
+      D A
+      h fis
+      G D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Strefę komfortu zostaw na chwilę
+      Spójrz - możliwości wokół jest tyle
+      W gronie przyjaciół zatracaj się
+      Śpiewając słowa te
+    chords: |-
+      D A
+      h fis
+      G D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      W dorosłym życiu gdy znudzi Cię praca
+      Z wędrówki w górach nie chcesz już wracać
+      Lecz nim nostalgia dopadnie Cię
+      Niech dźwięczą słowa te
+    chords: |-
+      D A
+      h fis
+      G D
+      A
+    shift: false
+  - refren: 1

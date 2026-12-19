@@ -1,0 +1,126 @@
+id: o!_moje_morze@ryczace_dwudziestki
+title: Moje morze
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Ryczące Dwudziestki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WPJR0-jKmpE
+add_pers:
+  - person:
+      name: pwd. Jacek Pelczar
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jacek.pelczar@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Przepłynąłeś już setki mil
+      Co dzień ten sam zmierzch, ten sam świt
+      Gdzieś na niebie ptak, płyniesz znów pod wiatr
+      Pytasz, jest to miejsce moje albo nie?
+      Gdzieś na niebie ptak, płyniesz znów pod wiatr
+      Pytasz, jest to miejsce moje albo nie?
+    chords: |-
+      d F d
+      d C d
+      g C F d
+      g A d
+      g C F d
+      g A d
+    shift: false
+  - text: |-
+      Noce mają w sobie tyle gwiazd
+      Która twoja? Czy ci daje znak?
+      Tylko ty tu sam, wokół tysiąc fal
+      Pytasz, jest to miejsce moje albo nie?
+      Tylko ty tu sam, wokół tysiąc fal
+      Pytasz, jest to miejsce moje albo nie?
+    chords: |-
+      d F d
+      d C d
+      g C F d
+      g A d
+      g C F d
+      g A d
+    shift: false
+  - text: |-
+      Przepłynąłem już setki mil
+      W moich oczach tylko morza blask
+      Bo to morze jest moim domem dziś
+      Bo to morze to jest wszystko, co dziś mam
+      Bo to morze jest moim domem dziś
+      Bo to morze to jest wszystko, co dziś mam
+    chords: |-
+      d F d
+      d C d
+      g C F d
+      g A d
+      g C F d
+      g A d
+    shift: false
+  - text: |-
+      Gdzie nie spojrzę, tam bezkres wód
+      Gdzieś w oddali jest nieznany brzeg
+      Gdy wyłoni się znów poczuje lęk
+      Czy to miejsce moje jest albo nie?
+      Gdy wyłoni się znów poczuje lęk
+      Czy to miejsce moje jest albo nie?
+    chords: |-
+      d F d
+      d C d
+      g C F d
+      g A d
+      g C F d
+      g A d
+    shift: false
+  - text: |-
+      Pola wokół wsi pełne zbóż
+      W lasach zwierz, a w miastach ludzi tłum
+      Tylko w sercu gdzieś czuję ten sam zew
+      Że to morze moje jest, a nie brzeg
+      Tylko w sercu gdzieś czuję ten sam zew
+      Że to morze moje jest, a nie brzeg
+    chords: |-
+      d F d
+      d C d
+      g C F d
+      g A d
+      c G F d
+      g A d
+    shift: false
+  - text: |-
+      Będzie lepiej gdy wypłynę znów
+      I poczuje bezmiar twoich wód
+      Morze, ja to wiem, ty ukoisz lęk
+      Zanim znów zobaczę jakiś nowy brzeg
+      Morze, ja to wiem, ty ukoisz lęk
+      Zanim znów zobaczę jakiś nowy brzeg
+    chords: |-
+      d F d
+      d C d
+      g C F d
+      g A d
+      g C F d
+      g A d
+    shift: false
+  - text: |-
+      Morze, ja to wiem, ty ukoisz lęk
+      Zanim znów zobaczysz jakiś nowy brzeg
+    chords: |-
+      g C F d
+      g A d
+    shift: false

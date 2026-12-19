@@ -1,0 +1,157 @@
+id: o!_jak_nie_my_to_kto@mrozu
+title: Jak Nie My To Kto
+hid_titles: []
+text_authors:
+  - Mrozu
+  - Tomson
+composers:
+  - Mrozu
+performers:
+  - Mrozu
+  - Afromental
+release_date: "2013-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: FG1c7NeofXU
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kto?
+    Bo jak nie my to kto?
+    Bo jak nie my to kto o o o?
+    Bo jak nie my to kto?
+    Bo jak nie my to nikt
+    Tego lepiej nie zrobi tu
+  chords: |-
+    C
+    C
+    F
+    C
+    G
+    F C
+    G
+  shift: true
+parts:
+  - text: |-
+      Bo jak nie my to kto?
+      Bo jak nie my to kto?
+      Bo jak nie my to kto o o o?
+      Bo jak nie my to kto?
+      Bo jak nie my to nikt
+      Tego lepiej nie zrobi tu
+    chords: |-
+      C
+      C
+      F
+      C
+      G
+      F C
+      G
+    shift: true
+  - text: |-
+      Daj więcej beatu maestro
+      Buja się całe sąsiedztwo
+      Nie znamy granic i przez to
+      Potem czujemy się kiepsko
+      Niedouczeni na błędach
+      Dzisiaj się tworzy legenda
+      Za pomocą stopy i werbla
+      Dodaj do tego Amsterdam
+      Wiesz dokładnie o co chodzi nam
+      Bo Ty chcesz osiągać idealny stan
+    chords: |-
+      C
+      C
+      C
+      C7
+      F
+      F
+      C
+      C7
+      G F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      To są nasze najlepsze dni
+      Zaskakuje sam siebie i
+      Potem z rana już nie wiem nic
+      Ciągle mało jest jeszcze mi
+      Moje życie bywa jak film
+      Imprezuje jak Charlie Sheen
+      Dynia pęka jak w Halloween
+      Drina goni kolejny drin
+      Wiesz dokładnie o co chodzi nam
+      Bo ja też nocami odbijam się od ścian
+    chords: |-
+      C
+      C
+      C
+      C7
+      F
+      F
+      C
+      C7
+      G F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      My lubimy jazz i lubimy chillout
+      Jaki ma sens się dziś spinać
+      Buzuje w nas ta endorfina
+      Sukienka pin up tak ciebie opina
+      Oh oh błędny wzrok
+      Kolejny shot łapię trop
+      Brzdęk brzdęk znika lęk
+      Dzisiaj w klubie będzie bang
+      Jak ja dobrze to znam
+      Grzeszne spojrzenia
+      Tych grzecznych dam
+      Ciało wyginasz
+      Tym łowisz mnie
+      Jaki będzie finał
+      Kto to wie
+      Co z nami będzie
+      Chcemy więcej
+      Każdy zuch łapie groove
+      Nie znajdziesz nigdzie takich trzech
+      Jak nas dwóch
+    chords: |-
+      C
+      C
+      C
+      C7
+      F
+      F
+      C
+      C7
+      G F
+      C
+      C
+      C
+      C
+      C
+      C7
+      F
+      C
+      G F
+      C
+      C
+    shift: false
+  - refren: 1

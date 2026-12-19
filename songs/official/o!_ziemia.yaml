@@ -1,0 +1,80 @@
+id: o!_ziemia
+title: Ziemia
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1G1gSGRorzY"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Będę tańczył przed Twoim tronem
+    I oddam Tobie chwałę
+    I nic już nie zamknie mi ust
+    Żaden mur i żadna ściana
+    Największa nawet tama
+    Już nie, nie zatrzyma mnie już
+  chords: |-
+    G
+    D
+    C G D
+    G
+    D
+    C G D
+  shift: true
+parts:
+  - text: |-
+      Ziemia, którą mi dajesz
+      Nie jest fikcją ani bajką
+      Wolność, którą mam w Tobie
+      Jest prawdziwa
+    chords: |-
+      G C D
+      G C D
+      G C D
+      G C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wszystkie mury na drodze
+      Muszą, muszą ustąpić
+      Bo wiara góry przenosi
+      A ja wierzę Tobie
+    chords: |-
+      G C D
+      G C D
+      G C D
+      G C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Większy, większy jest we mnie Ten
+      Który mnie umacnia
+      Żaden goliat nie może
+      Z nim równać się
+    chords: |-
+      G C D
+      G C D
+      G C D
+      G C D
+    shift: false
+  - refren: 1

@@ -1,0 +1,98 @@
+id: o!_gonic_marzenia
+title: Gonić marzenia
+hid_titles: []
+text_authors:
+  - Jurij Kukin
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lRW0CdvFQ_Y
+add_pers:
+  - person:
+      name: Mieti
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mimich@onet.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Na włóczęgę już wyruszyć przyszła pora
+      Las nas goni śpiewem ptaków, szumem drzew
+      I wołają nas już pola i jeziora
+      Zeszłoroczny nasz wesoły pomnąc śpiew
+    chords: |-
+      e a
+      H7 e
+      a
+      H7 E7
+    shift: false
+  - text: |-
+      Ludzie mają swoje prace, ludzie lubią się bogacić
+      Pełne brzuchy mają, chcą mieć pełen trzos
+      A ja gonię, a ja gonię swe marzenia
+      Szczęścia szukam gdzie kaczeńce i gdzie wrzos
+    chords: |-
+      E a
+      H7
+      e a
+      H7
+    shift: false
+  - text: |-
+      Tym co iść nie lubią mówię do widzenia
+      Za dni kilka może znów powrócę tu
+      Idę w świat by tam dogonić swe marzenia
+      Aby spełnić kilka swoich złotych snów
+    chords: |-
+      e a
+      H7 e
+      a
+      H7 E7
+    shift: false
+  - text: |-
+      Więc z dziewczyną swą pod rękę
+      I z gitarą, i z piosenką
+      Precz mi troski, przecz przykrości, słońce świeć
+      Idę gonić, idę gonić swe marzenia
+      I spokoju szukać pośród starych drzew
+    chords: |-
+      E
+      a
+      H7
+      e a
+      H7 e
+    shift: false
+  - text: |-
+      Tak to proste, że i gadać szkoda czasu
+      Lepiej plecak wziąć i iść przed siebie wprost
+      Szukać wiatru i zapachu szukać lasu
+      Jak najdalej zadymionych wielkich miast
+    chords: |-
+      e a
+      H7 e
+      a
+      H7 E7
+    shift: false
+  - text: |-
+      Zrozum bracie, tak to trzeba
+      Łóżkiem trawa, dachem drzewa
+      Z wiatrem biegać i z ptakami śpiewać w głos
+      Trzeba gonić, trzeba gonić swe marzenia
+      A nie czekać ile trosk przyniesie los
+    chords: |-
+      E
+      a
+      H7
+      e a
+      H7 e
+    shift: false

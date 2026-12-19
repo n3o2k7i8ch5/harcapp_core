@@ -1,0 +1,144 @@
+id: o!_mantra@igor_herbut
+title: Mantra
+hid_titles: []
+text_authors:
+  - Miuosh
+  - Robert Talarczyk
+composers:
+  - Miuosh
+performers:
+  - Igor Herbut
+  - Miuosh
+  - Zespół Pieśni i Tańca Śląsk
+release_date: "2021-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "7A24kqm9XaM"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Martwe niebo otacza nas
+    Okrywa nas od tylu lat
+    Gaśniesz jak każda z małych gwiazd
+    Nad każdą z naszych dróg
+    Martwe niebo otacza nas
+    Okrywa nas od tylu lat
+    Gaśniesz jak każda z małych gwiazd
+    Nad każdym z naszych miast
+    Gdzie zapomina Bóg
+  chords: |-
+    F Dis
+    c B d Dis
+    Dis
+    c B
+    F Dis
+    c B d Dis
+    Dis
+    c B
+    F
+  shift: true
+parts:
+  - text: |-
+      Zanim wstanę znowu
+      Upadnę znów
+      Jak mantrę paru słów
+      Powtarzam to do dzisiaj
+      To dzieci tych
+      Co oddech chwytali jak cud
+      Ich śladem gubię się
+      Po zgubionych ulicach
+      Czuję dumę i gniew
+      Gdy wspominam śmiech
+      Co niósł nocami się
+      Jak zbyt głośna muzyka
+      Jak miłość i grzech
+      Kiedy wciąż wierzysz w nie
+    chords: |-
+      g
+      c
+      c
+      F
+      g
+      g c
+      c
+      F
+      Dis
+      Dis
+      c B
+      F
+      Dis g
+      g B
+    shift: false
+  - text: |-
+      Zamykaj oczy
+      Kiedy znikasz
+    chords: |-
+      c B
+      F Dis
+    shift: false
+  - refren: 1
+  - text: |-
+      Wypluły na chodniki nas
+      Te same domy
+      Między ściany miast tak szarych
+      Pięknie nieskończonych
+      We krwi mam trud pokory
+      W oczach ziarna gleby
+      Nie boję się o jutro
+      Choć czuję strach jak kiedyś
+      Znam nuty przekleństw
+      Na wylot prawdę
+      Aż urwie świt nas
+      Każda z gwiazd zgaśnie
+      W dłoniach rwę świat nasz
+      Tak bez pamięci
+      Za wszystko co ból wziął
+      Na zawsze
+    chords: |-
+      g
+      F
+      F
+      B
+      g
+      g
+      F
+      A g
+      B
+      c
+      c
+      F g
+      B
+      B
+      c
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Wyrzuciły na ulicę nas
+      Te same słowa
+      Naprzeciw murom tych
+      Co tylko chcą się chować
+      Dzieci starego Boga
+      Pod bladymi gwiazdami
+      Jutro zaczniemy od nowa
+      Jeśli dziś znów przegramy
+    chords: |-
+      g
+      B
+      c
+      c F
+      g
+      g B
+      c G
+      D F
+    shift: false

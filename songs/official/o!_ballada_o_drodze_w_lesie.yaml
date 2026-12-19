@@ -1,0 +1,115 @@
+id: o!_ballada_o_drodze_w_lesie
+title: Ballada o drodze w lesie
+hid_titles: []
+text_authors:
+  - Mirosław Hrynkiewicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Witold Fiałkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: witekfia@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Cóż jest piękniejsze niż droga w lesie
+    Gdy słońce świeci i wóz się toczy
+    Co nam następny zakręt przyniesie
+    Czym się napełnią zdumione oczy
+  chords: |-
+    a D
+    a D
+    a D
+    a E a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Oto przed nami miasto zębate
+      Tysiącem dzwonnic pod niebo wyrasta
+      W bramie mieszczanie kłaniają się nisko
+      Chcą, żebyś został królem ich miasta
+
+      Lecz cóż jest warty król z wasalami
+      Królewskie skarbce w pieniądz zasobne
+      Kiedy nad miastem i nad górami
+      Ciągną na północ ptaki wędrowne
+    chords: |-
+      a D
+      a D
+      a D
+      a E a
+
+      a D
+      a D
+      a D
+      a E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nagle wjeżdżamy na targowisko
+      Gdzie kupisz wszystko w każdej potrzebie
+      Na podwyższeniu hinduska księżniczka
+      Ręce milcząco wyciąga do ciebie
+
+      Oczy jej mówią - miłość ci niosę
+      I każdą noc od innej odmienną
+      Lecz spójrz, jak słońce wydłuża promienie
+      I rzeki ruszają w podróż wiosenną
+    chords: |-
+      a D
+      a D
+      a D
+      a E a
+
+      a D
+      a D
+      a D
+      a E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Pośród gałęzi ptaki, czy słyszysz ?
+      Gaje oliwne suną naprzeciw
+      Pod drzewem dzieci bawią się w ciszy
+      Ktoś płakał, widząc bawiące się dzieci
+
+      Lecz zakryj oczy i nie myśl o tym
+      Że płoną w gniazdach ognie rodzinne
+      Oto przed nami pełne tajemnic
+      Góry górzyste, równiny równinne
+
+      Aż przyjdzie kiedyś wieczór ostatni
+      Gdy zgaśnie wszystko, co dzisiaj świeci
+      U kresu drogi, w szacie śmiertelnej
+      Sobie samemu stanę naprzeciw
+    chords: |-
+      a D
+      a D
+      a D
+      a E a
+
+      a D
+      a D
+      a D
+      a E a
+
+      a D
+      a D
+      a D
+      a E a
+    shift: false

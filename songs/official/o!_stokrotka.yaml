@@ -1,0 +1,91 @@
+id: o!_stokrotka
+title: Stokrotka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ifl8D_p53Gk
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tam na polanie
+    Na polanie
+    Stokrotka, stokrotka
+    Stokrotka-a-a
+  chords: |-
+    e
+    C
+    G
+    D
+  shift: true
+parts:
+  - text: |-
+      Gdzie strumyk płynie z wolna
+      Rozsiewa zioła maj
+      Stokrotka rosła polna
+      A nad nią szumiał gaj
+      W tym gaju ponuro
+      Że aż przeraża mnie
+      Ptaszęta za wysoko
+      A mnie samotnej źle
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e
+      C
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wtem harcerz idzie z wolna
+      Stokrotko witam cię
+      Twój urok mnie zachwyca
+      Czy chcesz być mą czy nie
+      Stokrotka się zgodziła
+      I poszli w ciemny las
+      A harcerz taki gapa
+      Że aż w pokrzywy wlazł
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e
+      C
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      A ona, ona, ona
+      Cóż biedna robić ma
+      Nad gapą pochylona
+      I śmieje się ha ha
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - refren: 1

@@ -1,0 +1,97 @@
+id: o!_preludium_dla_leonarda
+title: Preludium dla Leonarda
+hid_titles: []
+text_authors:
+  - A. Bacińska
+composers: []
+performers:
+  - Leonard Luther
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uaKwDPv1ho4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jestem taki samotny
+    Jak palec albo pies
+    Kocham wiersze Stachury
+    I stary dobry jazz
+    Szczęścia w życiu nie miałem
+    Rzucały mnie dziewczyny
+    Szukam cichego portu
+    Gdzie okręt mój zawinie
+  chords: |-
+    h G
+    D A
+    C G
+    D A D
+    h G
+    D A
+    C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Na parterze w mojej chacie
+      Mieszkał kiedyś taki facet
+      Który dnia pewnego cicho do mnie rzekł
+      Gdy zachwycisz się dziewczyną
+      Nie podrywaj jej na kino
+      Ale patrząc prosto w oczy, szepnij słowa te
+    chords: |-
+      D
+      G D
+      C G D
+      C G
+      D A
+      C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Po tych słowach z miłosierdzia
+      Padła już nie jedna twierdza
+      I nie jedna cnota chyżo poszła w las
+      Ryba bierze na robaki
+      A panienka na tekst taki
+      Który zawsze mówię, patrząc prosto w twarz
+    chords: |-
+      D
+      G D
+      C G D
+      C G
+      D A
+      C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy szał pierwszych zrywów minął
+      Zakochałem się w dziewczynie
+      Z Którą się na całe życie zostać chce
+      Chciałem rzec: będziemy razem
+      Zrozumiała mnie od razu
+      I jak echo wyszeptała słowa te
+    chords: |-
+      D
+      G D
+      C G D
+      C G
+      D A
+      C G D
+    shift: false
+  - refren: 1

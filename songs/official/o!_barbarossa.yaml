@@ -1,0 +1,82 @@
+id: o!_barbarossa
+title: Barbarossa
+hid_titles: []
+text_authors:
+  - Jerzy Kobyliński
+composers:
+  - Jerzy Kobyliński
+performers:
+  - Orkiestra Dni Naszych
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0jnvLsqxiJo"
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Barbarossa, Barbarossa!
+    Kocha ciebie piekło
+    Boją się niebiosa
+    Barbarossa, Barbarossa!
+    Kocha ciebie piekło
+    Boją się niebiosa
+  chords: |-
+    h A D A h
+    e D
+    A h
+    h A D A h
+    e D
+    A h
+  shift: true
+parts:
+  - text: |-
+      Z Genui do Rzymu droga wiodła morzem
+      W ładowni muszkiety, złoto oraz noże
+      Trzystu nagich galerników rytmicznie w mozole
+      Pracowało w pocie wiosłami na dole
+    chords: |-
+      h A h
+      h A h
+      D A D A
+      h A D h A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Mgła spowiła statek, gdy szło do świtania
+      A więc nikt nie odkrył, że ktoś ich dogania
+      Wystarczyła krótka chwila, mistrzowski abordaż
+      Wszystkich w pień wycięła ta piracka horda
+    chords: |-
+      h A h
+      h A h
+      D A D A
+      h A D h A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Rudobrody rzuca rozkazy od steru
+      Wyrzucić za burtę martwych oficerów
+      Chrześcijanom w końcu dzisiaj utarliśmy nosa
+      Jutro świat się dowie kto to Barbarossa
+    chords: |-
+      h A h
+      h A h
+      D A D A
+      h A D h A D
+    shift: false
+  - refren: 1

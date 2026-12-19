@@ -1,0 +1,137 @@
+id: o!_the_prodigal@josiah_queen
+title: The Prodigal
+hid_titles: []
+text_authors:
+  - Josiah Queen
+composers:
+  - Josiah Queen
+performers:
+  - Josiah Queen
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3B3hC706X90"
+add_pers:
+  - person:
+      name: Aleksandra Towalska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ola.tova@op.pl
+    user_key_ref: null
+  - person:
+      name: Aleksandra Towalska
+      rankHarc: null
+      rankInstr: null
+      druzyna: "47 Drużyna Starszoharcerska ,,Brzost\""
+      srodowisko:
+        custom: Piaseczno
+      comment: null
+    email_ref: transport.hds.warszawa@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: transport.hds.warszawa@gmail.com
+  contribution_date: "2026-08-15T15:05:02.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Angielski"
+  - "#Refleksyjne"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    And I don't wanna lose my soul
+    Chasing after things that don't
+    Lead me straight to You, and
+
+    I'm lost in a feeling
+    That I ain't from this world
+    The going back to Eden
+    Ain't gonna be easy
+    But it leads me straight to You
+    Now I'm running home
+    Like the prodigal
+  chords: |-
+    a
+    C
+    C G
+
+    F C G a
+    F C G
+    a
+    C
+    C G a
+    F G
+    C
+  shift: true
+parts:
+  - text: |-
+
+
+      I've been sick and tired
+      Of being sick and tired
+      Searching far and wide
+      For something that feels real
+      I need something that feels real
+    chords: |-
+      a C F C
+      a C F C
+      a C
+      a G C
+      a G C
+      a G C
+      a G C
+    shift: false
+  - refren: 1
+  - text: |-
+      I don't need the money
+      I don't want the fame
+      I don't want what I can't take
+      With me in the grave
+    chords: |-
+      a C
+      a G
+      a G C
+      a G C
+    shift: false
+  - refren: 1
+  - text: |-
+      I don't wanna lose my soul
+      Chasing after things that don't
+      Lead me straight to You, and
+      I don't wanna lose my gaze
+      When I meet You face to face
+      Well done, welcome home
+      Now I'm running home
+      Like the prodigal
+    chords: |-
+      a
+      C
+      C G
+      a
+      C
+      C G a
+      F G
+      G
+    shift: false
+  - text: |-
+      I'm lost in a feeling
+      That I ain't from this world
+      The going back to Eden
+      Ain't gonna be easy
+      But it leads me straight to You
+      Now I'm running home
+      Like the prodigal
+    chords: |-
+      F C G a
+      F C G
+      a
+      C
+      C G a
+      F G
+      G
+    shift: false

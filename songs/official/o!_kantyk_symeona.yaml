@@ -1,0 +1,48 @@
+id: o!_kantyk_symeona
+title: Kantyk Symeona
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NxSOOZwJNmc
+add_pers:
+  - person:
+      name: Witold Basiura
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: witold.basiura@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Światło na oświecenie pogan
+    I chwałę ludu Twego Izraela
+  chords: |-
+    F G a
+    F G a G a
+  shift: true
+parts:
+  - text: |-
+      Teraz o Panie
+      Pozwól odejść słudze Twemu w pokoju
+      Bo moje oczy
+      Ujrzały zbawienie Twe
+    chords: |-
+      a F G a
+      F G a
+      a F G a
+      F G a
+    shift: false
+  - refren: 2

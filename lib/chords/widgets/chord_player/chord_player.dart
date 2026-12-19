@@ -22,33 +22,31 @@ import 'chord_player_controller.dart';
 import 'chord_card.dart';
 import 'fingers_info.dart';
 
-/// The fretboard of the chord shown, the progression under it (the strip)
-/// with its play button, and a bar with the tempo, the instrument and the
-/// explanation of the fingers. What it shows and plays is the
-/// [controller]'s.
+/// Gryf pokazanego akordu, pod nim progresja (pasek) z przyciskiem odtwarzania
+/// oraz pasek z tempem, instrumentem i objaśnieniem palców. To, co pokazuje
+/// i gra, należy do [controller].
 ///
-/// Its arrows: up and down strum the chord shown (across the strings in the
-/// arrow's direction), left and right move to the chord next to it.
+/// Jego strzałki: góra i dół uderzają pokazany akord (w poprzek strun w
+/// kierunku strzałki), lewo i prawo przechodzą do sąsiedniego akordu.
 class ChordPlayer extends StatefulWidget {
   final ChordPlayerController controller;
 
-  /// Opens the explanation of the fingers; null — no button for it.
+  /// Otwiera objaśnienie palców; null — brak przycisku.
   final VoidCallback? onInfo;
 
-  /// The instrument switched here. Without it the player switches its
-  /// [controller] itself; with it, it only tells, and whoever owns the
-  /// instrument sets it on the [controller].
+  /// Zgłasza wybrany instrument. Bez tego odtwarzacz sam go przełącza
+  /// w [controller]; z tym robi to wywołujący.
   final ValueChanged<InstrumentType>? onInstrumentChanged;
 
-  /// Whether it is part of another view rather than a dialog of its own (see
-  /// [ChordCard.embedded]); its fretboard and chords are then in line with
-  /// the view's content, a margin from its edges.
+  /// Czy jest częścią innego widoku, a nie własnym dialogiem (zob.
+  /// [ChordCard.embedded]); jego gryf i akordy są wtedy w linii z treścią
+  /// widoku, w pewnym odstępie od jego krawędzi.
   final bool embedded;
 
-  /// A button of whoever uses it, in the strip, before the play button.
+  /// Przycisk wywołującego w pasku, przed przyciskiem odtwarzania.
   final Widget? stripAction;
 
-  /// What whoever uses it shows under the strip.
+  /// Widget wywołującego pod paskiem.
   final Widget? belowStrip;
 
   const ChordPlayer({
@@ -66,16 +64,16 @@ class ChordPlayer extends StatefulWidget {
 }
 
 class _ChordPlayerState extends State<ChordPlayer> {
-  /// How long the tempo menu stays open when the tempo is left alone.
+  /// Jak długo menu tempa pozostaje otwarte, gdy tempa nikt nie rusza.
   static const _tempoMenuTime = Duration(seconds: 4);
 
   ChordPlayerController get _controller => widget.controller;
 
-  /// The chord the strip was last brought to.
+  /// Akord, do którego pasek został ostatnio doprowadzony.
   int? _scrolledTo;
 
-  /// The chord whose time runs while playing, and the one before it, whose
-  /// full bar fades out; [_seenChordsStarted] tells a new chord.
+  /// Akord, którego czas leci podczas grania, i ten przed nim, którego
+  /// pełny pasek zanika; [_seenChordsStarted] mówi o nowym akordzie.
   int? _sounding;
   int? _previous;
   int _seenChordsStarted = 0;
@@ -83,7 +81,7 @@ class _ChordPlayerState extends State<ChordPlayer> {
   bool _showingTempo = false;
   Timer? _tempoMenuTimer;
 
-  /// A key per chord of the strip, to scroll to it.
+  /// Klucz na akord paska, do przewijania do niego.
   final Map<int, GlobalKey> _itemKeys = {};
 
   GlobalKey _itemKey(int i) => _itemKeys.putIfAbsent(i, GlobalKey.new);
@@ -114,7 +112,7 @@ class _ChordPlayerState extends State<ChordPlayer> {
 
   void _changed() {
     setState(_followPlaying);
-    // Another chord leaves the strip where it is.
+    // Inny akord zostawia pasek tam, gdzie jest.
     final index = _controller.index;
     if (index == null || index == _scrolledTo) return;
     _scrolledTo = index;
@@ -132,7 +130,7 @@ class _ChordPlayerState extends State<ChordPlayer> {
     _sounding = _controller.index;
   }
 
-  /// Brings the chord shown to the middle of the strip.
+  /// Doprowadza pokazany akord na środek paska.
   void _scrollToCurrent() => WidgetsBinding.instance.addPostFrameCallback((_) {
     final ctx = _itemKeys[_controller.index]?.currentContext;
     if (ctx != null && ctx.mounted)
@@ -144,8 +142,8 @@ class _ChordPlayerState extends State<ChordPlayer> {
       );
   });
 
-  /// Opens or closes the tempo menu. Open, it closes by itself when the tempo
-  /// is left alone for a while.
+  /// Otwiera lub zamyka menu tempa. Otwarte, zamyka się samo, gdy tempa
+  /// nikt przez chwilę nie rusza.
   void _setTempoMenu(bool value) {
     _tempoMenuTimer?.cancel();
     if (value)
@@ -157,7 +155,7 @@ class _ChordPlayerState extends State<ChordPlayer> {
 
   void _setTempo(double bpm) {
     _controller.bpm = bpm;
-    // Dragging keeps the menu open.
+    // Przeciąganie utrzymuje menu otwarte.
     _setTempoMenu(true);
   }
 
@@ -168,16 +166,16 @@ class _ChordPlayerState extends State<ChordPlayer> {
       _controller.instrument = instrument;
   }
 
-  /// Takes the arrows (see [ChordPlayer]). Clicking in the player gives it
-  /// the keyboard (from the text a field had), as does opening it.
+  /// Przejmuje strzałki (zob. [ChordPlayer]). Kliknięcie w odtwarzaczu daje mu
+  /// klawiaturę (od tekstu, który miało pole), tak jak jego otwarcie.
   final FocusNode _focus = FocusNode(debugLabel: 'ChordPlayer');
 
   KeyEventResult _key(FocusNode _, KeyEvent event) {
     if (event is KeyUpEvent) return KeyEventResult.ignored;
     final bool repeat = event is KeyRepeatEvent;
     switch (event.logicalKey) {
-      // The arrow goes across the strings as they are drawn, the bass at the
-      // bottom: down is from the treble, up from the bass.
+      // Strzałka idzie w poprzek strun tak, jak są rysowane, bas na
+      // dole: w dół to od najcieńszej, w górę od basowej.
       case LogicalKeyboardKey.arrowDown:
         if (!repeat) _controller.strum(StrumStyle.up);
       case LogicalKeyboardKey.arrowUp:
@@ -219,7 +217,7 @@ class _ChordPlayerState extends State<ChordPlayer> {
         padding: EdgeInsets.zero,
       ),
     ],
-    // The bar spans the whole width, so its buttons stay at the edge.
+    // Pasek obejmuje całą szerokość, więc jego przyciski zostają przy krawędzi.
     child: Padding(
       padding: EdgeInsets.symmetric(
         horizontal: widget.embedded ? Dimen.defMarg : 0,
@@ -228,7 +226,7 @@ class _ChordPlayerState extends State<ChordPlayer> {
     ),
   );
 
-  /// In place of the fretboard, when there is no chord to show.
+  /// W miejsce gryfu, gdy nie ma akordu do pokazania.
   Widget _noChord(BuildContext context) => Padding(
     padding: const EdgeInsets.all(Dimen.sideMarg),
     child: Text(
@@ -257,7 +255,7 @@ class _ChordPlayerState extends State<ChordPlayer> {
           ],
         ),
       ),
-      // Over the top of the fretboard, so opening it moves nothing.
+      // Nad gryfem, więc jego otwarcie niczego nie przesuwa.
       Positioned(
         top: Dimen.defMarg,
         left: Dimen.defMarg,
@@ -290,9 +288,9 @@ class _ChordPlayerState extends State<ChordPlayer> {
     step: _controller.runStep,
     playing: _controller.playing,
     itemKey: _itemKey,
-    // The tile plays it; the player shows it, stopping the progression.
+    // Kafelek go gra; odtwarzacz go pokazuje, zatrzymując progresję.
     onPlayChord: _controller.showAt,
-    // Nothing to play on this instrument: the button is off.
+    // Nie ma nic do zagrania na tym instrumencie: przycisk jest wyłączony.
     onTogglePlaying:
         _controller.playlist.isEmpty ? null : _controller.togglePlaying,
     action: widget.stripAction,
@@ -304,42 +302,40 @@ class _ChordPlayerState extends State<ChordPlayer> {
     min: ChordPlayerController.minBpm,
     max: ChordPlayerController.maxBpm,
     onChanged: _setTempo,
-    // A new tempo applies from the chord that is sounding.
+    // Nowe tempo obowiązuje od akordu, który brzmi.
     onChangeEnd: _controller.applyTempo,
   );
 }
 
-/// The progression, left-aligned, with the play button at its end. The chord
-/// that sounds is marked, and while it sounds a bar fills its whole surface
-/// over the time it lasts, so the next chord is seen coming.
+/// Progresja, wyrównana do lewej, z przyciskiem odtwarzania na końcu. Brzmiący
+/// akord jest zaznaczony, a gdy brzmi, pasek wypełnia całą jego powierzchnię
+/// przez czas jego trwania, więc widać nadchodzący następny akord.
 class _ProgressionStrip extends StatelessWidget {
   final List<Chord> chords;
   final InstrumentType instrument;
   final ChordSound sound;
 
-  /// The chord shown; null when another chord is shown.
+  /// Pokazany akord; null, gdy pokazany jest inny akord.
   final int? current;
 
-  /// The chord whose time is running, and the one before it; null when not
-  /// playing.
+  /// Akord, którego czas biegnie, i ten przed nim; null, gdy nie
+  /// gra.
   final int? sounding;
   final int? previous;
 
-  /// Restarts the progress bar with each chord.
+  /// Restartuje pasek postępu z każdym akordem.
   final int chordsStarted;
 
-  /// How long a chord lasts.
   final Duration step;
   final bool playing;
 
-  /// A key per chord, to scroll to it.
+  /// Klucz na akord, do przewijania do niego.
   final GlobalKey Function(int index) itemKey;
 
-  /// The chord [index] was played on its tile.
+  /// Akord [index] został zagrany na swoim kafelku.
   final void Function(int index) onPlayChord;
   final VoidCallback? onTogglePlaying;
 
-  /// See [ChordPlayer.stripAction].
   final Widget? action;
 
   const _ProgressionStrip({
@@ -377,8 +373,8 @@ class _ProgressionStrip extends StatelessWidget {
     ),
   );
 
-  // The chords themselves fade: nothing is painted over the buttons next to
-  // them (their splash).
+  // Same akordy blakną: nic nie jest malowane nad przyciskami obok
+  // nich (ich efektem dotyku).
   Widget _chords(BuildContext context) => ScrollEdgeFade.content(
     child: Align(
       alignment: Alignment.bottomLeft,
@@ -408,7 +404,7 @@ class _ProgressionStrip extends StatelessWidget {
     instrument: instrument,
     sound: sound,
     onPlay: (_) => onPlayChord(i),
-    // The mark fades from one chord to the next.
+    // Znacznik blaknie od jednego akordu do następnego.
     underlay: AnimatedOpacity(
       opacity: i == current ? 1 : 0,
       duration: const Duration(milliseconds: 250),
@@ -416,11 +412,10 @@ class _ProgressionStrip extends StatelessWidget {
     ),
   );
 
-  /// Marks the chord [i]: the hint, and the progress on it.
+  /// Zaznacza akord [i]: podpowiedź i postęp na nim.
   Widget _mark(BuildContext context, int i) {
     final color = accent_(context);
     return Stack(
-      // Both layers cover the whole chord.
       fit: StackFit.expand,
       children: [
         ColoredBox(color: color.withValues(alpha: .25)),
@@ -440,16 +435,17 @@ class _ProgressionStrip extends StatelessWidget {
                 ),
           )
         else if (previous == i)
-          // The chord that just ended: its full bar fades out with its hint.
+          // Akord, który właśnie się skończył: jego pełny pasek blaknie
+          // razem z podpowiedzią.
           ColoredBox(color: color.withValues(alpha: .3)),
       ],
     );
   }
 }
 
-/// The tempo slider, in a card of its own. It slides down and fades in when
-/// [visible], and back out when not; it stays in the tree, so both ways are
-/// animated.
+/// Suwak tempa, w osobnej karcie. Zjeżdża w dół i pojawia się, gdy [visible],
+/// i znika z powrotem, gdy nie; zostaje w drzewie, więc oba kierunki są
+/// animowane.
 class _TempoMenu extends StatelessWidget {
   static const _fade = Duration(milliseconds: 180);
 
@@ -528,7 +524,7 @@ class _TempoMenu extends StatelessWidget {
       divisions: (max - min) ~/ 5,
       activeColor: accent_(context),
       inactiveColor: hintEnab_(context),
-      // Shown in a bubble only while the tempo is dragged.
+      // Pokazywany w dymku tylko podczas przeciągania tempa.
       label: '${bpm.round()} BPM',
       onChanged: onChanged,
       onChangeEnd: (_) => onChangeEnd(),

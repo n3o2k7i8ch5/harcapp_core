@@ -1,0 +1,86 @@
+id: o!_wez_mnie_na_rece@arka_noego
+title: Weź mnie na ręce
+hid_titles: []
+text_authors:
+  - Robert Friedrich
+composers:
+  - Robert Friedrich
+performers:
+  - Arka Noego
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-XtXm_XYjHY"
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Weź mnie, weź mnie na ręce!
+    Mi nie potrzeba nic więcej
+    Weź mnie, weź mnie na ręce!
+    Wracaj! Wracaj!
+  chords: |-
+    C F G
+    C F G
+    C F G
+    F G C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Wracaj do domu przytul mnie
+      Nie siedź w pracy cały dzień
+      Na kolana wskoczę Tobie
+      Już doczekać się nie mogę
+    chords: |-
+      C G F G
+      C G F G
+      a E F G
+      a E F G
+    shift: false
+  - text: |-
+      Możesz być nawet mistrzem świata
+      Tylko do domu szybko wracaj
+      Wracaj do domu i bądź z nami
+      Nie siedź w pracy godzinami
+    chords: |-
+      C G F G
+      C G F G
+      a E F G
+      a E F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ważna jest w życiu każda chwila
+      Chodźmy na spacer albo do kina
+      Wracaj do domu i bądź z nami
+      Nie siedź w pracy godzinami
+    chords: |-
+      C G F G
+      C G F G
+      a E F G
+      a E F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wracaj, szybko wracaj
+      Kto ważniejszy- ja czy praca?
+    chords: |-
+      C G F G
+      C G F G
+    shift: false

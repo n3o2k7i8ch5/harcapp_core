@@ -1,0 +1,174 @@
+id: o!_elekcja@jacek_kaczmarski
+title: Elekcja
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GKfJ8fPN-3c
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czas ratować państwo chore
+    Szlag mnie trafia ergo sum
+    Po sąsiadach partię zbiorę
+    Uczynimy szum
+  chords: |-
+    A d
+    A d
+    F g
+    A7
+  shift: true
+parts:
+  - text: |-
+      Ramiona do nieba wzniesione wzburzeniem
+      Łacina spieniona na wargach
+      Żył sznury na skroniach przekrwione spojrzenie
+      Przekleństwo modlitwa lub skarga
+
+      Pod nos podtykane i palce i pięści
+      Na racje oracji trwa bitwa
+      Szablistą polszczyzną tnie świszcze i chrzęści
+      Przekleństwo skarga modlitwa
+    chords: |-
+      d
+      g B A
+      d
+      g B A
+
+      g
+      d B A
+      d A d g
+      F g A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Ten Prusom gardłuje ten Wiednia partyzant
+      Ów ruskiej się chwyta sukienki
+      A troską każdego szczęśliwa ojczyzna
+      Stąd modły przekleństwa i jęki
+
+      Polityką zwie się ów spór Panów Braci
+      W kolokwiach elekta z elektem
+      Schlebiają szarakom złociści magnaci
+      Wśród jęków modlitw i przekleństw
+    chords: |-
+      d
+      g B A
+      d
+      g B A
+
+      g
+      d B A
+      d A d g
+      F g A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Pojedziemy do stolicy
+      Wszak Warszawa to nie Rzym
+      Tam rabują przedawczycy
+      Poświecimy im
+    chords: |-
+      A d
+      A d
+      F g
+      A7
+    shift: true
+  - text: |-
+      Co czub i wąsiska to wróż i historyk
+      Niezbite też ma argumenta
+      Lecz Wiednie Sobieskich i Pskowy Batorych
+      Dziś każdy inaczej pamięta
+
+      Więc grunt to obyczaj obyczaj rzecz święta
+      By Rzeczpospolita zakwitła
+      Niech rządzi kto bądź byle wolnych nie pętał
+      W przekleństwach skargach modlitwach
+    chords: |-
+      d
+      g B A
+      d
+      g B A
+
+      g
+      d B A
+      d A d g
+      F g A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Pojedziemy do stolicy
+      Wszak Warszawa to nie Rzym
+      Tam rabują przedawczycy
+      Poświecimy im
+    chords: |-
+      A d
+      A d
+      F g
+      A7
+    shift: true
+  - text: |-
+      Jest nas patryjotów siła
+      Żaden nam nie straszny wróg
+      A Ojczyzna sercu miła
+      I łaskawy Bóg
+
+      Rozniesiemy na szabelkach
+      Zdrajców co nam wodzą rej
+      Rzeczpospolita jest wielka
+      Starczy dla nas jej
+    chords: |-
+      A d
+      A d
+      F g
+      A7
+
+      A d
+      A d
+      F g
+      A7
+    shift: true
+  - text: |-
+      Ramiona do nieba wzniesione przed zgonem
+      Krew czarna zaschnięta na wargach
+      A w oczach otwartych milczenie zdumione
+      I skarga
+    chords: |-
+      d
+      g B A
+      d A d g
+      F g A
+    shift: false
+  - text: |-
+      Rozniesiemy na szabelkach
+      Zdrajców co nam wodzą rej
+      Rzeczpospolita jest wielka
+      Czy Starczy dla nas jej
+    chords: |-
+      A d
+      A d
+      F g
+      A7
+    shift: true

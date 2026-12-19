@@ -1,0 +1,80 @@
+id: o!_goniac_kormorany
+title: Goniąc kormorany
+hid_titles: []
+text_authors:
+  - Andrzej Tylczyński
+composers: []
+performers:
+  - Piotr Szczepanik
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mDTCj3slFMM
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dzień gaśnie w szarej mgle
+      Wiatr strąca krople z drzew
+      Sznur kormoranów w locie splątał się
+      Pożegnał ciepły dzień
+      Ostatni dzień w mazurskich stronach
+    chords: |-
+      G a
+      C D
+      G h
+      a
+      G D
+    shift: false
+  - text: |-
+      Zmierzch z jezior żagle zdjął
+      Mgieł porozpinał splot
+      Szmer tataraków jeszcze dobiegł nas
+      Już
+      Wracać czas
+    chords: |-
+      G a
+      C D
+      G h
+      a
+      D G
+    shift: false
+  - text: |-
+      Noc się przybrała w czerń
+      To smutny lata zmierzch
+      Już kormorany odleciały stąd
+      Poszukać ciepłych stron
+      Powrócą wiosną na jeziora
+    chords: |-
+      G a
+      C D
+      G h
+      a
+      G D
+    shift: false
+  - text: |-
+      Nikt nas nie żegna tu
+      Dziś tak tu pusto już
+      Mgły tylko ściga wśród sitowia wiatr
+      Już
+      Wracać czas
+    chords: |-
+      G a
+      C D
+      G h
+      a
+      D G
+    shift: false

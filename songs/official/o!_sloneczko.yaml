@@ -1,0 +1,44 @@
+id: o!_sloneczko
+title: Słoneczko
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: z2BRoRYV37o
+add_pers:
+  - person:
+      name: Małgorzata Szmuk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szgosia2k19@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#DlaDzieci"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Słoneczko już gasi złoty blask
+    Za chwilę niebo błyśnie czarem gwiazd
+    Dobranoc
+    Dobranoc
+    Dobranoc już
+  chords: |-
+    C a
+    G C
+    G C
+    G C
+    G C
+  shift: true
+parts:
+  - refren: 1

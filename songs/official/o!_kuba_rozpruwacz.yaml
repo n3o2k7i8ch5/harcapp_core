@@ -1,0 +1,81 @@
+id: o!_kuba_rozpruwacz
+title: Kuba Rozpruwacz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr Turkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.turkowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dam dam daba daba dam daba
+    Dam dam daba daba dam
+    Dam dam daba daba dam daba
+    Dam dam daba daba dam
+  chords: |-
+    a C d
+    a C E a
+    a C d
+    a C E a
+  shift: true
+parts:
+  - text: |-
+      Zmierzch, zmierzch, ciemno wzdłuż i w szerz
+      A latarnie dawno zgasły już
+
+      Kuba Rozpruwacz wyrusza na łów
+      A latarnie dawno zgasły już
+    chords: |-
+      a C d a
+      C E a
+
+      a C d a
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jedzie kareta wypada kobieta
+      A latarnie dawno zgasły już
+
+      Wbija nóż kobiecie w brzuch
+      A latarnie dawno zgasły już
+    chords: |-
+      a C d a
+      C E a
+
+      a C d a
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Krew tryska z daleka i z bliska
+      A latarnie dawno zgasły już
+
+      Ćma lata wokół denata
+      A denat lata wokół ćmy
+    chords: |-
+      a C d a
+      C E a
+
+      a C d a
+      C E a
+    shift: false
+  - refren: 1

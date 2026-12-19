@@ -1,0 +1,74 @@
+id: o!_chandra@mariusz_zadura
+title: Chandra
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Mariusz Zadura
+performers:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: yYJKkv-gfic
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jeszcze trochę pozostało w szklance wina
+      Papierosów w świeżej paczce znowu brak
+      Dziś dla ciebie czas znienacka się zatrzymał
+      Gdy poczułeś w ustach gorzki chandry smak
+      Zostawili cię znajomi i sąsiedzi
+      Przyjaciele mają mnóstwo własnych spraw
+      Znowu dałeś na zakręcie się wyprzedzić
+      Karawana poszła dalej, opadł piach
+    chords: |-
+      G C
+      a a7 G
+      G C
+      a a7 G
+      D C G
+      D C G
+      G C
+      a a7 G
+    shift: false
+  - text: |-
+      Dobre rady pochowały się po kątach
+      Wszystkie twe wcześniejsze plany wzięły w łeb
+      Już zaczynasz sam ze sobą tracić kontakt
+      Zamiast krzyku możesz zdobyć się na szept
+      Znowu słyszysz słowa ojca wryte w pamięć
+      Gdy ci ścierał z rozbitego nosa krew
+      „Musisz, synu, zawsze twardy być jak kamień
+      Dla mięczaków zwykle braknie wolnych miejsc”
+    chords: |-
+      G C
+      a a7 G
+      G C
+      a a7 G
+      D C G
+      D C G
+      G C
+      a a7 G
+    shift: false
+  - text: |-
+      Jeszcze trochę pozostało w szklance wina
+      I ostatni niedopałek w ustach zgasł
+      Dziś dla ciebie czas znienacka się zatrzymał
+      Ale wiesz, że musisz powstać jeszcze raz
+    chords: |-
+      G C
+      a a7 G
+      G C
+      a a7 G
+    shift: false

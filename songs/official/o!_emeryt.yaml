@@ -1,0 +1,130 @@
+id: o!_emeryt
+title: Emeryt
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zPWYm9RmBRA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To wszystko było, minęło
+    Zostało tylko wspomnienie
+    Już nie poczuję wibracji pokładu
+    Gdy kable grają
+    Już tylko dom i ogródek
+    I tak aż do śmierci
+    A przecież stare żaglowce
+    Po morzach jeszcze pływają
+  chords: |-
+    d C
+    G d
+    d C
+    G d
+    d C
+    G d
+    d C
+    G d
+  shift: true
+parts:
+  - text: |-
+      Leżysz wtulona w pościel
+      Coś cichutko mruczysz przez sen
+      Łóżko szerokie a pościel świeża
+      Za oknem nowy dzień
+      A jeszcze niedawno koja
+      I pachnący rybą koc
+      Fale bijące o pokład
+      I bosmana zdarty głos
+    chords: |-
+      d
+      a
+      F
+      A
+      d
+      C
+      F
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie gniewaj się kochanie
+      Że trudno ze mną żyć
+      Że zapomniałem kupić mleko
+      I gary zmyć
+      Lecz jeszcze niedawno okręt
+      Mym drugim domem był
+      Tam nie stało się w kolejkach
+      Tam nie było miejsca dla złych
+    chords: |-
+      d
+      a
+      F
+      A
+      d
+      C
+      F
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Upłynie sporo czasu
+      Nim przyzwyczaję się
+      Czterdzieści lat na morzu
+      Zamkniętych w jeden dzień
+      Skąd lekarz może wiedzieć
+      Że za morzem tęskno mi?
+      Że duszę się na lądzie
+      Że śni mi się pokład pełen ryb
+    chords: |-
+      d
+      a
+      F
+      A
+      d
+      C
+      F
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiem, masz do mnie żal
+      Mieliśmy do przyjaciół iść
+      Spotkałem kolegę z rejsu
+      On w morze idzie dziś
+      Siedziałem potem na kei
+      Ze łzami patrzyłem w port
+      Jeszcze przyjdzie dzień
+      Że opuszczę go... a na razie
+    chords: |-
+      d
+      a
+      F
+      A
+      d
+      C
+      F
+      A
+    shift: false
+  - refren: 1

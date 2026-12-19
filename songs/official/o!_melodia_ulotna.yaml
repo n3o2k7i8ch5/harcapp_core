@@ -1,0 +1,92 @@
+id: o!_melodia_ulotna
+title: Melodia ulotna
+hid_titles: []
+text_authors:
+  - Mela Koteluk
+composers: []
+performers:
+  - Mela Koteluk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wO_lA6hV1Ag
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    On na pewno gdzieś jest
+    On już moim śladem idzie
+    Kocham go już dziś
+
+    Ulatuje myśl
+    Melodia
+    Liście z drzew na ziemi śpią
+    Uratuję dziś
+    Melodię
+    Wezmę jedną z nich ze sobą spać
+  chords: |-
+    fis D
+    A E
+    fis D A E
+
+    fis E
+    h
+    E fis h E
+    fis E
+    h
+    E fis h E
+  shift: true
+parts:
+  - text: |-
+      Kolejny piątek wieczorem
+      Ponownie w pobliżu soboty
+      Próbuję stanąć na nogi
+      Prywatna grawitacja
+      Jak sznurkiem przywiązana
+      Przyciąga i oddala mnie
+      Wyciągam do niej ręce
+      Chcę bliżej i więcej
+      Wciąż za daleko by mieć
+    chords: |-
+      fis
+      D
+      fis E
+      fis
+      D
+      fis E
+      fis
+      D
+      fis E
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyglądam sama sobie
+      Smaruję usta miodem
+      Włosy upinam w kok
+      Mówili w domu o mnie
+      Wiatr na pogodę
+      Dziś spokój dogania mnie
+    chords: |-
+      fis
+      D
+      fis E
+      fis
+      D
+      fis E
+    shift: false
+  - refren: 1

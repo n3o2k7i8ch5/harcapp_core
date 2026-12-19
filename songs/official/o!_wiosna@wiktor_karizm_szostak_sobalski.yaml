@@ -1,0 +1,87 @@
+id: o!_wiosna@wiktor_karizm_szostak_sobalski
+title: Wiosna
+hid_titles: []
+text_authors:
+  - Wiktor “Karizm” Szostak-Sobalski
+composers: []
+performers:
+  - Wiktor “Karizm” Szostak-Sobalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3GVBD7POS9U"
+add_pers:
+  - email_ref: szostak.dev@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: szostak.dev@gmail.com
+  contribution_date: "2026-05-19T13:49:01.401"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Znowu nowy rok znowu nowy ja
+    To nie był mój plan, lecz jest właśnie tak
+    Znowu nowy prąd tamtych starych fal
+    Życie to jest gra biorę swoje w garść
+    Już kolejny rząd niespełnionych próśb
+    Wyrzuciłem w kosz jestem wolny znów
+    Stopniał wreszcie lód więc lecę do chmur
+    Nadchodzi wiosna
+  chords: |-
+    a G
+    C F
+    a G
+    C F
+    a G
+    C F
+    a G
+    C F
+  shift: true
+parts:
+  - text: |-
+      Bardzo ciepło no więc śnieg na polach stopniał
+      Wstaję rano choć jest piąta słońce przez okno zagląda mi
+      Polny ołtarz no a na nim Matka Boska
+      A nadę mną leci bocian to pamiątka przeminietych dni
+      Chociaż w sumie coś mnie bardziej kuje w uszy
+      Chociaż w sumie bardziej nienawidzę ludzi
+      Chociaż w sumie ten śnieg mógłby pruszyć
+      Ale teraz to nie ma na niebie burzy
+    chords: |-
+      a C
+      F a
+      a C
+      F a
+      a C
+      F a
+      a C
+      F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Przeszedłem przez zimę życia dziś nadchodzi wiosna
+      Więc mam chwilę by me sprawy wyrzucić do kątą
+      Poczuć znów czyjeś ramiona ujrzeć uśmiech Boga
+      Czas na sukces no bo chce poznać jak to jest kochać
+      Taka pora że nasz świat nabiera barw
+      Budzi się do życia ptak mucha niebo no i kwiat
+      Wychodzimy z miasta by na łąkach poszukać gwiazd
+      Jestem właśnie tam
+    chords: |-
+      a C
+      F a
+      a C
+      F a
+      a C
+      F a
+      a C
+      F a
+    shift: false
+  - refren: 1

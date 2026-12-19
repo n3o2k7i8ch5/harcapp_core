@@ -1,0 +1,128 @@
+id: o!_szary_swiat
+title: Szary świat
+hid_titles: []
+text_authors:
+  - sanah
+composers: []
+performers:
+  - sanah
+  - Kwiat Jabłoni
+release_date: "2022-03-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hgoSlepPeq8
+add_pers:
+  - person:
+      name: Sandra Rzeszutek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: sandrarzeszutek@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tańcz ze mną
+    Niech ściany się kręcą
+    No tańcz
+    Ta melodia się skończy i tak
+    Tańcz ze mną
+    Sekundy pędzą
+    No tańcz
+    Potem powróci mój szary świat
+  chords: |-
+    F
+    C
+    G
+    a
+    F
+    C
+    G
+    a C
+  shift: true
+parts:
+  - text: |-
+      Lubiła róże i śpiewała jazz
+      Wiecznie nie w swojej skórze
+      Pytała jak to jest
+      Zanurzona w marzeniach
+      Gdy wkładała dres
+      Mówili tak w telewizji
+      Trzeba jakieś mieć
+    chords: |-
+      C a
+      F
+      G a
+      C
+      a
+      F
+      G a
+    shift: false
+  - text: |-
+      A gdyby na parkiet ktoś
+      Porwał ją choć raz (oooh)
+      Zniknąłby cały świat
+      Gdy orkiestra gra
+      Lecz ta melodia się skończy i tak
+    chords: |-
+      F C
+      G
+      F C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      On lubił się włóczyć po mieście co dzień
+      Na pamić ulic się uczyć
+      Przyjacielem cień
+      Mieszkanie nieduże i kredytów pięć
+      Bez windy na samej górze
+      Uśmiechnięty szedł
+    chords: |-
+      C a
+      F
+      G a
+      C a
+      F
+      G a
+    shift: false
+  - text: |-
+      A gdyby na parkiet ktoś
+      Porwał go choć raz (ooooh)
+      Zniknąłby cały świat
+      Gdy orkiestra gra
+      Lecz ta melodia się skończy i tak
+    chords: |-
+      F C
+      G
+      F C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wróci szary świat (ooohuuuh)
+      No tańcz
+      Potem powróci mój
+      Wróci szary świat (ooohuuuh)
+      No tańcz
+      Potem powróci mój szary świat
+    chords: |-
+      F C
+      G
+      F C
+      F C
+      G
+      F C
+    shift: false
+  - refren: 2

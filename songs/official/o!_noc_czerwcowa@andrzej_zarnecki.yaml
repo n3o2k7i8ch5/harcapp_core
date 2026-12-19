@@ -1,0 +1,90 @@
+id: o!_noc_czerwcowa@andrzej_zarnecki
+title: Noc czerwcowa
+hid_titles: []
+text_authors:
+  - Konstanty Ildefons Gałczyński
+composers: []
+performers:
+  - Andrzej Żarnecki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4LBbFvbc7N4"
+add_pers:
+  - person:
+      name: Mateusz Korzeniowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.korzeniowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ja jestem noc czerwcowa
+    Królowa jaśminowa
+    Zapatrzcie się w moje ręce
+    Wsłuchajcie się w śpiewny chód
+  chords: |-
+    D e
+    G D
+    D e
+    G D
+  shift: true
+parts:
+  - text: |-
+      Kiedy noc się w powietrzu zaczyna
+      Wtedy noc jest jak młoda dziewczyna
+      Wszystko cieszy ją i wszystko śmieszy
+      Wszystko w ręce chciałaby brać
+    chords: |-
+      D e
+      G D
+      D e
+      G D
+    shift: false
+  - text: |-
+      Diabeł dużo jej daje w podarku
+      Gwiazd fałszywych z gwiezdnego jarmarku
+      Noc te gwiazdy do uszu przymierza
+      I z gwiazdami chciałaby spać
+    chords: |-
+      D e
+      G D
+      D e
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ale zanim dur gwiezdny ją oplótł
+      Idzie krokiem tanecznym przez ogród
+      Do ogrodu przez senne ulice
+      Dzwonią nocy ciężkie zausznice
+    chords: |-
+      D e
+      G D
+      D e
+      G D
+    shift: false
+  - text: |-
+      I po każdym tanecznym obrocie
+      Szmaragdami dzwonią kołki w plocie
+      Wreszcie do nas pod same okna
+      I tak tańczy i śpiewa nam
+    chords: |-
+      D e
+      G D
+      D e
+      G D
+    shift: false
+  - refren: 1

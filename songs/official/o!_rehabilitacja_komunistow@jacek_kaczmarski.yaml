@@ -1,0 +1,106 @@
+id: o!_rehabilitacja_komunistow@jacek_kaczmarski
+title: Rehabilitacja Komunistów
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1987-08-03T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DzYaCyhJBEs
+add_pers:
+  - person:
+      name: Olaf Milerowicz
+      rankHarc: ZhpMlodzik
+      rankInstr: null
+      druzyna: "173. WDH „Biała” im. Krzysztofa Kamila Baczyńskiego"
+      srodowisko:
+        hufiecSlug: warszawa_ochota
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: milerowicz.olaf@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: milerowicz.olaf@gmail.com
+  contribution_date: "2026-06-28T13:47:19.765"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Niepotrzebna jest do tego żadna filozofia
+      Żeby wiedzieć, że stworzenia akt wymaga ofiar
+      Cóż dopiero, gdy się tworzy nowe świata zręby
+      Kiedy składa się ofiary i popełnia błędy
+      By się jednak sprawiedliwość spełniła dziejowa
+      Czas ofiary błędów z czasem zrehabilitować
+      Tym co wieku pół już w grobach odpoczynek wieczny
+      Długa lista ofiar czeka na Sąd Ostateczny
+      Komunista, by się dostać na wspomnianą listę
+      Musiał być zabity przez innego komunistę
+    chords: |-
+      a E
+      E7 a
+      A7 d
+      d a E a
+      d D
+      d E
+      d a
+      d a E7 a
+      d C d a
+      d a E7 a
+    shift: false
+  - text: |-
+      Grona mędrców komunizmu po nocach się pocą
+      Kto zasłużył na wskrzeszenie, a jeśli to po co?
+      Kto się jeszcze przydać może, bo już chodzą słuchy
+      Że marksiści potajemnie wywołują duchy.d a E a
+      Jeden odpadł, bo przed światem prawdy się nie schowa
+      Nie zamordowanoby go? To sam by mordował
+      Inny też się nie nadaje, choć objęty czystką
+      Gdyby żył to jeszcze gorzej działoby się wszystko
+      Niechby się inaczej zgięła historii sprężyna
+      A rehabilitowalibyśmy dziś Stalina
+    chords: |-
+      a E
+      E7 a
+      A7 d
+      d a E a
+      d E
+      d E
+      d a
+      d a E7 a
+      d C d a
+      d a E7 a
+    shift: false
+  - text: |-
+      Jednak dobrze jest pokazać raz całemu światu
+      Że omyłki mogą się przydarzyć nawet katu
+      I że kocha swe ubite potomstwo Ojczyzna
+      I potrafi choć po latach do błędów się przyznać
+      Więc z powagą mówią, wznosząc stos zbutwiałych liści
+      Jacy by z nich byli dzisiaj dobrzy komuniści!
+      Materializm historyczny na nowość się wybił
+      Udowadnia naukowo co by było, gdyby
+      Powie ktoś, że w tej balladzie intencja nieczysta
+      Jam po prostu jest rusofil antykomunista
+    chords: |-
+      a E
+      E7 a
+      A7 d
+      d a E a
+      d E
+      d E
+      d a
+      d a E7 a
+      d C d a
+      d a E7 a
+    shift: false

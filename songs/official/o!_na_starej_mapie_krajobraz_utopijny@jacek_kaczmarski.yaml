@@ -1,0 +1,169 @@
+id: o!_na_starej_mapie_krajobraz_utopijny@jacek_kaczmarski
+title: Na starej mapie krajobraz utopijny
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6cOJ2dVsNyM"
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dróg, by tam trafić - nic nie ułatwia
+    W przestrzeniach burz i w czasów kipieli
+    Ale istnieje przecież Sarmatia
+    Istnieje gdzieś Terra Felix
+  chords: |-
+    A d
+    E7 A C7
+    F g A g
+    d B7 A7 d
+  shift: true
+parts:
+  - text: |-
+      Twardo dmuchają na zimne
+      Zefiry pucułowate
+      Szumią i trzeszczą na wietrze
+      Odwieczne puszcze i bory
+      Jeży się sierść rzek i jezior
+      Jak pchła wskakuje w nią statek
+      Mijając wioski i miasta
+      Kruche, jak stary miedzioryt
+    chords: |-
+      d g A d g A
+      d g A d
+      g B7
+      A B7 A
+      d g A d g A
+      d g A d
+      g B7
+      A g A7 d
+    shift: false
+  - text: |-
+      Tu konny z dłonią u czoła
+      Tam chłop pochylony nad radłem
+      Tu gruda ostrzem ruszona
+      Tam wzgórza w ruchu perspektyw
+      Nad szorstką skórą pustkowi
+      Wiją się wstęgi jedwabne
+      Z nazwami mitycznych krain
+      Które wędrowca urzekły
+    chords: |-
+      F B F
+      C F
+      B g B7
+      A7 B7 A
+      d g A d g A
+      d g A d
+      g B7
+      A B7 A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Trzech mieszczan pośrodku mostu
+      Wstrzymała senna dysputa
+      Za nimi w prostym rysunku
+      Zbór, kościół, cerkiew i spichlerz
+      Nurt w pieczy ma ich zasobność
+      Na ciężkich od beczek szkutach
+      Uczciwszy potrzeby ciała
+      Miło o duszy pomyśleć
+    chords: |-
+      d g A d g A
+      d g A d
+      g B7
+      A B7 A
+      d g A d g A
+      d g A d
+      g B7
+      A g A7 d
+    shift: false
+  - text: |-
+      Hen, gdzie szlak wodny zakręca
+      Wśród pól zbóż brzemieniem ugiętych
+      Bocian klekocze skowronkom
+      O afrykańskich podróżach
+      Słucha od czasów pogańskich
+      Tych samych plotek Dąb Święty
+      I nimfę w leśnym jeziorze
+      Strzeże przed wzrokiem intruza
+    chords: |-
+      F B F
+      C F
+      B g B7
+      A7 B7 A
+      d g A d g A
+      d g A d
+      g B7
+      A B7 A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      W pochodzie rubasznych obłoków
+      Krążą Zodiaku pierścienie
+      Przed Panną, Lwem, Bykiem, Wagą
+      Bramy otwarte na oścież
+      Na wieżach zamków co noc
+      O przyszłość się troszczą uczeni
+      A w gronie doradców - władca
+      O teraźniejszość się troszczy
+    chords: |-
+      d g A d g A
+      d g A d
+      g B7
+      A B7 A
+      d g A d g A
+      d g A d
+      g B7
+      A g A7 d
+    shift: false
+  - text: |-
+      Ceni przyjemność i pracę
+      Szanuje rąk ludzkich twory
+      Nęcą go księgi tajemnic
+      Cieszy go ład i dostatek
+      Ale codziennie spogląda
+      Na mapy starej miedzioryt
+      Gdzie wciąż dmuchają na zimne
+      Zefiry pucułowate
+    chords: |-
+      F B
+      F C F
+      B g B7
+      A7 B7 A
+      d g A d g A
+      d g A d
+      g B7
+      A B7 A7 d
+    shift: false
+  - text: |-
+      Ta Terra Felix, Sarmatia warta
+      Wiecznych podróży, pióra i lutni
+      Istnieje przecież - wsparta na barkach
+      Bóstwa o rysach okrutnych
+    chords: |-
+      A d
+      E7 A C7
+      F g A g
+      d B7 A7 d
+    shift: true

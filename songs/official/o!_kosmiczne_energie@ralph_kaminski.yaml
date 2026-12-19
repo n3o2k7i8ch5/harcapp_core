@@ -1,0 +1,108 @@
+id: o!_kosmiczne_energie@ralph_kaminski
+title: Kosmiczne energie
+hid_titles: []
+text_authors:
+  - Rafał Kamiński
+composers:
+  - Rafał Kamiński
+performers:
+  - Ralph Kamiński
+release_date: "2019-08-07T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nV8FGJNQqyM
+add_pers:
+  - person:
+      name: Maria Batko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marysiajamna@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kosmiczne energie kosmosy
+    Wysyłam do Ciebie marzenia
+    Na Twoją planetę daleko
+    Już leci do Ciebie meteor
+    Bezwładnie spadamy
+    A imię Twoje planetą
+  chords: |-
+    G a
+    h C
+    G a
+    h C
+    G a
+    h C
+  shift: true
+parts:
+  - text: |-
+      Słowa które chciałbym Ci powiedzieć
+      Duszę w sobie od zeszłego lata
+      Nigdy pewnie tego Ci nie powiem
+      Że czułem coś po wielu wielu latach
+    chords: |-
+      G h C h
+      G h F C
+      G h C h
+      G h F C
+    shift: false
+  - text: |-
+      Choć nie chciałem wdarły się motyle
+      Jednak w ciszy będą sobie latać
+      W ciszy gdzieś głęboko się ukryję
+      By nie burzyć spokojnego świata
+    chords: |-
+      G h C h
+      G h F C
+      G h C h
+      G h F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciałbym kiedyś gdzieś wyjechać z Tobą
+      Moim morzem nocą długą płynąć
+      Nigdy pewnie tego Ci nie powiem
+      Łatwiej mi to gdzieś głęboko skrywać
+    chords: |-
+      G h C h
+      G h F C
+      G h C h
+      G h F C
+    shift: false
+  - text: |-
+      Marznąć razem nigdy nam nie było
+      To w marzeniach tylko z Tobą latam
+      W nieśmiałości samotności tęskno
+      Odpływają najpiękniejsze lata
+    chords: |-
+      G h C h
+      G h F C
+      G h C h
+      G h F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciałbym być z Tobą szczęśliwy
+      Ale z kimś innym będziesz
+      W nocy zamykam oczy
+      Wysyłam
+    chords: |-
+      F e
+      F e
+      G H
+      C
+    shift: false
+  - refren: 1

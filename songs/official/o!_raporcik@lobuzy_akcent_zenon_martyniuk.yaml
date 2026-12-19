@@ -1,0 +1,103 @@
+id: o!_raporcik@lobuzy&akcent&zenon_martyniuk
+title: Raporcik
+hid_titles: []
+text_authors:
+  - "92 PDH \"Orzeł\" im. III Kompanii \"AGAT\""
+composers:
+  - Bogumił Romanowski
+  - Filip Pachólczyk
+  - Izabela Sołowska
+  - Zenon Martyniuk
+performers:
+  - Łobuzy
+  - Akcent
+  - Zenon Martyniuk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Patryk Czupik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: patryk.czupik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Przeróbki"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wręczę ci raporcik za przekroczenie durności
+    Możesz go odrobić w najbliższej przyszłości
+    Wręczę ci raporcik za wychowawcze trudności
+    Pokaż druhu dowód swojej uczciwości
+  chords: |-
+    d g C F
+    d g A d
+    d g C F
+    d g a d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Druhu, to spojrzenie
+      To jest pierwsze ostrzeżenie
+      Już koniec zabawy
+      Nawołuje do poprawy
+      I choć zakłócanie ciszy nocnej
+      Wkurza mnie już coraz mocniej
+      Każdy z nas był
+      Kiedyś małym paparuchem
+    chords: |-
+      d g
+      a d
+      d g
+      C F
+      d g
+      a d
+      d g
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez otwartą dyszki plałe
+      Gwizdkiem sygnał zbiórki dałem
+      I na środku podobozu się dwuszereg
+      Już ustawia
+      Tylko jeden druh coś znowu zgubił
+      Drugi jeszcze wiąże buty
+      A ja wiem co
+      Czeka na te paparuchy
+    chords: |-
+      d g
+      a d
+      d g G
+      C F
+      d g
+      a d
+      d g
+      A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Oooooo
+      Ra-ra-ra-raporcik
+      Ra-ra-ra-raporcik
+      Ra-ra-ra-raporcik
+      Druh da ci, druh da ci
+      X2
+    chords: |-
+      d
+      g C
+      F d
+      g A7
+      d D
+    shift: false
+  - refren: 1

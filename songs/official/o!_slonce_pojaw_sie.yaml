@@ -1,0 +1,68 @@
+id: o!_slonce_pojaw_sie
+title: Słońce pojaw się
+hid_titles: []
+text_authors:
+  - Szczep harcerski „Bordowa Brać"
+composers:
+  - Szczep harcerski „Bordowa Brać"
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Weronika Matecka Hufiec ZHP Poznań-Jeżyce 31. JGZ "Bordowe Wilczęta"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.matecka@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    O słońce, pojaw się
+    O słońce, pojaw się
+    O słońce, pojaw się
+    O słońce, pojaw się
+  chords: |-
+    C E F
+    C E F
+    C E F
+    C E F
+  shift: true
+parts:
+  - text: |-
+      O słońce, świeć nam dzisiaj świeć
+      Aby twego blasku nam nie brakło
+      O słońce, czego więcej chcieć
+      Ptaki do pięknego śpiewu nakłóń
+    chords: |-
+      C e
+      F G
+      C e
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      O słońce, szukam cały dzień
+      Twych promieni, twego światła, ciebie
+      O słońce, tak cieszymy się
+      Gdy pojawiasz się na naszym niebie
+    chords: |-
+      C e
+      F G
+      C e
+      F G
+    shift: false
+  - refren: 1

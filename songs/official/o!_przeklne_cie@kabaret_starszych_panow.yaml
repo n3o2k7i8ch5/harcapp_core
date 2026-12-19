@@ -1,0 +1,125 @@
+id: o!_przeklne_cie@kabaret_starszych_panow
+title: Przeklnę cię
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Bohdan Łazuka
+  - Barbara Krafftówna
+release_date: "1962-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ZBP3nQQ-Skg
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      To nie była dziewczyna łatwa
+      Oj, nie łatwa i co do tego
+      Potrafiła tę rzecz zagmatwać
+      Aż do stopnia niesłychanego
+      A gdy wreszcie zmysłów pociskiem
+      Na orbitę mknąłem rozkoszy
+      Pośpieszyły usta jej bliskie
+      Ostrzeżenie takie wygłosić
+    chords: |-
+      C f C
+      d7 G C
+      d7 G C a
+      H7 e G
+      d7 G7 C
+      d6 E7 a
+      d7 G C
+      H7 e7 G
+    shift: false
+  - text: |-
+      Przeklnę Cię, jeżeli mnie porzucisz
+      Przeklnę Cię, gdy się do innej zwrócisz
+      Przeklnę Cię, jeśli postąpisz podle
+      Dziś się za Ciebie modlę
+      Jutro przeklnę Cię
+    chords: |-
+      d7 G7 G G7
+      C
+      d7 G7 d7 G7
+      C7+
+      C7+
+    shift: false
+  - text: |-
+      Przeklnę Cię i Twoje wiarołomstwo
+      Przeklnę Cię i Twoje z nią potomstwo
+      Przeklnę Cię i już się nie ochronisz
+      W Paryżu, w Bolonii
+      Przekleństwo me gonić
+      Będzie Cię
+      Przeklnę Cię, przeklnę Cię
+    chords: |-
+      d7 G7 G G7
+      C
+      d7 G7 d7 G7
+      B7 A7
+      Gis G7
+      a
+      d7 C G7 C
+    shift: false
+  - text: |-
+      Wykrakała, oj, wykrakała
+      Że sprawdziło się co do słowa
+      I poczułem, że chociaż pałam
+      To przyczyna pałania nowa
+      Więc do tamtej z żalu i w skrusze
+      Sam się zgłaszam smutny szalenie
+      Bywaj zdrowa, z inną już muszę
+      A Ty zgodnie z Twym ostrzeżeniem
+    chords: |-
+      C f C
+      d7 G C
+      d7 G C a
+      H7 e G
+      d7 G C
+      d6 E7 a
+      d7 G7 C
+      H7 e7 G7
+    shift: false
+  - text: |-
+      Przeklnij mnie, sam jestem winien temu
+      Przeklnij mnie
+      Od dziś się za mnie nie módl
+      Przeklnij mnie, nie mogłem zrobić podlej
+      Niczym mnie nie oblej
+      Lecz, proszę, przeklnij mnie
+    chords: |-
+      d7 G7 G G7
+      C
+      C
+      d7 G7 d7 G7
+      C7+
+      C7+
+    shift: false
+  - text: |-
+      Przeklnij mnie, przekleństwo Cię pokrzepi
+      Przeklnij mnie, donosów tylko nie pisz
+      Przeklnij mnie, lecz ugodź słowem żwawszym
+      Nie w biurze, teatrze, intymniej już raczej
+      Przeklnij mnie, przeklnij mnie
+      Przeklnij mnie
+    chords: |-
+      d7 G7 G G7
+      C
+      d7 G7 d7 G7
+      B7 A7 Gis7 G7
+      a d7 G
+      G7 C
+    shift: false

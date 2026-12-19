@@ -1,0 +1,83 @@
+id: o!_pora_juz
+title: Pora już
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_ICPHDC-WAI"
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pora już więc z nami chodź
+      Odkryjemy odległy ląd
+      Z Jakem psem i człowiekiem Finnem
+      Przygody pełne będą chwile
+    chords: |-
+      G D
+      C D
+      G D
+      C D G
+    shift: false
+  - text: |-
+      Pora już więc z nami chodź
+      Odkryjemy odległy ląd
+      Z Jakem gąsienicą i kwiatkiem Finnem
+      Przygody pełne będą chwile
+    chords: |-
+      G D
+      C D
+      G D
+      C D G
+    shift: false
+  - text: |-
+      Przygody czas więc już z nami chodź
+      Odwiedzimy odległy ląd
+      Z Finnem, Jakiem i Marceliną
+      Z Królewną Balonową płynie czas
+    chords: |-
+      G D
+      C D
+      G D
+      C D G
+    shift: false
+  - text: |-
+      Pora już więc z nami chodź
+      Odkryjemy nowy ląd
+      Z Finnem, Jakiem i Zuzą też
+      Jeszcze więcej przygód czeka gdzieś
+    chords: |-
+      G D
+      C D
+      G D
+      C D G
+    shift: false
+  - text: |-
+      To pora już więc chodź w drogę rusz
+      Dziwaczne światy zwiedzać tu
+      Są Finn i Jake, i Król, i Betty
+      Co czeka dzisiaj nas to przygody czas
+    chords: |-
+      G D
+      C D
+      G D
+      C D G
+    shift: false

@@ -1,0 +1,81 @@
+id: o!_piesn_o_zawiszy_czarnym
+title: Pieśń o Zawiszy Czarnym
+hid_titles: []
+text_authors:
+  - hm. Adam Czarnołęski
+composers:
+  - A. Sromek
+  - R. Warzecha
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Mikołaj Matuszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mikolaj.matuszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Czarny rycerzu, druhu nasz
+      Ty nam pokazał drogę cnót
+      Trzymałeś swą rycerską straż
+      By ojczyznę nie napadł wróg
+      Aby nie napadł wróg
+    chords: |-
+      d a d
+      d F G d
+      G d
+      G d
+      a d
+    shift: false
+  - text: |-
+      W szrankach niezłomny byłeś Ty
+      Słowo Twe cenił cały świat
+      Wznosiłeś miecz i tarcze gdy
+      Wróg skradał się do naszych chat
+      Wróg skradał się do chat
+    chords: |-
+      d a d
+      d F G d
+      G d
+      G d
+      a d
+    shift: false
+  - text: |-
+      Harcerski, harcerka, każdy zuch
+      Dzisiaj z Zawiszy bierze wzór
+      W uczynkach ich jest jego duch
+      I tak przyrzeka dzielnych chór
+      Harcerzy dzielnych chór
+    chords: |-
+      d a d
+      d F G d
+      G d
+      G d
+      a d
+    shift: false
+  - text: |-
+      Ojczysta ziemio, kraju nasz
+      Ślub wspólny dziś składamy Ci
+      Że będziem wieczną trzymać straż
+      Po wszystkie swego życia dni
+      Po wszystkie życia dni
+    chords: |-
+      d a d
+      d F G d
+      G d
+      G d
+      a d
+    shift: false

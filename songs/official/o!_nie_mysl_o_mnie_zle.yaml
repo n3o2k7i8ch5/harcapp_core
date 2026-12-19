@@ -1,0 +1,113 @@
+id: o!_nie_mysl_o_mnie_zle
+title: Nie myśl o mnie źle
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Romantycy Lekkich Obyczajów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: V-0D2OUJdP0
+add_pers:
+  - person:
+      name: Alan Filas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alan.filas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Poczekaj na mnie jeszcze kilka wiosen
+    A obiecuję swą duszę Ci przyniosę
+    Zaczekaj chwilę gdy jesienny pada deszcz
+    Napiszę Ci list lub krótki sms
+    Miej cierpliwość gdy całe miasto w śniegu
+    Bądź mi wierna pamiętaj znam Twoich kolegów
+    Niech Ci czas szybko płynie w środku lata
+    No chyba że pękniesz to oddam siebie w ratach
+  chords: |-
+    A fis7
+    cis7 D7
+    A fis7
+    cis7 D7
+    A fis7
+    cis7 D7
+    A fis7
+    cis7 D7
+  shift: true
+parts:
+  - text: |-
+      To kolejna prosta pieśń o miłości
+      Ktoś się złości bo za dużo zazdrości w nas
+      Nawet chwila bez Ciebie powoduje mdłości
+      Zabiję tego co wymyślił czas
+    chords: |-
+      A fis7
+      cis7 D7
+      A fis7
+      cis7 D7
+    shift: false
+  - text: |-
+      Patrzę w niebo jakbym szukał naszych grzechów
+      Nie myśl o mnie źle
+      Ja tu zostanę jeszcze może miesiąc
+      Maksymalnie do trzech
+      Myślę o Tobie pęka mi głowa
+      Pamiętam dobrze nasze wojny na słowa
+      Ja chciałbym to wytrzymać
+      I nigdy nie żałować ich
+    chords: |-
+      A fis7
+      cis7 D7
+      A fis7
+      cis7 D7
+      A fis7
+      cis7 D7
+      A fis7
+      cis7 D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Uwierz nie łatwo romantykiem być kochana
+      Bo mam coś z wariata z głową w chmurach żyję
+      Jeśli mnie spotkasz kiedyś z kwaśną miną
+      Rozbaw delikatnym pocałunkiem w szyję
+      Czekaj na mnie to nie rozkaz tylko prośba
+      Sama dobrze wiesz
+      Czy pozwolisz mi tu zostać
+      Symbolicznie zmieszać krew
+    chords: |-
+      A fis7
+      cis7 D7
+      A fis7
+      cis7 D7
+      A fis7
+      cis7 D7
+      A fis7
+      cis7 D7
+    shift: false
+  - text: |-
+      Pory roku jak w amoku określają nasze cele
+      Czy złudzenie jest połową wiary w moje przeznaczenie
+      Jeśli los ze mnie się śmieje
+      Dla zabawy drogi zmienia
+      Lepiej żebyś istniała lepiej znaczy teraz
+    chords: |-
+      d G
+      C A
+      d
+      G
+      E E7
+    shift: false
+  - refren: 1

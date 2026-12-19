@@ -1,0 +1,101 @@
+id: o!_zakochaj_sie_w_harcerstwie
+title: Zakochaj się w harcerstwie
+hid_titles: []
+text_authors:
+  - pwd. Kamil Kaczmarek HO
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nqvWpH7G1Bs
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zakochaj się, zakochaj bo
+    Harcerskich serc niezwykła moc
+    Zabierze Cię w tajemny świat
+    Gdzie każdy dla siebie jest
+    Jak brat dla brata dla siostry brat
+    Zakochaj się, zakochaj więc
+    Bo nigdy za wiele nam zielonych myśli i tchnień
+    I z każdą z kolejnych dat na nowo odrywaj świat
+    A nocą kładąc się spać
+    W harcerstwie zakochaj się jeszcze raz
+  chords: |-
+    E H A
+    E H A
+    E H A
+    fis cis A
+    A
+    E H A
+    E H A
+    E H A
+    fis cis A
+    A E
+  shift: true
+parts:
+  - text: |-
+      Na koniec świata spójrz
+      Tam horyzont chowa w sobie wszystko to
+      Co nie mieści Ci się w głowie, a w głowie masz
+      Zielone łąki pełne traw
+      I chociaż masz już parę lat
+      I nie jeden trakt zostawiłeś już za sobą (nie jeden trakt)
+      Zielony mundur trochę zbladł
+      A plecak ma już parę łat i plamy trzy, ale to nic
+      Każdego dnia na nowo chcę
+      Harcerskie życie swoje wieść
+    chords: |-
+      E fis
+      D A
+      cis fis E
+      E
+      fis
+      D A cis fis
+      E
+      fis D A fis
+      E fis
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      W szeregu miejsce swoje znajdź
+      Tam będzie dobrze Tobie wśród przyjaciół tych
+      Z którymi łączy wspólna droga (droooga)
+      I ramię w ramię z nimi wyjdź
+      W tę trasę na której kompasem nam harcerski krzyż
+      A Lilijka drogowskazem
+      W kieszenie marzeń kilka weź
+      Tych które nie starzeją się i z ogniska dym, wystarczy Ci
+      I mocno złap za rękę mnie
+      I tak jak ja zakochaj się
+    chords: |-
+      E fis
+      D A
+      cis fis E
+      E
+      fis
+      D A cis fis
+      E
+      fis D A fis
+      E fis
+      D
+    shift: false
+  - refren: 1

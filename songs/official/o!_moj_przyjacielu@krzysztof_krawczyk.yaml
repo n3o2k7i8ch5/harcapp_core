@@ -1,0 +1,185 @@
+id: o!_moj_przyjacielu@krzysztof_krawczyk
+title: Mój przyjacielu
+hid_titles: []
+text_authors:
+  - Daniel Wyszogrodzki
+composers:
+  - Momčilo Bajagić
+performers:
+  - Krzysztof Krawczyk
+release_date: "2001-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: g0kgw2kkFnM
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Teraz pijesz wino
+    Pijesz aż do dna
+    Późna już godzina
+    Próżno czekasz dnia
+    Chciałbyś się rozpłynąć
+    Uciec, gdzie się da
+    Proszę zostań na noc
+    Przyjaźń swoje prawa ma
+  chords: |-
+    G
+    G7 C
+    G
+    G7 C
+    G
+    F C
+    E
+    a
+  shift: true
+parts:
+  - text: |-
+      Dam gitarę, dam samochód
+      Żony nie dam, nie!
+    chords: |-
+      a
+      a
+    shift: false
+  - text: |-
+      Mój przyjacielu
+      Byłeś mi naprawdę bliski
+      Mój przyjacielu
+      Wiesz, że byłeś mi jak brat
+      Dałem ci wiarę, dałem ci spokój
+      Dałem gitarę, dałem samochód
+      I dach nad głową
+      A do sypialni wszedłeś sam
+    chords: |-
+      a
+      E a
+      C
+      G C
+      F C
+      F C
+      E
+      a
+    shift: false
+  - text: |-
+      Mój przyjacielu
+      Przyprowadziłem cię z ulicy
+      Nakarmiłem
+      Odziałem cię jak brat
+      Dałem ci wiarę, dałem ci spokój
+      Dałem gitarę, dałem samochód
+      Żony nie dałem
+      Żonę wziąłeś sobie sam
+      Dam gitarę, dam samochód
+      Żony nie dam, ju!
+    chords: |-
+      a
+      E a
+      C
+      G C
+      F C
+      F C
+      E
+      a
+      a
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój przyjacielu
+      Jak wyrazić to, co czuję
+      Jak wytłumaczyć
+      Czym jest dla mnie przyjaźń Twa
+      Dałem ci wiarę, dałem ci spokój
+      Dałem gitarę, dałem samochód
+      Żony nie dałem
+      Żonę wziąłeś sobie sam
+    chords: |-
+      a
+      E a
+      C
+      G C
+      F C
+      F C
+      E
+      a
+    shift: false
+  - text: |-
+      Mój przyjacielu
+      Byłeś mi naprawdę bliski
+      Mój przyjacielu
+      Wiesz, że byłeś mi jak brat
+      Dałem ci wiarę, dałem ci spokój
+      Dałem gitarę, dałem samochód
+      Żony nie dałem
+      Żonę wziąłeś sobie sam
+      Dam gitarę, dam samochód
+      Żony nie dam, ju!
+    chords: |-
+      a
+      E a
+      C
+      G C
+      F C
+      F C
+      E
+      a
+      a
+      a
+    shift: false
+  - text: |-
+      Teraz pijesz wino
+      Pijesz aż do dna
+      Późna już godzina
+      Próżno czekasz dnia
+      Chciałbyś się rozpłynąć
+      Uciec, gdzie się da
+      Lepiej zostań na noc
+      Przyjaźń swoje prawa ma
+    chords: |-
+      G
+      G7 C
+      G
+      G7 C
+      G
+      F C
+      E
+      a
+    shift: false
+  - text: |-
+      Teraz pijesz wino
+      Pijesz aż do dna
+      Późna już godzina
+      Próżno czekasz dnia
+      Chciałbyś się rozpłynąć
+      Uciec, gdzie się da
+      Może spać spokojnie
+      Kto przyjaźni prawa zna
+      Dam gitarę, dam samochód
+      Żony nie dam, ju!
+    chords: |-
+      G
+      G7 C
+      G
+      G7 C
+      G
+      F C
+      E
+      a
+      a
+      a
+    shift: false

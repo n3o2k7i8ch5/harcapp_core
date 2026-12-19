@@ -1,0 +1,77 @@
+id: o!_wieczorne_spiewogranie
+title: Wieczorne śpiewogranie
+hid_titles: []
+text_authors:
+  - Witold Olderowicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Śpiewam do was i do nieba
+    Że przyjaźni mi potrzeba
+    Płomiennego ogniobrania rąk przyjaciół
+    I kochania i kochania
+  chords: |-
+    G
+    D
+    e
+    C
+  shift: true
+parts:
+  - text: |-
+      Kiedy cisza świat zaległa
+      Bóg rozpostarł tren ciemności
+      I gdy gwiazdy w noc wybiegły
+      Szukać szczęścia swej światłości
+    chords: |-
+      G
+      D
+      e
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy wieczór nas połączył
+      Z rąk do serca mkną iskierki
+      I gdy oczy są wpatrzone
+      W płomień szczęścia i podzięki
+    chords: |-
+      G
+      D
+      e
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy przyjaźń w nas rozkwita
+      Czas zatrzymał się zbawiony
+      I gdy rozstać się nie chcemy
+      Świat jest w duszach uniesiony
+    chords: |-
+      G
+      D
+      e
+      C
+    shift: false
+  - refren: 1

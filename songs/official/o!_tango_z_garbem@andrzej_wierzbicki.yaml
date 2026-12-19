@@ -1,0 +1,110 @@
+id: o!_tango_z_garbem@andrzej_wierzbicki
+title: Tango z garbem
+hid_titles: []
+text_authors:
+  - Andrzej Wierzbicki
+composers:
+  - Andrzej Wierzbicki
+performers:
+  - Andrzej Wierzbicki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sUAH1jgEBWM
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To ten wariat z garbem
+    Od tego się nie umiera
+    To ten wariat z garbem
+    Co turystycznie spędza czas
+    To ten wariat z garbem
+    Który po drogach kurz wyciera
+    To ten wariat z garbem
+    Który próbuje schwytać wiatr
+  chords: |-
+    d
+    A d
+    D7
+    g
+    A
+    A7 d
+    E
+    A
+  shift: true
+parts:
+  - text: |-
+      Dawno minęły czasy gdy matka
+      Łzy kryjąc w kącie z cicha ronione
+      Wsuwała chyłkiem ci do plecaka
+      Bułeczki z serem i salcesonem
+      Tak wyruszałeś na swoje pierwsze
+      Te wymarzone wyśnione szlaki
+      Ludziom kroczyłeś ufnie naprzeciw
+      Nagle słyszałeś szydercze takie
+    chords: |-
+      d A d D7
+      g D g
+      A A7 d
+      E E7 A
+      d A d D7
+      g D g
+      A A7 d
+      E E7 A
+    shift: false
+  - refren: 1
+  - text: |-
+      Potem mijały lata ty ciągle
+      Szukałeś marzeń na szarych drogach
+      Struną dzwoniące dymem przyćmione
+      Buty zmieniane na twoich nogach
+      Nic nie mówiłeś widząc na niebie
+      Ptaków wędrownych tajemne znaki
+      Potem wracałeś niby do siebie
+      I znów słyszałeś szydercze takie
+    chords: |-
+      d A d D7
+      g D g
+      A A7 d
+      E E7 A
+      d A d D7
+      g D g
+      A A7 d
+      E E7 A
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzisiaj stateczny ojciec rodziny
+      Samochód żona dzieci M4
+      Brydż u znajomych i imieniny
+      Spacer w niedzielę trochę opery
+      Czasem za oknem widzisz jak idą
+      Dźwigając swoje ciężkie plecaki
+      Chciałbyś dołączyć stanąć w szeregu
+      I znów usłyszeć szydercze takie
+    chords: |-
+      d A d D7
+      g D g
+      A A7 d
+      E E7 A
+      d A d D7
+      g D g
+      A A7 d
+      E E7 A
+    shift: false
+  - refren: 2

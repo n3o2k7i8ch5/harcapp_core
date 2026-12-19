@@ -1,0 +1,80 @@
+id: o!_per_aspera_ad_astra
+title: Per Aspera Ad Astra
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Marek Bizoń
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marek.bizon@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Per aspera ad astra
+    Przez trudy do gwiazd
+    Per aspera ad astra
+    Tak się zmienia świat
+  chords: |-
+    E H A H
+    cis A H
+    E H A H
+    cis A H
+  shift: true
+parts:
+  - text: |-
+      Zagubiony w świecie tym szukam drogi
+      Która nie wiedzie byle gdzie
+      Ja cel swój mam
+      Nie łatwo dotrzeć tam
+      Skąd bliżej jest do gwiazd
+    chords: |-
+      E H A H
+      cis H A
+      fis E
+      cis A
+      fis cis A H
+    shift: false
+  - text: |-
+      Zagubiony w morzu kłamstw szukam lądu
+      Nieskażonego jeszcze złem
+      Kierunek znam
+      Wiem dobrze dotrę tam
+      Wiedziony blaskiem gwiazd
+    chords: |-
+      E H A H
+      cis H A
+      fis E
+      cis A
+      fis cis A H
+    shift: false
+  - text: Chcę wreszcie dotrzeć tam!
+    chords: fis cis A H
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy zabraknie Ci sił
+      Wspomnij harcerski krzyż
+      I naszych dziesięć praw
+      Wskażą drogę Ci
+    chords: |-
+      C D A
+      C D A
+      C D A
+      C D A
+      A C D E
+    shift: false

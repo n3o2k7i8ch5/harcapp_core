@@ -1,0 +1,147 @@
+id: o!_hotel_california@the_eagles
+title: Hotel California
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The Eagles
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FVsbvFkhzY4
+add_pers:
+  - person:
+      name: Beniamin Pluciński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ekhemmmik@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Welcome to the Hotel California
+    Such a lovely place, such a lovely face
+    Plenty of room at the Hotel California
+    Any time of year, you can find it here
+  chords: |-
+    F C
+    E a
+    F C
+    d E
+  shift: true
+parts:
+  - text: |-
+      On a dark desert highway, cool wind in my hair
+      Warm smell of colitas, rising through the air
+      Up ahead in the distance, I saw a shimering light
+      My head grew heavy and my sight grew dim
+      I had to stop for the nigh
+    chords: |-
+      a E
+      G D
+      F C
+      d
+      E
+    shift: false
+  - text: |-
+      There she stood in the doorway
+      I heard the mission bell
+      And I was thinking to myself
+      This could be heaven or this could be hell
+      Then she lit up a candle and she showed me the way
+      There were voices down the corridor
+      I thought I heard them say
+    chords: |-
+      a
+      E
+      G
+      D
+      F C
+      d
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Her mind is Tiffany twisted
+      She got the Mercedes Benz
+      She got a lot of pretty, pretty boys
+      That she calls friends
+      How they dance in the courtyard, sweet summer sweat
+      Some dance to remember, some dance to forget
+    chords: |-
+      a
+      E
+      G
+      D
+      F C
+      d E
+    shift: false
+  - text: |-
+      So I called up the captain
+      Please bring me my wine, He said
+      We havent had that spirit here since
+      Nineteen sixty-nine
+      And still those voices are calling from far away
+      Wake you up in the middle of the night
+      Just to hear them say
+    chords: |-
+      a
+      E
+      G
+      D
+      F C
+      d
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Mirrors on the ceiling
+      The pink champagne on ice, and she said
+      We are all just prisoners here, of our own device
+      And in the masters chambers
+      They gathered for the feast
+      They stab it with their steely knives
+      But they just cant kill the beast
+    chords: |-
+      a
+      E
+      G D
+      F
+      C
+      d
+      E
+    shift: false
+  - text: |-
+      Last thing I remember, I was running for the door
+      I had to find the passage back
+      To the place I was before
+      Relax, said the night man
+      We are programmed to receive
+      You can check out any time you like
+      But you can never leave
+    chords: |-
+      a E
+      G
+      D
+      F
+      C
+      d
+      E
+    shift: false
+  - text: ""
+    chords: |-
+      a E G D
+      F C d E
+    shift: false

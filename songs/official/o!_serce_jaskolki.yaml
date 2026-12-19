@@ -1,0 +1,81 @@
+id: o!_serce_jaskolki
+title: Serce jaskółki
+hid_titles: []
+text_authors:
+  - W. Szymborska
+composers:
+  - A. Zieliński
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Tmmm9WqkYeo
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Serce jaskółki, zmiłuj się nad nimi
+    Serce jaskółki, zmiłuj się nad nimi
+  chords: |-
+    a e F e
+    a e F e a
+  shift: true
+parts:
+  - text: |-
+      Kochali się w leszczynie, pod słońcami rosy
+      Suchych liści i ziemi nabrali we włosy
+    chords: |-
+      a
+      C d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Uklękli nad jeziorem, wyczesali liście
+      A ryby podpływały do brzegów gwiaździście
+    chords: |-
+      a
+      C d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Odbicia drzew dymiły na zdrobniałej fali
+      Jaskółko, spraw, by nigdy nie zapominali
+    chords: |-
+      a
+      C d E
+    shift: false
+  - text: |-
+      Jaskółko, cierniu chmury, kotwico powietrza
+      Ulepszony Ikarze, wniebowzięty fraku
+    chords: |-
+      a e F e
+      a e F e a
+    shift: true
+  - text: |-
+      Jaskółko, kaligrafio, wskazówko bez minut
+      Wczesno - ptasi gotyku, zezie na niebiosach
+    chords: |-
+      a e F e
+      a e F e a
+    shift: true
+  - text: |-
+      Jaskółko, ciszo ostra, żałobo wesoła
+      Aurolo kochanków, zmiłuj się nad nimi
+    chords: |-
+      a e F e
+      a e F e a
+    shift: true

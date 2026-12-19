@@ -1,0 +1,71 @@
+id: o!_zulawska_depresja
+title: Żuławska depresja
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Liliana Mirota 7BDH wrzosowisko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lilianokotek@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo kiedy na naszej Żuławskiej Depresji
+    Zapalimy ognisko
+    Nie ma mowy o kłótni i żadnej agresji
+    Bo wszyscy są tak samo nisko
+
+    Ja nisko ty nisko ognisko też nisko
+    On blisko ogniska tak samo tak nisko
+    I wszystko jest nisko i wszystko jest blisko
+    Prócz słońca co zgasło bo zaszło za nisko
+  chords: |-
+    d G
+    F a
+    d G
+    F a
+
+    D a E a
+    D a E a
+    D a E a
+    D a E a
+  shift: true
+parts:
+  - text: |-
+      Nie lubimy gdy ponad nami
+      Koś nerwowo wymachuje rękami
+      Nie lubimy gdy za wysoko
+      Jakieś obce obserwuje nas oko
+    chords: |-
+      a d
+      F G a
+      a d
+      F G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie lubimy gdy ponury
+      Cały czas zawadza nosem o chmury
+      Nie lubimy gdy jakiś święty
+      Patrzy z góry niczym balon nadęty
+    chords: |-
+      a d
+      F G a
+      a d
+      F G a
+    shift: false

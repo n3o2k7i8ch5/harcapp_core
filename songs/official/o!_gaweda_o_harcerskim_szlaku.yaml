@@ -1,0 +1,113 @@
+id: o!_gaweda_o_harcerskim_szlaku
+title: Gawęda o harcerskim szlaku
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Dawid Kobędza (8ŁDH "Gniazdo")
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dawid.kobedza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pytasz mnie gdzie szlak, spłowiały mundur mam
+      Na krzyżu ślady rdzy Na łokciach kilka plam
+      To wszystko przez ten szlak Którego szukasz dziś
+      Nowiutki mundur masz i srebrem lśni twój krzyż
+      A szlak którego szukasz prosty jak promień światła
+      Tylko pamiętaj stary droga nie będzie łatwa
+      Droga nie będzie łatwa
+      Droga nie będzie łatwa
+    chords: |-
+      h
+      fis
+      h
+      e fis
+      D A
+      h e fis h
+      e fis h
+      e fis h
+    shift: false
+  - text: |-
+      Piewsza sprawa rzemiosło harcerskie musisz poznać
+      Żagle, bezdroża, kompas, w górach mozolna droga
+      Zimą praca przy łódkach, jesienią biwak w lesie
+      Namioty czas szykować, kociołki, kilka siekier
+      Historia i tradycje, warty, zbiórki co tydzień
+      Gdy wszystko będzie jasne Wtedy zostaniesz ćwikiem
+      Wtedy zostaniesz ćwikiem
+      Wtedy zostaniesz ćwikiem
+    chords: |-
+      h
+      fis
+      h
+      e fis
+      D A
+      h e fis h
+      e fis h
+      e fis h
+    shift: false
+  - text: |-
+      A potem byś mógł z chłopca w mężczyznę przemienić
+      Musisz sam ruszyć w drogę, zmierzyć się z
+      Przeznaczeniem
+      Zwalczyć własne słabości, pokonać granic kilka
+      Ducha swojego poznać, orłem być albo wilkiem
+      I pracy ciężkiej radość dołącz do swych nawyków
+      Harcerzem będziesz orlim w kręgu wśród wojowników
+      W kręgu wśród wojowników
+      W kręgu wśród wojowników
+    chords: |-
+      h
+      fis
+      fis
+      h
+      e fis
+      D A
+      h e fis h
+      e fis h
+      e fis h
+      e fis h
+    shift: false
+  - text: |-
+      Na koniec jeszcze jedno czeka wszystkich zadanie
+      Ojczyznę swoją pokochać, dla niej na warcie stanąć
+      Służyć masz co dnia wiernie coś poznał
+      Od najmłodszych
+      Nie dla zaszczytów przecie, zwyczajnie tak dla
+      Polski
+      A szlak ten nie ma końca, iść trzeba całym życiem
+      Zrozumiesz i zostaniesz Harcerzem Rzeczypospolitej
+      Harcerzem Rzeczypospolitej
+      Harcerzem Rzeczypospolitej
+    chords: |-
+      h
+      fis
+      h
+      h
+      e fis
+      fis
+      D A
+      h e fis h
+      e fis h
+      e fis h
+    shift: false

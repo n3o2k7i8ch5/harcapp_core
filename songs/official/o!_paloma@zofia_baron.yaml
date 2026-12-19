@@ -1,0 +1,85 @@
+id: o!_paloma@zofia_baron
+title: Paloma
+hid_titles:
+  - "254 DW \"Paloma\""
+text_authors:
+  - Zofia Baron
+composers:
+  - Zofia Baron
+performers:
+  - Zofia Baron
+release_date: "2025-04-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Paulina Podgórska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: paulina.podgorska@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo gołąb wędrownikiem jest
+    Nie straszne mu są przygody
+    Bo gołąb podróżnikiem jest
+    I mamy na to dowody
+  chords: |-
+    C G
+    D e
+    C G
+    D G
+  shift: true
+parts:
+  - text: |-
+      Wędruje po niebie gołąb
+      Wędruje po świecie szalonym
+      A my jak te gołębie
+      Zgubione w lesie zielonym
+      Szukamy swojego gniazda
+      I miejsca naszego na stałe
+      Latając z miasta do miasta
+      Rozwijamy skrzydła swe małe
+    chords: |-
+      C G
+      D e
+      C G
+      D G
+      C G
+      D e
+      C G
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdy gołąb ma swoje stado
+      I my swoje stado też mamy
+      Przemierzając szlaki żwawo
+      W stadzie się przemieszczamy
+      Przyjaźni widać tu wiele
+      To ona razem nas trzyma
+      Osiągamy razem cele
+      Bo gołąb zawsze wygrywa!
+    chords: |-
+      C G
+      D e
+      C G
+      D G
+      C G
+      D e
+      C G
+      D G
+    shift: false
+  - refren: 1

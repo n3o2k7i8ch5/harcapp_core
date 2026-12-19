@@ -1,0 +1,146 @@
+id: o!_requiem_rozbiorowe_cz_2@jacek_kaczmarski
+title: Requiem rozbiorowe cz. 2.
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kjLK61vTcoo
+add_pers:
+  - person:
+      name: Maciej Przybysz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciej.przybysz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jesteśmy - jacy jesteśmy
+      Byliśmy - jacyśmy byli
+      Tę prawdę o sobie unieśmy
+      W tej krótkiej, danej nam chwili
+    chords: |-
+      e a
+      H7 a e a6 e
+      e a
+      H7 a e a6 e
+    shift: false
+  - text: |-
+      Będziemy - jacy zechcemy
+      Byle wiedzieć nam - czego chcieć
+      Lecz - nie wiemy - czego nie wiemy
+      Więc nie mamy - co chcemy mieć
+    chords: |-
+      e a
+      H7 a e a6 e
+      e a
+      H7 a e a6 e
+    shift: false
+  - text: |-
+      Mogliśmy, czego nie wolno
+      Co wolno - nie chcemy móc
+      Wolimy niewolę niż wolność
+      W której nie ma o co łbem tłuc
+    chords: |-
+      e a
+      H7 a e a6 e
+      e a
+      H7 a e a6 e
+    shift: false
+  - text: |-
+      Więc będziemy - jacyśmy byli
+      Więc jesteśmy - a jakby nas brak
+      W tej krótkiej, danej nam chwili
+      Której jutro nie będzie i tak
+    chords: |-
+      e a
+      H7 a e a6 e
+      e a
+      H7 a e a6 e
+    shift: false
+  - text: |-
+      Tym, co w szkarłatach, tym w kazamatach
+      Tym, co w kapturach i tym na sznurach
+      Tym, co w powozach i tym w powrozach -
+      Lacrimosa, lacrimosa
+    chords: |-
+      e H7
+      H7 e
+      a e
+      a H7
+    shift: false
+  - text: |-
+      Nie mamy rąk - mamy łapy
+      Nie mamy głów - mamy łby
+      Dlatego dla nas ochłapy
+      Dlatego po nas - łzy
+    chords: |-
+      e h
+      h e
+      e h
+      h e
+    shift: false
+  - text: |-
+      Tym w dumnej pozie i tym w pokorze
+      Tym, co w koszarach i tym w koszmarach
+      Tym, co w przestworzach i tym w obozach -
+      Lacrimosa, lacrimosa
+    chords: |-
+      e H7
+      H7 e
+      a e
+      a H7
+    shift: false
+  - text: |-
+      Nie mamy snów - lecz majaki
+      Nie mamy myśli - lecz szał
+      Dlatego los byle jaki
+      Dlatego głos łka, jak łkał
+    chords: |-
+      e h
+      h e
+      e h
+      h e
+    shift: false
+  - text: |-
+      Tym - złote zboża, tym - ostrze noża
+      Tym - szlak po płozach, tym - szlam bezdroża
+      Tym - łaska boża, tym - trwożna groza -
+      Lacrimosa, lacrimosa
+    chords: |-
+      e H7
+      H7 e
+      a e
+      a H7
+    shift: false
+  - text: |-
+      Nie mamy wiary, lecz złudy
+      Za dzieje nasze - zbiór klechd
+      Dlatego trwać będą trudy
+      Nasz własny płacz i z nas śmiech
+    chords: |-
+      e h
+      h e
+      e h
+      h e
+    shift: false

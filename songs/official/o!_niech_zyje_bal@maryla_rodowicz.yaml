@@ -1,0 +1,117 @@
+id: o!_niech_zyje_bal@maryla_rodowicz
+title: Niech żyje bal
+hid_titles: []
+text_authors:
+  - Agnieszka Osiecka
+composers:
+  - Seweryn Krajewski
+performers:
+  - Maryla Rodowicz
+release_date: "1984-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: exxX9wH_2-s
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Niech żyje bal!
+    Bo to życie to bal jest nad bale!
+    Niech żyje bal!
+    Drugi raz nie zaproszą nas wcale!
+    Orkiestra gra!
+    Jeszcze tańczą i drzwi są otwarte!
+    Dzień warty dnia!
+    A to życie zachodu jest warte!
+  chords: |-
+    e
+    H
+    H7
+    e
+    e
+    H
+    a
+    H H7 e
+  shift: true
+parts:
+  - text: |-
+      Życie, kochanie, trwa tyle co taniec
+      Fandango, bolero, be-bop
+      Manna, hosanna, różaniec i szaniec
+      I jazda, i basta, i stop
+
+      Bal to najdłuższy na jaki nas proszą
+      Nie grają na bis, chociaż żal
+      Zanim więc serca upadłość ogłoszą
+      Na bal, marsz na bal
+    chords: |-
+      e
+      H
+      H7
+      e
+
+      G
+      D
+      C
+      H7
+    shift: false
+  - text: |-
+      Szalejcie aorty, ja idę na korty
+      Roboto, ty w rękach się pal
+      Miasta nieczułe mijajcie jak porty
+      Bo życie, bo życie to bal
+
+      Bufet jak bufet jest zaopatrzony
+      Zależy, czy tu, czy gdzieś tam
+      Tańcz, póki żyjesz i śmiej się do żony
+      I pij... zdrowie dam!
+    chords: |-
+      e
+      H
+      H7
+      e
+
+      G
+      D
+      C
+      H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Chłoporobotnik i boa grzechotnik
+      Z niebytu wynurza się fal
+      Wiedzie swą mamę i tatę, i żonkę
+      I rusza, wyrusza na bal
+
+      Sucha kostucha – ta Miss Wykidajło
+      Wyłączy nam prąd w środku dnia
+      Pchajmy więc taczki obłędu, jak Byron
+      Bo raz mamy bal!
+    chords: |-
+      e
+      H
+      H7
+      e
+
+      G
+      D
+      C
+      H7
+    shift: false
+  - refren: 1

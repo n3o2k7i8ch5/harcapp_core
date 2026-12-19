@@ -1,0 +1,63 @@
+id: o!_zhp_to_moj_swiat
+title: ZHP to mój świat
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: "2023-07-20T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Nadia Ossowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ossowska.nadia.2007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dym ogniska przysłania gwiazdy dziś
+      Mimo to dalej przyświecają nam
+      Tak jak te harcerskie ideały
+      Które oświetlają drogę nam
+    chords: |-
+      G D
+      a d
+      G D
+      a d
+    shift: false
+  - text: |-
+      Lilijka mą siostrą
+      Krzyż harcerski mym bratem
+      Którzy prowadzą mnie przez życie
+      A ja pragnę z nimi iść
+    chords: |-
+      G D
+      a d
+      G D
+      a d
+    shift: false
+  - text: |-
+      Mundur odwierciedla moje serce
+      Który z dumą noszę dziś
+      Ja nie chce nigdy kończyć tej przygody
+      Harcerzem całe życie się jest
+    chords: |-
+      G D
+      a d
+      G D
+      a d
+    shift: false

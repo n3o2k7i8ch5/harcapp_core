@@ -1,0 +1,107 @@
+id: o!_gory_gory_wysokie
+title: Góry (góry wysokie)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Góry, góry, góry wysokie
+    Dajcie czasem wiatrom pospać
+    Tam gdzie stanie nasz dom
+    Tam gdzie stanie nasz dom na wietrze
+    Gdzie drogi nie zna nikt prócz gwiazd
+  chords: |-
+    F C d a
+    F G
+    C F C
+    C F C F
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Znowu wita nas pogodnie nowy dzień
+      Nawet echo w górach wlecze się za nami
+      I na szczyty chcemy iść, bo przecież
+      Nie jesteśmy sami
+      Drogę ktoś wskaże nam
+
+      I na szczyty chcemy iść, bo przecież
+      Nie jesteśmy sami
+      Drogę ktoś wskaże nam
+    chords: |-
+      C a d G
+      C F G
+      d G
+      C a
+      d e a
+
+      d G
+      C a
+      d e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Już za nami pozostały góry dwie
+      Ale wiatry wciąż nas gonią nieproszone
+      Nie ma czasu żeby choć spojrzeć
+      W tamtą stronę
+      Nowy szczyt czeka nas
+
+      Nie ma czasu żeby choć spojrzeć
+      W tamtą stronę
+      Nowy szczyt czeka nas
+    chords: |-
+      C a d G
+      C F G
+      d G
+      C a
+      d e a
+
+      d G
+      C a
+      d e a
+    shift: false
+  - refren: 1
+  - text: |-
+      A jak przyjdą chude lata licho wie
+      Kiedy nikt nam na ''dzień dobry'' nie odpowie
+      Jeden kubek starczy by toast wznieść
+      Za swoje zdrowie
+      I pod górę dalej iść
+
+      Jeden kubek starczy by toast wznieść
+      Za swoje zdrowie
+      I pod górę dalej iść
+    chords: |-
+      C a d G
+      C F G
+      d G
+      C a
+      d e a
+
+      d G
+      C a
+      d e a
+    shift: false
+  - refren: 1

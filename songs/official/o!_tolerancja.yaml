@@ -1,0 +1,83 @@
+id: o!_tolerancja
+title: Tolerancja
+hid_titles: []
+text_authors:
+  - Stanisław Soyka
+composers: []
+performers:
+  - Stanisław Soyka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FWZNF4F1r7Y
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na miły Bóg
+    Życie nie tylko po to jest by brać
+    Życie nie po to by bezczynnie trwać
+    I aby żyć siebie samego trzeba dać
+  chords: |-
+    A
+    D G A
+    D G A
+    D G A
+    G A G A
+  shift: true
+parts:
+  - text: |-
+      Dlaczego nie mówimy
+      O tym co nas boli otwarcie
+      Budować ściany wokół siebie
+      Marna sztuka
+      Wrażliwe słowo, czuły dotyk
+      Wystarczą
+      Czasami tylko tego pragnę
+      Tego szukam
+    chords: |-
+      D
+      D A
+      A
+      A D
+      D
+      A
+      D G A
+      D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Problemy twoje, moje
+      Nasze boje, polityka
+      A przecież każdy włos
+      Jak nasze lata policzony
+      Kto jest bez winy niechaj pierwszy rzucie kamień
+      Niech rzuci
+      Daleko raj gdy na człowieka
+      Się zamykam
+    chords: |-
+      D
+      D A
+      A
+      A D
+      D
+      A
+      D G A
+      D A D
+    shift: false
+  - refren: 1

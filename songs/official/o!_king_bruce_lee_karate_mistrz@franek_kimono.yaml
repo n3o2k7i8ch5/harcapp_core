@@ -1,0 +1,106 @@
+id: o!_king_bruce_lee_karate_mistrz@franek_kimono
+title: King Bruce Lee karate mistrz
+hid_titles: []
+text_authors:
+  - Andrzej Korzyński
+composers:
+  - Andrzej Korzyński
+performers:
+  - Franek Kimono
+release_date: "1983-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: DVdVXGr53nw
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ja jestem King Bruce Lee Karate Mistrz
+    King Bruce Lee Karate Mistrz
+  chords: |-
+    F G a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Nie rycz, mała, nie rycz
+      Ja znam te wasze numery
+      Twoje łzy lecą mi na koszulę
+      Z napisem King Bruce Lee Karate Mistrz
+      King Bruce Lee Karate Mistrz
+    chords: |-
+      C G a
+      C G a
+      C G a
+      F G a
+      F G a
+    shift: false
+  - text: |-
+      Ja w klubie disco mogę robić wszystko
+      Wyciągam damy spod opieki mamy
+      I małolaty spod opieki taty
+      Na bramce stoję, nikogo się nie boję
+      Ja jestem King Bruce Lee Karate Mistrz
+    chords: |-
+      C G a
+      C G a
+      C G a
+      C G a
+      F G a
+    shift: false
+  - text: |-
+      Gdy trzeba będzie ja Ciebie obronię
+      Znam parę chwytów, ciałem zasłonię
+      Ciosy karate ćwiczyłem z bratem
+    chords: |-
+      C G a
+      C G a
+      C G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Już Ci mówiłem, mała, nie rycz
+      Mam w sobie dzikość żółtej pantery
+      W tej dyskotece nie ma frajera
+      Co by podskoczył lub ze mną zadzierał
+    chords: |-
+      C G a
+      C G a
+      C G a
+      C G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy ja dołożę, wtedy nie daj Boże
+      Reanimacja nawet nie pomoże
+      Po dobrej wódzie lepszy jestem w dżudzie
+    chords: |-
+      C G a
+      C G a
+      C G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie rycz, mała, nie rycz
+      Ja znam te wasze numery
+      Twoje łzy lecą mi na koszulę
+      Z napisem King Bruce Lee Karate Mistrz
+      Twoje łzy lecą mi na koszulę
+      Z napisem King Bruce Lee Karate Mistrz
+    chords: |-
+      C G a
+      C G a
+      C G a
+      F G a
+      C G a
+      F G a
+    shift: false

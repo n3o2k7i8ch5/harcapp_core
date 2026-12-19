@@ -1,0 +1,132 @@
+id: o!_zew_mistrala@srodowisko_roza_wiatrow
+title: Zew Mistrala
+hid_titles: []
+text_authors:
+  - Magdalena Dobosz
+composers:
+  - Karolina Gmiterek
+performers:
+  - Środowisko Róża Wiatrów
+release_date: "2024-11-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Alicja Dobosz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alicja.dobosz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo to nasza jest drużyna
+    Tu przygoda się zaczyna
+    Przywiał Cię tu zew Mistrala
+    I zatrzymać z nami chce
+    Załóż mundur, czarne spodnie
+    W nich każdemu jest wygodnie
+    Poczuj z jaką siłą Mistral
+    W Twoje żagle dmie
+  chords: |-
+    a G
+    F
+    a G
+    F
+    a G
+    F
+    a G
+    F
+    a a G F
+  shift: true
+parts:
+  - text: |-
+      Ktoś nieśmiało w drzwi zastukał
+      Na progu piosenka
+      Ukulele już się pręży
+      Srebrne struny drżą nam w rękach
+      Nastrajamy nasze dusze
+      Z dźwięków zbudujemy most
+      Cisza też tu znajdzie miejsce
+      Tu potrzebny każdy głos
+    chords: |-
+      a
+      a
+      G
+      F
+      a
+      a
+      G
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Tu jest miejsce dla tych, którzy
+      Chcą od życia czegoś więcej
+      Nikt nie siedzi nad komórką
+      Na pokładzie wszystkie ręce
+      Rozpalimy parę ognisk
+      By nie zmarzła nam gitara
+      Sprawnie namiot rozstawimy
+      Jeśli każdy się postara
+    chords: |-
+      a
+      a
+      G
+      F
+      a
+      a
+      G
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Przemierzymy szlaki długie
+      Nawet gdy nas but obetrze
+      Przechodzimy cały obóz
+      W jednych spodniach, w jednym swetrze
+      Dumnie staniemy na warcie
+      Choć tam czas się bardzo dłuży
+      Kilka odznak naszyjemy
+      Każdy na chustę zasłuży
+    chords: |-
+      a
+      a
+      G
+      F
+      a
+      a
+      G
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Zanim w morze wypłyniemy
+      By się bratać z Posejdonem
+      Kilka jezior przepłyniemy
+      Dobrą szkołę dadzą one
+      Pokład śmiechem wypełniony
+      W prawą się przechyla stronę
+      I choć liny poplątane
+      Węzły przyjaźni splecione
+    chords: |-
+      a
+      a
+      G
+      F
+      a
+      a
+      G
+      F
+    shift: false
+  - refren: 1

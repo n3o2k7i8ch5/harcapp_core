@@ -1,0 +1,96 @@
+id: o!_odznaczony@mariusz_zadura
+title: Odznaczony
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers:
+  - Tomasz Szczęsny
+performers:
+  - Mariusz Zadura
+release_date: null
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ISu9hJx33aY
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gdzież czasy te niech powie kto
+    Odeszły bezpowrotnie
+    Kiedy na krzyżu wisiał łotr
+    A nie jak dziś – odwrotnie
+  chords: |-
+    G D e
+    G D e
+    a D G
+    C H7
+  shift: true
+parts:
+  - text: |-
+      W lustrze przegląda się w dzień święta
+      Kombatant nasz czterdziestoletni
+      Sam już dokładnie nie pamięta
+      Za co otrzymał Krzyż Walecznych
+      Obok fioletu błękit w klapie
+      Niechaj zazdroszczą ludzie głupi
+      Nikt się już dzisiaj nie połapie
+      Skąd wziął ten złoty Krzyż Virtuti
+    chords: |-
+      e D C
+      a D
+      G D e
+      C H7
+      e D C
+      a D
+      G D e
+      C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ze łzami sobie przypomina
+      Dzień co nie zdarzył się raz drugi
+      Kiedy sam premier mu przypinał
+      Na akademii Krzyż Zasługi
+      I choć daleko wciąż do celu
+      Wierzy, że bardziej go docenią
+      I olśni pierś kościaną bielą
+      Gwiazda Orderu Odrodzenia
+    chords: |-
+      e D C
+      a D
+      G D e
+      C H7
+      e D C
+      a D
+      G D e
+      C H7
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy nadejdzie na to pora
+      By zbierać się w ostatnią drogę
+      Żeby się Bogu przypodobać
+      Każe postawić krzyż na grobie
+      W rękach różaniec ściśnie pewnie
+      I zanim da ostatnie tchnienie
+      Włoży na szyję, łkając rzewnie
+      Jakieś pobożne odznaczenie
+    chords: |-
+      e D C
+      a D
+      G D e
+      C H7
+      e D C
+      a D
+      G D e
+      C H7
+    shift: false
+  - refren: 1

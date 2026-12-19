@@ -1,0 +1,90 @@
+id: o!_pozegnalny_ton
+title: Pożegnalny ton
+hid_titles: []
+text_authors:
+  - S. Klupś
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: c1AjvAoakUw
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Morza i oceany grzmią
+    Pieśni pożegnalny ton
+    Jeszcze nieraz zobaczymy się
+    Czas stawiać żagle i z portu
+    Wyruszać nam w rejs
+  chords: |-
+    C G a F
+    C F G C
+    C G a F
+    C G F
+    G C
+  shift: true
+parts:
+  - text: |-
+      Chyba dobrze wiesz już, jaką z dróg
+      Popłyniesz, kiedy serce rośnie Ci nadzieją
+      Że jeszcze są schowane gdzieś
+      Nieznane lądy, które szczęście twe odmienią
+    chords: |-
+      C e a
+      d D G
+      F E7 a D
+      C F G C
+    shift: false
+  - text: |-
+      Chyba dobrze wiesz już, jaką z dróg
+      Wśród białej fali piany statek Twój popłynie
+      A jeśli tak, spotkamy się
+      Na jakiejś łajbie, którą szczęście swe odkryjesz
+    chords: |-
+      C e a
+      d D G
+      F E7 a D
+      C F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      W kolorowych światłach keja lśni
+      A główki portu sennie mruczą do widzenia
+      A jutro, gdy nastanie świt
+      W rejs wyruszymy, by odkrywać swe marzenia
+    chords: |-
+      C e a
+      d D G
+      F E7 a D
+      C F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Nim ostatni akord wybrzmi już
+      Na pustej scenie nieme staną mikrofony
+      Ostatni raz śpiewamy dziś
+      Na pożegnanie wszystkim morzem urzeczonym
+    chords: |-
+      C e a
+      d D G
+      F E7 a D
+      C F G C
+    shift: false
+  - refren: 1

@@ -1,0 +1,60 @@
+id: o!_cala_ziemia_odda_czesc@nations_on_fire
+title: Cała ziemia odda cześć
+hid_titles: []
+text_authors:
+  - All Sons & Daughters
+composers: []
+performers:
+  - Nations On Fire
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mUxCzlzokqs
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Cała ziemia odda cześć
+      Zabrzmi pieśń skruszonych serc
+      Pan Wielki jest
+    chords: |-
+      C
+      G
+      F C
+    shift: false
+  - text: |-
+      Miłość swą dałeś nam
+      Jesteś światłem w ciemności
+      Serca w nas żyją znów
+      W Tobie mamy nadzieję
+      Pan Wielki jest
+    chords: |-
+      F C
+      G
+      F C
+      G
+      F C
+    shift: false
+  - text: |-
+      Tchnąłeś w nas życia dar
+      A więc wielbimy Cię
+      Wielbimy Cię
+      Tchnąłeś w nas życia dar
+      A więc wielbimy Cię
+      O Panie nasz
+    chords: |-
+      F C
+      G
+      G
+      F C
+      G
+      G C
+    shift: false

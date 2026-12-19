@@ -1,0 +1,97 @@
+id: o!_dobosz
+title: Dobosz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Doboszu graj, doboszu idź
+    Chodźby się świat zawalił
+    Trzeba nam iść i w werbel bić
+    Przed siebie dalej, dalej
+    Ponad bitewny zgiełk i huk
+    Do broni, krzycz do broni
+    Bo tamten dobosz to twój wróg
+    I śmierć mu w werbel dzwoni
+  chords: |-
+    a d
+    G C
+    d G
+    E
+    d G
+    C a
+    d E
+    a E a
+  shift: true
+parts:
+  - text: |-
+      Przez czarne miasta białe wsie
+      Po zaśnierzonych drogach
+      Przeciwko sobie armie dwie
+      Uparcie szły na wroga
+      I siały armie śmierć za sobą
+      Po miastach i po wioskach
+      A w każdej armii kroczył dobosz
+      Co werbel miał i rozkaz
+    chords: |-
+      a d
+      G C
+      d
+      E
+      a d
+      G C
+      d
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Aż wreszcie na rozstajach dróg
+      Armia się z armią zwarła
+      I przyczajona w bębnach śmierć
+      Skoczyła im do gardła
+      I krew po śniegu zbiegła strugą
+      I zamilkły armie obie
+      Tylko dwa bębny długo długo
+      Warczały przeciw sobie
+    chords: |-
+      a d
+      G C
+      d
+      E
+      a d
+      G C
+      d
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Koło dobosza dobosz legł
+      Na skraju wsi pod dębem
+      I z drzewa się posypał śnieg
+      I werblem zbudził bęben
+      I zagrał bęben naprzód naprzód
+      I toczy się po drogach
+      A drugi mu wtóruje w marszu
+      A drugi zagrał odzew
+    chords: |-
+      a d
+      G C
+      d
+      E
+      a d
+      G C
+      d
+      E
+    shift: false
+  - refren: 1

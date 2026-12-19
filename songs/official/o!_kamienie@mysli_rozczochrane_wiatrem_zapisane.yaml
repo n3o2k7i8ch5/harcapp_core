@@ -1,0 +1,83 @@
+id: o!_kamienie@mysli_rozczochrane_wiatrem_zapisane
+title: Kamienie
+hid_titles: []
+text_authors:
+  - Katarzyna Abramczyk
+composers:
+  - Katarzyna Abramczyk
+performers:
+  - Myśli Rozczochrane Wiatrem Zapisane
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KIdiQ0lGTyY
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Będę iść z kamieniami
+    Błądząc w koronach drzew
+    Bo pod słońca powiekami
+    Zakwitł rudy bez
+    W ogniu zamknę marzenia
+    Które mi przesyła wiatr
+    Przykryte mgłą wspomnienia
+    Poślę dalej w świat
+  chords: |-
+    D A
+    fis h
+    D A
+    G h
+    D A
+    fis h
+    D A
+    G h
+  shift: true
+parts:
+  - text: |-
+      Wędrując skalną krainą
+      Góry zapisałam wierszem
+      Myśli rozczochranych czas przeminął
+      Została melodia senna jeszcze
+      Myśli rozczochranych czas przeminął
+      Została melodia senna jeszcze
+    chords: |-
+      h A h
+      G A h
+      G A fis h
+      G A h
+      G A fis h
+      G A h
+    shift: false
+  - refren: 1
+  - text: |-
+      W świerki zapatrzone w niebo
+      Tajemnicą gór owiane
+      Wędrowanie mą potrzebą
+      Bieszczadzką nutą wyśpiewane
+      Wędrowanie mą potrzebą
+      Bieszczadzką nutą wyśpiewane
+    chords: |-
+      h A h
+      G A h
+      G A fis h
+      G A h
+      G A fis h
+      G A h
+    shift: false
+  - refren: 1

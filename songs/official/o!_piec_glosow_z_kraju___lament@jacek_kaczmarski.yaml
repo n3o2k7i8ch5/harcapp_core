@@ -1,0 +1,91 @@
+id: o!_piec_glosow_z_kraju___lament@jacek_kaczmarski
+title: Pięć głosów z Kraju - Lament
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1989-10-20T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nClubhU7TmE
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tak dalej już nie może być!
+      Czymże ja biedna zawiniłam
+      Że mi się nie chce żyć
+      W tym kraju, o który walczyłam
+      Że mi się nie chce żyć
+      W tym kraju, o który walczyłam
+    chords: |-
+      F E
+      d E
+      F G7 C
+      d E7 a
+      F G7 C
+      d E7 a
+    shift: false
+  - text: |-
+      Naprawdę mam wszystkiego dość
+      Walka o bułkę na śniadanie
+      I wszystkożerna złość -
+      A przecież przeżyłam Powstanie!
+      I wszystkożerna złość -
+      A przecież przeżyłam Powstanie!
+    chords: |-
+      F E
+      d E
+      F G7 C
+      d E7 a
+      F G7 C
+      d E7 a
+    shift: false
+  - text: |-
+      Potem siedziałam na UB
+      Modliłam się, by szlag ich trafił
+      A teraz nawet nie
+      Mam sił, żeby dojść do parafii
+      A teraz nawet nie
+      Mam sił, żeby dojść do parafii
+    chords: |-
+      F E
+      d E
+      F G7 C
+      d E7 a
+      F G7 C
+      d E7 a
+    shift: false
+  - text: |-
+      Nie spełnia nam się tutaj nic
+      Wtedy, gdy się powinno spełnić!
+      Czy warto po to tylko żyć
+      Żeby się o tym upewnić
+      Czy warto po to tylko żyć
+      Żeby się o tym upewnić
+    chords: |-
+      F E
+      d E
+      F G7 C
+      d E7 a
+      F G7 C
+      d E7 a
+    shift: false

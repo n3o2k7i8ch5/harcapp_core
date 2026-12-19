@@ -1,0 +1,88 @@
+id: o!_hej_bystra_woda@siklawa
+title: Hej bystra woda
+hid_titles: []
+text_authors:
+  - Tradycja Góralska
+composers:
+  - Tradycja Góralska
+performers:
+  - Siklawa
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RMDBzlPd9zs
+add_pers:
+  - person:
+      name: Dh Mateusz D. 2BDH Rajza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: matiadormateusz@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Ludowe"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Hej bystra woda, bystra wodniczka
+      Pytało dziewce o Janicka
+      Hej lesie ciemny, wirsku zielony
+      Ja mój Janicek umilony
+    chords: |-
+      D
+      G A D
+      A D
+      G A D
+    shift: false
+  - text: |-
+      Hej mój Janicki, miły Janicki
+      Nie chodź po orawskim chodnicku
+      Hej dość to zeń nagnał łowiecek
+      Ostań przy dziewcynie kolwiecek
+    chords: |-
+      D
+      G A D
+      A D
+      G A D
+    shift: false
+  - text: |-
+      Hej powiadali, hej powiadali
+      Hej, ze Janicka porubali
+      Hej porubały go Orawiany
+      Hej za łowiecki, za barany
+    chords: |-
+      D
+      G A D
+      A D
+      G A D
+    shift: false
+  - text: |-
+      Hej mówiła ci, miły Janicki
+      Nie chodź po orawskim chodnicku
+      Hej , bo cię te orawskie juhasy
+      Długie uz hań cekali casy
+    chords: |-
+      D
+      G A D
+      A D
+      G A D
+    shift: false
+  - text: |-
+      Hej dziwce ślocha, hej dziwce płace
+      Uz go, Janicka nie łobace
+      Ka orawskiego zamecku ściany
+      Leży Janicek porubany
+    chords: |-
+      D
+      G A D
+      A D
+      G A D
+    shift: false

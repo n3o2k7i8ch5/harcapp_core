@@ -1,0 +1,68 @@
+id: o!_wielbic_pana_chce
+title: Wielbić Pana chcę
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EfnuusNT4is
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wielbić Pana chcę
+    Radosną śpiewać pieśń
+    Wielbić Pana chcę
+    On źródłem życia jest
+  chords: |-
+    d G d
+    B C F A
+    d G d
+    B C d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Moim życiem jest
+      Pan, co na ziemię zszedł
+      Chlebem karmi mnie
+      Co Ciałem Jego jest
+    chords: |-
+      d G d
+      B C F A
+      d G d
+      B C d
+    shift: false
+  - text: |-
+      Głosić Jego cześć
+      Potrzebą serca jest
+      Wszak On złożył mi
+      W ofierze życie Swe
+    chords: |-
+      d G d
+      B C F A
+      d G d
+      B C d
+    shift: false
+  - text: |-
+      Panu memu chcę
+      Dziękczynną śpiewać pieśń
+      Życiu memu On
+      Wyraźny nadał sens
+    chords: |-
+      d G d
+      B C F A
+      d G d
+      B C d
+    shift: false
+  - refren: 1

@@ -1,0 +1,95 @@
+id: o!_na_mazury@lucjusz_michal_kowalczyk
+title: Na Mazury
+hid_titles: []
+text_authors:
+  - Lucjusz Michał Kowalczyk
+composers: []
+performers:
+  - Lucjusz Michał Kowalczyk
+release_date: "1999-07-13T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: LyQ42TO_OuQ
+add_pers:
+  - person:
+      name: Zuzanna Dziedzic
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: z_dziedzic@icloud.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na Mazury, Mazury, Mazury
+    Popływamy tam łajbą z tektury
+    Na Mazury, gdzie wiatr zimny wieje
+    Gdzie są ryby i grzyby i knieje
+
+    Tam gdzie fale nas bujają, gdzie się ludzie opalają
+    Wschody słońca piękne są i komary w dupę tną
+    Gdzie przy ogniu gra muzyka i
+    Gorzała w gardłach znika
+    A pan leśniczy nie wiadomo skąd woła
+    Do nas Paszła Won!
+  chords: |-
+    D G D
+    D A D
+    D G D
+    D A D
+
+    G D A D
+    G D A D
+    G D
+    A D
+    A
+    A
+  shift: true
+parts:
+  - text: |-
+      Się masz, witam cię, piękną sprawę mam
+      Pakuj very swe i leć ze mną tam
+      Rzuć kłopotów sto, no nie wykręcaj się
+      Całuj wszystko w nos
+      Osobowym drugą klasą przejedziemy się
+    chords: |-
+      D G D A
+      D G D A
+      G D A D
+      G D A D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Uszczelniłem dno, lekko chodzi miecz
+      Zęzy smrodów sto przewietrzyłem precz
+      Ster nie spada więc się ze mną rusz
+      Już nie będzie tak jak wtedy, nie denerwuj się
+    chords: |-
+      D G D A
+      D G D A
+      G D A D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Skrzynkę piwa mam, ty otwieracz weź
+      Napić Ci się dam, tylko mi ją nieś
+      Coś rozdziawił dziób i masz głupi wzrok
+      No nie stój jak ten słup
+      Zwęgorzewa, Naruciane, wykonamy skok
+    chords: |-
+      D G D A
+      D G D A
+      G D A D
+      G D A D
+      A
+    shift: false

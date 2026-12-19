@@ -1,0 +1,68 @@
+id: o!_slowik_granatowy@zespol_komar
+title: Słowik Granatowy
+hid_titles: []
+text_authors:
+  - Żaba
+composers:
+  - Żaba
+performers:
+  - Zespół "Komar"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lO0fs2nYuxE
+add_pers:
+  - person:
+      name: Kinga Babiarsma
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zabababa8933@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kolorowe sny przychodziły nieustannie
+    Ze śmiechem wszyscy kochaliśmy się w Annie
+    Lecz coś nam właśnie te piękne chwile kradnie
+    Jakiś trzepot skrzydeł, który już nie brzmi ładnie
+  chords: |-
+    C a
+    D C a
+    C a
+    e a E
+  shift: true
+parts:
+  - text: |-
+      Słowiku, Słowiku, to nie kolor lecz serce
+      Słowiku, czemu ja je mieszczę w swej ręce?
+      Słowiku, Słowiku, zabierz je ode mnie!
+      Słowiku, zabierz je panience
+    chords: |-
+      d C a
+      E a E a
+      d C a
+      E a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Słowiku, Słowiku, zabierz świst rozpaczy
+      Słowiku, bo nikt mi nie wybaczy
+      Słowiku, Słowiku, on parzy me ręce
+      Słowiku, mam dziurę w sukience
+    chords: |-
+      d C a
+      E a E a
+      d C a
+      E a E
+    shift: false
+  - refren: 1

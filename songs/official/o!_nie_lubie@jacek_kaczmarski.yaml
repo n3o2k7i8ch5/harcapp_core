@@ -1,0 +1,109 @@
+id: o!_nie_lubie@jacek_kaczmarski
+title: Nie lubię
+hid_titles: []
+text_authors:
+  - Włodzimierz Wysocki
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Ola Galij
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleksandra.galij@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nie lubię, gdy mi mówią po imieniu
+      Gdy w zdaniu jest co drugie słowo brat
+      Nie lubię, gdy mnie klepią po ramieniu
+      Z uśmiechem wykrzykując kopę lat!
+      Nie lubię, gdy czytają moje listy
+      Przez ramię odczytując treść ich kart
+      Nie lubię tych, co myślą, że na wszystko
+      Najlepszy jest cios w pochylony kark
+    chords: |-
+      e
+      e H7
+      H7
+      H7 e
+      e
+      H7 a
+      a e
+      H7 e
+    shift: false
+  - text: |-
+      Nie znoszę, gdy do czegoś ktoś mnie zmusza
+      Nie znoszę, gdy na litość brać mnie chce
+      Nie znoszę, gdy z butami lezą w duszę
+      Tym bardziej, gdy mi napluć w nią starają się
+      Nie znoszę much, co żywią się krwią świeżą
+      Nie znoszę psów, co szarpią mięsa strzęp
+      Nie znoszę tych, co tępo w siebie wierzą
+      Gdy nawet już ich dławi własny pęd
+    chords: |-
+      f
+      f C7
+      C7
+      C7 f
+      f
+      F7 h
+      h f
+      C7 f
+    shift: false
+  - text: |-
+      Nie cierpię poczucia bezradności
+      Z jakim zaszczute zwierzę patrzy w lufy strzelb
+      Nie cierpię zbiegów złych okoliczności
+      Co pojawiają się, gdy ktoś osiąga cel
+      Nie cierpię, więc niewyjaśnionych przyczyn
+      Nie cierpię niepowetowanych strat
+      Nie cierpię liczyć niespełnionych życzeń
+      Nim mi ostatnie uprzejmy spełni kat
+    chords: |-
+      fis
+      fis cis7
+      cis7
+      cis7 fis
+      fis
+      fis7 h
+      h fis
+      cis7 fis
+    shift: true
+  - text: |-
+      Ja nienawidzę, gdy przerwie mi rozmowę
+      W słuchawce suchy metaliczny szczęk
+      Ja nienawidzę strzałów w tył głowy
+      Do salw w powietrze czuję tylko wstręt
+      Ja nienawidzę siebie, kiedy tchórzę
+      Gdy wytłumaczeń dla łajdactw szukam swych
+      Kiedy uśmiecham się do tych, którym służę
+      Choć z całej duszy, nienawidzę ich
+      Kiedy uśmiecham się do tych, którym służę
+      Choć z całej duszy nienawidzę ich
+    chords: |-
+      g
+      g D7
+      D7
+      D7 g
+      g
+      G7 c
+      c g
+      D7 g
+      c g
+      D7 g
+    shift: false

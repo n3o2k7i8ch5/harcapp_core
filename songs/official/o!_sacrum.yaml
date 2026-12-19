@@ -1,0 +1,183 @@
+id: o!_sacrum
+title: Sacrum
+hid_titles: []
+text_authors:
+  - Jacek Mejer, Katarzyna Wilk
+composers: []
+performers:
+  - Mezo
+release_date: "2006-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: iLafKDM-E9U
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Chcę do jedynego miejsca na ziemi
+    Gdzie problemy przestają mieć znaczenie
+    Do objęć, które akceptują me słabości
+    Do nich pragnę, tylko do mej miłości
+
+    Jest na ziemi jedno moje małe miejsce
+    Gdzie poza biciem serca nie liczy się nic więcej
+    Uciekam tam z moją całą miłością
+    Wierzę w ciebie, wierzę w moje sacrum
+  chords: |-
+    A
+    E
+    fis
+    D
+
+    A
+    E
+    fis
+    D
+  shift: true
+parts:
+  - text: |-
+      Niesie tam gdzie ptak
+      Niesie tak
+      Nie najwyższe widzę gwiazdy
+      A szczęście dają, bo jesteś tam
+      Niesie tam gdzie ja
+      Tam gdzie ja
+      Do ostatniej przystani dobiłam
+      Wysiadam, zostaję
+      Niesie mnie
+      Gdzie ciebie
+      Odnalazłam cię
+      Odnalazłeś mnie
+    chords: |-
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+      h
+      cis
+      fis
+      D
+    shift: false
+  - text: |-
+      Wielkomiejski szum, natłok wrażeń
+      Szukam znaku, który się okaże drogowskazem
+      Tym razem nie sięgam do książek, gazet
+      Mam przeczucie, muszę uciec w uczucie
+      Uciec światu, w którym wszystko jest jasne
+      A ludzie cierpią przez swoje aspiracje
+      Jedyne takie święte miejsce
+      Gdzie rozum przegrywa z duszą i sercem
+
+      A cały ten tercet wypowiada twoje imię
+      Poddałem się temu, jestem sam sobie winien
+      To mi nie minie tak szybko, tak łatwo
+      Bo jesteś mą wiarą, nadzieją, zagadką
+      Której nie umiem objąć rozumem
+      Dlatego mam do niej taki szacunek
+      Może zwyczajnie brak mi taktu ale
+      Wierze w ciebie, moje sacrum
+    chords: |-
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+
+      h
+      cis
+      fis
+      D
+      A
+      E
+      fis
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Sacrum bez kontaktu z otoczeniem
+      Oka mgnienie i mogę się przenieść
+      W inny wymiar pozbawiony pancerza
+      W który codzienność bezwzględnie uderza
+      To błogostan, Panie, pobłogosław chwile
+      Gdy każdy problem to błahostka
+      Uciekam w moje świętości
+      Objęcia tych którzy akceptują moje słabości
+
+      Rodzina, o której zawsze marzyłem
+      Dom, który był zawsze azylem
+      Miłość, to najpiękniejsze sacrum
+      Więc nie traktuj jej jak kontraktu
+      Który zrywasz, gdy dzień masz gorszy
+      Kiedy zyski chwilowo są mniejsze niż koszty
+      Sacrum nie zmieni lekki podmuch wiatru
+      To źródło, którego nikt nie może zatruć
+    chords: |-
+      h
+      cis
+      fis
+      D
+      A
+      E
+      fis
+      D
+
+      A
+      E
+      fis
+      D
+      h
+      cis
+      fis
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Niesie tam gdzie ptak
+      Tam gdzie ptak
+      Nie najwyższe widzę gwiazdy
+      A szczęście dają, bo jesteś tam
+      Niesie tam gdzie ja
+      Tam gdzie ja
+      Do ostatniej przystani dobiłam
+      Wysiadam, zostaję
+      Niesie mnie
+      Gdzie ciebie
+      Odnalazłam cię
+      Odnalazłeś mnie
+    chords: |-
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+      h
+      cis
+      fis
+      D
+    shift: false
+  - refren: 1

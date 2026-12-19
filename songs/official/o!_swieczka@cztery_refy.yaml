@@ -1,0 +1,133 @@
+id: o!_swieczka@cztery_refy
+title: Świeczka
+hid_titles: []
+text_authors:
+  - Cztery refy
+composers:
+  - Cztery refy
+performers:
+  - Cztery refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0KCpO7ffMA0"
+add_pers: []
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A metodę taką miał
+    Żeby sprawdzić, skąd wiatr wiał
+    Stawiał świeczkę na oknie
+    I patrzył czy moknie
+    I czy jej nie gasi szkwał
+  chords: |-
+    C G7
+    F G
+    F
+    C
+    G7 C
+  shift: true
+parts:
+  - text: |-
+      Tato mój w Świnoujściu żył
+      I rybakiem morskim był
+      Miał swój kuter i sieci, i kupę dzieci
+      I pracował ile sił
+    chords: |-
+      C G7 C
+      F G
+      F C
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli świeczka gasła w lot
+      Tato w palcach skręcał knot
+      Mówił- Dmucha za wiele, wyjdę w niedzielę
+      Jestem rybak a nie szprot
+    chords: |-
+      C G7 C
+      F G
+      F C
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy płomień równy był
+      Tato dalej w łóżku gnił
+      Mówił mamie Kochana, czekam do rana
+      Walczyć z flautą nie mam sił !
+    chords: |-
+      C G7 C
+      F G
+      F C
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli płomień szedł na West
+      Tato mówił- Dobra jest !
+      Brał ze dwie półlitrówki, by trafić w główki
+      Sprawdzał jak to z rybą jest
+    chords: |-
+      C G7 C
+      F G
+      F C
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli ognik szedł na Nord
+      Tato też opuszczał port
+      Gdy zapalał maszynę miał taką minę
+      Jak ciut, ciut zalany lord
+    chords: |-
+      C G7 C
+      F G
+      F C
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli ognik szedł na East
+      Tato w szklance moczył pysk
+      I tak mruczał- Nie płynę w tą złą godzinę
+      Po co zwiedzać mam Bałtijsk?
+    chords: |-
+      C G7 C
+      F G
+      F C
+      G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy dość pływania miał
+      Stary kuter w spadku dał
+      No i teraz codziennie, zawsze niezmiennie
+      Robię tak, jak tato chciał-
+    chords: |-
+      C G7 C
+      F G
+      F C
+      G7 C
+    shift: false
+  - text: |-
+      A metodę taką mam
+      By pogodę sprawdzić sam-
+      Stawiam świeczkę na oknie
+      I patrzę, czy moknie
+      I czy jej nie gasi szkwał
+    chords: |-
+      C G7 C
+      F G
+      F
+      C
+      G7 C
+    shift: false

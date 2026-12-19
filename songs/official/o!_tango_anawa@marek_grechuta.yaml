@@ -1,0 +1,105 @@
+id: o!_tango_anawa@marek_grechuta
+title: Tango Anawa
+hid_titles: []
+text_authors:
+  - Marek Czuryło
+  - Marek Grechuta
+composers:
+  - Jan Kanty Pawluśkiewicz
+performers:
+  - Marek Grechuta
+release_date: "1970-11-11T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: "9A3eYlQCcm8"
+add_pers:
+  - email_ref: antonikoszniec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Pani mi mówi niemożliwe
+    Pani mi mówi mnie się zdaje
+    Pani mi mówi niedowiary
+    Pani mi mówi że to żart
+    Co jest możliwe to możliwe
+    Co mnie się zdaje to się zdaje
+    A pani nie wie co ja czuję
+    Gdy śpiewam tango Anawa
+  chords: |-
+    d7 G7
+    C C7
+    d7 G7
+    C6 E7
+    d7 G7
+    C C7
+    d7 G7
+    F E7
+  shift: true
+parts:
+  - text: |-
+      Teatr to dziwny teatr jedyny
+      Gdzie sens gdzie treść czort jeden zna
+      Tam fortepiany i mandoliny
+      W szalonym tangu Anawa
+    chords: |-
+      E a G F E7
+      a G F E7
+      a G F E7
+      a G E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Teatr to dziwny teatr jedyny
+      W nim przedstawienie wiecznie trwa
+      Pogromcy zwierząt i arlekiny
+      I szał iluzji Anawa
+    chords: |-
+      a G F E7
+      a G F E7
+      a G F E7
+      a G E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Teatr to dziwny teatr jedyny
+      A drugi taki nie wiem gdzie
+      Przychodzą do nas piękne dziewczyny
+      I śmieją się i bawią się
+    chords: |-
+      a G F E7
+      a G F E7
+      a G F E7
+      a G E7 a
+    shift: false
+  - text: |-
+      Pani mi mówi niemożliwe
+      Że te kawały pani zna
+      To naiwne fałszywe
+      Te całe tango Anawa
+    chords: |-
+      d7 G7
+      C C7
+      d7 G7
+      C6 E7
+    shift: false
+  - text: |-
+      Co jest fałszywe to fałszywe
+      Co mnie się zdaje to się zdaje
+      A pani nigdy nie zrozumie
+      Co to jest tango Anawa
+    chords: |-
+      d7 G7
+      C C7
+      d7 G7
+      F E7
+    shift: false

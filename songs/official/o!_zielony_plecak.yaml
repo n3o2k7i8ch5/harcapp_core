@@ -1,0 +1,80 @@
+id: o!_zielony_plecak
+title: Zielony plecak
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: "2013-04-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_B5H3x5rf0U"
+add_pers:
+  - person:
+      name: Hanna Wnękowicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hannawnekowicz93@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeszcze noc, jeszcze sen
+    Wspólny koc aż po dzień
+    Daba daba daj Jutro się rozstaniemy (ło-o-o)
+    Jeszcze czasu dość jest
+    Na otarcie słonych łez
+    Daba daba daj jutro się rozstaniemy
+  chords: |-
+    C D
+    G e
+    C D e
+    C D
+    G e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Zielony plecak, namiot jeden mamy
+      Lubimy się bardzo, choć krótko się znamy
+      Staniemy na mazurach i namiot swój rozbijemy
+      Chcemy tysiąca przygód i na nie czekamy
+    chords: |-
+      e C D e
+      e C D e
+      e a D e
+      e C D e
+    shift: false
+  - refren: 2
+  - text: |-
+      Mijają piękne wakacje, choć chcemy je wrócić
+      Ostatnia jemy kolację i nie możemy się smucić
+      Choć jutro się rozstaniemy w pamięci niech pozostanie
+      Chłopak z gitarą w ręku i jego śpiewanie
+    chords: |-
+      e C D e
+      e C D e
+      e a D e
+      e C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Za rok znów się spotkamy, wakacje znów nas połączą
+      Gitara, plecak i namiot i naszą miłość gorącą
+      Z wakacji znów pozostanie w pamięci obraz jedyny
+      Chłopca z gitarą w ręku i jego dziewczyny
+    chords: |-
+      e C D e
+      e C D e
+      e a D e
+      e C D e
+    shift: false
+  - refren: 1

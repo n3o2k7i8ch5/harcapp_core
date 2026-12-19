@@ -1,0 +1,74 @@
+id: o!_czardasz
+title: Czardasz
+hid_titles: []
+text_authors:
+  - Zbigniew Piasecki
+composers:
+  - Wojciech Fiwek
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wojciech Kita
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtix912@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I zatoczmy kręgiem w koło
+    Rzućmy czar w ognisko
+    Niech się spełnią nam marzenia
+    Niech się spełni wszystko
+    Żeby jutro było słońce
+    Ptak mógł w gniazdo wrócić
+    Żeby wierzba nie płakała
+    I przestała się smucić
+  chords: |-
+    C d
+    a E
+    a d
+    E a G
+    C d
+    E a
+    a d
+    E a G
+  shift: true
+parts:
+  - text: |-
+      Przygasa ognisko, otula je mgła
+      Świerszcz na swych skrzypeczkach
+      Nocny koncert gra
+      A więc wszyscy razem zawtórujmy mu
+      Dobranoc, dobranoc - spokojnego snu
+    chords: |-
+      a d E a
+      d
+      E a
+      a d E a
+      E7 a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wygasło ognisko, jeszcze w oczach blask
+      Senne drzewa szumią
+      A my jeszcze raz
+      Zanućmy cichutko, zawtórujmy im
+      Dobranoc, dobranoc - niech się dobrze śni
+    chords: ""
+    shift: false

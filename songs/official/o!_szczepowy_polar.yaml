@@ -1,0 +1,68 @@
+id: o!_szczepowy_polar
+title: Szczepowy polar
+hid_titles: []
+text_authors:
+  - Barbara Bobek
+composers:
+  - Maja Kurleto
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: barbara.k.bobek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A wystarczyłby polar szczepowy
+    Ciepły, miękki wręcz bojowy!
+    Kolor dumny haft jak trzeba
+    Człowiek czuje to nie bieda
+
+    Więc proszę was kadro kupcie mam Polar
+    Lepiej by było, gdyby nie zimno
+    Lepiej by, ogrzać nasze ramiona
+    Chcemy się trochę pofleksować
+  chords: |-
+    e C
+    G D
+    e C
+    G D
+
+    e C
+    G D
+    e C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Wiatr nam hula po plecach śmiało
+      Zęby grają jak pianino
+      Chusta fruwa, nos czerwony
+    chords: |-
+      e C
+      G D
+      e c
+    shift: false
+  - refren: 1
+  - text: |-
+      Nawet pies by ogon skulił
+      W taki polar się wtulił
+      Bo to nie jest zwykła szmata
+      To jest prestiż na pół świata
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - refren: 1

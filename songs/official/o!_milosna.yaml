@@ -1,0 +1,79 @@
+id: o!_milosna
+title: Miłosna
+hid_titles: []
+text_authors:
+  - Justyna Chowaniak
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: e7cBAHNVQeA
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A Ty na mnie czekaj
+    Cierpliwy bądź
+    I łap mnie
+    I chroń mnie jak rzeka
+    Bądź mi lekiem
+    I trwaj przy mnie
+  chords: |-
+    C e
+    F
+    C G
+    C e
+    F
+    C G
+  shift: true
+parts:
+  - text: |-
+      Wcześnie przyszedłeś miły
+      Za szybko
+      Jeszcze nie zdążyłam się calutka naprawić
+      Jeszcze nie potrafię sobą
+      Tutaj być
+      Bo jeszcze kilka razy muszę się wywalić
+    chords: |-
+      C
+      e
+      F C G
+      C
+      e
+      F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Późno dostałam Ciebie
+      Za późno
+      Żeby Cię zatrzymać, miły, pod powiekami
+      Wiem, że nie znam miłości prawie
+      Lecz jutro może być inaczej
+      Może czas coś da mi
+    chords: |-
+      C
+      e
+      F C G
+      C
+      e
+      F C G
+    shift: false
+  - refren: 2

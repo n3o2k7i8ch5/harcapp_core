@@ -1,0 +1,103 @@
+id: o!_tanie_dranie@kabaret_starszych_panow
+title: Tanie dranie
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Mieczysław Czechowicz
+  - Wiesław Michnikowski
+release_date: "1966-07-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: t6qDEidleqg
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    My jesteśmy tanie dranie
+    Dranie tanie niesłychanie
+    Nie potrzeba mnożyć zdań
+    By powiedzieć czym dla pań
+    I dla panów tani drań
+  chords: |-
+    Gis
+    Dis Gis
+    Cis Gis
+    Cis Gis
+    Gis Dis Gis Dis
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Za świństewko drobne proszę pani
+      Pani płaci grosze
+      I za świństwo większej skali
+      Budżet panu nie nawali
+      Stosujemy zniżek system
+      Za abonamencik świństew
+      Kto rąk nie chce kalać zań
+      Je pokala tanio drań
+    chords: |-
+      Gis
+      Dis Gis
+      Gis
+      Dis Gis
+      C
+      G C
+      B
+      B B7 Dis
+    shift: false
+  - refren: 1
+  - text: |-
+      Zakopanie trupa w porcie
+      Zakładanie myszy w torcie
+      Uwiedzenie córki w poście
+      Uczynienie dziurki w moście
+      Zanurzenie wuja w stawie
+      Osaczenie pary w trawie
+      Usuwanie zbędnych pań
+      Wykonuje tani drań
+    chords: |-
+      Gis
+      Dis Gis
+      Gis
+      Dis Gis
+      C
+      G C
+      B
+      B B7 Dis
+    shift: false
+  - refren: 1
+  - text: |-
+      Dokuczanie radiem z góry
+      Wymuszanie przez tortury
+      Usypianie extra proszkiem
+      Uduszenie przez pończoszkę
+      Obrzydzanie cynaderką
+      Usuwanie śladów ścierką
+      Całą listę takich dań
+      Oferuje tani drań
+    chords: |-
+      Gis
+      Dis Gis
+      Gis
+      Dis Gis
+      C
+      G C
+      B
+      B B7 Dis
+    shift: false
+  - refren: 1
+  - text: Tak jest!
+    chords: ""
+    shift: false

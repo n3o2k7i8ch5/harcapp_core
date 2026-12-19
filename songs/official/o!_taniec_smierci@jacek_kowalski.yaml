@@ -1,0 +1,111 @@
+id: o!_taniec_smierci@jacek_kowalski
+title: Taniec Śmierci
+hid_titles: []
+text_authors:
+  - Jacek Kowalski
+composers:
+  - Jacek Kowalski
+performers:
+  - Jacek Kowalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bJuM4mnVmHc
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nad stanów stan
+    Postawił Pan
+    Majestat mój
+    Więc biorę w tan
+    Wszelaki stan
+    Ród, płeć i strój
+    Kim byłbyś bądź
+    Muszę cię wziąć!
+  chords: |-
+    D A
+    h fis
+    G A
+    D A
+    h fis
+    G A D
+    Fis h
+    A D
+  shift: true
+parts:
+  - text: |-
+      Było to raz na balu
+      Dama w szkarłatnym szalu
+      Choć wcale nie proszona w gości
+      Wzięła w śmiertelny taniec
+      Panów i wszystkie panie
+      I włościan z okolicznych włości
+      A kiedy ich brała
+      To im tak śpiewała
+    chords: |-
+      D A
+      h fis
+      G A
+      D A
+      h fis
+      G A D
+      Fis h
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zaraz po balu jedni
+      W kryptach, a w dołach biedni
+      Spoczęli goście z włościanami
+      A pewien malarz śmiały
+      Bal wymalował cały
+      Włościan i gości z szczegółami
+      Damę też zapodał
+      I ten napis dodał
+    chords: |-
+      D A
+      h fis
+      G A
+      D A
+      h fis
+      G A D
+      Fis h
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Było to w przeszłej dobie
+      Malarz od dawna w grobie
+      Lecz malowidło czci zażywa
+      Bo chociaż z włościan z gośćmi
+      Zostały tylko kości
+      Śmierć nadal pozostaje żywa
+      Bale wciąż odmienia
+      Nucąc do znudzenia
+    chords: |-
+      D A
+      h fis
+      G A
+      D A
+      h fis
+      G A D
+      Fis h
+      A D
+    shift: false
+  - refren: 1

@@ -1,0 +1,134 @@
+id: o!_pojdzmy_wszyscy_do_stajenki
+title: Pójdźmy wszyscy do stajenki
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: plBfiqqlnvU
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pójdźmy wszyscy do stajenki
+      Do Jezusa i Panienki
+      Powitajmy, Maleńkiego
+      I Maryję Matkę jego
+      Powitajmy Maleńkiego
+      I Maryję Matkę jego
+    chords: |-
+      G
+      G
+      a G
+      a D G
+      a G
+      a D C G
+    shift: false
+  - text: |-
+      Witaj, Jezu ukochany
+      Od Patryjarchów czekany
+      Od Proroków ogłoszony
+      Od narodów upragniony
+      Od Proroków ogłoszony
+      Od narodów upragniony
+    chords: |-
+      G
+      G
+      a G
+      a D G
+      a G
+      a D C G
+    shift: false
+  - text: |-
+      Witaj, Dziecineczko w żłobie
+      Wyznajemy Boga w Tobie
+      Coś się narodził tej nocy
+      Byś nas wyrwał z czarta mocy
+      Coś się narodził tej nocy
+      Byś nas wyrwał z czarta mocy
+    chords: |-
+      G
+      G
+      a G
+      a D G
+      a G
+      a D C G
+    shift: false
+  - text: |-
+      Witaj Jezu nam zjawiony
+      Witaj dwakroć narodzony
+      Raz z ojca przed wieków wiekiem
+      A teraz z matki człowiekiem
+      Raz z ojca przed wieków wiekiem
+      A teraz z matki człowiekiem
+    chords: |-
+      G
+      G
+      a G
+      a D G
+      a G
+      a D C G
+    shift: false
+  - text: |-
+      Któż to słyszał takie dziwy?
+      Tyś człowiek i Bóg prawdziwy
+      Ty łączysz w boskiej osobie
+      Dwie natury różne sobie
+      Ty łączysz w boskiej osobie
+      Dwie natury różne sobie
+    chords: |-
+      G
+      G
+      a G
+      a D G
+      a G
+      a D C G
+    shift: false
+  - text: |-
+      O, szczęśliwi pastuszkowie
+      Któż radość waszą wypowie?
+      Czego ojcowie żądali
+      Byście pierwsi oglądali
+      Czego ojcowie żądali
+      Byście pierwsi oglądali
+    chords: |-
+      G
+      G
+      a G
+      a D G
+      a G
+      a D C G
+    shift: false
+  - text: |-
+      O Jezu nasze kochanie
+      Czemu nad niebios mieszkanie
+      Przekładasz nędzę, ubóstwo
+      I wyniszczesz swoje Bóstwo?
+      Przekładasz nędzę, ubóstwo
+      I wyniszczesz swoje Bóstwo?
+    chords: |-
+      G
+      G
+      a G
+      a D G
+      a G
+      a D C G
+    shift: false

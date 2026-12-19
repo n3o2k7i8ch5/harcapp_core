@@ -1,0 +1,44 @@
+id: o!_turcja
+title: Turcja
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: dominik.kieres@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Turcja Turcja
+    Turcja Turcja
+    Turcja Turcja
+    Turcja Turcja
+  chords: |-
+    a e
+    a e
+    a e
+    a e
+  shift: true
+parts:
+  - text: |-
+      Raz do sułtana przyszedł bardzo stary żebrak
+      Dobrego wychowania żebrakowi nie brak
+      O alla alladyna lampa
+      Dobrego wychowania żebrakowi nie brak
+    chords: |-
+      a e a e
+      a e a e
+      a e a e
+      a e a e
+    shift: false
+  - refren: 1

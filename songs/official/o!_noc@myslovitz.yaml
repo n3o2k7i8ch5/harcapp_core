@@ -1,0 +1,81 @@
+id: o!_noc@myslovitz
+title: Noc
+hid_titles: []
+text_authors:
+  - Myslovitz
+composers: []
+performers:
+  - Myslovitz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RREmVQyBP5A
+add_pers:
+  - person:
+      name: Michał Maculewicz HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.maculewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie bój się
+    Nie uciekaj przed snem
+    Bo sen to nic złego
+    Nic takiego
+    Nic wielkiego x2
+  chords: |-
+    F7+
+    F7+ C
+    B
+    E
+    a
+  shift: true
+parts:
+  - text: |-
+      Wiem, że nie chcesz jeszcze spać
+      Wiem, że myślisz o tym co ja
+      Że musisz zrobić coś czego nie chcesz
+      Że musisz wybrać między złem a niebem
+
+      Jest zbyt późno, proszę śpij
+      Jest zbyt późno, więc nie mów mi
+      Że ktoś się potknął i przeszedł zbyt blisko
+      Chciał powiedzieć słowo
+      A powiedział wszystko
+    chords: |-
+      a F7+
+      a F7+
+      B B4 H
+      B B4 H
+
+      a F7+
+      a F7+
+      B B4 H
+      B
+      B4 H
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś przyjdą takie dni
+      Kiedyś przyjdą lecz nie dziś
+      Noc to pora nietoperzy
+      Spróbuj chociaż raz uwierzyć
+    chords: |-
+      a F7+
+      a F7+
+      B B4 H
+      B B4 H
+    shift: false
+  - refren: 1

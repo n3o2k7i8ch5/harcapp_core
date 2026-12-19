@@ -1,0 +1,136 @@
+id: o!_wymarsz_uderzenia
+title: Wymarsz Uderzenia
+hid_titles: []
+text_authors:
+  - Andrzej Trzebiński
+composers:
+  - Bronisław Onfury Kopczyński
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jakub Hurysz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.hurysz@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#OMiłości"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To wymarsz Uderzenia
+    I mój i mój i mój
+    W ten ranek tak słoneczny
+    Piosenka nasza brzmi
+    Słowiańska ziemia miękka
+    Poniesie nas na bój
+    A Polska gdy powstanie
+    To tylko z naszej krwi
+    A Polska gdy powstanie
+    To tylko z naszej krwi
+  chords: |-
+    D
+    D
+    A7
+    A7
+    D
+    D A7
+    G E D
+    E7 A7
+    G E D
+    E7 A
+  shift: true
+parts:
+  - text: |-
+      A jeśli bzy już będą
+      To bzów mi przynieś kiść
+      I tylko mnie nie całuj
+      I nie broń, nie broń iść
+      Bo choć mi wrosłaś w serce
+      Karabin w ramię wrósł
+      I ciebie z karabinem
+      Do końca będę niósł
+    chords: |-
+      d A7 d
+      g d
+      d A d
+      g d
+      C F7
+      B A7
+      E A
+      E7 A7
+    shift: false
+  - refren: 1
+  - text: |-
+      A jeśli będzie lato
+      To przynieś żyta kłos
+      Dojrzały i gorący
+      I złoty jak twój włos
+      I choćby śmierć nie dała
+      Bym wrócił kiedy żyw
+      Poniosę z twoim kłosem
+      Słowiańskich zapach żniw
+    chords: |-
+      d A7 d
+      g d
+      d A7 d
+      g d
+      C F7
+      B A7
+      E A
+      E7 A7
+    shift: false
+  - refren: 1
+  - text: |-
+      A jeśli będzie jesień
+      To kalin pęk mi daj
+      I tylko mnie nie całuj
+      I nie broń iść za kraj
+      Bo choć mi wrosłaś w serce
+      Karabin w ramię wrósł
+      I ciebie z karabinem
+      Do końca będę niósł
+    chords: |-
+      d A7 d
+      g d
+      d A7 d
+      g d
+      C F7
+      B A7
+      E A
+      E7 A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Poniosę nad granicę
+      Kaliny, kłosy, bzy
+      To z nich granice będą
+      Z miłości, a nie z krwi
+      Granice mieć z miłości
+      W żołnierskich sercach U
+      Nasz kraj się tam gdzieś kończy
+      Gdzie w piersiach braknie tchu
+    chords: |-
+      d A7 d
+      g d
+      d A7 d
+      g d
+      C F7
+      B A7
+      E A
+      E7 A7
+    shift: false
+  - refren: 1

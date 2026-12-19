@@ -1,0 +1,131 @@
+id: o!_dziewczyna_z_polnocy@stare_dobre_malzenstwo
+title: Dziewczyna z północy
+hid_titles: []
+text_authors:
+  - Krzysztof Myszkowski
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: "2016-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: UXXuRvXGZp8
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeśli wrócisz tam, gdzie mróz
+    Zmienia wodę w lód
+    Tam, gdzie ostry narowisty wiatr wyjąc
+    Wieje prosto w twarz
+    Odwiedź ją
+    Proszę pozdrów ją
+    Dziewczynę
+    Z północnych stron
+    Dziewczynę
+    Z północnych stron
+  chords: |-
+    d
+    a
+    d
+    a
+    F
+    C d
+    F
+    C d
+    F
+    C d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jeśli trafisz tam, gdzie chłód
+      Ścina w żyłach krew
+      Tam, gdzie nieuśpione licho tańczy
+      Na jeziora krze
+      Sprawdź za mnie też
+      Czy dość ciepły ma płaszcz
+      By chronił ją
+      Gdy zmierzch zatrzaśnie drzwi
+      By chronił ją
+      Gdy zmierzch zatrzaśnie drzwi
+    chords: |-
+      d
+      a
+      d
+      a
+      F
+      C d
+      F
+      C d
+      F
+      C d
+    shift: false
+  - text: |-
+      Chciałbym wiedzieć, czy wciąż
+      Pamięta tak jak ja
+      Ogień wyznań, żar obietnic, szelest
+      Szeptów aż po brzask
+      Kiedy nocy gęsty
+      Spływa mrok
+      Zanim w blasku
+      Wstanie całkiem nowy dzień
+      Zanim w blasku
+      Wstanie całkiem nowy dzień
+    chords: |-
+      d
+      a
+      d
+      a
+      F
+      C d
+      F
+      C d
+      F
+      C d
+    shift: false
+  - text: |-
+      Będąc tam, proszę powiedz jej, że gdy
+      Zacznie topnieć śnieg
+      Gubiąc klucze, ruszę w drogę w ślad za
+      Najzimniejszą z gwiazd
+      By bez żalu z oczu
+      Zmyć tęsknoty pył
+      I wielkomiejskich świateł
+      Bursztynowe mgły
+      I wielkomiejskich świateł
+      Bursztynowe mgły
+    chords: |-
+      d
+      a
+      d
+      a
+      F
+      C d
+      F
+      C d
+      F
+      C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziewczynę
+      Z północnych stron
+      Dziewczynę
+      Z północnych stron
+    chords: |-
+      F
+      C d
+      F
+      C d
+    shift: false

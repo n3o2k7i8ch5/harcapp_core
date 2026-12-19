@@ -1,0 +1,107 @@
+id: o!_dokad@muzyka_konca_lata
+title: Dokąd
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Muzyka końca lata
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KwPj8111HSU
+add_pers:
+  - person:
+      name: dh Gabriela Ożóg
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gabriela.ozog.mw@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo wciąż pamiętam te wakacje, gdy
+    W gołębniku dałaś mi na palcu swym oranżadkę
+    W proszku
+    Doobiednie leśne sny, kijami biliśmy
+    Hitlerowców
+    Opaleni kurzem lata, bańkami strzelaliśmy
+    W muchy
+    Upijanie wina w sadzie, pas dziadka, to wcale nie są
+  chords: |-
+    H D
+    A h
+    A
+    h
+    A
+    h
+    A
+    h
+  shift: true
+parts:
+  - text: |-
+      Dokąd to pójdziemy dziś
+      Ja na lewo ty na prawo prosto nikt
+      Zostaw uchylone drzwi
+      Kto z nas wie czy to na pewno koniec już
+      Mamy po dwadzieścia lat
+      Zero kasy, trochę ciuchów i doświadczeń
+      Dużych wspólnych małych spraw
+      Proszę nie rozchodźmy się na zawsze nie
+    chords: |-
+      A h
+      D fis
+      A h
+      D fis
+      A h
+      D fis
+      A h
+      D fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie są bzdury
+      Nie są bzdury moja miła
+      To złączyło nas na zawsze
+      Nie są bzdury moja miła
+
+      Swoje dziecko chowam wciąż
+      Przed facetem w garniturze i krawacie
+      Twoje ciągle kusi wąż
+      Tłustym i dojrzałym jabłkiem z nasionami
+      Jeszcze się nie damy nie
+      Przyjdź o drugiej na plac zabaw pod kasztanem
+      Odnowimy przysiąg sto
+      Wypalimy faję z indianami bo
+    chords: |-
+      G E
+      G E
+      G E
+      G E
+
+      A h
+      D fis
+      A h
+      D fis
+      A h
+      D fis
+      A h
+      D fis
+    shift: false
+  - refren: 1
+  - text: |-
+      To wcale nie są bzdury
+      Dokąd to pójdziemy dziś pójdziemy dziś
+    chords: |-
+      G E
+      G E
+    shift: false

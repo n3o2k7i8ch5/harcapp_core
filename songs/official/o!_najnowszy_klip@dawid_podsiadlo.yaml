@@ -1,0 +1,96 @@
+id: o!_najnowszy_klip@dawid_podsiadlo
+title: Najnowszy klip
+hid_titles: []
+text_authors:
+  - Dawid Podsiadło
+composers:
+  - Dawid Podsiadło
+  - Bartosz Dziedzic
+performers:
+  - Dawid Podsiadło
+release_date: "2019-09-02T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5rNXe7Z1qN0"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zawodzę jak miastowa młodzież
+    Hej, no może coś powiesz?
+    Czekaj, widzę prognozę
+    Przewidują zgodę
+    Marudzę jak miastowa młodzież
+    Nie, to nie ta odpowiedź
+    Dlaczego mi zmieniasz pogodę?
+    Pozostaje odejść
+  chords: |-
+    F
+    d
+    a
+    C
+    F
+    d
+    a
+    C
+  shift: true
+parts:
+  - text: |-
+      Kwas i dreszcze już na samą myśl
+      Bo mam przeczucie, że to koniec
+      Przyszłaś na czas
+      Nie będzie gwiezdnych wojen
+      Dobrze wiem, co myślisz sobie
+      Znowu będzie miło, bo tak już masz
+      Dokończ, nie skończyłaś
+      No pij do dna
+      Ja się wstrzymam
+      Jakoś mi cierpi krtań
+    chords: |-
+      a
+      a
+      E7
+      C
+      d
+      a
+      a
+      a
+      a
+      G C d
+    shift: false
+  - text: Nie płacz po niej
+    chords: G C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Fakt, że całkiem to przyjemne, gdy
+      Gniew odbiera mi kulturę
+      Od kilku dni
+      Tak bardzo denerwujesz
+      Przejdzie mi, ale zdążę jeszcze
+      Wcisnąć komu trzeba największy kit, że
+      Wstałem, nie chcę od niej
+      Kompletnie nic
+      Patrzę sobie
+      Na twój najnowszy klip
+    chords: |-
+      a
+      a
+      E7
+      C
+      d
+      a
+      a
+      a
+      a
+      G C d
+    shift: false
+  - refren: 2

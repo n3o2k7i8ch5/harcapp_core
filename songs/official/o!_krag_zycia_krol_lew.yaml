@@ -1,0 +1,109 @@
+id: o!_krag_zycia_krol_lew
+title: Krąg życia
+hid_titles: []
+text_authors:
+  - Tim Rica
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wIrIaSNfHaU
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Odkąd los rzucił nas tu na Ziemię
+    Olśniewa wzrok słoneczny blask
+    Jest tu więcej dróg, niż ktoś przejść by je mógł
+    Więcej spraw, niż ogarnąć się da
+
+    Istnienia sens jak pojąć, gdy
+    Wokół nas niezbadany lśni ląd?
+    Ale słońca twarz hen w nieba lazur się pnie
+    To lśniąc, to nie, w nieskończony ciąg
+
+    Wieczny życia krąg
+    Co prowadzi nas
+    Przez rozpaczy mrok
+    W nadziei blask
+    Aby dojść do tych dróg
+    Własnych i pisanych
+    W ten wspaniały
+    Wieczny życia krąg
+  chords: |-
+    A h
+    E A
+    fis h
+    G E
+
+    A h
+    E A
+    fis h
+    G E
+
+    A
+    h
+    D
+    E
+    A Fis
+    h
+    A
+    D E A
+  shift: true
+parts:
+  - text: |-
+      Odkąd los rzucił nas tu na Ziemię
+      Olśniewa wzrok słoneczny blask
+      Jest tu więcej dróg, niż ktoś przejść by je mógł
+      Więcej spraw, niż ogarnąć się da
+    chords: |-
+      A h
+      E A
+      fis h
+      G E
+    shift: false
+  - text: |-
+      Istnienia sens jak pojąć, gdy
+      Wokół nas niezbadany lśni ląd?
+      Ale słońca twarz hen w nieba lazur się pnie
+      To lśniąc, to nie, w nieskończony ciąg
+    chords: |-
+      A h
+      E A
+      fis h
+      G E
+    shift: false
+  - text: |-
+      	Wieczny życia krąg
+      	Co prowadzi nas
+      	Przez rozpaczy mrok
+      	W nadziei blask
+      	Aby dojść do tych dróg
+      	Własnych i pisanych
+      	W ten wspaniały
+      	Wieczny życia krąg
+    chords: |-
+      A
+      h
+      D
+      E
+      A Fis
+      h
+      A
+      D E A
+    shift: false

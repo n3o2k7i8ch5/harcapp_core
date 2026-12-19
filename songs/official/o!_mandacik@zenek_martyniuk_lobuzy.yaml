@@ -1,0 +1,97 @@
+id: o!_mandacik@zenek_martyniuk&lobuzy
+title: Mandacik
+hid_titles: []
+text_authors:
+  - Zenon Martyniuk
+  - Izabela Sołowska
+  - Bogumił Romanowski
+  - Filip Pacholczyk
+composers:
+  - Bogumił Romanowski
+  - Filip Pacholczyk
+performers:
+  - Zenek Martyniuk
+  - Łobuzy
+release_date: "2025-10-15T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "1i3kvoVKUjM"
+add_pers:
+  - person:
+      name: dh. Katarzyna Trześniowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kasiat.trzesniowska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wręczę ci mandacik
+    Za przekroczenie piękności
+    Możesz go opłacić
+    Walutą miłości
+    Wręczę ci mandacik
+    Za przekroczenie piękności
+    Możesz go opłacić
+    W zupełnej ciemności
+  chords: |-
+    g
+    C F
+    d g
+    A d
+    D g
+    C F
+    d g
+    A d
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Mała, twe spojrzenie
+      To jest pierwsze wykroczenie
+      Twoja aparycja
+      Dominacja genetyczna
+      I chociaż za te sensualne ruchy
+      Przybiłbym ci sto lat puchy
+      Mam zamiary
+      Dać najniższy wymiar kary
+    chords: |-
+      g
+      A d
+      g
+      C F
+      d g
+      A d
+      g
+      A d
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez otwarte okno twego Clio
+      Usłyszałaś, ijo ijo
+      To w miłosny pościg się rzucili
+      Chłopcy radorowcy
+      A kiedy robisz swoje słodkie minki
+      Na radyjku pytają mobilki
+      Jak tam dróżka
+      Do serduszka tej dziewczynki?
+    chords: |-
+      g
+      A d
+      g
+      C F
+      d g
+      A d
+      g
+      A d
+    shift: false
+  - refren: 2

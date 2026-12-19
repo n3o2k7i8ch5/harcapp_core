@@ -1,0 +1,132 @@
+id: o!_ballada_o_dzikim_zachodzie
+title: Ballada o Dzikim Zachodzie
+hid_titles: []
+text_authors:
+  - Wojciech Młynarski
+composers:
+  - Tadeusz Suchocki
+performers:
+  - Wiesław Gołas
+  - Jan Kobuszewski
+  - Kabaret Dudek
+release_date: "1974-10-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: tkky6ukVwNg
+add_pers:
+  - person:
+      name: Nena Deskur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nenadeskur12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I tym tylko, od innych, różni się ta ballada
+    Że w tym mieście, gdzieś na prerii krańcach
+    Na jednego mieszkańca jeden szeryf przypadał
+    Jeden szeryf na jednego mieszkańca
+  chords: |-
+    F G F C
+    F C
+    F G F C
+    a G C
+  shift: true
+parts:
+  - text: |-
+      Potwierdzają to setne przykłady
+      Że westerny wciąż jeszcze są w modzie
+      Wysłuchajcie więc państwo, ballady
+      O tak zwanym Najdzikszym Zachodzie
+      Miasto było tam jakich tysiące
+      Wokół preria i skały naprzeciw
+      Jak gdzie indziej, świeciło tam słońce
+      Marli starcy, rodziły się dzieci
+    chords: |-
+      C F C
+      a G C
+      C F C
+      a G C
+      F C
+      F C
+      C F C
+      a G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Konsekwencje ten fakt miał ogromne
+      Bo nikt w mieście za spluwę nie chwytał
+      I od dawna już każdy zapomniał
+      Jak wygląda prawdziwy bandyta
+      Choć finanse poniekąd leżały
+      Gospodarka i przemysł był na nic
+      Ale każdy, czy duży, czy mały
+      Czuł się za to bezpieczny bez granic
+    chords: |-
+      C F C
+      a G C
+      C F C
+      a G C
+      F C
+      F C
+      C F C
+      a G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli państwa historia ta nudzi
+      To pocieszcie się tym, że nareszcie
+      Którejś nocy krzyk ludzi obudził
+      Bank rozbity, bandyci są w mieście!
+      Dobrzy ludzie na próżno wołacie
+      Nikt nie wstanie, za spluwę nie chwyci
+      Skoro każdy świadomość zatracił
+      Czym się różnią od ludzi bandyci
+    chords: |-
+      C F C
+      a G C
+      C F C
+      a G C
+      F C
+      F C
+      C F C
+      a G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Potwierdzają to setne przykłady
+      Że westerny wciąż jeszcze są w modzie
+      Wysłuchaliście, państwo, ballady
+      O tak zwanym Najdzikszym Zachodzie
+      Miasto było tam, jakich tysiące
+      Ludzkie w nim krzyżowały się drogi
+      Lecz nie wszystkim świeciło tam słońce
+      Bo bandyci krążyli bez trwogi
+      Wyciągnijmy, więc morał w tej balladzie ukryty
+      Gdy nie grozi nam żadne rififi
+      Że czasami najtrudniej jest rozpoznać bandytę
+      Gdy dookoła są sami szeryfi
+    chords: |-
+      D G D
+      D G D
+      D G D
+      h A D
+      G D
+      G D
+      D G D
+      h A D
+      G A G D
+      G D
+      G A G D
+      h A D
+    shift: false

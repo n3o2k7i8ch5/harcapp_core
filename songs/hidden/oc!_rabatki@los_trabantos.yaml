@@ -1,0 +1,123 @@
+id: oc!_rabatki@los_trabantos
+title: Rabatki
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Los Trabantos
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: i3cs0coz1CM
+add_pers:
+  - person:
+      name: Emilka Adamczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: e.emilia246@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nikt nie uwierzy mi że
+    Tak bardzo mocno Ciebie kochałam
+    Nikt nie uwierzy mi w to że
+    Z miłości do Ciebie zabić musiałam
+  chords: |-
+    A
+    E
+    fis
+    D
+  shift: true
+parts:
+  - text: |-
+      Nie mogłam znieść myśli
+      Że nie jesteś ze mną
+      Że mnie nie kochasz
+      Że jesteś z inną
+      Wzięłam więc strzelbę
+      Swojego dziadka
+      Odstrzeliłam ci łeb
+      Wylądował w rabatkach
+      Między rabarbarem
+      A pomidorem
+      Między kapustą
+      A dużym porem
+    chords: |-
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Skąd mogłeś wiedzieć
+      Że kocham Cię
+      Ty nawet razu
+      Nie widziałeś mnie
+      Nie wiedziałeś
+      Że zdarzy się coś
+      Że jutro zabije
+      Cię ktoś
+      Na twoim grobie
+      Posadzę kwiaty
+      Będziesz tylko mój
+      Na całą wieczność
+      Będziemy razem
+      Tylko we dwoje
+      To jest taka moja
+      Życiowa konieczność
+    chords: |-
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ach dręczą mnie
+      Wyrzuty sumienia
+      Ja wiem ja wiem
+      Pójdę do więzienia
+      Nie zdradzisz mnie
+      Już nigdy o nie
+      Od dzisiaj mogę
+      Spać spokojnie
+    chords: |-
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+    shift: false
+  - refren: 1

@@ -1,0 +1,89 @@
+id: o!_ona_jest_pedalem@elektryczne_gitary
+title: Ona jest pedałem
+hid_titles: []
+text_authors:
+  - Piotr Łojek
+composers:
+  - Piotr Łojek
+performers:
+  - Elektryczne Gitary
+release_date: "1997-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "-MZjP5Had9s"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ona jest pedałem
+    Właśnie się dowiedziałem
+    Że duszą i ciałem
+    Ona jest pedałem
+  chords: |-
+    D fis e A
+    D fis e A
+    D fis G A
+    G A D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jej matka na wizji
+      Jest dzielna jak mężczyzna
+      A ojciec rzekł przy wszystkich
+      Że przestał się jej wstydzić
+      I nie da córki skrzywdzić
+    chords: |-
+      D fis e G
+      D fis e G
+      D fis G A
+      G A h fis
+      G A G
+    shift: false
+  - text: |-
+      Brat nie jest wprowadzony
+      Nie wie, o czym mówimy
+      Przyjechał tu bez żony
+      Jest już sporo spóźniony
+      Może wyjść w każdej chwili
+    chords: |-
+      D fis e G
+      D fis e G
+      D fis G A
+      G A h fis
+      G A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Można całować ją w rękę
+      Można jeść jej widelcem
+      A potem w łazience
+      Wytrzeć ręce w ściereczkę
+      Nie mówić o tym więcej
+    chords: |-
+      D fis e G
+      D fis e G
+      D fis G A
+      G A h fis
+      G A G
+    shift: false
+  - text: |-
+      Ona jest pedałem
+      A może się przesłyszałem
+      Bo za daleko stałem
+      A potem pojechałem
+    chords: |-
+      D fis e A
+      D fis e A
+      D fis G A
+      G A D
+    shift: false

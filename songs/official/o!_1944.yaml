@@ -1,0 +1,124 @@
+id: o!_1944
+title: "1944"
+hid_titles:
+  - W okopie
+text_authors:
+  - Maciej Augustyn
+composers:
+  - Eugeniusz Olejarczyk
+performers:
+  - KSU
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fW8q5cupTz4
+add_pers:
+  - person:
+      name: Franek Puknel
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franekpuknel12@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: franek.pu@icloud.com
+  contribution_date: "2025-12-23T23:23:08.497"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Patriotyczne"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rozkaz rozkaz idziemy ze śpiewem
+    Rozkaz rozkaz a sztandar powiewa nasz
+  chords: |-
+    a G a G C G
+    a G a G C G a
+  shift: true
+parts:
+  - text: |-
+      Kiedyś dadzą Ci karabin
+      Każą równo stać
+      Kiedyś każą załadować
+      Potem oddać strzał
+      Siłą wpędzą do okopu
+      W błoto wbiją twarz
+      Później padnie rozkaz Umrzyj
+      I skończy się czas
+    chords: |-
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tamten frajer z drugiej strony
+      To odwieczny wróg
+      Rozkaz padł rzucasz granat
+      On już jest bez nóg
+      Miał 20 lat jak Ty
+      I chciał rzucić też
+      Ty dostaniesz wielki order
+      Z niego tryska krew
+    chords: |-
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Deszcze niespokojne potargały sad
+      A my na tej wojnie ładnych parę lat
+    chords: |-
+      a G a C E
+      a G F G a
+    shift: false
+  - text: |-
+      Deszcze niespokojne
+      Potargały sad
+      A my na tej wojnie
+      Ładnych parę lat
+      Do domu wrócimy
+      W piecu napalimy
+      Nakarmimy Szarika
+      A potem Gustlika
+    chords: |-
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+      a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Rozkaz rozkaz idziemy ze śpiewem
+      Rozkaz rozkaz a sztandar powiewa
+      Rozkaz rozkaz idziemy ze śpiewem
+      Rozkaz rozkaz a sztandar powiewa
+      Nasz
+    chords: |-
+      a G a G C G
+      a G a G C G
+      a G a G C G
+      a G a G C G
+      a
+    shift: false

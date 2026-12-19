@@ -1,0 +1,102 @@
+id: o!_czarownica@fanatic
+title: Czarownica
+hid_titles: []
+text_authors:
+  - Anna Markowa
+composers:
+  - Janusz Laskowski
+performers:
+  - Fanatic
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9aoEf81A0wI"
+add_pers:
+  - person:
+      name: Emilia Pyza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.pyza@wp.pl
+    user_key_ref: null
+contributor_data:
+  email: emiliapyza37@gmail.com
+  contribution_date: "2026-01-15T11:30:27.180"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rzeki przepłynąłem, góry pokonałem
+    Wielkim lasem szedłem, nocy nie przespałem
+    Żeby Ciebie spotkać w małym kącie świata
+    Żeby z Tobą zostać na calutkie lata
+  chords: |-
+    G C
+    D G
+    G C
+    D G
+  shift: true
+parts:
+  - text: |-
+      Malowane na niebiesko okiennice
+      Słoneczniki wyglądają na ulicę
+      Na podwórku kundel biały pręży się jak bury kot
+      A Twe oczy tak się śmiały bo patrzyłaś mi wprost
+
+      I wróżyłaś z mojej ręki nie pytałaś
+      Wody dałaś, chleba dałaś, miodu dałaś
+      W sad wiosenny mnie powiodłaś między drzewa
+      I zacząłem swoją rzewną piosnkę śpiewać
+    chords: |-
+      G C
+      D G
+      e a
+      D C
+
+      G C
+      D G
+      e a
+      D C
+    shift: false
+  - refren: 2
+  - text: |-
+      Powiadają przyjaciele, że za górą
+      Powiadają przyjaciele, że za rzeką
+      Mieszka młoda, pięknolica, która wróży z kart
+      To nie żadna czarownica, to jest tylko żart
+
+      Czemu oni Twoich czarów tak się bali?
+      Czemu oni czarownicą Cię nazwali?
+      Czemu oni nie widzieli Twej urody?
+      Czemu oni nie płynęli przez te wody Tak jak ja ?
+    chords: |-
+      G C
+      D G
+      e a
+      D C
+
+      G C
+      D G
+      e a
+      D C
+    shift: false
+  - refren: 2
+  - text: |-
+      Nigdzie nie pojadę, niegdzie nie popłynę
+      Tutaj blisko siebie znajdę też dziewczynę
+      Bo na końcu świata kraju z bajki nie ma
+      A kto już uwierzył, niech z nami zaśpiewa
+    chords: |-
+      G C
+      D G
+      G C
+      D G
+    shift: false

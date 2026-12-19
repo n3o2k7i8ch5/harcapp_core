@@ -1,0 +1,126 @@
+id: o!_plynie_wisla
+title: Płynie Wisła
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TbFm9euILT4
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Płynie Wisła, płynie
+      Po polskiej krainie
+      Zobaczyła Kraków
+      Pewnie go nie minie
+    chords: |-
+      C
+      F C
+      G C
+      G C
+    shift: false
+  - text: |-
+      Zobaczyła Kraków
+      Wnet go pokochała
+      A w dowód miłości
+      Wstęgą opasała
+    chords: |-
+      C
+      F C
+      G C
+      G C
+    shift: false
+  - text: |-
+      Chociaż się schowała
+      W Niepołomskie lasy
+      I do morza wpada
+      Płynie, jak przed czasy
+    chords: |-
+      C
+      F C
+      G C
+      G C
+    shift: false
+  - text: |-
+      Nad moją kolebką
+      Matka się schylała
+      I po polsku pacierz
+      Mówić nauczała
+    chords: |-
+      C
+      F C
+      G C
+      G C
+    shift: false
+  - text: |-
+      Ojcze nasz i Zdrowaś
+      I Skład Apostolski
+      Bym do samej śmierci
+      Kochał naród polski
+    chords: |-
+      C
+      F C
+      G C
+      G C
+    shift: false
+  - text: |-
+      Bo ten naród polski
+      Ma ten urok w sobie
+      Kto go raz pokochał
+      Nie zapomni w grobie
+    chords: |-
+      C
+      F C
+      G C
+      G C
+    shift: false
+  - text: |-
+      Płynie Wisła, płynie
+      Po polskiej krainie
+      A dopóki płynie
+      Polska nie zaginie!
+    chords: |-
+      C
+      F C
+      G C
+      G C
+    shift: false
+  - text: |-
+      Z tamtej strony Wisły
+      Jest Wandy mogiła
+      Która za swój naród
+      Życie poświęciła
+    chords: |-
+      C
+      F C
+      G C
+      G C
+    shift: false
+  - text: |-
+      Płynie Wisła, płynie
+      W biegu się nie zwróci
+      O Wiśle i Wandzie
+      Krakowiaczek nuci
+    chords: |-
+      C
+      F C
+      G C
+      G C
+    shift: false

@@ -1,7 +1,7 @@
 
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/piosenkomat/song_issue.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:piosenkomat/classify.dart';
 import 'package:piosenkomat/hrcpsng.dart';
 import 'package:piosenkomat/model.dart';
@@ -16,11 +16,11 @@ const _new = SubmissionKind.newSong;
 const _corr = SubmissionKind.correction;
 
 /// Dwa zgłoszenia nowych piosenek, każde z innego wątku: stan po `scan`.
-Future<(RunPlan, List<SongRaw>)> _run() async {
+Future<(RunPlan, List<SongDraft>)> _run() async {
   final items = classifyBatch([
     msgFrom(await completeEmail(song: sampleSong(title: 'Pierwsza', lyrics: 'Ala ma kota\nA kot ma Ale')), id: 'm1'),
     msgFrom(await completeEmail(song: sampleSong(title: 'Druga', lyrics: 'Wlazl kotek na plotek\nI mruga')), id: 'm2'),
-  ], book: SongBook.empty, run: 'test');
+  ], book: SongbookIndex.empty, run: 'test');
   expect(items.every((c) => c.isClean), isTrue);
   final songs = [for (final c in items) c.song!];
   return (RunPlan.fromClassified(items, id: 'test'), songs);
@@ -28,7 +28,7 @@ Future<(RunPlan, List<SongRaw>)> _run() async {
 
 /// Stan po `scan` widziany oczami `review`: co automat zaproponował
 /// i piosenki, z których da się złożyć plik zwrotny.
-Future<(List<ReviewCandidate>, List<SongRaw>)> _scanned() async {
+Future<(List<ReviewCandidate>, List<SongDraft>)> _scanned() async {
   final (plan, songs) = await _run();
   return (collectCandidates(plan, roundTrip(songs), _new), songs);
 }
@@ -95,7 +95,7 @@ void main() {
     ReviewCandidate candidate(String thread, String id) =>
         ReviewCandidate(threadId: thread, planned: PlannedSong(songId: id, title: 'Barka'));
     final candidates = [candidate('a', 'o!_barka@sdm'), candidate('b', 'o!_barka@sdm~2')];
-    final second = SongRaw.empty(id: 'o!_barka@sdm~2')..title = 'Barka';
+    final second = SongDraft.empty(id: 'o!_barka@sdm~2')..title = 'Barka';
     final result = reviewDiff(kind: _new, candidates: candidates, reviewed: [second]);
     expect(result.accepted.single.candidate.threadId, 'b', reason: 'nie pierwsza „Barka”');
     expect(result.accepted.single.matchedBy, MatchedBy.songId);
@@ -159,7 +159,7 @@ void main() {
     final items = classifyBatch([
       msgFrom(await completeEmail(song: sampleSong(title: 'Nowa', lyrics: 'Ala ma kota')), id: 'n'),
       msgFrom(await completeEmail(isNew: false, song: sampleSong(title: 'Popr', lyrics: 'Wlazl kotek')), id: 'c'),
-    ], book: SongBook.empty);
+    ], book: SongbookIndex.empty);
     final plan = RunPlan.fromClassified(items, id: 'test');
     final songs = [for (final c in items) c.song!];
     expect(collectCandidates(plan, songs, _new).map((p) => p.threadId), ['n']);

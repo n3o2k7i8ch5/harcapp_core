@@ -1,0 +1,103 @@
+id: o!_drzemka_na_warcie@11_dh_inachis_im_ks_edwarda_kwasnika
+title: Drzemka na warcie
+hid_titles: []
+text_authors:
+  - pwd. Paulina Zając
+composers:
+  - Ricchi e Poveri - Sara Perche Ti Amo
+performers:
+  - "11 DH „Inachis” im. ks. Edwarda Kwaśnika"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Paulina Zając
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: paulinzaj@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: paulinzaj@gmail.com
+  contribution_date: "2025-08-31T16:44:55.959"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zabrali namiot i maszt!
+    Jak my to odzyskamy?
+    Chciałeś się przespać, to masz!
+    Słabych strażników mamy!
+    Oboźny ma na mnie plan -
+    Zagroził mi raportami, sanitariatami
+    Chyba kłopoty mam!
+  chords: |-
+    C
+    C
+    a
+    a
+    F
+    F G
+    G
+  shift: true
+parts:
+  - text: |-
+      Gdzieś w środku lasu, wokoło same drzewa
+      Stoję na warcie i mi się ziewa, ziewa
+      Wszyscy w namiotach, chociaż im dach przecieka
+      Pomimo deszczu nikt stamtąd nie ucieka
+      Rechoczą żaby, jest ciężko już na starcie
+      Dopiero północ, a ja już śpię na warcie
+      Zamykam oczy, to przecież tylko chwila
+      Tak nas okradli, że wrócę do cywila!
+    chords: |-
+      C
+      a
+      F
+      G
+      C
+      a
+      F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Robi się jasno, wszyscy powoli wstają
+      Że nas okradli, jeszcze nie czają, czają
+      Oboźny gwiżdże poranną gimnastykę
+      Gdy widzi straty - sieje wśród nas panikę
+      Odbicie masztu cała kadra planuje
+      Następnym razem lepiej go przypilnuję
+      O niską cenę klepię w myśli paciorki
+      W zamian za flagę daliśmy podwieczorki
+    chords: |-
+      C
+      a
+      F
+      G
+      C
+      a
+      F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      My na obozach warunki takie mamy
+      Zobaczysz druhu - jeszcze się przyzwyczaisz
+      Chwilami ciężko i serce czasem ściska
+      Lecz jeszcze kiedyś wzruszy Cię blask ogniska
+    chords: |-
+      C
+      a
+      F
+      G
+    shift: false

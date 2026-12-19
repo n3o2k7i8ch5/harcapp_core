@@ -1,0 +1,106 @@
+id: o!_panna_beskidzka
+title: Panna beskidzka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Julia Ślązak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: juliaslazak2000@gmail.com
+    user_key_ref: null
+  - person:
+      name: Alicja Jasińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jasinska.alicja@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Weź mnie w góry dalekie
+    Weź mnie za mora ogromne
+    Może będzie tak lepiej
+    Gdy o tamtych zapomnę, albo nie
+  chords: |-
+    G C
+    G C
+    G D
+    e D e D e
+  shift: true
+parts:
+  - text: |-
+      Panno beskidzka, zielonooka
+      Wiesz o czym marzę, wiesz czego pragnę
+      Przyjdź kiedyś do mnie pani z daleka
+      Weź mnie pod swoją opiekę, albo nie
+    chords: |-
+      G C
+      G C
+      G D
+      e D e D e
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy przyjdzie chwila pożegnań
+      Wtedy ci powiem mą wolę ostanią
+      Weź mnie o pani na czarną połoninę
+      Obróć me oczy na wschód, albo nie
+    chords: |-
+      G C
+      G C
+      G D
+      e D e D e
+    shift: false
+  - text: |-
+      Niech się nade mną pochylą
+      Pop Iwan ze swą popadią
+      Niech nade mną zapłaczą
+      Żem dopiero zobaczył tamten świat
+    chords: |-
+      G C
+      G C
+      G D
+      e D e D e
+    shift: false
+  - text: |-
+      Panno beskidzka, zielonooka
+      Wiesz o czym marzę, wiesz za czym tęsknię
+      Przyjdź kiedyś do mnie pani z daleka
+      Weź mnie na wielką włóczęgę, albo nie
+    chords: |-
+      G C
+      G C
+      G D
+      e D e D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech się nade mną pochylą
+      Pop Iwan ze swą popadią
+      Niech nade mną zapłaczą
+      Żem dopiero zobaczył tamten świat
+    chords: |-
+      G C
+      G C
+      G D
+      e D e D e
+    shift: false

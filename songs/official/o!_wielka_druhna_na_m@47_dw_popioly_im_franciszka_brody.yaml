@@ -1,0 +1,95 @@
+id: o!_wielka_druhna_na_m@47_dw_popioly_im_franciszka_brody
+title: Wielka Druhna na M
+hid_titles: []
+text_authors:
+  - "47 DW \"Popioły\" im. Franciszka Brody"
+composers:
+  - Jakub Gabiś
+performers:
+  - "47 DW \"Popioły\" im. Franciszka Brody"
+  - Jakub Gubiś
+release_date: "2025-04-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jakub Gabiś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kubulus1303@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ta druhna ta druhna ta druhna
+    Ta druhna ma imię na M
+    Ta druhna ta druhna ta druhna
+    Ona buduje między nami więź
+  chords: |-
+    a C
+    a E
+    a G C
+    a E
+  shift: true
+parts:
+  - text: |-
+      Życie to wielka wędrówka
+      Więc razem z nami ją przejdź
+      Za tobą potężna druhna
+      Ona buduje między nami więź
+    chords: |-
+      a C
+      a E
+      a G C
+      a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak razem idziemy przez życie
+      Ta druhna w ciemności nam świeci
+      I jak feniks broni swych dzieci
+      I jak feniks broni swych dzieci
+    chords: |-
+      a C
+      a E
+      a G C
+      a E
+    shift: false
+  - text: |-
+      Ona nie odpuszcza nigdy
+      I walczy do końca
+      Ma siłę jak mało kto
+      Ta druhna ta druhna ta druhna
+      Harcerstwo to jej drugi dom
+    chords: |-
+      a
+      C
+      a E
+      a G C
+      a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ta druhna ta druhna ta druhna
+      Ta druhna ma imię na M
+      Ta druhna ta druhna ta druhna
+      Zgadnij jak na imię jej jest!!!
+    chords: |-
+      a C
+      a E
+      a G C
+      a E
+    shift: false

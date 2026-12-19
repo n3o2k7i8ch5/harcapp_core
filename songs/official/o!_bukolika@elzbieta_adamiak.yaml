@@ -1,0 +1,82 @@
+id: o!_bukolika@elzbieta_adamiak
+title: Bukolika
+hid_titles: []
+text_authors:
+  - Jerzy Harasymowicz
+composers:
+  - Elżbieta Adamiak
+performers:
+  - Elżbieta Adamiak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Mietek Michalik
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: mimich@onet.pl
+    user_key_ref: null
+contributor_data:
+  email: mimich@onet.pl
+  contribution_date: "2026-08-31T20:22:57.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mnie wszystko mogą wziąć
+    W koszuli nieba zostanę
+    Między lud dziki i poemat
+    Porozumienia stół postawię
+  chords: |-
+    C G
+    d a
+    d a
+    F E a
+  shift: true
+parts:
+  - text: |-
+      W ulewie cerkwi rdzewieje dach
+      I mokną kopuły w lipach
+      W wielkiej pustce bogoojczyźnianych słów
+      Krzewi się przydrożna liryka
+    chords: |-
+      a E4
+      a E4
+      C G
+      a H H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Mnie wyznaczać swoje prawa może
+      Jedynie cerkwi pora jesienna
+      Zostawiłem na piętrowej trybunie
+      Nieruchome władzy popiersia
+    chords: |-
+      a E4
+      a E4
+      C G
+      a H H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech władza idzie w swoją stronę
+      I swój buduje gmach
+      Na połoninach jak tatarski koń
+      Rży jeszcze swobodny świat
+    chords: |-
+      a E4
+      a E4
+      C G
+      a H H7 e
+    shift: false
+  - refren: 1

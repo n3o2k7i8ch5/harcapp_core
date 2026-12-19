@@ -1,0 +1,86 @@
+id: o!_na_ryby@kabaret_starszych_panow
+title: Na ryby
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Jeremi Przybora
+  - Jerzy Wasowski
+release_date: "1963-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Nw-HiPcg5Oc
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Na ryby - w każdziuteńki wolny dzień
+      Na ryby - nad leniwą rzeczkę w cień
+      Zabieramy sprzęt i starkę
+      A na drzwiach wieszamy kartkę
+      Nie wracamy aż we czwartek
+      Zapuszczamy się pod Warkę
+    chords: ""
+    shift: false
+  - text: |-
+      Na ryby - by zielony wdychać chłód
+      Na ryby - by odbiciem tykać wód
+      Jedną twarzą łyknąć z flaszy
+      Drugą z toni w niebo patrzyć
+      Na ryby
+    chords: ""
+    shift: false
+  - text: |-
+      A można i na grzyby
+      Na grzyby - w aromatów pełen las
+      Na grzyby - przed wyjazdem słuchaj
+      Sprawdźmy gaz
+      Weźmy czegoś parę kropel
+      A na drzwiach wywieśmy o tem
+      Że ruszyliśmy w sobotę
+      Bo powzięliśmy ochotę
+    chords: ""
+    shift: false
+  - text: |-
+      Na grzyby - tu borowik a tam dzik
+      Dzik, wściekły na mnie... ech
+      Pociągnijmy sobie łyk
+      Nie musimy dużo łykać
+      By się przestać lękać dzika
+      Bo gdyby, gdyby łyk większy
+      To na lwy'by
+      A dlaczego nie na lwy'by
+    chords: ""
+    shift: false
+  - text: |-
+      Na lwy'by - na gorący czarny ląd
+      Na lwy'by - gdyby, gdyby nieco bliżej stąd
+      Właśnie, wziąłby człowiek amunicję
+      Eksportową śliwowicję
+      Drzwi opatrzyłby w inskrypcję
+      Przedsięwzięto ekspedycję
+      Na lwy'by - patrzysz samiec, więc go trrrach
+      A tu lwica - tonie w łzach
+      Robi nam się strasznie głupio
+      Bo ten lew już ukatrupion
+    chords: ""
+    shift: false
+  - text: |-
+      Więc czyby nie lepiej już na ryby
+      Lub na grzyby
+      Albo na ryby
+      W każdym razie nie na lwy'by
+      A może na ryby w grzybach, duszone
+    chords: ""
+    shift: false

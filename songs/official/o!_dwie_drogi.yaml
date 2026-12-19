@@ -1,0 +1,64 @@
+id: o!_dwie_drogi
+title: Dwie drogi
+hid_titles: []
+text_authors:
+  - H. Perzyński
+composers: []
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Ev0IEDTuYus
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ile nocy prześpiewanych aż po świt
+    Ile ognisk aż po brzask
+    Ile zwrotek zapamiętasz przez te dni
+    Schowaj w sercu ruszać czas
+  chords: |-
+    D fis h G
+    D C A
+    D fis h G
+    D A7 D G D
+  shift: true
+parts:
+  - text: |-
+      Jedną drogą Ty, drugą drogą ja
+      A przez drogę tylko jeden most
+      Pod tym mostem wiatr swoją bazę ma
+      Warto więc zatrzymać się na noc
+    chords: |-
+      D fis G H7
+      e C A A7
+      D fis G H7
+      e A D G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Jedną drogą ja, drugą drogą Ty
+      Powykręcał nam te drogi los
+      Drogowskazy złe wplątał między mgły
+      Trudno bracie trzeba walić wprost
+    chords: |-
+      D fis G H7
+      e C A A7
+      D fis G H7
+      e A D G D
+    shift: false
+  - refren: 1

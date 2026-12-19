@@ -1,0 +1,74 @@
+id: o!_spocznij_na_nas@upperroom
+title: Spocznij na nas
+hid_titles: []
+text_authors:
+  - Brandon Lake
+  - Tony Brown
+  - Jonathan Jay
+  - Harvest Parker
+  - Rebekah White
+  - Elyssa Smith
+composers: []
+performers:
+  - Upperroom
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Obx6c4n9yXk
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zstąp dziś, Duchu Święty
+    Kiedy Ty przychodzisz, moje serce drży
+    Ty, Panie, wypełniasz to miejsce
+    Wypełnij na nowo me serce
+  chords: |-
+    A
+    D
+    fis
+    D
+  shift: true
+parts:
+  - text: |-
+      Tak jak Duch się poruszał ponad wodami
+      Panie, poruszaj się tu
+      Spocznij na nas
+      Spocznij na nas
+    chords: |-
+      A
+      D
+      fis
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ogień i wiatr, niech pojawią się znów
+      Otwórz bramy nieba, objaw się tu
+      Spocznij na nas
+      Spocznij na nas
+    chords: |-
+      A
+      D
+      fis
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Duchu Święty, spocznij na nas
+      Pragniemy Cię
+      Pragniemy Cię
+    chords: |-
+      A D
+      fis
+      D
+    shift: false
+  - refren: 1

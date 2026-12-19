@@ -1,0 +1,108 @@
+id: o!_krajka
+title: Krajka
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zOM-H6p_kso
+add_pers:
+  - person:
+      name: pwd. Krzysztof Malikiewicz HR
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.malikiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Drogą pylistą, drogą polną
+    Jak kolorowa panny krajka
+    Słońce się wznosi nad stodołą
+    Będzie tańczyć walca
+
+    A ja mam swoją gitarę
+    Spodnie wytarte i buty stare
+    Wiatry niosą mnie daleko
+  chords: |-
+    a G
+    a d
+    C d
+    E E7
+
+    d G
+    C a
+    d E a A
+  shift: true
+parts:
+  - text: |-
+      Chorałem dzwonków dzień rozkwita
+      Jeszcze od rosy rzęsy mokre
+      We mgle turkoce pierwsza bryka
+      Słońce wyrusza na włóczęgę
+    chords: |-
+      a G
+      a d
+      C d
+      E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Zmoknięte świerszcze stroją skrzypce
+      Żuraw się wsparł o cembrowinę
+      Wiele nanosi wody jeszcze
+      Wielu się ludzi z niej napije
+    chords: |-
+      a G
+      a d
+      C d
+      E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Helios odjechał na południe
+      Od potu ludzkie karki mokre
+      W kurzu turkoce druga bryka
+      Słońce w zenicie nad stodołą
+    chords: |-
+      a G
+      a d
+      C d
+      E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapachem siana gra muzyka
+      Wieczorną rosą zioła mokre
+      Drogą przemknęła trzecia bryka
+      Purpurą płoną strzechy złote
+    chords: |-
+      a G
+      a d
+      C d
+      E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Poszumem mgły się dzień zamyka
+      Ostatni świerszcz już zamknął skrzypce
+      W ciszy turkoce czwarta bryka
+      Słońce już zaszło za stodołą
+    chords: |-
+      a G
+      a d
+      C d
+      E E7
+    shift: false
+  - refren: 1

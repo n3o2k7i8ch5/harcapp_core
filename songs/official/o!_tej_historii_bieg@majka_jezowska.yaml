@@ -1,0 +1,107 @@
+id: o!_tej_historii_bieg@majka_jezowska
+title: Tej historii bieg
+hid_titles: []
+text_authors:
+  - Marcin Sosnowski
+composers:
+  - Alan Irwin Menken
+performers:
+  - Majka Jeżowska
+  - Andrzej Piaseczny
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EofRyslITlQ
+add_pers:
+  - person:
+      name: Jolanta Ryś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szkolny77@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tej historii bieg
+      Stary jest jak świat
+      Obce dusze dwie
+      Wtem coś zmienia się
+      Nie wiadomo jak
+    chords: |-
+      D G
+      D A
+      D fis
+      G
+      A
+    shift: false
+  - text: |-
+      Jakaś drobna rzecz
+      Jeden mały gest
+      Chociaż serca drżą
+      Choć niepewni są
+      Piękna z Bestią jest
+    chords: |-
+      D G
+      D A
+      D h
+      h G
+      A D
+    shift: false
+  - text: |-
+      Niespodzianka bo
+      Któż przewidzieć mógł
+      Takie qui pro quo
+      Ale pewne to
+      Tak jak słońca wschód
+    chords: |-
+      D fis G
+      fis G
+      h
+      G
+      A
+    shift: false
+  - text: |-
+      Tej historii bieg
+      Tej melodii ton
+      Gorzki mają smak
+      Ale uczą jak
+      Sercem zmienić błąd
+    chords: |-
+      D G
+      D A
+      D fis
+      G
+      A
+    shift: false
+  - text: |-
+      Tak jak każda z dróg
+      W końcu ma swój kres
+      Jak po nocy świt
+      Jak w piosence rytm
+      Piękna z Bestią jest
+    chords: |-
+      D G
+      D A
+      D h
+      h G
+      A D
+    shift: false
+  - text: |-
+      Jak po nocy świt
+      Jak w piosence rytm
+      Piękna z Bestią jest
+    chords: |-
+      D h
+      G
+      A D
+    shift: false

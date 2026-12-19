@@ -1,0 +1,81 @@
+id: o!_makatka_z_wojownikiem@stare_dobre_malzenstwo
+title: Makatka z wojownikiem
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Roman Ziobro
+performers:
+  - Stare Dobre Małżeństwo
+release_date: "1990-04-21T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: false
+yt_video_id: ZALYLMMsmoE
+add_pers:
+  - person:
+      name: Krystyna Lewczuk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krystyna.lewczuk@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: krystyna.lewczuk@zhp.net.pl
+  contribution_date: "2026-01-22T12:20:14.897"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wielki wojownik zdobył małą filiżankę
+      I księgę mądrą której nie przeczyta
+      Wróci zmęczony z wojennej wyprawy
+      I wszystko rzuci u stóp żony
+    chords: |-
+      d C F F9 F
+      g Dis B4 B
+      A7 d C F
+      g B C4
+    shift: false
+  - text: |-
+      Będzie roztrząsał swą ostatnią bitwę
+      Bo stać go tylko na taki wysiłek
+      Chwały wciąż sobie będzie przydawał
+      By lepiej czuć że naprawdę żyje
+    chords: |-
+      d C F F9 F
+      g Dis B4 B
+      A7 d C F
+      g B C4
+    shift: false
+  - text: |-
+      A gdy przyjdzie mu dzień do dnia dodawać
+      Będzie się trapić i nuda go skręci
+      Więc znów wymyśli nową wyprawę
+      Bo uzna że i tak coś się święci
+    chords: |-
+      d C F F9 F
+      g Dis B4 B
+      A7 d C F
+      g B C4
+    shift: false
+  - text: |-
+      Na szczęście znajdzie się ktoś z bliskich
+      Kto księgę przeczyta filiżankę uniesie pod światło
+      I znowu krok na przód zrobi ziemia
+      Choć wcale nie będzie jej łatwo
+      Choć wcale nie będzie jej łatwo
+    chords: |-
+      d C F F9 F
+      g Dis B4 B
+      A7 d C F
+      g B C4
+      g B C4
+    shift: false

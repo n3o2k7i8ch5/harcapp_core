@@ -1,0 +1,109 @@
+id: o!_kon_wyscigowy@jacek_kaczmarski
+title: Koń wyścigowy
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski (na podstawie „Кони" Włodzimierza Wysockiego)
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1987-04-13T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TEFvsLuYXPU
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Za chwilę start wielkiego biegu za miliony
+      Więc doczekałem się nareszcie swego dnia!
+      Chrypną głośniki Czarny Koń, dżokej w czerwonym
+      To dżokej mój, a Czarny Koń to właśnie ja!
+      Nie na mnie skierowane publiczności oczy
+      Na mnie nie stawiał nikt, pisano o mnie źle
+      Ale ja wiem, że mogę gnać, co koń wyskoczy
+      I że zwycięstwo jest pisane właśnie mnie!
+    chords: |-
+      d H0 A7
+      d H0 A7
+      g
+      B A7
+      d H0 A7
+      d H0 A7
+      g
+      B A7 d
+    shift: false
+  - text: |-
+      Start! Tunel toru za barierą się otwiera
+      Do przodu rwę, wiatr z oczu mi wyciska łzy
+      Dżokej w strzemionach staje, chłoszcze jak cholera!
+      Na czarnej sierści rosną pierwsze pręgi krwi!
+      Sam wiem, jak biec! Kopyta szarpią ruń na bruzdy
+      Przeszkody tnę jedna po drugiej od niechcenia!
+      Ach, jak bym biegł! Tylko bez siodła i bez uzdy
+      Co chcą powstrzymać mnie od mego przeznaczenia!
+    chords: |-
+      d d7 A7
+      d d7 A7
+      g
+      B A7
+      d A7
+      d A7
+      g d
+      B A7 d
+    shift: false
+  - text: |-
+      Co mnie obchodzą publiczności dzikie wrzaski?!
+      Co mnie obchodzi dżokej mój czerwony karzeł?!
+      Ja tu dla siebie biegnę, nie z niczyjej łaski
+      I co potrafię zaraz wszystkim wam pokażę!
+      Znikają z obu stron chorągwie, twarze, godła
+      Ja czuję tor i tylko tor i kopyt takt
+      Więc jeden ruch! i wylatuje dżokej z siodła
+      I z pyska znika mi wędzidła słony smak!
+    chords: |-
+      d H0 A7
+      d H0 A7
+      g
+      B A7
+      d H0 A7
+      d H0 A7
+      g
+      B A7 d
+    shift: false
+  - text: |-
+      Pędzę co sił, cóż dla mnie dyskwalifikacja
+      Przegrywa stajnia, dżokej, widz ale nie ja!
+      Nikt nie zagrozi mi to dla mnie ta owacja
+      Lecz meta nie jest końcem biegu ani dnia!
+      Więc dalej gnam, nie wiedząc czy to ja, czy nie ja
+      O którym wrzeszczą, że oszalał! ich to rzecz!
+      Stać mnie na wszystko! byle tylko bez dżokeja!
+      I raz na zawsze z siodłem, uzdą, pejczem precz!
+    chords: |-
+      d d7 A7
+      d d7 A7
+      g
+      B A7
+      d A7
+      d A7
+      g d
+      B A7 d
+    shift: false

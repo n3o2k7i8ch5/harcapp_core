@@ -1,0 +1,97 @@
+id: o!_ko_ko_ko
+title: Ko ko ko
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RtCB1MRQzpQ
+add_pers:
+  - person:
+      name: Oliwier Starczewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwierjanstarczewski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ko ko ko, ko ko ko
+    Słuchaj będziemy mieć jajko
+    Ko ko ko, ko ko ko
+    Słuchaj będziemy mieć jajko
+    Ko ko ko, ko ko ko
+    Słuchaj będziemy mieć jajko
+    Ko ko ko, ko ko ko
+    Słuchaj będziemy mieć jajko
+  chords: |-
+    C a
+    d G
+    C a
+    d G
+    C a
+    d G
+    C a
+    d G
+  shift: true
+parts:
+  - text: |-
+      Gdy noc zapadła już głucha
+      I ciemno było w kurniku
+      Kura szepnęła słuchaj!
+      Budząc koguta po cichu
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - text: |-
+      Głos jej zamarł w grdyce
+      I wszystko stało się bajka
+      Jak dobrze mieć tajemnicę
+      Słuchaj będziemy mieć jajko
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy kura to powiedziała
+      Kogut z radości aż zapiał
+      Przytulił ją mocno do siebie
+      Miła nie będę już chrapał
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak spędzili tę nockę
+      Razem na jednym patyku
+      O kurka jak tu jest fajnie
+      Mieszkać w tak małym kurniku
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1

@@ -1,0 +1,81 @@
+id: o!_stacyjka_zdroj@kabaret_starszych_panow
+title: Stacyjka Zdrój
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Kalina Jędrusik
+release_date: "1964-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: q6Qpb4aSNRw
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Stacyjka Zdrój, miasteczko przy niej
+      A nad miasteczkiem widzę tym
+      Jak niziuteńko niebo płynie
+      Na którym imię twe pisze dym
+    chords: |-
+      a d
+      G F C
+      A d
+      a E
+    shift: false
+  - text: |-
+      Na rynku zawsze ludniej
+      Gdy targ przy starej studni
+      U wrót plebanii drzemie dziad
+      I kasztanami sypie wiatr
+    chords: |-
+      d a
+      d a
+      G C
+      d E
+    shift: false
+  - text: |-
+      Wciąż wracam na stacyjkę białą
+      Pociągiem, który lato wiózł
+      Wesołych brzóz go sześć witało
+      Sześć go żegnało zmartwionych brzóz
+    chords: |-
+      a d
+      G F C
+      A d
+      a E
+    shift: false
+  - text: |-
+      Ze stacji droga krótka
+      Zielona stara furtka
+      Zaskrzypi cicho: Jak się masz?
+      Podobną kiedyś znałam twarz
+    chords: |-
+      d a
+      d a
+      G C
+      d E
+    shift: false
+  - text: |-
+      A potem sień... ktoś drzwi odmyka
+      Głosy wzruszone... twój i mój
+      A potem cień... i wszystko znika
+      I już umyka Stacyjka Zdrój
+    chords: |-
+      a d
+      G F C
+      A d
+      a E
+    shift: false

@@ -1,0 +1,183 @@
+id: o!_intrada_ze_ja_jestem_polak_wolny
+title: Intrada (Że ja jestem Polak wolny)
+hid_titles: []
+text_authors:
+  - Jacek Kowalski
+composers:
+  - Jacek Kowalski
+performers:
+  - Jacek Kowalski
+release_date: "2024-05-04T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qujnHAQzTr0
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: wojtczaki009@gmail.com
+  contribution_date: "2025-09-29T09:09:27.110"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Rubin, jedwab, aksamity
+      Gronostajem płaszcz podbity
+      Rumak depce błoto
+      Pod kopytem złoto
+      Żeby świat się zdumiał
+      Zdumiawszy zrozumiał
+      Że ja jestem Polak wolny
+      Złota moja szabla, złoty pas
+      Bona Fides, Aurea Libertas
+    chords: |-
+      d C F
+      g C g
+      g
+      C
+      d
+      d
+      g
+      d C F C
+      F C F C d
+    shift: false
+  - text: |-
+      Taratatka wypłowiała
+      I konfederatka biała
+      Wiatr dziurami hula
+      Ja obieram króla
+      Żeby świat zobaczył
+      I zaświadczyć raczył
+      Że ja jestem Polak wolny!
+      Czarna moja szabla, czarny pas
+      Bona Fides, Aurea Libertas!
+    chords: |-
+      d C F
+      g C g
+      g
+      C
+      d
+      d
+      g
+      d C F C
+      F C F C d
+    shift: false
+  - text: |-
+      Podziwiają mnie Paryże
+      Moskal zdrajca stopy liże
+      Z Moskalem nie gadam
+      Lancz z papieżem jadam
+      Turczyna płazuję
+      Niemca toleruję
+      Bo ja jestem Polak wolny
+      Po tym psy niewierne znają nas
+      Bona Fides, Aurea Libertas
+    chords: |-
+      d C F
+      g C g
+      g
+      C
+      d
+      d
+      g
+      d C F C
+      F C F C d
+    shift: false
+  - text: |-
+      Powiadają, w Paryżewie
+      Wszech sprośności jest zarzewie
+      Świat się całkiem zbacza
+      Stacza i sprostacza
+      W aberracjach kąpie
+      A ja mam to w pompie
+      Bo ja jestem Polak wolny
+      Wiodą mnie Horacyjusz i Akwinas
+      Bona Fides, Aurea Libertas
+    chords: |-
+      d C F
+      g C g
+      g
+      C
+      d
+      d
+      g
+      d C F C
+      F C F C d
+    shift: false
+  - text: |-
+      Saint-Denis mijamy w cwale
+      Przebywamy Place Royale
+      W kurzu, prochu, pyle
+      Luwr zostaje w tyle
+      Czapkują nam szuje
+      Którym nie smakuje
+      Ani wolność, ani wiara
+      Zawracamy! tego żąda od nas
+      Bona Fides, Aurea Libertas
+    chords: |-
+      d C F
+      g C g
+      g
+      C
+      d
+      d
+      g
+      d C F C
+      F C F C d
+    shift: false
+  - text: |-
+      Rubin, jedwab, aksamity
+      Gronostajem płaszcz podbity
+      Rumak depce błoto
+      Pod kopytem złoto
+      Żeby świat się zdumiał
+      Zdumiawszy zrozumiał
+      Że ja jestem Polak wolny
+      Złota moja szabla, złoty pas
+      Bona Fides, Aurea Libertas
+    chords: |-
+      d C F
+      g C g
+      g
+      C
+      d
+      d
+      g
+      d C F C
+      F C F C d
+    shift: false
+  - text: |-
+      Kędykolwiek w jakiem grobie
+      Zewłok mój odpocznie sobie
+      W sarkofagu złotem
+      Czy w polu pod płotem
+      Pamiętaj niezłomnie
+      To dostałeś po mnie
+      Że ja jestem Polak wolny!
+      Wiele dzieli, więcej łączy nas
+      Bona fides, Aurea Libertas
+    chords: |-
+      d C F
+      g C g
+      g
+      C
+      d
+      d
+      g
+      d C F C
+      F C F C d
+    shift: false

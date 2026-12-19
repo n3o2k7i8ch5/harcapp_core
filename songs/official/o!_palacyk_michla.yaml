@@ -1,0 +1,123 @@
+id: o!_palacyk_michla
+title: Pałacyk Michla
+hid_titles: []
+text_authors:
+  - Józef "Ziutek" Szczepańsi
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sN7S7Yc8kxk
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czuwaj wiaro
+    I wytężaj słuch
+    Pręż swój młody duch
+    Pracując za dwóch
+    Czuwaj wiaro
+    I wytężaj słuch
+    Pręż swój młody duch
+    Jak stal
+  chords: |-
+    A
+    D
+    A
+    D
+    A
+    D
+    A
+    D
+  shift: true
+parts:
+  - text: |-
+      Pałacyk Michla, Żytnia, Wola
+      Bronią jej chłopcy od Parasola
+      Choć na tygrysy mają visy
+      To warszawiaki, fajne chłopaki są
+    chords: |-
+      D
+      A D
+      D
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdy chłopaczek chce być ranny
+      Sanitariuszki, morowe panny
+      I gdy Cię kula trafi jaka
+      Poprosisz pannę, da Ci buziaka hej
+    chords: |-
+      D
+      A D
+      D
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Z tyłu za linią dekowniki
+      Intendetura, różne umrzyki
+      Gotują zupę, czarną kawę
+      I tym sposobem walczą za sprawę hej
+    chords: |-
+      D
+      A D
+      D
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Za to dowództwo jest morowe
+      Bo w pierwszej lini nadstawia głowę
+      A najmorowszy z przełożonych
+      To niech nasz "Miecio" w kółko golony hej
+    chords: |-
+      D
+      A D
+      D
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiara się bije, wiara śpiewa
+      Szkopy się złoszczą, krew ich zalewa
+      Różnych sposobów się imają
+      Co chwila "szafę" nam dosuwają hej
+    chords: |-
+      D
+      A D
+      D
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecz na nic szafa i granaty
+      Za każdym razem dostają baty
+      I co dzień się przybliża chwila
+      Że zwyciężymy i do cywila hej
+    chords: |-
+      D
+      A D
+      D
+      e A D
+    shift: false
+  - refren: 1

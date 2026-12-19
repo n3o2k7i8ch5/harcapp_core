@@ -1,0 +1,73 @@
+id: o!_amar
+title: AMAR
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Kinga Żebracka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kingabzebracka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Amar, amar- oto okrzyk nasz
+    Amar, amar- już to hasło znasz
+    Badajmy jezior tajemnice i potoków bieg
+    Aż w przygodę wszystko zmieni nasz młodzieńczy wiek
+  chords: |-
+    C e F G
+    C e F G
+    C e F G
+    C e F G
+  shift: true
+parts:
+  - text: |-
+      Być może mają urok oceany i złota plaż
+      I groźnie bywa gdy szkwał rozhukany uderza w twarz
+      I piękne są wyprawy Hayerdala, Teligi szlak
+      Lecz zanim nas uniesie morska fala śpiewajmy tak
+    chords: |-
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+    shift: false
+  - text: |-
+      Na pewno gdzieś są palmy i atole i gniazda burz
+      Na pewno miło patrzeć na busolę i trzymać kurs
+      Na pewno jest przyjemnie w morską ciszę wyzywać wiatr
+      Lecz nim nas fale morskie rozkołyszą śpiewajmy tak
+    chords: |-
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+    shift: false
+  - text: |-
+      Czy są ci znane małych rzek sekrety, strumyków nurt
+      Czy nocą ci śpiewały oczerety i żabi chór
+      Czy widziałeś białe żagle i wioseł ruch
+      Jak nie to z nami śpiewać możesz z całego tchu
+    chords: |-
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+    shift: false

@@ -1,0 +1,89 @@
+id: o!_chyba_moze_na_pewno
+title: Chyba, może, na pewno
+hid_titles:
+  - Ciągle za cienko
+text_authors:
+  - Zbigniew Zieliński
+composers:
+  - Zbigniew Zieliński
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TA3zcXJMWLo
+add_pers:
+  - person:
+      name: phm. Jadwiga Bilińska sam.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Chyba, może, na pewno
+    Odpowiem, a jutro pomyślę, że to nie tak
+    Chyba, może, na pewno
+    Rozstrzygnąć to trudno, bo nikt chyba nie wie jak
+  chords: |-
+    C G
+    a F C
+    C G
+    a F C G7
+  shift: true
+parts:
+  - text: |-
+      Ciągle za cienko, w życiu idzie nam ciągle za cienko
+      Bo mamy za mało i więcej by chciało się
+      Wierzcie piosenkom, śpiewajcie i wierzcie piosenkom
+      Że gdzieś ludzie mówią, że jest chyba nie tak źle
+    chords: |-
+      C C G C
+      F G C G7
+      C C G C
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Forsę na pociąg, zabieramy se, forsę na pociąg
+      I gnamy na zachód okrągłe miliony zbić
+      Strasznie wysoko, zamierzamy dojść, za wysoko
+      A któż wie na pewno, że łatwiej będziemy żyć
+    chords: |-
+      C C G C
+      F G C G7
+      C C G C
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Durne poglądy, uważacie że durne poglądy
+      Lecz myślę, że czasy niepewne nastały nam
+      Czyś ty niemądry, zapytacie mnie - czyś ty niemądry
+      A ja się zająknę i taką odpowiedź dam
+    chords: |-
+      C C G C
+      F G C G7
+      C C G C
+      F G C
+    shift: false
+  - text: |-
+      Każde jutro jest lepsze niż
+      Gdziekolwiek dzisiejszy dzień
+      Każda chwila opóźnia tyle
+      Gdy nie chce się lepiej
+    chords: |-
+      F C
+      G C
+      F C
+      G
+    shift: true

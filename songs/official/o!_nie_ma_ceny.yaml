@@ -1,0 +1,87 @@
+id: o!_nie_ma_ceny
+title: Nie ma ceny
+hid_titles: []
+text_authors:
+  - Renata Szczepańska (Jakucińska) z 6 Środowiskowej Drużyny Starszoharcerskiej „Puszcza” z Wisły, Hufiec Ustroń
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Krzysztof Malikiewicz HR
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.malikiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie ma ceny na życie szczęśliwe
+    Nie ma ceny na szczęście prawdziwe
+    Nie ma ceny na nasze marzenia
+    Choć świat wszystko na ceny dziś zmienia
+    Nie ma ceny na wielkie przyjaźnie
+    Nie ma ceny na uśmiech odważny
+    I na miłość, na gest zrozumienia
+    No i na mnie też ceny dziś nie ma
+    Nie ma ceny
+  chords: |-
+    h
+    D
+    e
+    Fis
+    h
+    D
+    e
+    Fis
+  shift: true
+parts:
+  - text: |-
+      Mamy tylko jeden świat, tylko jedną talię kart
+      Jednak każdy z nas inaczej w życie gra
+      Chcemy wygrać jak najwięcej i nie liczy się nic więcej
+      Tylko tyle ile wygrasz i czy dużo będzie strat
+    chords: |-
+      h e A Fis
+      h e A Fis
+      h e A Fis
+      h e A Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      W tej gonitwie za pieniądzem wciąż rozmieniasz się na drobne
+      Chcesz znać ceny i układy, niepotrzebne są ci rady
+      A więc dla nas drogi dwie, jedna tobie, druga mnie
+      A ja dalej w życie gram, według swoich własnych ram
+    chords: |-
+      h e A Fis
+      h e A Fis
+      h e A Fis
+      h e A Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Tyle lat minęło spójrz, osiągnąłeś wszystko już
+      Czy wciąż mało, ciągle mało, tak jak dawniej
+      Gdzie ten uśmiech na twej twarzy, gdzie te oczy pełne marzeń?
+      Tylko poza, tylko gra, według twoich własnych ram
+    chords: |-
+      h e A Fis
+      h e A Fis
+      h e A Fis
+      h e A Fis
+    shift: false
+  - refren: 1

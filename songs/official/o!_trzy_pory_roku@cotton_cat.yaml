@@ -1,0 +1,111 @@
+id: o!_trzy_pory_roku@cotton_cat
+title: Trzy pory roku
+hid_titles: []
+text_authors:
+  - Cotton Cat
+composers: []
+performers:
+  - Cotton Cat
+  - Aneta Michalska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: djWXFeGWq0U
+add_pers:
+  - person:
+      name: Ola Antkiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: drzewonadrzewie@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na palcach przemierza noc
+    Tańcząc zapala dzień
+    Od niego o krok, zawsze czujna jak kot
+    By nie zakraść się bliżej niż cień
+    Sama oswaja zmierzch
+    Dzieli dobro od zła
+    On wolny jak wiatr, ona czuwa, by świat
+    Się nie rozpadł, jak zamek ze szkła
+  chords: |-
+    e G D e
+    e G D e
+    e G D e
+    e G D e
+    e G D e
+    e G D e
+    e G D e
+    e G D e
+  shift: true
+parts:
+  - text: |-
+      Wzbierała niespodzianką wiosna
+      Gdy odnalazł ją
+      I za celtycką jego duszą
+      Chciała odejść stąd
+      Na mapie jego życia
+      Rozszyfrować każdy punkt
+      I uczcić każde święte miejsce
+      Poprzeć każdy bunt
+    chords: |-
+      e G
+      D e
+      e G
+      D e
+      e G
+      D e
+      e G
+      D e
+    shift: false
+  - text: |-
+      Tamtego lata senne dni
+      Wieczorny budził wiatr
+      Uwalniający po kolei
+      To co nocy skradł
+      Śpiewała tak dla niego
+      Jakby świat się skończyć miał
+      A on ostatnim był druidem
+      I stawiał krąg ze skał
+    chords: |-
+      e G
+      D e
+      e G
+      D e
+      e G
+      D e
+      e G
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      A zimą roztapiała śnieg
+      Jej najdrobniejsza myśl
+      By kryształ lodu wokół niego
+      Jak zły urok prysł
+      Nadzieje są jak gwiazdy
+      Co spadają z nieba raz -
+      Przez kilka chwil się dzieje cud
+      Nim runą w dół jak głaz
+    chords: |-
+      e G
+      D e
+      e G
+      D e
+      e G
+      D e
+      e G
+      D e
+    shift: false
+  - refren: 1

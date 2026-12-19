@@ -1,0 +1,144 @@
+id: o!_listy_milosne
+title: Listy miłosne
+hid_titles: []
+text_authors:
+  - Arkadiusz Piechowski
+composers:
+  - Arkadiusz Piechowski
+performers:
+  - Grupa na swoim
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xLE4kRTrnGs
+add_pers:
+  - person:
+      name: Tomasz Bukowiecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tomasz.bukowiecki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Listy, listy miłosne
+    Latem zimą wiosną
+    Słał pocztą morską gdzieś
+    Pełne westchnień tęsknoty
+    Do przytuleń ochoty
+    Proszę pisał odpisz mi
+  chords: |-
+    A
+    E
+    fis D
+    A
+    E
+    fis D
+  shift: true
+parts:
+  - text: |-
+      Dziadek mój był dziwakiem
+      Z zasadami wciąż na bakier
+      Czytał książki których nie znał nikt
+      W blasku ognia przy kominku
+      Przy koniaku albo winku
+      Ze Stonesami głośno wył
+      Kiedyś kapitanem
+      Z brodą Bogiem Panem
+      Dziś zostały groźne brwi
+      Zawsze plażą szedł z butelką
+      Rzucał w morze ją daleko
+      A w butelkę wkładał list
+    chords: |-
+      A
+      E
+      fis D
+      A
+      E
+      fis D
+      A
+      E
+      fis D
+      A
+      E
+      fis D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziadek mój był bohaterem
+      Lecz nie mówił o tym wiele
+      Ten nie wierzył tamten śmiał
+      Potem ktoś im wybił szybę
+      Pranie błocił niemożliwie
+      Dziadek wiedział że to ja
+      Brał mnie na kolana potem opowiadał
+      Czułem jakbym pływał z nim
+      Gdy zasnąłem szedł nad morze
+      Chociaż czuł się coraz gorzej
+      Rzucał butle no a w nich
+    chords: |-
+      A
+      E
+      fis D
+      A
+      E
+      fis D
+      A E
+      fis D
+      A
+      E
+      fis D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś w domu w środku nocy
+      Tata dzwonił chcąc pomocy
+      Drżał mu głos miał w oczach łzy
+      Potem wziął mnie na kolana
+      Dziadka pieśni snuł do rana
+      Aż nas w końcu zastał świt
+      Czemu nikt nie chrapie?
+      Nic nie pachnie morzem
+      I nie skrzypią dziadka dzwi?
+      Wtedy stałem się dorosły
+      Słysząc taty głos doniosły
+      Dziadek dostał od Babci list
+    chords: |-
+      A
+      E
+      fis D
+      A
+      E
+      fis D
+      A
+      E
+      fis D
+      A
+      E
+      fis D
+    shift: false
+  - text: |-
+      A w liście - czekam, czekam miły
+      Już nie zniosę chwili
+      Dłużej braku twoich rąk
+      Przybądź jak najszybciej
+      Do swej dziewczyny
+      Czekam miły Twoja O
+    chords: |-
+      A
+      E
+      fis D
+      A
+      E
+      fis D
+    shift: true
+  - refren: 1

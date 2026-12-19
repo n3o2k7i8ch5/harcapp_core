@@ -1,0 +1,114 @@
+id: o!_nim_wstanie_swit@edmund_fetting
+title: Nim wstanie świt
+hid_titles: []
+text_authors:
+  - Agnieszka Osiecka
+composers: []
+performers:
+  - Edmund Fetting
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5Nng_ozK7BA"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ze świata czterech stron
+      Z jarzębinowych dróg
+      Gdzie las spalony
+      Wiatr zmęczony, noc i front
+      Gdzie nie zebrany plon
+      Gdzie poczerniały głóg
+      Wstaje dzień
+    chords: |-
+      a e a
+      a e a
+      a G
+      C D E7
+      a e a
+      D E7 A
+      e a
+    shift: false
+  - text: |-
+      Słońce przytuli nas do swych rąk
+      I spójrz, ziemia ciężka od krwi
+      Znowu urodzi nam zboża łan
+      Złoty kurz
+    chords: |-
+      a G a
+      a D a
+      a G a G
+      a E
+    shift: false
+  - text: |-
+      Przyjmą kobiety nas pod swój dach
+      I spójrz, będą śmiać się przez łzy
+      Znowu do tańca ktoś zagra nam
+      Może już
+    chords: |-
+      a G a
+      a D a
+      a G a G
+      a E
+    shift: false
+  - text: |-
+      	Za dzień, za dwa
+      	Za noc, za trzy
+      	Choć nie dziś
+    chords: |-
+      a D
+      G C
+      E7 a
+    shift: false
+  - text: |-
+      Chleby upieką się w piecach nam
+      I spójrz: tam gdzie tylko był dym
+      Kwiatem zabliźni się wojny ślad
+      Barwą róż
+    chords: |-
+      a G a
+      a D a
+      a G a G
+      a E
+    shift: false
+  - text: |-
+      Dzieci urodzą się nowe nam
+      I spójrz: będą śmiać się, że my
+      Znów wspominamy ten podły czas
+      Porę burz
+    chords: |-
+      a G a
+      a D a
+      a G a G
+      a E
+    shift: false
+  - text: |-
+      	Za dzień, za dwa
+      	Za noc, za trzy
+      	Choć nie dziś
+      	Za noc, za dzień
+      	Doczekasz się
+      	Wstanie świt
+    chords: |-
+      a D
+      G C
+      E7 a
+      a D
+      G C
+      E7 a
+    shift: false

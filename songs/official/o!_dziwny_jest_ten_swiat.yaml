@@ -1,0 +1,70 @@
+id: o!_dziwny_jest_ten_swiat
+title: Dziwny jest ten świat
+hid_titles: []
+text_authors:
+  - Czesław Niemen
+composers: []
+performers:
+  - Czesław Niemen
+release_date: "1967-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: wTjLZwpmufw
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dziwny jest ten świat, gdzie jeszcze wciąż
+      Mieści się wiele zła
+      I dziwne jest to, że od tylu lat
+      Człowiekiem gardzi człowiek
+    chords: |-
+      e D C a
+      G D G H7
+      e D C a
+      e H7 e H7
+    shift: false
+  - text: |-
+      Dziwny ten świat, świat ludzkich spraw
+      Czasem aż wstyd przyznać się
+      A jednak często jest, że ktoś słowem złym
+      Zabija tak, jak nożem
+    chords: |-
+      e D C a
+      G D G H7
+      e D C a
+      e H7 e e E7 a E7
+    shift: false
+  - text: |-
+      Lecz ludzi dobrej woli jest więcej
+      I mocno wierzę w to
+      Że ten świat
+      Nie zginie nigdy dzięki nim
+      Nie! Nie! Nie
+      Przyszedł już czas
+      Najwyższy czas
+      Nienawiść zniszczyć w sobie
+    chords: |-
+      a D
+      D7 G Fis7
+      H7
+      a D
+      D7 G Fis7
+      H7
+      e D C a
+      e H7 e e E7 a E7
+    shift: false

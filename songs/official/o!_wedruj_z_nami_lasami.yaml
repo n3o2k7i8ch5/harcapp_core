@@ -1,0 +1,104 @@
+id: o!_wedruj_z_nami_lasami
+title: Wędruj z nami, lasami
+hid_titles: []
+text_authors:
+  - M. Souczek
+composers: []
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gQQYrwhJ8i0
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wędruj z nami lasami, polami
+    I maszeruj bez końca, bez celu
+    A gdy spotkasz przygodę
+    Wtedy szybko się dowiesz
+    Że tak warto na luzie czasem żyć
+  chords: |-
+    C F G
+    C F G
+    E7 a
+    G C
+    F G7 C
+  shift: true
+parts:
+  - text: |-
+      Póki cię nie zżarła nuda
+      Póki siłę jeszcze masz
+      Póki ci nie straszne słońce
+      Wielki deszcz i silny grad
+      Póki lubisz liczyć gwiazdy
+      Przy ognisku trzymać straż
+      Spakuj plecak załóż buty
+      Dalszy ciąg już chyba znasz
+    chords: |-
+      C G
+      F C
+      a7 D
+      F G
+      C G
+      E7 A
+      F C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      W lesie ci zagrają drzewa
+      W polu ci zaśpiewa ptak
+      Deszcz opowie ci legendę
+      Do snu ukołysze wiatr
+      Płomień słońca cię ogrzeje
+      A piosenka radość da
+      Ty i twoi przyjaciele
+      Każdy cię już tutaj zna
+    chords: |-
+      C G
+      F C
+      a7 D
+      F G
+      C G
+      E7 A
+      F C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy młode lata miną
+      Kiedy sił już będzie brak
+      Kiedy nogi już zmęczone
+      Nie powiodą cię na szlak
+      Siedząc w cieple przy kominku
+      Zapatrzony w ognia blask
+      Będziesz w ciszy snuł wspomnienia
+      Tamtych ogni słyszał trzask
+    chords: |-
+      C G
+      F C
+      a7 D
+      F G
+      C G
+      E7 A
+      F C
+      D G
+    shift: false
+  - refren: 1

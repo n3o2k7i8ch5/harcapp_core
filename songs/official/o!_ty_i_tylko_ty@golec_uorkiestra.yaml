@@ -1,0 +1,122 @@
+id: o!_ty_i_tylko_ty@golec_uorkiestra
+title: Ty i tylko Ty
+hid_titles: []
+text_authors:
+  - Olga Golec
+  - Rafał Golec
+composers:
+  - Łukasz Golec
+  - Paweł Golec
+performers:
+  - Golec uOrkiestra
+release_date: "2000-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: BP71shTwUg8
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ty i tylko Ty
+    Jesteś mi przeznaczona
+    Ty i tylko Ty
+    Do końca moich dni
+  chords: |-
+    F C F
+    g A7 d C
+    F C F
+    g A7 d
+  shift: true
+parts:
+  - text: |-
+      Z czerwonym sercem
+      Stanę u Twoich drzwi
+      I zacznę śpiewać
+      Zanim otworzysz mi
+    chords: |-
+      d C B
+      g A7
+      d C B
+      g A7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Nadeszła chwila
+      Bym padł do Twoich stóp
+      Jak lodołamacz
+      Rozkruszył serca lód
+    chords: |-
+      d C B
+      g A7
+      d C B
+      g A7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak mi mówi moje serce
+      Tak mi mówią sny
+      Dla Ciebie jestem ja, a dla mnie Ty
+    chords: |-
+      d
+      d
+      d
+    shift: false
+  - refren: 1
+  - text: |-
+      Mój biały konik
+      Pod oknem będzie stał
+      A cygan romans
+      Na skrzypcach będzie grał
+    chords: |-
+      d C B
+      g A7
+      d C B
+      g A7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak mi mówi moje serce
+      Tak mi mówią sny
+      Dla Ciebie jestem ja, a dla mnie Ty
+    chords: |-
+      d
+      d
+      d
+    shift: false
+  - text: |-
+      Dla Ciebie słowa
+      Ułożę w cudny rym
+      Chociaż z polskiego
+      Nie zawsze wiodłem prym
+    chords: |-
+      d C B
+      g A7
+      d C B
+      g A7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak mi mówi moje serce
+      Tak mi mówią sny
+      Dla Ciebie jestem ja, a dla mnie Ty
+    chords: |-
+      d
+      d
+      d
+    shift: false

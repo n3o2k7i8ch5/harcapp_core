@@ -1,0 +1,98 @@
+id: o!_baby_ach_te_baby@eugeniusz_bodo
+title: Baby, ach te baby
+hid_titles: []
+origins:
+  - type: film
+    value: Zabawka
+text_authors:
+  - Jerzy Nel
+composers:
+  - Roman Palester
+performers:
+  - Eugeniusz Bodo
+release_date: "1933-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: pRQ0xLtxDpI
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+  - "#Humorystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kochane baby, ach te baby
+    Człek by je łyżkami jadł
+    Tęgi chłop, co swą ręką
+    Łamie sztaby
+    Względem baby, jak to dziecko
+    Całkiem słaby
+    Baby, ach te baby
+    Czym by bez nich był ten świat?
+    Co tu łgać, co tu kryć
+    Spróbuj bez baby żyć
+    Gdy ci uda się taka sztuka
+    Toś jest chwat
+  chords: |-
+    A7 d A7
+    d A7 d g d
+    e
+    A7 d
+    E7
+    A A7
+    d A7 d
+    A7 d g d
+    e
+    A7 d h
+    E7 A7
+    d A7 d
+  shift: true
+parts:
+  - text: |-
+      Tylko spojrzeć się w krąg
+      Tyle pól, lasów, łąk
+      Na słoneczku się mieni i lśni
+      Aż porywa i rwie
+      Takie piękne są wsie
+      Lecz piękniejsze są bardziej
+      Od tych wsi
+    chords: |-
+      d
+      d
+      g C7 F
+      e
+      A7 d
+      E7
+      A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy wszystkiego masz dość
+      Kiedy bierze cię złość
+      A na duszy ci smutno i źle
+      Kiedyś chmurny i zły
+      Kiedy w oczach masz łzy
+      Jedno tylko rozwieje
+      Troski twe
+    chords: |-
+      d
+      d
+      g C7 F
+      e
+      A7 d
+      E7
+      A7
+    shift: false
+  - refren: 1

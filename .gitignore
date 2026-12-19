@@ -72,3 +72,6 @@ build/
 !**/ios/**/default.mode2v3
 !**/ios/**/default.pbxuser
 !**/ios/**/default.perspectivev3
+
+# Pliki tymczasowe generatora bazy śpiewnika (tool/published_songs.dart).
+assets/songs/*.tmp

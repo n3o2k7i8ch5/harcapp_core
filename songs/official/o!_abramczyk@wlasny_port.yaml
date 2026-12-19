@@ -1,0 +1,91 @@
+id: o!_abramczyk@wlasny_port
+title: Abramczyk
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Własny Port
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6uV8Mi7wb6o"
+add_pers:
+  - person:
+      name: Mateusz Parol
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mateusz.parol@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo od Abramczyka zawsze smaczna ryba
+    Tutaj bez haczyka masz ich z tysiąc chyba
+    W świecie dzielny rybak ze sztormami walczy
+    Żebyś sam mógł się przekonać że jak ryby to
+    Abramczyk!
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Na Alasce zimą raz wiatr
+      Hulał dzień i noc
+      Trzeba być wariatem
+      Żeby płynąć w taki sztorm
+      Jednak Mikkie Patrick
+      Wyruszył wraz z załogą swą
+      Choć na wodzie lód
+      I śnieg mu w oczy cioł
+      Kto łososia chce dzikiego mieć?
+      Abramczyk!
+      Kto najlepszą sztukę łapie w sieć?
+      Abramczyk!
+      Do Polski sprowadził oceanów smak
+      Dużo ryby mało lodu to firmowy znak
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      O czwartej nad ranem
+      Kuter brnął przez gęstą mgłę
+      Wchodził do zatoki
+      Prawą burtą mijał Hel
+      Bałtyk wyrwał haki mocne
+      Liny poszły precz
+      Lecz kapitan w gołych rękach
+      Trzymał pełną sieć
+      Kto chce dorsza pełne skrzynie mieć?
+      Abramczyk!
+      Kto króla Bałtyku złapie w sieć?
+      Abramczyk!
+      Do Polski sprowadził cały morski świat
+      Dużo ryby mało lodu tak od wielu lat
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Kurs na morze koralowe
+      Obrał Lazy dark
+      Sieć zarzucił na krewetki
+      Posejdona skarb
+      Brzydki sen był
+      Morski władca okazywał gniew
+      Lecz 4 dnia wypuścił
+      Z rąk bogactwa swe
+      Kto owoce morza musi mieć ?
+      Abramczyk!
+      Kto skarb Posejdona łapie w sieć ?
+      Abramczyk!
+      Do Polski sprowadził oceanów smak
+      Dużo ryby mało lodu to firmowy znak
+    chords: ""
+    shift: false

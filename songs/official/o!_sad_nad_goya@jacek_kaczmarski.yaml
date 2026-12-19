@@ -1,0 +1,153 @@
+id: o!_sad_nad_goya@jacek_kaczmarski
+title: Sąd nad Goyą
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gqWAOAM0wOA
+add_pers:
+  - person:
+      name: Maciej Przybysz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciej.przybysz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Głuchy zdycha mało godnie
+      Stęka, skarży się i gdera
+      Cuchnie, jakby robił w spodnie
+      Balwierz żyłę mu otwiera
+      Cieknie siła, upór, pycha
+      Strach i miłość na poduchy
+      Ze starości Głuchy zdycha
+      Osiemdziesiąt lat żył Głuchy
+      Duchy, zjawy i upiory
+      Kłócą się o krew pacjenta
+      Nie usłyszy kłótni chory
+      Ale widzi i pamięta
+    chords: ""
+    shift: false
+  - text: |-
+      Nagiej Mai pierś dziewczęca
+      Księżnej Alby władczość warg
+      Słońce się nad Sierrą znęca
+      Błyskiem broczy byczy kark
+      Sępio wzrok królewski świeci
+      Nad jedwabnym łupem szat
+      Saturn zżera własne dzieci
+      Szatan się w rokoko wkradł
+    chords: |-
+      a B a
+      B a E a
+      a B a
+      B a E a
+      F0 a7
+      Fis0 E
+      a B a
+      B a E a
+    shift: false
+  - text: |-
+      Chłopski taniec, dworskie łaski
+      Ciężar jąder plącze krok
+      Słońce się nad Sierrą pastwi
+      Much ucztuje rój wśród zwłok
+      Osioł człeczy los odmierza
+      Małpa się w zwierciadle gnie
+      Płoną stosy od pacierza
+      Ofiar Bóg-sadysta chce
+    chords: |-
+      F
+      F E
+      F
+      F E
+      F a
+      Fis0 E
+      F a
+      Fis0 E a
+    shift: false
+  - text: |-
+      Głuchy zdycha mało godnie
+      Stęka, skarży się i gdera
+      Cuchnie, jakby robił w spodnie
+      Balwierz żyłę mu otwiera
+      Cieknie siła, upór, pycha
+      Strach i miłość na poduchy
+      Ze starości Głuchy zdycha
+      Osiemdziesiąt lat żył Głuchy
+      Duchy, zjawy i upiory
+      Kłócą się o krew pacjenta
+      Nie usłyszy kłótni chory
+      Ale widzi i pamięta
+    chords: ""
+    shift: false
+  - text: |-
+      Po pałacach i katedrach
+      Zdjęty strachem ludzki kał
+      Świeżym mięsem trzęsie febra
+      Osły dosiadają małp
+      Wachlarzami nietoperzy
+      Popiół z Sierry zmiata wiatr
+      Kat ofierze swej nie wierzy
+      Że i nad nim stoi kat
+    chords: |-
+      a B a
+      B a E a
+      a B a
+      B a E a
+      F0 a7
+      Fis0 E
+      a B a
+      B a E a
+    shift: false
+  - text: |-
+      Korsykanin zmywa z tronów
+      Zabobonów ciemną ciecz
+      Grzebie w trzewiach wyzwolonych
+      Lepki od wolności miecz
+      Słońce się nad Sierrą toczy
+      I osusza czaszki z łez
+      W nieme niebo wznosi oczy
+      Zakopany w piachu pies
+    chords: |-
+      F
+      F E
+      F
+      F E
+      F a
+      Fis0 E
+      F a
+      Fis0 E a
+    shift: false
+  - text: |-
+      Głuchy zdechł i balwierz poszedł
+      Duchy trupa wezmą stąd
+      I na sabat go poniosą
+      Gdzie się wiedźm odbędzie sąd
+      Co to ma być za malarstwo?
+      Stylistycznej jaźni brak!
+      Literackość! Efekciarstwo!
+      Chorej wyobraźni smak!
+      Szatan się ze śmiechu trzęsie
+      Zapluwają się staruchy
+      Goya myśli miałem szczęście
+      Żem i żył, i umarł głuchy
+    chords: ""
+    shift: false

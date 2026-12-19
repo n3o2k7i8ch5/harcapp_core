@@ -1,0 +1,132 @@
+id: o!_mazurscy_kolumbowie@zejman_&_garkumpel
+title: Mazurscy Kolumbowie
+hid_titles: []
+text_authors:
+  - Mirosław Kowalewski
+composers: []
+performers:
+  - Zejman & Garkumpel
+release_date: "1993-09-10T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UvepY6FrsyE
+add_pers:
+  - person:
+      name: Michał Janas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Gdzieś daleko Ameryka
+      Z ortodromą loksodroma
+      Na odkrycie swoje czeka
+      Gdzieś za morzem przyczajona
+    chords: |-
+      a e a G
+      C d C G
+      C C F G
+      C G a a
+    shift: false
+  - text: |-
+      A my, hej! Pochwyćmy wiatru powiew
+      Niech nam zawsze sprzyja niebo
+      My, Mazurscy Kolumbowie
+      Odkrywamy Węgorzewo
+    chords: |-
+      C C d d
+      C C F G
+      a G a G
+      a a G a
+    shift: false
+  - text: |-
+      Na wyprawę swoich marzeń
+      Wyruszyli z ranną bryzą
+      Nieugięci wprost żeglarze
+      Z lękiem gnali za horyzont
+    chords: |-
+      a e a G
+      C d C G
+      C C F G
+      C G a a
+    shift: false
+  - text: |-
+      A my, hej! Pochwyćmy wiatru powiew
+      By w nieznane miejsca płynąć
+      My, Mazurscy Kolumbowie
+      Odkrywamy dzisiaj Sztynort
+    chords: |-
+      C C d d
+      C C F G
+      a G a G
+      a a G a
+    shift: false
+  - text: |-
+      Na wyprawie długiej przyszło
+      Znosić bunty i zwątpienia
+      Aż ktoś w końcu z masztu krzyknął
+      To magiczne słowo Ziemia!
+    chords: |-
+      a e a G
+      C d C G
+      C C F G
+      C G a a
+    shift: false
+  - text: |-
+      A my, hej! Pochwyćmy wiatru powiew
+      Obce lądy nie są blisko
+      My, Mazurscy Kolumbowie
+      Odkrywamy dziś Giżycko
+    chords: |-
+      C C d d
+      C C F G
+      a G a G
+      a a G a
+    shift: false
+  - text: |-
+      Powrócili cali w glorii
+      Wieszcze mieli o czym pisać
+      No i przeszli do historii
+      Bo przywieźli syfilisa
+    chords: |-
+      a e a G
+      C d C G
+      C C F G
+      C G a a
+    shift: false
+  - text: |-
+      A my, hej! Pochwyćmy wiatru powiew
+      Fale, sztormy to nie bajki
+      My, Mazurscy Kolumbowie
+      Odkrywamy Mikołajki
+    chords: |-
+      C C d d
+      C C F G
+      a G a G
+      a a G a
+    shift: false
+  - text: |-
+      Za Kolumbem morskie mile
+      Za nim rejs co wart był życia
+      A my mamy jeszcze tyle
+      Jakichś Mazur do odkrycia
+      Do odkrycia, do odkrycia
+    chords: |-
+      a e a G
+      C d C G
+      C C F G
+      C G a a
+      G a G a
+    shift: false

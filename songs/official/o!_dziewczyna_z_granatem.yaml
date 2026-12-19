@@ -1,0 +1,111 @@
+id: o!_dziewczyna_z_granatem
+title: Dziewczyna z granatem
+hid_titles: []
+text_authors:
+  - Bożena Kraczkowska
+composers: []
+performers:
+  - Kasia Sawczuk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4If9mtRDFmA"
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dziewczyno z granatem w ręce
+    Dziewczyno w zielonej sukience
+    Warszawa się broni, walka trwa
+    O wolność, o honor, o kraj
+    Do broni dziewczyno kochana
+    Do broni chłopaku mój
+    Wnet wolna będzie Warszawa
+    Do broni, po wolność, na bój
+  chords: |-
+    C d
+    F e
+    C d
+    C G
+    C d
+    F G
+    C d
+    F E
+  shift: true
+parts:
+  - text: |-
+      Żoliborz, Ochota, Wola
+      Różaną po schodkach w dół
+      Dziewczęta spod Parasola
+      Żołnierski włożyły strój
+      Błękitna chustka marzenie
+      W koszyku granaty dwa
+      I zdjęcie chłopaka w kieszeni
+      Pamiątka letniego dnia
+    chords: |-
+      a e
+      a F
+      a C
+      F E
+      a G
+      F d
+      a E
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Powstańcy na Starówce
+      Tam poczta broni się
+      List pisze sanitariuszka
+      "Walczymy. Kocham cię!"
+      I tylko czasem dłonie
+      Słowa jakiegoś strzęp
+      On z batalionu "Zośka"
+      A ona - kto to wie?
+    chords: |-
+      a e
+      a F
+      a C
+      F E
+      a G
+      F d
+      a E
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zza rogu seria z kaemu
+      Ciszę przerywa: ta, ta
+      Niewolę rozrywa granat
+      I z błyskawicy strzał
+      Warszawa jeszcze się broni
+      Weź miła dwie Filipinki
+      Zawleczka jest tutaj zobacz
+      Podobna do Twojej szminki
+    chords: |-
+      a e
+      a F
+      a C
+      F E
+      a G
+      F d
+      a E
+      F G
+    shift: false
+  - refren: 1

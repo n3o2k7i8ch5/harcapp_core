@@ -1,0 +1,98 @@
+id: o!_byc_moze@m7
+title: Być może
+hid_titles: []
+text_authors:
+  - M7
+composers:
+  - M7
+performers:
+  - M7
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Bębenek Mikołaj
+      rankHarc: null
+      rankInstr: null
+      druzyna: "17 hdw smuga cienia"
+      srodowisko:
+        hufiecSlug: jaworzno
+      comment: null
+    email_ref: majkiz3.beb@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: majkiz3.beb@gmail.com
+  contribution_date: "2026-08-03T19:36:05.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Być
+    Nie być
+    Być
+    Nie być
+    Być
+    Nie być
+    I tak w kółko bo
+    Być
+    Nie być
+    Być
+    Nie być
+    Być nie być
+    I może stop
+  chords: |-
+    A
+    E
+    A
+    E
+    A
+    E
+    D
+    A
+    E
+    A
+    E
+    A
+    D
+  shift: true
+parts:
+  - text: |-
+      I chociaż jest
+      To wrzystko pomajtane
+      To płyń
+      Dalej
+      Na na
+      Być może w przód
+      Być może w tył nieważne to
+      Bo
+    chords: |-
+      G
+      D
+      C
+      A
+      A
+      E
+      A
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Być może
+      Będzie taki czas
+      Kieeedy
+      Jesteś sam to
+      Śpiewaj tak
+    chords: |-
+      A
+      E
+      D
+      C
+      G
+    shift: false
+  - refren: 1

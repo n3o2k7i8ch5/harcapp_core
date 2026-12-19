@@ -1,0 +1,90 @@
+id: o!_epitafium_dla_majora_ognia
+title: Epitafium dla Majora Ognia
+hid_titles: []
+text_authors:
+  - Andrzej Kłakowski
+composers: []
+performers:
+  - Andrzej Kłakowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Vhnbh9_wnFY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ty mnie ukryj moja ziemio podhalańska
+    Górski lesie kołysz mnie do snu
+    Tyle razy mnie chroniła Ręka Pańska
+    Dziś mnie do raportu wezwał Bóg
+  chords: |-
+    G A h
+    G A h
+    G A h
+    G A h
+  shift: true
+parts:
+  - text: |-
+      Jeśli umrzeć mam za ciebie
+      Jeśli sztandar zwinąć mam
+      Na każdego przecież przyjdzie kiedyś pora
+      Srebrny orzeł z mojej czapki
+      Na urwiskach w sercu Tatr
+      Znajdzie gniazdo
+    chords: |-
+      D h
+      D h
+      G A h
+      D h
+      D h
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wilki mają swoje ścieżki
+      Podążałem szlakiem wilczym
+      Śmierć ścigała mnie po lasach, jak pies gończy
+      Przystanęła nad potokiem
+      Krótki błysk nad górskim stokiem
+      Wola Boża - moja walka dziś się kończy
+    chords: |-
+      D h
+      D h
+      G A h
+      G A
+      D G
+      D A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Polski orzeł srebrnopióry
+      W nasze dusze wbił pazury
+      I legendę partyzancką ponad szczyty wzniósł
+      Na Podhalu, pod Turbaczem
+      Partyzancka wierzba płacze
+      Zgasł już "Ogień", ale pamięć po nim wciąż się tli
+    chords: |-
+      G A
+      D G
+      D A Fis h
+      G A
+      D h
+      G A Fis h
+    shift: false
+  - refren: 1

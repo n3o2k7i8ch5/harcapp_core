@@ -1,0 +1,104 @@
+id: o!_lewe_lewe_loff
+title: Lewe lewe loff
+hid_titles: []
+text_authors:
+  - Kazik Staszewski
+composers: []
+performers:
+  - Kult
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Z81LtokQovg
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lewe lewe lewe loff loff loff loff
+    Lewe lewe lewe loff loff loff loff
+    Lewe lewe lewe loff loff loff loff
+    Lewe lewe lewe loff loff loff loff
+  chords: |-
+    a C
+    G D
+    a C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Chcę ci powiedzieć jak bardzo cię cenię
+      Chcę ci powiedzieć jak bardzo cię podziwiam
+      Chcę ci powiedzieć uważaj na te drogi
+      Ale nie mam odwagi
+      Jest czwarta w nocy piszę przez chwilę
+      I to co mi się we łbie ułożyło
+      Chciałbym, chociaż za oknem wiatr dmucha
+      Zanucić ci prosto do ucha
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+      a C
+      G D
+      a C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Ty masz to co ja chciałbym
+      Mieć gdybym kilka lat mniej miał
+      I tylko chcę cię ostrzec
+      Nie wyważaj drzwi otwartych na oścież
+      Ty masz taką mądrość głupią
+      Niech której wszyscy od ciebie się uczą
+      I tylko chce ci powiedzieć
+      Ten pociąg nie pojedzie jeśli ty w nim nie będziesz
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+      a C
+      G D
+      a C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Przed chwilą o czymś śniłem
+      Że na jakimś dworcu wszystko zostawiłem
+      Niewiadomy niepokój obudził mnie
+      Dlatego teraz siedzę i piszę
+      Lecz żadne słowa tego nie opiszą
+      Co poczuć może człowiek ciemną jesienną nocą
+      Dlatego już kończę ten list
+      Listopad 1993
+    chords: |-
+      a C
+      G D
+      a C
+      G D
+      a C
+      G D
+      a C
+      G D
+    shift: false
+  - refren: 1

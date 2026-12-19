@@ -1,0 +1,77 @@
+id: o!_plomienie
+title: Płomienie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Zuzanna Nawrot
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzannanawrot5c@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Płomienie z ognia płomienie
+    Więc pal się ognou pal
+    Wieczornych gawęd natchnienia
+    Na zawsze będzie mi żal
+  chords: |-
+    e A e A
+    e A e A
+    C D G e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Wpatrzeni w ognia płomienie
+      Siedzimy przy nich nie raz
+      Śpiewamy o życiu harcerskiej drużyny
+      O echach radosnych dnia
+    chords: |-
+      e D e
+      e D e
+      C D G e
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nić gawęd snuje się cicho
+      Nastraja smętnie nas
+      W harcerskich ogniskach wracają wspomnienia
+      Harcerskich młodych lat
+    chords: |-
+      e D e
+      e D e
+      C D G e
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Dogasa już nasze ognisko
+      Rozejdźmy się w ciszę znów
+      Zabierzmy węgielek byjutro rozniecić
+      Harcerskich ognisk żar
+    chords: |-
+      e D e
+      e D e
+      C D G e
+      C D e
+    shift: false
+  - refren: 1

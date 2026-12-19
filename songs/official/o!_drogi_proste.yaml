@@ -1,0 +1,122 @@
+id: o!_drogi_proste
+title: Drogi Proste
+hid_titles: []
+text_authors:
+  - Kasia Sienkiewicz
+composers:
+  - Kasia Sienkiewicz
+performers:
+  - Kwiat Jabłonii
+release_date: "2021-07-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WBqfWjNH0LE
+add_pers:
+  - person:
+      name: wyw. Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janberg7272@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tylko raz powiedz tak
+    A zacznie się początek
+    Sam sobie dajesz znak
+    Wybierasz drogi proste
+  chords: |-
+    a G C F
+    a G F
+    a G C F
+    a G F
+  shift: true
+parts:
+  - text: |-
+      Nikt mnie nie uprzedzał nie ostrzegał jak będzie
+      I nikt nie podał przyczyny
+      Nikt nie powiedział słowa lecz w pędzie
+      Wystawiono mnie pod drzwi
+      Tobie niczego nie doradzę
+      Nie znajdę podpowiedzi
+      Mogę na drogę poklepać Cię w ramię
+      Popatrz do góry i lecisz
+    chords: |-
+      a G F C
+      a G F
+      a G F d
+      a G F
+      a G d F
+      a G F
+      a G d F
+      a G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Zdawało mi się że miało być łatwiej
+      Prościej i szybciej, zabawniej i ładniej
+      Miałam wiedzieć którą wybrać stronę
+      Mówili skoczysz i nie utoniesz
+      Będziesz wiedział gdzie góra gdzie dół
+      Poczujesz jak równo dzielić na pół
+      Od razu zrozumiesz że lepszy
+      To niekoniecznie i nie zawsze ten silniejszy
+      I że uciekać przed czymś
+      Oznaczać dać złapać się pierwszym
+      A wszystko co wiem to dzisiaj
+      Że na początku i na końcu jest cisza
+    chords: |-
+      a F C
+      a G F
+      a G F C
+      a G F
+      a G F d
+      a G F d
+      a G F C
+      a G F C
+      a G F C
+      a G F C
+      a G F C
+      a G d F
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasami nie mam tyle siły w sobie
+      By można jej było dodać Tobie
+      I bywa że mam miłości za mało
+      By jeszcze kogoś kochać się udało
+    chords: |-
+      d C F G
+      F d C G
+      d C F G
+      F d C G
+    shift: false
+  - text: |-
+      Czasami nie mam tyle siły w sobie
+      By można jej było dodać Tobie
+      I bywa że mam miłości za mało
+      By jeszcze kogoś kochać się udało
+    chords: |-
+      d C F G
+      F d C G
+      d C F G
+      F d C G
+    shift: false
+  - refren: 2
+  - text: |-
+      Drogi proste
+      Drogi proste
+    chords: |-
+      a G F
+      a G F
+    shift: false

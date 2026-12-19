@@ -1,0 +1,101 @@
+id: o!_spij_kochanie_spij@kayah
+title: Śpij kochanie śpij
+hid_titles: []
+text_authors:
+  - Kayah
+composers:
+  - Goran Bregović
+performers:
+  - Kayah
+  - Goran Bregović
+release_date: "1999-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "8-02C_4VA44"
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo im więcej Ciebie chcę
+    To mam siebie coraz mniej
+    Wybacz mi
+    Ooooo
+    Śpij kochany, śpij!
+    Ooooo
+    Śpij kochany, śpij!
+  chords: |-
+    c G7 c
+    c G7 c
+    D
+    e E G
+    A c
+    e E G
+    A D
+  shift: true
+parts:
+  - text: |-
+      Ooooo
+      Śpij kochany, śpij!
+    chords: |-
+      e E G
+      A c
+    shift: true
+  - text: |-
+      Gdy ufność Ciebie zmorzy
+      Gdy na Twą głowę spadnie
+      Sprawiedliwych sen
+      Gdy tylko zamkniesz oczy
+      Ja pod osłoną nocy
+      Ucieknę stąd jak mogę najdalej
+      Ucieknę, bo nie mogę tak dalej
+      Ucieknę nim z miłości
+      Całkiem połknę Cię
+    chords: |-
+      c D c C
+      c
+      D E c
+      c D c C
+      c D c C
+      c D c C
+      c D c C
+      c D
+      E c
+    shift: false
+  - refren: 1
+  - text: |-
+      Ucieknę od przepaści
+      Tych ramion, z których się
+      Nie wyrwę nigdy już
+      Od jezior Twoich oczu
+      Utopię się, gdy wskoczę
+      Ucieknę, bo nie mogę tak dalej
+      Ucieknę stąd jak mogę najdalej
+      Ucieknę od pułapki
+      Orchidei ust
+    chords: |-
+      c D c C
+      c
+      D E c
+      c D c C
+      c D c C
+      c D c C
+      c D c C
+      c D
+      E c
+    shift: false
+  - refren: 2

@@ -1,0 +1,92 @@
+id: o!_bez_biletu_powrotnego_pociagi@mysli_rozczochrane_wiatrem_zapisane
+title: Bez biletu powrotnego (Pociągi)
+hid_titles: []
+text_authors:
+  - Katarzyna Abramczyk
+composers:
+  - Katarzyna Abramczyk
+performers:
+  - Myśli Rozczochrane Wiatrem Zapisane
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ru8cuqNP4HY
+add_pers:
+  - email_ref: mateusz.stepniewski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wsiądę na stacji przyszłość
+    Do pociągu anielskiego
+    Koleje losu biegną donikąd
+    Bez biletu powrotnego
+    Bez biletu powrotnego
+
+    Na na naj.... x4
+  chords: |-
+    C G
+    C G
+    e F
+    e D e
+    e D e
+
+    C G D e
+  shift: true
+parts:
+  - text: |-
+
+
+      A kiedy mi przyjdzie
+      Przyszłość w teraz zamienić
+      Marzenia stu wieczorów
+      Jak jabłka będą się rumienić
+    chords: |-
+      e C G h
+      e C G D
+      e
+      C
+      G
+      h
+    shift: false
+  - text: |-
+      A konduktor zacznie wołać
+      Jak budzik, co wrył się w sen
+      Spóźnić się na dobre jutro
+      Nie jest trudno, biegnę więc
+    chords: |-
+      e
+      C
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy mi przyjdzie
+      Zapłacić za życie bilet
+      A dni, co przeminęły
+      Bezpowrotnie zostaną w tyle
+    chords: |-
+      e
+      C
+      G
+      h
+    shift: false
+  - text: |-
+      Gdy pociąg z mglistego dzisiaj
+      Niepewnie tocząc swój bieg
+      Dotrze do stacji gdzie tylko
+      Cisza wspomnienia śle
+    chords: |-
+      e
+      C
+      G
+      D
+    shift: false
+  - refren: 1

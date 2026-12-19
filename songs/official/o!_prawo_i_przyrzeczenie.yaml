@@ -1,0 +1,94 @@
+id: o!_prawo_i_przyrzeczenie
+title: Prawo i Przyrzeczenie
+hid_titles: []
+text_authors:
+  - ćw. Jakub J.
+  - ćw. Szymon L.
+  - ćw. Krzysztof T.
+  - sam. Agnieszka D.
+composers:
+  - Honor
+performers: []
+release_date: "2023-08-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "87qjDdAF4pk"
+add_pers:
+  - person:
+      name: Jakub Janisz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kubajanisz5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Prawo i przyrzeczenie
+    Jedna droga harcerza
+    Prawo i przyrzeczenie
+    Jedna droga harcerza
+  chords: |-
+    G A B F
+    C B G F
+    G A B F
+    C B G F
+  shift: true
+parts:
+  - text: |-
+      Czu waj
+      Czu waj
+      Czu waj
+      Czu waj
+    chords: |-
+      B
+      B
+      B
+      B
+    shift: false
+  - text: |-
+      Z raz obranej drogi
+      Nie zawracaj w tył
+      Nie opuszczaj wiary
+      W dumę polskiej flagi
+      Tak jak Baden-Powel
+      Niszcz niezgody Kość
+      Niech powróci przyjaźń
+      Która będzie trwac
+    chords: |-
+      G B F
+      C B G
+      g B F
+      C B G
+      G B F
+      C B G
+      G B F
+      C B G
+    shift: false
+  - refren: 1
+  - text: |-
+      W twoich rękach przyszłość
+      Niesie nowy świat
+      To głos pokolenia
+      Krzyczy byś zwyciężał
+      Stój na straży prawa
+      By harcerski duch
+      Mógł powierzyć tobie
+      Kazdą z swoich cnót
+    chords: |-
+      G B F
+      C G B
+      g B F
+      C B G
+      G B F
+      C B G
+      G B F
+      C B G
+    shift: false
+  - refren: 1

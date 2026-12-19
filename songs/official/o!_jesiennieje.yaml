@@ -1,0 +1,70 @@
+id: o!_jesiennieje
+title: Jesiennieję
+hid_titles: []
+text_authors:
+  - Grzegorz Janiec
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OTHBddaavmo
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jesiennieję, jak ten sad, czy ogród
+    Duszy mgła
+    Zachodzi mi na serce
+    Czekam tu kochanie na twój powrót
+    Czekam wciąż
+    Zdarza się to częściej
+  chords: |-
+    C D e
+    e
+    C D e
+    C D e
+    e
+    C D e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Nocy szept, zasypiam niespokojnie
+      Pojedyncze śnią mi się obrazy
+      Chociaż raz bogato i dostojnie
+      Nigdy nic już tutaj się nie zdarzy
+    chords: |-
+      D A
+      C D e
+      D A
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Tyle ja, a co innego zmysły
+      Tyle spraw codziennych, zwykłych zmagań
+      Na nic mi potrzebny jest czas przyszły
+      Przyjedź dziś- nie proszę, ale błagam
+    chords: |-
+      D A
+      C D e
+      D A
+      C D e
+    shift: false
+  - refren: 1

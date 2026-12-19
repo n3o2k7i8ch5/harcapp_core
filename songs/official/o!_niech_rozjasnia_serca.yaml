@@ -1,0 +1,106 @@
+id: o!_niech_rozjasnia_serca
+title: Niech rozjaśnia serca
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ajSv8avGJc8
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Narodziło się w stajence
+      Dziecię Boży Syn
+      Od tej pory wiara, miłość
+      I nadzieja w Nim
+    chords: |-
+      e h
+      D e
+      e h
+      D e
+    shift: false
+  - text: |-
+      Niech rozjaśnia serca
+      Gwiazda Betlejemska
+      Niech nas poprowadzi
+      Siła pozaziemska
+    chords: |-
+      e h
+      D e
+      e h
+      D e
+    shift: false
+  - text: |-
+      Drogę prostą wskaże
+      Harcerska lilija
+      Tam gdzie Jezus Chrystus
+      Józef i Maryja!
+    chords: |-
+      e h
+      D e
+      e h
+      D e
+    shift: false
+  - text: |-
+      Przybyli tam trzej królowie
+      Zostawili dary
+      Złoto, mirrę i kadzidło
+      I świadectwo wiary!
+    chords: |-
+      e h
+      D e
+      e h
+      D e
+    shift: false
+  - text: |-
+      Pastuszkowie prości ludzie
+      Pokłon Mu oddali!
+      I radośnie Dzieciąteczku
+      Chórem zaśpiewali
+    chords: |-
+      e h
+      D e
+      e h
+      D e
+    shift: false
+  - text: |-
+      Przybieżeli tam i skauci
+      Choć nie było łatwo
+      I ponieśli ludziom pokój
+      Czyli z groty Światło!
+    chords: |-
+      e h
+      D e
+      e h
+      D e
+    shift: false
+  - text: |-
+      Połączeni jednym kręgiem
+      I iskrą braterską
+      Zaśpiewajmy Panu Bogu
+      Na nutę harcerską
+    chords: |-
+      e h
+      D e
+      e h
+      D e
+    shift: false

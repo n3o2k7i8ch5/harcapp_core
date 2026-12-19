@@ -1,0 +1,114 @@
+id: o!_anioly_i_demony@farben_lehre
+title: Anioły i Demony
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Farben Lehre
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rjPP5iQnFQg
+add_pers:
+  - person:
+      name: Fearne Miłek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: anna.milek@zhp.net.pk
+    user_key_ref: null
+  - person:
+      name: Fearne Miłek
+      rankHarc: ZhpPionierka
+      rankInstr: null
+      druzyna: "19 DH RatljósT"
+      srodowisko:
+        custom: Katowice
+      comment: null
+    email_ref: anna.milek@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: anna.milek@zhp.net.pl
+  contribution_date: "2026-08-09T09:11:26.000Z"
+  accepted_contribution_rules_version: brak
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Co się ze mną dzieje? - Powiedz mi
+    Co za demon we mnie drzemie? - Powiedz mi
+    Co się ze mną dzieje? - Powiedz mi
+    Co za demon we mnie drzemie?
+    Nie wiem, nie wiem, nie wiem
+  chords: |-
+    a C G a
+    C G a
+    C G a
+    C G
+    G
+  shift: true
+parts:
+  - text: |-
+      W słońcu drzewa mają kolor niebieski
+      A oczy świecą jak lustro
+      Niebo bez chmur, czysty błękit
+      Gwarno, gdzie zazwyczaj pusto
+      W słońcu kontury wyraźniejsze
+      Uśmiechy szerokie i szczere
+      Białe włosy powiewają na wietrze
+      Anioły czuwają jeszcze
+    chords: |-
+      a C
+      G G
+      a C
+      G G
+      d C
+      d C
+      a C
+      G G
+    shift: false
+  - refren: 1
+  - text: |-
+      W słońcu widoki nabierają uroku
+      Dziewczęta zmysłowe i piękne
+      Ciepły szmer zakłóca spokój
+      Rozjaśnia tajemnicze wnętrze
+      W słońcu twarze pogodniejsze
+      A w duszy nadziei więcej
+      Świerszcza świst przeszywa powietrze
+      Anioły czuwają jeszcze
+    chords: |-
+      a C
+      G G
+      a C
+      G G
+      d C
+      d C
+      a C
+      G G
+    shift: false
+  - refren: 1
+  - text: |-
+      W słońcu błyszczą kolory tęczy
+      A woda jak perła przejrzysta
+      Karuzela marzenia kręci
+      A ogień wypala kryształ
+      W słońcu serce uderza do głowy
+      Pulsuje w gorącym deszczu
+      Usta jak róża o smaku malinowym
+      Anioły czuwają jeszcze
+    chords: |-
+      a C
+      G G
+      a C
+      G G
+      d C
+      d C
+      a C
+      G G
+    shift: false
+  - refren: 1

@@ -1,0 +1,168 @@
+id: o!_kantyczka_z_lotu_ptaka@jacek_kaczmarski
+title: Kantyczka z lotu ptaka
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GXAEIPoxNew
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Patrz, mój dobrotliwy Boże
+      Na swój ulubiony ludek
+      Jak wychodzi rano w zboże
+      Zginać harde karki z trudem
+      Patrz, jak schyla się nad pracą
+      Jak pokornie klęski znosi
+      I nie pyta Po co? Za co?
+      Czasem o coś Cię poprosi
+    chords: |-
+      a
+      C
+      G
+      E7
+      a
+      C
+      G
+      E7
+    shift: false
+  - text: |-
+      Ujmij trochę łaski nieba!
+      Daj spokoju w zamian, chleba
+      Innym udziel swej miłości
+      Nam sprawiedliwości
+    chords: |-
+      a E7 a
+      C G
+      E7 a
+      F a E7
+    shift: true
+  - text: |-
+      Smuć się, Chryste Panie w chmurze
+      Widząc, jak się naród bawi
+      Znowu chciałby być przedmurzem
+      I w pogańskiej krwi się pławić
+      Dymią kuźnie i warsztaty
+      Lecz nie pracą, a skargami
+      Że nie taka jak przed laty
+      Łaska Twoja nad hufcami
+    chords: |-
+      a
+      C
+      G
+      E7
+      a
+      C
+      G
+      E7
+    shift: false
+  - text: |-
+      Siły grożą Ci nieczyste
+      Daj nam wsławić się, o Chryste
+      Kalwin, Litwin nam ubliża
+      Dźwigniem ciężar Krzyża
+    chords: |-
+      a E7 a
+      C G
+      E7 a
+      F a E7
+    shift: true
+  - text: |-
+      Załam ręce Matko Boska
+      Upadają obyczaje
+      Nie pomogła modłom chłosta
+      Młodzież w szranki ciała staje
+      W nędzy gzi się krew gorąca
+      Bez sumienia, bez oddechu
+      Po czym z własnych trzewi strząsa
+      Niedojrzały owoc grzechu
+    chords: |-
+      a
+      C
+      G
+      E7
+      a
+      C
+      G
+      E7
+    shift: false
+  - text: |-
+      Co zbawienie nam, czy piekło
+      Byle życie nie uciekło
+      Jeszcze będzie czas umierać
+      Żyjmy tu i teraz
+    chords: |-
+      a E7 a
+      C G
+      E7 a
+      F a E7
+    shift: true
+  - text: |-
+      Grzmijcie gniewem, Wszyscy Święci
+      Handel lud zalewa Boży
+      Obce kupce i klienci
+      W złote wabią go obroże
+      Liczy chciwy Żyd i Niemiec
+      Dziś, po ile polska czystość
+      Kupi dusze, kupi ziemie
+      I zostawi pośmiewisko
+    chords: |-
+      fis
+      A
+      E
+      Cis7
+      fis
+      A
+      E
+      Cis7
+    shift: false
+  - text: |-
+      Co nam hańba, gdy talary
+      Mają lepszy kurs od wiary
+      Wymienimy na walutę
+      Honor i pokutę
+    chords: |-
+      fis Cis7 fis
+      A E
+      Cis7 fis
+      D fis Cis7
+    shift: true
+  - text: |-
+      Jeden naród, tyle kwestii!
+      Wszystkich naraz nie wysłuchasz
+      Zadumali się Niebiescy
+      W imię Ojca, Syna, Ducha
+    chords: |-
+      fis
+      A
+      E
+      Cis7
+    shift: false
+  - text: |-
+      Co nam hańba, gdy talary
+      Mają lepszy kurs od wiary
+      Wymienimy na walutę
+      Honor i pokutę
+    chords: |-
+      fis Cis7 fis
+      A E
+      Cis7 fis
+      D fis Cis7
+    shift: true

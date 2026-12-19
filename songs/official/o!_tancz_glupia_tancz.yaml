@@ -1,0 +1,89 @@
+id: o!_tancz_glupia_tancz
+title: Tańcz głupia tańcz
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers:
+  - Jan Borysewicz
+performers:
+  - Lady Pank
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fmZL-04TDAQ
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tańcz głupia, tańcz, swoim życiem się baw
+    Wprost na spotkanie ognia leć
+    Tańcz, głupia, tańcz, wielki bal sobie spraw
+    To wszystko, co dziś możesz mieć
+  chords: |-
+    C G a F
+    C G a
+    C G a F
+    C G a
+  shift: true
+parts:
+  - text: |-
+      U Maxima w Gdyni
+      Znów Cię widział ktoś
+      Sypał zielonymi
+      Mahoniowy gość
+    chords: |-
+      a F G
+      a F G
+      a F G
+      a F G
+    shift: false
+  - text: |-
+      Boney M. zagrało
+      Kelner zgiął się wpół
+      Potem odjechało
+      Złote BMW
+    chords: |-
+      a F G
+      a F G
+      a F G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Sama tego chciałaś
+      Pewnie coś był wart
+      Zapłacony ciałem
+      Kolorowy slajd
+    chords: |-
+      a F G
+      a F G
+      a F G
+      a F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasem tak dla hecy
+      Lubię patrzeć jak
+      Coraz bliżej świecy
+      Ruda krąży ćma
+    chords: |-
+      a F G
+      a F G
+      a F G
+      a F G
+    shift: false
+  - refren: 1

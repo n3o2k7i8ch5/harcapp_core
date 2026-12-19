@@ -1,0 +1,101 @@
+id: o!_male_szczescia
+title: Małe szczęścia
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Robert Janson
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: seNmmkB3PYI
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gdzieś w każdym z nas
+    Jest dziecka ślad
+    Małe szczęścia i ich smak
+  chords: |-
+    C7 G
+    C7 G
+    e7 A D4 D
+  shift: true
+parts:
+  - text: |-
+      Póki radość jest w nas
+      Słońca dłopń gładzi twarz
+      Warto żyć, warto śnić warto być
+
+      Póki wciąż śpiewa ptak
+      Rzeka ma ródła smak
+      Warto śmiać, cieszyć się warto kochać
+    chords: |-
+      G D4 D
+      C a6 e
+      C G D4 D
+
+      G D4 D
+      C a6 e
+      C a D4 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Póki śmiech tłumi łzy
+      Cieszą nas zwykłe dni
+      Warto żyć, warto śnić, warto być
+
+      Póki wciąż mamy sny
+      Krży w nas czerwień krwi
+      Warto śmiać, cieszyć się, warto kochać
+    chords: |-
+      G D4 D
+      C a6 e
+      C G D4 D
+
+      G D4 D
+      C a6 e
+      C a D4 D
+    shift: false
+  - refren: 1
+  - text: |-
+      Póki radość jest w nas
+      Póki wciąż śpiewa ptak
+      Warto żyć, warto śnić, warto być
+
+      Póki śmiech tłumi łzy
+      Póki wciąż mamy sny
+      Warto śmiać, cieszyć się, warto kochać
+
+      Póki wciąż mamy sny
+      Póki ja, póki ty
+    chords: |-
+      G D4 D
+      C a6 e
+      C G D4 D
+
+      G D4 D
+      C a6 e
+      C a D4 D
+
+      G D4 D
+      C a6 e
+      C G D4 D
+    shift: false

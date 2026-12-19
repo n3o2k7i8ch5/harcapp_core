@@ -1,0 +1,92 @@
+id: o!_plona_gory_plona_lasy@czerwone_gitary
+title: Płoną góry, płoną lasy
+hid_titles: []
+text_authors:
+  - Janusz Kondratowicz
+composers: []
+performers:
+  - Czerwone Gitary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1WlgS-gYMcs"
+add_pers:
+  - person:
+      name: Hanna Strzeszewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hania.prime@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rzuć między nas
+    Najszerszą z rzek
+    Najgłębszy nurt
+    Najdalszy brzeg
+    Rzuć między nas
+    To co w nas złe
+    A ja i tak
+    Odnajdę cię
+  chords: |-
+    G G
+    a a
+    G G
+    a a
+    G G
+    a a
+    G G
+    a a
+  shift: true
+parts:
+  - text: |-
+      Płoną góry, płoną lasy
+      W przedwieczornej mgle
+      Stromym zboczem dnia
+      Słońce toczy się
+      Płoną góry, płoną lasy
+      Lecz nie dla mnie już
+      Brak mi listów Twych
+      Ciepła Twoich słów
+    chords: |-
+      a
+      A7 d
+      G7 C
+      d E
+      a
+      A7 d
+      G7 C
+      d E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Płoną góry, płoną lasy
+      Nim je zgasi zmierzch
+      Znowu minie noc
+      Znowu minie dzień
+      Płoną góry, płoną lasy
+      Lecz nie dla mnie już
+      Brak mi zwierzeń Twych
+      Ciszy Twego snu
+    chords: |-
+      a
+      A7 d
+      G7 C
+      d E
+      a
+      A7 d
+      G7 C
+      d E E7
+    shift: false
+  - refren: 1

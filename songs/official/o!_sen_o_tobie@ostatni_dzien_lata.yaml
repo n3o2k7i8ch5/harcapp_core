@@ -1,0 +1,132 @@
+id: o!_sen_o_tobie@ostatni_dzien_lata
+title: Sen o Tobie
+hid_titles: []
+text_authors:
+  - Łukasz Dygudaj, Piotr Grzegorowski
+composers:
+  - Ostatni Dzień Lata
+performers:
+  - Ostatni Dzień Lata
+release_date: "2022-08-31T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ywIUL6YOsvk
+add_pers:
+  - person:
+      name: Ćwik Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janberg7272@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lubię kiedy cień Twój znika, gdy noc
+    I z moim się dopełnia
+    Lubię Twoich ust, słodko czerwony mus
+    Nieba przedsmak
+  chords: |-
+    H Fis
+    cis
+    H Fis
+    cis
+  shift: true
+parts:
+  - text: |-
+      Daj mi minut pięć
+      Zanim ulicy szum dotrze tu
+      Wyrwie wszystko to
+      Czego nie mogę mieć z Tobą
+      Świat się dzieli na dwa
+      To ty i ta druga Ty
+      To ja i ten drugi ja
+      Nim obudzą nas
+      Na chwilę Cię całą mam
+    chords: |-
+      gis dis
+      E0
+      gis dis7
+      E0
+      gis dis
+      E0
+      E0
+      gis dis
+      E0
+    shift: false
+  - refren: 2
+  - text: |-
+      Znowu widzę nasz dom
+      Nasze trzynaście psów, biegnie już
+      Mija rok i trzy dni
+      A Ty mi się dalej śnisz, mówisz mi
+      Jak cudownie nam
+      I że się nie musisz bać
+      Już więcej jutra, stój
+      Nim obudzą nas
+      Fałszywe słowa dwa
+    chords: |-
+      gis dis
+      E0
+      gis dis7
+      E0
+      gis dis
+      E0
+      E0
+      gis dis
+      E0
+    shift: false
+  - text: |-
+      Niech porwie noc i porwie sen
+      I nigdy nie wypuści z rąk
+
+      A jeśli czasem Ci się śnie
+      To nie mów nie mów tego mi
+    chords: |-
+      E
+      cis
+      dis H Fis
+      E
+      cis
+      dis H Fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Lubię kiedy cień Twój znika, gdy noc
+      I z moim się dopełnia
+      Lubię Twoich ust, więc całuj, całuj nim
+      Się przyjdzie żegnać, żegnać, żegnać
+    chords: |-
+      H Fis
+      cis
+      H Fis
+      cis
+    shift: true
+  - text: |-
+
+      Nie budź mnie i nie mów nic
+      Co nam to wszystko zniszczy
+      Nie budź mnie i nie mów nic
+      Już wiesz co mam na myśli
+      Nie budź mnie i nie mów nic, o nie budź
+      Nie budź mnie i nie mów nic, o nie budź
+      Nie budź i nie mów nic, o nie
+    chords: |-
+      A E h
+      A E
+      h
+      A E
+      h
+      A E
+      h
+      A E D
+      d
+    shift: false

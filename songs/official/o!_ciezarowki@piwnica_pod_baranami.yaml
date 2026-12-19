@@ -1,0 +1,105 @@
+id: o!_ciezarowki@piwnica_pod_baranami
+title: Ciężarówki
+hid_titles:
+  - Olimpiada '80
+text_authors: []
+composers: []
+performers:
+  - Piwnica pod Baranami
+release_date: "1981-07-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: XN5mrEQLEqw
+add_pers:
+  - person:
+      name: Patryk Grabowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: patryk.grabowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nikt nie wiedział kiedy wyruszamy
+      Ciężarówki stały już od rana
+      Papierosy palone w rękawach
+      W ustach wciąż dźwięczące słowa kapitana
+    chords: |-
+      a E a
+      C G a
+      d a
+      d E
+    shift: false
+  - text: |-
+      Kapitana pułkownika generałów
+      Tylu ich mówiło nam od roku
+      To zadanie najważniejsze w Waszym życiu
+      Tu nie wolno zrobić fałszywego kroku
+    chords: |-
+      a E a
+      C G a
+      d a
+      d E
+    shift: false
+  - text: |-
+      Terroryści i inne swotocze
+      Ostrza zęby, by nam tutaj wieźć w paradę
+      Ale Wy wiadomi i gotowi
+      Obronicie te największą olimpiade
+    chords: |-
+      a E a
+      C G a
+      d a
+      d E
+    shift: false
+  - text: |-
+      I poczuliśmy się nagle bardzo silni
+      Wzrok nasz twardy stał się jak stalowe szyny
+      Hej dowódco!? Kiedy wyruszamy?
+      Zdążymy towarzysze? Zdażymy?
+    chords: |-
+      a E a
+      C G a
+      d a
+      d E
+    shift: false
+  - text: |-
+      Az ruszyliśmy przez środek miasta
+      Stare domy nam kłaniały się obłudnie
+      Jechaliśmy na zapalonych światłach
+      Jak kowboje jak w samo południe
+    chords: |-
+      a E a
+      C G a
+      d a
+      d E
+    shift: false
+  - text: |-
+      Blady strach padł na zamachowców
+      Poznikali jak przy jasności cienie
+      No rebiata!? Zfazić z ciężarówek
+      Otaczamy stadion pierścieniem
+    chords: |-
+      a E a
+      C G a
+      d a
+      d E
+    shift: false
+  - text: |-
+      A gdy kiedyś padnie taki rozkaz
+      Wtedy ziemie kordonem otoczymy
+      I niech żadne wrogie siły się nie fudzą
+      Zdążymy towarzysze!? Zdążymy!!
+    chords: |-
+      a E a
+      C G a
+      d a
+      d E
+    shift: false

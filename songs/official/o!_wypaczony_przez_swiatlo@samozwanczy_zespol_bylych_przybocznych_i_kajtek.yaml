@@ -1,0 +1,115 @@
+id: o!_wypaczony_przez_swiatlo@samozwanczy_zespol_bylych_przybocznych_i_kajtek
+title: Wypaczony przez światło
+hid_titles: []
+text_authors:
+  - Micrus Targowski
+composers:
+  - Micrus Targowski
+performers:
+  - Samozwańczy zespół byłych przybocznych i Kajtek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr Kwapień
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.kwapien@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kocham cię kochanie moje
+    Czy kocham cię kochanie moje, lecz
+  chords: |-
+    C G d d
+    a E d F
+  shift: true
+parts:
+  - text: |-
+      Kocham cię kochanie moje
+      Przez bezdroża
+      Pól błękitnych, turkusowych
+      Fioletowych, purpurowych
+    chords: |-
+      C G d
+      F F
+      C G
+      d F F
+    shift: false
+  - refren: 2
+  - text: |-
+      Nie jestem w stanie dłużej kłamać
+      Nie umiem już dłużej tak żyć
+      Przecież kolory to złudzenia
+      To tylko chemia
+      To tylko my
+    chords: |-
+      a E d
+      C G F
+      C G F
+      C C
+      G G
+    shift: false
+  - text: |-
+      Czy masy przetrwają bez miłości
+      Bez szczęścia, bez smutku, bez łgarstw
+      Ludzkości w drodze ku wolności
+      Pozostał tylko już strach
+    chords: |-
+      C G d
+      C G F
+      C G d
+      C G F
+    shift: false
+  - text: |-
+      Jedyne co pozostało to strach
+      Przed tym co pozostanie, gdy nie będzie już nic
+      Gdy wypaczony z emocji będę stał
+      Przed nieskończonym obliczem światłości
+    chords: |-
+      C G F
+      C G F a
+      G d a
+      G d F F
+    shift: false
+  - text: |-
+      Kocham cię kochanie moje
+      Czy kocham cię kochanie moje, bo
+    chords: |-
+      C G d
+      a E d F
+    shift: true
+  - text: |-
+      Kocham cię kochanie moje
+      Czy kocham cię kochanie moje, bo
+    chords: |-
+      C G d
+      a E d F
+    shift: true
+  - text: |-
+      Jestem tylko człowiekiem
+      Wciąż jestem człowiekiem
+    chords: |-
+      C E d
+      C E F
+    shift: false
+  - text: |-
+      Jestem tylko człowiekiem
+      Wciąż jestem człowiekiem
+    chords: |-
+      C E d
+      C E F
+    shift: false

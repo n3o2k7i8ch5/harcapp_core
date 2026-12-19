@@ -1,0 +1,98 @@
+id: o!_epitafium_dla_jesiennego_zmroku@pod_duda
+title: Epitafium dla jesiennego zmroku
+hid_titles: []
+text_authors:
+  - Pod dudą
+composers:
+  - Pod dudą
+performers:
+  - Pod dudą
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_MU9tfinxdE"
+add_pers:
+  - person:
+      name: Aleksander Groszan
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olekgroszan@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mówi mi, żeby iść
+    Przecież deszcz, przecież mgła
+    Nie powstrzyma moich kroków
+    Gdy od zmroku aż po brzask
+    Będę śpiewać jej
+    Buczynową pieśni
+    Aby kiedyś jeszcze mogła
+    Poprowadzić mnie w korony drzew
+  chords: |-
+    e D
+    C H
+    e D
+    C H
+    e D
+    C H
+    e D
+    C H
+  shift: true
+parts:
+  - text: |-
+      Jeszcze blaskiem perły rosa w pajęczynie lśni
+      Pożółkłymi liśćmi czas zrywa z kalendarza dni
+      Zatroskany wiatr łzy unosi w ramionach
+      Nie spłukane błoto z twarzy w połoninach lato kona
+    chords: |-
+      e D
+      C H
+      e D
+      C H
+    shift: false
+  - text: |-
+      Chociaż deszcz nie szczędzi gór
+      Tocząc swe wody potoki szalone
+      Ona dostojna schodzi z chmur
+      Pani gór w leszczynowej koronie
+    chords: |-
+      e D
+      C H
+      e D
+      C H
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeszcze w mrokach cerkiewnych senna woń kadzideł
+      Słowa modłów w szumie archanielskich skrzydeł
+      Jakaś starcza dłoni błogosławi na wieki
+      Siwobrode postacie i przymknięte powieki
+    chords: |-
+      e D
+      C H
+      e D
+      C H
+    shift: false
+  - text: |-
+      W blasku świecy, choć płomień migocze
+      Jakaś twarz tak nieludzko skupiona
+      Tak okrutnie patrzy w me oczy
+      Pani gór lica wklęte w ikonach
+    chords: |-
+      e D
+      C H
+      e D
+      C H
+    shift: false
+  - refren: 1

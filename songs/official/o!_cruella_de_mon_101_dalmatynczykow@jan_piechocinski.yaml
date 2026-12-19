@@ -1,0 +1,73 @@
+id: o!_cruella_de_mon_101_dalmatynczykow@jan_piechocinski
+title: Cruella de Mon
+hid_titles: []
+text_authors:
+  - Elżbieta Łopatniukowa, Mel Leven
+composers:
+  - Mel Leven
+performers:
+  - Jan Piechociński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YPDVmVBX57k
+add_pers:
+  - person:
+      name: Oliwia Stańczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwia.stanczyk@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: oliwia.stanczyk@zhp.net.pl
+  contribution_date: "2026-04-23T01:06:00.739"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#DlaDzieci"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Cruella de Mon, Cruella de Mon
+      Co wzrokiem poraża i miną tak złą
+      Że nawet zuch przestraszyć może się
+      Cruella, Cruella
+      Nadchodzi tu jak pająk albo grom
+      Cruella, Cruella de Mon
+    chords: |-
+      C F
+      C F
+      C a h
+      a D
+      C a h
+      D G C
+    shift: false
+  - text: |-
+      Cruella zawsze nam zwiastuje burzę
+      Cruelli towarzyszy wokół mrok
+      I gdy przychodzi, ach
+      Rozsiewa wkoło strach
+      Słońce gaśnie i zapada zmrok
+    chords: |-
+      E a
+      E a
+      a
+      D
+      C a h
+    shift: false
+  - text: |-
+      Cruella de Mon, Cruella de Mon
+      Co wzrokiem poraża i miną tak złą
+      Że nawet zuch też zblednie widząc ją
+      Cruella, Cruella de Mon
+    chords: |-
+      C F
+      C F
+      C a h
+      D G C
+    shift: false

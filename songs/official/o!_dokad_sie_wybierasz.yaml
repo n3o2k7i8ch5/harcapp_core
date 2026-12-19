@@ -1,0 +1,113 @@
+id: o!_dokad_sie_wybierasz
+title: Dokąd się wybierasz
+hid_titles: []
+text_authors:
+  - Piotr Bukartyk
+composers: []
+performers:
+  - Piotr Bukartyk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3KooSk82sxg"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Będzie chmurna niespokojna noc
+      Gdy przez okno na poddasze
+      Wejdzie blady nie z tej ziemi gość
+      I porządnie cię przestraszy
+    chords: |-
+      D C G
+      D C G
+      D C G
+      D C G
+    shift: false
+  - text: |-
+      Zza pazuchy wyjmie skrzydła dwa
+      Karze przymierzyć
+      Potem powie masz czegoś chciał
+      Wyrośniesz z tych przyniosę nowe
+    chords: |-
+      D C G
+      D C G
+      D C G
+      D C G
+    shift: false
+  - text: |-
+      Pewnie będziesz chciał powiedzieć coś
+      Coś wytłumaczyć podziękować
+      Lecz w powietrzu się rozpłynie gość
+      Nim wykrztusisz choćby słowo
+    chords: |-
+      D C G
+      D C G
+      D C G
+      D C G
+    shift: false
+  - text: |-
+      I nadziwić się nie będziesz mógł
+      Kiedy rano następnego dnia dostrzeżesz
+      Dwie niewielkie harfy z białych piór
+      Na pościeli obok ciebie
+    chords: |-
+      D C G
+      D C G
+      D C G
+      D C G
+    shift: false
+  - text: |-
+      O co to będzie za dzień wyobraź to sobie
+      O w jednej chwili ty sam ogarniesz świat
+      Ludziom o tym opowiesz i znajdzie się dobry człowiek
+      Zajrzy w oczy życzliwie że aż strach i powie tak
+    chords: |-
+      D5 C5 G
+      D5 C5 G
+      D5 C5 G
+      D5 C5 G
+    shift: false
+  - text: |-
+      	Z zasmarkanym nosem
+      	Z wierszem ciężkim jak siekiera
+      	Gdzie się wybierasz
+    chords: |-
+      C
+      a C7
+      G
+    shift: false
+  - text: |-
+      	Głupie pióra stroszysz
+      	A tu płakać przyjdzie nieraz
+      	No gdzie się wybierasz
+    chords: |-
+      C
+      a C7
+      G
+    shift: false
+  - text: |-
+      	Za lat siedem osiem
+      	Zgodzisz się na każdy kierat
+      	No czemu nie teraz
+    chords: |-
+      C
+      a C7
+      G
+    shift: false

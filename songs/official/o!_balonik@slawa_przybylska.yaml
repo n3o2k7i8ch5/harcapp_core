@@ -1,0 +1,72 @@
+id: o!_balonik@slawa_przybylska
+title: Balonik
+hid_titles: []
+text_authors:
+  - Bułat Okudżawa
+composers:
+  - Bułat Okudżawa
+performers:
+  - Sława Przybylska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QxpJm70gyog
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: ""
+    chords: a d E7 a
+    shift: false
+  - text: |-
+      Płacze dziewczynka, balon uciekł jej
+      Ludzie mówią Nie płacz. A balonik hen!
+    chords: |-
+      d G C E7
+      a d E7 a
+      d E7 a
+    shift: false
+  - text: |-
+      Płacze dziewczyna, chłopca trzeba jej
+      Ludzie mówią Nie płacz. A balonik hen!
+    chords: |-
+      d G C E7
+      a d E7 a
+      d E7 a
+    shift: false
+  - text: |-
+      Płacze kobieta Mąż porzucił mnie
+      Ludzie mówią Nie płacz. A balonik hen!
+    chords: |-
+      d G C E7
+      a d E7 a
+      d E7 a
+    shift: false
+  - text: |-
+      Płacze staruszka Mamo, dosyć łez
+      A balonik wrócił i niebieski jest!
+    chords: |-
+      d G C E7
+      a d E7 a
+      d E7 a
+    shift: false
+  - text: ""
+    chords: a d E7 a
+    shift: false

@@ -1,0 +1,107 @@
+id: oc!_gowniana_szanta
+title: Gówniana szanta
+hid_titles: []
+text_authors:
+  - Jakub Łyszkowski
+composers:
+  - Jakub Łyszkowski
+  - Piotr Gacki
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jakub Łyszkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kubalyszka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Płyniemy łódką z gówna, w oceanu dal
+    Gdzie nas tylko wzrok poniesie, podążymy tam!
+    Płyniemy łódką z gówna, w rytmie rampampam
+    Piękny zapach łódki z gówna towarzyszy nam!
+  chords: |-
+    G D
+    a C
+    G D
+    a C
+  shift: true
+parts:
+  - text: |-
+      Ja się magią nie pałałem, lecz mnie oskarżono
+      Bo czarnomagiczne księgi u nas znaleziono
+      Wszak wcześniej wikingowie nasz statek utopili
+      Więc żeśmy drakar przejęli, a ich wyrzucili
+
+      Teraz!
+    chords: |-
+      a
+      G a
+      D a
+      C a
+
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Poszliśmy do więzienia całą naszą załogą
+      Dzieliliśmy jedną celę ośmoosobową
+      Pierdoli o procesie, aż dostałem sraki
+      Chcieli wrzucić nas do wody, w workach na ziemniaki
+
+      Teraz!
+    chords: |-
+      a
+      G a
+      D a
+      C a
+
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      W tej załodze był szczurołap, treser doskonały
+      W swoich spodniach sekret krył, dwie długaśne pały
+      A mieliśmy w celi dziurę do której sraliśmy
+      I szczurka słodkiego w niej zauważyliśmy
+
+      Teraz!
+    chords: |-
+      a
+      G a
+      D a
+      C a
+
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy nasz kompan zagwizdał, szczurek odpowiedział
+      Robota nas tutaj czeka kolegom powiedział
+      Zwierzątka się wnet zebrały, razem naradziły
+      W końcu piękną łódkę z gówna dla nas ulepiły
+
+      A więc!
+    chords: |-
+      a
+      G a
+      D a
+      C a
+
+      C
+    shift: false
+  - refren: 1

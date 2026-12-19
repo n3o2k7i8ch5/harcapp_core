@@ -1,0 +1,65 @@
+id: o!_optymizm
+title: Optymizm
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Julianna Klus
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: julianna.klus@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Coś się zepsuło
+    Coś nie wyszło
+    Ktoś przede mną zamknął drzwi
+    Ale wciąż widzę szaloną przyszłość
+    To optymizm szumi mi (szsz)
+  chords: |-
+    C
+    F
+    G C
+    C F
+    G C
+  shift: true
+parts:
+  - text: |-
+      Nigdy nie złoszczę się na życie
+      Choćby nawet dało w kość
+      Nigdy nie płacze nad swym losem
+      Bo złość to nieprzyjemny gość
+    chords: |-
+      C F
+      G C
+      C F
+      G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Życie jest piękne każdą chwilą
+      Każdą chwilą nawet złą
+      Więc się uśmiechnij a zobaczysz
+      Niesamowitą radość mą
+    chords: |-
+      C F
+      G C
+      C F
+      G C
+    shift: false
+  - refren: 1

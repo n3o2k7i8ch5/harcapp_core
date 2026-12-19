@@ -1,0 +1,170 @@
+id: o!_stworzenie_swiata@jacek_kaczmarski
+title: Stworzenie świata
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: "1980-03-23T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: LcnE-hkXxNs
+add_pers:
+  - person:
+      name: Szymon Opłocki-Niemiec (ZHP)                            Hufiec Warszawa Mokotów im. Szarych Szeregów                            Szczep 156 i 414 WDHiZ
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.oplocki.niemiec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Stworzenie świata nie przychodzi łatwo
+      Pierwszego dnia pierwszego dnia
+      Oddzieliłem tylko od ciemności światło
+      I Ziemi nadałem kształt
+      Zdecydowałem co złe być ma co dobre
+      A to był całej rzeczy zaczyn
+      Po czym uznałem dzieło swe za mądre
+      Na tym się skończył pierwszy dzień mej pracy
+    chords: |-
+      cis fis cis
+      A Gis7 cis
+      cis fis cis
+      A Gis7 cis
+      fis cis
+      fis B0 Gis
+      cis fis cis
+      A Gis7 cis A7
+    shift: false
+  - text: |-
+      W działaniu trzeba poznać kolej rzeczy
+      Drugiego dnia drugiego dnia
+      Dzieliłem wody tak by niebo sklepić
+      Z jednego świata uczyniłem dwa
+      Tak kształt materii dążył z myśli prądem
+      Gdy z nieba w morza poszły deszczu strugi
+      Po czym uznałem dzieło swe za mądre
+      Na tym się skończył pracy mej dzień drugi
+    chords: |-
+      d g d
+      B A7 d
+      d g d
+      B A7 d
+      g d
+      g H0 A
+      d g d
+      B A7 d B7
+    shift: false
+  - text: |-
+      W tworzeniu szkodzi marzeń niecierpliwość
+      Trzeciego dnia trzeciego dnia
+      Powoli kształty ziemskiego tworzywa
+      Dobyłem z oceanów dna
+      Dałem bogactwo roślin w owoc płodnych
+      Co bezmiar życia na ziemi roznieci
+      Po czym uznałem dzieło swe za mądre
+      Na tym się skończył pracy mej dzień trzeci
+    chords: |-
+      dis gis dis
+      H B7 dis
+      dis gis dis
+      H B7 dis
+      gis dis
+      gis C0 B
+      dis gis dis
+      H B7 dis H7
+    shift: false
+  - text: |-
+      Panować światu to sekrety mnożyć
+      Czwartego dnia czwartego dnia
+      Sypnąłem gwiazdy w ciemność ziemskiej nocy
+      I słońce w jasność dnia
+      W ruch poszły wszystkie pełnej władzy żądne
+      Dzień ruszył w pościg za nocą uparty
+      Po czym uznałem dzieło swe za mądre
+      Na tym się skończył pracy mej dzień czwarty
+    chords: |-
+      e a e
+      C H7 e
+      e a e
+      C H7 e
+      a e
+      a Cis0 H
+      e a e
+      C H7 e C7
+    shift: false
+  - text: |-
+      Przepych określa panowania zasięg
+      Piątego dnia piątego dnia
+      Niebo ozdabiam w klucze plemion ptasich
+      Ożywiam morskie dna
+      Ptak się upaja traw rozgrzanych swądem
+      Wszelki stwór morski wśród fal się przewraca
+      Po czym uznałem dzieło swe za mądre
+      Na tym się skończył piąty dzień mej pracy
+    chords: |-
+      f b f
+      Cis C7 f
+      f b f
+      Cis C7 f
+      b f
+      b D0 C
+      f b f
+      Cis C7 f Cis7
+    shift: false
+  - text: |-
+      I nie ma władzy bez czci i pokory
+      Szóstego dnia szóstego dnia
+      Poszły zwierzęta dzikie w ziemskie bory
+      I człowiek taki jak ja
+      Kobietę zmysły i myśli ma swobodne
+      Które gdy trzeba ujść mogą przez usta
+      Po czym uznałem dzieło swe za mądre
+      Na tym się skończył pracy mej dzień szósty
+    chords: |-
+      fis h fis
+      D Cis7 fis
+      fis h fis
+      D Cis7 fis
+      h fis
+      h Dis Cis
+      fis h fis
+      D Cis7 fis D7
+    shift: false
+  - text: |-
+      Oto porządek nie do zastąpienia
+      Wszelkie istnienie żyje swoim torem
+      Człowiek panuje wszelkiemu istnieniu
+      Władzę nad sobą uznając z pokorą
+      Siódmego dnia siódmego dnia
+      Ogarnął wszechświat jasny żar południa
+      Stworzywszy w tydzień rajski świat
+      Odpoczywałem przez cały dzień siódmy
+    chords: |-
+      g c g
+      Dis D7 g
+      g c g
+      Dis D7 g
+      c g
+      c E0 D
+      g c g
+      Dis D7 g
+    shift: false

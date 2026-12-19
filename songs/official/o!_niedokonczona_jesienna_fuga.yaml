@@ -1,0 +1,110 @@
+id: o!_niedokonczona_jesienna_fuga
+title: Niedokończona jesienna fuga
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: r2vaWc4woBc
+add_pers:
+  - person:
+      name: Ola Kostrzewa
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+
+      A jeśli mnie dom buczyną spięty
+      Tej nocy przyjmie w swoje progi
+      Zapalę gwiazdy w nocy głębi
+      A sam zakwitnę górskim głogiem
+    chords: |-
+      a G6 E4 E
+      a G6 F C7
+      E4 E7 a G C
+      g C F7+ H7
+      e A7 d E7
+    shift: false
+  - text: |-
+      A jeśli mnie dom buczyną spięty
+      Tej nocy przyjmie w swoje progi
+      Zapalę gwiazdy w nocy głębi
+      A sam zakwitnę górskim głogiem
+    chords: |-
+      a G6 F C7
+      E4 E7 a G c
+      g C F7+ e E7
+      a G6 a
+    shift: false
+  - text: |-
+      Beskid kołysze się i szumi
+      I chwiać się będzie drżeniem nieba
+      I horyzontu zmieni drogi
+      I umrzeć moim słowom nie da
+    chords: |-
+      f9 C7+
+      f9 C7+
+      h E a G F
+      d e a
+    shift: true
+  - text: |-
+      Beskid kołysze się i szumi
+      I chwiać się będzie drżeniem nieba
+      I horyzontu zmieni drogi
+      I umrzeć moim słowom nie da
+    chords: |-
+      f9 C7+
+      f9 C7+
+      h E a G F
+      d e a
+    shift: true
+  - text: |-
+      Do końca drogi swej noc zmierza
+      I płoną drzewa w nocnym chłodzie
+      Czy gościem będę w nim czy muszę
+      Do domu swego wejść jak złodziej
+    chords: |-
+      a G6 F C7
+      E4 E7 a G C
+      g C F7+ H7
+      a A7 d E7
+    shift: false
+  - text: |-
+      Beskid wola znak mi daje
+      Wiem oto droga już niedługa
+      I trwa świt złocąc wyświechtana
+      Jesiennym wiatrem biedna fuga
+    chords: |-
+      f9 C7+
+      f9 G7+
+      h E a G F
+      d e a
+    shift: true
+  - text: |-
+      Beskid wola znak mi daje
+      Wiem oto droga już niedługa
+      I trwa świt złocąc wyświechtana
+      Jesiennym wiatrem biedna fuga
+    chords: |-
+      f9 C7+
+      f9 G7+
+      h E a G F
+      d e a
+    shift: true

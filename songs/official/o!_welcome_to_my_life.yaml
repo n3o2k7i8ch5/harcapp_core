@@ -1,0 +1,174 @@
+id: o!_welcome_to_my_life
+title: Welcome To My life
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Simple Plan
+release_date: "2004-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: r0U0AlLVqpk
+add_pers:
+  - person:
+      name: Przemysław Kowalik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: przemek.kowalik.pl@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: przemek.kowalik.pl@gmail.com
+  contribution_date: "2026-03-09T23:42:54.040"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To be hurt, to feel lost
+    To be left out in the dark
+    To be kicked when you're down
+    To feel like you've been pushed around
+    To be on the edge of breaking down
+    And no one's there to save you
+    No, you don't know what it's like
+    Welcome to my life
+  chords: |-
+    a F
+    C G
+    a F
+    C G
+    a F
+    C G
+    d F
+    C
+  shift: true
+parts:
+  - text: |-
+      Do you ever feel like breaking down?
+      Do you ever feel out of place
+      Like somehow you just don't belong
+      And no one understands you?
+      Do you ever wanna run away?
+      Do you lock yourself in your room
+      With the radio on, turned up so loud
+      That no one hears you screaming?
+    chords: |-
+      C
+      a
+      F
+      G
+      C
+      a
+      F
+      G
+    shift: false
+  - text: |-
+      No, you don't know what its like
+      When nothing feels alright
+      You don't know what it's like
+      To be like meeeee
+    chords: |-
+      C
+      a
+      F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Do you wanna be somebody else?
+      Are you sick of feeling so left out?
+      Are you desperate to find something more
+      Before your life is over?
+      Are you stuck inside a world you hate?
+      Are you sick of everyone around?
+      With their big fake smiles and stupid lies
+      While deep inside, you're bleeding
+    chords: |-
+      C
+      a
+      F
+      G
+      C
+      a
+      F
+      G
+    shift: false
+  - text: |-
+      No, you don't know what it's like
+      When nothing feels alright
+      You don't know what it's like
+      To be like meeeee
+    chords: |-
+      C
+      a
+      F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      No one ever lied straight to your face
+      And no one ever stabbed you in the back
+      You might think I'm happy
+      But I'm not gonna be okay
+      Everybody always gave you what you wanted
+      You never had to work, it was always there
+      You don't know what it's like, what it's like
+    chords: |-
+      C
+      a
+      F
+      G
+      C
+      a
+      F
+    shift: false
+  - text: |-
+      To be hurt, to feel lost
+      To be left out in the dark
+      To be kicked when you're down
+      To feel like you've been pushed around
+      To be on the edge of breaking down
+      And no one's there to save you
+      No, you don't know what it's like (what it's like)
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      d F
+    shift: true
+  - text: |-
+      To be hurt, to feel lost
+      To be left out in the dark
+      To be kicked when you're down
+      To feel like you've been pushed around
+      To be on the edge of breaking down
+      And no one's there to save you
+      No, you don't know what it's like
+      Welcome to my life
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      D F
+      C a F G
+    shift: true
+  - text: |-
+      Welcome to my life
+      Welcome to my life
+    chords: |-
+      C a F G
+      C
+    shift: false

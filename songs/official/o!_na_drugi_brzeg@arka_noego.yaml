@@ -1,0 +1,91 @@
+id: o!_na_drugi_brzeg@arka_noego
+title: Na drugi brzeg
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Arka Noego
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZCz_K5NUcVw
+add_pers:
+  - person:
+      name: Julia Wierzba
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: juliawierzba132@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zabierzesz mnie na drugi brzeg
+    Za Tobą będę do Nieba biegł
+    Zabierzesz mnie na drugi brzeg
+    Za Tobą będę do Nieba biegł
+  chords: |-
+    a G
+    C F G
+    a G
+    C F G
+  shift: true
+parts:
+  - text: |-
+      Tak jest mało czasu mało dni
+      Serce bije tylko kilka chwil
+      Niespokojne czeka wierci się
+      Kiedy w końcu Ty przytulisz je
+      Tak jest mało czasu mało dni
+      Serce bije tylko kilka chwil
+      Nie wiem czy Cię poznam ale wiem
+      Że na pewno ty rozpoznasz mnie
+    chords: |-
+      C
+      F G
+      C
+      F G
+      C
+      F G
+      C
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie jest wcale ciężko kiedy wiem
+      Że na końcu drogi spotkam Cię
+      Chociaż było tyle trudnych dni
+      Codziennie bliżej Nieba warto żyć
+      Tak jest mało czasu mało dni
+      Serce bije tylko kilka chwil
+      Nie wiem czy Cię poznam ale wiem
+      Że na pewno ty rozpoznasz mnie
+    chords: |-
+      C
+      F G
+      C
+      F G
+      C
+      F G
+      C
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Mijają godziny mija czas
+      Szukam Cię na niebie pośród gwiazd
+      Nie wiem czy Cię poznam ale wiem
+      Że na pewno ty rozpoznasz mnie
+    chords: |-
+      C
+      F G
+      C
+      F E
+    shift: false
+  - refren: 1

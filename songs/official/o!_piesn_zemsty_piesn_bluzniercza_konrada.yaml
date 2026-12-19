@@ -1,0 +1,73 @@
+id: o!_piesn_zemsty_piesn_bluzniercza_konrada
+title: Pieśń Zemsty (Pieśń Bluźniercza Konrada)
+hid_titles: []
+text_authors:
+  - Adam Mickiewicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Tadeusz Konstanty Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: tadekbracha@gmail.com
+  contribution_date: "2026-03-09T20:57:56.559"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak! zemsta, zemsta, zemsta na wroga
+    Z Bogiem i choćby mimo Boga!
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Pieśń ma była już w grobie, już chłodna, -
+      Krew poczuła - spod ziemi wygląda -
+      I jak upiór powstaje krwi głodna
+      I krwi żąda, krwi żąda, krwi żąda
+    chords: ""
+    shift: false
+  - refren: 2
+  - text: |-
+      I Pieśń mówi ja pójdę wieczorem
+      Naprzód braci rodaków gryźć muszę
+      Komu tylko zapuszczę kły w duszę
+      Ten jak ja musi zostać upiorem
+    chords: ""
+    shift: false
+  - refren: 2
+  - text: |-
+      Potem pójdziem, krew wroga wypijem
+      Ciało jego rozrąbiem toporem
+      Ręce, nogi goździami przybijem
+      By nie powstał i nie był upiorem
+    chords: ""
+    shift: false
+  - refren: 2
+  - text: |-
+      Z duszą jego do piekła iść musim
+      Wszyscy razem na duszy usiędziem
+      Póki z niej nieśmiertelność wydusim
+      Póki ona czuć będzie, gryźć będziem
+    chords: ""
+    shift: false
+  - refren: 2

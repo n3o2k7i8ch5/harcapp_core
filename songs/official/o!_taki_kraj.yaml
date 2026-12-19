@@ -1,0 +1,106 @@
+id: o!_taki_kraj
+title: Taki kraj
+hid_titles: []
+text_authors:
+  - Jan Pietrzak
+composers: []
+performers:
+  - Marta Bizoń
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RoidjHh1W2w
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jest takie miejsce u zbiegu dróg
+      Gdzie się spotyka z zachodem wschód
+      Nasz pępek świata
+      Nasz biedny raj
+      Jest takie miejsce
+      Taki kraj
+    chords: |-
+      c B
+      Dis
+      Dis
+      B
+      Gis B
+      c
+    shift: false
+  - text: |-
+      Nad pastwiskami ciągnący dym
+      Wierzby jak mary w welonach mgły
+      Tu krzyż przydrożny
+      Tam święty gaj
+      Jest takie miejsce
+      Taki kraj
+    chords: |-
+      c B
+      Dis
+      Dis
+      B
+      Gis B
+      c
+    shift: false
+  - text: |-
+      Kto tutaj zechce w rozpaczy tkwić
+      Załamać ręce, płakać i pić
+      Ten święte prawo ma
+      Ma, bez dwóch zdań
+      Jest takie miejsce
+      Taki kraj
+    chords: |-
+      c B
+      Dis
+      Dis
+      B
+      Gis B
+      c
+    shift: false
+  - text: |-
+      Nadziei uczą ci, co na stos
+      Umieli rzucić swój życia los
+      Za ojców groby
+      Za Trzeci Maj
+      Jest takie miejsce
+      Taki kraj
+    chords: |-
+      c B
+      Dis
+      Dis
+      B
+      Gis B
+      c
+    shift: false
+  - text: |-
+      Z pokoleń trudu, z ofiarnej krwi
+      Zwycięskiej chwały nadchodzą dni
+      Dopomóż Boże
+      I wytrwać daj
+      Tu nasze miejsce
+      To nasz kraj
+    chords: |-
+      c B
+      Dis
+      Dis
+      B
+      Gis B
+      c
+    shift: false

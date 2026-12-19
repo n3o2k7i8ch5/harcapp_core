@@ -1,0 +1,167 @@
+id: o!_cisza
+title: Cisza
+hid_titles: []
+text_authors:
+  - Kamil Bednarek
+composers: []
+performers:
+  - Kamil Bednarek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_VJuiF9Kvx4"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+
+    Te chwile są z nami
+    I nikt nie zabierze ich dopóki my
+    Będziemy wciąż tacy sami
+    Z radością odkrywać każdy nowy dzień
+
+    To te chwile są z nami
+    I nigdy nie zabierze nam już ich nikt
+
+    Nie zabierze nikt
+  chords: |-
+    e7
+    C G
+    h7 e7
+    C G
+    h7 e7
+
+    C G
+    h7 e7
+    C
+    G h7
+  shift: true
+parts:
+  - text: |-
+      Na na na na na na ba ba ba ba
+      Na na na na na na na na na
+      Na na na na da da ta da ta da
+      Ta ta ta
+    chords: |-
+      e7 C
+      G h7
+      e7 C
+      G h7
+    shift: false
+  - text: |-
+      Siedzę wieczorem ogarnięty moją ciszą
+      Oni nie słyszą, a ja tak jak w transie
+      Te proste dźwięki mnie kołyszą
+      Nade mną chmury wiszą
+      Wszystko jest takie łatwe i paradoksalne
+    chords: |-
+      e7 C
+      G h7
+      e7 C
+      G
+      h7 e7
+    shift: false
+  - text: |-
+
+      Zadowolony niosę radość dzisiaj wszędzie
+      Znowu się uśmiecham wiem
+      Że wszystko dobrze będzie
+      Zagubiony w tłumie
+      Chcąc odnaleźć się w tym pędzie
+      Buduję swoje życie
+      Na miłości fundamencie
+    chords: |-
+      e7
+      C G
+      h7
+      e7
+      C
+      G
+      h7
+      e7
+    shift: false
+  - refren: 1
+  - text: |-
+      Na na na na na na ba ba ba ba
+      Na na na na na na na na na
+      Na na na na da da ta da ta da
+      Ta ta ta
+    chords: |-
+      e7 C
+      G h7
+      e7 C
+      G h7
+    shift: false
+  - text: |-
+      Oni słuchają lecz nie słyszą
+      Między niebem a ciszą spotykamy siebie
+      Oni patrzą lecz nie widzą
+      Z Twojej radości szydzą
+      Przychodzą kiedy są w potrzebie
+    chords: |-
+      e7 C
+      G h7
+      e7 C
+      G
+      h7 e7
+    shift: false
+  - text: |-
+      Cisza wokół mnie
+      Zapada zmrok
+      A ja nadal w nią wsłuchuje się
+      Serce swoim rytmem
+      Mocno upewnia mnie
+
+      Że warto wierzyć w ludzi
+    chords: |-
+      e7
+      C
+      G
+      h7
+      e7
+      C
+      G h7
+    shift: false
+  - text: |-
+      Pamiętaj o tym że nadzieja
+      Karmi a nie tuczy
+      Do szczęścia otwarte drzwi
+      Nie szukaj kluczy
+      Twój anioł chce
+      Twą wiarę obudzić
+    chords: |-
+      e7
+      C
+      G
+      h7
+      e7 C
+      G h7
+    shift: false
+  - refren: 1
+  - text: |-
+      Na na na na na na ba ba ba ba
+      Na na na na na na na na na
+      Na na na na da da ta da ta da
+      Ta ta ta
+    chords: |-
+      e7 C
+      G h7
+      e7 C
+      G h7
+    shift: false

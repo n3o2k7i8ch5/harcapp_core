@@ -99,8 +99,8 @@ void main() {
           sampleSong(id: 'o!_b', title: 'Ognisko II', lyrics: '$_a\nJedna nowa linijka'),
         ]),
       );
-      expect(got.submission.appMatch?.song.id, 'o!_a');
-      expect(got.submission.alsoInApp.map((m) => m.song.id), ['o!_b']);
+      expect(got.submission.appMatch?.id, 'o!_a');
+      expect(got.submission.alsoInApp.map((m) => m.id), ['o!_b']);
       final detail = got.issues.single.detail!;
       expect(detail, allOf(contains('„Ognisko”'), contains('też „Ognisko II”')));
     });
@@ -153,7 +153,7 @@ void main() {
     test('identyczna dwa razy → najnowsza wchodzi, starsza rejected/duplicate', () async {
       final old = await completeEmail(song: sampleSong(lyrics: _a), date: sept(1));
       final newer = await completeEmail(song: sampleSong(lyrics: _a));
-      final out = classifyBatch([msgFrom(newer, id: 'new'), msgFrom(old, id: 'old')], book: SongBook.empty);
+      final out = classifyBatch([msgFrom(newer, id: 'new'), msgFrom(old, id: 'old')], book: SongbookIndex.empty);
       final byId = {for (final c in out) c.message.id: c};
       expect(byId['new']!.isClean, isTrue);
       expect(byId['old']!.destination, Destination.rejectDuplicate);
@@ -163,7 +163,7 @@ void main() {
     test('starsza z dopiskiem też odpada — nowsza jest dobra', () async {
       final old = await completeEmail(song: sampleSong(lyrics: _a), userMessage: 'pytanie', date: sept(1));
       final newer = await completeEmail(song: sampleSong(lyrics: _a));
-      final out = classifyBatch([msgFrom(old, id: 'old'), msgFrom(newer, id: 'new')], book: SongBook.empty);
+      final out = classifyBatch([msgFrom(old, id: 'old'), msgFrom(newer, id: 'new')], book: SongbookIndex.empty);
       expect(out.firstWhere((c) => c.message.id == 'old').destination, Destination.rejectDuplicate);
     });
 
@@ -186,7 +186,7 @@ void main() {
       final out = classifyBatch([
         msgFrom(await completeEmail(song: sampleSong(lyrics: _a)), id: 'a'),
         msgFrom(await completeEmail(song: sampleSong(lyrics: _a, yt: 'xxxxxxxxxxx')), id: 'b'),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       expect(out.map((c) => c.destination), everyElement(Destination.candidate));
       expect(out.map(issuesOf), everyElement([SongIssue.sameTitleInBatch]));
       expect(detailOf(out[0], SongIssue.sameTitleInBatch), contains('[b]'));
@@ -197,7 +197,7 @@ void main() {
       final b = await completeEmail(song: sampleSong(lyrics: _a), date: sept(3));
       final c = await completeEmail(song: sampleSong(lyrics: _a, chordsText: 'C G a\nC G a'));
       final out = classifyBatch(
-          [msgFrom(c, id: 'c'), msgFrom(a, id: 'a'), msgFrom(b, id: 'b')], book: SongBook.empty);
+          [msgFrom(c, id: 'c'), msgFrom(a, id: 'a'), msgFrom(b, id: 'b')], book: SongbookIndex.empty);
       final byId = {for (final x in out) x.message.id: x};
       expect(byId['a']!.destination, Destination.rejectDuplicate);
       expect(byId['a']!.decision.detail, contains('[b]'));
@@ -214,7 +214,7 @@ void main() {
         msgFrom(await completeEmail(song: sampleSong(lyrics: _a), date: sept(1)), id: 'a'),
         msgFrom(await completeEmail(song: sampleSong(lyrics: _a), date: sept(3)), id: 'b'),
         msgFrom(await completeEmail(song: sampleSong(lyrics: _a)), id: 'c'),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       final byId = {for (final x in out) x.message.id: x};
       expect(byId['a']!.destination, Destination.rejectDuplicate);
       expect(byId['b']!.destination, Destination.rejectDuplicate);
@@ -253,7 +253,7 @@ void main() {
         msgFrom(await completeEmail(song: sampleSong(title: 'Ognisko', lyrics: _a), date: sept(1)), id: 'a'),
         msgFrom(await completeEmail(song: sampleSong(title: 'Ognisko', lyrics: _a)), id: 'b'),
         msgFrom(await completeEmail(song: sampleSong(title: 'Knieje', lyrics: '$_a\nJedna nowa linijka')), id: 'd'),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       final byId = {for (final x in out) x.message.id: x};
       expect(byId['a']!.destination, Destination.rejectDuplicate);
       expect(detailOf(byId['d']!, SongIssue.similarTextInBatch), contains('[b]'));
@@ -266,7 +266,7 @@ void main() {
       final out = classifyBatch([
         msgFrom(await completeEmail(song: sampleSong(title: 'Ognisko', lyrics: _a)), id: 'a'),
         msgFrom(await completeEmail(song: ukryty), id: 'b'),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       expect(out.map(issuesOf), everyElement([SongIssue.similarTextInBatch]));
       expect(detailOf(out[0], SongIssue.similarTextInBatch), contains('[b]'));
     });
@@ -277,7 +277,7 @@ void main() {
       final out = classifyBatch([
         msgFrom(await completeEmail(song: sampleSong(title: 'Ognisko', lyrics: _a)), id: 'a'),
         msgFrom(await completeEmail(song: ukryty), id: 'b'),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       expect(out.map((c) => c.isClean), everyElement(isTrue));
     });
 
@@ -286,7 +286,7 @@ void main() {
         msgFrom(await completeEmail(song: sampleSong(title: 'Ognisko', lyrics: _a)), id: 'a'),
         msgFrom(await completeEmail(song: sampleSong(title: 'Knieje', lyrics: '$_a\nJedna nowa linijka')), id: 'b'),
         msgFrom(await completeEmail(song: sampleSong(title: 'Morze', lyrics: _b)), id: 'c'),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       expect(out.map((c) => c.isClean), [false, false, true]);
       expect(issuesOf(out[0]), [SongIssue.similarTextInBatch]);
       expect(detailOf(out[0], SongIssue.similarTextInBatch), contains('„Knieje”'));
@@ -332,7 +332,7 @@ void main() {
       final out = classifyBatch([
         msgFrom(await completeEmail(song: sampleSong(title: 'Ognisko', lyrics: _a), date: sept(1)), id: 'old'),
         msgFrom(await completeEmail(song: sampleSong(title: 'Płonie ognisko', lyrics: _a)), id: 'new'),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       final byId = {for (final x in out) x.message.id: x};
       // Ten sam tekst, różne tytuły: w grupie po treści — nie identyczne
       // (tytuł inny), więc obie do pliku, wskazując siebie nawzajem.
@@ -348,7 +348,7 @@ void main() {
         msgFrom(await completeEmail(song: sampleSong(title: 'Ognisko', lyrics: _b)), id: 'a'),
         msgFrom(await completeEmail(song: sampleSong(title: 'Ognisko', lyrics: _a)), id: 'b'),
         msgFrom(await completeEmail(song: sampleSong(title: 'Płonie ognisko', lyrics: '$_a\nDopisana zwrotka na koniec pieśni')), id: 'c'),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       final byId = {for (final x in out) x.message.id: x};
       expect(detailOf(byId['a']!, SongIssue.sameTitleInBatch), contains('[b]'));
       expect(issuesOf(byId['c']!), contains(SongIssue.similarTextInBatch));
@@ -358,7 +358,7 @@ void main() {
       final out = classifyBatch([
         msgFrom(await completeEmail(song: sampleSong(lyrics: _a)), id: 'a'),
         msgFrom(await completeEmail(isNew: false, song: sampleSong(lyrics: _a)), id: 'b'),
-      ], book: SongBook.empty);
+      ], book: SongbookIndex.empty);
       expect(out.map((c) => c.destination), everyElement(Destination.candidate));
       expect(out.map((c) => c.submission.kind).toSet(), {SubmissionKind.newSong, SubmissionKind.correction});
     });

@@ -1,0 +1,148 @@
+id: o!_pobojowisko@jacek_kaczmarski
+title: Pobojowisko
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9akA6JLDTfU"
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gdy ścierają się świata mocarze
+    Od przepaści wieczności o krok
+    My jesteśmy tych starć kronikarze
+    Obdzieracze sumienni zwłok
+    Kiedy staną przed Stwórcą tak nadzy
+    Jak ich stworzył Pan Niebios - na Sąd
+    My insygnia bogactwa i władzy
+    Z rąk do rąk, z rąk do rąk, z rąk do rąk, z rąk do rąk
+    My insygnia bogactwa i władzy
+    Z rąk podawać będziemy do rąk
+  chords: |-
+    h
+    h C
+    C
+    B0 Fis7
+    h
+    h
+    H7 e
+    C h
+    Fis7 H7
+    e h
+    Fis7 h
+  shift: true
+parts:
+  - text: |-
+      Święty spokój nad równiną porachunków
+      Krew żarliwa ścięta w galaretę błota
+      Słychać tu i tam pośmiertny szczęk rynsztunku
+      Błyska z nieba odpryśnięty płatek złota
+      Chciwa trunku i rabunku
+      Tłumnie tłoczy się hołota
+    chords: |-
+      h A
+      h Fis7
+      h Fis7
+      h A7
+      G
+      A7 h
+    shift: false
+  - text: |-
+      Kto padł pierwszy - może pełną mieć manierkę
+      Kto ostatni - skarby w bitwie z wroga zdarte
+      Nim się psy i kruki zlecą na wyżerkę
+      W dobre ręce trafi wszystko, co coś warte
+      Rosną kosztowności w stertę
+      Przerzucaną sprośnym żartem
+    chords: |-
+      D A7
+      D A7
+      D A7
+      h fis
+      G
+      A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Mają cenę swą sygnety i pierścienie
+      Co niejednej jeszcze dadzą kształt pieczęci
+      Szkaplerzyki i krzyżyki też są w cenie
+      Wszak ten wiary przodków znak pierś grzeszną święci
+      Tak następne pokolenie
+      Da dowody swej pamięci
+    chords: |-
+      h A
+      h Fis7
+      h Fis7
+      h A7
+      G
+      A7 h
+    shift: false
+  - text: |-
+      Przyda szabla się i puklerz połupany
+      Nie przepadnie pas rycerski, płaszcz i szyszak
+      Obwiesimy tym gliniane nasze ściany
+      Wykroimy szumne szaty dla hołysza
+      Tylko pióra nam są na nic
+      Bo tu nikt nie umie pisać
+    chords: |-
+      D A7
+      D A7
+      D A7
+      h fis
+      G
+      A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Z czasem z pola bitwy pozostanie nazwa
+      Sami dzieci nauczymy o niej pieśni
+      Bo nad nami będzie przecież lśnić, jak gwiazda
+      Której ziemski blask z pogromuśmy wynieśli
+      W łupem wyściełanych gniazdach
+      Sytym sępom śmierć się nie śni
+    chords: |-
+      h A
+      h Fis7
+      h Fis7
+      h A7
+      G
+      A7 h
+    shift: false
+  - text: |-
+      Z czasem nowa z nas powstanie wodzów rota
+      Uzbrojona w historyczne argumenty
+      W chamskiej dłoni buzdyganów władza złota
+      Wyprowadzi w pole śpiewne regimenty
+      I znowu zjawi się hołota
+      Żeby łan posprzątać zżęty
+    chords: |-
+      D A7
+      D A7
+      D A7
+      h fis
+      G
+      A h
+    shift: false
+  - refren: 1

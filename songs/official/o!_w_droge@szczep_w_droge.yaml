@@ -1,0 +1,91 @@
+id: o!_w_droge@szczep_w_droge
+title: W drogę
+hid_titles: []
+text_authors:
+  - Szczep "W drogę"
+composers: []
+performers:
+  - Szczep "W drogę"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Hanna Witkowska HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W drogę!
+    Póki serce młode
+    Póki jeszcze sił wystarczy mi
+    By ruszyć pod wiatr (para pa pa)
+    Przedemną jeszcze tyle miejsc nie znanych
+    Tysiące ludzi i małych miast
+    I tyle lasów wiatrem kołysanych
+    I tyle nie znanych dróg (łuuu)
+  chords: |-
+    C
+    F G
+    C F G
+    G C
+    a e
+    F G
+    a e
+    F G
+  shift: true
+parts:
+  - text: |-
+      Wczoraj znów wyruszyłem
+      Wziąłem wodę i chleb
+      Troski swe zostawiłem
+      Plecak ciężki, że aż tnie
+      Zostawiłem za sobą
+      Swój rodzinny dom
+      Dziś rozstaję się z Tobą
+      Żegnaj więc miła ma
+    chords: |-
+      C G F
+      C F G
+      C G F
+      C F G
+      C G F
+      C F G
+      C G F
+      C F G
+    shift: true
+  - refren: 1
+  - text: |-
+      Wiele dróg przemierzyłem
+      Buty starte, że aż strach
+      Plecak znów założyłem
+      I ruszyłem przez świat
+      Znów rozstaję się z Tobą
+      Torba pełna po brzeg
+      Ostatnią forsę wydaję
+      Byle tak dalej biec
+    chords: |-
+      C G F
+      C F G
+      C G F
+      C F G
+      C G F
+      C F G
+      C G F
+      C F G
+    shift: false
+  - refren: 1

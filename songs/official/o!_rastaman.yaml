@@ -1,0 +1,95 @@
+id: o!_rastaman
+title: Rastaman (Idą ludzie Babilonu)
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eTpA48yAmLQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rastaman, o-o-o, nie kłamie
+    Rastaman, o-o-o, nie kłamie
+  chords: |-
+    g c d g c d
+    g c d g c d
+  shift: true
+parts:
+  - text: |-
+      Rastaman dziewczynie nie skłamie
+      Chociaż nie wszystko jej powie
+      Rastaman zarzuci broń na ramię
+      Wróci to resztę dopowie
+    chords: |-
+      g c d
+      g c d
+      g c d
+      g c d
+    shift: false
+  - refren: 1
+  - text: |-
+      Kupię sobie karabin
+      I będę wszystkich kochał
+      Kupię sobie karabin
+      I będę walczył o pokój
+    chords: |-
+      g c d
+      g c d
+      g c d
+      g c d
+    shift: false
+  - refren: 1
+  - text: |-
+      Idą ludzie Babilonu
+      Zginą ludzie Babilonu
+      Idą ludzie Babilonu
+      Zginą ludzie Babilonu
+    chords: |-
+      g c d
+      g c d
+      g c d
+      g c d
+    shift: false
+  - refren: 1
+  - text: |-
+      Gras porasta gruzy miasta
+      Kto zwołuje wszystkich rasta
+      Stach się chlasta nożem do ciasta
+      Pederasta też jest rasta
+    chords: |-
+      g c d
+      g c d
+      g c d
+      g c d
+    shift: false
+  - refren: 1
+  - text: |-
+      Rastaman dziewczynie nie skłamie
+      Chociaż nie wszystko jej powie
+      Rastaman zarzuci czołg na ramię
+      Wróci to resztę zarzuci
+    chords: |-
+      g c d
+      g c d
+      g c d
+      g c d
+    shift: false
+  - refren: 1

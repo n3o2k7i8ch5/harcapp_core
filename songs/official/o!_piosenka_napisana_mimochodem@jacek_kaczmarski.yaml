@@ -1,0 +1,162 @@
+id: o!_piosenka_napisana_mimochodem@jacek_kaczmarski
+title: Piosenka napisana mimochodem
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "2000-03-26T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ys-377JTg3M
+add_pers:
+  - person:
+      name: Szymon Opłocki-Niemiec (ZHP)                            Hufiec Warszawa Mokotów im. Szarych Szeregów                            Szczep 156 i 414 WDHiZ
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.oplocki.niemiec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Słońce błyśnie między wschodem a zachodem
+      Mimochodem obrysuje miasto chmur
+      Jednych dziegciem dzień nakarmi, innych miodem
+      Temu głowę wzniesie, temu napnie sznur
+    chords: |-
+      a d a d
+      a e7 a
+      a d a d
+      a e7 a
+    shift: false
+  - text: |-
+      Trochę starsze znów się stanie to, co młode
+      Jakby strzepnął ptak kolejną kroplę z piór
+    chords: |-
+      C F C d
+      C d e
+    shift: true
+  - text: |-
+      Mimochodem, mimochodem
+      Jakby strzepnął kroplę z piór
+    chords: |-
+      a d a d
+      a e G a
+    shift: false
+  - text: |-
+      Tym pod nogi róż kobierzec, tamtym kłodę
+      Pozostałym, mimochodem byle co
+      Frustrat skargę śle, laureat pisze odę
+      Raz się dobro jawi złem, raz dobrem zło
+    chords: |-
+      a d a d
+      a e G a
+      a d a d
+      a e G a
+    shift: false
+  - text: |-
+      Słowo wpada w morze słów, jak kamień w wodę
+      Krążek myśli pozostawi, brnąc na dno
+    chords: |-
+      C F C d
+      C d e
+    shift: true
+  - text: |-
+      Mimochodem, mimochodem
+      Krążek myśli, brnąc na dno
+    chords: |-
+      a d a d
+      a e G a
+    shift: false
+  - text: |-
+      Cierpi syty, niepojętym zdjęty głodem
+      Zgłodniałego mimochodem syci złość
+      Temu mostu przęsło, temu dom z ogrodem
+      Komuś o coś chodzi, za kimś chodzi coś
+    chords: |-
+      d g d g
+      a d C d
+      d g d g
+      d a C d
+    shift: false
+  - text: |-
+      Na stracenie, na pożytek i na szkodę
+      Jak złośliwie między psy rzucona kość
+    chords: |-
+      F B F g
+      F g a
+    shift: true
+  - text: |-
+      Mimochodem, mimochodem
+      Między psy rzucona kość
+    chords: |-
+      d g d g
+      d a C d
+    shift: false
+  - text: |-
+      Tańczą, walczą, zieją żarem, zioną chłodem
+      Mimochodem spalą w pył, zetną w lód
+      Swego Boga za słomianą szarpią brodę
+      By im dał nadziei źdźbło, ładu łut
+    chords: |-
+      d g d g
+      d a C d
+      d g d g
+      d a C d
+    shift: false
+  - text: |-
+      Sen za jawę biorą, karę za nagrodę
+      Odtwarzając krótkie scherzo swe bez nut
+    chords: |-
+      F B F g
+      F g a
+    shift: true
+  - text: |-
+      Mimochodem, mimochodem
+      Krótkie scherzo bez nut
+      Mimochodem, mimochodem
+      Krótkie scherzo bez nut
+    chords: |-
+      d g d g
+      d a C d
+      a d a d
+      a e G a
+    shift: false
+  - text: |-
+      Nic już więcej z tego rymu nie wywiodę
+      Mimochodem układając cierpką pieśń
+      Pocieszenie tylko dodam na osłodę
+      Że w niej drzemie mimochodem ważka treść
+    chords: |-
+      a d a d
+      a e7 a
+      a d a d
+      a e7 a
+    shift: false
+  - text: |-
+      Chwila światła między wschodem a zachodem
+      Wobec której trudno tak po prostu przejść
+    chords: |-
+      C F C d
+      C d e
+    shift: true
+  - text: |-
+      Mimochodem, mimochodem
+      Trudno tak po prostu przejść
+
+      Miasto chmur, chwile szczęść
+    chords: |-
+      a d a d
+      a e G e d a d
+
+      a C G e a
+    shift: false

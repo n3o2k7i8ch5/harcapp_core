@@ -1,0 +1,79 @@
+id: o!_borowianski_oboz
+title: Borowiański obóz
+hid_titles: []
+text_authors:
+  - Hufiec ZHP ziemi Tarnogórskiej
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Szymon Harazim
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.harazim@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Obóz, obóz, obóz
+    Borowiański obóz
+    Obóz, obóz, obóz
+    Borowiański obóz
+  chords: |-
+    C D G e
+    C D G e
+    C D G e
+    C D G e
+  shift: true
+parts:
+  - text: |-
+      Wszyscy ładnie tu śpiewają
+      A my głosu w cale nie mamy
+      Siadaj z nami przyjacielu
+      I zaśpiewaj z nami
+    chords: |-
+      C D G e
+      C D G e
+      C D G e
+      C D G e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wy na rajdach i biwakach
+      Wycinanie lasy całe
+      A my sosen noi świerków
+      Posadzimy arów parę
+    chords: |-
+      C D G e
+      C D G e
+      C D G e
+      C D G e
+    shift: false
+  - refren: 1
+  - text: |-
+      Lekarz mówi nie jedź bracie
+      Dam Ci urlop wychowawczy
+      By wychować nowe pokolenie
+      Na następny obóz
+    chords: |-
+      C D G e
+      C D G e
+      C D G e
+      C D G e
+    shift: false
+  - refren: 1

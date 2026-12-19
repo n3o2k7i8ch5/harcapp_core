@@ -1,0 +1,63 @@
+id: o!_ogien_z_betlejem
+title: Ogień z Betlejem
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PglcT1kIBkI
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zapalmy ogień niech połączy nas
+    Zapalmy ogień rozniećmy go w nas
+    Zapalmy ogień w Narodzenia Boga Czas
+  chords: |-
+    g a d7
+    g a d7
+    g a d7
+  shift: true
+parts:
+  - text: |-
+      W grocie z Betlejem nadzieję światu dał
+      Zszedł dla nas z nieba sprowadził dziwny czar
+      Pokoju siła i serca ciepła dar
+      Świat odmieniła szukając nas
+    chords: |-
+      d7 g a d7
+      d7 g a d7
+      B F g a
+      B F g a
+    shift: false
+  - refren: 2
+  - text: |-
+      Wśród ludzkich serc bagaż ciepła niósł
+      W uśmiechach jednał słota wiatr czy mróz
+      Pokoju siła i serca ciepła dar
+      Świat odmieniła szukając nas
+    chords: |-
+      d7 g a d7
+      d7 g a d7
+      B F g a
+      B F g a
+    shift: false
+  - refren: 2

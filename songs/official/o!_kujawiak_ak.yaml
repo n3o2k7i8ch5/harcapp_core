@@ -1,0 +1,120 @@
+id: o!_kujawiak_ak
+title: Kujawiak AK
+hid_titles: []
+text_authors:
+  - Jadwiga Lenartowicz
+composers:
+  - Jadwiga Lenartowicz
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: musZBQ1kztY
+add_pers:
+  - person:
+      name: Hugo Hanusa (ZHR) 44KDH im. K.K Baczyńskiego
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanusahugo@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Snują się po lesie jakieś dziwne cienie
+      Trzask gałęzi, kroki, słychać koni rżenie
+      Czy to sen, czy jawa, prawda to, czy czary
+      Dziwi się las stary
+    chords: |-
+      a F
+      E
+      a F
+      E a G
+    shift: false
+  - text: |-
+      Sosny dąb, brzoza buka
+      Pyta kto to, czego szuka?
+      Czy zaczarowanych kroci
+      Czy może kwiatu paproci?
+    chords: |-
+      C
+      G E
+      a F
+      E a E
+    shift: false
+  - text: |-
+      I tylko prastare omszałe modrzewie
+      Wiedzą, czego żadne inne drzewo nie wie
+      Pamiętają dobrze rok krwawych zamieci
+      Sześćdziesiąty trzeci
+    chords: |-
+      a F
+      E
+      a F
+      E a G
+    shift: false
+  - text: |-
+      Mówią im słowa pieśni
+      Że to my żołnierze leśni
+      Że to swoi, że nie obcy
+      Że to są świętokrzyscy chlopcy
+    chords: |-
+      C
+      G E
+      a F
+      E a E
+    shift: false
+  - text: |-
+      Wiatr w konarach szumi gościom powitanie
+      Księżyc świeci lampą, mech ściele posłanie!
+      Na znak niezłomnego, wiecznego przymierza
+      Lasu i żołnierza
+    chords: |-
+      a F
+      E
+      a F
+      E a G
+    shift: false
+  - text: |-
+      Ognia blask twarze złoci
+      Karabin w ręku migoce
+      Żadne złe się tu nie waży
+      Las i noc stoją na straży
+    chords: |-
+      C
+      G E
+      a F
+      E a E
+    shift: false
+  - text: |-
+      Śpiewają chłopcy dokoła ogniska
+      Wtóruje im szumem Puszcza Świętokrzyska!
+      Radość i wiara cały kraj zalewa
+      A las śpiewa, śpiewa
+    chords: |-
+      a F
+      E
+      a F
+      E a G
+    shift: false
+  - text: |-
+      Młody głos piosnkę niesie
+      Po wysokim, mrocznym lesie
+      A do taktu serce bije
+      Nie zginęła! Walczy! Żyje
+    chords: |-
+      C
+      G E
+      a F
+      E a E
+    shift: false

@@ -1,0 +1,194 @@
+id: o!_moskwa_odessa@wojciech_mlynarski
+title: Moskwa - Odessa
+hid_titles: []
+text_authors:
+  - Włodzimierz Wysocki
+composers:
+  - Włodzimierz Wysocki
+performers:
+  - Wojciech Młynarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5nYb8JlpPDI"
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Raz który lecę
+      Z Moskwy do Odessy
+      I znowu, psiakrew, odwołują lot
+      Wynika to ze słów
+      Jej wysokości stewardessy
+      Majestatycznej jak Aerofłot
+    chords: |-
+      e
+      H7 E
+      E7 a
+      A
+      a6 e
+      Fis7 H7 e
+    shift: false
+  - text: |-
+      Kolejny komunikat zabrzmiał znów
+      Że nad Murmańskiem wyż i niebo szczere
+      Przyjmuje Kijów, Kiszyniów i Lwów
+      A ja tam nie chcę, mnie tam po cholerę?
+    chords: |-
+      e
+      E7 a
+      a e
+      H7 e
+    shift: true
+  - text: |-
+      Radzili mi
+      Pod inne leć adresy
+      I nie licz, bracie, że się stanie cud
+      I co też ci odbiło?
+      Komunikat był z Odessy
+      Że mgła i na startowych pasach lód
+    chords: |-
+      e
+      H7 E
+      E7 a
+      A
+      a6 e
+      Fis7 H7 e
+    shift: false
+  - text: |-
+      A w Leningradzie pełna odwilż już
+      No a na przykład w takim Tbilisi
+      Ląduje się wśród pól kwitnących róż
+      A ja tam nie chcę, mnie ten adres wisi!
+    chords: |-
+      e
+      E7 a
+      a e
+      H7 e
+    shift: true
+  - text: |-
+      Już słyszę
+      Do Rostowa odlatują
+      A ja tak pragnę być w Odessie mej
+      Mnie ciągnie właśnie tam
+      Gdzie od trzech dni już nie przyjmują
+      Mnie korci taki zakazany rejs!
+    chords: |-
+      e
+      H7 E
+      E7 a
+      A
+      a6 e
+      Fis7 H7 e
+    shift: false
+  - text: |-
+      Ja muszę, gdzie zawała śnieżna fest
+      Gdzie zaspy i ogólnie ciężki teren
+      Gdzie indziej jasno i przytulnie jest
+      A ja tam nie chcę, mnie tam po cholerę?
+    chords: |-
+      e
+      E7 a
+      a e
+      H7 e
+    shift: true
+  - text: |-
+      Stąd mnie nie wypuszczają
+      Tam znowu nie wpuszczają
+      Przygnębia mnie mieszanych uczuć splot
+      Uśmiechy stewardessy
+      Coraz mniej mnie pocieszają
+      Majestatycznej jak Aerofłot!
+    chords: |-
+      e
+      H7 E
+      E7 a
+      A
+      a6 e
+      Fis7 H7 e
+    shift: false
+  - text: |-
+      Przyjmuje ziemi mej najdalszy kąt
+      Gdzie jak polecę jeszcze mi dopłacą
+      Przyjmuje Wastok, czort nie port
+      I Paryż, a ja nie chcę, mnie tam na co?
+    chords: |-
+      e
+      E7 a
+      a e
+      H7 e
+    shift: true
+  - text: |-
+      Ja wierzę
+      Rozpogodzi się, silniki znów zagrają
+      Już słyszę ja i serce w gardle mam
+      Znów siedzę jak na szpilkach
+      A nuż znowu odwołają
+      Znów znajdą mnóstwo przyczyn, ja ich znam!
+    chords: |-
+      e
+      H7 E
+      E7 a
+      A
+      a6 e
+      Fis7 H7 e
+    shift: false
+  - text: |-
+      Ja muszę jak najszybciej być tam
+      Gdzie mróz siarczysty hula po kolędzie
+      Przyjmuje Londyn, Delhi, Magadan
+      Przyjmują wszędzie, a ja nie chcę wszędzie!
+    chords: |-
+      e
+      E7 a
+      a e
+      H7 e
+    shift: true
+  - text: |-
+      Daremnie gaszę smutek
+      Co w serce mi się wessał
+      W to serce, co powinno bić jak młot
+      Od rana rejs odkłada
+      Stewardessa - miss Odessa
+      Majestatyczna jak Aerofłot
+    chords: |-
+      e
+      H7 E
+      E7 a
+      A
+      a6 e
+      Fis7 H7 e
+    shift: false
+  - text: |-
+      A pasażerom nawet nie drgnie brew
+      Pokornie na walizkach spać próbują
+      Dojadło mi to wszystko, ech! psiakrew
+      Mam tego dość i lecę, gdzie przyjmują
+    chords: |-
+      e
+      E7 a
+      a e
+      H7 e
+    shift: true
+  - text: |-
+      Dojadło mi to wszystko, ech! psiakrew
+      Mam tego dość i lecę, gdzie przyjmują
+    chords: ""
+    shift: false

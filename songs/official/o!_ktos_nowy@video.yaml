@@ -1,0 +1,128 @@
+id: o!_ktos_nowy@video
+title: Ktoś nowy
+hid_titles:
+  - Dziś potrzebny mi ktoś nowy
+text_authors:
+  - Wojciech Łuszczykiewicz
+composers:
+  - Marek Kisieliński
+performers:
+  - Video
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HNOr1GxV8p0
+add_pers:
+  - person:
+      name: Oliwia Stańczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwia.stanczyk@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: oliwia.stanczyk@zhp.net.pl
+  contribution_date: "2026-04-23T01:01:05.269"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dziś potrzebny mi ktoś nowy, taki ktoś jak Ty
+    I kto pół nocy na mnie czekałby
+    Gdy korytarzem czołgam się do drzwi nad ranem
+    Dziś potrzebny mi ktoś nowy, taki ktoś jak Ty
+    Kto w korowodzie czarno-białych dni
+    Będzie, jak nagły dopływ świeżej krwi, na stałe
+  chords: |-
+    d
+    E
+    A
+    d
+    E
+    A
+  shift: true
+parts:
+  - text: |-
+      Jak tylko słońce wstanie i zmieni się pogoda
+      Zabiorę się na spacer, pójdę przed sobą schować
+      Nie wiem gdzie, prawdopodobnie tam, gdzie chcę
+    chords: |-
+      d
+      d
+      g d
+    shift: false
+  - text: |-
+      Wymyślę się od nowa, poskładam się inaczej
+      Ubiorę w nowe słowa, najlepiej jak potrafię
+      Kilka zmian i będę tym, kim będę chciał
+    chords: |-
+      d
+      d
+      g d
+    shift: false
+  - text: |-
+      Brak mi już powietrza
+      Brakuje w płucach tchu
+      Za długo czekam już na zmianę
+    chords: |-
+      B
+      E
+      A
+    shift: true
+  - refren: 1
+  - text: |-
+      Już nie pamiętam prawie, jak w dobrym wstać humorze
+      I coraz częsciej kłamię, i sypiam coraz gorzej
+      Łatwiej mi, nic nie mam, więc nie tracę nic
+    chords: |-
+      d
+      d
+      g d
+    shift: false
+  - text: |-
+      Strach to sieć pajęcza
+      Im bardziej uciec chcę
+      Tym mocniej trzyma mnie za karę
+    chords: |-
+      B
+      E
+      A
+    shift: true
+  - refren: 1
+  - text: |-
+      Robię nic (robię nic)
+      I chodzę z kąta w kąt
+      Robię nic
+    chords: |-
+      g
+      d
+      g d
+    shift: false
+  - text: |-
+      I czego bym nie zrobił, i tak za każdym razem
+      Te same słyszę głosy, te same widzę twarze
+      Czarny kot przebiega drogę mi co noc
+    chords: |-
+      d
+      d
+      g d
+    shift: false
+  - text: |-
+      I nawet gdybym nie chciał
+      Każdy kolejny dzień
+      Wygląda tak jak ten, co dalej?
+    chords: |-
+      B
+      E
+      A
+    shift: true
+  - refren: 1

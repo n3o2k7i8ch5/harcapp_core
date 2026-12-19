@@ -1,0 +1,103 @@
+id: o!_pokolenia_harcerskie
+title: Pokolenia harcerskie
+hid_titles: []
+text_authors:
+  - pion. Katarzyna Mazur
+composers:
+  - mł. Wiktor Drywa
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: k.mazur@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nasze pokolenie harcerskie
+    Łączą więzi braterskie
+    Ruszajmy razem w dzień a w noc
+    Poczuj z nami ogniska moc
+  chords: |-
+    G D A
+    G D A
+    G D e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Słoneczniki to nasz znak
+      Harcerstwa czas już poznać smak
+      Nasze serca pełne radości
+      Promień słońca na twarzy gości
+    chords: |-
+      G D A
+      G D A
+      G D e
+      C D e
+    shift: false
+  - text: |-
+      Odważnie idziemy w świat
+      By służyć ludziom jak brat
+      Ambitny cel sobie stawiamy
+      Na przeciw słońcu wyruszamy
+    chords: |-
+      G D A
+      G D A
+      G D e
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Służby iskrę w serce wrzuć
+      Przez kolanko w krąg ją puść
+      Złote liście wiatrem gna
+      Szlak nas wzywa, droga trwa
+    chords: |-
+      G D A
+      G D A
+      G D e
+      C D e
+    shift: false
+  - text: |-
+      Basy głosów w ciele czuć
+      Duch harcerstwa w sobie wzbudź
+      Trzynaście dusz, a wspomnień wiele
+      Przysięga w sercu, honor na czele
+    chords: |-
+      G D A
+      G D A
+      G D e
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wycieczki, ścieżki szukamy spełnienia
+      Tu młodość trwa bez chwili zwątpienia
+      Vigilo w sercu, drużyna jak brat
+      Na ścieżkach życia każdy krok to ślad
+    chords: |-
+      G D A
+      G D A
+      G D e
+      C D e
+    shift: false
+  - text: |-
+      Potencjał w duszach, serca na dłoni
+      Marzeń lista jednak nic nas nie goni
+      W kręgu ognia nikogo nie pomija
+      Dinozaurów zapał nie przemija
+    chords: |-
+      G D A
+      G D A
+      G D e
+      C D e
+    shift: false

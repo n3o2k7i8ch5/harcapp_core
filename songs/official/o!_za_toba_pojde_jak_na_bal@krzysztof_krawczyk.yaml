@@ -1,0 +1,143 @@
+id: o!_za_toba_pojde_jak_na_bal@krzysztof_krawczyk
+title: Za Tobą pójdę jak na bal
+hid_titles: []
+text_authors:
+  - Adam Jarek
+composers:
+  - Aleksander Maliszewski
+performers:
+  - Krzysztof Krawczyk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: aW3ReshE4VE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Za Tobą pójdę jak na bal
+    Nie obejrzę się
+    Nikt mnie nie zatrzyma
+    Nie zatrzyma mnie
+    Niczego mi nie będzie żal
+    Pójdę tak jak w dym
+    Tylko powiedz, że to właśnie Ty
+  chords: |-
+    F B C7 a7
+    D7
+    g7 C7
+    F F7
+    B C7 a7
+    D7
+    g7 C7 F B F
+  shift: true
+parts:
+  - text: |-
+      Ty jedna umiesz w życie grać
+      Świat z przymrużeniem oka brać
+      Gdy trzeba i nie trzeba
+      W głos się śmiać
+      I na przekór wszystkim
+      Zmieniać nagle zdanie
+      Bo z Tobą można konie kraść
+      Do rana tańczyć, we dnie spać
+      Zapomnieć, że zbyt
+      Szybko mija czas
+      Śmiać się z życia
+      Póki trwa
+    chords: |-
+      F d
+      d7 F F7
+      B C7 a7
+      D7
+      G9
+      B
+      F d
+      d F F7
+      B C7
+      a7 D7
+      G9 B F
+      B F
+    shift: false
+  - refren: 1
+  - text: |-
+      Za Tobą pójdę jak na bal
+      Nie obejrzę się
+      Nikt mnie nie zatrzyma
+      Nie zatrzyma mnie
+      Niczego mi nie będzie żal
+      Pójdę tak jak w dym
+      Tylko powiedz, że to właśnie Ty
+    chords: |-
+      F B C7 a7
+      D7
+      g7 C7
+      F F7
+      B C7 a7
+      D7
+      g7 C7 F B F B F B
+    shift: false
+  - text: |-
+      Ty umiesz zawsze wyjść na plus
+      I w biedzie znaleźć szczęścia łut
+      Bez końca wierzyć
+      Że się zdarzy cud
+      I jak nikt na świecie
+      Mieć na wszystko sposób
+      Przy Tobie zbudzę się ze snu
+      Bo Ty pogody masz za dwóch
+      Gdy mi się uda
+      Ciebie znaleźć już
+      Zrozumiemy się
+      Bez słów
+    chords: |-
+      F d
+      d F F7
+      B C7
+      a7 D7
+      G9
+      B
+      F d
+      d F F7
+      B C7
+      a7 D7
+      G9 B F
+      B F
+    shift: false
+  - refren: 3
+  - text: |-
+      Za Tobą pójdę jak na bal
+      Nie obejrzę się
+      Nikt mnie nie zatrzyma
+      Nie zatrzyma mnie
+      Niczego mi nie będzie żal
+      Pójdę tak jak w dym
+      Tylko powiedz, że to właśnie Ty
+    chords: |-
+      Fis H Cis7 b7
+      Dis7
+      gis7 Cis7
+      Fis Fis7
+      H Cis7 b7
+      Dis7
+      gis7 Cis7 H
+    shift: false
+  - text: Właśnie Ty!
+    chords: H gis7 Cis7 Fis H Cis7 Fis
+    shift: false

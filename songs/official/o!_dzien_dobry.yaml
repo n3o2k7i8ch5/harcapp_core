@@ -1,0 +1,89 @@
+id: o!_dzien_dobry
+title: Dzień dobry
+hid_titles:
+  - Jacek Sienkiewicz
+text_authors:
+  - Kasia Sienkiewicz
+  - Kyle James Hauser
+composers:
+  - Kasia Sienkiewicz
+  - Kyle James Hauser
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tu6vPd--Wdk
+add_pers: []
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Że nie słyszysz mnie
+    I nic nie mówisz, a każdy dobrze wie
+    Że nie śpisz, gdy zapada zmrok
+    I nie wiesz kiedy zrobić krok
+    Powiedz jak to jest
+  chords: |-
+    C G a F
+    C G a F
+    C G
+    a F
+    C G a F
+  shift: true
+parts:
+  - text: |-
+      Dzień dobry, dobrze
+      Zobaczyć Ciebie chociaż raz
+      Na jakiś czas
+      Już 8 rano
+      Wiadomo, że nie zdążysz więc
+      Nie trzeba biec
+      Popatrz dookoła
+      Nikt tu nie wie po co żyć
+      I o czym śnić
+      Za sobą zostaw górę trosk
+      I wyrusz zanim zgubisz trop
+      Powiedz jak to jest
+    chords: |-
+      C
+      G a
+      F G
+      C
+      G a
+      F G
+      C
+      G a
+      F G
+      C G
+      a F
+      C G a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Wracasz nad ranem
+      Blady świt odbija się
+      Od szyb i mgieł
+      Gonitwa myśli
+      Nie opuści Cię i ja to wiem
+      I znam ten bieg
+      W pośpiechu gubisz własny cień
+      Kolejny rok, kolejny dzień
+      I nie wiem jak to jest
+    chords: |-
+      C
+      G a
+      F G
+      C
+      G a
+      F G
+      C
+      G a
+      F C
+    shift: false
+  - refren: 1

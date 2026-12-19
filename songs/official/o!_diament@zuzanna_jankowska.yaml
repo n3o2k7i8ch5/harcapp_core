@@ -1,0 +1,167 @@
+id: o!_diament@zuzanna_jankowska
+title: Diament
+hid_titles: []
+text_authors:
+  - Zuzanna Jankowska
+composers:
+  - Zuzanna Jankowska
+performers:
+  - Zuzanna Jankowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Zuzanna Jankowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: niebieskizozolek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jestem jak diament tylko taki nieoszlifowany
+    Co wygląda jak kamień ale tylko obeznani
+    Są w stanie dostrzec coś więcej docenić moją wartość
+    Bo mówiąc szczerze takich jak ja jest naprawdę mało
+    Jestem jak diament tylko taki nieoszlifowany
+    Co wygląda jak kamień ale tylko obeznani
+    Są w stanie dostrzec coś więcej docenić moją wartość
+    A inni tylko pogardzą
+  chords: |-
+    a F
+    G e
+    a F
+    G e
+    a F
+    G e
+    a F
+    G e
+  shift: true
+parts:
+  - text: |-
+      Ludzie mówią, mówić będą
+      70 lat przez piekło
+      Ale ty potrafisz sprawić że
+      To życie jakieś bliższe niebu jest
+      W garść się weź
+      Nie mów nie
+      Proszę błagam ocal mnie
+      Tonę gdzieś we własnej głowie
+      Sama nie wiem gdzie
+      Czuję się inna od wszystkich
+      Jakby starej daty
+      Dla mnie miłość jest czymś więcej
+      Niż za ciało opłaty
+      Albo ciało za ciało zero uczuć
+      Co się stało że nagle ludzie tak bardzo sobie ufają
+      Jednocześnie nie ufając sobie wcale
+      I tak dzisiaj żyjemy w tym pieprzonym karnawale
+      Braku lojalności w miłości
+      A znaleźć dobrych ludzi
+      To jak fileta z biedronki co faktycznie nie ma ości
+    chords: |-
+      a
+      F
+      G
+      e
+      a
+      F
+      G e
+      a
+      F
+      G
+      e
+      a
+      F
+      G e
+      a F
+      G e
+      a F
+      G e
+      a F
+      G e
+    shift: false
+  - refren: 1
+  - text: |-
+      Zimna woda wydaje się grzać gdy zamarzasz
+      13-letnia ja pragnęłam być martwa
+      Życie nauczyło mnie że zawsze jest nadzieja
+      Mimo że wszystko przemija czego
+      Uczy w Biblii kaznodzieja
+      Vanitas vanitatum et omnia vanitas
+      W wielkim teatrze chłodnych twarzy witaj
+      Gdzie uśmiech jest rzadkością
+      Podobnie jak z wdzięcznością
+      Tak wam trudno w rozmowę i
+      Żyjecie tą niezgody kością?
+      Ale śmiało siadaj i miłego spektaklu
+      Dobierz minę do gry i rytm do taktu
+      Myślisz że jeszcze coś w życiu mnie
+      Zaskoczy? Śmiało
+      Jestem z miasta znanego z tego że
+      Dwóch belfrów się ekhm
+      Lecz zaskoczył mnie fakt że taka nudna dziewczyna
+      Znalazła w tym chorym świecie
+      Ludzi słodkich jak malina bo
+    chords: |-
+      a F
+      G e
+      a F
+      G
+      e
+      a F
+      G e
+      a
+      F
+      G
+      e
+      a F
+      G e
+      a
+      F
+      G
+      e
+      a F
+      G
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Autobiografia ale nie Perfect
+      Bo życie nie było ani nigdy perfect nie będzie
+      Prawo polskie, prawo zemsty, harcerza czy dżungli
+      Na każde prawo znajdzie się ktoś kto pluje i bluźni
+      Dlatego odbiegam troszkę, kroczę ścieżką lewej ręki
+      Zsyłając na tą ścieżkę ciebie Bóg skrócił moje męki
+      Czy cokolwiek co tam z góry pociąga za sznurki
+      Jedni sądzą że makaron inni że kocie pazurki
+      Różni są ludzie różne są upodobania
+      I tak ciągnie się ta lina człowieczego mniemania
+      Jeden się na linię dodzwonić nie może
+      Drugi na linie zaraz zginie i mu nikt już nie pomoże
+    chords: |-
+      a F
+      G e
+      a F
+      G e
+      a F
+      G e
+      a F
+      G e
+      a F
+      G e
+      a F
+      G e
+    shift: false
+  - refren: 1

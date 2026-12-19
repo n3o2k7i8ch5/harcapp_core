@@ -1,0 +1,76 @@
+id: o!_bukowina_i@wolna_grupa_bukowina
+title: Bukowina I
+hid_titles: []
+text_authors:
+  - Wojciech Bellon
+composers:
+  - Wojciech Bellon
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YBwlUf2Eh-o
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W Bukowinie góry w niebie postrzępionym
+      W Bukowinie rosną skrzydła świętym bukom
+      Minął dzień wiatrem z hal rozdzwoniony
+      I nie mogę znaleźć Bukowiny
+      I nie mogę znaleźć
+      Chociaż gwiazdy mnie prowadzą ciągle szukam
+
+      W Bukowinie zarośnięte echem lasy
+      W Bukowinie liść zieleni się i złoci
+      Śpiewa czasem banior ciemnym basem
+      I nie mogę znaleźć Bukowiny
+      I nie mogę znaleźć
+      Choć już szukam godzin krocie i dni krocie
+
+      W Bukowinie deszczem z chmur opada
+      Okrzyk ptasi zawieszony w niebie
+      Nocka gwiezdną gadkę górom gada
+      I nie mogę znaleźć Bukowiny
+      I nie mogę znaleźć
+      Choć mnie woła Bukowina wciąż do siebie
+    chords: |-
+      a d7 e7 a7
+      a d7 e7 a7
+      C7 G C7 a7
+      d7 e7 a7
+      d7 e7 a7
+      d7 a7 e7 a7
+
+      a d7 e7 a7
+      a d7 e7 a7
+      C7 G C7 a7
+      d7 e7 a7
+      d7 e7 a7
+      d7 a7 e7 a7
+
+      a d7 e7 a7
+      a d7 e7 a7
+      C7 G C7 a7
+      d7 e7 a7
+      d7 e7 a7
+      d7 a7 e7 a7
+    shift: false

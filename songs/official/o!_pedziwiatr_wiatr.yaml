@@ -1,0 +1,103 @@
+id: o!_pedziwiatr_wiatr
+title: Pędziwiatr (Wiatr)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8dMHzBRK6nM"
+add_pers:
+  - person:
+      name: Julia Karaś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: karasjulka81@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A ty wiej, wiej wietrze mój
+    Jam przyjaciel twój
+  chords: |-
+    C D G e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Idę z wiatrem poprzez świat
+      Idę tam gdzie hula wiatr
+      Tam gdzie oczy niosą mnie
+      Tam gdzie diabeł tylko wie
+
+      Idę z moim wiatrem hen
+      Choć ludziska patrzą żle
+      Bom ja przecież pędziwiatr
+      Dla takiego miejsca brak
+    chords: |-
+      G D e
+      G D e
+      G D e
+      C D e
+
+      G D e
+      G D e
+      G D e
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Na gitarze z wiatrem gram
+      Czasem ptak wtóruje nam
+      I choć mija dzień za dniem
+      Droga nam nie dłuży się
+
+      Bratem moim kamień jest
+      Siostrą napotkany kwiat
+      A miłością droga ta
+      Która wiedzie poprzez świat
+    chords: |-
+      G D e
+      G D e
+      G D e
+      C D e
+
+      G D e
+      G D e
+      G D e
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy skończę drogę swą
+      Gdy zaginie po mnie ślad
+      Ty mój wietrze dalej wiej
+      Czasem tylko wspomnij mnie
+
+      Czasem zawyj w polu gdzieś
+      Czasem pogłaszcz stary sad
+      Ty mój wietrze dalej wiej
+      Czasem tylko wspomniej mnie
+    chords: |-
+      G D e
+      G D e
+      G D e
+      C D e
+
+      G D e
+      G D e
+      G D e
+      C D e
+    shift: false
+  - refren: 1

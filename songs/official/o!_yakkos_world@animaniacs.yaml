@@ -1,0 +1,172 @@
+id: o!_yakkos_world@animaniacs
+title: Yakko's World
+hid_titles: []
+text_authors:
+  - Animaniacs
+composers:
+  - Animaniacs
+performers:
+  - Animaniacs
+release_date: "1993-03-23T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: V1508wboZXk
+add_pers:
+  - person:
+      name: Szymon Opłocki-Niemiec (ZHP)                            Hufiec Warszawa Mokotów im. Szarych Szeregów                            Szczep 156 i 414 WDHiZ
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.oplocki.niemiec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#DlaDzieci"
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      United States, Canada, Mexico, Panama
+      Haiti, Jamaica, Peru
+      Republic Dominican, Cuba, Caribbean
+      Greenland, El Salvador too
+    chords: |-
+      E E
+      E B
+      B B
+      B E
+    shift: false
+  - text: |-
+      Puerto Rico, Colombia, Venezuela, Honduras
+      Guyana, and still
+      Guatemala, Bolivia, then Argentina
+      And Ecuador, Chile, Brazil
+    chords: |-
+      E E E
+      B
+      B B
+      B E
+    shift: false
+  - text: |-
+      Costa Rica, Belize, Nicaragua
+      Bermuda, Bahamas, Tobago, San Juan
+      Paraguay, Uruguay, Surinam
+      And French Guiana, Barbados, and Guam
+    chords: |-
+      E E
+      E B
+      B B
+      B E
+    shift: false
+  - text: |-
+      Norway, and Sweden, and Iceland, and Finland
+      And Germany, now in one piece
+      Switzerland, Austria, Czechoslovakia
+      Italy, Turkey, and Greece
+    chords: |-
+      F F
+      F C
+      C C
+      C F
+    shift: false
+  - text: |-
+      Poland, Romania, Scotland, Albania
+      Ireland, Russia, Oman
+      Bulgaria, Saudi Arabia, Hungary
+      Cyprus, Iraq, and Iran
+    chords: |-
+      F F
+      F C
+      C C
+      C F
+    shift: false
+  - text: |-
+      There's Syria, Lebanon, Israel, Jordan
+      Both Yemen's, Kuwait, and Bahrain
+      The Netherlands, Luxembourg, Belgium, and Portugal
+      France, England, Denmark, and Spain
+    chords: |-
+      F F
+      F C
+      C C
+      C F
+    shift: false
+  - text: |-
+      India, Pakistan, Burma, Afghanistan
+      Thailand, Nepal, and Bhutan
+      Kampuchea, Malaysia, then Bangladesh, Asia
+      And China, Korea, Japan
+    chords: |-
+      G b G b
+      D b D b
+      D b D b
+      D b G b
+    shift: false
+  - text: |-
+      Mongolia, Laos, and Tibet, Indonesia
+      The Philippine Islands, Taiwan
+      Sri Lanka, New Guinea, Sumatra, New Zealand
+      Then Borneo, and Vietnam
+    chords: |-
+      G b G b
+      G b D b
+      D b D b
+      D b G b
+    shift: false
+  - text: |-
+      Tunisia, Morocco, Uganda, Angola
+      Zimbabwe, Djibouti, Botswana
+      Mozambique, Zambia, Swaziland, Gambia
+      Guinea, Algeria, Ghana
+    chords: |-
+      G b G b
+      G b D b
+      D b D b
+      D b G b
+    shift: false
+  - text: |-
+      Burundi, Lesotho, and Malawi, Togo
+      The Spanish Sahara is gone
+      Niger, Nigeria, Chad, and Liberia
+      Egypt, Benin, and Gabon
+    chords: |-
+      G G
+      G D
+      D D
+      D G
+    shift: false
+  - text: |-
+      Tanzania, Somalia, Kenya, and Mali
+      Sierra Leone, and Algiers
+      Dahomey, Namibia, Senegal, Libya
+      Cameroon, Congo, Zaire
+    chords: |-
+      G G
+      G D
+      D D
+      D G
+    shift: false
+  - text: |-
+      Ethiopia, Guinea-Bissau, Madagascar
+      Rwanda, Mahore, and Cayman
+      Hong Kong, Abu Dhabi, Qatar, Yugoslavia
+    chords: |-
+      G G
+      G D
+      D D
+    shift: false
+  - text: |-
+      Crete, Mauritania, then Transylvania
+      Monaco, Liechtenstein, Malta, and Palestine
+      Fiji, Australia, Sudan
+    chords: |-
+      G G
+      G G G G
+      G G G
+    shift: false

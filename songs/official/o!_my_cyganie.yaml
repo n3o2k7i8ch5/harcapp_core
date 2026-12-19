@@ -1,0 +1,78 @@
+id: o!_my_cyganie
+title: My cyganie
+hid_titles: []
+text_authors:
+  - Krzysztof Krawczyk
+composers: []
+performers:
+  - Krzysztof Krawczyk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: BEiaGUesi0Y
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ore, ore sza ba da ba da amore
+    Hej! Amore sza ba da ba da
+    O muriaty, o szagriaty
+    Hajda trojka na mienia
+  chords: |-
+    C G
+    a e
+    a e
+    H7 e E
+  shift: true
+parts:
+  - text: |-
+      My Cyganie co pędzimy z wiatrem
+      My Cyganie znamy cały świat
+      My Cyganie wszystkim gramy
+      A śpiewamy sobie tak
+    chords: |-
+      C G
+      a e
+      a e
+      H7 e E
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy tańczę niebo tańczy razem ze mną
+      Gdy śpiewamy słucha każdy rad
+      Niechaj każdy z nami śpiewa
+      Niech rozbrzmiewa piosnka ta
+    chords: |-
+      C G
+      a e
+      a e
+      H7 e E
+    shift: false
+  - refren: 1
+  - text: |-
+      Będzie prościej, będzie jaśniej
+      Całą radość damy wam
+      Będzie prościej, będzie jaśniej
+      Gdy zaśpiewa każdy z was
+    chords: |-
+      C G
+      a e
+      a e
+      H7 e E
+    shift: false
+  - refren: 1

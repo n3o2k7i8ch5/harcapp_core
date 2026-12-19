@@ -1,0 +1,71 @@
+id: o!_dniu_sloneczny_dniu@wartaki
+title: Dniu, słoneczny dniu
+hid_titles: []
+text_authors:
+  - Henryk Perzyński
+composers:
+  - Henryk Perzyński
+performers:
+  - Wartaki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: T5k7pmrs32k
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dniu, słoneczny dniu
+    Czy dla wszystkich spokojny byłeś?
+    Dniu, słoneczny dniu
+    Ile zboża skosiłeś gdy stało na pniu?
+    Dniu, słoneczny dniu
+    Dniu słoneczny dniu!
+  chords: |-
+    A d6 A
+    fis cis D E
+    A cis fis
+    H7 D E
+    A d6 A
+    A d6 A
+  shift: true
+parts:
+  - text: |-
+      Dzień, jak biały ptak
+      Przewędrował po niebie że słońcem w dłoni
+      Noc wyszła na szlak
+      By strudzonym się ludziom pokłonić
+    chords: |-
+      a C G E
+      a F e
+      a C G E
+      a F a e a F E a E
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzień, jak biały ptak
+      Słoneczniki ustawił twarzami w słońce
+      Noc wyszła na szlak
+      I Słowiki zaprasza na koncert
+    chords: |-
+      a C G E
+      a F e
+      a C G E
+      a F a e a F E a E
+    shift: false
+  - refren: 1

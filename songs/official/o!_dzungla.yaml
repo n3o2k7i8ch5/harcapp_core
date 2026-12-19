@@ -1,0 +1,127 @@
+id: o!_dzungla
+title: Dżungla
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Fsdmd6fJqPY
+add_pers:
+  - person:
+      name: phm. Jadwiga Bilińska sam.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dżungla, dżungla, pustynia
+    Ło ło ło ło ło ło ło
+    Dżungla, dżungla, pustynia
+    Ariva ariva
+  chords: |-
+    C E
+    a F
+    C G
+    C G
+  shift: true
+parts:
+  - text: |-
+      Szedłem kiedyś po pustyni
+      Tam mnie napadł goryl dziki hej!
+      Ta pustynia była wielka
+      Więc na drzewo jemu zwiałem hej!
+    chords: |-
+      C E
+      A F C G C
+      C E
+      A F C G C
+    shift: false
+  - text: |-
+      Dżungla, dżungla, pustynia
+      Ło ło ło ło ło ło ło
+      Dżungla, dżungla, pustynia
+      Ariva ariva
+    chords: |-
+      C E
+      a F
+      C G
+      C G
+    shift: true
+  - text: |-
+      Pewnej bardzo gwiezdnej nocy
+      Kobra zjadła mi pięć koców hej!
+      Zawinięty w jeden byłem
+      Więc dynamit podpaliłem hej!
+    chords: |-
+      C E
+      A F C G C
+      C E
+      A F C G C
+    shift: false
+  - text: |-
+      Dżungla, dżungla, pustynia
+      Ło ło ło ło ło ło ło
+      Dżungla, dżungla, pustynia
+      Ariva ariva
+    chords: |-
+      C E
+      a F
+      C G
+      C G
+    shift: true
+  - text: |-
+      Raz tubylcy mnie złapali
+      No i zjeść zaplanowali hej!
+      Lecz ja jeść też co nie miałem
+      Więc ich nocą pozjadałem hej!
+    chords: |-
+      C E
+      A F C G C
+      C E
+      A F C G C
+    shift: false
+  - text: |-
+      Dżungla, dżungla, pustynia
+      Ło ło ło ło ło ło ło
+      Dżungla, dżungla, pustynia
+      Ariva ariva
+    chords: |-
+      C E
+      a F
+      C G
+      C G
+    shift: true
+  - text: |-
+      Wokół bagna, wody stoją
+      Buty pleśnieć zaczynają hej!
+      Srogi żywioł, naga ziemia
+      Słońce świeci, drogi nie ma hej!
+    chords: |-
+      C E
+      A F C G C
+      C E
+      A F C G C
+    shift: false
+  - text: |-
+      Dżungla, dżungla, pustynia
+      Ło ło ło ło ło ło ło
+      Dżungla, dżungla, pustynia
+      Ariva ariva
+    chords: |-
+      C E
+      a F
+      C G
+      C G
+    shift: true

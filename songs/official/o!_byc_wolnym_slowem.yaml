@@ -1,0 +1,81 @@
+id: o!_byc_wolnym_slowem
+title: Być wolnym słowem
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gdy zmienia się świat
+    Zmieniasz się ty
+    Gdy kiedyś razem tym samym obrazem
+    Teraz ja czernią ty bielą się śmiejesz
+    Wszystko po staremu poza to, że mam nadzieję
+    Gdy zmienia się świat
+    Zmieniasz się ty
+    Gdy kiedyś razem tym samym obrazem
+    Teraz ja czernią ty bielą się śmiejesz
+    Wszystko po staremu
+  chords: |-
+    D h
+    fis G
+    D h
+    fis G
+    D h
+    fis G
+    D h
+    fis G
+    D h
+    fis G
+  shift: true
+parts:
+  - text: |-
+      Być wolnym słowem, szczerości pełnym
+      To mogę chcieć
+      Być wolnym gestem, wierzyć w co zechcę
+      To bym chciał mnieć
+      Być zawsze z tobą, nawet gdy nie chcesz
+      Poznajesz mnie
+      Tylko z tobą wdychać powietrze
+      Gdzie leży sens?
+    chords: |-
+      D G
+      D A
+      D G
+      D A
+      D G
+      D A
+      D G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Mieć spokój w sobie gdy nie wiem gdzie jesteś
+      To wkurza mnie
+      Wysłuchać tego, gdy mówi, że nie chcesz
+      Głosu za ścian
+      Być wolnym wtedy, gdy ty za rękę
+      Ściskasz mój świat
+      Spać obok ciebie, opowiadać coś szeptem
+      Uwierzyć w nas
+    chords: |-
+      D G
+      D A
+      D G
+      D A
+      D G
+      D A
+      D G
+      D A
+    shift: false
+  - refren: 1

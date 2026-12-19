@@ -1,0 +1,118 @@
+id: o!_hej_przyjaciele
+title: Hej przyjaciele
+hid_titles: []
+text_authors:
+  - Paweł Kasperczyk
+composers: []
+performers:
+  - Zayazd
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XiYECtDPPfU
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej, przyjaciele
+    Zostańcie ze mną
+    Przecież wszystko to, co miałem
+    Oddałem Wam
+
+    Hej, przyjaciele
+    Choć chwilę jedną
+    Znowu w życiu mi nie wyszło
+    Znowu będę sam
+  chords: |-
+    C G
+    F C
+    C G
+    F C
+
+    C G
+    F C
+    C G
+    F C
+  shift: true
+parts:
+  - text: |-
+      Tam, dokąd chciałem, już nie dojdę
+      Szkoda zdzierać nóg
+      Już wędrówki naszej wspólnej
+      Nadchodzi kres
+
+      Wy pójdziecie inną drogą
+      Zostawicie mnie
+      Odejdziecie - sam zostanę
+      Na rozstaju dróg
+    chords: |-
+      C G
+      F C
+      C G
+      F C
+
+      C G
+      F C
+      C G
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Znów spóźniłem się na pociąg
+      I odjechał już
+      Tylko jego mglisty koniec
+      Zamajaczył mi
+
+      Stoję smutny na peronie
+      Z tą walizką jedną
+      Tak jak człowiek, który zgubił
+      Od domu swego klucz
+    chords: |-
+      C G
+      F C
+      C G
+      F C
+
+      C G
+      F C
+      C G
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Tam, dokąd chciałem, już nie dojdę
+      Szkoda zdzierać nóg
+      Już wędrówki naszej wspólnej
+      Nadchodzi kres
+
+      Wy pójdziecie inną drogą
+      Zostawicie mnie
+      Zamazanych drogowskazów
+      Nie odczytam już
+    chords: |-
+      C G
+      F C
+      C G
+      F C
+
+      C G
+      F C
+      C G
+      F C
+    shift: false
+  - refren: 1

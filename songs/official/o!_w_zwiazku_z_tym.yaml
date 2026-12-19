@@ -1,0 +1,189 @@
+id: o!_w_zwiazku_z_tym
+title: W związku z tym
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MfV3QeHhd98
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Związek to pracochłonne ognisko
+    Zawiłość w której chce się być blisko
+    Ale miłość choć przepali wszystko
+    Nie pielęgnowana zamienia się w popiół
+
+    Związek to pracochłonne ognisko
+    Zawiłość w której chce się być blisko
+    Ale miłość choć przepali wszystko
+    Nie pielęgnowana zamienia się w popiół
+  chords: |-
+    f Cis
+    f Dis
+    f Cis
+    f b
+
+    f Cis
+    f Dis
+    f Cis
+    f b
+  shift: true
+parts:
+  - text: |-
+      Połamałem rękę
+      Więc zachciało się gitary
+      Czas na piosnkę o miłości
+      Posłuchajcie zwłaszcza pary
+    chords: |-
+      f
+      Cis
+      f
+      b
+    shift: false
+  - refren: 1
+  - text: |-
+      Kochać to jak w zenicie zatrzymać wyskok
+      Magia którą trzeba chronić jak pastwisko
+      Dźwigać opał i osłaniać palenisko
+      Bo zimne deszcze lat chcą zgasić w nas wszystko
+      Płomień ten potrzebuje tlenu i czasu
+      Chwili, iskry, chrustu, paliwa czasem kwasu
+      Jak trujący grzyb omamia nie zawsze od razu
+      Miłość potrzebuje waszego hałasu
+      W sumie o miłości nie mówiłem bo miałem ją jak tlen
+      Jak ziemie pod nogami Więc skakałem raptem
+      Szybując, . widać zapomniałym aktem
+      Z miłości do muzyki inną miłość podeptałem
+      Nagle, miłość, miłość, czary mary nad zegary
+      Marynarka w piki szyta na wszystkie rozmiary
+      Od karka do kaleki, profesora do tipsiary
+      Sarkazm wielki jak uda NRD-owskiej kolary
+      Na początku takie silne, a potem jakby coś trochę sflaczało
+    chords: |-
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f Dis f b
+    shift: false
+  - refren: 1
+  - text: |-
+      Z początku starannie układasz wszystkie elementy
+      Chcesz być pewny że wzniecisz je jedna iskrą
+      Zostawiasz za sobą dotychczasowe błędy
+      To ma być całkiem nowe perfekcyjne ognisko
+      Postawiłeś wszystko, na szczęście się udało
+      Lecz ogień trawi szybko i ciągle mało ma
+      Coraz większe wymogi
+      Nie starczaj mu drzazgi
+      Trzeba brać kłody spod nogi
+      Co kiedy kładł ci każdy
+      Czujesz jego blaski
+      Ogrzewa jego ciepło
+      Chciałbyś aby ta chwila trwała cała wieczność
+      Bo gdy ogień już bucha sam z siebie wysoko
+      Z tą drugą osobą możesz przeciwstawić się mrokom
+      Lecz gdy nadejdzie późna godzina
+      I nikt z dwojga nie ma już siły by ogień podtrzymać
+      Zaczną się warty
+      A jak na jednej zaśniesz
+      Wtedy ognisko wasze zgaśnie
+      Tssss
+    chords: |-
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f
+      f
+      Cis
+      f
+      b
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedyś miałem tak wiele myśli
+      O miłości pięknej niczym z telewizji
+      Co nigdy nie rzeknie, że rości o korzyści
+      Ujrzałem następnie jak więdnie ta roślina
+      Dziś Ci mówię, że prawdziwy związek jest siłą co niesie płomień
+      Pomimo scysji to nie domino co sypie się w moment
+      Podaj mi rękę a złożę Ci na dobre i na złe przysięgę
+      Że nie odejdę, że będę z Tobą na zawsze dziewczyno
+      Dopóki nie chcesz odpłynąć i dopóki tu jesteś
+      Dopóty w sercu Ty będziesz tą jedyną boginią
+      Jeśli odchodzisz Cię nie trzymam
+      Ty masz tu chcieć być, wierzyć, że to sens większy ma
+      Ta machina przeżyć może prowadzi przez labirynty
+      Musimy dojść tam gdzie nikt inny nie trafi nigdy
+      Gdy nam zależy pokonamy noc, pokonamy demona bo mamy moc
+      To ona była przeznaczona nam
+      Każdego ego dąży do autonomii
+      Czasem zapomina o miłości w szaleńczej pogoni
+      Typowy klasyk budowy naszych anatomii
+      Dlatego dbam o to by nigdy nie odbiło ego mi w łeb
+      Twój Johnny Depp
+    chords: |-
+      f
+      Cis
+      f
+      b
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f Cis
+      f Dis
+      f Cis
+      f b
+      f
+    shift: false

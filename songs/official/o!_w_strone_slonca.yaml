@@ -1,0 +1,107 @@
+id: o!_w_strone_slonca
+title: W stronę słońca
+hid_titles: []
+text_authors:
+  - Ewelina Lisowska
+composers:
+  - Ewelina Lisowska
+performers:
+  - Ewelina Lisowska
+release_date: "2013-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: pb-I8Uxzmgk
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rozpędzeni prosto w stronę słońca
+    Zawróceni w sobie tak bez końca
+    Zaliczamy dziś te wszystkie stany
+    Bez grawitacji pędząc w nieznane
+
+    Mrugnij a pofruną szyby z okien
+    Rozpalamy znowu tu nasz ogień
+    Każda chwila jest wiecznością
+    Kiedy miłością podbijamy kosmos
+  chords: |-
+    f Dis
+    Gis b
+    f Dis
+    Gis b
+
+    f Dis
+    Gis b
+    f Dis
+    Gis b
+  shift: true
+parts:
+  - text: |-
+      Złap mnie za rękę
+      Na koniec mapy zabierz mnie
+      Przynieś mi tęcze
+      Ja z tobą znowu latać chcę
+
+      I poruszamy znów powietrze
+      Gdy razem rozpędzamy się
+      Dotykiem zaginamy przestrzeń
+      Mamy co chcemy siebie mamy więc
+
+      W tym całym zwariowaniu serc
+      I w całym tym szaleństwie dobrze wiem
+      Nie zatrzyma nas już nic nic nic
+    chords: |-
+      Cis Gis Cis
+      Cis Dis f
+      Cis Gis Cis
+      Cis Dis f
+
+      Cis Gis Cis
+      Cis Dis f
+      Cis Gis
+      Cis Dis f
+
+      Cis
+      f
+      Gis Dis
+    shift: false
+  - refren: 1
+  - text: |-
+      To takie proste
+      Kochamy każdy dzień i noc
+      Żyjemy mocniej
+      I ciągle uciekamy stąd
+
+      W tym całym zwariowaniu serc
+      I w całym tym szaleństwie dobrze wiem
+      Nie zatrzyma nas już nic nic nic
+    chords: |-
+      Cis Gis Cis
+      Cis Dis f
+      Cis Gis Cis
+      Cis Dis f
+
+      Cis
+      f
+      Gis Dis
+    shift: false
+  - refren: 1
+  - text: Zobacz miłością podbijamy kosmos
+    chords: ""
+    shift: false
+  - refren: 1

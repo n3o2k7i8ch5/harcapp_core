@@ -1,0 +1,134 @@
+id: o!_bez_ciebie@kabaret_starszych_panow
+title: Bez ciebie
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Wiesław Michnikowski
+release_date: "1964-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: D_T2YG7D2Jc
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Bez Ciebie jestem tak smutny
+      Jak kondukt w deszczu pod wiatr
+      Bez Ciebie jestem wyzuty
+      Z ochoty całej na świat
+      Bez Ciebie jestem nieładny
+      Bez żadnej szansy u pań
+      Bez Ciebie jestem bezradny
+      Jak piesek co wypadł z sań
+      Bez Ciebie jestem za krótki
+      Na długą drogę przez świat
+      Bez Ciebie jestem malutki
+      I wytłuc może mnie grad
+      Bez Ciebie jestem tak nudny
+      Jak akademia na cześć
+      Bez Ciebie jestem tak trudny
+      Że trudno siebie mnie znieść
+      Bez Ciebie jestem niepełny
+      Jak czegoś ćwierć albo pół
+      Bez Ciebie jestem zupełny
+      Balon, łachudra i wół
+    chords: |-
+      C
+      d
+      G G7
+      C
+      a a7
+      d
+      F
+      E E7
+      a a7
+      d
+      F
+      E
+      a a7
+      G
+      F
+      e
+      d
+      C
+      d G
+      C
+    shift: false
+  - text: |-
+      Kimkolwiek jesteś
+      Włóż na siebie coś i rusz
+      Od stołu wstań z imienin wyjdź
+      Zrezygnuj z dań i przyjdź
+    chords: |-
+      d
+      G C
+      d
+      G C
+    shift: false
+  - text: |-
+      Przy Tobie będę pogodny
+      Bo skąd bym smutek brać miał
+      Przy Tobie będę podobny
+      Strukturą torsu do skał
+      Przy Tobie będę upojny
+      Jeżeli idzie o głos
+      Przy Tobie będę przystojny
+      Urodą silną jak cios
+      Przy Tobie będę subtelny
+      Jak woń łubinu wśród pól
+      Przy Tobie będę tak dzielny
+      Jak ten co zginął nam król
+      Przy Tobie będę artystą
+      Od wzruszeń duszy do łez
+      Przy Tobie będę z umysłu
+      Inteligentny jak bies
+      Przy Tobie w jednej osobie
+      Efebem będę ja, bądź
+      Poetą, mędrcem, a z kobiet
+      Dużą blondyną Ty bądź!
+    chords: |-
+      C
+      d
+      G G7
+      C
+      a a7
+      d
+      F
+      E E7
+      a a7
+      d
+      F
+      E
+      a a7
+      G
+      F
+      e
+      d
+      C
+      d G
+      C
+    shift: false
+  - text: |-
+      Więc kim byś była
+      Włóż na siebie coś i rusz!
+      Jeżeliś w śnie, z pościeli wyjdź
+      Przeciągnij się i przyjdź
+    chords: |-
+      d
+      G C
+      d
+      G C
+    shift: false

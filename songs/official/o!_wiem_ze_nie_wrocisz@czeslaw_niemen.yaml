@@ -1,0 +1,101 @@
+id: o!_wiem_ze_nie_wrocisz@czeslaw_niemen
+title: Wiem, że nie wrócisz
+hid_titles: []
+text_authors:
+  - Czesław Niemen
+composers:
+  - Czesław Niemen
+performers:
+  - Czesław Niemen
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mtQggm2ZGKE
+add_pers:
+  - person:
+      name: Kacper Szymankiewicz HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.szymankiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dziś gdy Ciebie mi brak
+      I gdy stało się tak
+      Że odeszłaś już
+      I nie wrócisz tu
+      Muszę być sam
+    chords: |-
+      c F c
+      Gis B Dis
+      f B
+      c Gis
+      Cis G c G7
+    shift: false
+  - text: |-
+      Że nie wrócisz już wiem
+      Czas upływa jak sen
+      Zgubiłem twój ślad
+      I teraz w świat
+      Pójdę już sam
+    chords: |-
+      c F c
+      Gis B Dis
+      f B
+      c Gis
+      Cis G c G7
+    shift: false
+  - text: |-
+      Źle mi tak bez Ciebie być
+      Szare są dni słońca w nich brak
+      Gdzie jesteś, gdzie jesteś Ty
+    chords: |-
+      Dis G c Gis G
+      Gis B Dis c
+      Gis B G
+    shift: false
+  - text: |-
+      Chciałbym Cię widzieć, widzieć tu
+      Mój jedyny śnie
+      I przez życie tylko z Tobą
+      Tylko z Tobą iść
+    chords: |-
+      Dis G
+      Gis B Dis
+      f B Dis c
+      Gis B Dis G
+    shift: false
+  - text: |-
+      Lecz nie wrócisz już wiem
+      Czas upłynął jak sen
+      Zgubiłem Twój ślad
+      I teraz w świat
+      Pójdę już sam
+    chords: |-
+      c F c
+      Gis B Dis
+      f B
+      c Gis
+      Cis G c G7
+    shift: false
+  - text: |-
+      Zgubiłem twój ślad
+      I teraz w świat
+      Pójdę już sam
+    chords: |-
+      f B
+      c Gis
+      Cis G c
+    shift: false

@@ -3,7 +3,7 @@ import 'package:harcapp_core/song_book/playback/playback_controller.dart';
 import 'package:harcapp_core/song_book/playback/playback_session.dart';
 import 'package:harcapp_core/song_book/playback/playback_source.dart';
 import 'package:harcapp_core/song_book/playback/song_audio.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_header.dart';
 
 import 'test_settings.dart';
 
@@ -46,12 +46,8 @@ class FakeSession extends PlaybackSession {
   }
 }
 
-SongRaw song(String id, {String? yt}) {
-  final s = SongRaw.empty(id: id);
-  s.title = id;
-  s.youtubeVideoId = yt;
-  return s;
-}
+SongHeader song(String id, {String? yt}) =>
+    SongHeader(id: id, title: id, youtubeVideoId: yt);
 
 void main() {
   final SongbookPlaybackController ctrl = SongbookPlaybackController.instance;

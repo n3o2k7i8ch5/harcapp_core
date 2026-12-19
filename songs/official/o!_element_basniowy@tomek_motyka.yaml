@@ -1,0 +1,104 @@
+id: o!_element_basniowy@tomek_motyka
+title: Element Baśniowy
+hid_titles: []
+text_authors:
+  - Bożena Spryńska
+composers:
+  - Tomasz Motyka
+performers:
+  - Tomek Motyka
+release_date: "2021-12-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jakub Magiera
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kuba.magiera220@gmial.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A że w górach jest wszystko najszczersze
+    A najlepsze są bieszczadzkie wyroby
+    To zapasów mamy pod dostatkiem
+    I wśród nich jest element baśniowy
+
+    A że w górach jest wszystko najszczersze
+    A najlepsze są bieszczadzkie wyroby
+    To zapasów mamy pod dostatkiem
+    I wśród nich jest element baśniowy
+  chords: |-
+    d G C
+    d G C
+    F e
+    F e
+
+    d G C
+    d G C
+    F e
+    F e a
+  shift: true
+parts:
+  - text: |-
+
+
+      Kiedy zimno się robi na świecie
+      Czarne myśli przychodzą do głowy
+      To szukamy gdzie się zapodział
+      W naszym domu element baśniowy
+
+      Kiedy książek nie można czytać
+      Bo wzrok taki nie bardzo zdrowy
+      To musimy czasem po omacku
+      Szukać, gdzie jest element baśniowy
+    chords: |-
+      a C D a d a d
+      E a C d a d e
+      a
+      a
+      d
+      e
+
+      a
+      a
+      d
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Międzyczasem ogień się pali w kominku
+      Nam przychodzi chęć na rozmowy
+      To wlewamy sobie po kielichu
+      Spożywamy element baśniowy
+
+      I smuteczki precz idą z troskami
+      Jest radośnie i człowiek jak nowy
+      I nieważne, że jest coraz ciemniej
+      Przecież mamy element baśniowy
+    chords: |-
+      a
+      a
+      d
+      e
+
+      a
+      a
+      d
+      e a
+    shift: false
+  - refren: 1

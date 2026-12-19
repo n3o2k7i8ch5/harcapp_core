@@ -1,0 +1,140 @@
+id: o!_czary_skuteczne_na_swary_odwieczne@jacek_kaczmarski
+title: Czary skuteczne na swary odwieczne
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Zbigniew Łapiński
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pzSgbL9ngTY
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wielkie jest na czary zapotrzebowanie
+      W czasach niespokojnych królestwa bez stosów
+      Wierzy w nie lud prosty, wierzą pretorianie
+      Rymując formuły na odmianę losu
+      I na pozbywanie się
+      Strapień i osób
+    chords: |-
+      e F e
+      e F e
+      D G D
+      D G Fis H7
+      a
+      D e
+    shift: false
+  - text: |-
+      Ulep kukłę wroga twego
+      Podobieństwa niechybnego
+      Na niej szpilą jego imię
+      Wypisz wraz z imieniem Złego
+      Zaczem nocą spal w kominie
+      A w męczarniach wróg twój zginie
+
+      Szpila z brązu, pszczeli wosk
+      I uwolnisz się od trosk
+    chords: |-
+      e Fis G a
+      G Fis G e
+      Fis G a
+      G Fis G e
+      a e
+      a e
+
+      D G D G D
+      C H4 H e
+    shift: true
+  - text: |-
+      Słychać z ust dostojnych hasła i zaklęcia
+      Goreją złe oczy rzucając uroki
+      A zauroczeni nie mają pojęcia
+      Że już ostateczne zapadły wyroki
+      Ścięty łeb kurczęcia
+      A ciało w podskoki
+    chords: |-
+      e F e
+      e F e
+      D G D
+      D G Fis H7
+      a
+      D e
+    shift: false
+  - text: |-
+      Weź wisielca język suchy
+      Krew nieczystą polatuchy
+      I w miedzianym trzyj moździerzu
+      Dodaj wino mszalne z kruchty
+      Uczyń napar, wypij świeży
+      A świat w słowa twe uwierzy
+
+      Język trupa, kurwy śluz
+      A co powiesz to już mus
+    chords: |-
+      e Fis G a
+      G Fis G e
+      Fis G a
+      G Fis G e
+      a e
+      a e
+
+      D G D G D
+      C H4 H e
+    shift: true
+  - text: |-
+      Płyną ulicami magiczne opary
+      Chodzą prostaczkowie szczęściem oczadzeni
+      Zgrzytają zębami ofiary niewiary
+      Że w tej kuchni własnej nie piekły pieczeni
+      Cuda to czy czary
+      Że się świat odmienił?
+    chords: |-
+      e F e
+      e F e
+      D G D
+      D G Fis H7
+      a
+      D e
+    shift: false
+  - text: |-
+      Grosz ostatni żebrakowi
+      Zabierz, daj czarownikowi
+      I się brzmieniem zaklęć odurz
+      Zaczem głowę workiem owiń
+      I z wysokich rzuć się schodów
+      To nie zaznasz więcej głodu
+
+      Jak nie wierzysz to się módl
+      Cóż jest w końcu ziemski głód?
+    chords: |-
+      f G Gis b
+      Gis G Gis f
+      f G Gis b
+      Gis G Gis f
+      b f
+      b f
+
+      Dis Gis Dis Gis Dis
+      Cis C4 C f
+    shift: true

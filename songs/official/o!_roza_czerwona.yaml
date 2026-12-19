@@ -1,0 +1,97 @@
+id: o!_roza_czerwona
+title: Róża czerwona
+hid_titles: []
+text_authors:
+  - Andrzej Czekalski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: duqpMaMLd1Q
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Róża czerwono
+    Biało kwitnie bez
+    Nikt z nas nie pęka
+    Chociaż krucho jest
+    Wzgórza przejdziemy
+    Wodą popijemy
+    Kuchnie polowe
+    Diabli wiedzą gdzie
+    Kto by się martwił
+    Że na drodze kurz
+    I śnieg, i deszcz
+    To znamy już
+    Wzgórza przejdziemy
+    Wodą popijemy
+    Woda po walce
+    Ma jak wino smak
+    Róża czerwono
+    Biało kwitnie bez
+    Dojdziesz bracie
+    Choć krucho jest
+  chords: |-
+    C
+    F C
+    C
+    F C
+    a
+    e
+    a
+    G
+    C
+    F C
+    F C
+    G
+    a
+    e
+    a
+    G
+    C
+    F C
+    F G
+    C
+  shift: true
+parts:
+  - text: |-
+      To nic, że długi jest marsz
+      Słońce osuszy twarz
+      Idziesz i liczysz naboje - ostatnie trzy
+      I nie chybisz już - to wiesz
+    chords: |-
+      C F C
+      C F G
+      C F C a
+      a C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Stary karabin, twój brat
+      Jeszcze zadziwi świat
+      Bedą znów piękne dziewczyny za wojskiem szły
+      A że w oczy deszcz - to nic
+    chords: |-
+      C F C
+      C F G
+      C F C a
+      a C G C
+    shift: false
+  - refren: 1

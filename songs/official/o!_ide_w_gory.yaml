@@ -1,0 +1,81 @@
+id: o!_ide_w_gory
+title: Idę w góry
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Marcjanna Ney
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marcjanna199@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kto wymyślił takie góry, kto wymyślił taki świat
+    Po co chodzić po bezdrożach, czego szukać można tam
+    Kto to widział, kto to słyszał
+    Po bezdrożach nogi tłuc
+    Kiedy w domu ciepły obiad, a na deser konfitur słój
+  chords: |-
+    G D e
+    G D e
+    G D
+    e
+    C G e
+  shift: true
+parts:
+  - text: |-
+      Idę w góry, a tu mgła mgła mgła
+      Ciemne chmury, wicher gna gna gna
+      Ścieżka stroma, błoto chlap chlap chlap
+      Już nie mogę, już nie zrobię kroku
+      Niech się wali świat
+    chords: |-
+      e G D
+      e G D
+      e G D
+      C D
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Złota jesień mimozami się
+      To w piosence, bo tu deszcz, deszcz, deszcz
+      Ciągle pada, zewsząd leje się
+      Co za diabeł, co za diabeł wygnał mnie, wygnał mnie
+    chords: |-
+      e G D
+      e G D
+      e G D
+      C d e
+    shift: false
+  - refren: 1
+  - text: |-
+      Już w schronisku, będzie nogom lżej
+      W brzuchu pusto, dawać jeść, jeść, jeść
+      Wraca spokój, mija złość, złość, złość
+      Chociaż góry nieźle dały dzisiaj w kość, dały w kość
+    chords: |-
+      e G D
+      e G D
+      e G D
+      C D e
+    shift: false
+  - refren: 1

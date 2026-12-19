@@ -1,0 +1,134 @@
+id: o!_ognista_kula
+title: Ognista kula
+hid_titles: []
+text_authors:
+  - Witold Kowalski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: B3g57Uyy8SU
+add_pers:
+  - person:
+      name: dh Dyzio
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W każda noc, przed nami, za nami
+    Niebo jest usłane gwiazdami
+    Jakby na jawie i jakby we śnie
+    Nikt nie wie, nikt nie wie gdzie
+    Każdy dzień przynosi nam słowa
+    Każda noc skrzy niebo od nowa
+    Jakże chciałabym zobaczyć choć raz
+    Jak piękne jest niebo gwiazd
+  chords: |-
+    C e F G7
+    C e F G7
+    C C7 F f
+    C G7 C
+    C e F G7
+    C e F G7
+    C C7 F f
+    C G7 C
+  shift: true
+parts:
+  - text: |-
+      Ognista kula chyli się do snu
+      Wyciska czarne cienie na nocny pejzaż
+      I cichnie wtedy każdy dźwięk
+      Nieznane kształty budzą lęk
+      I wymarzony wznosi się śwat
+      Powietrze niesie cichy zapach bzu
+      Znużony księżyc pośród chmur się rozejrzał
+      I znów rozpoczął długi rejs
+      I znów pomyślał w chwili tej
+      Że złotej drogi przebył już szmat
+    chords: |-
+      F e a C7
+      F G C C7
+      F G7
+      e a
+      F G7
+      F e a C7
+      F G C C7
+      F G7
+      e a
+      F G7
+    shift: false
+  - text: |-
+      W każda noc, przed nami, za nami
+      Niebo jest usłane gwiazdami
+      Jakby na jawie i jakby we śnie
+      Nikt nie wie, nikt nie wie gdzie
+      Każdy dzień przynosi nam słowa
+      Każda noc skrzy niebo od nowa
+      Jakże chciałabym zobaczyć choć raz
+      Jak piękne jest niebo gwiazd
+    chords: |-
+      C e F G7
+      C e F G7
+      C C7 F f
+      C G7 C
+      C e F G7
+      C e F G7
+      C C7 F f
+      C G7 C
+    shift: true
+  - text: |-
+      Wszystko może nam się wydać snem
+      Gdy nie poddamy się marzeniom i czarom
+      Poznamy niesłyszalny głos
+      Kichniemy przez bezwonny nos
+      Sięgniemy ślepym okiem do gwiazd
+      Niezwykły kot co dobrze żyje z psem
+      I dziwny motyl co stał się poczwarą
+      Poznaję że zwyczajny świat
+      Mniej zalet ma a więcej wad
+      Że warto tak pomarzyć choć raz
+    chords: |-
+      F e a C7
+      F G C C7
+      F G7
+      e a
+      F G7
+      F e a C7
+      F G C C7
+      F G7
+      e a
+      F G7
+    shift: false
+  - text: |-
+      W każda noc, przed nami, za nami
+      Niebo jest usłane gwiazdami
+      Jakby na jawie i jakby we śnie
+      Nikt nie wie, nikt nie wie gdzie
+      Każdy dzień przynosi nam słowa
+      Każda noc skrzy niebo od nowa
+      Jakże chciałabym zobaczyć choć raz
+      Jak piękne jest niebo gwiazd
+    chords: |-
+      C e F G7
+      C e F G7
+      C C7 F f
+      C G7 C
+      C e F G7
+      C e F G7
+      C C7 F f
+      C G7 C
+    shift: true

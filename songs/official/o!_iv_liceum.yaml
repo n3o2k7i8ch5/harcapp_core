@@ -1,0 +1,88 @@
+id: o!_iv_liceum
+title: IV Liceum
+hid_titles: []
+text_authors:
+  - Zygmunt (Muniek) Staszczyk
+composers: []
+performers:
+  - T.Love
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2SN_ZH75e68"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    IV liceum ogólnokształcące
+    Wszystko możesz tu znaleźć
+    IV liceum ogólnokształcące
+    Granatowy sen, granatowy sen
+  chords: |-
+    D A h A
+    D A G
+    D A h A
+    D A G
+  shift: true
+parts:
+  - text: |-
+      Dzień dobry maleńka, jak ci na imię
+      Zgubiłaś się w tym tłumie
+      Wyciągam do ciebie moją dłoń
+      Odpowiedź na wszystko się znajdzie
+    chords: |-
+      D A h A
+      D A G
+      D A h A
+      D A G
+    shift: false
+  - text: |-
+      Labirynt wśród tylu korytarzy
+      Oszukałby Tezeusza
+      Lecz my możemy to zrobić gdzie indziej
+      Nie łamiąc zasad savoir-vivre
+    chords: |-
+      D A h A
+      D A G
+      D A h A
+      D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc chodź maleńka, znam twoje imię
+      Omińmy tabuny pędzacych w biegu
+      Czy widzisz playboyów jedzących kredę
+      Czy widzisz dziewice czekające na sygnał
+    chords: |-
+      D A h A
+      D A G
+      D A h A
+      D A G
+    shift: false
+  - text: |-
+      Czy czujesz historię pachnącą prochem
+      Tej starej armaty (bum bum)
+      Czy czujesz historię pachnącą prochem
+      Tej starej armaty
+    chords: |-
+      D A h A
+      D A G
+      D A h A
+      D A G
+    shift: false
+  - refren: 1

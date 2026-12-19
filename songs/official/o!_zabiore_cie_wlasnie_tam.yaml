@@ -1,0 +1,87 @@
+id: o!_zabiore_cie_wlasnie_tam
+title: Zabiorę cię właśnie tam
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kancelaria
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KvL0tXRmQw4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zabiorę Cię właśnie tam
+    Gdzie jutra słodki smak
+    Zabiorę Cię właśnie tam
+    Gdzie słońce dla nas wschodzi
+    Zabiorę Cię właśnie tam
+    Gdzie wolniej płynie czas
+    Zabiorę Cię właśnie tam
+    Gdzie szczęściu nic nie grozi
+  chords: |-
+    G D
+    e C
+    G D
+    e C
+    G D
+    e C
+    G D
+    e C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Dość mam już pustych dni i świąt których nie było
+      Między nami jest coś, nie zaprzeczaj mi
+      Tyle mogę Ci dać, solą życia jest miłość
+      Boisz się wielkich słów, to nie wstyd
+    chords: |-
+      C G D e
+      C G D
+      C G D e
+      C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Czekam na jeden gest, wiara jest moją siłą
+      Jestem pewien, że wciąż potrzebujesz mnie
+      Dzień przemija za dniem, znów nam siebie ubyło
+      Życie zbyt krótko trwa więc zdecyduj się
+    chords: |-
+      C G D e
+      C G D
+      C G D e
+      C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dość mam już pustych dni i świąt których nie było
+      Między nami jest coś, nie zaprzeczaj mi
+      Tyle mogę Ci dać, solą życia jest miłość
+      Boisz się wielkich słów, to nie wstyd
+    chords: |-
+      C G D e
+      C G D
+      C G D e
+      C G D
+    shift: false
+  - refren: 1

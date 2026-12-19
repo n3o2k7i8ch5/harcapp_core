@@ -1,0 +1,126 @@
+id: o!_mala_wojna@lady_pank
+title: Mała Wojna
+hid_titles: []
+text_authors:
+  - Zbigniew Hołdys
+composers:
+  - Jan Borysewicz
+performers:
+  - Lady Pank
+release_date: "1994-12-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "82Phu1QN0Js"
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ludzie są po to, żeby żyć i tańczyć
+    Ludzie są po to, żeby mogli walczyć
+    Ludzie są i nie będą nigdy lepsi
+    Ludzie są
+  chords: |-
+    F G a C
+    F G a C
+    F G a C
+    F G
+  shift: true
+parts:
+  - text: |-
+      Aniołowie jeśli tylko są
+      Kryją się w metalowych bunkrach
+      Takie listy szybko drą
+      Chcą mnie dziś, chcą mnie widzieć jutro
+    chords: |-
+      a G C
+      F d C G
+      a G C
+      F d C G
+    shift: true
+  - text: |-
+      Paru kumpli już tam jest
+      Mówią, że krzyżyk piecze w usta
+      Nauczeni nie bać się
+      Tylko coś nie pozwala usnąć
+    chords: |-
+      a G C
+      F d C G
+      a G C
+      F d G
+    shift: false
+  - text: |-
+      Zawsze iść - rozkaz, który mam we krwi
+      Małą wojnę w sobie mieć
+      Z każdym z was walczyć do utraty tchu
+      I bez słów
+    chords: |-
+      F G a C
+      F G a
+      F G a C
+      F G
+    shift: true
+  - text: |-
+      Mogę zwalić ciebie z nóg
+      Wrogu mój, co wykrzywiasz usta
+      Nie przepraszaj, tylko wstań
+      Nigdy już nie zobaczysz lustra
+    chords: |-
+      a G C
+      F d C G
+      a G C
+      F d C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tacy są
+      Ktoś zapłacił za twój ból
+      Za szampana łyk
+      Od tej chwili będziesz mój
+      Nie, nie odwracaj się
+      Patrz mi w oczy, patrz!
+      O!
+    chords: |-
+      B
+      Dis F B
+      B
+      Dis F G
+      G
+      A
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ludzie są Nie będą nigdy lepsi
+      Ludzie są Nie będą nigdy lepsi
+      Ludzie są
+      Nie będą, nie
+      Nie będą, nie
+      Nie będą, nie
+      Nie
+    chords: |-
+      F G a C
+      F G a C
+      F G a C
+      F G a C
+      F G a C
+      F G a C
+      F
+    shift: false

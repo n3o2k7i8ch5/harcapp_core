@@ -1,0 +1,124 @@
+id: o!_drakkary@segars
+title: Drakkary
+hid_titles: []
+text_authors:
+  - Segars
+composers:
+  - Segars
+performers:
+  - Segars
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: O7q5bNX6EWQ
+add_pers:
+  - person:
+      name: Szymon Sitek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymonsitek09@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo drakkary są gotowe i rwą się do drogi
+    Niecierpliwe wielkich czynów i przelanej krwi
+    Nie ma nigdy w sercach naszych ani cienia trwogi
+    I dla wrogów też litości nie ma ani krzty
+  chords: |-
+    g
+    g F g
+    g
+    g F g
+  shift: true
+parts:
+  - text: |-
+      Hej Odynie prowadź nas
+      Śmierci w oczy spojrzeć czas
+      Hej Odynie prowadź nas
+      Śmierci w oczy spojrzeć czas
+    chords: |-
+      g
+      g
+      g
+      g d D5
+    shift: false
+  - refren: 1
+  - text: |-
+      Pieśni wikingów niesie północny wiatr
+      Dumny, gwałtowny bratem naszym jest
+      Gdy na banicje przyjdzie wyruszyć nam
+      On będzie przy nas po włóczęgi kres
+    chords: |-
+      g F g
+      g F g
+      g F g
+      g F g
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy na wojenny przyjdzie wyruszyć szlak
+      Zwycięstwa pewni podejmiemy trud
+      Znów pokażemy śmierci pogardy znak
+      Wszyscy staniemy śmiało u jej wrót
+    chords: |-
+      g F g
+      g F g
+      g F g
+      g F g
+    shift: false
+  - refren: 1
+  - text: |-
+      Do Valhalli, do Valhalli, do Valhalli prowadź
+      Jeśli w boju przyjdzie zginąć prowadź do jej bram
+      Do Valhalli, do Valhalli, do Valhalli prowadź
+      Do Valhalli gdzie Walkirie będą służyć nam
+    chords: |-
+      g B
+      g F g
+      g B
+      g F g
+    shift: false
+  - text: |-
+      Niech długie łodzie nie zginą pośród fal
+      Prowadź Odynie do zwycięstwa nas
+      Niechaj młot Thora pomaga w boju nam
+      Dalej! Na wiking już wyruszyć czas
+    chords: |-
+      g F g
+      g F g
+      g F g
+      g F g
+    shift: false
+  - refren: 1
+  - text: |-
+      Do Valhalli, do Valhalli, do Valhalli prowadź
+      Jeśli w boju przyjdzie zginąć prowadź do jej bram
+      Do Valhalli, do Valhalli, do Valhalli prowadź
+      Do Valhalli gdzie Walkirie będą służyć nam
+    chords: |-
+      g B
+      g F g
+      g B
+      g F g
+    shift: false
+  - text: |-
+      Do Valhalli, do Valhalli, do Valhalli prowadź
+      Jeśli w boju przyjdzie zginąć prowadź do jej bram
+      Do Valhalli, do Valhalli, do Valhalli prowadź
+      Do Valhalli gdzie Walkirie będą służyć nam
+    chords: |-
+      g B
+      g F g
+      g B
+      g F g
+    shift: false

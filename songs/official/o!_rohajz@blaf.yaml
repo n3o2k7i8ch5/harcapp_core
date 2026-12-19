@@ -1,0 +1,123 @@
+id: o!_rohajz@blaf
+title: Rohajz
+hid_titles: []
+text_authors:
+  - Tomáš Tomanek
+composers:
+  - Blaf
+performers:
+  - Blaf
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8vSfbKzP9po"
+add_pers:
+  - person:
+      name: Jakub Świt
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.swit@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jakub.swit@zhp.net.pl
+  contribution_date: "2026-03-09T23:39:12.117"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Historyczne"
+  - "#Humorystyczne"
+  - "#Ludowe"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rohajz, szlaka, szarża, ingot
+    Cagel, brama, blok
+    Rundajz, flahajz, winkel, żebro
+    Glajz a w ringach drót
+    Wysoki piece, sztalwerk, konti
+    Walcwerk, gisernia, mechanik
+    Pokiyl pojadóm - nie beje biyda głód!
+  chords: |-
+    C D
+    G e
+    C D
+    G
+    C D
+    G e
+    C D G
+  shift: true
+parts:
+  - text: |-
+
+
+      W Egipcie escze za doby Faraona
+      Znali uż zbraně a wercajg ze żelaza
+      Przileciało ku nóm z Kosmu
+      Spadło miyndzy Pyramidy
+      W podobie meteoru - to byla rana!
+
+      Meteory na ziym nielocóm każdy dziyń
+      Tak człowiek wypracowoł technologie
+      Tropili se z huciarzinóm
+      Indowie a Arabi
+      Kelci, Rzimani - no wszyndzi kaj to żije
+
+      Beskidami ciecze drawo rzeka Olza
+      Lemowano hektarami gynstych lasów
+      Sóm tam lożiska rudy a wopna
+      Dobro glina na cegłe
+      Ludzko siła, niedostatek papalaszów
+    chords: |-
+
+      G D G
+      C D G
+      C D e
+      C D
+      G e
+      C D G
+
+      C D G
+      C D e
+      C D
+      G e
+      C D G
+
+      C D G
+      C D e
+      C D
+      G e
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      W Łómnej se uż we wielkim scinajóm strómy
+      Wodóm se jich spławuje na dół do Trzyńca
+      A na lewym brzegu stoji
+      Wielko piec na wóngli z drzewa
+      Z poczóntku se tego monstra kaj gdo boji
+
+      Z milirzów a z pieca dym idzie do nieba
+      W górach nima wubec lehki żiwobyci
+      Tak se coroz wiyncej ludzi
+      Przed wychodym słónka budzi
+      Bo daleko je do Werku iść im trzeba
+    chords: |-
+      C D G
+      C D e
+      C D
+      G e
+      C D G
+
+      C D G
+      C D e
+      C D
+      G e
+      C D G
+    shift: false
+  - refren: 2

@@ -1,0 +1,132 @@
+id: o!_zrodlo
+title: Źródło
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: PIukUuanBSc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Płynie rzeka wąwozem, jak dnem koleiny
+      Która sama siebie żłobiła
+      Rosną ściany wąwozu, z obu stron coraz wyżej
+      Tam na górze są ponoć równiny
+      I im więcej tej wody, tym się głębiej potoczy
+      Sama biorąc na siebie cień zboczy
+    chords: |-
+      e
+      e
+      C
+      C D G
+      a e
+      a e7 H
+    shift: false
+  - text: |-
+      Piach spod nurtu ucieka, nurt po piachu się wije
+      Własną w czeluść ciągnie go siła
+      Ale jest ciągle rzeka na dnie tej rozpadliny
+      Jest i będzie, będzie jak była
+      Bo źródło bo źródło
+      Wciąż bije
+    chords: |-
+      e
+      e
+      C
+      C D G
+      e a
+      C e7 H
+    shift: false
+  - text: |-
+      A na ścianach wysokich pasy barw i wyżłobień
+      Tej rzeki historia, tych brzegów
+      Cienie drzew powalonych, ślady głazów rozmytych
+      Muł zgarnięty pod siebie, wbrew sobie
+      A hen, w dole blask nikły ciągle ziemię rozcina
+      Ziemia nad nim się zrastać zaczyna
+    chords: |-
+      e
+      e
+      C
+      C D G
+      a e
+      a e7 H
+    shift: false
+  - text: |-
+      Z obu stron żwir i glina, by zatrzymać go w biegu
+      Woda syczy i wchłania, lecz żyje
+      I zakręca, omija, wsiąka, wspina się, pieni
+      Ale płynie, wciąż płynie wbrew brzegom
+      Bo źródło bo źródło
+      Wciąż bije
+    chords: |-
+      e
+      e
+      C
+      C D G
+      e a
+      C e7 H
+    shift: false
+  - text: |-
+      I są miejsca gdzie w szlamie woda niemal zastygła
+      Pod kożuchem brudnej zieleni
+      Tam ślad, prędzej niż ten kto zostawił go, znika
+      Niewidoczne bagienne są sidła
+      Ale źródło wciąż bije, tłoczy puls między stoki
+      Więc jest nurt, choć ukryty dla oka
+    chords: |-
+      e
+      e
+      C
+      C D G
+      a e
+      a e7 H
+    shift: false
+  - text: |-
+      Nieba prawie nie widać, czeluść chłodna i ciemna
+      Niech się sypią lawiny kamieni
+      I niech łączą się zbocza bezlitosnych wąwozów
+      Bo cóż drąży kształt przyszłych przestrzeni
+      Jak nie rzeka podziemna?
+    chords: |-
+      e
+      e
+      a e
+      a e
+      C e7 H
+    shift: false
+  - text: |-
+      Groty w skałach wypłucze
+      Żyły złote odkryje
+      Bo źródło
+      Bo źródło
+      Wciąż bije
+    chords: |-
+      a
+      e
+      e
+      a
+      C e7 H
+    shift: false

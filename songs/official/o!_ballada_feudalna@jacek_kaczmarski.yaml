@@ -1,0 +1,112 @@
+id: o!_ballada_feudalna@jacek_kaczmarski
+title: Ballada Feudalna
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1977-03-19T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ZbfJ4Bg9AUo
+add_pers:
+  - person:
+      name: Szymon Opłocki-Niemiec
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.oplocki.niemiec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dawni fornale majątku, przywiązani do niego
+      Bardziej niż każe rozsądek, głód, miejscowe prawo
+      Raby tej ziemi, wygnani z niej właśnie dlatego
+      Zwracam się do was dworski pisarczyk i pachoł
+      Na tyle tu nieważny by grać odważnego
+    chords: |-
+      D C D C D C D C
+      D G C G D C D C
+      D C D C D C D C
+      D G C G D C D C
+      h e D A D
+    shift: false
+  - text: |-
+      Do czworaków przywykli jak do pięknych domów
+      Ci, co przyszli na wasze jeszcze ciepłe miejsca
+      Pijąc kłócą się, kłócąc nie ufają nikomu
+      W nocy gardła pełne piekącego szczęścia
+      Narzekać, nienawidzić, kląć na ekonomów
+    chords: |-
+      h Fis7
+      h Fis7
+      h Fis7
+      h E A
+      h e D A D C D C
+    shift: true
+  - text: |-
+      Ten żywy nawóz, co rano idzie w ziemię czarną
+      Wzdłuż długich bruzd ospała nadzorców robota
+      Gnije zgoda, panoszy się mowa wulgarna
+      Ziemia ciągle rodzi dla obcego złota
+      Pot na niskich czołach oblicza się w ziarnach
+    chords: |-
+      D C D C D C D C
+      D G C G D C D C
+      D C D C D C D C
+      D G C G D C D C
+      h e D A D
+    shift: false
+  - text: |-
+      Dwór stoi jak stał siedlisko wróbli i kukułek
+      Chociaż plotka i wróżba przyszłość jakąś tu stwarza
+      W zmatowiałych salonach, gdzie się niegdyś snuły
+      Karmione pamięcią duchy przodków gospodarza
+      Ciągle w modzie kolumny i obce statuy!
+    chords: |-
+      h Fis7 h Fis7
+      h Fis7
+      h Fis7 h Fis7
+      h E A
+      h e D A D C D C
+    shift: true
+  - text: |-
+      Zwykłe słowa wyszły już z użycia
+      Wielkimi porozumieć nie można się wcale
+      Co raz ktoś zawoła o winnych wykrycie
+      Pan ręką pokazuje mu graniczne pale
+      Za którymi znikliście wy wygnani w przeżycie
+    chords: |-
+      D C D C D C D C
+      D G C G D C D C
+      D C D C D C D C
+      D G C G D C D C
+      h e D A D
+    shift: false
+  - text: |-
+      Widzę was nieraz, kiedy twarz ukryję w dłoniach
+      Macie przynajmniej wasze chlubne poniżenie
+      Gdy, wygnanym, łuk Ziemi ojczyznę przesłonił
+      Ciągle taką samą w waszym zapatrzeniu
+      Stoicie w oddali na wysokich koniach
+    chords: |-
+      h Fis7 h Fis7
+      h Fis7
+      h Fis7
+      h E A
+      h e D A D
+    shift: true

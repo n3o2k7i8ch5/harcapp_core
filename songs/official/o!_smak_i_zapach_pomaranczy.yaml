@@ -1,0 +1,126 @@
+id: o!_smak_i_zapach_pomaranczy
+title: Smak i zapach pomarańczy
+hid_titles: []
+text_authors:
+  - Bogdan Chorążuk
+composers: []
+performers:
+  - Tadeusz Woźniak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uPyVrykVH4w
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Taga dam, taga dam, taga da dam
+    Taga dam, taga dam, taga da dam
+  chords: |-
+    D A D
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Kto to pędzi tak przez miasto
+      Komu w tych ulicach ciasno
+      Biegnę gryząc pomarańczę
+      Ziemia pod nogami tańczy
+      Biegnę gryząc pomarańczę
+      Ziemia pod nogami tańczy
+    chords: |-
+      D A
+      G D
+      D A
+      G D
+      G D
+      G A
+    shift: false
+  - text: |-
+      Taga dam, taga dam, taga da dam
+      Taga dam, taga dam, taga da dam
+    chords: |-
+      D A D
+      G A D
+    shift: true
+  - text: |-
+      Naokoło kipi życie
+      I ja mam się znakomicie
+      Wszyscy niosą oczy jasne
+      Trotuary wprost za ciasne
+      Wszyscy niosą oczy jasne
+      Trotuary wprost za ciasne
+    chords: |-
+      D A
+      G D
+      D A
+      G D
+      G D
+      G A
+    shift: false
+  - text: |-
+      Taga dam, taga dam, taga da dam
+      Taga dam, taga dam, taga da dam
+    chords: |-
+      D A D
+      G A D
+    shift: true
+  - text: |-
+      Przejmująco pachną lipy
+      Rośnie mi po cichu broda
+      Wieczór aż od dziewcząt kipi
+      Może czeka mnie przygoda
+      Wieczór aż od gwiazdek kipi
+      Może czeka mnie przygoda
+    chords: |-
+      D A
+      G D
+      D A
+      G D
+      G D
+      G A
+    shift: false
+  - text: |-
+      Taga dam, taga dam, taga da dam
+      Taga dam, taga dam, taga da dam
+    chords: |-
+      D A D
+      G A D
+    shift: true
+  - text: |-
+      Lubię kiedy jest sobota
+      Gdy po wszystkich już kłopotach
+      Lubię śpiewać, lubię tańczyć
+      Lubię zapach pomarańczy
+      Lubię śpiewać, lubię tańczyć
+      Lubię zapach pomarańczy
+    chords: |-
+      D A
+      G D
+      D A
+      G D
+      G D
+      G A
+    shift: false
+  - text: |-
+      Taga dam, taga dam, taga da dam
+      Taga dam, taga dam, taga da dam
+    chords: |-
+      D A D
+      G A D
+    shift: true

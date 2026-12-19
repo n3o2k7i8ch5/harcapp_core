@@ -1,0 +1,104 @@
+id: o!_gdynski_port@ryszard_muzaj
+title: Gdyński port
+hid_titles:
+  - Gdy nad gdyńskim portem
+text_authors:
+  - Ryszard Muzaj
+composers:
+  - Ryszard Muzaj
+performers:
+  - Ryszard Muzaj
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zQKnHbjgZEo
+add_pers:
+  - person:
+      name: Wojciech Soból
+      rankHarc: null
+      rankInstr: null
+      druzyna: "7 MDH \"Wypustki\""
+      srodowisko:
+        hufiecSlug: myslenice
+      comment: null
+    email_ref: wojciech.sobol@zhp.pl
+    user_key_ref: null
+  - person:
+      name: Wojciech Soból
+      rankHarc: null
+      rankInstr: null
+      druzyna: "7MDH \"Wypustki\" im. Kazimierza Sobolewskiego"
+      srodowisko:
+        hufiecSlug: myslenice
+      comment: null
+    email_ref: wojtech08@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: wojtech08@gmail.com
+  contribution_date: "2026-07-12T22:34:16.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kotwicę mokrą zawieśmy u burt
+    Wiatr niechaj melodię gra
+    Morze poniesie miarowy nasz wtór
+    Żeglarskiej pieśni przez świat!
+  chords: |-
+    F C
+    F C
+    F C a
+    F G
+  shift: true
+parts:
+  - text: |-
+      Gdy nad gdyńskim portem zaświeci nam słońce
+      Po długim, zimowym śnie
+      Rozkwitną znów białe żagle u rej -
+      Wietrze, wiej im, o hej!
+    chords: |-
+      C G a e
+      F C F G
+      C G a e
+      F G C
+    shift: false
+  - text: |-
+      Przytulna keja już męczy nas nudą
+      Powszednich, lądowych spraw
+      Rozgorzał ogień nam w sercach, już czas -
+      Hej, Żeglarze! Już czas!
+    chords: |-
+      C G a e
+      F C F G
+      C G a e
+      F G C
+    shift: true
+  - refren: 1
+  - text: |-
+      Już gdzieś za rufą pozostał nasz dom
+      Pełen ciepłych słów naszych żon
+      Lecz nam nie pora spoglądać dziś wstecz -
+      Wiatr porywa nasz śpiew!
+    chords: |-
+      C G a e
+      F C F G
+      C G a e
+      F G C
+    shift: false
+  - text: |-
+      Gdy nad gdyńskim portem zaświeci nam słońce
+      Po długim, zimowym śnie
+      Rozkwitną znów białe żagle u rej -
+      Wietrze wiej im, o hej!
+    chords: |-
+      C G a e
+      F C F G
+      C G a e
+      F G C
+    shift: false
+  - refren: 1

@@ -1,0 +1,110 @@
+id: o!_wszystko_ma_swoj_czas
+title: Wszystko ma swój czas
+hid_titles: []
+text_authors:
+  - Jacek Cygan
+composers: []
+performers:
+  - Perfect
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: kZuYff81-Fc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wszystko ma swój czas
+    I przychodzi kres na kres
+    Gdybym kiedyś odszedł stąd
+    Nie obrażaj się na śmierć
+  chords: |-
+    C G
+    d F
+    C G
+    d F G
+  shift: true
+parts:
+  - text: |-
+      A gdy przyjdzie mój czas
+      Gdy pokryje mnie rdza
+      Usiądź przy mnie tuż tuż
+      Bym mógł z tobą być sam
+    chords: |-
+      a e
+      a e
+      F C
+      F G
+    shift: false
+  - text: |-
+      Usiądź blisko o dłoń
+      Narwij słów jak żonkili
+      I opowiedz nasz film
+      Bym go przeżyć mógł znów
+    chords: |-
+      a e
+      a e
+      F C
+      F G
+    shift: false
+  - text: |-
+      Mów o drodze we mgle
+      Kiedy wciągał mnie piach
+      Gdy nie miałem już sił
+      By się odbić od dna
+    chords: |-
+      a e
+      a e
+      F C
+      F G
+    shift: false
+  - text: |-
+      Mów o chwili sprzed lat
+      Gdy podałaś mi rękę
+      I podniosłem swój cień
+      By przy twoim mógł stać
+    chords: |-
+      a e
+      a e
+      F C
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy przyjdzie mój czas
+      Gdy pokryje mnie rdza
+      Musisz wierzyć, że znów
+      Pobiegniemy nad staw
+    chords: |-
+      a e
+      a e
+      F C
+      F G
+    shift: false
+  - text: |-
+      Czekaj na jakiś znak
+      Bądź cierpliwa jak papier
+      Ja wybłagam wśród chmur
+      Bym tu czasem mógł wpaść
+    chords: |-
+      a e
+      a e
+      F C
+      F G
+    shift: false
+  - refren: 2

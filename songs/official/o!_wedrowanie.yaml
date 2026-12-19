@@ -1,0 +1,77 @@
+id: o!_wedrowanie
+title: Wędrowanie
+hid_titles: []
+text_authors:
+  - A. Starzec
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HXJm9d3b-Ss
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A nam czegóż to więcej potrzeba
+    Powiedz nam
+    Powiedz nam lesie i drogo piaszczysta
+    Powiedz nam
+  chords: |-
+    G D C G
+    e H7 e
+    G D C G
+    e H7 e
+  shift: true
+parts:
+  - text: |-
+      Rozwichrzone nad głową sosny rosochate
+      Biegną niebem chmurki, owieczki skrzydlate
+      Senne oko jeziora zda się na wpół drzemie
+      Kolorowe sady słodkie niosą brzemię
+    chords: |-
+      e D H7 e
+      e D H7 e
+      G C D D7 G H7
+      e a D7 H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Połoniny zielone przepastne doliny
+      Ukwiecone łąki strojne jak dziewczyny
+      Płaczka wierzba przysiadła na przydrożnym rowie
+      Matka żegnająca ruszających w drogę
+    chords: |-
+      e D H7 e
+      e D H7 e
+      G C D D7 G H7
+      e a D7 H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Przemierzamy doliny jak wędrowne ptaki
+      Co na niebie kluczem wyznaczają szlaki
+      Dokąd, dokąd tak pędzisz uskrzydlony bracie
+      Pędzisz nie bez celu już we krwi to macie
+    chords: |-
+      e D H7 e
+      e D H7 e
+      G C D D7 G H7
+      e a D7 H7 e
+    shift: false
+  - refren: 1

@@ -1,0 +1,87 @@
+id: o!_trudno_nie_wierzyc_w_nic@raz_dwa_trzy
+title: Trudno nie wierzyć w nic
+hid_titles: []
+text_authors: []
+composers:
+  - Jarek Treliński
+performers:
+  - Raz, Dwa, Trzy
+release_date: "2006-09-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QkDJ9u4GOhU
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Trudno nie wierzyć w nic
+    Trudno nie wierzyć w nic
+  chords: |-
+    e G C B
+    e G C B
+  shift: true
+parts:
+  - text: |-
+      Zapyta Bóg w swym niebie
+      Co dałem Mu, od siebie
+      Wierzyłem i kochałem
+      I byłem tym, kim chciał bym był
+      I żyłem, jak chciał bym żył
+      I byłem, kim miałem być
+    chords: |-
+      e G C B e
+      e G C B e
+      e G C B e
+      e G C B7 C
+      D C
+      B e
+    shift: false
+  - text: |-
+      Odpowiem mu od siebie
+      Że spłacę dług tym lepiej
+      Tym bardziej, bo wiedziałem
+      Co znaczy, ze nadziei brakowało mi
+      I kilku chwil, kilku dobrych chwil
+      Może powie, to niepotrzebne słowa
+    chords: |-
+      e G C B e
+      e G C B e
+      e G C B e
+      e G C B C
+      D G C
+      C a B e
+    shift: false
+  - refren: 2
+  - text: |-
+      Zapyta Bóg w swym niebie
+      Jak spłacę dług
+      Ja nie wiem
+      Wierzyłem i kochałem
+      I byłem, tym kim chciał bym był
+    chords: |-
+      e G C B e
+      e G C
+      B e
+      e G C B e
+      B e
+    shift: false
+  - refren: 1

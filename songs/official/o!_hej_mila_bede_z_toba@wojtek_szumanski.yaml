@@ -1,0 +1,125 @@
+id: o!_hej_mila_bede_z_toba@wojtek_szumanski
+title: Hej miła, będę z Tobą
+hid_titles: []
+text_authors:
+  - Wojtek Szumański
+composers:
+  - Wojtek Szumański
+performers:
+  - Wojtek Szumański
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rFoxT36XMVE
+add_pers:
+  - email_ref: mkustosik@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej miła, będę z tobą, tu i tam i zawsze wszędzie
+    Pewne jest tylko jedno że to miłość z tego będzie
+    Hej miła będę z tobą zawsze wszędzie tu i tam
+    Bo miłość jest pisana nam
+  chords: |-
+    G A D A
+    G A D A
+    G A D A
+    G A D A
+  shift: true
+parts:
+  - text: |-
+      Mocno przemyślałem sprawę wierząc że mi to coś da
+      No i wziąłem pod uwagę wszystkie przeciw, każde za
+      Bardzo nad tym się skupiłem
+      Wniosków już nie będę kryć
+      I tak myśląc wymyśliłem że powinnaś ze mną być
+    chords: |-
+      D G
+      D A
+      D
+      G
+      D G A D
+    shift: false
+  - text: |-
+      Chciałem znaleźć jakiś sposób by to udowodnić ci
+      Więc skrzyknąłem kilka osób żeby w tym pomogły mi
+      I od razu zobaczyli że ja jestem gość w potrzebie
+      A więc byli tacy mili
+      Zaśpiewali ze mną tak - dla ciebie
+    chords: |-
+      D G
+      D A
+      D G
+      D G
+      A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Będziesz moja daję słowo choćbym miał każdego dnia
+      Śpiewać Tobie operowo że nas los ku sobie pcha
+      A więc uderz ze mną w tango wszyscy wokół proszą cię
+      I ten gość co gra na banjo również bardzo tego chce
+    chords: |-
+      D G
+      D A
+      D G
+      D G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wszak dopełniamy się
+      Jak Hanka z Markiem, Fiona, Shrek
+      Jak Elton z Johnem, Flip Flap
+      Bolek Lolek, Rose i Jack
+      Bez ciebie się pochlastam
+      Strzelę w łeb lub nie wiem co
+      Lecz nie czuj presji mała bo
+    chords: |-
+      G A
+      D A
+      G A
+      D A
+      G A
+      D A
+      G A
+    shift: false
+  - text: |-
+      Jednak ja nie jestem taki bym do czegoś zmuszać miał
+      Ale wszystko daje znaki że po prostu los tak chciał
+      Co ci szczęście da w tym świecie
+      Ty najlepiej przecież wiesz
+      Ze mną miłość masz w pakiecie jeśli tylko chcesz
+    chords: |-
+      D G
+      D A
+      D
+      G
+      D A A D
+    shift: false
+  - text: |-
+      Hej miła będę z tobą, tu i tam i zawsze wszędzie
+      Pewne jest tylko jedno że to miłość z tego będzie
+      Hej miła będę z tobą zawsze wszędzie tu i tam
+    chords: |-
+      G A D A
+      G A D A
+      G A D A
+    shift: false
+  - text: |-
+      Bo miłość jest pisana nam
+      Bo miłość jest pisana nam
+      Bo miłość jest pisana nam
+      Bo miłość jest pisana nam
+    chords: |-
+      G A D
+      G A D
+      G A D
+      G A D
+    shift: false

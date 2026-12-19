@@ -1,0 +1,92 @@
+id: o!_free_fallin@tom_petty
+title: Free Fallin'
+hid_titles: []
+text_authors:
+  - Tom Petty
+  - Jeff Lynne
+composers:
+  - Tom Petty
+  - Jeff Lynne
+  - Mike Campbell
+performers:
+  - Tom Petty
+release_date: "1989-10-27T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1lWJXD/F#G2i0A"
+add_pers:
+  - person:
+      name: Michał Janas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    And I'm free
+    Free fallin'
+    Yeah I'm free
+    Free fallin'
+  chords: |-
+    D G G D A
+    D G G D A
+    D G G D A
+    D G G D A
+  shift: true
+parts:
+  - text: |-
+      She's a good girl, loves her mama
+      Loves Jesus and America too
+      She's a good girl, crazy 'bout Elvis
+      Loves horses and her boyfriend too
+      It's a long day, livin' in Reseda
+      There's a freeway, runnin' through the yard
+      And I'm a bad boy, 'cause I don't even miss her
+      I'm a bad boy for breakin' her heart
+    chords: |-
+      D G G D A
+      D G G D A
+      D G G D A
+      D G G D A
+      D G G D A
+      D G G D A
+      D G G D A
+      D G G D A
+    shift: false
+  - refren: 1
+  - text: |-
+      All the vampires, walkin' through the valley
+      Move west down Ventura Boulevard
+      And all the bad boys are standing in the shadows
+      And the good girls are home with broken hearts
+    chords: |-
+      D G G D A
+      D G G D A
+      D G G D A
+      D G G D A
+    shift: false
+  - refren: 2
+  - text: |-
+      I wanna glide down over Mulholland
+      I wanna write her name in the sky
+      I'm gonna free fall out into nothin'
+      Gonna leave this world for a while
+    chords: |-
+      D G G D A
+      D G G D A
+      D G G D A
+      D G G D A
+    shift: false
+  - refren: 4

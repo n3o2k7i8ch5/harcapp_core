@@ -1,0 +1,70 @@
+id: o!_przygoda@wislanie_69
+title: Przygoda
+hid_titles: []
+text_authors:
+  - Andrzej Tylczyński
+composers:
+  - Waldemar Kazanecki
+performers:
+  - Wiślanie 69
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hkb3OEIz_3o
+add_pers:
+  - person:
+      name: Ćw. Karol Frost 20 DSH „Nomada”
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: karol.frost@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Przygoda przygoda każdej chwili szkoda
+    Świat jest piękny czy to znasz
+    Otwórz oczy patrz otwórz oczy patrz
+    La la la
+    Otwórz oczy patrz
+  chords: |-
+    A
+    D A
+    E7 A E7 A
+    A D A
+    E7 A
+  shift: true
+parts:
+  - text: |-
+      Spójrz bracie choć raz trzeźwo na świat
+      Ceń nauki wszystkie jeśli masz ambicje
+      Gdy nadejdzie czas zawoła nas
+      Stary las nad rzeką szumem drzew z daleka
+    chords: |-
+      A D A
+      E7 A E7 A
+      C7 d
+      F E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Piłkę kopać chcesz na trawę spiesz
+      Zagraj razem z nami zagraj z kolegami
+      Rankiem kiedy świt puka do drzwi
+      Ciągną młodych w pole harce i swawole
+    chords: |-
+      A D A
+      E7 A E7 A
+      C7 d
+      F E7
+    shift: false
+  - refren: 1

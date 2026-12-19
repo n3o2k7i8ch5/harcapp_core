@@ -1,0 +1,137 @@
+id: o!_lalka_czyli_polski_pozytywizm@jacek_kaczmarski
+title: Lalka, czyli polski pozytywizm
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1990-05-26T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2pC0MStGyLE"
+add_pers:
+  - person:
+      name: Maciej Pawlica
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#OMiłości"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rzeckiemu śni się Bonaparte
+    Wokulski kocha Izabelę
+    Rzeckiemu śni się Bonaparte
+    Wokulski kocha Izabelę
+  chords: |-
+    a d
+    E a
+    a d
+    E a
+  shift: true
+parts:
+  - text: |-
+      Nad Wisłą gnieżdżą się nędzarze
+      W kościołach dobroczynne tłumy
+      Arystokraci i bogacze
+      Topią w wyścigach ciężkie sumy
+      Nikt nie wie, co naprawdę warte
+      Poświęceń po powstańczym dziele
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niedożywieni i gruźliczy
+      Studenci walczą błazenadą
+      Szlangbaum szlacheckie weksle liczy
+      Patrioci do Paryża jadą
+      Trzeba na jakąś stawiać kartę
+      Ale rozsądniej grać, czy śmielej?
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Świat jest brzemienny w wynalazki
+      Metale od powietrza lżejsze
+      Polacy żyją z bożej łaski
+      Piastując myśli niedzisiejsze
+      W szaradzie ułożonej żartem
+      Pogodnych wróżb nie słychać wiele
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Na zyski apetyty rosną
+      Z pomysłów nie wychodzi żaden
+      Zyskowna spółka handlu z Rosją
+      Wzięta za narodową zdradę
+      Artyście z Włoch o głosie zdartym
+      Salon pod nogi zachwyt ściele
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Prosty kolejarz nie chce pojąć
+      Jak można z życiem chcieć się rozstać
+      Figurki w oknie sklepu stoją
+      Sklep zmienia pana, a świat postać
+      W powietrze wylatuje zamek
+      Stając się marzeń rozpadliną
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - text: |-
+      Rzecki umiera weteranem
+      Wokulski znika pod ruiną
+      Rzecki umiera weteranem
+      Wokulski znika pod ruiną
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false

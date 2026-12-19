@@ -1,0 +1,89 @@
+id: o!_zapach_rozy
+title: Zapach róży
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kancelaria
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "54SpK2VbILA"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Też jestem człowiekiem, też serce posiadam
+    Także innych kocham, także innych zdradzam
+    Też mnie nienawidzą, kochają niektórzy
+    Też prawie jak każdy, lubię zapach róży
+  chords: |-
+    e C G D
+    e C a D
+    e C G D
+    e C a D
+  shift: true
+parts:
+  - text: |-
+      Wiem dobrze, co czujesz te moje nastroje
+      Szybka zmiana zdania, zamknięte pokoje
+      Może to zabawne, ale ja nie żartuję
+      Chcę byś sprawiedliwym, przecież ja też czuję
+    chords: |-
+      e C G D
+      e C a D
+      e C G D
+      e C a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Też jestem samotny - czuję zapomnienie
+      Dobrze wiem, że miłość to moje zbawienie
+      Niszczy mnie samotność, tak bardzo powoli
+      Choć już zrozumiałem, że nienawiść boli
+    chords: |-
+      e C G D
+      e C a D
+      e C G D
+      e C a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Chociaż nie znalazłem duszy sobie bratniej
+      Chcę tu jeszcze zostać do chwili ostatniej
+      Smutno trochę było, trochę się zawiodłem
+      Wtedy już wiedziałem, że zostać tu nie mogę
+    chords: |-
+      e C G D
+      e C a D
+      e C G D
+      e C a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Teraz, gdy odszedłem kwiatom się spowiadam
+      Z tego, że Cię kocham, że serce posiadam
+      Z tego, że żałuję, nie brak mi sumienia
+      Które mi wskazuje drogę do zbawienia
+    chords: |-
+      e C G D
+      e C a D
+      e C G D
+      e C a D
+    shift: false
+  - refren: 1

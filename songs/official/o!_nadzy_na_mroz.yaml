@@ -1,0 +1,127 @@
+id: o!_nadzy_na_mroz
+title: Nadzy na mróz
+hid_titles: []
+text_authors:
+  - Jakub Kawalec
+composers: []
+performers:
+  - happysad
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eim98x4s4Ys
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nadzy na mróz
+    Na mróz
+    Nadzy na mróz
+    Na mróz
+    Nadzy na mróz
+  chords: |-
+    A H
+    cis
+    A H
+    cis
+    A H
+  shift: true
+parts:
+  - text: |-
+
+
+      Jacy będziemy
+      Jakie wywiesimy flagi
+
+      Nad każdym z naszych miast
+    chords: |-
+      A H cis
+      A H
+      A
+      A
+      cis H
+      H A
+    shift: false
+  - text: |-
+      Jaki będzie nasz świat
+      I czy w ogóle będzie nasz
+      I czy w ogóle będzie świat
+
+      Kiedy pójdziemy
+    chords: |-
+      A
+      cis H
+      H A
+      A H
+      H
+      A H
+    shift: false
+  - refren: 1
+  - text: |-
+      Kto nam zostanie
+
+      Z tych co za nami murem
+
+      I za ostatnią z naszych szans
+      Jaki będzie nasz ślad
+
+      I czy w ogóle będzie nasz
+      Kiedy zgasną nasze słońca
+
+      Kiedy pójdziemy
+
+      Kiedy pójdziemy
+    chords: |-
+      H
+      A
+      A
+      cis H
+      H A
+      A
+      cis
+      cis H
+      H A
+      A H
+      H A
+      A H
+      H
+    shift: false
+  - refren: 1
+  - text: |-
+      	Na mróz
+      	Na zbyt cienki lód
+      	Na mróz
+      	Nadzy na mróz
+      	Na mróz
+
+      	Na zbyt cienki lód
+      	Na zbyt cienki lód
+      	Na zbyt cienki lód
+      	Na zbyt cienki lód
+    chords: |-
+      E
+      A H
+      cis
+      A H
+      E
+
+      A H
+      A H
+      A H
+      A H
+    shift: false

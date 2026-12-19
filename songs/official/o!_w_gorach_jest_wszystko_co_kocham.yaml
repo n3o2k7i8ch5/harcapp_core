@@ -1,0 +1,98 @@
+id: o!_w_gorach_jest_wszystko_co_kocham
+title: W górach jest wszystko co kocham
+hid_titles: []
+text_authors:
+  - Jerzy Harasymowicz
+composers: []
+performers:
+  - Dom o Zielonych Progach
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dG32zOrJrfM
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ja się tam urodziłem w piśmie
+    Ja wszystko górom zapisałem czarnym
+    Ja jeden znam tylko Synaj
+    Na lasce jałowca, na lasce jałowca
+    Na lasce jałowca, wsparty
+  chords: |-
+    G a e D
+    G a e D
+    G a e D
+    G a e D
+    G a e D
+  shift: true
+parts:
+  - text: |-
+      W górach jest wszystko co kocham
+      Wszystkie wiersze są w bukach
+      Zawsze kiedy tam wracam
+      Biorą klony mnie za wnuka
+    chords: |-
+      G h C D
+      G h C D
+      G h C D
+      G h C D
+    shift: false
+  - text: |-
+      Zawsze kiedy tam wracam
+      Siedzę na ławce z księżycem
+      I szumią brzóz kropidła
+      Dalekie miasta są niczym
+    chords: |-
+      G h C D
+      G h C D
+      G h C D
+      G h C D
+    shift: false
+  - refren: 1
+  - text: |-
+      I czerwień kalin jak cyrylica pisze
+      I na trąbitach jesieni głosi bór
+      Że jedna jest tylko mądrość
+      To dzieło zdjęte z gór
+      To dzieło zdjęte z gór
+      To dzieło zdjęte z gór
+    chords: |-
+      G a e D
+      G a e D
+      G a e D
+      G a e D
+      G a e D
+      G a e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Że jedna jest tylko mądrość
+      Że jedna jest tylko mądrość
+      Że jedna jest tylko mądrość
+      To dzieło zdjęte z gór
+      To dzieło zdjęte z gór
+      To dzieło zdjęte z gór
+    chords: |-
+      G a e D
+      G a e D
+      G a e D
+      G a e D
+      G a e D
+      G a e D
+    shift: false

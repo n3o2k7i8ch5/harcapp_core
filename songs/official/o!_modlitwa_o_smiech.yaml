@@ -1,0 +1,95 @@
+id: o!_modlitwa_o_smiech
+title: Modlitwa o śmiech
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6UMsQFEt94Q"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Niech dźwięczy męczy
+    Aż do zadyszki
+    Śmiechu mi trzeba
+    Przede wszystkim
+
+    Niech dźwięczy męczy
+    Aż do zadyszki
+    Śmiechu mi trzeba
+    Przede wszystkim
+  chords: |-
+    F C
+    a F
+    C G
+    a
+
+    F C
+    a F
+    C G
+    a
+  shift: true
+parts:
+  - text: |-
+      Śmiechu mi trzeba
+      Na te dziwne czasy
+      Śmiechu zdrowego
+      Jak źródlana woda
+
+      Niech mnie kołysze
+      W tej wielkiej podroży
+      I niech prowadzi
+      Gdzie śmieszna gospoda
+    chords: |-
+      a
+      h
+      C
+      G a
+
+      a
+      h
+      C
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech się zatrzęsą
+      Od śmiechu ściany
+      Niechaj na zawsze
+      Będę nim pijany
+
+      Nie okrutnego
+      Nie cynicznego
+      Śmiechu mi trzeba
+      Bardzo ludzkiego
+    chords: |-
+      a
+      h
+      C
+      G a
+
+      a
+      h
+      C
+      G a
+    shift: false

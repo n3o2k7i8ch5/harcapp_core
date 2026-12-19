@@ -1,0 +1,80 @@
+id: o!_sierpniowe_noce@kamil_dabrowski
+title: Sierpniowe noce
+hid_titles: []
+text_authors:
+  - Wędrownicy Wola Michowa 2023r.
+composers:
+  - Riptide - Vance Joy
+performers:
+  - Kamil Dąbrowski
+release_date: "2023-08-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: "7DH NEMUS"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: juliakosztyla23@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Druhu czy ty to pamiętasz
+    Jak bylam uśmiechnięta
+    Gdy na obozie padał deszcz
+    Druhno pamiętam doskonale
+    To życie na przypale
+    Co w sierpniowe noce dzialo się
+  chords: |-
+    a G C
+    C a
+    G C
+    a G C
+    C a
+    G C
+  shift: true
+parts:
+  - text: |-
+      Działo się to w tę sierpniową noc
+      Wspólnie układaliśmy ten obrzedowy stos
+      Śpiewając przy ognisku z kadrą
+      Ogladajac gwiazdy przed watrą
+
+      Auuuu aaa ten ogniska żar
+    chords: |-
+      a G C
+      a G C
+      a G C
+      a G C
+
+      a G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy nastanie już ostatni dzień
+      Wszyscy już ujrzymy jak bardzo zmienilismy się
+      Rozwinąć skrzydla nadszedł czas
+      Widzimy się za rok kochamy was
+
+      Auuuuu aaaaa przyjazni pięknej dar
+    chords: |-
+      a G C
+      a G C
+      a G C
+      a G C
+
+      a G C
+    shift: false
+  - refren: 2

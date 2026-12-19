@@ -1,0 +1,91 @@
+id: o!_harcerski_jazz@zastep_swarogi
+title: Harcerski jazz
+hid_titles: []
+text_authors:
+  - zastęp Swarogi
+  - Sanah
+composers:
+  - Sanah
+  - Jakub Galiński
+  - Magdalena Wójcik
+  - Mateusz dopieralaki
+  - Zuzanna Jurczak
+performers:
+  - zastęp Swarogi
+release_date: "2026-06-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: zejmo.lucja@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ooh ale Kleszcz
+    Hardkorowo pije mnie
+    Tak na maksa gryzie też
+    On łagodnie jest wciśnięty
+    Błyska gdzieś
+    Na mojej dłoni czuję deszcz
+    Burza tutaj zbliża się
+    Ja łagodnie przemoknięta
+    Oooooo
+    Hardkorowo pada deszcz
+    Ja łagodnie przemoknięta
+  chords: |-
+    G
+    h
+    D
+    A
+    G
+    h
+    D
+    A
+    G
+    h
+    D
+    A
+  shift: true
+parts:
+  - text: |-
+      Szyszka na wynos dzisiaj towarzyszy mi
+      Szyszka Sosnowa nie słodzona będę fit
+      Harcerski sznyt całe noce mi się śnił
+      Gdzie oboźny był
+    chords: |-
+      h D
+      h D
+      G h
+      A
+    shift: false
+  - text: |-
+      Codziennie narzekałam na apele dwa
+      Moje ego chciało wyżej się wznieść
+      Ja nie pytam już i wiem o co chodzi mu
+      A w głowie nie ma nic
+    chords: |-
+      h D
+      h D
+      G h
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Zuchy nie przyszły a o 7 miały być
+      Nie przyjść na apel taka hańba taki wstyd
+      Zaraz śniadanie one znowu spóźnią się
+      A w głowie LB
+    chords: |-
+      h D
+      h D
+      G h
+      A
+    shift: false
+  - refren: 1

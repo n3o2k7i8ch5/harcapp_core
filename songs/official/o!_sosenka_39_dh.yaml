@@ -1,0 +1,69 @@
+id: o!_sosenka_39_dh
+title: Sosenka 39. DH
+hid_titles: []
+text_authors:
+  - "39. DH Azymut"
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: nina.miklas05@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jak to dobrze, być harcerzem
+      Na tych zbiórkach, spędzać czas
+      Na północy, są Ledziny
+      Na południu, Pszczyna las
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - text: |-
+      Hej czerwień, mówię wam
+      Jest piątek, mówię wam
+      A w piątek, mówię wam zbióreczka
+      Spodobała mi się jeden raz
+      Trzydziestka dziewiąteczka
+    chords: |-
+      d
+      a
+      E a
+      d a
+      E a
+    shift: false
+  - text: |-
+      Każdy harcerz, już w pośpiechu
+      Na Warszawską, będzie gnał
+      W pojedynkę, albo w grupie
+      Będzie widział, nowy Świat
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - text: |-
+      Hej czerwień, mówię wam
+      Jest piątek, mówię wam
+      A w piątek, mówię wam zbióreczka
+      Spodobała mi się jeden raz
+      Trzydziestka dziewiąteczka
+    chords: |-
+      d
+      a
+      E a
+      d a
+      E a
+    shift: false

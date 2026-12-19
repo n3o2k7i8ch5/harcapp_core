@@ -1,0 +1,109 @@
+id: o!_dobranoc_juz_czas_na_sen@kabaret_starszych_panow
+title: Dobranoc, już czas na sen
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Jeremi Przybora
+  - Jerzy Wasowski
+release_date: "1966-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: YiY2LGlY_OI
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Refleksyjne"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dobranoc, dobranoc mężczyzno
+      Zbiegany za groszem jak mrówka
+      Dobranoc, niech sny Ci się przyśnią
+      Porosłe drzewami w złotówkach
+      Złotówki jak liście na wietrze
+      Czeredą unoszą się całą
+      Garściami pakujesz je w kieszeń
+      A resztę taczkami w PKO
+      Aż prosisz by rząd ulżył Tobie
+      I w portfel zapuścił Ci dren
+      Dobranoc, dobranoc mój chłopie
+      Już czas na sen
+    chords: |-
+      D D7+
+      D e7
+      A
+      D9 D
+      h7
+      A7+ A
+      a7 D
+      G7+
+      g7 C7
+      C F A7
+      D7+ a6 C0
+      E9 A7 D D7+
+    shift: false
+  - text: |-
+      Dobranoc, dobranoc niewiasto
+      Skłoń główkę na miękką poduszkę
+      Dobranoc, nad wieś i nad miasto
+      Jak rączym rumakiem wzleć łóżkiem
+      Niech rycerz Cię na nim porywa
+      Co piękny i dobry jest wielce
+      Co zrobił zakupy, pozmywał
+      I dzieciom dopomógł zmóc lekcje
+      A teraz tak objął Cię ciasno
+      Jak amant ekranów i scen
+      Dobranoc, dobranoc niewiasto
+      Już czas na sen
+    chords: |-
+      D D7+
+      D e7
+      A
+      D9 D
+      h7
+      A7+ A
+      a7 D
+      G7+
+      g7 C7
+      C F A7
+      D7+ a6 C0
+      E9 A7 D D7+
+    shift: false
+  - text: |-
+      Dobranoc, dobranoc ojczyzno
+      Już księżyc na czarnej lśni tacy
+      Dobranoc, i niech Ci się przyśnią
+      Pogodni, zamożni Polacy
+      Że luźnym zdążają tramwajem
+      Wytworną konfekcją okryci
+      I darzą uśmiechem się wzajem
+      I wszyscy do czysta wymyci
+      I wszyscy uczciwi od rana
+      Od morza po góry, aż hen
+      Dobranoc, ojczyzno kochana
+      Już czas na sen
+    chords: |-
+      D D7+
+      D e7
+      A
+      D9 D
+      h7
+      A7+ A
+      a7 D
+      G7+
+      g7 C7
+      C F A7
+      D7+ a6 C0
+      E9 A7 D D7+
+    shift: false

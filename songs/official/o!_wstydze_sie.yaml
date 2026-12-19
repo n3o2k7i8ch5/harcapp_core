@@ -1,0 +1,79 @@
+id: o!_wstydze_sie
+title: Wstydzę się
+hid_titles: []
+text_authors:
+  - Justyna Chowaniak
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: SsPU4YY_J_M
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wstydzę się
+    Napełnia mi czerwienią lica
+    Jąkam też
+    Choć bardzo chciałabym wykrzyczeć
+    Cała drżę
+    A oczy mi się szklą od życia
+  chords: |-
+    C
+    C
+    a
+    a
+    F
+    G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Wstydze się
+      Na plaży gdy ktoś na mnie patrzy
+      I w autobusie
+      Świruje we mnie wstydu zaczyn
+      Nie wiem gdzie
+      Się bardziej schować więc wychodzę
+    chords: |-
+      C
+      C
+      a
+      a
+      F
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wstydze się
+      Za każdym razem gdy zaczynam
+      Nową rzecz
+      To krew ze strachu mi odpływa
+      Nie wiem gdzie
+      Się bardziej schować więc wychodzę
+      Do Was, Cześć
+    chords: |-
+      C
+      C
+      a
+      a
+      F
+      G
+    shift: false

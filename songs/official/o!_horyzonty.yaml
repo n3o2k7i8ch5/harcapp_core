@@ -1,0 +1,93 @@
+id: o!_horyzonty
+title: Horyzonty
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "77rkEW7Ogm8"
+add_pers:
+  - person:
+      name: phm. Jadwiga Bilińska sam.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kocham cię tak - a jak?
+    Jak ptaka ptak - no tak!
+    Chciałbym cię kochać całą noc do rana
+    A jeśli już - no, no?
+    Nie kochasz mnie - to co?
+    To zapomnij o mnie proszę cię kochana
+  chords: |-
+    G C
+    a d
+    C D F G
+    G C
+    a d
+    C D F G
+  shift: true
+parts:
+  - text: |-
+      Na niebie już gwiazdy gasną
+      Wstaje słońce wstaje nowy dzień
+      Będziemy razem szli przed siebie
+      Gdzie horyzont w dali kończy się
+    chords: |-
+      G a
+      C D F G
+      G a
+      C D F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Miłość jest piękna jak kwiat róży
+      Ona żyje, żyje tylko w nas
+      Ale czasami też się chmurzy
+      Kiedy tylko coś poróżni nas
+    chords: |-
+      G a
+      C D F G
+      G a
+      C D F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Podaj mi rękę ukochana
+      Podnieś głowę i uśmiechnij się
+      Widzę w oddali kormorana
+      Co jak śmigła strzała w górze mknie
+    chords: |-
+      G a
+      C D F G
+      G a
+      C D F G
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy do celu już dojdziemy
+      Miną lata i szczęśliwe dni
+      Będziemy razem iść przed siebie
+      Gdzie horyzont w dali kończy się
+    chords: |-
+      G a
+      C D F G
+      G a
+      C D F G
+    shift: false
+  - refren: 1

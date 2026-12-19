@@ -1,0 +1,154 @@
+id: o!_miejskie_infekcje
+title: Miejskie infekcje
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kurczat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "-f1V64IPV98"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo wszystkie miasta i miejsca gdzie jestem
+    Chore są na nieobecność ciebie
+    Są jak zgorzkniali frustraci
+    Prawie jak ja
+
+    I Kraków i Rybnik mają dolegliwości
+    Zaskakująco marnieją z tęsknoty
+    Spalone są od wspomnień
+    Prawie jak ja
+  chords: |-
+    a F C
+    a F C
+    a F
+    C
+
+    a F C
+    a F C
+    a F
+    C
+  shift: true
+parts:
+  - text: |-
+      Nie próbuję zapomnieć
+      Wmawiać sobie nie mam sił
+      I forsować w głowie wersję
+      Że tak po prostu miało być
+    chords: |-
+      a F
+      C
+      a F
+      C
+    shift: false
+  - text: |-
+      Boję się stanąć przed lustrem
+      Tam mnie czeka tylko wstręt
+      Gdy sobie znów uświadomię
+      Jak osądza mnie twój drwiący śmiech
+    chords: |-
+      a F
+      C
+      a F
+      C
+    shift: false
+  - text: |-
+      Kolekcjonuję więc
+      Zestaw twych najgorszych cech
+      Źle rozegranych twoich gier
+      Staram się zniechęcić tym
+      Poznać zdarzeć zgubny wpływ
+      Byle jakoś załagodzić wstyd
+    chords: |-
+      E a
+      F C
+      E F C
+      E a
+      F C
+      E F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Znów myślę bardziej globalnie
+      Jak zwykle trudny jestem z tym
+      Ty nadal wolisz upraszczać
+      Tłumić swój konstruktywny bunt
+    chords: |-
+      a F
+      C
+      a F
+      C
+    shift: false
+  - text: |-
+      Brak jednak ci konsekwencji
+      Może miejsca, w których bywasz też
+      Czasem miewają infekcje
+      Wysypki lub ataki serc
+    chords: |-
+      a F
+      C
+      a F
+      C
+    shift: false
+  - text: |-
+      Wykorzystując głupi powód
+      Zjawiasz się
+      Że nie odmówię dobrze wiesz
+    chords: |-
+      E a
+      F C
+      E F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo wszystkie miasta i miejsca gdzie jestem
+      Chore są i pewnie nic się nie zmieni
+      Frustraci, degeneraci
+      Prawie jak ja
+    chords: |-
+      a F C
+      a F C
+      a F
+      C
+    shift: false
+  - text: |-
+      I Kraków i Rybnik straciły nadzieję
+      I ogłosiły, że lepiej nie będzie
+      Spalone kapitulują
+      Tak samo jak ja
+    chords: |-
+      a F C
+      a F C
+      a F
+      C
+    shift: false
+  - text: |-
+      Bo wszystkie miasta i miejsca gdzie jestem
+      Z wzajemnością już mają mnie dosyć
+      Pora się ewakuować
+    chords: |-
+      a F C
+      a F C
+      a F
+      C
+    shift: false

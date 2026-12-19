@@ -1,0 +1,140 @@
+id: o!_przybyli_ulani
+title: Przybyli ułani
+hid_titles: []
+text_authors:
+  - Feliks Gwiżdż
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lpBhBxazKmg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Przybyli ułani pod okienko
+      Przybyli ułani pod okienko
+      Pukają, wołają: puść panienko
+      Pukają, wołają: puść panienko
+    chords: |-
+      D A D
+      D A
+      D
+      G A D
+    shift: false
+  - text: |-
+      Zaświecił miesiączek do okienka
+      Zaświecił miesiączek do okienka
+      W koszulce stanęła w nim panienka
+      W koszulce stanęła w nim panienka
+    chords: |-
+      D A D
+      D A
+      D
+      G A D
+    shift: false
+  - text: |-
+      O Jezu, a cóż to za wojacy?
+      O Jezu, a cóż to za wojacy?
+      Otwieraj! Nie bój się to czwartacy
+      Otwieraj! Nie bój się to czwartacy
+    chords: |-
+      D A D
+      D A
+      D
+      G A D
+    shift: false
+  - text: |-
+      O Jezu! A dokąd Bóg prowadzi?
+      O Jezu! A dokąd Bóg prowadzi?
+      Warszawę odwiedzić byśmy radzi
+      Warszawę odwiedzić byśmy radzi
+    chords: |-
+      D A D
+      D A
+      D
+      G A D
+    shift: false
+  - text: |-
+      Gdy zwiedzim Warszawę, już nam pilno
+      Gdy zwiedzim Warszawę, już nam pilno
+      Zobaczyć to stare nasze Wilno
+      Zobaczyć to stare nasze Wilno
+    chords: |-
+      D A D
+      D A
+      D
+      G A D
+    shift: false
+  - text: |-
+      A z Wilna już droga jest gotowa
+      A z Wilna już droga jest gotowa
+      Prowadzi prościutko aż do Lwowa
+      Prowadzi prościutko aż do Lwowa
+    chords: |-
+      D A D
+      D A
+      D
+      G A D
+    shift: false
+  - text: |-
+      O Jezu, a cóż to za mizeria?
+      O Jezu, a cóż to za mizeria?
+      Otwórz no, panienko! Kawaleria
+      Otwórz no, panienko! Kawaleria
+    chords: |-
+      D A D
+      D A
+      D
+      G A D
+    shift: false
+  - text: |-
+      Przyszliśmy napoić nasze konie
+      Przyszliśmy napoić nasze konie
+      Za nami piechoty pełne błonie
+      Za nami piechoty pełne błonie
+    chords: |-
+      D A D
+      D A
+      D
+      G A D
+    shift: false
+  - text: |-
+      O Jezu! A cóż to za hołota?
+      O Jezu! A cóż to za hołota?
+      Otwórz no, panienko! To piechota
+      Otwórz no, panienko! To piechota
+    chords: |-
+      D A D
+      D A
+      D
+      G A D
+    shift: false
+  - text: |-
+      Panienka otwierać podskoczyła
+      Panienka otwierać podskoczyła
+      Żołnierzy do środka zaprosiła
+      Żołnierzy do środka zaprosiła
+    chords: |-
+      D A D
+      D A
+      D
+      G A D
+    shift: false

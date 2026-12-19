@@ -1,0 +1,141 @@
+id: o!_oblawa_vii_klatka@marcin_gabka
+title: Obława VII (Klatka)
+hid_titles: []
+text_authors:
+  - Marcin Gąbka
+composers:
+  - Marcin Gąbka
+performers:
+  - Marcin Gąbka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ge1VQMq4C1g
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zbudźcie się, wy wilki uwięzione
+    W których zamrożono dziką krew!
+    Wasze lasy, puszcze, pola, łąki są zielone
+    Niech odezwie się w was znów odwieczny zew!
+  chords: |-
+    a G C G
+    a G C G
+    d a C G
+    a F E
+  shift: true
+parts:
+  - text: |-
+      Oto stoję cztery łapy, szara sierść
+      Bystre oczy, w długim pysku ostre kły
+      Metalowych prętów mnie otacza sieć
+      Na plakietce stoi napis dziki wilk
+      Podtykają różne rzeczy mi pod nos
+      Czasem rzucą jakiejś szynki smaczny kęs
+      Wciąż wskazują na mnie i się śmieją w głos
+      A mój treser mi nie szczędzi smacznych mięs
+    chords: |-
+      a G a
+      a G a
+      F a F
+      F E
+      a G a
+      a G C
+      d a
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Klatka moja jest i to mój cały świat
+      Tu od dnia narodzin moich ciągle tkwię
+      Ale dokądś - nie wiem dokąd - już od lat
+      Moje niespokojne serce wciąż się rwie
+      Czemu skaczę gdy przy klatce biegnie coś?
+      Czemu na dźwięk strzału mnie ogarnia lęk?
+      Czemu ludzi głos wciąż wzbudza we mnie złość?
+      Czemu patrząc w księżyc wzbiera we mnie jęk?
+    chords: |-
+      a G a
+      a G a
+      F a F
+      F E
+      a G a
+      a G C
+      d a
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie wiem czemu w nocy niespokojnie śpię
+      Jakby w strachu dziko rzucam się na żer
+      Czemu na psa widok kark mój jerzy się
+      I na nogi wciąż mnie stawia byle szmer
+      Coś mnie dusi, wciskam między kraty pysk
+      Chwytam w nozdrza wonie, które z wiatrem mkną
+      Chodzę w koło, siedzę w gwiazd wpatrzony błysk
+      Widzę wolne ptaki i coś szarpie mną
+    chords: |-
+      a G a
+      a G a
+      F a F
+      F E
+      a G a
+      a G C
+      d a
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Znowu treser mięsa płat podaje mi
+      Gdy w pobliżu coś strzeliło, głośno tak
+      Że ze strachu w dłoń człowieczą wbiłem kły
+      I poczułem żywej krwi rozkoszny smak
+      Nagle zbudził się mój śpiący dziki duch
+      Skaczę, wyszarpując z ludzkiej szyi dech
+      Przez otwarte klatki drzwi się rzucam w przód
+      Pośród wrzasków przerażenia co sił mknę!
+    chords: |-
+      a G a
+      a G a
+      F a F
+      F E
+      a G a
+      a G C
+      d a
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziki wilk - mym domem wreszcie puszczy szmat
+      Wszelki zwierz przed moich zębów błyskiem drży
+      Człowiek tropi wciąż mój nieuchwytny ślad
+      Do księżyca z pełnej piersi wyję i
+      Oto biegnę cztery łapy, szara sierść
+      Bystre oczy, w długim pysku ostre kły
+      Moich wolnych braci krąg otacza mnie
+      Nikt wolności mojej nie odbierze mi!
+    chords: |-
+      a G a
+      a G a
+      F a F
+      F E
+      a G a
+      a G C
+      d a
+      F E
+    shift: false

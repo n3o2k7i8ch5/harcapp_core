@@ -1,0 +1,124 @@
+id: oc!_studia@grzmiaca_pollitrowa
+title: Studia
+hid_titles: []
+text_authors:
+  - Paweł Małolepszy
+composers:
+  - Cezary Gierzyński
+performers:
+  - Grzmiąca półlitrówa
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: V7R6PyRsCWc
+add_pers:
+  - person:
+      name: Jan Kraszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-03-09T23:46:37.351"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Studia, to były złudzenia
+    Nikt Cię, bracie, nie docenia
+    I nie będzie inżyniera
+    Studia, a niech to cholera
+  chords: |-
+    C G
+    C G
+    C G E
+    a D G
+  shift: true
+parts:
+  - text: |-
+      Czterech było nas w pokoju
+      Czterech wielkich piwopojów
+      Kazek, Stachu, Zdzich i ja
+      Co dzień czyjeś urodziny
+      Tańce, śpiewy i dziewczyny
+      Pierwszy odpadł Stach
+    chords: |-
+      G
+      C
+      G D
+      G
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zdzich, jak mógł, unikał szkoły
+      Jednak podpadł docentowi
+      Taki głupi traf
+      Asystenci się zawzięli
+      Nie zdał nic oprócz pościeli
+      Poszedł w Stacha ślad
+    chords: |-
+      G
+      C
+      G D
+      G
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kazek się najdłużej trzymał
+      Lecz nadeszła sroga zima
+      Sesja, w niej komisy dwa
+      Zmógł chłopaka mroźny luty
+      Teraz ma wojskowe buty
+      Czapkę i zielony płaszcz
+    chords: |-
+      G
+      C
+      G D
+      G
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Biegną lata krok za krokiem
+      Ja wciąż walczę z pierwszym rokiem
+      Bo to ważna gra
+      Każdy wydział już poznałem
+      Trzech rektorów przetrzymałem
+      Każdy mnie tu zna
+    chords: |-
+      G
+      C
+      G D
+      G
+      C
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Odnowiłem kontakt z domem
+      Piszą - synu, co z dyplomem
+      To już tyle trwa
+      Pewnie już niedługo skończysz
+      Jak pozdajesz wszystko, odpisz
+      Mama, tata, brat
+    chords: |-
+      G
+      C
+      G D
+      G
+      C
+      D
+    shift: false
+  - refren: 1

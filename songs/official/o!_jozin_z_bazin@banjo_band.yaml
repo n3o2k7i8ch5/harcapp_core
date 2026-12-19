@@ -1,0 +1,96 @@
+id: o!_jozin_z_bazin@banjo_band
+title: Jožin Z Bažin
+hid_titles: []
+text_authors:
+  - Ivan Mládek
+composers: []
+performers:
+  - Banjo Band
+  - Ivan Mladek
+release_date: "1978-02-20T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: FuOhQZP821o
+add_pers:
+  - person:
+      name: Adam Dawid
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: treaxy09@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jožin z bažin moálem se plíží
+    Jožin z bažin k vesnici se blíží
+    Jožin z bažin už si zuby brousí
+    Jožin z bažin kouše, saje, rdousí
+    Na Jožina z bažin, koho by to napadlo
+    Platí jen a pouze práškovací letadlo
+  chords: |-
+    e H7 e
+    e H7 e
+    e H7 e
+    e H7 e
+    e H7 e
+    e H7 e
+  shift: true
+parts:
+  - text: |-
+      Jedu takhle tábořit škodou sto na Oravu
+      Spěchám, proto riskuji, projíždím přes Moravu
+      Řádí tam to strašidlo, vystupuje z bažin
+      Žere hlavně Pražáky, jmenuje se Jožin
+    chords: |-
+      e H7 e
+      e H7 e
+      e H7 e
+      e H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Projížděl jsem dědinou cestou na Vizovice
+      Přivítal mě předseda, řek mi u slivovice
+      Živého i mrtvého Jožina kdo přivede
+      Tomu já dám za ženu dceru a pl JZD
+    chords: |-
+      e H7 e
+      e H7 e
+      e H7 e
+      e H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Říkám Dej mi předsedo letadlo a prášek
+      Jožina ti přivedu, nevidím v tom háek
+      Předseda mi vyhověl, ráno jsem se vznesl
+      Na Jožina z letadla prášek pěkně klesl
+    chords: |-
+      e H7 e
+      e H7 e
+      e H7 e
+      e H7 e
+    shift: false
+  - text: |-
+      Jožin z bažin už je celý bílý
+      Jožin z bažin z moálu ven pílí
+      Jožin z bažin dostal se na kámen
+      Jožin z bažin tady je s ním amen
+      Jožina jsem dohnal, už ho držím, johohó
+      Dobré každé lóvé, prodám já ho do ZOO
+    chords: |-
+      e H7 e
+      e H7 e
+      e H7 e
+      e H7 e
+      e H7 e
+      e H7 e
+    shift: true

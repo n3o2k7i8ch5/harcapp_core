@@ -1,0 +1,126 @@
+id: o!_zmiennicy@przemyslaw_gintrowski
+title: Zmiennicy
+hid_titles: []
+text_authors:
+  - Jacek Janczarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Przemysław Gintrowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Franciszek Michalski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.michalski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: ""
+    chords: |-
+      a C E
+      a C E
+      a C E
+      a C E
+    shift: false
+  - text: |-
+      Jedno życie, a spraw tyle
+      Ugryźć sam nie jesteś w stanie
+      Któż zastąpi cię na chwilę
+      Solidarnie da ci zmianę?
+    chords: |-
+      a
+      a e
+      G
+      G7 C E
+    shift: false
+  - text: |-
+      Zmniejszy trosk twych utarg dzienny
+      Lekko, łatwo i przyjemnie?
+      Zaufania godny zmiennik
+      I na odwrót i wzajemnie
+    chords: |-
+      a
+      a e
+      d
+      F G
+    shift: false
+  - text: |-
+      Świat się kręci, czas nie stoi, czas ucieka
+      Pędzi życie, nie ma ma lekko, dobrze wiemy
+      A w słuchawce Radio Taxi, proszę czekać
+      Poczekamy, przeczekamy, dojedziemy
+    chords: |-
+      F G C
+      F G C
+      a G F
+      E a F C E
+    shift: false
+  - text: |-
+      Rzecz nazwawszy po imieniu
+      Wszystko swój posiada cennik
+      Nie podołasz zamówieniu
+      To załatwi je twój zmiennik
+    chords: |-
+      a
+      a e
+      G
+      G7 C E
+    shift: false
+  - text: |-
+      Prawidłowy luz ma człowiek
+      Choć doń części brak zamiennych
+      Twoje koło zapasowe
+      To kochany, wierny zmiennik
+    chords: |-
+      a
+      a e
+      d
+      F G
+    shift: false
+  - text: |-
+      Te zakręty, skrzyżowania dobrze znamy
+      Pamiętamy, szanujemy swe wspomnienia
+      Radio Taxi, proszę czekać... zaczekamy
+      W atmosferze wzajemnego zrozumienia
+    chords: |-
+      F G C
+      F G C
+      a G F
+      E a F C E
+    shift: false
+  - text: |-
+      Jak na koła samochodu
+      Nawijamy życia wstęgę
+      Gaz do dechy i do przodu
+      Ze zmiennikiem ręka w rękę
+    chords: |-
+      a
+      a e
+      d
+      F G
+    shift: false
+  - text: |-
+      Serpentyny i pobocza wyczuwamy
+      Raz na ziemi, raz pod ziemią drogi kręte
+      Radio Taxi, proszę czekać... zaczekamy
+      Coś być musi, coś być musi
+      Do cholery, za zakrętem
+    chords: |-
+      F G C
+      F G C
+      a G C
+      E a
+      F C G C
+    shift: false

@@ -1,0 +1,79 @@
+id: o!_hymn_cracovii@maciej_malenczuk
+title: Hymn Cracovii
+hid_titles: []
+text_authors:
+  - Maciej Maleńczuk
+composers:
+  - Maciej Maleńczuk
+performers:
+  - Maciej Maleńczuk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JWbLRAOZBMo
+add_pers:
+  - email_ref: krystofb2010@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Cracovia i jej barwy dwie
+    Cracovio poprostu kocham cię
+    Cracovia cóż bardziej polskie jest
+    Niż twoja czerwień i biel
+  chords: |-
+    cis gis
+    gis cis
+    b fis
+    gis cis
+  shift: true
+parts:
+  - text: |-
+      Kraków to stolica Polski
+      Perła ukryta we mgle
+      Z najdalszych krain zamorskich
+      Każdy wspomnienia tu śle
+      Więc chociaż będę daleko
+      Gdy los mnie rzuci precz
+      Na zawsze będę pamiętał
+      Co w życiu mym ważne jest
+    chords: |-
+      cis gis
+      gis cis
+      b fis
+      gis cis
+      cis gis
+      gis cis
+      b fis
+      gis cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Chociaż czasami przegramy
+      Różnie bywało ty wiesz
+      Kochałem cię w okręgówce
+      I w pierwszej lidze też
+    chords: |-
+      cis gis
+      gis cis
+      b fis
+      gis cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Pamiętam że jestem z Krakowa
+      Pamiętam i mam to we krwi
+      Pamiętam te święte słowa
+      Nigdy nie zejdę na psy
+    chords: |-
+      cis gis
+      gis cis
+      b fis
+      gis cis
+    shift: false
+  - refren: 1

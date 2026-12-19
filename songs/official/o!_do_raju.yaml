@@ -1,0 +1,84 @@
+id: o!_do_raju
+title: Do raju
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Shout
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mLaQPbx-SHw
+add_pers:
+  - person:
+      name: Piotr "Pietrucha" Ziembikiewicz HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Podaj mi swą maleńką dłoń
+    Weź marzenia i ze mną chodź
+    Pójdziemy do raju, tam nie będzie ci źle
+    Podaj mi swą maleńką dłoń
+    Weź marzenia i ze mną chodź
+    Pójdziemy do raju, tam nie będzie ci źle, tam nie będzie ci źle
+  chords: |-
+    C
+    a
+    F C G
+    C
+    a
+    F C G C
+  shift: true
+parts:
+  - text: |-
+      Wiele listów już pokrył kurz
+      Wiele próśb odbiło się
+      Od ściany milczenia wszystkich w nas
+      Wszyscy ci bardzo pomóc chcą
+      Dużo mówią nie robiąc nic
+      A Ty żyjesz przemilczając ból
+      Wciąż udajemy, bo nie chcemy widzieć tych szarych łez
+      Wciąż udajemy, bo nam dobrze jest tutaj żyć
+    chords: |-
+      C
+      a
+      F C G
+      C
+      a
+      F C G
+      F G C a
+      F G C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Twym uczuciem jest wieczny ból
+      Twym marzeniem jest zwykły chleb
+      Choć kawałek chciałbyś teraz mieć
+      Gdy umierałeś widziałem jak
+      Pierwszy raz uśmiechałeś się
+      Mówiąc: "wreszcie, wreszcie idę stąd"
+      Wciąż udajemy, bo nie chcemy widzieć tych szarych łez
+      Wciąż udajemy, bo nam dobrze jest tutaj żyć
+    chords: |-
+      C
+      a
+      F C G
+      C
+      a
+      F C G
+      F G C a
+      F G C G
+    shift: false
+  - refren: 1

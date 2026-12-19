@@ -1,0 +1,140 @@
+id: o!_polaczenia
+title: Połączenia
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Kombajn do zbierania kur po wioskach
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5toJ8eR-s4Q"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Straszę żeby zapomnieć
+      Jak bardzo się was boję
+      Omijam was sztucznie obojętny
+      I smaruje wasze mięso balsamem
+      Przed spojrzeniem okrutnym
+      I kask zakładam na głowę
+      Mam ręce na wierzchu i kości na wierzchu
+      Więc wychodzę na ulicę
+    chords: |-
+      e D
+      C D
+      e D
+      C D
+      e D
+      C D
+      e D
+      C D
+    shift: false
+  - text: |-
+      	I nie wiem co jest dla mnie dobre
+      	I nie wiem co jest dla mnie dobre
+      	I nie wiem co jest dla mnie dobre
+      	I nie wiem co jest dla mnie dobre
+    chords: |-
+      e C D
+      e C D
+      e C D
+      e C D
+    shift: false
+  - text: |-
+      Mam przyjazną materię
+      I jem węglowodany
+      Duże ilości bakterii
+      Powodują że jestem spokojny
+      Moje serce bije równomiernie
+      Regulowane manualnie
+      180/200
+      Połączenia wewnętrzne są bezpłatne
+    chords: |-
+      e D
+      C D
+      e D
+      C D
+      e D
+      C D
+      e D
+      C D
+    shift: false
+  - text: |-
+      	I zaraz przyjdzie milicja
+      	I zaraz przyjdzie milicja
+      	I zaraz przyjdzie milicja
+      	I zaraz przyjdzie milicja
+    chords: |-
+      e C D
+      e C D
+      e C D
+      e C D
+    shift: false
+  - text: |-
+      Ona chce kogoś kochać
+      Więc włącza przycisk zapachów
+      Wplątując w swe włosy powietrze
+      Zsuwa się w dół po łańcuchu marzeń
+      I bardzo chciałby zjeść
+      Z mej głowy gumową piłkę
+      Jej ręce mnie parzą i oczy mnie parzą
+      Więc czekam chwilkę
+    chords: |-
+      e D
+      C D
+      e D
+      C D
+      e D
+      C D
+      e D
+      C D
+    shift: false
+  - text: |-
+      	Uśmiechnij się i zabij mnie
+      	Uśmiechnij się i zabij mnie
+      	Uśmiechnij się i zabij mnie
+      	Uśmiechnij się i zabij mnie
+    chords: |-
+      e C D
+      e C D
+      e C D
+      e C D
+    shift: false
+  - text: |-
+      Kolejka z dzieckiem w poprzedniej kabinie
+      Zgniata kobietę
+      Kierowca wpatrzony w zdjęcie żony
+      O niczym nie wie
+      Sto metrów zostało do przepaści
+      Nie jestem taki wyluzowany
+      Choć wszyscy wokół uśmiechają się
+      Tak jak bym chciał
+    chords: |-
+      e D
+      C D
+      e D
+      C D
+      e D
+      C D
+      e D
+      C D
+    shift: false
+  - text: "\tI tak jak ty"
+    chords: e C D
+    shift: false

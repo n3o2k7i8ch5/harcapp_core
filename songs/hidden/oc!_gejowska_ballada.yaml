@@ -1,0 +1,78 @@
+id: oc!_gejowska_ballada
+title: Gejowska Ballada
+hid_titles: []
+text_authors:
+  - Franciszek Skawiński
+  - Eryk Uznański
+composers:
+  - Franciszek Skawiński
+  - Maciej Zając
+performers: []
+release_date: "2026-02-14T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Eryk Uznański
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: Drużyna starszo harcerska zdobywcy
+      srodowisko:
+        custom: Kraków Śródmieście
+      comment: null
+    email_ref: uznanskieryk@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To gejowska jest ballada x3
+    Aaaaaaaaaa
+    To gejowska jest ballada x3
+    Aaaaaaaaaa
+  chords: |-
+    a G
+    F E
+    a G
+    F E
+  shift: true
+parts:
+  - text: |-
+      Kiedy patrzę w twoje oczy widzę że nie potoczy
+      Się dobrze mam nadzieję by świat skończył się
+      Albo nie wtedy znowu stracę cię
+      Bo wiedz że kocham cię to jest moje wyznanie
+    chords: |-
+      a G F E
+      a G F E
+      a G F E
+      a G F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Widzę ciebie obok siebie to złudzenie me wrażenie
+      Może gdy spotkam cię w końcu powiem co czuje
+      Mam już dość poddam się nigdy nie pokochasz mnie
+      Me życie kończy się gdy nie stoisz obok mnie
+    chords: |-
+      a G F E
+      a G F E
+      a G F E
+      a G F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc gdy widzę ciebie z nią Moje oczy szklane są
+      Moje serce łamie się Zaraz świat ten opuszczę
+      Żegnam cię eeeeeeeeeee x2
+    chords: |-
+      a G F E
+      a G F E
+      a G F E
+    shift: false
+  - refren: 1

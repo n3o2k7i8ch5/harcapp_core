@@ -1,0 +1,146 @@
+id: o!_losing_my_religion@rem
+title: Losing My Religion
+hid_titles: []
+text_authors:
+  - Michael Stipe
+composers:
+  - Peter Buck
+performers:
+  - R.E.M
+release_date: "1991-02-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xwtdhWltSIg
+add_pers:
+  - person:
+      name: Michał Janas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I thought that I heard you laughing
+    I thought that I heard you sing
+    I think I thought I saw you try
+  chords: |-
+    G F
+    d G a
+    a F d G a G
+  shift: true
+parts:
+  - text: |-
+
+
+      Oh, life is bigger
+      It's bigger than you, and you are not me
+      The lengths that I will go to
+      The distance in your eyes
+      Oh no, I've said too much
+      I set it up
+    chords: |-
+      F d G a a
+      F d G a
+      A e
+      E a
+      A e
+      E a
+      E d
+      G
+    shift: false
+  - text: |-
+      That's me in the corner
+      That's me in the spotlight
+      Losin' my religion
+      Tryin' to keep up with you
+      And I don't know if I can do it
+      Oh no, I've said too much
+      I haven't said enough
+    chords: |-
+      a
+      e
+      a
+      e
+      a
+      d
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Every whisper of every waking hour
+      I'm choosin' my confessions
+      Tryin' to keep an eye on you
+      Like a hurt, lost, and blinded fool, fool
+      Oh no, I've said too much
+      I set it up
+    chords: |-
+      a e
+      e a
+      a e
+      e a
+      e d
+      G
+    shift: false
+  - text: |-
+      Consider this
+      Consider this the hint of the century
+      Consider this the slip
+      That brought me to my knees, failed
+      What if all these fantasies come flailing around?
+      And now, I've said too much
+    chords: |-
+      a
+      e
+      a
+      e
+      a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      But that was just a dream
+      That was just a dream
+    chords: |-
+      C D
+      C D
+    shift: false
+  - text: |-
+      That's me in the corner
+      That's me in the spotlight
+      Losin' my religion
+      Tryin' to keep up with you
+      And I don't know if I can do it
+      Oh no, I've said too much
+      I haven't said enough
+    chords: |-
+      a
+      e
+      a
+      e
+      a
+      d
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      But that was just a dream
+      Try, cry, why try?
+      That was just a dream
+      Just a dream, just a dream, dream
+    chords: |-
+      F d G
+      a
+      F d
+      G a G
+    shift: false

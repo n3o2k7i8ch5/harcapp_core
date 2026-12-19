@@ -1,0 +1,122 @@
+id: o!_cisza_w_lesie@dezydery
+title: Cisza w lesie
+hid_titles: []
+text_authors:
+  - Dezydery
+composers:
+  - Dezydery
+performers:
+  - Dezydery
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EQbXBJp2cmU
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nienawiścią nieskażone
+    Cisza w lesie, tylko moje
+
+    Ukryty pośród drzew
+    Przed światem schowam się
+    Nigdy nie znajdą mnie
+    Niech inni gonią czas
+    Przede mną tylko las
+
+    Niech cisza
+    Cisza w lesie, cisza w duszy
+    Niech ta cisza nas ogłuszy
+  chords: |-
+    D
+    G
+
+    D
+    D G
+    G
+    D
+    D G
+
+    D
+    D G
+    G
+  shift: true
+parts:
+  - text: |-
+      Chciałbym móc schować się w lesie
+      Rozmawiać z sowami o problemach świata
+      Chciałbym w spokoju o świcie
+      Oparty o pień siedzieć bez żadnych wahań
+      Chciałbym odpocząć od ludzi
+      Bo ludzie sprawiają, że ciężko się budzić
+      Chciałbym mieć miejsce dla siebie
+      Chciałbym mieć miejsce
+    chords: |-
+      D
+      D
+      G
+      G
+      D
+      D
+      G
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Co jeśli zniknę na moment
+      Czy po takim czasie będę miał dokąd wracać?
+      Co jeśli wrócą obawy
+      Czy w lęku przed nowym się będę zatracać?
+      Chciałbym wiedzieć, że naprawdę
+      Chciałbym wiedzieć, że naprawdę takie miejsce jest
+    chords: |-
+      D
+      D
+      G
+      G
+      D
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech ta cisza nas ogłuszy
+      Niech ta cisza nas ogłuszy
+
+      Ukryty pośród drzew
+      Przed światem schowam się
+      Nigdy nie znajdą mnie
+      Niech inni gonią czas
+      Przede mną tylko las
+
+      Niech cisza
+      Cisza w lesie, cisza w duszy
+      Niech ta cisza nas ogłuszy
+    chords: |-
+      D
+      G
+
+      D
+      D G
+      G
+      D
+      D G
+
+      D
+      D G
+      G
+    shift: true

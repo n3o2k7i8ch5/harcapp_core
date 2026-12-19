@@ -1,0 +1,98 @@
+id: o!_and_i_love_her
+title: And I love her
+hid_titles: []
+text_authors:
+  - Paul Mccartney
+composers:
+  - Paul Mccartney
+  - John Lenon
+performers:
+  - The Beatles
+release_date: "1964-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: atZwaJ84XP4
+add_pers:
+  - person:
+      name: dh. Katarzyna Trześniowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kasiat.trzesniowska@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kasiat.trzesniowska@gmail.com
+  contribution_date: "2026-03-09T21:07:02.780"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      I give her all my love
+      That's all I do
+      And if you saw my love
+      You'd love her too
+      I love her
+    chords: |-
+      f c
+      f c
+      f c
+      A B
+      E
+    shift: false
+  - text: |-
+      She gives my everything
+      And tenderly
+      The kiss my lover brings
+      She brings to me
+      And I love her
+    chords: |-
+      f c
+      f c
+      f c
+      A B
+      E
+    shift: false
+  - text: |-
+      A love like ours
+      Could never die
+      As long as I
+      Have you near me
+    chords: |-
+      c B
+      c g
+      c g
+      B B7
+    shift: false
+  - text: |-
+      Bright are the stars that shine
+      Dark is the sky
+      I know this love of mine
+      Will never die
+      And I love her, mmm
+    chords: |-
+      f c
+      f c
+      f c
+      A B
+      E
+    shift: false
+  - text: |-
+      Bright are the stars that shine
+      Dark is the sky
+      I know this love of mine
+      Will never die
+      And I love her
+    chords: |-
+      f c
+      f c
+      f c
+      A B
+      E
+    shift: false

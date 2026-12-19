@@ -1,0 +1,106 @@
+id: o!_mala_dziewczynka_z_ak
+title: Mała dziewczynka z AK
+hid_titles: []
+text_authors:
+  - Mirosław Jezierski „Karnisz”
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZbHgEmavyxY
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ta nasza miłość jest najdziwniejsza
+      Bo przyszła do nas z grzechotem salw
+      Bo nie wołana, a przyszła pierwsza
+      Gdy ulicami szedł wielki bal
+      Szła z nami wszędzie, przez dni gorące
+      Gdy trotuary spływały krwią
+      Przez dni szalone, gwiaździste noce
+      Była piosenką, uśmiechem, łzą
+    chords: |-
+      C Gis
+      g f
+      C Gis
+      Gis g f
+      d E
+      f g Gis
+      C Gis
+      Gis g f
+    shift: false
+  - text: |-
+      Moja mała dziewczynko z AK
+      Przyznasz chyba, że to wielka była gra
+      Takie różne były końce naszych dróg
+      I nie wierzę, bym Cię znowu ujrzeć mógł
+      Choć na dworze była jesień, u mnie wiosna
+      I bez trwogi, że dokoła płonął świat
+      Tak na wskroś cię przecież wtedy chciałem poznać
+      Moja mała dziewczynko z AK
+    chords: |-
+      d G F
+      d G
+      B F G
+      d F G
+      F C F
+      d F C
+      d G F
+      d G F
+    shift: false
+  - text: |-
+      Nadzieją tchnęła, tak jak umiała
+      Kryła się z nami we wnękach bram
+      W ciasnych ulicach, w mrocznych kanałach
+      Bo już się wielka kończyła gra
+      Kiedy się wszystko dla nas skończyło
+      Kiedy ostatni zamilkł peem
+      Na barykadzie została miłość
+      Razem z Twym sercem i żalem mym
+    chords: |-
+      C Gis
+      g f
+      C Gis
+      Gis g f
+      d E
+      f g Gis
+      C Gis
+      Gis g f
+    shift: false
+  - text: |-
+      Moja mała dziewczynko z AK
+      Przyznasz chyba, że to wielka była gra
+      I tak różne były końce naszych dróg
+      Przecież ujrzeć ciebie już nie będę mógł
+      Dziś na dworze szara jesień, u mnie jesień
+      I ta trwoga, choć dokoła spłonął świat
+      Już mi ciebie nic nie wróci, nie przyniesie
+      Moja mała dziewczynko z AK
+    chords: |-
+      d G F
+      d G
+      B F G
+      d F G
+      F C F
+      d F C
+      d G F
+      d G F
+    shift: false

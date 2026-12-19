@@ -1,0 +1,102 @@
+id: o!_jeszcze_nie_czas@andrzej_koczewski
+title: Jeszcze nie czas
+hid_titles: []
+text_authors:
+  - Andrzej Koczewski
+composers:
+  - Andrzej Koczewski
+performers:
+  - Andrzej Koczewski
+  - Zbigniew Bogdański
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wWXEi6l7wFA
+add_pers:
+  - person:
+      name: Paweł Siwa
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: pawel.siwa@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeszcze nie czas swe marzenia do walizek kłaść
+    Jeszcze nie czas by piosenki nasze śpiewał tylko wiatr
+    Jeszcze nie czas by gitary spały na dnie szaf
+    Póki tyle jest muzyki jeszcze w nas
+  chords: |-
+    C7 F G C G a
+    F G C C7
+    F G C G a
+    F G F
+  shift: true
+parts:
+  - text: |-
+      Wieczór w granatowym swym płaszczu
+      Gwiazdy już pozapalał
+      Z kątów wyłażą zrudziałe smutki
+      A my gramy na swych gitarach
+    chords: |-
+      C F C
+      C F C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      I ciche nutki zbieramy
+      By grały nam razem do taktu
+      Niebieskie myśli odganiamy
+      Bo przecież jeszcze nie czas
+    chords: |-
+      C F C
+      C F C
+      a F
+      C G C F C
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy zabraknie przyjaciół
+      By wieczór przegadać do rana
+      To przecież masz jeszcze swoją gitarę
+      Strun kilka melodii parę
+    chords: |-
+      C F C
+      C F C G
+      a F
+      C G
+    shift: false
+  - text: |-
+      Gdy piasek nie chce się wsypać
+      Do oczu i do snu zaprosić
+      To trzeba gdzieś odejść by dłużej nie płakać
+      I smutku w swym sercu nie nosić
+    chords: |-
+      C F C
+      C F C
+      a F
+      C G C F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy włożą mnie w dębową skrzynkę
+      Niech włożą razem z gitarą
+      Niech w niebie mi grają struny srebrzyste
+      Melodię mą ukochaną
+    chords: |-
+      C F C
+      C F C G
+      a F
+      C G
+    shift: false
+  - refren: 1

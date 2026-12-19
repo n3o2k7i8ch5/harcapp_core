@@ -1,0 +1,87 @@
+id: o!_molly_maguires@mechanicy_shanty
+title: Molly Maguires
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Mechanicy Shanty
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Way hey nasza Molly Maquires
+    Najszybciej z wszystkich szła pod wiatr
+    Way hey nasza Molly Maquires
+    Po morzach pływała tyle lat
+  chords: |-
+    C G
+    F G
+    C G
+    F C
+  shift: true
+parts:
+  - text: |-
+      Tam gdzie słońca zwykle brak
+      Gdzie czekał nas śnieg i lód
+      Tam gdzie sztorm i gęsta mgła
+      Gdzie diabeł koił nas do snu
+      Zawsze śmiało wiodła nas przez świat
+      Trzymała dzielnie swój kurs
+    chords: |-
+      a C
+      C a
+      C F
+      G C
+      a e
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzień czy noc czy świt czy zmrok
+      Dziób dumnie groźne fale pruł
+      Księżyc gwiazdy słońca blask
+      To była jej najlepsza z dróg
+      Ciepłe plaże palmy dała nam
+      Śmiech dziewcząt miłości smak
+    chords: |-
+      a C
+      C a
+      C F
+      G C
+      a e
+      F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzisiaj w sercu ciągle mam
+      Jej obraz wśród białych chmur
+      Z tylu nas wywiodła burz
+      Że musiał jej pomagać Bóg
+      Jej słodkie imię będę śnić
+      W pamięci mej będzie trwać
+    chords: |-
+      a C
+      C a
+      C F
+      G C
+      a e
+      F G
+    shift: false
+  - refren: 1

@@ -1,0 +1,74 @@
+id: o!_czas_olowiu@budka_suflera
+title: Czas ołowiu
+hid_titles: []
+text_authors:
+  - Marek Dutkiewicz
+composers:
+  - Romuald Lipko
+performers:
+  - Budka Suflera
+  - Felicjan Andrzejczak
+release_date: "1984-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: g4u9JUjdPpE
+add_pers:
+  - person:
+      name: Piotr Lorencki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.lorencki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wtedy gdy się najmniej spodziewasz
+      Nagła wiadomość pchnie cię nożem
+      Tępy, znajomy ból
+      Znów stare blizny się otworzą
+
+      Nocą przy małym tranzystorze
+      Mróz mi pokąsał mózg i dłonie
+      Spikera chłodny głos
+      Sprawił, że wiem już, jak się tonie
+    chords: |-
+      a
+      C G
+      D
+      C a
+
+      a
+      C G
+      D
+      C a
+    shift: false
+  - text: |-
+      Słuchaj, to jest zwyczajne świństwo
+      Tak się nie mówi do widzenia
+      Nie można wyjść ot, tak
+      W połowie snu i w pół marzenia
+
+      Jeszcze wiruje Twoja płyta
+      Jeszcze się Tobą ekran pali
+      Pod zimnym światłem gwiazd
+      Jak ciężko żyć tym, co zostali
+    chords: |-
+      a
+      C G
+      D
+      C a
+
+      a
+      C G
+      D
+      C a
+    shift: false

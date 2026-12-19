@@ -1,0 +1,110 @@
+id: o!_zorro
+title: Zorro
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Gabriela Bratkiewicz
+      rankHarc: ZhpPionierka
+      rankInstr: Pwd
+      druzyna: "21 WDW Luna"
+      srodowisko:
+        custom: Września WRZOS
+      comment: null
+    email_ref: gabriela.bratkiewicz07@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    O bonanza! Jupi jupi ja!
+    Lalalala lalalala lalalala
+  chords: |-
+    F C G
+    C a F C
+  shift: true
+parts:
+  - text: |-
+      Tam na meksykańskim szlaku
+      Gdzie kowboje bili się
+      Jedzie Zorro na świniaku
+      I ogona trzyma się
+    chords: |-
+      C a
+      F G
+      C a
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Matka Zorra była praczką
+      Wyżymała wyżymaczką
+      Jak zabrakło wyżymaczki
+      To użyła zdechłej kaczki
+    chords: |-
+      C a
+      F G
+      C a
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Ojciec Zorra był pilotem
+      Gonił muchy samolotem
+      Jak zabrakło samolotu
+      Użył łyżki od kompotu
+    chords: |-
+      C a
+      F G
+      C a
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Babcia Zorra spod Koluszek
+      Wysiedziała pięć kaczuszek
+      A ponieważ były małe
+      To uznały ją za mamę
+    chords: |-
+      C a
+      F G
+      C a
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Ciotka Zorra z Ameryki
+      Ma samochód na guziki
+      Jeździ na nim jak na krowie
+      I udaje pogotowie
+    chords: |-
+      C a
+      F G
+      C a
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      To już koniec tej ballady
+      Kto nie słuchał ten niech wie
+      Że najlepszy dziki zachód
+      Będzie zawsze tam gdzie chcesz
+    chords: |-
+      C a
+      F G
+      C a
+      F C
+    shift: false
+  - refren: 1

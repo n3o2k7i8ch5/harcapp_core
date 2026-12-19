@@ -1,0 +1,84 @@
+id: o!_jezusa_narodzonego_wszyscy_witajmy
+title: Jezusa narodzonego wszyscy witajmy
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nhJAfNGdfvA
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oddajmy wesoło, skłaniajmy swe czoło
+    Skłaniajmy swe czoło Panu naszemu
+  chords: |-
+    D G A D
+    h G D A D
+  shift: true
+parts:
+  - text: |-
+      Jezusa narodzonego wszyscy witajmy
+      Jemu po kolędzie dary wzajem oddajmy
+    chords: |-
+      D G D A D
+      D G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Oddajmy za złoto wiarę, czyniąc wyznanie
+      Że to Bóg i człowiek prawy leży na sianie
+    chords: |-
+      D G D A D
+      D G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Oddajmy też na kadzidło Panu nadzieję
+      Że Go będziem widzieć w niebie, mówiąc to śmiele
+    chords: |-
+      D G D A D
+      D G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Oddajmy za mirrę miłość na dowód tego
+      Że Go nad wszystko kochamy z serca całego
+    chords: |-
+      D G D A D
+      D G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyjmij Jezu na kolędę te nasze dary
+      Przyjmij serca, dusze nasze za swe ofiary
+    chords: |-
+      D G D A D
+      D G D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Byśmy Cię samego kochali jak swego
+      Stwórcę na niebie
+    chords: |-
+      D G D A D
+      D G D A D
+    shift: false

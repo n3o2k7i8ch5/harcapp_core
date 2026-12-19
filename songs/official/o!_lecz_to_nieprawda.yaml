@@ -1,0 +1,91 @@
+id: o!_lecz_to_nieprawda
+title: Lecz to nieprawda
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: HO Ola Galij
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aleksandra.galij@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lecz to nieprawda ( To nie prawda)
+    Słuchaj mnie luźniej ( Słuchaj mnie luźniej)
+    Prawda wyjdzie na jaw
+    Sto lat później ( sto lat później)
+  chords: |-
+    a C F E
+    a C F E
+    a C F E
+    a C F E
+  shift: true
+parts:
+  - text: |-
+      Kiedy włóczędze skończyła się droga
+      Usiadł i przestał już wierzyć w Boga
+      Odtąd wycierał swe buty na brukach
+      Jedynie po to by prawdy szukać
+      Na Krętej drodze pod Radzyminem
+      Gdy się obejrzał ujrzał dziewczynę
+      Której nie widział już dosyć dawno
+      Choć była naga czy była prawdą
+    chords: |-
+      a C F E
+      a C F E
+      a C F E
+      F E
+      a C F E
+      a C F E
+      a C F E
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      A potem w karczmie pod Radzyminem
+      Razem z dziewczyną spili się winem
+      On jej powiedział , a ona jemu
+      Co ich łączyło dwadzieścia lat temu
+      Potem odeszli drogą na kwiecień
+      Poszli w następne dwudziestolecie
+      A kiedy marzec noc z dniem zeswatał
+      Kobieta znikła bo była datą
+    chords: |-
+      a C F E
+      a C F E
+      a C F E
+      F E
+      a C F E
+      a C F E
+      a C F E
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nieraz księżyc w to jajo kacze
+      Marcowy kot jak dziecko zapłacze
+      Gdyby nie ojciec który był katem
+      To dziecko miałoby z dwadzieścia latek
+    chords: |-
+      a C F E
+      a C F E
+      a C F E
+      F E
+    shift: true

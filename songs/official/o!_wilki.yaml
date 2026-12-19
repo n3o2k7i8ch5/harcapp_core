@@ -1,0 +1,44 @@
+id: o!_wilki
+title: Wilki
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Hej wilki zasiądźmy w kręgu rady
+      Nim słońce na nocleg się kładzie
+      Wilk każdy jest siłą gromady
+      A siła jest w wilków gromadzie
+      Wilk każdy jest siłą gromady
+      A siła jest w wilków gromadzie
+    chords: ""
+    shift: false
+  - text: |-
+      Okrzykiem uczcijmy cześć wodza
+      Bo on nam wśród łowów przoduje
+      I uczy posłusznym być prawu
+      Co życiem wśród puszczy kieruje
+      I uczy posłusznym być prawu
+      Co życiem wśród puszczy kieruje
+    chords: ""
+    shift: false

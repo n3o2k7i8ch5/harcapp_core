@@ -1,0 +1,127 @@
+id: o!_takie_miejsce@pawel_czekalski
+title: Takie miejsce
+hid_titles: []
+text_authors:
+  - Paweł Czekalski
+composers:
+  - Paweł Czekalski
+performers:
+  - Paweł Czekalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LyXP0zk_O4M
+add_pers:
+  - person:
+      name: Teresa Różańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: teresa.rozanska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo jest takie miejsce
+    Co sercem otworzyć się da
+    A po to jest serce
+    Ten klucz, co na imię miłość ma
+    I dawać najwięcej
+    Najczęściej i każdego dnia
+    Otwierać, ja wiem
+    Że to pierwsze co dla mnie być ma
+  chords: |-
+    h D
+    A e
+    h D
+    A e
+    h D
+    A e
+    h D
+    A e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Może tak ze dwa słowa
+      A może więcej niż oba
+      Złożę w głowie, a słowa
+      Zrobią obraz wam w głowach
+      Może nie więcej obaw
+      Bo strach to rzecz niezdrowa
+      Po co bać się i chować
+      Zamiast działać od nowa
+
+      A kiedy coś się zawali
+      Się lepiej pytać niż chwalić się
+      Punkty XP nawalić w się
+      I być twardszym od stali, nie?
+      Czy już widzisz w oddali
+      Twą postać co cię ocali
+      Bo z niej już wykuty diament
+      Wierz w przyszłość - taką się stanie
+    chords: |-
+      h
+      D
+      A
+      e
+      h
+      D
+      A
+      e
+
+      h
+      D
+      A
+      e
+      h
+      D
+      A
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiara przełamie kamień
+      Za każdą rzecz co masz zamień się
+      Byle mieć wiarę w sobie
+      I nie byle co w głowie
+      Niech świat, co płynie grubą strugą
+      Ku potencjalnym zgubom
+      Se płynie, a ty wal w drugą
+      I powiedz nie jestem sługą
+
+      Niech inni lecą w poddanie
+      Gdy Ty dublujesz oddane
+      Gdy zbierasz żniwo zasiane
+      Dom stawiasz gliną i sianem
+      Mrowie pomysłów, bo w głowie
+      Nie rządzi TV, lecz człowiek
+      Co w lustrze codziennie powie -
+      Dzień dobry, dla siebie zrobię
+    chords: |-
+      h
+      D
+      A
+      e
+      h
+      D
+      A
+      e
+
+      h
+      D
+      A
+      e
+      h
+      D
+      A
+      e
+    shift: false
+  - refren: 1

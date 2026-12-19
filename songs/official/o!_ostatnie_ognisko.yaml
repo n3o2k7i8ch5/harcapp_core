@@ -1,0 +1,152 @@
+id: o!_ostatnie_ognisko
+title: Ostatnie ognisko
+hid_titles: []
+text_authors:
+  - dh Wojciech Bosowski
+composers:
+  - dh Wojciech Bosowski
+performers: []
+release_date: "2026-01-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Wojciech Bosowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: longfengbasingsee@gmail.com
+    user_key_ref: null
+  - person:
+      name: Wojciech Bosowski
+      rankHarc: ZhpHOc
+      rankInstr: null
+      druzyna: "4 JDH \"Palmiry\""
+      srodowisko:
+        custom: ZHP Jordanów
+      comment: null
+    email_ref: wojciech.bosowski@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: wojciech.bosowski@zhp.pl
+  contribution_date: "2026-07-08T16:10:40.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tańczący wesoło płomień
+      Rozświetla nasz czas
+      Choć ostatni słońca promień
+      Dawno zgasł
+
+      Dorzuć więc do ognia drwa
+      Ostatni dziś raz
+      I niech na wiek wieków trwa
+      Ten żar łączący nas
+    chords: |-
+      G D e
+      G D e
+      G D e
+      C D
+
+      G D e
+      G D e
+      G D e
+      C D
+    shift: false
+  - text: |-
+      Chodź, usiądź przy mnie blisko
+      Bo to może być nasze ostatnie ognisko
+      Chodź usiądź w kręgu z nami
+      Nad morzem, jeziorem, pod górami
+    chords: |-
+      G D e C
+      G D e
+      G D e C
+      G D e
+    shift: false
+  - text: |-
+      Nasze głosy są już zdarte
+      Marzną ręce twe
+      Jednak to jest tego warte
+      Gdy wiesz że
+
+      Choć nie zasiądziemy znów
+      Wszyscy wśród tych drzew
+      To po latach nadal tu
+      Wiatr będzie nieść nasz śpiew
+    chords: |-
+      G D e
+      G D e
+      G D e
+      C D
+
+      G D e
+      G D e
+      G D e
+      C D
+    shift: false
+  - text: |-
+      Chodź, usiądź przy mnie blisko
+      Bo to może być nasze ostatnie ognisko
+      Chodź usiądź w kręgu z nami
+      Przy ogniu, przy świecach, pod gwiazdami
+    chords: |-
+      G D e C
+      G D e
+      G D e C
+      G D e
+    shift: false
+  - text: |-
+      Wkrótce odejdziemy w noc
+      Płomień gaśnie już
+      W nas zostanie wspomnień moc
+      Piach z gór i z mórz
+
+      A jak zgodnie z wolą twą
+      Udasz się ku drzwiom
+      Zaśpiewaj raz ostatni to
+      Nim wrócisz gdzie twój dom
+    chords: |-
+      G D e
+      G D e
+      G D e
+      C D
+
+      G D e
+      G D e
+      G D e
+      C D
+    shift: false
+  - text: |-
+      Chodź, usiądź przy mnie blisko
+      Bo to może być nasze ostatnie ognisko
+      Chodź usiądź obok nas
+      Bo znów pożegnania nadszedł czas
+    chords: |-
+      G D e C
+      G D e
+      G D e C
+      G D e
+    shift: false
+  - text: |-
+      Chodź, usiądź przy mnie blisko
+      Bo to może być nasze ostatnie ognisko
+      Chodź usiądź obok nas
+      Bo znów pożegnania nadszedł czas
+    chords: |-
+      G D e C
+      G D e
+      G D e C
+      G D e
+    shift: false

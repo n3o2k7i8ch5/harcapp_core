@@ -1,0 +1,122 @@
+id: o!_ciagna_ciagna_sanie@skaldowie
+title: Ciągną, ciągną sanie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Skaldowie
+release_date: "1969-01-18T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: vai57ui11Ys
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pa pa pa pa
+      Pa pa pa pa
+      Pa pa pa pa
+      Pa pa
+    chords: ""
+    shift: false
+  - text: |-
+      Ciągną, ciągną sanie
+      Góralskie koniki
+      Hej, jadą w saniach panny
+      Przy nich janosiki
+      Hej, jadą w saniach panny
+      Przy nich janosiki
+    chords: |-
+      C F G
+      C F G
+      C d
+      G C
+      C d
+      G C
+    shift: false
+  - text: |-
+      Coraz który krzyknie
+      Nie wiadomo na co
+      Hej, echo odpowiada
+      Bo mu za to płacą
+      Hej, echo odpowiada
+      Bo mu za to płacą
+    chords: |-
+      C F G
+      C F G
+      C d
+      G C
+      C d
+      G C
+    shift: false
+  - text: |-
+      Spod kopyt lecą skry
+      Hej lecą skry
+      Zmarznięta ziemia drży
+      Hej ziemia drży
+      Dziewczyna tuli się
+      Hej tuli się
+      Z kopyta kulig rwie
+      Hej kulig rwie
+
+      Patrz gwiazdy świecą w domach
+      Nisko na dnie
+      Z kopyta kulig rwie
+      Z kopyta kulig rwie
+      Z kopyta kulig rwie
+      Z kopyta kulig rwie
+    chords: |-
+      A h
+      cis h
+      A h
+      cis h
+      cis fis
+      h D
+      A h
+      cis h
+
+      C
+      h
+      G
+      h
+      G
+      h
+    shift: false
+  - text: |-
+      Pędzi, pędzi kulig
+      Niczym błyskawica
+      Hej, porwali te panny
+      Prosto od Kmicica
+      Hej, porwali te panny
+      Prosto od Kmicica
+    chords: |-
+      C F G
+      C F G
+      C d
+      G C
+      C d
+      G C
+    shift: false
+  - text: |-
+      Zbójnik od Kmicica
+      Zbójnik szarooki
+      Hej, z wierzchu baranica
+      A pod spodem smoking
+      Hej, z wierzchu baranica
+      A pod spodem smoking
+    chords: |-
+      C F G
+      C F G
+      C d
+      G C
+      C d
+      G C
+    shift: false

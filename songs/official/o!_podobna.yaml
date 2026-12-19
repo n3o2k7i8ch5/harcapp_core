@@ -1,0 +1,94 @@
+id: o!_podobna
+title: Podobna
+hid_titles: []
+text_authors:
+  - Justyna Chowaniak
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4yKqva7xu6M"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak jakby drzwi
+    Nie były wyjściem
+    A cisza spokój zjadła
+    Tylko świt
+    Udaje miejsce
+    W którym mogłabym
+  chords: |-
+    C
+    e
+    F C G
+    C
+    e
+    F
+  shift: true
+parts:
+  - text: |-
+      Tylko mi nie mów
+      Tylko mi nie mów
+      Że jest do mnie podobna
+      Tylko mnie nie drap
+      Tylko mi nie krój
+      W kostkę serca po nocach
+    chords: |-
+      C
+      a
+      G F
+      C
+      a
+      G F
+    shift: false
+  - refren: 1
+  - text: |-
+      Tylko mi nie mów
+      Tylko mi nie mów
+      Że chciałeś wszystko rozwiązać
+      Tylko mnie nie drap
+      Tylko mi nie krusz
+      Swoim szczęściem po oczach
+    chords: |-
+      C
+      a
+      G F
+      C
+      a
+      G F
+    shift: false
+  - refren: 1
+  - text: A czy ty mógłbyś już iść?
+    chords: |-
+      C e
+      F C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tylko mi nie mów
+      Tylko mi nie mów
+      Że jest do mnie podobna
+    chords: |-
+      C
+      a
+      G F
+    shift: false

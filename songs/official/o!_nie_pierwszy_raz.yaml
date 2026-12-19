@@ -1,0 +1,64 @@
+id: o!_nie_pierwszy_raz
+title: Nie pierwszy raz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Zuzanna Nawrot
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzannanawrot5c@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lecz może kiedyś w schronisku skąpany
+    Przez letni deszcz, co puka o drzwi, co puka
+    I coś ci wpadnie to zimnej herbaty
+    Samotność zacznie doskwierać ci
+  chords: |-
+    E fis D A
+    E fis D A
+    E fis D A
+    E fis D A
+  shift: true
+parts:
+  - text: |-
+      Nie pierwszy raz wędrówką styrany
+      Rozbijasz szałas, szałas ze snów
+      Pod niebem lecz, lecz dobrze wyspany
+      Wyruszasz rankiem donikąd znów
+    chords: |-
+      E fis D A
+      E fis D A
+      E fis D A
+      E fis D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdyby więc los odmienił twe plany
+      Pamiętaj, że my jesteśmy tu
+      Ogień w kominku, on ciągle się pali
+      Ogrzejesz dłonie, osuszysz lzy
+    chords: |-
+      E fis D A
+      E Fis D A
+      E fis D A
+      E fis D A
+    shift: false
+  - refren: 1

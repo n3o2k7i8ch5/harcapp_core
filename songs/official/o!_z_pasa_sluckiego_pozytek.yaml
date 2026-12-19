@@ -1,0 +1,107 @@
+id: o!_z_pasa_sluckiego_pozytek
+title: Z pasa słuckiego pożytek
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZYysKBjUgAQ
+add_pers:
+  - person:
+      name: Kacper Wietrzykowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.wietrzykowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Człowiek się staje bardziej ludzki
+      Gdy się przepasze pasem słuckim
+      Ów słuszną słynie w świecie sławą
+      Że lewą stronę ma i prawą
+      Te same wzory i ozdoby
+      Dwoisty dobór barw rozdziela
+      Tą stroną na wierzch znak żałoby
+      Odwrotną zasię znak wesela
+    chords: |-
+      e H7
+      C H7
+      e H7
+      C H7 e
+      D G D G
+      D G H7 e
+      D G D G
+      a e H7 e
+    shift: false
+  - text: |-
+      Kwiecista jest wymowa stroju
+      Milczącym mówcą szlachcic strojny
+      Lśni złotem brzuch na czas pokoju
+      A karmazynem na czas wojny
+      Pas przypisuje jak proporzec
+      Czyni hetmanem, lub hołyszem
+      Zechcesz poszarzy cię w pokorze
+      Wzrośniesz roziskrzy w słusznej pysze
+    chords: |-
+      D G D G
+      D G H7 e
+      D G D G
+      a e H7 e
+      f C7
+      Cis C7
+      f C7
+      Cis C7 f
+    shift: true
+  - text: |-
+      Gdy wobec wiary gnębi żal win
+      Pas słucki chwacko zeń wyzwoli
+      Tak się owiniesz jużeś kalwin
+      Na opak włożysz toś katolik!
+      Przy tym niewielka jest to praca
+      Gdy zmienny humor, mus, kaprys chęci
+      Ot, parę razy się poobracasz
+      Nawet się w głowie nie zakręci!
+    chords: |-
+      Dis Gis Dis Gis
+      Dis Gis C7 f
+      Dis Gis Dis Gis
+      b f C7 f
+      Dis Gis Dis Gis
+      Dis Gis C7 f
+      Dis Gis Dis Gis
+      b f C7 f
+    shift: true
+  - text: |-
+      Gdy słuckim pasem się przepaszesz
+      W siłę słabości zmieniasz lasze
+      Pas wszelkich możliwości miarką
+      Póki na brzuchu, póki na brzuchu
+      Póki na brzuchu - łeb na karku!
+      Póki na brzuchu - łeb na karku!
+    chords: |-
+      fis Cis7
+      D Cis7
+      fis Cis7
+      D Dis0 A Dis0
+      A E7 A Cis7 fis Cis7
+      D Cis7 fis
+    shift: false

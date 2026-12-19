@@ -1,0 +1,121 @@
+id: o!_krzyk
+title: Krzyk
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers: []
+release_date: "1989-12-13T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: XCKRGQZQ8a0
+add_pers:
+  - person:
+      name: wyw. Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: filip.bergier@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dlaczego wszyscy ludzie mają zimne twarze?
+      Dlaczego drążą w świetle ciemne korytarze?
+      Dlaczego ciągle muszę biec nad samym skrajem?
+      Dlaczego z mego głosu mało tak zostaje?
+    chords: |-
+      e fis h
+      e fis h
+      h e
+      Fis7
+    shift: false
+  - text: |-
+      Krzyczę, krzyczę, krzyczę, krzyczę wniebogłosy!
+      A! Zatykam uszy swe!
+      Smugi w powietrzu i mój bieg
+      Jak prądy niewidzialnych rzek
+      Mój własny krzyk, mój własny krzyk ogłusza mnie!
+    chords: |-
+      G h
+      G h
+      G
+      A
+      e fis
+    shift: false
+  - text: |-
+      A! Zatykam uszy swe!
+      Mój własny krzyk, mój własny krzyk ogłusza mnie!
+    chords: |-
+      G h
+      e fis h
+    shift: false
+  - text: |-
+      Kim jest ten człowiek, który ciągle za mną idzie?
+      Zamknięte oczy ma i wszystko nimi widzi!
+      Wiem, że on wie, że ja się strasznie jego boję
+      Wiem, że coś mówi, lecz zatkałam uszy swoje!
+    chords: |-
+      e fis h
+      e fis h
+      h e
+      Fis7
+    shift: false
+  - text: |-
+      Krzyczę, krzyczę, krzyczę, krzyczę wniebogłosy!
+      A czy ktoś zrozumie to?!
+      Nie kończy się ten straszny most
+      I nic się nie tłumaczy wprost
+      Wszystko ma drugie, trzecie, czwarte, piąte dno!
+    chords: |-
+      G h
+      G h
+      G
+      A
+      e fis
+    shift: false
+  - text: |-
+      A! Czy ktoś zrozumie to?!
+      Wszystko ma drugie, trzecie, czwarte, piąte dno!
+    chords: |-
+      G h
+      e fis h
+    shift: false
+  - text: |-
+      Mówicie o mnie, że szalona, że szalona!
+      Mówicie o mnie, ja to samo krzyczę o nas!
+      I swoim krzykiem przez powietrze drążę drogę
+      Po której wszyscy inni iść w milczeniu mogą
+    chords: |-
+      e fis h
+      e fis h
+      h e
+      Fis7
+    shift: false
+  - text: |-
+      Krzyczę, krzyczę, krzyczę, krzyczę wniebogłosy!
+      A! Ktoś chwyta, woła - stój!
+      Lecz wiem, że już nadchodzi czas
+      Gdy będzie musiał każdy z was
+      Uznać ten krzyk
+      Ten krzyk, ten krzyk z mych niemych ust
+      Za swój
+    chords: |-
+      G h
+      G h
+      G
+      A
+      e
+      fis
+      h e C h
+    shift: false

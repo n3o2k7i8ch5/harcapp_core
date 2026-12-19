@@ -1,0 +1,80 @@
+id: o!_droga@paulina_ferenc
+title: Droga
+hid_titles: []
+text_authors:
+  - Paulina Ferenc
+  - Krzysztof Sucharski
+composers:
+  - Paulina Ferenc
+performers:
+  - Paulina Ferenc
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Paulina Ferenc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: "@ur.fav.paulinka@gmail.com"
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie pamiętam już szlaków tych
+    Co doprowadziły mnie tu
+    Kiedyś ktoś powiedział mi
+    Nie idź drogą tą
+  chords: |-
+    e e a a
+    C D e G
+    e e a a
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Ognisko rospalone czeka
+      Na samym szczycie
+      Twoich Marzeń
+      Podejdź tu i ogrzej się nim
+      Bo na powrocie będziesz marzł
+    chords: |-
+      e e a a
+      C D
+      e G
+      e e a a
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ognisko dalej świeci jasno
+      Twój szczyt już blisko jest
+      Nie poddawaj się tak łatwo
+      Twoje marzenie spełni się
+    chords: |-
+      e e a a
+      C D e G
+      e e a a
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Ognisko już zgasło
+      Ten szczyt zdobyłeś już
+      Nie poddawaj się tak łatwo
+      Ostatnie to są słowa już
+    chords: |-
+      e e a a
+      C D e G
+      e e a a
+      C D e
+    shift: false

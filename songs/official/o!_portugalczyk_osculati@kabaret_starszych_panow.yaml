@@ -1,0 +1,65 @@
+id: o!_portugalczyk_osculati@kabaret_starszych_panow
+title: Portugalczyk Osculati
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Barbara Rylska
+release_date: "1959-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: g8uiahHYvd8
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W tym ogrodzie za Książęcą
+      Zmącił dusze mą dziewczęcą
+      Potem ciało zawiódł śmiało
+      Na Frascati
+      Tam, gdy z radia płynął walczyk
+      Wykorzystał Portugalczyk
+      Mnie ze szczętem!
+      Kto? Vincente Osculati!
+      A kiedy wschód zaczął ciut
+      Złocić kwiaty
+      Powiedział mnie twardo, że
+      Ne zaplati!
+    chords: ""
+    shift: false
+  - text: |-
+      Tak bezlitośnie mnie zdaniem tym zranił
+      Że nagle serce uwięzło mi w krtani!
+      Za oknem wiew powiał z drzew
+      Na Frascati
+      Osculati! Osculati!
+    chords: ""
+    shift: false
+  - text: |-
+      A kiedy wstałam i wyszłam bez słowa
+      Nie wyszedł za mną, nie dofinansował
+      I nigdy nie ujrzy mnie
+      Z nim już SPATiF
+      Osculati! Osculati!
+    chords: ""
+    shift: false
+  - text: |-
+      Portugalczyku, jak nóż bezlitosny
+      Naciąłeś dziewcząt jak róż w kraju sosny
+      Że tylko szept z tobą szedł
+      Słów jak liści
+      Nie uiści, nie uiści
+    chords: ""
+    shift: false

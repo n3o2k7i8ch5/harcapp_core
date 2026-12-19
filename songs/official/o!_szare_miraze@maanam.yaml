@@ -1,0 +1,114 @@
+id: o!_szare_miraze@maanam
+title: Szare miraże
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Maanam
+release_date: "1980-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "2gONxaO72Qo"
+add_pers:
+  - person:
+      name: Zuzanna Grzesiak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: gzuzia415@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tysiące twarzy, setki miraży
+    To człowiek tworzy metamorfozy
+    Tysiące twarzy, setki miraży
+    To człowiek tworzy metamorfozy
+    Tysiące twarzy, setki miraży
+    To człowiek tworzy metamorfozy
+    Metamorfozy
+    Metamorfozy
+    Metamorfozy
+    Metamorfozy
+  chords: |-
+    e D a h
+    e D C D
+    e D a h
+    e D C D
+    e D a h
+    e D C D
+    C D
+    C D
+    C D
+    C D
+  shift: true
+parts:
+  - text: ""
+    chords: e C D
+    shift: false
+  - text: |-
+      Tylko dlatego, że jesteś nikim
+      Możesz pogadać z drugim człowiekiem
+      Życie bogate, pełne sekretów
+      W szarym człowieku, w szarym człowieku
+    chords: |-
+      e D C D
+      e D C D
+      e D a h
+      e D a D
+    shift: false
+  - text: |-
+      Oszczędne słowa, twarze, uśmiechy
+      Nie mów za dużo szary człowieku
+      Choć jesteś nikim takim pozostań
+      Szare sekrety dla mnie pozostaw
+    chords: |-
+      e D C D
+      e D C D
+      e D a h
+      e D a D
+    shift: false
+  - refren: 1
+  - text: |-
+      I tajemnicą niech pozostanie
+      Co zwykle jadasz na śniadanie
+      I czy w tygodniu kochasz się
+      Razy siedem czy też pięć
+    chords: |-
+      e D C D
+      e D C D
+      e D a h
+      e D a D
+    shift: false
+  - text: |-
+      Twój dom wśród setek innych domów
+      Z szarymi drzwiami, z szarym balonem
+      Jeśli Cię dręczą szare sny
+      Zapukaj do mych szarych drzwi
+    chords: |-
+      e D C D
+      e D C D
+      e D a h
+      e D a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tylko dlatego, że jesteś nikim
+      Możesz pogadać z drugim człowiekiem
+      Życie bogate, pełne sekretów
+      W szarym człowieku, w szarym człowieku
+    chords: |-
+      e D C D
+      e D C D
+      e D a h
+      e D a D
+    shift: false
+  - refren: 1

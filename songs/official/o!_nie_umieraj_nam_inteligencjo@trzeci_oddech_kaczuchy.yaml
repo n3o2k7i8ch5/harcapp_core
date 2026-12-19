@@ -1,0 +1,102 @@
+id: o!_nie_umieraj_nam_inteligencjo@trzeci_oddech_kaczuchy
+title: Nie umieraj nam inteligencjo
+hid_titles: []
+text_authors:
+  - Andrzej Janeczko
+composers:
+  - Andrzej Janeczko
+performers:
+  - Trzeci Oddech Kaczuchy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NnoljOCSvww
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nie umieraj nam inteligencjo
+      Ty przedwojenna i z awansu społecznego
+      Ty podzielona Mazowieckim i Wałęsą
+      Miotana burzą braków do pierwszego
+    chords: |-
+      a E a
+      d E
+      d a
+      F E
+    shift: false
+  - text: |-
+      Ty wtłoczona i wgnieciona między klasy
+      Tę robotniczą tę rolniczą, ciągle zbędna
+      Pomijana przez kolejnych ekip asy
+      Żeby przeżyć, ty bądż inteligentna
+    chords: |-
+      a E a
+      d E
+      D a
+      F E
+    shift: false
+  - text: |-
+      Weż z Wyspiańskiego wstręt do Chochołów
+      A od Rejmonta przaśny spryt chłopski
+      Od Żeromskiego blask szklanych domów
+      A od Tuwima bukiet kwiatów polskich
+    chords: |-
+      a e a e
+      a e a e
+      F G C a
+      F E
+    shift: false
+  - text: |-
+      Od Gałczyńskiego naucz się pozbyć
+      Dwóch lewych rąk do bożka mamony
+      Od Żeleńskiego naucz się robić
+      Wszelkich oszustów w zielony balonik
+    chords: |-
+      a e a e
+      a e
+      F G C a
+      F E
+    shift: false
+  - text: |-
+      A gdy jeszcze weżmiesz coś dla siebie
+      Z Baczyńskiego, Stachury i Hłaski
+      Dostaniesz od Miłosza i Lema
+      I od nas stojące oklaski
+    chords: |-
+      a E a
+      d E
+      d a
+      F E
+    shift: false
+  - text: |-
+      A gdy ci przyjdzie upaść na kolana
+      I rękę po prośbie wyciągniesz niechętnie
+      Uczyń to z godnością tytana
+      I nie umieraj - lecz proś o wsparcie
+      Inteligentnie
+
+      Nie umieraj nam inteligencjo!
+    chords: |-
+      a E a
+      d E
+      d a
+      F E
+      a
+
+      a E a
+    shift: false

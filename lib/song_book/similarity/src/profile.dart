@@ -2,7 +2,7 @@
 library;
 
 import 'package:harcapp_core/comm_classes/text_utils.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song.dart';
 
 import 'chords.dart';
 import 'evidence.dart' show MetadataField;
@@ -33,7 +33,7 @@ class ProfileLine {
 /// sklejone albo rozbite inaczej niż w drugiej piosence.
 class LineWindow {
   final List<int> trigrams;
-  /// Numery wersów w [SongProfile.lines].
+  /// Numery wersów w [SongSimilarityProfile.lines].
   final int first, second;
   LineWindow(String text, this.first, this.second) : trigrams = trigramsOf(text);
 }
@@ -66,15 +66,17 @@ int _syllables(String line) {
   return n;
 }
 
-/// Piosenka sprowadzona do tego, co potrzebne do porównań. Nad [SongCore],
-/// nie `SongRaw`: apka liczy odcisk ze swojego `Song`.
+/// Piosenka sprowadzona do tego, co potrzebne do porównań. Liczona
+/// z nagłówka i treści ([SongSimilarityProfile.of]) — tak samo dla piosenki
+/// z bazy, z pliku i ze szkicu w edytorze, więc moduł nie zależy ani od
+/// edytora, ani od Fluttera.
 ///
-/// Pola czyta się z piosenki **w konstruktorze** — `SongRaw` jest mutowalny,
-/// a odcisk ma opisywać piosenkę z chwili, w której go policzono. Słowa
-/// liczą się od razu (potrzebuje ich indeks), wersy, chwyty i metrum dopiero
-/// przy pierwszym porównaniu: indeks śpiewnika porównuje z pojedynczymi
-/// kandydatami, więc większość piosenek nigdy ich nie potrzebuje.
-class SongProfile {
+/// Słowa liczą się od razu (potrzebuje ich indeks), wersy, chwyty i metrum
+/// dopiero przy pierwszym porównaniu: indeks śpiewnika porównuje
+/// z pojedynczymi kandydatami, więc większość piosenek nigdy ich nie
+/// potrzebuje. Nagłówek i treść są niezmienne, więc odcisk dalej opisuje
+/// piosenkę z chwili, w której go policzono.
+class SongSimilarityProfile {
   final String id;
   final String title;
   /// Tytuł główny po normalizacji jak w wyszukiwarce.
@@ -91,37 +93,38 @@ class SongProfile {
   /// Wszystkie słowa tekstu.
   final Set<String> words;
 
-  SongProfile._(this.id, this.title, this.titleKey, this.titleKeys, this.youtubeId, this.metadata,
+  SongSimilarityProfile._(this.id, this.title, this.titleKey, this.titleKeys, this.youtubeId, this.metadata,
       this._rawText, this._rawChords, List<List<String>> orderedWords)
       : _ordered = [for (final w in orderedWords) w.join(' ')],
         words = {for (final w in orderedWords) ...w};
 
-  factory SongProfile(SongCore s) {
-    final text = s.text;
-    final titleKey = searchableString(s.title);
-    return SongProfile._(
-      s.id,
-      s.title,
+  factory SongSimilarityProfile.of(Song song) {
+    final Song(:header, :content) = song;
+    final text = content.text;
+    final titleKey = searchableString(header.title);
+    return SongSimilarityProfile._(
+      header.id,
+      header.title,
       titleKey,
       {
         titleKey,
-        for (final h in s.hidTitles) searchableString(h),
+        for (final h in content.hidTitles) searchableString(h),
       }..remove(''),
-      (s.youtubeVideoId ?? '').trim(),
+      (header.youtubeVideoId ?? '').trim(),
       {
-        MetadataField.title: s.title.trim(),
-        MetadataField.hidTitles: _list(s.hidTitles),
+        MetadataField.title: header.title.trim(),
+        MetadataField.hidTitles: _list(content.hidTitles),
         // Tylko jako opis, nie jako tytuł: wspólna bajka to nie ta sama piosenka.
-        MetadataField.origins: _list([for (final o in s.origins) o.text]),
-        MetadataField.authors: _list(s.authors),
-        MetadataField.composers: _list(s.composers),
-        MetadataField.performers: _list(s.performers),
-        MetadataField.releaseDate: s.releaseDate?.toIso8601String() ?? '',
-        MetadataField.youtube: (s.youtubeVideoId ?? '').trim(),
-        MetadataField.tags: _list(s.tags),
+        MetadataField.origins: _list([for (final o in content.origins) o.text]),
+        MetadataField.authors: _list(content.authors),
+        MetadataField.composers: _list(content.composers),
+        MetadataField.performers: _list(header.performers),
+        MetadataField.releaseDate: content.releaseDate?.toIso8601String() ?? '',
+        MetadataField.youtube: (header.youtubeVideoId ?? '').trim(),
+        MetadataField.tags: _list(header.tags),
       },
       text,
-      s.chords,
+      content.chords,
       [
         for (final line in text.split('\n'))
           if (lineWords(line) case final words when words.isNotEmpty) words,
@@ -184,7 +187,7 @@ class SongProfile {
   /// Tytuł główny jednej piosenki jest tytułem (głównym albo ukrytym)
   /// drugiej. Sam wspólny tytuł ukryty to za mało: ukryte bywają tagami
   /// („Kasia Sienkiewicz” na czterech różnych piosenkach).
-  bool sharesTitleWith(SongProfile o) =>
+  bool sharesTitleWith(SongSimilarityProfile o) =>
       (titleKey.isNotEmpty && o.titleKeys.contains(titleKey)) ||
       (o.titleKey.isNotEmpty && titleKeys.contains(o.titleKey));
 }

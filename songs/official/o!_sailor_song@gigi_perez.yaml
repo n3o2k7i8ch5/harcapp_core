@@ -1,0 +1,115 @@
+id: o!_sailor_song@gigi_perez
+title: Sailor Song
+hid_titles: []
+text_authors:
+  - Gigi Perez
+composers: []
+performers:
+  - Gigi Perez
+release_date: "2024-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "1lrFsXkT_rM"
+add_pers:
+  - person:
+      name: Maria Stacharska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maria.f.stacharska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oh, won't you kiss me on the mouth and
+    Love me like a sailor?
+    And when you get a taste
+    Can you tell me what's my flavor?
+    I don't believe in God
+    But I believe that you're my savior
+    My mom says that she's worried
+    But I'm covered in this favor
+    And when we're getting dirty
+    I forget all that is wrong
+    I sleep so I can see you
+    'cause I hate to wait so long
+    I sleep so I can see you and I hate to wait so long
+  chords: |-
+    C
+    e
+    G
+    G
+    C
+    e
+    G
+    G
+    C
+    e
+    G
+    G
+    C e
+    G G
+  shift: true
+parts:
+  - text: |-
+
+      I saw her in the rightest way
+      Looking like Anne Hathaway
+      Laughing while she hit her pen
+      And coughed, and coughed
+      And then, she came up to my knees
+      Begging, baby, would you please
+      Do the things you said you'd do
+      To me, to me
+    chords: |-
+      C e
+      G
+      C e
+      G
+      C e
+      G
+      C e
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      She took my fingers to her mouth
+      The kind of thing that makes you proud
+      That nothing else had ever
+      Worked out, worked out
+      And maybe I tried other things
+      But nothing can capture the sting
+      Of the venom, she's gonna spit out right now
+    chords: |-
+      C e
+      G
+      C e
+      G
+      C e
+      G
+      C e G
+    shift: false
+  - refren: 1
+  - text: |-
+      And we can run away to the walls inside your house
+      I can be the cat, baby, you can be the mouse
+      And we can laugh off things
+      That we know nothing about
+      We can go forever until you wanna sit it out
+    chords: |-
+      C e
+      G
+      C
+      e
+      G
+    shift: false

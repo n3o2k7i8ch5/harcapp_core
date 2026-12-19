@@ -1,0 +1,139 @@
+id: o!_zmienia_niezmiennie@michal_zielen
+title: Zmienia niezmiennie
+hid_titles: []
+text_authors:
+  - Paweł "Aldaron" Czekalski
+composers: []
+performers:
+  - Michał Zieleń
+release_date: "2017-03-03T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: cHmht85wsDs
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wyruszamy w świat gdy oświetlone łąki
+    Gdy powietrze słońcem pachnie
+    I sam czuję się jak wiatr
+    Co rozwiewa smutki, zimy, na gałęziach pąki
+    Nie rezygnuj z celu
+    Czasem kwestią jest tylko czas
+
+    Wyruszamy w drogę pełną zauroczeń
+    W niewiadomej owej
+    Wielki spokój każdy ma z nas
+    To uczucie, co najbardziej
+    Można nazwać domem
+    Spośród wszystkich miejsc
+    Które przywitają nas
+  chords: |-
+    fis D
+    A
+    E
+    fis D
+    A
+    E
+
+    fis D
+    A
+    E
+    fis
+    D
+    A
+    E
+  shift: true
+parts:
+  - text: |-
+      Zmienia się ziemia
+      Braciszku codziennie
+      I ty się w tym siostrzyczko
+      Zmieniasz niezmiennie
+      Zapadły w sen zimowy
+      Komfortowej drętwoty
+      Plotę o tym ploty, że źle mi na ziemi
+      I inne głupoty
+    chords: |-
+      fis D
+      A E
+      fis D
+      A E
+      fis D
+      A E
+      fis D
+      A E
+    shift: false
+  - text: |-
+      Choć miejsce, to co w tamtym tutaj
+      Nie ten czas, co w tamtym teraz
+      Przestrzeń spała tutaj w bielach
+      Albo bujała w zieleniach
+      We wnętrzu pieca płonie
+      To samo drzewo co je
+      Wolałbym teraz widzieć
+      Po słonecznej ziemi stronie
+    chords: |-
+      fis
+      D
+      A
+      E
+      fis
+      D
+      A
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie bać się przemian
+      Bracie są niezbędne
+      Ich skutkiem siostrzyczko
+      Ty także tu jesteś
+      Jak łatwo w rutynie
+      Wygodnych chwil bywać
+      Miej radość i siłę
+      Na nowo odkrywać
+    chords: |-
+      fis D
+      A E
+      fis D
+      A E
+      fis D
+      A E
+      fis D
+      A E
+    shift: false
+  - text: |-
+      Choć inne miejsce niż tym tutaj
+      Ten sam czas, co w tamtym teraz
+      Przestrzeń spała tutaj w bielach
+      Albo bujała w zieleniach
+      We wnętrzu pieca płonie
+      To samo drzewo ,co je
+      Przytulał już na ziemi
+      Niezmiennie zmienny człowiek
+    chords: |-
+      fis
+      D
+      A
+      E
+      fis
+      D
+      A
+      E
+    shift: false

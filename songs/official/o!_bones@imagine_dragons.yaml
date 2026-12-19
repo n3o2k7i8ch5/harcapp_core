@@ -1,0 +1,161 @@
+id: o!_bones@imagine_dragons
+title: Bones
+hid_titles: []
+text_authors:
+  - Imagine Dragons
+composers:
+  - Imagine Dragons
+performers:
+  - Imagine Dragons
+release_date: "2022-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: TO-_3tck2tg
+add_pers:
+  - person:
+      name: Magdalena Biniak
+      rankHarc: null
+      rankInstr: null
+      druzyna: "5 wdh im. Floriana Marciniaka we Wronkach"
+      srodowisko:
+        hufiecSlug: szamotuly
+      comment: null
+    email_ref: magdalena2013b@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: magdalena2013b@gmail.com
+  contribution_date: "2026-09-19T11:24:37.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I-I-I got this feeling, yeah, you know
+    Where I'm losing all control
+    'Cause there's magic in my bones
+    I-I-I got this feeling in my soul
+    Go ahead and throw your stones
+    'Cause there's magic in my bones
+  chords: |-
+    A E
+    G
+    D
+    A E
+    G
+    D
+  shift: true
+parts:
+  - text: ""
+    chords: E
+    shift: false
+  - text: |-
+      Gimme, gimme, gimme some time to think
+      I'm in the bathroom, looking at me
+      Face in the mirror is all I need (ooh)
+      Wait until the reaper takes my life
+      Never gonna get me out alive
+      I will live a thousand million lives (ooh)
+    chords: |-
+      A
+      E
+      G D
+      A
+      E
+      G D
+    shift: false
+  - text: |-
+      My patience is waning
+      Is this entertaining?
+      Our patience is waning
+      Is this entertaining?
+    chords: |-
+      A
+      E
+      G
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Playing with a stick of dynamite
+      There was never gray in black and white
+      There was never wrong 'til there was right (ooh, oh)
+      Feeling like a boulder hurtling
+      Seeing all the vultures circling
+      Burning in the flames I'm working in
+      Turning in a bed that's darkening
+    chords: |-
+      A
+      E
+      G D
+      A
+      E
+      G
+      D
+    shift: false
+  - text: |-
+      My patience is waning
+      Is this entertaining?
+      Our patience is waning
+      Is this entertaining?
+    chords: |-
+      A
+      E
+      G
+      G
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: A E G
+    shift: false
+  - text: "'Cause there's magic in my bones"
+    chords: D
+    shift: false
+  - text: |-
+      Look in the mirror of my mind
+      Turning the pages of my life
+      Walking the path so many paced a million times
+      Drown out the voices in the air
+      Leaving the ones that never cared
+      Picking the pieces up and building to the sky
+    chords: |-
+      A
+      E
+      G D
+      A
+      E
+      G D
+    shift: false
+  - text: |-
+      My patience is waning
+      Is this entertaining?
+      Our patience is waning
+      Is this entertaining?
+    chords: |-
+      A
+      E
+      G
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      There goes my mind (I-I-I)
+      Don't mind
+      There goes my mind (there it goes, there it goes)
+      There goes my mind (I-I-I)
+      Don't mind (there it goes)
+      There goes my mind
+      'Cause there's magic in my bones
+    chords: |-
+      A
+      E
+      G D
+      A
+      E
+      G
+      D
+    shift: false

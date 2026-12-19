@@ -1,0 +1,92 @@
+id: o!_acidland@myslovitz
+title: Acidland
+hid_titles: []
+text_authors:
+  - Myslovitz
+composers:
+  - Myslovitz
+performers:
+  - Myslovitz
+release_date: "2002-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Kwiatkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: j.kwiat06@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie poddaj się, bierz życie jakim jest
+    I pomyśl, że na drugie nie masz szans
+  chords: |-
+    C G G7
+    C G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Po co ten stres, myślisz, że nie masz nic
+      Każdy ma - nawet ty
+      Czasem trzeba to po prostu znaleźć
+      Miłość, noc i deszcz, życie też
+      Dla tego warto starać się
+      Powiedz, czy naprawdę nic nie jesteś wart
+      Znajdź to w sobie, tak
+    chords: |-
+      C G
+      a
+      a F G
+      C G
+      G
+      a
+      F G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ten kraj jest jak psychodeliczny lot
+      Czujesz, że nie zmienisz nic
+      Spróbuj wziąć z tego coś
+      To przecież twoje życie jest
+      Popełniaj błędy i naprawiaj je
+      Gdy dotkniesz dna odbijaj się
+      Wykorzystaj czas
+      Drugiego już nie będziesz miał
+    chords: |-
+      C
+      G
+      a
+      a F G
+      C
+      G
+      a
+      F G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Odetchnij więc, zastanów się, znajdź jego sens
+      Bierz życie takim jakie jest
+      I ciągle szarp i zmieniaj je, przed siebie idź
+      Bierz życie takim jakie jest
+      I zmieniaj je i ciągle walcz, przed siebie idź
+    chords: |-
+      C G
+      G G7
+      C G
+      G G7
+      C G
+    shift: false

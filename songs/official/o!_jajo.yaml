@@ -1,0 +1,51 @@
+id: o!_jajo
+title: Jajo
+hid_titles: []
+text_authors:
+  - Justyna Chowaniak
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MTB2iks83Jw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Niedotykane jajo
+      Co ludzie mi wmawiajo
+      A ja się tak nie daję, nie wymiękam
+      Chodź skorupka pęka w tylu miejscach
+    chords: |-
+      G
+      e
+      C D
+      G
+    shift: false
+  - text: |-
+      Jak posklejany wazon
+      Co ledwo trzyma fason
+      Bo tak naprawdę cała jestem w częściach
+      A dopiero teraz się rozkręcam
+    chords: |-
+      G
+      e
+      C D
+      G
+    shift: false

@@ -1,0 +1,90 @@
+id: o!_pojde_w_poloniny@dom_o_zielonych_progach
+title: Pójdę w połoniny
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Dom o Zielonych Progach
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WQFFcmYoV6k
+add_pers:
+  - person:
+      name: Witold Basiura
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: witold.basiura@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Pójdę w połoniny
+    W roztańczone bujne trawy
+    Pod rękę razem
+    Z polnym wiatrem
+    Między szumem liści
+    Ukryte słowa dla mnie
+    Zanucę je głośniej
+    Niech popłyną dalej gdzieś
+  chords: |-
+    E a
+    a G F
+    C
+    E
+    F C
+    F C
+    F C
+    E a G
+    F C
+  shift: true
+parts:
+  - text: |-
+      A ja wolę
+      Na zielonej łące siedzieć
+      Niźli w szarym mieście
+      Które głuche jest
+      Na moje wołanie
+      Na mój niemy krzyk
+      Na moją samotność
+      Obojętne jest
+    chords: |-
+      E a
+      a G F
+      C
+      E
+      F C
+      F C
+      F C
+      E a G
+      F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech na moim niebie
+      Rozniebieszczą się gwiazdy
+      Niczym Mały Książę
+      Będę sobie szedł
+      Może spotkam różę
+      Której kolców brak
+      Która zdradzi mi swe imię
+      I swój uśmiech da
+    chords: |-
+      E a
+      a G F
+      C
+      E
+      F C
+      F C
+      F C
+      E a G
+      F C
+    shift: false
+  - refren: 1

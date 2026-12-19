@@ -1,0 +1,137 @@
+id: o!_wiosna_1905@jacek_kaczmarski
+title: Wiosna 1905
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Zbigniew łapiński
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WozUE6r8X0I
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: ""
+  chords: |-
+    g G
+    g G
+    b B
+    b B
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Wiosenny dzień zapach lip
+      Po deszczu ulica lśni
+      Stuk podków i siodeł skrzyp
+      Koń wiosnę poczuł i rży
+      Bandytów złapano dwóch
+      Przez miasto prowadzą ich
+      Drży koński przy twarzy brzuch
+      Drży twarz przy końskim brzuchu
+    chords: |-
+      cis
+      cis
+      cis
+      cis
+      fis
+      fis
+      fis
+      Fis7
+    shift: false
+  - text: |-
+      Długo czekali na tę wiosnę
+      Całe swoich piętnaście lat
+
+      W marszu w Aleje Ujazdowskie
+      Z twarzy uśmiech dziecięcy spadł
+
+      Idą i drogi swej nie widzą
+      W myślach pierwszy piszą już list
+
+      Konie wędzidła swoje gryzą
+      Uszy drąży kozacki gwizd!
+    chords: |-
+      h H0
+      h H0
+      A4 A
+      d D0
+      d D0
+      Fis6 Fis
+      h H0
+      h H0
+      A4 A
+      d D0
+      d D0
+      B D4 D
+    shift: true
+  - refren: 1
+  - text: |-
+      To dzieci w słów wierzą sens
+      To dzieci marzą i śnią
+      To dzieciom sen spędza z rzęs
+      Dobro płacone ich krwią
+      Dorośli umieją żyć
+      Dorosłym sen mara śmiech
+      To dzieci będą się bić
+      Za słów dorosłych prawdę
+    chords: |-
+      cis
+      cis
+      cis
+      cis
+      fis
+      fis
+      fis
+      Fis7
+    shift: false
+  - text: |-
+      Przeszli, nie widać ich zza koni
+      Znika po kałużach ich ślad
+
+      Jeszcze w ostrogę szabla dzwoni
+      Czymże byłby bez tego świat
+
+      Pusta ulica pachnie deszczem
+      W drzewach jasny puszy się liść
+
+      W mokrym powietrzu ciągle jeszcze
+      Krąży kozacki gwizd!
+    chords: |-
+      h H0
+      h H0
+      A4 A
+      d D0
+      d D0
+      Fis6 Fis
+      h H0
+      h H0
+      A4 A
+      d D0
+      d D0
+      B D4 D
+    shift: true

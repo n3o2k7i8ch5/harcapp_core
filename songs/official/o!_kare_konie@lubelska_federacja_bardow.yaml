@@ -1,0 +1,129 @@
+id: o!_kare_konie@lubelska_federacja_bardow
+title: Kare Konie
+hid_titles: []
+text_authors:
+  - Jan Kondrak
+composers: []
+performers:
+  - Lubelska Federacja Bardów
+release_date: "2014-02-15T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Hj6Sq6ROBgk
+add_pers:
+  - person:
+      name: Piotr Mikołajczyk
+      rankHarc: ZhrMlodzik
+      rankInstr: null
+      druzyna: "84 ŁDH \"Cichociemni\" im. Spadochroniarzy AK"
+      srodowisko:
+        hufiecSlug: lodzki_polnoc_harcerzy
+        hideOrg: true
+      comment: null
+    email_ref: mikolajczyk838@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: mikolajczyk838@gmail.com
+  contribution_date: "2026-10-19T05:41:39.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ludowe"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ach gdzież moje kare konie
+    Ach gdzież moje lejce
+    A gdzież moja kochaneczka
+    Ulubione serce
+    A gdzież moja kochaneczka
+    Ulubione serce
+  chords: |-
+    fis
+    fis E
+    fis
+    E fis E
+    fis
+    E fis
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      W stajeneczce kare konie
+      W stajeneczce lejce
+      W pokoiku kochaneczka
+      Ulubione serce
+      W pokoiku kochaneczka
+      Ulubione serce
+    chords: |-
+      fis
+      fis E
+      fis
+      E fis E
+      fis
+      E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdzież moja studzieneczka
+      Com się w niej kompywał
+      A gdzież moja kochaneczka
+      Com do niej chodzy-wał
+      A gdzież moja kochaneczka
+      Com do niej chodzywał
+    chords: |-
+      fis
+      fis E
+      fis
+      E fis E
+      fis
+      E fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Ach gdzież moje kare konie
+      Ach gdzież moje lejce
+      Tam na wschodzie zakochanie
+      Na zachodzie ser-ce
+      Tam na wschodzie zakochanie
+      Na zachodzie serce
+    chords: |-
+      fis
+      fis E
+      fis
+      E fis E
+      fis
+      E fis
+    shift: false
+  - text: |-
+      Ach gdzież moje kare konie
+      Ach gdzież moje lejce
+      Tam na wschodzie zakochanie
+      Na zachodzie ser-ce
+      Tam na wschodzie zakochanie
+      Na zachodzie serce
+    chords: |-
+      fis
+      fis E
+      fis
+      E fis E
+      fis
+      E fis
+    shift: false
+  - text: |-
+      Ach gdzież moje kare konie
+      Ach gdzież moje lejce
+      Tam na wschodzie zakochanie
+      Na zachodzie ser-ce
+      Tam na wschodzie zakochanie
+      Na zachodzie serce
+    chords: |-
+      fis
+      fis E
+      fis
+      E fis E
+      fis
+      E fis
+    shift: false

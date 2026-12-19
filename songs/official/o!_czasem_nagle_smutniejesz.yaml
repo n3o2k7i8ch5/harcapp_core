@@ -1,0 +1,74 @@
+id: o!_czasem_nagle_smutniejesz
+title: Czasem nagle smutniejesz
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VXFUN7vwh0I
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Czasem nagle smutniejesz
+      To jakby dnia ubywa
+      I nie wiem jak ci pomóc
+      Więc tylko proszę - wybacz
+    chords: |-
+      d B C
+      A g A
+      B g
+      A A7
+    shift: false
+  - text: |-
+      Czasem łzy w twoich oczach
+      Na krótką chwilę goszczą
+      I nie wiem czy coś mówić
+      I nawet nie wiem po co
+    chords: |-
+      D
+      B
+      G
+      A A7
+    shift: false
+  - text: |-
+      Puszczam więc wtedy latawce
+      Ze śmiechu mego śmieszne
+      I znowu dnia przybywa
+      Powietrze staje się lżejsze
+    chords: |-
+      d B C
+      A g A
+      B g
+      A A7
+    shift: false
+  - text: |-
+      I lżejsza staje się wędrówka
+      Z plecakiem wciąż coraz cięższym
+      Nad domem przysiadła tęcza
+      Na nieba niebieskiej gałęzi
+    chords: |-
+      D
+      B
+      G
+      A A7
+    shift: false

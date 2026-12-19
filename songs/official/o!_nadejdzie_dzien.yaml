@@ -1,0 +1,57 @@
+id: o!_nadejdzie_dzien
+title: Nadejdzie dzień
+hid_titles: []
+text_authors:
+  - TGD
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GEdTViqxQIQ
+add_pers:
+  - person:
+      name: Anonim
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wszyscy ludzie klaszczą w dłonie
+    Cała ziemia śpiewa śpiewa
+    Wielka radość na Syjonie
+    Król zstępuje z nieba z nieba
+  chords: |-
+    C G D e
+    C G D e
+    C G D e
+    C G D e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Nadejdzie dzień, nadejdzie dzień
+      Nadejdzie dzień (nadejdzie dzień)
+      Zobaczy to zobaczy to każdy z nas
+      Nadejdzie dzień, nadejdzie dzień
+      Nadejdzie dzień (nadejdzie dzień)
+      Uwielbi Go cały świat (uwielbi go)
+    chords: |-
+      C
+      G
+      C D e
+      C
+      G
+      C D e
+    shift: false

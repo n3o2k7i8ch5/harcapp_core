@@ -1,0 +1,100 @@
+id: o!_los_cebula_i_krokodyle_lzy@coma
+title: Los cebula i krokodyle łzy
+hid_titles: []
+text_authors:
+  - Piotr Rogucki
+composers:
+  - Coma
+performers:
+  - Coma
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mlC0VDfp7PA
+add_pers:
+  - person:
+      name: Wojtek Marciniak
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "9 WDH w Orzechowie"
+      srodowisko:
+        hufiecSlug: poznan_rejon
+      comment: null
+    email_ref: marciniakwe46@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: marciniakwe46@gmail.com
+  contribution_date: "2026-09-20T17:19:36.984"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zostaw ten cholerny kubek
+      Potniesz sobie palce
+
+      Wypij mleko, umyj buzię
+      Przyjdę zanim zaśniesz
+    chords: |-
+      g F
+      B
+
+      g F
+      B
+    shift: false
+  - text: |-
+      To, że galaktyczny podmuch
+      Zniszczy cywilizację
+
+      To nie jest dostateczny powód
+      By wybuchać płaczem
+    chords: |-
+      g F
+      B
+
+      g F
+      B
+    shift: false
+  - text: |-
+      Dla nie też, niezbyt łaskawy był dzień
+      Dla mnie też za długa zima i zła
+      Dla mnie też, ale przyznaj
+      Że w sumie się żyje cudnie i
+      Przestań wyć przestań wyć przestań płakać
+    chords: |-
+      a F C
+      a F C
+      a F
+      C
+      a F C
+    shift: false
+  - text: |-
+      I po co czytasz komentarze
+      Sfrustowanych miernot
+
+      Niech się durnie trują jadem
+      Oszczędź sobie złego
+    chords: |-
+      g F
+      B
+
+      g F
+      B
+    shift: false
+  - text: |-
+      Dla nie też, niezbyt łaskawy był dzień
+      Dla mnie też za długa zima i zła
+      Dla mnie też, los cebula i krokodyle łzy
+      Przestań wyć przestań wyć przestań płakać
+    chords: |-
+      a F C
+      a F C
+      a F C
+      a F C
+    shift: false

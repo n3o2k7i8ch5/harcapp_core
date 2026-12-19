@@ -1,0 +1,130 @@
+id: o!_zombie@the_cranberries
+title: Zombie
+hid_titles: []
+text_authors:
+  - Dolores O'Riordan
+composers:
+  - Dolores O'Riordan
+performers:
+  - The Cranberries
+release_date: "1993-09-19T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "6Ejga4kJUts"
+add_pers:
+  - person:
+      name: Wojciech Poniewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: "5. Wodna Drużyna Harcerska"
+      srodowisko:
+        hufiecSlug: szamotuly
+        hideChoragiew: true
+        hideOkreg: true
+      comment: null
+    email_ref: wojtek.poniewski@zhp.pl
+    user_key_ref: null
+contributor_data:
+  email: wojtek.poniewski@gmail.com
+  contribution_date: "2026-06-28T15:36:49.498"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Historyczne"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    In your head, in your head, zombie
+    Zombie, zombie
+    What's in your head, in your head, zombie
+    Zombie, zombie
+  chords: |-
+    e C G
+    D
+    e C G
+    D
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: true
+  - text: |-
+      Another head hangs lowly, child is
+      Slowly taken
+      And the violence caused such silence
+      Who are we mistaken
+      But you see it's not me, it's not my family
+      In your head, in your head, they are
+      Fighting
+      With their tanks and their bombs and their
+      Bombs and their guns
+      In your head, in your head, they are
+      Crying
+    chords: |-
+      e C G
+      D
+      e C
+      G D
+      e C
+      G
+      D
+      e
+      C
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      e C G D
+      e C G D
+    shift: true
+  - text: |-
+      Another mother's breaking heart is
+      Taking over
+      When the violence causes silence, we
+      Must be mistaken
+      It's the same old theme since 1916
+      In your head, in your head, they're still
+      Fighting
+      With their tanks and their bombs and their
+      Bombs and their guns
+      In your head, in your head, they are
+      Dying
+    chords: |-
+      e C G
+      D
+      e C G
+      D
+      e C
+      G
+      D
+      e
+      C
+      G
+      D
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      e C G D
+      e C G D
+      e C e C
+      e C e C
+
+      e C G D
+      e C G D
+      e C G D
+
+      e C e C
+      e C e
+    shift: true

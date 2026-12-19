@@ -1,0 +1,142 @@
+id: o!_im_my_own_grandpa
+title: Im My Own Grandpa
+hid_titles: []
+text_authors:
+  - Willie Nelson
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bkX7IW7jpMw
+add_pers:
+  - person:
+      name: Paweł
+      rankHarc: ZhpHOc
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: pawel.re.28@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: pawel.re.28@gmail.com
+  contribution_date: "2026-09-02T12:30:42.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I'm my own grandpa
+    I'm my own grandpa
+    It sounds funny I know
+    But it really is so
+    I'm my own grandpa
+  chords: |-
+    C G C
+    F d G
+    C
+    F
+    C G C
+  shift: true
+parts:
+  - text: |-
+      Now, many many years ago
+      When I was twenty three
+      I was married to a widow
+      Who was pretty as could be
+      This widow had a grown-up daughter
+      Had hair of red
+      My father fell in love with her
+      And soon the two were wed
+    chords: |-
+      C
+      G
+      G
+      C
+      C
+      d
+      D
+      G
+    shift: false
+  - text: |-
+      This made my dad my son-in-law
+      And changed my very life
+      My daughter was my mother
+      'Cause she was my father's wife
+      To complicate the matters
+      Even though it brought me joy
+      I soon became the father
+      Of a bouncing baby boy
+    chords: |-
+      C
+      G
+      G
+      C
+      C
+      d
+      D
+      G
+    shift: false
+  - text: |-
+      My little baby then became
+      A brother-in-law to dad
+      And so became my uncle
+      Though it made me very sad
+      For if he was my uncle
+      That also made him the brother
+      Of the widow's grown-up daughter
+      Who, of course, was my step-mother
+    chords: |-
+      C
+      G
+      G
+      C
+      C
+      d
+      D
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      My father's wife then had a son
+      That kept them on the run
+      And he became my grandchild
+      For he was my daughter's son
+      My wife is now my mother's mother
+      And it makes me blue
+      Because, she is my wife
+      She's my grandmother too
+    chords: |-
+      C
+      G
+      G
+      C
+      C
+      d
+      D
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Now, if my wife is my grandmother
+      Then, I am her grandchild
+      And every time I think of it
+      It nearly drives me wild
+      For now I have become
+      The strangest case you ever saw
+      As husband of my grandmother
+      I am my own grandpa
+    chords: |-
+      C
+      G
+      G
+      C
+      C
+      d
+      D
+      G
+    shift: false
+  - refren: 2

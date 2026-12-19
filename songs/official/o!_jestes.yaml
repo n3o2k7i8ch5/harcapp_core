@@ -1,0 +1,114 @@
+id: o!_jestes
+title: Jesteś
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iGHkP38VHkY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jest tyle ciepła
+      W twym głosie, miła
+      Że nawet lodowiec
+      Z torbami byś puściła
+
+      Jest tyle wiary
+      W twej duszy, droga
+      Że Ocean Spokojny
+      Boso przejść byś mogła
+    chords: |-
+      e7
+      h C G
+      h
+      h C
+
+      h
+      h e7
+      D
+      D C G
+    shift: false
+  - text: |-
+      Jest tyle żaru
+      W twych słowach, piękna
+      Że ogień z ogniska
+      Dałby ci się opętać
+
+      Jest tyle światła
+      W twych śladach, mroczna
+      Że po krach lodowych
+      Też do mnie byś doszła
+    chords: |-
+      e7
+      h C G
+      h
+      h C
+
+      h
+      h e7
+      D
+      D C G
+    shift: false
+  - text: |-
+      Jest tyle czułości
+      W twych gestach, urocza
+      Że z każdej naszej chwili
+      Musi coś pozostać
+
+      Jest tyle mądrości
+      W twym serdecznym palcu
+      Że kwiaty pokojowe
+      Nie pozwolą zasnąć
+    chords: |-
+      e7
+      h C G
+      h
+      h C
+
+      h
+      h e7
+      D
+      D C G
+    shift: false
+  - text: |-
+      Jest tyle miłości
+      W twym sercu, mała
+      Że późny listopad
+      W lipiec byś zamieniała
+
+      Jest tyle błękitu
+      W twoich oczach, jasna
+      Że pójdę za tobą
+      Aż na koniec świata
+    chords: |-
+      e7
+      h C G
+      h
+      h C
+
+      h
+      h e7
+      D
+      D C G
+    shift: false

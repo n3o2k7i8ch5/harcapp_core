@@ -1,0 +1,101 @@
+id: o!_zaczniemy_od_zera@kwiat_jabloni
+title: Zaczniemy od zera
+hid_titles: []
+text_authors:
+  - Kasia Sienkiewicz
+composers:
+  - Kasia Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GYJbMq_FalA
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mamy tylko tu i teraz
+    Brakuje słów zaczniemy od zera
+    Tu i teraz
+    Brakuje słów zaczniemy od zera
+  chords: |-
+    A h f A E
+    h f A E
+    h f A E
+    h f A E
+  shift: true
+parts:
+  - text: |-
+      Gdy wiatr mnie unosi jak pyłki traw
+      Jak liście z drzew spadające
+      To nie wiem czy leci zupełnie sam
+      Czy może ja go unoszę
+    chords: |-
+      A D G
+      A D G
+      A D G
+      A D G
+    shift: false
+  - text: |-
+      Gdy rzeczy stają się wokół nas
+      To czuję że jest w nich pełność
+      Na to że są takie same jak ja
+      Że ja i Ziemia to jedno
+    chords: |-
+      A D G
+      A D G
+      A D G
+      A D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nurt zmianie zawsze prowadzi tam
+      Dokąd byśmy najmocniej chcieli
+      Nie zawszę twarz ma tę którą zna
+      Czasami czuje że strach mnie podzielił
+    chords: |-
+      A D G
+      A D G
+      A D G
+      A D G
+    shift: false
+  - text: |-
+      Lecz pewnie każda chwila jak ta
+      To wielkie źródło przypadku
+      I myślę że każdy też taką ma
+      Bo chwycić ją bardzo łatwo
+    chords: |-
+      A D G
+      A D G
+      A D G
+      A D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nikt nie powiedział że oddech może być taki ważny
+      Tak samo jak moment który rodzi się osobno w każdym
+      Nikt nie powiedział że oddech może być taki ważny
+      Tak samo jak moment który rodzi się osobno w każdym
+      Nikt nie powiedział że oddech może być taki ważny
+      Tak samo jak moment który rodzi się osobno w każdym
+      Nikt nie powiedział że oddech może być taki ważny
+      Tak samo jak moment
+    chords: |-
+      h f A E
+      h f A E
+      h f A E
+      h f A E
+      h f A E
+      h f A E
+      h f A E
+      h f
+    shift: false
+  - refren: 2

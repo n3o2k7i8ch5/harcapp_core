@@ -1,0 +1,247 @@
+id: o!_piosenka_szczepu_5
+title: Piosenka Szczepu Harcerskiego "Piątka"
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Antonina Sztyglic
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: sztyglica@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Piątka to nasz szczep
+    Czarno niebieskich barw
+    Każdy pozna tu
+    Kim jest siostra brat
+
+    Z naszych młodych serc
+    Z naszych silnych rąk
+    Wszyscy razem tu
+    Harcerski stwórzmy krąg
+  chords: |-
+    a F
+    C
+    G
+    a
+
+    a F
+    C
+    G
+    a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      15 numer nasza
+      Z nami radę dasz
+      Miś Wojtek przy nas jest
+      Radosną śpiew pieśń
+
+      Zuchy dzielne są
+      Pomocną niosą dłoń
+      Niebieskie berety
+      Na ich głowach lśnią
+    chords: |-
+      F
+      C
+      G
+      a
+
+      F
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Tornado nie boi się
+      Za rękę złapie Cię
+      Poprowadzi stąd
+      Gdzie przyjazny ląd
+
+      Wichura z nami jest
+      Jak my pomocna też
+      Każdy zuch w niej wie
+      Jak zachować się
+    chords: |-
+      F
+      C
+      G
+      a
+
+      F
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Opór mężny jesta
+      Przygoda wzywa nas
+      Wyruszamy dziś
+      Żeby poznać świat
+
+      Błękit nieba blaska
+      Harcerskiej drogi czar
+      Granat nocy mrok
+      Nadchodzi wspomnień czas
+    chords: |-
+      F
+      C
+      G
+      a
+
+      F
+      C
+      G
+      a
+    shift: false
+  - text: |-
+      Szarotka to ten kwiata
+      Który przetrwa wiatr
+      I wśród burzy też
+      Trzymamy razem się
+
+      Nasza drużyna więc
+      Łączy cały szczep
+      Dla harcerek tam
+      Wspaniałe miejsce jest
+    chords: |-
+      F
+      C
+      G
+      a
+
+      a F
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Filip krzyczy Grom
+      Wszyscy zbliżają się
+      Każdy nauczy się
+      Czym dyscyplina jest
+
+      To drużyna jesta
+      Wieluńskich chłopaków
+      Oni wiedzą, że
+      Jedną Drużyną są
+    chords: |-
+      F
+      C
+      G
+      a
+
+      F
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Błękit kolor nasza
+      Wszyscy wiedzą to
+      Czarny beret i
+      Głosów wspólny ton
+
+      Siłą naszą jesta
+      Przyjaźni wielka moc
+      Uścisk dłoni i
+      Zawsze czujny wzrok
+    chords: |-
+      F
+      C
+      G
+      a
+
+      F
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Czerń i granat jak
+      Zimowe niebo gdy
+      Na Polską ziemię spadł
+      Pierwszy cichociemny
+
+      Kiedy watry blaska
+      Nasz oświetla szlak
+      Wędrujmy drogą tą
+      Tam gdzie zawiedzie nas
+    chords: |-
+      F
+      C
+      G
+      a
+
+      F
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Wzbił się w niebo i
+      Wzleciał aż do gwiazd
+      Pełen mocy
+      Jiasny bił od niego blask
+
+      Rozpostarł skrzydła swe
+      A gdy zawiał wiatr
+      Dał mu ponieść się
+      Na ten najdłuższy szlak
+    chords: |-
+      F
+      C
+      G
+      a
+
+      F
+      C
+      G
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ogniska ciepły blask
+      Zebrał tutaj nas
+      Światełka lekki cień
+      Pokzał drogi cel
+
+      Przyjdzie nowy dzień
+      Wrócimy tutaj znów
+      Opowiemy Wam
+      Historie naszych kóz
+    chords: |-
+      F
+      C
+      G
+      a
+
+      F
+      C
+      G
+      a
+    shift: false
+  - refren: 1

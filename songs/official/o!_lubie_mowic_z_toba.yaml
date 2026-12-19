@@ -1,0 +1,62 @@
+id: o!_lubie_mowic_z_toba
+title: Lubię mówić z tobą
+hid_titles: []
+text_authors:
+  - Wojciech Żółty
+composers: []
+performers:
+  - Akurat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Qv1rXTrukzE
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I dlatego lubię mówić z Tobą
+    I dlatego lubię mówić z Tobą
+  chords: |-
+    cis E H cis
+    cis E H cis
+  shift: true
+parts:
+  - text: |-
+      Kiedy z serca płyną słowa
+      Uderzają z wielką mocą
+      Krążą blisko wśród nas ot tak
+      Dając chętnym szczere złoto
+    chords: |-
+      cis E
+      H cis
+      cis E
+      H cis
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdy myśli to co myśli
+      Myśli sobie moja głowa
+      Może w końcu mi się uda
+      Wypowiedzieć proste słowa
+    chords: |-
+      cis E
+      H cis
+      cis E
+      H cis
+    shift: false
+  - refren: 1

@@ -1,0 +1,86 @@
+id: o!_los_wloczegi
+title: Los włóczęgi
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: dpxHCSR7Euw
+add_pers:
+  - person:
+      name: st. trop. Wiktoria Pruszyńska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wkpruszynska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I mówię tak samemu sobie
+    Patrząc na wite z łyka kręgi
+    Szczęśliwy kogo przyozdobił
+    Kijem i torbą los włóczęgi
+
+    Kto w swym ubóstwie nie zna troski
+    Ani przyjaciół, ani wrogów
+    I może z wioski iść do wioski
+    Modląc się do spotkanych stogów
+  chords: |-
+    h G
+    A h
+    h G
+    A h
+
+    h G
+    A h
+    h G
+    A h
+  shift: true
+parts:
+  - text: |-
+      Pójdę jak szary brat zakonny
+      Albo włóczęga lnianowłosy
+      W tę stronę, z której na zagony
+      Leje się jasne mleko brzozy
+
+      Chcę ziemię z krańca w kraniec zmierzyć
+      Idąc za blaskiem gwiazdy płonej
+      I w szczęście bliźnich znów uwierzyć
+      Na między żytem rozdzwonionej
+    chords: |-
+      h G
+      h G
+      h e
+      A h
+
+      h G
+      h G
+      h e
+      A h
+    shift: false
+  - refren: 1
+  - text: |-
+      Świt ręką pełną złotej rosy
+      Rumiane jabłka zorzy strąca
+      Kosiarze grabiąc traw pokosy
+      Pieśnią witają mnie na łąkach
+    chords: |-
+      h G
+      h G
+      h e
+      A h
+    shift: false
+  - refren: 1

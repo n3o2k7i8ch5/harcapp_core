@@ -1,0 +1,96 @@
+id: o!_zawsze_z_toba_chcialem_byc
+title: Zawsze z tobą chciałbym być
+hid_titles: []
+text_authors:
+  - Lagwa Jacek Andrzej
+  - Wiśniewski Michał
+composers: []
+performers:
+  - Ich Troje
+release_date: "2001-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Wp57PXBB7Xg
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zawsze z tobą chciałbym być, przez cale lato
+    Zawsze z tobą chciałbym być, kochaj mnie za to
+    Zawsze z tobą chciałbym być, tylko we dwoje
+    Zawsze z tobą chciałbym być
+  chords: |-
+    F G C
+    F G C
+    F G C
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Zadzwoniłem w środku lata
+      Choć minęły już dwa lata
+      Ty nadal nie odzywasz się
+      Dziś ten list ci napisałem
+      Lato zbliża się więc chciałem
+      Powtórzyć tobie jeszcze raz, to co wtedy
+    chords: |-
+      C E
+      a F
+      C E a G
+      C E
+      a F
+      C E a G
+    shift: false
+  - text: |-
+      Zawsze z tobą chciałbym być, przez cale lato
+      Zawsze z tobą chciałbym być, kochaj mnie za to
+      Zawsze z tobą chciałbym być, tylko we dwoje
+      Zawsze z tobą chciałbym być
+    chords: |-
+      F G C
+      F G C
+      F G C
+      F G C
+    shift: true
+  - text: |-
+      Daj się skusić na wakacje
+      Morze, plaża i kolację
+      Będziemy tańczyć aż po świt
+      Chciałbym też w księżyca blasku
+      Stawiać z tobą babki z piasku
+      I wciąż do ucha szeptać ci, tak jak wtedy
+    chords: |-
+      C E
+      a F
+      C E a G
+      C E
+      a F
+      C E a G
+    shift: false
+  - text: |-
+      Zawsze z tobą, chciałbym być, przez cale lato
+      Zawsze z tobą chciałbym być, kochaj mnie za to
+      Zawsze z tobą chciałbym być, tylko we dwoje
+      Zawsze z tobą chciałbym być
+    chords: |-
+      F G C
+      F G C
+      F G C
+      F G C
+    shift: true

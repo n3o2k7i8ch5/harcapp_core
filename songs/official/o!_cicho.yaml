@@ -1,0 +1,92 @@
+id: o!_cicho
+title: Cicho
+hid_titles: []
+text_authors:
+  - Justyna Chowaniak
+composers: []
+performers:
+  - domowe melodie
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: W00fB1SnWyw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Cicho i ciszej
+      Nie da się wysłyszeć
+      Całego łba
+      Równo za mną chodzi
+      Jakby przylepiony
+      Do szyi wrak
+    chords: |-
+      G a
+      G a
+      F G
+      G a
+      G a
+      F G
+    shift: false
+  - text: |-
+      	Na ostatniej prostej
+      	Zabrakło tylko Ciebie
+      	Nie mogę się zatrzymać
+      	Bo wywrócę tę konstrukcję
+      	I choćbym bardzo chciała
+      	Mieć Cię częściej u mnie
+      	Wyniki badań mówią mi odwrotnie
+    chords: |-
+      G a
+      G a
+      G a
+      F G
+      G a
+      G a
+      G a F
+    shift: false
+  - text: |-
+      Cicho i ciszej
+      Nie da się wykrzyczeć
+      Całego łba
+      Równo za mną chodzi
+      Jakby przylepiony
+      Do szyi wrak
+    chords: |-
+      G a
+      G a
+      F G
+      G a
+      G a
+      F G
+    shift: false
+  - text: |-
+      	Z dachu kapie woda
+      	Nie mam teraz grosza
+      	Żeby odbudować nasz dom
+      	W którym po kawałku
+      	Zrzucasz mnie ze schodów
+      	A wczoraj już odcięli nam prąd
+    chords: |-
+      G a
+      G a
+      G a F
+      G a
+      G a
+      G a F
+    shift: false

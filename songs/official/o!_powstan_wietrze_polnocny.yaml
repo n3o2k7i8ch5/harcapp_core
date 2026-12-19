@@ -1,0 +1,60 @@
+id: o!_powstan_wietrze_polnocny
+title: Powstań wietrze północny
+hid_titles: []
+text_authors:
+  - Misty Edwards
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: R-Mw3CDoqMs
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Powstań wietrze północny
+      Wietrze południowy
+      Na mnie tchnij
+      Przybądź wietrze próby
+      Wietrze odświeżenia
+      Na mnie tchnij
+    chords: |-
+      C
+      F
+      C F
+      C
+      F
+      C F
+    shift: false
+  - text: |-
+      Niech zawieje wiatr, niech zawieje
+      Niech zawieje wiatr, niech zawieje
+      Niech zawieje wiatr, niech zawieje
+      Niech zawieje wiatr
+    chords: |-
+      C
+      F
+      C
+      F
+    shift: false
+  - text: |-
+      Znajdź dziś drogę do duszy mej
+      Otwórz dziś serca mojego drzwi
+      Uczyń to co chcesz
+      Uczyń to co chcesz
+      Uczyń to co chceeesz
+    chords: |-
+      C F
+      C F
+      C
+      F
+      C F
+    shift: false

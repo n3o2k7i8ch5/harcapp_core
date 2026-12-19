@@ -1,0 +1,155 @@
+id: o!_jozef_k@slowodaje
+title: Józef K.
+hid_titles: []
+text_authors:
+  - Tosia Bartyś
+composers:
+  - Tosia Bartyś
+performers:
+  - Słowodaję
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FkYU9jY_brI
+add_pers:
+  - email_ref: michal.pj.nowak@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: michal.pj.nowak@gmail.com
+  contribution_date: "2026-10-12T13:32:53.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W moim pokoju nie brakuje porządku
+      Splątane myśli poukładam w ładnym rządku
+      Wrzucę fajne zdjęcie zagłuszając winy piątku
+      I tak nie myślę o tym nieprzyjemnym wątku
+
+      Patrząc już na nią nie myślę o tobie
+      Choć trochę zajął mi ten uporczywy proces
+      Jak w Kafce się czuję gdy przyglądam się tu sobie
+      Na imię Józef mam choć dalej nie pogodzie
+    chords: |-
+      g c D
+      g c D
+      g c D
+      g c g
+
+      g c D
+      g c D
+      g c D
+      g c g
+    shift: false
+  - text: |-
+      Czasem cię wspomnę
+      Lecz się staram zapomnieć
+      Łatwiej mi spojrzeć w lustro
+      Łatwiej jest mi dążyć dalej i
+      Nie wiedzieć jak się czujesz teraz
+      Powiedz mi
+      Jak się czujesz teraz
+      Powiedz mi
+    chords: |-
+      g
+      C D
+      g
+      C D B
+      C D
+      Dis
+      C D
+      B
+    shift: false
+  - text: |-
+      Nie zadane pytania oczekują odpowiedzi
+      Lepiej by było przystąpić do spowiedzi
+      Prościej spojrzeć w oczy moich przyszłych dzieci
+      Łatwiej być dobrym, ale tylko w oczach sieci
+
+      Porządek mojej głowie nie ma ślepych ulic
+      Czarne i białe myśli łatwiej je wymówić
+      Czasami dostrzegę jakiś odcień niepewności
+      Szybko zagłuszam wszystkich nieproszonych gości
+    chords: |-
+      g c D
+      g c D
+      g c D
+      g c g
+
+      g c D
+      g c D
+      g c D
+      g c g
+    shift: false
+  - text: |-
+      Czasem cię wspomnę
+      Lecz się staram zapomnieć
+      Łatwiej mi spojrzeć w lustro
+      Łatwiej jest mi dążyć dalej i
+      Nie wiedzieć jak się czujesz teraz
+      Powiedz mi
+      Jak się czujesz teraz
+      Powiedz mi
+      Możesz ułatwić cierpienie takich dni
+      Proszę spójrz na mnie już
+      Wiem nie chcesz proszę nabierz dla mnie tch
+    chords: |-
+      g
+      C D
+      g
+      C D B
+      C D
+      Dis
+      C D
+      B B C
+      Dis B
+      g C
+      Dis B
+      g c D
+      g c D
+    shift: false
+  - text: |-
+      Może czasami przyjdzie taka wstrętna myśl
+      Życie nie koło jednak dalej muszę iść
+      Nie każdy musi wciąż próbować lepszym być
+      Nie przyznam tego nigdy koniec wreszcie z tym
+    chords: |-
+      g c D
+      g c D
+      g c D
+      g c g
+      g D Cis C
+      Cis
+    shift: false
+  - text: |-
+      Czasem cię wspomnę
+      Lecz się staram zapomnieć
+      Łatwiej mi spojrzeć w lustro
+      Łatwiej jest mi dążyć dalej i
+      Nie wiedzieć jak się czujesz teraz
+      Powiedz mi
+      Jak się czujesz teraz
+      Powiedz mi
+      Możesz ułatwić cierpienie takich dni
+      Proszę spójrz na mnie już
+      Wiem nie chcesz proszę nabierz dla mnie tch
+    chords: |-
+      g
+      C D
+      g
+      C D B
+      C D
+      Dis
+      C D
+      B B C
+      Dis B
+      g C
+      Dis B
+      g D Cis C
+      Cis
+    shift: false

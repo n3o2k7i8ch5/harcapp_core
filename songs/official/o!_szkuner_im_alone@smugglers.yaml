@@ -1,0 +1,115 @@
+id: o!_szkuner_im_alone@smugglers
+title: Szkuner I'm Alone
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Smugglers
+release_date: "2020-01-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: r9BVJYf-UkI
+add_pers:
+  - person:
+      name: Jakub Bryła
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakubbryla05@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Sam Neptun śpiewał szanty, po cichu sprzyjał nam
+    Więc bił rekordy Im Alone, choć groził wciąż Wuj Sam
+    Na jedną kartę wszystko, jak struna każdy bras
+    Niech diabli porwą Coast Guard, mawiał każdy z nas
+  chords: |-
+    C G
+    a H7
+    C G H7 e
+    a e
+  shift: true
+parts:
+  - text: |-
+      Baksztagiem pruł nasz I'm Alone hen, od Meksyku bram
+      A Jankes w dziób kopany po piętach deptał nam
+      Tysiące beczek rumu od lockerów aż po dno
+      I nawet kabla luzu choć byś robił nie wiem co
+    chords: |-
+      e G D
+      a7 e
+      e G D
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      A dawniej szkuner I'm Alone hen po łowiskach gnał
+      Lecz w końcu ryb zabrakło i głód zajrzał w oczy nam
+      Za burtę poszły sieci, bo tak krzyczał kobiet tłum
+      Jankesi mają ginu dość, postawmy więc na rum
+    chords: |-
+      e G D
+      a7 e
+      e G D
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy stawialiśmy żagle, to Coast Guard wpadał w trans
+      Ta banda głupków w baliach nie miała żadnych szans
+      Pułapkę zastawili gnoje choć tak dobrze szło
+      Posłali dzielny I'm Alone z ładunkiem aż na dno
+    chords: |-
+      e G D
+      a7 e
+      e G D
+      a e
+    shift: false
+  - text: |-
+      Niejeden w Nowej Szkocji szkuner taki spotkał los
+      A wszystko przez cholerny głód
+      I wiecznie pusty trzos
+      Choć jeden z nich nasz I'm Alone
+      Swe miejsce w pieśni ma
+      I pewnie Neptun lubi go i w kości na nim gra
+    chords: |-
+      e G D
+      a7
+      e
+      e G
+      D
+      a e
+    shift: false
+  - text: |-
+      I nawet śpiewa szanty, po cichu sprzyja nam
+      Choć leży na dnie I'm Alone i śmieje się Wuj Sam
+      Na jedną kartę wszystko, jak struna każdy bras
+      Niech diabli porwą Coast Guard, mawiał każdy z nas
+    chords: |-
+      C G
+      a H7
+      C G H7 e
+      a e
+    shift: false
+  - text: |-
+      A ci co pokład I'm Alone kochali jak swój dom
+      Nie dla nich blaski sławy
+      I nie dla nich w niebie tron
+      Niech mają choć ten cichy klang, jeden marny dzwon
+      I nich każdy do nich woła Hej, Smuggler z Im Alone
+    chords: |-
+      e G D
+      a7
+      e
+      e G D
+      a e
+    shift: false
+  - refren: 1

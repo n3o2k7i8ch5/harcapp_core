@@ -3,14 +3,13 @@ import 'package:flutter_material_design_icons/flutter_material_design_icons.dart
 import 'package:flutter_test/flutter_test.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
 import 'package:harcapp_core/comm_widgets/app_button.dart';
-import 'package:harcapp_core/comm_widgets/instrument_type.dart';
 import 'package:harcapp_core/song_book/playback/playback_controller.dart';
 import 'package:harcapp_core/song_book/playback/playback_session.dart';
 import 'package:harcapp_core/song_book/playback/playback_source.dart';
 import 'package:harcapp_core/song_book/playback/song_audio.dart';
 import 'package:harcapp_core/song_book/playback/widgets/song_playback_bar.dart';
 import 'package:harcapp_core/song_book/settings.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_header.dart';
 
 import 'test_settings.dart';
 
@@ -31,12 +30,8 @@ class FakeSession extends PlaybackSession {
   Future<void> seekImpl(Duration position) async {}
 }
 
-SongRaw song(String id, {String? yt}) {
-  final s = SongRaw.empty(id: id);
-  s.title = id;
-  s.youtubeVideoId = yt;
-  return s;
-}
+SongHeader song(String id, {String? yt}) =>
+    SongHeader(id: id, title: id, youtubeVideoId: yt);
 
 Widget wrap(Widget sliver) => Builder(
   builder:

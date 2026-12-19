@@ -1,0 +1,75 @@
+id: o!_wchodzac_na_polane
+title: Wchodząc na polanę
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na około mnie góry i góry
+    Złotymi wierchami oparte o wiatr
+    Góry i góry
+    Powietrze, lato i ja
+  chords: |-
+    D C
+    G D
+    D C
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Wychodzę na polanę, w zadumaniu trwam
+      Wchłonęły mnie ich liście, pochłonął mnie ich wiatr
+      A oczy ich widokiem nasycone są
+      Okryte paltem wspomnień cichutko do mnie drżą
+    chords: |-
+      D C
+      G D
+      D C
+      G A D
+    shift: false
+  - refren: 2
+  - text: |-
+      Źdźbło trawy swym grzebieniem uczesze mnie znów
+      Cichutko głosu drganiem zaśpiewa łąki chór
+      Zaproszę ją na koncert, ona potęgą jest
+      I wszystko na tej łące może zdarzyć się
+    chords: |-
+      D C
+      G D
+      D C
+      G A D
+    shift: false
+  - refren: 2
+  - text: |-
+      A kiedy czas włóczęgi skończy nagle się
+      I życia same cęgi będę brał co dzień
+      Znów stanie przed oczami wytarty stary szlak
+      Zostawię wszystko na nim i pójdę jeszcze raz
+    chords: |-
+      D C
+      G D
+      D C
+      G A D
+    shift: false
+  - refren: 2

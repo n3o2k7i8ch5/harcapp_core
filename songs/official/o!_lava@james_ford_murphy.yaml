@@ -1,0 +1,187 @@
+id: o!_lava@james_ford_murphy
+title: Lava
+hid_titles: []
+text_authors:
+  - James Ford Murphy
+  - Kuana Torres Kahele
+  - Nāpua Greig
+composers:
+  - James Ford Murphy
+performers:
+  - James Ford Murphy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uh4dTLJ9q9o
+add_pers:
+  - person:
+      name: Evelina Stasilovič
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: evelina.stasilovic@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#DlaDzieci"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I have a dream
+    I hope will come true
+    That youre here with me
+    And I am here with you
+    I wish that the earth, sea
+    And the sky up above
+    Will send me someone
+    To lava
+  chords: |-
+    F
+    C
+    G7
+    C
+    F
+    C
+    F G7
+    C
+  shift: true
+parts:
+  - text: |-
+      A long long time ago
+      There was a volcano
+      Living all alone in the middle of the sea
+    chords: |-
+      C
+      G7
+      F C G7
+    shift: false
+  - text: |-
+      He sat high above his bay
+      Watching all the couples play
+      And wishing that he had someone too
+    chords: |-
+      C
+      G7
+      F C G7
+    shift: false
+  - text: |-
+
+      And from his lava came
+      This song of hope that he sang out loud
+      Every day
+      For years and years
+    chords: |-
+      C G7
+      F
+      F
+      F
+      C G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Years of singing all alone
+      Turned his lava into stone
+      Until he was on the brink of extinction
+      But little did he know
+      That living in the sea below
+      Another volcano
+      Was listening to his song
+    chords: |-
+      C
+      G7
+      F C G7
+      C
+      G7
+      F
+      C G7
+    shift: false
+  - text: |-
+      Everyday she heard his tune
+      Her lava grew and grew
+      Because she believed
+      His song was meant for her
+      Now she was so ready
+      To meet him above the sea
+      As he sang his song of hope
+      For the last time
+    chords: |-
+      C
+      G7
+      F
+      C G7
+      C
+      G7
+      F
+      C G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Rising from the sea below
+      Stood a lovely volcano
+      Looking all around
+      But she could not see him
+      He tried to sing to let her know
+      That she was not there alone
+      But with no lava, his song was all gone
+      He filled the sea with his tears
+      Watched his dreams disappear
+      As she remembered what
+      His song meant to her
+    chords: |-
+      C
+      G7
+      F
+      C G7
+      C
+      G7
+      F C G7
+      C
+      G7
+      F
+      C G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Oh they were so happy
+      To finally meet above the sea
+      All together now their lava grew and grew
+      No longer are they all alone
+      With Aloha as their new home
+      And when you go and visit them
+      This is what they sing
+    chords: |-
+      C
+      G7
+      F C G7
+      C
+      G7
+      F
+      C G7
+    shift: false
+  - text: |-
+      I have a dream
+      I hope it will come true
+      That you will grow old with me
+      And I will grow old with you
+      We thank the earth, sea
+      And the sky we thank too
+      I lava you!
+      I lava you!
+      I lava you!
+    chords: |-
+      F
+      C
+      G7
+      C
+      F
+      C
+      F G7 C
+      F G7 C
+      F G7 C
+    shift: false

@@ -1,0 +1,130 @@
+id: o!_so_ist_es_immer
+title: So ist es immer
+hid_titles: []
+text_authors:
+  - Hiroyuki Sawano
+composers:
+  - Hiroyuki Sawano
+performers:
+  - Hiroyuki Sawano
+release_date: "2015-04-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: i2uk6TmgMMQ
+add_pers:
+  - person:
+      name: HO Grzegorz "Borek" Borowiec
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nasze krzesła blisko tak
+      Dziś, w tę noc, spędzimy tu czas
+      Choć ciasno tak to nie jest nam źle
+      Potrafimy zrozumieć się
+
+
+      Zawsze bywa tak, błyszczy się nasz blask
+      Gdy picie i śpiew wieńczą świt oraz zmierzch
+      Zawsze bywa tak, niebo okrywa mrok
+      Żyjemy razem, dłużej niż noc
+
+      Żyjąc pod niebem bez gwiazd
+      Gdzie księżyc nie sięga, choć chciał nam świecić
+      Sami błyszczymy aż tak
+      Że stajemy się dziś morzem gwiazd
+    chords: |-
+      d f
+      c g g7
+      d f
+      c g
+
+
+      b f
+      c g
+      b f
+      c g g7
+
+      d c d f
+      d c d f
+      d c d f
+      d c d d
+    shift: true
+  - text: |-
+      Pokój nasz malutki tak
+      Ty i ja spędzimy tu czas
+      Choć ciasny tak to dziś służy nam
+      Opowieści snujemy tam
+
+
+      Każda noc mija tak po sam świtu blask
+      Przez picie i śpiew kończy się wojny czas
+      Każda noc mija tak pod tą spaloną chmurą
+      Zdejmijmy brzemię choć na tę noc
+
+      Niebo świat przed nami skrył
+      Gwiazdami w noc będziemy my, by świecić
+      Razem nie grozi nam nic
+      Wiernie bez trwogi będziemy żyć
+    chords: |-
+      d f
+      c g
+      d f
+      c g
+
+
+      b f
+      c g
+      b f
+      c g
+
+      d c d d
+      d c d f
+      d c d f
+      d c d d
+    shift: false
+  - text: |-
+      Krzesła leżą blisko tak
+      Ty i ja spędzimy tu czas
+      Choć ciasno tak to nie jest nam źle
+      Swoim życiem dzielimy się
+
+      Zawsze bywa tak w ten wieczorny czas
+      Gdy picie i śpiew kładą wojnie tej kres
+      Każda noc mija tak pod tą spaloną chmurą
+      Zdejmijmy brzemię choć na tę noc
+
+      Choć nawet księżyc już zmarł
+      Świecić będzie dziś moc naszych gwiazd nad nami
+      Wokół roztacza się blask
+      My z nadzieją żegnamy już strach
+    chords: |-
+      d f
+      c g
+      d f
+      c g
+
+      b f
+      c g
+      b f
+      c g
+
+      d c d f
+      d c d f
+      d c d f
+      d c d d
+    shift: false

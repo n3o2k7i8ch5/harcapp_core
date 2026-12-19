@@ -1,0 +1,148 @@
+id: o!_i_want_it_that_way@backstreet_boys
+title: I Want It That Way
+hid_titles: []
+text_authors:
+  - Max Martin
+  - Andreas Carlsson
+composers:
+  - Kristian Lundin
+  - Max Martin
+performers:
+  - Backstreet Boys
+release_date: "1999-04-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4fndeDfaWCg"
+add_pers:
+  - person:
+      name: Michał Janas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mdjanas@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      You are my fire
+      The one desire
+      Believe when I say
+      I want it that way
+
+      But we are two worlds apart
+      Can't reach to your heart
+      When you say
+      That I want it that way
+    chords: |-
+      fis D A
+      fis D A
+      fis D A
+      fis E A
+
+      fis D A
+      fis D A
+      fis D A
+      fis E A
+    shift: false
+  - text: |-
+      Tell me why
+      Ain't nothin' but a heartache
+      Tell me why
+      Ain't nothin' but a mistake
+      Tell me why
+      I never wanna hear you say
+      I want it that way
+    chords: |-
+      D
+      D E fis
+      D
+      D E fis
+      D
+      D E A
+      fis E A
+    shift: false
+  - text: |-
+      Am I your fire?
+      Your one desire
+      Yes, I know it's too late
+      But I want it that way
+    chords: |-
+      fis D A
+      fis D A
+      fis D A
+      fis E A
+    shift: false
+  - text: |-
+      Tell me why
+      Ain't nothin' but a heartache
+      Tell me why
+      Ain't nothin' but a mistake
+      Tell me why
+      I never wanna hear you say
+      I want it that way
+    chords: |-
+      D
+      D E fis
+      D
+      D E fis
+      D
+      D E A
+      fis Cis
+    shift: false
+  - text: |-
+      Now I can see that we've fallen apart
+      From the way that it used to be, yeah
+      No matter the distance, I want you to know
+      That deep down inside of me
+    chords: |-
+      fis A
+      D h E
+      fis A
+      D E E
+    shift: false
+  - text: |-
+      You are my fire
+      The one desire
+      You are (you are, you are, you are)
+    chords: |-
+      D E fis
+      D E fis
+      D E A fis E
+    shift: false
+  - text: |-
+      Ain't nothin' but a heartache
+      Ain't nothin' but a mistake
+      I never wanna hear you say (Oh, yeah)
+      I want it that way
+    chords: |-
+      E Fis gis
+      E Fis gis
+      E Fis H
+      gis Fis H
+    shift: false
+  - text: |-
+      Tell me why
+      Ain't nothin' but a heartache
+      Tell me why
+      Ain't nothin' but a mistake
+      Tell me why
+      I never wanna hear you say
+      I want it that way
+    chords: |-
+      E
+      E Fis gis
+      E
+      E Fis gis
+      E
+      E Fis H
+      gis Fis H
+    shift: false

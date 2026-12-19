@@ -1,0 +1,92 @@
+id: o!_pod_prad@ksu
+title: Pod Prąd
+hid_titles: []
+text_authors:
+  - Maciej Augustyn
+composers:
+  - Eugeniusz "Siczka" Olejarczyk
+performers:
+  - KSU
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zco39I-_wL0
+add_pers:
+  - person:
+      name: Kacper Kroschel 109 SDH Iskra
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kroschelkacper@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: kroschelkacper@gmail.com
+  contribution_date: "2026-03-10T00:38:25.230"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie po to urodziłeś się
+    By z góry patrzeć na tłum szary
+    Jesteś niewielkim elementem
+    Z numerem w aktach zapisanym
+    Idź pod prąd!
+    Idź pod prąd!
+    Idź pod prąd!
+    Idź pod prąd!
+  chords: |-
+    D A E
+    D A E
+    D A E
+    D A E
+    A H
+    A H
+    A H
+    A H
+  shift: true
+parts:
+  - text: |-
+      Nie próbuj nigdy iść pod prąd
+      Nie próbuj nigdy szukać przyczyn
+      Z szeregu nie wyłamuj się
+      Bo jesteś niczym, niczym
+      Nie próbuj nigdy mówić nie
+      Nie próbuj nigdy szukać przyczyn
+      Jednostka wszakże zerem jest
+      Ty również jesteś niczym
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie próbuj nigdy iść pod wiatr
+      Wiatr zawsze głupcom wieje w oczy
+      Wśród tłumu ukryj swoją twarz
+      Bo wyżej niego nie podskoczysz
+      Nie próbuj głową walić w mur
+      Bo tylko włosy swe okrwawisz
+      Jak balon czaszka pęknie twa
+      I ślad po Tobie nie zostanie
+    chords: |-
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+    shift: false
+  - refren: 1

@@ -1,0 +1,166 @@
+id: o!_prawy_do_lewego@kayah
+title: Prawy Do Lewego
+hid_titles: []
+text_authors:
+  - Kayah
+composers:
+  - Goran Bregović
+performers:
+  - Kayah
+  - Goran Bregović
+release_date: "1999-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: lPzdD2Cw8J4
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Racja brachu, wypijmy za to
+    Kto z nami nie wypije, tego we dwa kije
+    Prawe do lewego, wypij kolego
+    Przecież wiemy nigdy nie ma tego złego (łopa)
+  chords: |-
+    c f c f
+    c f D7 G
+    c f c f
+    c f D7 G
+  shift: true
+parts:
+  - text: |-
+      Oj lepiej ze się napij
+      Zimnej wody w lesie
+      Prawy do lewego, lewe do prawego
+    chords: ""
+    shift: false
+  - text: |-
+      W dużej sali duży stół
+      A przy nim gości tłum
+      Gospodarz zgięty w pół
+      Bije łychą w szklanę
+      Cisza, chciałbym toast wznieść
+      Jak można to na cześć
+      Ojczyzny, w której wieść
+      Przyszło życie nasze (h-e-e-e-ej)
+    chords: |-
+      c
+      c
+      c
+      G
+      c
+      c
+      c
+      G f
+    shift: false
+  - refren: 1
+  - text: |-
+      A na stole śledzik był
+      Zobaczył go pan Zbych
+      I pojął dobrze w mig
+      Że śledzik lubi pływać
+      Wstał by nowy toast wznieść
+      Za rodzin świętą rzecz
+      No i teściowych rzecz
+      Rodzina to jest siła (h-e-e-e-ej)
+    chords: |-
+      c
+      c
+      c
+      G
+      c
+      c
+      c
+      G f
+    shift: false
+  - refren: 1
+  - text: |-
+      Dzisiaj młodzież już nie ta -
+      Użalał się pan Stach
+      Lecz ręką machnął tak
+      Że wylał barszcz na panią
+      Nic to jednak przecież, bo
+      Sukienkę można zdjąć
+      A toast wznosi ktoś
+      Za dobre wychowanie (h-e-e-e-ej)
+    chords: |-
+      c
+      c
+      c
+      G
+      c
+      c
+      c
+      G f
+    shift: false
+  - text: |-
+      Racja brachu, wypijmy za to
+      Kto z nami nie wypije, tego we dwa kije
+      Prawe do lewego, wypij kolego
+      Przecież wiemy nigdy nie ma tego złego
+    chords: |-
+      c f c f
+      c f D7 G
+      c f c f
+      c f D7 G
+    shift: true
+  - text: |-
+      Pana Kazia kolej to
+      Więc krawat ściągnął, bo
+      Przecież postarza go
+      I choć był już na bani
+      Bez pomocy z gracją wstał
+      Jąkając się dał znak
+      By wypić teraz za
+      Balony pani Mani (h-e-e-e-ej)
+    chords: |-
+      c
+      c
+      c
+      G
+      c
+      c
+      c
+      G f
+    shift: false
+  - text: |-
+      Racja brachu, wypijmy za to
+      Kto z nami nie wypije, tego we dwa kije
+      Prawy do lewego, wypij kolego
+      Przecież wiemy nigdy
+
+      Nie ma tego złego
+    chords: |-
+      c f c f
+      c f D7 G
+      c f c f
+      c f
+
+      D7 G
+    shift: true
+  - text: |-
+      Racja brachu, wypijmy za to
+      Kto z nami nie wypije, tego we dwa kije
+      Prawe do lewego, wypij kolego
+      Przecież wiemy nigdy nie ma tego złego (hej)
+    chords: |-
+      c f c f
+      c f D7 G
+      c f c f
+      c f D7 G
+    shift: true
+  - refren: 1

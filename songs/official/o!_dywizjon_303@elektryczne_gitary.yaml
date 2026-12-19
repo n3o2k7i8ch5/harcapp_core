@@ -1,0 +1,123 @@
+id: o!_dywizjon_303@elektryczne_gitary
+title: Dywizjon 303
+hid_titles: []
+text_authors:
+  - Jacek Wąsowski
+composers: []
+performers:
+  - Elektryczne Gitary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iA1pdgLBwQI
+add_pers:
+  - person:
+      name: pwd. Jan Sadownik HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jas@sadownik.waw.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ciągle się o nich mówiło
+    Gdy Londyn spowijał dym
+    Najwięcej szkopów trafili -
+    Dywizjon 303
+
+    Angielki za nimi szalały
+    Choć Londyn spowijał dym
+    A oni na Polskę czekali -
+    Dywizjon 303
+  chords: |-
+    B9 d
+    F g
+    B9 d
+    F C
+
+    B9 d
+    F g
+    B9 d
+    F C
+  shift: true
+parts:
+  - text: |-
+      Jest czerwiec czterdziesty szósty
+      Londyńska aleja Mall
+      Pogoda jak zwykle angielska
+      Niebo stalowe od chmur
+      Czekamy w tłumie od rana
+      Są flagi we wszystkich kolorach
+      Nareszcie koniec tej wojny
+      Przybyli król i królowa
+
+      Słychać już pomruk wozów
+      Z białą gwiazdą w kole
+      Pewnie niedługo nasi
+      Się tam zza zakrętu wyłonią
+      Teraz idą Francuzi
+      Śmieją się, prężą pierś
+      Ale my czekamy na naszych
+      Zaraz tu będą też
+    chords: |-
+      d
+      C G
+      d
+      C G
+      B
+      d F
+      B
+      d A
+
+      d
+      C G
+      d
+      C G
+      B
+      d F
+      B
+      d A
+    shift: false
+  - refren: 1
+  - text: |-
+      Stoimy na skraju ulicy
+      Wśród kurzu, krzyków i flag
+      Dostojnie macha królowa
+      I tylko naszych brak
+      Czesi, Holendrzy, Belgowie -
+      Przygrywa orkiestra wojskowa
+      W turbanach idą Sikhowie
+      Euforia dookoła
+    chords: |-
+      d
+      C G
+      d
+      C G
+      B
+      d F
+      B
+      d A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie było biało-czerwonych
+      To chyba niczyja wina
+      Anglicy to dżentelmeni
+      Nie chcieli drażnić Stalina
+    chords: |-
+      d
+      C G
+      d
+      C A7
+    shift: false
+  - refren: 1

@@ -1,0 +1,242 @@
+id: o!_harcerella@ikas
+title: Harcerella
+hid_titles: []
+text_authors:
+  - Ikas
+composers:
+  - Ikas
+performers:
+  - Ikas
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JmitsLDYMiw
+add_pers:
+  - person:
+      name: Igor Kasperski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: igor.kasperski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: igor_kasperski@hotmail.com
+  contribution_date: "2025-12-23T23:24:49.584"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pośród jeziornych Mazur kniei
+      Kędy dąbrów, borów bezbrzeża
+      Ujrzałem raz w trakcie zawiei
+      Pędzącego szlakiem harcerza
+    chords: |-
+      d g
+      C d
+      d g
+      C d C d
+    shift: false
+  - text: |-
+      Był to chłop rosły, hardy, groźny
+      Musiał kiedyś to być oboźny
+      Mundur się z liśćmi komponuje
+      On maszerując, pogwizduje
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+    shift: false
+  - text: |-
+      Tak pogwizdując, maszeruje
+      Laskiem z laską w dłoni wędruje
+      Aż na jednym szlaku zakręcie
+      Poczuł w sercu nagłe napięcie
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+    shift: false
+  - text: |-
+      Jak słowik szara szła harcerka
+      Krokiem lekkim niczym tancerka
+      Piękna jakoby liliowy kwiat
+      Gdy się spotkali, przystanął świat
+    chords: |-
+      d g
+      C d
+      d g
+      C d C d
+    shift: false
+  - text: |-
+      Strumyk się między nimi toczy
+      Gdy spoglądają sobie w oczy
+      Słońce blaskiem druhnę olśniewa
+      Druha skrywają cienie drzewa
+      Wtem on się szczerzy i prostuje
+      Ona zaś wzrokiem go sonduje
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d C d
+    shift: false
+  - text: |-
+      Przemawiać nasz druh tak zaczyna
+      A cóż to idzie za dziewczyna?
+      Cześć, czuwaj druhno, na tym szlaku
+      Cierpiałem z towarzystwa braku
+      Pytam więc druhny, dokąd dąży?
+      Czy nasza trasa się gdzieś złączy?
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d C d
+    shift: false
+  - text: |-
+      Druhna spogląda nań z uśmiechem
+      Oj, chyba z druha ma uciechę
+      I odpowiada słodkim tonem
+      -Kieruję się w północną stronę
+      Na moim szlaku, drogi druhu
+      Raczej wielkiego nie ma ruchu
+      Chyba zmierzałeś na południe
+      Wspólna trasa nam się więc utnie
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d C d
+    shift: false
+  - text: |-
+      Druh wznawia mowę z animuszem
+      -Druheńko! Wyznać tobie muszę
+      Zdają się północ i południe
+      Mieszać! Tak wpływasz na mnie cudnie
+      Mógłbym zawrócić, choć na chwilę
+      Aby czas spędzić z tobą mile
+      Wędrujemy razem, cóż ci szkodzi?
+      Czy pójść się ze mną druhna zgodzi?
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d C d
+    shift: false
+  - text: |-
+      Druhna chichocze, macha ręką
+      Poczekaj druhu, nie tak prędko!
+      Przystań tu chwilę, zwolnij kroku
+      Odłóż tę laskę swą na boku
+      Pewnie już długo tak wędrujesz
+      Powiedz, zmęczonym się nie czujesz?
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d C d
+    shift: false
+  - text: |-
+      Druh wnet wybucha gromkim śmiechem
+      -Ha! Kim ja jestem, druhna nie wie!
+      Oboźnym byłem przez lat wiele
+      Z sztandarem stałem też w kościele
+      Że ja zmęczonym? Nie ma mowy!
+      Świata przejść mogę dwie połowy!
+      Skautowskiej laski nie odłożę
+      O posłuch druhno teraz proszę!
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d C d
+    shift: false
+  - text: |-
+      Wiedz, że widziałem puszcze, morza
+      Góry wyrosłe aż w przestworza
+      Zwiedziłem kraje też wspaniałe
+      Lecz takiej druhny nie spotkałem!
+      Iście piękniejszej być nie może!
+      Druheńko, oto ciebie proszę
+      Wyruszmy razem, w głęboki las
+      Gdzie nikt nie będzie mógł ujrzeć nas
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d C d
+    shift: false
+  - text: |-
+      Tak wysłuchując druha pieni
+      Harcerka cała się czerwieni
+      Rzecze- Więc tak wygląda sprawa?
+      A co z dziesiątym punktem prawa?
+      Widzę, wychodzisz teraz z cienia
+      I mundur twój też barwę zmienia!
+      Cóż, może coś by z tego było
+      Lecz mi się wszystko rozjaśniło!
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d
+      d g C d
+    shift: false
+  - text: |-
+      Tejże scenie się przyglądałem
+      Będąc w zaroślach położonym
+      Druh odszedł dalej, jak widziałem
+      Zdawał się nieco być wzburzonym
+      Jeszcze słyszałem fragment szmeru
+      Rzekł druh do siebie- Cóż to za pech!
+      Ta harcerka jest z ZHR-u
+      Ja noszę mundur zaś - ZHP!
+    chords: |-
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d
+      d g
+      C d C d
+      d g C d
+      C d
+    shift: false

@@ -1,0 +1,86 @@
+id: o!_bieszczadzka_utopia
+title: Bieszczadzka Utopia
+hid_titles: []
+text_authors:
+  - Marta Kacprzak
+  - Basia Marczak
+  - Miłosz Olejnik
+composers:
+  - Kurson
+  - Olga Łuczak
+performers:
+  - "1 DH \"Huragan\""
+release_date: "2024-07-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Olga Łuczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oluczak390@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bieszczadzkie lasy
+    Bieszczadzkie góry
+    Bieszczadzkie chmury i potoki
+  chords: |-
+    a e
+    a e
+    a e d e
+  shift: true
+parts:
+  - text: |-
+      Wabi nas ognia blask
+      Przyciąga ciepły wiatr
+      Łzy lecą nam bo
+      Dzisiaj wiemy już to
+      Że Bieszczadzka utopia kończy się
+    chords: |-
+      a e
+      a e
+      a e
+      a F
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Bieszczadzkie anioły
+      Żegnają nas
+      Złożone namioty
+      Śladu po nas brak
+      Kończy się wszystko
+    chords: |-
+      a e
+      a e
+      a e
+      a F
+      C E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Połonin czar
+      Powrócimy tam
+      Za jakiś czas
+      Odnajdziemy szlak
+      I wszystkie nasze ideały
+    chords: |-
+      a e
+      a e
+      a e
+      a F
+      C E a
+    shift: false
+  - refren: 1

@@ -1,0 +1,65 @@
+id: o!_boze_pelen_w_niebie_chwaly@stare_dobre_malzenstwo
+title: Boże pełen w niebie chwały
+hid_titles: []
+text_authors:
+  - Bolesław Leśmian
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GoOABr3qRpY
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Boże, pełen w niebie chwały
+      A na krzyżu pomarniały
+      Gdzieś się skrywał i gdzieś bywał
+      Żem Cię nigdy nie widywał
+      Żem Cię nigdy nie widywał
+    chords: |-
+      e G C D C G
+      C D G
+      e7 a7
+      C D
+      G D G
+    shift: false
+  - text: |-
+      Wiem, że w moich klęsk czeluści
+      Moc mnie Twoja nie opuści
+      Czyli razem trwamy dzielnie
+      Czy też każdy z nas oddzielnie
+      Czy też każdy z nas oddzielnie
+    chords: |-
+      e G C D C G
+      C D G
+      e7 a7
+      C D
+      G D G
+    shift: false
+  - text: |-
+      Mów, co czynisz w tej godzinie
+      Kiedy dusza moja ginie
+      Czy łzę ronisz potajemną
+      Czy też giniesz razem ze mną
+      Czy też giniesz razem ze mną
+    chords: |-
+      e G C D C G
+      C D G
+      e7 a7
+      C D
+      G D G
+    shift: false

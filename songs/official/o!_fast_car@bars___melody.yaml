@@ -1,0 +1,198 @@
+id: o!_fast_car@bars_&_melody
+title: Fast car
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Bars & Melody
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: f1tUU3tXpME
+add_pers: []
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I'm gonna buy a fast car
+    New fast car
+    And I'll drive drive drive drive
+    Fast car
+    And I'm never coming back again
+  chords: |-
+    G
+    e
+    b C
+    G
+    e b
+  shift: true
+parts:
+  - text: |-
+      I hope some night you'll be reading off this page
+      Can you hear me in the street light
+      Breathing out your name?
+      A dark emotion left me broken tied around my head
+      Tied so tight there's not a feeling left
+      Maybe I should leave to reach a state of inner peace
+      I know that it is hard understanding you and me
+      Our family is broken, our family is gone
+      I'm writing this letter to tell you I can't carry on
+    chords: |-
+      e D
+      C
+      C
+      e D
+      C
+      e D
+      C
+      e D
+      C
+    shift: false
+  - text: |-
+      By the time we meet again
+      May not be me, my friend
+      I'll be someone else
+    chords: |-
+      e D
+      C
+      e D C
+    shift: false
+  - text: |-
+      Heart so shattered that I can hardly sleep
+      The only time I see your face is invested in a dream
+      I try to forget you
+      Inside I am torn (I'll be someone else)
+      Although you are heart broken I am heart broken more
+    chords: |-
+      e D
+      C
+      e
+      D
+      C
+    shift: false
+  - refren: 2
+  - text: |-
+      Maybe I can open up and tell you what is on my mind?
+      Better things are coming
+      I don't want to bring you down this time
+      In a room that's adjacent
+      I felt the soft placement of your palms on the wall
+      Your nails trace a new life
+      Somewhere outside
+      This bitter tasting home
+      Where we can forget this life
+      And its amplifying tone
+      Is this where I belong?
+      Is this the right path?
+      I wish that I could stay but I'm not coming back
+    chords: |-
+      e D
+      C
+      C
+      e
+      D C
+      C
+      e
+      D
+      D
+      C
+      e
+      D
+      C
+    shift: false
+  - text: |-
+      By the time we meet again
+      May not be me, my friend
+      I'll be someone else
+    chords: |-
+      e D
+      C
+      e D C
+    shift: false
+  - text: |-
+      There is no way to take back my actions
+      Everything is marred, smeared into the blackness
+      The deadness of the wind
+      And the whispering moon (I'll be someone else)
+      If there is a heaven I will see you there soon
+    chords: |-
+      e D
+      C
+      e
+      D
+      C
+    shift: false
+  - refren: 2
+  - text: |-
+      And I am heart broken more
+
+      And I am heart broken more
+    chords: |-
+      G e b
+      C
+      G e b
+    shift: false
+  - text: |-
+      When you get home
+      You'll find a letter
+      Gonna be better
+      Better thisway
+      When I'm gone
+      Change of weather
+      I'll be better
+
+      When you get home
+      You'll find a letter
+      Gonna be better
+      Better this way
+      When I'm gone
+      Change of weather
+      I'll be better
+    chords: |-
+      G
+      e
+      b
+      C
+      G
+      e
+      b
+
+      G
+      e
+      b
+      C
+      G
+      e
+      b
+    shift: false
+  - refren: 2
+  - text: |-
+      Only thing he has inside the pocket of his bag
+      A photo of you
+      A photo of you he takes everywhere he goes
+      He doesn't want your empathy
+      He wants you to come home
+      Time can be such a funny thing
+      Always moving to the future
+      While forgetting the past
+      That has brought you to this moment, so hold it
+      This is why you're here and not froze in the moment
+    chords: |-
+      G e
+      b C
+      G e
+      b
+      b
+      G e
+      b
+      C
+      G e
+      b
+    shift: false

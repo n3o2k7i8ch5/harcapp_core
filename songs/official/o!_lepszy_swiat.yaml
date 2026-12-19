@@ -1,0 +1,97 @@
+id: o!_lepszy_swiat
+title: Lepszy świat
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - "11 ADH „Polana”"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6c_Yw5z8gpw"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zbudujmy razem lepszy świat
+    Pozbawmy go obecnych wad
+    Zostawmy go choć trochę lepszym
+    Lepszym by
+    Spełnić to, czego chciał B-P
+  chords: |-
+    C D e
+    C D e
+    C G
+    D e
+    C D e
+  shift: true
+parts:
+  - text: |-
+      Otrzymałem właśnie wczoraj
+      Tajemniczy list do domu
+      Na kopercie widniał napis
+      "Nie przekazuj byle komu!"
+
+      Z drżeniem rąk wyjąłem kartkę
+      Kilka wersów prostych myśli
+      "Wiem jak zmienić świat na lepsze
+      Może kiedyś sen się ziści?”
+    chords: |-
+      e C D
+      e C D
+      e C D
+      e C D
+
+      e C D
+      e C D
+      e C D
+      e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Zbudujmy razem lepszy świat
+      Pozbawmy go obecnych wad
+      Zacznijmy, więc od siebie, od siebie by
+      Spełnić to, czego chciał B-P
+
+      Choć minęły długie lata
+      Gdy ktoś pierwszy to powiedział
+      Wierzył w to mój drogi tata
+      Chcę by każdy z was to wiedział
+
+      Z drżeniem serca przekazuję
+      Te najdroższe moje myśli
+      "Wiesz jak zmienić świat na lepsze
+      Może kiedyś sen się ziści?"
+    chords: |-
+      e C D
+      e C D
+      e C D
+      e C D
+
+      e C D
+      e C D
+      e C D
+      e C D
+
+      e C D
+      e C D
+      e C D
+      e C D
+    shift: false
+  - refren: 1

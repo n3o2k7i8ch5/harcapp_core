@@ -1,0 +1,112 @@
+id: o!_marynarz_tata@jerzy_porebski
+title: Marynarz tata
+hid_titles: []
+text_authors:
+  - Jerzy Porębski
+composers:
+  - Jerzy Porębski
+performers:
+  - Jerzy Porębski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tSvAFFHkP8g
+add_pers:
+  - person:
+      name: Mikołaj Soboń
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mikolaj.sobon@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    No bo mój marynarz tata wodolotem latem lata
+    Wozi z sobą pasażerów tłum
+    Czasem z sobą mnie zabiera jako mini-pasażera
+    Bo ja lubię wody szum
+  chords: |-
+    E Gis Cis
+    A H7 E H7
+    E Gis Cis
+    A H7 E H7
+  shift: true
+parts:
+  - text: |-
+      Powiedz czy lubisz marynarzy
+      Powiedz czy w granatowym Ci do twarzy
+      Powiedz czy lubisz wielkie statki
+      Bo ja na pewno tak
+    chords: |-
+      E Fis
+      H7 E H7
+      E Fis
+      H7 E H7
+    shift: false
+  - text: |-
+      No bo mój marynarz tata wodolotem latem lata
+      Wozi z sobą pasażerów tłum
+      Najpierw leci do Szczecina tam wodolot się zatrzyma
+      Potem znowu wraca tu
+    chords: |-
+      E Gis Cis
+      A H7 E H7
+      E Gis Cis
+      A H7 E H7
+    shift: false
+  - text: |-
+      Lubię po plaży chodzić zimą
+      Wtedy tam wielkie lody płyną
+      Lubię żaglówką pływać latem
+      W taki prawdziwy długi rejs
+    chords: |-
+      E Fis
+      H7 E H7
+      E Fis
+      H7 E H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Lubię gdy w szmatki i gałganki
+      Przyjdą się bawić koleżanki
+      Ale najbardziej lubię kiedy
+      Wypływam z tatą w rejs
+    chords: |-
+      E Gis Cis
+      A H7 E H7
+      E Gis Cis
+      A H7 E H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdybyś chciał poznać mnie i tatę
+      To musisz tu przyjechać latem
+      Wtedy gdy spotkasz mnie na kei
+      Powiemy tacie tak
+    chords: |-
+      E Gis Cis
+      A H7 E H7
+      E Gis Cis
+      A H7 E H7
+    shift: false
+  - text: |-
+      To Ty jesteś ten nasz tata, który wodolotem lata
+      Wozi z sobą pasażerów tłum
+      Ale dzisiaj tak się zdarzy że zabierzesz dwóch blindziarzy
+      Co tak lubią wody szum
+    chords: |-
+      E Gis Cis
+      A H7 E H7
+      E Gis Cis
+      A H7 E H7
+    shift: false

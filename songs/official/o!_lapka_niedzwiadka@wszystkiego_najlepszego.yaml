@@ -1,0 +1,77 @@
+id: o!_lapka_niedzwiadka@wszystkiego_najlepszego
+title: Łapka Niedźwiadka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wszystkiego Najlepszego
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: j7gsKUUDIdo
+add_pers:
+  - person:
+      name: Ola Kostrzewa
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ola.kostrzewa@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wierzyłeś w tryumf, w swój los bohatera
+    Warszawę w kwiatach, Parady w orderach
+    Więc jakie czary skrywał twój amulet
+    Powrót, jej uśmiech, dziecka pocałunek
+
+    Może gdy krew się zmieniała w tęsknotę
+    Pod cudzym niebien szumiącym wichurą
+    Ty ją ściskałeś, dziecinną maskotkę
+    Łapkę niedźwiadka w kieszeni munduru
+  chords: |-
+    a7 D7
+    H7 C7+
+    a7 D7
+    H7 C7+
+
+    a7 D7 H7 C7+
+    a7 D7 G
+    a7 D7 G e
+    a7 C1 H7
+  shift: true
+parts:
+  - text: |-
+      Była tak ważna, może nawet święta
+      Żeś ją zachował sobie do ostatka
+      Że się ostatnim Stala dokumentem
+      Kosmata łapka burego niedźwiadka
+    chords: |-
+      e9 e
+      C7+ Fis0
+      e9 e
+      C7+ Fis0 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Spełniła swoje łapka z ciemniej sierści
+      Grudka ojczyzny, talizman, unikat
+      Zostałeś wolny nawet w chwili śmierci
+      Pędzącej kulą z ręki niewolnika
+    chords: |-
+      e9 e
+      C7+ Fis0
+      e9 e
+      C7+ Fis0 e
+    shift: false
+  - refren: 1

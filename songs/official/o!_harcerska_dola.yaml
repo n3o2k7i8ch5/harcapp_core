@@ -1,0 +1,61 @@
+id: o!_harcerska_dola
+title: Harcerska dola
+hid_titles: []
+text_authors:
+  - Maria Czajkówna
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Fvcx5qQSkSw
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Z miejsca na miejsce, z wiatrem wtór
+      Do Dniestru fal z tatrzańskich gór
+      Wszędzie nas pędzi, wszędzie gna
+      Harcerska dola radosna
+    chords: |-
+      a
+      d E7 a
+      a A7 d
+      E E7 a
+    shift: false
+  - text: |-
+      Nam trud nie straszny ani znój
+      Bo myśmy złu wydali bój
+      I z nim do walki wciąż nas gna
+      Harcerska dola radosna
+    chords: |-
+      a
+      d E7 a
+      a A7 d
+      E E7 a
+    shift: false
+  - text: |-
+      Nasza pogoda, jasny wzrok
+      Niechaj rozproszą ludziom mrok
+      Niechaj i innym słońce da
+      Harcerska dola radosna
+    chords: |-
+      a
+      d E7 a
+      a A7 d
+      E E7 a
+    shift: false

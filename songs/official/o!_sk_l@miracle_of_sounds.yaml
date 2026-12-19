@@ -1,0 +1,147 @@
+id: o!_skål@miracle_of_sounds
+title: Skål
+hid_titles: []
+text_authors:
+  - Miracle of sounds
+composers:
+  - Miracle of sounds
+performers:
+  - Miracle of sounds
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: y2q5R9HU7C0
+add_pers:
+  - person:
+      name: Michał Pieniążek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: "4michalpieniazek@gmail.com"
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Skal!
+    Skal!
+    Sing loud and strony
+    Skal!
+    Skal!
+    A toast and a thundering song
+  chords: |-
+    e
+    C
+    C
+    G b
+    e
+    C
+    G b e
+  shift: true
+parts:
+  - text: |-
+      Raise your horns into the air
+      There is plenty ale to share
+      All are welcome, take a chair
+      And sing a song loud and strong
+      Men of war and men of care
+      Maidens fierce and maidens fair
+      Raise your horns into the air
+      And sing a song loud and proud and strong
+    chords: |-
+      e C
+      G b
+      e C
+      G b
+      e C
+      G b
+      e C
+      G b e
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      C G b
+      e C G b
+    shift: false
+  - text: |-
+      At the end of the eve
+      We'll be welcome and warm
+      By a great roaring fire
+      Our voices a storm
+      In the warm timber halls
+      We will keep out the cold
+      As we bellow and belt out
+      These tunes full of soul
+    chords: |-
+      e C
+      G b
+      e C
+      G b
+      e C
+      G b
+      e C
+      G b
+    shift: false
+  - text: |-
+      Raise your horns into the air
+      There is plenty ale to share
+      All are welcome, take a chair
+      And sing a song loud and strong
+      Men of war and men of care
+      Maidens fierce and maidens fair
+      Raise your horns into the air
+      And sing a song loud and proud and strong
+    chords: |-
+      e C
+      G b
+      e C
+      G b
+      e C
+      G b
+      e C
+      G b e
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: |-
+      e e D D
+      G A B B
+    shift: false
+  - text: |-
+      We're welcome and warm
+      Our voices a storm
+      Our voices, our voices a storm
+    chords: |-
+      e
+      D
+      G A B
+    shift: false
+  - text: |-
+      Raise your horns into the air
+      There is plenty ale to share
+      All are welcome, take a chair
+      And sing a song loud and strong
+      Men of war and men of care
+      Maidens fierce and maidens fair
+      Raise your horns into the air
+      And sing a song loud and proud and strong
+    chords: |-
+      e C
+      G b
+      e C
+      G b
+      e C
+      G b
+      e C
+      G b e
+    shift: false
+  - refren: 1

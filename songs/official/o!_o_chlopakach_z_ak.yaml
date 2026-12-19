@@ -1,0 +1,114 @@
+id: o!_o_chlopakach_z_ak
+title: O chłopakach z AK
+hid_titles: []
+text_authors:
+  - Eryk Lipiński
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jbhJdPbw-FU
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pierwszego sierpnia w całej Warszawie
+      Się rozpoczęła okropna draka
+      Po jednej stronie byli Germańce
+      Po drugiej stronie warszawskie AKa
+
+      	Po jednej stronie byli Germańce
+      	Po drugiej stronie warszawskie AKa
+    chords: |-
+      f
+      b f
+      b f
+      C f
+
+      b f
+      C f
+    shift: false
+  - text: |-
+      Germańce mieli tanki i krowy
+      I własowskiego pomoc kozaka
+      Tego nie miała dzielna Warszawa
+      Lecz za to miała chłopaków z AKa
+
+      	Tego nie miała dzielna Warszawa
+      	Lecz za to miała chłopaków z AKa
+    chords: |-
+      f
+      b f
+      b f
+      C f
+
+      b f
+      C f
+    shift: false
+  - text: |-
+      W radio generał Bór do Churchilla
+      Ratuj – powiada – brata Polaka
+      Bo już tak dłużej nie wytrzymamy
+      I zginą wszystkie chłopaki z AKa
+
+      	Bo już tak dłużej nie wytrzymamy
+      	I zginą wszystkie chłopaki z AKa
+    chords: |-
+      f
+      b f
+      b f
+      C f
+
+      b f
+      C f
+    shift: false
+  - text: |-
+      Wtedy przybyli nocni desanci
+      Na miasto spadła niejedna paka
+      Już są granaty i rozpylacze
+      I szkopy bledną, jak widzą AKa
+
+      	Już są granaty i rozpylacze
+      	I szkopy bledną, jak widzą AKa
+    chords: |-
+      f
+      b f
+      b f
+      C f
+
+      b f
+      C f
+    shift: false
+  - text: |-
+      A tam na Pradze Ruskie stojali
+      I stała cała ichnia wataha
+      Ruskim sposobem nas wydymali
+      Taka już dola chłopaków z AKa
+
+      	Ruskim sposobem nas wydymali
+      	Taka już dola chłopaków z AKa
+    chords: |-
+      f
+      b f
+      b f
+      C f
+
+      b f
+      C f
+    shift: false

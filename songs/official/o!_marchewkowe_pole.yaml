@@ -1,0 +1,57 @@
+id: o!_marchewkowe_pole
+title: Marchewkowe pole
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers: []
+performers:
+  - Lady Pank
+release_date: "1985-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "8unEo4tdVVQ"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: Wszystko się może zdarzyć /x4
+  chords: D A e7
+  shift: true
+parts:
+  - text: |-
+      Marchewkowe pole rośnie wokół mnie
+      W marchewkowym polu jak warzywo tkwię
+      Głową na dół zakopany niczym struś
+      Chcesz mnie spotkać głowę obok w ziemię włóż
+    chords: |-
+      D A F G D
+      A F G D
+      D A F G D
+      A F G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Marchewkowe po ogrodzie miewam sny
+      W marchewkowym stanie jest najlepiej mi
+      Rosnę sobie dołem głowa górą nać
+      Kto mi powie co się jeszcze może stać
+    chords: |-
+      D A F G D
+      A F G D
+      D A F G D
+      A F G D
+    shift: false
+  - refren: 1

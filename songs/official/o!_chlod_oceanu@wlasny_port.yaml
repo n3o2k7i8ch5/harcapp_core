@@ -1,0 +1,89 @@
+id: o!_chlod_oceanu@wlasny_port
+title: Chłód Oceanu
+hid_titles: []
+text_authors: []
+composers:
+  - Własny Port
+performers:
+  - Własny Port
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yBMu68RY2iQ
+add_pers:
+  - person:
+      name: Szymon Jackiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymbro300@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oceanu Chłód
+    Moim życiem był
+    Czasem dawał ból
+    Czasem słodycz chwil
+  chords: |-
+    G A e
+    G D e
+    G A e
+    G D e
+  shift: true
+parts:
+  - text: |-
+      Gdy był ze mnie mały smyk
+      Nasza wioska płonęła po świt
+      Do łodzi wrzucili mnie zbrojni kretyni
+      Koniec nastał dziecięcych mych dni
+    chords: |-
+      C D e
+      C D e
+      C D e A
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Łajba brzuchem oparta o brzeg
+      Gruby Wiking mną rzucił o piach
+      Tarczę nieść kazał, nad głową świst bata
+      Niewoli to pierwszy był dzień
+    chords: |-
+      C D e
+      C D e
+      C D e A
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Lata szybko mijały, a ja
+      Wyrosłem na chłopa na schwał
+      Drakkarem pływałem, u steru stawałem
+      Smak krwi ciągle w morze mnie pchał
+    chords: |-
+      C D e
+      C D e
+      C D e A
+      C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy umierać naszedł już czas
+      Topór zręcznie przeciął mój kurs
+      Spojrzenie me bladło myśl tuląc ostatnią
+      Jaką drogę przebyłem po śmierć
+    chords: |-
+      C D e
+      C D e
+      C D e A
+      C D e
+    shift: false
+  - refren: 1

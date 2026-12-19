@@ -1,0 +1,92 @@
+id: o!_w_czasie_deszczu_dzieci_sie_nudza@kabaret_starszych_panow
+title: W czasie deszczu dzieci się nudzą
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Barbara Krafftówna
+  - Jerzy Wasowski
+release_date: "1962-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: EoM7GyWWHQ4
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Żywe"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W czasie deszczu dzieci się nudzą
+    To ogólnie znana rzecz
+    Choć mniej brudzą się
+    I mniej trudzą się
+    Ale strasznie nudzą się w deszcz
+    Milusińscy
+  chords: |-
+    G C7 F7
+    G7 C
+    G C7
+    F7
+    G7 F7 C
+    G C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Do flaszeczek złapią muszek
+      Wypuszczają puch z poduszek
+      Żyletkami krając je
+      I śpiewając słowa te
+    chords: |-
+      C F
+      G7 C7+ C
+      fis7 H7 e A7
+      D7 G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie pogardzą również gratką
+      By drzemiącym dopiec dziadkom
+      Podpalają brody im
+      Wraz z refrenem tym
+    chords: |-
+      C F
+      G7 C7+ C
+      fis7 H7 e A7
+      D7 G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nieraz też i cała chatka
+      Zajmie się od brody dziadka
+      A choć ją ugasi straż
+      Czy to stąd nie płynie aż
+    chords: |-
+      C F
+      G7 C7+ C
+      fis7 H7 e A7
+      D7 G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc tu trzeba by zalecić
+      W czasie deszczu nie mieć dzieci
+      A już jeśli one są
+      To uważać strasznie, bo
+    chords: |-
+      C F
+      G7 C7+ C
+      fis7 H7 e A7
+      D7 G7
+    shift: false
+  - refren: 1

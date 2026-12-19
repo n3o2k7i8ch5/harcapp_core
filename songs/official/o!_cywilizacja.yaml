@@ -1,0 +1,72 @@
+id: o!_cywilizacja
+title: Cywilizacja
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eWcuQguHl6w
+add_pers:
+  - person:
+      name: dh Maciej Szolc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciekszolc12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I nikomu nie potrzebna jest dziś cywilizacja
+    No bo każdy przecież jest na wakacjach
+  chords: |-
+    F G C a
+    F G a
+  shift: true
+parts:
+  - text: |-
+      W lesie na polanie
+      Pali się ognisko
+      A wszyscy harcerze
+      Siedzą przy nim blisko
+    chords: |-
+      a G
+      e a
+      a G
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Życie mi umila
+      Zapach dzikich kwiatów
+      Słońce mi przybliża
+      Świergot dzikich ptaków
+    chords: |-
+      a G
+      e a
+      a G
+      E a
+    shift: true
+  - refren: 1
+  - text: |-
+      Jutro o tej porze
+      Będzie tutaj pusto
+      Bo wszyscy harcerze
+      Obóz ten opuszczą
+    chords: |-
+      a G
+      e a
+      a G
+      E a
+    shift: false
+  - refren: 1

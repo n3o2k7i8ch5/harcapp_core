@@ -1,0 +1,116 @@
+id: o!_kto_by_pomyslal?@wojtek_szumanski
+title: Kto by pomyślał?
+hid_titles: []
+text_authors:
+  - Wojtek Szumański
+composers:
+  - Wojtek Szumański
+performers:
+  - Wojtek Szumański
+  - Joanna Siwek
+  - Aga Matusiak
+  - Edyta Matonóg
+  - Daniel Grychtoł
+  - Karol Papała
+  - Sebastian Sokołowski
+release_date: "2017-09-11T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ohqw7t9QFU0
+add_pers:
+  - person:
+      name: ćwik Ksawery Tworkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: ksawery.tworkowski@zhr.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I w tym momencie wiem że niektórzy się oburzą
+    Ona ma szesnaście lat a ja mam dużo za dużo
+    Lecz z jednym jej dotykiem jakby cofnął się czas
+    Szesnaście lat mieć jeszcze raz
+  chords: |-
+    E fis gis A H
+    E fis gis A H
+    A H cis A H
+    H E
+  shift: true
+parts:
+  - text: |-
+      Posłuchaj tej historii bo aż chce się o tym grać
+      To była jedna z nocy kiedy Kraków nie mógł spać
+      A każdy z kawalerów szukał panny jak ze snu
+      I kto by pomyślał że ją znajdę właśnie tu
+
+      W jednym z klubów gdzie chłopcy lubią stawiać drogie drinki
+      Gdzieś spomiędzy głów się w oczy rzucał blask czerwonej szminki
+      Na parkiecie jej podałem dłoń by dołączyła się
+      I kto by pomyślał że zechce właśnie mnie
+    chords: |-
+      E gis fis H
+      E gis fis H
+      A H cis H A
+      H cis H E
+
+      E gis fis H
+      E gis fis H
+      A H cis H A
+      H cis H E
+    shift: false
+  - refren: 1
+  - text: |-
+      I tak biłem się z myślami próbując się przekonać
+      Piątek 3 w nocy Kraków rynek ja i ona
+      Odcisk szminki na koszuli nadal daje o niej znać
+      Bo kto by pomyślał że nie dało się jej sprać
+
+      W jej szklanych oczach zobaczyłem mój miniony czas
+      Nie wiesz ile oddałbym tej nocy za jej pierwszy raz
+      Ciężko ukryć że z tą myślą mi było trochę wstyd
+      I kto by pomyślał że nastanie w końcu świt
+    chords: |-
+      E gis fis H
+      E gis fis H
+      A H cis H A
+      H cis H E
+
+      E gis fis H
+      E gis fis H
+      A H cis H A
+      H cis H E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie ma happy endu choćbym o to stawał w szranki
+      Bo musiała wrócić do rodziców od koleżanki
+      Jej ojciec by mnie zabił ja bym nie powstrzymał go
+      I kto by pomyślał że nie zdziwi mnie to
+
+      Nie widziałem jej od wtedy ale nie myśl że to bzdury
+      Bo ciągle czuję dotyk jej delikatnej skóry
+      I gdy Krakowski rynek mijam zastanawiam się
+      Że bym w życiu nie pomyślał że tej nocy zechce mnie
+    chords: |-
+      E gis fis H
+      E gis fis H
+      A H cis H A
+      H cis H E
+
+      E gis fis H
+      E gis fis H
+      A H cis H A
+      H cis H E
+    shift: false
+  - refren: 1

@@ -1,0 +1,111 @@
+id: o!_kiedy_mnie_kochala@katarzyna_pysiak
+title: Kiedy mnie kochała
+hid_titles: []
+text_authors:
+  - Marek Robaczewski
+composers:
+  - Randy Newman
+performers:
+  - Katarzyna Pysiak
+release_date: "2000-01-28T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RtDuXaA1NSs
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Kiedy mnie kochała
+      Wszystko kwitło wokół mnie
+      Każda z nią spędzona chwila
+      W sercu kryje się
+      Było smutno mi
+      Gdy widziałam że jej źle
+      I radości z nią dzieliłam
+      Gdy kochała mnie
+    chords: |-
+      F B F
+      B C
+      a d
+      B C
+      F B F
+      B C
+      a d
+      B C F
+    shift: false
+  - text: |-
+      Każda z nas wiedziała że
+      Przebywać przy tej drugiej chce
+      Ze sobą zawsze razem
+      Tak jak powinno być
+      I na wszystkie smutki
+      Byłam jej lekarstwem bo
+      Bo kochała właśnie mnie
+    chords: |-
+      B C
+      a d
+      a d
+      B C
+      F B F
+      B C
+      a d B C F
+    shift: false
+  - text: |-
+      Nie zmieniałam się
+      Choć mijał czas
+      Lecz jakiś cień padł między nas
+      Ja zostałam tu
+      Stale czekam na ten dzień
+      Gdy powie że mnie jednak kocha
+    chords: |-
+      d C
+      a d
+      a d
+      C d
+      b f
+      b f C
+    shift: false
+  - text: |-
+      W swojej samotności
+      Nie wierzyłam prawie w to
+      Że będzie jak przed laty
+      Że znów się wtulę w nią
+      Tak jak nie raz już bywało
+    chords: |-
+      F B F
+      B C
+      a d
+      B C
+      F d B C
+    shift: false
+  - text: |-
+      Kiedy mnie kochała
+      Wszystko kwitło wokół mnie
+      Każda z nią spędzona chwila
+      Mówi o tym że
+      Kochała mnie
+    chords: |-
+      F B F
+      B C
+      a d
+      B C
+      B C F
+    shift: false

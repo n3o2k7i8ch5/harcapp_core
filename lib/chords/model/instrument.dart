@@ -1,15 +1,16 @@
 import 'chord.dart';
 
-/// The recordings an instrument plays from: the folder, and the MIDI range it
-/// has one recording per semitone for.
+/// Nagrania, z których gra instrument: folder i zakres MIDI, dla którego
+/// ma po jednym nagraniu na półton.
 typedef Recordings = ({String folder, int lowest, int highest});
 
-/// How the two strings of a course sound against each other: a hair apart in
-/// pitch ([detune]) and time ([delay]), each [volume] times a single string.
+/// Jak brzmią względem siebie dwie struny chóru: odrobinę różnią się
+/// wysokością ([detune]) i czasem ([delay]), każda ma [volume] głośności
+/// pojedynczej struny.
 typedef DoubleStrings = ({double detune, Duration delay, double volume});
 
-/// The fretted instruments the chord diagrams are drawn and played for, with
-/// all that differs between them.
+/// Instrumenty z progami, dla których rysuje się i gra diagramy akordów, ze
+/// wszystkim, czym się różnią.
 enum InstrumentType {
   GUITAR(
     openStringsMidi: [40, 45, 50, 55, 59, 64], // E2 A2 D3 G3 H3 E4
@@ -21,18 +22,18 @@ enum InstrumentType {
     strumSpacingMs: 15,
     mutesForeignStrings: true,
     woundStrings: 3,
-    // The plain chord, the added notes (the major seventh in both of the song
-    // book's spellings), the suspended, the bare fifth, the augmented.
+    // Zwykły akord, dodane dźwięki (septyma wielka w obu zapisach
+    // śpiewnika), zawieszone, goła kwinta, zwiększone.
     chordExtensions: ['', '6', '7', '0', '7+', '9', '2', '4', '5', '+', '9+'],
     missingExtensions: null,
     diagrams: _guitarDiagrams,
   ),
   UKULELE(
-    openStringsMidi: [67, 60, 64, 69], // G4 C4 E4 A4: re-entrant, high G
+    openStringsMidi: [67, 60, 64, 69], // G4 C4 E4 A4: wysokie G (strój reentrant)
     displayName: 'Ukulele',
     displayNameGenitive: 'Ukulele',
     shortLabel: 'UKULELE',
-    // The nylon guitar: the ukulele has its strings.
+    // Gitara nylonowa: ukulele też ma nylonowe struny.
     recordings: (folder: 'guitar_nylon', lowest: 59, highest: 86),
     doubleStrings: null,
     strumSpacingMs: 18,
@@ -47,7 +48,7 @@ enum InstrumentType {
     displayName: 'Mandolina',
     displayNameGenitive: 'Mandoliny',
     shortLabel: 'MANDO',
-    // The steel guitar: the mandolin has metal strings too.
+    // Gitara stalowa: mandolina też ma metalowe struny.
     recordings: (folder: 'guitar_steel', lowest: 40, highest: 88),
     doubleStrings: (
       detune: 0.0009,
@@ -77,50 +78,47 @@ enum InstrumentType {
     required List<Chord> Function(String name) diagrams,
   }) : _diagrams = diagrams;
 
-  /// The pitch (MIDI) of each open string, in the order of `Chord.strings`:
-  /// the string a down-strum hits first comes first.
+  /// Wysokość (MIDI) każdej pustej struny, w kolejności `Chord.strings`:
+  /// pierwsza jest struna, którą uderzenie w dół trafia najpierw.
   final List<int> openStringsMidi;
 
-  /// The name shown to the user, and its genitive ("chwyty do gitary").
+  /// Nazwa pokazywana użytkownikowi i jej dopełniacz ("chwyty do gitary").
   final String displayName;
   final String displayNameGenitive;
 
-  /// A short, upper-case label.
   final String shortLabel;
 
-  /// The recordings its strings play.
   final Recordings recordings;
 
-  /// Null when each string is single; else how the two of a course differ.
+  /// Jak różnią się dwie struny chóru; null, gdy każda struna jest pojedyncza.
   final DoubleStrings? doubleStrings;
 
-  /// Time between the strings of a down-strum, in milliseconds: the pick
-  /// takes longer to cross the thinner strings of a small instrument.
+  /// Czas między strunami uderzenia w dół, w milisekundach: kostka
+  /// dłużej przechodzi przez cieńsze struny małego instrumentu.
   final double strumSpacingMs;
 
-  /// Whether a chord mutes the open strings foreign to it and the bass
-  /// strings below its root, as guitar players do (x32010 for C).
+  /// Czy akord tłumi puste struny spoza akordu i basowe poniżej prymy, jak
+  /// robią gitarzyści (x32010 dla C).
   final bool mutesForeignStrings;
 
-  /// How many of the bass strings are wound.
   final int woundStrings;
 
-  /// The endings of the chord names it has diagrams for, in the order they
-  /// are listed: the plain chord first, then its extensions, kin by kin.
+  /// Końcówki nazw akordów, dla których ma diagramy: najpierw zwykły akord,
+  /// potem rozszerzenia, rodzina po rodzinie.
   final List<String> chordExtensions;
 
-  /// A pattern of the endings it has no diagrams for, dropped from a chord's
-  /// name (a ukulele plays `C` for `C7`); null when it has them all.
+  /// Wzorzec końcówek bez diagramów, odrzucanych z nazwy akordu (ukulele gra
+  /// `C` za `C7`); null, gdy ma wszystkie.
   final String? missingExtensions;
 
   final List<Chord> Function(String name) _diagrams;
 
   int get stringCount => openStringsMidi.length;
 
-  /// The diagrams of the chord called exactly [name], the usual one first.
+  /// Diagramy akordu o dokładnie takiej nazwie [name], zwykły pierwszy.
   List<Chord> diagramsOf(String name) => _diagrams(name);
 
-  /// The next one, round to the first after the last.
+  /// Następny, w kółko do pierwszego po ostatnim.
   InstrumentType get next => values[(index + 1) % values.length];
 }
 
@@ -137,9 +135,9 @@ List<Chord> _mandolinDiagrams(String name) => [
 
 int instrumentTypeToInt(InstrumentType type) => type.index;
 
-/// The instrument stored as [value] (see [instrumentTypeToInt]); the guitar for
-/// a value that is none.
-InstrumentType intToTstrumentType(int value) =>
+/// Instrument zapisany jako [value] (zob. [instrumentTypeToInt]); gitara dla
+/// nieznanej wartości.
+InstrumentType intToInstrumentType(int value) =>
     value >= 0 && value < InstrumentType.values.length
         ? InstrumentType.values[value]
         : InstrumentType.GUITAR;

@@ -1,0 +1,87 @@
+id: o!_filmowa_milosc@myslovitz
+title: Filmowa Miłość
+hid_titles: []
+text_authors:
+  - Artur Rojek
+composers:
+  - Artur Rojek
+performers:
+  - Myslovitz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nY70f3PZbzc
+add_pers: []
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Filmowa miłość
+    Fikcyjna zdrada, morderczy środek
+    Na mój mózg, na mój ból
+    Na mój wzrok, na mój słuch
+    Na mój mózg, na mój ból
+    Na mój wzrok, na mój słuch
+  chords: |-
+    E
+    D
+    C E
+    D F
+    C E
+    D F
+  shift: true
+parts:
+  - text: |-
+      Maniakalny kolekcjoner min
+      Mój ulubiony film
+      Bohater dnia
+      Lepiej będzie mi
+      Nie mogę patrzeć na swój cień
+      Nienawidzę się
+      Ostatni raz
+      Biorę pigułki przed snem
+    chords: |-
+      C E
+      F f
+      C
+      D G
+      C E
+      F f
+      C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Pokrzywione myśli w głowie mej
+      Bardzo chory dzień
+      Ostatni raz
+      Biorę pigułki przed snem
+      Pamiętam noc
+      Czułem mój perwersyjny lęk
+      Wyjąłem broń
+      Strzeliłem sobie w łeb
+    chords: |-
+      C E
+      F f
+      C
+      D G
+      C E
+      F f
+      C
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Na mój mózg, na mój ból
+      Na mój wzrok, na mój słuch
+    chords: |-
+      C E
+      D F
+    shift: false
+  - refren: 1

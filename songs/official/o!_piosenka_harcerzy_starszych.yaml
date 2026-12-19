@@ -1,0 +1,112 @@
+id: o!_piosenka_harcerzy_starszych
+title: Piosenka Harcerzy Starszych
+hid_titles:
+  - Piosenka HSów
+  - Piosenka HS
+text_authors:
+  - hm. Jacek Smura
+composers:
+  - Lluís Llach
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Franciszek Wojdyło
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.wojdylo@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: franciszek.wojdylo@icloud.com
+  contribution_date: "2026-03-10T00:48:40.079"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mamy po pietnaście lat
+    Teraz wiemy już jak chcemy zmieniać świat
+    A w wyborze ważnych spraw
+    Co dzień nam pomagać będzie dziesięć praw
+  chords: |-
+    a E a E
+    a F E a
+    a E a E
+    a F E a
+  shift: true
+parts:
+  - text: |-
+
+      Czuwaj, baczność, równaj krok
+      W przyszłość mam wpatrzony wzrok
+      Dróg tak wiele czeka tam
+      Po harcersku wolę żyć
+      Z własnej drogi dumnym być
+      Pójdę szlakiem, który znam
+    chords: |-
+      C G a
+      a
+      C
+      G a E7
+      a
+      C
+      G C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Lubię patrzeć wtedy gdy
+      Słońce na jej włosach lśni
+      Widok ten wciąż w oczach mam
+      Gdy się śmieje serce drga
+      Moja dusza do niej łka
+      Gdy na warcie stoje sam
+    chords: |-
+      a
+      C
+      G a E7
+      a
+      C
+      G C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Puszcza, rzeka, góry, las
+      Przestrzeń ciągle woła nas
+      Gdy wędrować wciąż się chce
+      Gdy iskra w niebo tryska
+      Zaklina blask ogniska
+      Noc w namiocie kręci mnie
+    chords: |-
+      a
+      C
+      G a E7
+      a
+      C
+      G C E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie rusza mnie pusty gest
+      Mam swe zdanie wiem jak jest
+      Każdy harcerz to mój brat
+      Wzorców sobie szukam sam
+      W ZHP ich dużo mam
+      To jest mój harcerski świat
+    chords: |-
+      a
+      C
+      G a E7
+      a
+      C
+      G C E7
+    shift: false
+  - refren: 1

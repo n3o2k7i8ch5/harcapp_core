@@ -1,0 +1,77 @@
+id: o!_sindbad@ryczace_dwudziestki
+title: Sindbad
+hid_titles: []
+text_authors:
+  - Witold Zamojski
+composers:
+  - Witold Zamojski
+performers:
+  - Ryczące Dwudziestki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KCLHSdlv-Ew
+add_pers:
+  - person:
+      name: Bartek Siusta
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bartek.siusta1@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Skąd przypłynął, jaki jest jego znak?
+    To Sindbad, to Sindbad nasz
+    Niewielu równych w świecie mu masz
+    To Sindbad, to Sindbad nasz
+    Niewielu równych w świecie mu masz
+    Tak, to jest on, to on, Sindbad nasz
+  chords: |-
+    fis h
+    G e
+    A
+    G e
+    A D
+    G e A D
+  shift: true
+parts:
+  - text: |-
+      Cóż to za monstrum w oddali płynie
+      Niewielki żagiel i ostry dziób
+      Załoga mokra, lecz on śmiało leci w przód
+    chords: |-
+      D
+      h
+      h H7 e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Burta nieduża, pokład zalany
+      A na nim biała litera D
+      Kadłub wysmukły kusi oczy me
+    chords: |-
+      D
+      h
+      h H7 e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Burza, wichury, sztormów nie zliczę
+      Rozcina ostry, błyszczący dziub
+      Kapitan zechce - huragan, deszcz nie oprze się mu
+    chords: |-
+      D
+      h
+      h H7 e A
+    shift: false
+  - refren: 1

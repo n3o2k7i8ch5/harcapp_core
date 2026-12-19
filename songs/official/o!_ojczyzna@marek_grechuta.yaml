@@ -1,0 +1,114 @@
+id: o!_ojczyzna@marek_grechuta
+title: Ojczyzna
+hid_titles: []
+text_authors:
+  - Marek Grechuta
+composers:
+  - Marek Grechuta
+performers:
+  - Marek Grechuta
+release_date: "1994-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: q4tw4CUAoIk
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Gdy pytasz mnie czym jest Ojczyzna odpowiem
+      Czyś chociaż raz chodził po rynku w Krakowie
+      Czyś widział Wawel, komnaty, krużganki
+      Miejsca gdzie przeszłość dodaje Ci sił?
+    chords: |-
+      a E d a E
+      a E d a E
+      g d
+      g d A
+    shift: false
+  - text: |-
+      Z tej historii wielkiej, dumnej
+      Z władzy mocnej i rozumnej
+      Czerpiesz dzisiaj wiarę, w kraju dobry los
+      Króla dzwon, co kraj przenika
+      Mowa Skargi, wzrok Stańczyka
+      Przeszłość wielka wzniosła to Ojczyzna twa
+      To Ojczyzna twa
+    chords: |-
+      G C
+      G C
+      a G d E
+      G C
+      G C
+      a G d E
+      a
+    shift: true
+  - text: |-
+      Jest jeszcze coś, co ten kraj różni od innych
+      W uszach ci brzmi od najmłodszych lat dziecinnych
+      Wypełnia place, ulice i domy
+      Znajomy zgiełk - twoja mowa co lśni
+    chords: |-
+      a E d a E
+      a E d a E
+      g d
+      g d A
+    shift: false
+  - text: |-
+      Pięknem wierszy Mickiewicza
+      Powieściami Sienkiewicza
+      Z tej mowy, jak ze źródła czerpiesz siłę swą
+      Mądre bajki Krasickiego
+      Poematy Słowackiego
+      Przeżyć twych bogactwo to Ojczyzna twa
+      To Ojczyzna twa
+    chords: |-
+      G C
+      G C
+      a G d E
+      G C
+      G C
+      a G d E
+      a
+    shift: true
+  - text: |-
+      I dzisiaj ty żyjesz w kraju tak bogatym
+      Historią swą, mową, sztuką. Te trzy kwiaty
+      Trzymasz w swych rękach, jak schedę pokoleń
+      Muszą wciąż kwitnąć, by kraj dalej trwał
+    chords: |-
+      a E d a E
+      a E d a E
+      g d
+      g d A
+    shift: false
+  - text: |-
+      Bez historii, mowy, sztuki
+      Bez mądrości tej z nauki
+      Naród się zamieni w bezimienny kraj
+      Dziś Ojczyzna jest w potrzebie
+      Czeka ciebie, wierzy w ciebie
+      Tysiąc lat historii patrzy w serce twe
+      Masz obronić co najlepsze
+      By służyło Polsce jeszcze
+      Liczy na twą pomoc dziś Ojczyzna twa
+      Dziś Ojczyzna twa
+    chords: |-
+      G C
+      G C
+      a G d E
+      G C
+      G C
+      a G d E
+      G C
+      G C
+      a G d E
+      a
+    shift: true

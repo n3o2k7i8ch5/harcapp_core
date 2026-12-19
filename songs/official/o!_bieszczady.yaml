@@ -1,0 +1,79 @@
+id: o!_bieszczady
+title: Bieszczady
+hid_titles: []
+text_authors:
+  - Andrzej Starzec
+composers: []
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GnVRTaU9xKY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Cicho potok gada, gwarzy pośród skał
+    O tym deszczu co z chmury trochę wody dał
+    Świerki zapatrzone w horyzontu kres
+    Głowy pragną wysoko, jak najwyżej wznieść
+  chords: |-
+    G C D7 G
+    G C D7 G
+    G C D7 G
+    G C D7 G
+  shift: true
+parts:
+  - text: |-
+      Tu w dolinach wstaje mgłą wilgotny dzień
+      Szczyty ogniem płoną, stoki kryje cień
+      Mokre rosą trawy wypatrują dnia
+      Ciepła, które pierwszy słońca promień da
+    chords: |-
+      e a
+      D7 G H7
+      e a
+      D7 G H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Tęczą kwiatów barwny połoniny łan
+      Słońcem wypełniony jagodowy dzban
+      Pachnie świeżym sianem pokos pysznych traw
+      Owiec dzwoneczkami cisza niebu gra
+    chords: |-
+      e a
+      D7 G H7
+      e a
+      D7 G H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Serenadą świerszczy kaskadami gwiazd
+      Noc w zadumie kroczy mroku ścieląc płaszcz
+      Wielkim Wozem księżyc rusza na swój szlak
+      Pozłocistym sierpem gasi lampy dnia
+    chords: |-
+      e a
+      D7 G H7
+      e a
+      D7 G H7
+    shift: false
+  - refren: 1

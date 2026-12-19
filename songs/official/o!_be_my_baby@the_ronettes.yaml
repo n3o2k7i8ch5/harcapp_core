@@ -1,0 +1,72 @@
+id: o!_be_my_baby@the_ronettes
+title: Be My Baby
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The Ronettes
+release_date: "1963-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: jSPpbOGnFgk
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:46:01.505"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    So won't you, please (be my, be my baby)
+    Be my little baby? (My one and only baby)
+    Say you'll be my darlin' (be my, be my baby)
+    Be my baby now (my one and only baby)
+    Whoa-oh-oh-oh
+  chords: |-
+    C
+    a
+    F
+    G
+  shift: true
+parts:
+  - text: |-
+      The night we met I knew I needed you so
+      And if I had the chance I'd never let you go
+      So won't you say you love me?
+      I'll make you so proud of me
+      We'll make 'em turn their heads every place we go
+    chords: |-
+      C d G
+      C d G
+      E
+      A
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      I'll make you happy, baby, just wait and see
+      For every kiss you give me, I'll give you three
+      Oh, since the day I saw you
+      I have been waiting for you
+      You know I will adore you 'til eternity
+    chords: |-
+      C d G
+      C d G
+      E
+      A
+      D G
+    shift: false
+  - refren: 1

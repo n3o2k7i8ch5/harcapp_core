@@ -1,0 +1,104 @@
+id: o!_list_do_m
+title: List do M
+hid_titles: []
+text_authors:
+  - Ryszard Riedel
+composers: []
+performers:
+  - Dżem
+release_date: "1991-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "06Gz3bYf5b8"
+add_pers:
+  - person:
+      name: ćw. Wojciech Rębiś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+
+    Samotność to taka straszna trwoga
+
+    Ogarnia mnie, przenika mnie
+
+    Wiesz mamo, wyobraziłem sobie, że
+
+    Że nie ma Boga, nie ma nie
+  chords: |-
+    F C
+    d
+    F C
+    a
+    F C
+    G
+    F C
+    d G
+    a G F d
+  shift: true
+parts:
+  - text: |-
+      Mamo piszę do Ciebie wiersz
+      Może ostatni, na pewno pierwszy
+      Jest głęboka, ciemna noc
+      Siedzę w łóżku a obok śpi ona
+    chords: |-
+      a G F d
+      a G F d
+      a G F d
+      a G F
+    shift: false
+  - text: |-
+      I tak spokojnie oddycha
+      Dobiega mnie jakaś muzyka
+      Nie, to tylko w mej głowie szum
+      Siedzę i tonę i tonę we łzach
+      Bo jest mi smutno, bo jestem sam
+      Dławi mnie strach
+    chords: |-
+      a G
+      F d
+      a G F d
+      a G F d
+      a G F
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Spokojny jest tylko mój dom
+      Gdzie Ty jesteś a mnie tam nie ma
+      Gdzie nie wrócę już chyba, chyba nie
+      Mamo bardzo Cię kocham, kocham Cię
+    chords: |-
+      a G F d
+      a G F d
+      a G F d
+      a G F
+    shift: false
+  - text: |-
+      Myślałem, że Ty skrzywdziłaś mnie
+      A to ja skrzywdziłem Ciebie
+      Szkoda, że tak późno pojąłem to
+      Tak późno to, to zrozumiałem
+      Zrozumiałem to
+    chords: |-
+      a G F d
+      a G F d
+      a G F d
+      a G F d
+      a G F
+    shift: false
+  - refren: 1

@@ -1,0 +1,93 @@
+id: o!_dom_w_gorach@ewa_gaworska
+title: Dom w górach
+hid_titles: []
+text_authors:
+  - Ewa Gaworska
+composers:
+  - Ewa Gaworska
+performers:
+  - Ewa Gaworska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zb2LfJ1OfmE
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W jesienną głogów czerwień
+      W złotawą młodość brzozy
+      Wiatr z głowy czapkę zerwie
+      Pod stopą gór podłoży
+    chords: |-
+      d F
+      a A7
+      d F
+      a A7
+    shift: false
+  - text: |-
+      I zbudujemy dom
+      Bez strychów i bez piwnic
+      Zapłonie lampą Klon
+      W zapachu lasów grzybnych
+      Nie trzeba stawiać pieców
+      Nie musisz okien szklić
+      Więc zbudujemy dom
+      Bo taki dom musi być
+    chords: |-
+      g C
+      F d
+      g C
+      F d
+      g d
+      g d
+      g d
+      A7 d
+    shift: true
+  - text: |-
+      I niebu się pokłonisz
+      I wyżej, wciąż bez słowa
+      Na wyciągniętej dłoni
+      Będziemy dom budować
+    chords: |-
+      d F
+      a A7
+      d F
+      a A7
+    shift: false
+  - text: |-
+      Od lat już, po kryjomu
+      Nawiedza nas nocami
+      Natrętny sen o domu
+      I rośnie razem z nami
+    chords: |-
+      d F
+      a A7
+      d F
+      a A7
+    shift: false
+  - text: |-
+      I wzniesiesz twarz gdzie szczyty
+      I wyżej, wciąż bez słowa
+      Na ścieżkach mgły wyrytych
+      Będziemy dom budować
+    chords: |-
+      d F
+      a A7
+      d F
+      a A7
+    shift: false

@@ -1,0 +1,144 @@
+id: o!_kara_barabasza@jacek_kaczmarski
+title: Kara Barabasza
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3u1bo5FeJr0"
+add_pers:
+  - person:
+      name: Wiktor Boczek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wiktor.w.boczek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Żyjemy! Dobra nasza!
+    Co z życia chcesz, za życia bierz!
+    Pijmy za Barabasza!
+    Barabasz pije też!
+  chords: |-
+    a G
+    B a
+    a G
+    B E7 a
+  shift: true
+parts:
+  - text: |-
+      W karczmie z widokiem na Golgotę
+      Możesz się dzisiaj napić z łotrem
+      Leje się wino krwawe, złote
+      Stoły i pyski świecą mokre
+      Ten ścisk to zysk dla gospodarza
+      Wieść się po mieście szerzy chyża
+      Że można ujrzeć tu zbrodniarza
+      Co właśnie wyłgał się od krzyża
+    chords: |-
+      a B
+      B a
+      a B
+      B a
+      E7 a
+      E7 a
+      B E7
+      B E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Pije, lecz mowy nie odzyskał
+      Jeszcze nie pojął, że ocalał
+      Dłoń, która kubek wina ściska -
+      Jakby ściskała łeb bretnala
+      Stopy pod stołem plącze w tańcu
+      Szaleńca, co o drogę pyta
+      Każda z nich stopą jest - skazańca
+      A wolna! Żywa! Nieprzebita!
+    chords: |-
+      a B
+      B a
+      a B
+      B a
+      E7 a
+      E7 a
+      B E7
+      B E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Piją mieszczanie i żebracy
+      Żołdacy odstawili włócznie
+      I piją też po ciężkiej pracy
+      Bawi się całe miasto hucznie
+      Namiestnik dał dowody łaski!
+      Bez łaski - czymże byłby żywot?
+      Toasty, śpiewy i oklaski
+      - Jest na tym świecie sprawiedliwość! (x3)
+    chords: |-
+      a B
+      B a
+      a B
+      B a
+      E7 a
+      E7 a
+      B E7
+      B E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ryknął Barabasz śmiechem wreszcie
+      Ręce szeroko rozkrzyżował -
+      I poszła nowa wieść po mieście
+      - Żyje! Żartuje, bestia zdrowa!
+      Słychać w pałacu, co się święci
+      Próżno się Piłat usnąć stara
+      Bezładnie tańczą mu w pamięci
+      Słowa - polityka, tłum i wiara (x3)
+    chords: |-
+      a B
+      B a
+      a B
+      B a
+      E7 a
+      E7 a
+      B E7
+      B E7
+    shift: false
+  - refren: 1
+  - text: |-
+      W karczmie z widokiem na Golgotę
+      Blask świtu po skorupach skacze
+      Gospodarz przegnał precz hołotę
+      I liczy zysk - Barabasz płacze
+      W karczmie z widokiem na Golgotę
+      Blask świtu po skorupach skacze
+      Gospodarz przegnał precz hołotę
+      I liczy zysk - Barabasz płacze (x3)
+    chords: |-
+      a B
+      B a
+      a B
+      B a
+      E7 a
+      E7 a
+      B E7
+      B E7
+    shift: false
+  - refren: 1

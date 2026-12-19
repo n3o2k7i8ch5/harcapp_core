@@ -1,0 +1,122 @@
+id: o!_jak_okiem_siegnac@zgormysyny
+title: Jak okiem sięgnąć
+hid_titles: []
+text_authors:
+  - Tomasz Jarmużewski
+composers: []
+performers:
+  - Zgórmysyny
+release_date: "2004-04-06T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: NWoGutIfQlk
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zabieram marzeń garść na drogę
+    Myśl o wolności i pogodę
+    Ducha, co wzrasta z każdym dniem
+
+    Bo tutaj w górach jest mój dom
+    Śpią marzenia, gwiazdy lśnią
+    Tu przestrzenią karmię serce
+    Żyć, co krok pragnę więcej!
+
+    Bo tutaj w górach jest mój dom
+    Śpią marzenia, gwiazdy lśnią
+    Tu przestrzenią karmię serce
+    Żyć, co krok pragnę więcej!
+  chords: |-
+    D a
+    D e
+    D C D
+
+    G
+    h
+    C a
+    C D
+
+    G
+    h
+    C a
+    C D
+  shift: true
+parts:
+  - text: |-
+      Los łaskawie zwykł mnie wieść
+      Drogą małych miejskich szczęść
+      Lecz zostawiam czasem milion ważnych spraw
+      Teraz ścieżka jak od lat
+      Wiedzie mnie w cudowny świat
+      Do przyjaciół, których z mapy dobrze znam
+    chords: |-
+      G
+      h
+      C a G
+      G
+      h
+      C a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Za mną już niejeden szczyt
+      Choć wysoki, prostszy niż
+      Czasem, z czasem stanąć twarzą w twarz
+      W codzienności znaleźć sens
+      I móc wrócić wiedząc, że
+      Życiu trzeba gór nadawać kształt
+    chords: |-
+      G
+      h
+      C a G
+      G
+      h
+      C a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo tutaj w górach jest mój dom
+      Wysoko w górach jest mój dom
+      Jak okiem sięgnąć dom
+    chords: |-
+      C G a D
+      C G a D
+      C G a D
+    shift: true
+  - text: |-
+      Bo tutaj w górach jest mój dom
+      Śpią marzenia, gwiazdy lśnią
+      Tu przestrzenią karmię serce
+      Żyć, co krok pragnę więcej!
+
+      Bo tutaj w górach jest mój dom
+      Śpią marzenia, gwiazdy lśnią
+      Tu przestrzenią karmię serce
+      Żyć, co krok pragnę więcej!
+    chords: |-
+      G
+      h
+      C a
+      C D
+
+      G
+      h
+      C a
+      C D
+    shift: true

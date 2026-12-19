@@ -1,0 +1,83 @@
+id: oc!_chryzantemy_zlociste
+title: Chryzantemy złociste
+hid_titles: []
+text_authors:
+  - Zbigniew Maciejowski
+composers:
+  - Zbigniew Maciejowski
+performers:
+  - Kury
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Chryzantemy złociste
+    W półlitrówce po czystej
+    Stoją na fortepianie
+    I nie podlewa ich kurcze nikt
+  chords: |-
+    C G
+    d a
+    C D
+    d a
+  shift: true
+parts:
+  - text: |-
+      Zdradziłaś kurcze mnie
+      Pod pociąg się podłożę
+      Ale nie przejedzie mnie
+      Bo jedzie po innym torze
+    chords: |-
+      a G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zdradziłaś kurcze mnie
+      Rzucę się w morskie fale
+      Ale nie utopię się
+      Bo pływam doskonale
+    chords: |-
+      a G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zdradziłaś kurcze mnie
+      Rzucę się z wysokości
+      Ale nie połamię się
+      Bo mam gumowe kości
+    chords: |-
+      a G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zdradziłaś kurcze mnie
+      Pistolet sobie kupię
+      Ale nie zastrzelę się
+      Bo mam cię głęboko w dupie
+    chords: |-
+      a G
+      d a
+      C G
+      d a
+    shift: false
+  - refren: 2

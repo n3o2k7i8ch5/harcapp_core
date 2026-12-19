@@ -1,0 +1,87 @@
+id: o!_roztocze
+title: Roztocze
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QGXkK7F2mz4
+add_pers:
+  - email_ref: amelkal678@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Spójrz ile gwiazd, ile gwiazd lśni na niebie
+      Jakby na przekór blask słońca w nich zgasł
+      Będę szczęśliwy, gdy sobie odjedziesz
+      Ty i Roztocze zbyt wiele na raz
+    chords: |-
+      a d
+      d a
+      a d
+      d E7 a A7
+    shift: false
+  - text: |-
+      Pójdę nad Tanew, głęboką nocą
+      Tanew co skradła księżgca blask
+      Patrzeć jak na dnie w wodzie migoce
+      Ta najpiękniejsza ze wszystkich gwiazd
+    chords: |-
+      d a
+      E7 a A7
+      d a
+      E7 a
+    shift: true
+  - text: |-
+      Nic Cię nie wzrusza, ni droga wprost w słońce
+      Drwiłaś z zachwytu i klęłaś na los
+      Że wszystko dla mnie, że wszystko męczące
+      Więc mam cię dosyć, powtarzam to wprost
+    chords: |-
+      a d
+      d a
+      a d
+      d E7 a A7
+    shift: false
+  - text: |-
+      Wolę Roztocze z krągłym Gorajem
+      Wierzę w Wapielni sosnowy las
+      W Czartowe Pole razem z czartami
+      Szumy nad Tanwią, głęboki piach
+    chords: |-
+      d a
+      E7 a A7
+      d a
+      E7 a
+    shift: true
+  - text: |-
+      Nie mów już dłużej i tak nie rozumiesz
+      Że ciężki plecak, że upał, że kurz
+      Czaru Roztocza i tak nie pojmujesz
+      Pytasz dlaczego? Więc mówię Ci już
+    chords: |-
+      a d
+      d a
+      a d
+      d E7 a A7
+    shift: false
+  - text: |-
+      Ty swojej gwiazdy szukasz na niebie
+      Moja zaś gwiazda nad Tanwią lśni
+      Spadła raz z nieba w głęboką wodę
+      I za Roztoczem dziś tęskno mi
+    chords: |-
+      d a
+      E7 a A7
+      d a
+      E7 a
+    shift: true

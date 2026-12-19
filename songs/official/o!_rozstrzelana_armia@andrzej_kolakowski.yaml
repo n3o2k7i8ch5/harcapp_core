@@ -1,0 +1,108 @@
+id: o!_rozstrzelana_armia@andrzej_kolakowski
+title: Rozstrzelana Armia
+hid_titles: []
+text_authors:
+  - Andrzej Kołakowski
+composers:
+  - Andrzej Kołakowski
+performers:
+  - Andrzej Kołakowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JZuMPhxLmJA
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Różańce ofiar, mgły nad rojstami
+      I tętent kopyt rytm wybija
+      To pułki armii rozstrzelanej
+      To przeszłość, która nie przemija
+    chords: |-
+      d C d
+      d C d
+      d C d
+      d C d
+    shift: false
+  - text: |-
+      Przez mgły pamięci, życia zamęt
+      Wędruje szwadron za szwadronem
+      Błyszczą honorem klingi szabel
+      Stygnie koralem krew na skroniach
+    chords: |-
+      d C d
+      d C d
+      d C d
+      d C d
+      C C7
+    shift: false
+  - text: |-
+      W ubeckich piwnicach przestrzelone czaszki
+      To śpiący rycerze majora Łupaszki
+      Wieczna chwała zmarłym, hańba ich mordercom
+      Tętno Polski bije w przestrzelonych sercach
+    chords: |-
+      F C
+      C7 A7 d
+      F C C7 A7
+      d A7 d
+    shift: false
+  - text: |-
+      W dusznych oparach współczesności
+      Kręcą się mroczne interesy
+      Na euro się przelicza kości
+      A pamięć leczy się ze stresów
+    chords: |-
+      d C d
+      d C d
+      d C d
+      d C d
+    shift: false
+  - text: |-
+      Nad polskim Wilnem zaszło słońce
+      Snuje się wieczór niespokojny
+      A Ostrobramska Matka wita
+      Swe dzieci wracające z wojny
+    chords: |-
+      d C
+      C d
+      d C d
+      d C d
+    shift: false
+  - text: |-
+      Od wrót Ostrej Bramy do katowni Gdańska -
+      Tak się zakończyła przygoda ułańska
+      Zagrała pobudka, rżą w przestworzach konie
+      Odpoczną żołnierze na niebiańskich błoniach
+    chords: |-
+      F C
+      C7 A7 d
+      F C C7 A7
+      d A7 d
+    shift: false
+  - text: |-
+      Wieczna chwała zmarłym, hańba ich mordercom
+      Tętno Polski bije w przestrzelonych sercach
+    chords: |-
+      F C C7 A7
+      d A7 d
+    shift: false

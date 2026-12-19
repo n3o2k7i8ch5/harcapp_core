@@ -1,0 +1,81 @@
+id: o!_pani_roza_gra_chopina@kabaret_starszych_panow
+title: Pani Róża gra Chopina
+hid_titles:
+  - Pani Róża gra Szopena
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Irena Kwiatkowska
+release_date: "1966-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ek8u_sZPjsg
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#Żywe"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ach, ty Boże mój
+      Zapachniała w krąg werwena
+      Wspomnień, wspomnień rój
+      Zapłacona gry tej cena
+      Cena łez i gam
+      Pani ślicznie gra Chopina
+      Ech, tak sobie gram
+    chords: ""
+    shift: false
+  - text: |-
+      Gdzie tam radio i antena
+      Jeszcze nie ma płyt
+      Pani Róża gra Chopina
+      Więc na palcach, cyt!
+      Przed oczami pełna scena
+      Amarantów i salw
+      Pani Róża gra Chopina
+      Teraz szpaler z malw
+    chords: ""
+    shift: false
+  - text: |-
+      Jak to dobrze, Frycku, że nam
+      Wpadłeś pod ten dach
+      Co by było bez Chopina
+      Aż pomyśleć strach!
+      Gdy za cały by arsenał
+      Był Moniuszko Staś
+      A nie byłoby Chopina
+      To by było zaś!
+    chords: ""
+    shift: false
+  - text: |-
+      Akademie, zjazdy, plena
+      Co to mają przyjść
+      Jakże by to bez Chopina
+      Wszystko mogło wyjść?
+      Kiedy ważny ruszy denat
+      Wśród żałobnych pomp
+      Cóż by mu, jak nie Chopina
+      Rykło gardło trąb?
+    chords: ""
+    shift: false
+  - text: |-
+      Ale teraz jeszcze gdzie nam
+      Do tych gal i fet!
+      Pani Róża gra Chopina
+      Żal, że skończy wnet
+      Fryderyku, szła ci wena
+      Oj, ze łzami szła!
+      Pani Róża gra Chopina
+      I też sobie łka
+    chords: ""
+    shift: false

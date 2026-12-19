@@ -3,7 +3,6 @@
 /// jadą załącznikiem — patrz [SongSubmissionFile].
 library;
 
-import 'package:harcapp_core/song_book/song_core.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
 
 /// Zamrożona linia: jedyne, co narzędzie czyta z treści. Zmiana tego napisu
@@ -50,13 +49,13 @@ const String kCorrectionSubject = 'Poprawka piosenki';
 
 String composeSubmissionEmailSubject({
   required SubmissionOrigin origin,
-  SongCore? song,
+  String? title,
   bool isNewSong = true,
   int songCount = 1,
 }){
   final what = songCount > 1
       ? 'Piosenki $songCount'
-      : '${isNewSong? kNewSongSubject: kCorrectionSubject} "${song?.title ?? ''}"';
+      : '${isNewSong? kNewSongSubject: kCorrectionSubject} "${title ?? ''}"';
   return '$what ${submissionSubjectMarker(origin)}';
 }
 
@@ -108,7 +107,7 @@ SongSubmissionEmail composeSongSubmissionEmail({
   return (
     subject: composeSubmissionEmailSubject(
       origin: origin,
-      song: single?.song,
+      title: single?.song.header.title,
       isNewSong: !(single?.isCorrection ?? false),
       songCount: submissions.length,
     ),

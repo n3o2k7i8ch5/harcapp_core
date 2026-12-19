@@ -1,0 +1,74 @@
+id: o!_wieczor
+title: Wieczór
+hid_titles: []
+text_authors:
+  - Mirosław Kowalewski
+composers: []
+performers:
+  - Zejman i Garkumpel
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GSrlRhyNZsQ
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Przekwitły żagle wieczorną ciszą
+      A łodzie wtuliły się w przyjazny brzeg
+      I martwą falą do snu się kołyszą
+      A wiatr zmęczony gdzieś w gałęziach zległ
+    chords: |-
+      a G C d
+      F G a
+      a F G a
+      a C G a
+    shift: false
+  - text: |-
+      Zgasłego dnia wspomnienie powróci
+      Przetchnione w ściężały od kolorów sen
+      A trzcina spokojną nam szumkę zanuci
+      Nim leniwie wstanie następny dzień
+    chords: |-
+      a G C d
+      F G a
+      a F G a
+      a C G a
+    shift: false
+  - text: |-
+      Znów wstaną wiatrem brzemienne żagle
+      Dumnym pomnikiem bieli swych szmat
+      Zcuglone szotami poderwą się nagle
+      Znów pobiec po falach, by doścignąć wiatr
+    chords: |-
+      a G C d
+      F G a
+      a F G a
+      a C G a
+    shift: false
+  - text: |-
+      A ludzie zbratani i wiatrem, i wodą
+      Wpatrzeni jak dumnie swą pierś wypiął grot
+      Przez jedną choć chwilę raz złudzić się mogą
+      Że nie jest to życie lecz ptasi lot
+    chords: |-
+      a G C d
+      F G a
+      a F G a
+      a C G a
+    shift: false

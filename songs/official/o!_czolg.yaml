@@ -1,0 +1,96 @@
+id: o!_czolg
+title: Czołg
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: "1987-08-24T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yCeuV682y6w
+add_pers:
+  - person:
+      name: Koper
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Gąsienicami zagrzebany w piach nad Wisłą
+      Patrzę przez rzekę pustym peryskopem
+      Na miasto w walce, które jest tak blisko
+      Że Wisły nurt frontowym staje się okopem
+    chords: |-
+      a B a
+      a B a
+      A7 d
+      F E7
+    shift: false
+  - text: |-
+      Rozgrzany pancerz pod wrześniowym żarem
+      Rwie do ataku się i pali pod dotykiem
+      Ale wystygły silnik śpi pod skrzepłym smarem
+      I od miesiąca nie siadł nikt za celownikiem
+    chords: |-
+      a B a
+      a B a
+      A7 d
+      F E7
+    shift: false
+  - text: |-
+      Krtań lufy łaknie znów pocisków smaku
+      A łyka tylko tłusty dym z drugiego brzegu
+      W słuchawkach zdjętych hełmofonów krzyk Polaków
+      I nie wiem czemu rzeki tej nie wziąłem z biegu
+    chords: |-
+      a B a
+      a B a
+      A7 d
+      F E7
+    shift: false
+  - text: |-
+      Dajcie mi wgryźć się gąsienicą w fale śliskie
+      I ogniem z lufy dajcie wesprzeć barykady
+      By miasto w walce, które jest tak bliskie
+      Bezruchu mego nie nazwało mianem zdrady!
+    chords: |-
+      a B a
+      a B a
+      A7 d
+      F E7
+    shift: false
+  - text: |-
+      Lecz milczy sztab i milczą pędy tataraku
+      Którymi mnie przed tymi, co czekają, skryto
+      Bo ruski tank nie będzie walczył za Polaków
+      Bo ruski tank zaczekać ma, by ich wybito
+    chords: |-
+      a B a
+      a B a
+      A7 d
+      F E7
+    shift: false
+  - text: |-
+      Gdy się wypali już powstanie ciemnym błyskiem
+      Włączą mi silnik i rozgrzeją krew maszyny
+      Bym mógł obejrzeć miasto, co tak bliskie
+      Bez walki zdobywając gruzy i ruiny
+    chords: |-
+      a B a
+      a B a
+      A7 d
+      F E7
+    shift: false

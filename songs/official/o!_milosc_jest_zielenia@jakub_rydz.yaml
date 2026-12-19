@@ -1,0 +1,109 @@
+id: o!_milosc_jest_zielenia@jakub_rydz
+title: Miłość jest zielenią
+hid_titles: []
+text_authors:
+  - Przemysław Owczarek
+composers:
+  - Przemysław Owczarek
+performers:
+  - Jakub Rydz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: C03IQWAOYWc
+add_pers:
+  - person:
+      name: Jakub Klepacz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.klepacz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tak sobie myślę, że piękny jest świat
+      A więc lecę do nieba tak jak wolny ptak
+      Lecz czasem to wszystko jakoś smutne jest
+      Brakuje mi Ciebie, włóczę się jak pies
+      I powiem coś złego
+      Słowa przecież niechciane
+      Tak okropnie boli
+      Gdy przeze mnie płaczesz
+    chords: |-
+      G C G D
+      G C G D
+      G C G D
+      G C G D
+      C
+      D
+      C
+      D
+    shift: false
+  - text: |-
+      Spójrz jak drzewa tańczą
+      Nasza miłość jest zielenią
+      Pachnie wiosną darzy latem
+      Czasem złotą jest jesienią
+      No i zima też przychodzi
+      Mrozi serca awanturą
+      To zawieja jest przejściowa
+      Popatrz w niebo, popatrz w górę
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+    shift: true
+  - text: |-
+      Tak sobie myślę, że piękno jest w nas
+      Głupie paranoje, bądźmy jak las
+      Lata mijają, las będzie żyć
+      Zieleń wiecznie trwa, spróbuj mi uwierzyć
+      A ja śpiewam wesoło
+      Jak te ptaki na drzewach
+      Siadaj dziewczyno
+      Będziemy razem śpiewać
+    chords: |-
+      G C G D
+      G C G D
+      G C G D
+      G C G D
+      G C G D
+      G C G D
+      G C G D
+      G C G D
+    shift: false
+  - text: |-
+      Spójrz jak drzewa tańczą
+      Nasza miłość jest zielenią
+      Pachnie wiosną darzy latem
+      Czasem złotą jest jesienią
+      No i zima też przychodzi
+      Mrozi serca awanturą
+      To zawieja jest przejściowa
+      Popatrz w niebo, to zrozumiesz
+    chords: |-
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+    shift: true

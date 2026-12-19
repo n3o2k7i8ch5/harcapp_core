@@ -76,9 +76,9 @@ void main() {
 
   test('rodzaj bez kandydatów nie potrzebuje eksportu', () {
     final dir = tempDir().path;
-    writeHrcpsng(RunDir(dir).candidates(SubmissionKind.newSong), [sampleSong()],
+    writeHrcpsng(RunDir(dir).candidates(SubmissionKind.newSong), [sampleSong(id: 'o!_tmp')],
         withPiosenkomatData: true);
-    writeHrcpsng(RunDir(dir).reviewed(SubmissionKind.newSong), [sampleSong()],
+    writeHrcpsng(RunDir(dir).reviewed(SubmissionKind.newSong), [sampleSong(id: 'o!_tmp')],
         withPiosenkomatData: true);
     expect(RunDir(dir).missingExports, isEmpty);
   });

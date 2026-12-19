@@ -1,0 +1,185 @@
+id: o!_ja@jacek_kaczmarski
+title: Ja
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers: []
+performers:
+  - Jacek Kaczmarski
+  - Przemyslaw Gintrowski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: O_eYztVDVcw
+add_pers:
+  - person:
+      name: Krzysztof Malinowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztofwmalinowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nie jestem piękny, a przyciągam wzrok
+      Cieszy mnie wstręt w tworzących mnie spojrzeniach
+      Sprytu nauczył mnie ułomny krok
+      Co krok normalny w powód wstydu zmienia
+    chords: |-
+      G a G D
+      G a G D
+      a D G
+      C D e
+    shift: false
+  - text: |-
+      Wiem, że nawiedzam przyzwoite sny
+      Bóg mnie spartaczył, jam wyrzut sumienia
+      Dlatego wpełzam w dostojne zgromadzenia
+      Gdzie racją bytu jest bezkarne - my!
+    chords: |-
+      G a G D
+      G a G D
+      a D G
+      C D e
+    shift: false
+  - text: |-
+      A ja na złość im - nie należę
+      I tak beze mnie - o mnie - gra
+      Jednego nikt mi nie odbierze
+      Ja jestem ja, ja, ja
+      Jednego nikt mi nie odbierze
+      Ja jestem ja, ja, ja
+    chords: |-
+      a e
+      h e
+      a e
+      h e
+      a e
+      h e
+    shift: true
+  - text: |-
+      W karczmie tak siadam, by mnie widzieć mógł
+      Każdy obżartuch najzdrowszy i pijak
+      To, co mi Bóg dał zamiast zwykłych nóg
+      Wokół półmiska bezwstydnie owijam
+    chords: |-
+      G a G D
+      G a G D
+      a D G
+      C D e
+    shift: false
+  - text: |-
+      Tym, co mam w miejsce rąk, odpędzam psy
+      Węszące łatwy łup w chromego strawie
+      I traci nastrój biesiadników gawiedź
+      Co śpiewa przy mnie swoje śmieszne - my!
+    chords: |-
+      G a G D
+      G a G D
+      a D G
+      C D e
+    shift: false
+  - text: |-
+      A ja na złość im - nie należę
+      I tak beze mnie - o mnie - gra
+      Jednego nikt mi nie odbierze
+      Ja jestem ja, ja, ja
+      Jednego nikt mi nie odbierze
+      Ja jestem ja, ja, ja
+    chords: |-
+      a e
+      h e
+      a e
+      h e
+      a e
+      h e
+    shift: true
+  - text: |-
+      W farze na najświetlistszą włażę z ław
+      Gdzie przed ołtarzem tęcza lśni z witraży
+      By, kiedy wierni proszą - Boże zbaw!
+      Móc Mu pokazać, co z mej zrobił twarzy
+    chords: |-
+      G a G D
+      G a G D
+      a D G
+      C D e
+    shift: false
+  - text: |-
+      Więc patrzą na mnie, chociaż kapłan grzmi
+      Żeśmy jedynie niepoprawnym stadem
+      Bom namacalnym przecież jest przykładem
+      Że jest nieprawdą ich chóralne - my!
+    chords: |-
+      G a G D
+      G a G D
+      a D G
+      C D e
+    shift: false
+  - text: |-
+      Bo ja na złość im - nie należę
+      I tak beze mnie - o mnie - gra
+      Jednego nikt mi nie odbierze
+      Ja jestem ja, ja, ja
+      Jednego nikt mi nie odbierze
+      Ja jestem ja, ja, ja
+    chords: |-
+      a e
+      h e
+      a e
+      h e
+      a e
+      h e
+    shift: true
+  - text: |-
+      Nie jestem sam. Odmiennych nas jest w bród!
+      Wciąż otorbionych wstrętem i respektem
+      Bóg dał z kalectwem pokusę nam i głód
+      By się związać w pokręconych sektę
+    chords: |-
+      G a G D
+      G a G D
+      a D G
+      C D e
+    shift: false
+  - text: |-
+      Partia Potworków! Rząd zatrutej krwi!
+      Ach, cóż za ulga, unormalnić skazy!
+      Nakaz szacunku, a nie gest odrazy
+      Wystarczy - ja! ja! ja! - zmienić w - my!
+    chords: |-
+      G a G D
+      G a G D
+      a D G
+      C D e
+    shift: false
+  - text: |-
+      Nie, nie chcę wpływać! I należeć!
+      I tak beze mnie - o mnie - gra
+      Jednego nikt mi nie odbierze
+      Ja jestem ja, ja, ja
+      Nie, nie chcę wpływać! I należeć!
+      I tak beze mnie - o mnie - gra
+      Jednego nikt mi nie odbierze
+      Ja jestem ja, ja, ja
+    chords: |-
+      a e
+      h e
+      a e
+      h e
+      a e
+      h e
+      a e
+      h e
+    shift: true

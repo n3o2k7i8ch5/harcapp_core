@@ -1,0 +1,71 @@
+id: oc!_kiedy_juz_wrocisz@przejscie
+title: Kiedy już wrócisz
+hid_titles: []
+text_authors:
+  - Dariusz Bilski
+composers:
+  - Jan Degirmendzic
+performers:
+  - Przejście
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ClNcO9w8Cws
+add_pers:
+  - person:
+      name: Michał Kustosik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mkustosik@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tylko błagam, nie odchodź zbyt daleko
+    Gdzieś za cienką linią światła
+    Gdzieś za jedną, starą rzeką
+    Bądź, bądź
+  chords: |-
+    d C G a
+    d C G
+    d C G a
+    d C G d C G
+  shift: true
+parts:
+  - text: |-
+      Kiedy już wrócisz, wypijemy za stu
+      Beczkę starej wódki i legniemy pod stół
+      Kiedy już wrócisz, cały rok będzie nasz
+      Kosze wielkich jabłek, saksofony i bas
+    chords: |-
+      d C G d C G
+      F7+ a F7+ a d C G
+      d C G d C G
+      F7+ a F7+ a d C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy już wrócisz, rozniesiemy ten świat
+      Całkiem bezlitośnie przetrzepiemy mu zad
+      Kiedy już wrócisz, zapuścimy się w zmierzch
+      Sprośnej, złej miłości lub zrobimy co chcesz
+    chords: |-
+      d C G d C G
+      F7+ a F7+ a d C G
+      d C G d C G
+      F7+ a F7+ a d C G
+    shift: false
+  - refren: 1

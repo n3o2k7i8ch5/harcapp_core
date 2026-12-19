@@ -1,0 +1,77 @@
+id: o!_harcerzem_byc
+title: Harcerzem być
+hid_titles: []
+text_authors:
+  - Wojciech Stus
+composers: []
+performers:
+  - Zbigniew Piasecki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: L6aYMvk2MtQ
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Harcerzem być to wcale nie wada
+    Harcerzem być każdemu wypada
+    Harcerzem być to zaszczyt nie lada
+    Harcerzem być to innym pomagać
+  chords: |-
+    g C
+    F d
+    g C
+    F A d
+  shift: true
+parts:
+  - text: |-
+      Wciąż chodził jak cień
+      Z rękami w kieszeniach
+      Za dniem trwonił dzień
+      O jednym nie wiedział
+    chords: |-
+      g A d
+      A d
+      g A d
+      E A7
+    shift: false
+  - refren: 1
+  - text: |-
+      I smutny był wciąż
+      Jak egipska mumia
+      I z kąta łaził w kąt
+      Aż wreszcie zrozumiał
+    chords: |-
+      g A d
+      A d
+      g A d
+      E A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Bogatszy jest dziś
+      O siłę i wiedzę
+      Szczęśliwy jak nikt
+      Więc śpiewa koledze
+    chords: |-
+      g A d
+      A d
+      g A d
+      E A7
+    shift: false
+  - refren: 1

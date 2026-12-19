@@ -1,0 +1,101 @@
+id: o!_slavici_z_madridu
+title: Slavíci z Madridu
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Ifimsaport8
+add_pers:
+  - person:
+      name: Aleksander Wełyczko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: rxus759@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Žíze je veliká, život mi utíká
+    Nechte mě příjemně snit
+    Ve stínu pod fiky poslouchat slavíky
+    Zpívat si s nima a pít
+
+    Lalalalalalala lalalalalálála
+    Lalalalalalalá
+
+    Lalalalalalala lalalalalálála
+    Lalalalalalalá
+  chords: |-
+    d a
+    E a
+    d a
+    E a
+
+    d a
+    E a
+
+    d a
+    E a
+  shift: true
+parts:
+  - text: |-
+      Lalalalalalala lalalalalálála
+      Lalalalalalalá
+
+      Lalalalalalala lalalalalálála
+      Lalalalalalalá
+
+      Nebe je modrý a zlatý, bílá slunení záře
+      Horko a svátení šaty, vřava a zpocený tváře
+      Vím, co se bude dít, býk už se v ohradě vzpíná
+      Kdo chce, ten mže jít, já si dám sklenici vína
+    chords: |-
+      d a
+      E a
+
+      d a
+      E a
+
+      a E a
+      a E a
+      a E a
+      a E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ženy jsou krásný a cudný, mnohá se ve mně zhlídla
+      Oi jako dvě studny, vlasy jak havraní křídla
+      Dobře vím, co znamená pád do nástrah dívího klína
+      Někdo má pletky rád, já si dám sklenici vína
+    chords: |-
+      a E a
+      a E a
+      a E a
+      a E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nebe je modrý a zlatý, ženy krásný a cudný
+      Mantily, svátení šaty, oi jako dvě studny
+      Zmoudřel jsem stranou od lidí
+      Jsem jak ta zahrada stinná
+      Kdo chce, a mi závidí, já si dám sklenici vína
+    chords: |-
+      a E a
+      a E a
+      a
+      E a
+      a E a
+    shift: false
+  - refren: 1

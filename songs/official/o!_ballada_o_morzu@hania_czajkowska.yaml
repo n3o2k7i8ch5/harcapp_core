@@ -1,0 +1,112 @@
+id: o!_ballada_o_morzu@hania_czajkowska
+title: Ballada o morzu
+hid_titles:
+  - Kołysze nas morze
+  - Morze
+text_authors:
+  - Hania Czajkowska
+composers:
+  - Hania Czajkowska
+performers:
+  - Hania Czajkowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gr78WI3KWdU
+add_pers:
+  - person:
+      name: Hanna Czajkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.czajkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Harcerskie"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tak jak ćmy szukają światła
+      Tak i my szukamy siebie na północy
+    chords: |-
+      F
+      G e a e
+    shift: false
+  - text: |-
+      Cisza okołysała wodę
+      Nie ma nawet małych fal
+      Taki spokój mąci głowę
+      Przecież opowiadał wiatr
+    chords: |-
+      a e a e
+      F G E
+      a e C G a
+      F E
+    shift: false
+  - text: |-
+      Jak na morze wyruszymy
+      Będzie ciężko wrócić nam
+      Nieznane lądy odkryjemy, zobaczymy
+      Pokochamy całym sercem nowy świat
+    chords: |-
+      F C G
+      F C E
+      F C E a
+      F E
+    shift: false
+  - text: |-
+      Kołysze nas morze szerokie
+      Prowadzi gdzieś w daleki świat
+      W oddali światła portów kolorowe
+      A na morzu tylko ja
+    chords: |-
+      F C G
+      F C E
+      F C E a
+      F G a
+    shift: false
+  - text: |-
+      Gdy po latach znów zobaczysz
+      Mały statek, wielki prom
+      Zatęsknisz za ogromnym oceanem
+      Za morzem, gdzie jest twój dom
+    chords: |-
+      a e a e
+      F G E
+      a e C G a
+      F E
+    shift: false
+  - text: |-
+      I znów zakołysze Cię morze szerokie
+      Poprowadzi w wielki świat
+      Te same światła portów kolorowe
+      I ta sama łajba od kilku dobrych lat
+    chords: |-
+      F C G
+      F C E
+      F C E a
+      F E
+    shift: false
+  - text: |-
+      Kołysze nas morze szerokie
+      Prowadzi gdzieś w daleki świat
+      W oddali światła portów kolorowe
+      A na morzu tylko ja
+      A na morzu tylko ja
+      A na morzu tylko hula wiatr
+    chords: |-
+      F C G
+      F C E
+      F C E a
+      F G a
+      F G a
+      F G a e a
+    shift: false

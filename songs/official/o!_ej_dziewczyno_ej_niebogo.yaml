@@ -1,0 +1,82 @@
+id: o!_ej_dziewczyno_ej_niebogo
+title: Ej, dziewczyno, ej, niebogo
+hid_titles:
+  - Maki
+  - Przekorna dziewczyna
+text_authors:
+  - Kornel Makuszyński
+composers:
+  - Stanisław Niewiadomski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WoZDjm0S9Sk
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ej, dziewczyno, ej, niebogo
+      Jakieś wojsko pędzi drogą
+      Skryj się za ściany, skryj się za ściany
+      Skryj się, skryj! Skryj się, skryj!
+      Ja myślałam, że to maki
+      Że ogniste lecą ptaki
+      A to ułany, ułany, ułany
+      A to ułany, ułany, ułany
+    chords: |-
+      D
+      G A7 D
+      e A7 D
+      G D A7 D
+      E7 A
+      E7 A7
+      D G D A7 D
+      D G D A7 D
+    shift: false
+  - text: |-
+      Strzeż się tego, co na przedzie
+      Co na karym koniu jedzie
+      Oficyjera, oficyjera
+      Strzeż się, strzeż! Strzeż się, strzeż!
+      Jeśli wydam mu się miła
+      To nie będę się broniła
+      Niech mnie zabiera, zabiera, zabiera!
+      Niech mnie zabiera, zabiera, zabiera!
+    chords: |-
+      D
+      G A7 D
+      e A7 D
+      G D A7 D
+      E7 A
+      E7 A7
+      D G D A7 D
+      D G D A7 D
+    shift: false
+  - text: |-
+      Serce weźmie i pobiegnie
+      Potem w krwawym polu legnie
+      Zostaniesz wdową, zostaniesz wdową
+      Strzeż się, strzeż! Strzeż się, strzeż!
+      Łez ja po nim nie uronię
+      Jego serce mym zasłonię
+      Bóg go zachowa, zachowa, zachowa
+      Bóg go zachowa, zachowa, zachowa
+    chords: |-
+      D
+      G A7 D
+      e A7 D
+      G D A7 D
+      E7 A
+      E7 A7
+      D G D A7 D
+      D G D A7 D
+    shift: false

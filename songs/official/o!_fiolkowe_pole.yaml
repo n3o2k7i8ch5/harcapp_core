@@ -1,0 +1,109 @@
+id: o!_fiolkowe_pole
+title: Fiołkowe pole
+hid_titles: []
+text_authors:
+  - Szymon Sobel
+composers:
+  - Piotrek Lewandowski
+performers:
+  - Sobel
+release_date: "2021-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "1rTV7DCnF3Y"
+add_pers:
+  - person:
+      name: Karol Gołąbek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dzisiaj zostaję w domu bo chcę
+    Pisać jeszcze parę zdań
+    Dzisiaj zostałem w domu
+    Ale list mam list mam mam mam
+  chords: |-
+    a C
+    F
+    a C
+    F
+  shift: true
+parts:
+  - text: |-
+      Słodka jak truskawki latem
+      A trzyma w łapie tylko kubek słonych łez
+      Skromna jak pole fiołkowe i to w ponury dzień
+      Ej chyba dzwoni kurier
+      Tylko szkoda że tym razem kwiaty wylądują w kuble
+      Dobrze wiem co Pani czuje
+      Wiem co Pani czuje i chyba to rozumiem
+    chords: |-
+      a C
+      F
+      a C F
+      a C
+      F
+      a C
+      F
+    shift: false
+  - text: |-
+      Dzisiaj zostaję w domu bo chcę
+      Pisać jeszcze parę zdań
+      Dzisiaj zostałem w domu
+      Ale list mam list mam mam mam
+    chords: |-
+      a C
+      F
+      a C
+      F
+    shift: true
+  - text: |-
+      Okej. Cwana jak lis wie o wszystkim
+      Zostało słuchać jak się drze
+      Potem jak niedźwiedź śpi z dziesięć godzin
+      I to całkiem twardym snem
+      Na samym dole zostałem ja i mój posępny cień
+      Odgrywam rolę lecz nie nadaję się do takich scen
+    chords: |-
+      a C
+      F
+      a C
+      F
+      a C F
+      a C F
+    shift: false
+  - text: |-
+      Dzisiaj zostaję w domu bo chcę
+      Pisać jeszcze parę zdań
+      Dzisiaj zostałem w domu
+      Ale list mam list mam mam mam
+    chords: |-
+      a C
+      F
+      a C
+      F
+    shift: true
+  - text: |-
+      Dzisiaj zostaję w domu bo chcę
+      Pisać jeszcze parę zdań
+      Dzisiaj zostałem w domu
+      Ale list mam list mam mam mam
+    chords: |-
+      a C
+      F
+      a C
+      F
+    shift: true

@@ -1,0 +1,190 @@
+id: o!_stare_miasto@lao_che
+title: Stare Miasto
+hid_titles: []
+text_authors:
+  - Hubert Dobaczewski
+composers:
+  - Lao Che
+performers:
+  - Lao Che
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7ZTErFDCCOo"
+add_pers:
+  - person:
+      name: Kacper Jasiński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kjasinski008@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Stare Miasto, Stare Miasto
+      Wiernie Ciebie będziem strzec
+      Mamy rozkaz Cię utrzymać
+      Albo w gruzach twoich lec
+      Witamy w krainie
+      W której Fryco ginie
+    chords: |-
+      c
+      g
+      c
+      g
+      f
+      c g
+    shift: false
+  - text: |-
+      Stare Miasto, Stare Miasto
+      Wiernie Ciebie będziem strzec
+      Mamy rozkaz Cię utrzymać
+      Albo w gruzach twoich lec
+      Halinka - sanitariuszka
+      Oo, jaka gitara dziewuszka
+    chords: |-
+      c
+      g
+      c
+      g
+      f
+      c g
+    shift: false
+  - text: |-
+      Stare Miasto, Stare Miasto
+      Wiernie Ciebie będziem strzec
+      Mamy rozkaz Cię utrzymać
+      Albo w gruzach twoich lec
+      Trumna tu luksus
+      Zupa na gwoździu też luksus
+    chords: |-
+      c
+      g
+      c
+      g
+      f
+      c g
+    shift: false
+  - text: |-
+      Stare Miasto, Stare Miasto
+      Na na na na na
+      Mamy rozkaz cię utrzymać
+      Albo na na na na
+      Wiara się rozkrochmala
+      Wilczur się oźlił i piekło podpala
+    chords: |-
+      c
+      g
+      c
+      g
+      f
+      c g
+    shift: false
+  - text: |-
+      Stare Miasto, Stare Miasto
+      Już nie możem Ciebie strzec
+      Szwaba prać by trza po mordzie
+      A poparzone witki dwie
+      Czy tu się głowy ścina?
+      Tak, tu się głowy ścina!
+    chords: |-
+      c
+      g
+      c
+      g
+      f
+      c g
+    shift: false
+  - text: |-
+      Stare Miasto, Stare Miasto
+      Już nie możem Ciebie strzec
+      Szwaba prać by trza po mordzie
+      A poparzone witki dwie
+      Czy w nocy dobrze śpicie?
+      Czy śmierci się boicie?!
+    chords: |-
+      c
+      g
+      c
+      g
+      f
+      c g
+    shift: false
+  - text: |-
+      Zuchwało śpiewa nam tu ten
+      Ciśnięty w mrok granatów pęk!
+      Zuchwało śpiewa nam tu ten
+      Ciśnięty w mrok granatów pęk!
+    chords: |-
+      c g
+      c g
+      c g
+      c g
+    shift: false
+  - text: |-
+      Mmmm mmmm
+      Mmmm mmmm
+      Mmmm mmmm
+      Mmmm mmmm
+    chords: |-
+      c g
+      c g
+      f
+      c g
+    shift: false
+  - text: |-
+      Jest sto tysięcy dusz
+      A jedna ledwie rura
+      Żołnierze wychodzą
+      Cywilom i rannym się nie uda
+    chords: |-
+      c g
+      c g
+      f
+      c g
+    shift: false
+  - text: |-
+      Jest jeden wielbłąd
+      Do jednej igły ucha
+      Nieliczni zbawieni
+      Licznych Bóg nie słucha!
+      Nie słucha!
+      Nie słucha
+      Nie!
+    chords: |-
+      c g
+      c g
+      f
+      c g
+      g
+      g
+      g
+    shift: false
+  - text: |-
+      Dostępu do włazu my żądamy!
+      Dostępu do włazu my żądamy!
+      Dostępu do włazu my żądamy!
+      Dostępu do włazu my żądamy!
+      Dostępu do włazu my żądamy!
+      Dostępu do włazu my żądamy!
+      Dostępu do włazu my żądamy!
+    chords: |-
+      c g
+      c g
+      c g
+      c g
+      c g
+      c g
+      c g
+    shift: false

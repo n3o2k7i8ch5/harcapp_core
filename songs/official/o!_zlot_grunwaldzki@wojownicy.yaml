@@ -1,0 +1,104 @@
+id: o!_zlot_grunwaldzki@wojownicy
+title: Zlot Grunwaldzki
+hid_titles: []
+text_authors:
+  - Karolina Pstrągowska
+  - Paulina Leśniewska
+composers:
+  - Łukasz Wójcik
+performers:
+  - Wójownicy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yqhl0VHDXTg
+add_pers:
+  - person:
+      name: Michał Maculewicz HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.maculewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na mapie mały punkt, gdzie Grunwaldzki Zlot
+    Tu przyśpiesza puuuuuuls!
+    Namiot, kilka gniazd, ludzkich oczu blask
+    To mój cały świat!
+
+    Na mapie mały punkt, gdzie Grunwaldzki Zlot
+    Tu przyśpiesza puuuuuuls!
+    Namiot, kilka gniazd, ludzkich oczu blask
+    To mój cały świat!
+  chords: |-
+    fis D A
+    E fis
+    fis D A
+    E fis
+
+    fis D A
+    E fis
+    fis D A
+    E fis
+  shift: true
+parts:
+  - text: |-
+      Czy znajdziesz parę chwil
+      Bym opowiedział Ci
+      Gdzie serce woła mnie ooo
+      Gdzieś na skraju pól
+      Pewne miejsce znam
+      Posłuchaj więc oooooooo!
+    chords: |-
+      fis D
+      A
+      E
+      fis D
+      A
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ten mały zlotu punkt
+      Co roku gości nas
+      Wieloma ścieżkami przybywamy do swych gniazd
+      Na bramie HSP
+      Gdzie Piszu broni nas!
+      Monia na recepcji, zamelduje was
+      Na quadzie zjawi się
+      Ludkiewicz w każdy czas!
+      Z góry druhna Basia, obserwuje nas
+      W ten lipcowy czas
+      Wspólny mamy cel
+      Znaleźć radość w ludziach i przyjaźni odkryć sens
+      Chodź cieszy widok ten
+      Zapamiętaj, że
+      Dla oczu nie widoczne najważniejsze jest
+    chords: |-
+      fis D
+      A
+      E fis
+      fis D
+      A
+      E fis
+      fis D
+      A
+      E fis
+      fis D
+      A
+      E fis
+      fis D
+      A
+      E fis
+    shift: false
+  - refren: 1

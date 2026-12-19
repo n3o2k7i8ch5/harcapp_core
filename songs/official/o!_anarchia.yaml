@@ -1,0 +1,82 @@
+id: o!_anarchia
+title: Anarchia
+hid_titles: []
+text_authors:
+  - Kartoteka
+composers: []
+performers:
+  - Tomasz Karolak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xEpX7Zl_Wyw
+add_pers:
+  - person:
+      name: Krzysztof Malikiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysztof.malikiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Anarchia
+    Anarchia
+    Anarchia
+    Anarchia
+  chords: |-
+    a F
+    C G
+    a F
+    C G
+  shift: true
+parts:
+  - text: |-
+      Co wy chcecie zrobić z nami
+      Myśli zamknąć za kratami
+      Z naszych mózgów zrobić ciasto
+      My wam rozwalimy miasto
+      Cały system już się pali
+      Cały system już się wali
+      Świat wasz pęka na atomy
+      Podpalimy wasze domy
+    chords: |-
+      a
+      F
+      C
+      G
+      a
+      F
+      C
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Co wy chcecie zrobić z nami
+      Myśli zamknąć za kratami
+      Z naszych mózgów zrobić ciasto
+      My wam rozwalimy miasto
+      Cały system już się pali
+      Cały system już się wali
+      Świat wasz pęka na atomy
+      Podpalimy wasze domy
+    chords: |-
+      a
+      F
+      C
+      G
+      a
+      F
+      C
+      G
+    shift: false
+  - refren: 1

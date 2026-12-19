@@ -1,0 +1,64 @@
+id: o!_piosenka_na_rozgrzanie
+title: Piosenka na rozgrzanie
+hid_titles: []
+text_authors:
+  - T. Liszewski
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0cANcgzA_sg"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Piosenka na rozgrzanie, na rozgrzanie serc
+    Rozgrzewa mnie takie granie, jak w domu ciepły piec
+    W przytulnym cieple nutek, w przytulnym cieple pauz
+    Z zimnego jak lód serca wypłynie czasem łza czasem łza
+  chords: |-
+    C e F G
+    C e F G
+    F G C a
+    F G F G
+  shift: true
+parts:
+  - text: |-
+      Zimno tak, że aż strach, jakże rozgrzać się
+      Korowody chłodnych myśli oziębiają mnie
+      Nie pomaga łyk herbaty ani ciepły szal
+      Urojone z sopli kraty jak roztopić mam
+    chords: |-
+      C E7 F C
+      F C D G
+      C E7 F C
+      F C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak dziewczynka z zapałkami chcę ciepła miłości
+      Nie rozgrzeję się słowami, tymi, co ze złości
+      Nie rozbawią mnie pajace, co na sznurkach skaczą
+      Chociaż wszystkim nam tak zimno, dobrze dziś pajacom
+    chords: |-
+      C E7 F C
+      F C D G
+      C E7 F C
+      F C D G
+    shift: false
+  - refren: 1

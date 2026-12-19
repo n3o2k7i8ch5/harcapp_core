@@ -1,0 +1,151 @@
+id: o!_karol_levittoux@przemyslaw_gintrowski
+title: Karol Levittoux
+hid_titles: []
+text_authors:
+  - Jerzy Czech
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Przemysław Gintrowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VDVjvyooYHM
+add_pers:
+  - person:
+      name: pwd. Kacper Szymankiewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.szymankiewicz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zbrodniczy spisek w gimnazjalnej klasie
+      Zagraża państwu, w jego spokój godzi
+      Inspiratorów wkrótce wykryć da się
+      Wciąż niepoprawni Polaczkowie młodzi
+      Ten Levittoux, był hersztem, jak się zdaje
+      Przez niego w dusze sączy się trucizna
+      Śledztwo prowadzicie zgodnie ze zwyczajem
+      W mig się przyzna, prędko się przyzna
+    chords: |-
+      e
+      a
+      e
+      e H7 e H7
+      e
+      a
+      H
+      e e9 e H
+    shift: false
+  - text: |-
+      Drogi Panie Levittoux, prawdę wyznać chciej
+      Gdy wspólników podasz tu, sercu będzie lżej
+      Milczysz Panie Levittoux, nie unikniesz kar
+      Młodzież wiodłeś Ty ku złu, smuci się nasz car
+    chords: |-
+      e H7
+      e H7
+      a e
+      e H7
+    shift: false
+  - text: |-
+      Mury kazamat dostatecznie grube
+      Żeby krzyk każdy wytłumić dokładnie
+      Błogosławiony, kto przejdzie tę próbę
+      A kto się złamie, przekleństwo nań spadnie
+      Logika dziejów nakłada kajdany
+      Sprawiedliwości zgrzytają zasuwy
+      I ciągle jedna myśl tłucze o ściany
+      Nic nie mówić, nie mówić, nie mówić
+    chords: |-
+      e
+      a
+      e
+      e H7 e H7
+      e
+      a
+      H
+      e e9 e H
+    shift: false
+  - text: |-
+      Wszakże Panie Levittoux, nie działałeś sam
+      Gdy Cię pozbawimy snu, wszystko powiesz nam
+      Miejże rozum Levittoux, próżny jest Twój trud
+      Żadnej strawy nie dać mu! By go złamał głód
+    chords: |-
+      e H7
+      e H7
+      a e
+      e H7
+    shift: false
+  - text: |-
+      Na przesłuchaniu wziął czterysta pałek
+      Konieczny był tu bezpośredni przymus
+      Śledztwo da skutek jeśli jest wytrwałe
+      Bez końca przecież nie może się trzymać
+      Zwinięty w szmaty leży sztandar ciała
+      Szarpie go w strzępy ptaszysko dwugłowe
+      Krwią pokreślona pleców karta biała
+      Na niej napis, Nie powiem, nie powiem
+    chords: |-
+      e
+      a
+      e
+      e H7 e H7
+      e
+      a
+      H
+      e e9 e H
+    shift: false
+  - text: |-
+      W końcu z Ciebie Levittoux, tryśnie zeznań zdrój
+      Zaznasz knuta dzień po dniu, pęknie upór Twój
+      Chciałeś uciec Levittoux, coś Ci słabo szło
+      Krzycz do ostatniego tchu, nas nie wzruszy to
+    chords: |-
+      e H7
+      e H7
+      a e
+      e H7
+    shift: false
+  - text: |-
+      Pod siennikiem migoce kaganek
+      Mniej boli płomień niźli ran płomienie
+      Dziś sobie takie rozścielę posłanie
+      Co moją celę w jeden krzyk zamieni
+      Skąpo tu światła Moskale mi dali
+      Ale wystarczy żeby spłonął człowiek
+      Patrzcie, jak długo ten więzień się pali
+      Co już nic nie powie, nie powie
+    chords: |-
+      e
+      a
+      e
+      e H7 e H7
+      e
+      a
+      H
+      e e9 e H
+    shift: false
+  - text: |-
+      Zwęglone resztki wymieciono rano
+      Ból szybko wsiąka w kamień cytadeli
+      Po incydencie tym rozkaz wydano
+      By więźniom światła nie dawać do celi
+    chords: |-
+      e
+      a
+      e
+      e H7
+    shift: false

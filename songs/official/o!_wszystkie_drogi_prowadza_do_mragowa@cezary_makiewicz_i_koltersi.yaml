@@ -1,0 +1,112 @@
+id: o!_wszystkie_drogi_prowadza_do_mragowa@cezary_makiewicz_i_koltersi
+title: Wszystkie drogi prowadzą do Mrągowa
+hid_titles: []
+text_authors:
+  - Cezary Makiewicz
+composers:
+  - Cezary Makiewicz
+performers:
+  - Cezary Makiewicz i Koltersi
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7mnU7qZa7-4"
+add_pers:
+  - person:
+      name: Sławomir Milewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: slawomir.milewski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wszystkie drogi prowadzą do Mrągowa
+    Do Mrągowa - nad jezioro Czos!
+    Kto tu raz przyjechał - nigdy nie żałował
+    I na pewno wróci tu za rok!
+
+    Wszystkie drogi prowadzą do Mrągowa
+    A tych dróg chyba jest ze sto!
+    Gdybyś tylko kiedyś chciał spróbować
+    Tutaj możesz swój odmienić los
+  chords: |-
+    E A E
+    cis H E
+    gis A E
+    A H E
+
+    E A E
+    cis H E
+    gis A E
+    A H E
+  shift: true
+parts:
+  - text: |-
+      Do Mrągowa droga Cię prowadzi
+      Czujesz jakbyś złapał w żagle wiatr
+      Dawno temu ktoś Ci tak poradził
+      Jedź tą drogą, poznasz inny świat
+    chords: |-
+      cis H E
+      cis H E
+      A H cis
+      fis H
+    shift: false
+  - text: |-
+      Gdy ktoś powie - Ta muzyka nie jest Twoja
+      Taki słodki hamburgera smak
+      Powiedz, że tu nikt nie śpiewa o kowbojach
+      Tylko o kimś takim jak Ty i ja!
+    chords: |-
+      cis H E
+      cis H E
+      A H cis
+      A H E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiejska droga to świeży wiatru powiew
+      Zapach złotych, falujących zbóż
+      Jeśli tylko zechcesz zawsze dotrzesz do niej
+      Nawet gdyby drogowskazy pokrył kurz
+    chords: |-
+      cis H E
+      cis H E
+      A H cis
+      fis H
+    shift: false
+  - text: |-
+      Gdy dopadną Cię nieszczęścia i złamią
+      Pozostanie tylko modlić się do Boga
+      Ty pożegluj ku jedynej swej przystani
+      Wszystkie drogi poprowadzą do Mrągowa
+    chords: |-
+      cis H E
+      cis H E
+      A H cis
+      A H E
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy poznałeś czar tych kilku dni
+      Wiesz już jak smakuje w Czosie woda
+      Więc nie muszę chyba mówić Ci
+      Dokąd teraz nas prowadzi droga
+    chords: |-
+      cis H E
+      cis H E
+      A H cis
+      A H E
+    shift: false
+  - refren: 1

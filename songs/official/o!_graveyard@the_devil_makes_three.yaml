@@ -1,0 +1,96 @@
+id: o!_graveyard@the_devil_makes_three
+title: Graveyard
+hid_titles: []
+text_authors:
+  - Bernhard Kaun
+composers: []
+performers:
+  - The devil makes three
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OG-kP-gspRw
+add_pers:
+  - email_ref: mateusz.stepniewski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Well that's me
+    Just a'drinkin' off this bottle
+    And a'driftin' out to sea
+    Well that's me
+    Just a'sittin here starin'
+    And a'shakin' like a leaf
+    Well that's me
+    Just a'leanin' on my shovel
+    In this graveyard of dreams
+    Yeah that's me
+    Just a'leanin' on my shovel
+    In this graveyard of dreams
+  chords: |-
+    a
+    d
+    G E
+    a
+    d
+    G E
+    a
+    d
+    G E
+    a
+    d
+    G E a
+  shift: true
+parts:
+  - text: |-
+      Wanna tell you a story
+      Ain't got no characters in it but me
+      I wanna sing you a sad song
+      Most of it I don't expect you to believe
+      It starts off just the Whiskey and Wine
+      Oh, some miles of travel and some real good times
+      But it ends in a dark corridor
+      Where there ain't no windows
+      And there ain't no doors
+    chords: |-
+      a
+      d G E
+      a
+      d G E
+      a
+      d G E
+      a
+      d
+      G E
+    shift: false
+  - refren: 1
+  - text: |-
+      I wanna take you to a shipwreck
+      A thousand miles underneath the black sea
+      It looks like everybody's sleeping
+      But look close they are dead indeed
+      Wanna lead you to an armchair
+      Deep black in the files of my mind
+      I wanna sit you in a candle's light
+      Where I've been spendin' all of my time
+    chords: |-
+      a
+      d G E
+      a
+      d G E
+      a
+      d G E
+      a
+      d G E
+    shift: false
+  - refren: 1

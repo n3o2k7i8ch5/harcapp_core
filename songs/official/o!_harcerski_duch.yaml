@@ -1,0 +1,91 @@
+id: o!_harcerski_duch
+title: Harcerski duch
+hid_titles: []
+text_authors:
+  - Bartłomiej Danielak
+composers:
+  - Bartłomiej Danielak
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Bartłomiej Danielak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bartlomiej.danielak@onet.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Harcerski duch
+    W sercu twym czuwa
+    Gra dla ciebie piosenkę
+    On przypomina
+    Jakim ideałom
+    Oddałeś swoje serce
+  chords: |-
+    a
+    G
+    C e
+    a
+    C
+    e a
+  shift: true
+parts:
+  - text: |-
+      Gdy ogniska blask
+      Ogrzewa mi twarz
+      A wiatr lekko muska policzek
+      Pamięć otworzą
+      Które też masz
+      Wspomnienia których nie zlicze
+    chords: |-
+      a
+      C
+      e a
+      a
+      C
+      e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Harcerska droga
+      Jak strumień kręta
+      Pełna magicznych wspomnień
+      Lilijka na rogatywce
+      Przypięta
+      Obóz nad wielkim jeziorem
+      Harcerzy brać
+      Wkoło ogniska
+      Dawnych pieśni rozbrzmiewa ton
+      Gawędę prawi
+      Druh drużynowy
+      Młode serca biją jak dzwon
+    chords: |-
+      a
+      C
+      e a
+      a
+      C
+      e a
+      a
+      C
+      e a
+      a
+      C
+      e a
+    shift: false
+  - refren: 1

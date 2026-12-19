@@ -3,9 +3,10 @@ import 'dart:math';
 
 import 'package:harcapp_core/comm_classes/regexp_email.dart';
 import 'package:harcapp_core/song_book/mail_quotes.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/song_ids.dart';
+import 'package:harcapp_core/song_book/song_map_keys.dart';
 import 'package:harcapp_core/song_book/parse_contrib_email_old_app.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 import 'package:harcapp_core/song_book/piosenkomat/piosenkomat_data.dart';
 import 'package:harcapp_core/song_book/submission/submission_email.dart';
 import 'package:harcapp_core/song_book/submission/submission_file.dart';
@@ -16,9 +17,10 @@ import 'package:harcapp_core/values/rank_harc.dart';
 import 'package:harcapp_core/values/rank_instr.dart';
 import 'package:harcapp_core/values/srodowiska/models.dart';
 
-/// Nagłówek sekcji z kodem piosenki w treści mejla (formaty sprzed pliku
-/// zgłoszenia). Po nim piosenkomat poznaje zgłoszenie.
-const String kSongCodeMarker = '### Kod piosenki:';
+/// Nagłówek sekcji z JSON-em piosenki w treści mejla (formaty sprzed pliku
+/// zgłoszenia). Po nim piosenkomat poznaje zgłoszenie. Napis „Kod piosenki”
+/// jest w mejlach starych apek — bez zmian.
+const String kSongJsonMarker = '### Kod piosenki:';
 
 /// Kształt mejla zgłoszenia, który rozpoznał parser. [id] idzie do rozkładu
 /// w raporcie piosenkomatu — po nim poznać, kiedy wolno skasować czytniki
@@ -39,7 +41,7 @@ enum ContribEmailShape {
 
 class ParsedContribEmail{
 
-  final SongRaw song;
+  final SongDraft song;
   final String? senderEmail;
   final String? acceptedRulesVersion;
   final RegisteredContributor? registered;
@@ -52,7 +54,7 @@ class ParsedContribEmail{
   /// nie udało się ich zmapować na aktualny model (np. `rankHarc: HO` po
   /// refaktorze enuma). Każdy wpis to gotowy do wyświetlenia komunikat.
   final List<String> personParseWarnings;
-  /// `lclId` piosenki, którą autor poprawia, zadeklarowany przez apkę w pliku
+  /// Id piosenki, którą autor poprawia, zadeklarowany przez apkę w pliku
   /// zgłoszenia. `null` znaczy: zgłoszenie tego nie niesie (nowa piosenka albo
   /// kształt mejla bez pliku) i cel trzeba zgadywać.
   final String? correctionTarget;
@@ -95,7 +97,7 @@ class ParsedContribEmail{
   }){
     final submission = file.submissions.first;
     return ParsedContribEmail(
-      song: submission.song,
+      song: SongDraft.fromSong(submission.song),
       senderEmail: senderEmail,
       acceptedRulesVersion: file.acceptedRulesVersion,
       registered: submission.registered,
@@ -170,8 +172,8 @@ _AttachedSong? _attachedSong(String attachment){
       final song = entry is Map? entry['song']: null;
       if(song is Map) return (id: id, map: song.cast<String, dynamic>());
     }
-    if(map[SongCore.PARAM_TITLE] case final String title)
-      return (id: SongCore.officialIdFromTitle(title), map: map);
+    if(map[SongKeys.PARAM_TITLE] case final String title)
+      return (id: officialIdFromTitle(title), map: map);
   } catch(_){}
   return null;
 }
@@ -209,12 +211,12 @@ Map<String, dynamic> _decodeSongMap(String json){
 
 /// Piosenka z mapy JSON-a; bez tytułu nie ma zgłoszenia. Po sklejeniu linii
 /// w `email_ref` bywa zbłąkana spacja — adres jej mieć nie może, więc won.
-SongRaw _songFromMap(Map<String, dynamic> songMap){
-  String? title = songMap[SongCore.PARAM_TITLE] as String?;
+SongDraft _songFromMap(Map<String, dynamic> songMap){
+  String? title = songMap[SongKeys.PARAM_TITLE] as String?;
   if(title == null || title.isEmpty)
     throw ContribEmailParseError('Brak tytułu piosenki w JSON-ie.');
 
-  SongRaw song = SongRaw.fromApiRespMap(SongCore.officialIdFromTitle(title), songMap);
+  SongDraft song = SongDraft.fromMap(officialIdFromTitle(title), songMap);
   song.contribRefs = [
     for(final c in song.contribRefs)
       ContributorRef(
@@ -231,8 +233,8 @@ SongRaw _songFromMap(Map<String, dynamic> songMap){
 // =====================================================================
 
 ParsedContribEmail _parseFenced(String content, {_AttachedSong? attached}){
-  String songJson = _extractFencedBlockAfter(content, kSongCodeMarker);
-  SongRaw song = attached != null
+  String songJson = _extractFencedBlockAfter(content, kSongJsonMarker);
+  SongDraft song = attached != null
       ? _songFromMap(attached.map)
       : _unwrapped(songJson, _lineBreakRe, (json) => _songFromMap(_decodeSongMap(json)));
 
@@ -292,13 +294,13 @@ String? _tryExtractFencedBlockAfter(String content, String header){
 // =====================================================================
 
 ParsedContribEmail _parseLegacy(String content, {_AttachedSong? attached}){
-  int codeHeaderIdx = content.indexOf(kSongCodeMarker);
+  int songJsonHeaderIdx = content.indexOf(kSongJsonMarker);
 
   // Najstarsza apka sekcji `### Kod piosenki:` nie ma — JSON wkleja między
   // znaczniki „nie edytuj". Patrz `parse_contrib_email_old_app.dart`.
   String songSection;
-  if(codeHeaderIdx != -1)
-    songSection = content.substring(codeHeaderIdx + kSongCodeMarker.length);
+  if(songJsonHeaderIdx != -1)
+    songSection = content.substring(songJsonHeaderIdx + kSongJsonMarker.length);
   else {
     final oldApp = oldAppSongRegion(content);
     if(oldApp == null)
@@ -311,9 +313,9 @@ ParsedContribEmail _parseLegacy(String content, {_AttachedSong? attached}){
   // Znacznik „nie edytuj" liczy się tylko przed sekcją `### Kod piosenki:`.
   // Odpowiedź z nowej apki cytuje stary mejl pod spodem — gdyby ten cytat
   // robił z niej zgłoszenie ze starej apki, przeszłaby bez sprawdzenia zgody.
-  final String textBeforeCode = codeHeaderIdx == -1 ? content : content.substring(0, codeHeaderIdx);
-  ({SongRaw song, bool isOldAppFormat}) songOf(Map<String, dynamic> songMap){
-    final oldAppDetection = detectOldAppFormat(songMap, textBeforeCode);
+  final String textBeforeSongJson = songJsonHeaderIdx == -1 ? content : content.substring(0, songJsonHeaderIdx);
+  ({SongDraft song, bool isOldAppFormat}) songOf(Map<String, dynamic> songMap){
+    final oldAppDetection = detectOldAppFormat(songMap, textBeforeSongJson);
     songMap = oldAppDetection.songMap;
     // Najstarsza apka bywa niechlujna w `add_pers` — patrz
     // `normalizeOldAppSongMap`. Nowszych formatów to nie dotyka.
@@ -329,10 +331,10 @@ ParsedContribEmail _parseLegacy(String content, {_AttachedSong? attached}){
       ? songOf(_oldAppWrapperRe.hasMatch(songSection) ? {attached.id: attached.map} : attached.map)
       : _unwrapped(
           songSection,
-          codeHeaderIdx != -1 ? _lineBreakRe : _oldAppLineBreakRe,
+          songJsonHeaderIdx != -1 ? _lineBreakRe : _oldAppLineBreakRe,
           (section) => songOf(_decodeSongMap(_extractFirstJsonObject(section))),
         );
-  final SongRaw song = read.song;
+  final SongDraft song = read.song;
   final bool isOldAppFormat = read.isOldAppFormat;
 
   String? acceptedRulesVersion = _extractAcceptedRulesVersion(content);
@@ -341,8 +343,8 @@ ParsedContribEmail _parseLegacy(String content, {_AttachedSong? attached}){
   RegisteredContributor? registered;
   List<String> personWarnings = const [];
   int personHeaderIdx = content.indexOf('### Osoba dodająca');
-  if(personHeaderIdx != -1 && codeHeaderIdx != -1 && personHeaderIdx < codeHeaderIdx){
-    String personBlock = content.substring(personHeaderIdx, codeHeaderIdx);
+  if(personHeaderIdx != -1 && songJsonHeaderIdx != -1 && personHeaderIdx < songJsonHeaderIdx){
+    String personBlock = content.substring(personHeaderIdx, songJsonHeaderIdx);
     // Try newer-legacy (RegisteredContributor) first, fall back to V1
     // (bare Person), so nested `Person(...)` inside doesn't get mis-matched.
     var parsed = _parseLegacyRegisteredBlock(personBlock);
@@ -596,7 +598,7 @@ List<String> _captureLegacyStringList(String body, String key){
 String? _extractSenderEmail(String content){
   // Szukamy tylko przed sekcją „### Kod piosenki:" — wszystko poniżej (np.
   // quoted reply chain w mejlu zwrotnym) nie powinno być źródłem nadawcy.
-  final int cutoff = content.indexOf(kSongCodeMarker);
+  final int cutoff = content.indexOf(kSongJsonMarker);
   final String haystack = cutoff == -1 ? content : content.substring(0, cutoff);
   final String? email = regExpAngledEmail.firstMatch(haystack)?.group(1);
   return email == null? null: normalizedEmail(email);

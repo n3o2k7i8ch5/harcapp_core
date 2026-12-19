@@ -1,0 +1,86 @@
+id: o!_bajka_zuchowa
+title: Bajka zuchowa
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lGlc9lpQkiY
+add_pers:
+  - person:
+      name: Hanna Czajkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.czajkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bajka, z wielkim trudem wymyślana
+    Bajka, dziś przed wami śpiewana
+    Bajka, tutaj wena się skończyła
+    Bajka, a taka fajna była
+  chords: |-
+    G D F C
+    G D F C
+    G D F C
+    G D F C
+  shift: true
+parts:
+  - text: |-
+      Mówią bajka wtedy jest prawdziwa
+      Gdy za siedmioma górami się zaczyna
+      Ale nasza jest zupełnie nowa
+      Bo to bajka jest zuchowa
+    chords: |-
+      G D F C
+      G D F C
+      G D F C
+      G D F C
+    shift: false
+  - text: |-
+      Zamiast siedmiu gór będzie jezioro
+      Tu na wszystkich czeka przygód sporo
+      Z krasnalami z czarodziejskich lasów
+      Nie zmarnujesz nigdy czasu
+    chords: |-
+      G D F C
+      G D F C
+      G D F C
+      G D F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zamiast siedmiu gór będzie jezioro
+      Tu na wszystkich czeka przygód sporo
+      Z krasnalami z czarodziejskich lasów
+      Nie zmarnujesz nigdy czasu
+    chords: |-
+      G D F C
+      G D F C
+      G D F C
+      G D F C
+    shift: false
+  - refren: 1
+  - text: |-
+      Już czas kończyć to opowiadanie
+      Choć wielką ochotę macie na nie
+      Wszyscy żyją długo i szczęśliwie
+      Jak to w bajkach niewątpliwie
+    chords: |-
+      G D F C
+      G D F C
+      G D F C
+      G D F C
+    shift: false
+  - refren: 1

@@ -1,0 +1,120 @@
+id: o!_creep@radiohead
+title: Creep
+hid_titles: []
+text_authors:
+  - Thom Yorke
+composers:
+  - Albert Hammond
+performers:
+  - Radiohead
+release_date: "1992-09-12T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XFkzRNyygfk
+add_pers:
+  - email_ref: maciek.pawlica@outlook.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    But I'm a creep
+    I'm a weirdo
+    What the hell am I doin' here?
+    I don't belong here
+  chords: |-
+    G
+    H
+    C
+    c
+  shift: true
+parts:
+  - text: |-
+      When you were here before
+      Couldn't look you in the eye
+    chords: |-
+      G
+      H
+    shift: false
+  - text: |-
+
+      You're just like an angel
+      Your skin makes me cry
+      You float like a feather
+      In a beautiful world
+    chords: |-
+
+      C
+      c
+      G
+      H
+    shift: false
+  - text: |-
+      I wish I was special
+      You're so fuckin' special
+    chords: |-
+      C
+      c
+    shift: false
+  - refren: 1
+  - text: |-
+      I don't care if it hurts
+      I wanna have control
+      I want a perfect body
+      I want a perfect soul
+      I want you to notice
+      When I'm not around
+    chords: |-
+      G
+      H
+      C
+      c
+      G
+      H
+    shift: false
+  - text: |-
+      I wish I was special
+      You're so fuckin' special
+    chords: |-
+      C
+      c
+    shift: false
+  - refren: 1
+  - text: |-
+      She's running out the door (run)
+      She's running out
+      She run, run, run, run
+      Ruuun
+      Ruuun
+    chords: |-
+      G H
+      C
+      c
+      G H
+      C c
+    shift: false
+  - text: |-
+      Whatever makes you happy
+      Whatever you want
+    chords: |-
+      G
+      H
+    shift: false
+  - text: |-
+      I wish I was special
+      You're so fuckin' special
+    chords: |-
+      C
+      c
+    shift: false
+  - refren: 1
+  - text: I don't belong here
+    chords: G
+    shift: false

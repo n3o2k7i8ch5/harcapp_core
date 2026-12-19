@@ -1,0 +1,148 @@
+id: o!_pan_samochodzik
+title: Pan Samochodzik
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Rhtq_reSfL4
+add_pers:
+  - person:
+      name: Błażej Plewka
+      rankHarc: ZhpMlodzik
+      rankInstr: null
+      druzyna: "6 TKDH \"Grodzianie\" w Mrozach"
+      srodowisko:
+        hufiecSlug: mazowsze_minsk
+      comment: null
+    email_ref: blazejplewka@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: blazejplewka@gmail.com
+  contribution_date: "2026-08-10T17:46:27.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Drogą pełną marzeń, przygód i wrażeń
+      Co miliardy liczy lat
+      Szybko gna przed siebie
+      Lecz dokąd nie wie świat
+      Noc kołysze ludzi, a świt ich budzi
+      Przelatuje dzień za dniem
+      Właśnie w takim świecie
+      Spotkać dziś możecie mnie
+    chords: |-
+      A A
+      E E
+      D E
+      A E
+      A A
+      D D
+      H H
+      E Fis
+    shift: false
+  - text: |-
+      Chociaż mechaniczny jednak liryczny
+      Serce skrywa pośród lamp
+      Choć komputerowy lecz i uczuciowy Pan
+      Łypie dziwnym okiem i staje bokiem
+      By po chwili ruszyć znów
+      Zaraz go ujrzycie, zaraz zobaczycie tu
+    chords: |-
+      A A
+      E E
+      D E A E
+      A A
+      D D
+      H H E Fis
+    shift: false
+  - text: |-
+      Pan Samochodzik, Pan Samochodzik
+      Pan Samochodzik, Pan Samochodzik
+      Choć mu silnik chodzi, ale duszę czułą ma
+      Cuda różne czynił już, podskakiwał aż do chmur
+      Słońcu też się kłaniał i po górach ganiał stu
+    chords: |-
+      A A
+      D D
+      A A E E
+      D D A A
+      H H E Fis
+    shift: false
+  - text: |-
+      Pan Samochodzik, Pan Samochodzik
+      Pan Samochodzik, Pan Samochodzik
+      Nikt mu nie przeszkodzi aby Ciebie zabrać też
+      Tajemniczy trochę ktoś ale bardzo miły gość
+      Nasz Pan Samochodzik zrobi wszystko to co chcesz
+      Nasz Pan Samochodzik zrobi wszystko to co chcesz
+    chords: |-
+      A A
+      D D
+      A A E E
+      D D A A
+      D E A A
+      D E A E
+    shift: false
+  - text: ""
+    chords: |-
+      D D
+      A A
+      D E A A
+      D E A E
+    shift: false
+  - text: |-
+      Prawd przemija wiele, lecz przyjaciele
+      Ciągle żyje kilka prawd
+      Nie sądź po pozorach
+      Bo zbłądzisz jeszcze raz
+      Może ktoś naiwny powie On jest dziwny
+      Jakiś mechaniczny wrak
+      A ja się nie gniewam
+      A ja mu zaśpiewam tak
+    chords: |-
+      A A
+      E E
+      D E
+      A E
+      A A
+      D D
+      H H
+      E Fis
+    shift: false
+  - text: |-
+      Pan Samochodzik, Pan Samochodzik
+      Pan Samochodzik, Pan Samochodzik
+      Choć mu silnik chodzi, ale duszę czułą ma
+      Cuda różne czynił już, podskakiwał aż do chmur
+      Słońcu też się kłaniał i po górach ganiał stu
+    chords: |-
+      A A
+      D D
+      A A E E
+      D D A A
+      H H E Fis
+    shift: false
+  - text: |-
+      Pan Samochodzik, Pan Samochodzik
+      Pan Samochodzik, Pan Samochodzik
+      Nikt mu nie przeszkodzi aby Ciebie zabrać też
+      Tajemniczy trochę ktoś ale bardzo miły gość
+      Nasz Pan Samochodzik zrobi wszystko to co chcesz
+      Nasz Pan Samochodzik zrobi wszystko to co chcesz
+    chords: |-
+      A A
+      D D
+      A A E E
+      D D A A
+      D E A A
+      D E A E A
+    shift: false

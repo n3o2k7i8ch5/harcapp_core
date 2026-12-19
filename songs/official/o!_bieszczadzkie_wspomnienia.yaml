@@ -1,0 +1,78 @@
+id: o!_bieszczadzkie_wspomnienia
+title: Bieszczadzkie wspomnienia
+hid_titles: []
+text_authors:
+  - I. Stelnicki
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: fvkBr3QJ1mY
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tyle kilometrów masz za sobą
+    Tyle ognisk biwaków i tras
+    Tyle dni wędrówki wspólną drogą
+    Więc dlaczego chcesz zostawić nas
+  chords: |-
+    F G C a
+    F G C a
+    F G C a
+    F G C C7
+  shift: true
+parts:
+  - text: |-
+      Tam, w Bieszczadach, nad Wetliną
+      Te obozy to nie sny
+      Tyle rajdów już przeżyłeś
+      Zapomniałeś? A przecież Ty
+    chords: |-
+      C a C a
+      F G F G
+      C a C a
+      F G F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Życie płynie, czas ucieka
+      Obowiązków masz już dość
+      A na Ciebie ciągle czeka
+      Tych bieszczadzkich lasów woń
+    chords: |-
+      C a C a
+      F G F G
+      C a C a
+      F G F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wspominając tamte lata
+      I te wszystkie wspólne dnim
+      Rogatywka, mundur, mapa
+      Niech przypomną one Ci
+    chords: |-
+      C a C a
+      F G F G
+      C a C a
+      F G F G
+    shift: false
+  - refren: 1

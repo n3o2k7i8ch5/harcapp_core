@@ -1,0 +1,151 @@
+id: o!_2009@rafal_kaminski
+title: "2009"
+hid_titles: []
+text_authors:
+  - Rafał Kamiński
+composers:
+  - Rafał Kamiński
+performers:
+  - Rafał Kamiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JGul-mWcUhQ
+add_pers:
+  - person:
+      name: pwd Weronika Wicher HO (ZHP)  Hufiec Ziemi Gliwickiej  1 KDH im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Śpiewam o miłości
+    Co miałem z Tobą pierwszy raz
+    I mówię o kochaniu
+    Gdzie w nosie miałem cały świat
+    I wyrwij mi serce i rzuć je na wiatr
+    Jest Twoje
+    Nie bój się w grzechy się baw
+    Nie widzę
+    Tak kocham tylko pierwszy raz
+    Tak kochasz tylko jeden raz
+    I śpiewam o miłości
+    Gdzie w nosie miałem cały świat
+  chords: |-
+    G
+    C
+    G
+    C
+    G a
+    e
+    G a
+    e
+    G
+    C
+    G
+    C
+  shift: true
+parts:
+  - text: |-
+      Twoja skóra tuli mnie
+      Nasz piękny rok
+      Pocałunki kuszą też
+      Tak jak nigdy wcześniej
+      Całą noc przetańczyć chcę
+      Tylko tylko z Tobą
+      Proszę nigdy nie kłam mnie
+      Nasz piękny rok
+
+      Ten rok już dawno skończył się
+      Dużo pisałem o Tobie
+      Nie będę wracał, nie bój się
+      Dużo myślałem o Tobie
+      Nie będę tęsknił, nie martw się
+      Blizny zniknęły po Tobie
+      Tak łatwo można zgubić się
+      Wiesz dobrze, że
+    chords: |-
+      G
+      C
+      G
+      C
+      G
+      C
+      G
+      C
+
+      B
+      d
+      B
+      d
+      B
+      d
+      B
+      d
+    shift: false
+  - refren: 1
+  - text: |-
+      Miłość nadal w sercach gra
+      Nasz piękny rok
+      Powiedz mi czy będziesz trwać
+      Dłużej niż to lato?
+      Łap walizkę wezmę Cię
+      W to nieznane morze
+      W sercu zostawiłem nas
+      I nasz piękny rok
+
+      Ten rok już dawno skończył się
+      Dużo pisałem o Tobie
+      Nie będę wracał, nie bój się
+      Dużo myślałem o Tobie
+      Nie będę tęsknił, nie martw się
+      Blizny zniknęły po Tobie
+      Tak łatwo można zgubić się
+      Wiesz dobrze, że
+    chords: |-
+      G
+      C
+      G
+      C
+      G
+      C
+      G
+      C
+
+      B
+      d
+      B
+      d
+      B
+      d
+      B
+      d
+    shift: false
+  - refren: 1
+  - text: |-
+      Ooh
+      Nasz piękny rok
+      Ooh
+      Nasz piękny rok
+      Ooh
+      Nasz piękny rok
+      Ooh
+      Nasz piękny rok
+    chords: |-
+      G
+      C
+      G
+      C
+      G
+      C
+      G
+    shift: true

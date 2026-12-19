@@ -1,0 +1,147 @@
+id: o!_wojenka
+title: Wojenka
+hid_titles: []
+text_authors:
+  - Hubert Dobaczewski
+composers: []
+performers:
+  - Lao Che
+release_date: "2015-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: tYmwyy3GS0k
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Gdyby do nas przyszła
+    Skłamałbym, że wyszłaś
+    Że na świat nie przyszłaś
+    Kłamałbym jak popadnie
+    Choć kłamać, córeńko
+    Nieładnie
+
+    Nieładnie
+
+    Nieładnie
+  chords: |-
+    d
+    a
+    d
+    a
+    B a
+    d a B
+    B d C
+    d a B
+    B d C
+    d a B
+    B d C
+  shift: true
+parts:
+  - text: |-
+      Raz i dwa, raz i dwa
+      Dziewczynka Wojenka na imię ma
+      Trzy i cztery, trzy i cztery
+      Dziwne ona ma maniery
+      Pięć i sześć, pięć i sześć
+      Wcale lodów nie chce jeść
+      Siedem, osiem, siedem, osiem
+      Wciąż o kości tylko prosi
+      Dziewięć, dziesięć, dziewięć, dziesięć
+      Kto z was kości jej przyniesie
+      Może ja, może ty
+      Licz od nowa: raz, dwa, trzy
+    chords: |-
+      d a B
+      B d C
+      d a B
+      B d C
+      d a B
+      B d C
+      d a B
+      B d C
+      d a B
+      B d C
+      d a B
+      B d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy dorosły chmurny - marszczy brew
+      Wtedy wojna jest i sika krew
+      Wojna to sport, a sport to zdrowie
+      Skoki do gardła i rzuty ołowiem
+      Zawsze jest powód do użycia noża
+      Płock żąda dostępu do morza
+      Żołnierz na wojnie gnije w okopie
+      Żona pisze: brzuch duży i mały kopie
+      Myśli żołnierz - w dupie z wami
+      I waszymi wojnami
+      Myśli żołnierz - w dupie z wami
+      I waszymi wojnami
+      Myśli żołnierz - w dupie z wami
+      I waszymi wojnami
+    chords: |-
+      d a B
+      B d C
+      d a B
+      B d C
+      d a B
+      B d C
+      d a B
+      B d C
+      d a B
+      B d C
+      d a B
+      B d C
+      d a B
+      B d C
+    shift: false
+  - refren: 1
+  - text: |-
+      	Gdyby do nas przyszła
+      	Żeby ją zaraza ścisła
+      	Żeby ją zabrała Wisła
+    chords: |-
+      d
+      a
+      d
+    shift: false
+  - text: |-
+      Jak mnie słyszysz
+      Ja Wisła, Ja Wisła
+
+      Ja Wisła, Ja Wisła
+    chords: |-
+
+      d a B
+      B d C
+      d a B
+      B d C
+    shift: false
+  - text: |-
+      Jak mnie słyszysz
+      Ja Wisła, Ja Wisła
+
+      Ja Wisła, Ja Wisła
+    chords: |-
+
+      d a B
+      B d C
+      d a B
+      B d C
+    shift: false

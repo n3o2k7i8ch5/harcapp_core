@@ -1,0 +1,85 @@
+id: o!_o_panie_ty_nam_dajesz
+title: O Panie Ty nam dajesz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jhGtQ5JpmrA
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ty jesteś Bogiem wiernym
+    Na wieczny czas
+  chords: |-
+    B C F d
+    g A7 d
+  shift: true
+parts:
+  - text: |-
+      O Panie, Ty nam dajesz
+      Ciało swe i Krew
+      Do Ciebie więc idziemy wciąż
+      Radosną nucąc pieśń
+    chords: |-
+      d F
+      g A7 d
+      B C g F
+      B C A
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez dar Twojego Chleba
+      Dobry Boże nasz
+      Rodzinę bratnią czynisz z nas
+      Miłować uczysz nas
+    chords: |-
+      d F
+      g A7 d
+      B C g F
+      B C A
+    shift: false
+  - refren: 1
+  - text: |-
+      To Twoje miłowanie
+      Dało wolność nam
+      Chwalimy święte Imię Boga
+      Jak uczyłeś nas
+    chords: |-
+      d F
+      g A7 d
+      B C g F
+      B C A
+    shift: false
+  - refren: 1
+  - text: |-
+      Tyś nam wyznaczył drogę
+      Wiodącą na Twój szlak
+      Idziemy więc, by radość nieść tam
+      Gdzie jej światu brak
+    chords: |-
+      d F
+      g A7 d
+      B C g F
+      B C A
+    shift: false
+  - refren: 1

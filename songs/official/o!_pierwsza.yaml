@@ -1,0 +1,96 @@
+id: o!_pierwsza
+title: Pierwsza
+hid_titles: []
+text_authors:
+  - Łukasz Federkiewicz, Agata Trafalska
+composers: []
+performers:
+  - Kortez
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CsUS-jRB6Cc
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Być może jestem bardziej jej
+      Bez ciebie za to nie ma mnie
+      Bo ty to łóżko, w którym śpię
+      Spokojna noc i dobry dzień
+    chords: |-
+      d
+      F
+      C
+      G
+    shift: false
+  - text: |-
+      Ona będzie wszędzie tam
+      Gdzie siebie znieść nie umiem sam
+      Wysysam krew, dosięgam dna
+      Wie gdzie mnie szukać
+    chords: |-
+      d
+      F
+      C
+      G
+    shift: false
+  - text: |-
+      Ciągle przypominasz mi
+      Że nie mam szansy być jak ty
+      Ona jak noc kryje mój wstyd
+      Bez słów wybacza
+    chords: |-
+      d
+      F
+      C
+      G
+    shift: false
+  - text: |-
+      Może jestem bardziej jej
+      Lecz gdy ze strachu modle się
+      To tylko myśl, że jesteś gdzieś
+      Przynosi ulgę
+    chords: |-
+      d
+      F
+      C
+      G
+    shift: false
+  - text: |-
+      Wiem, że byłabyś gotowa
+      Przejść to wszystko, by mnie poznać
+      Wiem ze byłabyś gotowa
+      Być jak ona
+    chords: |-
+      d
+      F
+      C
+      G
+    shift: false
+  - text: |-
+      Mogłabyś zaakceptować
+      I przemienić mnie w anioła
+      Pospiesz się
+      Ratuje mnie
+    chords: |-
+      d
+      F
+      C
+      G
+    shift: false

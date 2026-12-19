@@ -1,0 +1,103 @@
+id: o!_shenandoah@colm_r_mcguinness
+title: Shenandoah
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Colm R. Mcguinness
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lfXMJdkIpio
+add_pers:
+  - person:
+      name: patrycja.kalinowska@zhp.pl
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Ludowe"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Oh, Shenandoah, I long to see you
+      Away, you rolling river
+      Oj, Shenandoah, I long to hear you
+      Away, I'm bound away
+      Across the wide Missouri
+    chords: |-
+      G D
+      C e
+      C e
+      G D
+      C D C
+    shift: false
+  - text: |-
+      Oh, Shenandoah, I love your daughter
+      Away, you rolling river
+      For her I'd cross your roaming water
+      Away, I'm bound away
+      Across the wide Missouri
+    chords: |-
+      G D
+      C G
+      C e
+      G D
+      e C
+    shift: false
+  - text: |-
+      She'd caught the eye of wanderin' trappers
+      Away, you rolling river
+      And there I know I had to snap her
+      Away, I'm bound away
+      Across the wide Missouri
+    chords: |-
+      G D
+      C G
+      C e
+      G D
+      e C
+    shift: false
+  - text: |-
+      Oh for her, I would have no other
+      Away, you rolling river
+      She would not take me for a lover
+      Away, I'm bound away
+      Across the wide Missouri
+    chords: |-
+      G D
+      C G
+      C e7
+      G D
+      e C
+    shift: false
+  - text: |-
+      Oh, Shenandoah, I'm bound to leave you
+      Away, you rolling river
+      Oh, Shenandoah, I'll not deceive you
+      Away, I'm bound away
+      Across the wide Missouri
+    chords: |-
+      G D
+      C G
+      C e
+      G D
+      e D C
+    shift: false
+  - text: Across the wide Missouri
+    chords: e E C
+    shift: false
+  - text: Across the wide Missouri
+    chords: |-
+      e D C
+      G
+    shift: false

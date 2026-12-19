@@ -1,0 +1,127 @@
+id: o!_cale_zycie_pod_gorke@ranko_ukulele
+title: Całe życie pod górkę
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - ranko ukulele
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nUq0mdr7fQk
+add_pers:
+  - person:
+      name: Marek Przybyła
+      rankHarc: ZhrCwik
+      rankInstr: null
+      druzyna: i łdw
+      srodowisko:
+        hufiecSlug: lodzki_polesie_harcerzy
+      comment: null
+    email_ref: marusprzybyla@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: marusprzybyla@gmail.com
+  contribution_date: "2026-06-28T14:15:12.679"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Kapo2
+      Miało być tak pięknie, miało być zgodnie z planem
+      Miałam wyjść na czas, ubrana
+      W zgodzie z pogodowym stanem
+      Gdy wszystko szło zupełnie dobrze, bez problemu
+      Kupiony na przekąskę pączek wcale nie miał dżemu
+    chords: |-
+      A G C E7
+      A G C E7
+      A G
+      C E7
+      A G C E7
+      A G C E7
+    shift: false
+  - text: |-
+      I całe życie pod górkę
+      Wiatr w oczy i kłody pod nogi
+      Zbyt śliskie umyte podłogi
+      I każdy dzień pod górkę
+      Gdy myślisz że jest spoko
+      To Ci robal wleci w oko
+
+      O ooo po i Każdy dzień pod górkę
+      Może by z górki tak?
+      Każdy dzień pod górkę, czemu nigdy z górki?
+    chords: |-
+      A G C E7
+      A G
+      C E7
+      A G C E7
+      A G
+      C E7
+
+      A G C E7 A
+      G C E7 A G C
+      E7 A G C E7
+    shift: false
+  - text: |-
+
+      W sklepie nie ma chrupek, na które miałam ochotę
+      Ulubione buty są upaprane błotem
+      Nie wyszedł w tym tygodniu odcinek serialu
+      A dziecko na ulicy powiedziało do mnie ty brzydalu
+    chords: |-
+
+      A G C E7
+      A G C E7
+      A G C E7
+      A G C E7
+    shift: false
+  - text: |-
+
+      I całe życie pod górkę
+      Wiatr w oczy i kłody pod nogi
+      Zbyt śliskie umyte podłogi
+      I każdy dzień pod górkę
+      Gdy człowiek chce odpocząć
+      Sąsiad robi remont nocą
+
+      O ooo o Każdy dzień pod górkę
+      Może by z górki tak?
+      Każdy dzień pod górkę, czemu nigdy z górki?
+
+      Gdy myślisz że jest spoko
+      To Ci robal wleci w oko
+
+      O ooo o
+
+      Pod górkę, czemu nigdy z górki?
+      Pod górkę, czemu nigdy z górki?
+    chords: |-
+
+      A G C E7
+      A G
+      C E7
+      A G C E7
+      A C
+      G E7
+
+      A G C E7 A
+      G C A E7 G C
+      E7 A G C E7
+
+      A G
+      C E7
+
+      A G C E7
+
+      A G C E7
+      A G C E7 A
+    shift: false

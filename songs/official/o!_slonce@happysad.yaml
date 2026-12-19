@@ -1,0 +1,83 @@
+id: o!_slonce@happysad
+title: Słońce
+hid_titles: []
+text_authors:
+  - Kuba Kawalec
+composers: []
+performers:
+  - happysad
+release_date: "2005-11-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: uml0jpLRMZ0
+add_pers:
+  - person:
+      name: Zuzanna Nawrot
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzannanawrot5c@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      I nie chodzi mi o wojnę
+      Nie to, że bucha ogień a ty śpisz spokojnie
+      Nie to, że nie rusza cię deszcz gumowych kul
+      Ni spacer drogą pośród minowych pól
+      Minowych
+    chords: |-
+      a e d G
+      a e d G
+      a e d G
+      a e d G
+      d G
+    shift: false
+  - text: |-
+      No ale kiedy mówisz do mnie słońce
+      Traktuję to co nieco opacznie
+      Ty jesteś jednym, a ja drugim końcem
+      Daleko nam do siebie strasznie
+    chords: |-
+      a e
+      a e
+      C G a e
+      d e
+    shift: true
+  - text: |-
+      I nie chodzi mi o spokój
+      Nie to że trzeszczą ci brwi kiedy wszystko wokół śpi
+      Nie to że twe mysli dalekie od mych rąk
+      Jak iskra nieboża pośród zakurzonych ksiąg
+      Zakurzonych
+    chords: |-
+      a e d G
+      a e d G
+      a e d G
+      a e d G
+      d G
+    shift: false
+  - text: |-
+      I kiedy mówisz do mnie słońce
+      Traktuję to co nieco opacznie
+      Ty jesteś jednym a ja drugim końcem
+      Daleko nam do siebie strasznie
+      Daleko nam do siebie strasznie
+      Daleko nam do siebie strasznie
+    chords: |-
+      a e
+      a e
+      C G a e
+      d e
+      d e
+      d e
+    shift: true

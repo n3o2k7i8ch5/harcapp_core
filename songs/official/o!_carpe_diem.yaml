@@ -1,0 +1,88 @@
+id: o!_carpe_diem
+title: Carpe Diem
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: udBhvHP5zgw
+add_pers:
+  - person:
+      name: odk. Robert Mazur
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dla mnie dzień, dla mnie noc
+    Ja po prostu kocham życie
+    Życie płynie jak we śnie
+    Raz jest dobrze, a raz źle
+    Słońce siostrą, księżyc bratem
+    Droga - azymutem życia
+    Życie chwilą, Ty miłością
+    Dla mnie to największy skarb
+  chords: |-
+    e G
+    D e
+    e G
+    D e
+    e G
+    D e
+    e G
+    D e
+  shift: true
+parts:
+  - text: |-
+      Wcześnie rano dzisiaj wstałem
+      Zimną wodą zmyłem twarz
+      Gdzieś zerwałem jagód parę
+      Wokół mnie szumiący las
+      Założyłem lekki plecak
+      Wziąłem w dłonie szary płaszcz
+      Powiedziałem sobie: stary
+      Komu w drogę, temu czas
+    chords: |-
+      e G
+      D e
+      e G
+      D e
+      e G
+      D e
+      e G
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nocowałem gdzie się dało
+      Do snu grywał tylko wiatr
+      Ptaki mnie budziły rano
+      Bym wyruszał dalej w świat
+      Ktoś zapytał dokąd idę
+      Czy mam jakiś własny szlak
+      Carpe diem mu odrzekłem
+      I dodałem jeszcze tak
+    chords: |-
+      e G
+      D e
+      e G
+      D e
+      e G
+      D e
+      e G
+      D e
+    shift: false
+  - refren: 1

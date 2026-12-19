@@ -1,11 +1,12 @@
-import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:harcapp_core/song_book/import_hrcpsng.dart';
+import 'package:harcapp_core/song_book/song.dart';
 import 'package:harcapp_core/song_book/similarity/similarity.dart';
-import 'package:harcapp_core/song_book/song_editor/song_raw.dart';
+import 'package:harcapp_core/song_book/song_editor/song_draft.dart';
 
+import '../published_songs_fixture.dart';
+import 'drafts.dart';
 import 'perturbations.dart';
 
 /// Pary ze śpiewnika, które są tą samą piosenką pod innym tytułem albo
@@ -97,33 +98,36 @@ const _unrelated = [
 ];
 
 void main() {
-  late final List<SongRaw> book;
-  late final SongIndex<SongRaw> index;
+  // Śpiewnik jak w piosenkomacie i na stronie: indeks par z parsera,
+  // zgłoszenia i szkice — [SongDraft]. [book] to te same piosenki jako szkice,
+  // pod tymi samymi numerami — z nich robimy zmienione zgłoszenia.
+  late final List<SongDraft> book;
+  late final SimilarityIndex<Song> index;
 
-  setUpAll(() {
-    final (official, conf) = importHrcpsng(
-      File('assets/songs/all_songs.hrcpsng').readAsStringSync(),
-    );
-    book = [...official, ...conf];
-    index = SongIndex(book);
+  setUpAll(() async {
+    book = await publishedSongDrafts();
+    index = SimilarityIndex([
+      for (final song in await publishedSongs())
+        (song: song, profile: SongSimilarityProfile.of(song)),
+    ]);
   });
 
   MatchLevel? between(String a, String b) => levelOf(
-    compare(SongProfile(index.byId(a)!), SongProfile(index.byId(b)!)),
+    compare(
+      SongSimilarityProfile.of(index.byId(a)!),
+      SongSimilarityProfile.of(index.byId(b)!),
+    ),
   );
 
   test(
     'ponowny import: każda piosenka znajduje w śpiewniku siebie, bez różnic',
-    () {
-      // Ten sam plik wczytany drugi raz — jak przy imporcie `all_songs` do
+    () async {
+      // Śpiewnik wczytany drugi raz — jak przy imporcie śpiewnika do
       // warsztatu na stronie: inne obiekty, ta sama treść.
-      final (official, conf) = importHrcpsng(
-        File('assets/songs/all_songs.hrcpsng').readAsStringSync(),
-      );
       final notFound = [
-        for (final song in [...official, ...conf])
-          if (index.matches(SongProfile(song)).firstOrNull case final best
-              when best?.song.id != song.id ||
+        for (final song in await publishedSongDrafts())
+          if (index.matches(profileOf(song)).firstOrNull case final best
+              when best?.id != song.id ||
                   best?.level != MatchLevel.identical)
             '${song.id}: ${best?.detail}',
       ];
@@ -171,15 +175,15 @@ void main() {
     // trzeba ją przejrzeć i przestawić.
     final pairs = <MatchLevel, Set<String>>{};
     final sw = Stopwatch()..start();
-    for (var i = 0; i < book.length; i++) {
-      final song = book[i];
+    for (var i = 0; i < index.length; i++) {
+      final song = index.songs[i];
       for (final m in index.matches(
         index.profiles[i],
         exclude: (s) => identical(s, song),
       )) {
         pairs
             .putIfAbsent(m.level!, () => {})
-            .add(([song.id, m.song.id]..sort()).join(' ~ '));
+            .add(([index.profiles[i].id, m.id]..sort()).join(' ~ '));
       }
     }
     final counts = {
@@ -187,7 +191,7 @@ void main() {
     };
     // ignore: avoid_print
     print(
-      'pary w śpiewniku: $counts (${sw.elapsedMilliseconds} ms na ${book.length} zapytań)',
+      'pary w śpiewniku: $counts (${sw.elapsedMilliseconds} ms na ${index.length} zapytań)',
     );
     final sameSong = MatchLevel.values
         .where((l) => l.isSameSong)
@@ -250,10 +254,10 @@ void main() {
           if (json == null) continue;
           json['title'] = 'Zupełnie nowy tytuł $n';
           json['hid_titles'] = <String>[];
-          final probe = SongProfile(fromJson('probe_$n', json));
+          final probe = profileOf(fromJson('probe_$n', json));
           n++;
           if (ok(levelOf(compare(probe, index.profiles[i])))) hits++;
-          if (identical(index.matches(probe).firstOrNull?.song, book[i]))
+          if (identical(index.matches(probe).firstOrNull?.song, index.songs[i]))
             first++;
         }
         // ignore: avoid_print

@@ -1,0 +1,95 @@
+id: o!_w lesie_listopadowym@wolna_grupa_bukowina
+title: W lesie listopadowym
+hid_titles: []
+text_authors:
+  - Jerzy Harasymowicz
+composers:
+  - Andrzej Koczewski
+  - Zbigniej Bogdański
+performers:
+  - Dom o zielonych progach
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TL9QQgOio4U
+add_pers:
+  - person:
+      name: Gonia B
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mbmkkoodd@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wokół góry góry i góry
+    I całe moje życie w górach
+    Ileż piękniej drozdy leśne śpiewają
+    Niż śpiewak płatny na chórach
+    Wokół lasy lasy i wiatr
+    I całe życie w wiatru świstach
+    Wszyscy których kocham wita was
+    Modrzewia ikona złocista
+  chords: |-
+    E7 a
+    E7 a
+    C G
+    E7 a
+    E7 a
+    E7 a
+    C G
+    E7 a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jak łasiczki ścieżka w śniegach
+      Droga życia była kręta
+      Teraz z lasów zeszła na mnie
+      Młodych jodeł zieleń święta
+      Ważne są tylko kopuły pieśni
+      Które na górze wysokiej zostaną
+      Nikt nie szuka inicjałów cieśli
+      Gdy cieśle dom postawią
+    chords: |-
+      d E7 a
+      d G C a
+      d E7 a
+      E7 a
+      d E7 a
+      d G C a
+      d E7 a
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nieludzką ręką malowany
+      Jest wielki smutek duszy mojej
+      Lecz nawet złockiej ikonie
+      Ja nigdy nic nie powiem
+      Przyjaciele którzy jemiołę czcicie
+      Dobrze że chodzicie światem
+      Wkrótce jodełkę zieloną spalicie
+      By darzyła was ciepłym latem
+    chords: |-
+      d E7 a
+      d G C a
+      d E7 a
+      E7 a
+      d E7 a
+      d G C a
+      d E7 a
+      E7 a
+    shift: false
+  - refren: 1

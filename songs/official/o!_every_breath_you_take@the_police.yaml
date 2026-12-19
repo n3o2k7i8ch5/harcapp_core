@@ -1,0 +1,122 @@
+id: o!_every_breath_you_take@the_police
+title: Every Breath You Take
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The Police
+release_date: "1983-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: OMOGaugKpzs
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:46:15.658"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oh, can't you see
+    You belong to me?
+    How my poor heart aches
+    With every step you take?
+  chords: |-
+    D
+    A
+    H
+    E
+  shift: true
+parts:
+  - text: |-
+      Every breath you take
+      And every move you make
+      Every bond you break
+      Every step you take
+      I'll be watching you
+    chords: |-
+      A
+      fis
+      D
+      E
+      fis
+    shift: false
+  - text: |-
+      Every single day
+      And every word you say
+      Every game you play
+      Every night you stay
+      I'll be watching you
+    chords: |-
+      A
+      fis
+      D
+      E
+      fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Every move you make
+      And every vow you break
+      Every smile you fake
+      Every claim you stake
+      I'll be watching you
+    chords: |-
+      A
+      fis
+      D
+      E
+      fis
+    shift: false
+  - text: |-
+      Since you've gone, I've been lost without a trace
+      I dream at night, I can only see your face
+      I look around, but it's you I can't replace
+      I feel so cold, and I long for your embrace
+      I keep crying, baby, baby please
+    chords: |-
+      F G
+      F
+      G
+      F
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Every move you make
+      And every vow you break
+      Every smile you fake
+      Every claim you stake
+      I'll be watching you
+    chords: |-
+      A
+      fis
+      D
+      E
+      fis
+    shift: false
+  - text: |-
+      Every move you make
+      Every step you take
+      I'll be watching you
+      I'll be watching you
+    chords: |-
+      A
+      fis
+      D
+      E
+      fis
+    shift: false

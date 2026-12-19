@@ -1,0 +1,93 @@
+id: o!_chcialbym_umrzec_z_milosci
+title: Chciałbym umrzeć z miłości
+hid_titles: []
+text_authors:
+  - Artur Rojek
+composers: []
+performers:
+  - Myslovitz
+release_date: "2002-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: CIxl2iIYadI
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeśli muszę i wybrać będę mógł jak odejść
+    To przecież dobrze, dobrze o tym wiem
+    Chciałbym umrzeć przy tobie
+  chords: |-
+    a C G D
+    a C G
+    D
+  shift: true
+parts:
+  - text: |-
+      Świat wypadł mi z moich rąk
+      Jakoś tak nie jest mi nawet żal
+    chords: |-
+      e C G D
+      e C G D
+    shift: false
+  - text: |-
+      Czy ty wiesz, jak chciałbyś żyć, bo ja też
+      Chyba tak chciałem przez cały czas, lecz
+    chords: |-
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wieje wiatr, pachnie wiosną i wiem, że ty
+      Łatwo tak zgodziłaś na to się i
+    chords: |-
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli kiedyś wybrać będę mógł jak to zrobić
+      To przecież dobrze, dobrze o tym wiem
+      Chciałbym umrzeć z miłości
+    chords: |-
+      a C G D
+      a C G
+      D
+    shift: false
+  - text: |-
+      Nie na krześle, nie we śnie
+      Nie w spokoju i nie w dzień
+      Nie chcę łatwo, nie za sto lat
+      Chciałbym umrzeć z miłości
+      Nie bez bólu i nie w domu
+      Nie chcę szybko, nie chcę młodo
+      Nieszczęśliwie i wśród bliskich
+      Chciałbym umrzeć z miłości
+    chords: |-
+      a
+      C
+      G
+      D
+      a
+      C
+      G
+      D
+    shift: false

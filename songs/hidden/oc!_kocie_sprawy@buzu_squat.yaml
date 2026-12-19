@@ -1,0 +1,80 @@
+id: oc!_kocie_sprawy@buzu_squat
+title: Kocie sprawy
+hid_titles: []
+text_authors:
+  - Anna Ferens i Tomek Sadowski
+composers: []
+performers:
+  - Buzu Squat
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HCSpv-4wS7Y
+add_pers:
+  - person:
+      name: Vee Poręcka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: nelaporecka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A wokoło niech się góry zapadają
+    Ludzie kłamią, nowe wojny wymyślają
+    Twoje ciało, twoje ciało
+    Twoje ciało, twoje ciało, jedna całość
+  chords: |-
+    C G d a
+    C G d a
+    F G
+    F G F G
+  shift: true
+parts:
+  - text: |-
+      To właśnie tu eksplodował szósty zmysł
+      Rzeka mej krwi przyspiesza rytm
+      Tak ja to wiem, w pragnienie zmieniam się
+      Te słodkie grzechy tego chcę
+
+      Leniwy koci ruch i wrócę zawsze tu
+      Do twych gorących rąk i róż
+      Tak ja to wiem, wystarczy przytul mnie
+      Te słodkie grzechy tego chcę
+    chords: |-
+      C G d a
+      C G d a
+      C G d a
+      C G d a
+
+      C G d a
+      C G d a
+      C G d a
+      C G d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Twój język chce oplatać palce me
+      I w twoje ciało wtapiam się
+      Cały mój świat zamyka oddech twój
+      I jeszcze tylko oczy zmruż
+
+      Dniami rozstania a nocą powroty
+      Ja właśnie za to kocham koty
+    chords: |-
+      C G d a
+      C G d a
+      C G d a
+      C G d a
+
+      C G d a
+      C G d a
+    shift: false
+  - refren: 1

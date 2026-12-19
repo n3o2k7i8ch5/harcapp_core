@@ -1,10 +1,9 @@
 import 'package:flutter/widgets.dart';
 
-/// Detects a finger sliding across the strings of a [Fretboard] and reports
-/// each string as it is crossed, so a slow slide picks them one by one and a
-/// fast one strums. Taps pass through untouched. Without [onStringStrummed] it
-/// does nothing (but keeps its place in the tree, so what is under it keeps
-/// its state).
+/// Wykrywa palec przesuwany po strunach [Fretboard] i zgłasza każdą
+/// przekroczoną strunę: powolny ruch szarpie je po kolei, szybki uderza
+/// całość. Stuknięcia przepuszcza. Bez [onStringStrummed] nic nie robi, ale
+/// zostaje w drzewie, więc to, co pod nim, zachowuje stan.
 class StringStrumDetector extends StatefulWidget {
   final int stringCount;
   final double height;
@@ -28,15 +27,15 @@ class _StringStrumDetectorState extends State<StringStrumDetector> {
   double _lastY = 0;
   Offset _start = Offset.zero;
 
-  /// Which way the finger goes, once it has moved enough to tell: only up and
-  /// down strums.
+  /// Czy palec idzie pionowo (tylko taki ruch uderza); null, dopóki nie
+  /// przesunie się dość, by to ocenić.
   bool? _vertical;
   Duration _lastTime = Duration.zero;
 
   @override
   void didUpdateWidget(StringStrumDetector old) {
     super.didUpdateWidget(old);
-    // A finger already down would never be seen leaving.
+    // Wyłączony nie zobaczy już podniesienia palca, który leży.
     if (widget.onStringStrummed == null) _pointer = null;
   }
 
@@ -60,7 +59,8 @@ class _StringStrumDetectorState extends State<StringStrumDetector> {
     if (_vertical == false) return;
     final y = e.localPosition.dy;
     final dt = (e.timeStamp - _lastTime).inMicroseconds / 1000.0;
-    // A fast strum is louder: ~0.2 px/ms is a gentle pick, ~2 px/ms a hard strum.
+    // Szybsze uderzenie jest głośniejsze: ~0,2 px/ms to łagodne szarpnięcie,
+    // ~2 px/ms mocne uderzenie.
     final speed = dt > 0 ? (y - _lastY).abs() / dt : 2.0;
     final velocity = (0.35 + 0.35 * speed).clamp(0.35, 1.0);
 
@@ -69,7 +69,7 @@ class _StringStrumDetectorState extends State<StringStrumDetector> {
     for (final row in y > _lastY ? rows : rows.reversed) {
       final c = (row + 0.5) * rowHeight;
       if ((_lastY < c && y >= c) || (_lastY > c && y <= c))
-        // Row 0 is drawn at the top and is the last string of the chord.
+        // Wiersz 0 jest rysowany u góry i jest ostatnią struną akordu.
         onStrummed(widget.stringCount - 1 - row, velocity);
     }
     _lastY = y;

@@ -1,0 +1,118 @@
+id: o!_back_to_black@amy_winehouse
+title: Back To Black
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Amy Winehouse
+release_date: "2006-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: TJAfLE39ZZ8
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:45:55.582"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    We only said goodbye with words
+    I died a hundred times
+    You go back to her
+    And I go back to
+  chords: |-
+    a
+    d
+    F
+    E
+  shift: true
+parts:
+  - text: |-
+      He left no time to regret
+      Kept his dick wet
+      With his same old safe bet
+      Me and my head high
+      And my tears dry
+      Get on without my guy
+      You went back to what you know
+      So far removed from all that we went through
+      And I tread a troubled track
+      My odds are stacked
+      I'll go back to black
+    chords: |-
+      a d
+      F
+      E
+      a d
+      F
+      E
+      a d
+      F E
+      a d
+      F
+      E
+    shift: false
+  - text: |-
+      We only said goodbye with words
+      I died a hundred times
+      You go back to her
+      And I go back to
+      I go back to us
+    chords: |-
+      a
+      d
+      F
+      E
+      a
+    shift: false
+  - text: |-
+      I loved you much
+      It's not enough
+      You love blow and I love puff
+      And life is like a pipe
+      And I'm a tiny penny rolling up the walls inside
+    chords: |-
+      a d
+      F
+      E
+      a d
+      F E
+    shift: false
+  - refren: 2
+  - text: |-
+      Black, black, black, black
+      Black, black, black
+      I go back to
+      I go back to
+    chords: |-
+      a d
+      F E
+      a d
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      We only said goodbye with words
+      I died a hundred times
+      You go back to her
+      And I go back to black
+    chords: |-
+      a d
+      F
+      E
+      a d
+    shift: false

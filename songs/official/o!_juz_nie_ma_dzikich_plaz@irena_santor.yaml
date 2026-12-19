@@ -1,0 +1,141 @@
+id: o!_juz_nie_ma_dzikich_plaz@irena_santor
+title: Już nie ma dzikich plaż
+hid_titles: []
+text_authors:
+  - Krzysztof Logan Tomaszewski
+composers:
+  - Ryszard Szeremeta
+performers:
+  - Irena Santor
+release_date: "1985-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: JUjaegxg9xo
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Już nie ma dzikich plaż
+    Na których zbierałam bursztyny
+    Gdy z psem do Ciebie szłam
+    A mewy ósemki kreśliły
+    Kreśliły
+    Już nie ma dzikich plaż
+    I gwarnej kafejki przy molo
+    Niejedna znikła twarz
+    I wielu przegrało swą młodość
+    Swą młodość
+  chords: |-
+    g
+    F
+    F
+    Dis
+    D7
+    g
+    F
+    F
+    Dis
+    D7
+  shift: true
+parts:
+  - text: |-
+      Puste plaże Juraty
+      Zasnęły kosze już
+      Tylko facet zawiany
+      Podpiera nosem słup
+      Szarą płachtę gazety
+      Unosi w górę wiatr
+      Dzisiaj nikt nie odczyta
+      Co nam donosił świat
+    chords: |-
+      B
+      F
+      D7
+      g
+      B
+      F
+      D7
+      g
+    shift: false
+  - text: |-
+      Serce gryzie nostalgia
+      A duszę ścina lód
+      W radiu śpiewa Mahalia
+      Swój czarny smętny blues
+      Hotel wolnych pokoi
+      W recepcji pająk śpi
+      W torby wkładam powoli
+      Okruchy tamtych dni
+    chords: |-
+      Dis
+      B
+      G7 c
+      g
+      Dis
+      B
+      G7 c
+      D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Wsiadam w pociąg powrotny
+      Ocieram jedną łzę
+      Ludzie są samotni
+      Czy tego chcą - czy nie
+      Patrzę w oczy jesieni
+      Nad morzem stada chmur
+      Pejzaż moich nadziei
+      Umyka mi spod kół
+    chords: |-
+      B
+      F
+      D7
+      g
+      B
+      F
+      D7
+      g
+    shift: false
+  - text: |-
+      Serce gryzie nostalgia
+      A duszę ścina lód
+      W radiu śpiewa Mahalia
+      Swój czarny smętny blues
+      Hotel wolnych pokoi
+      W recepcji pająk śpi
+      W torby wkładam powoli
+      Okruchy tamtych dni
+    chords: |-
+      Dis
+      B
+      G7 c
+      g
+      Dis
+      B
+      G7 c
+      D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Już nie ma dzikich plaż
+      Starego sprzedawcy pamiątek
+      I tylko w szumie traw
+      Znajduję ten cichy zakątek
+      Zakątek
+    chords: |-
+      g
+      F
+      F
+      Dis
+      D7
+    shift: false
+  - refren: 1

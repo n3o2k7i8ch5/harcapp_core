@@ -1,0 +1,90 @@
+id: o!_przechyly
+title: Przechyły
+hid_titles: []
+text_authors:
+  - Paweł Orkisz
+composers: []
+performers:
+  - Paweł Orkisz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: f_C75NzNdxo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    O – ho, ho! Przechyły i przechyły
+    O – ho, ho! Za falą fala mknie!
+    O – ho, ho! Trzymajcie się dziewczyny
+    Ale wiatr, ósemka chyba dmie
+  chords: |-
+    a e
+    a e
+    a e
+    a H7 e
+  shift: true
+parts:
+  - text: |-
+      Pierwszy raz przy pełnym takielunku
+      Biorę ster i trzymam kurs na wiatr
+      I jest jak przy pierwszym pocałunku
+      W ustach sól, gorącej wody smak
+    chords: |-
+      e D e
+      e D e
+      a D e
+      a H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Zwrot przez sztag, o’key zaraz zrobię
+      Słyszę jak kapitan cicho klnie
+      Gubię wiatr i zamiast w niego dziobem
+      To on mnie od tyłu, kumple w śmiech
+    chords: |-
+      e D e
+      e D e
+      a D e
+      a H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej ty tam z burtę wychylony
+      Tu naprawdę się nie ma z czego śmiać
+      Cicho siedź i lepiej proś Neptuna
+      Żeby coś nie spadło ci na kark
+    chords: |-
+      e D e
+      e D e
+      a D e
+      a H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Krople mgły, w tęczowym kropel pyle
+      Tańczy jacht, po deskach spływa dzień
+      Jutro znów wypłynę, bo odkryłem
+      Morze, jacht, żeglarską starą pieśń
+    chords: |-
+      e D e
+      e D e
+      a D e
+      a H7 e
+    shift: false
+  - refren: 1

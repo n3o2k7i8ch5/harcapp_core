@@ -1,0 +1,104 @@
+id: o!_dorota
+title: Dorota
+hid_titles: []
+text_authors:
+  - Jerzy Dargiel „Henryk”
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2p8JGcvbyd0"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo Dorota roześmiana
+    Ma dla wszystkich jasny wzrok
+    Przed Dorotą rozkochaną
+    Wiara daje równy krok
+    Przed Dorotą, przed Dorotą
+    Baczność i na prawo patrz
+    A gdy skinie główką złotą
+    W piekło, w ogień za nią skacz
+  chords: |-
+    D A
+    E A
+    D A
+    E A
+    D A
+    E A
+    D A
+    E A
+  shift: true
+parts:
+  - text: |-
+      Kiedy drogą szła piechota
+      To z uśmiechem swym Dorota
+      Otworzyła ścieżaj wrota
+      W pierwszej czwórce poszła w świat
+      I jak stoi gdzieś w żołnierskiej
+      Starodawnej tej piosence
+      To dziewczęce swoje serce
+      W Agrikoli dała nam
+    chords: |-
+      A
+      D A
+      A D
+      E A
+      A
+      D A
+      A D
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      W Agrikoli stromą drogą
+      Oko w oko stając z wrogiem
+      Dziś szeregi idą młode
+      By Ojczyźnie służyć krwią
+      Od pomnika Króla Jana
+      Idzie wiara nasza szara
+      Śpiewa w wieczór, śpiewa z rana
+      O Dorocie piosnkę swą
+    chords: |-
+      A
+      D A
+      A D
+      E A
+      A
+      D A
+      A D
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Przed Dorotą, przed Dorotą
+      Baczność i na prawo patrz
+      A gdy skinie główką złotą
+      W piekło, w ogień za nią skacz
+    chords: |-
+      A
+      D A
+      A D
+      E A
+      A
+      D A
+      A D
+      E A
+    shift: false

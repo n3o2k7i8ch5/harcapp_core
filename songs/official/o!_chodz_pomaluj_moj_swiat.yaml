@@ -1,0 +1,85 @@
+id: o!_chodz_pomaluj_moj_swiat
+title: Chodź, pomaluj mój świat
+hid_titles: []
+text_authors:
+  - Marek Dutkiewicz
+composers: []
+performers:
+  - Dwa plus jeden
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: CANx5RcdPdo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Więc chodź pomaluj mój świat
+    Na żółto i na niebiesko
+    Niech na niebie stanie tęcza
+    Malowana Twoją kredką
+
+    Więc chodź pomaluj mi życie
+    Niech świat mój się zarumieni
+    Niech mi zalśni w pełnym słońcu
+    Kolorami całej Ziemi
+  chords: |-
+    C d
+    F C
+    C d
+    F G
+
+    C d
+    F C
+    C d
+    F G
+  shift: true
+parts:
+  - text: |-
+      Piszesz mi w liście, że kiedy pada
+      Kiedy nasturcje na deszczu mokną
+      Siadasz przy stole, wyjmujesz farby
+      I kolorowe otwierasz okno
+
+      Trawy i drzewa są takie szare
+      Barwę popiołu przybrały nieba
+      W ciszy tak smutno szepce zegarek
+      O czasie co mi go nie potrzeba
+    chords: |-
+      a d
+      G a
+      C G
+      d E a
+
+      a d
+      G a
+      C G
+      d E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Za siódmą górą, za siódmą rzeką
+      Twoje sny zamieniasz na pejzaże
+      Niebem się wlecze wyblakłe słońce
+      Oświetla ludziom wyblakłe twarze
+    chords: |-
+      a d
+      G a
+      C G
+      d E a
+    shift: false
+  - refren: 1

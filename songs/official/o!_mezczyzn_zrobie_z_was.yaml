@@ -1,0 +1,116 @@
+id: o!_mezczyzn_zrobie_z_was
+title: Mężczyzn zrobię z was
+hid_titles: []
+text_authors:
+  - Maciej Molęda
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: wHoO1xF5-pw
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Brać się do roboty, wroga bić już czas
+      Widzę zamiast mężczyzn mnóstwo bab wśród was
+      Takiej bandy nikt nie zlęknie się
+      Zadrżyjcie więc na dźwięk tych słów
+      Mężczyzn z was wkrótce sam zrobię znów
+    chords: |-
+      a G C d G
+      a G C d G
+      F G
+      C d
+      F G a
+    shift: false
+  - text: |-
+      Z wierzchu masz być skałą, ma się żar w niej tlić
+      Każdy bój zwyciężysz; zawsze tak ma być
+      Dziś, gdy widzę was, niedobrze mi
+      Lecz wytężcie wreszcie słuch
+      Mężczyzn z was wkrótce sam zrobię znów
+    chords: |-
+      a G C d G
+      a G C d G
+      F G
+      C d
+      F G a
+    shift: false
+  - text: |-
+      	Co chwila coś zatyka mnie
+      	Ja ostatnio czuję dreszcze
+      	Nieraz z WFu wiałem, byłem głąb
+      	Ten gość dał im nieźle w kość
+      	Może mnie nie przejrzał jeszcze?
+      	Nie chodziłem na pływalnię, to był błąd
+    chords: |-
+      F
+      G
+      a G
+      F
+      G
+      a F
+    shift: false
+  - text: |-
+      (Silny bądź) Musicie być jak szalona rzeka
+      (Silny bądź) Jak tajfun, który obali mur
+      (Silny bądź) A równocześnie tak tajemniczy
+      Jak księżyc co wygląda tu zza chmur
+    chords: |-
+      F G a
+      F G a
+      F G a
+      F G a
+    shift: false
+  - text: |-
+      Blisko już do walki, naprzód gna ten czas
+      Tylko twardy rozkaz łączy mnie i was
+      Lepiej odejdź, bo dla ciebie brak
+      Miejsca, więc gnaj stąd co tchu
+      Z ciebie nic nie da się zrobić tu!
+    chords: |-
+      h A D e A
+      h A D e A
+      G A
+      D e
+      G A h
+    shift: false
+  - text: |-
+      (Silny bądź) Musicie być jak szalona rzeka
+      (Silny bądź) Jak tajfun, który obali mur
+      (Silny bądź) A równocześnie tak tajemniczy
+      Jak księżyc co wygląda tu zza chmur
+    chords: |-
+      G A h
+      G A h
+      G A h
+      G A h
+    shift: false
+  - text: |-
+      (Silny bądź) Musicie być jak szalona rzeka
+      (Silny bądź) Jak tajfun, który obali mur
+      (Silny bądź) A równocześnie tak tajemniczy
+      Jak księżyc co wygląda tu zza chmur
+    chords: |-
+      G A h
+      G A h
+      G A h
+      G A h
+    shift: false

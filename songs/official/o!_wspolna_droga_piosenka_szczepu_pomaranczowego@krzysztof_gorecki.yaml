@@ -1,0 +1,85 @@
+id: o!_wspolna_droga_piosenka_szczepu_pomaranczowego@krzysztof_gorecki
+title: Wspólna droga (piosenka Szczepu Pomarańczowego)
+hid_titles: []
+text_authors:
+  - Krzysztof Górecki
+composers:
+  - Krzysztof Górecki
+performers:
+  - Krzysztof Górecki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: krzysztof.gorecki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wpatrzeni w zachód słońca
+      Zawsze chcemy tacy być
+      Wciąż goniąc swe marzenia
+      Bez ograniczeń żyć
+      Pokonując swe słabości
+      Resztki trudu z siebie zmyć
+      Spełniając nasze cele
+      Tak właśnie chcemy żyć
+    chords: |-
+      D
+      e
+      G
+      D
+      D
+      e
+      G
+      D
+    shift: false
+  - text: |-
+      To właśnie nasza droga wyboista czasem jest
+      Lecz my się nie poddamy nie zawrócimy się
+      Ty wiesz to dobrze bracie siostro Ty to dobrze wiesz
+      Nie straszne nam problemy wspólnie rozwiążemy je
+    chords: |-
+      e G
+      D h
+      e G
+      D h
+    shift: true
+  - text: |-
+      Maszerując naszą drogą
+      Znamy tej wędrówki kres
+      W przyjacielskim stanąć kręgu
+      Niech nas łączy wspólny śpiew
+      Ta harcerska piękna chwila
+      Którą żyje każdy z nas
+      W naszych sercach się rozwija
+      Całe życie będzie trwać
+    chords: |-
+      D
+      e
+      G
+      D
+      D
+      e
+      G
+      D
+    shift: false
+  - text: |-
+      To właśnie nasza droga wyboista czasem jest
+      Lecz my się nie poddamy nie zawrócimy się
+      Ty wiesz to dobrze bracie siostro Ty to dobrze wiesz
+      Nie straszne nam problemy wspólnie rozwiążemy je
+    chords: |-
+      e G
+      D h
+      e G
+      D h
+    shift: true

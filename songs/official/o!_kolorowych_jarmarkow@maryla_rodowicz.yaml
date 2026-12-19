@@ -1,0 +1,100 @@
+id: o!_kolorowych_jarmarkow@maryla_rodowicz
+title: Kolorowych jarmarków
+hid_titles: []
+text_authors:
+  - Ryszard Ulicki
+composers:
+  - Janusz Laskowski
+performers:
+  - Maryla Rodowicz
+release_date: "1977-06-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Jv-tZ4GwNSE
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kolorowych jarmarków
+    Blaszanych zegarków
+    Pierzastych kogucików
+    Baloników na druciku
+    Motyli drewnianych
+    Koników bujanych
+    Cukrowej waty
+    I z piernika chaty
+  chords: |-
+    H e
+    A D
+    h e
+    Fis7 h H7
+    e
+    A D
+    h e
+    Fis7 h
+  shift: true
+parts:
+  - text: |-
+      Kiedy patrzę hen za siebie
+      W tamte lata co minęły
+      Czasem myślę co przegrałam
+      A co diabli wzięli
+
+      Co straciłam z własnej woli
+      Ile przeciw sobie
+      Co wyliczę to wyliczę
+      Ale zawsze wtedy powiem
+      Że najbardziej mi żal
+    chords: |-
+      h
+      e
+      A
+      D Fis7
+
+      e A
+      D h
+      Fis
+      Fis7
+      h
+    shift: false
+  - refren: 1
+  - text: |-
+      Tyle spraw już mam za sobą
+      Coraz bliżej jesień płowa
+      Już tak wiele przeszło obok
+      Już jest co żałować
+
+      Małym rzeczom zostajemy
+      W pamiętaniu wierni
+      Zamiast serca noszę chyba
+      Odpustowy piernik
+      Bo najbardziej mi żal
+    chords: |-
+      h
+      e
+      A
+      D Fis7
+
+      e A
+      D h
+      Fis
+      Fis7
+      h
+    shift: false
+  - refren: 1

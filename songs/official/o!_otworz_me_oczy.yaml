@@ -1,0 +1,57 @@
+id: o!_otworz_me_oczy
+title: Otwórz me oczy
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ImAnb2cdmws
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Otwórz me oczy, o Panie
+      Otwórz me oczy i serce
+      Chcę widzieć Ciebie
+      Chcę widzieć Ciebie
+    chords: |-
+      C e
+      C e
+      F C
+      F G
+    shift: false
+  - text: |-
+      Wywyższonego widzieć chcę
+      Ujrzeć Ciebie w blasku Twej chwały
+      Wylej swą miłość i moc
+      Gdy śpiewam święty, święty, święty
+      Święty, święty, święty!
+      Święty, święty, święty!
+      Święty, święty, święty!
+      Chcę widzieć Ciebie
+    chords: |-
+      G a
+      F G
+      G a
+      F G
+      F G
+      F G
+      F G
+      C
+    shift: true

@@ -1,0 +1,146 @@
+id: o!_takie_ladne_oczy@czerwone_gitary
+title: Takie ładne oczy
+hid_titles: []
+text_authors:
+  - Marek Dagnan
+composers:
+  - Seweryn Krajewski
+performers:
+  - czerwone gitary
+release_date: "1968-03-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xhdiMFAdqmw
+add_pers:
+  - person:
+      name: Krzysztof Banik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krystofb2010@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W stawie zimna woda
+    Trochę będzie szkoda
+    Trochę będzie szkoda gdy
+    Utopię się w nim
+  chords: |-
+    h E7 A
+    h E7 A
+    h E A
+    fis h E7 A
+  shift: true
+parts:
+  - text: |-
+      Ładne oczy masz
+      Komu je dasz
+      Takie ładne oczy
+      Takie ładne oczy
+    chords: |-
+      A D A
+      E7 A E7 A
+      A D A
+      E7 A E7 A
+    shift: false
+  - text: |-
+      Wśród wysokich traw
+      Głęboki staw
+      Jak mnie nie pokochasz
+      To się w nim utopię
+    chords: |-
+      A D A
+      E7 A E7 A
+      A D A
+      E7 A E7 A
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedzże mi jak
+      Odgadnąć mam
+      Czy mnie będziesz chciała
+      Czy mnie będziesz chciała
+    chords: |-
+      A D A
+      E7 A E7 A
+      A D A
+      E7 A E7 A
+    shift: false
+  - text: |-
+      Przez zielony staw
+      Łabędzie dwa
+      Grzecznie sobie płyną
+      Czy mnie chcesz dziewczyno
+    chords: |-
+      A D A
+      E7 A E7 A
+      A D A
+      E7 A E7 A
+    shift: false
+  - refren: 1
+  - text: |-
+      Inne oczy masz
+      Każdego dnia
+      Diabeł nie odgadnie
+      Co w nich schowasz na dnie
+    chords: |-
+      A D A
+      E7 A E7 A
+      A D A
+      E7 A E7 A
+    shift: false
+  - text: |-
+      Przez zielony staw
+      Przeleciał wiatr
+      Po rozległej toni
+      Fala falę goni
+    chords: |-
+      A D A
+      E7 A E7 A
+      A D A
+      E7 A E7 A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ładne oczy masz
+      Komu je dasz
+      Takie ładne oczy
+      Takie ładne oczy
+    chords: |-
+      A D A
+      E7 A E7 A
+      A D A
+      E7 A E7 A
+    shift: false
+  - text: |-
+      Ładne oczy masz
+      Komu je dasz
+      Takie ładne oczy
+      Takie ładne oczy
+      Takie ładne oczy
+      Takie ładne oczy
+      Takie ładne oczy
+      Takie ładne oczy
+      Takie ładne oczy
+      Takie ładne oczy
+    chords: |-
+      E7 A
+      E7 A
+      E7 A
+      E7 A
+      E7 A
+      E7 A
+      E7 A
+      E7 A
+      E7 A
+      E7 A
+    shift: false

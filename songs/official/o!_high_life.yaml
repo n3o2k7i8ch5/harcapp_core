@@ -1,0 +1,123 @@
+id: o!_high_life
+title: High Life
+hid_titles: []
+text_authors:
+  - Jerzy Jurandot
+composers:
+  - Mirosław Czuliński
+performers:
+  - Kapela Nadwiślańska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "4aFZoTs563M"
+add_pers:
+  - person:
+      name: phm. Jadwiga Bilińska sam.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jadwiga.bilinska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    High life, Bon ton
+    Savoir vivre, Pardon
+  chords: |-
+    C a
+    F G
+  shift: true
+parts:
+  - text: |-
+      Żyli raz pan i pani zbyt dobrze wychowani
+      Kultura ich niezwykła służyła za przykład
+      Wytworny mieli pałac, w garażu langja stała
+      A po posadzkach lśniących snuł się rój służących
+      Ponadto przez dzień cały w pałacach królowały
+    chords: |-
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+    shift: false
+  - refren: 1
+  - text: |-
+      W pożyciu nawet bliskim, o formy dbali wszystkie
+      Tak byli wychowani ów pan i owa pani
+      Gdy siła czasem znana targała sercem pana
+      Mógł wkroczyć najlegalniej do pani sypialni
+      Miał taktu jednak tyle, że wpierw wysyłał bilet
+    chords: |-
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Raz nie zważając na nic wszedł do sypialnie pani
+      I ujrzał w świetle ranka przy pani kochanka
+      Nie znosił metod gminu, brutalnych rękoczynów
+      I nie próbował wcale wieść rozmów z rywalem
+      Stanęli i po chwili w milczeniu się skłonili
+    chords: |-
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+    shift: false
+  - refren: 1
+  - text: |-
+      W lasku na bielanach pan stanął na wprost pana
+      Binokle, monookl w oku i dystans stu kroków
+      W obronie czci kobiety, podnieśli pistolety
+      Zagrzmiało, wystrzeliło i w niebie dziur przybyło
+      Na ziemi zaś pan z panem szli oblać to szampanem
+    chords: |-
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zaś w domu pan do pani rzekł po cóż serce ranić?
+      Nie będę Cię wstrzymywał, bądź wolna i szczęśliwa
+      Odrzekła: "ach mój miły, nasze sny już się prześniły"
+      On stanął na mej drodze, skończone, odchodzę
+      Pan pomógł palto włożyć, uprzejmie drzwi otworzył
+    chords: |-
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy już w progu stała krew nagle w nim zawrzała
+      Jak nie skoczy, jak nie wrzaśnie, jak w tyłek jej nie trzaśnie
+      Skoczyła i zawyła i w policzek go strzeliła
+      A potem w pół zemdlona opadła mu w ramiona
+      I odrzekła: "ach mój miły" i odtąd powrócili
+    chords: |-
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+      C e F G
+    shift: false
+  - refren: 1

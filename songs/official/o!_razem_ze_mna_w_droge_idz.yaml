@@ -1,0 +1,97 @@
+id: o!_razem_ze_mna_w_droge_idz
+title: Razem ze mną w drogę idź
+hid_titles: []
+text_authors: []
+composers:
+  - Ashley Eriksson
+performers: []
+release_date: "2018-09-03T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QUM8276UxYo
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+
+      Razem ze mną w drogę idź
+      Z motylami lećmy dziś
+      Jeśli przyjdzie nam ochota
+      To wszędzie można być
+      Razem za mną w drogę idź
+      Gdzie pod drzewem stromy klif
+      A jeszcze dalej brzeg jeziora
+      Tam się spełnią nasze sny
+    chords: |-
+      A
+      D G h
+      D A G
+      h G
+      D A
+      D G h
+      D A G
+      h G
+      h A D
+    shift: false
+  - text: |-
+      Wszystkie moje rzeczy
+      Chcę z tobą mieć na pół
+      Może w przyszłym roku
+      Mój świat wciąż będzie twój
+    chords: |-
+      Fis7 G
+      A D
+      Fis7 G
+      D A
+    shift: false
+  - text: |-
+      Wciąż będziemy chcieć
+      Z motylami lecieć gdzieś
+      Tworzyć nowe rzeczy
+      Uśmiechy na twarzach mieć
+    chords: |-
+      D G h
+      D A G
+      h G
+      D A D
+    shift: false
+  - text: |-
+      Wszystkie moje rzeczy
+      Chcę z tobą mieć na pół
+      Przy tobie zawsze będę
+      Ja zawsze będę tu
+    chords: |-
+      Fis7 G
+      A D
+      Fis7 G
+      E A
+    shift: false
+  - text: |-
+      Razem ze mną w drogę idź
+      Z motylami lećmy dziś
+      Jeśli przyjdzie nam ochota
+      To wszędzie można być
+      Ze mną więc w drogę idź
+    chords: |-
+      D G h
+      D A G
+      h G
+      h A D
+      h A D
+    shift: false

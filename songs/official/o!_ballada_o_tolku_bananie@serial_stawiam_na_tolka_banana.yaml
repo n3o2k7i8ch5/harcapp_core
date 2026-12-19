@@ -1,0 +1,76 @@
+id: o!_ballada_o_tolku_bananie@serial_stawiam_na_tolka_banana
+title: Ballada o Tolku Bananie
+hid_titles: []
+text_authors:
+  - Adam Bahdaj
+composers:
+  - Jerzy Matuszkiewicz
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rO10uEgaiw4
+add_pers:
+  - person:
+      name: dh Karolcia
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: karolinaczarnecka2007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Stare miał jeansy, starą koszulę
+      W dziurawych kamaszach szedł
+      Z odwagą w sercu, z dumą na twarzy
+      Czy dobrze było czy źle
+      Czy dobrze było czy źle
+    chords: |-
+      f c f c
+      Cis C f
+      f Dis Gis G
+      c G c
+      Fis C f
+    shift: false
+  - text: |-
+      Gdzie świat szeroki, droga daleka
+      Pod dachem utkanym z gwiazd
+      Księżyc mu kumplem, głód był kolegą
+      Tak przewędrował sto miast
+      Tak przewędrował sto miast
+    chords: |-
+      f c f c
+      Cis C f
+      f Dis Gis G
+      c G c
+      Fis C f
+
+      Cis
+    shift: false
+  - text: |-
+      A potem odszedł, odszedł daleko
+      Za siedem gór, siedem rzek
+      Jednak o Tolku piosnka zostanie
+      Czy chcecie wierzyć, czy nie
+
+      Piosnka o Tolku, Tolku Bananie
+      Czy chcecie wierzyć, czy nie
+    chords: |-
+      fis cis fis cis
+      D Cis fis
+      fis E A Gis
+      cis Gis cis
+      Cis
+      fis E D Cis
+      D Cis fis
+      fis E D Cis
+      D Cis fis
+    shift: false

@@ -1,0 +1,81 @@
+id: o!_w_gore_raz_hej_ciagnac_tam_bristol_town@cztery_refy
+title: W górę raz hej ciągnąć tam (Bristol Town)
+hid_titles: []
+text_authors:
+  - Jerzy Ozaist
+composers: []
+performers:
+  - Cztery Refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: maciekkusmierek987@gmail.c
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W górę raz, hej! Ciągnąć tam!
+    Wieczorem urżniemy się w Bristol Town
+    Przez całą dobę robota trwa
+    A jak nie masz sił, to spływaj!
+  chords: ""
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Gdy pierwszy raz ujrzałem ją tu
+      W górę raz, hej! Ciągnąć tam!
+      Był to już wrak, a nie żaden cud
+      A jak nie masz sił, to spływaj!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Dziób całkiem krzywy a rufa jak dzwon
+      W górę raz, hej! Ciągnąć tam!
+      Powiedział boss To na niej przez rok
+      A jak nie masz sił, to spływaj
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziewczyny w Bristolu to takie są
+      W górę raz, hej! Ciągnąć tam!
+      Że choćbyś już konał, to jeszcze chcą
+      A jak nie masz sił, to spływaj!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy do portu dociągniesz już
+      W górę raz, hej! Ciągnąć tam!
+      To już następną chciałbyś znów
+      A jak nie masz sił, to spływaj!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Chłopaki na piwie, a ja tu sam
+      W górę raz, hej! Ciągnąć tam!
+      A tak mi się chciało do Bristol Town
+      A jak nie masz sił, to spływaj!
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Nareszcie ja też urwałem się
+      W górę raz, hej! Ciągnąć tam!
+      Jak kufel smakuje, już znowu wiem
+      A jak nie masz sił, to spływaj!
+    chords: ""
+    shift: false
+  - refren: 1

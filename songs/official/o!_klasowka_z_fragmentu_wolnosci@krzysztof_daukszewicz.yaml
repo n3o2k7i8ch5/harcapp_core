@@ -1,0 +1,118 @@
+id: o!_klasowka_z_fragmentu_wolnosci@krzysztof_daukszewicz
+title: Klasówka z fragmentu wolności
+hid_titles: []
+text_authors:
+  - Krzysztof Daukszewicz
+composers:
+  - Krzysztof Daukszewicz
+performers:
+  - Krzysztof Daukszewicz
+release_date: "1996-06-30T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - person:
+      name: Agata Majewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: agattam2004@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lecz wolność wolny
+    Jak pięknie się odmienia
+    Wolność
+    Wolny
+    Przez wieki bez wytchnienia
+    Wolność
+    Wolny
+    I nikt jej nie rozbudził
+    Bo wolność ludzie to tylko lep na ludzi
+  chords: |-
+    h
+    D
+    A
+    A
+    Fis7
+    h
+    h
+    D
+    A Fis7
+  shift: true
+parts:
+  - text: |-
+      Nie pomni dziś filozof pan historyk i teolog
+      Kto pierwszy krzyknął - Wolność dam!
+      Czy tyran czy też prorok
+      I co na myśli człek ów miał
+      Też nikt z nas nie pamięta
+      Czy łańcuch co dwie ręce skuł
+      Czy rozerwane pęta
+    chords: |-
+      h D
+      e
+      Fis7
+      h
+      D
+      e
+      Fis7
+    shift: false
+  - refren: 1
+  - text: |-
+      I trwa to już tysiące lat i nic się tu nie zmienia
+      Krzyczymy wolność po to by nie spały nam sumienia
+      I każdy wiek przykłady dał te przypłacone głową
+      By wierzyć że i wolność to nie tylko piękne słowo
+    chords: |-
+      h D
+      e Fis7
+      h D
+      e Fis7
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo ten co wisiał w cieniu drzew
+      Przed śmiercią się pocieszał że to
+      Za wolność chociaż też tak myślał ten co wieszał
+      A ten co wydał rozkaz
+      Śmierć
+      Szampanem się uraczył
+      Bo wyrok brzmiał
+      Za wolność
+      Więc pan sędzia mu wybaczył
+    chords: |-
+      h
+      D
+      e Fis7
+      h
+      h
+      D
+      e
+      e
+      Fis7
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc lały się przez cały czas krwi purpurowe strugi
+      Bo zawsze jednym była śmierć by wolność była drugim
+      I zawsze jakiś człowiek jest
+      Co w czasach niespokojnych
+      Zarzuca sobie pętle bo nareszcie chce być wolnym
+    chords: |-
+      h D
+      e Fis7
+      h
+      D
+      e Fis7
+    shift: false
+  - refren: 1

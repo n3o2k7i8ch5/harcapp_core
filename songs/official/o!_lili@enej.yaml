@@ -1,0 +1,133 @@
+id: o!_lili@enej
+title: Lili
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Enej
+release_date: "2012-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: aQZe4LihENQ
+add_pers:
+  - person:
+      name: dh Maciej Szolc ⁸
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciekszolc12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ja namaluję dzień Twoją ręką
+    Na Ziemi pojawi się cud
+    Dotykiem koloruję na niebiesko
+    Zamieni się czarne na róż!
+  chords: |-
+    G D
+    h
+    G D
+    h
+  shift: true
+parts:
+  - text: |-
+      Zobaczył ją tak bardzo blisko
+      Tak naturalnie, przepiękną Lili
+      I zapamiętał kolor, wszystko
+      Już zakochany był, tak zakochany był!
+    chords: |-
+      h A
+      D
+      h A
+      D
+    shift: false
+  - text: |-
+      Na jego oczach było olśnienie
+      Kolory, barwy i jej odcienie
+      I jeszcze ta obietnica dana
+      Ja namaluję Lili dzień!
+    chords: |-
+      h A
+      D
+      h A
+      D
+    shift: false
+  - text: |-
+      Szarawy świat odejdzie szybko
+      Poleci z nieba kolorowy pył
+      Powoli wiatrem spadał nisko
+      Zaczarowany był, zaczarowany był!
+    chords: |-
+      h A
+      D
+      h A
+      D
+    shift: false
+  - text: |-
+      On zakochany był jej radością
+      Zauroczony w korowodzie słów!
+      I poza jego świadomością
+      Odwagę dano mu, żeby do Lili mówił jedno
+    chords: |-
+      h A
+      D
+      h A
+      D h
+    shift: false
+  - refren: 1
+  - text: |-
+      Miliardy nowych gwiazd na niebie
+      Miliony wierszy, które znała już
+      Tysiące barw, gdzie ona drzemie
+      I parę złotych róż, i kilka białych róż!
+    chords: |-
+      h A
+      D
+      h A
+      D
+    shift: false
+  - text: |-
+      Dostała wszystko za spojrzenie
+      Za mały dotyk przypadkowy ruch
+      To wszystko nie jest jej marzeniem
+      I powiedziała mu, żeby do Lili mówił jedno
+    chords: |-
+      h A
+      D
+      h A
+      D h
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy zajdą te dni
+      I jego słodka Lili
+      Odjedzie we mgle czarnym koniem - OLE
+      Powie, że to nie grzech!
+      Jego kolej na gest
+      Bo wie gdzie ona jest
+      I weźmie do rąk
+      Morze czarne i ją
+      Zaczaruje w tę noc!
+      Do Lili powie jedno
+    chords: |-
+      h
+      A
+      G
+      Fis
+      h
+      A
+      G
+      G
+      Fis
+      h
+    shift: false
+  - refren: 1

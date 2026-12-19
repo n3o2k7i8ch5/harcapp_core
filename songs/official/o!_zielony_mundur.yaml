@@ -1,0 +1,106 @@
+id: o!_zielony_mundur
+title: Zielony mundur
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lHWf4_u7b2Q
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ach, jak chciałbym znów
+    Zielony mundur mieć
+    I plecak swój
+  chords: |-
+    G e C D
+    G e C D
+    G e C D
+  shift: true
+parts:
+  - text: |-
+      Dawno minął czas twych dziecięcych zabaw
+      Z krótkich spodni już wyrósł każdy z nas
+      Chciałbyś jeszcze komuś zrobić jakiś kawał
+      Lecz coś ci podpowie: ile ty masz lat
+      Znów pewnie wysłuchasz zbyt długie kazanie
+      O zdrowiu, o książkach, pomyśleć strach
+      O piciu, paleniu i złym zachowaniu
+      Pomyślisz, posłuchasz i westchniesz tak
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Byłeś jeszcze zuchem, gdy dostałeś mundur
+      Trochę później plecak, minął czasu szmat
+      Patrzysz w kącie szafy, cóż to, ale heca
+      To twój stary mundur, obraz tamtych lat
+      Gdy szedłeś przed siebie ze swoim plecakiem
+      Twą drogę wyznaczał kolorowy szlak
+      Z przygodą, z piosenką i z czapką na bakier
+      Odkrywałeś ciągle jakiś nowy świat
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie ma na co czekać, nie ma co rozważać
+      Po co dłużej zwlekać, jaki problem masz
+      Ty wciąż jesteś młody, to świat się postarzał
+      Zrozumiesz to wtedy, gdy zatrzymasz czas
+      I pójdziesz przed siebie ze swoim plecakiem
+      Twą drogę wyznaczy kolorowy szlak
+      Z przygodą, z piosenką i z czapką na bakier
+      Odkrywał wciąż będziesz jakiś nowy świat
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc dzisiaj znów zielony mundur włóż
+      Na ramię plecak swój i z nami chodź
+    chords: |-
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1

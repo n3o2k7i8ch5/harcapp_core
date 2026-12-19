@@ -1,0 +1,58 @@
+id: o!_piosenka_o_bogdanie@73_wdh_custodia
+title: piosenka o bogdanie
+hid_titles: []
+text_authors:
+  - "73 WDH \"Custodia\""
+composers:
+  - Stanisław. C
+performers:
+  - "73 WDH \"Custodia\""
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Tamanaco Noriega
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tamanaconoriegau@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bogdan, Bogdan, szczurów treserem
+    W cyrku custoland jest reżyserem
+    Bogdan, Bogdan treserem szczurów
+    Na całym świecie cyrkowym guru
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Bogdan przyjachał z dalekiej krainy
+      Zastał tu tylko cyrkowe ruiny
+      Kiedyś w tym cyrku tętniło życie
+      Z Bogdanem znowu będzie na szczycie
+      Bogdan to miał być wielki akrobata
+      Teraz szczur mu po głowie lata
+      Zebrał drużynę i cyrk chce naprawić
+      Żeby widzowie mieli gdzie się bawić
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Bogdan zawsze był wielkim artystą
+      Dla niego szczury zrobiłyby wszystko
+      I choć nasz cyrk w słabym znalazł się stanie
+      Razem z Bogdanem znów z kolan powstanie
+    chords: ""
+    shift: false
+  - refren: 2

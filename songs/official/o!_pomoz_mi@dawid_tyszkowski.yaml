@@ -1,0 +1,101 @@
+id: o!_pomoz_mi@dawid_tyszkowski
+title: Pomóż mi
+hid_titles: []
+text_authors:
+  - Dawid Tyszkowski
+composers:
+  - Dawid Tyszkowski
+performers:
+  - Dawid Tyszkowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: sl12q74Khw0
+add_pers:
+  - person:
+      name: pwd Weronika Wicher HO (ZHP)  Hufiec Ziemi Gliwickiej  1 KDH im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I pomóż mi
+    Normalnie nienormalnym być
+    Wytłumacz mi gdzie mam iść
+    By być trochę bardziej jak Wy
+    Być trochę bardziej i czuć trochę mniej
+    Stwórz mnie na nowo bo czuje się źle
+    I pomóż mi, pomóż mi
+  chords: |-
+    E Gis A
+    E Gis A
+    E Gis A
+    E Gis A
+    E Gis A
+    E Gis A
+    E Gis A a E
+  shift: true
+parts:
+  - text: |-
+      Ostatnio coraz ciszej mówię
+      Ostatnio coraz krócej śpię
+      Nie chcę żadnych nowych ludzi
+      A starzy nie chcą widzieć mnie
+
+      Nie mam pretensji i rozumiem
+      Czasem unikam, siebie sam
+      Jestem trudnym lecz nadal człowiekiem
+      Chyba czas w końcu spać
+    chords: |-
+      E H A
+      E H A
+      E Gis A
+      E A
+
+      E H A
+      E H A
+      E Gis A
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ostatnio mówię coraz rzadziej
+      A jem jak zimą, mały ptak
+      Halo Ziemia, leży człowiek
+      Czy ktoś pomoże mu wstać?
+
+      Bo chciałbym częściej was widywać
+      Szkoda, że nikt nie chce mnie
+      Wiem, że głupio wam zapytać
+      Ale tak, wszystko okej
+    chords: |-
+      E H A
+      E H A
+      E Gis A
+      E A
+
+      E H A
+      E H A
+      E Gis A
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Niestabilny, pomylony i to tchórz
+      Mamo powiedz czy to zawsze było czuć?
+    chords: |-
+      cis H A
+      cis Gis A a
+    shift: false

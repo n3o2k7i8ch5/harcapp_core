@@ -1,0 +1,82 @@
+id: o!_zab_zupa_dab@kabaret_starszych_panow
+title: Ząb, zupa, dąb
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+release_date: "1967-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: null
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oj!
+    Ząb, zupa, dąb, zupa, dąb
+    Ząb, zupa, dąb, zupa, dąb, ząb
+    Ząb, zupa, dąb, zupa, dąb, ząb
+    Ząb!
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Przed drzwiami do dentysty
+      Siedzimy według listy
+      We wzroku mamy szklisty
+      Polarny strachu ziąb
+      Cierpienia szare cienie
+      Czekamy na cierpienie
+      Co dłuższe ma korzenie
+      Niż obolały ząb
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy zadmie bólu trębacz
+      W zepsutą konchę zęba
+      Gdy włosy staną dęba
+      A oko wpadnie w głąb
+      W milczenia futerale
+      Płoniemy od zapaleń
+      Tańczymy nerwów balet
+      Złorzecząc na ten ząb
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Lecz kiedy się wyczerpie
+      Kontyngent naszych cierpień
+      I w nagłej bólu przerwie
+      Zakwitnie ulgi klomb
+      Wyjdziemy od dentysty
+      Skąpani w szczęściu czystym
+      Jedynym, rzeczywistym
+      Że nas nie boli ząb
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      I zamiast w życiu wcale
+      Nie szukać innych zalet
+      I się radować trwale
+      Gdy ból nie krzywi gąb
+      Wy znów będziecie chcieli
+      Pieniędzy i niedzieli
+      I innych dupereli
+      Wciąż ostrząc na nie ząb
+    chords: ""
+    shift: false
+  - refren: 1

@@ -1,0 +1,106 @@
+id: o!_miliony_gwiazd
+title: Miliony gwiazd
+hid_titles: []
+text_authors:
+  - Elżbieta Płonka
+composers:
+  - Elżbieta Płonka
+performers:
+  - Wbrew Pozorom
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WJqhmJX-7vc
+add_pers:
+  - person:
+      name: Małgorzata Kloc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: malgorzata.kloc@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tańczące grające
+    Ze smutkiem radością
+    Gubiące czas
+    Będące ze sobą
+    Na dobre i złe
+    Miliony gwiazd
+    Przeszłość tańcząca
+    Z piaskiem w klepsydrze
+    Gwiezdny pył
+    Przyszłość tajemną
+    W swoim blasku
+    Przed światem skrył
+  chords: |-
+    h
+    G
+    D A
+    h
+    G
+    D A
+    h
+    G
+    D A
+    h
+    G
+    D A
+  shift: true
+parts:
+  - text: |-
+      Utonę w oceanie nocy
+      A gwiazdy zatańczą symfoniczną ciszą
+      Muzycy wietrznym fortepianów
+      Melodią wieczorną usypiają lasy
+      Wtem księżyca blask rozjaśnił nieba twarz
+      I wtedy mi ukazał was
+    chords: |-
+      h A h
+      A G A
+      h A h
+      A G A h
+      A G A
+      h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Strażnicy nocnych drogowskazów
+      Oświećcie mą drogę pośród ideałów
+      Promienie waszych złotych dłoni
+      Rozświetlacz jeziora, wskrzeszą martwe cienie
+      Obudzą sny uśpione pośród słów
+      A słowa znów rozsuną mgły
+    chords: |-
+      h A h
+      A G A
+      h A h
+      A G A h
+      A G A
+      h A
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie każcie mi już dłużej czekać
+      Me serce wciąż płonie myślami człowieka
+      Wy aniołowie nieba
+      Pokażcie mi mapy ludzkich drogowskazów
+      Pokażcie cel za złudzeń kurtyną
+      Niech wiarę da jego cień
+    chords: |-
+      h A h
+      A G A
+      h A h
+      A G A h
+      A G A
+      h A
+    shift: false
+  - refren: 1

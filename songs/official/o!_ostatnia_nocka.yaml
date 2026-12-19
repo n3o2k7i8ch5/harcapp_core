@@ -1,0 +1,96 @@
+id: o!_ostatnia_nocka
+title: Ostatnia nocka
+hid_titles: []
+text_authors:
+  - Maciej Maleńczuk
+composers: []
+performers:
+  - Yugopolis & Maciej Maleńczuk
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: z-2mO3KTVHg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tylko noc, noc, noc, płoną światła ramp
+    Nocny reflektor teren przeczesuje
+    Owo światło to jak ja dobrze znam
+    Nigdy nie gaśnie ktoś zawsze obserwuje
+
+    Nie wiem czy wierzę jej czy nie wierzę
+    Wierzę jej czy nie wierzę
+  chords: |-
+    a G C
+    F E
+    a G C
+    F E
+
+    a G C F E
+    a G C F E
+  shift: true
+parts:
+  - text: |-
+      Boli mnie głowa i nie mogę spać
+      Chociaż dokoła wszyscy już posnęli
+      Nie mogę leżeć a nie mogę wstać
+      Mija ostatnia nocka w mojej celi
+    chords: |-
+      a G C
+      F E
+      a G C
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ostatnia doba jutro będę tam
+      Ale na razie ciągle jestem tutaj
+      Nie mogę leżeć a nie mogę spać
+      "Gad" po "betonce" kamaszami stuka
+    chords: |-
+      a G C
+      F E
+      a G C
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Boli mnie głowa i nie mogę spać
+      Chociaż dokoła wszyscy już posnęli
+      Nie mogę leżeć a nie mogę wstać
+      Parę lat życia darmo diabli wzięli
+    chords: |-
+      a G C
+      F E
+      a G C
+      F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy przyjdzie ranek stanę u twych bram
+      Się pożegnałem bez do widzenia
+      Nie wiem czy będziesz tam
+      Nie ma znaczenia wychodzę z więzienia
+    chords: |-
+      a G C
+      F E
+      a G C
+      F E
+    shift: false
+  - refren: 1

@@ -1,0 +1,127 @@
+id: o!_stanczyk@przemyslaw_gintrowski
+title: Stańczyk
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Przemysław Gintrowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iBGgX8B5AQw
+add_pers:
+  - person:
+      name: Tadeusz K. Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dziś bal na zamku królowej Bony
+      Wytruto myszy zwieszono lampiony
+      I opłacono śpiewaków
+      Czuje jak blednie moja twarz błazeńska
+      Właśniem przeczytał o stracie Smoleńska
+      Ale gdzie Smoleńsk gdzie Kraków
+    chords: |-
+      g
+      f
+      gis g
+      g
+      f
+      gis g
+    shift: false
+  - text: |-
+      Wiadomość pewna podpisy pieczęcie
+      Ale królowa skrzywi się z niechęcią
+      Rachunki bardziej ją troszczą
+      Zaplatam palce nieskore do gestów
+      Bo samych wodzów jest tu ze czterdziestu
+      Na balu dobrze ich goszczą
+    chords: |-
+      g
+      f
+      gis g
+      g
+      f
+      gis g
+    shift: false
+  - text: |-
+      Gdybym pociągał sznury wielkich dzwonów
+      To bym z nich dobył najwyższego tonu
+      I biłbym biłbym na trwogę
+      A dzwoneczkami na błazeńskiej czapce
+      Swój kaduceusz mając za doradcę
+      Kogóż przestrzec ja mogę
+    chords: |-
+      A E
+      A E
+      fis E A
+      A E
+      A E
+      fis E A
+    shift: false
+  - text: |-
+      Stańczyk - wołają - dajcie tu Stańczyka
+      Już im nie starcza uczta i muzyka
+      Chcą jeszcze pośmiać się z głupca
+      Nie jestem dobrym błaznem na te czasy
+      Lecz wśród jedwabnych i złotych kutasów
+      Na mądrość znajdźcie mi kupca
+    chords: |-
+      g
+      f
+      gis g
+      g
+      f
+      gis g
+    shift: false
+  - text: |-
+      Lecz żadna mądrość nie zastąpi przeczuć
+      Które są przy mnie dzisiaj jak co wieczór
+      Choćby grano najgłośniej
+      Siedzę bez ruchu jak wyzbyty mowy
+      Czemu więc nagle wokół mojej głowy
+      Dzwoneczki dzwonią żałośnie
+    chords: |-
+      A E
+      A E
+      fis E A
+      A E
+      A E
+      fis E A
+    shift: false
+  - text: |-
+      To ta kobieta władzy wciąż niesyta
+      Pisma podmienia raportów nie czyta
+      Tajne prowadzi układy
+      Mówcie że mądra że wielkiego rodu
+      Że wschodem rządzić ma ręka zachodu
+      A ja nie cierpię tej baby!
+      A ja nie cierpię tej baby!
+      A ja nie cierpię tej baby!
+    chords: |-
+      g
+      f
+      gis g
+      g
+      f
+      gis g
+      gis g
+      gis g
+    shift: false

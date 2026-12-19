@@ -1,0 +1,99 @@
+id: o!_noc
+title: Noc
+hid_titles: []
+text_authors:
+  - Szarlotta Szulik
+  - Zosia Kosider
+composers:
+  - Szarlotta Szulik
+  - Zosia Kosider
+performers: []
+release_date: "2022-11-26T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Szarlotta Szulik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szarlottaszulik@gmail.com
+    user_key_ref: null
+  - person:
+      name: Zosia Kosider
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zosiakosider@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Noc Noc
+    Widzę ją znów
+    Otwiera ciemne drzwi
+    Patrzy na mnie i mówi mi
+    Gwiazdy świecą we mnie
+  chords: |-
+    e a
+    C D
+    e a
+    C D
+    e a
+  shift: true
+parts:
+  - text: |-
+      Wszędzie ciemno już
+      Noc zapadła znów
+      Zamykam oczy gdy
+      Słyszę jakiś huk
+    chords: |-
+      e C
+      a D
+      e C
+      a D
+    shift: false
+  - text: |-
+      Noc puka mi w drzwi
+      Gdy otwieram wciąż mi się śni
+      Tańczę ku samotności
+      I uświadamiam sobie że
+    chords: |-
+      e C
+      a D
+      e C
+      a D
+    shift: false
+  - refren: 1
+  - text: |-
+      Widzę białe połyski
+      Usypiają one mnie
+      Gwiazdy przestały błyszczeć
+      A to znak, że nastał dzień
+    chords: |-
+      e C
+      a D
+      e C
+      a D
+    shift: false
+  - text: |-
+      Tańczę pośród chmur
+      Słońce wstało już
+      Gwiazdy błyszczą wciąż
+      Będę tańczyć cały dzień i noc
+    chords: |-
+      e C
+      a D
+      e C
+      a D
+    shift: false
+  - refren: 1

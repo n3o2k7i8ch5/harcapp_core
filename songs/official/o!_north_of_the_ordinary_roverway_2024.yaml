@@ -1,0 +1,127 @@
+id: o!_north_of_the_ordinary_roverway_2024
+title: NORTH of the Ordinary (Roverway 2024)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Kwiatkowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kwiatkowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Harcerskie"
+  - "#Historyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Are we perfect?
+      Do we fit in?
+      Were searching for a place to belong
+      We are different, and thats amazing
+      In unity we can be strong
+
+      O O O - Were making change together forever
+      O O O - United round the campfire
+
+      We are here singing loud and clear
+      That we are NORTH of the ordinary
+      We are free to be everything that we want to be
+      All we create is light
+      Together we shine so bright
+      We are here singing loud and clear
+      That we are NORTH of the ordinary
+
+      We are hiking
+      With our new friends
+      Were on a path to change the world
+      Were exploring, we make connections
+      Sing loud and our voice will be heard
+
+      O O O - Lets make a change together forever
+      O O O - United round the campfire
+
+      We are here singing loud and clear
+      That we are NORTH of the ordinary
+      We are free to be everything that we want to be
+      All we create is light
+      Together we shine so bright
+      We are here singing loud and clear
+      That we are NORTH of the ordinary
+
+      We are NORTH - of the ordinary life
+      We are free - to be everything we like
+      We are NORTH - of the ordinary life
+      Lets light up
+
+      We are here singing loud and clear
+      That we are NORTH of the ordinary
+      We are free to be everything that we want to be
+      All we create is light
+      Together we shine so bright
+      We are here singing loud and clear
+      That we are NORTH of the ordinary
+    chords: |-
+      G A
+      B7 D
+      e7 D
+      G A b7 D
+      e7 A4
+
+      G A b7 A e7
+      G A b7 D G A4 A
+
+      D e7
+      A4 A
+      D e7 A4 A
+      G D
+      e7 D
+      D e7
+      A4 A
+
+      G A
+      B7 D
+      e7 D
+      G A b7 D
+      e7 A4
+
+      G A b7 A e7
+      G A b7 D G A4 A
+
+      D e7
+      A4 A
+      D e7 A4 A
+      G D
+      e7 D
+      D e7
+      A4 A
+
+      G A4
+      D b7
+      G A4
+      D4 D
+
+      D e7
+      A4 A
+      D e7 A4 A
+      G D
+      e7 D
+      D e7
+      A4 A
+    shift: false
+  - text: ""
+    chords: ""
+    shift: false

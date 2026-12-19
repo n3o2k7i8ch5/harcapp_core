@@ -1,0 +1,100 @@
+id: o!_deszcze_niespokojne_-_ballada_o_czterech_pancernych@edmund_fetting
+title: Deszcze niespokojne - Ballada o Czterech Pancernych
+hid_titles: []
+text_authors:
+  - Agnieszka Osiecka
+composers:
+  - Adam Walaciński
+performers:
+  - Edmund Fetting
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: y6foA9AO60Y
+add_pers:
+  - person:
+      name: Zuzanna Niewęgłowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: zuzanna.nieweglowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Na łąkach kaczeńce
+      A na niebie wiatr
+      A my na wojence oglądamy świat
+      Na łąki wrócimy
+      Tylko załatwimy
+      Parę ważnych spraw
+      Może nie ci sami
+      Wrócimy do mamy
+      Ze szkolnych ław
+    chords: |-
+      a G a G
+      C G C
+      a G
+      F G a
+      a
+      a b
+      a
+      B e
+      B e
+    shift: false
+  - text: |-
+      Deszcze niespokojne
+      Potargały sad
+      A my na tej wojnie
+      Ładnych parę lat
+      Do domu wrócimy
+      W piecu napalimy
+      Nakarmimy psa
+      Przed nocą zdążymy
+      Tylko zwyciężymy
+      A to ważna gra!
+    chords: |-
+      a G a G
+      C G C
+      a G
+      F G a
+      a
+      a b
+      a b
+      a
+      B e
+      B e
+    shift: false
+  - text: |-
+      Na niebie obłoki
+      Po wsiach pełno bzu
+      Gdzież ten świat daleki
+      Pełen dobrych snów
+      Powrócimy wierni
+      My czterej pancerni
+      Rudy i nasz pies
+      My czterej pancerni
+      Powrócimy wierni
+      Po wiosenny bez
+    chords: |-
+      a G a G
+      C G C
+      a G
+      F G a
+      a
+      a b
+      a b
+      a
+      B e
+      B e
+    shift: false

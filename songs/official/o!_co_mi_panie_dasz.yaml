@@ -1,0 +1,104 @@
+id: o!_co_mi_panie_dasz
+title: Co mi Panie dasz
+hid_titles: []
+text_authors:
+  - Beata Kozidrak
+composers:
+  - Jarosław Kozidrak
+performers:
+  - Bajm
+release_date: "1982-06-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "7NSXXttiwHw"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Co mi, Panie, dasz
+    W ten niepewny czas?
+    Jakie słowa ukołyszą
+    Moją duszę, moją przyszłość
+    Na tę resztę lat?
+
+    Kilka starych szmat
+    Bym na tyłku siadł
+    I czy warto, czy nie warto
+    Mocną wódę leję w gardło
+    By ukoić żal (żal)
+  chords: |-
+    e
+    D
+    C
+    a
+    H
+
+    e
+    D
+    C
+    a
+    H
+  shift: true
+parts:
+  - text: |-
+      Karuzela gra
+      W głośnikach wciąż muzyka gra
+      Czuję, jak w jej takt
+      Kołyszę się cała
+    chords: |-
+      e D
+      C a H
+      e D
+      C a H
+    shift: false
+  - text: |-
+      I raz, i dwa, i trzy
+      I w górę serca, wielki czis
+      Czujność śpi, trochę mdli
+      Jak szarlotka z rana
+    chords: |-
+      e D
+      C a H
+      e D
+      C a H
+    shift: false
+  - refren: 1
+  - text: |-
+      Co tam nagi brzuch
+      I w górę połatany ciuch
+      Czuję ten wiatru pęd
+      Czy głowa odpada
+    chords: |-
+      e D
+      C a H
+      e D
+      C a H
+    shift: false
+  - text: |-
+      I raz, i dwa, i trzy
+      I wcale nie jest zimno mi
+      Z góry pluć, gumę żuć
+      Tu wszystko wypada
+    chords: |-
+      e D
+      C a H
+      e D
+      C a H
+    shift: false
+  - refren: 1

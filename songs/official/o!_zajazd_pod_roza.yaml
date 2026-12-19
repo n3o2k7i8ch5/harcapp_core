@@ -1,0 +1,92 @@
+id: o!_zajazd_pod_roza
+title: Zajazd pod różą
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: AJWNp-DC020
+add_pers:
+  - person:
+      name: Piotr Turowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr.turowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo to jest Zajazd pod Różą
+    Pod różą czerwoną jak płomień
+    Gdzie wino płynie strumieniami
+    Tu przy dźwiękach gitary
+    Czas nam płynie wolno
+    Tu możesz zjeść i wypić z nami
+  chords: |-
+    F G
+    C a
+    F G7 C C7
+    F G
+    e a
+    F G7 C
+  shift: true
+parts:
+  - text: |-
+      Dla zakochanych i bezdomnych
+      Wędrowców, których trapi pech
+      Jest jedno miejsce, które szczęście im zapewni
+      Da ciepłą strawę, świeży chleb
+    chords: |-
+      C F C
+      C F G
+      F G C a
+      F G C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy deszcz cię zdybie gdzieś na szlaku
+      I nie masz siły dalej iść
+      Uśmiechnij bracie się i pędź do zajazdu
+      On cię nakarmi, da ci pić
+    chords: |-
+      C F C
+      C F G
+      F G C a
+      F G C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Choć niewygodne twoje łóżko
+      I na poddaszu pokój ten
+      To czystą pościel masz i w kącie lustro
+      I co noc własny nowy sen
+    chords: |-
+      C F C
+      C F G
+      F G C a
+      F G C C7
+    shift: false
+  - refren: 1
+  - text: |-
+      Wymarzyć można sobie wszystko
+      To, co do głowy przyjdzie nam
+      I ciemną nocą kiedy gwiazdy błysną
+      Przyśni się znowu zajazd nam
+    chords: |-
+      C F C
+      C F G
+      F G C a
+      F G C C7
+    shift: false
+  - refren: 1

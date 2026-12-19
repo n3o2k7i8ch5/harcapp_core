@@ -1,0 +1,125 @@
+id: o!_nareszcie@meskie_granie_orkiestra_2026
+title: Nareszcie
+hid_titles: []
+text_authors:
+  - Vito Bambino
+  - Zalia
+  - Igor Herbut
+composers:
+  - Igor Herbut
+  - Zalia
+  - Vito Bambino
+  - Kuba Galiński
+performers:
+  - Męskie Granie Orkiestra 2026
+release_date: "2026-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: zzpKrH1eb3g
+add_pers:
+  - person:
+      name: Grzdyll
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: grzdyll@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nareszcie, dogadaliśmy się ja i serce
+    W parze przetańczymy cały ten bal
+    Nie pomylą mi się kroki więcej
+    Gdy przy mnie będzie to wreszcie
+    Poszlajamy się ze sobą na mieście
+    Nawet smutki rozlejemy na dwa
+    Nie mijamy się już ja i szczęście
+    Chcę ze mną być nareszcie
+  chords: |-
+    h fis e
+    fis G
+    D G
+    A h
+    fis e
+    fis G
+    D G
+    A h
+  shift: true
+parts:
+  - text: |-
+      Ja się staram powiedzieć
+      Że mnie ciągnie do Ciebie
+      I od dawna to wiem
+    chords: |-
+      G
+      A
+      h
+    shift: false
+  - text: |-
+      Puk, puk, puk, czy otworzysz mi
+      Swoje życie, żebym ja mógł w nim na co dzień być
+      Do skutku, bo do tej pory nic
+      Miałem grać z tobą, czuję się jak z loży widz
+      Już, już mnie łapało zwątpienie
+      Czy ty mnie chcesz czy nie
+      Głupku przecież ja biorę Ciebie
+      Od dawna o tym wiesz
+    chords: |-
+      h G
+      e fis
+      h G
+      e fis
+      G e
+      fis D
+      G e
+      fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Wśród róż stu czterolistnej brak
+      I dotychczas pocałunek miał ziemisty smak
+      Spójrz, spójrz, spójrz cóż za dobry znak
+      W poniedziałek miałem humor, który w piątki mam
+      Tuż, tuż, już się zbliżam do Ciebie
+      Czy tego chcesz czy nie
+      Głupku, wszystkie znaki na niebie
+      Prowadzą w ręce me
+    chords: |-
+      h G
+      e fis
+      h G
+      e fis
+      G e
+      fis D
+      G e
+      fis
+    shift: false
+  - refren: 1
+  - text: |-
+      I w końcu dobry wiatr
+      Chcę tego więcej
+      Niech sam poniesie
+      Nas
+    chords: |-
+      h fis G
+      G A h
+      h fis G
+      e fis
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja się staram powiedzieć
+      Że mnie ciągnie do Ciebie
+      I od dawna to wiem
+    chords: |-
+      G
+      A
+      h
+    shift: false

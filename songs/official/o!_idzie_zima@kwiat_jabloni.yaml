@@ -1,0 +1,115 @@
+id: o!_idzie_zima@kwiat_jabloni
+title: Idzie zima
+hid_titles: []
+text_authors:
+  - Kasia Sienkiewicz
+composers:
+  - Kasia Sienkiewicz
+  - Antoni Wojnar
+performers:
+  - Kwiat Jabłoni
+release_date: "2019-12-04T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mFignhg7Jmw
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Chciałoby się uciec
+    Nie przed wszystkim się da
+    Idzie zima
+  chords: |-
+    a G e D
+    a G D
+    a e D
+  shift: true
+parts:
+  - text: |-
+      Ktoś pogasił wszystkie światła
+      Świat się ugiął od zamieci
+      I pomimo wielkich chęci
+      Nie mam dobrych wieści
+    chords: |-
+      a G e D
+      a G D
+      a G e D
+      a G e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiem, że nigdy nie jest łatwa
+      Niesie ciemny dzień przy sobie
+      Nieruchome myśli w głowie
+      Żywe są o Tobie
+    chords: |-
+      a G e D
+      a G D
+      a G e D
+      a G e D
+    shift: false
+  - text: |-
+      Byle śpiewać było o czym
+      Serce było wciąż gorące
+      Znowu krótsze będą noce
+      Zobaczymy słońce
+    chords: |-
+      a G e D
+      a G D
+      a G e D
+      a G e D
+    shift: false
+  - text: |-
+      Chciałoby się uciec
+      Nie przed wszystkim się da
+      Chciałoby się uciec
+      Nie przed wszystkim się da
+      Idzie zima
+      Idzie zima
+    chords: |-
+      a G e D
+      a G D
+      a G e D
+      a G D
+      a e D
+      a e D
+    shift: false
+  - text: |-
+      Nie ma takiej nadziei
+      Która jeszcze coś zmieni
+      Idzie zima
+    chords: |-
+      a G D a G D
+      a G D a G D
+      a e D
+    shift: false
+  - text: |-
+      Chciałoby się uciec
+      Nie przed wszystkim się da
+      Chciałoby się uciec
+      Ale nie przed wszystkim się da
+      Idzie zima
+      Idzie zima
+    chords: |-
+      a G e D
+      a G D
+      a G e D
+      a G D
+      a e D
+      a e D
+    shift: false

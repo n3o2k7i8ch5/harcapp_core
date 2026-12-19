@@ -1,0 +1,102 @@
+id: o!_harcerska_21@melodyjki_z_21_bogoryjskiej_druzyny_harcerskiej_im_jedrusiow
+title: Harcerska 21
+hid_titles: []
+text_authors:
+  - Wojciech Lipiński
+  - Melodyjki z 21. Bogoryjskiej Drużyny Harcerskiej im. "Jędrusiów"
+  - phm. Agnieszka Wiśniewska
+composers:
+  - Wojciech Lipiński
+performers:
+  - Melodyjki z 21. Bogoryjskiej Drużyny Harcerskiej im. "Jędrusiów"
+release_date: "2022-07-13T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: sam. Marta Wiśniewska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wisniewska.marta@zhp.net.pl
+    user_key_ref: "735719"
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Śpiewaj i chodź
+    Maszeruj i graj
+    Dwa Jeden rusza na szlak!
+    Gdy piątek nadchodzi, już serce gra
+    Harcówka pęka w szwach!
+    Śpiewaj i chodź
+    Maszeruj i graj
+    Dwa Jeden rusza na szlak!
+    Daleko jeszcze? Spytał Wojtek
+    Odpowiedź minut 5
+  chords: |-
+    A E
+    D A
+    fis E
+    D E A D
+    h E7 A
+    A E
+    D A
+    fis E
+    D E A D
+    h E7 A
+  shift: true
+parts:
+  - text: |-
+      Wrzesień smutno złocił się na kartkach kalendarza
+      Już wakacji nadszedł kres, co rok tak się zdarza
+      Lecz rodzina nasza silna spotka się na pewno
+      Aby nikt nie został sam zaśpiewajcie ze mną
+    chords: |-
+      A E D A
+      A E D E A
+      D E cis fis
+      H7 H7 E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy Ci smutno jest i źle wyjedź z nami w góry
+      Na biwaku swą radością rozwiejemy chmury
+      Spakuj plecak, zabierz mapę i wyruszaj z nami
+      Jura, Beskid, Zakopane jesień z harcerzami
+    chords: |-
+      A E D A
+      A E D E A
+      D E cis fis
+      H7 H7 E E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy granat zobaczysz, pośród zieleni
+      Wiedz dobrze to właśnie my
+      Drużyna Jędrusiów szlaki przeciera
+      Spełniając swoje sny
+      Wieczorem, gdy siądziesz przy ognisku
+      Zobaczysz jego blask
+      Rozgrzejesz swe serce, ogrzejesz swe dłonie
+      Iskierka połączy nas
+    chords: |-
+      A E
+      D A
+      A E
+      D E A
+      D E
+      cis fis
+      H7 H7
+      E E7
+    shift: false
+  - refren: 1

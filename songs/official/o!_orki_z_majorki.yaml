@@ -1,0 +1,136 @@
+id: o!_orki_z_majorki
+title: Orki z Majorki
+hid_titles: []
+text_authors:
+  - G.F. Darwin
+composers: []
+performers:
+  - G.F. Darwin
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: YZuFsI-bttM
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Orki
+      Orki z Majorki
+      Orki z Poznania
+      I ze Stalowej Woli
+      Pan Bóg
+      Stworzył walenie
+      I bawi się z nimi
+      Kiedy się goli
+    chords: |-
+      D
+      G D
+      G D
+      G D A
+      D
+      G D
+      G D
+      G D A
+    shift: false
+  - text: |-
+      Orki
+      To takie pandy
+      Tylko, że w wodzie
+      I mają płetwy
+      Pan Bóg
+      Też chciał mieć płetwę
+      Ale nie może
+      Więc pojechał do Zabrza
+    chords: |-
+      D
+      G D
+      G D
+      G D A
+      D
+      G D
+      G D
+      G D A
+    shift: false
+  - text: |-
+      Pan Bóg od zawsze chciał orką być
+      O niczym piękniejszym nie mógł śnić
+      Co dzień, gdy wchodzi do wanny swej
+      Widzi delfina; delfiny są złośliwe
+    chords: |-
+      F C D
+      F C D
+      F C D
+      F C G
+    shift: false
+  - text: |-
+      Orki
+      Orki z Majorki
+      Orki z Poznania
+      I ze Stalowej Woli
+      Pan Bóg
+      Stworzył walenie
+      I bawi się z nimi
+      Kiedy się goli
+    chords: |-
+      E
+      A E
+      A E
+      A E H
+      E
+      A E
+      A E
+      A E H
+    shift: false
+  - text: |-
+      Orki
+      Są takie piękne
+      Tak pięknie skaczą
+      Gdy polują na słonie
+      Pan Bóg
+      Zawsze się śmieje
+      I macha im ręką
+      Bo nogą mu ciężko
+    chords: |-
+      Fis
+      H Fis
+      H Fis
+      H Fis Cis
+      Fis
+      H Fis
+      H Fis
+      H Fis Cis
+    shift: false
+  - text: |-
+      Orki
+      To takie pandy
+      Tylko, że w wodzie
+      I mają płetwy
+      Pan Bóg
+      Też chciał mieć płetwę
+      Ale nie może
+      Więc pojechał do Zabrza
+    chords: |-
+      Gis
+      Cis Gis
+      Cis Gis
+      Cis Gis Dis
+      Gis
+      Cis Gis
+      Cis Gis
+      Cis Gis Dis
+    shift: false

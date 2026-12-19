@@ -1,0 +1,104 @@
+id: o!_piosenka_na_7_glosow
+title: Piosenka na 7 głosów
+hid_titles: []
+text_authors:
+  - Arkadiusz Piechowski
+composers:
+  - Arkadiusz Piechowski
+performers:
+  - Grupa na Swoim
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UelkKOMyUT4
+add_pers:
+  - person:
+      name: pion. Małgorzata Kloc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: malgorzata.kloc@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ręka w rękę rajd czternaście butów mam
+    A na plecach znów dwustu kilowy skarb
+    Siedem głosów wiatr porywa dalej w świat
+    Siedem serc i uśmiechów mam
+  chords: |-
+    F C
+    d A
+    F C
+    d A7 d
+  shift: true
+parts:
+  - text: |-
+      Na starą skrzynkę dostałem list
+      A w nim ktoś pisze tak
+      Nasza drużyna pakuje się
+      I rusza znów na szlak
+      Sprawdzimy czy woda jest w jeziorach
+      Czy drzewa są do gwiazd
+      Napisz piosenkę na siedem głosów
+      Czekamy czuwaj, pa
+    chords: |-
+      d
+      A7 d
+      d
+      A7 d
+      F
+      G A
+      d C B A
+      d A d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo nasza drużyna znów razem jest
+      I ruszyć chce na szlak
+      Sprawdzimy czy woda jest w jeziorach
+      Czy drzewa są do gwiazd
+      Czy znów w szeregu każdy z nas
+      Potrafi jeszcze stać
+      Gdy z ramion ciepłej kanadyjki
+      Alarm wyrwie nas
+    chords: |-
+      d
+      A7 d
+      d
+      A7 d
+      F
+      G A
+      d C B A
+      d A d C
+    shift: false
+  - refren: 1
+  - text: |-
+      Nasze mundury wiszące w szafie
+      Zostawić było żal
+      Lecz tylko chusty i rogatywki
+      Na siebie wcisnąć się da
+      Sprawdzimy czy stare przy ognisku
+      Piosenki każdy zna
+      Czy zbudujemy łóżko piętrowe
+      By budzić się wśród gniazd
+    chords: |-
+      d
+      A7 d
+      d
+      A7 d
+      F
+      G A
+      d C B A
+      d A d C
+    shift: false
+  - refren: 1

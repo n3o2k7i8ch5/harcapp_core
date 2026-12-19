@@ -1,0 +1,121 @@
+id: o!_grosza_daj_wiedzminowi@jaskier
+title: Grosza daj wiedźminowi
+hid_titles: []
+text_authors:
+  - Michał Skarżyński
+composers:
+  - Sonya Belousova
+  - Giona Ostinelli
+performers:
+  - Jaskier
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: d9XiYH47Jbs
+add_pers:
+  - person:
+      name: lena stefańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: lenastefanska16@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Grosza daj Wiedźminowi
+    Sakiewką potrząśnij
+    Sakiewką potrząśnij Ło, o, o!
+    Grosza daj Wiedźminowi
+    Sakiewką potrząśnij!
+  chords: |-
+    a E C
+    D a
+    D a
+    a E C
+    D E E7 a
+  shift: true
+parts:
+  - text: |-
+      Tę balladę wam
+      Śpiewa skromny bard
+      Co z Geraltem z Rivii
+      Wyruszył na szlak
+      Diaboła spotkał tam
+      Szukał z nim zwady
+      Z elfów hufcami
+      Urządzał biesiady
+      Pochwycili mnie
+      Podstępem, no bo jak!
+      Zniszczyli mi lutnię
+      Skopali jak psa!
+      Ciała nasze dźgał
+      Ten rogaty stwór
+      Zapłakał nasz wiedźmin
+      Mam dosyć już!
+    chords: |-
+      a D
+      F
+      G
+      D G E
+      a D
+      F
+      G
+      D G E
+      a D
+      F
+      G
+      D G E
+      a D
+      F
+      G
+      D G E
+    shift: true
+  - refren: 1
+  - text: |-
+      Lecz chwycił Biały Wilk
+      Za morderczy róg
+      Co tylu już przed nim
+      Obalił był z nóg
+      Elfy cisnął precz
+      Aż na górski szczyt
+      Daleko od ludzi
+      Gdzie miejsce ich
+      Choć oberwał sam
+      Zmiażdżył bestii kark
+      Ten obrońca ludzkości
+      Toastu jest wart
+      Oto moja pieśń
+      To wasz bohater jest
+      On wrogów pokonał
+      Nalejcie mu więc!
+    chords: |-
+      a D
+      d
+      G G
+      D G E
+      a D
+      d
+      G
+      D G E
+      a D
+      d
+      G
+      D G E
+      a D
+      d
+      G
+      D G E
+    shift: false
+  - refren: 3

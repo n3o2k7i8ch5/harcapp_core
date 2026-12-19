@@ -1,0 +1,81 @@
+id: o!_genziara@genzie
+title: Genziara
+hid_titles: []
+text_authors:
+  - Genzie
+composers:
+  - Genzie
+performers:
+  - Genzie
+release_date: "2024-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: dEvG0E1NdTY
+add_pers:
+  - person:
+      name: Ula Kowalska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kobea9415@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Chodzę do rana
+    W uśmiech ubrana
+    Taki mam mood
+    Kolejna zmiana ja to Genziara
+    Choć taka sama to mam nowy look
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Mam pewność siebie to praca nie dar
+      Oni mi piszą że ja to mam fart
+      Przeżyłam tsunami hejtu tyle fal
+      Nie mogłam więcej dać z siebie
+      Ja wiem najlepiej na co mnie stać
+      Jak gwiazda na niebie
+      (jak gwiazda na niebie)
+      Świecę jestem jak drogowskaz
+    chords: ""
+    shift: false
+  - text: |-
+      Kiedyś przebrana za Milie
+      Gram trasę i nic mnie nie martwi
+      Mam życie jak Barbie miłość jak z bajki
+      Za plecami ludzi do walki
+      Myśli szaleją jak poczta mailowa
+      Nie patrzę wstecz, patrzę w dół
+      No bo na szczycie jestem znów
+    chords: ""
+    shift: false
+  - refren: 2
+  - text: |-
+      Teraz gdy budzę się z rana
+      Dzwoni telefon bo dumna jest mama
+      Czekam aż znajdę swój balans
+      Jestem Genziara i będę to miała
+      (He,he no a jak)
+    chords: ""
+    shift: false
+  - text: |-
+      Mimo że czasem było mi ciężko
+      (Nie patrzę na te dni)
+      Te sytuacje zostaną gdzieś ze mną
+      (Na dobre wyszły mi)
+      Lubię te chwilę gdy rośnie mi tętno
+      Razem Genziary trzymają to tempo
+    chords: ""
+    shift: false
+  - refren: 2

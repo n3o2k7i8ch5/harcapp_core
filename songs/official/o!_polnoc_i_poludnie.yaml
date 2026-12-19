@@ -1,0 +1,62 @@
+id: o!_polnoc_i_poludnie
+title: Północ i południe
+hid_titles: []
+text_authors:
+  - Dominika Konarska
+composers:
+  - Dominika Konarska
+performers:
+  - Dominika Konarska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers: []
+contributor_data:
+  email: u5796295922@gmail.com
+  contribution_date: "2026-04-23T00:38:52.517"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na północ - tam gdzie trzyma nas braterstwo
+    Na południe - gdy potrzeba snów
+    Na wschód - gdy rodzi się odwaga
+    Na zachód - gdy żegnam strachy i chłód
+  chords: |-
+    a C G f
+    a C G f
+    a C G f
+    a C G f
+  shift: true
+parts:
+  - text: |-
+      Gdy mapa drży od naszych kroków
+      A noc rozświetla tylko szlak
+      Nie pytaj dokąd iść bez celu
+      Bo każdy z nas już kierunek zna
+    chords: |-
+      a C G f
+      a C G f
+      a C G f
+      a C G f
+    shift: false
+  - refren: 1
+  - text: |-
+      Bywa wiatr co zmyla drogi
+      Bywa deszcz i ciężki czas
+      Lecz gdy razem stoimy w kręgu
+      Każdy kierunek prowadzi nas
+    chords: |-
+      a C G f
+      a C G f
+      a C G f
+      a C G f
+    shift: false
+  - refren: 1

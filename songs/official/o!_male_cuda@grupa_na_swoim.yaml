@@ -1,0 +1,161 @@
+id: o!_male_cuda@grupa_na_swoim
+title: Małe cuda
+hid_titles: []
+text_authors:
+  - Arkadiusz Piechowski
+composers:
+  - Arkadiusz Piechowski
+performers:
+  - Grupa na Swoim
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RP3iO6W3orw
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Paraparapam paraparapam
+    Paraparapam paraparapam
+  chords: |-
+    D A h fis
+    G D G A
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Dziś na pociąg się spóźniłem
+      W aucie gumy dwie przebiłem
+      A biletów na samolot
+      Od tygodnia nie ma ponoć
+      Pajęczyna na rowerze
+      Na niej jakieś groźne zwierzę
+      Patrzy na mnie srogim okiem
+      Lepiej pójdę na piechotę
+    chords: |-
+      D A
+      h fis
+      G D
+      G A
+      D A
+      h fis
+      G D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      I poszedłem leśną drogą
+      Noga człapu człap za nogą
+      Droga trudna i daleka
+      Po co zwlekać czas ucieka
+      Idę wolno i dokładnie
+      Słonko z góry świeci ładnie
+      I dostrzegłem mały cud
+      Potem drugi trzeci cud
+    chords: |-
+      D A
+      h fis
+      G D
+      G A
+      D A
+      h fis
+      G D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ślimak stanął mi na drodze
+      Na swej jednej śliskiej nodze
+      Dawaj sera na pierogi
+      Bo cię wezmę na swe rogi
+      Ptaki wzięły mnie w obronę
+      On jest nowy odpuść sobie
+      Kwiaty liśćmi pomachały
+      I z radości pokraśniały
+    chords: |-
+      D A
+      h fis
+      G D
+      G A
+      D A
+      h fis
+      G D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Mrówka krzyczy ej niecnoty
+      Weźta wy się do roboty
+      Pszczoła głową kiwa tylko
+      Bo ma buzię pełną pyłku
+      Zapach trawy tańczy wokół
+      Gdzieś nad łąką wisi sokół
+      Wiatr ciekawski w drzewach lata
+      Plotki liściom opowiada
+    chords: |-
+      D A
+      h fis
+      G D
+      G A
+      D A
+      h fis
+      G D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wokół mamy małe cuda
+      Rzadko dostrzec je się uda
+      Czasem zdepcze mały cud
+      Jakiś zabiegany but
+      W maleńkości swej wspaniałe
+      Małe cuda można znaleźć
+      Gdy będziemy wolniej kroczyć
+      Kiedy otworzymy oczy
+    chords: |-
+      D A
+      h fis
+      G D
+      G A
+      D A
+      h fis
+      G D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy wróciłem umęczony
+      Czekał już stół zastawiony
+      Szepcze wróżka mi do uszka
+      Może pójdziesz już do łóżka
+      Kiedy ściągam swe ubranie
+      To z miłością patrzy na mnie
+      A gdy przy mnie leży tu
+      To jeszcze jeden mały cud
+    chords: |-
+      D A
+      h fis
+      G D
+      G A
+      D A
+      h fis
+      G D
+      G A
+    shift: false
+  - refren: 1

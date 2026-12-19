@@ -1,0 +1,84 @@
+id: o!_proba_przewodnikowska@franciszek_haluch
+title: Próba przewodnikowska
+hid_titles: []
+text_authors:
+  - Franciszek Haluch
+composers:
+  - Franciszek Haluch
+performers:
+  - Franciszek Haluch
+release_date: "2025-12-17T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Franciszek Haluch HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.haluch@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: franciszek.haluch@zhp.net.pl
+  contribution_date: "2025-12-23T23:28:02.870"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Przez szkolenia i biwaki górskie szlaki i kajaki
+    Zbiórki kursy i obozy, ideowe to wąwozy
+    Wszędzie tam ma próba była i coś z siebie zostawiła
+    Piękna była to wędrówka tak życiowa jak duchowa
+    Niech komisja to doceni a historia mnie oceni
+  chords: |-
+    a F G C
+    a F G C
+    a F G C
+    a F G C
+    a F G C
+  shift: true
+parts:
+  - text: |-
+      Próba to od dawna trwa i wiele się zdarzyło
+      Że na komisji będzie źle o uszy się obiło
+      Ja jednak dobrej myśli jestem bo zadania mam
+      A dzięki nam harcerską drogę bardzo dobrze znam
+    chords: |-
+      a d G C
+      a d G C
+      a d G C
+      a d G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Chodź nie zawsze łatwo było, dużo się zmieniło
+      Wiele osób z mej drużyny by mnie pochwaliło
+      Stopnie, tropy i sprawności każdy zdobyć mógł
+      A wszelki problem i przeszkodę z mą pomocą zmógł
+    chords: |-
+      a d G C
+      a d G C
+      a d G C
+      a d G C
+    shift: false
+  - refren: 1
+  - text: |-
+      W hufcu, szkole i liceum ponad rok działałem
+      Harcerskie prawo i zasady wszędzie stosowałem
+      Wędrownictwo w hufcu również zorganizowałem
+      Najważniejsze jednak to, że nasz świat zmieniałem
+    chords: |-
+      a d G C
+      a d G C
+      a d G C
+      a d G C
+    shift: false
+  - refren: 1

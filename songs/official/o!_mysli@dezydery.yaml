@@ -1,0 +1,131 @@
+id: o!_mysli@dezydery
+title: Myśli
+hid_titles: []
+text_authors:
+  - Dezydery
+composers:
+  - Dezydery
+performers:
+  - Dezydery
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: P08C_mnRh1c
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Widziałem znaki ale pomyliłem drogę
+    Miałem dobry plan lecz został w mojej głowie
+
+    Myśli myśli pieniądze czy zdrowie
+    Myśli myśli co zrobić co powiem
+    Myśli myśli chyba już nie odgonię
+    Myśli myśli my
+  chords: |-
+    A D E
+    A D E
+
+    D A
+    fis E
+    D A
+    A E
+  shift: true
+parts:
+  - text: |-
+      Chciałbym być taki jak wszyscy
+      Nie chcę być taki jak inni
+      Chciałbym być brany na serio
+      Wciąż myślę że jestem dziecinny
+      Chciałbym móc zajrzeć w przyszłość
+      A boję się co będzie jutro
+      Wszędzie się wiecznie spieszę
+      Wiecznie jestem spóźniony
+      Problemy odkładam na później
+      A wiecznie chodzę zmartwiony
+      Wiecznie doglądam przyszłości
+      A boję się co będzie jutro
+    chords: |-
+      A
+      A
+      D
+      D
+      fis
+      fis D
+      A
+      A
+      D
+      D
+      fis
+      fis D E
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciałbym się zmieniać na lepsze
+      Nie chcę zatracić siebie
+      Jak zacznę już stąpać po ziemi
+      Czy będę mógł latać po niebie
+      Chciałbym móc zajrzeć w przyszłość
+      A boję się co będzie jutro
+      Chciałbym wygłuszyć nerwy
+      Co jeśli się ze mną nie zgodzą
+      Ludzie będą oceniać bez przerwy
+      Już nigdy nic więcej nie powiem
+      Ludzie chcieliby zajrzeć w przyszłość
+      A boją się co będzie jutro jutro jutro
+    chords: |-
+      A
+      A
+      D
+      D
+      fis
+      fis D
+      A
+      A
+      D
+      D
+      fis
+      fis D E
+    shift: false
+  - text: |-
+      Widziałem znaki ale pomyliłem drogę
+      Miałem dobry plan lecz został w mojej głowie
+
+      Myśli myśli pieniądze czy zdrowie
+      Myśli myśli co zrobić co powiem
+      Myśli myśli chyba już nie odgonię
+      Nie
+
+      Myśli myśli pieniądze czy zdrowie
+      Myśli myśli co zrobić co powiem
+      Myśli myśli
+      Myśli myśli my
+    chords: |-
+      A D E
+      A D E
+
+      D A
+      fis E
+      D A
+      A E
+
+      D A
+      fis E
+      D A
+      A E
+    shift: true

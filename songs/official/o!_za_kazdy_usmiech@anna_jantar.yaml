@@ -1,0 +1,113 @@
+id: o!_za_kazdy_usmiech@anna_jantar
+title: Za każdy uśmiech
+hid_titles:
+  - Za każdy uśmiech twój
+text_authors:
+  - Lech Konopiński
+composers:
+  - Jarosław Kukulski
+performers:
+  - Anna Jantar
+release_date: "1975-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: EGCWES9DTX4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Za każdy uśmiech twój
+    Stubarwny lata strój znów ci dam!
+    Za wszystko to, co wiem
+    Błękitnej nocy cień – zabierz sam!
+    Za kilka miłych słów
+    Sto kwiatów z mego snu dam ci też
+    Za każdą radość dnia
+    Mój kolorowy świat weź
+  chords: |-
+    G
+    a
+    D
+    D7 G D G D7
+    G
+    a
+    D
+    D7 G
+  shift: true
+parts:
+  - text: |-
+      Świat ma tyle barw
+      Są tuż obok mnie
+      Weź ten piękny dar
+      I przez życie nieś, a wtedy
+    chords: |-
+      G a
+      C D7 G D
+      G a
+      C Fis D D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyjdź, jak wczesny świt
+      Przyjdź od kwietnych łąk
+      I wśród szarych dni
+      Zapal słońca krąg, a wtedy
+    chords: |-
+      G a
+      C D7 G D
+      G a
+      C Fis D D7
+    shift: false
+  - text: |-
+      Za każdy uśmiech twój
+      Stubarwny lata strój znów ci dam!
+      Za wszystko to, co wiem
+      Błękitnej nocy cień – zabierz sam!
+      Za kilka miłych słów
+      Sto kwiatów z mego snu dam ci też
+      Za każdą radość dnia
+      Mój kolorowy świat weź
+    chords: |-
+      G
+      a
+      D
+      D7 G D G D7
+      G
+      a
+      D
+      D7 G Dis7
+    shift: false
+  - text: |-
+      Za każdy uśmiech twój
+      Stubarwny lata strój znów ci dam!
+      Za wszystko to, co wiem
+      Błękitnej nocy cień – zabierz sam!
+      Za kilka miłych słów
+      Sto kwiatów z mego snu dam ci też
+      Za każdą radość dnia
+      Mój kolorowy świat weź
+    chords: |-
+      Gis
+      b
+      Dis
+      Dis7 Gis Dis Gis Dis7
+      Gis
+      b
+      Dis
+      Dis7 Gis
+    shift: false

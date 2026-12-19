@@ -1,0 +1,86 @@
+id: o!_niesmiertelny@szczep_244_pdg_gustaw
+title: Nieśmiertelny
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Szczep 244 PDG Gustaw
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: b8jBBuVu614
+add_pers: []
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I gdy ostatni raz spojrzę na niebo
+    Nie będę się bał, bo będziesz ze mną
+    I gdy nadejdzie czas, żyj tą legendą
+    I u celu bram, gdy kraty pękną
+    Będę z Tobą tam, na pewno
+    Będę z Tobą tam, ja wiem to
+  chords: |-
+    a e a G
+    a e a G
+    a e a G
+    a e a G
+    a e a G
+    a e a G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Pełen wiary, chcę żyć szczęściem
+      Choć ciągle gdzieś biegnę przez sen
+      Choć ciągle myślę i jestem to
+      Nie wiem dokąd biegnę we śnie
+      Myślę więc jestem, bo myślę bez przerwy
+      Myślę, że jestem Nieśmiertelny!
+    chords: |-
+      a G
+      C e
+      a G
+      C e
+      a G
+      C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasem tak pięknie jest żyć złudzeniem
+      Lecz nie chcę tak, ja w to nie wierzę
+      W szeregach nadziei wyludnienie
+      Ona mą matką, będę na jej pogrzebie
+      Ten fanatyzm braterstwu wierny
+      Pamiętaj szepcząc Nieśmiertelny!
+    chords: |-
+      a G
+      C e
+      a G
+      C e
+      a G
+      C e
+    shift: false
+  - refren: 1
+  - text: |-
+      Silny duchem godny zbawienia
+      Wróg okaże skruchę bo jestem z nieba
+      Po części z piekła to mój dylemat
+      Ale patrząc w niebo będę śpiewał
+      Jeden cel mam będąc senny
+      Zamykać oczy z dala od śmierci
+    chords: |-
+      a G
+      C e
+      a G
+      C e
+      a G
+      C e
+    shift: false
+  - refren: 1

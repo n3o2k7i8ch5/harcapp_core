@@ -1,0 +1,105 @@
+id: o!_kiedy_powiem_sobie_dosc@ona
+title: Kiedy powiem sobie dość
+hid_titles: []
+text_authors:
+  - Agnieszka Chylińska
+composers: []
+performers:
+  - O.N.A.
+release_date: "1996-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ghh0ttnRdiQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czy warto było szaleć tak - przez całe życie?
+    Czy warto było starać się - jak ja?
+    Czy warto było kochać tak - aż do bólu?
+    Czy mogę odejść sobie już?
+  chords: |-
+    A2 e h D
+    A2 e h A
+    A2 e h D
+    A2 e h A
+  shift: true
+parts:
+  - text: |-
+      Kiedy powiem sobie dość
+      A ja wiem, że to już niedługo
+      Kiedy odejść zechcę stąd
+      Wtedy wiem, że oczy mi nie mrugną
+      Nie
+    chords: |-
+      h A D
+      G D A
+      h A D
+      G D A
+    shift: false
+  - text: |-
+      Odejdę cicho, bo tak chcę
+      I ja wiem, że będę wtedy sama
+      Nikt nawet nie obejrzy się
+      I ja wiem, że będzie wtedy cicho
+    chords: |-
+      h A D
+      G D A
+      h A D
+      G D A
+    shift: false
+  - text: |-
+      I tylko w Twoje oczy spojrzę
+      Tę jedną prawdę będę chciała znać
+      Nim sama zgasnę, sama zniknę
+      Usłyszę w końcu to, co chcę
+    chords: |-
+      e D C D
+      e D C D
+      C D C H
+      C D E
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie chcę żałować żadnych chwil
+      Chociaż wiem, że nie było kolorowo
+      Nie chcę zostawić żadnych łez
+      Chociaż wiem, że czasem bolało
+    chords: |-
+      h A D
+      G D A
+      h A D
+      G D A
+    shift: false
+  - text: |-
+      Uśmiechnę się do swoich myśli
+      Z całuję z Ciebie cały blask, o tak
+      Powoli zamknę w sobie przyszłość
+      Pytając siebie raz po raz
+      O nie
+    chords: |-
+      e D C D
+      e D C D
+      C D C H
+      C D E
+    shift: false
+  - refren: 1
+  - text: Bez żalu, nie!
+    chords: ""
+    shift: false
+  - refren: 1

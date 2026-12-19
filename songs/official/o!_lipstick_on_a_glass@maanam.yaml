@@ -1,0 +1,131 @@
+id: o!_lipstick_on_a_glass@maanam
+title: Lipstick on a glass
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Maanam
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: q1T6ANg-p2A
+add_pers:
+  - person:
+      name: "⚜️Maja⚜️ (1DH ,,Róże Pustyni\" im. Obrońców Tobruku)"
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mizerja.i.kotlet@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: mimulek101@gmail.com
+  contribution_date: "2025-11-13T19:34:44.337"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Who's that lipstick on the glass?
+    Who's that lipstick? (lipstick, lipstick)
+    Who's that lipstick on the glass?
+    Who's that lipstick? (lipstick, lipstick)
+  chords: |-
+    g c
+    g c
+    g c
+    g c
+  shift: true
+parts:
+  - text: |-
+      Otwieram drzwi, to jesteś Ty
+      Przybiegłaś, widzę, jeszcze drżysz
+      Gorące usta, gorące dłonie
+      W półmroku cała lśnisz
+
+      Powolnym ruchem sięgasz
+      I patrzysz poprzez szkło
+      Falujesz w rytmie zmierzchu
+      Przeciągasz się jak kot
+    chords: |-
+      g c
+      g c
+      g c
+      g c
+
+      g c
+      g c
+      g c
+      g c
+    shift: false
+  - text: |-
+      Dotykam Cię, a wtedy Ty
+      Przymykasz czarne oczy
+      Budzisz się, znów cała lśnisz
+      Lśni się róża nocy
+
+      Odchodzisz, lecz zostawiasz
+      Na szklance szminki ślad
+      To nic, że ona przyjdzie
+      Zapyta jeszcze raz
+    chords: |-
+      g c
+      g c
+      g c
+      g c
+
+      g c
+      g c
+      g c
+      g c
+    shift: false
+  - refren: 1
+  - text: |-
+      Dotykam Cię, a wtedy Ty
+      Przymykasz czarne oczy
+      Budzisz się, znów cała lśnisz
+      Lśni się róża nocy
+
+      Odchodzisz, lecz zostawiasz
+      Na szklance szminki ślad
+      To nic, że ona przyjdzie
+      Zapyta jeszcze raz
+    chords: |-
+      g c
+      g c
+      g c
+      g c
+
+      g c
+      g c
+      g c
+      g c
+    shift: false
+  - refren: 1
+  - text: |-
+      Otwieram drzwi, to znowu Ty
+      Przybiegłaś, widzę, jeszcze drżysz
+      Gorące usta, gorące dłonie
+      W półmroku cała lśnisz
+
+      Odchodzisz, lecz zostawiasz
+      Na szklance szminki ślad
+      To nic, że ona przyjdzie
+      Zapyta jeszcze raz
+    chords: |-
+      g c
+      g c
+      g c
+      g c
+
+      g c
+      g c
+      g c
+      g c
+    shift: false
+  - refren: 2

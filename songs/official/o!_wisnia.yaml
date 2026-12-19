@@ -1,0 +1,107 @@
+id: o!_wisnia
+title: Wiśnia
+hid_titles: []
+text_authors:
+  - Kaśka Sochacka
+  - Agata Trafalska
+composers:
+  - Kaśka Sochacka
+performers:
+  - Kaśka Sochacka
+release_date: "2019-04-11T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "3C2SBoAaqK4"
+add_pers:
+  - person:
+      name: Mikołaj Górecki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mikolaj.gorecki.pl@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A ja tęsknię
+    A ja tęsknię
+    A ja tęsknię
+    A ja tęsknię
+    A ja ciągle tęsknię
+  chords: |-
+    d
+    F
+    C
+    G d
+    F C G
+  shift: true
+parts:
+  - text: |-
+      Podobno w Rzymie napadało gradu
+      Aż po kolana
+      W Japonii wiśnie zakwitły
+      O dwie pory roku wcześniej
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Podobno kiedyś codziennością
+      Będą trąby powietrzne
+      Październik miesza ze sobą
+      Zimę lato równocześnie
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Podobno obok otworzyli
+      Jakieś nowe miejsce
+      Ludzie w ogródkach piją piwo
+      Wiosna wreszcie w mieście
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Podobno teraz radzę sobie
+      Już o wiele lepiej
+      I mówią mi, że praca
+      Dobrze zrobi mi na serce
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Podobno ona oczy
+      Takie ma jak ja niebieskie
+      W centrum handlowym wczoraj ktoś widział
+      Jak szedłeś z nią za rękę
+    chords: |-
+      d F
+      C G
+      d F
+      C G
+    shift: false
+  - refren: 1

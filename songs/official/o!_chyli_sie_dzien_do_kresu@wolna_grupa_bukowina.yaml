@@ -1,0 +1,114 @@
+id: o!_chyli_sie_dzien_do_kresu@wolna_grupa_bukowina
+title: Chyli się dzień do kresu
+hid_titles: []
+text_authors:
+  - Wojciech Bellon
+composers:
+  - Wacław Juszczyszyn
+performers:
+  - Wolna Grupa Bukowina
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NK5CL4tHSzg
+add_pers:
+  - person:
+      name: Franciszek Falenta
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: franciszek.falenta@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Chyli się dzień do kresu
+      Wieczorne wiadomości
+      Doniosły znów o sukcesach
+      Palcami na stole mierzę lampy krąg
+      W popielniczce niedopałków dym
+      Ostatni z przyjaciół zamknął drzwi
+      Ich drogi różne od moich dróg
+      Błądząc w oparach półsnu
+      Chcę spać i zasnąć nie mogę
+      Ich drogi różne od moich dróg
+      Chcę spać i zasnąć nie mogę
+    chords: |-
+      D D7+ D7 C G
+      G D C G
+      D D7+ D7 C
+      G D
+      e A
+      C G
+      D C
+      G h e A7
+      D C
+      G h e A7
+      D C
+    shift: false
+  - text: |-
+      Przede mną talerz gazety
+      Z życiem skrojonym na pocie
+      Ptaki stukają do okien
+      Na burzę idzie, płynie zmrok
+      Podobno zakrzywia się przestrzeń czas
+      Czytałem o tym w Panoramie raz
+      Ostatnie wiadomości już
+      Błądząc w oparach półsnu
+      Chcę spać i zasnąć nie mogę
+      Ostatnie wiadomości już
+      Chcę spać i zasnąć nie mogę
+    chords: |-
+      D D7+ D7 C G
+      G D C G
+      D D7+ D7 C
+      G D
+      e A
+      C G
+      D C
+      G h e A7
+      D C
+      G h e A7
+      D C
+    shift: false
+  - text: |-
+      Deszcz stary kumpel z ulicy
+      Choć późno łazi po dachach -
+      Snują się senne auta
+      W gumowym płaszczu nadchodzi mgła
+      A wraz z nią mleczarz ziewając w głos
+      Kończy się miejska deszczowa noc
+      Poranne wiadomości tuż
+      Chcę spać i zasnąć nie mogę
+      Błądząc w oparach półsnu
+      Chcę spać i zasnąć nie mogę
+      Poranne wiadomości tuż
+      Chcę spać i zasnąć nie mogę
+      Poranne wiadomości tuż
+      Chcę spać i zasnąć nie mogę
+    chords: |-
+      D D7+ D7 C G
+      G D C G
+      D D7+ D7 C
+      e A
+      C G
+      D C
+      G h e A7
+      D C
+      G h e A7
+      D C
+      G h e A7
+      D C
+      G h e A7
+      D C
+    shift: false

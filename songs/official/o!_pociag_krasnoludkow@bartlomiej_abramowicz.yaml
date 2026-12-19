@@ -1,0 +1,73 @@
+id: o!_pociag_krasnoludkow@bartlomiej_abramowicz
+title: Pociąg krasnoludków
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Bartłomiej Abramowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: M81ivDNUqh0
+add_pers:
+  - person:
+      name: Marlena Bania
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marlena.bania6474@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ze stacyjki siedmiu smutków
+      Rusza pociąg krasnoludków
+      Maszynista z kozią bródką
+      Zagwizdał cichutko
+    chords: |-
+      C G
+      G C
+      C G
+      G C
+    shift: false
+  - text: |-
+      Wyruszając na wycieczkę
+      Zaczynają w drodze sprzeczkę
+      Czy ma pociąg jechać z planem
+      Czy może w nieznane
+    chords: |-
+      C G
+      G C
+      C G
+      G C
+    shift: false
+  - text: |-
+      Jeden prosi do Chorzowa
+      Drugi woła Huta Nowa
+      Trzeci chce wziąć kurs na Sopot
+      To ci wielki kłopot
+    chords: |-
+      C G
+      G C
+      C G
+      G C
+    shift: false
+  - text: |-
+      Dwóch w pociągu łowi ryby
+      Ten na niby zbiera grzyby
+      Gdy się jeden z drugim kłócił
+      Pociąg się przewrócił!
+    chords: |-
+      C G
+      G C
+      C G
+      G C
+    shift: false

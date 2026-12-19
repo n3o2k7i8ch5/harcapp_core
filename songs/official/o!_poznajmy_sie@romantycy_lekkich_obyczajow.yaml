@@ -1,0 +1,165 @@
+id: o!_poznajmy_sie@romantycy_lekkich_obyczajow
+title: Poznajmy się
+hid_titles: []
+text_authors:
+  - Damian Lange
+  - Adam Miller
+composers:
+  - Romantycy lekkich obyczajów
+performers:
+  - Romantycy lekkich obyczajów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: eLYS03DeyCA
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "1. KDSH „Świt”"
+      srodowisko:
+        hufiecSlug: podkrakowski
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T15:06:00.916"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Powiedz co o mnie wiesz
+      Jak dobrze mnie znasz
+      Po kim mam taki lęk
+      Gdy zostaje znów sam
+    chords: |-
+      e D
+      C G
+      G
+      G
+    shift: false
+  - text: |-
+      Gdy dopada mnie chaos
+      Nie zezwala na sen
+      Zabrania mi się cieszyć
+      Że przyjdzie lepszy dzień
+    chords: |-
+      e D
+      C G
+      G
+      G
+    shift: false
+  - text: |-
+      Mamy podobne myśli
+      Lecz w słowach brak potwierdzenia
+      Bo co z tego że intelekt
+      Jest jak cela ciasnego więzienia
+    chords: |-
+      e D
+      C G
+      G
+      G
+    shift: false
+  - text: |-
+      Mijamy się namiętnie
+      Między ciasnymi ulicami
+      I nawet wtedy nie ma cienia
+      Za naszymi plecami
+    chords: |-
+      e D
+      C G
+      G
+      G
+    shift: false
+  - text: |-
+      Poznajmy się
+      Ja nazywam się samotność
+      Zaśpiewaj ze mną
+      Jakbyś była drugą zwrotką
+    chords: |-
+      e
+      D C
+      G
+      G
+    shift: false
+  - text: |-
+      Przeżyjmy coś
+      Tak głupiego jak ta prośba
+      Zmieńmy tak świat
+      Byśmy mogli w nim pozostać
+    chords: |-
+      e
+      D C
+      G
+      G
+    shift: false
+  - text: |-
+      Już lepiej nam, już lepiej nam
+      Już lepiej nam, już lepiej nam
+    chords: |-
+      G
+      G
+    shift: false
+  - text: |-
+      Już lepiej nam
+      Chociaż znamy się z daleka
+      Niby podobni
+      A każdy na odmienność czeka
+    chords: |-
+      e
+      D C
+      G
+      G
+    shift: false
+  - text: |-
+      Czy nie wystarcza Ci że jestem
+      Niebezpiecznie perfekcyjny
+      Jak nie znajdziesz we mnie Boga
+      Pewnie będę znowu wszystkiemu winny
+    chords: |-
+      e D
+      C G
+      G
+      G
+    shift: false
+  - text: |-
+      Już lepiej nam, już lepiej nam
+      Już lepiej nam, już lepiej nam
+    chords: |-
+      G
+      G
+    shift: false
+  - text: |-
+      Poznajmy się
+      Ja nazywam się samotność
+      Zaśpiewaj ze mną
+      Jakbyś była drugą zwrotką
+    chords: |-
+      e
+      D C
+      G
+      G
+    shift: false
+  - text: |-
+      Przeżyjmy coś
+      Tak głupiego jak ta prośba
+      Zmieńmy tak świat
+      Byśmy mogli w nim pozostać
+    chords: |-
+      e
+      D C
+      G
+      G
+    shift: false
+  - text: Już lepiej nam
+    chords: e
+    shift: false

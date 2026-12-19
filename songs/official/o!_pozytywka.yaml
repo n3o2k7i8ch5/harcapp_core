@@ -1,0 +1,102 @@
+id: o!_pozytywka
+title: Pozytywka
+hid_titles: []
+text_authors:
+  - Szymon Zychowicz
+composers: []
+performers:
+  - Szymon Zychowicz
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "--oO8XTk21U"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jak tu nie tańczyć
+    Kiedy wkoło noc
+    I gwiazdy płoną
+    Za oknem świerszcz
+    Melodie gra
+    W kieszeni wiersz
+    I w oku łza
+    I jak tu nie tańczyć
+    Całą noc i dzień
+    I tak bez końca
+    Zagubić się
+    W melodii tej
+    Na raz i na dwa
+  chords: |-
+    E
+    E A
+    A
+    E
+    E
+    A
+    A
+    E
+    E A
+    A
+    E
+    E
+    A E A
+  shift: true
+parts:
+  - text: |-
+      Lekko, na palcach
+      Tańczymy walca
+      Tańczymy walca
+      Lekko, na palcach
+    chords: |-
+      A E
+      E A
+      A E
+      E A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ty uśmiechnięta
+      Nic nie pamiętasz
+      W moich ramionach
+      Płyniesz uśpiona
+
+      	Spójrz, wokoło już wiruje świat
+      	Cudownie tak oszalał świat
+      	Ten rytm, takt coś w sobie ma
+      	Że tańczyć chcę
+      	Że śpiewać chcę
+      	Zakochać się ten jeden raz
+      	Gdy przyjdzie czas, obudzi nas
+      	Serca bicie, nocne wycie psa
+    chords: |-
+      A E
+      E A
+      A E
+      E A
+
+      E
+      A
+      E
+      A
+      A
+      E
+      A E A
+      E A
+    shift: false
+  - refren: 1

@@ -1,0 +1,65 @@
+id: o!_rozpiety_na_ramionach
+title: Rozpięty na ramionach
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pUrerdkyZWY
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rozpięty na ramionach
+    Jak sokół na niebie
+    Chrystusie, Synu Boga
+    Spójrz proszę, na ziemię
+  chords: |-
+    a C G
+    F a E
+    a C G
+    F a E
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Na ruchliwe ulice, zabieganych ludzi
+      Gdy dzień się już kończy, a ranek się budzi
+      Uśmiechnij się przyjaźnie z wysokiego krzyża
+      Do ciężko pracujących, których głód poniża
+    chords: |-
+      a F G a
+      F G a E7
+      a F G a
+      F G a E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Pociesz zrozpaczonych, chleba daj głodującym
+      Modlących Ciebie słuchaj i wybacz umierającym
+      Spójrz cierpienia sokole na wszechświat, na ziemię
+      Na cichy ciemny Kościół, dziecko wzywające Ciebie
+    chords: |-
+      a F G a
+      F G a E7
+      a F G a
+      F G a E7
+    shift: false
+  - refren: 1
+  - text: |-
+      A gdy będziesz nas sądził, Boskie Miłosierdzie
+      Prosimy, Twoje dzieci, nie sądź na miarę siebie
+    chords: |-
+      a F G a
+      F G a E7
+    shift: false

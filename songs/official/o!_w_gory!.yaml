@@ -1,0 +1,75 @@
+id: o!_w_gory!
+title: W góry!
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: SSoDqcekxwA
+add_pers:
+  - email_ref: zuzubiala08@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I w góry, w góry, nie z Orbisem ale w góry, w góry
+    Gdzie Górale i Góralki pędzą żywot swój
+    A owce na halach be, be, be, be, be
+  chords: |-
+    C a d G
+    C a d G
+    C a d G
+  shift: true
+parts:
+  - text: |-
+      Ludzie lubią morza i jeziora wody
+      Wożą ich po świecie wielkie samochody
+      A my bierzemy swych groszy parę
+      Plecak, trampki i gitarę
+    chords: |-
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jasio idzie z Kasią bo Kasia żarcie ma
+      A Kasia idzie z Jasiem bo Jasio dobrze pcha pod góre
+    chords: |-
+      C a d G
+      C a d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Siedzi sobie siedzi, dzięcioł na sośnie
+      A my spoglądamy na niego żałośnie
+      No bo człowiek nie jadł dziś od rana
+      Zjadłby nawet całego barana
+    chords: |-
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy ci będzie zimno w nocy
+      No bo zapomniałeś dziesięciu kocy
+      Nie rób wtedy takiej strasznej miny
+      Spakuj plecak - idź spać do dziewczyny
+    chords: |-
+      C a d G
+      C a d G
+      C a d G
+      C a d G
+    shift: false
+  - refren: 1

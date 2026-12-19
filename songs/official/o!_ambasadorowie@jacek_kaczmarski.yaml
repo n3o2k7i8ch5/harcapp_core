@@ -1,0 +1,121 @@
+id: o!_ambasadorowie@jacek_kaczmarski
+title: Ambasadorowie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ky24tma746g
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jeszcze pod ręką globus - z taką mapą świata
+      Na jaką stać strategię, plany i marzenia
+      Jeszcze insygnia władzy, sobolowa szata
+      Gęsty, trefiony włos i ręki gest bez drżenia
+      Jeszcze w zasięgu dłoni zegar - jeszcze wcześnie
+      Pewności siebie ruch wskazówki nie odbiera
+      Wzrok - lustro duszy - widzi wszystko nawet we śnie
+      Któremu spokój niesie Cyfra i Litera
+    chords: |-
+      d C a d
+      d C A
+      d C a d
+      d A d
+      d C a d
+      d C A
+      d C a d
+      d A
+    shift: false
+  - text: |-
+      Tyle zrobili już, jak na swe młode lata
+      Ulega dziejów wosk ich nieomylnym śladom
+      To George de Selve - obiecujący dyplomata
+      I Jean de Dinteville - francuski ambasador
+    chords: |-
+      D G D
+      D G A
+      h Fis G
+      D A D G
+    shift: true
+  - text: |-
+      Dyskretny przepych - tylko echem dostojeństwa
+      Turecki dywan, włoska lutnia - znak obycia
+      W milczących ustach bezwzględnego smak zwycięstwa
+      W postawach - wielkość - osiągnięta już za życia
+      Ciężka kotara obu wspiera tym - co kryje
+      Patrzą przed siebie śmiało, pewni swoich racji
+      Wszak dyplomacja włada wszystkim dziś - co żyje
+      A oni - kwiat szesnastowiecznej dyplomacji!
+    chords: |-
+      d C a d
+      d C A
+      d C a d
+      d A d
+      d C a d
+      d C A
+      d C a d
+      d A
+    shift: false
+  - text: |-
+      Nie wiedzą, co to ból, co dżuma, albo katar
+      Zachciankom wielkich - świat uczyni zawsze zadość!
+      To George de Selve - obiecujący dyplomata
+      I Jean de Dinteville - francuski ambasador
+    chords: |-
+      D G D
+      D G A
+      h Fis G
+      D A D G
+    shift: true
+  - text: |-
+      Lecz w nastrojonej lutni nagle struna pęka
+      I żółkną brzegi kart w otwartej wiedzy księdze
+      Za krucyfiksem błądzi mimowolnie ręka
+      Strzałka zegara iść zaczyna coraz prędzej!
+      Straszliwy kształt przed nimi zjawia się w pół kroku
+      I niszczy spokój - czy artysta się wygłupia?
+      Nie, to nie żart! Na kształt ten trzeba spojrzeć z boku
+      Żeby zobaczyć jasno, że to czaszka trupia!
+    chords: |-
+      d C a d
+      d C A
+      d C a d
+      d A d
+      d C a d
+      d C A
+      d C a d
+      d A
+    shift: false
+  - text: |-
+      Byli - i nie ma ich, ach - cóż za wielka strata!
+      Jak nazywali się? Któż dzisiaj tego świadom?
+      Ach! George de Selve! Obiecujący dyplomata
+      Ach! Jean de Dinteville, francuski ambasador
+    chords: |-
+      D G D
+      D G A
+      h Fis G
+      D A D G
+    shift: true

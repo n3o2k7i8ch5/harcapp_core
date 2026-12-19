@@ -1,0 +1,75 @@
+id: o!_nadzieja_ira
+title: Nadzieja
+hid_titles: []
+text_authors:
+  - Leszek Mróz
+composers: []
+performers:
+  - IRA
+release_date: "1991-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: qrCwmoPSqAc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie ma nikt, takiej nadziei jak ja
+    Nie ma nikt, takiej wiary w ludzi i cały ten świat
+    Nie ma nikt, tylu zmarnowanych lat
+    Nie ma nikt, bo któż to wszystko mieć by chciał
+  chords: |-
+    D C2 G C2
+    D C2 G C2
+    D C2 G C2
+    D C2 G C2
+  shift: true
+parts:
+  - text: |-
+      Możesz masz w głowie myśli bardziej szalone niż ja
+      Może masz skrzydła których by Tobie pozazdrościł ptak
+      Może masz serce całe ze szlachetnego szkła
+      Może masz kogoś a może właśnie kogoś Ci brak
+    chords: |-
+      D C2 G C2
+      D C2 G C2
+      D C2 G C2
+      D C2 G C2
+    shift: false
+  - text: "\tNie płacz, nie płacz, o nie"
+    chords: C D C D
+    shift: false
+  - text: |-
+      Może masz oczy w których nie gościł dotąd strach
+      Może masz w sobie niechęć do wojny i brudnych spraw
+      Może masz litość a może uczuć już w tobie brak
+      Może masz wszystko, lecz nie masz tego co mam ja
+    chords: |-
+      D C2 G C2
+      D C2 G C2
+      D C2 G C2
+      D C2 G C2
+    shift: false
+  - refren: 1
+  - text: |-
+      Tylko ja
+      Tylko ja
+    chords: |-
+      G F C G
+      G F C G
+    shift: false
+  - refren: 1

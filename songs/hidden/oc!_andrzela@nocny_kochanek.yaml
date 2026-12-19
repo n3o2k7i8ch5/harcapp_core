@@ -1,0 +1,138 @@
+id: oc!_andrzela@nocny_kochanek
+title: Andrzela
+hid_titles: []
+text_authors:
+  - Nocny Kochanek
+composers:
+  - Nocny Kochanek
+performers:
+  - Nocny Kochanek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1rA2eHd3w6c"
+add_pers:
+  - person:
+      name: Kacper Ciesielski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: yorunokoibito@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie mogę jeść, nie mogę spać
+    Ty jesteś piękna tak jak noc, gdy nie ma gwiazd
+    Nie mogę spać, nie mogę jeść
+    Lecz kto wybrzydza dobrze wie, że sam
+    Ze sobą kocha się
+  chords: |-
+    a G
+    d E
+    a G
+    d E
+    E
+  shift: true
+parts:
+  - text: |-
+      Wysłała kilka nagich zdjęć Na oko rocznik '95
+      Nie dała się wykazać mi Po chwili stała u mych drzwi
+      LM'ów woń, przepity głos Na dole zakręcony włos
+      Miłości głód tak bardzo mi doskwierał
+      Na szybie dziś napisał deszcz
+      Moimi łzami imię Twe
+      Andrzela, Andrzela
+    chords: |-
+      a G d E
+      a G d E
+      a G
+      F E
+      a
+      G
+      d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy rankiem nastał blady świt
+      Za sobą zatrzasnęła drzwi
+      Andrzela, Andrzela
+      Zacząłem płynąć rzeką łez
+      Zgłupiałem i włączyłem Jazz
+      Andrzela, Andrzela
+      Od kiedy wstałem, nie śpię już
+      Zalewa mnie ocean mórz
+      Andrzela, Andrzela, Andrzela
+    chords: |-
+      a
+      G
+      d E
+      a
+      G
+      d E
+      a
+      G
+      d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Andrzela!
+      Na zdjęciach lżejsza kilka ton
+      Andrzela!
+      Miłość trafiła mnie jak grom
+      Andrzela!
+      Twojego ciała nigdy dość
+      Andrzela!
+      Ty przy mnie miałaś w sobie coś
+    chords: |-
+      a
+      G
+      d
+      E
+      a
+      G
+      d
+      E
+    shift: false
+  - text: |-
+      Wysłała kilka nagich zdjęć
+      Nie mogłem spać, nie mogłem jeść
+      Miłości głód tak bardzo mi doskwierał
+      (Ty przy mnie miałaś w sobie coś)
+      Gdy rankiem nastał blady świt
+      Za sobą zatrzasnęła drzwi
+      Na szybie deszcz napisał dziś Andrzela
+    chords: |-
+      a
+      G
+      d
+      E
+      a
+      G
+      d E
+    shift: false
+  - text: |-
+      Nie mogę jeść, nie mogę spać
+      Ty jesteś piękna tak jak noc
+      Gdy nie ma gwiazd
+      Nie mogę spać, nie mogę jeść
+      Lecz kto wybrzydza, dobrze wie
+      Że sam ze sobą kocha się
+    chords: |-
+      a G
+      d
+      E
+      a G
+      d
+      E
+    shift: false

@@ -1,0 +1,275 @@
+id: o!_rublow@jacek_kaczmarski
+title: Rublow
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZVCo28AAHkU
+add_pers:
+  - person:
+      name: Ignacy Eustachy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Na ziemi, co zawsze pod wodą lub śniegiem
+
+      Są drogi, po których nikt prawie nie chodzi
+
+      Tam wariat się czasem przesunie po niebie
+      Do ludzi na łodzi wołając, że leci
+      A oni chwytają go w sieci
+    chords: |-
+      a H C D
+      E F E C a
+      a H C D
+      E F E H
+      H C D E4
+      F E4 F E4
+      E4 D C H a
+    shift: false
+  - text: |-
+      Wśród pól i rozlewisk tam białe są miasta
+
+      Gdzie końmi handlują, jedwabiem i siarką
+
+      Nad targiem wyrasta przejasny monastyr
+      Chorały i charkot, ikona i koń
+      Wędzidło i złota dłoń
+    chords: |-
+      a H C D
+      E F E C a
+      a H C D
+      E F E H
+      H C D E4
+      F E4 F E4
+      E4 D C H a
+    shift: false
+  - text: |-
+      Na ścianach gospody łańcuchy i sierpy
+      Wesołek po udach się klepie i śpiewa
+      O ludzie, co żyje radością, choć cierpi
+      I ktoś się zaśmiewa, ktoś wódką go raczy
+      Nim inny ktoś wezwie siepaczy
+    chords: |-
+      F C
+      d a
+      F C
+      d a d
+      a e a
+    shift: true
+  - text: |-
+      Z wyrwanym językiem niech skacze do woli
+
+      Jak przygłup, co słowa nie może wykrztusić
+
+      Bo Książę z krużganków, o wzroku sokolim
+      Dziedziny strzec musi od ognia i zła
+      By poczuł lud, że ktoś oń dba
+    chords: |-
+      a H C D
+      E F E C a
+      a H C D
+      E F E H
+      H C D E4
+      F E4 F E4
+      E4 D C H a
+    shift: false
+  - text: |-
+      A Książę - mecenas za sztuką przepada
+
+      Więc ściany pałacu malować mi każe
+
+      Czeladnik już farby i pędzle rozkłada
+      A w drzwiach stają straże i Księcia brzmi głos
+      - Za pracę twą miecz, albo trzos
+    chords: |-
+      a H C D
+      E F E C a
+      a H C D
+      E F E H
+      H C D E4
+      F E4 F E4
+      E4 D C H a
+    shift: false
+  - text: |-
+      Architekt, co dla mnie budował ten pałac
+      Już nic piękniejszego nikomu nie wzniesie
+      Gdy skończył przygoda go przykra spotkała
+      Na zbirów się w lesie
+      Jak raz napatoczył, a oni wykłuli mu oczy
+    chords: |-
+      F C
+      d a
+      F C
+      d a d
+      a e a
+    shift: true
+  - text: |-
+      I zaśmiał się książę, aż sala zagrzmiała
+
+      I grzmiała, gdy odszedł, podobny do pawia
+
+      I stałem przed ścianą, co była tak biała
+      Jak tego co stawiał ją twarz oślepiona
+      Od łez nim się stała czerwona
+    chords: |-
+      a H C D
+      E F E C a
+      a H C D
+      E F E H
+      H C D E4
+      F E4 F E4
+      E4 D C H a
+    shift: false
+  - text: |-
+      Klęczałem przed bielą, nad Pismem schylony
+
+      Gdy przyszła ta dziewka niespełna rozumu
+
+      Czytała ruchami rąk moje ikony
+      I śmiała się z tłumów, płakała nad Bogiem
+      I piekieł przerażał ją ogień
+    chords: |-
+      a H C D
+      E F E C a
+      a H C D
+      E F E H
+      H C D E4
+      F E4 F E4
+      E4 D C H a
+    shift: false
+  - text: |-
+      I wstały płomienie ze wszystkich stron naraz
+      Ku niebu podniosły się dymu kolumny
+      W drzwiach koński pysk widzę i uśmiech Tatara
+      Co Księcia łbem dumnym za włosy potrząsa
+      A Księciu krew spływa po wąsach
+    chords: |-
+      F C
+      d a
+      F C
+      d a d
+      a e a
+    shift: true
+  - text: |-
+      Dziewczyna w krzyk straszny
+      Więc on w śmiech wesoły
+
+      I szaty cerkiewne pod nogi jej ciska
+
+      A ona je wdziewa, obraca się w koło
+      I łza już jej wyschła, więc tańczy w podzięce
+      Przy siodle, przy głowie książęcej
+    chords: |-
+      a H
+      C D
+      E F E C a
+      a H C D
+      E F E H
+      H C D E4
+      F E4 F E4
+      E4 D C H a
+    shift: false
+  - text: |-
+      Kto walczył, ten złotym pojony ukropem
+
+      Blach z kopuł cerkiewnych
+      Z ksiąg ogniem topionych
+
+      Zapada pomiędzy kopyta i stopy
+      Ze wzrokiem wlepionym w zasnutą twarz Boga
+      I pyta - jak kochać ma wroga
+    chords: |-
+      a H C D
+      E F E C a
+      a H
+      C D
+      E F E H
+      H C D E4
+      F E4 F E4
+      E4 D C H a
+    shift: false
+  - text: |-
+      Znów ciała spychaliśmy do wspólnych dołów
+      Znów drogi krzyżowe bez krzyża i chusty
+      Po burzy, o zmroku, nad rzeką popiołów
+      Pogańskie odpusty śmiech krwi i ciał gra
+      Płomyki się łączą po dwa
+    chords: |-
+      F C
+      d a
+      F C
+      d a d
+      a e a
+    shift: true
+  - text: |-
+      Z tej ziemi, co żywym nie skąpi pogardy
+
+      Najlepsza jest glina do formy na dzwony
+
+      W ich dźwięku z tej ziemi ucieram dziś farby
+      Do mojej ikony, na suchej deszczułce
+      Jest miejsce na świat i na Stwórcę
+    chords: |-
+      a H C D
+      E F E C a
+      a H C D
+      E F E H
+      H C D E4
+      F E4 F E4
+      E4 D C H a
+    shift: false
+  - text: |-
+      Przemokły, jak drzewo stojące na deszczu
+      Koń schyla się, woda po sierści mu spływa
+      Zbutwiałe zielenie i złoto na desce
+      Co płacze jak żywa - to Stwórcy Korona
+      Czekają nań Koń i Ikona
+    chords: |-
+      F C
+      d a
+      F C
+      d a d
+      a e a
+    shift: true
+  - text: Podkład
+    chords: ""
+    shift: false
+  - text: |-
+      Na ziemi, co zawsze pod wodą lub śniegiem
+
+      Są drogi, po których nikt prawie nie chodzi
+
+      Tam wariat się czasem przesunie po niebie
+      Do ludzi na łodzi wołając, że leci
+      A oni chwytają go w sieci
+    chords: |-
+      a
+      a
+      a
+      a a a a E4
+      E4
+      E4
+      E4 E4 E4 E4 a
+    shift: false

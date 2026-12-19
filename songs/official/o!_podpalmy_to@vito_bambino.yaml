@@ -1,0 +1,132 @@
+id: o!_podpalmy_to@vito_bambino
+title: Podpalmy to
+hid_titles: []
+text_authors:
+  - Mateusz Dopieralski
+composers:
+  - Olek Świerkot, Mateusz Dopieralski
+performers:
+  - Vito Bambino
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: d4XXGAtFtpk
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO Hufiec ZHP Ziemi Gliwickiej 1 Knurowska Drużyna Harcerska im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Życia zabraknie zanim odhaczę
+    Tych, co nam na dnie pomagali niżej spaść
+    O ciebie, mój bracie, się boję najbardziej
+    Bo ciebie nie diabeł, ciebie szukam ja
+  chords: |-
+    c Gis
+    Dis B
+    f Dis
+    Gis G
+  shift: true
+parts:
+  - text: |-
+      Bo skoro nic nie jest już ważne
+      Z naszego my zostało mi ja
+      Jestem zły i chciałbym wnieść skargę
+      Co to jest za syf? Nie umiem w to grać
+
+      I nie mów na to gniew, to ból
+      Wszyscy ludzie precz, one, two
+      Potrzebny mi będzie stół
+      Ja tu będę siedział i knuł
+      Narysuję zemsty plan
+      I dowiem dla kogo jeszcze prezenty mam
+      I już, i w piach (i w piach, i w piach)
+
+      Nie widziałem snu od kiedy śpisz
+      (I nie liczę na dziś) ćwiczę po cichu
+      I nie wymawiam słów od kiedy ty
+      Już nie słyszysz ich, milczysz w ukryciu... Bo mi
+    chords: |-
+      c Gis
+      f Dis G
+      c Gis
+      f Dis G
+
+      c
+      Gis
+      f
+      Dis G
+      c
+      Gis
+      f Dis G
+
+      Gis f
+      c G
+      Gis f
+      c G
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo skoro nic nie jest już ważne
+      To wlewamy płyn do gardeł, by spać
+      Moment, w którym widz już widzi niewyraźnie
+      A że zbiera się na dym, to łatwiej się skraść
+
+      Nie oddam ci życia (nie oddam)
+      Nie oddam ci łez (nie, nie)
+      Uderzam z ukrycia jak ninja
+      Nie wiesz, nie znasz mnie
+      Już nic do zdobycia (zostaw mnie)
+      Ja muszę żyć bez
+      Powodu do bycia, bo spłycam, mówiąc, że źle
+    chords: |-
+      c Gis
+      f Dis G
+      c Gis
+      f Dis G
+
+      c
+      Gis
+      f
+      Dis G
+      c
+      Gis
+      f Dis G
+    shift: false
+  - refren: 1
+  - text: |-
+      A ty losie lepiej biegnij
+      Bo zaraz cię mam
+      Ty nikomu niepotrzebny
+      Od niedawna ogarniam to sam
+
+      Zobaczę cię na dzielni
+      Nawet jeśli za dnia
+      Nie czekam aż się ściemni
+      Bo za długo czekałem na
+    chords: |-
+      c
+      Gis
+      Dis
+      B
+
+      f
+      Dis
+      Gis
+      G
+    shift: false
+  - refren: 1

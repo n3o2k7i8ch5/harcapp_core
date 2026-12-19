@@ -1,0 +1,85 @@
+id: o!_jak_malowany_ptak
+title: Jak malowany ptak
+hid_titles: []
+text_authors:
+  - Dariusz Dusza
+composers:
+  - Jerzy Styczyński
+performers:
+  - Dżem
+release_date: "1991-06-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: TWXqNjt9998
+add_pers:
+  - person:
+      name: dh Maciej Szolc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciekszolc12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Czy przyjmiesz mnie mój Boże
+    Kiedy odejść przyjdzie czas?
+    Czy podasz mi swą rękę?
+    A może będziesz się bał
+    Będziesz się bał
+  chords: |-
+    a e
+    F7 G
+    a e
+    F7 G a C D7 F7
+    a C D7 F7
+  shift: true
+parts:
+  - text: |-
+      Za oknem żywi ludzie
+      Inny wymiar, inne życie
+      Czy wiesz jak ciężko jest
+      Walczyć z każdym nowym dniem
+      Każdej nocy modlić się
+      O bezpieczny, spokojny sen
+      Bez nadziei i bez szans
+      Spojrzeć w karty mówiąc pas
+    chords: |-
+      a C
+      D7 F7
+      a C
+      D7 F7
+      a C
+      D7 F7
+      a C
+      D7 F7
+    shift: false
+  - refren: 1
+  - text: |-
+      Za oknem wrzeszczą ludzie
+      Szybę stłukł rzucony kamień
+      Czy wiesz jak czuję się
+      Gdy w objęciach trzymam śmierć?
+      Gdy wyrok napisany
+      W lekarza oczach szklanych
+      Gdy lecę, lecę tak
+      Jak ten malowany ptak
+    chords: |-
+      a C
+      D7 F7
+      a C
+      D7 F7
+      a C
+      D7 F7
+      a C
+      D7 F7
+    shift: false
+  - refren: 1

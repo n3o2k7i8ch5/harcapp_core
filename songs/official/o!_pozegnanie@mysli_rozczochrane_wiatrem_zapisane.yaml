@@ -1,0 +1,84 @@
+id: o!_pozegnanie@mysli_rozczochrane_wiatrem_zapisane
+title: Pożegnanie
+hid_titles: []
+text_authors:
+  - Katarzyna Abramczyk
+composers:
+  - Katarzyna Abramczyk
+performers:
+  - Myśli Rozczochrane Wiatrem Zapisane
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iXUkQxHhJAo
+add_pers:
+  - email_ref: mateusz.stepniewski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Okiełznać chcę trzęsącą przestrzeń
+    W brzmieniu ciszy zawrzeć niebo
+    Mając nadzieję że mnie usłyszysz
+
+    Bo jesteś jak jutro co nie nadchodzi
+    Jesteś jak jutro co nie nadchodzi
+    Jesteś jak jutro co nie nadchodzi
+  chords: |-
+    G A e
+    G A e
+    G A e
+
+    G A e
+    G A e
+    G A e
+  shift: true
+parts:
+  - text: |-
+      Mokną w deszczu łzy szarość gasi je
+      Wybacz proszę mi co było złe
+      Może za sto lat znów spotkamy się
+      Pisząc inny świat w niebieskiej mgle
+
+      Ciepłe uśmiechy już tylko na zdjęciach
+      Modlitwy ostatnie z ciemnego szkła
+      A stary zegarek co dawno temu stanął
+      Odmierza jedyną godzinę bez skarg
+    chords: |-
+      A e
+      A e
+      A e
+      A e
+
+      D A e G
+      D A e G
+      D A e G
+      D A e G
+    shift: false
+  - refren: 1
+  - text: |-
+      Mokną w deszczu łzy szarość gasi je
+      Tamten list zostawił mi rysę na szkle
+      I nawet za sto lat nie spotkamy się
+      Bo ja zaklinam czas ty chyba nie
+
+      Teraz zostały już tylko wspomnienia
+      A one też runą jak domek z kart
+      Nieważne podpisy w umowie o marzenia
+      Los ślepy zabronił mi liczyć strat
+    chords: |-
+      A e
+      A e
+      A e
+      A e
+
+      D A e G
+      D A e G
+      D A e G
+      D A e G
+    shift: false
+  - refren: 1

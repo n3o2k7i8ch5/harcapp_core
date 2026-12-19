@@ -1,0 +1,114 @@
+id: o!_cichociemni
+title: Cichociemni
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Nadyja W
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    W ręku granat pot spływa po plecach
+    Gdzieś tam w knieji ucichła wściekła seria
+    Wróg coś krzykną rozniusł lęk po lesie
+    Dostał w serce wylał krew za wrzesień
+    Wylał krew za wrześeń
+  chords: |-
+    a G F E
+    a G F E
+    a G F E
+    a G F E
+    F E
+  shift: true
+parts:
+  - text: |-
+      Tam gdzieś w głowie mej
+      W nonym mrocznym niebie
+      Pod białym skrzydłem hej
+      Opadał w dół na ziemię
+      Cichy wojownik jak orzeł miał szpony
+      W obronie swego gniazda rozpędzał groźne wrony
+
+      To nasz bohater na szlaku podniebnym
+      Niech to wszyscy diabli
+      Chce być cichociemnym
+    chords: |-
+      a
+      F
+      a
+      F
+      a F
+      a F
+
+      G
+      G
+      E
+    shift: false
+  - text: |-
+      W ręku granat pot spływa po plecach
+      Gdzieś tam w knieji ucichła wściekła seria
+      Wróg coś krzykną rozniusł lęk po lesie
+      Dostał w serce wylał krew za wrzesień
+      Wylał krew za wrześeń
+    chords: |-
+      a G F E
+      a G F E
+      a G F E
+      a G F E
+      F E
+    shift: true
+  - text: |-
+      Tak można by śpiewać
+      O tych co są dziś starzy
+      Zmęczone to ciała
+      Lecz bój się pewnie marzy
+      Gdy przylecą wrony jak oni pójdą walczyć
+      Zakwitną spadochrony naboji nie wystarczy
+
+      Chcą być jak oni na szlaku podniebnym
+      Niech to wszyscy diabli
+      Chce być cichociemnym
+    chords: |-
+      a
+      F
+      a
+      F
+      a
+      F
+
+      G
+      G
+      E
+    shift: false
+  - text: |-
+      W ręku granat pot spływa po plecach
+      Gdzieś tam w knieji ucichła wściekła seria
+      Wróg coś krzykną rozniusł lęk po lesie
+      Dostał w serce wylał krew za wrzesień
+      Wylał krew za wrześeń
+    chords: |-
+      a G F E
+      a G F E
+      a G F E
+      a G F E
+      F E
+    shift: true

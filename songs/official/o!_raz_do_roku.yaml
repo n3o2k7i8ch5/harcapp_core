@@ -1,0 +1,98 @@
+id: o!_raz_do_roku
+title: Raz do roku
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Słodki całus od Buby
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zYBansqvoSg
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zakochajmy się w sobie
+    Raz do roku
+    Postawmy świat na głowie
+    Raz do roku
+    Bez konsekwencji, bez granic
+    Bez odpowiedzi na zasadnicze pytania
+    Raz do roku
+  chords: |-
+    D
+    G
+    D
+    G
+    D
+    A
+    G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Jak dla wędrownych ptaków
+      Wyspa na bezkresnym oceanie
+      Jak dla spragnionego pierwszy wody łyk
+      Tak ty bądź dla mnie
+      Bądź, bądź dla mnie
+    chords: |-
+      D
+      G D
+      D G
+      A
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak, jak noc po ciężkim dniu
+      Jak w ogrodzie świerszczy granie
+      Jak na serce wonny miód
+      Tak ty bądź dla mnie
+      Bądź, bądź dla mnie
+    chords: |-
+      D
+      G D
+      D G
+      A
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      A na co dzień - linia życia ukośna
+      A na co dzień - lekkość bytu nieznośna
+      Szczerzy kły i pajęczą snuje nić
+
+      Jak dla wędrownych ptaków
+      Wyspa na bezkresnym oceanie
+      Tak jak noc po ciężkim dniu
+      Tak ty bądź dla mnie
+      Bądź, bądź dla mnie
+    chords: |-
+      A G
+      A G
+      A G fis
+
+      D
+      G D
+      D G
+      A
+      G
+    shift: false
+  - refren: 1

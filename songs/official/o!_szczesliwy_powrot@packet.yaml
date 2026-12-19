@@ -1,0 +1,137 @@
+id: o!_szczesliwy_powrot@packet
+title: Szczęśliwy Powrót
+hid_titles: []
+text_authors:
+  - Anna Peszkowska
+composers: []
+performers:
+  - Packet
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: tvg3y9jdghI
+add_pers:
+  - person:
+      name: Szymon Niedbała
+      rankHarc: null
+      rankInstr: null
+      druzyna: "333 KDSH Hadrenalien"
+      srodowisko:
+        custom: Kraków Nowa-Huta
+      comment: null
+    email_ref: symon.niedbala@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: symon.niedbala@gmail.com
+  contribution_date: "2026-10-10T07:02:32.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Sztorm nam przyniósł piekło, ale dziś
+    Znowu pijesz zdrowie Matki Ziemi
+  chords: |-
+    d A7 d
+    F A7 d
+  shift: true
+parts:
+  - text: |-
+      Walniesz ty strzelę ja
+      Hej chlapniemy razem
+      Już jak łajbą kiwa tu
+      Ech! Knajpa jest pod gazem
+    chords: |-
+      d
+      d
+      A7 d
+      C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Pełne szkło złoci się
+      Białą pianą toczy
+      Tylko nie wiem czemu Pat
+      Mi buty wciąż nią moczy
+    chords: |-
+      d
+      d
+      A7 d
+      C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Biedny łeb puchnie mi
+      Wielki jest jak dynia
+      Coś w nim dziwnie huczy, oj
+      Czy go kark utrzyma?
+    chords: |-
+      d
+      d
+      A7 d
+      C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Hey! Hurray! Piękny jest ten świat!
+      Możesz grać na banjo, turla-hej!
+      Żywy wszak wróciłeś- jesteś chwat!
+      Możesz grać, grać znów na swoim banjo!
+    chords: |-
+      d C
+      d C d
+      d A7 d
+      F A7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Powiedz czy widzisz psa
+      Chyba ma dwa łby!
+      Osiem łap i uszu rząd, ech!
+      Chyba to dwa psy!
+    chords: |-
+      d
+      d
+      A7 d
+      C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Whisky-o! Johnny-o!
+      Brat to nasz wędrownik!
+      Bywa jednak, że ten brat
+      Pozbawia czasem spodni
+    chords: |-
+      d
+      d
+      A7 d
+      C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Chłopcze hej! Jeszcze lej
+      Lecz nie depcz po rękach
+      Palce delikatne mam-
+      Wie każda panienka!
+    chords: |-
+      d
+      d
+      A7 d
+      C d
+    shift: false
+  - refren: 1
+  - text: |-
+      Ludzi, ech- Kocham was
+      Właśnie w taki ulu
+      Lecz wysiadam, koniec, pas!
+      Chyba pójdę lulu!
+    chords: |-
+      d
+      d
+      A7 d
+      C d
+    shift: false
+  - refren: 1

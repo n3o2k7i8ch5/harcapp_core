@@ -1,0 +1,101 @@
+id: o!_ksiezniczka@sylwia_grzeszczak
+title: Księżniczka
+hid_titles: []
+text_authors:
+  - Marcin Piotrowski
+composers:
+  - Sylwia Grzeszczak
+performers:
+  - Sylwia Grzeszczak
+release_date: "2013-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: r_ADtyQqTSc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zrób co się da, co tylko się da
+    Niech nasza bajka trwa
+    Chcę jak księżniczka z księciem
+    Mknąć po niebie
+    Przez siedem mórz, gór, ulic i rzek
+    Gdy inni mówią „nie”
+    Będziemy biec do siebie
+  chords: |-
+    e G
+    D
+    A
+    A
+    e G
+    D
+    a
+  shift: true
+parts:
+  - text: |-
+      Znowu Ty, z tej ponurej wieży
+      Szarych dni
+      Kradniesz moje serce
+      Musisz być księciem
+      Tylko Ty, mało co
+      I przytaknęłabym
+      Tej rutynie co z miłości drwi
+      Jesteś, obok mnie, obok mnie
+      Obok mnie, obok mnie
+    chords: |-
+      e
+      G
+      G
+      D A
+      e
+      G
+      D
+      A e
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez ten mur, dziwnych spojrzeń
+      Których pełno tu
+      Przez czerwone światła
+      Gorzkich słów biegnę
+      Przez miasta kłamstw
+      Zmuszeni biec co dnia
+      By poznać jedną z prawd, ty i ja!
+    chords: |-
+      e
+      G
+      G
+      D A
+      e G
+      D
+      A
+    shift: false
+  - refren: 1
+  - text: |-
+      Rzeczywistość i marzenie
+      Muszą się wciąż o nas bić
+      Naszą bajkę pisz codziennie
+      Skrytą w prozie zwykłych dni
+    chords: |-
+      e A
+      G A e
+      e A
+      G a e
+    shift: false
+  - refren: 1

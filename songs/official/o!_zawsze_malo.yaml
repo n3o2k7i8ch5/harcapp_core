@@ -1,0 +1,64 @@
+id: o!_zawsze_malo
+title: Zawsze mało
+hid_titles: []
+text_authors:
+  - A. Jarząbek, I. Misztal
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jL9AQeysNr8
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A tu w głowie ciągle szumi
+    I jeszcze by się chciało
+    Robić to, co zakazane
+    Czego zawsze, zawsze, zawsze było mało
+  chords: |-
+    G e C D
+    G e C D
+    G e C D
+    G e C D
+  shift: true
+parts:
+  - text: |-
+      Chociaż wszyscy nam mówią "Już się zmienił czas"
+      Mimo tego to nie obchodzi nas
+      Przecież każdy ma po tych naście lat
+      Każdy na swój sposób widzi świat
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy siedzimy przy ognisku, szybko mija czas
+      Bowiem wszędzie jest wesoło tam, gdzie nie brak nas
+      Nam wystarczy dobra paczka i gitara
+      Przecie zawsze się dobierze fajna wiara
+    chords: |-
+      G e C D
+      G e C D
+      G e C D
+      G e C D
+    shift: false
+  - refren: 1

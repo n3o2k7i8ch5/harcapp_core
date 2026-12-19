@@ -1,0 +1,131 @@
+id: o!_malomiasteczkowy
+title: Małomiasteczkowy
+hid_titles: []
+text_authors:
+  - Dawid Podsiadło
+composers: []
+performers:
+  - Dawid Podsiadło
+release_date: "2018-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: X2XWBcd5jn0
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Znowu jadę do ciebie sam
+    Znowu jadę do ciebie
+    Znowu jadę do ciebie sam
+    Znowu jadę do ciebie
+  chords: |-
+    fis E A h
+    D E
+    fis E A h
+    D E
+  shift: true
+parts:
+  - text: |-
+      Małomiasteczkowa twarz
+      Małomiasteczkowa głowa
+      Małomiasteczkowy styl
+      Małomiasteczkowo kocham
+
+      Z małego miasta wielkie sny
+      Atakują twoje ulice
+      Wyśniłem sobie ciebie, gdy
+      Śpiewałem głośno pod prysznicem
+    chords: |-
+      A
+      E D
+      E A
+      E D
+      E
+      h
+      A D
+      E fis
+      E
+    shift: false
+  - text: |-
+      Ten mój małomiasteczkowy hit
+      I małomiasteczkowe słowa
+      Ten małomiasteczkowy rytm
+      Melodia małomiasteczkowa
+
+      Z małego miasta wielkie sny
+      Gromadzą się na twoich ulicach
+      Pamiętam, bardzo chciałem tu być
+      Na pewno dużo bardziej niż dzisiaj
+    chords: |-
+      A
+      E D
+      E A
+      E D
+      E
+      h
+      A D
+      E fis
+      E
+    shift: false
+  - refren: 2
+  - text: |-
+      Przez chwilę czułem się jak Bóg
+      Przez chwilę byłem królem w mieście
+      Wybrałem na siłownię strój
+      I wtedy zrozumiałem wreszcie
+
+      Że z mojego miasta moje sny
+      Budują twoje ulice
+      Że ciebie nie zachwyca tu nic
+      Ale smuci mnie, że nadal nie krzyczę
+    chords: |-
+      A
+      E D
+      E A
+      E D
+      E
+      h
+      A D
+      E fis
+      E
+    shift: false
+  - text: |-
+      Gdy wielkomiejski piękny świat
+      Na każdym kroku sypie kreski
+      Uściski i klepnięcia w bark
+      Płynące ze wzruszenia łezki
+
+      Dlaczego wszystko sztuczne aż tak
+      Że napromieniowane mi świeci
+      Trzeba stąd wyjechać, bo strach
+      Że wszystko przejdzie na moje dzieci
+    chords: |-
+      A
+      E D
+      E A
+      E D
+      E
+      h
+      A D
+      E fis
+      E
+    shift: false
+  - refren: 2
+  - text: Sam
+    chords: fis
+    shift: false

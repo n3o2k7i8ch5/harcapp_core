@@ -1,0 +1,104 @@
+id: o!_nie_ma_czasu
+title: Nie ma czasu
+hid_titles: []
+text_authors:
+  - Kasia Sienkiewicz
+composers:
+  - Kasia Sienkiewicz
+performers:
+  - Kwiat Jabłonii
+release_date: "2019-02-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JbzGslGzTf8
+add_pers:
+  - person:
+      name: wyw. Filip Bergier
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: janberg7272@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo nie ma czasu na więcej
+    Nie ma czasu, bo przecież
+    Słońce znów wstaje, a ja nie odróżniam dni od lat
+    Słonce znów wstaje, a ja nie odróżniam dni od lat
+  chords: |-
+    a F C G
+    a F C G
+    a F C G
+    a F C G
+  shift: true
+parts:
+  - text: |-
+      Z oddali patrzę, poważny mam wzrok
+      Bo to co było słusznie odchodzi
+      Kiedy podchodzę, wtedy już wiem
+      Wiem z czym na zawsze człowiek się rodzi
+    chords: |-
+      a F
+      C G
+      a F
+      C G C
+    shift: false
+  - text: |-
+      Z tym, że jest radość w sercu dziecięca
+      I że chcesz wierzyć w to, czego nie ma
+      Że kiedy pierwszy zapada zmrok
+      Boisz się ruchu własnego cienia
+    chords: |-
+      a F
+      C G
+      a F
+      C G C
+    shift: false
+  - text: |-
+      A przecież byliśmy już tak daleko
+      Przecież byliśmy już tak daleko
+    chords: |-
+      F a C G
+      F a C G
+    shift: false
+  - refren: 1
+  - text: |-
+      I znowu stoję na pół przecięta
+      Powraca, co było już tylko we śnie
+      Ta sama trwoga jest niepojęta
+      To samo szczęście, jasność jak wcześniej
+    chords: |-
+      a F
+      C G
+      a F
+      C G C
+    shift: false
+  - text: |-
+      Krok co pewny był, chwiejny się staje
+      Przypomina się serce ciężkie
+      Dalekie bliskie się teraz wydaje
+      Co było małe znowu jest wielkie
+    chords: |-
+      a F
+      C G
+      a F
+      C G C
+    shift: false
+  - text: |-
+      A przecież byliśmy już tak daleko
+      A przecież byliśmy już tak daleko
+    chords: |-
+      F a C G
+      F a C G
+    shift: false
+  - refren: 3

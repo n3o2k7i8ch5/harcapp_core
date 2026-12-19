@@ -1,0 +1,95 @@
+id: o!_press_gang
+title: Press gang
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Cztery Refy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xXncGkEBxH0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W dół od rzeki, poprzez London Street
+      Psów królewskich oddział zwarty szedł
+      Ojczyźnie trzeba dziś świeżej krwi
+      Marynarzy floty wojennej
+    chords: |-
+      d C F C
+      d C d
+      F C d
+      F C d
+    shift: false
+  - text: |-
+      A że byłem wtedy silny chłop
+      W tłumie złowił mnie sierżanta wzrok
+      W kajdanach z bramy wywlekli mnie
+      Marynarza floty wojennej
+    chords: |-
+      d C F C
+      d C d
+      F C d
+      F C d
+    shift: false
+  - text: |-
+      Jak o prawa upominać się
+      Na gretingu nauczyli mnie
+      Niejeden krwią wtedy spłynął grzbiet
+      Marynarza floty wojennej
+    chords: |-
+      d C F C
+      d C d
+      F C d
+      F C d
+    shift: false
+  - text: |-
+      Nikt nie zliczy ile krwi i łez
+      Wsiąkło w pokład, gdy się zaczął rejs
+      Dla chwały twej, słodki kraju mój
+      Marynarzy floty wojennej
+    chords: |-
+      d C F C
+      d C d
+      F C d
+      F C d
+    shift: false
+  - text: |-
+      Hen, za rufą cichy został ląd
+      Jesteś tylko parą silnych rąk
+      Dowódca tu Twoim bogiem jest
+      Marynarzu floty wojennej
+    chords: |-
+      d C F C
+      d C d
+      F C d
+      F C d
+    shift: false
+  - text: |-
+      Gdy łapaczy szyk formuje się
+      W pierwszym rzędzie możesz ujrzeć mnie
+      Kto stanie na mojej drodze dziś
+      Łup stanowi floty wojennej
+    chords: |-
+      d C F C
+      d C d
+      F C d
+      F C d
+    shift: false

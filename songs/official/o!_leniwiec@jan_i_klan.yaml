@@ -1,0 +1,93 @@
+id: o!_leniwiec@jan_i_klan
+title: Leniwiec
+hid_titles: []
+text_authors:
+  - J. Bujko
+composers:
+  - J. Bujko
+performers:
+  - Jan i Klan
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gUq5Fb8PS70
+add_pers:
+  - person:
+      name: Dominika Hochmańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: dominika.hochmanska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    O, jak bym chciał
+    Być jak leniwiec
+    Zwisać i spać
+    Aż wszystko minie
+  chords: |-
+    G C D
+    G C D
+    G C D
+    G C D
+  shift: true
+parts:
+  - text: |-
+      Przychodzi czasem taki dzień
+      Że chciałoby się kogoś zabić kapciem
+      A może z mostu rzucić się
+      Albo po prostu dobrze napić
+      Ja bardzo chciałbym wtedy być
+      Jak kwiat lotosu na jeziorze
+      Lecz czuję się jak jakiś kaktus
+      Co chciałby ukłuć, albo nawet jeszcze gorzej
+    chords: |-
+      G C D
+      G C D
+      G C D
+      G C D
+      G C D
+      G C D
+      G C D
+      G C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Leniwiec może długo spać
+      I do roboty iść nie musi
+      Na drzewie swe mieszkanko ma
+      I żaden kredyt go nie dusi
+      Na obiad listek albo dwa
+      Kropelką rosy popić może
+      Ciekawe skąd te liscie ma
+      Bo patrząc z pyska, zawsze jest w dobrym humorze
+    chords: |-
+      G C D
+      G C D
+      G C D
+      G C D
+      G C D
+      G C D
+      G C D
+      G C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasem leniwiec mówi do swej pani
+      Kochanie, dziś wyglądasz cudnie
+      Leniwie razem bedą się kochali
+      Okrągłą dobę, a potem jeszcze popołudnie
+    chords: |-
+      e D
+      e D
+      G C D
+      G C D
+    shift: false
+  - refren: 1

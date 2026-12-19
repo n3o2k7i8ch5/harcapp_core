@@ -1,0 +1,115 @@
+id: o!_hej_hej
+title: Hej hej
+hid_titles: []
+text_authors:
+  - Daria Zawiałow
+composers:
+  - Daria Zawiałow
+  - Bogdan Kondracki
+performers:
+  - Daria Zawiałow
+release_date: "2019-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "_xR2BymJj6U"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Krótkie są momenty, krótkie dni
+    Krótkie szare noce, długi wstyd
+    Krótkie są momenty
+    Krótkie momenty
+    Krótkie mam momenty
+
+    Krótko dziś zostanę, mały zryw
+    Krótkie moje myśli, za krótkie sny
+    Krótkie są momenty
+    Krótkie momenty
+    Krótkie są momenty
+  chords: |-
+    Dis7
+    g B
+    Dis7
+    Dis7
+    g B
+
+    Dis7
+    g B
+    Dis7
+    Dis7
+    g B
+  shift: true
+parts:
+  - text: |-
+      Tak bardzo chciałabym historią być
+      W powietrzu hen unosić, nie bać się
+      Bez żadnych zbędnych chwil, nie czując nic
+      Bez kalendarzy, znaków, szumu, zdrad
+
+      Za każdym razem gonię dalej
+      Nie zabieram nic
+      Za każdym razem
+    chords: |-
+      g F B
+      g F B
+      g F B
+      g F
+
+      g F
+      B c
+      g F
+    shift: false
+  - refren: 1
+  - text: |-
+      Trzy metry ponad ziemią płynie dzień
+      Nie mierzy czasu, nie odlicza ran
+      Ja w hibernacji przekoczuję czas
+      Poczekam tu na Ciebie kilka lat
+
+      I znowu dalej, idę dalej
+      I nie zabieram nic
+      Za każdym razem
+    chords: |-
+      g F B
+      g F B
+      g F B
+      g F
+
+      g F
+      B c
+      g F
+    shift: false
+  - refren: 1
+  - text: |-
+      Tak wiele twarzy niesiesz mi, wiele map
+      Nie umiem zliczyć Cię na palcach
+      Jak przy spadaniu, we śnie brak mi szans
+      Wolałabym przespać cały świat
+      Cały świat
+      Cały świat!
+    chords: |-
+      c g F
+      c g F
+      c g F
+      c g
+      g
+      F
+    shift: false
+  - refren: 1

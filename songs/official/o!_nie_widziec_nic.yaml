@@ -1,0 +1,104 @@
+id: o!_nie_widziec_nic
+title: Nie widzieć nic
+hid_titles: []
+text_authors:
+  - Maciej Januszko
+composers: []
+performers:
+  - Mech
+release_date: "2005-09-26T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "9VxeyzgbaD8"
+add_pers:
+  - person:
+      name: Szymon Barczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szbarsz5@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: szbarsz5@gmail.com
+  contribution_date: "2026-04-23T01:15:31.265"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Popłynąć gdzieś na koniec dnia
+      Zatrzymać na chwilę czas
+      Zobaczyć znów Twoją twarz
+      Dać Ci poznać cały raj
+      Zostawić wszystko uciec gdzieś
+      Otworzyć serce podnieść się
+      Poznać wreszcie Twoje prawdziwe ja
+    chords: |-
+      G a7
+      C B C
+      G a7
+      C G D
+      C
+      a7
+      e D
+    shift: false
+  - text: |-
+      Nie widzieć nic poczuć dotyk dnia
+      I cenić to co dał nam czas
+      Jesteś gdzieś tu
+      I nie uciekasz już
+      Mam Cię w ramionach pod nocy ochroną
+    chords: |-
+      D G a
+      a C D
+      D G
+      G a
+      a C D
+    shift: false
+  - text: |-
+      Każdy dzień nadzieją jest
+      Na noc tylko z Tobą
+      Kochaj bo już nadszedł ten dzień
+    chords: |-
+      C
+      e D
+      C D
+    shift: false
+  - text: |-
+      Nie widzieć nic poczuć dotyk dnia
+      Mieć Cię w ramionach silną i słabą
+      Ważne jest to co ważnym tylko teraz jest
+      Więc nie bój się zanurz się w sen
+    chords: |-
+      D G e
+      e C D
+      D G e
+      e C a D
+    shift: false
+  - text: |-
+      Płynąć pod wiatr
+      Na koniec świata na koniec dnia
+      Całkiem bez slow powiedzieć że
+    chords: |-
+      D G
+      G e
+      e C D B C
+    shift: false
+  - text: |-
+      Płynąć pod wiatr
+      Na koniec świata na koniec dnia
+      Całkiem bez slow powiedzieć że
+    chords: |-
+      G
+      G e
+      e C D B C
+    shift: false

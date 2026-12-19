@@ -1,0 +1,108 @@
+id: o!_tamta_dziewczyna
+title: Tamta dziewczyna
+hid_titles: []
+text_authors:
+  - Marcin Piotrowski
+composers:
+  - Sylwia Grzeszczak
+performers:
+  - Sylwia Grzeszczak
+release_date: "2016-08-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: M5UqFj-uk78
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ona nie chce być, taka sama jak ja
+    Nie zna granic i nie zamierza się bać
+    Nie zatrzyma się, kiedy Ty będziesz chciał
+    Ona nie chce być, taka sama jak ja
+    Oh oh oh oh oh oh oh
+    Którą z nas chcesz kochać? Którą z nas?
+  chords: |-
+    e C G H7
+    e C G H7
+    e C G H7
+    e C G H7
+    e C G H7
+    e C G H7
+  shift: true
+parts:
+  - text: |-
+      Tamta dziewczyna mieszka parę myśli stąd
+      W tej samej głowie czasem przypomina mnie
+      Ale ma siłę jaką miewa mało kto
+      A kiedy trzeba umie głośno mówić nie
+    chords: |-
+      c f Dis G
+      c f Dis G
+      c f Dis G
+      c f Dis G
+    shift: false
+  - text: |-
+      Czy na pewno?
+      Czy już znasz ją?
+    chords: |-
+      c f Dis G
+      c f Dis G
+    shift: false
+  - refren: 1
+  - text: |-
+      Tamta dziewczyna, tak mało o niej wiesz
+      Ma siłę by marzyć i tak zazdroszczę jej
+      Bo właśnie taką byłam nim przyszedłeś tu
+      I w głowie wciąż jeszcze mam tyle snów
+      A razem dawno już nie dotykamy gwiazd
+      Tamtą dziewczyną mogę stać się jeszcze raz
+    chords: |-
+      e C G H7
+      e C G H7
+      e C G H7
+      e C G H7
+      e C G H7
+      e C G H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Tamta dziewczyna, tak mało o niej wiesz
+      Ma siłę by marzyć i tak zazdroszczę jej
+    chords: |-
+      e C G H7
+      e C G H7
+    shift: false
+  - text: |-
+      Ona nie chce być, taka sama jak ja
+      Nie zna granic i nie zamierza się bać
+      Nie zatrzyma się, kiedy Ty będziesz chciał
+      Ona nie chce być, taka sama jak ja
+    chords: |-
+      e C G H7
+      e C G H7
+      e C G H7
+      e C G H7
+    shift: true
+  - refren: 1
+  - text: |-
+      Tamta dziewczyna, tak mało o niej wiesz
+      Ma siłę by marzyć i tak zazdroszczę jej
+    chords: |-
+      e C G H7
+      e C G H7
+    shift: false

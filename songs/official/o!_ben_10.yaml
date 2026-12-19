@@ -1,0 +1,60 @@
+id: o!_ben_10
+title: Ben 10
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DHT8f_7ddn8
+add_pers:
+  - email_ref: michalski.jakub@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Popularne"
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Mały chłopak na tym świecie główną rolę gra
+      Bo ma kosmiczną bransoletę, zegar na sto dwa
+      Przez krótki moment, jedną chwilę
+      Zdobył super siłę Ben 10 (Ben 10)!
+
+      Gdy od niechcenia twarze zmienia
+      Wije się jak wąż
+      To nie odgadniesz, kiedy nagle
+      Znowu ruszy w pląs
+      Kosmici w tłumie się zjawili
+      Kryje się za nimi Ben 10 (Ben 10)!
+
+      Ma w sobie magię i dziwną moc
+      Jak wielka gwiazda rozjaśnia noc
+      Nie bój się kolego i z nami chodź
+      Bo na tej ziemi w jawę zmieni każdy sen
+      Ben 10!
+    chords: |-
+      e C
+      G D
+      e
+      C G D
+
+      e
+      C
+      G
+      D
+      e
+      C G D
+
+      e D
+      C
+      G
+      D A
+      e
+    shift: false

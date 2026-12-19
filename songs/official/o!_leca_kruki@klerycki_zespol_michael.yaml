@@ -1,0 +1,81 @@
+id: o!_leca_kruki@klerycki_zespol_michael
+title: Lecą kruki
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Klerycki Zespół Michael
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: IeYOd1PcOKo
+add_pers:
+  - person:
+      name: pwd. Mikołaj Matuszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mikolaj.matuszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mieć wokół siebie uśmiechnięte twarze
+    Przyjazny krąg serdecznych rąk
+    Dalej nie szukaj już nie potrzeba marzyć
+    To jest ten ląd, tak blisko stąd
+  chords: |-
+    F a
+    a C a
+    F a
+    A C A a
+  shift: true
+parts:
+  - text: |-
+      Jest na świecie wiele takich miejsc
+      Gdzie dobrze jest
+      Gdzie nie przeszkadza nawet padający deszcz
+      Ulewny deszcz
+      Miło nam upływa dzień za dniem
+      Za nocą noc
+      W łagodnym tańcu dni i nocy gubi się
+      Zegarów krok
+    chords: |-
+      a d
+      d a
+      a d E a
+      E a
+      a d
+      d a
+      a d E a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Zło przegrywa nawet w prostej grze
+      Zapewniam cię
+      Że pośród zwykłych szarych dni chcę kochać cię
+      To nie jest źle
+      Uzbierałem dziś promieni garść
+      Przyniosę je
+      Rozświetlę w naszym domu każdy mroczny krąg
+      Zapewniam cię
+    chords: |-
+      a d
+      d a
+      a d E a
+      E a
+      a d
+      d a
+      a d E a
+      E a
+    shift: false
+  - refren: 1

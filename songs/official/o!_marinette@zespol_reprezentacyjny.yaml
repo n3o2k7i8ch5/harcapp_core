@@ -1,0 +1,111 @@
+id: o!_marinette@zespol_reprezentacyjny
+title: Marinette
+hid_titles: []
+text_authors:
+  - Georges Brassens
+  - Jarosław Gugała
+composers:
+  - Georges Brassens
+performers:
+  - Zespół Reprezentacyjny
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kFRcKpVhm0Y
+add_pers:
+  - person:
+      name: Mateusz Moczydłowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: mmoczydlowski4@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#OMiłości"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ujrzałem po raz pierwszy ją gdzieś w tłumie na ulicy
+      I pierwszym już spojrzeniem do swych stóp rzuciła mnie
+      Zdumiony tylko gębę głupio rozdziawiłem
+      Wybałuszyłem durne ślepia swe
+    chords: |-
+      D
+      D
+      D7
+      G A D H7
+      E A D
+    shift: false
+  - text: |-
+      Poszedłem potem do niej, by zaśpiewać jej piosenkę
+      Lecz powiedziano mi, że w filharmonii właśnie jest
+      Z gitarą w rękach gębę głupio rozdziawiłem
+      Wybałuszyłem durne ślepia swe
+    chords: |-
+      D
+      D D7
+      G A D H7
+      E A D
+    shift: false
+  - text: |-
+      Gdy w któreś popołudnie słój z musztardą jej przyniosłem
+      Ma miła chwilę przedtem już raczyła skończyć jeść
+      Na słój się gapiąc gębę głupio rozdziawiłem
+      Wybałuszyłem durne ślepia swe
+    chords: |-
+      D
+      D D7
+      G A D H7
+      E A D
+    shift: false
+  - text: |-
+      Gdy w dniu urodzin rower jej w prezencie chciałem oddać
+      Jej kochający tatuś właśnie auto sprawił jej
+      Więc na rowerze siedząc gębę rozdziawiłem
+      Wybałuszyłem durne ślepia swe
+    chords: |-
+      D
+      D D7
+      G A D H7
+      E A D
+    shift: false
+  - text: |-
+      A kiedy się z mą miła pewnej nocy umówiłem
+      Po ciemku z jakimś typem strasznym pomyliła mnie
+      Na ich umizgi patrząc gębę rozdziawiłem
+      Wybałuszyłem durne ślepia swe
+    chords: |-
+      D
+      D D7
+      G A D H7
+      E A D
+    shift: false
+  - text: |-
+      Następnym razem nóż zabrałem, by z nią wreszcie skończyć
+      Lecz powiedziano mi, że śmierć przerwała życie jej
+      Więc z majchrem w garści gębę głupio rozdziawiłem
+      Wybałuszyłem durne ślepia swe
+    chords: |-
+      D
+      D D7
+      G A D H7
+      E A D
+    shift: false
+  - text: |-
+      Nieutulony w żalu więc poszedłem na jej pogrzeb
+      Lecz ją cudownym trafem odratować dało się
+      Z żałobnym wieńcem w dłoniach gębę rozdziawiłem
+      Wybałuszyłem durne ślepia swe
+    chords: |-
+      D
+      D D7
+      G A D H7
+      E A D
+    shift: false

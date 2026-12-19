@@ -1,0 +1,103 @@
+id: o!_oranzada
+title: Oranżada
+hid_titles: []
+text_authors:
+  - Jacek Stęszewski
+composers: []
+performers:
+  - Koniec Świata
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gjbLUxHNWdU
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Siedzę na ławce i patrzę na słońce
+    Chyba już dzisiaj nigdzie nie zdążę
+    Chyba już nigdy nie będzie lepiej
+    Nie będzie dobrze więc się nie spieszę
+  chords: |-
+    h A
+    G fis
+    h A
+    G fis
+  shift: true
+parts:
+  - text: |-
+      Chciałbym się jeszcze powłóczyć z tobą
+      Póki żyjemy i mam cię obok
+      Zjechać z tobą w dół po poręczy
+      Wspólnie się wyczołgać z nędzy
+      Schować szczęście tu pod podłogą
+      Zanim przyjadą i nas wywiozą
+      Zobaczyć razem niebo po burzy
+      Skoczyć w kałuże żyć jak najdłużej
+    chords: |-
+      h D
+      A G
+      h D
+      A G
+      h A
+      G fis
+      h D
+      A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciałbym się jeszcze powłóczyć z tobą
+      Póki żyjemy i mam cię obok
+      Poznać wszystkie diabły i anioły
+      Elfy strzygi i upiory
+      Błąkać się w obrazach świętych
+      Spędzić dwie noce u wiedźm przeklętych
+      Spotkać tego co się boją
+      Boga ze zrudziałą brodą
+    chords: |-
+      h D
+      A G
+      h D
+      A G
+      h A
+      G fis
+      h A
+      D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Chciałbym się jeszcze powłóczyć z tobą
+      Póki żyjemy i mam cię obok
+      Złączyć się jednym przyjemnym dreszczem
+      Pochodzić razem nocą po mieście
+      Zimnym zachłysnąć się majem
+      Siedzieć i patrzeć na nasze tramwaje
+      Wypić z worka oranżadę
+      I wyprowadzić się na stałe
+    chords: |-
+      h D
+      A G
+      h D
+      A G
+      h A
+      G fis
+      h D
+      A G
+    shift: false
+  - refren: 1

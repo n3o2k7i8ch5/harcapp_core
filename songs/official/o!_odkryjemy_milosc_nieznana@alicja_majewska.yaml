@@ -1,0 +1,154 @@
+id: o!_odkryjemy_milosc_nieznana@alicja_majewska
+title: Odkryjemy miłość nieznaną
+hid_titles: []
+text_authors:
+  - Wojciech Młynarski
+composers:
+  - Włodzimierz Korcz
+performers:
+  - Alicja Majewska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RPkJExJkKIQ
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Odkryjemy miłość nieznaną
+    Przegonimy wiatr wesoły
+    Co po fali gna
+    Oznaczymy kraj zakochanych
+    Długość ta, szerokość ta
+    Miłowania głodni jak wilcy
+    Nauczymy się w tym kraju
+    Od pierwszego dnia
+    Słów, którymi mówią tubylcy
+    Szabadabada szabadabada
+    Odkryjemy miłość nieznaną
+    Na szczęśliwy ląd
+    Zaniosą mnie pewnego dnia
+    Twe ramiona – łódź Magellana
+    Serce twe – busola ma
+  chords: |-
+    e
+    e
+    a6 H7
+    a6 H7
+    e H7
+    e
+    e
+    a6 H7
+    a6 H7
+    e H7
+    e
+    e
+    a6 H7
+    a6 H7
+    e D
+  shift: true
+parts:
+  - text: |-
+      Nie graj cynika na siłę
+      Mało ci za to świat braw da
+      Nie mów, że wszystko w miłości
+      Już było, bo to nieprawda
+      Nieprawda, nieprawda
+      Więc przestań cedzić złe słowa
+      I patrzeć wzrokiem ponurym
+      Dla ciebie życie to knajpa portowa
+      Dla mnie ocean, ocean, ocean
+      Ocean, ocean, ocean na którym
+    chords: |-
+      E
+      E
+      E
+      E
+      E
+      E
+      E
+      E
+      E fis
+      E fis E H9
+    shift: false
+  - refren: 1
+  - text: |-
+      Znów będę czuć
+      Że jestem zakochana
+      Póki niesie mnie łódź
+      Łódź Magellana
+      Znów będę czuć
+      Że żyć tylko tak warto jest
+      Navigare necesse est
+      Navigare necesse est
+    chords: |-
+      G
+      C
+      c
+      G C
+      G
+      C
+      c
+      H7
+    shift: false
+  - text: |-
+      Miłowania głodni jak wilcy
+      Nauczymy się w tym kraju
+      Od pierwszego dnia
+      Słów, którymi mówią tubylcy
+      Szabadabada szabadabada
+      Odkryjemy miłość nieznaną
+      Na szczęśliwy ląd
+      Zaniosą mnie pewnego dnia
+      Twe ramiona – łódź Magellana
+      Serce twe – busola ma
+    chords: |-
+      e
+      e
+      a6 H7
+      a6 H7
+      e H7
+      e
+      e
+      a6 H7
+      a6 H7
+      e C7
+    shift: false
+  - text: |-
+      Miłowania głodni jak wilcy
+      Nauczymy się w tym kraju
+      Od pierwszego dnia
+      Słów, którymi mówią tubylcy
+      Szabadabada szabadabada
+      Odkryjemy miłość nieznaną
+      Na szczęśliwy ląd
+      Zaniosą mnie pewnego dnia
+      Twe ramiona – łódź Magellana
+      Serce twe – busola ma
+    chords: |-
+      f
+      f
+      b6 C7
+      b6 C7
+      f C7
+      f
+      f
+      b6 C7
+      b6 C7
+      f
+    shift: false

@@ -1,0 +1,110 @@
+id: o!_a_wczora_z_wieczora@enej
+title: A wczora z wieczora
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Enej
+release_date: "1630-01-18T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TzZqIVAA6lk
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Ludowe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      A wczora z wieczora
+      A wczora z wieczora
+      Z niebieskiego dwora
+      Z niebieskiego dwora
+    chords: |-
+      G D7 G
+      G a
+      D7
+      G D7 G
+    shift: false
+  - text: |-
+      Przyszła nam nowina
+      Przyszła nam nowina
+      Panna rodzi Syna
+      Panna rodzi Syna
+    chords: |-
+      G D7 G
+      G a
+      D7
+      G D7 G
+    shift: false
+  - text: |-
+      Boga prawdziwego
+      Boga prawdziwego
+      Nieogarnionego
+      Nieogarnionego
+    chords: |-
+      G D7 G
+      G a
+      D7
+      G D7 G
+    shift: false
+  - text: |-
+      Za wyrokiem Boskim
+      Za wyrokiem Boskim
+      W Betlejem żydowskim
+      W Betlejem żydowskim
+    chords: |-
+      G D7 G
+      G a
+      D7
+      G D7 G
+    shift: false
+  - text: |-
+      Pastuszkowie mali
+      Pastuszkowie mali
+      W polu wtenczas spali
+      W polu wtenczas spali
+    chords: |-
+      G D7 G
+      G a
+      D7
+      G D7 G
+    shift: false
+  - text: |-
+      Gdy anioł z północy
+      Gdy anioł z północy
+      Światłość z nieba toczy
+      Światłość z nieba toczy
+    chords: |-
+      G D7 G
+      G a
+      D7
+      G D7 G
+    shift: false
+  - text: |-
+      Chwałę oznajmując
+      Chwałę oznajmując
+      Szopę pokazując
+      Szopę pokazując
+    chords: |-
+      G D7 G
+      G a
+      D7
+      G D7 G
+    shift: false
+  - text: |-
+      Gdzie Panna z Dzieciątkiem
+      Gdzie Panna z Dzieciątkiem
+      Z wołem i oślątkiem
+      Z wołem i oślątkiem
+    chords: |-
+      G D7 G
+      G a
+      D7
+      G D7 G
+    shift: false

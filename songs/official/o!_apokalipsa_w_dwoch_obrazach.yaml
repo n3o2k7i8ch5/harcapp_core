@@ -1,0 +1,126 @@
+id: o!_apokalipsa_w_dwoch_obrazach
+title: Apokalipsa w dwóch obrazach
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+composers: []
+performers:
+  - Mariusz Zadura
+  - Tomasz Szczęsny
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Y3RXRXe2kFk
+add_pers:
+  - person:
+      name: Kacper Widz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bez siedmiu listów, siedmiu pieczęci
+    Siedmiu aniołów i trąb na trwogę
+    Apokalipsy minut trzydzieści
+    Przez naszych ziemskich stworzone bogów
+    Po siedmiu kłamstwach i siedmiu zdradach
+    Siedmiu uściskach przywódczych dłoni
+    I podpisanych siedmiu układach
+    O zaprzestaniu produkcji broni
+  chords: |-
+    H7 e H7 e
+    D G D G
+    C G C G
+    H7 e H7 e
+    H7 e H7 e
+    D G D G
+    C G C G
+    H7 e H7 e
+  shift: true
+parts:
+  - text: |-
+      Widziałem wczoraj obraz szalony
+      Złowrogim ślepiem patrzące niebo
+      I tłum biegnących we wszystkie strony
+      Ludzkich korpusów z głowami zwierząt
+      Krzyk konających więznący w gardle
+      Podkutym butem miażdżone kości
+      I strach przed śmiercią, co przyszła nagle
+      Bez zapowiedzi i bez litości
+    chords: |-
+      e a h e
+      e a D G
+      C G D
+      D h e
+      e a h e
+      e a D G
+      C G D
+      D h e
+    shift: false
+  - text: |-
+      Bez siedmiu listów, siedmiu pieczęci
+      Siedmiu aniołów i trąb na trwogę
+      Apokalipsy minut trzydzieści
+      Przez naszych ziemskich stworzone bogów
+      Po siedmiu kłamstwach i siedmiu zdradach
+      Siedmiu uściskach przywódczych dłoni
+      I podpisanych siedmiu układach
+      O zaprzestaniu produkcji broni
+    chords: |-
+      H7 e H7 e
+      D G D G
+      C G C G
+      H7 e H7 e
+      H7 e H7 e
+      D G D G
+      C G C G
+      H7 e H7 e
+    shift: true
+  - text: |-
+      Widziałem drugi obraz ułudny
+      Dymem pożogi zasnute kraje
+      Z tętniących życiem - zgliszcza bezludne
+      Cmentarze miast, co miały być rajem
+      Czy sen to był, czy była to jawa
+      Czy wyobraźni chorej majaki?
+      Nie wiem. Lecz pamięć drąży obawa
+      Że koniec może być właśnie taki
+    chords: |-
+      e a h e
+      e a D G
+      C G D
+      D h e
+      e a h e
+      e a D G
+      C G D
+      D h e
+    shift: false
+  - text: |-
+      Bez siedmiu listów, siedmiu pieczęci
+      Siedmiu aniołów i trąb na trwogę
+      Apokalipsy minut trzydzieści
+      Przez naszych ziemskich stworzone bogów
+      Po siedmiu kłamstwach i siedmiu zdradach
+      Siedmiu uściskach przywódczych dłoni
+      I podpisanych siedmiu układach
+      O zaprzestaniu produkcji broni
+    chords: |-
+      H7 e H7 e
+      D G D G
+      C G C G
+      H7 e H7 e
+      H7 e H7 e
+      D G D G
+      C G C G
+      H7 e H7 e
+    shift: true

@@ -1,0 +1,82 @@
+id: o!_spodnie_z_gsu
+title: Spodnie z GSu
+hid_titles: []
+text_authors:
+  - Wojciech Wojda
+composers: []
+performers:
+  - Farben Lehre
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: g3g7BXEoz7o
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nikt na świecie nie ma
+    Takich spodni jak ja
+    Całe fioletowe, szerokie la la la
+    Nikt na świecie nie ma
+    Takich spodni jak ja
+    Całe fioletowe, szerokie la la la
+  chords: |-
+    h D G A
+    h D G A
+    h D G A
+    h D G A
+    h D G A
+    h D G A
+  shift: true
+parts:
+  - text: |-
+      Wczoraj kupiłem spodnie w GS-ie
+      Po przyjściu do domu od razu w nie wskoczyłem
+      Ludzie dziwnie się na mnie patrzyli
+      Czuję, że oni mi zazdrościli
+    chords: |-
+      A E fis D
+      A E fis D
+      A E fis D
+      A E fis D
+    shift: false
+  - refren: 1
+  - text: |-
+      Spodnie na mnie pasują jak ulał
+      Super w ogóle, wiecie mam gust
+      Zaraz schowam je do szuflady
+      Żeby w niedzielę znowu w nich pójść
+    chords: |-
+      A E fis D
+      A E fis D
+      A E fis D
+      A E fis D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dżinsy i sztruksy to nie mój styl
+      Kolor fioletu wciąż mi się śni
+      Zimno na dworze, w domu moim cisza
+      Puchar świata w ręku Małysza
+    chords: |-
+      A E fis D
+      A E fis D
+      A E fis D
+      A E fis D
+    shift: false
+  - refren: 1

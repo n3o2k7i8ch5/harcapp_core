@@ -1,0 +1,97 @@
+id: o!_expedycja@4_niezalezna_druzyna_harcerek_casus
+title: Expedycja
+hid_titles: []
+text_authors:
+  - "4 Niezależna Drużyna Harcerek \"Casus\""
+composers: []
+performers:
+  - "4 Niezależna Drużyna Harcerek \"Casus\""
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Paulina Lubos
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: "4ndhcasus@gmail.com"
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie warto czekać czas ucieka
+    Dalej idź, dalej idź, dalej idź, idź, idź
+    Nie warto czekać czas ucieka
+    Dalej idź, dalej idź, dalej idź, idź, idź
+  chords: |-
+    e C
+    G D
+    e C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Nadejdzie czas wyboru gdy lepszą drogą pójdziesz
+      Na trasie expedycji, odwagą się kierujesz
+      Tak to ty, lepszy ty, wzniosłeś się ponad szczyt
+      Dalej idź, dalej idź wyżej mierz
+      Tak to my, lepsi my, my się nie boimy
+      Mamy cel, mamy cel zwyciężymy
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy w świat wyruszysz z plecakiem pełnym marzeń
+      Obejrzyj się za siebie, za światem pełnym zdarzeń
+      Byłeś tu wiele dni, ale nie zapomnij
+      Że to tu, że to tu żyje świat
+      Wiemy, że, wiemy, że to Twój dom, to Twój kąt
+      Chcesz tu być, chcesz tu być z nami żyć
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy podróż cię już zmęczy odpocznij od wydarzeń
+      Zatrzymaj się przy ogniu i powróć do swych marzeń
+      Dorzuć do ognia drew
+      W górę niech płynie śpiew
+      Który znasz który znasz z wczesnych lat
+      Kiedy znów wstanie dzień
+      Nie bój się buty bierz
+      Bo ty wiesz bo już wiesz
+      Gdzie chcesz iść
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 2

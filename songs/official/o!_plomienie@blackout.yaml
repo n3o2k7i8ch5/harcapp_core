@@ -1,0 +1,98 @@
+id: o!_plomienie@blackout
+title: Płomienie
+hid_titles: []
+text_authors:
+  - Jonasz Kofta
+composers:
+  - Tadeusz Nalepa
+performers:
+  - Blackout
+release_date: "1967-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: IwEH9ZvJ6wI
+add_pers:
+  - person:
+      name: Marlena Bania
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marlena.bania@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Płomienie, płomienie
+    Czerwone okruszyny słońca
+    Płomienie, płomienie
+    Czekamy, aż wypalą się do końca
+
+    Płomienie, płomienie, płomienie
+    Na twarzach mamy ślad gorąca
+    Płomienie, płomienie
+    Czekamy, aż wypalą się do końca
+  chords: |-
+    d g
+    B A A7
+    d g
+    B A d
+
+    g d
+    B A A7
+    d g
+    B A d
+  shift: true
+parts:
+  - text: |-
+      Już wieczór, niebo oddycha
+      Już noc niewiadoma i cicha
+      Już pora rozpalić ognisko
+      Nie wiedzieć, gdzie gwiazda, gdzie iskra
+    chords: |-
+      d B
+      A7
+      F
+      F g A7
+    shift: false
+  - refren: 1
+  - text: |-
+      Już późno, makiem zasiało
+      Już sen twarz pochyla swą białą
+      Nad żarem popiołu motyle
+      Zanućmy jeszcze przez chwilę
+    chords: |-
+      d B
+      A7
+      F
+      F g A7
+    shift: false
+  - text: |-
+      Płomienie, płomienie
+      Czerwone okruszyny słońca
+      Płomienie, płomienie
+      Czekamy, aż wypalą się do końca
+
+      Wspomnienie, wspomnienie, wspomnienie
+      Na twarzach mamy ślad gorąca
+      Płomienie, płomienie
+      Czekamy, aż wypalą się do końca
+    chords: |-
+      d g
+      B A A7
+      d g
+      B A d
+
+      g d
+      B A A7
+      d g
+      B A d
+    shift: true

@@ -1,0 +1,56 @@
+id: o!_dom@jacek_kaczmarski
+title: Dom
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: v4y1f8QkfLc
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zawalił mi się dom
+      W którym był piec i stół, i prycza
+      Dom stał daleko stąd
+      Alem ścian jednak jęk usłyszał
+      A tyle było rąk
+      Które ze wszystkich stron
+      Podtrzymać miały wiszar
+    chords: |-
+      G D e
+      e D e
+      G D e
+      G D e
+      a
+      F
+      H7
+    shift: false
+  - text: |-
+      Komu się chce iść w trop
+      By znaleźć i ukarać winnych
+      Gdy się zawalił strop
+      Na głowy silnych i bezsilnych
+      I każdy z nich dziś Hiob
+      Męczennik, święty, łotr
+      Lub Samson krotochwilny
+    chords: |-
+      G D e
+      e D e
+      G D e
+      G D e
+      a
+      F
+      H7
+    shift: false

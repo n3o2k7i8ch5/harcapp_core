@@ -1,0 +1,167 @@
+id: o!_cisza@hania_czajkowska
+title: Cisza
+hid_titles: []
+text_authors:
+  - Hania Czajkowska
+composers:
+  - Hania Czajkowska
+performers:
+  - Hania Czajkowska
+release_date: "2022-04-02T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Zd0Go9pftM4
+add_pers:
+  - person:
+      name: Hania Czajkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hanna.czajkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nikt nie krzyczy
+    Nie chcą zakłócić tej ciszy
+    Nawet gwiazdy wysoko na niebie szepczą
+    Tylko księżyc słyszy
+  chords: |-
+    e
+    C
+    G D
+    e C G D
+  shift: true
+parts:
+  - text: |-
+      Idę nocą ulicami przez uśpione miasto
+      Wszędzie ciemno jest dokoła
+      Nawet gwiazdy gasną
+      Słychać tylko jak iskierki małe z ognia
+      Trzasną
+    chords: |-
+      e C
+      G
+      D
+      e C
+      G D
+    shift: false
+  - text: |-
+      Nikt nie krzyczy
+      Nie chce zakłócić tej ciszy
+      Każdy szepcze
+      Boi się, że go usłyszy
+      Tamto drzewo
+      Co tu rośnie od dziesiątek lat
+      Co widziało i słyszało
+      Różne rzeczy, już nie raz
+      Czy ten ptak
+      Co spokojnie pogrążony w snach
+      Bardzo cicho szumi wiatr
+      Sennie huczy las
+    chords: |-
+      e
+      C
+      G
+      D
+      e
+      C
+      D
+      G
+      e
+      C
+      G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nikt nie krzyczy
+      Serca to się nie dotyczy
+      Troszkę tęskni, woła głośno do drewnianych pryczy
+      Do spania w lesie
+      Za tamtymi szałasami
+      Które nocą zrobiliśmy sami, całkiem sami
+      Ja naprawdę tęsknię
+      Za morzem niespokojnym
+      Chłodna woda muskała delikatnie stopy
+      Wszystkie słońca wschody
+      Przecudownie obserwować z plaży
+      Ogniste zachody
+      Tęsknie za ogniskiem w nocy
+      Za legendą o Wielkiej Szyszce
+      Biegiem z flagą poprzez krzaki w nocy
+      I za tą bardzo, bardzo, bardzo, bardzo
+      Grubą warstwą kocy
+      W nocy
+    chords: |-
+      e
+      C
+      G D
+      e
+      C
+      G D
+      e C
+      G
+      D
+      e C
+      G
+      D
+      e C
+      G D
+      D e
+      C G
+      D
+      e C G D
+    shift: false
+  - text: |-
+      I za wami tęsknię, wiecie
+      I nawet gdy milczycie
+      Dziękuję, że jesteście
+      Nikt wtedy nie krzyczy
+      Nikt nie szepnie, każdy milczy
+      Jednak nie ma już tej ciszy
+    chords: |-
+      e C
+      G
+      D
+      e C
+      G
+      D
+    shift: false
+  - text: |-
+      Idę nocą ulicami przez uśpione miasto
+      Wszędzie ciemno jest dokoła
+      Nawet gwiazdy gasną
+      Gdzieś w oddali ognisko skrzy się
+      Jasno
+    chords: |-
+      e C
+      G
+      D
+      e C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      W kim rozpali się dziś iskra
+      Do kogo dzisiaj skoczy
+      Cichutko, nieświadomie
+      Harcerstwem zauroczy
+      Zauroczy, jak Ciebie czy mnie
+    chords: |-
+      e
+      C
+      G
+      D e
+      C G D
+    shift: false

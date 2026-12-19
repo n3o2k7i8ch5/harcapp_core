@@ -1,0 +1,164 @@
+id: o!_cztery_piwka
+title: Cztery piwka
+hid_titles: []
+text_authors:
+  - Jurek Porębski
+composers: []
+performers:
+  - Jurek Porębski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NW3JJ8IiL1E
+add_pers:
+  - person:
+      name: wyw. Krzysztof Krawczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Cztery piwka na stół
+    W popielniczkę pet
+    Jakąś Damę roześmianą
+    Król przytuli wnet
+    Gdzieś między palcami
+    Sennie płynie czas
+    Czwarta ręka, Króla bije As
+  chords: |-
+    G
+    C
+    D7
+    G
+    G G7
+    C
+    D7 G
+  shift: true
+parts:
+  - text: |-
+      Ze Świnoujścia do Walvis Bay
+      Droga nie była krótka
+      A po dwóch dobach - albo mniej
+      Już się skończyła wódka
+      Do brydża - Krzyknął Siwy Flak
+      I z miejsca rzekł: Dwa piki
+      A ochmistrz w telewizor wlał
+      Nie byle jakie siki
+    chords: |-
+      g
+      g
+      g
+      g
+      g
+      g
+      g
+      D7
+    shift: false
+  - refren: 1
+  - text: |-
+      A w karcie tylko jeden As
+      I nic poza tym nie ma
+      Ale nie powiem przecie; "pas"
+      Może zagrają Szlema
+      "Kontra" - mu rzekłem, taki blef
+      By nieco spuścił z tonu
+      A Fred mu na to: "Cztery trefl"
+      Przywalił bez pardonu
+    chords: |-
+      g
+      g
+      g
+      g
+      g
+      g
+      g
+      D7
+    shift: false
+  - refren: 1
+  - text: |-
+      A mój w dwa paluchy panie obtarł nos
+      To znaczy: nie ma nic
+      I wtedy Flak, podnosząc głos
+      Powiedział: cztery pik
+      I kiedy jeszcze cztery króle
+      Pokazał mu, jak trza
+      To Fred - z renonsem siedem pik
+      Powiedział: niech gra Flak
+    chords: |-
+      g
+      g
+      g
+      g
+      g
+      g
+      g
+      D7
+    shift: false
+  - refren: 1
+  - text: |-
+      A ja mu kontra, on mi re
+      Ja czuję pełen luz
+      Bo widzę w moich kartach, że
+      Jest atutowy tuz
+      Więc strzelam! Kiedy karty Fred
+      Wyłożył mu na blat
+      To każdy mógł zobaczyć jak
+      Siwego Flaka trafia szlag
+    chords: |-
+      g
+      g
+      g
+      g
+      g
+      g
+      g
+      D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Już nie pamiętam, ile dni
+      W miesiące złożył czas
+      Morszczuki dosyć dobrze szły
+      I grało się nie raz
+      Lecz nigdy więcej Siwy Flak
+      Klnę na jumprowe wszy
+      Choćbyś go prosił tak czy siak
+      Nie zasiadł już do gry
+    chords: |-
+      g
+      g
+      g
+      g
+      g
+      g
+      g
+      D7
+    shift: false
+  - text: |-
+      W popielniczkę pet
+      Cztery piwka na stół
+      Już tej Damy roześmianej
+      Nie przytuli Król
+      Gdzieś nam się zapodział
+      Autowy As
+      Tego Szlema z nami
+      Wygrał czas
+    chords: |-
+      G
+      C
+      D7
+      G
+      G G7
+      C
+      D7 G
+    shift: false

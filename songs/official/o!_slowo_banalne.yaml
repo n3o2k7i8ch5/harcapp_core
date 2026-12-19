@@ -1,0 +1,95 @@
+id: o!_slowo_banalne
+title: Słowo banalne
+hid_titles: []
+text_authors:
+  - Szczyt możliwości
+composers: []
+performers:
+  - Szczyt możliwości
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: GhrJydSuCJc
+add_pers:
+  - person:
+      name: ćw. Wojciech Ręiś
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballada"
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Słowo banalne eksperymentalne
+    Zaklęte w wstydliwa cisze
+    Słowo tak chciane niewypowiedziane
+    Spragnione by je usłyszeć
+    Słowo tak proste, niezwykle wyniosłe
+    Jak chwile, co jeszcze przed nimi
+    Więc może któreś się zdecyduje
+    Milczenie tym słowem przyszpilić
+  chords: |-
+    h A D
+    h A D
+    h A D
+    h A D
+    h A D
+    h A D
+    h A D
+    h A D
+  shift: true
+parts:
+  - text: |-
+      Spotkali się w romantyczny wieczór
+      Na scenie właśnie „4 nad ranem"
+      Ktoś grał jakby czas się zatrzymał
+      W Bieszczadzkim Wołosatem
+
+      I chwila za chwilą przemykały
+      Spojrzenie chowało się za spojrzeniem
+      Tak niewiele brakowało
+      By pożegnali się milczeniem
+    chords: |-
+      D A
+      D G
+      D A
+      G A D
+
+      h A
+      h D
+      A D
+      G A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Mieszkali od lat na jednej ulicy
+      Szron przykrył ich myśli, zmęczone głowy
+      Na innych ławkach w parku siadali
+      Inne alejki samotnych
+
+      Kiedyś przypadek się nimi zachwycił
+      Ich siwą samotność wyswatał
+      W spożywczym przy kasie, stanęli jak wryci
+      Świat stanął, cisza zaległa
+    chords: |-
+      D A
+      D G
+      D A
+      G A D
+
+      h A
+      h D
+      A D
+      G A D
+    shift: false
+  - refren: 1

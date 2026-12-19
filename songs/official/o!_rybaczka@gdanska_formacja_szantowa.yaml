@@ -1,0 +1,102 @@
+id: o!_rybaczka@gdanska_formacja_szantowa
+title: Rybaczka
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Gdańska Formacja Szantowa
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2J3Kcm-oCMo"
+add_pers:
+  - person:
+      name: Adam Wieczorek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aadam.wieczorek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Takich oczu bez dna szukał mój dziad
+    Ze świecą po świecie od zawsze
+    Wypatrywał dniem nocą i czekał, że dla
+    Niego Amor też będzie łaskawszy
+  chords: |-
+    C G C G
+    a7 h7 C D
+    G D C G
+    e C D G
+  shift: true
+parts:
+  - text: |-
+      Z rodzinnych przekazów historię tę znam
+      O moim pradziadku, kupcu ze sfer
+      Co w Gdańsku wypatrzył wśród gotyckich bram
+      Kaszubską rybaczkę z miasta Hel
+      Pradziadek czterdziestu dobiegał już lat
+      (srebro mu z wolna się kładło na skroń)
+      Rybaczka zaś- młoda i piękna jak kwiat-
+      Miała oczy zielone jak morska toń
+    chords: |-
+      G D C G
+      C G a7 D
+      G D C G
+      e C D G
+      G D G C
+      G e a7 D
+      G D G C
+      G a7 D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Pozdrowił rybaczkę, gdy zrównał z nią krok
+      Przedstawił się jako człowiek ze sfer
+      Lecz panna nieśmiało spuściła swój wzrok
+      I umknęła na łodzi ku miastu Hel
+      Dzień później do Helu przepyszny wszedł jacht
+      (złocony ornament na burtach mu lśnił)
+      Pradziadek przypłynął odszukać ją Ach!
+      By żyć w blasku jej oczu, o których śnił
+    chords: |-
+      G D C G
+      C G a7 D
+      G D C G
+      e C D G
+      G D G C
+      G e a7 D
+      G D G C
+      G a7 D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Zapędy pradziadka trafiły na głaz
+      Gdy ojciec rybaczki o córce rzekł
+      W salonach jej oczy straciły by blask
+      I dlatego zostanie w mieście Hel
+      Pradziadek do Gdańska powrócił i tam
+      Na Lastadii żaglowca upiększyć dał kadłub
+      Na dziobie rybaczkę wyrzeźbił sam
+      Kładąc oczy z prawdziwych szmaragdów
+    chords: |-
+      G D C G
+      C G a7 D
+      G D C G
+      e C D G
+      G D G C
+      G e a7 D
+      G D G C
+      G a7 D G
+    shift: false
+  - refren: 1

@@ -1,0 +1,86 @@
+id: o!_atlantyda@halina_frackowiak
+title: Atlantyda
+hid_titles: []
+text_authors:
+  - Halina Frąckowiak
+composers: []
+performers:
+  - Halina Frąckowiak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TWWuB_hHBG8
+add_pers:
+  - email_ref: adela.madej14@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: adela.madej14@gmail.com
+  contribution_date: "2026-08-04T12:20:00.000Z"
+  accepted_contribution_rules_version: brak
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Atlantydo, Atlantydo żyj wiecznie
+    I nadzieją i tęsknotą bądź
+    Białe żagle twych okrętów są wszędzie
+    Płomienniejsze od niebiańskich słońc
+
+    Tylko ty niesiesz wiarę gdy czas piersi rwie
+    Koisz ból gdy bywa źle
+    Pozwalasz mi lepiej żyć
+    W dolinie łez sobą być
+    Prawdę nieść, wierzyć w nią
+    Unieść się ponad zło
+  chords: |-
+    C G E7 a e
+    F G C
+    C G E7 a e
+    F G C
+
+    G d a G
+    a e
+    a e a
+    F G a
+    G a
+    G a
+  shift: true
+parts:
+  - text: |-
+      Gdzie upadły serca tamtych lat
+      Gdy ocean zasnął już
+      Gdzie jest lekkość wiatrów, dzikość plaż
+      Wielki błękit wielkich mórz
+
+      Boję się, boję się, w moim świecie jest szaro i źle
+    chords: |-
+      a d
+      a e a
+      a C d
+      a e a
+
+      d a d E7
+    shift: false
+  - refren: 1
+  - text: |-
+      W ciemność głębin spada słońca pył
+      Rzeźbi złotem zbocza wzgórz
+      Las tajemnic sztylet w piersi wbił
+      Milczy i nie zdradzi już
+
+      Boję się, boję się, w moim świecie jest szaro i źle
+    chords: |-
+      a d
+      a e a
+      a C d
+      a e a
+
+      d a d E7
+    shift: false
+  - refren: 1

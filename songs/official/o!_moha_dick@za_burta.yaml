@@ -1,0 +1,98 @@
+id: o!_moha_dick@za_burta
+title: Moha dick
+hid_titles: []
+text_authors:
+  - Grzegorz Janczak
+composers:
+  - Grzegorz Janczak
+performers:
+  - Za burtą
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: kontrabasistka5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dwadzieścia metrów długości miał
+    Dwadzieścia statków posłał na dno
+    Najstarszy marynarz przed nim drżał
+    Mocha Dick tak zwano go
+  chords: |-
+    a G F e
+    a G F e
+    d G E a
+    a G F e
+  shift: true
+parts:
+  - text: |-
+      Wśród głębin Chilijskich wód legenda ta zrodziła się
+      Gdy nad losem świata zapłakał Pan
+      I do oceanu uronił łzę
+      Uderzył wtedy wielki sztorm i trwał on aż 40 dni
+      A gdy nastał spokój zjawił się on
+      Skąd przypłynął nie wie nikt
+    chords: |-
+      a G a G
+      F E a F
+      F E a F
+      a G a G
+      F E a F
+      F E a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Pamiętam dobrze tamten rejs, szliśmy na północ ile sił
+      Nagle krzyknął ktoś Na prawą burtę patrz
+      Nie wierzyliśmy oczom swym
+      Morze przecinał biały cień, straszną melodią spowił wiatr
+      Nagle wyskoczył z wody, aż był ponad nią
+      I z wielką siłą na nas wpadł
+    chords: |-
+      a G a G
+      F E a F
+      F E a F
+      a G a G
+      F E a F
+      F E a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Nasz okręt zaczął wodę brać, wypadłem za burtę szczęściem swym
+      Wtem nagle zobaczyłem, przepłynął obok mnie
+      Atak przeżyłem tylko ja i dryfowałem kilka dni
+      Przez cały czas on ciągle obok był
+      Wzrok jego utknął w sercu mym
+      Jakby specjalnie chciał bym żył
+    chords: |-
+      a G a G
+      F E a F
+      F E a F
+      a G a G
+      F E a F
+      F E a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Przez lat trzydzieści postrach siał, lecz w końcu przyszedł jego kres
+      Kiedy usłyszał wielorybiej matki śpiew
+      Pełen rozpaczliwych łez
+      Konanie dziecka było we łzach, bo wielorybnik zabił je
+      Zawrzała bitwa na życie i na śmierć
+      Mocha Dick stracił je
+    chords: |-
+      a G a G
+      F E a F
+      F E a F
+      a G a G
+      F E a F
+      F E a F
+    shift: false

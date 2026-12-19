@@ -1,0 +1,121 @@
+id: o!_moje_bieszczady_i@ksu
+title: Moje Bieszczady I
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - KSU
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5TCTx5O8zu4"
+add_pers:
+  - person:
+      name: dh Szymon Barczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szbarsz5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dlaczego są takie piękne
+    Dlaczego tak złe dla ludzi
+    Dlaczego moje Bieszczady
+    Tak kocham i nienawidzę
+  chords: |-
+    e G a C
+    e G a
+    e G a C
+    e G a
+  shift: true
+parts:
+  - text: |-
+      Noc umarła - nastał dzień
+      Słońce nad połoniną
+      Ginie mgła - odsłania świat
+      A las czerwienią spłynął
+      Cichy potok - budzi się
+      Orzeł straż swą zaczyna
+      Aka cisza - taniec barw
+      Nad uśpioną doliną
+    chords: |-
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Znów bez forsy - żadnych szans
+      Z taką myślą się budzę
+      Nie ma pracy -
+      Przyszłości też
+      Na tym smutnym odludziu
+      Znów na krechę
+      Będziemy pić
+      By zapomnieć o jutrze
+      Potem rano potworny kac
+      I przepita twarz w lustrze
+    chords: |-
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Moje góry
+      A w nich mój dom
+      Moje miejsce wśród ludzi
+      Nie chcę nigdy porzucać go
+      Nie chcę go nienawidzić
+      Muszę zabić miłość mą
+      Do tej ziemi okrutnej
+      Muszę uciec daleko stąd
+      Przed szaleństwem i smutkiem
+    chords: |-
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+      G e G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Dlaczego ta ślepa miłość
+      Stała się z czasem szaleństwem
+      Dlaczego moje Bieszczady
+      Są mym największym przekleństwem
+    chords: |-
+      e G a C
+      e G a
+      e G a C
+      e G a
+    shift: false

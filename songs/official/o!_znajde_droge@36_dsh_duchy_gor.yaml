@@ -1,0 +1,58 @@
+id: o!_znajde_droge@36_dsh_duchy_gor
+title: Znajdę drogę
+hid_titles: []
+text_authors:
+  - Kasia Wilk
+composers:
+  - Kasia Wilk
+performers:
+  - "36 DSH Duchy Gór"
+release_date: "2024-10-04T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: katarzyna.wilk1@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ale w końcu znajdę drogę
+    Drogę znajdę ku sobie
+    Wtedy będzie mi jak w niebie
+    W niebie jak u siebie
+  chords: |-
+    G C
+    D e
+    G C
+    D e
+  shift: true
+parts:
+  - text: |-
+      Dni chaosu i zwątpienia
+      Nabierają dziś znaczenia
+      Czy podążam w dobrą stronę
+      Drogowskazy powalone
+    chords: |-
+      G C
+      D e
+      G C
+      D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Która droga mi posłuży
+      Która nie wywoła burzy
+      Zagubiony i strapiony
+      Duch nadzieją przepełniony
+    chords: |-
+      G C
+      D e
+      G C
+      D e
+    shift: false
+  - refren: 1

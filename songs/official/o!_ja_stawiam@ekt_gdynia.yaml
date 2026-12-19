@@ -1,0 +1,77 @@
+id: o!_ja_stawiam@ekt_gdynia
+title: Ja stawiam
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: uQFv6W3pR-U
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Czy mam pieniądze, czy grosza mi brak - ja stawiam
+      Czy los mi sprzyja, czy idzie mi wspak - ja stawiam
+      Czy mam dziesięciu kompanów, czy dwóch
+      Czy mam ochotę na rum, czy na miód
+      Czy mam pieniądze, czy grosza mi brak - ja stawiam
+
+      Czy wicher w oczy, czy w plecy mi dmie - ja stawiam
+      Czy mi kamraci ufają, czy nie - ja stawiam
+      Czy ja ścigam wroga, czy wróg ściga mnie
+      Dopóki mój okręt nie leży na dnie
+      Czy wicher w oczy, czy w plecy mi dmie - ja stawiam
+
+      A gdy mnie dziewka porzuci jak psa - ja stawiam
+      Gąsiorek biorę i piję do dna - ja stawiam
+      Kompanię zbieram i siadam za stół
+      I nie ma wtedy płacenia na pół
+      Bo gdy mnie dziewka porzuci jak psa - ja stawiam
+
+      Ja stawiam żagiel jak kufel na stół - ja stawiam
+      Czy fala mnie niesie czy w górę czy w dół-ja stawiam
+      Czy tam dopłynę, gdzie kończy się świat
+      Czy aż do piekła poniesie mnie wiatr
+      Ja stawiam żagiel jak kufel na stół - ja stawiam
+    chords: |-
+      e D e
+      e D e
+      G D
+      C H7
+      e D e
+
+      e D e
+      e D e
+      G D
+      C H7
+      e D e
+
+      e D e
+      e D e
+      G D
+      C H7
+      e D e
+
+      e D e
+      e D e
+      G D
+      C H7
+      e D e
+    shift: false

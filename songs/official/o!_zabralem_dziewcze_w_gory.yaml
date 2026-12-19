@@ -1,0 +1,75 @@
+id: o!_zabralem_dziewcze_w_gory
+title: Zabrałem dziewczę w góry
+hid_titles:
+  - Nie zabieraj dziewczyny na szlak
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: dh. Amelia Szalewicz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: amelia_sz.2010@o2.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bolą mnie już nogi, ramiona i kark
+    Chodzić już nie mogę i sił zupełnie brak
+    Już ręce opadają i czuje się jak wrak
+    Już dosyć mam tych gór i niech je trafi szlag
+  chords: |-
+    D fis h fis
+    G D e A
+    D fis h fis
+    G D e A
+  shift: true
+parts:
+  - text: |-
+      Zabrałem dziewczę w góry by miło spędzić czas
+      Słońce nam świeciło, wesoło szumiał las
+      I szliśmy tak we dwoje, za nami drogi szmat
+      Aż nagle przystanęła i powiedziała tak
+    chords: |-
+      D fis h fis
+      G D e A
+      D fis h fis
+      G D e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Doszliśmy do schroniska, została tam na noc
+      Za twardy był materac zbyt postrzępiony koc
+      Za zimna była woda by można umyć się
+      A ona wciąż z uporem powtarza słowa te
+    chords: |-
+      D fis h fis
+      G D e A
+      D fis h fis
+      G D e A
+    shift: false
+  - refren: 1
+  - text: |-
+      Wróciliśmy do domu po dwóch szalonych dniach
+      Ja byłem zawiedziony, a jej się chciało spać
+      Ja pragnę ją przytulić by nie gniewała się
+      Lecz ona wciąż z uporem powtarza słowa te
+    chords: |-
+      D fis h fis
+      G D e A
+      D fis h fis
+      G D e A
+    shift: false
+  - refren: 1

@@ -1,0 +1,136 @@
+id: o!_somosierra@jacek_kaczmarski
+title: Somosierra
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: "1980-01-01T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: L-gvj_ZkCY0
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: ""
+    chords: |-
+      a a a a
+      a a a a
+      E7
+    shift: false
+  - text: |-
+      Pod prąd wąwozem w twarz ognistym wiatrom
+      Po końskie brzuchy w nurt płynącej lawy
+      Prze szwoleżerów łatwopalny szwadron
+      Gardła armatnie kolanami dławić
+    chords: |-
+      a e
+      F C d E7
+      a e
+      C F C B E7
+      G D
+    shift: false
+  - text: |-
+      W mokry mrok topi głowy szwoleżerów
+      Deszcz gliny, ziemi i rozbitej skały
+      Ci, co polegną pójdą w bohatery
+      Ci, co przeżyją pójdą w generały
+    chords: |-
+      E7 a G
+      C G C
+      F C d a
+      d C B a
+      h h h Fis7
+    shift: false
+  - text: |-
+      Potem twarz z ognia jeszcze nieobeschłą
+      Będą musieli w szczere giąć uśmiechy
+      Z oczu wymazać swoją hardą przeszłość
+      Uszy nastawiać na szeptów oddechy
+    chords: |-
+      E7
+      E7
+      E7
+      E7 d E7
+      G D
+    shift: false
+  - text: |-
+      Zwycięskie piersi obciążą ordery
+      I wstęgi spłyną z ramion sytych chwały
+      Ci, co polegli idą w bohatery
+      Ci, co przeżyli idą w generały
+    chords: |-
+      E7 a G
+      C G C
+      F C d a
+      d C B a
+    shift: false
+  - text: |-
+      Potem zaś czyści, w paradnych mundurach
+      Galopem w wąwóz wielkiej polityki
+      Gdzie w deszczu złota i kadzideł chmurach
+      Pióra miast armat państw krzyżują szyki
+    chords: |-
+      h fis
+      G D e Fis7
+      h fis
+      D G D C Fis7
+      A E
+    shift: false
+  - text: |-
+      I tylko paru nie minie pokuta
+      W mrowisku lękiem karmionych koterii
+      I nieść będą ciężar wytrząśniętej z buta
+      Grudki zaschniętej gliny Somosierry
+    chords: |-
+      Fis7 h A
+      D A D
+      G D e h
+      e D C Fis7 h
+    shift: false
+  - text: |-
+      Ale twarz z ognia jeszcze nieobeschłą
+      Będą musieli w szczere giąć uśmiechy
+      Z oczu wymazać swoją hardą przeszłość
+      Uszy nastawić na szeptów oddechy
+    chords: |-
+      Fis7
+      Fis7
+      Fis7
+      Fis7 e Fis7
+      A E
+    shift: false
+  - text: |-
+      Nie ten umiera co właśnie umiera
+      Lecz ten co żyjąc w martwej kroczy chwale
+      Więc ci, co polegli poszli w bohatery
+      Ci, co przeżyli muszą walczyć dalej!
+    chords: |-
+      Fis7 h A
+      D A D
+      G D e h
+      e D C Fis7 h
+    shift: false

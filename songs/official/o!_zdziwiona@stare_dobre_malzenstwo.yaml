@@ -1,0 +1,78 @@
+id: o!_zdziwiona@stare_dobre_malzenstwo
+title: Zdziwiona
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: WgwllkBUVNg
+add_pers:
+  - person:
+      name: Damian Szyszka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: damianoszyszka@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ze zdziwienia aż podnosi brwi (ze zdziwienia)
+    Coraz piękniejsze w tym zdziwieniu (ona)
+    To jakby ktoś otwierał drzwi (otwierał drzwi)
+    I wejść już dalej nie mógł
+  chords: |-
+    G D
+    A D D7
+    G D A
+    G D
+  shift: true
+parts:
+  - text: |-
+      Ona się tak pięknie dziwi
+      I cała taka jest zdziwiona
+      Zdziwienie jej jest jak myśliwy
+      I jeszcze dziwią się ramiona
+    chords: |-
+      D G D
+      G A
+      D G D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ona się tak pięknie dziwi
+      I ciągle wszystkim zaskoczona
+      W zdziwieniu swym aż traci siły
+      Lecz dalej jeszcze jest zdziwiona
+    chords: |-
+      D G D
+      G A
+      D G D
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ją dziwi nawet płytki talerz
+      Zadziwia - skrzynka pocztowa
+      Ona nie musi mieć już innych zalet
+      Niech tylko będzie wciąż zdziwiona
+    chords: |-
+      D G D
+      G A
+      D G D
+      G A
+    shift: false
+  - refren: 2

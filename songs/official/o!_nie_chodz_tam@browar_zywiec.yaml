@@ -1,0 +1,104 @@
+id: o!_nie_chodz_tam@browar_zywiec
+title: Nie chodź tam
+hid_titles: []
+text_authors:
+  - Jerzy Reiser
+composers:
+  - Jerzy Reiser
+performers:
+  - Browar Żywiec
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: NXajd_kNHUY
+add_pers:
+  - person:
+      name: Hubert Ciślak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: hubertcc007@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Usiądź tu obok mnie w fotelu
+    Słonecznikowe pestki gryź
+    A ja piosenkę ci zanucę
+    Tę której słuchać chciałabyś
+    Nie strącaj z biurka kałamarza
+    Nie zrywaj z kalendarza dni
+    Jeśli nie lubisz tej piosenki
+    Inną ładniejszą zagram ci
+  chords: |-
+    C F7 G C
+    C F7 G C
+    C F E7 a
+    F C G C
+    C F7 G C
+    C F7 G C
+    C F E7 a
+    F C G C
+  shift: true
+parts:
+  - text: |-
+      Tak smutno patrzysz przez otwarte okno
+      Już się latarnie w mieście zapalają
+      I nic nie mówisz patrzysz tylko w dół
+      Nie chodź tam gdzie uliczny obcy tłum
+    chords: |-
+      a e
+      F7 C7
+      F7 D7
+      a G G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      Zasnęło słońce gdzieś za antenami
+      Wyłażą koty z piwnic i śmietników
+      Zadzwonił tramwaj już ostatni kurs
+      Nie chodź tam puste place zniknął tłum
+    chords: |-
+      a e
+      F7 C7
+      F7 D7
+      a G G7 C
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy przyjdziesz do mnie znów pojutrze
+      Popatrzysz smutno przez okno otwarte
+      Wsłuchasz się w miasta przedwieczorny szum
+      Powiem ci nie chodź tam gdzie obcy tłum
+    chords: |-
+      a e
+      F7 C7
+      F7 D7
+      a G G7 C
+    shift: false
+  - text: |-
+      Siądziesz tu obok mnie w fotelu
+      Słonecznikowe pestki gryźć
+      A ja piosenkę ci zanucę
+      Tę której słuchać chciałabyś
+      Może kałamarz strącisz z biurka
+      Lub z kalendarza zerwiesz dzień
+      Może już lubisz tę piosenkę
+      A może nawet lubisz mnie
+    chords: |-
+      C F7 G C
+      C F7 G C
+      C F E7 a
+      F C G C
+      C F7 G C
+      C F7 G C
+      C F E7 a
+      F C G C
+    shift: true

@@ -1,0 +1,89 @@
+id: o!_przekorny_los@akcent
+title: Przekorny los
+hid_titles: []
+text_authors:
+  - Akcent
+composers:
+  - Akcent
+performers:
+  - Akcent
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MWilsN_5Y-s
+add_pers:
+  - person:
+      name: Sławomir Milewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: slawomir.milewski@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Los chce ze mną grać w pokera
+    Raz mi daje, raz zabiera
+    Ja ze swoim szczęściem biegnę w świat
+    Cuda przecież się zdarzają
+    I marzenia się spełniają
+    Los przekorny znowu miłość da
+
+    Para pa pa ra pa pa
+    Ooh, ooh, aaah
+    Para pa pa ra pa pa
+    Ooh, ooh, aaah
+  chords: |-
+    a
+    d
+    E a
+    a
+    d
+    E a
+
+    a
+    d E a
+    a
+    d E a
+  shift: true
+parts:
+  - text: |-
+      Para pa pa ra pa pa
+      Ooh, ooh, aaah
+    chords: |-
+      a
+      d E a
+    shift: true
+  - text: |-
+      Ludzie mówią do mnie - Przestań martwić się
+      Wszak po burzy zawsze słońce lśni
+      Zostawiła Cię dziewczyna, jest Ci źle
+      Zaraz nowa miłośc wejdzie w Twoje drzwi
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ludzie mówią, że po nocy wstaje dzień
+      Masz nadrobić ten stracony czas
+      Dziś już nowa miłość do mnie śmieje się
+      Los mi daje szansę jeszcze jeden raz
+    chords: |-
+      a d
+      E a
+      a d
+      E a
+    shift: false
+  - refren: 1

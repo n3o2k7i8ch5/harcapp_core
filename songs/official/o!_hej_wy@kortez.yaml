@@ -1,0 +1,137 @@
+id: o!_hej_wy@kortez
+title: Hej Wy
+hid_titles: []
+text_authors:
+  - Łukasz Federkiewicz
+composers:
+  - Łukasz Federkiewicz
+performers:
+  - Kortez
+release_date: "2018-09-19T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "3BnfiJnHXvk"
+add_pers:
+  - person:
+      name: Michał Cholewczyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.cholewczynski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Pamiętam, jak mówili na mnie
+      Z nim będzie trudno, bo to zbój
+      I zawsze gdzieś w ostatniej ławce
+      Odpływałem
+    chords: |-
+      d C
+      d C
+      d C
+      B
+    shift: false
+  - text: |-
+      Wróżyli mi, że skończę marnie
+      Patrz, jaki wtedy mieli dar
+      Choć nie dmuchali w moje żagle
+      Odpłynąłem
+    chords: |-
+      d C
+      d C
+      d C
+      B
+    shift: false
+  - text: |-
+      Hej wy
+      Czy jeszcze pamiętacie
+      Podmiejski park?
+      Jak tamte miejsca były nasze?
+      Jak u stóp mieliśmy cały świat?
+
+      Hej wy
+      Co na mnie tak patrzycie?
+      To nadal ja
+      Jak wtedy stoję przy tablicy
+      I nie jestem pewien cały czas
+    chords: |-
+      d F
+      C
+      d F C
+      d F C
+      g d
+
+      d F
+      C
+      d F C
+      d F C
+      g d
+    shift: false
+  - text: |-
+      Ostatnio wstać mi coraz trudniej
+      Za długa noc, za krótki dzień
+      A każdy miesiąc jest jak grudzień
+      Przez żaluzje
+    chords: |-
+      d C
+      d C
+      d C
+      B
+    shift: false
+  - text: |-
+      Już nie wypada mi być smutnym
+      Zamawiam blisko, wszystko mam
+      Nocna Warszawa i jej skutki
+      Już nie czekam
+    chords: |-
+      d C
+      d C
+      d C
+      B
+    shift: false
+  - text: |-
+      Hej wy
+      Co na mnie tak patrzycie?
+      To nadal ja
+      Jak wtedy stoję przy tablicy
+      I nie jestem pewien cały czas
+
+      Hej wy
+      Czy jeszcze tam jesteście?
+      To nadal ja
+      Co się podziało w smutnym mieście
+      Że milczycie wszyscy tyle lat?
+    chords: |-
+      d F
+      C
+      d F C
+      d F C
+      g d
+
+      d F
+      C
+      d F C
+      d F C
+      g d
+    shift: false
+  - text: |-
+      I po co wszystko tobą pachnie
+      Skoro tak dawno jesteś gdzieś?
+      Mówili mi, że będzie łatwiej
+      Minie z czasem
+    chords: |-
+      d C
+      d C
+      d C
+      B
+    shift: false

@@ -1,0 +1,77 @@
+id: o!_zew_gor
+title: Zew gór
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Ida Bechtold
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: i.bechtold@sp.120.elodz.edu.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ten miły chlupot błota pod butami
+    Szlak nie przetarty pośród zboczy gór
+    Ten zew pamiętasz całymi latami
+    I co rok wracasz wędrować wśród gór
+  chords: |-
+    a C d E
+    a C d E
+    a C d E
+    a C d E
+  shift: true
+parts:
+  - text: |-
+      Gdy w plecak wciskasz resztę swoich gratów
+      Rurki namiotu no i jeszcze coś
+      Gdzieś w głowie świta myśl prosta i głupia
+      Dokąd wariacie przecież masz już dość
+    chords: |-
+      a C d E
+      a C d E
+      a C d E
+      a C d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy już góry mrok gesty okrywa
+      Potoki grają monotonny song
+      Gdy szeptu stoków nic już nie przerywa
+      Do ciebie we śnie wraca znowu on
+    chords: |-
+      a C d E
+      a C d E
+      a C d E
+      a C d E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wracasz do domu pociągiem spóźnionym
+      Gorąca kąpiel w myślach twoich tkwi
+      Senne powieki wiszą jak zasłony
+      A stukot kół przypomina ci
+    chords: |-
+      a C d E
+      a C d E
+      a C d E
+      a C d E
+    shift: false
+  - refren: 1

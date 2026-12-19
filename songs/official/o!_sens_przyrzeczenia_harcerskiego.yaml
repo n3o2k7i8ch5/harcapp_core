@@ -1,0 +1,68 @@
+id: o!_sens_przyrzeczenia_harcerskiego
+title: Sens Przyrzeczenia Harcerskiego
+hid_titles: []
+text_authors:
+  - "Tomasz Koza 🐐"
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: koza.tomasz.13@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bo harcerstwo, to rzut w ciemno
+    Braterska gra
+    Rzuć wszystko, i
+    Idź w szeroki świat
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      Mam szczerą wolę
+      Jestem pewien swej decyzji
+      Chcę się związać tą przysięgą
+      Bez przymusu cudzych rąk
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Pełnić służbę Bogu i Polsce
+      Najwyższemu i ojczyźnie
+      Na dobre i na złe
+      Na chłód nocy i blask poranka
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Nieść chętną pomoc bliźnim
+      Ludziom dobrym, czy też złym
+      Przyjacielą i wrogom
+      Czasem za nich ponieść krzyż
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Być posłusznym prawu harcerskiemu
+      Tym zbiorze 10 praw
+      Które wskazują drogę przez życie
+      Lecz nie niszczą twoich snów
+    chords: ""
+    shift: false
+  - text: |-
+      Czy już rozumiesz?
+      Jaki sens to ma
+      Zastanów się jeszcze raz
+      Czy jesteś gotów to przysiąc
+    chords: ""
+    shift: false

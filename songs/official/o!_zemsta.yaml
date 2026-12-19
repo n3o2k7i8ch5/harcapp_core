@@ -1,0 +1,106 @@
+id: o!_zemsta
+title: Zemsta
+hid_titles:
+  - Prawy Ostry
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: b-IY8sYsdeE
+add_pers:
+  - person:
+      name: Emilia Jasińska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia06jasinska@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Walcz i giń - to rozkaz Twój
+    Posłuszny bądź, bo wdepniesz w gnój
+    I nie uciekaj od wrogich kul
+    Za Anglię zdychaj, tak każe król
+  chords: |-
+    F D
+    e G a
+    F D
+    e F G a
+  shift: true
+parts:
+  - text: |-
+      W pochmurny dzień zwinęli nas
+      Dwudziestu chłopa - to w sam raz
+      W kajdany ręce przybrali wnet
+      I popędzili nad morza brzeg
+
+      W gardziele okrętu, gdzie szczur nawet gnił
+      Wepchnęli wszystkich, kto jeszcze żył
+      I nikt nie spytał, czy matka wie
+      Że właśnie żołnierzem króla stałeś się
+    chords: |-
+      a G
+      F B G
+      a G
+      F e a
+
+      a G
+      F B G
+      a G
+      F e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Trzeciego dnia zaczęło się
+      Wiatr łzy wyciskał na mokry deck
+      A Hiszpan walił ze wszystkich luf
+      Do dziś nikt nie wie, ile wtedy spadło głów
+
+      Dowódca nasz pod pokład zbiegł
+      W najdalszym kącie na kolana legł
+      Histeria w oczach i głupi śmiech
+      Tak właśnie wydał swój ostatni dech
+    chords: |-
+      a G
+      F B G
+      a G
+      F e a
+
+      a G
+      F B G
+      a G
+      F e a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nazajutrz, gdy opadły mgły
+      Nie było ważne gdzie Oni, gdzie My
+      Zwycięzcą był ten, kto jeszcze żyw
+      Kogo stać jeszcze na ostatni zryw
+
+      To właśnie wtedy poczułem, że
+      W morze me życie wpisane jest
+      Na statku, co Jego Królewską mość
+      O pianę na pysku przyprawi i dziką złość
+    chords: |-
+      a G
+      F B G
+      a G
+      F e a
+
+      a G
+      F B G
+      a G
+      F e a
+    shift: false
+  - refren: 1

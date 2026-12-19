@@ -1,0 +1,91 @@
+id: o!_lodki
+title: Łódki
+hid_titles: []
+text_authors:
+  - Andrzej Korycki
+composers:
+  - Andrzej Korycki
+performers:
+  - Andrzej Korycki
+  - Dominika Żukowska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: pNYWsMfhErY
+add_pers:
+  - person:
+      name: Julia Grela
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Siedzi w niebie siwy anioł
+      Ostry ma scyzoryk
+      I tak sobie w ciszy struga
+      Struga łódki z kory
+      I sam nie pamięta
+      Ile to już lat
+      Wystrugane z kory łódki
+      Puszcza anioł w świat
+    chords: |-
+      e a
+      H7 e
+      e a
+      D G
+      a a
+      a e
+      e a
+      H7 e
+    shift: false
+  - text: |-
+      W łódce miejsca nie za wiele
+      Ot, dla jednej duszy
+      Co ją z ziemi do anioła
+      Łódka przewieźć musi
+      Lecz gdy miłość wielka
+      Trudno rozstać się
+      W jednej łódce hen do nieba
+      Płyną dusze dwie
+    chords: |-
+      e a
+      H7 e
+      e a
+      D G
+      a a
+      a e
+      e a
+      H7 e
+    shift: false
+  - text: |-
+      I nam może też już anioł
+      Takie łódki struga
+      Gdy je puści niech ich droga
+      Do nas będzie długa
+      I niech błądzą w chmurach
+      Cieszy każdy dzień
+      Nim z błękitu spłynie ku nam
+      Małej łódki cień
+    chords: |-
+      e a
+      H7 e
+      e a
+      D G
+      a a
+      a e
+      e a
+      H7 e
+    shift: false

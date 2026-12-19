@@ -1,0 +1,140 @@
+id: o!_laznia@wiktor_zborowski
+title: Łaźnia (Банька по белому)
+hid_titles: []
+text_authors:
+  - Włodzimierz Wysocki
+  - Roman Kołakowski
+composers:
+  - Włodzimierz Wysocki
+performers:
+  - Wiktor Zborowski
+release_date: "1968-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "7J5FvjtJAYs"
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ogień w łaźni mi rozpal, kamienie grzej
+    Niech na skórze pojawi się sól
+    Żar prawdziwy potrzebny jest duszy mej
+    Żeby z potem wytopił się ból
+  chords: |-
+    a d
+    d E E7 d
+    a d
+    d E E7 d
+  shift: true
+parts:
+  - text: |-
+      Ogień w łaźni mi rozpal i wódki wlej
+      Bo dreszcz zimny mnie przeszył na skroś
+      Może gdy się zanurzę w gorącą biel
+      Zdołam rozgrzać wystygłą już złość?
+      Wiatr za duży dokoła na moją sierść
+      Dech z gorącą pomieszał się mgłą
+      I tatuaż zsiniały zdobiący pierś
+      Pulsującą nabiega już krwią
+    chords: |-
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Czy potrafię o wszystkim powiedzieć wam?
+      Ludzie w śnieg się walili jak las
+      Z tamtym czasów ten profil Stalina mam
+      A z późniejszych Marinkę en face
+      Jasną przyszłość zwiastował nam czarny chleb
+      Raj tworzyliśmy, żeby w nim żyć
+      I strzelaliśmy wrogom z nagana w łeb
+      Święcie wierząc, że tak musi być!
+    chords: |-
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyszli rano, przed świtem... Pamiętam, że
+      Jeden młodszy mógł być niż mój brat
+      I z Syberii na Sybir zabrali mnie
+      Do więzienia bez murów i krat
+      Do kopalni skierował mnie naród nasz
+      Sztolnie w skale kazali mi tłuc
+      Lecz wykłułem na piersi Stalina twarz
+      Święcie wierząc, że rację ma wódz
+    chords: |-
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Nienawidzę skarg próżnych - nie, nie jest źle!
+      Przecież żyję, a życie to cud!
+      Od przeszłości koszmarnej uwalniam się
+      Zmywam z siebie cierpienie i brud!
+      Ruszam z witką brzozową w ostatni bój!
+      Smagam ciało aż płyną mi łzy
+      Na tatuaż Stalina - ideał mój
+      Który jawę przemienił w złe sny
+    chords: |-
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+      a d
+      d E E7 d
+    shift: false
+  - refren: 1
+  - text: |-
+      Rozpal mi
+      Nie pal mi
+      Rozpal mi
+      Nie pal mi
+      Rozpal mi
+    chords: |-
+      E
+      E7
+      E
+      E7
+      a
+    shift: false

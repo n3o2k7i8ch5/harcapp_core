@@ -1,0 +1,70 @@
+id: o!_wigwam
+title: Wigwam
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: F_kukEk8IuM
+add_pers:
+  - person:
+      name: dh. Emilia Suchańska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.suchanska18@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zbudujmy wigwam
+    A w nim rozpalmy ogień wieczny
+    Rozległy wigwam
+    Gdzie każdy będzie już bezpieczny
+    I śpiewać będzie z nami
+    Wolności wielką pieśń
+    Spróbujmy własnymi ręcami
+    Ogromny wigwam wznieść
+  chords: |-
+    A
+    D E
+    A
+    D E
+    D E
+    A fis
+    D E
+    A D E A
+  shift: true
+parts:
+  - text: |-
+      Gdy przewieją nas już wszystkie zimne wiatry
+      Gdy przemoczą nas do nitki wszystkie deszcze
+      Policzymy na swym ciele ślady prawdy
+      Pomyślimy o spoczynku, ale jeszcze
+    chords: |-
+      fis A
+      fis A
+      D A
+      E D E
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy opuszczą nas już wszyscy przyjaciele
+      I gdy nawet dobry Bóg zapomni o nas
+      Gdy stracimy wszystkie piękne wzniosłe cele
+      Gdy odechce nam cokolwiek się budować
+    chords: |-
+      fis A
+      fis A
+      D A
+      E D E
+    shift: false

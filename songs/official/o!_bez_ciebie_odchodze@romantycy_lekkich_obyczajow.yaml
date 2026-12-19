@@ -1,0 +1,94 @@
+id: o!_bez_ciebie_odchodze@romantycy_lekkich_obyczajow
+title: Bez Ciebie odchodzę
+hid_titles: []
+text_authors:
+  - Damian Lange
+composers:
+  - Romantycy lekkich obyczajów
+performers:
+  - Romantycy lekkich obyczajów
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: H8DICpyiWhQ
+add_pers:
+  - person:
+      name: Filip Piela
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "1. KDSH „Świt”"
+      srodowisko:
+        hufiecSlug: podkrakowski
+      comment: null
+    email_ref: filip.piela0209@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: filip.piela0209@gmail.com
+  contribution_date: "2026-06-28T15:16:18.058"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Świat nie jest zły poczekaj tu trochę
+    Jesteśmy źli mówiąc nie mogę
+    Dotknij mnie już bo tak jest po drodze
+    Daj poczuć się bez Ciebie odchodzę
+  chords: |-
+    a G
+    d E
+    a G
+    d E
+  shift: true
+parts:
+  - text: |-
+      Witam wszystkich zgromadzonych
+      Wszystkich zaspanych i tych obudzonych
+      Pogadajmy dziś o bzdurach
+      Jest w nas przecież zła kultura
+
+      Jedni milczą bo tak lepiej
+      Kupić sobie słowa nie wiem
+      Podkręcony jest ten klimat
+      Gdy w pieniądzach problem pływa
+      Gdy w pieniądzach problem pływa
+    chords: |-
+      a
+      a
+      C
+      G
+
+      a
+      a
+      C
+      G F
+      G F G
+    shift: false
+  - refren: 1
+  - text: |-
+      Koniec spotkania proszę wychodzić
+      Jeden jest morał trzeba coś zdobyć
+      I najlepiej własny spokój
+      Jak to mówią krok po kroku
+
+      Wojna w myślach to codzienność
+      Lecz istnieje jeszcze zmienność
+      Z obserwacji tego świata
+      Wiodę życie z szczęściem w ratach
+      Wiodę życie z szczęściem w ratach
+    chords: |-
+      a
+      a
+      C
+      G
+
+      a
+      a
+      C
+      G F
+      G F G
+    shift: false
+  - refren: 2

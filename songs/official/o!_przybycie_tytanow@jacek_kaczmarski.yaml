@@ -1,0 +1,108 @@
+id: o!_przybycie_tytanow@jacek_kaczmarski
+title: Przybycie tytanów
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Q_HxI1mCObQ
+add_pers:
+  - person:
+      name: mło. Mateusz Piróg
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: remkkiii@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Idą tytania
+    Na świat zesłania
+    Żeby naprawić zło!a
+    I wiemy to z ostatniej chwili
+    Że gdzieś już nawet naprawili
+  chords: |-
+    a
+    a
+    a B
+    B a
+    B E a
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Krok ich nam w uszach od dawna brzmia
+      Ale postaci nie widać wciąż
+      Czujemy tylko jak ziemia drżyB
+      Pod krokiem który drąży jej miąższ
+      Na wschód, na zachód zerkamy kątema
+      Czy już górują nad horyzontem
+      Lecz ciągle nic, prócz kroku ech
+      Co poniektórym wstrzymuje dech
+      Inni zaś z myślą nie nową się kryjąa
+      - Może to tylko tak serca nam biją?
+    chords: |-
+      a
+      F
+      B
+      E E4 E
+      a
+      F
+      B
+      E E4 E
+      a F
+      E E4 E
+    shift: false
+  - refren: 1
+  - text: |-
+      Prasa zarzuca nam zabobony
+      Ale maluje się domów frontony
+      Z więzień przed czasem wypuszcza się
+      Wojsko podwaja pobory swe!
+      W kwiatach arterie lśnią wylotowe
+      Czołgi po lasach stoją gotowe
+      Milczą agencje TASS i PAP
+      Ale wciąż słychać tytanów człap!
+      Czuje się w każdym ruchu i zdaniua
+      - Idą tytani! Idą tytani! Idą tytani! Idą tytani!
+      Grom! Huk! Trzask! Pył!
+    chords: |-
+      a
+      F
+      B
+      E E4 E
+      a
+      F
+      B
+      E E4 E
+      F
+      E E4 E
+      E E4 E
+    shift: false
+  - text: |-
+      Przeszli tytani
+      Na świat zesłani
+      Żeby naprawić zło
+      Byliśmy dla nich za mali
+      Nie zobaczyli - zdeptali
+    chords: |-
+      a
+      a
+      a B
+      B a
+      B E a
+    shift: false

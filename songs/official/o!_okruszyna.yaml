@@ -1,0 +1,111 @@
+id: o!_okruszyna
+title: Okruszyna (Do Pana)
+hid_titles: []
+text_authors:
+  - Mariusz Zadura
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W tym kraju, gdzie kruszynę chleba
+      Z ziemi się podnosi
+      Gdzie tysiąc lat historii uczy prawdy
+      I mądrości
+      Gdzie oczy dziewcząt są jak niebo
+      Nad głowami modre
+      Tu przyszło nam żyć i umierać
+      Na złe i na dobre
+    chords: |-
+      G C
+      D e D
+      G C D
+      C G C D
+      G C
+      D e D
+      G C
+      D C G
+    shift: false
+  - text: |-
+      	W tym kraju, gdzie bywają
+      	Dni i noce niespokojne
+      	Przeklęci niech na zawsze będą ci
+      	Co wielbią wojnę
+    chords: |-
+      C D
+      e
+      C D
+      C G C D
+    shift: false
+  - text: |-
+      Gdzie proza życia co dzień
+      I najwięksi są poeci
+      Tu przyszło nam zbudować dom
+      I wychować dzieci
+    chords: |-
+      G C
+      D e D
+      G C
+      D C G
+    shift: false
+  - text: |-
+      	O Panie daj nam przetrwać
+      	Z twarzą ten czas bez twarzy
+      	Od wojny i od choroby
+      	Uchroń dom bez gospodarzy
+      	Daj pokój, daj marzenia
+      	Daj też ciężkiej pracy owoc
+      	I jeszcze raz nam Panie pozwól
+      	Nadzieje nasze odbudować, odbudować
+    chords: |-
+      C D
+      e
+      C D
+      e
+      C D
+      e
+      C D
+      C D G C D
+    shift: false
+  - text: |-
+      O jeszcze jedno proszę Panie
+      W swej ziemskiej lichości
+      Uchroń nasz dom przed wizytami
+      Nieproszonych gości
+    chords: |-
+      G C
+      D e D
+      G C
+      D C G
+    shift: false
+  - text: |-
+      	O jeszcze jedno proszę Panie
+      	W swej ziemskiej lichości
+      	Uchroń nasz dom przed wizytami
+      	Nieproszonych gości
+    chords: |-
+      C D
+      e
+      C D
+      C D G C D
+    shift: false

@@ -1,0 +1,133 @@
+id: o!_northwest_passage@ryczace_dwudziestki
+title: Northwest passage
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Ryczące Dwudziestki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XboMbs9QChc
+add_pers:
+  - person:
+      name: pwd. Michał Mętel
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: michal.metel@zhp.net.pl
+    user_key_ref: "923093"
+contributor_data:
+  email: jacek.pelczar@zhp.net.pl
+  contribution_date: "2025-09-07T18:25:10.794"
+  accepted_contribution_rules_version: v19.08.2025
+tags:
+  - "#Refleksyjne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Spróbuj chociaż raz
+    North-westowe przejście zdobyć
+    Znajdź miejsca gdzie zimował Franklin
+    U Beauforta wrót
+    Wykuj własny szlak
+    Przez kraj dziki i surowy
+    Przejdź drogą północ-zachód
+    Poza lód
+  chords: |-
+    D A
+    G h
+    G D
+    e G
+    D A
+    G h
+    G D
+    A D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Brnę przez kry na zachód
+      Od Davisa zimnych wrót
+      Szlakiem tych, których bogactwa
+      Wiodły na daleki wschód
+      Sławę zdobyć chcieli
+      Został po nich tylko proch
+      Białe kości popłynęły
+      Gdzieś na dno
+    chords: |-
+      G D
+      A h
+      G D
+      A D
+      G D
+      A h
+      G D
+      A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Trzy wieki przeminęły
+      Na wyprawę ruszam znów
+      Śladami dzielnych chłopców
+      Co walczyli z furią mórz
+      Miasta z lodu wyrastają
+      By rozpłynąc za mną się
+      Jak odkrywcom dawnym wskażą
+      Nowy brzeg
+    chords: |-
+      G D
+      A h
+      G D
+      A D
+      G D
+      A h
+      G D
+      A e
+    shift: false
+  - refren: 1
+  - text: |-
+      Mile wloką się bez końca
+      Całą noc pcham się na West
+      Tu McKenzie, David Thompson
+      Cała reszta z nimi też
+      Wytyczali dla mnie drogę
+      Wśród iskrzących lodem gór
+      W mroźnych wiatrach głos ich słyszę
+      Jak ze snu
+    chords: |-
+      a F
+      C G
+      a F
+      C G C
+      a F
+      C a
+      F C
+      G a
+    shift: false
+  - refren: 1
+  - text: |-
+      I czymże ja się różnię
+      Od pionierów szlaków tych?
+      Tak, jak oni, porzuciłem życie
+      Pośród bliskich mi
+      By znów odkryć North-West Passage
+      Dla tak wielu koniec snów
+      Ale marzę, bym do domu
+      Wrócić mógł
+    chords: |-
+      G D
+      A h
+      G D
+      A D
+      G D
+      A h
+      G D
+      A e
+    shift: false
+  - refren: 1

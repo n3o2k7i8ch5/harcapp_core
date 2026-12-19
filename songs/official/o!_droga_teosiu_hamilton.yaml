@@ -1,0 +1,139 @@
+id: o!_droga_teosiu_hamilton
+title: Droga Teosiu
+hid_titles: []
+text_authors:
+  - Dorota Kozielska
+composers: []
+performers:
+  - Kuba Jurzyk I Bartek Kozielski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: KcY9_WiTFVE
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Będę patrzył jak dorastasz w kraju
+    Wspaniałym tak jak Ty
+    I młodym tak jak Ty
+    Krew przelaliśmy za cały naród
+    Byś mogła uczyć się
+    Wolnością cieszyć się
+    I zadziwić wszystkich nas
+
+    Któregoś dnia
+    Ty zadziwisz wszystkich nas
+    Któregoś dnia
+  chords: |-
+    A E
+    fis
+    D
+    A E
+    fis
+    D
+    D A
+
+    A E fis
+    D
+    A E fis
+  shift: true
+parts:
+  - text: |-
+      Droga Teosiu, mały
+      Kwiatku mój
+      Tak cieszę się
+      Że zesłał mi Cię Bóg
+      Gdy spojrzałaś na mnie pierwszy raz
+      Zachwiał się mój świat
+    chords: |-
+      A
+      E
+      fis
+      D
+      A E
+      fis
+      D
+    shift: false
+  - text: |-
+      Odkąd tu jeteś, mały
+      Cudzie mój
+      Zmieniłem się
+      Świat przestał wołać mnie
+      Gdy we śnie
+      Uśmiechasz się
+      Rozbrajasz mnie
+      A mój strach odpływa gdzieś
+    chords: |-
+      A
+      E
+      fis
+      D
+      A
+      E
+      fis
+      D
+    shift: false
+  - refren: 1
+  - text: |-
+      Dziś rozpromienia mnie
+      Ta jedna myśl
+      Mój syn
+      Mój piękny syn
+      Duma to zbyt mało synku mój
+      Na to co dziś czuję nie ma słów
+
+      Nikt mój Filipku nie jest
+      Ważny dziś
+      Jak Ty
+      Gdy we śnie
+      Uśmiechasz się
+      Cały świat odpływa gdzieś
+    chords: |-
+      A E
+      fis
+      E
+      A
+      E fis
+      E
+
+      A E
+      fis
+      E
+      A E
+      fis
+      E
+    shift: false
+  - text: |-
+      Bez ojca ciężko jest żyć
+      (Więc blisko Ciebie chcę być)
+      Chcę patrzeć jak szybko rośniesz mi
+      Jedno obiecać chcę Ci
+      (Córeczko przysięgam Ci)
+      Będziesz bezpiecznie i w szczęściu żyć
+    chords: |-
+      D E D
+      E D
+      E D E D
+      E D
+      E D
+      E D E D
+      E
+    shift: false
+  - refren: 1

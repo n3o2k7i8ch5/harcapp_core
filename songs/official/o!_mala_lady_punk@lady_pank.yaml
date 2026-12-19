@@ -1,0 +1,79 @@
+id: o!_mala_lady_punk@lady_pank
+title: Mała Lady Punk
+hid_titles: []
+text_authors:
+  - Andrzej Mogielnicki
+composers:
+  - Jan Borysewicz
+performers:
+  - Lady Pank
+release_date: "1982-11-10T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: NONBR2FzrCw
+add_pers:
+  - person:
+      name: Maria Łakoma
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maria.lakoma@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Z piątku na sobotę
+    Idzie raz va bank
+    Zabłąkany motyl
+    Mała Lady Pank
+  chords: |-
+    E H A H
+    E H A H
+    E H A H
+    E H A H
+  shift: true
+parts:
+  - text: |-
+      Nie pytaj jej o nic
+      Nie odpowie ci
+      Nie pytaj jak minął cały tydzień zły
+      W szkole, w domu
+      Wciąż to samo
+      Że czasami chce się wyć
+      Sam pomyśl
+      Jak długo można w cnocie żyć?
+    chords: |-
+      cis
+      H A
+      cis H A
+      cis
+      H
+      A
+      cis
+      H A
+    shift: false
+  - refren: 1
+  - text: |-
+      We włosach paciorki
+      I niebieskie brwi
+      Złocona żyletka w klapie kurtki lśni
+      Po koncercie, pod hotelem
+      Jak uparty czeka psiak
+      Aż idol z gitarą
+      Wreszcie da jej znak
+    chords: |-
+      cis
+      H A
+      cis H A
+      cis H
+      A
+      cis
+      H A
+    shift: false
+  - refren: 2

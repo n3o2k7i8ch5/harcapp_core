@@ -1,0 +1,79 @@
+id: o!_wszystko_jedno@video
+title: Wszystko jedno
+hid_titles: []
+text_authors:
+  - Video
+composers:
+  - Video
+performers:
+  - Video
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: OUaRbA1fYSg
+add_pers:
+  - person:
+      name: Adam Dębski
+      rankHarc: ZhrCwik
+      rankInstr: null
+      druzyna: "4 Łańcucka Druzyna Harcerzy \"Karacena\" im. 10 PSK"
+      srodowisko:
+        orgSlug: zhr
+      comment: null
+    email_ref: adamdebski2010@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: adamdebski2010@gmail.com
+  contribution_date: "2026-09-20T17:12:29.137"
+  accepted_contribution_rules_version: v05.10.2025
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeśli to ostatni w życiu dzień
+    Jeśli jutra nie ma być na pewno
+    Z każdym łykiem żal mi coraz mniej
+    Jest mi doskonale wszystko jedno
+
+    Jeśli to ostatni w życiu dzień
+    Jeśli jutra nie ma być na pewno
+    Z każdym łykiem żal mi coraz mniej
+    Wiem, że dzisiaj tańczysz tylko ze mną
+  chords: |-
+    a C G D
+    a C G D
+    a C G D
+    a C G D
+
+    a C G D
+    a C G D
+    a C G D
+    a C G D
+  shift: true
+parts:
+  - text: |-
+      Chmury płyną gdzieś za oknem
+      Choć na chwilę złapmy oddech
+      Słońce patrzy w dół, zazdrosne
+      I wszystko jasne, i takie proste (proste)
+    chords: |-
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Słowa milczą jak najgłośniej
+      W zimny wieczór jak na wiosnę
+      A ty przez ulicę znów nieostrożnie (nieostrożnie)
+      Biegniesz do mnie tu (do mnie)
+    chords: |-
+      a C G D
+      a C G D
+      a C G D
+      a C G D
+    shift: false
+  - refren: 1

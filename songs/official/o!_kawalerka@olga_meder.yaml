@@ -1,0 +1,98 @@
+id: o!_kawalerka@olga_meder
+title: Kawalerka
+hid_titles: []
+text_authors:
+  - Olga Meder
+composers:
+  - Olga Meder, Michał Bojke
+performers:
+  - Olga Meder
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nhuLO8vuD2Q
+add_pers:
+  - person:
+      name: phm. Alan Filas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alan.filas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tak, to ja jestem do wynajęcia
+    Dzięki mnie masz takie powodzenie
+    Jestem tylko tymczasowym schronem
+    Nie zasługuję, by nazwać się twoim domem
+  chords: |-
+    h fis E
+    h fis E
+    h fis E
+    h fis E
+  shift: true
+parts:
+  - text: |-
+      Szukaj mnie w gąszczu ofert
+      Szukaj mnie, bo poddawać się nieładnie proszę Cię
+      Teraz trend jest na to, żeby było gorzej
+      Teraz trend jest na to, żeby było drożej
+
+
+      A ja czekam, nie odwiedza mnie nic, oprócz ciszy
+      Stoję samotnie w środku pustka
+      Nie odbija się nikt w lustrach
+      Chcę, żeby w końcu się zadziało
+      Chcę, żeby w końcu mnie wybrano
+      Chcę, wreszcie poczuć się bezpiecznie
+      Chcę, ale jak widać nieskutecznie
+    chords: |-
+      h fis E
+      h fis E
+      h fis E
+      h fis E
+      h fis E
+      h fis E
+      h fis E
+      h fis
+      E
+      h fis E
+      h fis E
+      h fis E
+      h fis E
+    shift: false
+  - refren: 1
+  - text: |-
+      Może za dużo wymagam, może
+      Jestem dla Ciebie za droga, może
+      Nie stoję w centrum wszechświata, może
+      Uśmiech Ci skradła inna chata, może
+      Za mały metraż, brak dystansu, może
+      Ponad dwa koła na osobę, może
+      Chciałbyś za darmo coś pod nosem, albo
+      Nie umiesz się przejąć moim losem
+    chords: |-
+      h fis E
+      h fis E
+      h fis E
+      h fis E
+      h fis E
+      h fis E
+      h fis E
+      h fis E
+    shift: false
+  - refren: 1
+  - text: ""
+    chords: h
+    shift: false

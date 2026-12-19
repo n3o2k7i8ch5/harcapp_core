@@ -1,0 +1,79 @@
+id: o!_wieje_wiatr
+title: Wieje wiatr
+hid_titles: []
+text_authors:
+  - Wojtek Szymański
+composers:
+  - Wojtek Szymański
+performers:
+  - Dom o Zielonych Progach
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Yl350iAFr8Y
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wieje wiatr w mojej głowie
+    Nad doliny i nad sady niesie mnie
+    Wieje wiatr w mojej głowie
+    On pieśń wolności niesie mi
+  chords: |-
+    e D
+    a7 h7 e
+    e D
+    a7 h7 e
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      I choćbym drogę zagubił
+      I nie wiedział dokąd iść
+      I wszystko co wokół mnie
+      Straciło nagle sens
+      Przyjaciele by odeszli
+      Znikli nagle by gdzieś
+      I cała wiara moja
+      Rozpadła by się w pył
+    chords: |-
+      C
+      h
+      C
+      h
+      C
+      h
+      C
+      h
+    shift: false
+  - refren: 1
+  - text: |-
+      I choćbym całą nadzieję
+      Utracił z dnia na dzień
+      A chmury czarne jak noc
+      Przyćmiły by mi słońce
+      I sam bym został jak palec
+      Pośród nieprzebytych gór
+      I miłości bym nie miał
+      Zagubił bym ją
+    chords: |-
+      C
+      h
+      C
+      h
+      C
+      h
+      C
+      h
+    shift: false
+  - refren: 1

@@ -1,0 +1,63 @@
+id: o!_jestem_harcerzem
+title: Jestem harcerzem
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: zVp_NmC2kng
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Być wytrwałym, silnym być
+    Oto co przyświeca mi
+    To jest cel którego chce
+    Boże, tylko daj mi sił
+  chords: |-
+    h G A
+    h G A
+    h G A
+    h G A
+  shift: true
+parts:
+  - text: |-
+      Jestem harcerzem i mocno wierzę
+      We wszystkie szczytne ideały
+      One są dla mnie niczym wyzwanie
+      Któremu stawiam codziennie czoła
+    chords: |-
+      d a
+      d a
+      d a
+      d a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jest dziesięć praw i dobrze wiem
+      Że według nich pójdę swą drogą
+      Lilijki znak i krzyża cień
+      One w mym życiu mi pomogą
+    chords: |-
+      d a
+      d a
+      d a
+      d a
+    shift: false
+  - refren: 1

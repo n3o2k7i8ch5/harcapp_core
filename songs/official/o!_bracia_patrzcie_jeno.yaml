@@ -1,0 +1,142 @@
+id: o!_bracia_patrzcie_jeno
+title: Bracia patrzcie jeno
+hid_titles: []
+text_authors:
+  - Franciszek Karpiński
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_GASYIfNvN0"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Bracia patrzcie jeno
+      Jak niebo goreje
+      Znać, że coś dziwnego
+      W Betlejem się dzieje
+      Rzućmy budy, warty, stada
+      Niechaj nimi Pan Bóg włada
+      A my do Betlejem
+      Do Betlejem
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D
+      E A
+      E A
+      D
+      A D
+    shift: false
+  - text: |-
+      Patrzcie, jak tam gwiazda
+      Światłem swoim miga
+      Pewnie dla uczczenia
+      Pana swego ściga
+      Krokiem śmiałym i wesołym
+      Śpieszmy i uderzmy czołem
+      Przed Panem w Betlejem
+      Przed Betlejem
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D
+      E A
+      E A
+      D
+      A D
+    shift: false
+  - text: |-
+      Wszakże powiedziałem
+      Że cuda ujrzymy
+      Dziecię, Boga świata
+      W żłobie zobaczymy
+      Patrzcie, jak biednie okryte
+      W żłóbku Panię znakomite
+      W szopie przy Betlejem
+      Przy Betlejem
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D
+      E A
+      E A
+      D
+      A D
+    shift: false
+  - text: |-
+      Jak prorok powiedział
+      Panna zrodzi Syna
+      Dla ludu całego
+      Szczęśliwa nowina
+      Nam zaś radość w tej tu chwili
+      Gdyśmy Pana zobaczyli
+      W szopie przy Betlejem
+      Przy Betlejem
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D
+      E A
+      E A
+      D
+      A D
+    shift: false
+  - text: |-
+      Betlejem miasteczko
+      W Juda sławnem będzie
+      Pamiętnem się stanie
+      W tym kraju i wszędzie
+      Ucieszmy się więc ziomkowie
+      Pana tego już uczniowie
+      W szopie przy Betlejem
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D
+      E A
+      E A
+      D
+      A D
+    shift: false
+  - text: |-
+      Obchodząc pamiątkę
+      Odwiedzin pasterzy
+      Każdy czciciel Boga
+      Co w Chrystusa wierzy
+      Niech się cieszy i raduje
+      Że Zbawcę swego znajduje
+      W szopie przy Betlejem
+      Przy Betlejem
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D
+      E A
+      E A
+      D
+      A D
+    shift: false

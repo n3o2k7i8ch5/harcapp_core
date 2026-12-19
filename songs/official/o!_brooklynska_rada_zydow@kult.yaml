@@ -1,0 +1,117 @@
+id: o!_brooklynska_rada_zydow@kult
+title: Brooklyńska rada Żydów
+hid_titles: []
+text_authors:
+  - Kazik Staszewski
+composers:
+  - Kult
+  - Krzysztof Banasik
+performers:
+  - Kult
+release_date: "2001-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: F8laMm-YyLY
+add_pers:
+  - person:
+      name: Damian Daszyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: "64 Łódzka Drużyna Starszoharcerska \"Szpony\""
+      srodowisko:
+        hufiecSlug: lodz_polesie
+        hideOrg: true
+      comment: null
+    email_ref: bombodamian388@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: bombodamian388@gmail.com
+  contribution_date: "2026-06-28T15:30:18.868"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Łąka na niebie się kończy
+    Ja tańczę, tańczę na słońcu
+    Słowo, na które czekałem
+    Padło z Twoich ust w końcu
+    Tańczę, ja tańczę na łące
+    Przecież łąka to słońce
+    Mądrze świat został stworzony
+    Dzięki za to Ci Ojcze
+  chords: |-
+    G G G G
+    G G G Gis
+    G G G G
+    G G G Gis
+    G G G G
+    G G G Gis
+    G G G G
+    G G G Gis
+  shift: true
+parts:
+  - text: |-
+      Na granicy między bożnicami
+      Zebrała się rada rozumnych
+      Co począć by młodzi zaczęli
+      Jak kiedyś zachodzić do domów świątynnych?
+      By starsi nie stali pod deszczem
+      Co lunął ze wszystkich zebranych wstydów
+      Będzie to krótka opowieść
+      O Brooklyńskiej Radzie Żydów
+    chords: |-
+      G G G G
+      G G G Gis
+      G G G G
+      G G G Gis
+      G G G G
+      G G G Gis
+      G G G G
+      G G G Gis
+    shift: false
+  - refren: 1
+  - text: |-
+      Młodzi chcą czegoś zupełnie innego
+      Od tego co chcieliby starsi
+      Stary rabin tak mówił
+      Przyklasnęli mu wszyscy niemalże
+      Młodzi świat inny dostają
+      Niźli starsi dostali
+      Teraz oklaski rozległy się nawet
+      Z najdalszej części sali
+    chords: |-
+      G G G G
+      G G G Gis
+      G G G G
+      G G G Gis
+      G G G G
+      G G G Gis
+      G G G G
+      G G G Gis
+    shift: false
+  - refren: 1
+  - text: |-
+      Tu na Williamsburgu tak mało młodzieży
+      Zaszczyca wizytą swoją Pana
+      Dla nich ktoś wielki to Beastie Boys
+      Czy nawet czasem muzyka czarna, Aj-waj!
+      Mogliście słuchać co wam mówili
+      Dotrzymać też było z nimi umów
+      Kiedy rozmawiać z wami chcieli jeszcze
+      Radziła Brooklyńska Rada Żydów
+    chords: |-
+      G G G G
+      G G G Gis
+      G G G G
+      G G G Gis
+      G G G G
+      G G G Gis
+      G G G G
+      G G G Gis
+    shift: false
+  - refren: 1

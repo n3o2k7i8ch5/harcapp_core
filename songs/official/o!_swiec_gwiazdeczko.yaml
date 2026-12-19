@@ -1,0 +1,79 @@
+id: o!_swiec_gwiazdeczko
+title: Świeć Gwiazdeczko
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Arka Noego
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: QfY50zEalz8
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Kolędy"
+  - "#Religijne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Świeć gwiazdeczko mała świeć
+    Do Jezusa prowadź mnie
+    Świeć gwiazdeczko mała świeć
+    Do Jezusa prowadź mnie
+  chords: |-
+    C F G
+    F G C
+    C F G
+    F G C
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Zaprowadź mnie prosto do Betlejem
+      Zaprowadź mnie, gdzie Bóg narodził się
+      Zaprowadź mnie, nie mogę spóźnić się
+      Nie mogę spóźnić się
+    chords: |-
+      a G C a
+      a G C a
+      a G C a
+      a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Narodził się, Bóg zstąpił na ziemię
+      Narodził się, by uratować mnie
+      Narodził się i nie zostawił mnie
+      I nie zostawił mnie
+    chords: |-
+      a G C a
+      a G C a
+      a G C a
+      a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Czekają tam Józef i Maryja
+      Śpiewają nam, śpiewają gloria
+      To gloria, święta historia
+      Święta historia
+    chords: |-
+      a G C a
+      a G C a
+      a G C a
+      a G
+    shift: false
+  - refren: 1

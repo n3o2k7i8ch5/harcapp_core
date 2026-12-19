@@ -1,0 +1,200 @@
+id: o!_srubka@sanah
+title: Śrubka
+hid_titles: []
+text_authors:
+  - Zuzanna Grabowska
+composers:
+  - Zuzanna Grabowska
+  - Piotr Madej
+performers:
+  - Sanah
+release_date: "2024-04-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6KsCGV8HsmQ"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Kobieta śrubką jest
+    Która światem dziś obraca
+    Niestraszny wiatr czy deszcz
+    Co zaboli to wzbogaca
+    Chyba odbiegam od doskonałości
+    Jak ognia boję się samotności
+  chords: |-
+    e G
+    h A
+    e G
+    h A
+    e G D A
+    e G D A
+  shift: true
+parts:
+  - text: |-
+      Mały stres
+      Bo chcę byś lubił długość moich rzęs
+      Podlewałam je przez cały dzień
+      Oddychają tylko kiedy śpię
+      Cóż poradzi serce me
+      Bijące kobiece
+      Serce me
+      Gdy perełek sznur otula mnie
+      Moja dolna warga ani drgnie
+    chords: |-
+      h
+      G
+      D
+      e
+      h
+      G
+      G
+      D
+      e
+    shift: false
+  - text: |-
+      Symboliczny mój flirt i czar
+      Jakby nikły mam w oczach żar
+      Przez ogrom dram, bliżej mam
+      Do femme fatale
+      Romantyczne, gdy wpadam w szał
+      Sałatki śliczne, a w myślach drwal
+      Dziś dla dam, świat jaki znam
+      Już nie ten sam, nie ten sam
+    chords: |-
+      e
+      G
+      h
+      A
+      e
+      G
+      h
+      Fis7
+    shift: false
+  - refren: 1
+  - text: |-
+      Zimno ciut
+      Było ciepło, a tu znowu lód
+      A Twe objęcia są jak słodki miód
+      Chcę do Ciebie mieć beretem rzut
+      Ciekawe, co na to los
+      Jakby Cię wziął
+      To byłby dla mnie cios
+      Wtedy weź mnie ze sobą na wynos
+      Chociaż pewnie już masz mnie dość
+    chords: |-
+      h
+      G
+      D
+      e
+      h
+      G
+      G
+      D
+      e
+    shift: false
+  - text: |-
+      Symboliczny mój flirt i czar
+      Jakby nikły mam w oczach żar
+      Przez ogrom dram, bliżej mam
+      Do femme fatale
+      Romantyczne, gdy wpadam w szał
+      Sałatki śliczne, a w myślach drwal
+      Dziś dla dam, świat jaki znam
+      Już nie ten sam, nie ten sam
+    chords: |-
+      e
+      G
+      h
+      A
+      e
+      G
+      h
+      Fis7
+    shift: false
+  - text: |-
+      Kobieta śrubką jest
+      Która światem dziś obraca
+      Niestraszny wiatr czy deszcz
+      Co zaboli to wzbogaca
+      Chyba odbiegam od doskonałości
+      Jak ognia boję się samotności
+      Kobieta śrubką jest
+      Która światem dziś obraca
+      Niestraszny wiatr czy deszcz
+      Co zaboli to wzbogaca
+      Chyba odbiegam od doskonałości
+      Jak ognia boję się samotności
+    chords: |-
+      e G
+      h A
+      e G
+      h A
+      e G h A
+      e G h A
+      e G
+      h A
+      e G
+      h A
+      e G D A
+      e G D A
+    shift: false
+  - text: |-
+      Prędzej koronkowe wirują ręce
+      Bo ja Tobą kręcę
+      Prędzej koronkowe wirują ręce
+      Bo ja Tobą kręcę
+      Prędzej koronkowe wirują ręce
+      Bo ja Tobą kręcę
+      Prędzej koronkowe wirują ręce
+      Bo ja Tobą kręcę
+    chords: |-
+      e G D
+      A
+      e G D
+      A
+      e G D
+      A
+      e G D
+      A
+    shift: false
+  - text: |-
+      Kobieta śrubką jest
+      Która światem dziś obraca
+      Niestraszny wiatr czy deszcz
+      Co zaboli to wzbogaca
+      Chyba odbiegam od doskonałości
+      Jak ognia boję się samotności
+      Kobieta śrubką jest
+      Która światem dziś obraca
+      Niestraszny wiatr czy deszcz
+      Co zaboli to wzbogaca
+      Chyba odbiegam od doskonałości
+      Jak ognia boję się samotności
+    chords: |-
+      e G
+      h A
+      e G
+      h A
+      e G h A
+      e G h A
+      e G
+      h A
+      e G
+      h A
+      e G D A
+      e G D A
+    shift: false

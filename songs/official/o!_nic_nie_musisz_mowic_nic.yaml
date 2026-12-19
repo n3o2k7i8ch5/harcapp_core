@@ -1,0 +1,55 @@
+id: o!_nic_nie_musisz_mowic_nic
+title: Nic, nie musisz mówić nic
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DKr2TRhbTPg
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    	Pozwól kochać się
+    	Miłość pragnie cię
+  chords: |-
+    e C
+    D G H7
+  shift: true
+parts:
+  - text: |-
+      Nic nie musisz mówić, nic
+      Odpocznij we mnie
+      Czuj się bezpiecznie
+    chords: |-
+      e C
+      D
+      G H7
+    shift: false
+  - text: |-
+      Nic nie musisz mówić, nic
+      Odpocznij we mnie
+      Czuj się bezpiecznie
+    chords: |-
+      e C
+      D
+      G H7
+    shift: false
+  - refren: 2

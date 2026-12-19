@@ -1,0 +1,131 @@
+id: o!_niech_bedzie_bitwa_mlp@magdalena_wasylik
+title: Niech będzie bitwa (MLP)
+hid_titles: []
+text_authors:
+  - Marek Robaczewski
+composers:
+  - Daniel Ingram
+performers:
+  - Magdalena Wasylik
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: FHSDn_3_iXU
+add_pers:
+  - person:
+      name: Izabela Moskal
+      rankHarc: ZhpHOd
+      rankInstr: null
+      druzyna: "5 Krośnieńska Drużyna Harcerek \"Shenandu\""
+      srodowisko:
+        hufiecSlug: krosno
+      comment: null
+    email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: izabela.moskal.5@gmail.com
+  contribution_date: "2026-09-22T11:12:05.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Popularne"
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bitwa! My ją wygramy!
+    Bo bitwę mamy, bitwa kapel dziś!
+    Bo bitwę mamy, my się nie damy
+    Niech będzie bitwa, bitwa, bitwa!
+    Bitwa kapel dziś!
+  chords: |-
+    a C d a
+    a C E
+    a C d a
+    a C F
+    a
+  shift: true
+parts:
+  - text: |-
+      Aaa, aa-aa, aaa-aaa-aaa
+      Aaa, aa-aa, aaa-aaa-aaa
+      Aaa, aa-aa, aaa-aaa-aaa
+      Aaa, aa-aa, aaa-aaa-aaa
+    chords: |-
+      a C G a
+      a C G a
+      a C G a
+      a C G a
+    shift: false
+  - text: |-
+      Wiemy, że razem się trzymacie
+      I chcecie wygrać, wiemy to
+      Lecz się różnimy w tym temacie
+      Zaraz poznacie jak i co
+    chords: |-
+      a C G a
+      a C G a
+      a C G a
+      a C G a
+    shift: false
+  - text: |-
+      Nie ma równych pośród nas
+      Ktoś błyszczy, ktoś jest blady
+      Jeśli słaby ten wasz blask
+      To przegrywacie, nie ma rady
+    chords: |-
+      a C G a
+      a C G a
+      a C G a
+      a C G a
+    shift: false
+  - text: |-
+      Ty i ja, ja i ty
+      Sprawdzimy, kto tu jest lepszy
+      A nie każdy jest dobry w tym samym
+      Przyznajcie się, macie lęk przed zawodami
+      Bo przyjdzie wam pożegnać się z fanami
+    chords: |-
+      d C
+      G a d
+      d C G a
+      d C G a
+      d C E
+    shift: false
+  - text: |-
+      Gwiazda świeci, gdy jest w górze
+      Tłum jej każdy śledzi gest
+      Gdy nawet kogoś zrani to
+      Jej wolno, skoro gwiazdą jest
+    chords: |-
+      a C G a
+      a C G a
+      a C G a
+      a C E
+    shift: false
+  - text: A, aaa-aaa
+    chords: E
+    shift: false
+  - refren: 1
+  - text: |-
+      Ja zwyciężę
+      Ta, chciałabyś
+      Ja będę pierwsza!
+      Chyba żebyś przegrała!
+    chords: ""
+    shift: false
+  - text: |-
+      Ty i ja, ja i ty
+      Sprawdzimy, kto tu jest lepszy
+      A nie każdy jest dobry w tym samym
+      Przyznajcie się, macie lęk przed zawodami
+      Bo przyjdzie wam pożegnać się z fanami
+    chords: |-
+      d C
+      G a d
+      d C G a
+      d C G a
+      d C E
+    shift: false
+  - refren: 1

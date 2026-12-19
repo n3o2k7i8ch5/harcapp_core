@@ -1,0 +1,138 @@
+id: o!_ballada_dnia_wczorajszego@ikas
+title: Ballada dnia wczorajszego
+hid_titles:
+  - Ballada o minionych czasach
+text_authors:
+  - Ikas
+composers:
+  - Choer de Saint-Cyr
+performers:
+  - Ikas
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: e4bzay0W5Bs
+add_pers:
+  - person:
+      name: Igor Kasperski
+      rankHarc: ZhpHOc
+      rankInstr: Pwd
+      druzyna: ""
+      srodowisko:
+        hufiecSlug: krakow_podgorze
+      comment: null
+    email_ref: igor.kasperski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: igor.kasperski@zhp.net.pl
+  contribution_date: "2026-09-20T17:20:32.086"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Mili chodźcie przy ogniu rozmyślać
+      Gdy powoli kończy się dzień
+      Zeń dzieł opowieść dawna rozbłyska
+      On czynów wielkich kładzie cień
+
+      Cień miłości, legend dawnych
+      Echa poetów westchnienia
+      Szlochy wylanych łez rzewnych
+      Nad snem marzeń, który przepadł
+
+      Na marzeń polach nadal rozbrzmiewa
+      Wierzchowców ciężkich kopyt ton
+      W dalekich krajach sztandar powiewa
+      Gdzie zdobyć można królów tron
+
+      Stare ścieżki gdzie kurz i żwir
+      Tuż za kątem śmierć czai się
+      Doliny traw, w nich biesiad wir
+      Tam amor łatwo strzały śle
+
+      Wspomnijcie dawne waleczne czasy
+      Bez wahania przelaną krew
+      Byłoby prędzej zginąć bez skazy
+      Niż postąpić przysiędze wbrew
+
+      Przysięgi na życie dane
+      Nad bliźniaczą silniejsza więź
+      Hańba temu kto je złamie
+      Aby tchórzliwe życie wieść
+
+      Wciąż błyszczy urok dawnych turniejów
+      Złocistych szat piękna postać
+      Kopii starcia, mające w czas bojów
+      Drzazgami dowód uczuć dać
+
+      Skryte z dworów pań spojrzenia
+      Pięknych panien najszczerszy śmiech
+      Pieśń dla bólu uśmierzenia
+      Od oczu który kradną dech
+
+      Wkrótce nadejdzie ostatnia warta
+      Zaraz rozsupła się nasz krąg
+      Lecz gdy się odmieni losów karta
+      Ten sam ogień zwiąże sznur rąk
+
+      Wiedzcie, że trwając w zasadach
+      Jesteśmy, czymś więcej niż pył
+      A po drobnych życia śladach
+      Będzie ogromny skarb się krył
+    chords: |-
+      d C
+      d F d
+      d C
+      d F d
+
+      d C d
+      d F C d
+      d C d
+      d F C d
+
+      d C
+      d F d
+      d C
+      d F d
+
+      d C d
+      d F C d
+      d C d
+      d F C d
+
+      d C
+      d F d
+      d C
+      d F d
+
+      d C d
+      d F C d
+      d C d
+      d F C d
+
+      d C
+      d F d
+      d C
+      d F d
+
+      d C d
+      d F C d
+      d C d
+      d F C d
+
+      d C
+      d F d
+      d C
+      d F d
+
+      d C d
+      d F C d
+      d C d
+      d F C d
+    shift: false

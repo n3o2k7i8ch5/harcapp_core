@@ -1,0 +1,78 @@
+id: o!_lecace_bociany
+title: Lecące bociany
+hid_titles: []
+text_authors:
+  - Sylwek Szweda
+composers: []
+performers:
+  - Na Bani
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: nzwhAetGXVo
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wtedy ręce rozłożę jak bociek
+    I jak Chrystus zastygnę w locie
+    Spojrzę na góry jak na piersi dziewczęce
+    I znów jak bociek rozłożę ręce
+  chords: |-
+    C D e G D
+    C D e G D
+    C D e G D
+    C D7
+  shift: true
+parts:
+  - text: |-
+      Obudzić się rosie rozkażę
+      Nawet gdy dzień zaśpi
+      A kiedy już wstaną pejzaże
+      I zakwitnie jaśmin
+    chords: |-
+      G D G G D e
+      C h C D7
+      G D G G D e
+      C h C D7
+    shift: false
+  - refren: 1
+  - text: |-
+      Słońce przywitam jak gospodarz domu
+      W którym garnki nie płaczą
+      Zasieję pieśni i nie zdradzę nikomu
+      Ile dla mnie znaczą
+    chords: |-
+      G D G G D e
+      C h C D7
+      G D G G D e
+      C h C D7
+    shift: false
+  - refren: 1
+  - text: |-
+      A kiedy noc uroczyście oblecze
+      Swój czarny garnitur
+      Rozpalę ogień i zaproszę wędrowców
+      Pośpiewamy do świtu
+    chords: |-
+      G D G G D e
+      C h C D7
+      G D G G D e
+      C h C D7
+    shift: false
+  - refren: 1

@@ -1,0 +1,71 @@
+id: o!_za_gorami_za_lasami
+title: Za górami, za lasami
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DXtIzCrD7Co
+add_pers:
+  - person:
+      name: dh Maciej Szolc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciekszolc12@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Za górami, za lasami, za dolinami
+      Żyło sobie trzech krasnali, nie górali
+      Trzech ich było, trzech z fasonem
+      Dwóch wesołych, jeden smutny, bo miał żonę
+    chords: |-
+      D e A D
+      D e A D
+      D G A D
+      D e A D
+    shift: false
+  - text: |-
+      A ta żona była jędza, no i basta
+      Miała wałek taki wielki, jak do ciasta
+      I tym wałkiem, kiedy chciała
+      Swego męża, krasnoludka wałkowała
+    chords: |-
+      D e A D
+      D e A D
+      D G A D
+      D e A D
+    shift: false
+  - text: |-
+      Już krasnoludek taki cienki, jak niteczka
+      Taki mały, taki chudy, jak kropeczka
+      Ale żona uważała
+      Że jest gruby, więc go jeszcze wałkowała
+    chords: |-
+      D e A D
+      D e A D
+      D G A D
+      D e A D
+    shift: false
+  - text: |-
+      Już krasnoludek zwałkowany, w trumnie leży
+      Że od wałka żony zginął, nikt nie wierzy
+      Gdy rodzinka w głos płakała
+      Żona - jędza, jeszcze trumnę wałkowała
+    chords: |-
+      D e A D
+      D e A D
+      D G A D
+      D e A D
+    shift: false

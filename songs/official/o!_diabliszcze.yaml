@@ -1,0 +1,75 @@
+id: o!_diabliszcze
+title: Diabliszcze
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "9nEbZgnV6AU"
+add_pers:
+  - person:
+      name: Szymon Migas
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.migas@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Tyle jest we mnie bajecznej pogody
+    I tak szaleństwem mam głowę nabrzmiałą
+    I taki jestem przystojny i młody
+    Że mi już miejsca jest wszędzie za mało
+  chords: |-
+    e C G a
+    G D e C
+    G D e C
+    G D e D
+  shift: true
+parts:
+  - text: |-
+      Wicher jeździ ze mną dookoła świata
+      A serca mego złoto jest ze słońca
+      Każda ma lekka myśl gdzie indziej lata
+      I cały jestem bez dna i bez końca
+    chords: |-
+      G a G a
+      G D e C
+      G a G a
+      G D e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Niepowstrzymany i rozpromieniony
+      Jak elektryczność jak piorun wichury
+      Szukam gdzieś jakiejś piątej świata strony
+      Dla mej wysokiej serdecznej natury
+    chords: |-
+      G a G a
+      G D e C
+      G a G a
+      G D e D
+    shift: false
+  - refren: 1
+  - text: |-
+      Nadmiar przelewa się jak szczęście we mnie
+      Po krwi ugania strugą oszalałą
+      I ujścia pragnie w mym sercu daremnie
+      Samemu jest mi już siebie za mało
+    chords: |-
+      G a G a
+      G D e C
+      G a G a
+      G D e D
+    shift: false
+  - refren: 1

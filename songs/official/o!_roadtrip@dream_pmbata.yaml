@@ -1,0 +1,81 @@
+id: o!_roadtrip@dream&pmbata
+title: Roadtrip
+hid_titles: []
+text_authors:
+  - Dream
+composers:
+  - Dream
+performers:
+  - Dream
+  - PmBata
+release_date: "2021-02-04T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Ow_PNMtMGhU
+add_pers:
+  - person:
+      name: Antoni Chmielewski
+      rankHarc: Dhc
+      rankInstr: null
+      druzyna: "15. DDS \"Niezłomni\" im. rotmistrza Witolda Pileckiego"
+      srodowisko: null
+      comment: null
+    email_ref: antoni.t.chmielewski@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: antoni.t.chmielewski@gmail.com
+  contribution_date: "2026-08-04T13:30:31.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Now that interstate is paved with memories
+    Of a past life I lived when I was 18
+    And evry winter, I think back to what we used to b
+    In that past life we lived at 18
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      People change like the tides in the ocean
+      At least I think or am I dead wrong?
+      Foot on the brake, at the light I don't notice
+      I sit and wait until the next song
+    chords: ""
+    shift: false
+  - text: |-
+      20 hours in an old van
+      Up the east coast, through the cold wind
+      Drove 20 hours by the ocean
+      Up the east coast, what a road trip
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      Uh, I reminisce about a past life
+      Things change, I get it, 'cause nothing lasts right?
+      Yeah, and I was thinking 'bout her last night
+      Scrolling through our memories, debating 'bout our last times
+    chords: ""
+    shift: false
+  - text: |-
+      Ay, for a minute, we was cool
+      Then we flew just a lil' too close to the sun
+      Now we finished, now we through
+      Guess we knew one day we would have to grow up
+    chords: ""
+    shift: false
+  - text: |-
+      20 hours in an old Ford
+      Across the Midwest, thinking, what for?
+      Drove 20 hours, but it's hopeless
+      Across the Midwest, what a road trip
+    chords: ""
+    shift: false
+  - refren: 1

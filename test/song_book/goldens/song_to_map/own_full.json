@@ -1,0 +1,71 @@
+{
+  "title": "Wszystko",
+  "hid_titles": [
+    "Ukryty tytuł"
+  ],
+  "origins": [
+    {
+      "type": "animation",
+      "value": "Shrek"
+    }
+  ],
+  "text_authors": [
+    "Autor"
+  ],
+  "composers": [
+    "Kompozytor"
+  ],
+  "performers": [
+    "Wykonawca"
+  ],
+  "release_date": "2001-02-03T00:00:00.000",
+  "show_rel_date_month": true,
+  "show_rel_date_day": false,
+  "yt_video_id": "dQw4w9WgXcQ",
+  "add_pers": [
+    {
+      "person": {
+        "name": "Ala",
+        "rankHarc": null,
+        "rankInstr": null,
+        "druzyna": null,
+        "srodowisko": null,
+        "comment": null
+      },
+      "email_ref": "ala@x.pl",
+      "user_key_ref": null
+    },
+    {
+      "email_ref": null,
+      "user_key_ref": "klucz"
+    }
+  ],
+  "contributor_data": {
+    "email": "ala@x.pl",
+    "contribution_date": "2026-12-01T10:00:00.000",
+    "accepted_contribution_rules_version": "1"
+  },
+  "tags": [
+    "Harcerskie"
+  ],
+  "based_on_song_id": "o!_pierwowzor",
+  "format": {
+    "name": "column",
+    "version": 1
+  },
+  "refren": {
+    "text": "Ref",
+    "chords": "C",
+    "shift": true
+  },
+  "parts": [
+    {
+      "text": "Raz",
+      "chords": "a",
+      "shift": false
+    },
+    {
+      "refren": 2
+    }
+  ]
+}

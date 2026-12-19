@@ -1,0 +1,136 @@
+id: o!_piesn_o_snie@przemyslaw_gintrowski
+title: Pieśń o śnie
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Przemysław Gintrowski
+performers:
+  - Przemysław Gintrowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: B0b6Oem9hu0
+add_pers:
+  - person:
+      name: Kordian Latocha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: latochakordian@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Z zimna drżąc przy domowym ognisku
+      Zasłuchani w głodowy kiszek marsz
+      Po ostatnim wypijmy kieliszku
+      Zanim świecy dotli się blask
+      Papierosa puśćmy dokoła
+      Przeczytamy z zakazanych coś ksiąg
+      Bo nad ranem nikt przecież nie woła
+      Nikt nie wywoła nas stąd
+    chords: |-
+      d
+      g6
+      d
+      g6
+      d
+      g6
+      d
+      a d C
+    shift: false
+  - text: |-
+      Gdzie łajdak pokaja się szczerze
+      Gdzie złodziej odda swój łup
+      Gdzie ktoś zanim powie nie wierzę
+      Świętemu upadnie do stóp
+    chords: |-
+      F C d
+      g F C
+      F A B g
+      F C d C
+    shift: false
+  - text: |-
+      Gdzie krzywdy nie będą pomszczone
+      Lecz wynagrodzone do cna
+      Gdzie dziecko bezpiecznie zrodzone
+      Siądzie obok jagnięcia i lwa
+    chords: |-
+      F C d
+      g F C
+      F A B g
+      F C d
+    shift: false
+  - text: |-
+      Otuleni w swoją obecność
+      Czując w ustach wspomnienia smak
+      Nie dbajmy o świadomą konieczność
+      Co w twarze sypie nam mak
+      Noc jest jedna a świt jest po nocy
+      Pod zamkniętą powieką trwa blask
+      I nikomu nie zabraknie pomocy
+      Dopóki nie zabraknie tu nas
+    chords: |-
+      d
+      g6
+      d
+      g6
+      d
+      g6
+      d
+      a d C
+    shift: false
+  - text: |-
+      Gdzie zdrada to wtręt obcej mowy
+      Podobnie jak przemoc i gwałt
+      Gdzie myśli nie chowa się w słowa
+      Lecz jawny jej daje się kształt
+    chords: |-
+      F C d
+      g F C
+      F A B g
+      F C d C
+    shift: false
+  - text: |-
+      Gdzie rozpacz i ból są kojone
+      I żadna nie kala się łza
+      Gdzie dziecko bezpiecznie zrodzone
+      Siądzie obok jagnięcia i lwa
+    chords: |-
+      F C d
+      g F C
+      F A B g
+      F C d
+    shift: false
+  - text: |-
+      Ktoś powie to senne marzenie
+      Nie ma nic prawdziwszego od snu
+      Więc w obecność swą otuleni
+      Wspólnie wyśnijmy go tu
+    chords: |-
+      d
+      g6
+      d
+      a d
+    shift: false
+  - text: |-
+      Ktoś powie to senne marzenie
+      Nie ma nic prawdziwszego od snu
+      Więc w obecność swą otuleni
+      Wspólnie wyśnijmy go tu
+    chords: |-
+      C F C d
+      g F C
+      F A B g
+      F C F
+    shift: false

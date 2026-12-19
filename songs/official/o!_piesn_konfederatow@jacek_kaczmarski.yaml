@@ -1,0 +1,122 @@
+id: o!_piesn_konfederatow@jacek_kaczmarski
+title: Pieśń Konfederatów
+hid_titles: []
+text_authors:
+  - Juliusz Słowacki
+composers:
+  - Andrzej Kurylewicz
+performers:
+  - Jacek Kaczmarski
+  - Jacek Kowalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6R9Q1V0OROU"
+add_pers:
+  - person:
+      name: Krzysztof Piotr Wągrowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krzysio.wagrowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nigdy z królami nie będziem w aliansach
+      Nigdy przed mocą nie ugniemy szyi
+      Bo u Chrystusa my na ordynansach
+      Słudzy Maryi
+    chords: |-
+      a d a
+      a G E7
+      a A A7 d
+      a E a
+    shift: false
+  - text: |-
+      Więc choć się spęka świat i zadrży słońce
+      Chociaż się chmury i morza nasrożą
+      Choćby na smokach wojska latające
+      Nas nie zatrwożą
+    chords: |-
+      a d a
+      a G E7
+      a A A7 d
+      a E a
+    shift: false
+  - text: |-
+      Bóg naszych ojców i dziś jest nad nami
+      Więc nie dopuści upaść w żadnej klęsce
+      Wszak póki On był z naszymi ojcami
+      Byli zwycięzce
+    chords: |-
+      a d a
+      a G E7
+      a A A7 d
+      a E a
+    shift: false
+  - text: |-
+      Więc nie wpadniemy w żadną wilczą jamę
+      Nie ulękniemy przed mocarzy władzą
+      Wiedząc że nawet grobowce nas same
+      Bogu oddadzą
+    chords: |-
+      a d a
+      a G E7
+      a A A7 d
+      a E a
+    shift: false
+  - text: |-
+      Ze skowronkami wstaliśmy do pracy
+      I spać pójdziemy o wieczornej zorzy
+      Ale w grobowcach my jeszcze żołdacy
+      I hufiec Boży
+    chords: |-
+      a d a
+      a G E7
+      a A A7 d
+      a E a
+    shift: false
+  - text: |-
+      Bo kto zaufał Chrystusowi Panu
+      I szedł na święte Kraju werbowanie
+      Ten de profundis z ciemnego kurhanu
+      Na trąbę wstanie
+    chords: |-
+      a d a
+      a G E7
+      a A A7 d
+      a E a
+    shift: false
+  - text: |-
+      Bóg jest ucieczką i obroną naszą
+      Póki On z nami całe piekła pękną
+      Ani ogniste smoki nie ustraszą
+      Ani ulękną
+    chords: |-
+      a d a
+      a G E7
+      a A A7 d
+      a E a
+    shift: false
+  - text: |-
+      Nie złamie nas głód ni żaden frasunek
+      Ani zhołdują żadne świata hołdy
+      Bo na Chrystusa my poszli werbunek
+      Na Jego żołdy
+    chords: |-
+      a d a
+      a G E7
+      a A A7 d
+      a E a
+    shift: false

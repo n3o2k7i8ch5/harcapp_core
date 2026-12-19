@@ -1,0 +1,73 @@
+id: o!_sni_sie_lasom_las@bez_jacka
+title: Śni się lasom las
+hid_titles: []
+text_authors:
+  - Bolesław Leśmian
+composers:
+  - Zbigniew Stefański
+  - Jarosław Chrząstek
+performers:
+  - Bez Jacka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TsLcAVmz-B8
+add_pers:
+  - person:
+      name: Jakub Klepacz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.klepacz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Śni się lasom las
+    Śnią się deszcze
+    Jawią się raz w raz
+    Znikłe maje
+    I mijają znów i raz jeszcze
+    I mijają znów i raz jeszcze
+    A ja własnych snów nie poznaję
+  chords: |-
+    F C
+    G d
+    F C
+    G d
+    F C G
+    F C G
+    F C G
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Dłoń zanurzasz w śnie
+      W zagrobowym cieniu
+      Nie poznajesz mnie
+      Wołasz po imieniu
+      A ja jestem tu
+      Gdzie ma być nas dwoje
+      Brak mi tylko tchu
+      Oto ciało, ciało moje
+    chords: |-
+      a
+      d
+      a
+      d
+      F
+      e
+      F
+      e D e
+    shift: false
+  - refren: 1

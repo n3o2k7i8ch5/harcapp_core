@@ -1,0 +1,76 @@
+id: o!_witaj_pokarmie
+title: Witaj Pokarmie
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DgwdukQ3Uvs
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Witaj, Pokarmie, w którym niezmierzony
+      Nieba i Ziemie Twórca jest zamkniony!
+      Witaj, Napoju, zupełnie gaszący
+      Umysł pragnący
+    chords: |-
+      a e F G
+      a e F G
+      a e F G
+      a e a
+    shift: false
+  - text: |-
+      Witaj, Krynico wszystkiego dobrego
+      Gdy bowiem w sobie masz Boga samego
+      Znasz ludziom wszystkie Jego wszechmocności
+      Niesiesz godności
+    chords: |-
+      a e F G
+      a e F G
+      a e F G
+      a e a
+    shift: false
+  - text: |-
+      Witaj, z niebiosów Manno padająca
+      Rozkoszny w sercu naszym smak czyniąca!
+      Wszystko na świecie, co jedno smakuje
+      W tym się znajduje
+    chords: |-
+      a e F G
+      a e F G
+      a e F G
+      a e a
+    shift: false
+  - text: |-
+      Witaj, rozkoszy z ogrodu rajskiego
+      Drzewo, owocu pełne żywiącego!
+      Kto cię skosztuje, śmierci się nie boi
+      Choć nad nim stoi
+    chords: |-
+      a e F G
+      a e F G
+      a e F G
+      a e a
+    shift: false
+  - text: |-
+      Witaj, jedyna serc ludzkich Radości!
+      Witaj, strapionych wszelka Łaskawości!
+      Ciebie dziś moje łzy słodkie szukają
+      Ku Tobie wołają
+    chords: |-
+      a e F G
+      a e F G
+      a e F G
+      a e a
+    shift: false

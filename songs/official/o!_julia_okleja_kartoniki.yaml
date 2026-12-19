@@ -1,0 +1,86 @@
+id: o!_julia_okleja_kartoniki
+title: Julia Okleja Kartoniki
+hid_titles: []
+text_authors:
+  - Klonos
+composers:
+  - Klonos
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan Kucza
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kucza@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ach Julia Julia w codzienności tej
+    Bez barw i blasku gubi się
+    Te hologramy tak słabo trzymają
+    Jej sny na szorstkich dłoniach
+  chords: |-
+    fis E D A E
+    fis E D A E
+    fis E D
+    A E
+  shift: true
+parts:
+  - text: |-
+      Julia okleja kartoniki
+      Farby do włosów na magazynie
+      Hologramy co się odklejają
+      Taka codzienność bez uniesienia
+    chords: |-
+      A D
+      fis E
+      A D
+      fis E
+    shift: false
+  - text: |-
+      Puste półki w ciemnym kącie
+      Przytłaczają szarym cieniem
+      Każdy kartonik jak marzenie
+      Ale Julia tylko klei
+    chords: |-
+      A D
+      fis E
+      A D
+      fis E
+    shift: false
+  - refren: 1
+  - text: |-
+      Odkleja stare wlepy powoli
+      Czuje pustkę w sercu swym
+      Chce wiedzieć co jest dalej
+      Daleko od kleju i kartonów
+    chords: |-
+      A D
+      fis E
+      A D
+      fis E
+    shift: false
+  - text: |-
+      Zamyka oczy chwilę myśli
+      Może kiedyś coś się zmieni
+      Gdzie indziej świat bez hologramów
+      Gdzie marzenia w końcu przystaną
+    chords: |-
+      A D
+      fis E
+      A D
+      fis E
+    shift: false
+  - refren: 1

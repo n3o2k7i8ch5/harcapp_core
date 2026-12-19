@@ -1,0 +1,101 @@
+id: o!_modlitwa@breakout
+title: Modlitwa
+hid_titles: []
+text_authors:
+  - Bogdan Loebl
+composers:
+  - Tadeusz Nalepa
+performers:
+  - Breakout
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: JlTHsTamdws
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Religijne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Wysłuchaj mojej pieśni Panie
+      Do Ciebie wznoszę dzisiaj głos
+      Ty jesteś wszędzie, wszystkim jesteś Ty
+      Lecz kamieniem nie bądź mi
+    chords: |-
+      c f
+      c f
+      c
+      g c
+    shift: false
+  - text: |-
+      Do Ciebie pieśnią wołam Panie
+      Bo ponoć wszystko możesz dać
+      Więc błagam daj mi szansę jeszcze raz
+      Daj mi ją ostatni raz
+    chords: |-
+      c f
+      c f
+      c
+      g c
+    shift: false
+  - text: |-
+      Wystarczy abyś skinął ręką
+      Wystarczy jedna Twoja myśl
+      A zacznę życie swoje jeszcze raz
+      Więc o boski błagam gest
+    chords: |-
+      c f
+      c f
+      c
+      g c
+    shift: false
+  - text: |-
+      Do Ciebie pieśń tę wznoszę Panie
+      Czy słyszysz mój błagalny głos?
+      Raz jeszcze daj mi od początku iść
+      Daj mi życie jeszcze raz
+    chords: |-
+      c f
+      c f
+      c
+      g c
+    shift: false
+  - text: |-
+      Już nie zmarnuję ani chwili
+      Bo dni straconych gorycz znam
+      Więc błagam daj mi szansę jeszcze raz
+      Daj mi ją ostatni raz
+    chords: |-
+      c f
+      c f
+      c
+      g c
+    shift: false
+  - text: |-
+      A jeśli życia dać nie możesz
+      To spraw bym przeżył jeszcze raz
+      Tę miłość, która już wygasła w nas
+      Spraw bym ją przeżył jeszcze raz
+    chords: |-
+      c f
+      c f
+      c
+      g c
+    shift: false
+  - text: |-
+      Do Ciebie pieśnią wołam Panie
+      Do Ciebie wznoszę dzisiaj głos
+      Ty chlebem, ptakiem, słońcem możesz być
+      Więc kamieniem nie bądź mi
+    chords: |-
+      c f
+      c f
+      c
+      g c
+    shift: false

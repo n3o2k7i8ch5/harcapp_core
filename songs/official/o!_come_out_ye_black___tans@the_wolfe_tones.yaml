@@ -1,0 +1,81 @@
+id: o!_come_out_ye_black_&_tans@the_wolfe_tones
+title: Come out ye black & tans
+hid_titles: []
+text_authors:
+  - Dominic Behan
+composers: []
+performers:
+  - The Wolfe Tones
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: u8WbGh9tzTE
+add_pers:
+  - person:
+      name: Tadeusz Konstanty Bracha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: tadekbracha@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Angielski"
+  - "#Historyczne"
+  - "#Ludowe"
+  - "#Patriotyczne"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Come out ye black and tans, come out and fight me like a man
+    Show your wife how you won medals down in Flanders
+    Tell her how the IRA made you run like hell away
+    From the green and lovely lanes of Killashandra
+  chords: |-
+    a G
+    a
+    C G
+    a G a
+  shift: true
+parts:
+  - text: |-
+      I was born on a Dublin street where the Royal drums do beat
+      And the loving English feet they walked all over us
+      And every single night when me da would come home tight
+      He'd invite the neighbors out with this chorus
+    chords: |-
+      a G
+      a
+      C G
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Come tell us how you slew them old Arabs two by two
+      Like the Zulus they had spears, bows and arrows
+      How brave you faced one with your 16-pounder gun
+      And you frightened them natives to their marrow
+    chords: |-
+      a G
+      a
+      C G
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Come let us hear you tell how you slandered great Parnell
+      When you fought them well and truly persecuted
+      Where are the sneers and jeers that you loudly let us hear
+      When our leaders of sixteen were executed?
+    chords: |-
+      a G
+      a
+      C G
+      a G a
+    shift: false
+  - refren: 2

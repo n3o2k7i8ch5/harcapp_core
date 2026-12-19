@@ -1,0 +1,76 @@
+id: o!_dom_stary@grzegorz_turnau
+title: Dom stary
+hid_titles: []
+text_authors:
+  - Bronisław Maj
+composers:
+  - Grzegorz Turnau
+performers:
+  - Grzegorz Turnau
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ilt4FnFEDsY
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dom stary, opuszczony
+    Gdzieś na skraju drogi
+    Dziwne, choć iść tam nie chcesz
+    Same niosą nogi
+  chords: ""
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Wchodzisz - bezludna cisza
+      Aż dźwięczy wokoło
+      Myślisz - tak kiedyś
+      Było tu głośno, wesoło
+      Na ścianach fotografie
+      Panowie z paniami
+      A tu patrzcie, fortepian
+      Lubił grywać na nim
+      Tu w wazoniku piórko
+      Znalazłem je wtedy
+      Tu róża zasuszona
+      Pamiętasz, jak kiedyś
+    chords: ""
+    shift: false
+  - text: |-
+      Za stołem wyraźniejsze
+      Jeszcze od powietrza
+      Najdroższe cienie siedzą
+      Coraz lżejsze, bledsze
+      A szklanki czas nie rozbił
+      Cała, wieczna żyje
+      Choć ten, co pijał z niej
+      Już z innych źródeł pije
+      O nieśmiertelność rzeczy
+      O pamiątki po nas
+      Bo to przecież nasz dom jest
+      I opowieść o nas
+      To Twoich palców ciepło
+      Wciąż na tych klawiszach
+      Nasze w tych ścianach głosy
+      I ta po nich cisza
+    chords: ""
+    shift: false
+  - refren: 1
+  - text: |-
+      A ponad domem błękit
+      Wysoki, ogromny
+      I gwiazda wstaje pierwsza tam
+      Na nieboskłonie
+    chords: ""
+    shift: false

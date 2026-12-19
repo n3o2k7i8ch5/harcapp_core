@@ -1,0 +1,79 @@
+id: o!_chwytam_wiatr_merida_waleczna
+title: Chwytam wiatr
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Anita Lipnicka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: lNyxreko3Y4
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mój to czas, mój to świat
+    Gonię słońce, chwytam wiatr
+    Mój to świat
+    Gonię słońce, chwytam wiatr
+    Na na na na na na na na
+    Na na na na na na na
+  chords: |-
+    D G
+    D A
+    h A G
+    D A
+    D G
+    D A
+  shift: true
+parts:
+  - text: |-
+      Chłodny wicher krew przenika
+      Niebo zrzuca chmurny płaszcz
+      Słychać głos przez mgłę, to skały
+      Pną się tam, gdzie bije blask
+    chords: |-
+      D G
+      D A
+      h A G
+      D A
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdzieś tam w górach wyniosłych
+      Czy w mroku wiekowych drzew
+      I w głębinie wód jeziora
+      Słychać wciąż dawny śpiew
+    chords: |-
+      D G
+      D A
+      h A G
+      D A
+    shift: false
+  - text: |-
+      Poznać chcę te opowieści
+      By sen mój własny śnić
+      Ty mi daj swoją siłę, burzo
+      A ty, orle ze mną krzycz
+    chords: |-
+      D G
+      D A
+      h A G
+      D A
+    shift: false
+  - refren: 1

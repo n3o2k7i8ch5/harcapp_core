@@ -1,0 +1,106 @@
+id: o!_tango_kat@kabaret_starszych_panow
+title: Tango Kat
+hid_titles: []
+text_authors:
+  - Jeremi Przybora
+composers:
+  - Jerzy Wasowski
+performers:
+  - Kabaret Starszych Panów
+  - Irena Kwiatkowska
+release_date: "1964-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "_qw9px9yGvU"
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Humorystyczne"
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Katuj!
+    Tratuj!
+    Ja przebaczę wszystko ci jak bratu
+    Męcz mnie!
+    Dręcz mnie
+    Ręcznie!
+    Smagaj, poniewieraj, steraj, truj!
+    Ech, butem
+    Knutem
+    Znęcaj się nad ciałem mem zepsutem!
+    Za cię
+    Dla cię
+    W szmacie
+    Ja
+    Pójdę na kraj świata
+    Kacie mój!
+  chords: |-
+    E7
+    a
+    D G
+    H7
+    H7
+    a C
+    H7
+    E7
+    a
+    D G
+    H7
+    H7
+    C
+    a
+    H7
+    e
+  shift: true
+parts:
+  - text: |-
+      Kiedy ujrzałam go w knajpie "Pod Knotem"
+      Zabiło serce radosnym łomotem
+      Zabiło serce, a ciało zadrżało
+      Wiedziało, że się stało to
+      Co stać się miało
+      A potem w noce zbryzgane gwiazdami
+      Gdy moich pieszczot go znużył aksamit
+      Ot, dla rozrywki mnie bijał masami
+      A ja szeptałam wtedy ciche słowa te
+    chords: |-
+      e e7
+      e e7
+      a a7
+      H7
+      H7
+      e e7
+      e e7
+      a a7
+      H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy zabrali go z knajpy "Pod Knotem"
+      Zabiło serce bolesnym łomotem
+      Zabiło serce, a ciało zadrżało
+      Wiedziało, że się stało to
+      Co stać się miało
+      A teraz w noce raniące gwiazdami
+      Na tego ciała spoglądam aksamit
+      I ślady razów rachując ze łzami
+      Do fotografii jego szepczę słowa te
+    chords: |-
+      e e7
+      e e7
+      a a7
+      H7
+      H7
+      e e7
+      e e7
+      a a7
+      H7
+    shift: false
+  - refren: 1

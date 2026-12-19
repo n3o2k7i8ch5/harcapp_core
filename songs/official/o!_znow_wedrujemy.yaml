@@ -1,0 +1,97 @@
+id: o!_znow_wedrujemy
+title: Znów wędrujemy
+hid_titles: []
+text_authors:
+  - Krzysztof Kamil Baczyński
+composers: []
+performers:
+  - Grzegorz Turnau
+release_date: "1991-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: hdEdVAkAQv8
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Znów wędrujemy ciepłym krajem
+      Malachitową łąką morza
+      Ptaki powrotne umierają
+      Wśród pomarańczy na rozdrożach
+      Na fioletowo-szarych łąkach
+      Niebo rozpina płynność arkad
+      Pejzaż w powieki miękko wsiąka
+      Zakrzepła sól na nagich wargach
+    chords: |-
+      e h
+      C D
+      e h
+      C
+      a D
+      G C
+      a e
+      C D e
+    shift: false
+  - text: |-
+      A wieczorami w prądach zatok
+      Noc liże morze słodką grzywą
+      Jak miękkie gruszki brzmieje lato
+      Wiatrem sparzone jak pokrzywą
+      Przed fontannami perłowymi
+      Noc winogrona gwiazd rozdaje
+      Znów wędrujemy ciepłą ziemią
+      Znów wędrujemy ciepłym krajem
+    chords: |-
+      e h
+      C D
+      e h
+      C
+      a D
+      G C
+      a e
+      C D e
+    shift: false
+  - text: |-
+      ...Krajem, malachitową łąką morza
+      Ptaki powrotne umierają
+      Wśród pomarańczy na rozdrożach
+    chords: |-
+      h C D
+      e h
+      C
+    shift: false
+  - text: |-
+      Znów wędrujemy ciepłym krajem
+      Malachitową łąką morza
+      Ptaki powrotne umierają
+      Wśród pomarańczy na rozdrożach
+      Przed fontannami perłowymi
+      Noc winogrona gwiazd rozdaje
+      Znów wędrujemy ciepłą ziemią
+      Znów wędrujemy ciepłym krajem
+    chords: |-
+      e h
+      C D
+      e h
+      C
+      a D
+      G C
+      a e
+      C D e
+    shift: false

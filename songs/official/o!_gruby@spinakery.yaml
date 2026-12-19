@@ -1,0 +1,129 @@
+id: o!_gruby@spinakery
+title: Gruby
+hid_titles: []
+text_authors:
+  - Michał Kowalczyk
+composers:
+  - Michał Kowalczyk
+performers:
+  - Spinakery
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "6pMNL23UGyI"
+add_pers:
+  - person:
+      name: Witold Basiura
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: witold.basiura@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej Ty, Gruby, nalej jeszcze raz!
+    Biegną dni jak fale, pędzi z wiatrem czas
+    Hej Ty, Gruby, powiedz jak to jest
+    Że spokojny człowiek jest ścigany jak pies
+    Jak pies
+  chords: |-
+    G D H7 e
+    G D H7 e
+    G D H7 e
+    G D H7
+    H7
+  shift: true
+parts:
+  - text: |-
+      W pewnym porcie, już sam nie wiem gdzie
+      Ta historia wydarzyła się
+      W nędznym barze jakiś starzec ścierał kurz
+      Nagle cisza zbiła gwar i śmiech
+      Kiedy w drzwiach stanęło derbów trzech
+      Oniemiałem, bo ich znałem wcześniej już
+      Jeden z nich przekrzywiony miał łeb
+      Mordę jak z cuchnącą rybą sklep
+      Nic dobrego, biło z niego same zło
+      Taki był on, ech, psia jego mać
+      Ludzi trącał, ciągle chciał się prać
+      Uciekali, bo się bali wszyscy go
+    chords: |-
+      e h
+      D a
+      a G H7 e H7
+      e h
+      D A
+      a G H7 e H7
+      e h
+      D A
+      a G H7 e H7
+      e h
+      D A
+      a G H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Stali tak, rozglądali się w krąg
+      Z trudem ukrywałem drżenie rąk
+      Przeczuwałem, już widziałem własny zgon
+      Na nic to, że spuściłem wzrok
+      Skierowali jednak do mnie krok
+      Zrozumiałem teraz ja albo on
+      Nie zwlekałem, stłukłem kufel o stół
+      Szklane zęby wbiłem mu w brzucha dół
+      Odstąpili ci, co byli przy nim tuż
+      Skręcił się ten portowy gad
+      I jak stał, tak z jękiem padł na blat
+      Uciekałem, dzień witałem w morzu już
+    chords: |-
+      e h
+      D a
+      a G H7 e H7
+      e h
+      D A
+      a G H7 e H7
+      e h
+      D A
+      a G H7 e H7
+      e h
+      D A
+      a G H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Pytasz się, co on do mnie miał
+      Że mnie tak zawzięcie dopaść chciał?
+      Z wielkim fartem kiedyś w karty ze mną grał
+      Wkurzał mnie jego cygar smród
+      Ograł mnie, no to łajbę spaliłem mu
+      Może o to taki żal do mnie miał ?
+      Teraz znów jego kumpli dwóch
+      Chcą mi oddać to, co ja dałem mu
+      W niepewności, w nieufności biegną dni
+      Chociaż czasem jest gorzej niż źle
+      To na ląd nie zejdę już nigdy, o nie!
+      Podła zemsta wciąż po piętach depcze mi
+    chords: |-
+      e h
+      D a
+      a G H7 e H7
+      e h
+      D A
+      a G H7 e H7
+      e h
+      D A
+      a G H7 e H7
+      e h
+      D A
+      a G H7 e
+    shift: false
+  - refren: 2

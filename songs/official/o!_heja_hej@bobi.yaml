@@ -1,0 +1,67 @@
+id: o!_heja_hej@bobi
+title: Heja Hej
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Bobi
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: LhKU7cgvBhM
+add_pers:
+  - person:
+      name: Antoni Deka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: antonideka08@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Heja hej, moja Ty królewno
+    Zatańcz tej nocy ze mną
+    Niech ciała nam falują (falują)
+    Zostań ze mną do rana
+    Cudowna, rozkochana
+    A zmysły zawirują
+  chords: |-
+    C
+    a
+    F G
+    C
+    a
+    F G
+  shift: true
+parts:
+  - text: |-
+      To Ty jedyna taka
+      Lecę na Ciebie
+      A jeśli nie masz chłopaka
+      To świetnie się składa
+      A właśnie Tobie śpiewam i gram
+      Do Ciebie po niebie gnam
+      Więc zatańcz tylko dla mnie
+      Bo czar twego ciała tak na mnie działa
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      C a
+      F G
+      C a
+      F G
+    shift: false
+  - text: ""
+    chords: ""
+    shift: false

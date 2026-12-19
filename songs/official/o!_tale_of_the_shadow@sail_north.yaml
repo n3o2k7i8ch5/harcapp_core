@@ -1,0 +1,184 @@
+id: o!_tale_of_the_shadow@sail_north
+title: Tale Of The Shadow
+hid_titles: []
+text_authors:
+  - Sail North
+composers:
+  - Sail North
+performers:
+  - Sail North
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: TvtcwsouILY
+add_pers:
+  - person:
+      name: Daniel Krysiak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: danielkrysiak8098@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    None can keep us from the one they
+    Call The Shadow
+
+    Lean left! (Lean Left!)
+    Hard Right (Hard Right)
+    Hold tightly to her helm
+    She'll try to drown just for spite
+    Heave, Ho! (Heave, Ho!)
+    'till first light (First Light!)
+    She'll give a fight to all who try to claim
+    The Shadow
+    None can tame the one the sailors call
+    The Shadow
+  chords: |-
+    e h
+    e
+
+    C
+    G
+    a
+    e
+    C
+    G
+    e h
+    e
+    e h
+    e
+  shift: true
+parts:
+  - text: |-
+      I set upon the sea
+      To search for phantom sails from tales
+      My mum told me
+      A ghostly galleon filled with gold
+      She sails alone
+      No crew, nor captain's guiding hand
+      Can tame the one the sailors call
+      The Shadow
+
+      Sun and horizon met
+      I weighed the anchor, hoisted sails, my
+      Course was set
+      My cutthroat crew conspiring with
+      The stars our guide
+      They point the way through perils fraught
+      And lead us to the one they
+      Call The Shadow
+    chords: |-
+      e
+      D
+      e
+      h
+      e
+      D
+      e h
+      e
+
+      e
+      D
+      e
+      h
+      e
+      D
+      e h
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      A mighty tempest grew
+      The banshee cried, Turn back, but our
+      Resolve was true
+      We pointed bow ahead and shouted
+      We'll break through!
+      The jaws of hell can't hold us back
+      There's nothing that can keep us from
+      The Shadow
+
+      The winds blew stronger still
+      The ocean raged against us, tried to
+      Break our will
+      The sirens in the water
+      Thirsty for the kill
+      Our vessel reelin' to and fro
+      To bear us to the one they
+      Call The Shadow
+    chords: |-
+      e
+      D
+      e
+      h
+      e
+      D
+      e h
+      e
+
+      e
+      D
+      e
+      h
+      e
+      D
+      e h
+      e
+    shift: false
+  - refren: 1
+  - text: |-
+      As thunder split the sky
+      The lightning drew a shape beyond the
+      Tempest's eye
+      A chill ran through me spine as legend
+      Came alive
+      Avast!, I cried all hands as we prepare
+      To take the one they call The Shadow
+
+      ALL HANDS!!!
+
+      As we approached her shell
+      The skies went silent, seas went calm
+      As if by spell
+      No signs of fight or flight were in her
+      All was well
+      Until I tried to take her helm
+      Her rigging came alive
+      She hung my crew before me eyes
+      She stole my sight and cursed me
+      Captain of The Shadow
+      She took my eyes and cursed me
+      Captain of The Shadow
+    chords: |-
+      e
+      D
+      e
+      h
+      e
+      D e
+      h e
+
+      e
+
+      e
+      D
+      e
+      h
+      e
+      D
+      e D
+      e
+      e
+      D e
+      e
+      D e
+    shift: false
+  - refren: 1

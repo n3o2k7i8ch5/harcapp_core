@@ -1,0 +1,143 @@
+id: o!_gdy_pierwszy_raz@
+title: Gdy pierwszy raz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Julia Wiecheć
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: forestuwu13@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Gdy pierwszy raz ubrałem mundur
+      Czapkę, dopiąłem pas
+      Wiedziałem że jedną drogę
+      W życiu pokaże mi czas
+      Po nocach wciąż się śnił
+      Harcerski, stary krzyż
+      Lilijki złoty blask co wskazywał drogę mi
+      Po nocach wciąż się śnił
+      Harcerski, stary krzyż
+      Lilijki złoty blask co wskazywał drogę mi
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      F G
+      C a
+      F G
+      F G
+      C a
+      F G
+    shift: false
+  - text: |-
+      Gdy pierwszy raz obozu trud
+      Dał mi w kość
+      Gdy wszyscy w koło mówili mi
+      Że mają już tego dość
+      Szukając dróg na skrót
+      Doliny z muminkowych snów
+      Słuchałem opowieści z moich dawnych snów
+      Szukając dróg na skrót
+      Doliny z muminkowych snów
+      Słuchałem opowieści z moich dawnych snów
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      F G
+      C a
+      F G
+      F G
+      C a
+      F G
+    shift: false
+  - text: |-
+      Gdy siwe włosy tak, jak śnieg
+      Sprószyły głowę mą
+      A mundur swój schowałem gdzieś
+      Na starej szafy dno
+      Nie mogłem w nocy spać
+      Nie wiedząc czego mi brak
+      By spokój swój odzyskać znów na nowo
+      Nie mogłem w nocy spać
+      Nie wiedząc czego mi brak
+      By spokój swój odzyskać znów na nowo
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      F G
+      C a
+      F G
+      F G
+      C a
+      F G
+    shift: false
+  - text: |-
+      Gdy pierwszy raz młody harcerz
+      Zapukał do mych drzwi
+      Czuwaj, dziadku to mój zastęp
+      Mieliśmy tu dzisiaj przyjść
+      W oczach stanęły mi łzy
+      Z wrażenia brakło tchu
+      Poczułem, że mam znowu osiemnaście lat
+      W oczach stanęły mi łzy
+      Z wrażenia brakło tchu
+      Poczułem, że mam znowu osiemnaście lat
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      F G
+      C a
+      F G
+      F G
+      C a
+      F G
+    shift: false
+  - text: |-
+      Otwarłem starej szafy drzwi
+      Zamknięte wciąż na głucho
+      Wyjąłem mundur, czapkę, pas
+      Historii stare dzieje
+      Po nocach znów znów się śni
+      Harcerski,stary krzyż
+      Lilijki złoty blask, co wskazał drogę mi
+      Po nocach znów znów się śni
+      Harcerski,stary krzyż
+      Lilijki złoty blask, co wskazał drogę mi
+    chords: |-
+      C a
+      F G
+      C a
+      F G
+      F G
+      C a
+      F G
+      F G
+      C a
+      F G
+    shift: false

@@ -1,0 +1,101 @@
+id: o!_bar_w_beskidzie
+title: Bar w Beskidzie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - EKT Gdynia
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "8oX_bhpsIbI"
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lej lej lej się chmielu, lej się chmielu
+    Nieś muzyko po bukowym lesie
+    Panna Zosia ma w oczach dwa nieba
+    Trochę lata z nowej beczki przyniesie
+  chords: |-
+    G D
+    C G
+    e h
+    C D
+  shift: true
+parts:
+  - text: |-
+      Jeśli chcesz z gardła kurz wypłukać
+      Tu każdy wskaże ci drogę
+      W bok od przystanku PeKaEsu
+      W prawo od drogi asfaltowej
+      Kuszą napisy ołówkiem kopiowym
+      Na drzwiach "od dziesiątej otwarte"
+      "Dziś polecamy kotlet mielony"
+      I "lokal kategorii czwartej"
+    chords: |-
+      G D
+      C D
+      G D
+      C D G
+      G D
+      C D
+      G D
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      W środku chłopaki rzucają łaciną
+      O sufit i cztery ściany
+      Dym z Extra - mocnych strzela jak szampan
+      Bledną obrusy lniane
+      Za to wieczorem gdy lipiec duszny
+      Okna otworzy na oścież
+      Gwiazdy wpadają do pełnych kufli
+      Poogryzanych jak paznokcie
+    chords: |-
+      G D
+      C D
+      G D
+      C D G
+      G D
+      C D
+      G D
+      C D G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kiedy chłopaki na nogach z waty
+      Wracają po mokrej kolacji
+      Świat się jak okręt morski kołysze
+      Gościniec dziwnie ślimaczy
+      A czasem któryś ze strachem na wróble
+      Pogada o polityce
+      Jedynie cerkiew marszczy zgorszona
+      Szorstkie od gontów lice
+    chords: |-
+      G D
+      C D
+      G D
+      C D G
+      G D
+      C D
+      G D
+      C D G
+    shift: false
+  - refren: 1

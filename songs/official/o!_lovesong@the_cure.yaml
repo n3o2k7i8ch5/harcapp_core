@@ -1,0 +1,84 @@
+id: o!_lovesong@the_cure
+title: Lovesong
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - The Cure
+release_date: "1989-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: ks_qOI0lzho
+add_pers:
+  - person:
+      name: Olga Filar
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: olga.filar@protonmail.com
+    user_key_ref: null
+contributor_data:
+  email: olga.filar@protonmail.com
+  contribution_date: "2026-09-20T16:47:09.790"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Angielski"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    However far away
+    I will always love you
+    However long I stay
+    I will always love you
+    Whatever words I say
+    I will always love you
+    I will always love you
+  chords: |-
+    F G
+    a C
+    F G
+    a C
+    F G
+    a C
+    F G a
+  shift: true
+parts:
+  - text: |-
+      Whenever I'm alone with you
+      You make me feel like I am home again
+      Whenever I'm alone with you
+      You make me feel like I am whole again
+    chords: |-
+      a G F E
+      a G F E
+      a G F E
+      a G F E
+    shift: false
+  - text: |-
+      Whenever I'm alone with you
+      You make me feel like I am young again
+      Whenever I'm alone with you
+      You make me feel like I am fun again
+    chords: |-
+      a G F E
+      a G F E
+      a G F E
+      a G F E
+    shift: false
+  - refren: 1
+  - text: |-
+      Whenever I'm alone with you
+      You make me feel like I am free again
+      Whenever I'm alone with you
+      You make me feel like I am clean again
+    chords: |-
+      a G F E
+      a G F E
+      a G F E
+      a G F E
+    shift: false
+  - refren: 1

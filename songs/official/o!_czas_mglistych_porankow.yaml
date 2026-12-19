@@ -1,0 +1,85 @@
+id: o!_czas_mglistych_porankow
+title: Czas mglistych poranków
+hid_titles: []
+text_authors:
+  - M. Nowak
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: guZCDPqKBnc
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To czas mglistych poranków
+    To dni rozstań przy wtórze deszczu
+    Chwytając babie lato dłońmi
+    Zatrzymać pragniesz czas
+  chords: |-
+    G D G
+    a D G
+    e C
+    D G
+  shift: true
+parts:
+  - text: |-
+      Sennym tykaniem zegarem
+      Mijania nadchodzi pora
+      Czasu zamkniętego w słowie
+      Nie sposób cofnąć wstecz
+
+      Płomieniem zawisło na ścianie
+      Ostatnie spojrzenie przed nocą
+      Powraca szept jak modlitwa
+      Odległy o długość dnia
+    chords: |-
+      G h
+      C G
+      G h
+      a D7 G
+
+      G h
+      C G
+      G h
+      a D7 G
+    shift: false
+  - refren: 1
+  - text: |-
+      Słoneczne dni zastępują
+      Smutne, melancholijne
+      Częste rozmowy przy stole
+      Dotyczą deszczowych spraw
+
+      Pamięć o lecie została
+      Tylko na fotografiach
+      Wspomnień nie sposób wymazać
+      Zwłaszcza gdy pada deszcz
+    chords: |-
+      G h
+      C G
+      G h
+      a D7 G
+
+      G h
+      C G
+      G h
+      a D7 G
+    shift: false
+  - refren: 1

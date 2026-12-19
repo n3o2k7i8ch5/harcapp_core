@@ -1,0 +1,69 @@
+id: o!_spiacy_rycerz
+title: Śpiący Rycerz
+hid_titles:
+  - "2DH"
+text_authors:
+  - Szymon Szewczyk
+composers:
+  - Szymon Szewczyk
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr Urbaniec
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: piotr23042006@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#PiosenkiŚrodowisk"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na naszej tarczy jest lilia złota
+    W sercach ojczyzna, nauka, cnota
+    Poznasz moc przyjaźni, smak przygody
+    Załóż tylko ten mundur zielony i szary
+  chords: |-
+    C G a F
+    C G a F
+    C G a F
+    C G a F G
+  shift: true
+parts:
+  - text: |-
+      Tak, wybrałem tą drogę spośród wielu
+      Chociaż jest trudna lecz prowadzi mnie do celu
+      A mym celem jest i pozostanie
+      Prawo, przyrzecznie, bohaterskie zachowanie
+    chords: |-
+      C e a F
+      C e a F
+      C e a F
+      C e a F
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy plecak za ciężki i buty obcierają
+      Wtedy właśnie oni uśmiechnięci się zjawiają
+      Na całym świecie jest nas bardzo wiele
+      Ja i oni skautowi przyjaciele
+    chords: |-
+      C e a F
+      C e a F
+      C e a F
+      C e a F
+    shift: false
+  - refren: 1

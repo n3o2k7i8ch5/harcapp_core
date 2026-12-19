@@ -1,0 +1,125 @@
+id: o!_matko_moja_ja_wiem@spiewajaca_rodzina_kaczmarek
+title: Matko moja ja wiem
+hid_titles: []
+text_authors:
+  - Andrij Małyszko
+composers:
+  - Płaton Majboroda
+performers:
+  - Śpiewająca Rodzina Kaczmarek
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vpPclst_zvk
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Refleksyjne"
+  - "#Ballady"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Moja matko ja wiem
+      Wiele nocy nie spałaś
+      Gdym opuszczał swój
+      Dom, aby iść w obcy świat
+      I na szczęście dalekie
+      Skromny dar
+      Lniany ręcznik mi dałaś
+      Haftowany przez
+      Ciebie i barwny jak kwiat
+      I na szczęście dalekie
+      Skromny dar
+      Lniany ręcznik mi dałaś
+      Haftowany przez
+      Ciebie wzorzysty i barwny jak kwiat
+    chords: |-
+      a E7
+      a
+      a
+      d7 G7 C E7 a
+      d
+      d
+      a
+      a
+      d7 E7 a
+      d
+      d
+      a
+      a
+      d7 E7 a
+    shift: false
+  - text: |-
+      Na nim kwitną do dziś
+      Tulipany i wiśnie
+      Żywa wciąż zieleń
+      Łąk, śpiew słowika wśród bzów
+      I jedyny na świecie
+      Drogi mi
+      Trochę smutny twój uśmiech
+      Nade wszystko
+      Kochane, twe oczy są tu
+      I jedyny na świecie
+      Drogi mi
+      Trochę smutny twój uśmiech
+      Nade wszystko
+      Kochane, twe oczy błękitne są tu
+    chords: |-
+      a E7
+      a
+      a
+      d7 G7 C E7 a
+      d
+      d
+      a
+      a
+      d7 E7 a
+      d
+      d
+      a
+      a
+      d7 E7 a
+    shift: false
+  - text: |-
+      Gdy mi smutno i źle
+      Idę w leśną gęstwinę
+      W szumie dębów i
+      Traw wspomnę te dawne dni
+      Na zwalonym przez burzę
+      Starym pniu
+      Barwny ręcznik rozwinę
+      Wtedy wraca twa
+      Miłość i szczęście i łzy
+      Na zwalonym przez burzę
+      Starym pniu
+      Barwny ręcznik rozwinę
+      Wtedy wraca twa
+      Miłość matczyna i szczęście i łzy
+    chords: |-
+      a E7
+      a
+      a
+      d7 G7 C E7 a
+      d
+      d
+      a
+      a
+      d7 E7 a
+      d
+      d
+      a
+      a
+      d7 E7 a
+    shift: false
+  - text: |-
+      Wtedy wraca twa
+      Miłość matczyna i szczęście i łzy
+    chords: |-
+      d7
+      d7 E7 a d E a
+    shift: false

@@ -1,0 +1,40 @@
+id: o!_bede_spiewal_tobie
+title: Będę śpiewał Tobie
+hid_titles: []
+text_authors:
+  - Jacek Sykulski
+composers:
+  - Jacek Sykulski
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ZV6PpaJqa_Q
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Będę śpiewał Tobie, mocy moja
+      Ty, Panie, jesteś mą nadzieją
+      Tobie ufam i bać się nie będę
+    chords: |-
+      D G A D h
+      G A D
+      D A D
+    shift: false

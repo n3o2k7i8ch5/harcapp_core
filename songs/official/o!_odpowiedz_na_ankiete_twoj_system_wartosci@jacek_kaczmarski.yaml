@@ -1,0 +1,135 @@
+id: o!_odpowiedz_na_ankiete_twoj_system_wartosci@jacek_kaczmarski
+title: Odpowiedź na ankietę „Twój system wartości”
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: e8N6PH3pSCo
+add_pers:
+  - person:
+      name: Jan Kraszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jan.kraszewski@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jan.kraszewski@zhp.net.pl
+  contribution_date: "2026-03-09T23:42:12.510"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Polityka mi wisi
+      Dorodnym kalafiorem
+      Błogosławieni cisi
+      I ci, co pyszczą w porę
+      Historia mnie nie bierze
+      Literatura nudzi
+      Ja tam dziś w nic nie wierzę
+      A już na bank nie w ludzi
+
+      Nawet drzewa twardnieją, by przeżyć
+      Co tu mówić o ludziach, frajerzy!
+    chords: |-
+      d
+      d
+      B
+      B
+      g
+      g
+      A
+      A
+
+      F C d a
+      B F a
+    shift: false
+  - text: |-
+      A jak się urządzili
+      Ci z władz i z opozycji?
+      Ten bił, a tego bili
+      Obydwaj dziś w policji
+      Więc żaden mnie nie skusi
+      Na byle ćmoje-boje
+      Błogosławieni głusi
+      I ci, co słyszą swoje
+
+      Nawet drzewa, by przeżyć, korzenie
+      Zapuszczają głęboko pod ziemię
+    chords: |-
+      d
+      d
+      B
+      B
+      g
+      g
+      A
+      A
+
+      F C d a
+      B F a
+    shift: false
+  - text: |-
+      Katabas kirchę wznosi
+      Nie dla nas, a dla Pana
+      Więc jakby sam się prosił
+      By z glana kapelana
+      Mnie tego nikt nie wrzepi
+      Ja chcę mieć święty spokój
+      Błogosławieni ślepi
+      I ci, co widzą w mroku
+
+      Nawet drzewa rosną w ciemnościach
+      W dupie mają na czyich kościach
+    chords: |-
+      d
+      d
+      B
+      B
+      g
+      g
+      A
+      A
+
+      F C d a
+      B F a
+    shift: false
+  - text: |-
+      Mnie nie rajcuje kasa
+      Kwatera czy gablota
+      Jak trafię skórę klasa
+      Pieroga wyłomotam
+      Wykaże test, żem HIVnik
+      To w żyłę i odjadę
+      Błogosławieni sztywni
+      I ci, co żyją z czadem
+
+      Nawet drzewa próchnieją przedwcześnie
+      A przecież istnieją bezgrzesznie
+    chords: |-
+      d
+      d
+      B
+      B
+      g
+      g
+      A
+      A
+
+      F C d a
+      B F a
+    shift: false

@@ -1,0 +1,104 @@
+id: o!_alibi@maleo_reggae_rockers
+title: Alibi
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Maleo Reggae Rockers
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rtM9IERRYVQ
+add_pers:
+  - person:
+      name: Ala Majcher
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: alicja.majcher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie będę tłumaczył się jak winny ktoś
+    Co złego w tym, że kocham cię?
+    Mam alibi, pytaj, o co chcesz
+    Co złego w tym jest?
+  chords: |-
+    e C
+    G D
+    e C
+    G D
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Nie będę tłumaczył się, że lato nie nadchodzi
+      A zima wciąż jest
+      Nie będę tłumaczył się, że budzik rano dzwoni
+      I zawsze jest za wcześnie
+      Nie czuję się winny ni trochę, że raz wypada reszka
+      A raz wypada orzeł
+      Nie odpowiadam za to wszystko, co dzieje się beze mnie
+      Co dzieje się za szybko!
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Co jest nie tak, że jest nie tak
+      Że koniec szach mat, robota wciąż nie idzie
+      Ze wszystkich czterech stron fiasko
+      I nic się nie udaje od początku do końca
+      Nic nigdy tu nie będzie działać
+      I zasady BHP nie pomogą ni trochę
+      I nigdy tu nie będzie dobrze
+      Gdy serce stoi w miejscu, gdy serce wciąż nie działa
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      To pytanie zwykłe znam
+      Kto odpowiedź prostą ma?
+      A niby mówisz o tym samym co ja
+      A niby czekasz tak samo jak ja
+      Oddychaj głęboko, tak
+      Bo kiedy przyjdzie, nie wiesz sam
+      Gdzie powieje wiatr
+      Nie ma chwili, by zawahać się
+      Więc na pewno
+    chords: |-
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+      G D
+      e C
+    shift: false
+  - refren: 1

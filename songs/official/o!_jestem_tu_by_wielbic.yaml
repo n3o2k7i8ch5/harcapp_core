@@ -1,0 +1,72 @@
+id: o!_jestem_tu_by_wielbic
+title: Jestem tu by wielbić
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qQNmgyoH7aY
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jestem tu, by wielbić, by oddawać chwałę
+    Jestem tu, by wyznać: to mój Bóg
+    Dobry i łaskawy, cały tak wspaniały
+    Ponad wszystko cenny dla mnie jest
+  chords: |-
+    D A
+    h G
+    D A
+    h G
+  shift: true
+parts:
+  - text: |-
+      Ty światłość dnia wszedłeś w moje ciemności
+      Dałeś mi wzrok, abym mógł
+      Widzieć Twą Twarz i Spojrzenie Miłości
+      Którym roztapiasz mój strach
+    chords: |-
+      D A G
+      D A G
+      D A G
+      D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      Ty czasów Król, wywyższony na wieki
+      Jaśnieje w Niebie Twój Tron
+      Zszedłeś na Ziemię by stać się Człowiekiem
+      By rajem stał się mój dom
+    chords: |-
+      D A G
+      D A G
+      D A G
+      D A G
+    shift: false
+  - refren: 1
+  - text: |-
+      I niczym nie odpłacę się
+      Za miłość Twą i za Twój Krzyż
+    chords: |-
+      A h G
+      A h G
+    shift: false
+  - refren: 1

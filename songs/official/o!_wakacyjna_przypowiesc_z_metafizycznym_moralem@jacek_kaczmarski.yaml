@@ -1,0 +1,219 @@
+id: o!_wakacyjna_przypowiesc_z_metafizycznym_moralem@jacek_kaczmarski
+title: Wakacyjna przypowieść z metafizycznym morałem
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: "1999-07-13T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vtBX3RLqOwk
+add_pers:
+  - person:
+      name: Szymon Opłocki-Niemiec (ZHP)                            Hufiec Warszawa Mokotów im. Szarych Szeregów                            156 i 414 WDHiZ
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.oplocki.niemiec@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zrywamy się przed świtem
+      Nie myśląc o śniadaniu
+      Milczący, źli, a przy tym
+      Zupełnie niewyspani
+    chords: |-
+      A
+      E7 A
+      A
+      E7 A A7
+    shift: false
+  - text: |-
+      Okrągły księżyc drwi z nas
+      Jak puste dno butelki
+      Lecz nam to nie pierwszyzna
+      Idziemy po muszelki
+      Lecz nam to nie pierwszyzna
+      Idziemy po muszelki
+    chords: |-
+      D
+      Dis0 H E
+      A
+      E7 A
+      A
+      E7 A A7
+    shift: true
+  - text: |-
+      Szlak wiedzie brzegiem morza
+      Na zachód w kołdrze mroku
+      Więc z tyłu pełznie zorza
+      Cierpliwie krok po kroku
+    chords: |-
+      B
+      F7 B
+      B
+      F7 B B7
+    shift: false
+  - text: |-
+      Na piasku rosną cienie
+      Jak rozciągnięte szelki
+      Idziemy niestrudzenie
+      Idziemy po muszelki
+      Idziemy niestrudzenie
+      Idziemy po muszelki
+    chords: |-
+      Dis
+      E0 C F
+      B
+      F7 B
+      B
+      F7 B Fis
+    shift: true
+  - text: |-
+      Muszelki rzecz nietrwała
+      Po prawdzie nic nie warta
+      Ale córeczka chciała
+      Córeczka jest uparta
+    chords: |-
+      H
+      Fis7 H
+      H
+      Fis7 H H7
+    shift: false
+  - text: |-
+      Z fal słońce się wychyla
+      Jak złota pierś modelki
+      Umyka nam ta chwila
+      Idziemy po muszelki
+      Umyka nam ta chwila
+      Idziemy po muszelki
+    chords: |-
+      E
+      F0 Cis Fis
+      H
+      Fis7 H
+      H
+      Fis7 H G
+    shift: true
+  - text: |-
+      Palców u stóp maleństwa
+      Kaleczą się boleśnie
+      Co robić? Na przekleństwa
+      Za późno i za wcześnie
+    chords: |-
+      C
+      G7 C
+      C
+      G7 C C7
+    shift: false
+  - text: |-
+      Na wątpliwości antrakt
+      Na cierpień bagatelki
+      Bo zgrzyta zębów mantra
+      Idziemy po muszelki
+      Bo zgrzyta zębów mantra
+      Idziemy po muszelki
+    chords: |-
+      F
+      Fis0 D G G
+      C
+      G7 C
+      C
+      G7 C Gis
+    shift: true
+  - text: |-
+      Pierś słońca już w zenicie
+      Wspiera się nam na plecach
+      Potężnym żarem życia
+      Jak samo serce pieca
+    chords: |-
+      Cis
+      Gis7 Cis
+      Cis
+      Gis7 Cis Cis7
+    shift: false
+  - text: |-
+      Pot ciurka strumykami
+      Dziurawią piach kropelki
+      Wyschnięci na pergamin
+      Idziemy po muszelki
+      Wyschnięci na pergamin
+      Idziemy po muszelki
+    chords: |-
+      Fis
+      G0 Dis Gis
+      Cis
+      Gis7 Cis
+      Cis
+      Gis7 Cis Cis7
+    shift: true
+  - text: |-
+      W krąg wodorostów zieleń
+      Piętrzy się drwiącą warstwą
+      I cuchnie a muszelek?
+      Muszelek na lekarstwo!
+    chords: |-
+      D
+      A7 D
+      D
+      A7 D D7
+    shift: false
+  - text: |-
+      Nie w naszej widać mocy
+      Odnaleźć skarb tak wielki!
+      Na skórze, w chłodzie nocy
+      Pęcznieją nam bąbelki
+      Na skórze, w chłodzie nocy
+      Pęcznieją nam bąbelki
+    chords: |-
+      G
+      Gis0 E A
+      D
+      A7 D
+      D
+      A7 D
+    shift: true
+  - text: |-
+      Lecz córcia łapką gładką
+      Pieczeń skwierczącą klepie
+      Nie przejmuj się tak, Tatku!
+      Jutro ci pójdzie lepiej!
+    chords: |-
+      A
+      E7 A
+      A
+      E7 A
+    shift: false
+  - text: |-
+      Los żaden nas nie zmoże
+      Choć przeszkód pełen wszelkich!
+      Chwała Ci dobry Boże
+      Za drogę po muszelki!
+      Chwała Ci dobry Boże
+      Za drogę po muszelki!
+      Chwała Ci dobry Boże
+      Za drogę po muszelki!
+    chords: |-
+      D
+      Dis0 H E
+      D A
+      E7 A
+      D A
+      E7 A
+      D A
+      E7 A D A
+    shift: true

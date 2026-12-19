@@ -1,0 +1,86 @@
+id: o!_gwiezdna_podroz@beetroot
+title: Gwiezdna podróż
+hid_titles: []
+text_authors:
+  - Julia
+composers:
+  - Julia
+performers:
+  - beetroot
+release_date: "2023-12-09T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Julia Piaskowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jpiaskowska25@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Każdy z was zobaczy, gwiazdy jednym z nas
+    Jest tak a nie inaczej
+    Znajdźmy je wśród nas
+    Podnieśmy głowy ku niebu
+    Znaczą tyle co na krzyżach piach
+    A gdyby pomyśleć to z góry widać cały świat
+  chords: |-
+    F G
+    a
+    C
+    F
+    a E
+    F G
+  shift: true
+parts:
+  - text: |-
+      Nocne niebo ozdabia tysiąc światełek
+      Zbierają się grupują
+      Harcerski, cichy szmerek
+      Niesforne, rozbrykane gdy do czego może zgrane
+      Usiądź obok i posłuchaj
+      Spojrzyj w niebo czasem
+      Ich słowa są życia asem
+    chords: |-
+      a C
+      d
+      E
+      a
+      C
+      d
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Wędrówki kres nadchodzi
+      , więc zbierzmy się w krąg
+      Skrzyżujmy swoje dłonie
+      Harcerską czując moc
+      Spójrzmy ponownie w niebo
+      I znajdźmy tam nas
+      Szukajmy gwiazdozbiorów, szukajmy tam gwiazd
+      A gdy przygody kolejnej czas, w tę gwiezdną noc
+      Weź do dłoni gitarę, unieśmy ku obłokom głos
+    chords: |-
+      a
+      C
+      d
+      E
+      a
+      C
+      a E
+      a C
+      d E
+    shift: false

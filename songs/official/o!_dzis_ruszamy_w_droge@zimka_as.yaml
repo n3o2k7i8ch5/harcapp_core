@@ -1,0 +1,103 @@
+id: o!_dzis_ruszamy_w_droge@zimka_as
+title: Dziś ruszamy w drogę
+hid_titles: []
+text_authors:
+  - "\"Zimka\" - A.S"
+composers:
+  - "\"Zimka\" - A.S"
+performers:
+  - "\"Zimka\" - A.S"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Anna Szmaj
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: anna.szmaj@zhr.pl
+    user_key_ref: null
+contributor_data:
+  email: annaszmaj10@gmail.com
+  contribution_date: "2026-03-10T00:05:17.654"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+  - "#Humorystyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dziś ruszamy w drogę
+      Z sercem pełnym zapału
+      Znamy cel, idziemy dalej
+      Nie zatrzyma nas nic
+      Nasza drużyna, nasza siła
+      Nasz wspólny los
+      Dziś ruszamy w drogę
+      Z uśmiechem na twarzach
+
+
+      Hej hej harcerzu młody
+      Nie bój nie zatrzymaj się
+      Idziemy dalej razem w drogę
+      Z nami cały świat x2
+
+
+      Dziś widzimy ludzi
+      Dzielimy się z nimi chlebem
+      Pomagamy uśmiechamy się
+      Robimy świat lepszym
+      Nasza przyjaźn nasza odwaga
+      Nasz wspólny cel
+      Dziś ruszamy w drogę
+      Z sercem pełnym troski
+
+
+      Hej hej harcerzu młody
+      Nie bój nie zatrzymaj się
+      Idziemy dalej razem w drogę
+      Z nami cały świat x2
+    chords: |-
+      a E
+      C F
+      a E
+      C F
+      a E
+      C F
+      a E
+      C F
+
+
+      a E
+      C F
+      a E
+      C F
+
+
+      a E
+      C F
+      a E
+      C F
+      a E
+      C F
+      a E
+      C F
+
+
+      a E
+      C F
+      a E
+      C F
+    shift: false

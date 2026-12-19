@@ -1,0 +1,65 @@
+id: o!_harcerzem_byc_to_dobra_rzecz
+title: Harcerzem być to dobra rzecz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: AxEPHdDm6So
+add_pers:
+  - person:
+      name: Krystian Bulanda
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: krystian.bulanda@zhp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Patriotyczne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Harcerzem być to dobra rzecz
+    Móc śpiewać przy ognisku
+    Z gitarą swoją za pan brat
+    Rozśpiewać cały świat
+  chords: |-
+    C a
+    d G
+    C a
+    d G
+  shift: true
+parts:
+  - text: |-
+      Księżyca blask i ognia żar
+      To rzecz niesamowita
+      To nastrój, który dobrze gra
+      Do tej melodii z gitar
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy słońce zgasi blaski swe
+      I brzuch napełnisz jadłem
+      Do kręgu staniesz z bratem swym
+      Głosząc te słowa prawdy
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1

@@ -1,0 +1,205 @@
+id: o!_ievan_polkka@loituma
+title: Ievan polkka
+hid_titles: []
+text_authors:
+  - Eino Kettunen
+composers:
+  - Eino Kettunen
+performers:
+  - Loituma
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hqthspSKZV8
+add_pers:
+  - person:
+      name: Oliwia Stańczyk
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oliwia.stanczyk@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: oliwia.stanczyk@zhp.net.pl
+  contribution_date: "2026-04-23T01:06:05.997"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ludowe"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Nuapurista kuulu se polokan tahti
+      Jalakani pohjii kutkutti
+      Ievan aiti se tyttoosa vahti
+      Vaan kyllahan Ieva sen jutkutti
+      Silla ei meita silloin kiellot haittaa
+      Kun myo tanssimme laiasta laitaan
+      Salivili hipput tupput tappyt
+      Appyt tipput hilijalleen
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false
+  - text: |-
+      Ievan suu oli vehnasella
+      Ko immeiset onnee toevotti
+      Pea oli markana jokaisella
+      Ja viulu se vinku ja voevotti
+      Ei tata poikoo markyys haittaa
+      Sillon ko laskoo laiasta laitaan
+      Salivili hipput tupput tappyt
+      Appyt tipput hilijalleen
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false
+  - text: |-
+      Ievan aiti se kammarissa
+      Virsia veisata huijjuutti
+      Kun tama poika naapurissa
+      Amman tyttoa nuijjuutti
+      Eika tata poikoo ammat haittaa
+      Sillon ko laskoo laiasta laitaan
+      Salivili hipput tupput tapput
+      Appyt tipput hilijalleen
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false
+  - text: |-
+      Hilipati hilipati hilipati hillaa
+      Hilipati hilipati hilipampaa
+      Jalituli jallaa talituli jallaa
+      Tilitali tilitali tilitantaa
+      Halituli jallaa tilituli tallaa
+      Tilitili tilitili tilitili tallaa
+      Halituli tilitali jallati jallan
+      Tilitali talitali helevantaa
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: true
+  - text: |-
+      Rimpatirallaa ripirapirallaa
+      Rumpatiruppa ripirampuu
+      Jakkarittaa rippari lapalan
+      Tulituli lallan tipiran tuu
+      Jatsu tsappari dikkari dallan
+      Tittari tillan titstan dullaa
+      Dipidapi dallaa ruppati rupiran
+      Kurikan kukka ja kirikan kuu
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: true
+  - text: |-
+      Ratsatsaa ja ripidabi dilla
+      Beritstan dillan dellan doo
+      A baribbattaa baribbariiba
+      Ribiribi distan dellan doo
+      Ja barillas dillan deia dooa
+      Daba daba daba daba daba duvja vuu
+      Baristal dillas dillan duu ba daga
+      Daiga daida duu duu deiga dou
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: true
+  - text: |-
+      Siella oli lystia soiton jalakeen
+      Sain mina kerran sytkyyttee
+      Kottiin ko mantii ni amma se riitelj
+      Ja Ieva jo alako nyyhkyytteek
+      Mina sanon Ievalle mitapa se haittaa
+      Laskemma vielhi laiasta laitaa
+      Salivili hipput tupput tapput
+      Appyt tipput hilijalleen
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false
+  - text: |-
+      Muorille sanon jotta tukkee suusi
+      En ruppee sun terveyttas takkoomaa
+      Terveena peaset ku korjoot luusi
+      Ja maat siita murjuus makkoomaa
+      Ei tata poikoo hellyys haittaa
+      Ko akkoja huhkii laiasta laitaan
+      Salivili hipput tupput tapput
+      Appyt tipput hilijalleen
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false
+  - text: |-
+      Sen mina sanon jotta purra pittaa
+      Ei mua niin voan nielasta
+      Suat manna ite vaikka lannesta ittaan
+      Vaan mina en luovu Ievasta
+      Silla ei tata poikoo kainous haittaa
+      Sillon ko tanssii laiasta laitaan
+      Salivili hipput tupput tapput
+      Appyt tipput hilijalleen
+    chords: |-
+      d
+      A d
+      d
+      A d
+      d C
+      A d
+      d C
+      A d
+    shift: false

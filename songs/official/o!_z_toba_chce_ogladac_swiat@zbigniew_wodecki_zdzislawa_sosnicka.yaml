@@ -1,0 +1,136 @@
+id: o!_z_toba_chce_ogladac_swiat@zbigniew_wodecki&zdzislawa_sosnicka
+title: Z Tobą chcę oglądać świat
+hid_titles: []
+text_authors:
+  - Jonasz Kofta
+composers:
+  - Zbigniew Wodecki
+performers:
+  - Zbigniew Wodecki
+  - Zdzisława Sośnicka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: MIog249HKEM
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Z Tobą chcę oglądać świat
+    Jaki piękny księżyc, patrz
+    Widzisz to, to co ja
+    Jakie to jest proste
+    Wystarczy być
+    Jaki świt, jaki blask
+    Jaki śpiew, jaki ptak
+    Wszystko to, to wszystko w nas
+    Gdy Ty i ja, cały świat jest dla nas
+    Gdy Ty i ja
+    Zapach łąk, plaży piach
+    Nocy mrok, światło dnia
+    Wszystko to, gdy Ty i ja
+  chords: |-
+    C f C
+    C f C
+    C C7
+    F Gis
+    G A7
+    d7
+    F
+    Gis G
+    F7+ Gis G
+    A7
+    d7
+    F
+    Gis G
+  shift: true
+parts:
+  - text: |-
+      Z Tobą chcę oglądać świat
+      Wśród wysokich błądzić traw
+      Wtedy to wszystko
+      To, to co widzę, czuję
+      Naprawdę jest
+      Kwitnie sad, powiał wiatr
+      Tak jak śnieg
+      Sypnął kwiat, wszystko to
+      Naprawdę jest
+    chords: |-
+      C f C
+      C f C
+      C C7
+      F Gis
+      G A7
+      d7
+      d7
+      F Gis
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Wiem to, czuję
+      Życie mnie nie mija
+      Obok Ciebie
+      Ważna każda chwila
+      Żyję znów, gdy jesteś tu
+      W obłoku snów
+      Piękny świat dziś znów ma sens
+      Naprawdę jest to
+      Takie proste
+      Spójrz, jak wszystko
+      Się niezmiennie zmienia
+      Nigdy dosyć
+      Tego zachwycenia
+      Widzisz, spójrz, znów zakwitł bez
+      To wszystko jest
+      Znów widzę sad, kwitnący sad
+      Gdy płatków śnieg
+      Na nasze głowy spadł
+    chords: |-
+      C C7 F
+      G
+      C C7 F
+      G
+      F C
+      F C7
+      F C
+      F
+      G7
+      C C7 F
+      G
+      C C7 F
+      G
+      F C
+      F C7
+      F C
+      F
+      G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Z Tobą chcę oglądać świat
+      Wciąż niezmiennie zmienny
+      Z Tobą chcę oglądać świat
+      Co dzień niecodzienny świat
+    chords: |-
+      C f C
+      Gis G
+      C f C
+      Gis G C
+    shift: false

@@ -1,0 +1,90 @@
+id: o!_na_wiosny_poczatek
+title: Na wiosny początek
+hid_titles: []
+text_authors:
+  - P. Nowak
+composers: []
+performers:
+  - Wołosatki
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1z9Ir8qGTNM"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Piosenka na wiosny początek
+    Piosenka na wyjście ze snu
+    Niedziela, środa czy piątek
+    Ty ciesz się, boś z nami jest tu
+    Piosenka na wiosny początek
+    Piosenka na wyjście ze snu
+    Niedziela, środa czy piątek
+    Ty ciesz się, boś z nami jest tu
+  chords: |-
+    E E7 A
+    E H7
+    E Gis7 cis
+    E fis7 H7
+    E E7 A
+    E H7
+    E Gis7 cis
+    A7 E H7 E
+  shift: true
+parts:
+  - text: |-
+      W porannych kroplach rosy
+      Słońce swój uśmiech odbija
+      Ktoś okno otworzył i śpiewa
+      Dzień się piosenką zaczyna
+      Już czeka nas przygoda
+      Zieloność jak bajka wspaniała
+      I nowa, nieznana droga
+      Co zimę całą czekała
+    chords: |-
+      E A
+      fis H7 E H7
+      E E7 A
+      Fis7 fis7 H7
+      E E7 A
+      fis7 H7 E H7
+      E E7 A
+      Fis7 H H7
+    shift: false
+  - refren: 1
+  - text: |-
+      Gitarę weź zakurzoną
+      I list krótki zostaw do mamy
+      — wyszedłem drogą zieloną
+      Jutro się pewnie spotkamy
+      Pójdziemy razem z piosenką
+      Za latem się skradać będziemy
+      Za smutnych tygodni rzeką
+      Jest miejsce, gdzie radość znajdziemy
+    chords: |-
+      E A
+      fis H7 E H7
+      E E7 A
+      Fis7 fis7 H7
+      E E7 A
+      fis7 H7 E H7
+      E E7 A
+      Fis7 H H7
+    shift: false
+  - refren: 1

@@ -1,0 +1,71 @@
+id: o!_bieszczadzka_noca
+title: Bieszczadzka nocą
+hid_titles:
+  - Bieszczadzka nocą
+  - Bieszczadzką nocą
+  - noc w Bieszczadach
+  - krajka
+  - testament zapach róży
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: EwQZ7TiwC6A
+add_pers:
+  - person:
+      name: Matylda Olejnik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: matyldazbagien@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Refleksyjne"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Bieszczadzka nocą w sierpniu na zakręcie saną
+    Pomalowały się marzenia z kilku marzeń
+    A wiatr co zerwał kartki w naszym kalendarzu
+    Przytknął cicho i zapomniał o mijaniu
+  chords: |-
+    D G D G
+    D A D
+    D G D G
+    D A D
+  shift: true
+parts:
+  - text: |-
+      Marzenia mam różne, poprzeczne podłużne
+      Wybierać je można z wielu dróg, zakrętów
+      Gdy tutaj jechałem, niewielu was znałem
+      Teraz siedzimy razem w jednym kręgu
+    chords: |-
+      D G D G
+      D A D
+      D G D G
+      D A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Tej naszej piosenki skraplają się dźwięki
+      Lecą na ziemię mocząc wszystko deszczem
+      Muzyka zmoknięci, tak sobą przejęci
+      Chciałbym aby te chwile trwały wiecznie
+    chords: |-
+      D G D G
+      D A D
+      D G D G
+      D A D
+    shift: false
+  - refren: 1

@@ -1,0 +1,116 @@
+id: o!_niebajka
+title: Niebajka
+hid_titles: []
+text_authors:
+  - Łukasz Majewski
+composers: []
+performers:
+  - Łukasz Majewski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: qRGYnzir8Ps
+add_pers: []
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A jeśli się okaże
+    Że życie nie jest bajką
+    Wciąż będę się upierał
+    Że warto
+  chords: |-
+    F E7
+    a F
+    F E7
+    a F7 G7
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Wciąż łudzimy się, że gdzieś
+      Za górami za lasami
+      Jest kraj, w którym cały rok
+      Kwitnie handel zapałkami
+      I marzymy o nim, gdy
+      Mróz za kark solidniej złapie
+      Kraju, który ponoć jest
+      Gdzieś na mapie
+    chords: |-
+      d E
+      a d
+      d E
+      a
+      d E
+      a d
+      d E
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      I czekamy na to by
+      Gdy już coś nam przyjdzie zmieniać
+      Dorwać złotą rybkę i
+      Z niej wydusić trzy życzenia
+      A że los z nas lubi drwić
+      Złotych rybek jest posucha
+      A jak któraś wpadnie w sieć
+      To ta głucha
+    chords: |-
+      d E
+      a d
+      d E
+      a
+      d E
+      a d
+      d E
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      I wierzymy w to, że jest
+      Gdzieś na świecie ta jedyna
+      Co do której mamy plan
+      Rozpisany aż po finał
+      A że miłość ślepa jest
+      To i przyszłość też niepewna
+      Czy nam w oko wpadnie smok
+      Czy królewna
+    chords: |-
+      d E
+      a d
+      d E
+      a
+      d E
+      a d
+      d E
+      a
+    shift: false
+  - refren: 1
+  - text: |-
+      Na pohybel zwykłym dniom
+      Mamy bajek pod dostatkiem
+      Budujemy sobie z nich
+      Chybotliwą marzeń kładkę
+      A konkluzja kręci się
+      W rytmie życia płytą zdartą
+      Wystukując słowa dwa
+      Że warto
+      Że warto
+      Że warto
+    chords: |-
+      d E
+      a d
+      d E
+      a
+      d E
+      a d
+      d E
+      a
+      a
+      a
+    shift: false

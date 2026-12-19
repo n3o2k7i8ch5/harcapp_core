@@ -1,0 +1,171 @@
+id: o!_wedlug_gombrowicza_narodu_obrazanie@jacek_kaczmarski
+title: Według Gombrowicza narodu obrażanie
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Zbigniew Łapiński
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gAwm8GYzIcU
+add_pers:
+  - person:
+      name: Kacper Wietrzykowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.wietrzykowski@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Polak to embrion narodziarski
+      Z lepianek począł się, z zaścianków
+      Z najazdów ruskich i tatarskich
+      Z niemieckich katedr, włoskich zamków
+      W genealogii tej określił
+      Oryginalny naród się by
+      Gdyby się uczył własnej treści
+      Zamiast przymierzać cudze gęby
+    chords: |-
+      E A E H
+      E A E H
+      cis fis cis gis
+      A H A H
+      E A E H
+      E A E H
+      cis fis cis gis
+      A H Gis7
+    shift: false
+  - text: |-
+      Chrystusem był i Rzymianinem
+      I w tej sprzeczności żył i wyżył
+      To dźwigał krzyż i czyjąś winę
+      To znów na szyi - tylko krzyżyk
+      U Żyda pił, batożył Żyda
+      A przed żydowską Matką klękał
+      I czekał łaski malowidła
+      Najświętsza ratuj go panienka!
+    chords: |-
+      cis E
+      fis cis
+      C E
+      H E A E Gis7
+      cis E
+      fis cis
+      C E
+      H cis H
+    shift: true
+  - text: |-
+      Nie lubi stwarzać się - być chciałby
+      Wszak Bóg rzekł - Niech się stanie Polak!
+      A Szatan w płacz - Das ist unglaublich!
+      Nieszczęsna w Polsce moja dola!
+      Słusznie się lęka Pan Ciemności
+      Że ciężko będzie miał z Lachami
+      W szczegółach przecież diabeł gości
+      A Polak gardzi szczegółami!
+    chords: |-
+      E A E H
+      E A E H
+      cis fis cis gis
+      A H A H
+      E A E H
+      E A E H
+      cis fis cis gis
+      A H Gis7
+    shift: false
+  - text: |-
+      Nie lubi tworzyć, lecz zdobywać
+      Gdy niedostatek mu doskwiera
+      Uchodzi, więc za bohatera
+      Ale nim nie jest, chociaż bywa
+      Gdy świat przeszyje myśli błyskiem
+      I wielką prawdę w lot uchwyci
+      To straci na niej zamiast zyskać
+      I jeszcze będzie się tym szczycił
+    chords: |-
+      cis E
+      fis cis
+      C E
+      H E A E Gis7
+      cis E
+      fis cis
+      C E
+      H cis H
+    shift: true
+  - text: |-
+      Jak dziecko lubi się przebierać
+      Powtarzać słowa, miny, gesty
+      W dziadkowych nosić się orderach
+      I nigdy mu niczego nie wstyd
+      Okrutny bywa lub przylepny
+      W swoim pojęciu niekaralny
+      Bo uczuciowo nieokrzepły
+      Dojrzewający, embrionalny
+    chords: |-
+      E A E H
+      E A E H
+      cis fis cis gis
+      A H A H
+      E A E H
+      E A E H
+      cis fis cis gis
+      A H A H
+    shift: false
+  - text: |-
+      W niewoli za wolnością płacze
+      Nie wierząc, by ją kiedyś zyskał
+      Toteż gdy wolnym się zobaczy
+      Święconą wodą na nią pryska
+      Bezpiecznie tylko chciał gardłować
+      I romantycznie o niej marzyć
+      A tu się ciałem stały słowa
+      I Bóg wie co się może zdarzyć
+    chords: |-
+      E A E H
+      E A E H
+      cis fis cis gis
+      A H A H
+      E A E H
+      E A E H
+      cis fis cis gis
+      A H Gis7
+    shift: false
+  - text: |-
+      Oto wzór dla świata -
+      Pan się z chamem zbratał
+      Nie ma pana, nie ma chama -
+      Jest bańka mydlana
+    chords: |-
+      cis E
+      fis cis
+      C E
+      H E A E
+    shift: true
+  - text: |-
+      Aż się słyszeć grom dał
+      Z bańki będzie bomba
+      Z bomby błysk, czyli blitz -
+      Znowu nie ma nic
+    chords: |-
+      cis E
+      fis cis
+      C E
+      C H E
+    shift: true

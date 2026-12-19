@@ -1,0 +1,111 @@
+id: o!_ukraina
+title: Ukraina
+hid_titles: []
+text_authors:
+  - Tomasz Padura
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: vSPg5IAz920
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej, hej, hej sokoły
+    Omijajcie góry, lasy, pola, doły
+    Dzwoń, dzwoń, dzwoń dzwoneczku
+    Mój stepowy skowroneczku
+
+    Hej, hej, hej sokoły
+    Omijajcie góry, lasy, pola, doły
+    Dzwoń, dzwoń, dzwoń dzwoneczku
+    Mój stepowy dzwoń, dzwoń, dzwoń
+  chords: |-
+    C
+    G
+    a
+    E G7
+
+    C
+    G
+    a
+    E a
+  shift: true
+parts:
+  - text: |-
+      Hej tam gdzieś znad Czarnej Wody
+      Siada na koń Kozak młody
+      Czule żegna się z dziewczyną
+      Jeszcze czulej z Ukrainą
+    chords: |-
+      a
+      E
+      a
+      E a G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Pięknych dziewcząt jest niemało
+      Lecz najwięcej w Ukrainie
+      Tam me serce pozostało
+      Przy kochanej mej dziewczynie
+    chords: |-
+      a
+      E
+      a
+      E a G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ona jedna tam została
+      Przepióreczka moja mała
+      A ja tutaj w obcej stronie
+      Dniem i nocą tęsknię do niej
+    chords: |-
+      a
+      E
+      a
+      E a G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Żal, żal, za dziewczyną
+      Za zieloną Ukrainą
+      Żal, żal, serce płacze
+      Że jej więcej nie zobaczę
+    chords: |-
+      a
+      E
+      a
+      E a G7
+    shift: false
+  - refren: 1
+  - text: |-
+      Wina, wina, wina dajcie
+      A jak umrę pochowajcie
+      Na zielonej Ukrainie
+      Przy kochanej mej dziewczynie
+    chords: |-
+      a
+      E
+      a
+      E a G7
+    shift: false
+  - refren: 1

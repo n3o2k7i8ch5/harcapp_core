@@ -1,0 +1,79 @@
+id: o!_zimno_mi_w_nos@punk_brothers
+title: Zimno mi w nos
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Punk brothers
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: rQNCE1ZFTGo
+add_pers:
+  - email_ref: ksenia_okrucinska@wp.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Zimno mi w nos, zimno mi w nos
+    Tak bardzo bardzo bardzo zimno mi w nos
+    Zimno mi w nos, zimno mi w nos
+    Tak bardzo bardzo bardzo zimno mi w nos
+  chords: |-
+    D h
+    Fis A
+    D h
+    Fis A
+  shift: true
+parts:
+  - text: |-
+      Pewnego, zimnego, grudniowego dnia
+      Szła sobie ulicą, właśnie do mnie szła
+      Nuciła piosenkę cichutko w ten ziąb
+      Śpiewała o tym, jak zimno jej w nos
+    chords: |-
+      D h
+      Fis A
+      D h
+      Fis A
+    shift: false
+  - refren: 1
+  - text: |-
+      Pewnego, zimnego, grudniowego dnia
+      Szła sobie ulicą, właśnie do mnie szła
+      Nuciła piosenkę cichutko w ten ziąb
+      Śpiewała o tym, jak zimno jej w nos
+    chords: |-
+      D h
+      Fis A
+      D h
+      Fis A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ta piosenka w sumie sensu nie ma
+      Ale możesz śpiewać ją na głos
+      A najlepiej pasuje właśnie wtedy
+      Kiedy bardzo bardzo bardzo zimno ci w nos
+    chords: |-
+      D h
+      Fis A
+      D h
+      Fis A
+    shift: false
+  - text: |-
+      Zimno Ci w nos, zimno Ci w nos
+      Tak bardzo bardzo bardzo zimno Ci w nos
+      Zimno Ci w nos, zimno Ci w nos
+      Tak bardzo bardzo bardzo dziwny masz nos
+    chords: |-
+      D h
+      Fis A
+      D h
+      Fis A
+    shift: false

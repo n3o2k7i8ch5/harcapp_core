@@ -1,0 +1,100 @@
+id: o!_bylas_dla_mnie_wszystkim
+title: Byłaś dla mnie wszystkim
+hid_titles: []
+text_authors:
+  - Rafał Bryndal
+composers: []
+performers:
+  - Poparzeni Kawą Trzy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: bRircB2hwSU
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Byłaś dla mnie wszystkim
+    Co się w życiu liczy
+    Teraz gdy po wszystkim
+    Wszystko jest już niczym
+  chords: |-
+    e a
+    D G
+    e a
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Lekarstwem na zgagę
+      Promocją w spożywczym
+      Tramwajem na Pragę
+      Napojem odżywczym
+      Paczką papierosów
+      Pasztetem kaliskim
+      Prezentem od losu
+      Byłaś dla mnie wszystkim
+    chords: |-
+      e
+      a
+      H7
+      e
+      e
+      a
+      H7
+    shift: false
+  - refren: 2
+  - text: |-
+      Pierwszą kawą z rana
+      Krynicą mądrości
+      Śniegiem po kolana
+      Obiektem zazdrości
+      Poezją, żelazkiem
+      Danielem Olbrychskim
+      I sielskim obrazkiem
+      Byłaś dla mnie wszystkim
+    chords: |-
+      e
+      a
+      H7
+      e
+      e
+      a
+      H7
+    shift: false
+  - refren: 2
+  - text: |-
+      Ligi mistrzów meczem
+      Spacerem nad morzem
+      Pamiątką po diecie
+      Snem w technicolorze
+      Codzienną zachętą
+      Do pobudek niskich
+      Dziwką oraz świętą
+      Byłaś dla mnie wszystkim
+    chords: |-
+      e
+      a
+      H7
+      e
+      e
+      a
+      H7
+    shift: false
+  - refren: 2

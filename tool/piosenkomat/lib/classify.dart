@@ -100,7 +100,7 @@ List<String> takeThreads(
 /// w piosence.
 List<Classified> classifyBatch(
   List<ContribMessage> messages, {
-  required SongBook book,
+  required SongbookIndex book,
   String? run,
 }) {
   final byThread = <String, List<ContribMessage>>{};
@@ -125,13 +125,13 @@ List<Classified> classifyBatch(
 }
 
 /// Jeden wątek → jedno zgłoszenie. Reprezentant: najnowsza wiadomość
-/// z własnym kodem piosenki od nadawcy ≠ skrzynka HarcApp; gdy poza pierwszą
+/// z własnym JSON-em piosenki od nadawcy ≠ skrzynka HarcApp; gdy poza pierwszą
 /// takiej nie ma — pierwsza. Dzięki temu autor, który poprawił piosenkę
 /// i odesłał przez „Odpowiedz”, dostaje ten sam wynik, co nowym mejlem.
 /// Pozostałe wiadomości dostarczają tylko dopisków.
 Submission buildSubmission(
   List<ContribMessage> thread, {
-  required SongBook book,
+  required SongbookIndex book,
 }) {
   final ordered = [...thread]..sort((a, b) => _dateOf(a).compareTo(_dateOf(b)));
   // Nasze odpowiedzi są tylko w rozmowie — zgłoszeniem jest to, co przysłał autor.
@@ -139,7 +139,7 @@ Submission buildSubmission(
   if (theirs.isEmpty) return _onlyOurs(ordered);
   final own = [
     for (final m in theirs.skip(1))
-      if (m.hasOwnSongCode && _senderFromHeader(m) != null) m,
+      if (m.hasUnquotedSong && _senderFromHeader(m) != null) m,
   ];
   final rep = own.isNotEmpty ? own.last : theirs.first;
 
@@ -192,7 +192,7 @@ Submission buildSubmission(
     song.id = song.idFromTitle(withPerformer: true);
   }
 
-  var profile = song == null ? null : SongProfile(song);
+  var profile = song == null ? null : draftProfileOf(song);
   // Apka mówi, którą piosenkę autor poprawiał: porównujemy z NIĄ, a nie
   // z najbliższą tytułem. Bez tej deklaracji zostaje zgadywanie.
   //
@@ -208,17 +208,17 @@ Submission buildSubmission(
   AppMatch? appMatch;
   var alsoInApp = <AppMatch>[];
   final declaredHit = declared == null ? null : book.lookupId(declared);
-  void matchWithApp(SongProfile profile) {
+  void matchWithApp(SongSimilarityProfile profile) {
     final found = book.matches(profile);
     // Ten sam `lookupId`, co w edytorze: trafienie bez `@wykonawca` to
     // domysł, a kilka pasujących bez wykonawcy — brak celu, nie pierwszy
     // z brzegu.
     appMatch = null;
     if (declaredHit case IdHit(how: IdLookup.exact || IdLookup.withoutPerformer, :final songs)) {
-      appMatch = book.matchTo(songs.first.id, profile);
+      appMatch = book.matchTo(songs.first.header.id, profile);
     }
     appMatch ??= found.firstOrNull;
-    alsoInApp = [for (final m in found) if (m.song.id != appMatch?.song.id) m].take(2).toList();
+    alsoInApp = [for (final m in found) if (m.id != appMatch?.id) m].take(2).toList();
   }
   if (profile != null) {
     matchWithApp(profile);
@@ -230,9 +230,9 @@ Submission buildSubmission(
     final target = isCorrection
         ? pickCorrectionTargetFrom(declared: declared, declaredLookup: declaredHit?.how, appMatch: appMatch)
         : null;
-    if (target != null && song!.origins.isEmpty && appMatch!.song.origins.isNotEmpty) {
-      song.origins = appMatch!.song.origins;
-      profile = SongProfile(song);
+    if (target != null && song!.origins.isEmpty && appMatch!.song.content.origins.isNotEmpty) {
+      song.origins = appMatch!.song.content.origins;
+      profile = draftProfileOf(song);
       matchWithApp(profile);
     }
   }
@@ -266,7 +266,7 @@ Submission buildSubmission(
     declaredTargetLookup: declaredHit?.how,
     declaredTargetCandidates: [
       if (declaredHit case IdHit(how: IdLookup.ambiguous, :final songs))
-        for (final s in songs) s.id,
+        for (final s in songs) s.header.id,
     ],
   );
 }
@@ -308,7 +308,7 @@ Map<String, BatchMatch> matchWithinBatch(List<Submission> subs) {
   // Mejl z kilkoma piosenkami nie idzie do pliku, więc nie może być też
   // punktem odniesienia — żadna pastylka nie wskaże piosenki, której nie ma.
   final live = [for (final s in subs) if (s.song != null && !s.hasMultipleSongs) s];
-  final profiles = {for (final s in live) s.threadId: s.profile ?? SongProfile(s.song!)};
+  final profiles = {for (final s in live) s.threadId: s.profile ?? draftProfileOf(s.song!)};
 
   // Każdą parę liczymy raz: grupy, zlewanie i wybór partnera pytają o te same.
   final evidence = <(String, String), List<Similarity>>{};
@@ -406,13 +406,13 @@ DateTime _dateOf(ContribMessage m) => m.date ?? DateTime(0);
 int _cmpDate(DateTime? a, DateTime? b) => (a ?? DateTime(0)).compareTo(b ?? DateTime(0));
 
 /// Dopisek z wiadomości wątku, która nie jest reprezentantem. Gdy niesie
-/// własny kod piosenki (starsza wersja), bierzemy pole na wiadomość z jej
+/// własny JSON piosenki (starsza wersja), bierzemy pole na wiadomość z jej
 /// szablonu; gdy to zwykła odpowiedź — cały jej własny tekst, bez cytatu
 /// i bez linii „Dnia … napisał(a):”.
 String? _userMessageOf(ContribMessage m) {
-  // Nowy format: w treści nie ma kodu piosenki, jest sam dopisek.
+  // Nowy format: w treści nie ma JSON-a piosenki, jest sam dopisek.
   if (m.submissionAttachment != null) return extractSubmissionUserMessage(m.body);
-  if (m.hasOwnSongCode) {
+  if (m.hasUnquotedSong) {
     try {
       return parseEmailBody(m).userMessage;
     } catch (_) {
@@ -420,7 +420,7 @@ String? _userMessageOf(ContribMessage m) {
     }
   }
   final own = ownReplyText(m.body);
-  // Cytat bez `>` (klient pocztowy bywa kreatywny) wciągnąłby tu cały kod
+  // Cytat bez `>` (klient pocztowy bywa kreatywny) wciągnąłby tu cały JSON
   // piosenki — stąd jeszcze cięcie po znacznikach szablonu.
   return stripSubmissionTemplate(own);
 }
@@ -434,10 +434,10 @@ String? _conversationTextOf(ContribMessage m) {
   return note.isEmpty ? null : note;
 }
 
-/// Nasza odpowiedź w wątku: ze skrzynki HarcAppa i bez kodu piosenki.
+/// Nasza odpowiedź w wątku: ze skrzynki HarcAppa i bez JSON-a piosenki.
 /// Zgłoszenie wysłane z samej skrzynki (test, przekazanie) dalej jest
 /// zgłoszeniem — niesie piosenkę.
-bool _isOurReply(ContribMessage m) => _isOurs(m) && !m.hasOwnSongCode;
+bool _isOurReply(ContribMessage m) => _isOurs(m) && !m.hasUnquotedSong;
 
 /// Czy wiadomość wyszła ze skrzynki HarcAppa, czyli od Ciebie.
 bool _isOurs(ContribMessage m) => emailFromHeader(m.from) == kHarcappEmail;
@@ -467,5 +467,5 @@ String? _senderWithBodyFallback(ContribMessage m, ParsedContribEmail parsed) {
 
 
 /// Jedna wiadomość → jedno zgłoszenie z decyzją. Wygoda do testów i `explain`.
-Classified classify(ContribMessage m, {required SongBook book}) =>
+Classified classify(ContribMessage m, {required SongbookIndex book}) =>
     classifyBatch([m], book: book).single;

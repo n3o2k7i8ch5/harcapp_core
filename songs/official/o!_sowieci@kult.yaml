@@ -1,0 +1,121 @@
+id: o!_sowieci@kult
+title: Sowieci
+hid_titles: []
+text_authors:
+  - Kult
+composers:
+  - Kult
+performers:
+  - Kult
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "_Fw2C3UMFT8"
+add_pers:
+  - person:
+      name: Damian Daszyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: "64 Łódzka Drużyna Starszoharcerska \"Szpony\""
+      srodowisko:
+        hufiecSlug: lodz_polesie
+      comment: null
+    email_ref: damian2010poland@gmail.com
+    user_key_ref: null
+  - person:
+      name: Damian Daszyński
+      rankHarc: null
+      rankInstr: null
+      druzyna: "64 Łódzka Drużyna Starszoharcerska \"Szpony\""
+      srodowisko:
+        hufiecSlug: lodz_polesie
+      comment: null
+    email_ref: bombodamian388@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: bombodamian388@gmail.com
+  contribution_date: "2026-07-09T20:07:10.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Humorystyczne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Hej dziewczyno! Hej niebogo!
+      Jakieś wojsko idzie drogą!
+      Schowaj pieniądze, schowaj zegarek!
+      Kryj się, kryj!
+    chords: |-
+      A
+      A
+      A
+      E A
+    shift: false
+  - text: |-
+      A ja myślałem, że to oni
+      Że to banda bandę goni
+      A to czerwoni! czerwoni!
+      Kryj się, kryj!
+    chords: |-
+      D A
+      D A
+      D A
+      E A
+    shift: false
+  - text: |-
+      A ten gruby, co na przedzie
+      Na kradzionym koniu jedzie
+      To Rokossowski, marszałek Polski!
+      Kryj się, kryj!
+    chords: |-
+      A
+      A
+      A
+      E A
+    shift: false
+  - text: |-
+      A ja myślałem, że to trzewik
+      Że to kryty słomą chlewik
+      A to bolszewik! Bolszewik!
+      Kryj się, kryj!
+    chords: |-
+      D A
+      D A
+      D A
+      E A
+    shift: false
+  - text: |-
+      Przyjdą nocą, zgwałcą srodze
+      Na kradzionej gdzieś podłodze
+      Zostawią z dzieckiem! Dzieckiem radzieckiem!
+      Kryj się, kryj!
+    chords: |-
+      A
+      A
+      A
+      E A
+    shift: false
+  - text: |-
+      A ja myślałem, że to śmieci
+      Że to gówno z nieba leci!
+      A to sowieci! Sowieci!
+      Kryj się, kryj!
+    chords: |-
+      D A
+      D A
+      D A
+      E A
+    shift: false
+  - text: |-
+      A ja myślałem, że skrzek wroni
+      Że to kurwę alfons goni
+      A to czerwoni! Czerwoni!
+      Kryj się, kryj!
+    chords: |-
+      D A
+      D A
+      D A
+      E A
+    shift: false

@@ -1,0 +1,89 @@
+id: o!_bieszczadzki_rajd
+title: Bieszczadzki rajd
+hid_titles: []
+text_authors:
+  - P. Frankowicz, J. Jaworz-Dutka
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "1Cz_ncTGJRQ"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rajd, rajd, bieszczadzki rajd
+    Czy to w słońce, czy to w deszcz
+    Idziesz za nami przyjacielu
+    Bo sam chcesz
+  chords: |-
+    C a d G
+    C a d G
+    C C7 F f
+    C G C
+  shift: true
+parts:
+  - text: |-
+      Zebrało się tutaj wielu
+      Takich jak ty
+      Siadaj z nami przyjacielu
+      A zaśpiewamy ci
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F f
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Każdy harcerz przeżyć chce
+      Ten bieszczadzki rajd
+      Aby wzmocnić swoje siły
+      Jemy dużo pajd
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F f
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Czasem chleba nam brakuje
+      Ale fajno jest
+      Ktoś nas wtedy poratuje
+      To braterski gest
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F f
+      C G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Może kiedyś tu za rok
+      Wszyscy się spotkamy
+      Obsiądziemy ogień w koło
+      I tak zaśpiewamy
+    chords: |-
+      C a d G
+      C a d G
+      C C7 F f
+      C G C
+    shift: false
+  - refren: 1

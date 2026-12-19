@@ -1,0 +1,125 @@
+id: o!_bursa@autystyczne_gitary
+title: BURsa
+hid_titles: []
+text_authors:
+  - Jaķub Lubartowicz, Michał Wirkowski
+composers:
+  - Paweł Tyszkiewicz
+performers:
+  - autystyczne gitary
+release_date: "2026-04-23T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Xu4K19X30Ew
+add_pers:
+  - person:
+      name: Kuba Lub
+      rankHarc: null
+      rankInstr: null
+      druzyna: ""
+      srodowisko: null
+      comment: null
+    email_ref: kubalub.kl@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mieszkam tu 5 lat i choć mało wciąż rozumiem
+    Bla bla bla bla bla, wymyślać tekstu nie umiem
+    Mieszkam tu 5 lat i choć mało wciąż rozumiem
+    Na gitarze gram i nieczego nie żałuje
+  chords: |-
+    C G e D
+    C G e D
+    C G e D
+    C G e D
+  shift: true
+parts:
+  - text: |-
+      Szósta trzydzieści, wychowawcy budzą nas
+      Znów nie wystawione śmieci no i syf na biurku masz
+      Zejdzicie na śniadanie mówi pani alicja
+      Jeszcze chwila proszę pani jeszcze daj 5 minu spać
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Wracam ze szkoły z chłopakami spotkać się
+      Ale najpierw zjemy obiad, więc bierzemy karteczke
+      Dobry dobry proszę pani, czy można kotlety dwa?
+      Nie mój drogi nie tym razem, przyjdź potem na sępa
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Kładę się spać po stopach coś mnie gryzie
+      Myślę by to zlać a to wchodzi coraz wyżej
+      Patrzę co to jest a tam siedzi pluskwa mała
+      Gryzie coraz mocniej ała ała ała
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - refren: 1
+  - text: |-
+      Bursa białystok to nie miejsce, tylko ludzie
+      Chciałbym tu zostać i żyć z nimi jak najdłużej
+      Wszystkie wspomnienia, kręgle, łyżwy, bilard, basen
+      Konkurs co piszesz tylko by wziąć czekoladę
+    chords: |-
+      e C G D
+      e C G D
+      e C G D
+      e C G D
+    shift: false
+  - text: |-
+      Mieszkam tu 5 lat i wszystko już rozumiem
+      Życie w bursie którą znam szybko ulatuje
+      Ale nie żaluje i będąc z wami szczerym
+      Nawet za sto lat wspominać będziemy
+      To że
+    chords: |-
+      C G e D
+      C G e D
+      C G e D
+      C G e D
+      D
+    shift: false
+  - text: |-
+      Mieszkam tu 5 lat i wszystko już rozumiem
+      Życie w bursie którą znam szybko ulatuje
+      Ale nie żaluje i będąc z wami szczerym
+      Nawet za sto lat wspominać będziemy
+      To że
+    chords: |-
+      C G e D
+      C G e D
+      C G e D
+      C G e D
+      D
+    shift: false
+  - text: |-
+      Mieszkam tu 5 lat i wszystko już rozumiem
+      Życie w bursie którą znam szybko ulatuje
+      Ale nie żaluje i będąc z wami szczerym
+      Nawet za sto lat te czasy wspominać będziemy
+    chords: |-
+      C G e D
+      C G e D
+      C G e D
+      C G e D
+    shift: false

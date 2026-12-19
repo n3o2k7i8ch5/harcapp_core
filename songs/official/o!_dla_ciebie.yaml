@@ -1,0 +1,132 @@
+id: o!_dla_ciebie
+title: Dla ciebie
+hid_titles: []
+text_authors:
+  - Jacek Kuderski
+  - Wojciech Kuderski
+  - Przemysław Myszor
+  - Wojciech Powaga
+  - Artur Rojek
+composers: []
+performers:
+  - Myslovitz
+release_date: "1999-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: Cjkbe7ErrhU
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dla Ciebie mógłbym zrobić wszystko
+      Co zechcesz powiedz tylko
+      Naprawdę na dużo mnie stać
+    chords: |-
+      G e
+      e C
+      C G
+    shift: false
+  - text: |-
+      Dla Ciebie zrywam polne kwiaty
+      Szukam tych najrzadszych
+      Naprawdę na dużo mnie stać
+    chords: |-
+      G e
+      e C
+      C G
+    shift: false
+  - text: |-
+      Dla Ciebie mógłbym wszystko zmienić
+      Mógłbym nawet uwierzyć
+      Naprawdę na dużo mnie stać
+    chords: |-
+      G e
+      e C
+      C G
+    shift: false
+  - text: |-
+      Najchętniej zamknąłbym cię w klatce
+      Bo kocham na Ciebie patrzeć
+      Naprawdę na dużo mnie stać
+    chords: |-
+      G e
+      e C
+      C G
+    shift: false
+  - text: |-
+      	To wszystko czego chcę
+      	To wszystko czego mi brak
+      	To wszystko czego ja nigdy nie będę miał
+      	To wszystko czego chcę
+      	To wszystko czego mi brak
+      	To wszystko czego ja nigdy nie będę miał
+      	Otwórz oczy zobacz sam
+      	Przed nami mgła
+    chords: |-
+      D C D
+      C D
+      C e a
+      D C D
+      C D
+      C e a
+      F C G
+      d a
+    shift: false
+  - text: |-
+      Dla Ciebie mógłbym zrobić wszystko
+      Co zechcesz powiedz tylko
+      Naprawdę na dużo mnie stać
+    chords: |-
+      G e
+      e C
+      C G
+    shift: false
+  - text: |-
+      Przez Ciebie wpadłem w głęboką depresję
+      Już teraz nie wiem kim jestem
+      Bo naprawdę na dużo mnie stać
+    chords: |-
+      G e
+      e C
+      C G
+    shift: false
+  - text: |-
+      	To wszystko czego chcę
+      	To wszystko czego mi brak
+      	To wszystko czego ja nigdy nie będę miał
+      	Otwórz oczy, zobacz sam
+      	Przed nami mgła
+      	Zamykam oczy
+      	Nie chcę widzieć, nie chcę czuć
+      	Czy to koniec już
+
+      To koniec już
+    chords: |-
+      D C D
+      C D
+      C e a
+      F C G
+      d a
+      e a
+      F C G
+      d a
+
+      d a
+    shift: false

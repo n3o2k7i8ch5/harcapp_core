@@ -1,0 +1,101 @@
+id: o!_za_tych_co_na_dnie@za_burta
+title: Za tych co na dnie
+hid_titles: []
+text_authors:
+  - Grzegorz Janczak
+composers:
+  - Grzegorz Janczak
+performers:
+  - Za Burtą
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: P0zuQqiujpU
+add_pers:
+  - person:
+      name: Jaśmina Różycka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kontrabasistka5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wypijmy za tych co teraz na dnie
+    Za starych i młodych wypijmy też
+    Za dobrych i złych, bogatych lub nie
+    Wypijmy za tych co teraz na dnie
+  chords: |-
+    a G a
+    a F C
+    C G a
+    a F a
+  shift: true
+parts:
+  - text: |-
+      Za tych co w dół pociągnął ich sztorm
+      I innych co domów bronili swych żon
+      Za tych, co przez dziewczynę rzucili się
+      Wypijmy za wszystkich co teraz na dnie
+    chords: |-
+      a G a
+      a F C
+      C G a
+      a F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Za tych, co rum w ich dłoniach wciąż tkwi
+      Za trzeźwych, pijanych i za braci krwi
+      Za przyjaciół i wrogów napiję się
+      Wypijmy za wszystkich, co teraz na dnie
+    chords: |-
+      a G a
+      a F C
+      C G a
+      a F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Za tych, co z pokładu porwał ich wiatr
+      Wrzuconych do morza jak dobry żart
+      Za tych, co fala ich zmyła we śnie
+      I tych, co z honorem skończyli na dnie
+    chords: |-
+      a G a
+      a F C
+      C G a
+      a F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Za tych, co w bitwie nie mieli szans
+      Tych wszystkich, dla których gorzki był czas
+      Za tych, co rodziny stracili swe
+      I tych, których życie jest teraz na dnie
+    chords: |-
+      a G a
+      a F C
+      C G a
+      a F a
+    shift: false
+  - refren: 1
+  - text: |-
+      Za tych, co na wieki zatrzymali się
+      Gdzie słońce nie patrzy przez cały dzień
+      Za tych, co im dobrze i tych, co im źle
+      Wypijmy za Wszystkich, co teraz na dnie
+    chords: |-
+      a G a
+      a F C
+      C G a
+      a F a
+    shift: false

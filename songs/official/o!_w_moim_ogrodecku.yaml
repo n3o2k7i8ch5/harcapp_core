@@ -1,0 +1,117 @@
+id: o!_w_moim_ogrodecku
+title: W moim ogrodecku
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Rokiczanka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: hp4endJMu1E
+add_pers:
+  - person:
+      name: Szymon Jan Zdziebko
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ludowe"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      W moim ogródecku rośnie rózycka
+      Napój mi Maniusiu mego kunicka
+      Nie chcę nie napoję bo się kunia boję
+      Bo się kunia boję bom jesce młoda
+    chords: |-
+      d g d A7 d
+      d g d A7 d
+      F B C F
+      d g d A7 d
+    shift: false
+  - text: |-
+      Nie chce nie napoi bo się kunia boi
+      Bo się kunia boi bo jesce młoda
+      Nie chce nie napoi bo się kunia boi
+      Bo się kunia boi bo jesce młoda
+    chords: |-
+      F B C F
+      d g d A7 d
+      F B C F
+      d g d A7 d
+    shift: false
+  - text: |-
+      W moim ogródecku rośnie rozmaryn
+      Powiedz mi Maniusiu kto cie omanił
+      Jasieńkowe ocka jasieńkowe ocka
+      Bo się w mojem sercu tak zakochały
+    chords: |-
+      d g d A7 d
+      d g d A7 d
+      F B C F
+      d g d A7 d
+    shift: false
+  - text: |-
+      Jasieńkowe ocka jasieńkowe ocka
+      Bo się w jej serdusku tak zakochały
+      Jasieńkowe ocka jasieńkowe ocka
+      Bo się w jej serdusku tak zakochały
+    chords: |-
+      F B C F
+      d g d A7 d
+      F B C F
+      d g d A7 d
+    shift: false
+  - text: |-
+      W moim ogródecku rośnie jagoda
+      Powiedz mi Maniusiu cyś była młoda
+      Ja zem była młoda jak w polu jagoda
+      Jak w polu jagoda kochanecku mój
+    chords: |-
+      d g d A7 d
+      d g d A7 d
+      F B C F
+      d g d A7 d
+    shift: false
+  - text: |-
+      Ona była młoda jak w polu jagoda
+      Jak w polu jagoda kochanecku jej
+      Ona była młoda jak w polu jagoda
+      Jak w polu jagoda kochanecku jej
+    chords: |-
+      F B C F
+      d g d A7 d
+      F B C F
+      d g d A7 d
+    shift: false
+  - text: |-
+      W moim ogródecku rośnie lilija
+      Powiedz mi Maniusiu czy będziesz moja
+      Skądże ja mam wiedzieć i tobie powiedzieć
+      Skądże ja mam wiedzieć cy mnie mama da
+    chords: |-
+      d g d A7 d
+      d g d A7 d
+      F B C F
+      d g d A7 d
+    shift: false
+  - text: |-
+      Skądże ma to wiedzieć i tobie powiedzieć
+      Skądże ma to wiedzieć cy ją mama da
+      Skądże ma to wiedzieć i tobie powiedzieć
+      Skądże ma to wiedzieć cy ją mama da
+    chords: |-
+      F B C F
+      d g d A7 d
+      F B C F
+      d g d A7 d
+    shift: false

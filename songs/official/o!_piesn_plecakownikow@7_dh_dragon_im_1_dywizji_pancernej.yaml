@@ -1,0 +1,122 @@
+id: o!_piesn_plecakownikow@7_dh_dragon_im_1_dywizji_pancernej
+title: Pieśń plecakowników
+hid_titles: []
+text_authors:
+  - Namiot "Mięśnie"
+composers: []
+performers:
+  - "7. DH Dragon im. 1 Dywizji Pancernej"
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Jan
+      rankHarc: null
+      rankInstr: null
+      druzyna: "7. DH „Dragon”"
+      srodowisko:
+        hufiecSlug: miedzychod
+      comment: null
+    email_ref: jantomaszleszczylowski@gmail.com
+    user_key_ref: null
+  - person:
+      name: Bartek
+      rankHarc: null
+      rankInstr: null
+      druzyna: "7. DH „Dragon”"
+      srodowisko:
+        hufiecSlug: miedzychod
+      comment: null
+    email_ref: bartekbromber@gmail.com
+    user_key_ref: null
+  - person:
+      name: Antek
+      rankHarc: null
+      rankInstr: null
+      druzyna: "7. DH „Dragon”"
+      srodowisko:
+        hufiecSlug: miedzychod
+      comment: null
+    email_ref: antonimannek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Popularne"
+  - "#Przeróbki"
+  - "#Szanty"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A więc krzycz plecak w dłoń
+    I żelki w sercu miej
+    Bo zamknięte sklepy groźne są
+    Lecz otworzymy je
+  chords: |-
+    a e a
+    a e a
+    a C G
+    a e a
+  shift: true
+parts:
+  - text: |-
+      Nasz plecak spakowany już
+      Na śnieżnik weszliśmy
+      W marianówce piękne panny stoją
+      W oczach błyszczą łzy
+
+      Komendant w niebo wlepia wzrok
+      Ruszamy lada dzień
+      Jedziemy tam gdzie sklepu blask
+      Nie mąci Jasia cień
+    chords: |-
+      a e
+      a e
+      a e
+      a G a
+
+      a e
+      a e
+      a e
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      Hej panno po co łzy
+      Nic nie zatrzyma mnie
+      Bo Prędzej w żabce towar zniknie
+      Niż najemy się
+
+      No nie płacz wuja wrócę tu
+      Z kwaśnymi żelkami
+      Kolejki W sklepie straszne są
+      I kasjerek kły
+    chords: |-
+      a e
+      a e
+      a e
+      a G a
+
+      a e
+      a e
+      a e
+      a G a
+    shift: false
+  - refren: 1
+  - text: |-
+      I dla plecaków już
+      Ostatni to dzień
+      Bo zapasy w sklepie
+      Skończyły się
+    chords: |-
+      a G a
+      G a
+      d G
+      a G a
+    shift: false

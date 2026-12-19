@@ -1,0 +1,106 @@
+id: oc!_king
+title: King
+hid_titles: []
+text_authors:
+  - Janek Benedek
+composers: []
+performers:
+  - T.Love
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "0Fnp5tnZkJg"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Mówiono o nim King, w mieście Świętej Wieży
+      Pamiętam z podstawówki jak całował się z papieżem
+      Przejeżdżał też sekretarz, gdy przecinano wstęgę
+      King poszedł na wagary, pomarzyć o czym innym
+      Był zawsze trochę z boku, na bakier trochę był
+      W szkole nikt nie wiedział, czym King naprawdę był
+    chords: |-
+      e
+      G
+      e
+      G
+      a e a e
+      a e H7
+    shift: false
+  - text: |-
+      To było trochę później, już miał przyjaciółkę Ewę
+      Mieszkali więc bez ślubu i klepali słodką biedę
+      Dawali czasem czadu bo lubili lekkie draki
+      Znajomych było wielu, wieczory i poranki
+      Uważaj na sąsiadów swych, bo lubią dawać cynk
+      Ty wiesz kto rządzi w mieście tu - biskup z komisarzem, King!
+    chords: |-
+      e
+      G
+      e
+      G
+      a e a e
+      a e H7
+    shift: false
+  - text: |-
+      Tak mówił mu przyjaciel, długi chudy Lolo
+      Gdy wyszli na ulicę zapalić spliffa z colą
+      Mam dosyć tego miasta, czerwono-czarnej mafii
+      Czy mnie rozumiesz Lolo? Czy wiesz co mnie trapi?
+      Tymczasem blada Ewa wytłumaczyć pragnie wszystko
+      Bo komisarz wszedł przez okno a spod łóżka wyszedł biskup
+    chords: |-
+      e
+      G
+      e
+      G
+      a e a e
+      a e H7
+    shift: false
+  - text: |-
+      Co masz w kieszeni King, komisarz spytał w drzwiach
+      Wy palicie wciąż to świństwo, mieliśmy wiele skarg
+      A biskup łypie z boku, to na Kinga to na Ewę
+      Wy żyjecie tu bezbożnie, myślicie że nic nie wiem
+      Za posiadanie zielska ty dostaniesz dziesięć latek
+      Za nielegalny związek z nią następnych parę kratek
+    chords: |-
+      e
+      G
+      e
+      G
+      a e a e
+      a e H7
+    shift: false
+  - text: |-
+      Dziś King siedzi w celi i wspomina dobre dni
+      Napisał do papieża bardzo długi list
+      Świąteczną wysłał kartkę do samego prezydenta
+      Lecz nikt o nim dziś nie mówi, nikt o nim nie pamięta
+      Był zawsze trochę z boku, na bakier trochę był
+      W szkole nikt nie wiedział, czym King naprawdę był
+    chords: |-
+      e
+      G
+      e
+      G
+      a e a e
+      a e H7
+    shift: false

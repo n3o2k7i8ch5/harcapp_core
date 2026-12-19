@@ -1,0 +1,112 @@
+id: o!_na_kolejowym_szlaku@ast_wat
+title: Na kolejowym szlaku
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - AST WAT
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DNySOs94eUk
+add_pers:
+  - person:
+      name: Grzegorz Pawlak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: grzegorz.pawlakk@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Fula mi nalej, fula lej
+    Fula mi nalej, fula lej
+    Fula mi nalej, fula lej
+    Na kolejowym szlaku
+  chords: |-
+    e
+    D
+    e
+    a D e
+  shift: true
+parts:
+  - text: |-
+      Tysiąc osiemset czterdziesty był rok
+      Gdy pomyślałem czas zrobić ten krok
+      Gdy pomyślałem czas ruszyć się
+      By przeżyć coś na szlaku
+    chords: |-
+      e
+      D
+      e
+      a D e
+    shift: false
+  - refren: 1
+  - text: |-
+      A w tysiąc osiemset czterdziestym drugim
+      Wiedziałem już, że bardzo to lubię
+      Wiedziałem już, że pokochałem
+      To podłe życie na szlaku
+    chords: |-
+      e
+      D
+      e
+      a D e
+    shift: false
+  - refren: 1
+  - text: |-
+      A w tysiąc osiemset czterdziestym trzecim
+      Poznałem swą dziewczynę Betty
+      Poznałem jasnowłosą Betty
+      Poznałem ją na szlaku
+    chords: |-
+      e
+      D
+      e
+      a D e
+    shift: false
+  - refren: 1
+  - text: |-
+      A w tysiąc osiemset czterdziestym czwartym
+      Zagrałem z nią w otwarte karty
+      I powiedziałem jej, że tramp
+      Samotnie żyć musi na szlaku
+    chords: |-
+      e
+      D
+      e
+      a D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nieważne, który będzie rok
+      Gdy zechcesz wreszcie zrobić ten krok
+      Gdy zechcesz w końcu ruszyć się
+      By przeżyć coś na szlaku
+    chords: |-
+      e
+      D
+      e
+      a D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nieważne, ile będziesz miał lat
+      Gdy znudzi cię Twój spokojny świat
+      Gdy zechcesz mocno, po męsku żyć
+      A tak się żyje tylko na szlaku
+    chords: |-
+      e
+      D
+      e
+      a D e
+    shift: false
+  - refren: 1

@@ -1,0 +1,144 @@
+id: o!_nieprosta_decyzja@olga_meder_+_domownicy
+title: Nieprosta decyzja
+hid_titles: []
+text_authors:
+  - Olga Meder
+composers:
+  - Olga Meder
+performers:
+  - Olga Meder + Domownicy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5DjL_s-hJbw"
+add_pers:
+  - person:
+      name: Kacper Srebro
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacper.srebro@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Tak wiem, że inni mają trudniej, że
+      Nie tylko mi zdarzają się te gorsze dni, Tak wiem
+      Ten chłód nieznany mi dotąd, dosięga głęboko
+      I tkwi, proszę zamknij drzwi
+
+      Jeszcze tylko uderzę nożycami w stół
+      Wywołam burzę, rzucając kamieniami w dół
+      Pozbieram błędy, przyrządzę nieźle
+      I wbije szpilę by zabolało jeszcze
+      A po tym wszystkim nastanie momentalnie wstyd
+      I będzie głupio, że ja to ja a ty to ty
+      Rojek potwierdzi, ach jaki to był celny strzał
+    chords: |-
+      E H
+      gis fis
+      E H
+      gis fis
+
+      E H
+      gis fis
+      E H
+      gis fis
+      E H
+      gis fis
+      E H gis Fis
+    shift: false
+  - text: |-
+      I tak, musimy w tym razem trwać
+      I nie, nie odpuścisz choćbyś chciał
+      I tak, i tak, powiedz jak mam z tym żyć, no jak?
+      I nie, nie naprawisz mi tego dnia
+      Uważaj, bo czujesz to samo co ja
+      Szukam powodu by zostać
+      Decyzja nie była i nie będzie prosta
+    chords: |-
+      E H
+      gis Fis
+      E H gis Fis
+      E H
+      gis Fis
+      E H
+      gis Fis
+    shift: false
+  - text: |-
+      Tak wiem, to ja jestem winna, obcięłam Ci skrzydła
+      I nie myśl, że nie czuję, nie waham się
+      No bo jak? Jak to się stało, że zabolało
+      Chcesz grać, a ja nie mogę w nocy spać
+
+      Jeszcze tylko uderzę nożycami w stół
+      Wywołam burzę, rzucając kamieniami w dół
+      Pozbieram błędy, przyrządzę nieźle
+      I wbije szpilę by zabolało jeszcze
+      A po tym wszystkim nastanie momentalnie wstyd
+      I będzie głupio, że ja to ja a ty to ty
+      Oni śpiewają, że kocham być z Tobą
+      Kocham być z Tobą
+    chords: |-
+      E H
+      gis fis
+      E H
+      gis fis
+
+      E H
+      gis fis
+      E H
+      gis fis
+      E H
+      gis fis
+      E H
+      gis Fis
+    shift: false
+  - text: |-
+      I tak, musimy w tym razem trwać
+      I nie, nie odpuścisz choćbyś chciał
+      I tak, i tak, powiedz jak mam z tym żyć, no jak?
+      I nie, nie naprawisz mi tego dnia
+      Uważaj, bo czujesz to samo co ja
+      Szukam powodu by zostać
+      Decyzja nie była i nie będzie prosta
+    chords: |-
+      E H
+      gis Fis
+      E H gis Fis
+      E H
+      gis Fis
+      E H
+      gis Fis
+    shift: false
+  - text: |-
+      I tak, i nie
+      I tak i nie proszę w końcu zdecyduj się
+      I nie nie naprawisz mi tego dnia
+      Uważaj, bo czujesz to samo co ja
+      Szukam powodu by zostać
+      Decyzja nie była i nie będzie prosta
+    chords: |-
+      E H
+      gis Fis
+      E H
+      gis Fis
+      E H
+      gis Fis
+    shift: false
+  - text: |-
+      Szukam powodu by zostać z Tobą tu
+      Szukam czegoś co spowoduje, że zabraknie mi tchu
+    chords: |-
+      E H gis Fis
+      E H gis Fis
+    shift: false

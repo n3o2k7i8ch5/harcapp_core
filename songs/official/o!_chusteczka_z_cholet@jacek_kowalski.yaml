@@ -1,0 +1,129 @@
+id: o!_chusteczka_z_cholet@jacek_kowalski
+title: Chusteczka z Cholet
+hid_titles: []
+text_authors:
+  - Jacek Kowalski (na podstawie „Le Mouchoir rouge de Cholet" Théodora Botrel)
+composers:
+  - Théodore Botrel
+performers:
+  - Jacek Kowalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: B8hmg_HAyBU
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: ""
+    chords: C G G7 C
+    shift: false
+  - text: |-
+      Kupiłem Ci na twoje święto
+      Trzy czerwone chusteczki z Cholet
+      Każda czerwona jak wisienka
+      Ach jakie piękne Anuleńko
+      Jakie cudowne były te
+      Trzy czerwone chusteczki z Cholet
+    chords: |-
+      C G7
+      a G7
+      C F C
+      G7 C
+      F C A7
+      d G7 C
+    shift: false
+  - text: |-
+      W mą chustkę białą zmientą
+      Ostrożnie zawinoąłem je
+      Codzień po walce nocą ciemną
+      O tobie marząc Anuleńko
+      Jak w Ciebie wpatrywałem się
+      W te trzy czerwone chusteczki z Cholet
+    chords: |-
+      C G7
+      a G7
+      C F C
+      G7 C
+      F C A7
+      d G7 C
+    shift: false
+  - text: |-
+      Lecz pan Charette raz na nie zerknął
+      Poprosił, więc oddałem je
+      Czoło swe okrył jedną
+      I w najdumniejszy Anuleńko
+      W pióropusz zamieniła się
+      Ta czerwona chusteczka z Cholet
+    chords: |-
+      C G7
+      a G7
+      C F C
+      G7 C
+      F C A7
+      d G7 C
+    shift: false
+  - text: |-
+      Drugą przytroczył szablę srebrną
+      Trzecią osłonił serce swe
+      Jakoby tarczą nieuległą
+      I odtąd moja Anuleńko
+      Niebiescy na cel brali tę
+      Czerwoną chusteczkę z Cholet
+    chords: |-
+      C G7
+      a G7
+      C F C
+      G7 C
+      F C A7
+      d G7 C
+    shift: false
+  - text: |-
+      Lecz na cel brali na daremno
+      Bo kula ugodziła mnie
+      Którym kochałem Cię panienko
+      I odtąd umieram Anuleńko
+      I już nie ujrzą Ciebie te
+      Trzy czerwone chusteczki z Cholet
+    chords: |-
+      C G7
+      a G7
+      C F C
+      G7 C
+      F C A7
+      d G7 C
+    shift: false
+  - text: |-
+      Ale tu popatrz Anuleńko
+      Mam chustkę starą zmientą tę
+      Posyłam Ci na twoje święto
+      Bo tak krwi pełna Anuleńko
+      Krwi pełna tak iż rzekłbyś że
+      Że to czerwona chusteczka z cholet
+    chords: |-
+      C G7
+      a G7
+      C F C
+      G7 C
+      F C A7
+      d G7 C
+    shift: false

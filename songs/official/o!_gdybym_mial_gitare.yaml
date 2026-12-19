@@ -1,0 +1,79 @@
+id: o!_gdybym_mial_gitare
+title: Gdybym miał gitarę
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: IvFLx9Zz39U
+add_pers:
+  - person:
+      name: Natan Pecyna
+      rankHarc: ZhpMlodzik
+      rankInstr: null
+      druzyna: "32 sdś im. Zygmunta 2 Augusta"
+      srodowisko:
+        hufiecSlug: uniejow
+      comment: null
+    email_ref: pecynanatan@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: pecynanatan@gmail.com
+  contribution_date: "2026-08-25T21:30:38.000Z"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A wszystko te czarne oczy
+    Gdybym ja je miał
+    Za te czarne, cudne oczęta
+    Serce, duszę bym dał
+  chords: |-
+    a
+    E a A7
+    d a
+    E a A7
+  shift: true
+parts:
+  - text: |-
+      Gdybym miał gitarę
+      To bym na niej grał
+      Opowiedziałbym o swej miłości
+      Którą przeżyłem sam
+    chords: |-
+      a
+      E a A7
+      d a
+      E a A7
+    shift: true
+  - refren: 1
+  - text: |-
+      Fajki ja nie palę
+      Wódki nie piję
+      Ale z żalu, z żalu wielkiego
+      Ledwo co żyję
+    chords: |-
+      a
+      E a A7
+      d a
+      E a A7
+    shift: true
+  - refren: 1
+  - text: |-
+      Ludzie mówią głupi
+      Po coś ty ją brał
+      Po coś to dziewczę, czarne figlarne
+      Mocno pokochał
+    chords: |-
+      a
+      E a A7
+      d a
+      E a A7
+    shift: true

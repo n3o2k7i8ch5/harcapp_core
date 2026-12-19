@@ -1,0 +1,81 @@
+id: o!_hosadyna
+title: Hosadyna
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Kordian Latocha
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: latochakordian@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ludowe"
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Hej, od Krakowa jadę
+      W dalekie, obce strony
+      Bo mi nie chcieli dać
+      Hosadyna, hosada
+      Dziewczyny ulubionej
+    chords: |-
+      a G a
+      C G E
+      a G
+      a E
+      a G a
+    shift: false
+  - text: |-
+      Hej, szerokim gościńcem
+      Hej, jedzie wóz za wozem
+      Jak mi cię nie dadzą
+      Hosadyna, hosada
+      Popłynę sobie morzem
+    chords: |-
+      a G a
+      C G E
+      a G
+      a E
+      a G a
+    shift: false
+  - text: |-
+      Popłynę sobie morzem
+      Albo utopię w Wiśle
+      Żebyś ty wiedziała
+      Hosadyna, hosada
+      Jak ja o tobie myślę
+    chords: |-
+      a G a
+      C G E
+      a G
+      a E
+      a G a
+    shift: false
+  - text: |-
+      Jak ja o tobie myślę
+      I myśleć nie przestanę
+      Póki cię dziewczyno
+      Hosadyna, hosada
+      Za żonę nie dostanę
+    chords: |-
+      a G a
+      C G E
+      a G
+      a E
+      a G a
+    shift: false

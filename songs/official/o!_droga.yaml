@@ -1,0 +1,98 @@
+id: o!_droga
+title: Droga
+hid_titles: []
+text_authors:
+  - Janusz Boisse
+composers: []
+performers:
+  - Janusz Boisse
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: wyw. Seweryn Woliński
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Poprzez lata skąpane we łzach
+    Blask nadziei w jasnych oczach nieśli
+    Chłopcy szli, chłopcy szli
+    Krzyż harcerski drogę im wykreślił
+  chords: |-
+    C
+    C d
+    d a
+    E a
+  shift: true
+parts:
+  - text: |-
+      Poprzez ogień, poprzez dym, poprzez żar
+      Zwykłą ścieżką każdej polskiej chaty
+      Choć się w serca kruk zwątpienia wdarł
+      Choć krwi zapach miały nasze kwiaty
+    chords: |-
+      a
+      a E
+      E7 E
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Szli w powodzi ironicznych słów
+      Poprzez lata pogardy przenieśli
+      Gorzki uśmiech i kamienną twarz
+      Nasłuchując z mogił opowieści
+    chords: |-
+      a
+      a E
+      E7 E
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      I mijali gorzkiej nędzy dno
+      Czas nieludzki duszę im omroczył
+      Lecz drużyna za drużyną szła
+      Chociaż czas im popiół sypał w oczy
+    chords: |-
+      a
+      a E
+      E7 E
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Ale przyjdzie kiedyś taki dzień
+      Gdy się słońce roziskrzy w potoku
+      Kiedy ogień, kiedy skry, kiedy dym
+      Śpiew harcerski obudzi o zmroku
+    chords: |-
+      a
+      a E
+      E7 E
+      E7 a
+    shift: false
+  - text: |-
+      Poprzez lata skąpane we łzach
+      Blask nadziei w ognisku przynieśli
+      Idą wciąż, idą wciąż
+      Krzyż harcerski drogę im wykreślił
+    chords: |-
+      C
+      C d
+      d a
+      E a
+    shift: false

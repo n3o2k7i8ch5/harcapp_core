@@ -1,0 +1,150 @@
+id: o!_bylominelo@kwiat_jabloni
+title: Byłominęło
+hid_titles: []
+text_authors:
+  - Kasia Sienkiewicz
+composers:
+  - Kasia Sienkiewicz
+  - Jacek Sienkiewicz
+  - Nikodem Dybiński
+performers:
+  - Kwiat Jabłoni
+release_date: "2023-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: IzxoRIKCpFc
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wiem, że słów na pewno mi zabraknie
+    Więc będzie łatwiej
+    Gdy mnie nie odnajdziesz
+    Tak będzie łatwiej
+    Więc odejdę stąd nad ranem
+    Snem zostanę
+    Wiem, że będzie łatwiej
+    Będzie łatwiej, wiem
+  chords: |-
+    Dis g B
+    F
+    Dis g B
+    F
+    Dis g B
+    F
+    Dis g B
+    F
+  shift: true
+parts:
+  - text: |-
+      Było, minęło
+      Było miło, minęło
+      Było miło, minęło, minęło
+
+      Było, minęło
+      Było miło, minęło
+      Było miło, minęło, minęło
+    chords: |-
+      Dis
+      B
+      F g
+
+      Dis
+      B
+      F g
+    shift: false
+  - text: |-
+      Po trochu tracę fragment siebie
+      Za każdym razem
+      Kiedy jestem z Tobą razem
+      Padam z nóg
+      Mimo tylu wrażeń
+      I wielkich marzeń
+      Mogę wiele z siebie dać
+      By odejść znów
+    chords: |-
+      g c B
+      F
+      g c B
+      F
+      g c B
+      F
+      g c B
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Po trochu zbieram w całość siebie
+      I już nie pytam
+      Ciebie jak się czujesz
+      Mój świat wiruje
+      Mimo tylu nadziei wiem, że trzeba
+      Było to zmienić
+      Mogę dziś dać niemało
+      By tak zostało
+    chords: |-
+      g c B F
+      g c B
+      F
+      g c B
+      F
+      g c B
+      F
+      g c B
+      F
+    shift: false
+  - refren: 1
+  - text: |-
+      Było, minęło
+      Było miło, minęło
+      Było miło, minęło, minęło
+    chords: |-
+      Dis
+      B
+      F g
+    shift: false
+  - text: |-
+      Było, minęło
+      Było miło, minęło
+      Było miło, minęło, minęło
+    chords: |-
+      Dis
+      B
+      F g
+    shift: false
+  - text: |-
+      Było, minęło
+      Było miło, minęło
+      Było miło, minęło, minęło
+    chords: |-
+      Dis
+      B
+      F g
+    shift: false
+  - text: |-
+      Było, minęło
+      Było miło, minęło
+      Było miło, minęło, minęło
+    chords: |-
+      Dis
+      B
+      F g
+    shift: false
+  - refren: 1

@@ -1,0 +1,94 @@
+id: o!_przebudzenie_farben_lehre
+title: Przebudzenie
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Farben Lehre
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: K6hf5tqI8zU
+add_pers:
+  - person:
+      name: M. Cz.
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Niech wstanie dzień i zbudzi mnie
+    Skończy się sen i myśli złe
+    Niech wstanie dzień i zbudzi mnie
+    Skończy się sen i myśli złe
+  chords: |-
+    e
+    G
+    D
+    e
+  shift: true
+parts:
+  - text: |-
+
+
+
+      Wyruszam w podróż całkiem nową
+      Drogą nieznaną, kolorową
+      Lecę wysoko, patrzę do góry
+      Słońce rozjaśnia ciemne chmury
+    chords: |-
+      e G D b
+      G D e b
+
+      e
+      G
+      D
+      e
+    shift: false
+  - text: |-
+      W kalejdoskopie widok się zmienia
+      Spełniają się skryte marzenia
+      Nadejdzie cisza... po burzy
+      Spokój zamieszka w mojej duszy
+    chords: |-
+      e
+      G
+      D
+      e
+    shift: false
+  - refren: 2
+  - text: |-
+      Odważnym krokiem idę przed siebie
+      W ręku mam kwiaty - nie kamienie
+      Serce otwieram, czuję że żyję
+      Myślę więc jestem... przez chwilę
+    chords: |-
+      e
+      G
+      D
+      e
+    shift: false
+  - text: |-
+      W kalejdoskopie widok się zmienia
+      Spełniają się skryte marzenia
+      Nadejdzie cisza... po burzy
+      Spokój zamieszka w mojej duszy
+    chords: |-
+      e
+      G
+      D
+      e
+    shift: false
+  - refren: 2

@@ -1,0 +1,41 @@
+id: o!_ukaz_mi_panie_swa_twarz
+title: Ukaż mi Panie swą twarz
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: HVrhgGKfWeg
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Ukaż mi Panie swą twarz
+      Daj mi usłyszeć Twój głos
+      Bo słodki jest Twój głos
+      I twarz pełna wdzięku
+      Ukaż mi Panie swą twarz
+    chords: |-
+      C F C
+      C F C
+      C e
+      F
+      C F C
+    shift: false

@@ -1,0 +1,56 @@
+id: o!_czterech_malych_murzynkow
+title: Czterech Małych Murzynków
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: iZzBYNI76FA
+add_pers:
+  - person:
+      name: dh. Kornelia Kasiborska (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: korneliakasiborska76@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Czterech małych Murzynków poszło do lasu po mech
+      Jednego zjadły wilki zostało tylko trzech
+    chords: |-
+      C G7
+      G7 C
+    shift: false
+  - text: |-
+      Trzech małych Murzynków kopało wielki rów
+      Jednego zasypał piasek zostało tylko dwóch
+    chords: |-
+      C G7
+      G7 C
+    shift: false
+  - text: |-
+      Dwóch małych Murzynków kąpało się w rzece Eden
+      Jednego zjadł krokodyl i został tylko jeden
+    chords: |-
+      C G7
+      G7 C
+    shift: false
+  - text: |-
+      Jeden mały Murzynek ożenił się z panną Mery
+      I już po czterech latach było Murzynków czterech
+    chords: |-
+      C G7
+      G7 C
+    shift: false

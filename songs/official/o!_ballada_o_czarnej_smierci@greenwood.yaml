@@ -1,0 +1,152 @@
+id: o!_ballada_o_czarnej_smierci@greenwood
+title: Ballada o Czarnej Śmierci
+hid_titles: []
+text_authors:
+  - Marek Piga
+composers: []
+performers:
+  - Greenwood
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "00d8QKKWU3c"
+add_pers:
+  - person:
+      name: Jakub Świt
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: jakub.swit@zhp.net.pl
+    user_key_ref: null
+contributor_data:
+  email: jakub.swit@zhp.net.pl
+  contribution_date: "2025-12-23T23:17:11.243"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Ludowe"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Daj deri dol, daj dori del
+    Choćbyś się ukrył, nie ujdziesz jej
+    Daj deri dol, kosi jednako
+    Mieszczan, rycerzy, chłopstwo i kler
+  chords: |-
+    a D a G
+    a C D
+    a D a G
+    a e a
+  shift: true
+parts:
+  - text: |-
+
+
+
+
+
+      Stara oberża pod gwiazdą modrą
+      Podła jak nałóg, stęchła jak szczyn
+      Gościła wielu i wielu mogło
+      Pijąc zapomnieć że muszą żyć
+
+      Razu pewnego, z drogi dalekiej
+      Zaszedł tu pielgrzym co oczy miał
+      Czarne, głębokie, mrokiem studziennym
+      Kostur mu w ręce kościstej drżał
+
+      Daj deri dol daj dori del
+      Choćbyś się ukrył nie ujdziesz jej
+      Daj deri dol daj dori del
+    chords: |-
+      a G a G
+      a D C G
+      a G a G
+      a D C G
+      a
+      a D a G
+      a C D
+      a D a G
+      a D a
+
+      a C D
+      a C e
+      a G C D
+      F C D e
+
+      a D a G
+      a C D
+      a D a G
+      a e a
+    shift: false
+  - text: |-
+      Masz Ci polewkę, zbożny pątniku
+      Rzekł dobry karczmarz i nagle zbladł
+      Bo czarne oczy to oczodoły
+      Z policzków toczy się trupi jad
+      Wrzasnęła ciżba śmierć w miasta murach
+      Wygnać ją, wygnać niech idzie precz
+      I kilku mieszczan szarpie pielgrzyma
+      A paru knechtów chwyta za miecz
+    chords: |-
+      a D a G
+      a C D
+      a D a G
+      a D a
+      a C D
+      a C e
+      a G C D
+      F C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy zwlekł się z bruku, swą rękę chudą
+      Uniósł ku urąg i tak jak stał
+      Nieme przekleństwo rzucił na kasztel
+      Przerwać mu każdy z mieszczan się bał
+
+      Din dirin din biją dzwony na trwogę
+      W domach wieczorem podniósł się płacz
+      Kiedy ta pani poprzez gród kroczy
+      Wij się na ziemi z bólu i charcz
+    chords: |-
+      a D a G
+      a C D
+      a D a G
+      a D a
+
+      a C D
+      a C e
+      a G C D
+      F C D e
+    shift: false
+  - refren: 1
+  - text: |-
+      Z prawej jej strony anioł polata
+      I płacze cicho a z lewej czart
+      Ona ponura, w rozwianych szatach
+      Gasi istnienia płynąc przez świat
+
+      Wrzućcie na wozy swoich umarłych
+      Rogi bawole palcie i sierść
+      Chustami z octem usta zatkajcie
+      Może oszczędzi was czarna śmierć
+    chords: |-
+      a D a G
+      a C D
+      a D a G
+      a D a
+
+      a C D
+      a C e
+      a G C D
+      F C D e
+    shift: false
+  - refren: 2

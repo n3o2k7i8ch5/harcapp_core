@@ -1,0 +1,113 @@
+id: o!_krolowa_lez@agnieszka_chylinska
+title: Królowa Łez
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Agnieszka Chylińska
+release_date: "2016-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: IrH_7r53EKY
+add_pers:
+  - person:
+      name: Hubert Napierała (R3B)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: napierala.hubert909@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To cała ja
+    To właśnie ja
+    Królowa łez
+    Królowa strat
+    Chciałam pokochać Cię, ale nie wiem jak
+    Umiera się ten pierwszy raz
+    By zacząć liczyć lepszy czas
+    Jak mam otworzyć się na ten ból i strach
+    Rozpadnie się mój cały świat
+    Nie umie, nie chce
+    Wole tak
+  chords: |-
+    G
+    D
+    e
+    C
+    G D
+    e
+    C
+    G D
+    e
+    C
+    C
+  shift: true
+parts:
+  - text: |-
+      Straciłam mój własny głos, wobec prostych prawd
+      Przybita niechęcią do ludzkich trosk i spraw
+      Zegary cofają się wciąż do starych ran
+      Boleśnie przemijam, ot tak
+    chords: |-
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Przywieram do obcych ust, myślę Szkoda nas
+      W rozpaczy odcinam coś, nie czuć, uciec, trwać!
+      Zmęczenie zniewala mnie, nuda pcha do bzdur
+      Ciemność, ciemność
+    chords: |-
+
+      e C
+      e C
+      e C
+      e C
+    shift: false
+  - refren: 1
+  - text: |-
+
+      Cała ja
+      Cała ja
+      Właśnie ja
+      Ja, ja!
+      Jak mam pokochać Cię, daj mi jakiś znak
+      Umieram dzisiaj pierwszy raz
+      By zacząć liczyć lepszy czas
+      Chciałam pokochać Cię, ale nie wiem jak
+      Pokochać w sobie ból i starach
+      Ocalić życie mimo strat
+      Aaaaaa, Aaaaaaa, Aaaaa, Aaaaa
+      Ocalić je
+      Ocalić nas
+      Ocalić nas
+    chords: |-
+
+      G
+      D
+      e
+      C
+      G D
+      e
+      C
+      G D
+      e
+      C
+      G D
+      e
+      C
+      e
+    shift: false

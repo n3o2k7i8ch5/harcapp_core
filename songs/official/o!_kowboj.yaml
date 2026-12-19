@@ -1,0 +1,83 @@
+id: o!_kowboj
+title: Kowboj
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Martyna Sadownik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: martyna.sadownik@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Na prerię szary spływa mrok
+      Po stepie hula wiatr
+      Rozsiodłał konia stary kowboj
+      Przy ognisku siadł
+      Gdy płomień resztką sił się tlił
+      Dorzucił parę drew
+      Wieczorne mgły niosły jego śpiew
+    chords: |-
+      a
+      C
+      a
+      C
+      a
+      a
+      F a
+    shift: false
+  - text: |-
+      Co mi tam wiatr
+      Co mi tam chłód
+      Byle był koń - wiatronogi druh
+      Byle by colt, lasso i bat
+      Co mi tam chłód
+      Co mi tam wiatr
+    chords: |-
+      C
+      a
+      F a
+      C a
+      F
+      a
+    shift: true
+  - text: |-
+      Pamiętasz dobry koniu
+      Gdyś źrebakiem jeszcze był
+      Marzyłem kupię sobie dom
+      Jak człowiek będę żył
+      Pasałem bydło życie całe
+      Co dziś mam to wiesz
+      Dwa colty, bat, ciebie i tę pieśń
+    chords: |-
+      a
+      C
+      a
+      C
+      a
+      a
+      F a
+    shift: false
+  - text: |-
+      Heja heja ho, heja ho
+      Heja heja ho, heja ho
+    chords: |-
+      C
+      a
+    shift: true

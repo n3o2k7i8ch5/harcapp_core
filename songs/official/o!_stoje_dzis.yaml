@@ -1,0 +1,39 @@
+id: o!_stoje_dzis
+title: Stoję dziś
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: jlc7rWVvq2Q
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Stoję dziś, moje serce, ręce tak wyciągam
+      W podziwie dla Tego, który wszystko dał
+      Stoję dziś, moją duszę, Panie, Tobie składam
+      Ja chcę być, jak Ty
+    chords: |-
+      A E H cis
+      A E H cis
+      A E H cis
+      A E H
+    shift: false

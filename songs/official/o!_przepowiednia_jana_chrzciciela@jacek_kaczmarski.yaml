@@ -1,0 +1,236 @@
+id: o!_przepowiednia_jana_chrzciciela@jacek_kaczmarski
+title: Przepowiednia Jana Chrzciciela
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: yjY5dFsA0x8
+add_pers:
+  - person:
+      name: Maciej Przybysz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: maciej.przybysz@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ludzie zwykli, nieświęci
+    Tajemnicza przyczyna
+    Prorok i dysydenci
+    Niesprawdzalna nowina
+  chords: |-
+    a H0 a
+    a d a
+    C G a
+    F E7 a a H0 a H0
+  shift: true
+parts:
+  - text: |-
+      Miasto, katedra, mur daleko
+      Na wzgórzu stary las nad miastem
+      Nad uchodzącą w niebo rzeką
+      W półmroku barwną skrył hałastrę
+      Pątnik z kosturem, grabarz, rebe
+      Modniś przy mieczu, mnich-spowiednik
+      Tłoczą się jak najbliżej siebie
+      Żeby wysłuchać przepowiedni
+    chords: |-
+      a H0
+      C A7
+      d Dis0
+      E7
+      a
+      C
+      d
+      E7
+    shift: false
+  - text: |-
+      Ludzie zwykli, nieświęci
+      Tajemnicza przyczyna
+      Prorok i dysydenci
+      Niesprawdzalna nowina
+    chords: |-
+      a H0 a
+      a d a
+      C G a
+      F E7 a a H0 a H0
+    shift: false
+  - text: |-
+      Gęby, choć niby zasłuchane
+      Nie wszystkie patrzą w mówcy stronę
+      Jedne z nadzieją na odmianę
+      Inne odmianą zatrwożone
+      Ważne proroctwa snadź tworzywo
+      W każdym odkłada się inaczej
+      Ten satysfakcję czuje mściwą
+      Ów już nad biegiem świata płacze
+    chords: |-
+      a H0
+      C A7
+      d Dis0
+      E7
+      a
+      C
+      d
+      E7
+    shift: false
+  - text: |-
+      Świecą twarze, jak liście
+      Spadające pomału
+      I błyskają świetliście
+      Nim zbutwieją na całun
+    chords: |-
+      a H0 a
+      a d a
+      C G a
+      F E7 a a H0 a H0
+    shift: false
+  - text: |-
+      Bezbronne ludzkie tajemnice
+      Dalekonośna woń fermentu
+      Szeptem szpiegowi donosiciel
+      Zdradza tożsamość dysydentów
+      Szare habity wśród opończy
+      Zdają się słuchać nader bacznie
+      Bo pewne jest, że coś się kończy
+      Ale ważniejsze co się zacznie?
+    chords: |-
+      a H0
+      C A7
+      d Dis0
+      E7
+      a
+      C
+      d
+      E7
+    shift: false
+  - text: |-
+      Jesion dźwiga ciekawych
+      Jesion zdrajcę ukrywa
+      Konar jego łaskawy
+      Kora jego cierpliwa
+    chords: |-
+      a H0 a
+      a d a
+      C G a
+      F E7 a a H0 a H0
+    shift: false
+  - text: |-
+      Wielce przejęte są niewiasty
+      Niewiasty lubią zgromadzenia
+      Mówca ma postać, zarost zacny
+      I głos nawykły do wieszczenia
+      Pielgrzymi wierzą mu zdrożeni
+      Gnuśni słuchają go mężowie
+      Odmieni coś, czy nie odmieni
+      Od razu widać, że to Człowiek!
+    chords: |-
+      a H0
+      C A7
+      d Dis0
+      E7
+      a
+      C
+      d
+      E7
+    shift: false
+  - text: |-
+      Drzewa niosą przesłanie
+      Szumem liści w głąb lasu
+      Lecz milcząca to pamięć
+      Obojętna dla czasu
+    chords: |-
+      a H0 a
+      a d a
+      C G a
+      F E7 a a H0 a H0
+    shift: false
+  - text: |-
+      Breughel w przebraniu sukiennika
+      Podgląda pozy i śmiesznostki
+      Opończy cień i błysk guzika
+      Cały stworzenia akt nieboski
+      I wszystko mu się w całość składa
+      Mroczne konary, lśniące liście
+      W bezbrzeżnej dali niebo blade
+      I miasto całkiem przezroczyste
+    chords: |-
+      a H0
+      C A7
+      d Dis0
+      E7
+      a
+      C
+      d
+      E7
+    shift: false
+  - text: |-
+      Rytmy dni, rytmy nocy
+      Pod koroną jesionów
+      Nowi szpiedzy, prorocy
+      I ofiary przełomów
+    chords: |-
+      a H0 a
+      a d a
+      C G a
+      F E7 a a H0 a H0
+    shift: false
+  - text: |-
+      Chłopczyk się nudzi. Ssie podpłomyk
+      Namiastkę psoty i słodyczy
+      Szczęśliwie jeszcze nieświadomy
+      Że to proroctwo go dotyczy
+      Patrzy na psa, co całkiem blisko
+      Na płaszczu pana siadł ospale
+      I doświadczony fatalista
+      Żyje na węch nie słucha wcale
+    chords: |-
+      a H0
+      C A7
+      d Dis0
+      E7
+      a
+      C
+      d
+      E7
+    shift: false
+  - text: |-
+      Pachnie gniciem półmroku
+      Pachnie wiatrem od rzeki
+      Pachnie ludzki niepokój
+      Zwierzęciem kalekim
+    chords: |-
+      g A0 g
+      g c g
+      B F g
+      Dis D7 g
+    shift: false
+  - text: |-
+      Pachnie gniciem półmroku
+      Pachnie wiatrem od rzeki
+      Pachnie ludzki niepokój
+      Zwierzęciem kalekim
+    chords: |-
+      e Fis0 e
+      e a e
+      G D e
+      C H7 e
+    shift: false

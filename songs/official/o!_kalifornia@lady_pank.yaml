@@ -1,0 +1,94 @@
+id: o!_kalifornia@lady_pank
+title: Kalifornia
+hid_titles: []
+text_authors:
+  - Jan Borysewicz
+  - Michał Wiraszko
+composers:
+  - Jan Borysewicz
+performers:
+  - Lady Pank
+release_date: "2025-09-26T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: OcRn2lILMtI
+add_pers:
+  - person:
+      name: Wojciech Korzeniowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtek2012k@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Wciąż za daleko jest Kalifornia
+    Ciągle za blisko ta nowa wojna
+    Już się zdawało, że więcej można
+    Raz na ruski rok wskazówka skręca w bok
+  chords: |-
+    B Fis Dis E
+    B Fis Dis E
+    B Fis Dis E
+    B Fis Dis E
+  shift: true
+parts:
+  - text: |-
+      Lubię przeklinać i palić faję
+      Czasami lubię jeźdzć tramwajem
+      Nie wierzę co się dzieje z tym krajem
+      Fabryka małpek znowu nadaje
+    chords: |-
+      B Fis Dis E
+      B Fis Dis E
+      B Fis Dis E
+      B Fis Dis E
+    shift: false
+  - text: |-
+      A na granicy w stroju ze stali
+      Ktoś się uśmiecha jak nowy Stalin
+    chords: |-
+      B Fis Dis E7
+      B Fis Dis E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Przeżyłem wzloty i upadki
+      Orły, sokoły i generała
+      Przeżyłem spacer doliną węży
+      Przeżyłem tych co ukradli księżyc
+    chords: |-
+      B Fis Dis E
+      B Fis Dis E
+      B Fis Dis E
+      B Fis Dis E
+    shift: false
+  - text: |-
+      A w telewizji ustami Boga
+      Mówią że warto mieć w życiu wroga
+    chords: |-
+      B Fis Dis E7
+      B Fis Dis E7
+    shift: false
+  - refren: 1
+  - text: |-
+      Chociaż daleko Kalifornia
+      Dla ciebie zawsze mam czas
+      Wiem że jesteś,ty jesteś wciąż moja
+      Wiem że ty jesteś wciąż moja
+    chords: |-
+      B Fis Dis E
+      B Fis Dis E
+      B Fis Dis E
+      B Fis Dis E
+    shift: false
+  - refren: 2

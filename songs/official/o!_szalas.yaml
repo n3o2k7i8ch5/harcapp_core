@@ -1,0 +1,79 @@
+id: o!_szalas
+title: Szałas
+hid_titles: []
+text_authors:
+  - Jerzy Gach
+composers:
+  - Maria Tomaszewska
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3H8U2nkFAWY"
+add_pers:
+  - person:
+      name: Szymon Rekowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szym.rekowski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#DlaDzieci"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jeśli bym zawsze forsę miał
+    I mógłbym robić, co bym chciał
+    I jeśli jeszcze miałbym czas
+    Zamieszkałbym w borach
+    Bo lubię las!
+  chords: |-
+    F C F C
+    F C d G
+    F C F C
+    d G C a
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Gdzie cień stuletnich sosen i świerków
+      Stoi mój szałas
+      Jak pragnąłbym tam uciec od zgiełku
+      Bo obrzydł mi hałas
+    chords: |-
+      C F C
+      F G C
+      C F C
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Nakładam luźną bluzę i spodnie
+      Ruszam przed siebie
+      Przygotuj się, mój miły szałasie
+      Idę do ciebie
+    chords: |-
+      C F C
+      F G C
+      C F C
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Chcę być tu gdzie drzew kładą się cienie
+      I piosenki nucić
+      W mym sercu jest gorące pragnienie
+      By wkrótce tu wrócić
+    chords: |-
+      C F C
+      F G C
+      C F C
+      F G C
+    shift: false
+  - refren: 1

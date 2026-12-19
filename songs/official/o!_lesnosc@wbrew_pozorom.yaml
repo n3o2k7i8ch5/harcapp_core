@@ -1,0 +1,73 @@
+id: o!_lesnosc@wbrew_pozorom
+title: Leśność
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wbrew pozorom
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mvf92zf8nsQ
+add_pers:
+  - person:
+      name: Julia Bieniek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: juliamariabieniek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Zapamiętaj las, zapamiętaj szept
+      Kiedy mówi wiatr z koronami drzew
+      Setki ptasich nut wywołują brzask
+      Pod omszały głaz echo idzie spać
+    chords: |-
+      e D e D
+      e D e D
+      e D C D e
+      e D C D e
+    shift: false
+  - text: |-
+      Zielenieje wzrok po gałęziach drzew
+      A tymczasem las jakby w ciebie wszedł
+      Zanim ruszysz w głąb, zapamiętaj głos
+      Jakby mówił cień, że nadchodzi noc
+    chords: |-
+      e D C D e
+      e D C D e
+      e D C D e
+      e D C D e
+    shift: false
+  - text: |-
+      Zanim ruszysz w głąb, zapamiętaj głos
+      Jakby mówił cień, że nadchodzi noc
+      Otwierają noc ślepe oczy sów
+      Gdy do lasu mrok wchodzi każdą z dróg
+    chords: |-
+      e D e D
+      e D e D
+      e D C D e
+      e D C D e
+    shift: false
+  - text: |-
+      Zielenieje wzrok po gałęziach drzew
+      A tymczasem las jakby w ciebie wszedł
+      Wtedy cały bór czai się jak zwierz
+      Czy ty jesteś w nim, czy on w tobie jest?
+    chords: |-
+      e D C D e
+      e D C D e
+      e D C D e
+      e D C D e
+    shift: false

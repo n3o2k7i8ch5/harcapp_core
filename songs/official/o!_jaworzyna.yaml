@@ -1,0 +1,77 @@
+id: o!_jaworzyna
+title: Jaworzyna
+hid_titles: []
+text_authors:
+  - J. Reiser
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3N4llxYLOmA"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jaworzyna górom się kłania
+    Spod obłoków szczyty odsłania
+    Pogoda będzie i jutro będzie ładny świt
+    Rozchmurzyła się Jaworzyna
+    Już nie płacze, śmiać się zaczyna
+    Pogoda będzie i jutro nie będzie smutny nikt
+  chords: |-
+    C F C
+    C F C
+    G C F G
+    C F C
+    C F C
+    G C F G
+  shift: true
+parts:
+  - text: |-
+      Letni deszcz po dachówkach szumi
+      Spać się kładzie każdy, kto umie zasnąć
+      Zasnąć, gdy pada letni deszcz
+      Rzeki się pod mostami cisną
+      Tysiące kropel drąży swe pismo, na szybach
+      Na szybach cienie kładzie zmierzch
+    chords: |-
+      a
+      e G
+      a G
+      a
+      e G
+      a G
+    shift: false
+  - refren: 1
+  - text: |-
+      Noc się ściele na lasach mokrych
+      Gasną światła w oknach domów samotnych
+      W nocy samotność gorsza jest
+      Ludzie się kryją w swoich myślach
+      Zamknięte drzwi, zamknięte oczy, sen blisko
+      Blisko za oknem szczeka pies
+    chords: |-
+      a
+      e G
+      a G
+      a
+      e G
+      a G
+    shift: false
+  - refren: 1

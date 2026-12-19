@@ -1,0 +1,137 @@
+id: o!_chlopcy_silni_jak_stal
+title: Chłopcy silni jak stal
+hid_titles: []
+text_authors:
+  - Józef Szczepański „Ziutek”
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: DMJU5Cr30AE
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Patriotyczne"
+  - "#Powstańcze"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Chłopcy silni jak stal
+      Oczy patrzą się w dal
+      Nic nie znaczy nam wojny pożoga
+      Hej, sokoli nasz wzrok
+      W marszu sprężysty krok
+      I pogarda dla śmierci i wroga
+    chords: |-
+      C
+      C
+      F E
+      a
+      d
+      a E a
+    shift: false
+  - text: |-
+      Gotuj broń
+      Naprzód marsz
+      Ku zwycięstwu
+      W górę wzrok
+      Orzeł nasz
+      Lot swój wzbił
+      Chłopcy silni jak stal
+      Oczy patrzą się w dal
+      Hej, do walki nie zbraknie nam sił
+    chords: |-
+      a
+      a
+      d
+      G
+      G
+      a E
+      a
+      d
+      a E a
+    shift: false
+  - text: |-
+      Godłem nam Biały Ptak
+      A „Parasol” to znak
+      Naszym hasłem piosenka szturmowa
+      Pośród bomb, huku dział
+      Oddział stoi, jak stał
+      Choć poległa już chłopców połowa
+    chords: |-
+      C
+      C
+      F E
+      a
+      d
+      a E a
+    shift: false
+  - text: |-
+      Dziś padł on
+      Jutro ja
+      Śmierć nie pyta
+      Gotuj broń
+      Boju zew
+      Gra nam krew
+      Chłopcy silni jak stal
+      Oczy patrzą się w dal
+      A na ustach szturmowy nasz śpiew
+    chords: |-
+      a
+      a
+      d
+      G
+      G
+      a E
+      a
+      d
+      a E a
+    shift: false
+  - text: |-
+      A gdy miną już dni
+      Walki, szturmów i krwi
+      Bratni legion gdy z Anglii powróci
+      Pójdzie wiara gromadą
+      Alejami z paradą
+      I tę piosnkę szturmową zanuci
+    chords: |-
+      C
+      C
+      F E
+      a
+      d
+      a E a
+    shift: false
+  - text: |-
+      Panien rój
+      Kwiatów rój
+      I sztandary
+      Jasny wzrok
+      Równy krok
+      Bruk aż drży
+      Alejami z paradą
+      Będziem szli defiladą
+      W wolną Polskę, co wstanie z naszej krwi
+    chords: |-
+      a
+      a
+      d
+      G
+      G
+      a E
+      a
+      d
+      a E a
+    shift: false

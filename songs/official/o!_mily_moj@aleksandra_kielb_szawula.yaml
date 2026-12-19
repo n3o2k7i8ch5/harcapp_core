@@ -1,0 +1,88 @@
+id: o!_mily_moj@aleksandra_kielb_szawula
+title: Miły mój
+hid_titles: []
+text_authors:
+  - Aleksandra Kiełb-Szawuła
+composers:
+  - Aleksandra Kiełb-Szawuła
+performers:
+  - Aleksandra Kiełb-Szawuła
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "3xKh8_T04Hw"
+add_pers:
+  - person:
+      name: Magdalena Kalisz
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: magda12-03@tlen.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Miły mój w deszczu do mnie biegł
+    Płynął rzeką ciemną szedł doliną
+    Miły mój ledwie dotknął mnie
+    Z jego palców błysnął dzień
+
+    Miła ma w deszczu do mnie szła
+    Po promieniu słońca prędko biegła
+    Miła ma na krosienkach dnia
+    Tka już nocy zwiewny szal
+  chords: |-
+    D e
+    G D
+    D e
+    G A
+
+    D e
+    G D
+    D e
+    G D
+  shift: true
+parts:
+  - text: |-
+      Do mnie tu przyjdź i słuchaj pieśni
+      Złożonej z tęsknot marzeń, z wyobraźni
+      A jeśli chcesz to zabrzmi głośniej
+      Gdy dodasz do niej miłość swą
+    chords: |-
+      D fis
+      h G A
+      D fis
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Ta wielka noc, gdy pierwszy strach
+      Trzymał ciała nasze na odległość ramion
+      Dawno już dziś zszarzała, zbladła
+      Wchodzimy razem w jasny dzień
+    chords: |-
+      D fis
+      h G A
+      D fis
+      G A
+    shift: false
+  - text: |-
+      Gdy miły mój zagubi drogę
+      I mówi do mnie daj mi rękę, miła
+      Nie trzeba już nic więcej mówić
+      Dzielimy każdy śmiech i łzy
+    chords: |-
+      D fis
+      h G A
+      D fis
+      G A
+    shift: false

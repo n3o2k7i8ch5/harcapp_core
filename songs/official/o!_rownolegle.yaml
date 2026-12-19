@@ -1,0 +1,102 @@
+id: o!_rownolegle
+title: Równoległe
+hid_titles: []
+text_authors:
+  - Krzysztof Jurkiewicz
+composers: []
+performers:
+  - Słodki całus od Buby
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2r1dVNFVW70"
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jedno wiem, jedno jest pewne
+    W nieskończoności tajemniczej
+    Muszą się spotkać - na to liczę
+    Nawet równoległe
+  chords: |-
+    G A
+    G A
+    G A
+    D
+  shift: true
+parts:
+  - text: |-
+      A jeśli było to możliwe
+      Na plaży już czekała noc
+      Pod granatowym baldachimem
+      Z niecierpliwości gęstniał mrok
+      A jeśli było to możliwe
+      Nad ranem w śnieżnobiałym łóżku
+      Puentować noc czerwonym winem
+      Pośród kradzionych pocałunków
+    chords: |-
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc może wcale nie jest głupie
+      Nocą pod twoim krążyć domem
+      Samego siebie oszukując
+      Samemu sobie wchodząc w drogę
+      Więc może wcale nie jest głupie
+      Liczyć na jeszcze jedną szansę
+      Bez żadnej jasnej perspektywy
+      Poza przestrzenią, poza czasem
+    chords: |-
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Więc jeśli jeszcze to możliwe
+      Naucz mnie milczeć, naucz śpiewać
+      Naucz mnie składać obietnice
+      Naucz mnie już się więcej nie bać
+      Więc jeśli było to możliwe
+      A ja wiedziałem, ja wiedziałem
+      Co ci odpowiem gdy zapytasz
+      Czemu po prostu nie zostałem
+    chords: |-
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+      D G A
+    shift: false
+  - refren: 1

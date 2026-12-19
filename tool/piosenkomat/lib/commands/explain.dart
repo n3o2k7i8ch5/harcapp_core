@@ -24,7 +24,7 @@ class ExplainCommand extends PiosenkomatCommand {
   @override
   Future<int> execute() async {
     if (args.rest.isEmpty) usageException('Podaj pliki .eml: ./piosenkomat explain plik.eml');
-    final book = loadSongBook();
+    final book = await loadSongBook();
     final messages = [
       for (final path in args.rest)
         ContribMessage.fromEmlBytes(File(userPath(path)).readAsBytesSync(), id: p.basename(path)),

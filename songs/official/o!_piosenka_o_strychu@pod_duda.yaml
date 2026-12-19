@@ -1,0 +1,82 @@
+id: o!_piosenka_o_strychu@pod_duda
+title: Piosenka o Strychu
+hid_titles: []
+text_authors:
+  - M. Balcerski
+composers:
+  - M. Balcerski
+performers:
+  - Pod Dudą
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "21gQRajiqzMW"
+add_pers:
+  - email_ref: zawieruchaweronika570@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Ale znajdziemy kiedyś strych
+    I rozwiną się nasze myśli pajęczynowe
+    Strych z widokiem na aleje lip
+    I niebo amarantowe
+  chords: |-
+    G A
+    D
+    G
+    G A D
+  shift: true
+parts:
+  - text: |-
+      Zagubiły się w mroku nasze ślady
+      A przed nami daleko nam iść
+      Gdzie zapomniane wiśniowe sady
+      Gdzie lawendą pachnący liść
+    chords: |-
+      a C E
+      C G a
+      a G a
+      E
+    shift: false
+  - text: |-
+      Oprzyj palce na kiju i idź
+      Przez życie jak przez most zwodzony
+      Z niepewnością następnego kroku w mrok
+      Krok w mrok to krok szalony
+    chords: |-
+      e
+      C G C
+      a e
+      a e
+    shift: false
+  - refren: 1
+  - text: |-
+      Już zatarte w pamięci nasze słowa
+      Zapisane na witrynach cudzych prawd
+      Zapomniana noc czerwcowa
+      Firmamenty wygasłych gwiazd
+    chords: |-
+      a C E
+      C G a
+      a G a
+      E
+    shift: false
+  - text: |-
+      W twoich oczach tęsknota i żal
+      Świateł gra na twojej twarzy
+      Strzęp pajęczyn w kącie powiek drga
+      Zamazane mgłą krajobrazy
+    chords: |-
+      e
+      C G C
+      a e
+      a e
+    shift: false
+  - refren: 1

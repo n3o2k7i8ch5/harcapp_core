@@ -3,7 +3,7 @@
 library;
 
 import 'package:harcapp_core/song_book/parse_contrib_email.dart';
-import 'package:harcapp_core/song_book/song_core.dart';
+import 'package:harcapp_core/song_book/contributor_data.dart';
 import 'package:harcapp_core/values/people/contributor_ref.dart';
 import 'package:harcapp_core/values/people/utils.dart';
 

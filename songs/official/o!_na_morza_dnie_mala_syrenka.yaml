@@ -1,0 +1,224 @@
+id: o!_na_morza_dnie_mala_syrenka
+title: Na morza dnie
+hid_titles: []
+text_authors:
+  - Marek Robaczewski
+composers: []
+performers:
+  - Kamil Dominiak
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Bh7TZtbtKF4
+add_pers:
+  - person:
+      name: phm. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#ZBajek"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na morza dnie, na morza dnie
+    Bo tam gdzie sucho
+    Może być krucho, posłuchaj mnie
+    Oni na górze, uwierz mi
+    W słońcu harują całe dni
+    My tylko jemy i dryfujemy
+    Na morza dnie
+  chords: ""
+  shift: true
+parts:
+  - text: |-
+      To jasne, że wodorosty
+      Najlepsze u obcych są
+      Chcesz przenieść się tam na górę
+      Lecz wielki popełniasz błąd
+      Rozejrzyj się wokół siebie
+      Bo tutaj na morza dnie
+      Cudownie jest proszę ciebie
+      Gdzie lepiej być może, gdzie?
+    chords: |-
+      D A D
+      D G D
+      D A D
+      D G D
+      G D
+      A D
+      G D
+      A D
+    shift: false
+  - text: |-
+      Na morza dnie
+      Na morza dnie
+      Bo tam gdzie sucho
+      Może być krucho
+      Posłuchaj mnie
+      Oni na górze, uwierz mi
+      W Słońcu harują całe dni
+      My tylko jemy
+      I dryfujemy
+      Na morza dnie
+    chords: |-
+      G D
+      A D
+      G
+      A
+      D
+      G A
+      h E
+      G
+      A
+      D
+    shift: false
+  - text: |-
+      Szczęśliwe są wolne ryby
+      Gdy kręcą się pośród fal
+      W akwarium zza szklanej szyby
+      Ze smutkiem zerkają w dal
+      Lecz w sumie akwarium takie
+      To nie jest najgorszy los
+      Gdy zeżre ją ktoś ze smakiem
+      "Tak to jest dla ryby cios"
+    chords: |-
+      D A D
+      D G D
+      D A D
+      D G D
+      G D
+      A D
+      G D
+      A D
+    shift: false
+  - text: |-
+      Na morza dnie
+      Na morza dnie
+      Nikt nas nie siecze
+      Ani nie piecze
+      A później je
+      Wiedząc, że ludzie chcą nas tak
+      Likwidujemy każdy hak
+      I spokój wielki
+      Tylko bąbelki
+      Na morza dnie
+    chords: |-
+      G D
+      A D
+      G
+      A
+      D
+      G A
+      h E
+      G
+      A
+      D
+    shift: false
+  - text: |-
+      Na morza dnie
+      Na morza dnie
+      Każdy swobodnie
+      Tworzy melodie
+      I śpiewa je
+      Jesiotr i płaszczka wiele dać
+      Też z siebie mogą i tu grać
+      Wszystko tu w duchu
+      Dobrego słuchu
+      Na morza dnie
+    chords: |-
+      G D
+      A D
+      G
+      A
+      D
+      G A
+      h E
+      G
+      A
+      D
+    shift: false
+  - text: |-
+      Raz tu fletu jęk
+      A tam harfy brzęk
+      Płastuga ma bas
+      I rżnie raz po raz
+      To trąbek jest dryg
+      Największy u ryb
+      Gdzie indziej króluje soul
+      Nie wody to szum
+      A dźwięki to strun
+      Tu pstrąg zwija się
+      A okoń się drze
+      Tu stynki i szprot
+      Zestroją się w lot
+      A dęciak w koral dmie
+    chords: |-
+      A
+      D
+      A
+      D
+      G
+      D
+      A D
+      A
+      D
+      A
+      D
+      G
+      D
+      A D
+    shift: false
+  - text: |-
+      Na morza dnie
+      Na morza dnie
+      Kiedy sardyna
+      Ćwiczy begina
+      Zgina i mnie
+      Co ludzie mają? - Tylko piach
+      My czadujemy po całych dniach
+      Nawet mięczaki
+      Grają dla draki
+      Na morza dnie
+
+      Ślimaki gołe
+      Też są wesołe
+      Na morza dnie
+
+      A te w skorupie
+      Też są nie głupie
+      Wszyscy tu wiodą życie pod wodą
+      Lepsze niż w górze
+      Porzuć podróże
+      Zostań na dnie
+    chords: |-
+      Gis Dis
+      B Dis
+      Gis
+      B
+      Dis
+      Gis B
+      c F
+      Gis
+      B
+      Dis
+
+      Gis
+      B
+      Dis
+
+      Gis
+      B
+      c F
+      Gis
+      B
+      Dis
+    shift: false

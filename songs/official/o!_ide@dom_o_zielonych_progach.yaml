@@ -1,0 +1,98 @@
+id: o!_ide@dom_o_zielonych_progach
+title: Idę
+hid_titles: []
+text_authors:
+  - Piotr Bachorski
+composers:
+  - Piotr Bachorski
+performers:
+  - Dom o Zielonych Progach
+release_date: "2003-04-17T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: true
+yt_video_id: Axj8YqMIpjQ
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Religijne"
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Idę sobie drogą taką
+      Jaką wolny sam obrałem
+      Idę, śpiewam dumny z tego
+      Że swej duszy nie sprzedałem
+    chords: |-
+      a C G a
+      a C G a
+      a C G a
+      a C G a
+    shift: false
+  - text: |-
+      I może ktoś powie mi
+      Że to tak jakoś głupio brzmi
+      I może zarzucić też, że
+      Prowadzę nieznaną z nim grę
+    chords: |-
+      a G a G
+      a G C G
+      a G a
+      a G a
+    shift: true
+  - text: |-
+      A ja sobie idę i wybijam takt
+      I czuję się wolny, wolny jak ptak
+      I wiem, że mi więcej do szczęścia nie trzeba
+      Prócz dachu nad głową i kromki chleba
+
+      I dzięki Ci, Panie Boże na niebiosach
+      Że mogę się położyć na złocistych kłosach
+      I dzięki Ci, Panie Boże na niebiosach
+      Że mogę się wytarzać w babich lata włosach
+
+      I dzięki Ci za to, że stworzyłeś ślimaka
+      I dzięki stokrotne za małego robaka
+      Bo rzecz to może skromna i mała
+      Ale niebywale wzniosła i wspaniała
+    chords: |-
+      a C G a
+      a C G a
+      a C G a
+      a C G a
+
+      a C G a
+      a C G a
+      a C G a
+      a C G a
+
+      a C G a
+      a C G a
+      a C G a
+      a C G a
+    shift: false
+  - text: |-
+      Dziękować Ci, Panie nigdy nie przestanę
+      Za deszcz, za chmury, za wiersze śpiewane
+      Za trzciny, za źdźbło trawy, za wszystko listowie
+      Za to co w mym sercu i co w mojej głowie
+    chords: |-
+      a G a G
+      a G a G
+      a G C G
+      a G a G
+    shift: true

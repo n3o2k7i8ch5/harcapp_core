@@ -1,0 +1,89 @@
+id: o!_moi_przyjaciele
+title: Moi przyjaciele
+hid_titles: []
+text_authors:
+  - Agata Budzyńska
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Moi przyjaciele
+    Moi przyjaciele
+    Moi przyjaciele
+    Bądźcie zawsze ze mną
+    Moi przyjaciele
+    Moi przyjaciele
+    Z wami wiem, że wszystko mogę
+    Wystarczy tylko chcieć
+  chords: |-
+    G
+    e
+    C
+    D
+    G
+    e
+    C
+    D
+  shift: true
+parts:
+  - text: |-
+      Kiedy was nie ma to jakby nagle
+      Zabrakło w moim życiu muzyki
+      Kiedy was nie ma to czas mnie straszy
+      Że przeminę, że będę chwilą
+      Kiedy was nie ma to jakby niebo
+      Miało się rozstać na zawsze ze słońcem
+      Kiedy was nie ma dosyć mam wszystkiego
+      I pragnę stąd na zawsze odejść
+    chords: |-
+      G e
+      C D
+      G e
+      C D
+      G e
+      C D
+      G e
+      C D
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak mam wyśpiewać, jak mam dziękować
+      Jak wytłumaczyć, że bez was mnie nie ma
+      Przytulam do was swoją wdzięczność
+      I miłość moją w modlitwę zamieniam
+      Milion aniołów narysuje
+      I wszystkie na raz postrącam z nieba
+      Dom na górze wybuduję
+      I zagram dla was, kiedy trzeba
+    chords: |-
+      G e
+      C D
+      G e
+      C D
+      G e
+      C D
+      G e
+      C D
+    shift: false
+  - refren: 1

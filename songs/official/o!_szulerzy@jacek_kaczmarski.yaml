@@ -1,0 +1,93 @@
+id: o!_szulerzy@jacek_kaczmarski
+title: Szulerzy
+hid_titles: []
+text_authors:
+  - Jacek Kaczmarski
+composers:
+  - Jacek Kaczmarski
+performers:
+  - Jacek Kaczmarski
+  - Przemysław Gintrowski
+  - Zbigniew Łapiński
+release_date: "1991-12-19T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "2Tqf3a1_PLI"
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Jeśli siadasz przy tym stole zważ, że światło nie najlepsze
+      A partnerzy w każdym razie przypadkowi
+      Popraw pludry, nim usiądziesz i pod boki się podeprzyj
+      Bo pewności siebie brak nowicjuszowi
+      Kart nie sprawdzaj - znakowane, ale nie daj znać, że wiesz to
+      Bo obrażą się i wstaną od stolika
+      Przegrasz tak czy owak, chyba że oszukasz, ale zresztą
+      Nie po kartach się poznaje przeciwnika
+    chords: |-
+      D A Fis7 h
+      G D A
+      D A Fis7 h
+      G D A
+      A D
+      H7 e A7
+      D A Fis7 h
+      G D A7 D
+      A7 D
+    shift: false
+  - text: |-
+      Gramy patrząc sobie w oczy, ręce muszą chodzić same
+      I pod stołem decydować o rozgrywce
+      Nie drgnij kiedy król, którego w ręku masz - twą weźmie damę -
+      Szuler ten, kto pierwszy nazwie się szczęśliwcem
+      Nie ciesz się, gdy go odkryjesz zwykle bywa trzech lub czterech -
+      Siadłeś po to tu, by zagrać uczciwego
+      Swoje zapasowe asy trzymaj długo blisko nerek
+      Póki nie zostanie ci już nic innego
+    chords: |-
+      D A Fis7 h
+      G D A
+      D A Fis7 h
+      G D A
+      A D
+      H7 e A7
+      D A Fis7 h
+      G D A7 D
+      A7 D
+    shift: false
+  - text: |-
+      Wtedy dołącz je do talii tak, by nikt nie spostrzegł sprawcy
+      A gdy już się wyda, że jest kart za dużo
+      Wstań od stołu z oburzeniem, walnij pięścią - Ha! Szubrawcy!
+      A więc temu to rozrywki wasze służą!
+      Unieważniam wszystkie partie! Pieczętuję stół i pulę!
+      Albo wzywam straż! I skandal! I rozróba!
+      Łotry znikną - ty usiądziesz, przetasujesz talię czule
+      I zaprosisz - kogo chcesz - by go oskubać
+    chords: |-
+      D A Fis7 h
+      G D A
+      D A Fis7 h
+      G D A
+      A D
+      H7 e A7
+      D A Fis7 h
+      G D A7 D
+      A7 D
+    shift: false

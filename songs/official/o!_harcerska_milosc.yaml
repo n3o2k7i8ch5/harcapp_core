@@ -1,0 +1,78 @@
+id: o!_harcerska_milosc
+title: Harcerska miłość
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: K1EMAiMxkNk
+add_pers:
+  - person:
+      name: Ewa Bystrzyńska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#OMiłości"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Harcerska miłość to jakby nic nie było
+    To jakby nam się śniło, to jakby zawiał wiatr, jesienny wiatr
+    Harcerska miłość na warcie fajnie było
+    I gwiazdy się liczyło od zmierzchu aż po świt
+  chords: |-
+    F G C
+    a d G C C7
+    F G C
+    a d G C
+  shift: true
+parts:
+  - text: |-
+      Przychodzisz codziennie do naszej harcówki
+      Dla ślicznej druhenki przynosisz borówki
+      Przychodzisz codziennie sam nie wiesz dlaczego
+      Ten obóz tak działa na ciebie kolego
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Gdy rano ci trąbka pobudkę zwiastuje
+      Ty patrzysz na obóz i oczy masz smutne
+      Bo twoja dziewczyna zdobywa sprawności
+      Zdobywa sprawności niepewna miłości
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1
+  - text: |-
+      Odchodzisz daleko już jesteś w pół drogi
+      Gdy nagle ci chusta upada pod nogi
+      Ta chusta dziewczyny dla ciebie jest znakiem
+      Że jesteś harcerzem i fajnym chłopakiem
+    chords: |-
+      C a
+      d G
+      C a
+      d G
+    shift: false
+  - refren: 1

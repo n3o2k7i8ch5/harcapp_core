@@ -1,0 +1,97 @@
+id: o!_dolina_w_dlugich_cieniach@stare_dobre_malzenstwo
+title: Dolina w długich cieniach
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers:
+  - Krzysztof Myszkowski
+performers:
+  - Stare Dobre Małżeństwo
+release_date: "1995-02-13T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: gwVfJJRT4qE
+add_pers:
+  - person:
+      name: Szymon Juszczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: szymon.juszczak@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Dolina zaś leżała w długich cieniach
+    Między górami sinoniebieskimi
+    Cicho i spokojnie
+    Tu było dawno po wojnie
+  chords: |-
+    C G
+    H7 e
+    C G
+    H7 e
+  shift: true
+parts:
+  - text: ""
+    chords: |-
+      a D G e
+      a H7 e
+      a D G e
+      a H7 e
+    shift: false
+  - text: |-
+      Kiedy przybyłem do tej doliny
+      Dzień miał się ku zachodowi
+      I można było słońca blask łagodny
+      Nareszcie znosić bez mrużenia powiek
+    chords: |-
+      e H7
+      G D
+      C G
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Głowa mi też ciążyła
+      Byłem zmęczony długą znojną drogą
+      Wszystkiego miałem dosyć i w myślach
+      Widziałem wreszcie tu gościnę błogą
+    chords: |-
+      e H7
+      G D
+      C G
+      H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Długo myślałem w dół nie poleciałem
+      Żalu do siebie nie mam
+      Już słońce zaszło a ja dalej stałem
+      I stamtąd właśnie tu zaszedłem śpiewać
+    chords: |-
+      e H7
+      G D
+      C G
+      H7 e
+    shift: false
+  - text: |-
+      Dolina śmierci leży w długich cieniach
+      Między górami sinoniebieskimi
+      Cicho i spokojnie
+      Tam jest już dawno po wojnie
+    chords: |-
+      C G
+      H7 e
+      C G
+      H7 e
+    shift: true

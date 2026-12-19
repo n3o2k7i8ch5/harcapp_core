@@ -1,0 +1,77 @@
+id: o!_spin_the_wheel@mick_wingert
+title: Spin The Wheel
+hid_titles: []
+text_authors:
+  - Alex Seaver
+composers: []
+performers:
+  - Mick Wingert
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Ns0N8bcB95I
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher HO (ZHP) Hufiec ZHP Ziemi Gliwickiej 1KDH im. ks. Alojzego Koziełka
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Go spin the wheel and see where it lands
+      Join in the circus, stay for a dance
+      And, right when the war quiets down, ya strike up the band
+      Keep marching on, my friends
+      And do what you can
+
+      Wait till your brothers and your sisters see where you been
+      And if you loved the journey more than the end, go head
+      Just turn that hourglass around and count to ten
+      This aint goodbye no more
+      Nah, it just began
+
+      March on, my friends
+      Woah-oh-oh, oh-ooh
+      Woah-oh-oh-oh, ooh-ooh-ooh
+
+      Go and make some mistakes, you live and you learn
+      And where the chips fall, its not your concern, nah
+      Like the wind gonna breeze, the fires will burn
+      Just let the gears, my friend
+      Oh, just let the gears, my friend
+      Let em turn
+    chords: |-
+      Gis f Cis Gis
+      Gis Cis f Dis
+      Gis C7 Cis Gis
+      Gis Dis C7 f Cis
+      Gis f C7 Cis
+
+      Gis f Cis Gis
+      Gis Cis f Dis
+      Gis C7 Cis Gis
+      Gis Dis C7 f Cis
+      Gis f C7 Cis
+
+      Gis f Cis Gis
+      Cis Gis
+      Cis Gis Dis
+
+      Gis f Cis Gis
+      Gis Cis f Dis
+      Gis C7 Cis Gis
+      Gis Dis C7 f Cis
+      Gis C7 f Cis
+      f Cis Gis
+    shift: false

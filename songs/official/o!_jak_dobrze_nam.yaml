@@ -1,0 +1,79 @@
+id: o!_jak_dobrze_nam
+title: Jak dobrze nam
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: "5mr3j6WR4WM"
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Mieć w uszach szum, strumieni śpiew
+    A w żyłach roztętnioną krew
+    Hejże, hej, hejże, ha
+    Żyjmy więc póki czas
+    Bo kto wie, bo kto wie
+    Kiedy znowu ujrzę Was
+  chords: |-
+    a d
+    E7 a
+    a E
+    d a
+    a A7 d
+    E7 a
+  shift: true
+parts:
+  - text: |-
+      Jak dobrze nam zdobywać góry
+      I młodą piersią chłonąć wiatr
+      Prężnymi stopy deptać chmury
+      I palce ranić ostrzem Tatr
+    chords: |-
+      a d
+      E7 a
+      a A7 d
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak dobrze nam głęboką nocą
+      Wędrować jasną wstęgą szos
+      Patrzeć jak gwiazdy niebo złocą
+      I czekać, co przyniesie los
+    chords: |-
+      a d
+      E7 a
+      a A7 d
+      E7 a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jak dobrze nam tak przy ognisku
+      Tęczową wstęgę marzeń snuć
+      Patrzeć jak w niebo iskra tryska
+      I wokół siebie przyjaźń czuć
+    chords: |-
+      a d
+      E7 a
+      a A7 d
+      E7 a
+    shift: false
+  - refren: 1

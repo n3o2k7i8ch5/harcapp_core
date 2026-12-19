@@ -1,0 +1,94 @@
+id: o!_bylas_serca_biciem@andrzej_zaucha
+title: Byłaś serca biciem
+hid_titles: []
+text_authors:
+  - Zbigniew Książek
+composers:
+  - Jerzy Dobrzyński
+performers:
+  - Andrzej Zaucha
+release_date: "1988-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: SNn5ZuWS8JQ
+add_pers:
+  - email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Byłaś serca biciem
+    Wiosną, zimą, życiem
+    Marzeń moich echem
+    Winem, wiatrem, śmiechem
+  chords: |-
+    h A e7
+    h A e7
+    h A e7
+    h A e7
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Ostatnio słońca mniej
+      Ostatnio noce bardziej ciemne
+      Już nawet księżyc drań o Tobie
+      Nie chce gadać ze mną
+      W kieszeni grosze dwa
+      W kieszeni na dwa szczęścia grosze
+      W tym jednak losu żart
+      Że ja obydwa grosze noszę
+    chords: |-
+      h
+      A e7
+      h
+      A e7
+      h
+      A e7
+      h
+      A e7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ostatnio w mieście mym
+      Tramwaje wokół nocy błądzą
+      Rozkładem nocnych tras
+      Piekielne jakieś moce rządzą
+      Nie wiedzieć czemu wciąż
+      Rozkłady jazdy tak zmieniają
+      Że prawie każdy tramwaj
+      Pod Twym oknem nocą staje
+    chords: |-
+      h
+      A e7
+      h
+      A e7
+      h
+      A e7
+      h
+      A e7
+    shift: false
+  - refren: 1
+  - text: |-
+      Ktoś pytał: jak się masz
+      Jak się czujesz?
+      Ktoś, z kim rok w wojnę grasz
+      Wyczekuje
+      Ktoś, kto nocami, ulicami, tramwajami
+      Pod Twe okno mknie, gdzie spotyka mnie
+    chords: |-
+      G D
+      h
+      G e7 D
+      fis7/H H
+      G e7 D h
+      G e7 E fis
+    shift: false
+  - refren: 1

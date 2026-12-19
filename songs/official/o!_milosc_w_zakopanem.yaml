@@ -1,0 +1,82 @@
+id: o!_milosc_w_zakopanem
+title: Miłość w Zakopanem
+hid_titles: []
+text_authors:
+  - Sławomir Zapała
+composers: []
+performers:
+  - Sławomir Zapała
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: n2hJA78YuWw
+add_pers:
+  - person:
+      name: pwd. Oskar Pardyak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Miłość, miłość w Zakopanem
+    Polewamy się szampanem
+    Rycerzem jestem ja, a Ty królową nocy
+    Miłość żarzy twoje oczy
+    Rozpędzona jak motocykl
+    Hej wypijemy syćkie drinki aż do dna
+  chords: |-
+    d
+    g
+    C F A
+    d
+    g
+    B A
+  shift: true
+parts:
+  - text: |-
+      Teraz już wszystko wiem, bawiłem grubo się i w Ameryce
+      Gdzieś pod palmami raj, mówili jedź, bo tam, podobno życie
+      To był przepiękny czas, życie tętniło w nas pamiętasz miła?
+      Lecz to w Ojczyźnie właśnie nam się przydarzyła
+    chords: |-
+      d g
+      C F A
+      d g
+      B A
+    shift: false
+  - refren: 1
+  - text: |-
+      Cekiny błyszczą twe, uśmiechem kusisz mnie, DJ przygrywa
+      Splecione ciała dwa, tak piękni ty i ja, szczęście nadpływa
+      Choć na parkiecie tłum, tu dzisiaj oprócz nas nikogo nie ma
+      Cześć tu Sławomir, a w mych ramionach Magdalena
+    chords: |-
+      d g
+      C F A
+      d g
+      B A
+    shift: false
+  - refren: 1
+  - text: |-
+      Poranek, jasny świt, głowy leciutkie, bo to przecież góry
+      Na niebie słońce lśni, ty jesteś dzisiaj nim, przeganiasz chmury
+      Buzi mi teraz daj, a potem więcej gdy będziemy sami
+      Bo od wieczora baby znowu zaczynamy
+    chords: |-
+      d g
+      C F A
+      d g
+      B A
+    shift: false
+  - refren: 1

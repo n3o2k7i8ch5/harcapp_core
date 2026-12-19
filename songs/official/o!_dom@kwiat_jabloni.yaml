@@ -1,0 +1,142 @@
+id: o!_dom@kwiat_jabloni
+title: Dom
+hid_titles: []
+text_authors:
+  - Jacek Sienkiewicz
+composers:
+  - Jacek Sienkiewicz
+performers:
+  - Kwiat Jabłoni
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: s66J9Jstboo
+add_pers:
+  - person:
+      name: pwd. Weronika Wicher (ZHP)
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: weronika.wicher@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Popularne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie umiem wyjść
+    Żeby stanąć przy tobie
+    Mijają dni
+    Znowu nic ci nie powiem
+    Znów mi się śnisz
+    Bliżej nie mogę podejść
+    Czy starczy mi lat
+    Żeby pozbyć się ścian?
+  chords: |-
+    d
+    F
+    d
+    F
+    d
+    F
+    C
+    B d
+  shift: true
+parts:
+  - text: |-
+      Znowu zamykam drzwi
+      Na noc przekręcam czwarty spust
+      Zasłaniam okna by
+      Nikt nie zobaczył drżących ust
+      Szczelin i pęknięć brak
+      Pozamykany szczelnie dom
+      Na zewnątrz wszystko gra
+      A w środku nie wiadomo co
+    chords: |-
+      d
+      d F
+      d
+      d F
+      d
+      d F
+      d
+      d F
+    shift: false
+  - text: |-
+      Odkąd pamiętam
+      Meble spadają i trzęsie się dach
+      Przed domem spokój
+      Aż słychać najlżejszy wiatr
+    chords: |-
+      B
+      d F
+      B
+      d F
+    shift: true
+  - refren: 1
+  - text: |-
+      Czy starczy mi lat
+      Żeby pozbyć się ścian?
+    chords: |-
+      C
+      B d
+    shift: true
+  - text: |-
+      Spędzam kolejny dzień
+      W tym domu bez pękniętych ścian
+      Zamknięte okna, drzwi
+      Dostać się do mnie nie ma jak
+      Sam nie wiem jak mam wyjść
+      Nie tylko szyby są ze szkła
+      Jak mam się ruszyć gdy
+      Nie widzę granic moich ram
+    chords: |-
+      d
+      d F
+      d
+      d F
+      d
+      d F
+      d
+      d F
+    shift: false
+  - text: |-
+      Odkąd pamiętam
+      Meble spadają i trzęsie się dach
+      Przed domem spokój
+      Aż słychać najlżejszy wiatr
+    chords: |-
+      B
+      d F
+      B
+      d F
+    shift: true
+  - refren: 1
+  - text: |-
+      Czy starczy mi lat
+      Żeby pozbyć się ścian?
+    chords: |-
+      C
+      B d
+    shift: true
+  - text: |-
+
+      Płomienie trawią od środka dom
+      Pożar wybucha we mnie co noc
+      Chcę powiedzieć wszystko, lecz brakuje słów
+      Za mało lat, za mało lat, za mało
+    chords: |-
+      G B C G
+      G B
+      C G
+      G B
+      C G
+    shift: false
+  - refren: 2

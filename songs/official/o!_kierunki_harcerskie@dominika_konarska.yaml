@@ -1,0 +1,72 @@
+id: o!_kierunki_harcerskie@dominika_konarska
+title: Kierunki harcerskie
+hid_titles: []
+text_authors:
+  - Dominika Konarska
+composers:
+  - Dominika Konarska
+performers:
+  - Dominika Konarska
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Dominika Konarska
+      rankHarc: ZhpTropicielka
+      rankInstr: null
+      druzyna: "12 DSH „Północ”"
+      srodowisko:
+        custom: Krapkowice
+      comment: null
+    email_ref: u5796295922@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: u5796295922@gmail.com
+  contribution_date: "2026-05-18T09:10:22.830"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Harcerskie"
+  - "#Spokojne"
+  - "#Turystyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Na północ-tam gdzie trzyma nas braterstwo
+    Na południe-gdy potrzeba snów
+    Na wschód-gdy rodzi się odwaga
+    Na zachód-gdy żegnam strachy i chłód
+  chords: |-
+    a C G f
+    a C G f
+    a C G f
+    a C G f
+  shift: true
+parts:
+  - text: |-
+      Gdy mapa drży od naszych kroków
+      A noc rozświetla tylko szlak
+      Nie pytaj dokąd iść bez celu
+      Bo każdy z nas już kierunek zna
+    chords: |-
+      a C G f
+      a C G f
+      a C G f
+      a C G f
+    shift: false
+  - refren: 1
+  - text: |-
+      Bywa wiatr co zmyla drogi
+      Bywa deszcz i ciężki czas
+      Lecz gdy razem stoimy w kręgu
+      Każdy kierunek prowadzi nas
+    chords: |-
+      a C G f
+      a C G f
+      a C G f
+      a C G f
+    shift: false
+  - refren: 1

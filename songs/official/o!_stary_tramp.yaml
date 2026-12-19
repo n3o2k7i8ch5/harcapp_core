@@ -1,0 +1,77 @@
+id: o!_stary_tramp
+title: Stary tramp
+hid_titles: []
+text_authors:
+  - B. Strzecha
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: d5TfJauDOtU
+add_pers:
+  - person:
+      name: pwd. Ola Chrustek
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: olachrustek@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Turystyczne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Jesteś starym trampem, przyjaciel Twój to wiatr
+    Który nieraz w kości z Tobą grał
+    Kiedy w góry idziesz, to On chętnie z Tobą gna
+    A Ty buty zdzierasz nie pierwszy raz
+  chords: |-
+    C G
+    F G C
+    C G
+    F G C
+  shift: true
+parts:
+  - text: |-
+      Sypie śnieg, ktoś gra muzykę country
+      W ciepły płomień kominka wlepiasz wzrok
+      Znowu noc, w górach zatańczył halny
+      Siedzisz sam masz w głowie myśli sto
+    chords: |-
+      C G
+      F G C
+      C G
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Myślisz więc, to chyba nie te czasy
+      Kiedy wiosna zamykał się Twój dom
+      I co rok witały Cię Bieszczady
+      I żegnały liście spadające w krąg
+    chords: |-
+      C G
+      F G C
+      C G
+      F G C
+    shift: false
+  - refren: 1
+  - text: |-
+      Jakiś głos podszepnął parę razy
+      Zabierz plecak swój i dawnych marzeń trzos
+      Ruszasz więc, bo chyba nie ma rady
+      Aby ktoś zatrzymać mógł włóczęgi los
+    chords: |-
+      C G
+      F G C
+      C G
+      F G C
+    shift: false
+  - refren: 1

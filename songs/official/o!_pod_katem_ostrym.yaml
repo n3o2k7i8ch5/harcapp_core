@@ -1,0 +1,74 @@
+id: o!_pod_katem_ostrym
+title: Pod kątem ostrym
+hid_titles: []
+text_authors:
+  - Adam Ziemianin
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: kkDsoAKkJh4
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Dom mój ostatnio
+      Ledwo stał na nogach
+      Stół nawet przechylał się
+      Kiedy jadłem obiad
+    chords: |-
+      G C
+      D e
+      F C
+      G D
+    shift: false
+  - text: |-
+      Podłoga grzbiet prężyła
+      Klepki aż trzeszczały
+      Jakoś tak nie mogłem
+      Złapać równowagi
+    chords: |-
+      G C
+      D e
+      F C
+      G D
+    shift: false
+  - text: |-
+      Przechylił się mrocznie
+      Mój dom na chwilę
+      I mieszkałem kątem
+      Na równi pochyłej
+    chords: |-
+      G C
+      D e
+      F C
+      G D
+    shift: false
+  - text: |-
+      Dobrze że wróciłaś
+      Kwiaty w wazonie
+      Znów oswojone
+      Cicho piją wodę
+    chords: |-
+      G C
+      D e
+      F C
+      G D
+    shift: false

@@ -1,0 +1,63 @@
+id: o!_madonna
+title: Madonna
+hid_titles: []
+text_authors:
+  - Tadeusz Kubiak
+composers: []
+performers:
+  - Bez Jacka
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: axMv7LylMcs
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Polsko – ruska Madonna
+      Polsko – starocerkiewna
+      Z gorejącego złota
+      Z żywego drewna, srebra
+    chords: |-
+      F G a
+      F G a
+      F G a
+      F G a
+    shift: false
+  - text: |-
+      Bizantyjsko – słowiańska
+      W śnieżnobiałych sukienkach
+      Nie na bielonych płótnach
+      Na trumiennych, na trumiennych deskach
+    chords: |-
+      F G d
+      F G d
+      F G d
+      C G
+    shift: false
+  - text: |-
+      Nie bojarska, nie carska
+      Zasmucona kamienna twarz
+      Nie bojarska, nie carska
+      Zasmucona, chłopska ikona
+    chords: |-
+      F G a
+      F G a
+      F G a
+      F G a
+    shift: false

@@ -1,0 +1,77 @@
+id: o!_kolory_morza@bukanierzy
+title: Kolory morza
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Bukanierzy
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: THqNAwudXSo
+add_pers:
+  - person:
+      name: Robert Liszewski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: liszewskir25@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Spokojne"
+  - "#Szanty"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej refujcie grota już na pokład czas
+    Długo ciepła koja nie przytuli was
+    Dalej tam na wachtę słone bryzgi fal
+    Stara łajba już się rwie hen w nieznaną dal
+  chords: |-
+    a G a e
+    a G a G a
+    a e a G
+    a e a G a
+  shift: true
+parts:
+  - text: |-
+      Morze trzy kolory ma, biel to pierwszy z nich
+      Białą pianą chłoszcze nas, kiedy gniewa się
+      W białą mgłę otula nas, mruczy nam gdy śpi
+      Szepcze wtedy każdy z nas, gdy na deku tkwi
+    chords: |-
+      a e a e
+      a e a G a
+      a G a e
+      a G a e a
+    shift: false
+  - refren: 2
+  - text: |-
+      Gdy stalowe morze jest - w mordę wieje wiatr
+      To bałtycki zwykły dzień, znam to już od lat
+      W butach chlupie woda, kubek w ręku mam
+      Herbaciane słońce - już w ręce ciepło nam
+    chords: |-
+      a e a e
+      a e a G a
+      a G a e
+      a G a e a
+    shift: false
+  - refren: 2
+  - text: |-
+      Morze w moim sercu jest już od wielu lat
+      Czasami jest błękitne, łagodny wieje wiatr
+      Gdy wracam już do domu - błękitne morze jest
+      Już czuję ciepło czułych rąk, ogrodzie pachnie bez
+    chords: |-
+      a e a e
+      a e a G a
+      a G a e
+      a G a e a
+    shift: false
+  - refren: 2

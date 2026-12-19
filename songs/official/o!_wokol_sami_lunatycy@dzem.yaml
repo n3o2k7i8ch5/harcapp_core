@@ -1,0 +1,95 @@
+id: o!_wokol_sami_lunatycy@dzem
+title: Wokół sami lunatycy
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Dżem
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: xpTk7dQ3m50
+add_pers:
+  - person:
+      name: Michał Przewoźnik
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: aksolot336@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: aksolot336@gmail.com
+  contribution_date: "2026-03-10T00:15:11.773"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Ballady"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Lunatycy otaczają mnie
+    Ooo! Ooo!
+    Lunatycy otaczają mnie
+    Ooo! Ooo!
+    Lunatycy otaczają mnie
+    Ooo! Ooo!
+  chords: |-
+    F C B
+    B C
+    F C B
+    B C
+    F C B
+    B C
+  shift: true
+parts:
+  - text: |-
+      Sen to zło nie ma złudzeń
+      Sen zagarnął wszystkich ludzi
+      Czarno wokół, miasto śpi
+      Nikt nie może się obudzić
+      Kot na dachu, szczur w kanale
+      Księżyc kusi mundurki białe
+      Zielonego światła brak
+    chords: |-
+      d a
+      g a
+      d a
+      g a
+      d a
+      g a
+      d a g B C
+    shift: false
+  - refren: 1
+  - text: |-
+      Bloki czarne cień rzucają
+      A z otwartych, ślepych okien jak łzy białe
+      Lunatycy uciekają
+      Lunatycy uciekają
+      Zakochani w sobie
+      Wokół same lustra otaczają ich
+      Nie widzą nic, nie słyszą nic, nic nie czują
+    chords: |-
+      d a
+      g a
+      d a
+      g a
+      d a
+      g a
+      d a g B C
+    shift: false
+  - refren: 1
+  - text: |-
+      A-a, A-a-a
+      Yeah, yeah, o a
+      Sen to zło, sen to zło
+      Hmm, sen to zło
+    chords: |-
+      g a d
+      g a d
+      g a d
+      g a d
+    shift: false

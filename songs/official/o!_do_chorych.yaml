@@ -1,0 +1,64 @@
+id: o!_do_chorych
+title: Do chorych (Fotele)
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - person:
+      name: Piotr "Pietrucha" Ziembikiewicz HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags: []
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      Cóż wam chorym ze śmiechu
+      Kołysanie w wygodnych fotelach
+      Ciągle macie czegoś za mało
+      Nie podoba wam się to teraz
+      Od potakiwań bolą was karki
+      Od czekania nogi bolą
+      Nie chce was moi drodzy martwić
+      Ale macie swój czas za sobą
+    chords: |-
+      d
+      C
+      g
+      A A7
+      d
+      C
+      g
+      A A7
+    shift: false
+  - text: |-
+      Zanim się nowa gwiazda pokaże
+      Zanim w przebłyskach kilku zgaśnie
+      Nowy was rozśmieszy błazen
+      Wy nie bądźcie tacy jak zawsze
+      Swój czas trzeba jakoś przeżyć
+      Zejdźcie więc z bujanych foteli
+      Trzeba zacząć od siebie i wierzyć
+      Trzeba tylko żebyście chcieli
+    chords: |-
+      d
+      C
+      g
+      A A7
+      d
+      C
+      g
+      A A7
+    shift: false

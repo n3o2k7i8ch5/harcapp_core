@@ -1,0 +1,106 @@
+id: o!_patrz
+title: Patrz
+hid_titles: []
+text_authors:
+  - Kazimierz "Kazik" Staszewski
+composers:
+  - Kult
+performers:
+  - Kult
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: RxNF8FSGLBI
+add_pers:
+  - person:
+      name: Dh. Hanna Bajer
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: bajerhanna12@gmail.com
+    user_key_ref: null
+contributor_data:
+  email: bajerhanna12@gmail.com
+  contribution_date: "2025-10-28T18:18:37.316"
+  accepted_contribution_rules_version: v05.10.2025
+tags:
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Patrz, klęczą ludzie w katedrze
+    Bo wiedz to jest ofiara
+    Modlą się za dusze marszałka
+    Premiera i generała
+    Tłum stoi i tłum klęczy
+    Lecz tłum się nie porusza
+    Stojący wyżej gryzie ciało Jezusa Chrystusa
+
+    Ty się zdecydowałeś
+    I wreszcie zobaczyłeś
+    Pokazałem Ci, jak umiałem to
+    O czym tylko wiedziałem
+    Ty się zdecydowałeś
+    I wreszcie zobaczyłeś
+    Pokazałem Ci, jak umiałem to
+    Co zawsze chciałem
+  chords: |-
+    D
+    G
+    E
+    A
+    D
+    G
+    E A
+
+    D
+    G
+    E
+    A
+    D
+    G
+    E
+    A
+  shift: true
+parts:
+  - text: |-
+      Patrz, klęczą ludzie w katedrze
+      Pod świętymi obrazami
+      Gdziekolwiek się nie poruszysz, patrzą
+      Na Ciebie oczami
+      Dwudziestu ośmiu zakonników
+      Modli się przy ołtarzu
+      Zobacz, patrz uważnie
+      Jeszcze nikt Cię nie zauważył
+    chords: |-
+      D
+      G
+      E
+      A
+      D
+      G
+      E
+      A
+    shift: false
+  - text: |-
+      I nie mów ani słowa
+      Tu obok trwa rozmowa
+      Dziewczyna, klęcząc przy kracie szepcze
+      Do niej gotowa
+      Oddać wszystko bliźniemu swemu
+      Tu i teraz dlatego
+      Że tu i teraz ona kocha ją jak siebie samego
+    chords: |-
+      D
+      G
+      E
+      A
+      D
+      G
+      E A
+    shift: false
+  - refren: 2

@@ -1,0 +1,146 @@
+id: o!_tylko_sobie@pawel_aldaron_czekalski
+title: Tylko sobie
+hid_titles: []
+text_authors:
+  - Paweł "Aldaron" Czekalski
+composers:
+  - Paweł "Aldaron" Czekalski
+performers:
+  - Paweł "Aldaron" Czekalski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: Hy5wdLTFUic
+add_pers:
+  - person:
+      name: Stanisław Wojciechowski
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: stasiu2w2@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    A tylko sobie zaufać możesz
+    I to nie tak sobie
+    Tak naprawdę odpowiesz
+    Przed swoim wewnętrznym Bogiem
+    Bowiem Bogiem Ty w sobie
+    A z Ciebie płynie odpowiedź
+    Tylko się dostrój, sobie dowiedz
+    Że tak właśnie być ma człowiek
+
+    A tylko sobie zaufać możesz
+    I to nie tak sobie
+    Tak naprawdę odpowiesz
+    Przed swoim wewnętrznym Bogiem
+    Bowiem Bogiem Ty w sobie
+    A z Ciebie płynie odpowiedź
+    Tylko się dostrój, sobie dowiedz
+    Że tak właśnie być ma
+  chords: |-
+    h
+    h
+    A
+    A
+    e
+    e
+    h
+    h
+
+    h
+    h
+    A
+    A
+    e
+    e
+    h
+    h
+  shift: true
+parts:
+  - refren: 1
+  - text: |-
+      Wiele lat już minęło od czasu
+      Kiedy się stało, tak że
+      Wszystko powstało. Czasu dużo
+      Powierzchni niemało
+      A bywało, że spadało
+      Co za bardzo dojrzewało
+      Bolała śmierć w imię racji
+      Skończonych cywilizacji
+    chords: |-
+      h
+      h
+      A
+      A
+      e
+      e
+      h
+      h
+    shift: false
+  - text: |-
+      Nie skumani nic z historią
+      Cieszmy taką się teorią
+      Że totalna jednolitość
+      Lepsza jest niźli obfitość
+      Różnorodność się przelewa
+      Każdy kawał swego nieba
+      Swojej ziemi, swojej wody
+      Unikalny plan przyrody
+    chords: |-
+      h
+      h
+      A
+      A
+      e
+      e
+      h
+      h
+    shift: false
+  - text: |-
+      Pamiętam jako dziecko
+      Nieosiągalne banany
+      Teraz wyciągam je z kosza
+      I to na kilogramy
+      Kilogramy łączą w tony
+      Poprzez sklepów miliony
+      Drugie pół świata jest w głodu agonii
+      A nasza trwoni
+    chords: |-
+      h
+      h
+      A
+      A
+      e
+      e
+      h
+      h
+    shift: false
+  - text: |-
+      A może w swojej pogoni
+      Tak se pomyślisz raz ziomek
+      Jak to głupi ten Babilon jest
+      A tylko powiedz
+      Że twe loty nie głupoty
+      To już gorszy z ciebie człowiek
+      Niż legalnie uchlany
+      Na streecie rzyga jak w żłobie
+    chords: |-
+      h
+      h
+      A
+      A
+      e
+      e
+      h
+      h
+    shift: false
+  - refren: 1

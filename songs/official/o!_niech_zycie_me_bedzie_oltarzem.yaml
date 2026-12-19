@@ -1,0 +1,66 @@
+id: o!_niech_zycie_me_bedzie_oltarzem
+title: Niech życie me będzie ołtarzem
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: null
+add_pers:
+  - email_ref: izabela.moskal.5@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Religijne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To miejsce, gdzie wiatr spotyka ogień
+    Przyjdź więc dziś
+    Niech serca płoną na przebudzenie
+    Tchnij na mnie
+  chords: |-
+    E D A
+    E
+    E D A
+    E
+  shift: true
+parts:
+  - text: |-
+      Niech życie me będzie ołtarzem
+      A Ty płuca me rozpalają swą chwałą
+      (Bo) nie mogę żyć bez Twojego tchnienia
+      Więc tchnij na mnie
+      Życie me będzie ołtarzem
+    chords: |-
+      D A E
+      D A E
+      D A E
+      E D
+      D A E
+    shift: false
+  - refren: 1
+  - text: |-
+      On odwiecznym ogniem jest
+      Nasz Bóg to święty wiatr
+      Bo słowo Twe staje się
+      Co dotkniesz zaczyna żyć
+    chords: |-
+      D A
+      E
+      D A
+      E
+    shift: false
+  - refren: 1
+  - text: |-
+      Przyjdź tu dziś, przyjdź tu dziś
+      Tchnij na mnie, bym zaczął żyć
+    chords: |-
+      D A E
+      E D
+    shift: false

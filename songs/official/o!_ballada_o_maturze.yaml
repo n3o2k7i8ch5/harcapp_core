@@ -1,0 +1,161 @@
+id: o!_ballada_o_maturze
+title: Ballada o maturze
+hid_titles: []
+text_authors: []
+composers: []
+performers:
+  - Wojtek Szumański
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: V_wuu33XF60
+add_pers: []
+contributor_data: null
+tags:
+  - "#Ballady"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Matura ponoć do przyszłości krok
+    Matura zawsze mogę zdać za rok
+  chords: |-
+    C G a F
+    C G a F
+  shift: true
+parts:
+  - text: |-
+      Na nic zdadzą się złudzenia
+      Chociaż wierci mnie od środka
+      Bo nie spełnią się marzenia
+      O wygranej w totolotka
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - text: |-
+      Do nauki już usiadłem
+      Niepotrzebna tu jest zwłoka
+      No bo wreszcie na to wpadłem
+      Że nie będę gwiazdą rocka
+
+      To już cisza przed burzą
+      Wcześniej uczyć się nie chciało
+      Materiału jest tak dużo
+      A czasu tak mało
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+
+      G
+      F
+      D
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Już nie mogę wstrzymać złości
+      Dość mam Lalki i Wesela
+      Matura ma tyle litości
+      Co Łęcka Izabela
+
+      Matura matura matura matura
+    chords: |-
+      C G
+      a F
+      C G
+      F C
+
+      C G a F
+    shift: false
+  - text: |-
+      Mojej wiedzy nie ma wiele
+      W sumie blisko jej do zera
+      Chyba zaraz się zastrzelę
+      Idąc w ślady Wertera
+      Sprawa wielce nieprzyjemna
+      Wpadłem w niezłe błoto
+      Cóż że delta ma nie być ujemna
+      Skoro nawet nie wiem co to
+      Na ustnej też będzie draka
+      Pana Tadeusza mogą zadać
+      Więc zamiast zgrywać Księdza Robaka
+      Powiem nie chce mi się z tobą gadać
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      G
+      F
+      D
+      G
+    shift: false
+  - refren: 1
+  - text: |-
+      Po niej wezmę ze dwie stówki
+      I niech nikt mnie nie obwinia
+      Zamiast pójść na kremówki
+      Schleję się jak świnia
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+    shift: false
+  - text: |-
+      Żaden ze mnie lekarz prawnik docent
+      Czy inne mądre głowy
+      Bo na więcej niż 30 procent
+      Liczę tylko w monopolowym
+      Więc kiedy już obleję
+      Niech każdy o tym wie
+      Że nie stchórzę mam nadzieję
+      Pójdę wprost do CKE
+      I siekierę schowam w spodnie
+      Potem na Raskolnikowa miarę
+      Za ich wszystkie maturalne zbrodnie
+      Ja wymierzę karę
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      G
+      F
+      D
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      O angielskim już nie myślę
+      Bo to powoduje pain
+      Więc temu kto to wymyślał
+      Wyślę letter of complain
+      Po wynikach mamie wieść zapodam
+      Mamo mamo zdałem
+      I zaraz tylko dodam
+      Hehe żartowałem
+    chords: |-
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+      C G
+      a F
+    shift: false

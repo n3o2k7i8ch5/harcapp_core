@@ -1,0 +1,103 @@
+id: o!_hej_hej_ulani
+title: Hej, hej, ułani
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: ixMFVcldwNQ
+add_pers: []
+contributor_data: null
+tags:
+  - "#Historyczne"
+  - "#Patriotyczne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Hej hej ułani
+    Malowane dzieci
+    Niejedna panienka
+    Za wami poleci
+  chords: |-
+    G7 C7
+    G7 C
+    a E
+    a
+  shift: true
+parts:
+  - text: |-
+      Ułani ułani
+      Malowane dzieci
+      Niejedna panienka
+      Za wami poleci
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Jedzie ułan jedzie
+      Szablą pobrzękuje
+      Uciekaj dziewczyno
+      Bo cię pocałuje
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Bo u nas ułanów
+      To taka ochota
+      Lepszy wąs ułański
+      Niż cała piechota
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Niejedna panienka
+      I niejedna wdowa
+      Zobaczy ułana
+      Kochać by gotowa
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Nie ma takiej wiodki
+      Nie ma takiej chatki
+      Gdzie by nie kochały
+      Ułana mężatki
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1
+  - text: |-
+      Babcia umierała
+      Jeszcze się pytała
+      Czy na tamtym świecie
+      Ułani będziecie?
+    chords: |-
+      a
+      d a
+      a
+      E a
+    shift: false
+  - refren: 1

@@ -1,0 +1,153 @@
+id: o!_i_love_you
+title: I love you
+hid_titles: []
+text_authors:
+  - Zygmunt "Muniek" Staszczyk
+composers: []
+performers:
+  - T.Love
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: VDaH4_-j1bA
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Oh yeah chcę Ci powiedzieć
+    I love you I love you I love you
+    Oh yeah nie jestem mądry
+    I love you I love you I love you
+    Oh yeah nie jestem dobry
+    I love you I love you I love you
+    Oh yeah chcę Ci powiedzieć
+    I love you I love you I love you
+  chords: |-
+    G D
+    C
+    G D
+    C
+    G D
+    C
+    G D
+    C
+  shift: true
+parts:
+  - text: |-
+      Olewam rząd, mandaty drogowe
+      Dilerów, maklerów, warty honorowe
+      I jeszcze wąsacza olewam na zdrowie
+      Prymasa w lampasach, komuchy nie lubię
+    chords: |-
+      G D
+      C
+      G D
+      C
+    shift: false
+  - text: |-
+      Tylko na tobie naprawdę mi zależy
+      Tylko Ciebie naprawdę potrzebuję
+      I kiedy znikasz, kiedy Ciebie nie ma
+      W powietrzu czuję, czegoś mi brakuje
+    chords: |-
+      G D
+      C
+      G D
+      C
+    shift: false
+  - text: |-
+      Ludzie mówią, że jestem pijakiem
+      Chodnikowym, równym chłopakiem
+      Ludzie mówią, że nie trzymam tonacji
+      Nie ćwiczę gam nowej demokracji
+    chords: |-
+      G D
+      C
+      G D
+      C
+    shift: false
+  - text: |-
+      Ale ja mam w sobie mordercę
+      Wojownika, chcę zjeść Twoje serce
+      Chcę mieć w Tobie przyjaciela
+      Poczuć coś, poczuć coś, coś Ci dać
+    chords: |-
+      G D
+      C
+      G D
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      Pozytywnego coś, pozytywnego
+      Tak bardzo chciałbym dać dziś Tobie
+      Pozytywnego coś, pozytywnego
+      To nie jest łatwe to nie jest modne
+    chords: |-
+      G D
+      C
+      G D
+      C
+    shift: false
+  - text: |-
+      Ale ja nie lubię latać nisko
+      Uwierz mi, uwierz mi, chcę być blisko
+      Telepatycznie, telefonicznie
+      Wiem o czym myślisz, wiem czego chcesz
+    chords: |-
+      G D
+      C
+      G D
+      C
+    shift: false
+  - text: |-
+      Olewam złączonych w organizacjach
+      Szprycerów olewam na kolejowych stacjach
+      I tych co robią po uszy w biznesie
+      W skorpionach białych olewam kolesi
+    chords: |-
+      G D
+      C
+      G D
+      C
+    shift: false
+  - text: |-
+      Tylko na Tobie naprawdę mi zależy
+      Tylko Ciebie naprawdę potrzebuję
+      I kiedy kiedy znikasz, kiedy Ciebie nie ma
+      W powietrzu czuję, czegoś mi brakuje
+    chords: |-
+      G D
+      C
+      G D
+      C
+    shift: false
+  - refren: 1
+  - text: |-
+      W moim Śmietniku obgryzłem wszystkie kości
+      Bo ja chciałbym żyć w mieście miłości
+      W moim śmietniku pogryzłem kilku gości
+      Bo ja chciałbym żyć w mieście miłości
+    chords: |-
+      G D
+      C
+      G D
+      C
+    shift: false
+  - refren: 1

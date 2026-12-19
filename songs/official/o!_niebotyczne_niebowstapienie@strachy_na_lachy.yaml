@@ -1,0 +1,126 @@
+id: o!_niebotyczne_niebowstapienie@strachy_na_lachy
+title: Niebotyczne niebowstąpienie
+hid_titles: []
+text_authors:
+  - Krzysztof Grabowski
+composers:
+  - Krzysztof Grabowski
+performers:
+  - Strachy na Lachy
+release_date: "2021-06-25T00:00:00.000"
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: XkkK96RMidw
+add_pers:
+  - person:
+      name: Emilia Witkowska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: emilia.witkowska@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Popularne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    I nawet, nawet jeśli
+    Ktoś tu nie ma racji
+    Wyraźnie słyszę sygnał pirackiej radiostacji
+    Wysyłam S.O.S. z serca mego satelity
+    Wolno tli się mój papieros
+    Twój drink jest niedopity
+  chords: |-
+    e D
+    C e
+    e D C e
+    e D C e
+    e D
+    C e
+  shift: true
+parts:
+  - text: |-
+      Wysyłam S.O.S., prosto do twej stacji
+      Rzucam ci do stóp akt kapitulacji
+      Znowu rozlejesz wosk
+      Wyjdzie złowroga wróżba
+      Na rozstaju dróg
+      W wiecznych podróżach
+    chords: |-
+      a e C D
+      a e G D
+      a e
+      C D
+      a e
+      G D
+    shift: false
+  - text: |-
+      Założyłaś dziś najpiękniejszą suknie
+      To nie dla mnie, wiem
+      Spóźniłem się okrutnie
+      Kiedy przyjdzie zniknąć nam
+      W bezgwiezdnym bezkresie
+      Słonce nich wzejdzie już
+      A mgła się nie uniesie
+    chords: |-
+      a e C D
+      a e
+      G D
+      a e
+      C D
+      a e
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      I nawet, nawet jeśli
+      Ktoś tu nie ma racji
+      Wyraźnie słyszę sygnał pirackiej radiostacji
+      Wysyłam S.O.S. z serca mego satelity
+      Wolno tli się mój papieros
+      Twój drink jest
+    chords: |-
+      e D
+      C e
+      e D C e
+      e D C e
+      e D
+      C
+    shift: true
+  - text: |-
+      Ściągnąłem dziś ostatnią moja maskę
+      I nie dotykam cię tak jak zapałka draskę
+      Słonce zaszło już
+      Gasząc nasze cienie
+      Szorstko odpływa w dal
+      Niebotyczne niebowstąpienie
+    chords: |-
+      a e C D
+      a e G D
+      a e
+      C D
+      a e
+      G D
+    shift: false
+  - refren: 1
+  - text: |-
+      I nawet, nawet jeśli
+      Ktoś tu nie ma racji
+      Wyraźnie słyszę sygnał pirackiej radiostacji
+      Wysyłam S.O.S. z serca mego satelity
+      Wolno tli się mój papieros
+      Twój drink jest
+    chords: |-
+      e D
+      C e
+      e D C e
+      e D C e
+      e D
+      C
+    shift: true

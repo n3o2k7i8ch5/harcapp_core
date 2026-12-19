@@ -1,0 +1,105 @@
+id: o!_kiedy_tylko_spojrze@sylwia_grzeszczak&soundngrace
+title: Kiedy tylko spojrzę
+hid_titles: []
+text_authors:
+  - Marcin Piotrowski
+composers:
+  - Sylwia Grzeszczak
+performers:
+  - Sylwia Grzeszczak
+  - Sound'n'Grace
+release_date: "2015-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: goH0I0aLTS0
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    To coś jeszcze, coś więcej
+    Ukrywa twój wzrok
+    W oczach tych na codzienność
+    Znajdę broń
+  chords: |-
+    e C
+    G D
+    e C
+    G D
+  shift: true
+parts:
+  - text: |-
+      Już wiem
+      Kiedy tylko spojrzę
+      W twych oczach jest to
+      Wszystko czego szukam
+      Wszechświat którego my
+      Częścią jesteśmy dziś i
+      W morzach ulotnych dni
+      Wyspa to ja i ty
+    chords: |-
+      e7 C2
+      G D4
+      e7 C2
+      G D4
+      e7 C2
+      G D4
+      e7 C2
+      G D4
+    shift: false
+  - text: |-
+      Już wiem
+      Kiedy tylko spojrzę (kiedy spojrzę)
+      W twych oczach jest klucz
+      Do naszego domu (jest klucz)
+      W którym schowamy się
+      Który może być tu i tam
+      Gdzie zaniesie nas wiatr
+      Wszędzie gdzie ty i ja
+    chords: |-
+      e7 C2
+      G D4
+      e7 C2
+      G D4
+      e7 C2
+      G D4
+      e7 C2
+      G D4
+    shift: false
+  - refren: 1
+  - text: |-
+      To coś jeszcze, coś więcej
+      Ukrywa twój wzrok
+      W oczach tych na codzienność
+      Znajdę broń
+    chords: |-
+      fis D
+      A E
+      fis D
+      A E
+    shift: false
+  - text: |-
+      To coś jeszcze, coś więcej
+      Ukrywa twój wzrok
+      W oczach tych na codzienność
+      Znajdę broń
+    chords: |-
+      fis D
+      A E
+      fis D
+      A E
+    shift: false

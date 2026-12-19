@@ -1,0 +1,83 @@
+id: o!_jesienna_zaduma@elzbieta_adamiak
+title: Jesienna zaduma
+hid_titles:
+  - Nic nie mam
+text_authors:
+  - Jerzy Harasymowicz
+composers:
+  - Elżbieta Adamiak
+performers:
+  - Elżbieta Adamiak
+release_date: "1980-07-06T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: "7Cf2bKJTNac"
+add_pers:
+  - person:
+      name: Oskar Połoński HO
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: oskarpolonski@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Rzeczywiście tak jak księżyc
+    Ludzie znają mnie tylko z jednej
+    Jesiennej strony
+
+    Rzeczywiście tak jak księżyc
+    Ludzie znają mnie tylko z jednej
+    Jesiennej strony
+  chords: |-
+    e e G
+    a e
+    D a e
+
+    e e G
+    a e
+    D a e
+  shift: true
+parts:
+  - text: |-
+      Nic nie mam
+      Zdmuchęła mnie ta jesień całkiem
+      Nawet nie wiem
+      Jak tam sprawy za lasem
+      Rano wstaję, poemat chwalę
+      Biorę się za słowo jak za chleb
+    chords: |-
+      e
+      F e
+      e
+      F e
+      G Fis h
+      e C D H7 e
+    shift: false
+  - refren: 1
+  - text: |-
+      Nic nie mam
+      Tylko z daszkiem nieba zakrzywiony kaszkiet
+      Nie zważam
+      Na mody byle jakie
+      Piszę wyłącznie, piszę wyłącznie
+      Uczuć starym drapakiem
+    chords: |-
+      e
+      F e
+      e
+      F e
+      G Fis h
+      e C D H7 e
+    shift: false
+  - refren: 1

@@ -41,6 +41,7 @@ dependencies:
   just_audio: ^0.10.4
   linked_scroll_controller: ^0.2.0
   logger: ^2.5.0
+  meta: ^1.16.0
   flutter_material_design_icons: ^3.1.0+7447
   mime: ^2.0.0
   native_device_orientation: ^2.0.3
@@ -59,10 +60,16 @@ dependencies:
   url_launcher: ^6.3.1
   uuid: ^4.5.1
   youtube_player_iframe: ^6.0.2
+  drift: ^2.36.0
+  drift_flutter: ^0.3.1
+  sqlite3: ^3.9.3
+  typed_data: ^1.4.0
+  web: ^1.1.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  shared_preferences_platform_interface: ^2.4.2
 
   # Autogeneration of code
   analyzer: ^13.3.0
@@ -73,6 +80,7 @@ dev_dependencies:
   lefthook_dart: ^1.0.8
   test: ^1.26.2
   icon_font_generator: ^4.1.0
+  drift_dev: ^2.36.0
 
 
 # For information on the generic Dart part of this file, see the

@@ -1,0 +1,84 @@
+id: o!_nie_mam_dla_ciebie_milosci
+title: Nie mam dla ciebie miłości
+hid_titles: []
+text_authors:
+  - Basia 'Flow' Adamczyk
+composers: []
+performers:
+  - Skubas
+release_date: "2014-01-01T00:00:00.000"
+show_rel_date_month: false
+show_rel_date_day: false
+yt_video_id: YVbwuRAJCAI
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#OMiłości"
+  - "#Popularne"
+  - "#Refleksyjne"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Nie mam dla Ciebie miłości
+    Ktoś tu był przed Tobą
+    Nie ma we mnie miłości
+    Odchodząc zabrała ją ze sobą
+  chords: |-
+    C a
+    e
+    C a
+    e
+  shift: true
+parts:
+  - text: |-
+      Jeśli chcesz możesz przyjść
+      Kupić wino, zostać na noc
+      Nie przytulę Cię potem
+      Odwrócę, rzucę "dobranoc"
+      Jeśli chcesz możesz przyjść
+      Zdjąć bluzkę, zostać do rana
+      Nie odprowadzę Cię potem
+      Do drzwi trafisz sama
+    chords: |-
+      C a
+      e G
+      C a
+      e G
+      C a
+      e G
+      C a
+      e G
+    shift: false
+  - refren: 1
+  - text: |-
+      Jeśli chcesz troszcz się o mnie
+      Tylko pozbądź się złudzeń
+      Nie zacznę Cię kochać
+      Choć przy Tobie się budzę
+      Jeśli chcesz to dbaj o mnie
+      Bądź zawsze pod ręką
+      Jeśli pójdę z inną
+      Nie mów, serce Ci pękło
+    chords: |-
+      C a
+      e G
+      C a
+      e G
+      C a
+      e G
+      C a
+      e G
+    shift: false
+  - refren: 1

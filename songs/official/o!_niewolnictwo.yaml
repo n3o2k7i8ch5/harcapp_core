@@ -1,0 +1,84 @@
+id: o!_niewolnictwo
+title: Niewolnictwo
+hid_titles: []
+text_authors:
+  - Zdzisław Broński "Uskok"
+composers:
+  - Andrzej Kołakowski
+performers:
+  - Andrzej Kołakowski
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: otqYM2fHXV8
+add_pers:
+  - person:
+      name: Ignacy Wojtczak
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: wojtczaki009@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#Historyczne"
+  - "#Patriotyczne"
+  - "#PiosenkiŚrodowisk"
+  - "#PoezjaŚpiewana"
+  - "#Powstańcze"
+  - "#Refleksyjne"
+  - "#Żywe"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      A kto chce być sługą, niechaj sobie żyje
+      Niechaj sobie powróz ukręci na szyję
+      Niechaj swoją wolę na wieki okiełza
+      Pan jest niedaleko, niech do niego pełza
+    chords: |-
+      e H7 e H7
+      G D G D
+      e H7 e H7
+      G D G H7
+    shift: false
+  - text: |-
+      Niechaj jak pies wierny czołga się bez końca
+      Za żydowskim biczem, który go potrąca
+      I najpierw głaskany, a potem wzgardzony
+      Niechaj bolszewikom wybija pokłony
+    chords: |-
+      e H7 e H7
+      G D G D
+      e H7 e H7
+      G D G H7
+    shift: false
+  - text: |-
+      A kto chce być wolnym i prawe ma serce
+      Niech walczy, niech cierpi, choćby w poniewierce
+      Niech ducha pokrzepi myślą o przyszłości
+      Niech czoła nie zniża w podłej służalczości
+    chords: |-
+      e H7 e H7
+      G D G D
+      e H7 e H7
+      G D G H7
+    shift: false
+  - text: |-
+      A kto chce być sługą, niechaj sobie żyje
+      Niechaj sobie powróz ukręci na szyję
+      A kto chce być wolnym i prawe ma serce
+      Niech walczy, niech cierpi, choćby w poniewierce
+    chords: |-
+      e H7 e H7
+      e H7 e H7
+      G D G D
+      e H7 e H7
+    shift: false
+  - text: A kto chce być wolnym, a kto chce być sługą
+    chords: e H7 e H7 e
+    shift: false

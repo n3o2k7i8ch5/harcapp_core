@@ -1,0 +1,78 @@
+id: o!_kwiaty_we_wlosach@czerwone_gitary
+title: Kwiaty we włosach
+hid_titles: []
+text_authors:
+  - Janusz Kondratowicz
+composers:
+  - Krzysztof Klenczon
+performers:
+  - Czerwone Gitary
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: P83OcJI6UG8
+add_pers:
+  - person:
+      name: Marlena Bania
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: marlena.bania@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Ballady"
+  - "#OMiłości"
+  - "#Spokojne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Więc choć z daleka wołasz mnie
+    Nie powiem tak, nie powiem nie
+    Bez wspomnień czasem łatwiej żyć
+    Nie wraca nic
+  chords: |-
+    H7 e
+    C G C G
+    H7 e
+    H7 e
+  shift: true
+parts:
+  - text: |-
+      Kwiaty we włosach potargał wiatr
+      Po co więc wracasz do tamtych lat?
+      Zgubionych dni nie znajdziesz już
+      Choć przejdziesz świat i wszerz, i wzdłuż
+    chords: |-
+      A d C F
+      A d C F
+      C D h e
+      C G C G
+    shift: false
+  - text: |-
+      Kwiaty we włosach potargał wiatr
+      Dawno zmieniłaś swych marzeń kształt
+      Dzisiaj ty i dzisiaj ja
+      To drogi dwie i szczęścia dwa
+    chords: |-
+      A d C F
+      A d C F
+      C D h e
+      C G C G
+    shift: false
+  - refren: 1
+  - text: |-
+      Kwiaty we włosach potargał wiatr
+      Wyrzuć z pamięci ostatni ślad
+      Bo dzisiaj ty i dzisiaj ja
+      To drogi dwie i szczęścia dwa
+    chords: |-
+      A d C F
+      A d C F
+      C D h e
+      C G C G
+    shift: false

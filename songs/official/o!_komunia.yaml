@@ -1,0 +1,52 @@
+id: o!_komunia
+title: Komunia
+hid_titles: []
+text_authors:
+  - Edward Stachura
+composers: []
+performers:
+  - Stare Dobre Małżeństwo
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: UzmOlBO2aZE
+add_pers:
+  - person:
+      name: Kacper Fronc
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: kacperfronc44@gmail.com
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#PoezjaŚpiewana"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+parts:
+  - text: |-
+      I jeżeli spontaniczna to rzecz
+      I jeżeli oczywista to rzecz
+      I jeżeli naturalna to rzecz
+
+      Weź
+      To co się tu daje
+      W imię słońca
+      I jego gońca
+      Słowika gwiżdżącego, amen
+      Amen
+    chords: |-
+      a e a e
+      a e a e
+      a e a e
+
+      A C
+      G
+      a e
+      C G a e
+      C G a e
+    shift: false

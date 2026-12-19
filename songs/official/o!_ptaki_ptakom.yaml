@@ -1,0 +1,101 @@
+id: o!_ptaki_ptakom
+title: Ptaki ptakom
+hid_titles: []
+text_authors:
+  - Jerzy Frankiewicz
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: mfJvpxfH2Vc
+add_pers:
+  - person:
+      name: pwd. Daniel Iwanicki
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: daniel.iwanicki@zhp.net.pl
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+  - "#Historyczne"
+  - "#Refleksyjne"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Harcerze, którym słowa na ustach zamierały
+    Harcerki, którym uśmiech zabrał wojny czas
+    Jak ptaki po przestworzach losu szybowały
+    By upaść jak puszczony bez pamięci głaz
+  chords: |-
+    D h G A
+    D h G A
+    G A D h
+    G A
+  shift: true
+parts:
+  - text: |-
+      Wybiegani, wysłuchani, wybawieni
+      Siądźcie wkoło do ogniska mego stóp
+      Chcę powiedzieć wam o tamtej złej jesieni
+      Z której przyszedł ten harcerski leśny grób
+    chords: |-
+      D A D
+      G A D
+      G A D h
+      G A
+    shift: false
+  - text: |-
+      Myśli mieli rozczochrane jak wy dzisiaj
+      I mundury te dzisiejsze mieli też
+      Lecz stanęli w pogotowiu, gdy padł wystrzał
+      Aby bronić tej największej z wielkich wież
+    chords: |-
+      D A D
+      G A D
+      G A D h
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Mogli odejść, mogli uciec w swoje jutro
+      Nikt by słowa im powiedzieć nie był śmiał
+      Lecz zostali, chociaż było im tak trudno
+      Gdy za strzałem padał ciągle drugi strzał
+    chords: |-
+      D A D
+      G A D
+      G A D h
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      To dla Polski tak czuwali dniem i nocą
+      Polski sztandar osłaniali piersią swą
+      I odeszli, kiedy wzięto ich przemocą
+      Aby w ziemię wtopić całą duszę swą
+    chords: |-
+      D A D
+      G A D
+      G A D h
+      G A
+    shift: false
+  - refren: 1
+  - text: |-
+      Niech im pokłon odda nasze pokolenie
+      Tym, co umrzeć tam umieli mimo snów
+      I gdy przyjdą, by podeptać nam marzenia
+      Polski sztandar my osłońmy piersią znów
+    chords: |-
+      D A D
+      G A D
+      G A D h
+      G A
+    shift: false
+  - refren: 1

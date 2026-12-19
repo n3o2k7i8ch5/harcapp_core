@@ -1,0 +1,87 @@
+id: o!_osiagniecia
+title: Osiągnięcia
+hid_titles: []
+text_authors: []
+composers: []
+performers: []
+release_date: null
+show_rel_date_month: true
+show_rel_date_day: true
+yt_video_id: s5eZ0JRUR8Y
+add_pers:
+  - person:
+      name: Ewa Bystrzyńska
+      rankHarc: null
+      rankInstr: null
+      druzyna: null
+      srodowisko: null
+      comment: null
+    email_ref: null
+    user_key_ref: null
+contributor_data: null
+tags:
+  - "#Harcerskie"
+format:
+  name: column
+  version: 1
+refren:
+  text: |-
+    Razem może coś wymyślimy
+    Razem może coś osiągniemy
+    Pokonamy głuchą samotność
+    Połączeni węzłem braterskim
+  chords: |-
+    e A
+    D h
+    e A
+    D a D
+  shift: true
+parts:
+  - text: |-
+      Nasze dawne harcerskie ogniska
+      Mają teraz swój nowy wymiar
+      Siedzisz, patrzysz, słuchasz i czekasz
+      Co przyniesie następna godzina
+    chords: |-
+      D h
+      e A
+      D h
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Czas zabawy dawno już minął
+      Chociaż mundur wciąż nosisz stary
+      Wiesz, że nie ma drogi do nikąd
+      Wybierz tę, która Ciebie prowadzi
+    chords: |-
+      D h
+      e A
+      D h
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      My nie chcemy stać obojetnie
+      Patrzeć jak nam życie ucieka
+      Jak stanowią cos o nas bez nas
+      Jak kierują naszymi losami
+    chords: |-
+      D h
+      e A
+      D h
+      e A D
+    shift: false
+  - refren: 1
+  - text: |-
+      Powołani kiedyś do służby
+      Dziś nasz los bierzemy w swe ręce
+      By rozwiązać dręczące pytania
+      By zaistnieć nie tylko w piosence
+    chords: |-
+      D h
+      e A
+      D h
+      e A D
+    shift: false
+  - refren: 1
