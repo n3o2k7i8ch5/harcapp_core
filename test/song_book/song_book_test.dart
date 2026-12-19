@@ -224,6 +224,8 @@ void main(){
       expect([for(final Song song in read) song.id], [for(final (String id, _) in [...fixtureOfficial, ...fixtureHidden]) id]);
       for(final Song song in read)
         expect(song.toMap(), equals(fixtureSongs[song.id]), reason: song.id);
+      expect((await PublishedSongsDbFile.readSong(builtFixturePath, officialFirstId))?.toMap(), equals(fixtureSongs[officialFirstId]));
+      expect(await PublishedSongsDbFile.readSong(builtFixturePath, 'o!_nie_ma'), isNull);
     });
 
     test('wiersze: kolumna na pole, części i osoby osobno', (){
