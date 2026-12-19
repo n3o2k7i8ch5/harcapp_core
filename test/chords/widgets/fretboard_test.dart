@@ -29,14 +29,15 @@ void main() {
       for (final MChord c in MChord.chordDrawableMap.values)
         (c, InstrumentType.MANDOLIN),
     ];
-    // Duży widok, żeby każdy gryf w [Wrap] został ułożony i narysowany w jednej klatce.
-    tester.view.physicalSize = const Size(2400, 4000);
+    // Wszystkie gryfy w jednym [Stack] w małym widoku: każdy jest ułożony
+    // i narysowany w jednej klatce bez rozdmuchiwania bufora obrazu.
+    tester.view.physicalSize = const Size(250, 200);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
 
     await tester.pumpWidget(
       app(
-        Wrap(
+        Stack(
           children: <Widget>[
             for (final (Chord chord, InstrumentType instrument) in all)
               Fretboard(height: 144, instrument: instrument, chord: chord),
