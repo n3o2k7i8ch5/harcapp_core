@@ -116,11 +116,6 @@ double textLeft(WidgetTester tester, String lyrics) => tester.getTopLeft(find.te
 
 double snap(double size) => (size/TextSizeProvider.fontSizeStep).round()*TextSizeProvider.fontSizeStep;
 
-/// Klatki co 20 ms przez [ms] — animacje widać tak, jak na ekranie.
-Future<void> frames(WidgetTester tester, int ms) async {
-  for(int t = 0; t < ms; t += 20) await tester.pump(const Duration(milliseconds: 20));
-}
-
 /// Ile zostało do schowania paska: 1 — pełne kółko.
 double ring(WidgetTester tester) => tester.widget<CircularProgressIndicator>(find.byType(CircularProgressIndicator)).value!;
 
@@ -164,13 +159,13 @@ Future<(TestGesture, TestGesture)> twoFingers(WidgetTester tester, {double half 
 }
 
 /// Rozsuwa palce [a] i [b] (startujące [half] od środka) do [factor] razy
-/// początkowej odległości, w 5 krokach; [shift] — przesunięcie obu palców.
-Future<void> spread(WidgetTester tester, TestGesture a, TestGesture b, double factor, {double half = 60, Offset shift = Offset.zero}) async {
+/// początkowej odległości, w [steps] krokach; [shift] — przesunięcie obu palców.
+Future<void> spread(WidgetTester tester, TestGesture a, TestGesture b, double factor, {double half = 60, Offset shift = Offset.zero, int steps = 2}) async {
   final Offset center = pinchCenter(tester);
-  for(int i = 1; i <= 5; i++){
-    final double d = half*(1 + (factor - 1)*i/5);
-    await a.moveTo(center - Offset(d, 0) + shift*(i/5));
-    await b.moveTo(center + Offset(d, 0) + shift*(i/5));
+  for(int i = 1; i <= steps; i++){
+    final double d = half*(1 + (factor - 1)*i/steps);
+    await a.moveTo(center - Offset(d, 0) + shift*(i/steps));
+    await b.moveTo(center + Offset(d, 0) + shift*(i/steps));
     await tester.pump();
   }
 }
@@ -181,6 +176,11 @@ Future<void> settleBar(WidgetTester tester) async {
   await tester.pump();
   await tester.pump(const Duration(milliseconds: 400));
 }
+
+/// Do całkowitego zniknięcia paska po zakończeniu odliczania — większy krok
+/// niż domyślne 100 ms w `pumpAndSettle`, więc znacznie mniej klatek.
+Future<void> settleHidden(WidgetTester tester) =>
+    tester.pumpAndSettle(const Duration(milliseconds: 500));
 
 /// Całe szczypanie: odległość palców razy [factor].
 Future<void> pinch(WidgetTester tester, double factor) async {

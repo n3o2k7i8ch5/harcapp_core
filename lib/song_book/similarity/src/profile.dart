@@ -1,6 +1,8 @@
 /// Odcisk piosenki: wszystko, czego potrzebują porównania, liczone raz.
 library;
 
+import 'dart:typed_data';
+
 import 'package:harcapp_core/comm_classes/text_utils.dart';
 import 'package:harcapp_core/song_book/song.dart';
 
@@ -24,8 +26,36 @@ class ProfileLine {
         weight = _isVocalization(text) ? 0 : text.length.toDouble();
 
   static bool _isVocalization(String text) {
-    final distinct = text.split(' ').toSet();
-    return distinct.length < 2 || distinct.every((w) => w.length <= 3);
+    final int len = text.length;
+    if (len == 0) return true;
+    int firstEnd = text.indexOf(' ');
+    // Jedno słowo → mniej niż 2 różne słowa.
+    if (firstEnd < 0) return true;
+    bool hasLong = firstEnd >= 4;
+    bool hasDistinct = false;
+    int start = firstEnd + 1;
+    while (start <= len) {
+      int end = text.indexOf(' ', start);
+      if (end < 0) end = len;
+      final int wLen = end - start;
+      if (wLen >= 4) hasLong = true;
+      if (!hasDistinct) {
+        if (wLen != firstEnd) {
+          hasDistinct = true;
+        } else {
+          for (int k = 0; k < firstEnd; k++) {
+            if (text.codeUnitAt(k) != text.codeUnitAt(start + k)) {
+              hasDistinct = true;
+              break;
+            }
+          }
+        }
+      }
+      if (hasLong && hasDistinct) return false;
+      if (end == len) break;
+      start = end + 1;
+    }
+    return true;
   }
 }
 
@@ -35,17 +65,191 @@ class LineWindow {
   final List<int> trigrams;
   /// Numery wersów w [SongSimilarityProfile.lines].
   final int first, second;
-  LineWindow(String text, this.first, this.second) : trigrams = trigramsOf(text);
+  LineWindow.fromLines(ProfileLine a, ProfileLine b, this.first, this.second)
+      : trigrams = _mergeWindowTrigrams(a, b);
+}
+
+/// Scalenie trigramów `' ${a.text} '` i `' ${b.text} '` oraz jedynego nowego
+/// trigramu na styku (ostatni znak [a], spacja, pierwszy znak [b]) bez
+/// ponownego sortowania.
+List<int> _mergeWindowTrigrams(ProfileLine a, ProfileLine b) {
+  final List<int> ta = a.trigrams;
+  final List<int> tb = b.trigrams;
+  final int bridge =
+      (a.text.codeUnitAt(a.text.length - 1) * 65536 + 0x20) * 65536 +
+      b.text.codeUnitAt(0);
+  final List<int> out = <int>[];
+  int i = 0, j = 0;
+  bool bridgeDone = false;
+
+  void emit(int v) {
+    if (!bridgeDone && v >= bridge) {
+      if (v > bridge) out.add(bridge);
+      bridgeDone = true;
+    }
+    out.add(v);
+  }
+
+  while (i < ta.length && j < tb.length) {
+    final int x = ta[i], y = tb[j];
+    if (x == y) {
+      emit(x);
+      i++;
+      j++;
+    } else if (x < y) {
+      emit(x);
+      i++;
+    } else {
+      emit(y);
+      j++;
+    }
+  }
+  while (i < ta.length) {
+    emit(ta[i++]);
+  }
+  while (j < tb.length) {
+    emit(tb[j++]);
+  }
+  if (!bridgeDone) out.add(bridge);
+  return out;
+}
+
+/// Odwrócony indeks trigramów wersów jednej piosenki: posortowane unikalne
+/// trigramy i płaskie listy numerów wersów do szybkiego scalania w `alignLines`.
+class LineTrigramIndex {
+  final List<int> trigrams;
+  final Int32List offsets;
+  final Int32List lineIds;
+  final Int32List lineLengths;
+
+  LineTrigramIndex._(this.trigrams, this.offsets, this.lineIds, this.lineLengths);
+
+  factory LineTrigramIndex.of(List<ProfileLine> lines) {
+    final int n = lines.length;
+    final Int32List lineLengths = Int32List(n);
+    int total = 0;
+    for (int i = 0; i < n; i++) {
+      final int len = lines[i].trigrams.length;
+      lineLengths[i] = len;
+      total += len;
+    }
+    if (total == 0) {
+      return LineTrigramIndex._(const <int>[], Int32List(1), Int32List(0), lineLengths);
+    }
+
+    // Każdy wers ma już posortowane trigramy — scalamy je warstwami (bottom-up
+    // merge) bez słownika i bez pełnego sortowania.
+    List<int> curT = List<int>.filled(total, 0);
+    Int32List curL = Int32List(total);
+    final Int32List runs = Int32List(n + 1);
+    int runCount = 0;
+    int pos = 0;
+    for (int i = 0; i < n; i++) {
+      final List<int> ts = lines[i].trigrams;
+      if (ts.isEmpty) continue;
+      runs[runCount++] = pos;
+      for (int j = 0; j < ts.length; j++) {
+        curT[pos] = ts[j];
+        curL[pos] = i;
+        pos++;
+      }
+    }
+    runs[runCount] = total;
+
+    if (runCount > 1) {
+      List<int> nxtT = List<int>.filled(total, 0);
+      Int32List nxtL = Int32List(total);
+      while (runCount > 1) {
+        int nextRunCount = 0;
+        for (int r = 0; r < runCount; r += 2) {
+          final int aStart = runs[r];
+          final int aEnd = runs[r + 1];
+          runs[nextRunCount++] = aStart;
+          if (r + 1 == runCount) {
+            for (int k = aStart; k < aEnd; k++) {
+              nxtT[k] = curT[k];
+              nxtL[k] = curL[k];
+            }
+            break;
+          }
+          final int bEnd = runs[r + 2];
+          int a = aStart, b = aEnd, out = aStart;
+          while (a < aEnd && b < bEnd) {
+            if (curT[a] <= curT[b]) {
+              nxtT[out] = curT[a];
+              nxtL[out] = curL[a];
+              a++;
+            } else {
+              nxtT[out] = curT[b];
+              nxtL[out] = curL[b];
+              b++;
+            }
+            out++;
+          }
+          while (a < aEnd) {
+            nxtT[out] = curT[a];
+            nxtL[out] = curL[a];
+            a++;
+            out++;
+          }
+          while (b < bEnd) {
+            nxtT[out] = curT[b];
+            nxtL[out] = curL[b];
+            b++;
+            out++;
+          }
+        }
+        runs[nextRunCount] = total;
+        runCount = nextRunCount;
+        final List<int> tmpT = curT;
+        curT = nxtT;
+        nxtT = tmpT;
+        final Int32List tmpL = curL;
+        curL = nxtL;
+        nxtL = tmpL;
+      }
+    }
+
+    int uniqueCount = 1;
+    for (int k = 1; k < total; k++) {
+      if (curT[k] != curT[k - 1]) uniqueCount++;
+    }
+    final List<int> trigrams = List<int>.filled(uniqueCount, 0);
+    final Int32List offsets = Int32List(uniqueCount + 1);
+    trigrams[0] = curT[0];
+    int u = 0;
+    for (int k = 1; k < total; k++) {
+      if (curT[k] != curT[k - 1]) {
+        u++;
+        trigrams[u] = curT[k];
+        offsets[u] = k;
+      }
+    }
+    offsets[uniqueCount] = total;
+    return LineTrigramIndex._(trigrams, offsets, curL, lineLengths);
+  }
 }
 
 List<int> trigramsOf(String text) {
-  final s = ' $text ';
-  final out = <int>[
-    for (var i = 0; i + 3 <= s.length; i++)
-      (s.codeUnitAt(i) * 65536 + s.codeUnitAt(i + 1)) * 65536 + s.codeUnitAt(i + 2),
-  ]..sort();
-  var w = 0;
-  for (var i = 0; i < out.length; i++) {
+  final int n = text.length;
+  if (n == 0) return <int>[];
+  if (n == 1) {
+    return <int>[(0x20 * 65536 + text.codeUnitAt(0)) * 65536 + 0x20];
+  }
+  final List<int> out = List<int>.filled(n, 0, growable: true);
+  int prev = text.codeUnitAt(0);
+  int cur = text.codeUnitAt(1);
+  out[0] = (0x20 * 65536 + prev) * 65536 + cur;
+  for (int i = 2; i < n; i++) {
+    final int next = text.codeUnitAt(i);
+    out[i - 1] = (prev * 65536 + cur) * 65536 + next;
+    prev = cur;
+    cur = next;
+  }
+  out[n - 1] = (prev * 65536 + cur) * 65536 + 0x20;
+  out.sort();
+  int w = 0;
+  for (int i = 0; i < out.length; i++) {
     if (i == 0 || out[i] != out[i - 1]) out[w++] = out[i];
   }
   out.length = w;
@@ -152,28 +356,97 @@ class SongSimilarityProfile {
   /// Chwyty z podziałem na wersy — które akordy stoją przy którym wersie.
   late final String chordsLayout = _layout(_rawChords);
 
+  /// Czy obie piosenki mają identyczny surowy tekst (pozwala pominąć [textLayout] i `alignLines`).
+  bool hasSameRawText(SongSimilarityProfile other) => _rawText == other._rawText;
+
+  /// Czy obie piosenki mają identyczne surowe chwyty (pozwala pominąć [chordsLayout]).
+  bool hasSameRawChords(SongSimilarityProfile other) => _rawChords == other._rawChords;
+
   /// Bez tego, czego nie widać: `\r`, spacji na końcu wersu, ciągów spacji
   /// w środku i pustych linii na brzegach. Wcięcie na początku wersu zostaje.
-  static String _layout(String raw) => [
-        for (final line in raw.replaceAll('\r', '').split('\n'))
-          line.trimRight().replaceAllMapped(RegExp(r'(\S)\s+(?=\S)'), (m) => '${m[1]} '),
-      ].join('\n').replaceAll(RegExp(r'^\n+|\n+$'), '');
+  static String _layout(String raw) {
+    final StringBuffer buf = StringBuffer();
+    final int len = raw.length;
+    int lineStart = 0;
+    int pendingNewlines = 0;
+    bool hasOutput = false;
+
+    while (lineStart <= len) {
+      int lineEnd = raw.indexOf('\n', lineStart);
+      if (lineEnd < 0) lineEnd = len;
+
+      // Przytnij białe znaki z prawej strony linii (w tym `\r`).
+      int end = lineEnd;
+      while (end > lineStart && isWhitespace(raw.codeUnitAt(end - 1))) {
+        end--;
+      }
+
+      if (end == lineStart) {
+        if (hasOutput) pendingNewlines++;
+      } else {
+        for (int k = 0; k < pendingNewlines; k++) {
+          buf.writeCharCode(0x0a);
+        }
+        pendingNewlines = 1;
+        hasOutput = true;
+
+        // Zachowaj wcięcie z początku linii (bez `\r`).
+        int i = lineStart;
+        while (i < end) {
+          final int c = raw.codeUnitAt(i);
+          if (!isWhitespace(c)) break;
+          if (c != 0x0d) buf.writeCharCode(c);
+          i++;
+        }
+
+        // Zbij ciągi białych znaków między niebiałymi znakami do jednej spacji.
+        bool inSpace = false;
+        while (i < end) {
+          final int c = raw.codeUnitAt(i++);
+          if (c == 0x0d) continue;
+          if (isWhitespace(c)) {
+            inSpace = true;
+          } else {
+            if (inSpace) {
+              buf.writeCharCode(0x20);
+              inSpace = false;
+            }
+            buf.writeCharCode(c);
+          }
+        }
+      }
+
+      if (lineEnd == len) break;
+      lineStart = lineEnd + 1;
+    }
+
+    return buf.toString();
+  }
 
   /// Wersy bez powtórzeń — refren liczy się raz, gdziekolwiek stoi.
   late final List<ProfileLine> lines = [for (final l in {..._ordered}) ProfileLine(l)];
+
+  /// Indeks trigramów wersów tej piosenki — do szybkiego `alignLines`.
+  late final LineTrigramIndex lineTrigrams = LineTrigramIndex.of(lines);
 
   /// Ile tekstu ma piosenka: suma wag wersów.
   late final double totalWeight = lines.fold(0.0, (a, l) => a + l.weight);
 
   /// Pary sąsiednich wersów z tekstu, bez powtórzeń.
   late final List<LineWindow> windows = () {
-    final index = {for (var i = 0; i < lines.length; i++) lines[i].text: i};
-    final seen = <int>{};
-    return [
-      for (var i = 0; i + 1 < _ordered.length; i++)
-        if (seen.add(index[_ordered[i]]! * lines.length + index[_ordered[i + 1]]!))
-          LineWindow('${_ordered[i]} ${_ordered[i + 1]}', index[_ordered[i]]!, index[_ordered[i + 1]]!),
-    ];
+    final Map<String, int> index = <String, int>{
+      for (int i = 0; i < lines.length; i++) lines[i].text: i,
+    };
+    final Set<int> seen = <int>{};
+    final List<LineWindow> out = <LineWindow>[];
+    for (int i = 0; i + 1 < _ordered.length; i++) {
+      final int first = index[_ordered[i]]!;
+      final int second = index[_ordered[i + 1]]!;
+      if (seen.add(first * lines.length + second)) {
+        out.add(LineWindow.fromLines(lines[first], lines[second], first, second));
+      }
+    }
+    return out;
   }();
 
   /// Sylaby w kolejnych wersach — przeróbka trzyma metrum oryginału.
