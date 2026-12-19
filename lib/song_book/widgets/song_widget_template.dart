@@ -204,7 +204,7 @@ class SongWidgetTemplate extends StatefulWidget{
 
 }
 
-class SongWidgetTemplateState extends State<SongWidgetTemplate>{
+class SongWidgetTemplateState extends State<SongWidgetTemplate> with SingleTickerProviderStateMixin{
 
   DisplayedSong get song => widget.song;
   SongBookSettingsTemplate get settings => widget.settings;
@@ -335,8 +335,10 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   }
 
   /// Pasek tonacji otwarty (w miejscu przycisków). Tu, nie w przyciskach —
-  /// otwiera go też dotknięcie chwytów w treści.
-  final ValueNotifier<bool> _keyBarOpen = ValueNotifier<bool>(false);
+  /// otwiera go też dotknięcie chwytów w treści. Chowa się sam jak pasek
+  /// rozmiaru; schowany wraca do miejsca czytania ([_keyBarReveal]).
+  late final AutoHideBarController _keyBar = AutoHideBarController(vsync: this)..addListener(_onKeyBarChanged);
+  bool _keyBarVisible = false;
 
   /// Przyciski są w drzewie i ułożone także po przewinięciu daleko w dół
   /// (`cacheExtent` widoku) — od nich liczone jest przewijanie do paska.
@@ -361,7 +363,7 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
   /// przyciski są nad ekranem — przewinięcie do nich (zamknięcie paska wraca
   /// do miejsca czytania).
   void _openKeyBar(){
-    _keyBarOpen.value = true;
+    _keyBar.open();
     _buttonsKey.currentState?._closeSizeBar();
     if(_keyBarRevealing) return;
 
@@ -381,10 +383,13 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
         .whenComplete(() => _keyBarRevealing = false);
   }
 
-  /// `×` na pasku tonacji: przyciski, a jeśli otwarcie przewinęło do nich
-  /// i nikt potem nie przewijał — powrót do miejsca czytania.
-  void _closeKeyBar(){
-    _keyBarOpen.value = false;
+  /// Schowany pasek tonacji (`×`, koniec odliczania): jeśli otwarcie
+  /// przewinęło do przycisków i nikt potem nie przewijał — powrót do miejsca
+  /// czytania.
+  void _onKeyBarChanged(){
+    final bool hidden = _keyBarVisible && !_keyBar.visible;
+    _keyBarVisible = _keyBar.visible;
+    if(!hidden) return;
     final ({double from, double to})? reveal = _keyBarReveal;
     _keyBarReveal = null;
     final ScrollPosition? position = _buttonsScrollPosition;
@@ -414,14 +419,14 @@ class SongWidgetTemplateState extends State<SongWidgetTemplate>{
     if(!identical(oldWidget.song.content, widget.song.content)) _recalculateTextSize();
     // Inna piosenka — bez paska tonacji poprzedniej.
     if(oldWidget.song.id != widget.song.id){
-      _keyBarOpen.value = false;
       _keyBarReveal = null;
+      _keyBar.close();
     }
   }
 
   @override
   void dispose() {
-    _keyBarOpen.dispose();
+    _keyBar.dispose();
     controller.removeListener(_notify);
     super.dispose();
   }

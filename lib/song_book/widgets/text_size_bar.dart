@@ -10,7 +10,7 @@ import '../providers.dart';
 import 'bar_switcher.dart';
 
 /// [buttons], a na ich miejscu pasek rozmiaru tekstu, gdy otwarty
-/// ([_SizeBarController]): `×` z odliczaniem do schowania paska, `−`, obecny
+/// ([AutoHideBarController], szczypanie go wstrzymuje): `×` z odliczaniem do schowania paska, `−`, obecny
 /// rozmiar ([TextSizeProvider] z drzewa), `+`. Pasek otwiera szczypanie
 /// ([pinching]) albo [TextSizeBarSwitcherState.open].
 class TextSizeBarSwitcher extends StatefulWidget{
@@ -37,7 +37,7 @@ class TextSizeBarSwitcherState extends State<TextSizeBarSwitcher> with SingleTic
   static const Key _sizeBarKey = ValueKey('sizeBar');
   static const Key _buttonsKey = ValueKey('buttons');
 
-  late final _SizeBarController _sizeBar;
+  late final AutoHideBarController _sizeBar;
 
   /// Pasek z odliczającym kółkiem (przycisk „Aa”).
   void open() => _sizeBar.open();
@@ -51,13 +51,13 @@ class TextSizeBarSwitcherState extends State<TextSizeBarSwitcher> with SingleTic
   @override
   void initState(){
     super.initState();
-    _sizeBar = _SizeBarController(vsync: this)..setPinching(widget.pinching);
+    _sizeBar = AutoHideBarController(vsync: this)..setHeld(widget.pinching);
   }
 
   @override
   void didUpdateWidget(covariant TextSizeBarSwitcher oldWidget){
     super.didUpdateWidget(oldWidget);
-    _sizeBar.setPinching(widget.pinching);
+    _sizeBar.setHeld(widget.pinching);
   }
 
   @override
@@ -88,107 +88,8 @@ class TextSizeBarSwitcherState extends State<TextSizeBarSwitcher> with SingleTic
 
 }
 
-/// Pasek rozmiaru tekstu: czy widoczny i odliczanie do jego schowania
-/// ([countdown]: 0 → 1; kółko wokół `×`).
-/// - Szczypanie otwiera pasek bez kółka; gdy pasek był już otwarty, kółko
-///   najpierw doładowuje się do pełna, potem gaśnie. Po puszczeniu kółko się
-///   pojawia i odlicza.
-/// - [open] (przycisk „Aa”): pasek z kółkiem, które od razu odlicza.
-/// - [restart] (`−`/`+`): kółko doładowuje się i odlicza od nowa; w trakcie
-///   szczypania i przy zamkniętym pasku nic.
-/// - [close] (`×`) albo koniec odliczania: pasek znika.
-class _SizeBarController extends ChangeNotifier{
-
-  /// Pasek znika po tym czasie bez ruchu.
-  static const Duration autoHideDelay = Duration(seconds: 5);
-
-  final AnimationController _countdown;
-  bool _visible = false;
-  bool _countdownVisible = false;
-  bool _pinching = false;
-
-  /// Rośnie przy każdym przejściu; doładowanie, w trakcie którego stan się
-  /// zmienił, już nic nie robi.
-  int _generation = 0;
-
-  _SizeBarController({required TickerProvider vsync}):
-    _countdown = AnimationController(vsync: vsync, duration: autoHideDelay){
-    _countdown.addStatusListener((status){
-      if(status == AnimationStatus.completed) close();
-    });
-  }
-
-  Animation<double> get countdown => _countdown;
-  bool get visible => _visible;
-  bool get countdownVisible => _countdownVisible;
-
-  void open(){
-    _generation++;
-    _visible = true;
-    _countdownVisible = true;
-    _countdown.forward(from: 0);
-    notifyListeners();
-  }
-
-  void setPinching(bool pinching){
-    if(pinching == _pinching) return;
-    _pinching = pinching;
-    _generation++;
-    if(pinching){
-      if(_visible && _countdownVisible){
-        _refill((){
-          _countdownVisible = false;
-          notifyListeners();
-        });
-      }else{
-        // Z zamkniętego: od razu bez kółka, pełne na później.
-        _visible = true;
-        _countdownVisible = false;
-        _countdown.value = 0;
-      }
-    }else if(_visible){
-      _countdownVisible = true;
-      _countdown.forward(from: 0);
-    }
-    notifyListeners();
-  }
-
-  void restart(){
-    if(_pinching || !_visible) return;
-    _generation++;
-    _refill(_countdown.forward);
-  }
-
-  /// Odliczanie stoi, gdzie było (wychodzący pasek go nie zmienia); otwarcie
-  /// zaczyna od pełnego kółka.
-  void close(){
-    _generation++;
-    _countdown.stop();
-    _visible = false;
-    _countdownVisible = false;
-    notifyListeners();
-  }
-
-  /// Szybkie doładowanie kółka do pełna, potem [then] — o ile w międzyczasie
-  /// nic się nie zmieniło.
-  void _refill(VoidCallback then){
-    if(_countdown.value == 0) return then();
-    final int generation = _generation;
-    _countdown.animateBack(0, duration: _CountdownCloseButton.ringDuration, curve: Curves.easeOut).then((_){
-      if(generation == _generation) then();
-    });
-  }
-
-  @override
-  void dispose(){
-    _countdown.dispose();
-    super.dispose();
-  }
-
-}
-
 /// Pasek zmiany rozmiaru tekstu: `×` z odliczaniem do schowania paska
-/// ([_CountdownCloseButton]), `−`, obecny rozmiar ([_SizeDrum]), `+`.
+/// ([CountdownCloseButton]), `−`, obecny rozmiar ([_SizeDrum]), `+`.
 /// [onResizeTap] — po `−`/`+`.
 class _TextResizeWidget extends StatelessWidget{
 
@@ -206,7 +107,7 @@ class _TextResizeWidget extends StatelessWidget{
       mainAxisSize: MainAxisSize.max,
       children: [
 
-        _CountdownCloseButton(countdown: countdown, showCountdown: showCountdown, onTap: onCloseTap),
+        CountdownCloseButton(countdown: countdown, showCountdown: showCountdown, onTap: onCloseTap),
 
         Expanded(child: Container()),
 
@@ -235,50 +136,6 @@ class _TextResizeWidget extends StatelessWidget{
         ),
 
       ]
-  );
-
-}
-
-/// `×` z bladym kółkiem, które odlicza do schowania paska ([countdown]:
-/// 0 → 1, kółko pełne → puste). Kółko pojawia się i gaśnie ([showCountdown])
-/// płynnie.
-class _CountdownCloseButton extends StatelessWidget{
-
-  /// Pojawianie się, gaśnięcie i doładowanie kółka.
-  static const Duration ringDuration = Duration(milliseconds: 250);
-
-  final Animation<double> countdown;
-  final bool showCountdown;
-  final void Function()? onTap;
-
-  const _CountdownCloseButton({required this.countdown, required this.showCountdown, this.onTap});
-
-  @override
-  Widget build(BuildContext context) => AppButton(
-    icon: Stack(
-      alignment: Alignment.center,
-      children: [
-        AnimatedOpacity(
-          opacity: showCountdown? 1: 0,
-          duration: ringDuration,
-          curve: Curves.easeOut,
-          child: SizedBox.square(
-            dimension: Dimen.iconSize + 10,
-            child: AnimatedBuilder(
-              animation: countdown,
-              builder: (context, _) => CircularProgressIndicator(
-                value: 1 - countdown.value,
-                strokeWidth: 2,
-                color: iconEnab_(context).withValues(alpha: 0.25),
-                backgroundColor: Colors.transparent,
-              ),
-            ),
-          ),
-        ),
-        Icon(MdiIcons.close, color: iconEnab_(context)),
-      ],
-    ),
-    onTap: onTap,
   );
 
 }

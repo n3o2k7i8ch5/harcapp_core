@@ -4,7 +4,6 @@ import 'package:flutter_material_design_icons/flutter_material_design_icons.dart
 import 'package:harcapp_core/song_book/providers.dart';
 import 'package:harcapp_core/song_book/song_book.dart';
 import 'package:harcapp_core/chords/widgets/chord_draw_bar.dart';
-import 'package:harcapp_core/comm_widgets/app_button.dart';
 import 'package:harcapp_core/song_book/widgets/key_bar.dart';
 import 'package:harcapp_core/song_book/widgets/song_widget_template.dart';
 import 'package:harcapp_core/song_book/widgets/text_size_bar.dart';
@@ -90,6 +89,11 @@ void main(){
 
     Finder chip(String label) => find.descendant(of: find.byType(KeyBar), matching: find.text(label));
 
+    /// Grubość obwódki tonacji [label] — obecna ma mocniejszą.
+    double border(WidgetTester tester, String label) => (tester.widget<Material>(
+      find.ancestor(of: chip(label), matching: find.byType(Material)).first,
+    ).shape! as RoundedRectangleBorder).side.width;
+
     testWidgets('dotknięcie chwytów otwiera pasek; tonacja z paska: zapis, chwyty, powiadomienie', (tester) async {
       phoneView(tester);
       final TestUserStates states = TestUserStates();
@@ -99,38 +103,38 @@ void main(){
       expect(find.byType(KeyBar), findsNothing);
 
       await tester.tap(find.text('a C'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsOneWidget);
       // Lista leniwa — widać tonacje wokół obecnej.
       expect(chip('fis'), findsOneWidget);
       expect(chip('h'), findsOneWidget);
 
       await tester.tap(chip('h'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(transposed, [2]);
       expect(states.chordShifts['own_1'], 2);
       expect(find.text('h D'), findsOneWidget);
-      expect(chip('+2'), findsOneWidget);
+      expect((border(tester, 'h'), border(tester, 'a')), (2, 1));
 
-      await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.restore)));
-      await tester.pumpAndSettle();
+      await tester.tap(chip('a'));
+      await settleKeyBar(tester);
       expect(transposed, [2, 0]);
       expect(find.text('a C'), findsOneWidget);
 
       // W dół: przesunięcie −2, zapisane jako 10.
       await tester.tap(chip('g'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(states.chordShifts['own_1'], 10);
       expect(find.text('g B'), findsOneWidget);
-      expect(chip('−2'), findsOneWidget);
+      expect(border(tester, 'g'), 2);
 
       // Ta sama tonacja — nic.
       await tester.tap(chip('g'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(transposed, [2, 0, 10]);
 
       await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.close)));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsNothing);
     });
 
@@ -140,7 +144,7 @@ void main(){
       await tester.pumpAndSettle();
 
       await tester.tap(find.byType(KeyIcon));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsOneWidget);
     });
 
@@ -159,12 +163,12 @@ void main(){
 
       final Rect chordsRect = tester.getRect(find.text(chords));
       await tester.tapAt(Offset(chordsRect.center.dx, 800));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       final Rect bar = tester.getRect(find.byType(KeyBar));
       expect(bar.top, moreOrLessEquals(0));
 
       await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.close)));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(position.pixels, moreOrLessEquals(reading));
     });
 
@@ -181,7 +185,7 @@ void main(){
       await tester.pumpAndSettle();
       final Rect chordsRect = tester.getRect(find.text(chords));
       await tester.tapAt(Offset(chordsRect.center.dx, 800));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(tester.getRect(find.byType(KeyBar)).top, moreOrLessEquals(tester.getRect(find.byType(ChordDrawBar)).bottom));
     });
 
@@ -194,17 +198,17 @@ void main(){
       final ScrollPosition position = tester.state<ScrollableState>(find.byType(Scrollable).first).position;
 
       await tester.tapAt(tester.getTopLeft(find.text(chords)) + const Offset(8, 8));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsOneWidget);
       expect(position.pixels, 0);
 
       // Przewinięte ręcznie po otwarciu — zamknięcie zostawia, gdzie jest.
       await tester.drag(find.text(text), const Offset(0, -100));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       final double scrolled = position.pixels;
       expect(scrolled, greaterThan(0));
       await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.close)));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(position.pixels, scrolled);
     });
 
@@ -214,7 +218,7 @@ void main(){
       await pump(tester, testSong('Wers', userStates: states));
       await tester.pumpAndSettle();
       await tester.tap(find.text('a'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsOneWidget);
 
       await pump(tester, testSong('Wers', userStates: states, id: 'own_2'));
@@ -230,21 +234,59 @@ void main(){
       expect(find.byKey(const ValueKey<String>('sizeBar')), findsOneWidget);
 
       await tester.tap(find.text('a'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byKey(const ValueKey<String>('sizeBar')), findsNothing);
       expect(find.byType(KeyBar), findsOneWidget);
     });
 
-    testWidgets('obecna tonacja czytelna na kolorze akcentu', (tester) async {
+    testWidgets('pod każdą tonacją jej przesunięcie', (tester) async {
       phoneView(tester);
       await pump(tester, testSong('Wers', userStates: TestUserStates()));
       await tester.pumpAndSettle();
       await tester.tap(find.byType(KeyIcon));
+      await settleKeyBar(tester);
+
+      for(final (String key, String offset) in [('gis', '−1'), ('a', '0'), ('b', '+1')])
+        expect(tester.getCenter(find.descendant(of: find.byType(KeyBar), matching: find.text(offset))).dx, moreOrLessEquals(tester.getCenter(chip(key)).dx));
+    });
+
+    testWidgets('przytrzymanie ♭♯: z powrotem do zapisanej tonacji', (tester) async {
+      phoneView(tester);
+      final TestUserStates states = TestUserStates()..chordShifts['own_1'] = 3;
+      final List<int> transposed = [];
+      await pump(tester, testSong('Wers', userStates: states), onTransposed: transposed.add);
+      await tester.pumpAndSettle();
+      expect(find.text('c'), findsOneWidget);
+
+      await tester.longPress(find.byType(KeyIcon));
+      await settleKeyBar(tester);
+      expect(transposed, [0]);
+      expect(find.text('a'), findsOneWidget);
+      expect(find.byType(KeyBar), findsNothing);
+    });
+
+    testWidgets('pasek chowa się sam; wybór tonacji i przewijanie odliczają od nowa', (tester) async {
+      phoneView(tester);
+      await pump(tester, testSong('Wers', userStates: TestUserStates()));
       await tester.pumpAndSettle();
 
-      final Color label = tester.widget<Text>(chip('a')).style!.color!;
-      final Color fill = tester.widget<Material>(find.ancestor(of: chip('a'), matching: find.byType(Material)).first).color!;
-      expect(label, isNot(fill));
+      /// Upływ czasu klatka po klatce — odliczanie i jego doładowanie idą.
+      Future<void> wait(int seconds) async {
+        for(int i = 0; i < seconds*10; i++) await tester.pump(const Duration(milliseconds: 100));
+      }
+
+      await tester.tap(find.text('a'));
+      await wait(4);
+      await tester.tap(chip('b'));
+      await wait(4);
+      expect(find.byType(KeyBar), findsOneWidget);
+
+      await tester.drag(find.byType(KeyBar), const Offset(-40, 0));
+      await wait(4);
+      expect(find.byType(KeyBar), findsOneWidget);
+
+      await wait(2);
+      expect(find.byType(KeyBar), findsNothing);
     });
 
     testWidgets('transpozycja z magazynu spoza 0–11', (tester) async {
@@ -254,12 +296,12 @@ void main(){
       await pump(tester, testSong('Wers', chords: 'a C', userStates: states), onTransposed: transposed.add);
       await tester.pumpAndSettle();
       await tester.tap(find.text('a C'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
 
-      // 12 to zapisana tonacja: powrót nieaktywny, jej dotknięcie nic nie robi.
-      expect(tester.widget<AppButton>(find.ancestor(of: find.byIcon(MdiIcons.restore), matching: find.byType(AppButton))).onTap, isNull);
+      // 12 to zapisana tonacja: obecna, jej dotknięcie nic nie robi.
+      expect(border(tester, 'a'), 2);
       await tester.tap(chip('a'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(transposed, isEmpty);
 
       // −2 to obecna g: jej dotknięcie też nic.
@@ -267,10 +309,10 @@ void main(){
       await pump(tester, testSong('Wers', chords: 'a C', userStates: states, id: 'own_2'), onTransposed: transposed.add);
       await tester.pumpAndSettle();
       await tester.tap(find.text('g B'));
-      await tester.pumpAndSettle();
-      expect(chip('−2'), findsOneWidget);
+      await settleKeyBar(tester);
+      expect(border(tester, 'g'), 2);
       await tester.tap(chip('g'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(transposed, isEmpty);
       expect(states.chordShifts['own_2'], -2);
     });
@@ -280,9 +322,10 @@ void main(){
       await pump(tester, testSong('Wers', chords: 'x2 |', userStates: TestUserStates()));
       await tester.pumpAndSettle();
       await tester.tap(find.byType(KeyIcon));
-      await tester.pumpAndSettle();
-      expect(chip('+1'), findsOneWidget);
-      expect(chip('−1'), findsOneWidget);
+      await settleKeyBar(tester);
+      // Podpis i przesunięcie pod nim.
+      expect(chip('+1'), findsNWidgets(2));
+      expect(chip('−1'), findsNWidgets(2));
     });
 
     testWidgets('piosenka bez chwytów: bez paska', (tester) async {
@@ -297,12 +340,12 @@ void main(){
       await pump(tester, testSong('Wers', userStates: TestUserStates()));
       await tester.pumpAndSettle();
       await tester.tap(find.text('a'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       await pinch(tester, 1);
       expect(find.byKey(const ValueKey<String>('sizeBar')), findsOneWidget);
 
       await tester.tap(find.text('a'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byKey(const ValueKey<String>('sizeBar')), findsNothing);
       expect(find.byType(KeyBar), findsOneWidget);
     });
@@ -322,12 +365,12 @@ void main(){
       await tester.tapAt(Offset(chordsRect.center.dx, 800));
       await tester.pump(const Duration(milliseconds: 150));
       await tester.tapAt(Offset(chordsRect.center.dx, 800));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       await tester.tapAt(Offset(chordsRect.center.dx, 800));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
 
       await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.close)));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(position.pixels, moreOrLessEquals(reading));
     });
 
@@ -338,9 +381,9 @@ void main(){
       final double before = fontSize(tester);
 
       await tester.tap(find.text('C C C C C C'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       await tester.tap(chip('Cis'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.text('Cis Cis Cis Cis Cis Cis'), findsOneWidget);
       expect(fontSize(tester), lessThan(before));
     });
@@ -351,14 +394,14 @@ void main(){
       await tester.pumpAndSettle();
       expect(find.byType(KeyIcon), findsNothing);
       await tester.tap(find.text('a'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsNothing);
 
       await pump(tester, testSong('Wers', userStates: TestUserStates()), transposeOnChordTap: false);
       await tester.pumpAndSettle();
       expect(find.byType(KeyIcon), findsNothing);
       await tester.tap(find.text('a'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsNothing);
     });
 
@@ -367,17 +410,17 @@ void main(){
       await pump(tester, testSong('Wers', userStates: TestUserStates()));
       await tester.pumpAndSettle();
       await tester.tap(find.text('a'));
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsOneWidget);
 
       addTearDown(() => testSettings.showChords = true);
       final ShowChordsProvider showChords = ShowChordsProvider.of(tester.element(find.byType(SongWidgetTemplate)));
       showChords.showChords = false;
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsNothing);
 
       showChords.showChords = true;
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsOneWidget);
     });
 

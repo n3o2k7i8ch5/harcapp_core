@@ -4,10 +4,10 @@ import 'package:harcapp_core/chords/model/chord_notation.dart';
 import 'package:harcapp_core/chords/model/chords_text.dart';
 import 'package:harcapp_core/comm_classes/app_text_style.dart';
 import 'package:harcapp_core/comm_classes/color_pack.dart';
-import 'package:harcapp_core/comm_widgets/app_button.dart';
 import 'package:harcapp_core/values/dimen.dart';
 
 import '../song_user_state.dart';
+import 'bar_switcher.dart';
 
 /// Ikona tonacji: bemol i krzyżyk (♭♯) z ikon MDI.
 class KeyIcon extends StatelessWidget{
@@ -44,10 +44,11 @@ class KeyIcon extends StatelessWidget{
 
 }
 
-/// Pasek tonacji: `×`, dwanaście tonacji od pięciu półtonów niżej do sześciu
-/// wyżej niż zapisana (obecna wypełniona, zapisana w obwódce), przesunięcie
-/// („+3”) i powrót do zapisanej. Tonacje podpisane prymą [tonic] (pierwszego
-/// akordu piosenki), a bez niej — przesunięciem.
+/// Pasek tonacji: `×` z odliczaniem do schowania paska
+/// ([CountdownCloseButton]) i dwanaście tonacji od pięciu półtonów niżej do
+/// sześciu wyżej niż zapisana, każda z przesunięciem pod spodem. Tonacje
+/// podpisane prymą [tonic] (pierwszego akordu piosenki), a bez niej —
+/// przesunięciem.
 class KeyBar extends StatefulWidget{
 
   /// Przesunięcia tonacji na pasku, od lewej.
@@ -83,10 +84,23 @@ class KeyBar extends StatefulWidget{
 
   final ChordSymbol? tonic;
   final int chordShift;
+  final Animation<double> countdown;
+  final bool showCountdown;
   final void Function(int chordShift) onSelect;
+  /// Przewijanie tonacji palcem (np. odliczanie od nowa).
+  final void Function()? onBrowse;
   final void Function() onClose;
 
-  const KeyBar({required this.tonic, required this.chordShift, required this.onSelect, required this.onClose, super.key});
+  const KeyBar({
+    required this.tonic,
+    required this.chordShift,
+    required this.countdown,
+    required this.showCountdown,
+    required this.onSelect,
+    this.onBrowse,
+    required this.onClose,
+    super.key,
+  });
 
   @override
   State<KeyBar> createState() => _KeyBarState();
@@ -141,42 +155,31 @@ class _KeyBarState extends State<KeyBar>{
   Widget build(BuildContext context) => Row(
     children: [
 
-      AppButton(icon: Icon(MdiIcons.close, color: iconEnab_(context)), onTap: widget.onClose),
+      CountdownCloseButton(countdown: widget.countdown, showCountdown: widget.showCountdown, onTap: widget.onClose),
 
       Expanded(
-        child: ListView.builder(
-          controller: _scroll,
-          scrollDirection: Axis.horizontal,
-          itemExtent: KeyBar.chipExtent,
-          itemCount: KeyBar.offsets.length,
-          itemBuilder: (BuildContext context, int index){
-            final int offset = KeyBar.offsets[index];
-            return _KeyChip(
-              label: _label(offset),
-              current: offset == _currentOffset,
-              original: offset == 0,
-              onTap: () => widget.onSelect(offset % 12),
-            );
+        child: NotificationListener<ScrollStartNotification>(
+          // Tylko palec — nie centrowanie obecnej tonacji.
+          onNotification: (ScrollStartNotification notification){
+            if(notification.dragDetails != null) widget.onBrowse?.call();
+            return false;
           },
-        ),
-      ),
-
-      SizedBox(
-        width: Dimen.iconFootprint,
-        child: FittedBox(
-          fit: BoxFit.scaleDown,
-          child: Text(
-            KeyBar.offsetLabel(_currentOffset),
-            maxLines: 1,
-            softWrap: false,
-            style: AppTextStyle(fontSize: Dimen.textSizeBig, fontWeight: weightHalfBold, color: textEnab_(context)),
+          child: ListView.builder(
+            controller: _scroll,
+            scrollDirection: Axis.horizontal,
+            itemExtent: KeyBar.chipExtent,
+            itemCount: KeyBar.offsets.length,
+            itemBuilder: (BuildContext context, int index){
+              final int offset = KeyBar.offsets[index];
+              return _KeyChip(
+                label: _label(offset),
+                offset: KeyBar.offsetLabel(offset),
+                current: offset == _currentOffset,
+                onTap: () => widget.onSelect(normalizedChordShift(offset)),
+              );
+            },
           ),
         ),
-      ),
-
-      AppButton(
-        icon: Icon(MdiIcons.restore, color: _currentOffset == 0? iconDisab_(context): iconEnab_(context)),
-        onTap: _currentOffset == 0? null: () => widget.onSelect(0),
       ),
 
     ],
@@ -184,67 +187,79 @@ class _KeyBarState extends State<KeyBar>{
 
 }
 
-/// Jedna tonacja: obecna ([current]) wypełniona kolorem akcentu, zapisana
-/// ([original]) w obwódce.
+/// Jedna tonacja w obwódce, pod nią przesunięcie; obecna ([current])
+/// mocniej.
 class _KeyChip extends StatelessWidget{
 
-  static const double height = 32;
-  static const double radius = 10;
+  static const double height = 28;
+  static const double radius = 8;
 
   final String label;
+  final String offset;
   final bool current;
-  final bool original;
   final void Function() onTap;
 
-  const _KeyChip({required this.label, required this.current, required this.original, required this.onTap});
+  const _KeyChip({required this.label, required this.offset, required this.current, required this.onTap});
 
   @override
   Widget build(BuildContext context){
-    final Color accent = accent_(context);
+    final Color color = current? textEnab_(context): hintEnab_(context);
     final BorderRadius borderRadius = BorderRadius.circular(radius);
-    return Center(
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: KeyBar.chipMargin),
-        child: Material(
-          color: current? accent: Colors.transparent,
-          shape: RoundedRectangleBorder(
-            borderRadius: borderRadius,
-            side: original && !current?
-              BorderSide(color: hintEnab_(context), width: 1.5):
-              BorderSide.none,
-          ),
-          clipBehavior: Clip.antiAlias,
-          child: InkWell(
-            onTap: onTap,
-            child: SizedBox(
-              width: KeyBar.chipWidth,
-              height: height,
-              child: Center(
-                // Przy dużym tekście systemowym „Gis” się zmniejsza, nie ucina.
-                child: FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: Text(
-                    label,
-                    maxLines: 1,
-                    softWrap: false,
-                    style: AppTextStyle(
-                      fontSize: Dimen.textSizeBig,
-                      fontWeight: current? weightBold: weightHalfBold,
-                      color: current? _onColor(accent): textEnab_(context),
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: KeyBar.chipMargin),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Material(
+            color: Colors.transparent,
+            shape: RoundedRectangleBorder(
+              borderRadius: borderRadius,
+              side: BorderSide(color: color, width: current? 2: 1),
+            ),
+            clipBehavior: Clip.antiAlias,
+            child: InkWell(
+              onTap: onTap,
+              child: SizedBox(
+                width: KeyBar.chipWidth,
+                height: height,
+                child: Center(
+                  // Przy dużym tekście systemowym „Gis” się zmniejsza, nie ucina.
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(
+                      label,
+                      maxLines: 1,
+                      softWrap: false,
+                      style: AppTextStyle(
+                        fontSize: Dimen.textSizeBig,
+                        fontWeight: current? weightBold: weightHalfBold,
+                        color: textEnab_(context),
+                      ),
                     ),
                   ),
                 ),
               ),
             ),
           ),
-        ),
+          SizedBox(
+            height: Dimen.textSizeTiny + 4,
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                offset,
+                maxLines: 1,
+                softWrap: false,
+                style: AppTextStyle(
+                  fontSize: Dimen.textSizeTiny,
+                  fontWeight: current? weightBold: weightNormal,
+                  color: color,
+                ),
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }
 
 }
-
-/// Czarny lub biały, zależnie od tego, co czytelne na [background]
-/// (`onSecondary` motywów apki to sam akcent).
-Color _onColor(Color background) =>
-    ThemeData.estimateBrightnessForColor(background) == Brightness.dark? Colors.white: Colors.black;

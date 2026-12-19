@@ -180,3 +180,9 @@ Future<void> pinch(WidgetTester tester, double factor) async {
   await b.up();
   await settleBar(tester);
 }
+
+/// Do końca przejść paska tonacji (i przewijania do niego) bez czekania, aż
+/// pasek schowa się sam — `pumpAndSettle` doczekałby końca odliczania.
+Future<void> settleKeyBar(WidgetTester tester) async {
+  for(int i = 0; i < 12; i++) await tester.pump(const Duration(milliseconds: 100));
+}

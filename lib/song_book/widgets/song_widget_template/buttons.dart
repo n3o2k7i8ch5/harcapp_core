@@ -132,7 +132,9 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     _ButtonData(
         name: 'Tonacja',
         iconWidget: (BuildContext _, SongWidgetTemplateState _, _ButtonsWidgetState _) => KeyIcon(),
-        onPressed: (BuildContext _, SongWidgetTemplateState songWidget, _ButtonsWidgetState _) => songWidget._keyBarOpen.value = true,
+        onPressed: (BuildContext _, SongWidgetTemplateState songWidget, _ButtonsWidgetState _) => songWidget._keyBar.open(),
+        // Przytrzymanie — z powrotem do zapisanej tonacji.
+        onLongPress: (BuildContext context, SongWidgetTemplateState songWidget, _ButtonsWidgetState _) => songWidget._transposeTo(context, 0),
         show: (BuildContext context, SongWidgetTemplateState songWidget, _ButtonsWidgetState _) => _ButtonsWidgetState._keyChangeable(context, songWidget),
     ),
 
@@ -275,19 +277,26 @@ class _ButtonsWidgetState extends State<_ButtonsWidget>{
     );
 
     final bool keyChangeable = _keyChangeable(context, fragmentState);
-    final Widget keyBarOrButtons = ValueListenableBuilder<bool>(
-      valueListenable: fragmentState._keyBarOpen,
+    final AutoHideBarController keyBar = fragmentState._keyBar;
+    final Widget keyBarOrButtons = ListenableBuilder(
+      listenable: keyBar,
       // Bez widocznych chwytów — przyciski; po ich pokazaniu pasek wraca.
-      builder: (BuildContext context, bool open, Widget? _) => BarSwitcher(
-        child: open && keyChangeable?
+      builder: (BuildContext context, Widget? _) => BarSwitcher(
+        child: keyBar.visible && keyChangeable?
         KeyedSubtree(
           key: _keyBarSubtree,
           child: Consumer<ChordShiftProvider>(
             builder: (BuildContext context, ChordShiftProvider _, Widget? _) => KeyBar(
               tonic: KeyBar.tonicOf(fragmentState.song.content.chords),
               chordShift: fragmentState.song.state.chordShift,
-              onSelect: (int chordShift) => fragmentState._transposeTo(context, chordShift),
-              onClose: fragmentState._closeKeyBar,
+              countdown: keyBar.countdown,
+              showCountdown: keyBar.countdownVisible,
+              onSelect: (int chordShift){
+                fragmentState._transposeTo(context, chordShift);
+                keyBar.restart();
+              },
+              onBrowse: keyBar.restart,
+              onClose: keyBar.close,
             ),
           ),
         ):

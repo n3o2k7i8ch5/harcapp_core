@@ -335,7 +335,7 @@ void main(){
 
       // Jeden palec: dotknięcie działa.
       await tester.tapAt(chords);
-      await tester.pumpAndSettle();
+      await settleKeyBar(tester);
       expect(find.byType(KeyBar), findsOneWidget);
       await tester.tap(find.descendant(of: find.byType(KeyBar), matching: find.byIcon(MdiIcons.close)));
       await tester.pumpAndSettle();
